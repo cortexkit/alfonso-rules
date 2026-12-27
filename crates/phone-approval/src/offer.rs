@@ -139,6 +139,10 @@ pub(crate) fn is_for_programs(card: &Card, option: &Choice) -> bool {
 
 /// Whether the device checks the person before this yes goes out. The card says it, and nothing here asks for more, not even for a
 /// command: the person has a setting of their own for that on the computer, and it counts on all their devices.
+///
+/// Only an older computer says nothing about it on a command outside the sandbox. It would take a tap, but the person may have chosen the
+/// check. So the device asks, and the answer doesn't say so, because that computer hasn't asked for it. **This is a phone's rule.** The app
+/// on the computer itself reads such a card as one that needs no check.
 fn needs_check(card: &Card, option: &Choice) -> bool {
-    card.asks_for_presence(option)
+    card.asks_for_presence(option) || card.says_nothing_of_a_check
 }

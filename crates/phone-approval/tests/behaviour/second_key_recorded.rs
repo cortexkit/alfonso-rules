@@ -73,7 +73,7 @@ fn answers(phone: &mut Phone, case: &Value, call: &str, with: &str) -> AnswerId 
         other => panic!("{other:?}"),
     };
     assert_eq!(bytes, decode(&case[with]["text_b64url"]));
-    let actions = phone.does(Event::Signed(sign, signature_in(call)));
+    let actions = phone.is_signed(sign, signature_in(call));
     let (number, params) = answer_of(&actions).expect("the yes leaves");
     assert_eq!(without_features(&params), as_sent(&call["params"]));
     number
@@ -215,7 +215,7 @@ fn a_signature_over_something_else_stays_here() {
     let mut phone = opens(&all, &card);
     let sign = by_tap(&phone.taps("always_exact")).unwrap();
     let wrong = signature_in(&case["answer_refused"]);
-    let actions = phone.does(Event::Signed(sign.id, wrong));
+    let actions = phone.is_signed(sign.id, wrong);
     assert_eq!(answer_of(&actions), None);
     is_open_with(&phone, Some(Line::Signed(SignedLine::WrongSignature)));
 

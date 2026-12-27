@@ -41,6 +41,54 @@ fn the_current_computer_can_withdraw_proof_during_a_check() {
     assert!(ordinary.offered().contains(&"allow".to_owned()));
 }
 
+/// The app hears it with the first list, long before the person opens a card.
+#[test]
+fn what_a_computer_thinks_of_the_app_counts_for_every_card_opened_later() {
+    use phone_approval::AppProof;
+    let card = careful();
+    let mut phone = Phone::new();
+    phone.now.real = card["createdAtMs"].as_i64().unwrap();
+    phone.does(Event::AppProof {
+        computer: crate::support::STUDIO.into(),
+        proof: AppProof::NotProven,
+    });
+    for _ in 0..2 {
+        phone.opens(Some(&card), "el_1");
+        phone.reads(&card);
+        phone.waits(SECOND);
+        assert_eq!(phone.page().only_decline, Some(OnlyDecline::AppNotProven));
+        assert_eq!(phone.offered(), ["decline"]);
+        phone.does(Event::Close);
+    }
+}
+
+/// A computer with an older version doesn't say whether the person chose the check, so the device asks. The answer says nothing of it: that
+/// computer hasn't asked for a check.
+#[test]
+fn a_command_whose_card_says_nothing_about_a_check_gets_one() {
+    let said = |check: Value| with(card(), |card| card["requirePresence"] = check);
+    let nothing = with(card(), |card| {
+        card.as_object_mut().unwrap().remove("requirePresence");
+    });
+    for (card, asks, says_so) in [
+        (nothing, true, false),
+        (said(json!(true)), true, true),
+        (said(json!(false)), false, false),
+    ] {
+        let mut phone = open(&card);
+        assert_eq!(phone.offer(RUN).needs_check, asks);
+        assert!(!phone.offer("decline").needs_check);
+        let mut actions = phone.taps(RUN);
+        if asks {
+            let check = check_of(&actions).expect("the device asks");
+            assert!(answer_of(&actions).is_none());
+            actions = phone.is_checked(check, Checked::Verified);
+        }
+        let (_, params) = answer_of(&actions).expect("it goes out");
+        assert_eq!(params["userPresence"] == "verified", says_so);
+    }
+}
+
 #[test]
 fn paths_mark_lookalikes_without_removing_run_once() {
     use phone_approval::Part;

@@ -57,6 +57,21 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.21.0
+
+`phone_approval::Event::Signed` has a third value, the moment at which the device has checked the person for the signature, on the steady
+clock, like `Event::Checked`. **Take it where the prompt ends,** not where the signature reaches the rules. An app that is stopped right after
+the check would otherwise send a yes minutes later, for whoever has the device then. After ten seconds it's too late: the page is open again with the
+ticks as they were, and says “Nothing was approved. Verifying it’s you didn’t complete.” A moment in the future counts as too late, too, now also for `Event::Checked`.
+
+`Event::AppProof` can be said at any time, also while no card is open, and once is enough until it changes. So say it when a computer's list
+arrives. Before, it was forgotten unless its card was open.
+
+A command outside the sandbox from a computer with an older version, whose card says nothing about a check, takes one now. The person may have
+chosen it there.
+
+What was typed into a sealed field is gone when somebody else asks for it, also if nothing else on the card has changed.
+
 ### Moving to 0.20.0
 
 `chat_outbox::Why` has one more: `NotChecked`. A part of CortexKit has to check each message before the Fonso gets it, and couldn't. The message

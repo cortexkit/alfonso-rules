@@ -163,7 +163,7 @@ fn a_prompt_that_ends_without_a_signature_ends_all() {
     ] {
         let mut phone = Phone::signs(&three());
         let sign = phone.allows_for_sure();
-        assert_eq!(phone.does(Event::Signed(sign.id, end.clone())), []);
+        assert_eq!(phone.is_signed(sign.id, end.clone()), []);
         assert_eq!(
             (phone.state(), phone.page().line),
             (OPEN, Some(line.clone()))
@@ -181,12 +181,34 @@ fn a_prompt_that_ends_without_a_signature_ends_all() {
     }
 }
 
+/// The device may stop the whole app right after the check. Whoever has the device when it goes on hasn't been checked.
+#[test]
+fn a_signature_that_has_waited_too_long_sends_nothing() {
+    for card in [three(), uses(&[request(1)])] {
+        for (waited, goes_out) in [(10 * SECOND - 1, true), (10 * SECOND, false), (-1, false)] {
+            let mut phone = Phone::signs(&card);
+            let sign = phone.allows_for_sure();
+            let signature = SignEnd::Signature(own_key().sign(&sign.bytes));
+            let at = phone.now.steady + (-waited).max(0);
+            phone.passes(waited.max(0));
+            let actions = phone.does(Event::Signed(sign.id, signature, at));
+            let sent = answer_of(&actions).is_some() || handed_of(&actions).is_some();
+            assert_eq!(sent, goes_out, "{waited}");
+            if !goes_out {
+                assert_eq!(actions, []);
+                assert_eq!(phone.page().line, Some(Line::NothingApproved));
+                assert_eq!(phone.state(), OPEN);
+            }
+        }
+    }
+}
+
 #[test]
 fn a_wrong_signature_sends_nothing() {
     let mut phone = Phone::signs(&three());
     let sign = phone.allows_for_sure();
     let wrong = SignEnd::Signature(Key::new(9).sign(&sign.bytes));
-    let actions = phone.does(Event::Signed(sign.id, wrong));
+    let actions = phone.is_signed(sign.id, wrong);
     assert_eq!(
         actions,
         [Action::Note(Note::WrongSignature(NoAnswer::Wrong))]
@@ -196,7 +218,7 @@ fn a_wrong_signature_sends_nothing() {
     // One that isn't a signature at all, on a card for the vault.
     let mut phone = Phone::signs(&uses(&[request(1)]));
     let sign = phone.allows_for_sure();
-    let actions = phone.does(Event::Signed(sign.id, SignEnd::Signature(vec![1, 2, 3])));
+    let actions = phone.is_signed(sign.id, SignEnd::Signature(vec![1, 2, 3]));
     assert_eq!(
         actions,
         [Action::Note(Note::WrongSignature(NoAnswer::Wrong))]
@@ -409,7 +431,7 @@ fn nothing_of_a_signature_is_in_debug() {
         let signature = own_key().sign(&sign.bytes);
         secrets.extend([sign.bytes.clone(), signature.clone()]);
         seen += &format!("{sign:?} {:?} {:?}", phone.approval, phone.page());
-        let event = Event::Signed(sign.id, SignEnd::Signature(signature));
+        let event = Event::Signed(sign.id, SignEnd::Signature(signature), phone.now.steady);
         seen += &format!("{event:?}");
         let actions = phone.does(event);
         seen += &format!("{actions:?} {:?}", phone.approval);

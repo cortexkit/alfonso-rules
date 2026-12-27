@@ -332,7 +332,8 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
         asks(card.get("requirePresence")),
         asks(option.get("require_presence")),
     ];
-    assert_eq!(offer.needs_check, needs.contains(&true));
+    let is_older = kind == Kind::SandboxEscape && card.get("requirePresence").is_none();
+    assert_eq!(offer.needs_check, is_older || needs.contains(&true));
 
     // What would have to be there, too.
     assert!(card.get("inputs").is_none_or(|inputs| *inputs == json!([])));

@@ -1029,6 +1029,7 @@ impl OpenCard {
         ceremony: &Ceremony,
         tapped: &Tapped,
         signature: &[u8],
+        verified: Millis,
         turn: &mut Turn,
     ) -> Option<Leaves> {
         let Some(offer) = self.as_it_was_tapped(ceremony, tapped, turn) else {
@@ -1046,9 +1047,8 @@ impl OpenCard {
                     key: key.clone(),
                     members: members.clone(),
                 });
-                let now = turn.now.steady;
                 let signature = Signature { members, is_tapped };
-                let sent = self.send(&offer, Some(now), Some(signature), turn);
+                let sent = self.send(&offer, Some(verified), Some(signature), turn);
                 sent.map(Leaves::ToTheCard)
             }
             Err(wrong) => {

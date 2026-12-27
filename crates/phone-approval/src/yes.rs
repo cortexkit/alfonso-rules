@@ -13,9 +13,9 @@ use service_answers::VaultCode;
 
 use crate::calls::{self, CLIENT_FEATURES};
 use crate::card::Card;
-use crate::events::{Action, AnswerId, Note};
+use crate::events::{Action, AnswerId, Millis, Note};
 use crate::hidden::is_blank;
-use crate::limits::{NEW, SIGNING};
+use crate::limits::{NEW, SIGNING, is_recent};
 use crate::open::{OpenCard, Sent, Stage, Why};
 use crate::own::Own;
 use crate::page::{End, Fonso, Line, NoCheck, Version, Who};
@@ -240,7 +240,13 @@ impl OpenCard {
     // ---- What the device says ----
 
     /// A signature has ended.
-    pub fn signed(&mut self, id: SignId, end: SignEnd, turn: &mut Turn) -> Option<Leaves> {
+    pub fn signed(
+        &mut self,
+        id: SignId,
+        end: SignEnd,
+        at: Millis,
+        turn: &mut Turn,
+    ) -> Option<Leaves> {
         let Stage::Signing(ceremony) = &self.stage else {
             return None;
         };
@@ -252,7 +258,13 @@ impl OpenCard {
         let Stage::Signing(ceremony) = std::mem::replace(&mut self.stage, Stage::Open) else {
             return None;
         };
+        let is_by_tap = matches!(ceremony.step, Step::ByTap { .. });
         let signature = match end {
+            // The person's word is too old by now, and they can give it again. The second key asks nobody, so its age says nothing.
+            SignEnd::Signature(_) if !is_by_tap && !is_recent(at, turn.now.steady) => {
+                self.line = Some(Line::NothingApproved);
+                return None;
+            }
             SignEnd::Signature(signature) => signature,
             SignEnd::Cancelled => {
                 self.line = Some(Line::NothingApproved);
@@ -283,13 +295,14 @@ impl OpenCard {
             return None;
         }
         if let Some(tapped) = &ceremony.option {
-            return self.choice_leaves(&ceremony, tapped, &signature, turn);
+            let verified = if is_by_tap { turn.now.steady } else { at };
+            return self.choice_leaves(&ceremony, tapped, &signature, verified, turn);
         }
         if !self.is_as_at_the_tap(&ceremony, turn) {
             self.line = Some(Line::Signed(SignedLine::ChangedMeanwhile));
             return None;
         }
-        self.leaves(&ceremony, &signature, turn)
+        self.leaves(&ceremony, &signature, at, turn)
     }
 
     /// Whether nothing is another one than when the bytes were made. Each change ends the signing by itself, at once. This is
@@ -307,7 +320,13 @@ impl OpenCard {
     }
 
     /// The signature is there. The one place from which a signed yes leaves, and it leaves once.
-    fn leaves(&mut self, ceremony: &Ceremony, signature: &[u8], turn: &mut Turn) -> Option<Leaves> {
+    fn leaves(
+        &mut self,
+        ceremony: &Ceremony,
+        signature: &[u8],
+        at: Millis,
+        turn: &mut Turn,
+    ) -> Option<Leaves> {
         let (key, to_sign) = (&ceremony.signer.key, &ceremony.to_sign);
         // The signature is checked with the public key before anything of the answer exists.
         let wrong = if to_sign.is_for_the_vault() {
@@ -323,8 +342,7 @@ impl OpenCard {
                     let call = calls::signed_answer(&self.computer, members);
                     // The requests on the card can end sooner than the card itself.
                     let end = self.end_of_all(self.held.as_ref()?.end);
-                    let now = turn.now.steady;
-                    let sent = self.goes_out(call, &option, None, Some(now), end, turn);
+                    let sent = self.goes_out(call, &option, None, Some(at), end, turn);
                     return sent.map(Leaves::ToTheCard);
                 }
                 Err(wrong) => wrong,

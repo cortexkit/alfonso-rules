@@ -5,7 +5,7 @@
 use std::collections::BTreeMap;
 
 use p256::ecdsa::Signature;
-use phone_approval::{Action, Event, SignEnd, Signer, SigningHere};
+use phone_approval::{Action, SignEnd, Signer, SigningHere};
 use phone_approval_fakes::sample;
 use phone_signed::{Facts, PublicKey};
 use serde_json::{Map, Value, json};
@@ -115,7 +115,7 @@ fn plays(card: &Value, length: &str, now: i64, key: &PublicKey, signature: &[u8]
     phone.may_sign(ready(key));
     let sign = sign_of(&phone.allows()).unwrap_or_else(|| panic!("{:?}", phone.page()));
     let end = SignEnd::Signature(signature.to_vec());
-    let actions = phone.does(Event::Signed(sign.id, end));
+    let actions = phone.is_signed(sign.id, end);
     assert_eq!(sign_of(&actions), None, "a card takes one signature");
     actions
 }

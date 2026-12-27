@@ -3,7 +3,8 @@
 
 use phone_approval::{
     Action, Age, AnswerId, Answered, Approval, Came, CheckId, Checked, Event, Listed, Millis,
-    Names, Now, Offer, Opening, Page, ReadId, Reading, RowsId, SecondKey, State, Tap,
+    Names, Now, Offer, Opening, Page, ReadId, Reading, RowsId, SecondKey, SignEnd, SignId, State,
+    Tap,
 };
 use phone_signed::OwnFonso;
 use serde_json::{Value, json};
@@ -349,6 +350,11 @@ impl Phone {
     /// Delivers the result of an owner check at the current time.
     pub fn is_checked(&mut self, number: CheckId, end: Checked) -> Vec<Action> {
         self.does(Event::Checked(number, end, self.now.steady))
+    }
+
+    /// The device's prompt for a signature ends now.
+    pub fn is_signed(&mut self, number: SignId, end: SignEnd) -> Vec<Action> {
+        self.does(Event::Signed(number, end, self.now.steady))
     }
 
     /// The computer answers.

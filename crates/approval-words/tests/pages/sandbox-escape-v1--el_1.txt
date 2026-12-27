@@ -85,6 +85,25 @@ Reason: Show the inventory report in the example folder.
 End: Expires in <left until 5600000>
 Without an answer: If you don’t answer: “Don't run”
 Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== cases.json/phone-get/reply/result ===
+Who: One of Lark’s workers asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Keeps running after you answer.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
 Option: Don't run
 
 === cases.json/run-once/reply/result/elicitation ===
@@ -104,6 +123,25 @@ Continues: Keeps running after you answer.
 Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
+=== development.json/desktop-get/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Keeps running after you answer.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
 === development.json/desktop-run-once/reply/result/elicitation ===
 Who: Lark asks
 Place: On studio
@@ -122,6 +160,26 @@ Whose reason: Why, in Lark’s words
 Reason: Show the inventory report in the example folder.
 
 === partly-read.json/desktop-get/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: AFT couldn't read every part of this command, so it may use files that aren't shown here.
+Continues: Keeps running after you answer.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== partly-read.json/phone-get/reply/result ===
 Who: Lark asks
 Place: On studio
 Question: Run one command outside the sandbox?

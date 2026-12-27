@@ -141,7 +141,8 @@ pub enum Event {
     ConnectionEnded,
     /// The names of the open page's computer and of its Fonso.
     Names(Names),
-    /// What this computer currently says of the app's proof. An update from another computer does not count.
+    /// What this computer currently says of the app's proof. It's kept for every computer, so it can be said before a card is opened, and
+    /// one word is enough until it changes.
     AppProof {
         /// Identifies the computer, not its display name.
         computer: String,
@@ -155,7 +156,12 @@ pub enum Event {
     Signing(Signing),
     /// The device's prompt for a signature has ended. **Every [`Action::Sign`] needs an end** as long as it isn't ended by
     /// [`Action::EndSign`].
-    Signed(SignId, SignEnd),
+    ///
+    /// The moment is the one at which the device has checked the person for it, on the steady clock, for the same reason as with
+    /// [`Event::Checked`]: an app that is stopped right after it hands the signature over much later, when somebody else may have the
+    /// device. Where the check and the signature are two steps, it's the moment of the check. For the second key, which asks nobody, it's
+    /// that of the signature.
+    Signed(SignId, SignEnd, Millis),
     /// What has come of an [`Action::Introduce`]. If it isn't said within ten seconds, the page doesn't wait for it any longer. An
     /// [`Event::Signing`] never says it: this names the very yes that waits.
     Introduced(SignId, Introduced),

@@ -73,7 +73,7 @@ fn introduced(actions: &[Action]) -> Option<Introduce> {
 /// Android signs with the second key.
 fn signs(phone: &mut Phone, sign: &SignByTap) -> Vec<Action> {
     let signature = SignEnd::Signature(second().sign(&sign.bytes));
-    phone.does(Event::Signed(sign.id, signature))
+    phone.is_signed(sign.id, signature)
 }
 
 /// The tap and the finger, up to the introduction.
@@ -266,7 +266,7 @@ fn a_second_key_that_is_not_taken_allows_nothing() {
         let actions = phone.does(Event::Introduced(its.id, Introduced::Taken));
         let sign = tapped(&actions).unwrap();
         let actions = match end {
-            Some(end) => phone.does(Event::Signed(sign.id, end)),
+            Some(end) => phone.is_signed(sign.id, end),
             None => phone.waits(10 * SECOND),
         };
         assert_eq!((answer_of(&actions), sign_of(&actions)), (None, None));
@@ -288,7 +288,7 @@ fn a_card_that_wants_the_check_by_then_is_not_signed_by_tap() {
     // The phone was locked.
     let mut phone = everyday(&by_tap(), new());
     let its = gives_the_finger(&mut phone);
-    phone.does(Event::Signed(its.id, SignEnd::Cancelled));
+    phone.is_signed(its.id, SignEnd::Cancelled);
     nothing_was_allowed(&phone, Line::NothingApproved);
     let late = phone.does(Event::Introduced(its.id, Introduced::Taken));
     assert_eq!(late, []);
@@ -316,7 +316,7 @@ fn a_second_key_that_cannot_sign_gives_way_to_the_finger() {
     for end in [SignEnd::KeyGone, SignEnd::NotPossible(NoCheck::Other)] {
         let mut phone = everyday(&by_tap(), known());
         let sign = tapped(&phone.taps("always")).unwrap();
-        let actions = phone.does(Event::Signed(sign.id, end));
+        let actions = phone.is_signed(sign.id, end);
         let sign = sign_of(&actions).expect("the finger is asked for");
         let (_, params) = answer_of(&phone.gives(&sign)).unwrap();
         let signer = own_key().public().fingerprint().as_str().to_owned();

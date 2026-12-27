@@ -1,8 +1,8 @@
 //! The state machine: takes an event, gives it to the open card, and keeps what outlives a page.
 
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
-use crate::events::{Action, AnswerId, Event, Millis, Now};
+use crate::events::{Action, AnswerId, AppProof, Event, Millis, Now};
 use crate::open::{OpenCard, Sent};
 use crate::page::Page;
 use crate::reply;
@@ -27,6 +27,8 @@ pub struct Approval {
     /// The cards whose computer hasn't taken a yes by the second key, each with its computer. They stay with the first one, also when
     /// their page is opened again.
     take_no_tap: BTreeSet<(String, String)>,
+    /// What each computer thinks of this app. It's said when it becomes known, which is mostly before a card is opened.
+    proofs: BTreeMap<String, AppProof>,
 }
 
 impl Approval {
@@ -41,6 +43,7 @@ impl Approval {
             vaults: Known::default(),
             is_in_back: false,
             take_no_tap: BTreeSet::new(),
+            proofs: BTreeMap::new(),
         }
     }
 
@@ -154,7 +157,9 @@ impl Approval {
                 });
                 let unfinished = unfinished(&self.sent, &opening.computer, &opening.id);
                 let known = self.vaults.of(&opening.computer, &opening.id).cloned();
+                let proof = self.proofs.get(&opening.computer).copied();
                 let mut open = OpenCard::new(opening, unfinished, turn);
+                open.app_proof = proof.unwrap_or(AppProof::NotKnown);
                 open.is_in_back = self.is_in_back;
                 open.takes_no_tap = has_refused(&self.take_no_tap, &open);
                 if let Some(news) = known {
@@ -184,6 +189,13 @@ impl Approval {
                     // The second key signs only what is on the screen, and it may have waited for that.
                     open.second_key_goes_on(turn);
                 }
+                return;
+            }
+            Event::AppProof { computer, proof } => {
+                if let Some(open) = &mut self.open {
+                    open.proof_from(&computer, proof, turn);
+                }
+                self.proofs.insert(computer, proof);
                 return;
             }
             Event::Handed(number, end) => return self.was_handed(number, end),
@@ -229,8 +241,7 @@ impl Approval {
             Event::Switch { version, thing, on } => open.switch(version, &thing, on, turn),
             Event::Length { version, length } => open.choose(version, &length, turn),
             Event::Signing(signing) => open.may_sign(signing, turn),
-            Event::AppProof { computer, proof } => open.proof_from(&computer, proof, turn),
-            Event::Signed(id, end) => match open.signed(id, end, turn) {
+            Event::Signed(id, end, at) => match open.signed(id, end, at, turn) {
                 Some(Leaves::ToTheCard(sent)) => self.sent.push(sent),
                 Some(Leaves::ToTheVault(number)) => {
                     self.handed
@@ -271,6 +282,7 @@ impl Approval {
             | Event::Answered(..)
             | Event::Vault(_)
             | Event::InFront(_)
+            | Event::AppProof { .. }
             | Event::Handed(..) => {}
         }
     }

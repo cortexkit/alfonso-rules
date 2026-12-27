@@ -5,7 +5,7 @@ use phone_approval::{
 use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{Phone, SECOND, answer_of, bytes, check_of, id, sample_card};
+use crate::support::{Phone, SECOND, answer_of, bytes, check_of, id, sample_card, with};
 
 const CORPUS: &str = "sealed-text-v1.2";
 const TEXT: &[u8] = b"invented-sudo-password";
@@ -195,6 +195,26 @@ fn sealed_field_tracks_only_fit_and_clears_on_check_or_change() {
     phone.does(Event::InFront(false));
     assert_eq!(field(&phone).state, FieldState::Empty);
     assert!(field(&phone).cleared);
+}
+
+/// The line below the field says who can open what is typed. The same words for another one's eyes have to be typed anew.
+#[test]
+fn a_sealed_field_is_emptied_when_somebody_else_asks_for_the_same() {
+    let raw = card();
+    let mut phone = on(&raw);
+    types(&mut phone, TEXT.len());
+    let first = field(&phone);
+    assert_eq!(first.state, FieldState::Ready);
+    let send = submission(&phone, "allow_once");
+    phone.hears(&raw);
+    assert_eq!(field(&phone), first, "the same card again changes nothing");
+
+    let other = with(raw, |card| card["requesterName"] = json!("Another service"));
+    phone.hears(&other);
+    let now = field(&phone);
+    assert_eq!(now.requester.unwrap().0, "Another service");
+    assert!(now.cleared && now.state == FieldState::Empty && now.version != first.version);
+    assert_eq!(phone.does(send), []);
 }
 
 #[test]

@@ -201,7 +201,7 @@ fn a_card_that_is_replaced_needs_a_new_look_and_a_new_signature() {
     let actions = phone.hears(&other);
     assert!(actions.contains(&Action::EndSign(sign.id)));
     let late = SignEnd::Signature(own_key().sign(&sign.bytes));
-    assert_eq!(answer_of(&phone.does(Event::Signed(sign.id, late))), None);
+    assert_eq!(answer_of(&phone.is_signed(sign.id, late)), None);
     assert_eq!(
         words(&phone, "always"),
         ["Cedar may send email with Gmail to press@example.com."]
@@ -278,7 +278,7 @@ fn a_prompt_that_ends_without_a_signature_allows_nothing() {
     for (end, line) in ends {
         let mut phone = Phone::signs(&to_anna());
         let sign = phone.asks_to_sign("always");
-        assert_eq!(answer_of(&phone.does(Event::Signed(sign.id, end))), None);
+        assert_eq!(answer_of(&phone.is_signed(sign.id, end)), None);
         assert_eq!(phone.page().line, Some(line));
         assert_eq!(phone.state(), State::Open { without: None });
     }
@@ -574,7 +574,7 @@ fn another_option_needs_a_signature_of_its_own() {
     phone.waits(SECOND);
     let other = phone.asks_to_sign("wide");
     assert_eq!(other.bytes, sign.bytes);
-    phone.does(Event::Signed(other.id, SignEnd::Cancelled));
+    phone.is_signed(other.id, SignEnd::Cancelled);
     phone.waits(SECOND);
     let again = answer_of(&phone.taps("allow"));
     assert_eq!(
@@ -949,7 +949,7 @@ fn answers_as_recorded(phone: &mut Phone, params: &Value) -> (phone_approval::An
     let actions = match (sign_of(&actions), signature) {
         (Some(sign), Some(signature)) => {
             let end = SignEnd::Signature(decode(signature));
-            phone.does(Event::Signed(sign.id, end))
+            phone.is_signed(sign.id, end)
         }
         (None, None) => actions,
         (sign, _) => panic!("{sign:?} for {params}\n{:#?}", phone.page()),

@@ -12,7 +12,9 @@ use crate::events::{
 };
 use crate::hidden::is_blank;
 use crate::lasting::{Lasting, RowsId, Signature};
-use crate::limits::{ARMED, FOR_THE_NEWER, LOOK_AGAIN, NEW, NO_END, READING, SENDING, VERIFIED};
+use crate::limits::{
+    ARMED, FOR_THE_NEWER, LOOK_AGAIN, NEW, NO_END, READING, SENDING, VERIFIED, is_recent,
+};
 use crate::newer::NewerCards;
 use crate::offer::{is_for_programs, offers};
 use crate::own::Own;
@@ -181,7 +183,7 @@ pub(crate) struct OpenCard {
     pub computer: String,
     pub id: String,
     pub names: Names,
-    app_proof: crate::AppProof,
+    pub app_proof: crate::AppProof,
     /// A refusal can arrive before the list or a read reflects the stricter setting.
     presence_required_in: Option<u64>,
     own_device: Option<String>,
@@ -864,7 +866,7 @@ impl OpenCard {
             self.clear_field(turn);
         }
         self.line = match end {
-            Checked::Verified if turn.now.steady < at.saturating_add(VERIFIED) => {
+            Checked::Verified if is_recent(at, turn.now.steady) => {
                 return self.send_with_field(
                     &offer.filter(|offer| offer.allows)?,
                     Some(at),
@@ -1528,7 +1530,10 @@ impl OpenCard {
             self.presence_required_in = None;
         }
         let is_pending = card.is_pending();
-        if has_changed || !is_pending {
+        // The line below the field says who can open what is typed there. It was typed for the one who stood there.
+        let is_for_another = (self.held.as_ref())
+            .is_some_and(|held| held.card.requester_name != card.requester_name);
+        if has_changed || is_for_another || !is_pending {
             self.clear_field(turn);
             self.repeat_field = None;
         }

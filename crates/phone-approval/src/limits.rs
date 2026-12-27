@@ -30,6 +30,11 @@ pub(crate) const SENDING: Millis = 30 * SECOND;
 /// something that the person doesn't have in front of them any more.
 pub const VERIFIED: Millis = 10 * SECOND;
 
+/// Whether the person's word from `at` still counts. One from the future comes from another clock, so nobody knows how old it is.
+pub(crate) const fn is_recent(at: Millis, now: Millis) -> bool {
+    at <= now && now < at.saturating_add(VERIFIED)
+}
+
 /// **Rule.** The signature of a yes has to be there so long after the tap. The time in what is signed is that of the tap, and
 /// whoever checks an older one refuses it anyway.
 pub const SIGNING: Millis = 180 * SECOND;

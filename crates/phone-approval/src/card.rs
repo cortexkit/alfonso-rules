@@ -43,6 +43,8 @@ pub(crate) struct Card {
     pub grants: Option<Grants>,
     /// Every yes needs a check of the person.
     pub require_presence: bool,
+    /// The card says nothing about a check, although its kind always does. Its computer has an older version.
+    pub says_nothing_of_a_check: bool,
     pub asker: Asker,
     /// The Fonso that wrote the automation, on a card that installs one. It only names the asker where nothing else does. It is no proof
     /// of who asked, so it isn't among the terms, and nothing about a yes looks at it.
@@ -451,6 +453,8 @@ impl Card {
         } else {
             card.glance("round").unwrap_or(0)
         };
+        let says_nothing_of_a_check =
+            what.kind == Kind::SandboxEscape && !card.has("requirePresence");
         let require_presence = card.take("requirePresence").unwrap_or(false);
         let asker = card.inner("subject", Asker::read).unwrap_or_default();
         let author = author_of_flow(card);
@@ -581,6 +585,7 @@ impl Card {
                 media_marked,
             },
             require_presence,
+            says_nothing_of_a_check,
             asker,
             author,
             requester_name,

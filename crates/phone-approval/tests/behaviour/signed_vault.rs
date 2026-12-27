@@ -440,9 +440,6 @@ fn another_yes_is_signed_anew() {
     assert_ne!(second.bytes, first.bytes);
     // The first signature doesn't fit the second yes.
     let old = own_key().sign(&first.bytes);
-    let actions = phone.does(Event::Signed(
-        second.id,
-        phone_approval::SignEnd::Signature(old),
-    ));
+    let actions = phone.is_signed(second.id, phone_approval::SignEnd::Signature(old));
     assert_eq!(handed_of(&actions), None);
 }

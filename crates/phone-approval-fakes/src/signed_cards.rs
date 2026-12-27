@@ -459,7 +459,7 @@ impl Phone {
     /// The person holds the finger on the sensor.
     pub fn gives(&mut self, sign: &Sign) -> Vec<Action> {
         let signature = own_key().sign(&sign.bytes);
-        self.does(Event::Signed(sign.id, SignEnd::Signature(signature)))
+        self.is_signed(sign.id, SignEnd::Signature(signature))
     }
 
     /// Everything from the tap to the signature.

@@ -8,6 +8,7 @@ use std::sync::Arc;
 use phone_signed::{Choice, Facts, NothingOn, OnlyNo, Timing};
 use service_answers::VaultCode;
 
+use crate::authors::NoDoes;
 use crate::changes::ChangeRow;
 use crate::page::{CardText, Comparison, DryRun, Fact, Labeled, Source};
 use crate::vault::LeftOut;
@@ -25,6 +26,8 @@ pub struct Signed {
     /// The changes on a card of changed settings, in the order in which they are drawn and in the computer's words. **Nobody has signed the
     /// words.** Empty for every other card.
     pub changes: Arc<[ChangeRow]>,
+    /// What the no does on such a card. On every other card it's nothing to go by.
+    pub no_does: NoDoes,
     /// The requests of a Fonso, each with its switch. They stand in the order of
     /// [`SecretUse::requests`](phone_signed::SecretUse::requests), one for each. Empty for every other card.
     pub things: Vec<Switch>,

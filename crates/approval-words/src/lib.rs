@@ -49,7 +49,8 @@ pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
 pub use parts::{Moment, Part, Sentence, Whose, text};
 pub use phone_approval::SignWords;
 pub use settings::{
-    ChangeWords, EntryWords, PolicyWords, RollbackWords, SettingValue, SettingsWords, StartWords,
+    AuthorWords, ChangeWords, ChangedByWords, EntryWords, PolicyWords, RollbackWords, SettingValue,
+    SettingsWords, StartWords, changed_by,
 };
 pub use signed::{
     DestinationWords, InstallRequestWords, InstallWords, PermissionRow, RequestWords,

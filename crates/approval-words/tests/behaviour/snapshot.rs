@@ -577,6 +577,13 @@ impl View {
             }
             self.maybe("Applies", &one.applies);
             self.maybe("Warning", &one.loosens);
+            if let Some(by) = &one.changed_by {
+                for author in &by.authors {
+                    self.say("Changed", &author.line);
+                    self.maybe("Written", &author.wrote);
+                }
+                self.maybe("Others", &by.others);
+            }
         }
         self.maybe("Details", &settings.exact);
         if let Some((title, level)) = &settings.safety {
@@ -620,6 +627,7 @@ impl View {
             self.say("Scope", scope);
         }
         self.maybe("Projects", &settings.projects_title);
+        self.maybe("If not", &settings.no_note);
         self.maybe("Effects", &settings.effects_title);
         for effect in &settings.effects {
             self.say("Effect", effect);

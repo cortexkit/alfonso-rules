@@ -599,7 +599,16 @@ impl OpenCard {
             facts: own.facts.clone(),
             only_no: own.card.only_no().to_vec(),
             says_itself: signed.says_itself.clone(),
-            changes: signed.changes.clone(),
+            changes: if signed.changes.iter().any(|row| row.changed_by.is_some()) {
+                let mut rows = signed.changes.to_vec();
+                for row in &mut rows {
+                    row.changed_by = row.changed_by.as_ref().map(|by| by.named(&self.names));
+                }
+                rows.into()
+            } else {
+                signed.changes.clone()
+            },
+            no_does: signed.no_does,
             things,
             lengths: own.card.choices().cloned().collect(),
             length: own.choice().map(|choice| choice.id.clone()),

@@ -1,12 +1,14 @@
 //! The changes of settings in the computer's own words, which stand beside the plan and which nobody signs.
 
-use phone_approval::{ChangeRow, Line, NoYes, Part, State};
+use phone_approval::{
+    Author, CardText, ChangeRow, ChangedBy, Event, Fonso, Line, NoDoes, NoYes, Part, State, Who,
+};
 use phone_approval_fakes::sample;
 use phone_signed::Facts;
 use serde_json::{Value, json};
 
 use crate::signed_support::{decode, settings};
-use crate::support::{Phone, SECOND, answer_of, with};
+use crate::support::{Phone, SECOND, answer_of, names, own_fonso, with};
 
 /// What Connected Devices files, and the card that Approvals would make of it. The frame of the card is made up.
 fn filed() -> (Value, Value) {
@@ -156,48 +158,157 @@ fn served_cards_are_read_as_recorded() {
     }
 }
 
-/// Who changed a setting, and what each button does: this crate shows neither yet. Until then such a card reads as one without them.
-#[test]
-fn who_changed_a_setting_changes_nothing_in_what_is_read() {
-    let without = |card: &Value| {
-        with(card.clone(), |card| {
-            let card = card.as_object_mut().unwrap();
-            card.remove("changedBy");
-            card.remove("answerNote");
-        })
-    };
-    let mut count = 0;
-    for file in ["two-changes", "a-change-without-authors"] {
-        let sample = sample(&format!("config-plan-authors-v1/{file}.json"));
-        for read in sample["operator_reads"].as_array().unwrap() {
+const CEDAR: &str = "agent_0123456789abcdef";
+const MAPLE: &str = "agent_fedcba9876543210";
+
+/// The card of a sample, as the list, a reading and a notice have it, on every route.
+fn cards_of(sample: &Value) -> Vec<&Value> {
+    let reads = sample["operator_reads"].as_array().unwrap().iter();
+    reads
+        .map(|read| {
             let result = &read["reply"]["result"];
-            let card = [&result["records"][0], result, &read["item"]["card"]]
+            [&result["records"][0], result, &read["item"]["card"]]
                 .into_iter()
                 .find(|card| card["kind"] == "config_plan")
-                .expect("each has one");
-            assert!(card["changedBy"].is_array(), "{file}");
-            let (as_filed, bare) = (Phone::signs(card), Phone::signs(&without(card)));
-            assert_eq!(as_filed.page(), bare.page(), "{file}");
-            assert!(as_filed.signed().yes.is_some(), "{file}");
-            // The app's record names what this version leaves out.
-            assert_eq!(as_filed.approval.unknown(), ["card.changedBy"], "{file}");
+                .expect("each has one")
+        })
+        .collect()
+}
+
+fn changed_by(phone: &Phone) -> Vec<Option<ChangedBy>> {
+    rows(phone).into_iter().map(|row| row.changed_by).collect()
+}
+
+#[test]
+fn who_changed_a_setting_stands_at_that_setting() {
+    let fonso = |id: &str, name: Option<&str>| Fonso {
+        id: id.to_owned(),
+        name: name.map(str::to_owned),
+        needs_id: name.is_none(),
+    };
+    let mut count = 0;
+    for (file, nobody) in [("two-changes", 0), ("a-change-without-authors", 1)] {
+        for card in cards_of(&sample(&format!("config-plan-authors-v1/{file}.json"))) {
+            let mut phone = Phone::signs(card);
+            let expected = |cedar| {
+                let mut all = vec![
+                    Some(ChangedBy {
+                        authors: vec![Author {
+                            who: Who::Fonso(fonso(CEDAR, cedar)),
+                            by_command: false,
+                            wrote: None,
+                        }],
+                        others: false,
+                    }),
+                    Some(ChangedBy {
+                        authors: vec![Author {
+                            who: Who::Worker {
+                                of: fonso(MAPLE, None),
+                                title: None,
+                            },
+                            by_command: true,
+                            wrote: Some(CardText("Raise the wait for the long build".to_owned())),
+                        }],
+                        others: true,
+                    }),
+                ];
+                all.resize(2 + nobody, None);
+                all
+            };
+            assert_eq!(changed_by(&phone), expected(None), "{file}");
+            assert!(phone.approval.unknown().is_empty(), "{file}");
+            assert!(phone.signed().yes.is_some(), "{file}");
+
+            // The device learns a name while the card is open. Nothing about the request has changed.
+            let mut names = names();
+            names.computers.own_fonsos = vec![own_fonso(CEDAR, "Cedar")];
+            phone.does(Event::Names(names));
+            assert_eq!(changed_by(&phone), expected(Some("Cedar")), "{file}");
+            assert_eq!(phone.page().line, None);
             count += 1;
         }
     }
-    assert!(count >= 6, "{count}");
+    assert_eq!(count, 18);
+}
 
-    // The open card takes both later, under its id. The words on the buttons are the app's own, so the person sees no change.
+/// A name must never stand at another setting than its own, so one row that doesn't fit takes all of them along.
+#[test]
+fn names_that_do_not_fit_the_plan_are_left_out() {
+    let sample = sample("config-plan-authors-v1/two-changes.json");
+    let card = cards_of(&sample)[1];
+    let broken: [fn(&mut Value); 8] = [
+        |rows| rows[1]["path"] = json!("/another"),
+        |rows| rows[1]["project_id"] = json!("orchard"),
+        |rows| rows[1] = rows[0].clone(),
+        |rows| rows[0]["authors"][0]["by"] = json!("guess"),
+        |rows| rows[0]["authors"][0]["agent_id"] = json!(" "),
+        |rows| rows[0]["authors"] = json!([]),
+        |rows| rows[1]["authors"][0]["description"] = json!("a".repeat(301)),
+        |rows| *rows = json!({"authors": []}),
+    ];
+    for (at, breaks) in broken.into_iter().enumerate() {
+        let card = with(card.clone(), |card| breaks(&mut card["changedBy"]));
+        let phone = Phone::signs(&card);
+        assert_eq!(changed_by(&phone), [None, None], "{at}");
+        assert_eq!(phone.approval.unknown(), ["changedBy beside the plan"]);
+        assert!(phone.signed().yes.is_some(), "{at}: nobody signs the names");
+    }
+
+    // A quick session has no Fonso, and somebody else can be all that is known.
+    let card = with(card.clone(), |card| {
+        card["changedBy"] = json!([
+            {"module_id": "example-tools", "path": "/show_labels", "others": true},
+            {"module_id": "example-tools", "path": "/wait", "project_id": "garden",
+             "authors": [{"by": "command", "description": "Tidy\nup\u{202e}"}]},
+        ]);
+    });
+    let [Some(first), Some(second)] = &changed_by(&Phone::signs(&card))[..] else {
+        panic!("both are known")
+    };
+    assert!(first.authors.is_empty() && first.others);
+    assert_eq!(second.authors[0].who, Who::QuickSession { project: None });
+    let wrote = &second.authors[0].wrote.as_ref().unwrap().0;
+    assert!(wrote.starts_with("Tidy up") && !wrote.contains('\u{202e}'));
+}
+
+/// The computer never writes into a project. So there the "no" leaves the file as it is, and the page can't say that it undoes anything.
+#[test]
+fn the_no_for_a_projects_file_leaves_the_file() {
+    let does = |card: &Value| {
+        let phone = Phone::signs(card);
+        let unknown = phone.approval.unknown().to_vec();
+        (phone.signed().no_does, unknown)
+    };
     let sample = sample("config-plan-authors-v1/added-in-place.json");
     let items = sample["watch"]["items"].as_array().unwrap();
     let [first, second] = [
         &items[items.len() - 2]["card"],
         &items[items.len() - 1]["card"],
     ];
+    assert_eq!(does(first), (NoDoes::PutsBack, vec![]));
+    assert_eq!(does(second), (NoDoes::LeavesTheFile, vec![]));
+
+    // The open card takes both later, under its id. The buttons mean something else by then, so the person looks again.
     let mut phone = Phone::signs(first);
     let before = phone.page();
-    assert!(before.options.iter().all(|offer| offer.label.0.is_empty()));
     phone.hears(second);
-    assert_eq!(phone.page(), before);
+    assert_eq!(phone.page().id, before.id);
+    assert_eq!(phone.page().line, Some(Line::Changed));
+    assert_eq!(phone.allows(), [], "nobody can have read the new ones");
+
+    // Nobody signs these words, so none of them comes onto a button: any other word is only a sign that the "no" does something else.
+    let other: [fn(&mut Value); 4] = [
+        |card| card["answerNote"] = json!("The file is deleted."),
+        |card| card["answerNote"] = json!(7),
+        |card| card["options"][0]["label"] = json!("Keep the approved ones"),
+        |card| card["options"][1]["label"] = json!("Decline"),
+    ];
+    for changes in other {
+        let card = with(second.clone(), changes);
+        let note = "answerNote beside the plan".to_owned();
+        assert_eq!(does(&card), (NoDoes::NotKnown, vec![note]));
+        assert!(Phone::signs(&card).signed().yes.is_some());
+    }
 }
 
 /// The same plan is filed once more with other words. The open card keeps its id, and the person looks at the new words.

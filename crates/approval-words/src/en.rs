@@ -154,10 +154,10 @@ table! {
     ApprovalExpired ("approval_expired") "Expired" [];
     ApprovalExpiredUnanswered ("approval_expired_unanswered") "Expired without an answer" [];
     ApprovalExpiresIn ("approval_expires_in") "Expires in {time}" [time];
+    ApprovalFiledBy ("approval_filed_by") "From {part}" [part];
     ApprovalFonsoAllowed ("approval_fonso_allowed") "A Fonso allowed it" [];
     ApprovalFonsoDecides ("approval_fonso_decides") "A Fonso decides this one. There’s nothing for you to do." [];
     ApprovalFonsoDeclined ("approval_fonso_declined") "A Fonso declined it" [];
-    ApprovalFiledBy ("approval_filed_by") "From {part}" [part];
     ApprovalGone ("approval_gone") "This approval isn’t available" [];
     ApprovalGoneFrom ("approval_gone_from") "{computer} no longer has it. It may have been answered, withdrawn or expired." [computer];
     ApprovalInforms ("approval_informs") "Nothing to answer here. The details below say what to do." [];
@@ -192,6 +192,17 @@ table! {
     BellWorker ("bell_worker") "One of {who}’s workers" [who];
     CantReach ("cant_reach") "Can’t reach {computer}" [computer];
     CapabilitiesTitle ("capabilities_title") "What it can do" [];
+    ChangedBy ("changed_by") "Changed by {who}" [who];
+    ChangedByWorker ("changed_by_worker") "Changed by one of {who}’s workers" [who];
+    ChangedOthers ("changed_others") "A person or another program changed it, too." [];
+    ChangedQuick ("changed_quick") "Changed in a quick session" [];
+    ChangedUnknown ("changed_unknown") "It isn’t known who changed it." [];
+    ChangedWhile ("changed_while") "Changed while a command of {who} ran." [who];
+    ChangedWhileQuick ("changed_while_quick") "Changed while a command of a quick session ran." [];
+    ChangedWhileWorker ("changed_while_worker") "Changed while a command of one of {who}’s workers ran." [who];
+    ChangedWrote ("changed_wrote") "{who} wrote: “{text}”" [who, text];
+    ChangedWroteQuick ("changed_wrote_quick") "The quick session wrote: “{text}”" [text];
+    ChangedWroteWorker ("changed_wrote_worker") "The worker wrote: “{text}”" [text];
     CheckEverywhere ("check_everywhere") "on every computer" [];
     CheckLine ("check_line") "{who} · “{choice}” · {place}" [who, choice, place];
     CheckLineNobody ("check_line_nobody") "“{choice}” · {place}" [choice, place];
@@ -543,6 +554,8 @@ table! {
     SettingsHiddenOther ("settings_hidden_other") "a different hidden value" [];
     SettingsHiddenSame ("settings_hidden_same") "the same hidden value" [];
     SettingsHiddenUnknown ("settings_hidden_unknown") "hidden, can’t tell" [];
+    SettingsKeep ("settings_keep") "Keep the approved ones" [];
+    SettingsKeepNote ("settings_keep_note") "If you keep the approved ones, the file stays as it is and its new values have no effect." [];
     SettingsLoosens ("settings_loosens") "Loosens a protection" [];
     SettingsNo ("settings_no") "off" [];
     SettingsNotSet ("settings_not_set") "not set" [];
@@ -553,6 +566,7 @@ table! {
     SettingsSafety ("settings_safety") "Safety level" [];
     SettingsStillWait ("settings_still_wait") "The changes still wait, and a new request comes for them." [];
     SettingsUndo ("settings_undo") "Undo the change", "Undo the changes" [];
+    SettingsUseNew ("settings_use_new") "Use the new settings" [];
     SettingsWhen ("settings_when") "When it takes effect" [];
     SettingsYes ("settings_yes") "on" [];
     SignInButtonThere ("sign_in_button_there") "This card has the button there, in Alfonso." [];

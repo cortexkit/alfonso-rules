@@ -301,6 +301,7 @@
     )
 )]
 
+mod authors;
 mod calls;
 mod card;
 mod changes;
@@ -334,6 +335,7 @@ pub mod unseen;
 mod vault;
 mod yes;
 
+pub use authors::{Author, ChangedBy, NoDoes};
 pub use calls::CLIENT_FEATURES;
 pub use changes::{ChangeRow, ChangeWords};
 pub use events::{

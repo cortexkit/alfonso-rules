@@ -36,9 +36,9 @@ use crate::rows::items::{
 use crate::rows::steps::Thing;
 use crate::rows::tools::AskTo;
 use crate::transcript::{
-    CHOOSE_MODEL, FOLDER_GONE, Key, Message, ModelFallback, ModelGone, Naming, Part, QueuedSend,
-    Restoring, StepReply, VAULT_UNAVAILABLE, Whose, computer_label, folder_gone, step_reply,
-    who_said,
+    CHOOSE_MODEL, FOLDER_GONE, Key, Message, ModelFallback, ModelGone, NOT_CHECKED, Naming, Part,
+    QueuedSend, Restoring, StepReply, VAULT_UNAVAILABLE, Whose, computer_label, folder_gone,
+    step_reply, who_said,
 };
 
 /// What stands for an entry whose kind, state or reason is newer than this
@@ -846,6 +846,7 @@ fn refusal(send: &QueuedSend) -> Option<String> {
             Some(crate::spend_pause::PLACEMENT_CHANGED) => crate::spend_pause::DIFFERENT_COST,
             _ => "There is no model account this Fonso may use.",
         },
+        Some(NOT_CHECKED) => "A part of CortexKit couldn\u{2019}t check your message.",
         Some(VAULT_UNAVAILABLE) => {
             "The Credential Vault on the Fonso\u{2019}s computer couldn\u{2019}t be reached."
         }

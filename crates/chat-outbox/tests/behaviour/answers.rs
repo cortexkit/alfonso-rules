@@ -583,12 +583,14 @@ fn an_answer_that_cannot_be_read_is_no_answer() {
 #[rustfmt::skip]
 #[test]
 fn answers_without_a_sample() {
-    let chat: [(&str, &str, Then); 12] = [
+    let chat: [(&str, &str, Then); 14] = [
         ("account_limit_exhausted", "", Stops(Why::Unknown, No)),
         ("later_code", r#"{"class":"transient"}"#, refusal(ForNow::Busy, None)),
         ("later_code", r#"{"class":"final"}"#, Stops(Why::Unknown, No)),
         ("runner_refused", "", Stops(Why::Unknown, No)),
         ("runner_refused", r#"{"class":"final"}"#, Stops(Why::RunnerRefused, No)),
+        ("runner_refused", r#"{"class":"final","runnerCode":"pre_user_unavailable"}"#, Stops(Why::NotChecked, SameId)),
+        ("runner_refused", r#"{"class":"transient","runnerCode":"pre_user_unavailable"}"#, refusal(ForNow::Busy, None)),
         ("runner_refused", r#"{"runnerCode":"concurrency_full"}"#, refusal(ForNow::AccountBusy, None)),
         ("runner_refused", r#"{"class":"final","runnerCode":"catalog_withdrawn"}"#, Stops(Why::RunnerRefused, No)),
         ("runner_refused", r#"{"class":"transient","runnerCode":"catalog_withdrawn","cause":7}"#, refusal(ForNow::ModelList(ModelList::Other), None)),
@@ -671,6 +673,7 @@ fn a_folder_or_a_model_that_is_gone_is_said_by_its_own_name() {
         (r#"{"reason":"runner_refused","runnerCode":"invalid_params","cause":"workdir_missing","endedAtMs":5}"#, no_folder(None)),
         (r#"{"reason":"error","runnerCode":"provider_not_signed_in","detail":{"provider":"openai-platform","model":"gpt-6-luna"}}"#, model_gone(NotSignedIn, luna)),
         (r#"{"reason":"error","runnerCode":"model_unknown"}"#, model_gone(Unknown, None)),
+        (r#"{"reason":"runner_refused","runnerCode":"pre_user_unavailable"}"#, Why::NotChecked),
     ];
     for (entry, why) in entries {
         let mut app = App::at_studio();

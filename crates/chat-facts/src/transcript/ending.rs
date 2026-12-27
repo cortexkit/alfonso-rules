@@ -391,6 +391,18 @@ impl LastRun {
                             words: "The reply stopped: the model reached its time limit.".into(),
                         });
                     }
+                    // A part of CortexKit has to check each message before
+                    // the model gets it, and couldn't. The runner doesn't
+                    // say which part it is or why.
+                    Some(NOT_CHECKED) => {
+                        return Some(Ending {
+                            tone: Tone::Failed,
+                            said: None,
+                            words:
+                                "No answer: a part of CortexKit couldn\u{2019}t check your message."
+                                    .into(),
+                        });
+                    }
                     // The chat's link to the service that says what its tools
                     // may do ended, and didn't come back within a minute:
                     // a move that was called off, a project whose folders
@@ -590,6 +602,10 @@ fn pause_words(reason: &str, next: Option<i64>, now: i64, zone: Zone) -> Option<
 
 /// The line for those waits, the same on the phone.
 pub const ACCOUNT_SEARCH_LINE: &str = "Waiting for one of the Fonso\u{2019}s accounts\u{2026}";
+
+/// The runner's code for a message that a part of CortexKit has to check
+/// first, and couldn't.
+pub const NOT_CHECKED: &str = "pre_user_unavailable";
 
 /// The runner's code while the Credential Vault of the Fonso's computer can't
 /// be reached: for the wait, and for the end when it stayed away.

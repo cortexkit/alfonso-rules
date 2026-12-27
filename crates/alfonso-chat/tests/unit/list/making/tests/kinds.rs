@@ -339,6 +339,16 @@ fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
         user.sending.unwrap().reason.as_deref(),
         Some("This Fonso\u{2019}s model accounts were at their limit when its turn came.")
     );
+    let mut unchecked = in_state(waiting("p", "Hello"), State::Refused);
+    let code = "pre_user_unavailable";
+    unchecked.content.insert("runnerCode".into(), code.into());
+    let Item::User(user) = alone(unchecked) else {
+        panic!("the person's bubble");
+    };
+    assert_eq!(
+        user.sending.unwrap().reason.as_deref(),
+        Some("A part of CortexKit couldn\u{2019}t check your message.")
+    );
     let mut changed = in_state(waiting("p", "Hello"), State::Refused);
     changed
         .content

@@ -57,6 +57,17 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.20.0
+
+`chat_outbox::Why` has one more: `NotChecked`. A part of CortexKit has to check each message before the Fonso gets it, and couldn't. The message
+surely never arrived, so it can be sent again: under the same id if it was refused at once, with a new one if its computer had kept it for a
+while. The words are “Couldn’t be sent” and “A part of CortexKit couldn’t check your message.” **Don't say that the part has stopped,** because
+the computer doesn't say why. When that happens to a message that the Fonso's turn has begun with, the chat says “No answer: a part of CortexKit
+couldn’t check your message.” by itself, and there's nothing to send again.
+
+Automations has one cause more, `worker_needs_native_program`, and three of Service Connections say more exactly what doesn't work
+or which plugin has the name.
+
 ### Moving to 0.19.0
 
 One list is new: `prefrontal` (Agent Coordination), with 250 causes: tasks, questions, rooms, hiring, personas, imports, and the change of the

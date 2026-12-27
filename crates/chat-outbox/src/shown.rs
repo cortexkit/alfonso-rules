@@ -336,6 +336,9 @@ pub enum Why {
     NotAllowed,
     /// The Fonso's runner has refused it for good.
     RunnerRefused,
+    /// A part of CortexKit has to check each message before the Fonso gets it, and couldn't. It surely never reached the Fonso.
+    /// The computer doesn't say which part it is or why, so don't say that it has stopped.
+    NotChecked,
     /// The computer can't take these words.
     Invalid,
     /// It's too large.

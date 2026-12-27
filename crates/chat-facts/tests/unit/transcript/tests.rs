@@ -1313,7 +1313,6 @@ fn a_permanent_error_blames_the_provider_only_where_the_provider_stopped_it() {
     for code in [
         "host_policy_refused",
         "routing_decision_refused",
-        "pre_user_unavailable",
         "account_changed",
         "a_code_newer_than_this_app",
     ] {
@@ -1322,6 +1321,10 @@ fn a_permanent_error_blames_the_provider_only_where_the_provider_stopped_it() {
     for code in ["billing_exhausted", "insufficient_quota"] {
         assert_eq!(words(Some(code)), NO_CREDIT, "{code}");
     }
+    assert_eq!(
+        words(Some("pre_user_unavailable")),
+        "No answer: a part of CortexKit couldn\u{2019}t check your message."
+    );
     for (code, cause) in [
         ("tls_untrusted", "isn\u{2019}t trusted. A company network"),
         ("tls_expired", "has expired. Check the date and time"),

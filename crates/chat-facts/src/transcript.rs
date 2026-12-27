@@ -23,7 +23,7 @@ pub mod turn;
 mod until;
 pub use account_limit::AccountLimitReset;
 pub use ending::WAS_STOPPED;
-pub use ending::{ACCOUNT_SEARCH_LINE, Ending, MEDIA_LIMIT, Tone, VAULT_UNAVAILABLE};
+pub use ending::{ACCOUNT_SEARCH_LINE, Ending, MEDIA_LIMIT, NOT_CHECKED, Tone, VAULT_UNAVAILABLE};
 pub use fallback::{FallbackRound, RoundEnd};
 pub use model_gone::{CHOOSE_MODEL, ModelEnd, ModelGone, Naming, Whose};
 pub use model_list::WITHDRAWN as MODEL_LIST_WITHDRAWN;

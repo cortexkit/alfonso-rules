@@ -293,6 +293,9 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
             if let Some(why) = model_gone(&runner_code, model(detail)) {
                 return stop(why, Some(&runner_code), NEW_ID);
             }
+            if runner_code == NOT_CHECKED && !passes {
+                return stop(Why::NotChecked, Some(&runner_code), Again::SameId);
+            }
             let account = account(&runner_code);
             if passes || account.is_some() {
                 let by = match &*runner_code {
@@ -399,6 +402,8 @@ const KEY_UNAVAILABLE: &str = "key_unavailable";
 const RESTORING: &str = "session_restoring";
 const NOT_BACKED_UP: &str = "session_not_backed_up";
 const RUN_PAUSED: &str = "run_paused";
+/// A module that has to see each message before the Fonso gets it wasn't there, took too long or gave no usable answer.
+const NOT_CHECKED: &str = "pre_user_unavailable";
 
 /// Whether this cause says that the folder of the chat isn't there. The runner calls it like the first one, and Chat Views, when
 /// a file should go there, like the second one.
@@ -511,6 +516,8 @@ pub(crate) fn unsent(unsent: &Unsent) -> Stop {
     } else if unsent.cause.as_deref() == Some("switched_off") {
         // The code beside it is another one when the message was already accepted (`provider_error`) than when it's refused at once.
         (Why::ProgramSwitchedOff { harness: None }, NEW_ID)
+    } else if runner_code == Some(NOT_CHECKED) {
+        (Why::NotChecked, NEW_ID)
     } else if let Some(why) = runner_code.and_then(|code| model_gone(code, unsent.model.clone())) {
         (why, NEW_ID)
     } else if let Some(answer) =

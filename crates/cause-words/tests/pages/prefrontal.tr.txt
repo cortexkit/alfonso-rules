@@ -1,0 +1,1159 @@
+answer_empty
+    all: Cevap boş.
+        help: Bir şey yazın veya cevaplardan birini seçin.
+
+answer_without_pictures
+    all: Bu sorunun cevabına resim eklenemez.
+        help: Cevabı resimsiz gönderin.
+
+app_mixes_up_skills
+    all: Aynı adı taşıyan iki beceri var ve bu uygulama hangisini istediğinizi ayırt edemiyor.
+        help: Uygulamayı güncelleyin.
+
+app_repeated_wrongly
+    all: Uygulama bunu iki kez, farklı içeriklerle gönderdi.
+        help: Yeniden deneyin.
+
+app_too_old_for_change
+    all: Bu uygulama bu değişiklik için çok eski.
+        help: Uygulamayı güncelleyip yeniden deneyin.
+
+asker_gone
+    all: Bunu soran iş bitti, bu yüzden cevabınız ona ulaşamaz.
+        help: Hâlâ önemliyse Fonso ile sohbette konuşun.
+
+automation_being_set_up
+    all: Bu otomasyon hâlâ kuruluyor.
+        help: Biraz sonra yeniden bakın.
+
+automation_change_open
+    all: Değişikliğiniz kaydedildi, ama otomasyon henüz kurulmadı.
+        help: Biraz sonra yeniden bakın.
+
+automation_conflict
+    all: İki sürümü birbiriyle çeliştiği için bir otomasyon duraklatıldı.
+
+automation_needs_own_change
+    all: Bu otomasyon başka değişikliklerle birlikte açılamaz.
+        help: Önce otomasyonu açın, sonra geri kalanını değiştirin.
+
+automation_not_installed
+    all: Bu otomasyon bu bilgisayarda yüklü değil.
+        help: Önce otomasyonu yükleyin.
+    on studio: Bu otomasyon studio bilgisayarında yüklü değil.
+        help: Önce otomasyonu yükleyin.
+    on one without a name: Bu otomasyon o bilgisayarda yüklü değil.
+        help: Önce otomasyonu yükleyin.
+
+automation_not_possible_here
+    all: Gereken bir şey eksik olduğu için bu otomasyon bu bilgisayarda çalışamaz.
+    on studio: Gereken bir şey eksik olduğu için bu otomasyon studio bilgisayarında çalışamaz.
+    on one without a name: Gereken bir şey eksik olduğu için bu otomasyon o bilgisayarda çalışamaz.
+
+automation_refused
+    all: Bu otomasyon açılamadı.
+
+background_work_failing
+    all: Ajan Koordinasyonu bölümünün arka plandaki düzenli işlerinden bazıları sürekli başarısız oluyor. Otomatik olarak yeniden denenecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+bus_unreachable
+    all: Ajan Koordinasyonu, Mesaj Yolu bölümüne ulaşamıyor, bu yüzden uygulamalar ve diğer bilgisayarlarınız eski bilgiler gösterebilir.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+change_not_confirmed
+    all: “Siz olduğunuzu doğrulayın” sorusuna hayır cevabı verildi.
+
+change_not_made
+    all: CortexKit bölümlerinden birine ulaşılamadı, bu yüzden hiçbir şey değiştirilmedi.
+        help: Yeniden deneyin.
+
+change_unknown
+    all: Bu değişikliğin yapılıp yapılmadığı henüz bilinmiyor.
+        help: Bir dakika sonra yeniden bakın, ancak ondan sonra bir daha deneyin.
+
+chat_already_here
+    all: Bu sohbetlerden biri zaten içe aktarılmış.
+        help: O sohbeti seçmeden yeniden deneyin.
+
+chat_module_unusable
+    all: Kimlik Bilgileri Kasası, sohbetlerinize bakma iznine sahip, ama bunu bu sohbette yapamıyor, bu yüzden sohbet başlamadı.
+        help: Kimlik Bilgileri Kasası bölümünü güncelleyin veya kapatın.
+    module without a name: newer-than-this, sohbetlerinize bakma iznine sahip, ama bunu bu sohbette yapamıyor, bu yüzden sohbet başlamadı.
+        help: newer-than-this bölümünü güncelleyin veya kapatın.
+
+chat_state_unreadable
+    all: Bir Fonso için yazılan mesajlar bekliyor, çünkü programı Fonso meşgul mü değil mi bildirmiyor. Mesajlar saklanıyor.
+
+chat_was_replaced
+    all: Bu Fonso başka bir sohbette devam ettiği için hiçbir şey değiştirilmedi.
+        help: Yeniden deneyin.
+
+confirmation_not_ready
+    all: “Siz olduğunuzu doğrulayın” sorusu henüz gösterilemiyor.
+        help: Biraz sonra yeniden deneyin.
+
+data_check_unfinished
+    all: Ajan Koordinasyonu kendi verilerinin denetimini tamamlayamadı. Bu, verilerde bir sorun olduğu anlamına gelmez.
+
+delivery_not_possible
+    all: Fonso bunu seçtiğiniz yolla kullanamaz.
+        help: Başka bir yol seçin.
+
+file_changed_meanwhile
+    all: Bu dosya açılırken değişti.
+        help: Dosyayı yeniden açın.
+
+file_not_picture
+    all: Bir cevaba yalnızca resim eklenebilir.
+        help: PNG, JPEG, GIF veya WebP türünde bir resim seçin.
+
+file_too_large
+    all: Bu dosya çok büyük. En fazla 5 MB olabilir.
+        help: Daha küçük bir dosya seçin.
+
+finished_work_waiting
+    all: Biten görevler kaydedilmeyi bekliyor. Sonuçları saklanıyor.
+
+first_message_unknown
+    all: İlk mesajınızın ulaşıp ulaşmadığı henüz bilinmiyor.
+        help: Yeniden göndermeden önce, bir dakika sonra hızlı sohbetin oluşup oluşmadığına bakın.
+
+folder_not_approved
+    all: model.json klasörü proje için onaylanmamış.
+        help: Klasörü projede onaylayın veya başka bir klasör seçin.
+    without folder: Bu klasör proje için onaylanmamış.
+        help: Klasörü projede onaylayın veya başka bir klasör seçin.
+
+folder_not_found
+    all: model.json klasörü yerinde yok.
+        help: Başka bir klasör seçin.
+    without folder: Bu klasör yerinde yok.
+        help: Başka bir klasör seçin.
+
+folder_not_readable
+    all: model.json klasörü açılamıyor.
+        help: Bu bilgisayar, CortexKit klasörü açabilsin mi diye sorarsa izin verin. Sonra yeniden deneyin.
+    on studio: model.json klasörü açılamıyor.
+        help: studio bilgisayarı, CortexKit klasörü açabilsin mi diye sorarsa orada izin verin. Sonra yeniden deneyin.
+    on one without a name: model.json klasörü açılamıyor.
+        help: O bilgisayar, CortexKit klasörü açabilsin mi diye sorarsa orada izin verin. Sonra yeniden deneyin.
+    without folder: Bu klasör açılamıyor.
+        help: Bu bilgisayar, CortexKit klasörü açabilsin mi diye sorarsa izin verin. Sonra yeniden deneyin.
+
+folder_too_broad
+    all: Diskinizin tamamını veya kişisel klasörünüzün tamamını seçtiniz.
+        help: İçinden bir klasör seçin.
+
+fonso_archived
+    all: Lark arşivlenmiş.
+        help: Fonso önce arşivden çıkarılmalı.
+    fonso without a name: Bu Fonso arşivlenmiş.
+        help: Fonso önce arşivden çıkarılmalı.
+
+fonso_data_moving
+    all: Bu Fonso başka bir bilgisayara taşınıyor.
+        help: Birkaç saniye sonra yeniden deneyin.
+
+fonso_gone
+    all: Bu Fonso artık bu bilgisayarda değil.
+    on studio: Bu Fonso artık studio bilgisayarında değil.
+    on one without a name: Bu Fonso artık o bilgisayarda değil.
+
+fonso_has_reports
+    all: Bu Fonso hâlâ başka Fonsoların yöneticisi.
+        help: Önce onlara başka bir yönetici seçin.
+
+fonso_moved_away
+    all: Bu Fonso başka bir bilgisayara taşındı.
+        help: Değişikliği o bilgisayarda yapın.
+
+fonso_moving
+    all: Lark başka bir bilgisayara taşınıyor.
+        help: Değişikliği taşınma bitince yapın.
+    fonso without a name: Bu Fonso başka bir bilgisayara taşınıyor.
+        help: Değişikliği taşınma bitince yapın.
+
+fonso_on_other_computer
+    all: Lark, studio bilgisayarında çalışıyor.
+        help: Değişikliği orada yapın.
+    fonso without a name: Bu Fonso studio bilgisayarında çalışıyor.
+        help: Değişikliği orada yapın.
+    on without a name: Lark başka bir bilgisayarda çalışıyor.
+        help: Değişikliği orada yapın.
+
+fonso_still_starting
+    all: Lark hâlâ hazırlanıyor.
+        help: Hazır olunca yeniden deneyin.
+    fonso without a name: Bu Fonso hâlâ hazırlanıyor.
+        help: Hazır olunca yeniden deneyin.
+
+form_incomplete
+    all: Bu formda bazı cevaplar eksik veya uygun değil.
+        help: Cevaplara yeniden bakın.
+
+health_outdated
+    all: Ajan Koordinasyonu bölümünün durumu bir süredir yenilenmedi, bu yüzden artık doğru olmayabilir.
+
+hire_chat_not_started
+    all: Sohbet başlatılamadı.
+        help: Otomatik olarak yeniden denenecek.
+    again no: Sohbet başlatılamadı.
+        help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_choices_open
+    all: Bu kartta henüz yapılmamış seçimler var.
+        help: Seçimleri yapın, sonra işe almayı onaylayın.
+
+hire_first_message_unsent
+    all: Sohbet başladı, ama ilk mesajı gönderilemedi.
+        help: Otomatik olarak yeniden denenecek.
+    again no: Sohbet başladı, ama ilk mesajı gönderilemedi.
+        help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_folder_left_project
+    all: Bu Fonso için seçilen başlangıç klasörü artık projesine ait değil.
+        help: Klasörü projeye yeniden ekleyin. Ardından otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için seçilen başlangıç klasörü artık projesine ait değil.
+        help: Klasörü projeye yeniden ekleyin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_folder_missing
+    all: Bu Fonso için seçilen başlangıç klasörü artık yerinde yok.
+        help: Klasörü yerine geri koyun. Ardından otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için seçilen başlangıç klasörü artık yerinde yok.
+        help: Bu Fonso emekli edilmeli, yerine başka bir klasörle yenisini işe alın.
+
+hire_folder_not_approved
+    all: Bu Fonso için seçilen başlangıç klasörü projesinde onaylanmamış.
+        help: Klasörü projede onaylayın. Ardından otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için seçilen başlangıç klasörü projesinde onaylanmamış.
+        help: Klasörü projede onaylayın. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_install_changed
+    all: Bu persona ile yüklenenler değiştiği için kimse işe alınmadı.
+        help: Yenilikleri görmek için işe almanın yeniden önerilmesini isteyin.
+
+hire_install_expired
+    all: Bu işe alma çok uzun süre beklediği için kimse işe alınmadı.
+        help: Yeniden önerilmesini isteyin.
+
+hire_install_refused
+    all: Bu persona yüklenemediği için kimse işe alınmadı.
+
+hire_model_not_offered
+    all: Bu Fonso için seçilen model artık bu bilgisayarda kullanılamıyor.
+        help: Otomatik olarak yeniden denenecek. Model bir daha gelmeyecekse bu Fonso emekli edilmeli, yerine başka bir modelle yenisini işe alın.
+    on studio: Bu Fonso için seçilen model artık studio bilgisayarında kullanılamıyor.
+        help: Otomatik olarak yeniden denenecek. Model bir daha gelmeyecekse bu Fonso emekli edilmeli, yerine başka bir modelle yenisini işe alın.
+    on one without a name: Bu Fonso için seçilen model artık o bilgisayarda kullanılamıyor.
+        help: Otomatik olarak yeniden denenecek. Model bir daha gelmeyecekse bu Fonso emekli edilmeli, yerine başka bir modelle yenisini işe alın.
+    again no: Bu Fonso için seçilen model artık bu bilgisayarda kullanılamıyor.
+        help: Bu Fonso emekli edilmeli, yerine başka bir modelle yenisini işe alın.
+
+hire_own_folder_unavailable
+    all: Bu Fonso için ayrılan klasör açılamıyor.
+        help: Diskin çalıştığını ve boş yer olduğunu kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için ayrılan klasör açılamıyor.
+        help: Diskin çalıştığını ve boş yer olduğunu kontrol edin. Sonra bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_persona_changed
+    all: Bu persona, işe alma önerildikten sonra değiştiği için kimse işe alınmadı.
+        help: Yeni sürümü görmek için işe almanın yeniden önerilmesini isteyin.
+
+hire_persona_not_allowed
+    all: Bu persona ile bir Fonso işe alınamaz.
+        help: CortexKit personalarından birini seçin.
+
+hire_persona_not_ready
+    all: Bu Fonso için seçilen persona henüz hazır değil.
+        help: Otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için seçilen persona henüz hazır değil.
+        help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_place_not_possible
+    all: Böyle bir Fonso burada işe alınamaz.
+        help: Başka bir proje veya çalışma alanı seçin.
+
+hire_program_busy
+    all: Bu Fonso için sohbeti yürüten program meşgul.
+        help: Otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için sohbeti yürüten program meşgul.
+        help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_program_too_old
+    all: Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+        help: Güncellemeleri yükleyin. Ardından otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için sohbeti yürüten program yeni sohbet başlatamıyor.
+        help: Güncellemeleri yükleyin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_program_unreachable
+    all: Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+        help: Programın çalıştığını kontrol edin. Sohbetin başlatılması otomatik olarak yeniden denenecek.
+    again no: Bu Fonso için sohbeti yürüten program yanıt vermiyor.
+        help: Bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_proposal_closed
+    all: Bu öneri artık açık değil.
+
+hire_publisher_unconfirmed
+    all: Bu persona, henüz onaylamadığınız bir yayıncının becerilerini getiriyor, bu yüzden kimse işe alınmadı.
+        help: Becerilere bakabilmek için önce personayı kendiniz yükleyin.
+
+hire_workspace_folder_elsewhere
+    all: Çalışma alanının klasörü bu bilgisayarda değil.
+        help: Bu bilgisayardaki bir klasörü seçin. Ardından otomatik olarak yeniden denenecek.
+    on studio: Çalışma alanının klasörü studio bilgisayarında değil.
+        help: studio bilgisayarındaki bir klasörü seçin. Ardından otomatik olarak yeniden denenecek.
+    on one without a name: Çalışma alanının klasörü o bilgisayarda değil.
+        help: O bilgisayardaki bir klasörü seçin. Ardından otomatik olarak yeniden denenecek.
+    again no: Çalışma alanının klasörü bu bilgisayarda değil.
+        help: Bu bilgisayardaki bir klasörü seçin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_workspace_folder_not_approved
+    all: Çalışma alanının klasörü henüz onaylanmamış.
+        help: Klasörü çalışma alanında onaylayın. Ardından otomatik olarak yeniden denenecek.
+    again no: Çalışma alanının klasörü henüz onaylanmamış.
+        help: Klasörü çalışma alanında onaylayın. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+hire_workspace_without_folder
+    all: Çalışma alanının henüz klasörü yok.
+        help: Çalışma alanı için bir klasör seçin. Ardından otomatik olarak yeniden denenecek.
+    again no: Çalışma alanının henüz klasörü yok.
+        help: Çalışma alanı için bir klasör seçin. Ardından bu Fonso emekli edilmeli, yerine yenisini işe alın.
+
+import_cannot_repeat
+    all: Bu sohbetin içe aktarılmasını yeniden denemek işe yaramaz.
+        help: Bu sohbet için yeni bir içe aktarma başlatın.
+
+import_chat_too_new
+    all: Bu sohbet, programının çok yeni bir sürümünden geliyor. CortexKit bu sürümü henüz okuyamıyor.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+
+import_chat_unreadable
+    all: Bu sohbet dönüştürülemediği için onunla ilgili hiçbir şey oluşturulmadı.
+
+import_copy_changed
+    all: Bu sohbet denetlendikten sonra değişti, bu yüzden içe aktarma durdu.
+        help: Bu sohbet için yeni bir içe aktarma başlatın.
+
+import_gone
+    all: Bu içe aktarma artık yok.
+        help: İçe aktarmalarınıza yeniden bakın.
+
+import_main_fonso_gone
+    all: Bu sohbetin bağlı olacağı Fonso emekli edilmiş.
+        help: Sohbeti yeniden içe aktarın.
+
+import_not_enough_space
+    all: Bu sohbeti dönüştürmek için yeterli boş yer yok.
+        help: Biraz yer açıp yeniden deneyin.
+
+import_not_stopped
+    all: Bu sohbetin içe aktarılması durmadı, bu yüzden yeniden denenecek bir şey yok.
+
+import_old_folder
+    all: Bu sohbet yeni klasöründe henüz başlayamıyor, çünkü programı hâlâ eski klasörü arıyor.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+
+import_persona_missing
+    all: Bu Fonso için seçilen persona bu bilgisayarda yüklü değil.
+        help: Personayı yükleyip yeniden deneyin. Fonso ve sohbet olduğu gibi kalır.
+    on studio: Bu Fonso için seçilen persona studio bilgisayarında yüklü değil.
+        help: Personayı yükleyip yeniden deneyin. Fonso ve sohbet olduğu gibi kalır.
+    on one without a name: Bu Fonso için seçilen persona o bilgisayarda yüklü değil.
+        help: Personayı yükleyip yeniden deneyin. Fonso ve sohbet olduğu gibi kalır.
+
+import_persona_needs_choices
+    all: Bu Fonso için seçilen persona sizden bazı seçimler istiyor, bu yüzden bu sohbetle ilgili henüz hiçbir şey oluşturulmadı.
+        help: Önce personayı kendiniz yükleyin, sonra yeniden deneyin.
+
+import_persona_not_installed
+    all: Bu Fonso için seçilen persona yüklenemedi, bu yüzden bu sohbetle ilgili henüz hiçbir şey oluşturulmadı.
+        help: İnternet bağlantısını kontrol edip yeniden deneyin.
+
+import_persona_refused
+    all: CortexKit bölümlerinden biri bu Fonso için seçilen personayı reddetti, bu yüzden bu sohbetle ilgili henüz hiçbir şey oluşturulmadı.
+        help: Yeniden deneyin. İçe aktarma yine durursa CortexKit yazılımını güncelleyin.
+
+import_program_missing
+    all: Bu sohbetin geldiği program bu bilgisayarda yüklü değil.
+        help: Programı yükleyip yeniden deneyin.
+    on studio: Bu sohbetin geldiği program studio bilgisayarında yüklü değil.
+        help: Programı yükleyip yeniden deneyin.
+    on one without a name: Bu sohbetin geldiği program o bilgisayarda yüklü değil.
+        help: Programı yükleyip yeniden deneyin.
+
+import_project_memories_stopped
+    all: Bu projenin bellek kayıtları ve notları aktarılamadı.
+
+import_publisher_unconfirmed
+    all: Bu Fonso için seçilen persona, onaylamadığınız bir yayıncının becerilerini getiriyor, bu yüzden bu sohbetle ilgili henüz hiçbir şey oluşturulmadı.
+        help: Becerilere bakabilmek için önce personayı kendiniz yükleyin. Sonra yeniden deneyin.
+
+import_running
+    all: Zaten devam eden bir içe aktarma var.
+        help: Bitmesini bekleyip yeniden deneyin.
+
+import_stopped
+    all: Bu sohbetin içe aktarılması durdu.
+
+import_stopped_early
+    all: İçe aktarma, bu sohbet için bir Fonso oluşturulmadan durdu.
+        help: Yeniden deneyin.
+
+import_stopped_for_good
+    all: Bu sohbetin içe aktarılması, Fonso oluşturulduktan sonra durdu ve sürdürülemiyor.
+        help: O Fonso emekli edilmeli, sonra sohbet yeniden içe aktarılmalı.
+
+import_summaries_stopped
+    all: İçe aktarma, bu sohbetin özetleri kopyalanırken durdu.
+        help: Yeniden deneyin. İçe aktarma aynı Fonso ile kaldığı yerden sürer.
+
+import_undo_history_stopped
+    all: İçe aktarma, bu sohbetin geri alma geçmişi kopyalanırken durdu.
+        help: Yeniden deneyin. İçe aktarma aynı Fonso ile kaldığı yerden sürer.
+
+import_waits_for_main_fonso
+    all: Bu sohbet proje sorumlusunu bekliyor, onun içe aktarılması ise durdu.
+        help: Önce onun içe aktarılmasını yeniden deneyin.
+
+internal_fault
+    all: Ajan Koordinasyonu içinde bir hata var ve şu anda her şeyi yapamıyor.
+        help: Ajan Koordinasyonu bölümünü yeniden başlatın.
+
+item_not_available
+    all: Bu bilgisayarda şu anda bunu sunan hiçbir şey yok.
+    on studio: studio bilgisayarında şu anda bunu sunan hiçbir şey yok.
+    on one without a name: O bilgisayarda şu anda bunu sunan hiçbir şey yok.
+
+meeting_not_started
+    all: Bu toplantı henüz başlamadı.
+        help: Yeterince üye gelince otomatik olarak başlar.
+
+messages_waiting
+    all: Fonsolarınıza giden önemli mesajlar her zamankinden uzun süredir bekliyor. Mesajlar saklanıyor.
+
+model_not_offered
+    all: Claude Opus 5 burada kullanılamıyor.
+        help: Başka bir model seçin.
+    on studio: Claude Opus 5, studio bilgisayarında kullanılamıyor.
+        help: Başka bir model seçin.
+    on one without a name: Claude Opus 5 o bilgisayarda kullanılamıyor.
+        help: Başka bir model seçin.
+
+needed_by_persona
+    all: Bu Fonso için seçilen personanın buna ihtiyacı var, bu yüzden açık kalıyor.
+
+no_account_usable
+    all: Bu görevin modelleri için kullanılabilecek bir hesap yok.
+        help: Oturumlarınızı kontrol edin.
+
+no_model_available
+    all: Bu görev için kullanılabilecek bir model yoktu.
+        help: Görevi veren Fonso ile konuşup daha sonra yeniden başlatmasını isteyin.
+
+no_model_fits
+    all: İzin verdiğiniz modellerden hiçbiri bu görevi yapamaz.
+        help: Daha fazla modele izin verin veya başka bir hesapta oturum açın.
+
+no_model_free
+    all: Bu görevi yapabilecek modellerin hepsi şu anda meşgul veya sınırı dolmuş.
+        help: Görevi veren Fonso ile konuşup daha sonra yeniden başlatmasını isteyin.
+
+no_program_fits
+    all: Bu bilgisayardaki hiçbir program bu görevi çalıştıramıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin veya başka bir ajan programı yükleyin.
+    on studio: studio bilgisayarındaki hiçbir program bu görevi çalıştıramıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin veya başka bir ajan programı yükleyin.
+    on one without a name: O bilgisayardaki hiçbir program bu görevi çalıştıramıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin veya başka bir ajan programı yükleyin.
+
+no_program_for_messages
+    all: Bir Fonso için yazılan mesajlar iletilemedi, çünkü onları alacak bir program yoktu. Mesajlar saklanıyor ve bir program hazır olur olmaz iletilecek.
+
+older_messages_need_update
+    all: Lark ile olan eski mesajlarınız henüz diğer programa geçemiyor.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+    fonso without a name: Bu Fonso ile olan eski mesajlarınız henüz diğer programa geçemiyor.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+
+older_messages_not_readable_there
+    all: Claude Code, Lark ile olan eski mesajlarınızı okuyamıyor, bu yüzden orada eksik olurlardı.
+        help: Başka bir program seçin.
+    fonso without a name: Claude Code bu Fonso ile olan eski mesajlarınızı okuyamıyor, bu yüzden orada eksik olurlardı.
+        help: Başka bir program seçin.
+    program without a name: newer-than-this, Lark ile olan eski mesajlarınızı okuyamıyor, bu yüzden orada eksik olurlardı.
+        help: Başka bir program seçin.
+
+older_messages_not_ready
+    all: Lark ile olan eski mesajlarınız geride kalacaktı, bu yüzden diğer programa geçiş başlamadı.
+        help: Biraz sonra yeniden deneyin.
+    fonso without a name: Bu Fonso ile olan eski mesajlarınız geride kalacaktı, bu yüzden diğer programa geçiş başlamadı.
+        help: Biraz sonra yeniden deneyin.
+
+only_from_your_apps
+    all: Bunu yalnızca siz, oturum açtığınız kendi uygulamalarınızdan yapabilirsiniz.
+
+other_computers_too_old
+    all: Bilgisayarlarınızın hepsi bunu henüz yapamıyor.
+        help: Diğer bilgisayarlarda CortexKit yazılımını güncelleyin.
+
+own_store_damaged
+    all: Ajan Koordinasyonu veritabanı bozulmuş, bu yüzden bölüm yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
+        help: Sorunun ne olduğunu görmek için CortexKit kendini denetlesin.
+        command: ck doctor
+
+own_store_in_use
+    all: Ajan Koordinasyonu, başka bir programın veritabanını serbest bırakmasını bekliyor. Bu genellikle bir dakikadan kısa sürer.
+
+own_store_unreadable
+    all: Ajan Koordinasyonu kendi veritabanını okuyamadı.
+        help: Diskin çalıştığını ve boş yer olduğunu kontrol edin.
+
+permission_answers_slow
+    all: İzin sorularına verdiğiniz cevaplar yavaş işleniyor. Hiçbiri kaybolmuyor.
+
+persona_base_not_possible
+    all: Kendi personanız bunun üzerine kurulamaz.
+        help: Temel olarak başka bir persona seçin.
+
+persona_edited_meanwhile
+    all: Bu persona siz açtıktan sonra değiştirildi.
+        help: En yeni sürümünü açın, sonra değişikliğinizi yapın.
+
+persona_in_move
+    all: a.txt, b.txt ve c.txt bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    fonsos 1 of 1: a.txt bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    fonsos 2 of 2: a.txt ve b.txt bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha bu personayla başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+    without fonsos: Bu personayı kullanan Fonsolar başka bir bilgisayara taşınıyor.
+        help: Taşınma bitince yeniden deneyin.
+
+persona_in_use
+    all: a.txt, b.txt ve c.txt hâlâ bu personayı kullanıyor.
+        help: Önce onlar için başka bir persona seçin.
+    fonsos 1 of 1: a.txt hâlâ bu personayı kullanıyor.
+        help: Önce bu Fonso için başka bir persona seçin.
+    fonsos 2 of 2: a.txt ve b.txt hâlâ bu personayı kullanıyor.
+        help: Önce onlar için başka bir persona seçin.
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha hâlâ bu personayı kullanıyor.
+        help: Önce onlar için başka bir persona seçin.
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha hâlâ bu personayı kullanıyor.
+        help: Önce onlar için başka bir persona seçin.
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha hâlâ bu personayı kullanıyor.
+        help: Önce onlar için başka bir persona seçin.
+    without fonsos: Bu personayı hâlâ kullanan bir şey var.
+        help: Önce bunun kullanıldığı yerde başka bir persona seçin.
+
+persona_name_taken
+    all: Bu adda bir personanız zaten var.
+        help: Başka bir ad seçin.
+
+persona_needed_for_sessions
+    all: Hızlı sohbetler bu personayı kullanıyor ve bu değişiklikle artık başlayamazlar.
+        help: Önce onlar için başka bir persona seçin.
+
+persona_not_installed
+    all: Bu persona bu bilgisayarda yüklü değil.
+        help: Bu personayı yükleyin veya başka bir persona seçin.
+    on studio: Bu persona studio bilgisayarında yüklü değil.
+        help: Bu personayı yükleyin veya başka bir persona seçin.
+    on one without a name: Bu persona o bilgisayarda yüklü değil.
+        help: Bu personayı yükleyin veya başka bir persona seçin.
+
+persona_not_taken_yet
+    all: Yeni persona kaydedildi, ama sohbet onu henüz kullanmıyor.
+        help: Yeniden denemek için personayı bir kez daha seçin.
+
+persona_only_for_fonsos
+    all: Bu persona yalnızca Fonsolar içindir, hızlı sohbetlerde kullanılamaz.
+        help: Başka bir persona seçin.
+
+persona_option_fixed
+    all: Bu seçenek, kendi personanızda değiştirilemez.
+
+persona_option_taken
+    all: Temel aldığınız personada aynı adlı bir seçenek zaten var.
+        help: Kendi seçeneğinize başka bir ad verin.
+
+persona_part_missing
+    all: Bu personaya gereken bir şey bu bilgisayarda yok.
+        help: Başka bir persona seçin veya eksik olanı yükleyin.
+    on studio: Bu personaya gereken bir şey studio bilgisayarında yok.
+        help: Başka bir persona seçin veya eksik olanı yükleyin.
+    on one without a name: Bu personaya gereken bir şey o bilgisayarda yok.
+        help: Başka bir persona seçin veya eksik olanı yükleyin.
+
+persona_text_has_errors
+    all: Personanın talimatlarında hatalar var.
+        help: Hataları düzeltip yeniden kaydedin.
+
+persona_too_many_layers
+    all: Bu persona üst üste çok fazla personaya dayanıyor.
+        help: Temel olarak, ilk personaya daha yakın birini seçin.
+
+plan_being_reviewed
+    all: Bu plan şu anda yeniden inceleniyor.
+        help: Yeni sürümü gelince cevaplayın.
+
+plugins_unread
+    all: Bu Fonso için eklentiler kontrol edilemedi.
+        help: Yeniden deneyin.
+
+program_already_used
+    all: Lark zaten Claude Code programında çalışıyor.
+    fonso without a name: Bu Fonso zaten Claude Code programında çalışıyor.
+    program without a name: Lark zaten newer-than-this programında çalışıyor.
+
+program_cannot_host
+    all: Claude Code bu Fonso için sohbet yürütemez.
+        help: Başka bir program seçin.
+    program without a name: newer-than-this bu Fonso için sohbet yürütemez.
+        help: Başka bir program seçin.
+
+program_change_gone
+    all: Bu geçiş artık yok.
+
+program_change_needs_part
+    all: Kimlik Bilgileri Kasası çalışmıyor, bu yüzden diğer programa geçiş başlayamıyor.
+        help: Kimlik Bilgileri Kasası çalışınca yeniden deneyin.
+    module without a name: newer-than-this çalışmıyor, bu yüzden diğer programa geçiş başlayamıyor.
+        help: newer-than-this çalışınca yeniden deneyin.
+    without module: CortexKit bölümlerinden biri çalışmıyor, bu yüzden diğer programa geçiş başlayamıyor.
+        help: Hepsi çalışınca yeniden deneyin.
+
+program_change_past_stop
+    all: Bu geçişi durdurmak için artık çok geç. Ya tamamlanacak ya da otomatik olarak geri alınacak.
+
+program_change_running
+    all: Lark zaten başka bir programa geçiyor.
+    fonso without a name: Bu Fonso zaten başka bir programa geçiyor.
+
+program_change_unchecked
+    all: Lark başka programa geçerken belleğinin de geçip geçemeyeceği kontrol edilemedi.
+        help: Biraz sonra yeniden deneyin.
+    fonso without a name: Bu Fonso başka programa geçerken belleğinin de geçip geçemeyeceği kontrol edilemedi.
+        help: Biraz sonra yeniden deneyin.
+
+program_keeps_model
+    all: Bu sohbeti yürüten program, devam eden bir sohbetin modelini değiştiremiyor.
+        help: Güncellemeleri yükleyin veya diğer modelle yeni bir sohbet başlatın.
+
+program_not_ready
+    all: Claude Code şu anda sohbet başlatamıyor.
+        help: Biraz sonra yeniden deneyin veya başka bir program seçin.
+    program without a name: newer-than-this şu anda sohbet başlatamıyor.
+        help: Biraz sonra yeniden deneyin veya başka bir program seçin.
+
+project_folder_not_here
+    all: Bu projenin model.json klasörü bu bilgisayarda değil.
+        help: Bu bilgisayardaki bir klasörü veya başka bir bilgisayarı seçin.
+    on studio: Bu projenin model.json klasörü studio bilgisayarında değil.
+        help: studio bilgisayarındaki bir klasörü veya başka bir bilgisayarı seçin.
+    on one without a name: Bu projenin model.json klasörü o bilgisayarda değil.
+        help: O bilgisayardaki bir klasörü veya başka bir bilgisayarı seçin.
+    without folder: Bu projenin klasörü bu bilgisayarda değil.
+        help: Bu bilgisayardaki bir klasörü veya başka bir bilgisayarı seçin.
+
+project_gets_fonso
+    all: Bu projelerden biri için zaten bir Fonso hazırlanıyor.
+        help: O hazır olunca yeniden deneyin.
+
+project_has_fonso
+    all: Bu projenin zaten bir sorumlusu var: Lark.
+        help: Yeni Fonso için seçilecek yönetici: Lark.
+    fonso without a name: Bu projenin zaten bir sorumlusu var.
+        help: Yeni Fonso için yönetici olarak proje sorumlusunu seçin.
+
+project_has_unfinished_hire
+    all: Lark bu proje için işe alındı, ama işe alma tamamlanmadı.
+        help: Önce Lark emekli edilmeli, sonra yeni bir Fonso işe alın.
+    fonso without a name: Bu proje için bir Fonso işe alındı, ama işe alma tamamlanmadı.
+        help: Önce o Fonso emekli edilmeli, sonra yenisini işe alın.
+
+project_unknown_here
+    all: Bu bilgisayar bu projeyi tanımıyor.
+        help: Projeyi yeni oluşturduysanız biraz sonra yeniden deneyin.
+    on studio: studio bilgisayarı bu projeyi tanımıyor.
+        help: Projeyi yeni oluşturduysanız biraz sonra yeniden deneyin.
+    on one without a name: O bilgisayar bu projeyi tanımıyor.
+        help: Projeyi yeni oluşturduysanız biraz sonra yeniden deneyin.
+
+project_without_folder
+    all: Bu projenin veya çalışma alanının henüz klasörü yok.
+        help: Önce onun için bir klasör seçin.
+
+project_without_fonso
+    all: Bu projenin, yeni bir Fonso için yönetici olabilecek bir sorumlusu henüz yok.
+        help: Önce proje sorumlusunu işe alın.
+
+projects_unreadable
+    all: Projeleriniz şu anda okunamıyor, bu yüzden hiçbir şey başlatılmadı.
+        help: Biraz sonra yeniden deneyin.
+
+purpose_missing
+    all: Bu Fonso ne iş yapacak, onu yazın.
+
+purpose_too_long
+    all: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun. En fazla 2 karakter olabilir.
+    most 0: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun. En fazla 0 karakter olabilir.
+    most 1: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun. En fazla 1 karakter olabilir.
+    most 5: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun. En fazla 5 karakter olabilir.
+    most 1000000: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun. En fazla 1000000 karakter olabilir.
+    without most: Bu Fonso ne iş yapacak diye yazdığınız metin çok uzun.
+
+question_answered
+    all: Bu soru zaten cevaplanmış.
+        quote: Not today. (Some("the server"))
+    without answer: Bu soru zaten cevaplanmış.
+
+question_changed
+    all: Siz cevaplarken bu soru değişti.
+        help: Soruya yeniden bakıp öyle cevaplayın.
+
+question_closed
+    all: Bu soru zaten kapanmış.
+
+question_gone
+    all: Bu soru artık yok.
+
+question_not_saved
+    all: Bu kaydedilemedi.
+        help: Yeniden deneyin.
+
+question_not_yours
+    all: Bu soruyu cevaplayacak kişi siz değilsiniz.
+
+question_waits_for_fonso
+    all: Bu soru Lark için.
+        help: Lark soruyu cevaplayabilir veya size iletebilir.
+    fonso without a name: Bu soru başka bir Fonso için.
+        help: O Fonso soruyu cevaplayabilir veya size iletebilir.
+
+reason_missing
+    all: Bunun neden düzeltilmeyeceğini yazın.
+
+records_not_readable_now
+    all: Ajan Koordinasyonu şu anda kayıtlarına ulaşamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+records_skipped
+    all: Ajan Koordinasyonu okuyamadığı bazı mesajları atladı.
+
+release_details_wrong
+    all: Yayımlama bilgilerinden biri kullanılamıyor.
+        help: Bilgileri kontrol edip yeniden deneyin.
+
+release_needs_catalog_base
+    all: Bu persona yayımlanamaz, çünkü Katalogda olmayan bir personaya dayanıyor.
+        help: Önce temel olarak Katalogdan bir persona seçin.
+
+release_not_written
+    all: Yayımlanacak dosyaların klasörü yazılamadı.
+        help: Yeterli boş yer olup olmadığına bakıp yeniden deneyin.
+
+release_running
+    all: Bu sürüm zaten yayımlanmaya hazırlanıyor.
+        help: Bitmesini bekleyin.
+
+release_version_taken
+    all: Bu sürüm zaten yayımlanmış.
+        help: Daha yüksek bir sürüm numarası seçin.
+
+release_without_changes
+    all: Bu persona son yayımlandığından beri hiçbir şey değişmedi.
+
+reports_in_a_circle
+    all: Bu Fonsolar birbirinin yöneticisi olurdu.
+        help: Yönetici olarak başka birini seçin.
+
+reports_to_needs_update
+    all: Yönetici olarak başka bir Fonso seçmek için daha yeni bir CortexKit sürümü gerekiyor.
+        help: CortexKit yazılımını güncelleyin veya yönetici seçmeden işe alın.
+
+reports_to_not_possible
+    all: Seçtiğiniz Fonso yönetici olamaz.
+        help: Aynı çalışma alanından başka birini seçin.
+
+request_slow
+    all: Ajan Koordinasyonu bölümüne gönderilen bir istek her zamankinden çok daha uzun sürüyor.
+
+review_gone
+    all: Bu inceleme artık yok.
+
+review_note_too_long
+    all: Bu not çok uzun.
+        help: Notu kısaltın veya iki not yazın.
+
+room_being_created
+    all: Bu oda hâlâ oluşturuluyor.
+        help: Biraz sonra yeniden deneyin.
+
+room_being_repaired
+    all: Bu oda zaten onarılıyor.
+        help: Bitince bir duyuru alacaksınız.
+
+room_busy
+    all: Bu oda şu anda çok yoğun.
+        help: Biraz sonra yeniden deneyin.
+
+room_by_invitation
+    all: Bu odaya yalnızca davetle girebilirsiniz.
+        help: Odadaki birinden sizi davet etmesini isteyin.
+
+room_cannot_be_repaired
+    all: Bu oda güvenli biçimde onarılamıyor.
+        help: Devam etmek için yeni bir oda oluşturun.
+
+room_change_unsaved
+    all: Odadaki bu değişikliğin kaydedilip kaydedilmediği kesin değil.
+        help: Yeniden denemeden önce odaya bakın.
+
+room_closed
+    all: Bu oda kapatılmış.
+        help: Devam etmek için yeni bir oda oluşturun.
+
+room_damaged
+    all: Bu oda bozulmuş.
+        help: Odayı onarıp yeniden deneyin.
+
+room_entered_already
+    all: Zaten bu odadasınız.
+
+room_fonso_already_in
+    all: Lark zaten bu odada.
+    fonso without a name: Bu Fonso zaten bu odada.
+
+room_fonso_has_no_chat
+    all: Lark için çalışan bir sohbet yok.
+        help: Sohbeti başlatın, sonra Fonso için yeniden davet gönderin.
+    fonso without a name: Bu Fonso için çalışan bir sohbet yok.
+        help: Sohbeti başlatın, sonra Fonso için yeniden davet gönderin.
+
+room_fonso_not_in
+    all: Lark artık bu odada değil.
+    fonso without a name: Bu Fonso artık bu odada değil.
+
+room_fonso_place_unknown
+    all: Lark ile şu anda bağlantı kurulamıyor.
+        help: Bir dakika sonra yeniden deneyin.
+    fonso without a name: Bu Fonso ile şu anda bağlantı kurulamıyor.
+        help: Bir dakika sonra yeniden deneyin.
+
+room_gone
+    all: Bu oda artık yok.
+
+room_member_stays
+    all: Kendinizi bir odadan çıkaramazsınız. Bunun yerine odadan ayrılın.
+    who person: Bir odadan yalnızca Fonsolar çıkarılabilir.
+    who leader: Bir odayı yöneten Fonso o odadan çıkarılamaz.
+
+room_members_only_here
+    all: Yalnızca katıldığınız toplantıların üyelerini değiştirebilirsiniz.
+        help: Önce toplantıya katılın.
+
+room_messages_stuck
+    all: Odalardaki mesajlar şu anda Fonsolarınıza ulaşmıyor. Mesajlar saklanıyor.
+
+room_not_damaged
+    all: Bu oda bozuk değil, bu yüzden onarılacak bir şey yok.
+
+room_not_member
+    all: Bu odada değilsiniz.
+
+room_only_on_this_computer
+    all: Bu oda yalnızca bu bilgisayarda, Lark ise başka bir bilgisayarda.
+        help: İkisi için yeni bir oda oluşturun.
+    on studio: Bu oda yalnızca studio bilgisayarında, Lark ise başka bir bilgisayarda.
+        help: İkisi için yeni bir oda oluşturun.
+    on one without a name: Bu oda yalnızca o bilgisayarda, Lark ise başka bir bilgisayarda.
+        help: İkisi için yeni bir oda oluşturun.
+    fonso without a name: Bu oda yalnızca bu bilgisayarda, bu Fonso ise başka bir bilgisayarda.
+        help: İkisi için yeni bir oda oluşturun.
+
+room_post_too_long
+    all: Bu mesaj çok uzun.
+        help: Mesajı kısaltın veya metni dosya olarak ekleyin.
+
+room_posts_too_fast
+    all: Kısa sürede çok fazla mesaj geldi.
+        help: Biraz sonra yeniden deneyin.
+
+room_repair_unsaved
+    all: Onarım başlatılamadı ve hiçbir şey değişmedi.
+        help: Yeniden deneyin.
+
+room_summary_too_long
+    all: Özet çok uzun.
+        help: Özeti kısaltın, sonra odayı yeniden kapatın.
+
+room_title_missing
+    all: Odanın bir başlığı olmalı.
+
+room_title_too_long
+    all: Bir odanın başlığı en fazla 2 karakter olabilir.
+    most 0: Bir odanın başlığı en fazla 0 karakter olabilir.
+    most 1: Bir odanın başlığı en fazla 1 karakter olabilir.
+    most 5: Bir odanın başlığı en fazla 5 karakter olabilir.
+    most 1000000: Bir odanın başlığı en fazla 1000000 karakter olabilir.
+
+rooms_not_connected
+    all: Bilgisayarlarınız arasındaki bağlantı olmadığı için şu anda oda oluşturulamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+service_reconnecting
+    all: CortexKit güncellendi, Ajan Koordinasyonu ona yeniden bağlanıyor. Bu biraz sürebilir.
+
+session_cannot_go_on
+    all: Personasının dosyaları artık bulunmadığı için bu hızlı sohbet devam edemiyor.
+        help: Yeni bir hızlı sohbet başlatın.
+
+session_deleted_later
+    all: Bu sohbet, onu yürüten program yanıt verir vermez silinecek.
+        help: Yeniden silmeniz gerekmez.
+
+session_gone
+    all: Bu hızlı sohbet artık yok.
+
+session_starts_with_text
+    all: Bir hızlı sohbetin ilk mesajı metin olmalı.
+        help: Dosyaları sonraki mesajla gönderin.
+
+settings_changed_meanwhile
+    all: Bu ayarlar siz açtıktan sonra değişti.
+        help: Ayarlara yeniden bakın, sonra değişikliğinizi yapın.
+
+shared_rooms_unreachable
+    all: Ortak odalardaki mesajlar diğer bilgisayarlarınıza ulaşamıyor. Bağlantı kurulana kadar bekleyecekler.
+
+skill_unreadable
+    all: Bu beceri şu anda okunamıyor.
+        help: Yeniden deneyin.
+
+starts_failed
+    all: Ajan Koordinasyonu birkaç kez başlatılamadı, bu yüzden yalnızca okuyor ve hiçbir şeyi değiştirmiyor.
+        help: Daha yeni bir sürüm yükleyin veya CortexKit kendini denetlesin.
+        command: ck doctor
+
+switch_check_stalled
+    all: Bu Fonso için bellek denetimi bir saat içinde bitmedi, bu yüzden hiçbir şey değişmedi.
+        help: Daha sonra yeniden deneyin.
+
+switch_part_not_understood
+    all: Kimlik Bilgileri Kasası, bu CortexKit sürümünün okuyamadığı bir yanıt verdi.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+    module without a name: newer-than-this, bu CortexKit sürümünün okuyamadığı bir yanıt verdi.
+        help: CortexKit yazılımını güncelleyip yeniden deneyin.
+
+switch_part_refused
+    all: Kimlik Bilgileri Kasası, başka programa geçişin bir adımını reddetti.
+    module without a name: newer-than-this, başka programa geçişin bir adımını reddetti.
+
+switch_part_silent
+    all: Kimlik Bilgileri Kasası, on dakika boyunca yanıt vermedi, bu yüzden başka programa geçiş durdu.
+        help: Kimlik Bilgileri Kasası bölümünün çalıştığını kontrol edip yeniden deneyin.
+    module without a name: newer-than-this, on dakika boyunca yanıt vermedi, bu yüzden başka programa geçiş durdu.
+        help: newer-than-this bölümünün çalıştığını kontrol edip yeniden deneyin.
+
+switch_saving_stalled
+    all: Bu Fonso için eski mesajların kaydedilmesi bir saat boyunca ilerlemedi, bu yüzden hiçbir şey değişmedi.
+        help: Daha sonra yeniden deneyin.
+
+switch_stopped
+    all: Başka programa geçiş tamamlanmadan durdu.
+        help: Daha sonra yeniden deneyin.
+
+switch_summary_stalled
+    all: Bu sohbetin özeti bir saat boyunca ilerlemedi, bu yüzden hiçbir şey değişmedi.
+        help: Daha sonra yeniden deneyin.
+
+switch_turn_paused
+    all: Bu Fonso bir yanıtın ortasında ve o yanıt duraklatılmış.
+        help: O yanıtı durdurup yeniden deneyin.
+
+switch_turn_too_long
+    all: Bu Fonso 15 dakika sonra hâlâ yanıt yazıyordu, bu yüzden hiçbir şey değişmedi.
+        help: Yanıt bitince yeniden deneyin.
+
+switch_turn_waits_for_limit
+    all: Bu Fonso bir yanıtın ortasında ve o yanıt, hesabın sınırının sıfırlanmasını bekliyor.
+        help: O yanıtı durdurup yeniden deneyin.
+
+switch_turn_waits_for_sign_in
+    all: Bu Fonso bir yanıtın ortasında ve o yanıt, yeniden oturum açmanızı bekliyor.
+        help: Oturum açın veya o yanıtı durdurun. Sonra yeniden deneyin.
+
+switch_turn_waits_for_spending
+    all: Bu Fonso bir yanıtın ortasında ve o yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor.
+        help: Kararınızı verin veya o yanıtı durdurun. Sonra yeniden deneyin.
+
+task_account_used_up
+    all: Bu görevin kullandığı hesabın sınırı doldu.
+        help: Görev, sınır sıfırlanınca veya başka bir modelle sürdürülebilir.
+
+task_changed_at_start
+    all: Bu görev, modeli seçilirken değiştirildiği için başlamadı.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_cost_changed
+    all: Bu görevin tutabileceği para onaydan sonra değişti, bu yüzden görev bir sonraki adımdan önce durdu.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin. Tutar o zaman yeniden kontrol edilir.
+
+task_ended_without_result
+    all: Bu görev bir hatayla bitti ve hiçbir sonuç vermedi.
+
+task_failed
+    all: Bu görev bir hatayla bitti.
+
+task_files_not_copied
+    all: Bu görevin dosyaları kopyalanamadı.
+
+task_folder_failed
+    all: Projenin bu görev için gereken kopyası hazırlanamadı.
+
+task_folder_unsaved
+    all: Biten bir görevin klasörü kaydedilemedi. Klasör olduğu yerde duruyor.
+        help: Diskte boş yer olduğunu kontrol edin.
+
+task_never_answered
+    all: Bu görev başladı, ama hiç yanıt vermedi.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_never_started
+    all: Talimatları ulaşmadığı için bu görev hiç başlamadı.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_next_message_lost
+    all: Sonraki talimatları ulaşmadığı için bu görev ilerlemedi.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin. Görev, kaydedilmiş çalışmadan devam eder.
+
+task_program_unreachable
+    all: Bu görevi yürüten programa ulaşılamadı.
+        help: Programın çalıştığını kontrol edin, sonra görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_refused_by_program
+    all: Bu görevi yürüten program görevi reddetti.
+
+task_refused_by_provider
+    all: Z.AI kuralları bu görevi durdurdu.
+        help: Görevi başka sözcüklerle veya başka bir modelle isteyin.
+    provider without a name: Newer Than This kuralları bu görevi durdurdu.
+        help: Görevi başka sözcüklerle veya başka bir modelle isteyin.
+    without provider: Bu modelin kuralları bu görevi durdurdu.
+        help: Görevi başka sözcüklerle veya başka bir modelle isteyin.
+
+task_run_failed
+    all: Modelin bu görevdeki çalışması bir hatayla bitti.
+
+task_stayed_paused
+    all: Bu görev duraklatıldı ve bir daha ilerlemedi.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_stopped_from_outside
+    all: Bu görevi durduran, görevi veren Fonso değil. Örneğin bir yeniden başlatma olabilir.
+        help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
+
+task_went_on_elsewhere
+    all: Bu görevin kullandığı hesabın sınırı doldu, bu yüzden iş başka bir modelle sürdü.
+
+time_already_over
+    all: Bu zaman çoktan geçti.
+        help: Daha sonraki bir zaman seçin.
+
+too_many_chats
+    all: Bir seferde en fazla 2 sohbet içe aktarılabilir.
+        help: Sohbetleri daha küçük gruplar hâlinde içe aktarın.
+    most 0: Bir seferde en fazla 0 sohbet içe aktarılabilir.
+        help: Sohbetleri daha küçük gruplar hâlinde içe aktarın.
+    most 1: Bir seferde en fazla 1 sohbet içe aktarılabilir.
+        help: Sohbetleri daha küçük gruplar hâlinde içe aktarın.
+    most 5: Bir seferde en fazla 5 sohbet içe aktarılabilir.
+        help: Sohbetleri daha küçük gruplar hâlinde içe aktarın.
+    most 1000000: Bir seferde en fazla 1000000 sohbet içe aktarılabilir.
+        help: Sohbetleri daha küçük gruplar hâlinde içe aktarın.
+
+too_many_skills_at_hand
+    all: Bir Fonso için en fazla 2 beceri sabitlenebilir.
+        help: Bazılarını sabitlemek yerine, gerektiğinde aranacak şekilde ayarlayın.
+    most 0: Bir Fonso için en fazla 0 beceri sabitlenebilir.
+        help: Bazılarını sabitlemek yerine, gerektiğinde aranacak şekilde ayarlayın.
+    most 1: Bir Fonso için en fazla 1 beceri sabitlenebilir.
+        help: Bazılarını sabitlemek yerine, gerektiğinde aranacak şekilde ayarlayın.
+    most 5: Bir Fonso için en fazla 5 beceri sabitlenebilir.
+        help: Bazılarını sabitlemek yerine, gerektiğinde aranacak şekilde ayarlayın.
+    most 1000000: Bir Fonso için en fazla 1000000 beceri sabitlenebilir.
+        help: Bazılarını sabitlemek yerine, gerektiğinde aranacak şekilde ayarlayın.
+
+tools_with_same_name
+    all: İki aracın adı da model.json, bu yüzden ikisi birden açık olamaz.
+        help: Birini kapatın.
+    without tool: İki aracın adı aynı, bu yüzden ikisi birden açık olamaz.
+        help: Birini kapatın.
+
+turn_failed
+    all: Son yanıt bir hatayla bitti.
+        help: Devam etmek için yeniden yazın.
+
+updates_waiting
+    all: Ajan Koordinasyonu bölümünden gelen yenilikler yavaş iletiliyor, bu yüzden uygulamalar ve diğer bilgisayarlarınız bir süre eski bilgiler gösterebilir.
+
+upload_damaged
+    all: Bu dosya eksik ulaştı.
+        help: Dosyayı yeniden ekleyin.
+
+upload_gone
+    all: Dosya artık yok.
+        help: Dosyayı yeniden ekleyin.
+
+wake_fonsos
+    all: Geri yüklemeden sonra 2 Fonso uyuyor. Böylece eski işlere öylece devam etmezler.
+        help: Yeniden çalışmasını istediğinizde her birini uyandırın.
+    count 0: Geri yüklemeden sonra 0 Fonso uyuyor. Böylece eski işlere öylece devam etmezler.
+        help: Yeniden çalışmasını istediğinizde her birini uyandırın.
+    count 1: Geri yüklemeden sonra bir Fonso uyuyor. Böylece eski işlere öylece devam etmez.
+        help: Yeniden çalışmasını istediğinizde uyandırın.
+    count 5: Geri yüklemeden sonra 5 Fonso uyuyor. Böylece eski işlere öylece devam etmezler.
+        help: Yeniden çalışmasını istediğinizde her birini uyandırın.
+    count 1000000: Geri yüklemeden sonra 1000000 Fonso uyuyor. Böylece eski işlere öylece devam etmezler.
+        help: Yeniden çalışmasını istediğinizde her birini uyandırın.
+
+wakeups_stuck
+    all: Otomasyonlar şu anda Fonsolarınızı uyandıramıyor. Uyandırma istekleri saklanıyor.
+
+work_records_differ
+    all: Ajan Koordinasyonu bölümünün süren işlerle ilgili kayıtları, kaydedilmiş olanlarla uyuşmuyor.
+
+worker_ended
+    all: Bu görev zaten bitti.
+
+worker_gone
+    all: Bu görev artık bu bilgisayarda değil.
+    on studio: Bu görev artık studio bilgisayarında değil.
+    on one without a name: Bu görev artık o bilgisayarda değil.
+
+worker_part_of_plan
+    all: Bu görev daha büyük bir planın bir adımı.
+        help: Planın tamamını Lark duraklatabilir veya durdurabilir.
+    fonso without a name: Bu görev daha büyük bir planın bir adımı.
+        help: Planın tamamını, görevi veren Fonso duraklatabilir veya durdurabilir.
+
+worker_waits_for_fonso
+    all: Bu görevi yalnızca Lark yeniden başlatabilir.
+        help: Bunu Fonso ile sohbette isteyin.
+    fonso without a name: Bu görevi yalnızca onu veren Fonso yeniden başlatabilir.
+        help: Bunu Fonso ile sohbette isteyin.
+
+worker_without_pause
+    all: Bu tür görevler duraklatılamaz.
+        help: Bitmesini bekleyin veya görevi durdurun.
+

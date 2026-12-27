@@ -1,0 +1,1159 @@
+answer_empty
+    all: La respuesta está vacía.
+        help: Escribe algo o elige una de las respuestas.
+
+answer_without_pictures
+    all: La respuesta a esta pregunta no puede llevar imágenes.
+        help: Envíala sin ellas.
+
+app_mixes_up_skills
+    all: Hay dos habilidades con el mismo nombre y esta aplicación no puede distinguir a cuál te refieres.
+        help: Actualiza la aplicación.
+
+app_repeated_wrongly
+    all: La aplicación envió esto dos veces con contenido distinto.
+        help: Vuelve a intentarlo.
+
+app_too_old_for_change
+    all: Esta aplicación es demasiado antigua para este cambio.
+        help: Actualiza la aplicación y vuelve a intentarlo.
+
+asker_gone
+    all: El trabajo que preguntó esto ha terminado, así que tu respuesta ya no puede llegarle.
+        help: Si todavía importa, díselo al Fonso en su chat.
+
+automation_being_set_up
+    all: Esta automatización todavía se está configurando.
+        help: Vuelve a mirar en un momento.
+
+automation_change_open
+    all: Tu cambio está guardado, pero la automatización aún no está configurada.
+        help: Vuelve a mirar en un momento.
+
+automation_conflict
+    all: Una automatización está en pausa porque dos de sus versiones se contradicen.
+
+automation_needs_own_change
+    all: Esta automatización no se puede activar junto con otros cambios.
+        help: Actívala primero y cambia después lo demás.
+
+automation_not_installed
+    all: Esta automatización no está instalada en este equipo.
+        help: Primero, instálala.
+    on studio: Esta automatización no está instalada en studio.
+        help: Primero, instálala.
+    on one without a name: Esta automatización no está instalada en ese equipo.
+        help: Primero, instálala.
+
+automation_not_possible_here
+    all: Esta automatización no puede funcionar en este equipo porque falta algo que necesita.
+    on studio: Esta automatización no puede funcionar en studio porque falta algo que necesita.
+    on one without a name: Esta automatización no puede funcionar en ese equipo porque falta algo que necesita.
+
+automation_refused
+    all: No se pudo activar esta automatización.
+
+background_work_failing
+    all: Algunos trabajos que «Coordinación de agentes» hace con regularidad en segundo plano fallan una y otra vez. Se volverá a intentar automáticamente.
+        help: Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+bus_unreachable
+    all: «Coordinación de agentes» no puede conectar con el Bus de mensajes, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo.
+        help: Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+change_not_confirmed
+    all: Se respondió que no a «Verifica que eres tú».
+
+change_not_made
+    all: No se pudo conectar con una parte de CortexKit, así que no se cambió nada.
+        help: Vuelve a intentarlo.
+
+change_unknown
+    all: Aún no se sabe si este cambio se hizo.
+        help: Mira otra vez en un minuto, antes de volver a intentarlo.
+
+chat_already_here
+    all: Uno de estos chats ya se había importado.
+        help: Déjalo fuera y vuelve a intentarlo.
+
+chat_module_unusable
+    all: «Bóveda de credenciales» tiene permiso para mirar tus chats, pero en este no puede hacerlo, así que el chat no empezó.
+        help: Actualiza «Bóveda de credenciales» o desactívalo.
+    module without a name: «newer-than-this» tiene permiso para mirar tus chats, pero en este no puede hacerlo, así que el chat no empezó.
+        help: Actualiza «newer-than-this» o desactívalo.
+
+chat_state_unreadable
+    all: Los mensajes para un Fonso esperan porque su programa no indica si está ocupado. Se conservan.
+
+chat_was_replaced
+    all: Este Fonso siguió en otro chat, así que no se cambió nada.
+        help: Vuelve a intentarlo.
+
+confirmation_not_ready
+    all: Aún no se puede mostrar «Verifica que eres tú».
+        help: Vuelve a intentarlo en un momento.
+
+data_check_unfinished
+    all: «Coordinación de agentes» no pudo terminar de comprobar sus datos. Eso no significa que tengan algún problema.
+
+delivery_not_possible
+    all: El Fonso no puede recibir esto de esa forma.
+        help: Elige otra forma.
+
+file_changed_meanwhile
+    all: Este archivo cambió mientras se abría.
+        help: Vuelve a abrirlo.
+
+file_not_picture
+    all: Una respuesta solo puede llevar imágenes.
+        help: Elige una imagen PNG, JPEG, GIF o WebP.
+
+file_too_large
+    all: Este archivo ocupa más de 5 MB.
+        help: Elige uno más pequeño.
+
+finished_work_waiting
+    all: Hay tareas terminadas que esperan a que se registren. Sus resultados se conservan.
+
+first_message_unknown
+    all: Aún no se sabe si tu primer mensaje llegó.
+        help: Mira en un minuto si el chat rápido está ahí, antes de volver a enviarlo.
+
+folder_not_approved
+    all: La carpeta model.json no está aprobada para el proyecto.
+        help: Apruébala en el proyecto o elige otra.
+    without folder: Esta carpeta no está aprobada para el proyecto.
+        help: Apruébala en el proyecto o elige otra.
+
+folder_not_found
+    all: La carpeta model.json no está.
+        help: Elige otra.
+    without folder: Esta carpeta no está.
+        help: Elige otra.
+
+folder_not_readable
+    all: No se puede abrir la carpeta model.json.
+        help: Si este equipo pregunta si CortexKit puede abrirla, permítelo. Después, vuelve a intentarlo.
+    on studio: No se puede abrir la carpeta model.json.
+        help: Si studio pregunta si CortexKit puede abrirla, permítelo allí. Después, vuelve a intentarlo.
+    on one without a name: No se puede abrir la carpeta model.json.
+        help: Si ese equipo pregunta si CortexKit puede abrirla, permítelo allí. Después, vuelve a intentarlo.
+    without folder: No se puede abrir esta carpeta.
+        help: Si este equipo pregunta si CortexKit puede abrirla, permítelo. Después, vuelve a intentarlo.
+
+folder_too_broad
+    all: Esto es todo tu disco o toda tu carpeta personal.
+        help: Elige una carpeta que esté dentro.
+
+fonso_archived
+    all: El Fonso Lark está archivado.
+        help: Primero, recupera el Fonso.
+    fonso without a name: Este Fonso está archivado.
+        help: Primero, recupera el Fonso.
+
+fonso_data_moving
+    all: Este Fonso se está trasladando a otro equipo.
+        help: Vuelve a intentarlo en unos segundos.
+
+fonso_gone
+    all: Este Fonso ya no está en este equipo.
+    on studio: Este Fonso ya no está en studio.
+    on one without a name: Este Fonso ya no está en ese equipo.
+
+fonso_has_reports
+    all: Otros Fonsos todavía dependen de este.
+        help: Primero, haz que dependan de otro.
+
+fonso_moved_away
+    all: Este Fonso se ha trasladado a otro equipo.
+        help: Haz el cambio allí.
+
+fonso_moving
+    all: Lark se está trasladando a otro equipo.
+        help: Haz el cambio después del traslado.
+    fonso without a name: Este Fonso se está trasladando a otro equipo.
+        help: Haz el cambio después del traslado.
+
+fonso_on_other_computer
+    all: Lark funciona en studio.
+        help: Cámbialo allí.
+    fonso without a name: Este Fonso funciona en studio.
+        help: Cámbialo allí.
+    on without a name: Lark funciona en otro equipo.
+        help: Cámbialo allí.
+
+fonso_still_starting
+    all: Lark todavía se está preparando.
+        help: Vuelve a intentarlo cuando haya empezado.
+    fonso without a name: Este Fonso todavía se está preparando.
+        help: Vuelve a intentarlo cuando haya empezado.
+
+form_incomplete
+    all: En este formulario faltan respuestas o hay alguna que no encaja.
+        help: Vuelve a mirarlas.
+
+health_outdated
+    all: El estado de «Coordinación de agentes» no se actualiza desde hace un rato, así que es posible que ya no sea correcto.
+
+hire_chat_not_started
+    all: No se pudo iniciar el chat.
+        help: Se volverá a intentar automáticamente.
+    again no: No se pudo iniciar el chat.
+        help: Jubila este Fonso y contrata uno nuevo.
+
+hire_choices_open
+    all: En esta tarjeta todavía queda algo por elegir.
+        help: Elígelo y aprueba después la contratación.
+
+hire_first_message_unsent
+    all: El chat empezó, pero no se pudo enviar su primer mensaje.
+        help: Se volverá a intentar automáticamente.
+    again no: El chat empezó, pero no se pudo enviar su primer mensaje.
+        help: Jubila este Fonso y contrata uno nuevo.
+
+hire_folder_left_project
+    all: La carpeta en la que empieza este Fonso ya no pertenece a su proyecto.
+        help: Vuelve a añadirla al proyecto. Después se volverá a intentar automáticamente.
+    again no: La carpeta en la que empieza este Fonso ya no pertenece a su proyecto.
+        help: Vuelve a añadirla al proyecto. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_folder_missing
+    all: La carpeta en la que empieza este Fonso ya no está.
+        help: Devuélvela a su sitio. Después se volverá a intentar automáticamente.
+    again no: La carpeta en la que empieza este Fonso ya no está.
+        help: Jubila este Fonso y contrata uno nuevo con otra carpeta.
+
+hire_folder_not_approved
+    all: La carpeta en la que empieza este Fonso no está aprobada para su proyecto.
+        help: Apruébala en el proyecto. Después se volverá a intentar automáticamente.
+    again no: La carpeta en la que empieza este Fonso no está aprobada para su proyecto.
+        help: Apruébala en el proyecto. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_install_changed
+    all: Lo que instala esta «persona» ha cambiado, así que no se contrató a nadie.
+        help: Pide que te vuelvan a proponer la contratación para ver qué hay de nuevo.
+
+hire_install_expired
+    all: Esta contratación esperó demasiado, así que no se contrató a nadie.
+        help: Pide que te la vuelvan a proponer.
+
+hire_install_refused
+    all: No se pudo instalar esta «persona», así que no se contrató a nadie.
+
+hire_model_not_offered
+    all: El modelo de este Fonso ya no está disponible en este equipo.
+        help: Se volverá a intentar automáticamente. Si el modelo no va a volver, jubila este Fonso y contrata uno nuevo con otro modelo.
+    on studio: El modelo de este Fonso ya no está disponible en studio.
+        help: Se volverá a intentar automáticamente. Si el modelo no va a volver, jubila este Fonso y contrata uno nuevo con otro modelo.
+    on one without a name: El modelo de este Fonso ya no está disponible en ese equipo.
+        help: Se volverá a intentar automáticamente. Si el modelo no va a volver, jubila este Fonso y contrata uno nuevo con otro modelo.
+    again no: El modelo de este Fonso ya no está disponible en este equipo.
+        help: Jubila este Fonso y contrata uno nuevo con otro modelo.
+
+hire_own_folder_unavailable
+    all: No se puede abrir la carpeta propia de este Fonso.
+        help: Comprueba que el disco funcione y que quede espacio libre. El inicio se volverá a intentar automáticamente.
+    again no: No se puede abrir la carpeta propia de este Fonso.
+        help: Comprueba que el disco funcione y que quede espacio libre. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_persona_changed
+    all: Esta «persona» cambió después de proponerse la contratación, así que no se contrató a nadie.
+        help: Pide que te la vuelvan a proponer para ver la versión nueva.
+
+hire_persona_not_allowed
+    all: No se puede contratar un Fonso con esta «persona».
+        help: Elige una de CortexKit.
+
+hire_persona_not_ready
+    all: La «persona» de este Fonso aún no está lista.
+        help: Se volverá a intentar automáticamente.
+    again no: La «persona» de este Fonso aún no está lista.
+        help: Jubila este Fonso y contrata uno nuevo.
+
+hire_place_not_possible
+    all: Aquí no se puede contratar un Fonso como este.
+        help: Elige otro proyecto u otro espacio de trabajo.
+
+hire_program_busy
+    all: El programa con el que funciona el chat de este Fonso está ocupado.
+        help: Se volverá a intentar automáticamente.
+    again no: El programa con el que funciona el chat de este Fonso está ocupado.
+        help: Jubila este Fonso y contrata uno nuevo.
+
+hire_program_too_old
+    all: El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+        help: Instala las actualizaciones. Después se volverá a intentar automáticamente.
+    again no: El programa con el que funciona el chat de este Fonso no puede empezar chats nuevos.
+        help: Instala las actualizaciones. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_program_unreachable
+    all: El programa con el que funciona el chat de este Fonso no responde.
+        help: Comprueba que el programa esté en marcha. El inicio se volverá a intentar automáticamente.
+    again no: El programa con el que funciona el chat de este Fonso no responde.
+        help: Jubila este Fonso y contrata uno nuevo.
+
+hire_proposal_closed
+    all: Esta propuesta ya no está abierta.
+
+hire_publisher_unconfirmed
+    all: Esta «persona» trae habilidades de un editor que aún no has confirmado, así que no se contrató a nadie.
+        help: Primero, instala tú la «persona» para poder ver esas habilidades.
+
+hire_workspace_folder_elsewhere
+    all: La carpeta del espacio de trabajo no está en este equipo.
+        help: Elige una carpeta que esté en este equipo. Después se volverá a intentar automáticamente.
+    on studio: La carpeta del espacio de trabajo no está en studio.
+        help: Elige una carpeta que esté en studio. Después se volverá a intentar automáticamente.
+    on one without a name: La carpeta del espacio de trabajo no está en ese equipo.
+        help: Elige una carpeta que esté en ese equipo. Después se volverá a intentar automáticamente.
+    again no: La carpeta del espacio de trabajo no está en este equipo.
+        help: Elige una carpeta que esté en este equipo. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_workspace_folder_not_approved
+    all: La carpeta del espacio de trabajo aún no está aprobada.
+        help: Apruébala en el espacio de trabajo. Después se volverá a intentar automáticamente.
+    again no: La carpeta del espacio de trabajo aún no está aprobada.
+        help: Apruébala en el espacio de trabajo. Después, jubila este Fonso y contrata uno nuevo.
+
+hire_workspace_without_folder
+    all: El espacio de trabajo aún no tiene carpeta.
+        help: Elige una para el espacio de trabajo. Después se volverá a intentar automáticamente.
+    again no: El espacio de trabajo aún no tiene carpeta.
+        help: Elige una para el espacio de trabajo. Después, jubila este Fonso y contrata uno nuevo.
+
+import_cannot_repeat
+    all: Volver a intentarlo no sirve para la importación de este chat.
+        help: Empieza una importación nueva para él.
+
+import_chat_too_new
+    all: Este chat viene de una versión de su programa que CortexKit aún no puede leer.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+
+import_chat_unreadable
+    all: No se pudo convertir este chat, así que no se creó nada para él.
+
+import_copy_changed
+    all: Este chat cambió después de comprobarse, así que su importación se detuvo.
+        help: Empieza una importación nueva para él.
+
+import_gone
+    all: Esta importación ya no existe.
+        help: Vuelve a mirar tus importaciones.
+
+import_main_fonso_gone
+    all: El Fonso del que iba a depender este chat está jubilado.
+        help: Vuelve a importar el chat.
+
+import_not_enough_space
+    all: No hay suficiente espacio libre para convertir este chat.
+        help: Libera espacio y vuelve a intentarlo.
+
+import_not_stopped
+    all: La importación de este chat no se ha detenido, así que no hay nada que reintentar.
+
+import_old_folder
+    all: Este chat aún no puede empezar en su carpeta nueva porque su programa todavía busca la antigua.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+
+import_persona_missing
+    all: La «persona» de este Fonso no está instalada en este equipo.
+        help: Instálala y vuelve a intentarlo. El Fonso y el chat se quedan como están.
+    on studio: La «persona» de este Fonso no está instalada en studio.
+        help: Instálala y vuelve a intentarlo. El Fonso y el chat se quedan como están.
+    on one without a name: La «persona» de este Fonso no está instalada en ese equipo.
+        help: Instálala y vuelve a intentarlo. El Fonso y el chat se quedan como están.
+
+import_persona_needs_choices
+    all: La «persona» de este Fonso te pide elegir opciones, así que aún no se ha creado nada para este chat.
+        help: Primero, instala tú la «persona» y vuelve a intentarlo.
+
+import_persona_not_installed
+    all: No se pudo instalar la «persona» de este Fonso, así que aún no se ha creado nada para este chat.
+        help: Comprueba la conexión a internet y vuelve a intentarlo.
+
+import_persona_refused
+    all: Una parte de CortexKit rechazó la «persona» de este Fonso, así que aún no se ha creado nada para este chat.
+        help: Vuelve a intentarlo. Si la importación se detiene otra vez, actualiza CortexKit.
+
+import_program_missing
+    all: El programa del que viene este chat no está instalado en este equipo.
+        help: Instálalo y vuelve a intentarlo.
+    on studio: El programa del que viene este chat no está instalado en studio.
+        help: Instálalo y vuelve a intentarlo.
+    on one without a name: El programa del que viene este chat no está instalado en ese equipo.
+        help: Instálalo y vuelve a intentarlo.
+
+import_project_memories_stopped
+    all: No se pudieron traer los recuerdos y las notas de este proyecto.
+
+import_publisher_unconfirmed
+    all: La «persona» de este Fonso trae habilidades de un editor que no has confirmado, así que aún no se ha creado nada para este chat.
+        help: Primero, instala tú la «persona» para poder ver esas habilidades. Después, vuelve a intentarlo.
+
+import_running
+    all: Ya hay una importación en marcha.
+        help: Espera a que termine y vuelve a intentarlo.
+
+import_stopped
+    all: La importación de este chat se detuvo.
+
+import_stopped_early
+    all: La importación se detuvo antes de crear un Fonso para este chat.
+        help: Vuelve a intentarlo.
+
+import_stopped_for_good
+    all: La importación de este chat se detuvo después de crear su Fonso y no puede seguir.
+        help: Jubila ese Fonso y vuelve a importar el chat.
+
+import_summaries_stopped
+    all: La importación se detuvo mientras copiaba los resúmenes de este chat.
+        help: Vuelve a intentarlo. La importación sigue donde se quedó, con el mismo Fonso.
+
+import_undo_history_stopped
+    all: La importación se detuvo mientras copiaba el historial para deshacer cambios de este chat.
+        help: Vuelve a intentarlo. La importación sigue donde se quedó, con el mismo Fonso.
+
+import_waits_for_main_fonso
+    all: Este chat espera al responsable de su proyecto, cuya importación se detuvo.
+        help: Primero, vuelve a intentar esa importación.
+
+internal_fault
+    all: «Coordinación de agentes» tiene un fallo interno y ahora mismo no puede hacerlo todo.
+        help: Reinicia «Coordinación de agentes».
+
+item_not_available
+    all: Ahora mismo nada en este equipo ofrece esto.
+    on studio: Ahora mismo nada en studio ofrece esto.
+    on one without a name: Ahora mismo nada en ese equipo ofrece esto.
+
+meeting_not_started
+    all: Esta reunión aún no ha empezado.
+        help: Empieza automáticamente cuando haya suficientes miembros.
+
+messages_waiting
+    all: Los mensajes importantes para tus Fonsos están esperando más de lo normal. Se conservan.
+
+model_not_offered
+    all: Claude Opus 5 no está disponible aquí.
+        help: Elige otro modelo.
+    on studio: Claude Opus 5 no está disponible en studio.
+        help: Elige otro modelo.
+    on one without a name: Claude Opus 5 no está disponible en ese equipo.
+        help: Elige otro modelo.
+
+needed_by_persona
+    all: La «persona» de este Fonso necesita esto, así que sigue activado.
+
+no_account_usable
+    all: No se puede usar ninguna cuenta para los modelos de esta tarea.
+        help: Comprueba tus sesiones.
+
+no_model_available
+    all: No había ningún modelo disponible para esta tarea.
+        help: Pídele al Fonso de la tarea que la vuelva a iniciar más tarde.
+
+no_model_fits
+    all: Ninguno de los modelos que permites puede hacer esta tarea.
+        help: Permite más modelos o inicia sesión en otra cuenta.
+
+no_model_free
+    all: Todos los modelos que podrían hacer esta tarea están ocupados o han agotado su límite.
+        help: Pídele al Fonso de la tarea que la vuelva a iniciar más tarde.
+
+no_program_fits
+    all: Ningún programa de este equipo puede ejecutar esta tarea.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha o instala otro programa de agentes.
+    on studio: Ningún programa de studio puede ejecutar esta tarea.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha o instala otro programa de agentes.
+    on one without a name: Ningún programa de ese equipo puede ejecutar esta tarea.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha o instala otro programa de agentes.
+
+no_program_for_messages
+    all: No se pudieron entregar los mensajes para un Fonso porque no había ningún programa que los recibiera. Se conservan y se entregarán en cuanto haya un programa.
+
+older_messages_need_update
+    all: Los mensajes antiguos de Lark aún no pueden pasar al otro programa.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+    fonso without a name: Los mensajes antiguos de este Fonso aún no pueden pasar al otro programa.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+
+older_messages_not_readable_there
+    all: Claude Code no puede leer los mensajes antiguos de Lark, así que allí faltarían.
+        help: Elige otro programa.
+    fonso without a name: Claude Code no puede leer los mensajes antiguos de este Fonso, así que allí faltarían.
+        help: Elige otro programa.
+    program without a name: newer-than-this no puede leer los mensajes antiguos de Lark, así que allí faltarían.
+        help: Elige otro programa.
+
+older_messages_not_ready
+    all: Los mensajes antiguos de Lark se habrían quedado atrás, así que el cambio al otro programa no empezó.
+        help: Vuelve a intentarlo en un momento.
+    fonso without a name: Los mensajes antiguos de este Fonso se habrían quedado atrás, así que el cambio al otro programa no empezó.
+        help: Vuelve a intentarlo en un momento.
+
+only_from_your_apps
+    all: Esto solo puedes hacerlo tú, desde tus propias aplicaciones con la sesión iniciada.
+
+other_computers_too_old
+    all: No todos tus equipos pueden hacer esto todavía.
+        help: Actualiza CortexKit en los demás.
+
+own_store_damaged
+    all: La base de datos de «Coordinación de agentes» está dañada, así que solo se lee y no se cambia nada.
+        help: Deja que CortexKit se revise a sí mismo para ver qué falla.
+        command: ck doctor
+
+own_store_in_use
+    all: «Coordinación de agentes» espera a que otro programa deje libre su base de datos. Suele tardar menos de un minuto.
+
+own_store_unreadable
+    all: «Coordinación de agentes» no pudo leer su propia base de datos.
+        help: Comprueba que el disco funcione y que quede espacio libre.
+
+permission_answers_slow
+    all: Tus respuestas a las preguntas sobre permisos se están procesando despacio. No se pierde ninguna.
+
+persona_base_not_possible
+    all: Una «persona» propia no puede basarse en esta.
+        help: Elige otra como base.
+
+persona_edited_meanwhile
+    all: Esta «persona» ha cambiado desde que la abriste.
+        help: Abre la versión más reciente y haz después tu cambio.
+
+persona_in_move
+    all: a.txt, b.txt y c.txt se están trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    fonsos 1 of 1: a.txt se está trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    fonsos 2 of 2: a.txt y b.txt se están trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    fonsos 2 of 3: a.txt, b.txt y 1 más se están trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    fonsos 2 of 7: a.txt, b.txt y 5 más se están trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    fonsos 2 of 1000002: a.txt, b.txt y 1000000 más se están trasladando a otro equipo con esta «persona».
+        help: Vuelve a intentarlo después del traslado.
+    without fonsos: Los Fonsos con esta «persona» se están trasladando a otro equipo.
+        help: Vuelve a intentarlo después del traslado.
+
+persona_in_use
+    all: a.txt, b.txt y c.txt siguen usando esta «persona».
+        help: Primero, dales otra «persona».
+    fonsos 1 of 1: a.txt sigue usando esta «persona».
+        help: Primero, dale otra «persona» a este Fonso.
+    fonsos 2 of 2: a.txt y b.txt siguen usando esta «persona».
+        help: Primero, dales otra «persona».
+    fonsos 2 of 3: a.txt, b.txt y 1 más siguen usando esta «persona».
+        help: Primero, dales otra «persona».
+    fonsos 2 of 7: a.txt, b.txt y 5 más siguen usando esta «persona».
+        help: Primero, dales otra «persona».
+    fonsos 2 of 1000002: a.txt, b.txt y 1000000 más siguen usando esta «persona».
+        help: Primero, dales otra «persona».
+    without fonsos: Algo sigue usando esta «persona».
+        help: Primero, elige otra «persona» en el sitio donde se usa esta.
+
+persona_name_taken
+    all: Ya tienes una «persona» con este nombre.
+        help: Elige otro nombre.
+
+persona_needed_for_sessions
+    all: Los chats rápidos usan esta «persona» y con este cambio ya no podrían empezar.
+        help: Primero, elige otra «persona» para ellos.
+
+persona_not_installed
+    all: Esta «persona» no está instalada en este equipo.
+        help: Instálala o elige otra.
+    on studio: Esta «persona» no está instalada en studio.
+        help: Instálala o elige otra.
+    on one without a name: Esta «persona» no está instalada en ese equipo.
+        help: Instálala o elige otra.
+
+persona_not_taken_yet
+    all: La nueva «persona» está guardada, pero el chat aún no la usa.
+        help: Elígela otra vez para volver a intentarlo.
+
+persona_only_for_fonsos
+    all: Esta «persona» solo sirve para Fonsos, no para chats rápidos.
+        help: Elige otra «persona».
+
+persona_option_fixed
+    all: Esta opción no se puede cambiar en una «persona» propia.
+
+persona_option_taken
+    all: La «persona» en la que se basa esta ya tiene una opción con este nombre.
+        help: Ponle otro nombre a la tuya.
+
+persona_part_missing
+    all: Algo que necesita esta «persona» no está disponible en este equipo.
+        help: Elige otra «persona» o instala lo que falta.
+    on studio: Algo que necesita esta «persona» no está disponible en studio.
+        help: Elige otra «persona» o instala lo que falta.
+    on one without a name: Algo que necesita esta «persona» no está disponible en ese equipo.
+        help: Elige otra «persona» o instala lo que falta.
+
+persona_text_has_errors
+    all: Las instrucciones de la «persona» tienen errores.
+        help: Corrígelos y vuelve a guardar.
+
+persona_too_many_layers
+    all: Esta «persona» se basa en demasiadas otras.
+        help: Elige como base una más cercana a la original.
+
+plan_being_reviewed
+    all: Este plan se está revisando otra vez ahora mismo.
+        help: Responde cuando esté la versión nueva.
+
+plugins_unread
+    all: No se pudieron comprobar los complementos de este Fonso.
+        help: Vuelve a intentarlo.
+
+program_already_used
+    all: Lark ya funciona con Claude Code.
+    fonso without a name: Este Fonso ya funciona con Claude Code.
+    program without a name: Lark ya funciona con newer-than-this.
+
+program_cannot_host
+    all: Claude Code no puede llevar el chat de este Fonso.
+        help: Elige otro programa.
+    program without a name: newer-than-this no puede llevar el chat de este Fonso.
+        help: Elige otro programa.
+
+program_change_gone
+    all: Este cambio ya no existe.
+
+program_change_needs_part
+    all: «Bóveda de credenciales» no está en marcha, así que el cambio al otro programa no puede empezar.
+        help: Vuelve a intentarlo cuando «Bóveda de credenciales» esté en marcha.
+    module without a name: «newer-than-this» no está en marcha, así que el cambio al otro programa no puede empezar.
+        help: Vuelve a intentarlo cuando «newer-than-this» esté en marcha.
+    without module: Una parte de CortexKit no está en marcha, así que el cambio al otro programa no puede empezar.
+        help: Vuelve a intentarlo cuando todo esté en marcha.
+
+program_change_past_stop
+    all: Ya es tarde para detener este cambio. Terminará o se deshará automáticamente.
+
+program_change_running
+    all: Lark ya está cambiando a otro programa.
+    fonso without a name: Este Fonso ya está cambiando a otro programa.
+
+program_change_unchecked
+    all: No se pudo comprobar si la memoria de Lark puede pasar al otro programa.
+        help: Vuelve a intentarlo en un momento.
+    fonso without a name: No se pudo comprobar si la memoria de este Fonso puede pasar al otro programa.
+        help: Vuelve a intentarlo en un momento.
+
+program_keeps_model
+    all: El programa con el que funciona este chat no puede cambiar el modelo de un chat en marcha.
+        help: Instala las actualizaciones o empieza un chat nuevo con el otro modelo.
+
+program_not_ready
+    all: Claude Code no puede empezar un chat ahora mismo.
+        help: Vuelve a intentarlo en un momento o elige otro programa.
+    program without a name: newer-than-this no puede empezar un chat ahora mismo.
+        help: Vuelve a intentarlo en un momento o elige otro programa.
+
+project_folder_not_here
+    all: La carpeta model.json de este proyecto no está en este equipo.
+        help: Elige una carpeta que esté en este equipo o elige otro equipo.
+    on studio: La carpeta model.json de este proyecto no está en studio.
+        help: Elige una carpeta que esté en studio o elige otro equipo.
+    on one without a name: La carpeta model.json de este proyecto no está en ese equipo.
+        help: Elige una carpeta que esté en ese equipo o elige otro equipo.
+    without folder: La carpeta de este proyecto no está en este equipo.
+        help: Elige una carpeta que esté en este equipo o elige otro equipo.
+
+project_gets_fonso
+    all: Ya se está preparando un Fonso para uno de estos proyectos.
+        help: Vuelve a intentarlo cuando esté listo.
+
+project_has_fonso
+    all: Este proyecto ya tiene responsable: Lark.
+        help: Contrata el Fonso nuevo de forma que dependa de Lark.
+    fonso without a name: Este proyecto ya tiene responsable.
+        help: Contrata el Fonso nuevo de forma que dependa del responsable del proyecto.
+
+project_has_unfinished_hire
+    all: Se contrató a Lark para este proyecto, pero esa contratación no terminó.
+        help: Jubila a Lark y contrata después un Fonso nuevo.
+    fonso without a name: Se contrató un Fonso para este proyecto, pero esa contratación no terminó.
+        help: Jubila ese Fonso y contrata después uno nuevo.
+
+project_unknown_here
+    all: Este equipo no conoce este proyecto.
+        help: Si acabas de crearlo, vuelve a intentarlo en un momento.
+    on studio: studio no conoce este proyecto.
+        help: Si acabas de crearlo, vuelve a intentarlo en un momento.
+    on one without a name: Ese equipo no conoce este proyecto.
+        help: Si acabas de crearlo, vuelve a intentarlo en un momento.
+
+project_without_folder
+    all: Este proyecto o espacio de trabajo aún no tiene carpeta.
+        help: Primero, elige una carpeta para él.
+
+project_without_fonso
+    all: Este proyecto aún no tiene un responsable del que pueda depender un Fonso nuevo.
+        help: Primero, contrata al responsable del proyecto.
+
+projects_unreadable
+    all: Ahora mismo no se pueden leer tus proyectos, así que no empezó nada.
+        help: Vuelve a intentarlo en un momento.
+
+purpose_missing
+    all: Di para qué está este Fonso.
+
+purpose_too_long
+    all: Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo 2 caracteres.
+    most 0: Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo 0 caracteres.
+    most 1: Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo 1 carácter.
+    most 5: Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo 5 caracteres.
+    most 1000000: Lo que has escrito sobre la función de este Fonso es demasiado largo. Puede tener como máximo 1000000 de caracteres.
+    without most: Lo que has escrito sobre la función de este Fonso es demasiado largo.
+
+question_answered
+    all: Esta pregunta ya tiene respuesta.
+        quote: Not today. (Some("the server"))
+    without answer: Esta pregunta ya tiene respuesta.
+
+question_changed
+    all: Esta pregunta cambió mientras respondías.
+        help: Vuelve a mirarla y responde después.
+
+question_closed
+    all: Esta pregunta ya está cerrada.
+
+question_gone
+    all: Esta pregunta ya no existe.
+
+question_not_saved
+    all: No se pudo guardar esto.
+        help: Vuelve a intentarlo.
+
+question_not_yours
+    all: No te corresponde a ti responder a esta pregunta.
+
+question_waits_for_fonso
+    all: Esta pregunta es para Lark.
+        help: Lark puede responder o pasarte la pregunta.
+    fonso without a name: Esta pregunta es para otro Fonso.
+        help: El Fonso puede responder o pasarte la pregunta.
+
+reason_missing
+    all: Di por qué esto no se va a corregir.
+
+records_not_readable_now
+    all: «Coordinación de agentes» no puede acceder a sus registros ahora mismo.
+        help: Vuelve a intentarlo en un momento.
+
+records_skipped
+    all: «Coordinación de agentes» omitió algunos mensajes que no pudo leer.
+
+release_details_wrong
+    all: Uno de los datos de esta publicación no se puede usar.
+        help: Comprueba los datos y vuelve a intentarlo.
+
+release_needs_catalog_base
+    all: Esta «persona» no se puede publicar porque se basa en una que no está en el Catálogo.
+        help: Primero, elige como base una «persona» del Catálogo.
+
+release_not_written
+    all: No se pudo escribir la carpeta de esta publicación.
+        help: Comprueba si hay suficiente espacio libre y vuelve a intentarlo.
+
+release_running
+    all: Esta publicación ya se está preparando.
+        help: Espera a que termine.
+
+release_version_taken
+    all: Esta versión ya está publicada.
+        help: Elige un número de versión más alto.
+
+release_without_changes
+    all: No ha cambiado nada desde la última vez que se publicó esta «persona».
+
+reports_in_a_circle
+    all: Estos Fonsos dependerían el uno del otro.
+        help: Elige otro Fonso del que dependa.
+
+reports_to_needs_update
+    all: Para que un Fonso dependa de otro hace falta una versión más reciente de CortexKit.
+        help: Actualiza CortexKit o contrata el Fonso sin que dependa de nadie.
+
+reports_to_not_possible
+    all: Ningún Fonso puede depender del que elegiste.
+        help: Elige otro del mismo espacio de trabajo.
+
+request_slow
+    all: Una solicitud a «Coordinación de agentes» está tardando mucho más de lo normal.
+
+review_gone
+    all: Esta revisión ya no existe.
+
+review_note_too_long
+    all: Esta nota es demasiado larga.
+        help: Acórtala o escribe dos.
+
+room_being_created
+    all: Esta sala todavía se está creando.
+        help: Vuelve a intentarlo en un momento.
+
+room_being_repaired
+    all: Esta sala ya se está reparando.
+        help: Recibirás un aviso cuando esté lista.
+
+room_busy
+    all: Esta sala está muy ocupada ahora mismo.
+        help: Vuelve a intentarlo en un momento.
+
+room_by_invitation
+    all: Solo puedes entrar en esta sala con una invitación.
+        help: Pídesela a alguien que ya esté en la sala.
+
+room_cannot_be_repaired
+    all: Esta sala no se puede reparar de forma segura.
+        help: Crea una nueva para continuar.
+
+room_change_unsaved
+    all: No se sabe con certeza si este cambio en la sala se guardó.
+        help: Mira la sala antes de volver a intentarlo.
+
+room_closed
+    all: Esta sala está cerrada.
+        help: Crea una nueva para continuar.
+
+room_damaged
+    all: Esta sala está dañada.
+        help: Repárala y vuelve a intentarlo.
+
+room_entered_already
+    all: Ya estás en esta sala.
+
+room_fonso_already_in
+    all: Lark ya está en esta sala.
+    fonso without a name: Este Fonso ya está en esta sala.
+
+room_fonso_has_no_chat
+    all: Lark no tiene ningún chat en marcha.
+        help: Inicia el chat y vuelve a invitar al Fonso.
+    fonso without a name: Este Fonso no tiene ningún chat en marcha.
+        help: Inicia el chat y vuelve a invitar al Fonso.
+
+room_fonso_not_in
+    all: Lark ya no está en esta sala.
+    fonso without a name: Este Fonso ya no está en esta sala.
+
+room_fonso_place_unknown
+    all: Ahora mismo no se puede conectar con Lark.
+        help: Vuelve a intentarlo en un minuto.
+    fonso without a name: Ahora mismo no se puede conectar con este Fonso.
+        help: Vuelve a intentarlo en un minuto.
+
+room_gone
+    all: Esta sala ya no existe.
+
+room_member_stays
+    all: No puedes quitarte de una sala. En lugar de eso, sal de ella.
+    who person: De una sala solo se pueden quitar Fonsos.
+    who leader: El Fonso que dirige una sala no se puede quitar de ella.
+
+room_members_only_here
+    all: Solo puedes cambiar los miembros de una reunión en la que participes.
+        help: Primero, únete a ella.
+
+room_messages_stuck
+    all: Ahora mismo los mensajes de las salas no llegan a tus Fonsos. Se conservan.
+
+room_not_damaged
+    all: Esta sala no está dañada, así que no hay nada que reparar.
+
+room_not_member
+    all: No estás en esta sala.
+
+room_only_on_this_computer
+    all: Esta sala solo existe en este equipo y Lark está en otro.
+        help: Crea una sala nueva para los dos.
+    on studio: Esta sala solo existe en studio y Lark está en otro equipo.
+        help: Crea una sala nueva para los dos.
+    on one without a name: Esta sala solo existe en ese equipo y Lark está en otro.
+        help: Crea una sala nueva para los dos.
+    fonso without a name: Esta sala solo existe en este equipo y este Fonso está en otro.
+        help: Crea una sala nueva para los dos.
+
+room_post_too_long
+    all: Este mensaje es demasiado largo.
+        help: Acórtalo o adjunta el texto como archivo.
+
+room_posts_too_fast
+    all: Llegaron demasiados mensajes en poco tiempo.
+        help: Vuelve a intentarlo en un momento.
+
+room_repair_unsaved
+    all: No se pudo empezar la reparación y no ha cambiado nada.
+        help: Vuelve a intentarlo.
+
+room_summary_too_long
+    all: El resumen es demasiado largo.
+        help: Acórtalo y vuelve a cerrar la sala.
+
+room_title_missing
+    all: La sala necesita un título.
+
+room_title_too_long
+    all: El título de una sala puede tener como máximo 2 caracteres.
+    most 0: El título de una sala puede tener como máximo 0 caracteres.
+    most 1: El título de una sala puede tener como máximo 1 carácter.
+    most 5: El título de una sala puede tener como máximo 5 caracteres.
+    most 1000000: El título de una sala puede tener como máximo 1000000 de caracteres.
+
+rooms_not_connected
+    all: Ahora mismo no se puede crear una sala porque falta la conexión entre tus equipos.
+        help: Vuelve a intentarlo en un momento.
+
+service_reconnecting
+    all: CortexKit se ha actualizado y «Coordinación de agentes» se está volviendo a conectar con él. Puede tardar un momento.
+
+session_cannot_go_on
+    all: Este chat rápido no puede seguir porque ya no están los archivos de su «persona».
+        help: Empieza uno nuevo.
+
+session_deleted_later
+    all: Este chat se eliminará en cuanto responda el programa con el que funciona.
+        help: No hace falta que lo elimines otra vez.
+
+session_gone
+    all: Este chat rápido ya no existe.
+
+session_starts_with_text
+    all: El primer mensaje de un chat rápido tiene que ser texto.
+        help: Envía los archivos con el mensaje siguiente.
+
+settings_changed_meanwhile
+    all: Estos ajustes han cambiado desde que los abriste.
+        help: Vuelve a mirarlos y haz después tu cambio.
+
+shared_rooms_unreachable
+    all: Las salas compartidas no llegan a tus otros equipos. Los mensajes esperan hasta que vuelva la conexión.
+
+skill_unreadable
+    all: Ahora mismo no se puede leer esta habilidad.
+        help: Vuelve a intentarlo.
+
+starts_failed
+    all: «Coordinación de agentes» no pudo iniciarse bien varias veces, así que solo lee y no cambia nada.
+        help: Instala una versión más reciente o deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+switch_check_stalled
+    all: La comprobación de la memoria de este Fonso no terminó en una hora, así que no ha cambiado nada.
+        help: Vuelve a intentarlo más tarde.
+
+switch_part_not_understood
+    all: «Bóveda de credenciales» dio una respuesta que esta versión de CortexKit no puede leer.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+    module without a name: «newer-than-this» dio una respuesta que esta versión de CortexKit no puede leer.
+        help: Actualiza CortexKit y vuelve a intentarlo.
+
+switch_part_refused
+    all: «Bóveda de credenciales» rechazó un paso del cambio a otro programa.
+    module without a name: «newer-than-this» rechazó un paso del cambio a otro programa.
+
+switch_part_silent
+    all: «Bóveda de credenciales» no respondió durante diez minutos, así que el cambio a otro programa se detuvo.
+        help: Comprueba que «Bóveda de credenciales» esté en marcha y vuelve a intentarlo.
+    module without a name: «newer-than-this» no respondió durante diez minutos, así que el cambio a otro programa se detuvo.
+        help: Comprueba que «newer-than-this» esté en marcha y vuelve a intentarlo.
+
+switch_saving_stalled
+    all: El guardado de los mensajes antiguos de este Fonso no avanzó en una hora, así que no ha cambiado nada.
+        help: Vuelve a intentarlo más tarde.
+
+switch_stopped
+    all: El cambio a otro programa se detuvo antes de terminar.
+        help: Vuelve a intentarlo más tarde.
+
+switch_summary_stalled
+    all: El resumen de este chat no avanzó en una hora, así que no ha cambiado nada.
+        help: Vuelve a intentarlo más tarde.
+
+switch_turn_paused
+    all: Este Fonso está en mitad de una respuesta que está en pausa.
+        help: Detén esa respuesta y vuelve a intentarlo.
+
+switch_turn_too_long
+    all: Este Fonso seguía respondiendo después de 15 minutos, así que no ha cambiado nada.
+        help: Vuelve a intentarlo cuando haya terminado.
+
+switch_turn_waits_for_limit
+    all: Este Fonso está en mitad de una respuesta que espera a que se renueve el límite de su cuenta.
+        help: Detén esa respuesta y vuelve a intentarlo.
+
+switch_turn_waits_for_sign_in
+    all: Este Fonso está en mitad de una respuesta que espera a que vuelvas a iniciar sesión.
+        help: Inicia sesión o detén esa respuesta. Después, vuelve a intentarlo.
+
+switch_turn_waits_for_spending
+    all: Este Fonso está en mitad de una respuesta que espera tu decisión sobre un límite de gasto.
+        help: Decide o detén esa respuesta. Después, vuelve a intentarlo.
+
+task_account_used_up
+    all: La cuenta de esta tarea ha agotado su límite.
+        help: Puede seguir cuando el límite se renueve, o antes con otro modelo.
+
+task_changed_at_start
+    all: Esta tarea se modificó mientras se elegía su modelo, así que no empezó.
+        help: Pídele a su Fonso que la vuelva a iniciar.
+
+task_cost_changed
+    all: Lo que puede costar esta tarea ha cambiado desde que se aprobó, así que se detuvo antes del paso siguiente.
+        help: Pídele a su Fonso que la vuelva a iniciar. Entonces se comprobará otra vez el gasto.
+
+task_ended_without_result
+    all: Esta tarea terminó con un error y no entregó nada.
+
+task_failed
+    all: Esta tarea terminó con un error.
+
+task_files_not_copied
+    all: No se pudieron copiar los archivos para esta tarea.
+
+task_folder_failed
+    all: No se pudo preparar la copia del proyecto para esta tarea.
+
+task_folder_unsaved
+    all: No se pudo guardar la carpeta de una tarea terminada. Se queda donde está.
+        help: Comprueba que quede espacio en el disco.
+
+task_never_answered
+    all: Esta tarea empezó, pero nunca respondió.
+        help: Pídele a su Fonso que la vuelva a iniciar.
+
+task_never_started
+    all: Esta tarea nunca empezó porque no llegaron sus instrucciones.
+        help: Pídele a su Fonso que la vuelva a iniciar.
+
+task_next_message_lost
+    all: Esta tarea no siguió porque no llegaron sus siguientes instrucciones.
+        help: Pídele a su Fonso que la vuelva a iniciar. Seguirá con el trabajo que está guardado.
+
+task_program_unreachable
+    all: No se pudo conectar con el programa que ejecuta esta tarea.
+        help: Comprueba que esté en marcha y pídele al Fonso de la tarea que la vuelva a iniciar.
+
+task_refused_by_program
+    all: El programa que ejecuta esta tarea la rechazó.
+
+task_refused_by_provider
+    all: Las normas de Z.AI detuvieron esta tarea.
+        help: Pídela con otras palabras o con otro modelo.
+    provider without a name: Las normas de Newer Than This detuvieron esta tarea.
+        help: Pídela con otras palabras o con otro modelo.
+    without provider: Las normas de este modelo detuvieron esta tarea.
+        help: Pídela con otras palabras o con otro modelo.
+
+task_run_failed
+    all: El trabajo del modelo en esta tarea terminó con un error.
+
+task_stayed_paused
+    all: Esta tarea se puso en pausa y no se reanudó.
+        help: Pídele a su Fonso que la vuelva a iniciar.
+
+task_stopped_from_outside
+    all: No fue el Fonso quien detuvo esta tarea, sino otra cosa, por ejemplo un reinicio.
+        help: Pídele al Fonso que la vuelva a iniciar.
+
+task_went_on_elsewhere
+    all: La cuenta de esta tarea agotó su límite, así que el trabajo siguió con otro modelo.
+
+time_already_over
+    all: Ese momento ya ha pasado.
+        help: Elige uno posterior.
+
+too_many_chats
+    all: En una importación caben como máximo 2 chats.
+        help: Impórtalos en grupos más pequeños.
+    most 0: En una importación caben como máximo 0 chats.
+        help: Impórtalos en grupos más pequeños.
+    most 1: En una importación cabe como máximo 1 chat.
+        help: Impórtalos en grupos más pequeños.
+    most 5: En una importación caben como máximo 5 chats.
+        help: Impórtalos en grupos más pequeños.
+    most 1000000: En una importación caben como máximo 1000000 de chats.
+        help: Impórtalos en grupos más pequeños.
+
+too_many_skills_at_hand
+    all: Un Fonso puede tener fijadas como máximo 2 habilidades.
+        help: Deja que busque algunas cuando las necesite, en lugar de fijarlas.
+    most 0: Un Fonso puede tener fijadas como máximo 0 habilidades.
+        help: Deja que busque algunas cuando las necesite, en lugar de fijarlas.
+    most 1: Un Fonso puede tener fijada como máximo 1 habilidad.
+        help: Deja que busque algunas cuando las necesite, en lugar de fijarlas.
+    most 5: Un Fonso puede tener fijadas como máximo 5 habilidades.
+        help: Deja que busque algunas cuando las necesite, en lugar de fijarlas.
+    most 1000000: Un Fonso puede tener fijadas como máximo 1000000 de habilidades.
+        help: Deja que busque algunas cuando las necesite, en lugar de fijarlas.
+
+tools_with_same_name
+    all: Dos herramientas se llaman model.json, así que no pueden estar activadas las dos.
+        help: Desactiva una de ellas.
+    without tool: Dos herramientas tienen el mismo nombre, así que no pueden estar activadas las dos.
+        help: Desactiva una de ellas.
+
+turn_failed
+    all: La última respuesta terminó con un error.
+        help: Vuelve a escribir para continuar.
+
+updates_waiting
+    all: Las novedades de «Coordinación de agentes» llegan despacio, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo durante un rato.
+
+upload_damaged
+    all: Este archivo no llegó completo.
+        help: Adjúntalo otra vez.
+
+upload_gone
+    all: El archivo ya no está.
+        help: Adjúntalo otra vez.
+
+wake_fonsos
+    all: Tras la restauración hay 2 Fonsos dormidos, para que no sigan sin más con trabajo antiguo.
+        help: Despierta a cada uno cuando quieras que vuelva a trabajar.
+    count 0: Tras la restauración hay 0 Fonsos dormidos, para que no sigan sin más con trabajo antiguo.
+        help: Despierta a cada uno cuando quieras que vuelva a trabajar.
+    count 1: Tras la restauración hay un Fonso dormido, para que no siga sin más con trabajo antiguo.
+        help: Despiértalo cuando quieras que vuelva a trabajar.
+    count 5: Tras la restauración hay 5 Fonsos dormidos, para que no sigan sin más con trabajo antiguo.
+        help: Despierta a cada uno cuando quieras que vuelva a trabajar.
+    count 1000000: Tras la restauración hay 1000000 de Fonsos dormidos, para que no sigan sin más con trabajo antiguo.
+        help: Despierta a cada uno cuando quieras que vuelva a trabajar.
+
+wakeups_stuck
+    all: Ahora mismo las automatizaciones no pueden despertar a tus Fonsos. Lo que está pendiente se conserva.
+
+work_records_differ
+    all: Lo que «Coordinación de agentes» sabe del trabajo en marcha no coincide con lo que está guardado.
+
+worker_ended
+    all: Esta tarea ya ha terminado.
+
+worker_gone
+    all: Esta tarea ya no está en este equipo.
+    on studio: Esta tarea ya no está en studio.
+    on one without a name: Esta tarea ya no está en ese equipo.
+
+worker_part_of_plan
+    all: Esta tarea es un paso de un plan más grande.
+        help: Lark puede pausar o detener todo el plan.
+    fonso without a name: Esta tarea es un paso de un plan más grande.
+        help: Su Fonso puede pausar o detener todo el plan.
+
+worker_waits_for_fonso
+    all: Solo Lark puede volver a iniciar esta tarea.
+        help: Pídeselo al Fonso en su chat.
+    fonso without a name: Solo su Fonso puede volver a iniciar esta tarea.
+        help: Pídeselo al Fonso en su chat.
+
+worker_without_pause
+    all: Este tipo de tarea no se puede pausar.
+        help: Deja que termine o detenla.
+

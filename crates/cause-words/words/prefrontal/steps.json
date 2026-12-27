@@ -1,0 +1,23 @@
+{
+  "app_mixes_up_skills": "update_app",
+  "app_too_old_for_change": "update_app",
+  "chat_module_unusable": "open_permissions",
+  "hire_program_too_old": "open_updates",
+  "import_chat_too_new": "open_updates",
+  "import_old_folder": "open_updates",
+  "import_persona_refused": "open_updates",
+  "import_program_missing": "install_program",
+  "internal_fault": "restart_module",
+  "model_not_offered": "choose_model",
+  "no_account_usable": "open_sign_ins",
+  "no_model_fits": "open_settings",
+  "older_messages_need_update": "open_updates",
+  "other_computers_too_old": "open_updates",
+  "program_keeps_model": "open_updates",
+  "reports_to_needs_update": "open_updates",
+  "room_damaged": "repair_room",
+  "starts_failed": "open_updates",
+  "switch_part_not_understood": "open_updates",
+  "switch_turn_waits_for_sign_in": "open_sign_ins",
+  "wake_fonsos": "open_fonsos"
+}

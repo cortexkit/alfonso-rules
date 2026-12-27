@@ -56,6 +56,10 @@ steps! {
     RaiseLimit "raise_limit",
     /// The provider's own page on the web.
     OpenProvider "open_provider",
+    /// The person's Fonsos, to wake those that are asleep.
+    OpenFonsos "open_fonsos",
+    /// Repairing the room that the refused request was about. No value names the room, because the app knows it from its request.
+    RepairRoom "repair_room",
 }
 
 /// The name under which a sentence finds the computer that it's about. No list has to name it, because the app knows it.

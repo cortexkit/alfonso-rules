@@ -57,6 +57,14 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.19.0
+
+One list is new: `prefrontal` (Agent Coordination), with 250 causes: tasks, questions, rooms, hiring, personas, imports, and the change of the
+program that runs a Fonso's chat.
+
+`cause_words::Step` has two more: `OpenFonsos`, to wake the Fonsos that are asleep after a restore, and `RepairRoom`, for the room that a refused
+request was about. **A `match` over the steps needs them.** An app that has no page for one of them shows the sentence without a button.
+
 ### Moving to 0.18.0
 
 `cause_words::Asked` has `same_again`: whether exactly this request can go out once more and is never done twice, because it has an id that the

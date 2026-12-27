@@ -1,0 +1,1159 @@
+answer_empty
+    all: The answer is empty.
+        help: Write something, or choose one of the answers.
+
+answer_without_pictures
+    all: The answer to this question can’t carry pictures.
+        help: Send it without them.
+
+app_mixes_up_skills
+    all: This app can’t tell which of two skills with the same name you mean.
+        help: Update the app.
+
+app_repeated_wrongly
+    all: The app sent this twice with different content.
+        help: Try again.
+
+app_too_old_for_change
+    all: This app is too old for this change.
+        help: Update the app, then try again.
+
+asker_gone
+    all: The work that asked this has ended, so your answer can’t reach it.
+        help: If it still matters, tell the Fonso in its chat.
+
+automation_being_set_up
+    all: This automation is still being set up.
+        help: Look again in a moment.
+
+automation_change_open
+    all: Your change is saved, but the automation isn’t set up yet.
+        help: Look again in a moment.
+
+automation_conflict
+    all: An automation is paused, because two versions of it contradict each other.
+
+automation_needs_own_change
+    all: This automation can’t be turned on together with other changes.
+        help: Turn it on first, then change the rest.
+
+automation_not_installed
+    all: This automation isn’t installed on this computer.
+        help: Install it first.
+    on studio: This automation isn’t installed on studio.
+        help: Install it first.
+    on one without a name: This automation isn’t installed on that computer.
+        help: Install it first.
+
+automation_not_possible_here
+    all: This automation can’t run on this computer, because something it needs is missing.
+    on studio: This automation can’t run on studio, because something it needs is missing.
+    on one without a name: This automation can’t run on that computer, because something it needs is missing.
+
+automation_refused
+    all: This automation couldn’t be turned on.
+
+background_work_failing
+    all: Some of Agent Coordination’s regular work in the background keeps failing. It’s tried again by itself.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
+
+bus_unreachable
+    all: Agent Coordination can’t reach the Message Bus, so the apps and your other computers may show something old.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
+
+change_not_confirmed
+    all: “Verify it’s you” was answered with no.
+
+change_not_made
+    all: A part of CortexKit couldn’t be reached, so nothing was changed.
+        help: Try again.
+
+change_unknown
+    all: It isn’t known yet whether this change was made.
+        help: Look again in a minute, before you try again.
+
+chat_already_here
+    all: One of these chats was already imported.
+        help: Leave it out, then try again.
+
+chat_module_unusable
+    all: Credential Vault is allowed to look into your chats, but it can’t do that in this one, so the chat didn’t start.
+        help: Update Credential Vault, or turn it off.
+    module without a name: newer-than-this is allowed to look into your chats, but it can’t do that in this one, so the chat didn’t start.
+        help: Update newer-than-this, or turn it off.
+
+chat_state_unreadable
+    all: Messages to a Fonso wait, because its program doesn’t say whether it is busy. They’re kept.
+
+chat_was_replaced
+    all: This Fonso went on in another chat, so nothing was changed.
+        help: Try again.
+
+confirmation_not_ready
+    all: “Verify it’s you” can’t be shown yet.
+        help: Try again in a moment.
+
+data_check_unfinished
+    all: Agent Coordination couldn’t finish the check of its data. That doesn’t mean that something is wrong with it.
+
+delivery_not_possible
+    all: This can’t be given to the Fonso that way.
+        help: Choose another way.
+
+file_changed_meanwhile
+    all: This file changed while it was being opened.
+        help: Open it again.
+
+file_not_picture
+    all: Only pictures can go with an answer.
+        help: Choose a PNG, JPEG, GIF or WebP picture.
+
+file_too_large
+    all: This file is larger than 5 MB.
+        help: Choose a smaller one.
+
+finished_work_waiting
+    all: Finished tasks are waiting to be recorded. Their results are kept.
+
+first_message_unknown
+    all: It isn’t known yet whether your first message arrived.
+        help: Look in a minute whether the session is there, before you send it again.
+
+folder_not_approved
+    all: The folder model.json isn’t approved for the project.
+        help: Approve it in the project, or choose another one.
+    without folder: This folder isn’t approved for the project.
+        help: Approve it in the project, or choose another one.
+
+folder_not_found
+    all: The folder model.json isn’t there.
+        help: Choose another one.
+    without folder: This folder isn’t there.
+        help: Choose another one.
+
+folder_not_readable
+    all: The folder model.json can’t be opened.
+        help: If this computer asks whether CortexKit may open it, allow it. Then try again.
+    on studio: The folder model.json can’t be opened.
+        help: If studio asks whether CortexKit may open it, allow it there. Then try again.
+    on one without a name: The folder model.json can’t be opened.
+        help: If that computer asks whether CortexKit may open it, allow it there. Then try again.
+    without folder: This folder can’t be opened.
+        help: If this computer asks whether CortexKit may open it, allow it. Then try again.
+
+folder_too_broad
+    all: This is your whole disk or your whole home folder.
+        help: Choose a folder inside of it.
+
+fonso_archived
+    all: Lark is archived.
+        help: Bring it back first.
+    fonso without a name: This Fonso is archived.
+        help: Bring it back first.
+
+fonso_data_moving
+    all: This Fonso is moving to another computer.
+        help: Try again in a few seconds.
+
+fonso_gone
+    all: This Fonso isn’t on this computer any more.
+    on studio: This Fonso isn’t on studio any more.
+    on one without a name: This Fonso isn’t on that computer any more.
+
+fonso_has_reports
+    all: Other Fonsos still report to this one.
+        help: Let them report to somebody else first.
+
+fonso_moved_away
+    all: This Fonso moved to another computer.
+        help: Make the change there.
+
+fonso_moving
+    all: Lark is moving to another computer.
+        help: Make the change after the move.
+    fonso without a name: This Fonso is moving to another computer.
+        help: Make the change after the move.
+
+fonso_on_other_computer
+    all: Lark runs on studio.
+        help: Change it there.
+    fonso without a name: This Fonso runs on studio.
+        help: Change it there.
+    on without a name: Lark runs on another computer.
+        help: Change it there.
+
+fonso_still_starting
+    all: Lark is still being set up.
+        help: Try again when it has started.
+    fonso without a name: This Fonso is still being set up.
+        help: Try again when it has started.
+
+form_incomplete
+    all: Some answers in this form are missing or don’t fit.
+        help: Look at them again.
+
+health_outdated
+    all: The status of Agent Coordination hasn’t been renewed for a while, so it may not be right any more.
+
+hire_chat_not_started
+    all: The chat couldn’t be started.
+        help: It’s tried again by itself.
+    again no: The chat couldn’t be started.
+        help: Retire this Fonso and hire it again.
+
+hire_choices_open
+    all: Some choices on this card are still open.
+        help: Make them, then approve the hire.
+
+hire_first_message_unsent
+    all: The chat started, but its first message couldn’t be sent.
+        help: It’s tried again by itself.
+    again no: The chat started, but its first message couldn’t be sent.
+        help: Retire this Fonso and hire it again.
+
+hire_folder_left_project
+    all: The folder where this Fonso starts doesn’t belong to its project any more.
+        help: Add it to the project again. Then it’s tried again by itself.
+    again no: The folder where this Fonso starts doesn’t belong to its project any more.
+        help: Add it to the project again. Then retire this Fonso and hire it again.
+
+hire_folder_missing
+    all: The folder where this Fonso starts isn’t there any more.
+        help: Put it back. Then it’s tried again by itself.
+    again no: The folder where this Fonso starts isn’t there any more.
+        help: Retire this Fonso and hire it again with another folder.
+
+hire_folder_not_approved
+    all: The folder where this Fonso starts isn’t approved for its project.
+        help: Approve it in the project. Then it’s tried again by itself.
+    again no: The folder where this Fonso starts isn’t approved for its project.
+        help: Approve it in the project. Then retire this Fonso and hire it again.
+
+hire_install_changed
+    all: What this persona installs has changed, so nobody was hired.
+        help: Have the hire proposed again, so that you see what is new.
+
+hire_install_expired
+    all: This hire waited too long, so nobody was hired.
+        help: Have it proposed again.
+
+hire_install_refused
+    all: This persona couldn’t be installed, so nobody was hired.
+
+hire_model_not_offered
+    all: The model for this Fonso isn’t available on this computer any more.
+        help: It’s tried again by itself. If the model is gone for good, retire this Fonso and hire it again with another model.
+    on studio: The model for this Fonso isn’t available on studio any more.
+        help: It’s tried again by itself. If the model is gone for good, retire this Fonso and hire it again with another model.
+    on one without a name: The model for this Fonso isn’t available on that computer any more.
+        help: It’s tried again by itself. If the model is gone for good, retire this Fonso and hire it again with another model.
+    again no: The model for this Fonso isn’t available on this computer any more.
+        help: Retire this Fonso and hire it again with another model.
+
+hire_own_folder_unavailable
+    all: This Fonso’s own folder can’t be opened.
+        help: Check that the disk works and has free space. The start is tried again by itself.
+    again no: This Fonso’s own folder can’t be opened.
+        help: Check that the disk works and has free space. Then retire this Fonso and hire it again.
+
+hire_persona_changed
+    all: This persona changed after the hire was proposed, so nobody was hired.
+        help: Have it proposed again, so that you see the new version.
+
+hire_persona_not_allowed
+    all: A Fonso can’t be hired with this persona.
+        help: Choose one from CortexKit.
+
+hire_persona_not_ready
+    all: This Fonso’s persona isn’t ready yet.
+        help: It’s tried again by itself.
+    again no: This Fonso’s persona isn’t ready yet.
+        help: Retire this Fonso and hire it again.
+
+hire_place_not_possible
+    all: A Fonso like this can’t be hired here.
+        help: Choose another project or workspace.
+
+hire_program_busy
+    all: The program that runs this Fonso’s chat is busy.
+        help: It’s tried again by itself.
+    again no: The program that runs this Fonso’s chat is busy.
+        help: Retire this Fonso and hire it again.
+
+hire_program_too_old
+    all: The program that runs this Fonso’s chat can’t start new chats.
+        help: Install the updates. Then it’s tried again by itself.
+    again no: The program that runs this Fonso’s chat can’t start new chats.
+        help: Install the updates. Then retire this Fonso and hire it again.
+
+hire_program_unreachable
+    all: The program that runs this Fonso’s chat isn’t answering.
+        help: Check that the program is running. The start is tried again by itself.
+    again no: The program that runs this Fonso’s chat isn’t answering.
+        help: Retire this Fonso and hire it again.
+
+hire_proposal_closed
+    all: This proposal isn’t open any more.
+
+hire_publisher_unconfirmed
+    all: This persona brings skills from a publisher that you haven’t confirmed yet, so nobody was hired.
+        help: Install the persona yourself first, so that you can look at them.
+
+hire_workspace_folder_elsewhere
+    all: The workspace’s folder isn’t on this computer.
+        help: Choose a folder that is on this computer. Then it’s tried again by itself.
+    on studio: The workspace’s folder isn’t on studio.
+        help: Choose a folder that is on studio. Then it’s tried again by itself.
+    on one without a name: The workspace’s folder isn’t on that computer.
+        help: Choose a folder that is on that computer. Then it’s tried again by itself.
+    again no: The workspace’s folder isn’t on this computer.
+        help: Choose a folder that is on this computer. Then retire this Fonso and hire it again.
+
+hire_workspace_folder_not_approved
+    all: The workspace’s folder isn’t approved yet.
+        help: Approve it in the workspace. Then it’s tried again by itself.
+    again no: The workspace’s folder isn’t approved yet.
+        help: Approve it in the workspace. Then retire this Fonso and hire it again.
+
+hire_workspace_without_folder
+    all: The workspace has no folder yet.
+        help: Choose one for the workspace. Then it’s tried again by itself.
+    again no: The workspace has no folder yet.
+        help: Choose one for the workspace. Then retire this Fonso and hire it again.
+
+import_cannot_repeat
+    all: Trying again can’t help this chat’s import.
+        help: Start a new import for it.
+
+import_chat_too_new
+    all: This chat comes from a version of its program that CortexKit can’t read yet.
+        help: Update CortexKit, then try again.
+
+import_chat_unreadable
+    all: This chat couldn’t be converted, so nothing was created for it.
+
+import_copy_changed
+    all: This chat changed after it was checked, so its import stopped.
+        help: Start a new import for it.
+
+import_gone
+    all: This import isn’t there any more.
+        help: Look at your imports again.
+
+import_main_fonso_gone
+    all: The Fonso that this chat was to report to was retired.
+        help: Import the chat again.
+
+import_not_enough_space
+    all: There isn’t enough free space to convert this chat.
+        help: Free some space, then try again.
+
+import_not_stopped
+    all: This chat’s import hasn’t stopped, so there’s nothing to try again.
+
+import_old_folder
+    all: This chat can’t start in its new folder yet, because its program still looks for the old one.
+        help: Update CortexKit, then try again.
+
+import_persona_missing
+    all: This Fonso’s persona isn’t installed on this computer.
+        help: Install it, then try again. The Fonso and the chat stay as they are.
+    on studio: This Fonso’s persona isn’t installed on studio.
+        help: Install it, then try again. The Fonso and the chat stay as they are.
+    on one without a name: This Fonso’s persona isn’t installed on that computer.
+        help: Install it, then try again. The Fonso and the chat stay as they are.
+
+import_persona_needs_choices
+    all: This Fonso’s persona asks you to choose options, so nothing was created for this chat yet.
+        help: Install the persona yourself first, then try again.
+
+import_persona_not_installed
+    all: This Fonso’s persona couldn’t be installed, so nothing was created for this chat yet.
+        help: Check the internet connection and try again.
+
+import_persona_refused
+    all: A part of CortexKit refused this Fonso’s persona, so nothing was created for this chat yet.
+        help: Try again. If the import stops again, update CortexKit.
+
+import_program_missing
+    all: The program that this chat comes from isn’t installed on this computer.
+        help: Install it, then try again.
+    on studio: The program that this chat comes from isn’t installed on studio.
+        help: Install it, then try again.
+    on one without a name: The program that this chat comes from isn’t installed on that computer.
+        help: Install it, then try again.
+
+import_project_memories_stopped
+    all: This project’s memories and notes couldn’t be brought over.
+
+import_publisher_unconfirmed
+    all: This Fonso’s persona brings skills from a publisher that you haven’t confirmed, so nothing was created for this chat yet.
+        help: Install the persona yourself first, so that you can look at them. Then try again.
+
+import_running
+    all: An import is already running.
+        help: Wait until it has finished, then try again.
+
+import_stopped
+    all: This chat’s import stopped.
+
+import_stopped_early
+    all: The import stopped before a Fonso was created for this chat.
+        help: Try again.
+
+import_stopped_for_good
+    all: The import of this chat stopped after its Fonso was created, and it can’t go on.
+        help: Retire that Fonso, then import the chat again.
+
+import_summaries_stopped
+    all: The import stopped while copying this chat’s summaries.
+        help: Try again. The import continues where it stopped, with the same Fonso.
+
+import_undo_history_stopped
+    all: The import stopped while copying this chat’s undo history.
+        help: Try again. The import continues where it stopped, with the same Fonso.
+
+import_waits_for_main_fonso
+    all: This chat waits for the head of its project, whose own import stopped.
+        help: Try that import again first.
+
+internal_fault
+    all: Agent Coordination has a fault inside and can’t do everything right now.
+        help: Restart it.
+
+item_not_available
+    all: Nothing on this computer offers this right now.
+    on studio: Nothing on studio offers this right now.
+    on one without a name: Nothing on that computer offers this right now.
+
+meeting_not_started
+    all: This meeting hasn’t started yet.
+        help: It starts by itself when enough members are there.
+
+messages_waiting
+    all: Important messages to your Fonsos are waiting longer than usual. They’re kept.
+
+model_not_offered
+    all: Claude Opus 5 isn’t available here.
+        help: Choose another model.
+    on studio: Claude Opus 5 isn’t available on studio.
+        help: Choose another model.
+    on one without a name: Claude Opus 5 isn’t available on that computer.
+        help: Choose another model.
+
+needed_by_persona
+    all: This Fonso’s persona needs this, so it stays on.
+
+no_account_usable
+    all: No account for this task’s models can be used.
+        help: Check your sign-ins.
+
+no_model_available
+    all: No model was available for this task.
+        help: Ask its Fonso to start it again later.
+
+no_model_fits
+    all: No model that you allow can do this task.
+        help: Allow more models, or sign in to another account.
+
+no_model_free
+    all: Every model that could do this task is busy or used up right now.
+        help: Ask this task’s Fonso to start it again later.
+
+no_program_fits
+    all: No program on this computer can run this task.
+        help: Check that Model Runner is running, or install another agent program.
+    on studio: No program on studio can run this task.
+        help: Check that Model Runner is running, or install another agent program.
+    on one without a name: No program on that computer can run this task.
+        help: Check that Model Runner is running, or install another agent program.
+
+no_program_for_messages
+    all: Messages to a Fonso couldn’t be delivered, because no program was there to take them. They’re kept and go out as soon as a program is there.
+
+older_messages_need_update
+    all: Lark’s older messages can’t come along to the other program yet.
+        help: Update CortexKit, then try again.
+    fonso without a name: This Fonso’s older messages can’t come along to the other program yet.
+        help: Update CortexKit, then try again.
+
+older_messages_not_readable_there
+    all: Claude Code can’t read Lark’s older messages, so they would be missing there.
+        help: Choose another program.
+    fonso without a name: Claude Code can’t read this Fonso’s older messages, so they would be missing there.
+        help: Choose another program.
+    program without a name: newer-than-this can’t read Lark’s older messages, so they would be missing there.
+        help: Choose another program.
+
+older_messages_not_ready
+    all: Lark’s older messages would have stayed behind, so the change to the other program didn’t start.
+        help: Try again in a moment.
+    fonso without a name: This Fonso’s older messages would have stayed behind, so the change to the other program didn’t start.
+        help: Try again in a moment.
+
+only_from_your_apps
+    all: Only you can do this, from your own signed-in apps.
+
+other_computers_too_old
+    all: Not all of your computers can do this yet.
+        help: Update CortexKit on the others.
+
+own_store_damaged
+    all: The database of Agent Coordination is damaged, so it only reads and changes nothing.
+        help: Let CortexKit check itself to see what is wrong.
+        command: ck doctor
+
+own_store_in_use
+    all: Agent Coordination waits for another program to let go of its database. This usually takes less than a minute.
+
+own_store_unreadable
+    all: Agent Coordination couldn’t read its own database.
+        help: Check that the disk works and has free space.
+
+permission_answers_slow
+    all: Your answers to permission questions are being handled slowly. None of them is lost.
+
+persona_base_not_possible
+    all: A persona of your own can’t build on this one.
+        help: Choose another one to build on.
+
+persona_edited_meanwhile
+    all: This persona was changed since you opened it.
+        help: Open the newest version, then make your change.
+
+persona_in_move
+    all: a.txt, b.txt and c.txt are moving to another computer with this persona.
+        help: Try again after the move.
+    fonsos 1 of 1: a.txt is moving to another computer with this persona.
+        help: Try again after the move.
+    fonsos 2 of 2: a.txt and b.txt are moving to another computer with this persona.
+        help: Try again after the move.
+    fonsos 2 of 3: a.txt, b.txt and 1 more are moving to another computer with this persona.
+        help: Try again after the move.
+    fonsos 2 of 7: a.txt, b.txt and 5 more are moving to another computer with this persona.
+        help: Try again after the move.
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more are moving to another computer with this persona.
+        help: Try again after the move.
+    without fonsos: Fonsos with this persona are moving to another computer.
+        help: Try again after the move.
+
+persona_in_use
+    all: a.txt, b.txt and c.txt still use this persona.
+        help: Give them another persona first.
+    fonsos 1 of 1: a.txt still uses this persona.
+        help: Give this Fonso another persona first.
+    fonsos 2 of 2: a.txt and b.txt still use this persona.
+        help: Give them another persona first.
+    fonsos 2 of 3: a.txt, b.txt and 1 more still use this persona.
+        help: Give them another persona first.
+    fonsos 2 of 7: a.txt, b.txt and 5 more still use this persona.
+        help: Give them another persona first.
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more still use this persona.
+        help: Give them another persona first.
+    without fonsos: Something still uses this persona.
+        help: First choose another persona where this one is used.
+
+persona_name_taken
+    all: You already have a persona with this name.
+        help: Choose another name.
+
+persona_needed_for_sessions
+    all: Quick sessions use this persona, and with this change they couldn’t start any more.
+        help: Choose another persona for them first.
+
+persona_not_installed
+    all: This persona isn’t installed on this computer.
+        help: Install it, or choose another one.
+    on studio: This persona isn’t installed on studio.
+        help: Install it, or choose another one.
+    on one without a name: This persona isn’t installed on that computer.
+        help: Install it, or choose another one.
+
+persona_not_taken_yet
+    all: The new persona is saved, but the chat doesn’t use it yet.
+        help: Choose it once more to try again.
+
+persona_only_for_fonsos
+    all: This persona works only for Fonsos, not for quick sessions.
+        help: Choose another persona.
+
+persona_option_fixed
+    all: This option can’t be changed in a persona of your own.
+
+persona_option_taken
+    all: The persona that this one builds on already has an option with this name.
+        help: Give yours another name.
+
+persona_part_missing
+    all: Something that this persona needs isn’t available on this computer.
+        help: Choose another persona, or install what is missing.
+    on studio: Something that this persona needs isn’t available on studio.
+        help: Choose another persona, or install what is missing.
+    on one without a name: Something that this persona needs isn’t available on that computer.
+        help: Choose another persona, or install what is missing.
+
+persona_text_has_errors
+    all: The persona’s instructions have errors.
+        help: Correct them, then save again.
+
+persona_too_many_layers
+    all: This persona builds on too many others.
+        help: Choose one to build on that is closer to the original.
+
+plan_being_reviewed
+    all: This plan is being reviewed again right now.
+        help: Answer when the new version is there.
+
+plugins_unread
+    all: The plugins of this Fonso couldn’t be checked.
+        help: Try again.
+
+program_already_used
+    all: Lark already runs on Claude Code.
+    fonso without a name: This Fonso already runs on Claude Code.
+    program without a name: Lark already runs on newer-than-this.
+
+program_cannot_host
+    all: Claude Code can’t run this Fonso’s chat.
+        help: Choose another program.
+    program without a name: newer-than-this can’t run this Fonso’s chat.
+        help: Choose another program.
+
+program_change_gone
+    all: This change isn’t there any more.
+
+program_change_needs_part
+    all: Credential Vault isn’t running, so the change to the other program can’t start.
+        help: Try again when Credential Vault is running.
+    module without a name: newer-than-this isn’t running, so the change to the other program can’t start.
+        help: Try again when newer-than-this is running.
+    without module: A part of CortexKit isn’t running, so the change to the other program can’t start.
+        help: Try again when everything is running.
+
+program_change_past_stop
+    all: It’s too late to stop this change. It finishes, or goes back by itself.
+
+program_change_running
+    all: Lark is already changing to another program.
+    fonso without a name: This Fonso is already changing to another program.
+
+program_change_unchecked
+    all: It couldn’t be checked whether Lark’s memory can come along.
+        help: Try again in a moment.
+    fonso without a name: It couldn’t be checked whether this Fonso’s memory can come along.
+        help: Try again in a moment.
+
+program_keeps_model
+    all: The program that runs this chat can’t change the model of a running chat.
+        help: Install the updates, or start a new chat with the other model.
+
+program_not_ready
+    all: Claude Code can’t start a chat right now.
+        help: Try again in a moment, or choose another program.
+    program without a name: newer-than-this can’t start a chat right now.
+        help: Try again in a moment, or choose another program.
+
+project_folder_not_here
+    all: This project’s folder model.json isn’t on this computer.
+        help: Choose a folder that is on this computer, or choose another computer.
+    on studio: This project’s folder model.json isn’t on studio.
+        help: Choose a folder that is on studio, or choose another computer.
+    on one without a name: This project’s folder model.json isn’t on that computer.
+        help: Choose a folder that is on that computer, or choose another computer.
+    without folder: This project’s folder isn’t on this computer.
+        help: Choose a folder that is on this computer, or choose another computer.
+
+project_gets_fonso
+    all: A Fonso is already being set up for one of these projects.
+        help: Try again when it’s there.
+
+project_has_fonso
+    all: This project already has a head, Lark.
+        help: Hire this one so that it reports to Lark.
+    fonso without a name: This project already has a head.
+        help: Hire this one so that it reports to the head of the project.
+
+project_has_unfinished_hire
+    all: Lark was hired for this project, but that hire didn’t finish.
+        help: Retire Lark, then hire again.
+    fonso without a name: A Fonso was hired for this project, but that hire didn’t finish.
+        help: Retire that Fonso, then hire again.
+
+project_unknown_here
+    all: This computer doesn’t know this project.
+        help: If you have just made it, try again in a moment.
+    on studio: studio doesn’t know this project.
+        help: If you have just made it, try again in a moment.
+    on one without a name: That computer doesn’t know this project.
+        help: If you have just made it, try again in a moment.
+
+project_without_folder
+    all: This project or workspace has no folder yet.
+        help: Choose a folder for it first.
+
+project_without_fonso
+    all: This project has no head yet that a new Fonso could report to.
+        help: Hire the head of the project first.
+
+projects_unreadable
+    all: Your projects can’t be read right now, so nothing was started.
+        help: Try again in a moment.
+
+purpose_missing
+    all: Say what this Fonso is for.
+
+purpose_too_long
+    all: Your description of what this Fonso is for is too long. It can have at most 2 characters.
+    most 0: Your description of what this Fonso is for is too long. It can have at most 0 characters.
+    most 1: Your description of what this Fonso is for is too long. It can have at most 1 character.
+    most 5: Your description of what this Fonso is for is too long. It can have at most 5 characters.
+    most 1000000: Your description of what this Fonso is for is too long. It can have at most 1000000 characters.
+    without most: Your description of what this Fonso is for is too long.
+
+question_answered
+    all: This question already has an answer.
+        quote: Not today. (Some("the server"))
+    without answer: This question already has an answer.
+
+question_changed
+    all: This question changed while you were answering.
+        help: Look at it again, then answer.
+
+question_closed
+    all: This question is already closed.
+
+question_gone
+    all: This question isn’t there any more.
+
+question_not_saved
+    all: This couldn’t be saved.
+        help: Try again.
+
+question_not_yours
+    all: This question isn’t for you to answer.
+
+question_waits_for_fonso
+    all: This question is for Lark.
+        help: Lark can answer, or pass the question on to you.
+    fonso without a name: This question is for another Fonso.
+        help: The Fonso can answer, or pass the question on to you.
+
+reason_missing
+    all: Say why this won’t be fixed.
+
+records_not_readable_now
+    all: Agent Coordination can’t get to its records right now.
+        help: Try again in a moment.
+
+records_skipped
+    all: Agent Coordination skipped some messages that it couldn’t read.
+
+release_details_wrong
+    all: Something in the details of this release can’t be used.
+        help: Check the details, then try again.
+
+release_needs_catalog_base
+    all: This persona can’t be published, because it builds on one that isn’t in the Catalog.
+        help: Build it on a persona from the Catalog first.
+
+release_not_written
+    all: The folder of this release couldn’t be written.
+        help: Check whether there is enough free space, then try again.
+
+release_running
+    all: This release is already being prepared.
+        help: Wait until it’s finished.
+
+release_version_taken
+    all: This version is already published.
+        help: Choose a higher version number.
+
+release_without_changes
+    all: Nothing has changed since this persona was last published.
+
+reports_in_a_circle
+    all: These Fonsos would report to each other.
+        help: Choose somebody else to report to.
+
+reports_to_needs_update
+    all: A Fonso that reports to another one needs a newer version of CortexKit.
+        help: Update CortexKit, or hire it without somebody it reports to.
+
+reports_to_not_possible
+    all: A Fonso can’t report to the one you chose.
+        help: Choose another one from the same workspace.
+
+request_slow
+    all: A request to Agent Coordination is taking much longer than usual.
+
+review_gone
+    all: This review isn’t there any more.
+
+review_note_too_long
+    all: This note is too long.
+        help: Make it shorter, or write two.
+
+room_being_created
+    all: This room is still being created.
+        help: Try again in a moment.
+
+room_being_repaired
+    all: This room is already being repaired.
+        help: You get a notice when it’s done.
+
+room_busy
+    all: This room is busy.
+        help: Try again in a moment.
+
+room_by_invitation
+    all: You can enter this room only by invitation.
+        help: Ask somebody who is in it.
+
+room_cannot_be_repaired
+    all: This room can’t be repaired safely.
+        help: Create a new one to go on.
+
+room_change_unsaved
+    all: It isn’t certain whether this change to the room was saved.
+        help: Look at the room before you try again.
+
+room_closed
+    all: This room is closed.
+        help: Create a new one to go on.
+
+room_damaged
+    all: This room is damaged.
+        help: Repair it, then try again.
+
+room_entered_already
+    all: You are already in this room.
+
+room_fonso_already_in
+    all: Lark is already in this room.
+    fonso without a name: This Fonso is already in this room.
+
+room_fonso_has_no_chat
+    all: Lark has no running chat.
+        help: Start it, then invite the Fonso again.
+    fonso without a name: This Fonso has no running chat.
+        help: Start it, then invite the Fonso again.
+
+room_fonso_not_in
+    all: Lark isn’t in this room any more.
+    fonso without a name: This Fonso isn’t in this room any more.
+
+room_fonso_place_unknown
+    all: Lark can’t be reached right now.
+        help: Try again in a minute.
+    fonso without a name: This Fonso can’t be reached right now.
+        help: Try again in a minute.
+
+room_gone
+    all: This room isn’t there any more.
+
+room_member_stays
+    all: You can’t remove yourself from a room. Leave the room instead.
+    who person: Only Fonsos can be removed from a room.
+    who leader: The Fonso that leads a room can’t be removed from it.
+
+room_members_only_here
+    all: You can change the members only of a meeting that you’re in.
+        help: Join it first.
+
+room_messages_stuck
+    all: Posts in rooms aren’t reaching your Fonsos right now. They’re kept.
+
+room_not_damaged
+    all: This room isn’t damaged, so there’s nothing to repair.
+
+room_not_member
+    all: You aren’t in this room.
+
+room_only_on_this_computer
+    all: This room is only on this computer, and Lark lives on another one.
+        help: Create a new room for both.
+    on studio: This room is only on studio, and Lark lives on another computer.
+        help: Create a new room for both.
+    on one without a name: This room is only on that computer, and Lark lives on another one.
+        help: Create a new room for both.
+    fonso without a name: This room is only on this computer, and this Fonso lives on another one.
+        help: Create a new room for both.
+
+room_post_too_long
+    all: This post is too long.
+        help: Shorten it, or attach it as a file.
+
+room_posts_too_fast
+    all: There were too many posts in a short time.
+        help: Try again in a moment.
+
+room_repair_unsaved
+    all: The repair couldn’t be started, and nothing changed.
+        help: Try again.
+
+room_summary_too_long
+    all: The summary is too long.
+        help: Shorten it, then close the room again.
+
+room_title_missing
+    all: The room needs a title.
+
+room_title_too_long
+    all: A room’s title can have at most 2 characters.
+    most 0: A room’s title can have at most 0 characters.
+    most 1: A room’s title can have at most 1 character.
+    most 5: A room’s title can have at most 5 characters.
+    most 1000000: A room’s title can have at most 1000000 characters.
+
+rooms_not_connected
+    all: A room can’t be created right now, because the connection between your computers is missing.
+        help: Try again in a moment.
+
+service_reconnecting
+    all: CortexKit was updated, and Agent Coordination is connecting to it again. This can take a moment.
+
+session_cannot_go_on
+    all: This session can’t go on, because the files of its persona are gone.
+        help: Start a new session.
+
+session_deleted_later
+    all: This chat is deleted as soon as the program that runs it answers.
+        help: You don’t need to delete it again.
+
+session_gone
+    all: This session isn’t there any more.
+
+session_starts_with_text
+    all: A session’s first message has to be text.
+        help: Send files with the next message.
+
+settings_changed_meanwhile
+    all: These settings changed since you opened them.
+        help: Look at them again, then make your change.
+
+shared_rooms_unreachable
+    all: Shared rooms can’t reach your other computers. Posts wait until they can.
+
+skill_unreadable
+    all: This skill can’t be read right now.
+        help: Try again.
+
+starts_failed
+    all: Agent Coordination failed to start several times, so it only reads and changes nothing.
+        help: Install a newer version, or let CortexKit check itself.
+        command: ck doctor
+
+switch_check_stalled
+    all: The check of this Fonso’s memory didn’t finish within an hour, so nothing changed.
+        help: Try again later.
+
+switch_part_not_understood
+    all: Credential Vault gave an answer that this version of CortexKit can’t read.
+        help: Update CortexKit, then try again.
+    module without a name: newer-than-this gave an answer that this version of CortexKit can’t read.
+        help: Update CortexKit, then try again.
+
+switch_part_refused
+    all: Credential Vault refused a step of the change to another program.
+    module without a name: newer-than-this refused a step of the change to another program.
+
+switch_part_silent
+    all: Credential Vault didn’t answer for ten minutes, so the change to another program stopped.
+        help: Check that Credential Vault is running, then try again.
+    module without a name: newer-than-this didn’t answer for ten minutes, so the change to another program stopped.
+        help: Check that newer-than-this is running, then try again.
+
+switch_saving_stalled
+    all: Saving this Fonso’s older messages made no progress for an hour, so nothing changed.
+        help: Try again later.
+
+switch_stopped
+    all: The change to another program stopped before it finished.
+        help: Try again later.
+
+switch_summary_stalled
+    all: The summary of this chat made no progress for an hour, so nothing changed.
+        help: Try again later.
+
+switch_turn_paused
+    all: This Fonso is in the middle of an answer that is paused.
+        help: Stop that answer, then try again.
+
+switch_turn_too_long
+    all: This Fonso was still answering after 15 minutes, so nothing changed.
+        help: Try again when it has finished.
+
+switch_turn_waits_for_limit
+    all: This Fonso is in the middle of an answer that waits for its account’s limit to reset.
+        help: Stop that answer, then try again.
+
+switch_turn_waits_for_sign_in
+    all: This Fonso is in the middle of an answer that waits for you to sign in again.
+        help: Sign in, or stop that answer. Then try again.
+
+switch_turn_waits_for_spending
+    all: This Fonso is in the middle of an answer that waits for you to decide about a spending limit.
+        help: Decide, or stop that answer. Then try again.
+
+task_account_used_up
+    all: The account for this task is used up.
+        help: It can go on after the limit resets, or with another model.
+
+task_changed_at_start
+    all: This task was changed while its model was being chosen, so it didn’t start.
+        help: Ask its Fonso to start it again.
+
+task_cost_changed
+    all: What this task can cost has changed since it was approved, so the task stopped before the next step.
+        help: Ask its Fonso to start it again. The cost is checked again then.
+
+task_ended_without_result
+    all: This task ended with an error and delivered nothing.
+
+task_failed
+    all: This task ended with an error.
+
+task_files_not_copied
+    all: The files for this task couldn’t be copied.
+
+task_folder_failed
+    all: The copy of the project for this task couldn’t be prepared.
+
+task_folder_unsaved
+    all: The folder of a finished task couldn’t be saved. It stays where it is.
+        help: Check that the disk has free space.
+
+task_never_answered
+    all: This task started but never answered.
+        help: Ask its Fonso to start it again.
+
+task_never_started
+    all: This task never started, because its instructions didn’t arrive.
+        help: Ask its Fonso to start it again.
+
+task_next_message_lost
+    all: This task didn’t go on, because its next instructions didn’t arrive.
+        help: Ask its Fonso to start it again. It goes on with the work that is saved.
+
+task_program_unreachable
+    all: The program that runs this task couldn’t be reached.
+        help: Check that it’s running, then ask this task’s Fonso to start the task again.
+
+task_refused_by_program
+    all: The program that runs this task refused it.
+
+task_refused_by_provider
+    all: Z.AI’s rules stopped this task.
+        help: Ask for it in other words, or with another model.
+    provider without a name: Newer Than This’s rules stopped this task.
+        help: Ask for it in other words, or with another model.
+    without provider: The rules for this model stopped this task.
+        help: Ask for it in other words, or with another model.
+
+task_run_failed
+    all: The model’s work on this task ended with an error.
+
+task_stayed_paused
+    all: This task was paused and didn’t go on.
+        help: Ask its Fonso to start it again.
+
+task_stopped_from_outside
+    all: This task was stopped by something other than its Fonso, for example by a restart.
+        help: Ask its Fonso to start it again.
+
+task_went_on_elsewhere
+    all: The account for this task was used up, so the work went on with another model.
+
+time_already_over
+    all: This time is already over.
+        help: Choose a later one.
+
+too_many_chats
+    all: One import can take at most 2 chats.
+        help: Import them in smaller groups.
+    most 0: One import can take at most 0 chats.
+        help: Import them in smaller groups.
+    most 1: One import can take at most 1 chat.
+        help: Import them in smaller groups.
+    most 5: One import can take at most 5 chats.
+        help: Import them in smaller groups.
+    most 1000000: One import can take at most 1000000 chats.
+        help: Import them in smaller groups.
+
+too_many_skills_at_hand
+    all: A Fonso can have at most 2 pinned skills.
+        help: Let it search for some of them instead.
+    most 0: A Fonso can have at most 0 pinned skills.
+        help: Let it search for some of them instead.
+    most 1: A Fonso can have at most 1 pinned skill.
+        help: Let it search for some of them instead.
+    most 5: A Fonso can have at most 5 pinned skills.
+        help: Let it search for some of them instead.
+    most 1000000: A Fonso can have at most 1000000 pinned skills.
+        help: Let it search for some of them instead.
+
+tools_with_same_name
+    all: Two tools are called model.json, so they can’t both be on.
+        help: Turn one of them off.
+    without tool: Two tools have the same name, so they can’t both be on.
+        help: Turn one of them off.
+
+turn_failed
+    all: The last answer ended with an error.
+        help: Write again to go on.
+
+updates_waiting
+    all: Updates from Agent Coordination are going out slowly, so the apps and your other computers may show something old for a while.
+
+upload_damaged
+    all: This file didn’t arrive whole.
+        help: Attach it again.
+
+upload_gone
+    all: The file isn’t there any more.
+        help: Attach it again.
+
+wake_fonsos
+    all: 2 Fonsos are asleep after the restore, so that they don’t simply go on with old work.
+        help: Wake each one when you want it to work again.
+    count 0: 0 Fonsos are asleep after the restore, so that they don’t simply go on with old work.
+        help: Wake each one when you want it to work again.
+    count 1: One Fonso is asleep after the restore, so that it doesn’t simply go on with old work.
+        help: Wake it when you want it to work again.
+    count 5: 5 Fonsos are asleep after the restore, so that they don’t simply go on with old work.
+        help: Wake each one when you want it to work again.
+    count 1000000: 1000000 Fonsos are asleep after the restore, so that they don’t simply go on with old work.
+        help: Wake each one when you want it to work again.
+
+wakeups_stuck
+    all: Automations can’t wake your Fonsos right now. The wake-ups are kept.
+
+work_records_differ
+    all: Agent Coordination’s records of running work don’t match what is saved.
+
+worker_ended
+    all: This task has already ended.
+
+worker_gone
+    all: This task isn’t on this computer any more.
+    on studio: This task isn’t on studio any more.
+    on one without a name: This task isn’t on that computer any more.
+
+worker_part_of_plan
+    all: This task is one step of a larger plan.
+        help: Lark can pause or stop the whole plan.
+    fonso without a name: This task is one step of a larger plan.
+        help: Its Fonso can pause or stop the whole plan.
+
+worker_waits_for_fonso
+    all: Only Lark can start this task again.
+        help: Ask for it in the Fonso’s chat.
+    fonso without a name: Only its Fonso can start this task again.
+        help: Ask for it in the Fonso’s chat.
+
+worker_without_pause
+    all: This kind of task can’t be paused.
+        help: Let it finish, or stop it.
+

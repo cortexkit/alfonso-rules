@@ -33,6 +33,7 @@ fn all_sentences_read_as_they_did() {
             ("motor", module("motor", language)),
             ("occipital", module("occipital", language)),
             ("plexus", module("plexus", language)),
+            ("prefrontal", module("prefrontal", language)),
             ("striatum", module("striatum", language)),
             ("subc", module("subc", language)),
             ("synapse", module("synapse", language)),

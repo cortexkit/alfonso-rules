@@ -3,6 +3,7 @@
 mod access;
 mod bytes;
 mod choices;
+mod deleting;
 mod facts;
 mod folders;
 mod installs;

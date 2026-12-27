@@ -1,8 +1,8 @@
 //! Deleting a saved secret. It has no card: the person asks for it on the page of the secrets, the vault writes down what
 //! would be deleted, and the phone signs that.
 //!
-//! The vault's words are in a statement again, `ck-secret-delete-statement/v1` for a secret of one computer and `/v2` for one
-//! that all computers have. The library `cingulate-statements`, which reads the statements on the other cards, has neither: a
+//! The vault's words are in a statement again: `ck-secret-delete-statement/v1` for a secret of one computer, `/v2` for one that
+//! all computers have, and `/v3` for a password that is saved for a program on another computer, which can be off meanwhile. The library `cingulate-statements`, which reads the statements on the other cards, has none of them: a
 //! delete never passes through the service that shows those.
 
 use base64::{Engine as _, engine::general_purpose::URL_SAFE_NO_PAD};
@@ -21,6 +21,9 @@ use crate::{
 
 const ONE_COMPUTER: &str = "ck-secret-delete-statement/v1";
 const ALL_COMPUTERS: &str = "ck-secret-delete-statement/v2";
+const OF_ANOTHER: &str = "ck-secret-delete-statement/v3";
+/// The only kind that `/v3` is about. Everything else of another computer is deleted there.
+const LOCAL_PROGRAM: &str = "local_program";
 /// The part of an answer that holds the statement.
 const PART: &str = "statement_b64url";
 /// The vault keeps a request to delete for so long, and takes no signature from before it.
@@ -39,9 +42,26 @@ pub struct DeleteStatement {
     vault: String,
     name: String,
     kind: String,
-    incarnation: String,
+    whose: Whose,
     ends_at_ms: i64,
     versions: Option<Vec<SyncedVersion>>,
+}
+
+/// What tells the secret apart from others with its name.
+#[derive(Clone, PartialEq, Eq)]
+enum Whose {
+    /// The vault's own computer has it, and this is its life there.
+    Own { incarnation: String },
+    /// It belongs to this other computer.
+    Of { computer: String },
+}
+
+/// Which of the vault's three forms a statement has.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Form {
+    OneComputer,
+    AllComputers,
+    OfAnother,
 }
 
 /// Without the bytes: with a signature they delete something.
@@ -81,16 +101,18 @@ impl DeleteStatement {
         if hides(&all) {
             return Err(OnlyNo::HiddenCharacters);
         }
-        let everywhere = match all.member("v").and_then(Json::text) {
-            Some(ONE_COMPUTER) => false,
-            Some(ALL_COMPUTERS) => true,
+        let form = match all.member("v").and_then(Json::text) {
+            Some(ONE_COMPUTER) => Form::OneComputer,
+            Some(ALL_COMPUTERS) => Form::AllComputers,
+            Some(OF_ANOTHER) => Form::OfAnother,
             Some(_) => return Err(OnlyNo::NewerVersion),
             None => return Err(unreadable),
         };
-        Self::of(&all, everywhere, &bytes).ok_or(unreadable)
+        Self::of(&all, form, &bytes).ok_or(unreadable)
     }
 
-    fn of(all: &Json, everywhere: bool, bytes: &[u8]) -> Option<Self> {
+    fn of(all: &Json, form: Form, bytes: &[u8]) -> Option<Self> {
+        let everywhere = form != Form::OneComputer;
         let mut names = vec![
             "v",
             "request_id",
@@ -102,15 +124,37 @@ impl DeleteStatement {
             names.extend(["items", "all_computers"]);
         }
         let all = all.closed(&names, &[])?;
-        let secret = (all.member("secret")?).closed(&["name", "kind", "incarnation"], &[])?;
+        let which = match form {
+            Form::OneComputer | Form::AllComputers => "incarnation",
+            Form::OfAnother => "computer",
+        };
+        let secret = (all.member("secret")?).closed(&["name", "kind", which], &[])?;
         let text = |of: &Json, name: &str| {
             (of.member(name)?.text())
                 .filter(|text| !text.is_empty())
                 .map(str::to_owned)
         };
+        let computer = |of: &Json, name: &str| {
+            text(of, name).filter(|id| {
+                id.strip_prefix("fed-computer:")
+                    .is_some_and(|id| is_hex(id, 32))
+            })
+        };
+        let kind = text(secret, "kind")?;
+        let whose = match form {
+            Form::OneComputer | Form::AllComputers => Whose::Own {
+                incarnation: text(secret, which).filter(|id| is_hex(id, 32))?,
+            },
+            Form::OfAnother => {
+                (kind == LOCAL_PROGRAM).then_some(())?;
+                Whose::Of {
+                    computer: computer(secret, which)?,
+                }
+            }
+        };
         let versions = match everywhere {
             true => {
-                // A statement of this form always deletes on all computers, and the person is told so. One that says anything else
+                // A statement of these forms always deletes on all computers, and the person is told so. One that says anything else
                 // would do something else than the person was told.
                 (all.member("all_computers")?.flag() == Some(true)).then_some(())?;
                 Some(versions(all.member("items")?)?)
@@ -119,13 +163,10 @@ impl DeleteStatement {
         };
         Some(Self {
             request_id: text(all, "request_id")?,
-            vault: text(all, "member_id").filter(|id| {
-                id.strip_prefix("fed-computer:")
-                    .is_some_and(|id| is_hex(id, 32))
-            })?,
+            vault: computer(all, "member_id")?,
             name: text(secret, "name")?,
-            kind: text(secret, "kind")?,
-            incarnation: text(secret, "incarnation").filter(|id| is_hex(id, 32))?,
+            kind,
+            whose,
             ends_at_ms: i64::try_from(all.member("request_expires_at_ms")?.integer()?).ok()?,
             versions,
             bytes: bytes.to_vec(),
@@ -152,9 +193,21 @@ impl DeleteStatement {
         &self.kind
     }
 
-    /// Which life of a secret with this name.
-    pub fn incarnation(&self) -> &str {
-        &self.incarnation
+    /// Which life of a secret with this name on the vault's own computer. `None` for one of [another computer](Self::computer).
+    pub fn incarnation(&self) -> Option<&str> {
+        match &self.whose {
+            Whose::Own { incarnation } => Some(incarnation),
+            Whose::Of { .. } => None,
+        }
+    }
+
+    /// The other computer for whose program the password is saved: `fed-computer:` and 32 digits. `None` for a secret that the vault's
+    /// own computer has. **The page has to name this computer,** because the vault's own one can have a password with the same name.
+    pub fn computer(&self) -> Option<&str> {
+        match &self.whose {
+            Whose::Own { .. } => None,
+            Whose::Of { computer } => Some(computer),
+        }
     }
 
     /// When the request ends, by the clock of the vault's computer.
@@ -162,7 +215,8 @@ impl DeleteStatement {
         self.ends_at_ms
     }
 
-    /// The versions that are deleted on **all** computers. `None`: only the vault's own computer has this secret.
+    /// The versions that are deleted on **all** computers. A newer one that a computer has saved meanwhile stays. `None`: only the
+    /// vault's own computer has this secret.
     pub fn versions(&self) -> Option<&[SyncedVersion]> {
         self.versions.as_deref()
     }

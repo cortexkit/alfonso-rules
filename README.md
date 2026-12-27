@@ -53,6 +53,16 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.11.0
+
+- `phone_signed::DeleteStatement` also reads the vault's third form: a password that is saved for a program on **another** computer. Then
+  `computer()` names it and `incarnation()`, now an `Option`, is `None`. A page has to name that computer, because the vault's own one can
+  have a password with the same name. Never ask for such a deletion by the name alone.
+- `chat_outbox::WaitsFor` has `Restore`: the computer is being brought back from a backup, which can take hours. `NotRun::Restoring` is for an
+  app that hears of it before it sends. An ordinary "isn't there" is still `Service`.
+- `cause_words::Told` and `sentences::Said` have `command`: a command for a terminal that stands by itself below the sentence, under
+  `cause_words::command_title`.
+
 ### Moving to 0.5.0
 
 A list on an approval's page can have two layers, for example mail accounts and their mailboxes. `Thing::within` names the thing that a row

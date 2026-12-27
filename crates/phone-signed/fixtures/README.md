@@ -17,6 +17,7 @@ and devices in them are invented.
 | `flow-install-grants-v2` | `cingulate` | the tag `flow-install-grants-v2.3`, the same |
 | `secret-approve-digests-v1` | `claustrum` | taken **before its tag**. Its own `SHA256SUMS` begins with `88aab5a4` |
 | `secret-card-day-v1` | `claustrum` | taken **before its tag**, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `28523321` |
+| `secret-delete-elsewhere-v1` | `claustrum` | taken **before its tag**, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `7823446d` |
 | `option-grant-v1` | `cingulate` | `20c59d5babc4f2f2eb3ccdc9e07652d890853299`, with the stories of a tap. Its own `SHA256SUMS` has a SHA-256 that begins with `d9f99f20` |
 | `secret-rule-port-v1` | `cingulate` | the tag of the same name. Its own `SHA256SUMS` has a SHA-256 that begins with `4fd447fc` |
 | `secret-hour-v1`, `secret-sign-in-v1` | `cingulate` | the tags of the same names, whole |

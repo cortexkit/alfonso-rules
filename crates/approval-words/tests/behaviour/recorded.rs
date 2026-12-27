@@ -443,6 +443,37 @@ fn filed_plugin(pages: &mut Snapshots, filename: &str, filed: &Value) {
     add(pages, "plugin-cards", "el_1", filename, words);
 }
 
+/// A setting can apply at once and still wait, because its module holds it back for a restart that the same change causes. The
+/// page never says "right away" above and names the restart below.
+#[test]
+fn a_setting_that_its_module_holds_back_counts_later() {
+    let sample = read(&manifest().join("../phone-signed/fixtures/config-consent-v3/filings.json"));
+    let mut plan = sample["cases"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|case| case["name"] == "plain-change")
+        .unwrap()["params"]["config_plan"]
+        .clone();
+    let mut says = || {
+        let card = json!({
+            "elicitationId": "el_1", "kind": "config_plan", "state": "pending",
+            "createdAtMs": START, "expiresAtMs": START + 600_000, "configPlan": plan,
+            "options": [{"id": "approve", "label": "Approve", "effect": "choose"}, {"id": "decline", "label": "Decline", "effect": "decline"}],
+        });
+        plan["apply"]["modules"][0]["deferred_live_fields"] = json!([]);
+        let words = page(&Replay::new(&card).page(), &APP);
+        let settings = words.signed.unwrap().settings.unwrap();
+        crate::text(settings.changes[0].applies.as_ref().unwrap())
+    };
+    assert_eq!(says(), "Applies when Unnamed service restarts");
+    assert_eq!(
+        says(),
+        "Applies right away",
+        "the module holds nothing back"
+    );
+}
+
 fn filed_settings(pages: &mut Snapshots, filename: &str, filed: &Value) {
     let fields = filed["plan"]["changeset"]["fields"].as_array().unwrap();
     let changes: Vec<_> = fields.iter().map(|field| {

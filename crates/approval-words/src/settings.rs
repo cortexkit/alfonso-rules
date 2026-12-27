@@ -2,8 +2,8 @@
 
 use phone_approval::{Author, ChangeRow, ChangedBy, NoDoes, Who};
 use phone_signed::{
-    Applies, Compared, Entry, FileOperation, FileScope, Launch, ModuleEffect, Policy, ProgramFile,
-    SafetyLevel, Settings, Source, Transition, Value,
+    Applies, Change, Compared, Entry, FileOperation, FileScope, Launch, ModuleEffect, Policy,
+    ProgramFile, SafetyLevel, Settings, Source, Transition, Value,
 };
 
 use crate::{
@@ -305,17 +305,31 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
             )
         }),
         sources: change.map(|one| (source(lang, &one.old_source), source(lang, &one.new_source))),
-        applies: change.map(|one| match one.applies {
-            Applies::Live => w::settings::applies_now(lang),
-            Applies::ModuleRestart => w::settings::applies_restart(lang, module(&one.module_id)),
-            Applies::DaemonRestart => w::settings::applies_core(lang, home_name(home, None)),
-            Applies::NextStart => w::settings::applies_next(lang, module(&one.module_id)),
-            Applies::RouteRebind => w::settings::applies_reconnect(lang, module(&one.module_id)),
-            Applies::NewSessions => w::settings::applies_new_chats(lang),
-            Applies::Other(_) => w::settings::applies_unknown(lang),
-        }),
+        applies: change.map(|one| applies(lang, one, home)),
         loosens: row.loosens.then(|| w::settings::settings_loosens(lang)),
         changed_by: row.changed_by.as_ref().map(|value| changed_by(value, lang)),
+    }
+}
+
+/// When the change counts. One that its module holds back counts only when that happens, and the part about the module on the
+/// same page says the same.
+fn applies(lang: Language, change: &Change, home: Option<&str>) -> Sentence {
+    let id = &change.module_id;
+    let applies = match change.held_until {
+        None | Some(Transition::Live) => &change.applies,
+        Some(Transition::ModuleRestart) => &Applies::ModuleRestart,
+        Some(Transition::DaemonRestart) => &Applies::DaemonRestart,
+        Some(Transition::NextStart) => &Applies::NextStart,
+        Some(Transition::RouteRebind) => &Applies::RouteRebind,
+    };
+    match applies {
+        Applies::Live => w::settings::applies_now(lang),
+        Applies::ModuleRestart => w::settings::applies_restart(lang, module(id)),
+        Applies::DaemonRestart => w::settings::applies_core(lang, home_name(home, None)),
+        Applies::NextStart => w::settings::applies_next(lang, module(id)),
+        Applies::RouteRebind => w::settings::applies_reconnect(lang, module(id)),
+        Applies::NewSessions => w::settings::applies_new_chats(lang),
+        Applies::Other(_) => w::settings::applies_unknown(lang),
     }
 }
 

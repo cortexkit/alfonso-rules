@@ -140,6 +140,19 @@ pub fn provider_page(id: &str) -> Option<&'static str> {
     same_everywhere(PAGE, id)
 }
 
+/// The company behind this provider, for the button that opens [`provider_page`]: "Open Anthropic". Where the company is called like its
+/// service, it's that name. It's the same in every language. `None` for a provider that this crate doesn't know.
+///
+/// ```
+/// use cause_words::provider_company;
+///
+/// assert_eq!(provider_company("elevenlabs"), Some("ElevenLabs"));
+/// assert_eq!(provider_company("nobody-knows-it"), None);
+/// ```
+pub fn provider_company(id: &str) -> Option<&'static str> {
+    same_everywhere("company", id).or_else(|| same_everywhere("provider", id))
+}
+
 /// The page of the provider that this cause names.
 pub(crate) fn page_of(cause: &Cause) -> Option<&'static str> {
     match cause.values.get(PROVIDER)? {

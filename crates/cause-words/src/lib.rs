@@ -64,7 +64,7 @@ use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_u
 pub use cortexkit_causes::{Cause, Causes, Group, Phrase, Started};
 #[cfg(feature = "lists")]
 pub use known::lists;
-pub use known::{known_name, provider_page, table};
+pub use known::{known_name, provider_company, provider_page, table};
 pub use listed::Step;
 #[cfg(feature = "lists")]
 pub use lists::{line_of, line_of_error};

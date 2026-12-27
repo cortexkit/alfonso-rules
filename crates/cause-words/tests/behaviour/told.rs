@@ -584,3 +584,18 @@ fn where_a_provider_does_something_its_company_does_it() {
     let told = tell(&Causes::from_detail(&detail).unwrap(), &asked, &reader);
     assert_eq!(text(&told[0].says), "My Claude refused to use the reset.");
 }
+
+#[test]
+fn a_button_that_opens_a_page_can_say_whose_page_it_is() {
+    let table = include_str!("../../words/names.json");
+    let table: Value = serde_json::from_str(table).expect("the table of names");
+    let pages = table["page"].as_object().expect("the pages");
+    assert!(!pages.is_empty());
+    for provider in pages.keys() {
+        assert!(
+            cause_words::provider_company(provider).is_some(),
+            "{provider}"
+        );
+    }
+    assert_eq!(cause_words::provider_company("claude"), Some("Anthropic"));
+}

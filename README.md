@@ -66,6 +66,8 @@ The list of AI Model Routing has 13 causes more: why no account could be used. T
 
 `computer_starts_nothing` of Agent Coordination has a command now: the one that keeps a replaced computer as a new one.
 
+`provider_company` gives the name for the button that opens `provider_page`: “Open Anthropic”.
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

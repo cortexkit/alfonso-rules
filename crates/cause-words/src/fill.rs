@@ -83,8 +83,7 @@ pub(crate) fn company(provider: &Value, language: Language, names: &dyn Names) -
     let Value::Thing { id, name } = provider else {
         return None;
     };
-    let company = known::same_everywhere("company", id);
-    let ours = company.or_else(|| known::same_everywhere("provider", id));
+    let ours = known::provider_company(id);
     let ours = ours.map(str::to_owned);
     best(Of::Provider, id, ours, name.as_deref(), language, names)
 }

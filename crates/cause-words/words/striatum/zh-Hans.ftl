@@ -262,7 +262,8 @@ task_not_allowed = { -cortexkit } 的一个部分为不属于它的工作请求�
     .help = 请发送一份诊断报告，以便找出原因。
 unrelated_journal = { $file ->
         [history] 无法检查“{ -ai-model-routing }”的历史记录，因为另一个数据库遗留的文件妨碍了检查。
-       *[store] 无法检查“{ -ai-model-routing }”的数据库，因为另一个数据库遗留的文件妨碍了检查。
+        [store] 无法检查“{ -ai-model-routing }”的数据库，因为另一个数据库遗留的文件妨碍了检查。
+       *[other] 无法检查“{ -ai-model-routing }”的一个数据库，因为另一个数据库遗留的文件妨碍了检查。
     }
     .help = “{ -ai-model-routing }”下次启动时会自动把这个文件移到一边。
 usage_check_failed = “{ -ai-model-routing }”出现错误，因此无法读取用量限额。

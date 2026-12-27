@@ -320,7 +320,8 @@ task_not_allowed = A part of { -cortexkit } asked for a model for something that
 # file: which of its two databases was to be checked.
 unrelated_journal = { $file ->
         [history] The history of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
-       *[store] The database of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
+        [store] The database of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
+       *[other] A database of { -ai-model-routing } couldn’t be checked, because a leftover file of another database is in the way.
     }
     .help = { -ai-model-routing } moves that file aside by itself the next time it starts.
 usage_check_failed = Something in { -ai-model-routing } failed, so it can’t read the usage limits.

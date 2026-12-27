@@ -75,8 +75,8 @@ folder_not_approved = { $folder ->
     }
     .help = Approuvez-le dans le projet ou choisissez-en un autre.
 folder_not_found = { $folder ->
-        [missing] Ce dossier n’est pas là.
-       *[other] Le dossier { $folder } n’est pas là.
+        [missing] Ce dossier n’existe pas.
+       *[other] Il n’y a pas de dossier à cet emplacement : { $folder }.
     }
     .help = Choisissez-en un autre.
 folder_not_readable = { $folder ->
@@ -125,7 +125,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso } travaille sur { $on }.
             }
     }
-    .help = Faites la modification là-bas.
+    .help = Modifiez ses réglages là-bas.
 fonso_still_starting = { $fonso ->
         [unnamed] Ce Fonso est encore en cours de préparation.
        *[other] { $fonso } est encore en cours de préparation.
@@ -410,7 +410,7 @@ program_change_needs_part = { $module ->
         [missing] Réessayez quand tout sera en marche.
        *[other] Réessayez quand « { $module } » sera en marche.
     }
-program_change_past_stop = Il est trop tard pour arrêter ce changement. Il ira à son terme ou sera annulé automatiquement.
+program_change_past_stop = Il est trop tard pour arrêter ce changement. Soit il ira à son terme, soit le Fonso reviendra de lui-même à son ancien programme.
 program_change_running = { $fonso ->
         [unnamed] Ce Fonso est déjà en train de changer de programme.
        *[other] { $fonso } est déjà en train de changer de programme.
@@ -820,9 +820,9 @@ fonso_chat_not_started = La discussion de { $fonso } n’a pas démarré
 fonso_chat_not_started_more = Les messages en attente sont conservés. Le prochain essai aura lieu d’ici une heure, ou tout de suite si vous changez le modèle ou le dossier du projet.
 fonso_chat_refuses_messages = La discussion de { $fonso } refuse les messages
 fonso_chat_refuses_messages_more = { $waiting ->
-        [1] Le message en attente est conservé.
-       *[other] Les { $waiting } messages en attente sont tous conservés.
-    } Le prochain essai aura lieu quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de { $fonso }.
+        [1] Le message en attente est conservé. Il sera renvoyé quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de { $fonso }.
+       *[other] Les { $waiting } messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de { $fonso }.
+    }
 fonso_files_kept = { $computer ->
         [here] Les fichiers propres à { $fonso } sont encore sur cet ordinateur
         [unnamed] Les fichiers propres à { $fonso } sont encore sur un ordinateur
@@ -950,7 +950,7 @@ import_finished_in_part_more = { $again ->
         [yes] Regardez dans l’importation ce qui a arrêté les autres, puis réessayez-les.
        *[no] Regardez dans l’importation ce qui a arrêté les autres.
     }
-import_finished_more = Tous les Fonsos de ces projets peuvent les utiliser.
+import_finished_more = Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
 import_long_chats = Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
 import_projects_failed = { $projects ->
         [1] Les souvenirs et les notes d’un projet n’ont pas pu être repris.
@@ -1097,7 +1097,7 @@ room_still_damaged_more = { $computer ->
     }
 room_why = { $why ->
         [incomplete] Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
-        [gap] Il manque une partie de l’historique partagé, ou un autre ordinateur revendique le même salon.
+        [gap] Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon.
         [unreadable] Un message de l’historique partagé n’a pas pu être ouvert ou enregistré.
        *[not_received] L’historique partagé est arrivé incomplet ou illisible.
     }
@@ -1123,7 +1123,7 @@ rooms_stuck = { $computer ->
        *[other] Les messages des salons partagés ne quittent pas { $computer }
     }
 rooms_stuck_more = Le prochain message à envoyer a été écrit par un autre ordinateur.
-runs_scripts = Exécute des scripts : { $scripts }
+runs_scripts = Peut exécuter ces scripts : { $scripts }
 spend_limit_too_little_left = { $period ->
         [day] Limite de dépenses peut-être insuffisante pour la prochaine étape : { $limit } par jour
         [month] Limite de dépenses peut-être insuffisante pour la prochaine étape : { $limit } par mois

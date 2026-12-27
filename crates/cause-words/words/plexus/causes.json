@@ -74,6 +74,17 @@
       ]
     },
     {
+      "code": "bot_home_unknown",
+      "group": "connection",
+      "about": "At least one GitHub bot can't write now, because Agents and Projects doesn't say on which computer its Fonso lives.",
+      "values": [
+        {
+          "name": "for",
+          "type": "duration"
+        }
+      ]
+    },
+    {
       "code": "bot_identity_taken",
       "group": "settings",
       "about": "This GitHub bot identity is already in use.",
@@ -185,6 +196,11 @@
       "code": "connection_gone",
       "group": "not_found",
       "about": "This connection is no longer available."
+    },
+    {
+      "code": "damaged_backup",
+      "group": "disk",
+      "about": "A file of the backup is damaged, so nothing was brought back."
     },
     {
       "code": "denial_not_passed_on",

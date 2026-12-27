@@ -211,6 +211,12 @@ bot_has_several_apps = { $fonso ->
     .help = Delete the ones that you don’t want.
 bot_has_several_owners = The GitHub bot of { $fonso } has permissions for repositories of several owners ({ $owners }), so nothing changes for it.
     .help = Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
+bot_home_unknown = { $computer ->
+        [here] At least one GitHub bot can’t write from this computer, because { -cortexkit } doesn’t know on which computer its Fonso is. This has lasted for { $for }.
+        [unnamed] At least one GitHub bot can’t write from that computer, because { -cortexkit } doesn’t know on which computer its Fonso is. This has lasted for { $for }.
+       *[other] At least one GitHub bot can’t write from { $computer }, because { -cortexkit } doesn’t know on which computer its Fonso is. This has lasted for { $for }.
+    }
+    .help = This usually ends by itself. If it doesn’t, restart { -cortexkit }.
 bot_identity_taken = { $computer ->
         [here] The GitHub bot { $bot } can’t be used, because this computer already has a bot with the same identity.
         [unnamed] The GitHub bot { $bot } can’t be used, because that computer already has a bot with the same identity.
@@ -242,7 +248,7 @@ github_app_sign_in = Notices from GitHub don’t come, because the GitHub app of
 # Fonsos then can’t read the log of a failed build. Other notices still come through the app.
 github_key_sign_in = { $repositories ->
         [missing] GitHub doesn’t accept the saved key any more, so Fonsos can’t read the log of a failed build.
-       *[other] GitHub doesn’t accept the saved key any more, so nothing is heard from { $repositories }.
+       *[other] GitHub doesn’t accept the saved key any more, so no notices come from { $repositories } any more.
     }
     .help = Save a new key.
 # One computer watches GitHub and passes the notices on to the others.
@@ -378,6 +384,9 @@ list_damaged = { -service-connections } can’t start, because its list of revok
        *[other] Move the damaged files out of { $folder }, then start { -service-connections } again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     }
 
+# The answer when somebody brings a backup back. It could be put together, but one of its files is broken.
+damaged_backup = A file of this backup is damaged, so { -service-connections } brought nothing back.
+    .help = Nothing here has changed. Choose another backup.
 # --- Approval cards
 
 # { $tool } is a tool’s name as the service has it, such as “Create issue”. { $plugin } is the plugin, such as Linear.
@@ -500,4 +509,4 @@ skills_have_scripts = These skills include script files: { $skills }. Nothing ru
 which_fonsos_may_use = Which Fonsos may use { $plugins }?
 which_fonsos_after_update = Which Fonsos may use { $plugins } after this update? Access ends for anyone not picked.
 more_fonsos_may_use = Give more Fonsos access to { $plugin }?
-keep_their_access = Fonsos that already use it keep their access.
+keep_their_access = Fonsos that already have access to it keep it.

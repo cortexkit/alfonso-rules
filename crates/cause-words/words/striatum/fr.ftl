@@ -262,7 +262,8 @@ task_not_allowed = Une partie de { -cortexkit } a demandé un modèle pour quelq
     .help = Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 unrelated_journal = { $file ->
         [history] L’historique de « { -ai-model-routing } » n’a pas pu être vérifié, car un fichier laissé par une autre base de données l’empêche.
-       *[store] La base de données de « { -ai-model-routing } » n’a pas pu être vérifiée, car un fichier laissé par une autre base de données l’empêche.
+        [store] La base de données de « { -ai-model-routing } » n’a pas pu être vérifiée, car un fichier laissé par une autre base de données l’empêche.
+       *[other] Une base de données de « { -ai-model-routing } » n’a pas pu être vérifiée, car un fichier laissé par une autre base de données l’empêche.
     }
     .help = « { -ai-model-routing } » mettra ce fichier de côté automatiquement au prochain démarrage.
 usage_check_failed = Une erreur s’est produite dans « { -ai-model-routing } », les limites d’utilisation ne peuvent donc pas être lues.

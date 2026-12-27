@@ -194,6 +194,12 @@ bot_has_several_owners = { $fonso ->
        *[other] Der GitHub-Bot von { $fonso } hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
     }
     .help = Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
+bot_home_unknown = { $computer ->
+        [here] Mindestens ein GitHub-Bot kann von diesem Computer aus nichts schreiben, weil { -cortexkit } nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon { $for }.
+        [unnamed] Mindestens ein GitHub-Bot kann von dem Computer aus nichts schreiben, weil { -cortexkit } nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon { $for }.
+       *[other] Mindestens ein GitHub-Bot kann von { $computer } aus nichts schreiben, weil { -cortexkit } nicht weiß, auf welchem Computer sein Fonso ist. Das dauert schon { $for }.
+    }
+    .help = Das endet meist von selbst. Falls nicht, starte { -cortexkit } neu.
 bot_identity_taken = { $computer ->
         [here] Der GitHub-Bot { $bot } kann nicht verwendet werden, weil es auf diesem Computer schon einen Bot mit derselben Identität gibt.
         [unnamed] Der GitHub-Bot { $bot } kann nicht verwendet werden, weil es auf dem Computer schon einen Bot mit derselben Identität gibt.
@@ -220,7 +226,7 @@ github_app_sign_in = Von GitHub kommen keine Hinweise, weil die GitHub-App von {
     .help = Verbinde GitHub noch einmal.
 github_key_sign_in = { $repositories ->
         [missing] GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb können Fonsos das Protokoll eines fehlgeschlagenen Builds nicht lesen.
-       *[other] GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von { $repositories }.
+       *[other] GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommen von { $repositories } keine Hinweise mehr.
     }
     .help = Speichere einen neuen Schlüssel.
 hub_unreachable = { $computer ->
@@ -346,6 +352,8 @@ list_damaged = „{ -service-connections }“ kann nicht starten, weil die Liste
        *[other] Verschiebe die beschädigten Dateien aus dem Ordner { $folder } an einen anderen Ort und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     }
 
+damaged_backup = Eine Datei dieser Sicherung ist beschädigt, deshalb hat „{ -service-connections }“ nichts wiederhergestellt.
+    .help = Hier hat sich nichts geändert. Wähle eine andere Sicherung.
 tool_on_plugin = { $tool } in { $plugin }
 allow_tool_once = Erlauben, dass { $tool } mit den gezeigten Angaben einmal in { $plugin } ausgeführt wird?
 allow_tool_once_cut = Erlauben, dass { $tool } einmal in { $plugin } ausgeführt wird? Hier ist nicht alles zu sehen, was gesendet wird, weil es zu lang ist.
@@ -449,4 +457,4 @@ skills_have_scripts = Diese Skills enthalten Skriptdateien: { $skills }. Sie wer
 which_fonsos_may_use = Welche Fonsos dürfen { $plugins } verwenden?
 which_fonsos_after_update = Welche Fonsos dürfen { $plugins } nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
 more_fonsos_may_use = Weiteren Fonsos Zugriff auf { $plugin } geben?
-keep_their_access = Fonsos, die das Plugin schon verwenden, behalten ihren Zugriff.
+keep_their_access = Fonsos, die schon Zugriff darauf haben, behalten ihn.

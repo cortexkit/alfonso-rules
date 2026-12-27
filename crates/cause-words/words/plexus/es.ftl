@@ -186,6 +186,12 @@ bot_has_several_apps = { $fonso ->
     .help = Elimina los que no quieras.
 bot_has_several_owners = El bot de GitHub de { $fonso } tiene permisos para repositorios de varios propietarios ({ $owners }), así que no cambia nada en él.
     .help = Revoca los que ya no sean correctos. Hasta entonces, el bot conserva los permisos que tiene.
+bot_home_unknown = { $computer ->
+        [here] Al menos un bot de GitHub no puede escribir desde este equipo, porque { -cortexkit } no sabe en qué equipo está su Fonso. Tiempo transcurrido: { $for }.
+        [unnamed] Al menos un bot de GitHub no puede escribir desde ese equipo, porque { -cortexkit } no sabe en qué equipo está su Fonso. Tiempo transcurrido: { $for }.
+       *[other] Al menos un bot de GitHub no puede escribir desde { $computer }, porque { -cortexkit } no sabe en qué equipo está su Fonso. Tiempo transcurrido: { $for }.
+    }
+    .help = Suele resolverse por sí solo. Si no, reinicia { -cortexkit }.
 bot_identity_taken = { $computer ->
         [here] El bot de GitHub { $bot } no se puede usar, porque en este equipo ya hay un bot con la misma identidad.
         [unnamed] El bot de GitHub { $bot } no se puede usar, porque en ese equipo ya hay un bot con la misma identidad.
@@ -212,7 +218,7 @@ github_app_sign_in = No llegan avisos de GitHub, porque la aplicación de GitHub
     .help = Vuelve a conectar GitHub.
 github_key_sign_in = { $repositories ->
         [missing] GitHub ya no acepta la clave de API guardada, así que los Fonsos no pueden leer el registro de una compilación fallida.
-       *[other] GitHub ya no acepta la clave de API guardada, así que no llega nada de { $repositories }.
+       *[other] GitHub ya no acepta la clave de API guardada, así que ya no llegan avisos de { $repositories }.
     }
     .help = Guarda una clave nueva.
 hub_unreachable = { $computer ->
@@ -335,6 +341,8 @@ list_damaged = «{ -service-connections }» no puede iniciarse porque su lista d
        *[other] Saca los archivos dañados de { $folder } y vuelve a iniciar «{ -service-connections }». Si restauraste una base de datos más antigua, revisa tus permisos justo después: es posible que algunos que revocaste vuelvan a valer.
     }
 
+damaged_backup = Un archivo de esta copia de seguridad está dañado, así que «{ -service-connections }» no ha restaurado nada.
+    .help = Aquí no ha cambiado nada. Elige otra copia de seguridad.
 tool_on_plugin = { $tool } en { $plugin }
 allow_tool_once = ¿Permitir que { $tool } se ejecute una vez en { $plugin } con la información que se muestra?
 allow_tool_once_cut = ¿Permitir que { $tool } se ejecute una vez en { $plugin }? Aquí no se muestra todo lo que se enviará, porque es demasiado largo.
@@ -443,4 +451,4 @@ skills_have_scripts = { $skills ->
 which_fonsos_may_use = ¿Qué Fonsos pueden usar { $plugins }?
 which_fonsos_after_update = ¿Qué Fonsos pueden usar { $plugins } después de esta actualización? Los que no elijas pierden el acceso.
 more_fonsos_may_use = ¿Dar acceso a { $plugin } a más Fonsos?
-keep_their_access = Los Fonsos que ya lo usan conservan su acceso.
+keep_their_access = Los Fonsos que ya tienen acceso lo conservan.

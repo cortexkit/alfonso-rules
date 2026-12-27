@@ -75,8 +75,8 @@ folder_not_approved = { $folder ->
     }
     .help = Genehmige ihn im Projekt oder wähle einen anderen.
 folder_not_found = { $folder ->
-        [missing] Dieser Ordner ist nicht da.
-       *[other] Der Ordner { $folder } ist nicht da.
+        [missing] Diesen Ordner gibt es nicht.
+       *[other] Unter { $folder } gibt es keinen Ordner.
     }
     .help = Wähle einen anderen.
 folder_not_readable = { $folder ->
@@ -125,7 +125,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso } läuft auf { $on }.
             }
     }
-    .help = Ändere es dort.
+    .help = Ändere die Einstellungen dort.
 fonso_still_starting = { $fonso ->
         [unnamed] Dieser Fonso wird noch eingerichtet.
        *[other] { $fonso } wird noch eingerichtet.
@@ -410,7 +410,7 @@ program_change_needs_part = { $module ->
         [missing] Versuch es noch einmal, wenn alles läuft.
        *[other] Versuch es noch einmal, wenn „{ $module }“ läuft.
     }
-program_change_past_stop = Dieser Wechsel lässt sich nicht mehr stoppen. Er wird abgeschlossen oder automatisch rückgängig gemacht.
+program_change_past_stop = Dieser Wechsel lässt sich nicht mehr stoppen. Entweder wird er abgeschlossen, oder der Fonso kehrt von selbst in sein altes Programm zurück.
 program_change_running = { $fonso ->
         [unnamed] Dieser Fonso wechselt schon in ein anderes Programm.
        *[other] { $fonso } wechselt schon in ein anderes Programm.
@@ -816,7 +816,7 @@ fonso_chat_refuses_messages = Der Chat von { $fonso } lehnt Nachrichten ab
 fonso_chat_refuses_messages_more = { $waiting ->
         [1] Die wartende Nachricht bleibt gespeichert.
        *[other] Alle { $waiting } wartenden Nachrichten bleiben gespeichert.
-    } Der nächste Versuch kommt, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von { $fonso } änderst.
+    } Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von { $fonso } änderst.
 fonso_files_kept = { $computer ->
         [here] Eigene Dateien von { $fonso } sind noch auf diesem Computer
         [unnamed] Eigene Dateien von { $fonso } sind noch auf einem Computer
@@ -944,7 +944,7 @@ import_finished_in_part_more = { $again ->
         [yes] Sieh im Import nach, woran es bei den anderen lag, und versuch es mit ihnen noch einmal.
        *[no] Sieh im Import nach, woran es bei den anderen lag.
     }
-import_finished_more = Alle Fonsos dieser Projekte können sie nutzen.
+import_finished_more = Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
 import_long_chats = Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
 import_projects_failed = { $projects ->
         [1] Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden.
@@ -1091,7 +1091,7 @@ room_still_damaged_more = { $computer ->
     }
 room_why = { $why ->
         [incomplete] Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
-        [gap] Im gemeinsamen Verlauf ist eine Lücke, oder ein anderer Computer beansprucht denselben Raum.
+        [gap] Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums.
         [unreadable] Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern.
        *[not_received] Der gemeinsame Verlauf kam unvollständig oder unlesbar an.
     }
@@ -1117,7 +1117,7 @@ rooms_stuck = { $computer ->
        *[other] Nachrichten in gemeinsamen Räumen verlassen { $computer } nicht
     }
 rooms_stuck_more = Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
-runs_scripts = Führt Skripte aus: { $scripts }
+runs_scripts = Kann diese Skripte ausführen: { $scripts }
 spend_limit_too_little_left = { $period ->
         [day] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Tag
         [month] Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: { $limit } pro Monat

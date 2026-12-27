@@ -188,6 +188,12 @@ bot_has_several_owners = { $fonso ->
        *[other] { $fonso } 的 GitHub 机器人有权访问多个所有者（{ $owners }）名下的代码仓库，因此机器人的权限没有更改。
     }
     .help = 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
+bot_home_unknown = { $computer ->
+        [here] 至少有一个 GitHub 机器人无法从这台电脑发布内容，因为 { -cortexkit } 不知道它的 Fonso 在哪台电脑上。已持续 { $for }。
+        [unnamed] 至少有一个 GitHub 机器人无法从那台电脑发布内容，因为 { -cortexkit } 不知道它的 Fonso 在哪台电脑上。已持续 { $for }。
+       *[other] 至少有一个 GitHub 机器人无法从 { $computer } 发布内容，因为 { -cortexkit } 不知道它的 Fonso 在哪台电脑上。已持续 { $for }。
+    }
+    .help = 这通常会自行恢复。如果没有，请重新启动 { -cortexkit }。
 bot_identity_taken = { $computer ->
         [here] GitHub 机器人 { $bot } 不能使用，因为这台电脑上已有一个身份相同的机器人。
         [unnamed] GitHub 机器人 { $bot } 不能使用，因为那台电脑上已有一个身份相同的机器人。
@@ -214,7 +220,7 @@ github_app_sign_in = 收不到 GitHub 的提示，因为 { -cortexkit } 的 GitH
     .help = 请重新连接 GitHub。
 github_key_sign_in = { $repositories ->
         [missing] GitHub 不再接受已保存的密钥，因此 Fonso 无法读取失败构建的日志。
-       *[other] GitHub 不再接受已保存的密钥，因此收不到来自 { $repositories } 的消息。
+       *[other] GitHub 不再接受已保存的密钥，因此不再收到来自 { $repositories } 的提示。
     }
     .help = 请保存一个新密钥。
 hub_unreachable = { $computer ->
@@ -314,6 +320,8 @@ catalog_unreadable = “{ -service-connections }”无法启动，因为读不�
 list_damaged = “{ -service-connections }”无法启动，因为已撤销权限的列表已损坏（{ $files }）。
     .help = 请把损坏的文件移出 { $folder }，然后重新启动“{ -service-connections }”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
 
+damaged_backup = 这份备份中有一个文件已损坏，因此“{ -service-connections }”没有恢复任何内容。
+    .help = 这里没有任何更改。请选择另一份备份。
 tool_on_plugin = { $plugin } 中的 { $tool }
 allow_tool_once = 要允许 { $tool } 用这里显示的内容在 { $plugin } 中运行一次吗？
 allow_tool_once_cut = 要允许 { $tool } 在 { $plugin } 中运行一次吗？要发送的内容太长，这里没有全部显示。
@@ -414,4 +422,4 @@ skills_have_scripts = 以下技能包含脚本文件：{ $skills }。不会自�
 which_fonsos_may_use = 哪些 Fonso 可以使用 { $plugins }？
 which_fonsos_after_update = 这次更新后，哪些 Fonso 可以使用 { $plugins }？没有选中的 Fonso 会失去访问权限。
 more_fonsos_may_use = 要让更多 Fonso 访问 { $plugin } 吗？
-keep_their_access = 已经在使用它的 Fonso 会保留访问权限。
+keep_their_access = 已经有访问权限的 Fonso 会保留权限。

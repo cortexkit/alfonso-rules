@@ -75,8 +75,8 @@ folder_not_approved = { $folder ->
     }
     .help = 请在项目中批准它，或选择另一个文件夹。
 folder_not_found = { $folder ->
-        [missing] 找不到这个文件夹。
-       *[other] 找不到文件夹 { $folder }。
+        [missing] 没有这个文件夹。
+       *[other] { $folder } 处没有文件夹。
     }
     .help = 请选择另一个文件夹。
 folder_not_readable = { $folder ->
@@ -125,7 +125,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso } 在 { $on } 上运行。
             }
     }
-    .help = 请在那里更改。
+    .help = 请在那里更改它的设置。
 fonso_still_starting = { $fonso ->
         [unnamed] 这个 Fonso 仍在准备中。
        *[other] { $fonso } 仍在准备中。
@@ -407,7 +407,7 @@ program_change_needs_part = { $module ->
         [missing] 请等所有部分都运行后重试。
        *[other] 请等“{ $module }”运行后重试。
     }
-program_change_past_stop = 现在停止这次更换已经太晚了。它会完成，或自动恢复原状。
+program_change_past_stop = 现在停止这次更换已经太晚了。它要么完成，要么 Fonso 会自动回到原来的程序。
 program_change_running = { $fonso ->
         [unnamed] 这个 Fonso 已经在更换程序。
        *[other] { $fonso } 已经在更换程序。
@@ -800,7 +800,7 @@ fonso_chat_refuses_messages = { $fonso } 的聊天拒收消息
 fonso_chat_refuses_messages_more = { $waiting ->
         [1] 等待中的消息会保留。
        *[other] 等待中的 { $waiting } 条消息都会保留。
-    }运行这个聊天的程序重新启动后，或你更改 { $fonso } 的设置后，会再试一次。
+    }运行这个聊天的程序重新启动后，或你更改 { $fonso } 的设置后，会再次尝试发送。
 fonso_files_kept = { $computer ->
         [here] { $fonso } 自己的文件仍在这台电脑上
         [unnamed] { $fonso } 自己的文件仍在一台电脑上
@@ -919,7 +919,7 @@ import_finished_in_part_more = { $again ->
         [yes] 请在导入页面查看其余聊天停止的原因，然后重试。
        *[no] 请在导入页面查看其余聊天停止的原因。
     }
-import_finished_more = 这些项目中的每个 Fonso 都可以使用它们。
+import_finished_more = 这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
 import_long_chats = 较长的聊天可能需要几分钟才能显示全部消息。
 import_projects_failed = { $projects ->
         [1] 有一个项目的记忆和笔记未能导入。
@@ -1063,7 +1063,7 @@ room_still_damaged_more = { $computer ->
     }
 room_why = { $why ->
         [incomplete] 其他电脑上已没有重建所需的全部消息。
-        [gap] 共享的历史记录有缺口，或另一台电脑认为同一个聊天室属于它。
+        [gap] 共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。
         [unreadable] 共享历史记录中的一条消息无法打开或保存。
        *[not_received] 收到的共享历史记录不完整或无法读取。
     }
@@ -1089,7 +1089,7 @@ rooms_stuck = { $computer ->
        *[other] 共享聊天室中的消息无法从 { $computer } 发出
     }
 rooms_stuck_more = 下一条要发出的消息是由另一台电脑写的。
-runs_scripts = 会运行脚本：{ $scripts }
+runs_scripts = 可以运行这些脚本：{ $scripts }
 spend_limit_too_little_left = { $period ->
         [day] 每日支出限额为 { $limit }，剩余额度可能不够支付下一步
         [month] 每月支出限额为 { $limit }，剩余额度可能不够支付下一步

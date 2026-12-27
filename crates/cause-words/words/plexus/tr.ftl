@@ -195,6 +195,12 @@ bot_has_several_owners = { $fonso ->
        *[other] { $fonso } için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var ({ $owners }), bu yüzden botta hiçbir şey değişmiyor.
     }
     .help = Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
+bot_home_unknown = { $computer ->
+        [here] En az bir GitHub botu bu bilgisayardan yazamıyor, çünkü { -cortexkit } bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: { $for }.
+        [unnamed] En az bir GitHub botu o bilgisayardan yazamıyor, çünkü { -cortexkit } bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: { $for }.
+       *[other] En az bir GitHub botu { $computer } bilgisayarından yazamıyor, çünkü { -cortexkit } bota sahip Fonsonun hangi bilgisayarda olduğunu bilmiyor. Geçen süre: { $for }.
+    }
+    .help = Bu genellikle kendiliğinden düzelir. Düzelmezse { -cortexkit } hizmetini yeniden başlatın.
 bot_identity_taken = { $computer ->
         [here] GitHub botu { $bot } kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
         [unnamed] GitHub botu { $bot } kullanılamıyor, çünkü o bilgisayarda aynı kimliğe sahip bir bot zaten var.
@@ -362,6 +368,8 @@ list_damaged = Geri alınan izinlerin listesi ({ $files }) bozulduğu için { -s
        *[other] Bozuk dosyaları { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     }
 
+damaged_backup = Bu yedekteki bir dosya bozuk, bu yüzden { -service-connections } hiçbir şeyi geri yüklemedi.
+    .help = Burada hiçbir şey değişmedi. Başka bir yedek seçin.
 tool_on_plugin = { $plugin } üzerinde { $tool }
 allow_tool_once = { $tool } aracının { $plugin } üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi?
 allow_tool_once_cut = { $tool } aracının { $plugin } üzerinde bir kez çalışmasına izin verilsin mi? Gönderilecek bilgilerin tamamı burada gösterilmiyor, çünkü çok uzun.
@@ -477,4 +485,4 @@ which_fonsos_after_update = { $plugins ->
        *[other] Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: { $plugins }? Seçmediğiniz Fonsoların erişimi sona erer.
     }
 more_fonsos_may_use = Başka Fonsolara da { $plugin } erişimi verilsin mi?
-keep_their_access = Bunu zaten kullanan Fonsolar erişimini korur.
+keep_their_access = Buna zaten erişimi olan Fonsolar erişimini korur.

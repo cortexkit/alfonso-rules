@@ -75,8 +75,8 @@ folder_not_approved = { $folder ->
     }
     .help = Klasörü projede onaylayın veya başka bir klasör seçin.
 folder_not_found = { $folder ->
-        [missing] Bu klasör yerinde yok.
-       *[other] { $folder } klasörü yerinde yok.
+        [missing] Böyle bir klasör yok.
+       *[other] { $folder } konumunda bir klasör yok.
     }
     .help = Başka bir klasör seçin.
 folder_not_readable = { $folder ->
@@ -125,7 +125,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso }, { $on } bilgisayarında çalışıyor.
             }
     }
-    .help = Değişikliği orada yapın.
+    .help = Ayarlarını orada değiştirin.
 fonso_still_starting = { $fonso ->
         [unnamed] Bu Fonso hâlâ hazırlanıyor.
        *[other] { $fonso } hâlâ hazırlanıyor.
@@ -410,7 +410,7 @@ program_change_needs_part = { $module ->
         [missing] Hepsi çalışınca yeniden deneyin.
        *[other] { $module } çalışınca yeniden deneyin.
     }
-program_change_past_stop = Bu geçişi durdurmak için artık çok geç. Ya tamamlanacak ya da otomatik olarak geri alınacak.
+program_change_past_stop = Bu geçişi durdurmak için artık çok geç. Ya tamamlanacak ya da Fonso kendiliğinden eski programına dönecek.
 program_change_running = { $fonso ->
         [unnamed] Bu Fonso zaten başka bir programa geçiyor.
        *[other] { $fonso } zaten başka bir programa geçiyor.
@@ -937,7 +937,7 @@ import_finished_in_part_more = { $again ->
         [yes] Diğerlerinin neden kaldığını içe aktarma sayfasında görüp onları yeniden deneyin.
        *[no] Diğerlerinin neden kaldığını içe aktarma sayfasında görebilirsiniz.
     }
-import_finished_more = Bu projelerdeki her Fonso bunları kullanabilir.
+import_finished_more = Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
 import_long_chats = Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
 import_projects_failed = { $projects ->
         [1] Bir projenin bellek kayıtları ve notları aktarılamadı.
@@ -1081,7 +1081,7 @@ room_still_damaged_more = { $computer ->
     }
 room_why = { $why ->
         [incomplete] Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
-        [gap] Ortak geçmişte bir boşluk var veya başka bir bilgisayar aynı odayı kendisinin sayıyor.
+        [gap] Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var.
         [unreadable] Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi.
        *[not_received] Ortak geçmiş eksik veya okunamaz halde ulaştı.
     }
@@ -1107,7 +1107,7 @@ rooms_stuck = { $computer ->
        *[other] Ortak odalardaki mesajlar { $computer } bilgisayarından çıkamıyor
     }
 rooms_stuck_more = Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
-runs_scripts = Çalıştırdığı betikler: { $scripts }
+runs_scripts = Çalıştırabileceği betikler: { $scripts }
 spend_limit_too_little_left = { $period ->
         [day] Harcama sınırı sonraki adıma yetmeyebilir: günde { $limit }
         [month] Harcama sınırı sonraki adıma yetmeyebilir: ayda { $limit }

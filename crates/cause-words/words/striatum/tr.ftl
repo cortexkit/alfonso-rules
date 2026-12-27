@@ -262,7 +262,8 @@ task_not_allowed = Bir { -cortexkit } bölümü, kendisine ait olmayan bir iş i
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 unrelated_journal = { $file ->
         [history] { -ai-model-routing } geçmişi denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
-       *[store] { -ai-model-routing } veritabanı denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+        [store] { -ai-model-routing } veritabanı denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
+       *[other] { -ai-model-routing } veritabanlarından biri denetlenemedi, çünkü başka bir veritabanından kalan bir dosya buna engel oluyor.
     }
     .help = { -ai-model-routing } bir sonraki başlatılışında bu dosyayı kendiliğinden kenara taşır.
 usage_check_failed = { -ai-model-routing } bölümünde bir hata oluştu, bu yüzden kullanım sınırları okunamıyor.

@@ -60,11 +60,11 @@ own_entries_not_backed_up = Your own grades, marks and corrections may not be ba
 # A proxy is a computer through which a network sends everything to the internet.
 proxy_unreachable = { -model-catalog } can’t get through this network’s proxy.
     .help = Check the proxy address in the settings. On a company network, your IT department can help.
-restore_needs_update = The data from the backup comes from a newer { -model-catalog }, so this one can’t use it. Your previous data is put back.
+restore_needs_update = The data from the backup comes from a newer { -model-catalog }, so this one can’t use it. { -cortexkit } puts your previous data back now.
     .help = Install the newest version, then try the restore again.
 restore_not_confirmed = { -model-catalog } has taken over the data from the backup but can’t finish the restore. It keeps trying by itself.
     .help = Check that your account may change the files of { -model-catalog }.
-restore_unreadable = { -model-catalog } can’t use the data from the backup. Your previous data is put back.
+restore_unreadable = { -model-catalog } can’t use the data from the backup. { -cortexkit } puts your previous data back now.
 server_answer_unusable = { -model-catalog } gets no usable answer from its server. It keeps trying by itself.
     .help = If this network has a sign-in page, open it in your browser. Otherwise just wait.
 server_unreachable = { -model-catalog } can’t reach its server. It keeps trying by itself.

@@ -132,7 +132,7 @@ finished_work_waiting = Finished tasks are waiting to be recorded. Their results
 
 # No answer came, so nobody knows yet whether the first message arrived.
 first_message_unknown = It isn’t known yet whether your first message arrived.
-    .help = Look in a minute whether the session is there, before you send it again.
+    .help = Look in a minute whether the quick session is there, before you send it again.
 
 # The folder isn't approved for the project.
 folder_not_approved = { $folder ->
@@ -143,11 +143,10 @@ folder_not_approved = { $folder ->
 
 # The folder doesn't exist, or it isn't a folder.
 folder_not_found = { $folder ->
-        [missing] This folder isn’t there.
-       *[other] The folder { $folder } isn’t there.
+        [missing] There’s no such folder.
+       *[other] There’s no folder at { $folder }.
     }
     .help = Choose another one.
-
 # The folder can't be opened, often because the system asks whether CortexKit may.
 folder_not_readable = { $folder ->
         [missing] This folder can’t be opened.
@@ -211,7 +210,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso } runs on { $on }.
             }
     }
-    .help = Change it there.
+    .help = Change its settings there.
 
 # The Fonso's hire is still being finished.
 fonso_still_starting = { $fonso ->
@@ -679,8 +678,7 @@ program_change_needs_part = { $module ->
     }
 
 # The change has gone too far to be stopped. It finishes, or goes back by itself.
-program_change_past_stop = It’s too late to stop this change. It finishes, or goes back by itself.
-
+program_change_past_stop = It’s too late to stop this change. Either it finishes, or the Fonso goes back to its old program by itself.
 # A change of the program is already running for this Fonso.
 program_change_running = { $fonso ->
         [unnamed] This Fonso is already changing to another program.
@@ -1368,10 +1366,9 @@ fonso_chat_refuses_messages = { $fonso }’s chat refuses its messages.
 
 # The text below the title of `fonso_chat_refuses_messages`.
 fonso_chat_refuses_messages_more = { $waiting ->
-        [1] The waiting message is kept.
-       *[other] All { $waiting } waiting messages are kept.
-    } The next try comes when the program that runs the chat restarts, or when you change { $fonso }’s setup.
-
+        [1] The waiting message is kept. It’s tried again when the program that runs the chat restarts, or when you change { $fonso }’s setup.
+       *[other] All { $waiting } waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change { $fonso }’s setup.
+    }
 # A Fonso was retired. The files that it made for itself are still on the computer where it worked.
 fonso_files_kept = { $computer ->
         [here] { $fonso }’s own files are still on this computer.
@@ -1611,8 +1608,7 @@ import_finished_in_part_more = { $again ->
     }
 
 # The text below the title of `import_finished`.
-import_finished_more = Every Fonso of these projects can use them.
-
+import_finished_more = Every Fonso of these projects can use these memories and notes.
 # Last sentence when at least one chat came over.
 import_long_chats = A long chat can take a few minutes to show all its messages.
 
@@ -1841,7 +1837,7 @@ room_still_damaged_more = { $computer ->
 # Why the repair of a room's copy failed.
 room_why = { $why ->
         [incomplete] The other computers no longer have all the messages that are needed for it.
-        [gap] The shared history has a gap, or another computer claims the same room.
+        [gap] The shared history has a gap, or two computers have different versions of the same room.
         [unreadable] A message in the shared history couldn’t be opened or saved.
        *[not_received] The shared history arrived incomplete or unreadable.
     }
@@ -1881,8 +1877,7 @@ rooms_stuck = { $computer ->
 rooms_stuck_more = The next one to send was written by another computer.
 
 # The scripts that a skill brings along and that a Fonso may run.
-runs_scripts = Runs scripts: { $scripts }
-
+runs_scripts = Can run these scripts: { $scripts }
 # The next paid step can cost more than what a spend limit has left. It goes on by itself when there is room.
 spend_limit_too_little_left = Your spending limit of { $limit } { $period ->
         [day] a day

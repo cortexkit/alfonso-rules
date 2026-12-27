@@ -262,7 +262,8 @@ task_not_allowed = Ein Teil von { -cortexkit } wollte ein Modell für etwas, das
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 unrelated_journal = { $file ->
         [history] Der Verlauf von „{ -ai-model-routing }“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
-       *[store] Die Datenbank von „{ -ai-model-routing }“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
+        [store] Die Datenbank von „{ -ai-model-routing }“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
+       *[other] Eine Datenbank von „{ -ai-model-routing }“ konnte nicht geprüft werden, weil eine übrig gebliebene Datei einer anderen Datenbank im Weg ist.
     }
     .help = „{ -ai-model-routing }“ legt diese Datei beim nächsten Start von selbst beiseite.
 usage_check_failed = In „{ -ai-model-routing }“ ist ein Fehler aufgetreten, deshalb können die Nutzungslimits nicht gelesen werden.

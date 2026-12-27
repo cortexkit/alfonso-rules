@@ -194,6 +194,12 @@ bot_has_several_owners = { $fonso ->
        *[other] Le bot GitHub de { $fonso } a des autorisations pour les dépôts de plusieurs propriétaires ({ $owners }), donc rien ne change pour lui.
     }
     .help = Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
+bot_home_unknown = { $computer ->
+        [here] Au moins un bot GitHub ne peut pas écrire depuis cet ordinateur, car { -cortexkit } ne sait pas sur quel ordinateur se trouve son Fonso. Durée : { $for }.
+        [unnamed] Au moins un bot GitHub ne peut pas écrire depuis l’ordinateur, car { -cortexkit } ne sait pas sur quel ordinateur se trouve son Fonso. Durée : { $for }.
+       *[other] Au moins un bot GitHub ne peut pas écrire depuis { $computer }, car { -cortexkit } ne sait pas sur quel ordinateur se trouve son Fonso. Durée : { $for }.
+    }
+    .help = Cela se règle en général tout seul. Sinon, redémarrez { -cortexkit }.
 bot_identity_taken = { $computer ->
         [here] Le bot GitHub { $bot } ne peut pas être utilisé, car cet ordinateur a déjà un bot avec la même identité.
         [unnamed] Le bot GitHub { $bot } ne peut pas être utilisé, car l’ordinateur a déjà un bot avec la même identité.
@@ -220,7 +226,7 @@ github_app_sign_in = Les avis de GitHub n’arrivent pas, car l’application Gi
     .help = Connectez GitHub à nouveau.
 github_key_sign_in = { $repositories ->
         [missing] GitHub n’accepte plus la clé enregistrée, donc les Fonsos ne peuvent pas lire le journal d’une compilation échouée.
-       *[other] GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de { $repositories }.
+       *[other] GitHub n’accepte plus la clé enregistrée, donc plus aucun avis n’arrive de { $repositories }.
     }
     .help = Enregistrez une nouvelle clé.
 hub_unreachable = { $computer ->
@@ -344,6 +350,8 @@ list_damaged = « { -service-connections } » ne peut pas démarrer, car sa 
        *[other] Sortez les fichiers endommagés de { $folder }, puis redémarrez « { -service-connections } ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     }
 
+damaged_backup = Un fichier de cette sauvegarde est endommagé, donc « { -service-connections } » n’a rien restauré.
+    .help = Rien n’a changé ici. Choisissez une autre sauvegarde.
 tool_on_plugin = { $tool } dans { $plugin }
 allow_tool_once = Autoriser { $tool } à s’exécuter une fois dans { $plugin } avec les informations affichées ?
 allow_tool_once_cut = Autoriser { $tool } à s’exécuter une fois dans { $plugin } ? Ce qui sera envoyé n’est pas entièrement affiché ici, car c’est trop long.
@@ -453,4 +461,4 @@ skills_have_scripts = Ces compétences contiennent des fichiers de script : { $
 which_fonsos_may_use = Quels Fonsos peuvent utiliser { $plugins } ?
 which_fonsos_after_update = Quels Fonsos peuvent utiliser { $plugins } après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
 more_fonsos_may_use = Donner accès à { $plugin } à d’autres Fonsos ?
-keep_their_access = Les Fonsos qui l’utilisent déjà gardent leur accès.
+keep_their_access = Les Fonsos qui y ont déjà accès le gardent.

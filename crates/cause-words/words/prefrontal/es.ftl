@@ -75,8 +75,8 @@ folder_not_approved = { $folder ->
     }
     .help = Apruébala en el proyecto o elige otra.
 folder_not_found = { $folder ->
-        [missing] Esta carpeta no está.
-       *[other] La carpeta { $folder } no está.
+        [missing] No existe esa carpeta.
+       *[other] No hay ninguna carpeta en { $folder }.
     }
     .help = Elige otra.
 folder_not_readable = { $folder ->
@@ -125,7 +125,7 @@ fonso_on_other_computer = { $on ->
                *[other] { $fonso } funciona en { $on }.
             }
     }
-    .help = Cámbialo allí.
+    .help = Cambia sus ajustes allí.
 fonso_still_starting = { $fonso ->
         [unnamed] Este Fonso todavía se está preparando.
        *[other] { $fonso } todavía se está preparando.
@@ -410,7 +410,7 @@ program_change_needs_part = { $module ->
         [missing] Vuelve a intentarlo cuando todo esté en marcha.
        *[other] Vuelve a intentarlo cuando «{ $module }» esté en marcha.
     }
-program_change_past_stop = Ya es tarde para detener este cambio. Terminará o se deshará automáticamente.
+program_change_past_stop = Ya es tarde para detener este cambio. O termina, o el Fonso vuelve por sí solo a su programa anterior.
 program_change_running = { $fonso ->
         [unnamed] Este Fonso ya está cambiando a otro programa.
        *[other] { $fonso } ya está cambiando a otro programa.
@@ -819,9 +819,9 @@ fonso_chat_not_started = El chat de { $fonso } no se inició
 fonso_chat_not_started_more = Los mensajes en espera se conservan. El próximo intento será dentro de una hora como máximo, o enseguida si cambias el modelo o la carpeta del proyecto.
 fonso_chat_refuses_messages = El chat de { $fonso } rechaza los mensajes
 fonso_chat_refuses_messages_more = { $waiting ->
-        [1] El mensaje en espera se conserva.
-       *[other] Se conservan todos los mensajes en espera ({ $waiting }).
-    } El próximo intento será cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de { $fonso }.
+        [1] El mensaje en espera se conserva. Se volverá a intentar enviarlo cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de { $fonso }.
+       *[other] Se conservan todos los mensajes en espera ({ $waiting }). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de { $fonso }.
+    }
 fonso_files_kept = { $computer ->
         [here] Los archivos propios de { $fonso } siguen en este equipo
         [unnamed] Los archivos propios de { $fonso } siguen en un equipo
@@ -1106,7 +1106,7 @@ room_still_damaged_more = { $computer ->
     }
 room_why = { $why ->
         [incomplete] Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
-        [gap] En el historial compartido falta una parte, u otro equipo reclama la misma sala.
+        [gap] En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala.
         [unreadable] Un mensaje del historial compartido no se pudo abrir o guardar.
        *[not_received] El historial compartido llegó incompleto o ilegible.
     }
@@ -1132,7 +1132,7 @@ rooms_stuck = { $computer ->
        *[other] Los mensajes de las salas compartidas no salen de { $computer }
     }
 rooms_stuck_more = El próximo mensaje por enviar lo escribió otro equipo.
-runs_scripts = Ejecuta scripts: { $scripts }
+runs_scripts = Puede ejecutar estos scripts: { $scripts }
 spend_limit_too_little_left = { $period ->
         [day] El siguiente paso puede superar lo que queda. Límite de gasto: { $limit } al día
         [month] El siguiente paso puede superar lo que queda. Límite de gasto: { $limit } al mes

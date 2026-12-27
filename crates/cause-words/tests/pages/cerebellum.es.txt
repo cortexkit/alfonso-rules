@@ -11,7 +11,7 @@ ability_copy_invalid
         help: Quita la capacidad y vuelve a instalarla.
 
 ability_host_unavailable
-    all: Esta versión de «Uso del navegador y del equipo» solo puede usar capacidades integradas, no las que se instalan aparte.
+    all: La versión en uso de «Uso del navegador y del equipo» solo puede usar capacidades integradas, no las que se instalan aparte.
         help: Usa una capacidad integrada o actualiza «Uso del navegador y del equipo».
 
 ability_not_installed
@@ -19,7 +19,7 @@ ability_not_installed
         help: Vuelve a instalarla si todavía quieres usarla.
 
 ability_permissions_newer
-    all: Una versión más reciente de «Uso del navegador y del equipo» guardó qué capacidades están activadas, y esta no puede leerlo.
+    all: Una versión más reciente de «Uso del navegador y del equipo» guardó qué capacidades están activadas y la versión en uso no puede leer esa información.
         help: Actualiza «Uso del navegador y del equipo».
 
 ability_permissions_not_saved
@@ -84,14 +84,14 @@ calendar_missing
         help: Instala GNOME Calendar o Evolution y añade un calendario. Después, vuelve a intentarlo.
 
 calendar_reader_missing
-    all: En este equipo falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    all: En este equipo falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
-    on studio: En studio falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    on studio: En studio falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
-    on one without a name: En ese equipo falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    on one without a name: En ese equipo falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
 
 calls_not_saved
@@ -135,11 +135,11 @@ chrome_folder_not_checked
 
 chrome_folder_open
     all: Otros programas de este equipo pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.
-        help: Instala Chrome para todos los usuarios del equipo. Así queda protegido.
+        help: Instala Chrome para todos los usuarios del equipo. Así se protege esa instalación contra esos cambios.
     on studio: Otros programas de studio pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.
-        help: Instala Chrome para todos los usuarios del equipo. Así queda protegido.
+        help: Instala Chrome para todos los usuarios del equipo. Así se protege esa instalación contra esos cambios.
     on one without a name: Otros programas de ese equipo pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.
-        help: Instala Chrome para todos los usuarios del equipo. Así queda protegido.
+        help: Instala Chrome para todos los usuarios del equipo. Así se protege esa instalación contra esos cambios.
 
 chrome_for_everyone_not_used
     all: En este equipo hay un Chrome protegido contra cambios, pero tus Fonsos usan otro.
@@ -196,11 +196,11 @@ data_folder_open
         command: ck doctor
 
 data_newer
-    all: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en este equipo, y esta versión no puede abrirlos.
+    all: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en este equipo y la versión en uso no puede abrirlos.
         help: Actualiza «Uso del navegador y del equipo».
-    on studio: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en studio, y esta versión no puede abrirlos.
+    on studio: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en studio y la versión en uso no puede abrirlos.
         help: Actualiza «Uso del navegador y del equipo».
-    on one without a name: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en ese equipo, y esta versión no puede abrirlos.
+    on one without a name: Una versión más reciente de «Uso del navegador y del equipo» guardó sus datos en ese equipo y la versión en uso no puede abrirlos.
         help: Actualiza «Uso del navegador y del equipo».
 
 data_unreadable
@@ -212,12 +212,12 @@ data_unreadable
         help: Restaura «Uso del navegador y del equipo» desde una copia de seguridad.
 
 deleted_fonso_browser_left
-    all: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en este equipo.
-        help: Reinicia este equipo. Después se volverá a intentar.
-    on studio: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en studio.
-        help: Reinicia studio. Después se volverá a intentar.
-    on one without a name: Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en ese equipo.
-        help: Reinicia ese equipo. Después se volverá a intentar.
+    all: Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en este equipo.
+        help: Reinicia este equipo. Después se volverá a intentar quitar el navegador.
+    on studio: Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en studio.
+        help: Reinicia studio. Después se volverá a intentar quitar el navegador.
+    on one without a name: Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en ese equipo.
+        help: Reinicia ese equipo. Después se volverá a intentar quitar el navegador.
 
 deny_needs_your_device
     all: Has prohibido esto en varios de tus equipos, así que no puedes quitar la prohibición sin más.
@@ -228,24 +228,24 @@ deny_of_another_group
         help: Si todavía quieres prohibirlo, desactiva en este equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
     on studio: Algo que has prohibido en varios equipos ya no está prohibido en studio, porque studio ya no pertenece a ese grupo de equipos.
         help: Si todavía quieres prohibirlo, desactiva en studio la capacidad de tus Fonsos de escribir correos con Apple Mail.
-    on one without a name: Algo que has prohibido en varios equipos ya no está prohibido en uno de ellos, porque ese equipo ya no pertenece al grupo.
+    on one without a name: Algo que has prohibido en varios equipos ya no está prohibido en ese equipo, porque ese equipo ya no pertenece al grupo.
         help: Si todavía quieres prohibirlo, desactiva en ese equipo la capacidad de tus Fonsos de escribir correos con Apple Mail.
 
 deny_unread
-    all: Algo que has prohibido en varios equipos no está prohibido en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+    all: Algo que has prohibido en varios equipos no está prohibido en este equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede leer la prohibición.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, desactívalo si ningún Fonso debe hacer eso.
-    on studio: Algo que has prohibido en varios equipos no está prohibido en studio, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+    on studio: Algo que has prohibido en varios equipos no está prohibido en studio, porque la versión en uso de «Uso del navegador y del equipo» no puede leer la prohibición.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, desactívalo en studio si ningún Fonso debe hacer eso.
-    on one without a name: Algo que has prohibido en varios equipos no está prohibido en uno de ellos, porque esta versión de «Uso del navegador y del equipo» no puede leer la prohibición.
+    on one without a name: Algo que has prohibido en varios equipos no está prohibido en ese equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede leer la prohibición.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, desactívalo allí si ningún Fonso debe hacer eso.
 
 deny_without_effect
-    all: Algo que has prohibido en varios equipos no está prohibido en este equipo, o solo en parte.
-        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en este equipo.
-    on studio: Algo que has prohibido en varios equipos no está prohibido en studio, o solo en parte.
-        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en studio.
-    on one without a name: Algo que has prohibido en varios equipos no está prohibido en uno de ellos, o solo en parte.
-        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en ese equipo.
+    all: La prohibición que configuraste en varios equipos no se aplica en este equipo o se aplica solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en este equipo revoca el permiso o desactiva la capacidad.
+    on studio: La prohibición que configuraste en varios equipos no se aplica en studio o se aplica solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en studio revoca el permiso o desactiva la capacidad.
+    on one without a name: La prohibición que configuraste en varios equipos no se aplica en ese equipo o se aplica solo en parte.
+        help: En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en ese equipo revoca el permiso o desactiva la capacidad.
 
 email_permissions_unavailable
     all: Lo que has permitido o prohibido para el envío de correos no se puede leer ni modificar en este momento.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: Si sigue así, reinicia «Uso del navegador y del equipo».
 
 mail_may_still_finish
-    all: El acceso está desactivado. Como mucho, Apple Mail terminará un correo o un borrador que ya tenía.
+    all: El acceso está desactivado. Como mucho, Apple Mail podría terminar de enviar un correo o de guardar un borrador que ya tenía.
 
 mail_missing
     all: En este equipo no hay correos en Apple Mail.
@@ -299,14 +299,14 @@ mail_missing
         help: Abre Mail en ese equipo, añade una cuenta de correo y espera a que aparezcan tus correos. Después, vuelve a intentarlo.
 
 mail_reader_missing
-    all: En este equipo falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    all: En este equipo falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
-    on studio: En studio falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    on studio: En studio falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
-    on one without a name: En ese equipo falta un componente de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
-        help: Vuelve a configurar «Uso del navegador y del equipo». Así se recupera el componente que falta.
+    on one without a name: En ese equipo falta uno de los programas de «Uso del navegador y del equipo», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+        help: Vuelve a configurar «Uso del navegador y del equipo». Así se vuelve a instalar el programa que falta.
         command: ck setup cerebellum
 
 mail_text_left
@@ -402,13 +402,13 @@ permission_gone
 
 permission_not_removed
     all: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
-        help: Comprueba que el disco de este equipo no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        help: Comprueba que el disco de este equipo no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     on studio: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
-        help: Comprueba que el disco de studio no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        help: Comprueba que el disco de studio no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     on one without a name: No se pudo guardar la revocación, así que es posible que este permiso aún valga.
-        help: Comprueba que el disco de ese equipo no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        help: Comprueba que el disco de ese equipo no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
 
 permissions_unreadable
@@ -446,16 +446,16 @@ reach_unenforceable
         help: Usa esta capacidad en otro equipo.
 
 reader_unverified
-    all: No se pueden leer tus calendarios, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
-        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
-    store contacts: No se pueden leer tus contactos, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
-        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
-    store mail: No se puede leer tu correo, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
-        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
-    store messages: No se pueden leer tus chats de «Mensajes», porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
-        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
-    store reminders: No se pueden leer tus recordatorios, porque un componente de «Uso del navegador y del equipo» no corresponde a esta versión.
-        help: Actualiza «Uso del navegador y del equipo» o vuelve a instalarlo.
+    all: No se pueden leer tus calendarios, porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
+        help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
+    store contacts: No se pueden leer tus contactos, porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
+        help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
+    store mail: No se puede leer tu correo, porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
+        help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
+    store messages: No se pueden leer tus chats de «Mensajes», porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
+        help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
+    store reminders: No se pueden leer tus recordatorios, porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
+        help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
 
 reminders_missing
     all: En este equipo no hay ninguna lista de tareas que se pueda leer.
@@ -466,11 +466,11 @@ reminders_missing
         help: Instala Evolution y añade una lista de tareas. Después, vuelve a intentarlo.
 
 removal_newer
-    all: Lo que permitiste en tarjetas de aprobación no vale en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+    all: Lo que permitiste en tarjetas de aprobación no vale en este equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede leer una de tus revocaciones.
         help: Actualiza «Uso del navegador y del equipo».
-    on studio: Lo que permitiste en tarjetas de aprobación no vale en studio, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+    on studio: Lo que permitiste en tarjetas de aprobación no vale en studio, porque la versión en uso de «Uso del navegador y del equipo» no puede leer una de tus revocaciones.
         help: Actualiza «Uso del navegador y del equipo».
-    on one without a name: Lo que permitiste en tarjetas de aprobación no vale en ese equipo, porque esta versión de «Uso del navegador y del equipo» no puede leer algo que revocaste.
+    on one without a name: Lo que permitiste en tarjetas de aprobación no vale en ese equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede leer una de tus revocaciones.
         help: Actualiza «Uso del navegador y del equipo».
 
 removal_not_saved
@@ -494,11 +494,11 @@ removal_refused
 
 removal_unfinished
     all: Es posible que un permiso que revocaste aún valga en este equipo, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
-        help: Desactiva «Uso del navegador y del equipo» hasta que termine. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+        help: Desactiva «Uso del navegador y del equipo» hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
     on studio: Es posible que un permiso que revocaste aún valga en studio, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
-        help: Desactiva «Uso del navegador y del equipo» en studio hasta que termine. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+        help: Desactiva «Uso del navegador y del equipo» en studio hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
     on one without a name: Es posible que un permiso que revocaste aún valga en ese equipo, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
-        help: Desactiva «Uso del navegador y del equipo» en ese equipo hasta que termine. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
+        help: Desactiva «Uso del navegador y del equipo» en ese equipo hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
 
 removals_still_checked
     all: Lo que permitiste en tarjetas de aprobación no vale por ahora, porque «Uso del navegador y del equipo» todavía está comprobando qué has revocado.
@@ -543,7 +543,7 @@ shared_change_not_saved
         help: Comprueba que el disco de este equipo no esté lleno.
     on studio: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en studio aún valen los anteriores.
         help: Comprueba que el disco de studio no esté lleno.
-    on one without a name: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en uno de esos equipos aún valen los anteriores.
+    on one without a name: No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en ese equipo aún valen los anteriores.
         help: Comprueba que el disco de ese equipo no esté lleno.
 
 shared_permission_unusable
@@ -551,7 +551,7 @@ shared_permission_unusable
         help: Comprueba que este equipo siga conectado con tus otros equipos.
     on studio: Tus equipos comparten este permiso, pero studio no puede usarlo.
         help: Comprueba que studio siga conectado con tus otros equipos.
-    on one without a name: Tus equipos comparten este permiso, pero uno de ellos no puede usarlo.
+    on one without a name: Tus equipos comparten este permiso, pero ese equipo no puede usarlo.
         help: Comprueba que ese equipo siga conectado con tus otros equipos.
 
 shared_permissions_missing
@@ -559,7 +559,7 @@ shared_permissions_missing
         help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
     on studio: En studio faltan los permisos que comparten tus equipos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
-    on one without a name: En uno de tus equipos faltan los permisos que comparten todos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+    on one without a name: En ese equipo faltan los permisos que comparten tus equipos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Si esto dura más de unos minutos, reinicia «Dispositivos conectados».
 
 shared_permissions_nearly_full
@@ -572,23 +572,23 @@ shared_permissions_newer
         help: Actualiza «Uso del navegador y del equipo».
     on studio: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Actualiza «Uso del navegador y del equipo».
-    on one without a name: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+    on one without a name: Una versión más reciente de «Uso del navegador y del equipo» guardó los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Actualiza «Uso del navegador y del equipo».
 
 shared_permissions_not_opened
     all: No se pudieron guardar los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        help: Comprueba que el disco de este equipo no esté lleno. Se volverá a intentar automáticamente.
+        help: Comprueba que el disco de este equipo no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
     on studio: No se pudieron guardar los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        help: Comprueba que el disco de studio no esté lleno. Se volverá a intentar automáticamente.
-    on one without a name: No se pudieron guardar los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        help: Comprueba que el disco de ese equipo no esté lleno. Se volverá a intentar automáticamente.
+        help: Comprueba que el disco de studio no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
+    on one without a name: No se pudieron guardar los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+        help: Comprueba que el disco de ese equipo no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
 
 shared_permissions_paused
-    all: Los permisos que comparten tus equipos no valen en este equipo hasta que llegue aquí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+    all: Los permisos que comparten tus equipos no valen en este equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
         help: Si sigue así, comprueba que este equipo esté conectado.
-    on studio: Los permisos que comparten tus equipos no valen en studio hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+    on studio: Los permisos que comparten tus equipos no valen en studio hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
         help: Si sigue así, comprueba que studio esté conectado.
-    on one without a name: Los permisos que comparten tus equipos no valen en uno de esos equipos hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+    on one without a name: Los permisos que comparten tus equipos no valen en ese equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
         help: Si sigue así, comprueba que ese equipo esté conectado.
 
 shared_permissions_unreadable
@@ -598,16 +598,16 @@ shared_permissions_unreadable
     on studio: No se pueden leer los permisos que comparten tus equipos, así que en studio no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Reinicia «Uso del navegador y del equipo». Si eso no ayuda, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
-    on one without a name: No se pueden leer los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+    on one without a name: No se pueden leer los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
         help: Reinicia «Uso del navegador y del equipo». Si eso no ayuda, pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
 
 signer_unread
-    all: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en este equipo, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+    all: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en este equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede comprobarla.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, permítelo o revócalo directamente en este equipo.
-    on studio: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en studio, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+    on studio: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en studio, porque la versión en uso de «Uso del navegador y del equipo» no puede comprobarla.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, permítelo o revócalo directamente en studio.
-    on one without a name: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en uno de tus equipos, porque esta versión de «Uso del navegador y del equipo» no puede comprobarlo.
+    on one without a name: Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en ese equipo, porque la versión en uso de «Uso del navegador y del equipo» no puede comprobarla.
         help: Actualiza «Uso del navegador y del equipo». Hasta entonces, permítelo o revócalo directamente en ese equipo.
 
 still_starting
@@ -628,15 +628,15 @@ store_failed
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
 
 store_format_unknown
-    all: No se pueden leer tus calendarios, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+    all: No se pueden leer tus calendarios, porque la versión en uso de «Uso del navegador y del equipo» no sabe cómo están guardados.
         help: Actualiza «Uso del navegador y del equipo».
-    store contacts: No se pueden leer tus contactos, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+    store contacts: No se pueden leer tus contactos, porque la versión en uso de «Uso del navegador y del equipo» no sabe cómo están guardados.
         help: Actualiza «Uso del navegador y del equipo».
-    store mail: No se puede leer tu correo, porque esta versión de «Uso del navegador y del equipo» no sabe cómo está guardado.
+    store mail: No se puede leer tu correo, porque la versión en uso de «Uso del navegador y del equipo» no sabe cómo está guardado.
         help: Actualiza «Uso del navegador y del equipo».
-    store messages: No se pueden leer tus chats de «Mensajes», porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+    store messages: No se pueden leer tus chats de «Mensajes», porque la versión en uso de «Uso del navegador y del equipo» no sabe cómo están guardados.
         help: Actualiza «Uso del navegador y del equipo».
-    store reminders: No se pueden leer tus recordatorios, porque esta versión de «Uso del navegador y del equipo» no sabe cómo están guardados.
+    store reminders: No se pueden leer tus recordatorios, porque la versión en uso de «Uso del navegador y del equipo» no sabe cómo están guardados.
         help: Actualiza «Uso del navegador y del equipo».
 
 store_setup_declined

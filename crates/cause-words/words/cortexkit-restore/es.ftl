@@ -21,9 +21,9 @@ no_room = No hay suficiente espacio libre en el disco para los datos de esta par
 other_module = Lo que vino de la copia de seguridad es de otra parte de { -cortexkit }, así que no se ha usado. El error es nuestro, no tuyo.
     .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
 plan_changed = { $computer ->
-        [here] Algo ha cambiado en este equipo desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
-        [unnamed] Algo ha cambiado en ese equipo desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
-       *[other] Algo ha cambiado en { $computer } desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
+        [here] Algo ha cambiado en este equipo desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
+        [unnamed] Algo ha cambiado en ese equipo desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
+       *[other] Algo ha cambiado en { $computer } desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
     }
     .help = Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
 run_unknown = { -cortexkit } no encuentra la restauración a la que pertenece este paso, así que no se ha reemplazado nada de esta parte. El error es nuestro, no tuyo.
@@ -31,30 +31,30 @@ run_unknown = { -cortexkit } no encuentra la restauración a la que pertenece es
 undelivered = { $computer ->
         [here] { $module ->
             [missing] { $to_computer ->
-                [missing] En este equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-                [unnamed] En este equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-               *[other] En este equipo hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+                [missing] En este equipo hay algo pendiente de enviar a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En este equipo hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En este equipo hay algo pendiente de enviar a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
             }
-           *[other] En este equipo hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+           *[other] En este equipo hay algo pendiente de enviar a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
         }
         [unnamed] { $module ->
             [missing] { $to_computer ->
-                [missing] En ese equipo hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-                [unnamed] En ese equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-               *[other] En ese equipo hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+                [missing] En ese equipo hay algo pendiente de enviar a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En ese equipo hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En ese equipo hay algo pendiente de enviar a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
             }
-           *[other] En ese equipo hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+           *[other] En ese equipo hay algo pendiente de enviar a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
         }
        *[other] { $module ->
             [missing] { $to_computer ->
-                [missing] En { $computer } hay algo que aún no ha llegado a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-                [unnamed] En { $computer } hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-               *[other] En { $computer } hay algo que aún no ha llegado a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
+                [missing] En { $computer } hay algo pendiente de enviar a otra parte de { -cortexkit } o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+                [unnamed] En { $computer } hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+               *[other] En { $computer } hay algo pendiente de enviar a { $to_computer }. Para que no se pierda, no se ha reemplazado nada.
             }
-           *[other] En { $computer } hay algo que aún no ha llegado a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
+           *[other] En { $computer } hay algo pendiente de enviar a «{ $module }». Para que no se pierda, no se ha reemplazado nada.
         }
     }
-    .help = No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
+    .help = No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
 update_required = { $computer ->
         [here] La copia de seguridad viene de una versión de { -cortexkit } más reciente que la de este equipo, así que estos datos aún no se pueden restaurar.
         [unnamed] La copia de seguridad viene de una versión de { -cortexkit } más reciente que la de ese equipo, así que estos datos aún no se pueden restaurar.

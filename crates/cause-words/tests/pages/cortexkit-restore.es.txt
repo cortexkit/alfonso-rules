@@ -36,11 +36,11 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: Algo ha cambiado en este equipo desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
+    all: Algo ha cambiado en este equipo desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
         help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
-    on studio: Algo ha cambiado en studio desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
+    on studio: Algo ha cambiado en studio desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
         help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
-    on one without a name: Algo ha cambiado en ese equipo desde que confirmaste lo que se va a eliminar. Por eso no se han eliminado los datos de esta parte.
+    on one without a name: Algo ha cambiado en ese equipo desde que confirmaste lo que se iba a eliminar. Por eso no se han eliminado los datos de esta parte.
         help: Mira lo que se eliminaría ahora y confírmalo otra vez si no necesitas nada de eso.
 
 run_unknown
@@ -49,30 +49,30 @@ run_unknown
         command: ck doctor --issue
 
 undelivered
-    without to_computer: En este equipo hay algo que aún no ha llegado a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    here, for attic: En este equipo hay algo que aún no ha llegado a attic. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    here, for one without a name: En este equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    here, for nobody it names: En este equipo hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on studio, for a part: En studio hay algo que aún no ha llegado a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on studio, for attic: En studio hay algo que aún no ha llegado a attic. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on studio, for one without a name: En studio hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on studio, for nobody it names: En studio hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on one without a name, for a part: En ese equipo hay algo que aún no ha llegado a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on one without a name, for attic: En ese equipo hay algo que aún no ha llegado a attic. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on one without a name, for one without a name: En ese equipo hay algo que aún no ha llegado a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
-    on one without a name, for nobody it names: En ese equipo hay algo que aún no ha llegado a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
-        help: No pierdes nada por esperar. Vuelve a intentarlo cuando haya llegado.
+    without to_computer: En este equipo hay algo pendiente de enviar a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    here, for attic: En este equipo hay algo pendiente de enviar a attic. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    here, for one without a name: En este equipo hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    here, for nobody it names: En este equipo hay algo pendiente de enviar a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on studio, for a part: En studio hay algo pendiente de enviar a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on studio, for attic: En studio hay algo pendiente de enviar a attic. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on studio, for one without a name: En studio hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on studio, for nobody it names: En studio hay algo pendiente de enviar a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on one without a name, for a part: En ese equipo hay algo pendiente de enviar a «Bóveda de credenciales». Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on one without a name, for attic: En ese equipo hay algo pendiente de enviar a attic. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on one without a name, for one without a name: En ese equipo hay algo pendiente de enviar al otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
+    on one without a name, for nobody it names: En ese equipo hay algo pendiente de enviar a otra parte de CortexKit o a otro equipo. Para que no se pierda, no se ha reemplazado nada.
+        help: No se perderá nada por esperar. Vuelve a intentar la restauración cuando haya llegado a su destino.
 
 update_required
     all: La copia de seguridad viene de una versión de CortexKit más reciente que la de este equipo, así que estos datos aún no se pueden restaurar.

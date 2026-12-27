@@ -1,5 +1,5 @@
 account_deleted = Esta cuenta de CortexKit ya no existe.
-account_deletion_pending = Esta cuenta está pendiente de eliminarse.
+account_deletion_pending = La eliminación de esta cuenta está pendiente.
     .help = Revisa la solicitud de eliminación antes de continuar.
 account_key_mismatch = { $computer ->
         [here] Este equipo no reconoce la clave de firma de la cuenta.
@@ -42,7 +42,7 @@ enrollment_cancelled_wait = { $computer ->
     }
     .help = Vuelve a iniciar sesión cuando hayan pasado 24 horas desde la cancelación.
 enrollment_cooldown = Una solicitud anterior se canceló o se rechazó.
-    .help = Espera antes de volver a pedir unirte a la cuenta.
+    .help = Espera antes de volver a solicitar que el equipo se una a la cuenta.
 enrollment_missing = { $computer ->
         [here] La cuenta ya no tiene la solicitud de este equipo.
         [unnamed] La cuenta ya no tiene la solicitud de ese equipo.
@@ -78,9 +78,9 @@ missing_machine_name = { $computer ->
 nothing_to_resume = No hay ninguna solicitud guardada con la que continuar.
     .help = Inicia sesión desde el principio.
 pair_reply_unconfirmed = { $computer ->
-        [here] Es posible que la solicitud para añadir este equipo haya llegado.
-        [unnamed] Es posible que la solicitud para añadir un equipo haya llegado.
-       *[other] Es posible que la solicitud para añadir { $computer } haya llegado.
+        [here] Es posible que ya se haya tramitado la solicitud para añadir este equipo.
+        [unnamed] Es posible que ya se haya tramitado la solicitud para añadir un equipo.
+       *[other] Es posible que ya se haya tramitado la solicitud para añadir { $computer }.
     }
     .help = Continúa con la solicitud guardada para ver qué pasó.
 pair_request_held = { $computer ->
@@ -88,7 +88,7 @@ pair_request_held = { $computer ->
         [unnamed] Tu solicitud para añadir un equipo está guardada, pero aún no se puede completar.
        *[other] Tu solicitud para añadir { $computer } está guardada, pero aún no se puede completar.
     }
-    .help = Revisa la solicitud antes de continuar con ella. Es posible que haya llegado de todos modos.
+    .help = Revisa la solicitud antes de continuar con ella. Es posible que ya se haya tramitado.
 rate_limited = El servicio de cuentas está recibiendo demasiadas solicitudes.
     .help = Espera un poco antes de continuar.
 signin_context_required = Esta sesión es demasiado antigua o no sirve para añadir un equipo.

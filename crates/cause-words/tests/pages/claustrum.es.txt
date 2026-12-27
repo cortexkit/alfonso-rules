@@ -19,18 +19,18 @@ account_removal_requested
         help: Si no fuiste tú, detén la solicitud.
 
 approval_declined
-    all: Rechazaste la confirmación.
+    all: Rechazaste la solicitud de confirmación.
 
 approval_unavailable
     all: La bóveda no pudo obtener la confirmación.
-        help: Comprueba si el cambio se hizo antes de volver a intentarlo.
+        help: Antes de volver a intentar el cambio, comprueba si ya se aplicó.
 
 bus_unreachable
     all: Tus equipos no pueden compartir cambios en este momento.
         help: Es posible que los cambios tarden más en llegar a tus otros equipos.
 
 claude_ended
-    all: Una sesión de Claude ya no es válida.
+    all: Una sesión de Claude ha terminado.
         help: Vuelve a iniciar sesión para seguir usándola.
 
 claude_ending
@@ -47,17 +47,17 @@ empty_vault_key_missing
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
-    all: La Bóveda de credenciales está comprobando los permisos que se revocaron mientras estaba apagada.
+    all: «Bóveda de credenciales» está comprobando los permisos que se revocaron mientras estaba apagada.
         help: Algunos permisos ya concedidos tienen que esperar. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 key_file_missing
-    all: El archivo de clave de la bóveda falta o no abre esta bóveda.
-        help: Vuelve a poner el archivo de clave original en su sitio.
+    all: Falta el archivo con la clave de la bóveda o el archivo que hay no la abre.
+        help: Vuelve a poner el archivo original con la clave en su sitio.
 
 key_file_recoverable
-    all: El archivo de clave de la bóveda falta o no abre esta bóveda.
-        help: Vuelve a poner el archivo de clave original en su sitio o usa tu clave de recuperación.
+    all: Falta el archivo con la clave de la bóveda o el archivo que hay no la abre.
+        help: Vuelve a poner el archivo original con la clave en su sitio o usa tu clave de recuperación.
 
 key_missing_recoverable
     all: Este equipo no encuentra ninguna clave que abra la bóveda.
@@ -79,8 +79,8 @@ key_missing_without_recovery
         help: Sin la clave original, no se puede abrir lo que hay guardado en ella.
 
 key_source_unreadable
-    all: La bóveda no puede leer dónde se guarda su clave.
-        help: Envía un informe de diagnóstico para que se pueda reparar.
+    all: La bóveda no puede leer el registro que indica dónde se guarda su clave.
+        help: Envía un informe de diagnóstico para que se pueda reparar ese registro.
 
 key_store_unavailable
     all: El almacén de contraseñas de este equipo está bloqueado o no responde.
@@ -141,47 +141,47 @@ recovery_key_wrong
 
 recovery_write_failed
     all: La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
-        help: Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la Bóveda de credenciales.
+        help: Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia «Bóveda de credenciales».
 
 renewal_delayed
     all: La renovación de una sesión está tardando demasiado.
-        help: Reinicia la Bóveda de credenciales para ver si tienes que volver a iniciar sesión.
+        help: Reinicia «Bóveda de credenciales» para ver si tienes que volver a iniciar sesión.
 
 renewal_failing
     all: La bóveda lleva más de un día sin poder renovar una sesión.
-        help: Si deja de funcionar, vuelve a iniciar sesión.
+        help: Si la sesión deja de funcionar, vuelve a iniciar sesión.
 
 renewal_interrupted
-    all: La Bóveda de credenciales se detuvo mientras renovaba una sesión.
+    all: «Bóveda de credenciales» se detuvo mientras renovaba una sesión.
         help: Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
 
 restore_chat_key_conflict
-    all: Es posible que algunos chats antiguos no se abran, porque 2 de sus claves no se pudieron recuperar de la copia de seguridad.
+    all: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 2 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
-    count 0: Es posible que algunos chats antiguos no se abran, porque 0 de sus claves no se pudieron recuperar de la copia de seguridad.
+    count 0: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 0 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
-    count 1: Es posible que algunos chats antiguos no se abran, porque una de sus claves no se pudo recuperar de la copia de seguridad.
+    count 1: Es posible que algunos chats antiguos no se abran, porque no se pudo incorporar una de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
-    count 5: Es posible que algunos chats antiguos no se abran, porque 5 de sus claves no se pudieron recuperar de la copia de seguridad.
+    count 5: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 5 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
-    count 1000000: Es posible que algunos chats antiguos no se abran, porque 1000000 de sus claves no se pudieron recuperar de la copia de seguridad.
+    count 1000000: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 1000000 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
 
 restore_not_accepted
     all: La bóveda no pudo recuperar 2 elementos guardados de la copia de seguridad.
-        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     count 0: La bóveda no pudo recuperar 0 elementos guardados de la copia de seguridad.
-        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     count 1: La bóveda no pudo recuperar un elemento guardado de la copia de seguridad.
-        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     count 5: La bóveda no pudo recuperar 5 elementos guardados de la copia de seguridad.
-        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
     count 1000000: La bóveda no pudo recuperar 1000000 de elementos guardados de la copia de seguridad.
-        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+        help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
 
 restore_sign_in_again
@@ -246,7 +246,7 @@ store_damaged
         help: Envía un informe de diagnóstico antes de cambiar nada. Una clave de recuperación no puede reparar datos dañados.
 
 store_newer
-    all: Estos datos se guardaron con una versión más reciente de la Bóveda de credenciales.
+    all: Estos datos se guardaron con una versión más reciente de «Bóveda de credenciales».
         help: Actualiza CortexKit para abrirlos.
 
 store_not_private
@@ -259,7 +259,7 @@ store_not_private
 
 store_unreadable
     all: La bóveda no puede leer sus datos.
-        help: Comprueba que el disco no esté lleno. Después, reinicia la Bóveda de credenciales.
+        help: Comprueba que el disco no esté lleno. Después, reinicia «Bóveda de credenciales».
 
 sync_failed
     all: Las claves de API guardadas no se sincronizan con otro equipo.
@@ -307,7 +307,7 @@ vault_folder_moved_recoverable
 
 vault_in_roaming_folder
     all: La bóveda sigue en la carpeta Roaming de Windows.
-        help: Muévela a la carpeta Local antes de iniciar la Bóveda de credenciales.
+        help: Muévela a la carpeta Local antes de iniciar «Bóveda de credenciales».
 
 vault_locked
     all: La bóveda está bloqueada.
@@ -318,10 +318,10 @@ vault_locked
         help: Mira el estado de la bóveda en ese equipo.
 
 vault_stalled
-    all: La Bóveda de credenciales ha dejado de comprobar su propio estado.
-        help: Reinicia la Bóveda de credenciales.
+    all: «Bóveda de credenciales» ha dejado de comprobar su propio estado.
+        help: Reinicia «Bóveda de credenciales».
 
 writer_changed
     all: Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.
-        help: Reinicia la Bóveda de credenciales.
+        help: Reinicia «Bóveda de credenciales».
 

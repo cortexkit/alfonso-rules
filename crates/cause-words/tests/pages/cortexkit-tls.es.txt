@@ -9,13 +9,13 @@ certificate_expired
         help: Comprueba que la fecha y la hora de este equipo sean correctas. Si lo son, quien administra el servidor tiene que renovar el certificado.
 
 certificate_not_trusted
-    all: No hay conexión con model.json, porque su certificado no es de confianza.
+    all: El equipo no confía en el certificado de model.json, así que no hay conexión.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado. Puede configurarlo quien administra tu red.
-    on studio: No hay conexión con model.json, porque su certificado no es de confianza.
+    on studio: El equipo no confía en el certificado de model.json, así que no hay conexión.
         help: Si tu red o un antivirus inspecciona las conexiones, studio también tiene que confiar en su certificado. Puede configurarlo quien administra tu red.
-    on one without a name: No hay conexión con model.json, porque su certificado no es de confianza.
+    on one without a name: El equipo no confía en el certificado de model.json, así que no hay conexión.
         help: Si tu red o un antivirus inspecciona las conexiones, ese equipo también tiene que confiar en su certificado. Puede configurarlo quien administra tu red.
-    without host: No hay conexión, porque el certificado de un servidor no es de confianza.
+    without host: El equipo no confía en el certificado de un servidor, así que no hay conexión.
         help: Si tu red o un antivirus inspecciona las conexiones, este equipo también tiene que confiar en su certificado. Puede configurarlo quien administra tu red.
 
 certificate_wrong_address
@@ -26,9 +26,9 @@ certificate_wrong_address
 
 no_secure_connection
     all: No se pudo establecer una conexión segura con model.json.
-        help: Comprueba la conexión a internet y vuelve a intentarlo.
+        help: Comprueba la conexión a internet y vuelve a intentar lo que estabas haciendo.
     without host: No se pudo establecer una conexión segura.
-        help: Comprueba la conexión a internet y vuelve a intentarlo.
+        help: Comprueba la conexión a internet y vuelve a intentar lo que estabas haciendo.
 
 proxy_needs_sign_in
     all: El proxy model.json pide iniciar sesión, así que no hay conexión.

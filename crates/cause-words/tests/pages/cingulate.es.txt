@@ -26,7 +26,7 @@ not_verified
 
 permission_too_large
     all: Este permiso no se puede confirmar. Es demasiado largo o ha reemplazado demasiados permisos anteriores.
-        help: Revócalo y vuelve a permitirlo, si puedes con menos contenido.
+        help: Revócalo y vuelve a permitirlo con un alcance más limitado, si puedes.
 
 permissions_expired
     all: 2 permisos para tus otros equipos caducaron antes de poder enviarse.
@@ -42,17 +42,17 @@ permissions_expired
 
 removals_waiting
     all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
-        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
-        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     count 1: Hace más de seis días que revocaste un permiso, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando ese permiso.
-        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
-        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
-        help: Inicia «Bóveda de credenciales» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «Bóveda de credenciales» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
     module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
-        help: Inicia «newer-than-this» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+        help: Inicia «newer-than-this» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
 
 settings_unreadable
     all: «Aprobaciones» no puede leer sus ajustes. Mientras siga así, también tendrás que verificar que eres tú en las aprobaciones cotidianas.
@@ -68,37 +68,37 @@ action (label)
     all: Acción
 
 allow_changes_covered_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a»
+    all: Permitir modificar todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
 
 allow_changes_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar model.json
+    all: Permitir modificar model.json hasta que este agente auxiliar termine su tarea
 
 allow_changes_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en model.json
+    all: Permitir hacer cambios en model.json hasta que este agente auxiliar termine su tarea
 
 allow_commands_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos en model.json
+    all: Permitir ejecutar comandos en model.json hasta que este agente auxiliar termine su tarea
 
 allow_commands_like_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar comandos como model.json
+    all: Permitir ejecutar comandos como model.json hasta que este agente auxiliar termine su tarea
 
 allow_every_command_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando
+    all: Permitir ejecutar cualquier comando hasta que este agente auxiliar termine su tarea
 
 allow_once (button)
     all: Permitir una vez
 
 allow_reading_covered_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a»
+    all: Permitir leer todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
 
 allow_reading_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer model.json
+    all: Permitir leer model.json hasta que este agente auxiliar termine su tarea
 
 allow_reading_in_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
+    all: Permitir la lectura dentro de model.json hasta que este agente auxiliar termine su tarea
 
 allow_this_command_for_worker (button)
-    all: Hasta que termine este agente auxiliar, permitir ejecutar este comando
+    all: Permitir ejecutar este comando hasta que este agente auxiliar termine su tarea
 
 always_allow_changes (button)
     all: Permitir siempre modificar model.json
@@ -107,7 +107,7 @@ always_allow_changes_covered (button)
     all: Permitir siempre modificar todo lo que figura en «Se aplica a»
 
 always_allow_changes_in (button)
-    all: Permitir siempre modificar todo lo que hay en model.json
+    all: Permitir siempre hacer cambios en model.json
 
 always_allow_commands_in (button)
     all: Permitir siempre ejecutar comandos en model.json
@@ -128,7 +128,7 @@ always_allow_reading_covered (button)
     all: Permitir siempre leer todo lo que figura en «Se aplica a»
 
 always_allow_reading_in (button)
-    all: Permitir siempre leer todo lo que hay en model.json
+    all: Permitir siempre la lectura dentro de model.json
 
 always_allow_this_command (button)
     all: Permitir siempre ejecutar este comando
@@ -206,7 +206,7 @@ wants_to_change_in (sentence)
     all: model.json quiere modificar 2 archivos o carpetas en model.json
     without asker: Un Fonso quiere modificar 2 archivos o carpetas en model.json
     count 0: model.json quiere modificar 0 archivos o carpetas en model.json
-    count 1: model.json quiere modificar 1 archivos o carpetas en model.json
+    count 1: model.json quiere modificar 1 archivo o carpeta en model.json
     count 5: model.json quiere modificar 5 archivos o carpetas en model.json
     count 1000000: model.json quiere modificar 1000000 de archivos o carpetas en model.json
 
@@ -214,7 +214,7 @@ wants_to_change_these (sentence)
     all: model.json quiere modificar 2 archivos o carpetas: a.txt, b.txt y c.txt
     without asker: Un Fonso quiere modificar 2 archivos o carpetas: a.txt, b.txt y c.txt
     count 0: model.json quiere modificar 0 archivos o carpetas: a.txt, b.txt y c.txt
-    count 1: model.json quiere modificar 1 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1: model.json quiere modificar 1 archivo o carpeta: a.txt, b.txt y c.txt
     count 5: model.json quiere modificar 5 archivos o carpetas: a.txt, b.txt y c.txt
     count 1000000: model.json quiere modificar 1000000 de archivos o carpetas: a.txt, b.txt y c.txt
     paths 1 of 1: model.json quiere modificar 2 archivos o carpetas: a.txt
@@ -235,7 +235,7 @@ wants_to_read_in (sentence)
     all: model.json quiere leer 2 archivos o carpetas en model.json
     without asker: Un Fonso quiere leer 2 archivos o carpetas en model.json
     count 0: model.json quiere leer 0 archivos o carpetas en model.json
-    count 1: model.json quiere leer 1 archivos o carpetas en model.json
+    count 1: model.json quiere leer 1 archivo o carpeta en model.json
     count 5: model.json quiere leer 5 archivos o carpetas en model.json
     count 1000000: model.json quiere leer 1000000 de archivos o carpetas en model.json
 
@@ -243,7 +243,7 @@ wants_to_read_these (sentence)
     all: model.json quiere leer 2 archivos o carpetas: a.txt, b.txt y c.txt
     without asker: Un Fonso quiere leer 2 archivos o carpetas: a.txt, b.txt y c.txt
     count 0: model.json quiere leer 0 archivos o carpetas: a.txt, b.txt y c.txt
-    count 1: model.json quiere leer 1 archivos o carpetas: a.txt, b.txt y c.txt
+    count 1: model.json quiere leer 1 archivo o carpeta: a.txt, b.txt y c.txt
     count 5: model.json quiere leer 5 archivos o carpetas: a.txt, b.txt y c.txt
     count 1000000: model.json quiere leer 1000000 de archivos o carpetas: a.txt, b.txt y c.txt
     paths 1 of 1: model.json quiere leer 2 archivos o carpetas: a.txt

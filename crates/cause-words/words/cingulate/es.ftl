@@ -16,7 +16,7 @@ never_started = «{ -approvals }» aún no se ha iniciado nunca, así que no hay
 not_verified = No se ha cambiado nada, porque no se terminó de verificar que eres tú.
     .help = Vuelve a intentarlo.
 permission_too_large = Este permiso no se puede confirmar. Es demasiado largo o ha reemplazado demasiados permisos anteriores.
-    .help = Revócalo y vuelve a permitirlo, si puedes con menos contenido.
+    .help = Revócalo y vuelve a permitirlo con un alcance más limitado, si puedes.
 permissions_expired = { $count ->
         [one] Un permiso para tus otros equipos caducó antes de poder enviarse.
         [many] { $count } de permisos para tus otros equipos caducaron antes de poder enviarse.
@@ -28,34 +28,34 @@ removals_waiting = { $count ->
         [many] Hace más de seis días que revocaste { $count } de permisos, pero «{ $module }» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
        *[other] Hace más de seis días que revocaste { $count } permisos, pero «{ $module }» aún no lo ha confirmado. Hasta entonces, es posible que siga usando esos permisos.
     }
-    .help = Inicia «{ $module }» o, si ya está en marcha, reinícialo. Si lo desinstalaste, no tienes que hacer nada.
+    .help = Inicia «{ $module }» o, si esa parte ya está en marcha, reiníciala. Si la desinstalaste, no tienes que hacer nada.
 settings_unreadable = «{ -approvals }» no puede leer sus ajustes. Mientras siga así, también tendrás que verificar que eres tú en las aprobaciones cotidianas.
     .help = Revisa los ajustes de «{ -approvals }».
 too_many_permissions = Son demasiados permisos para confirmarlos a la vez.
     .help = Elige menos.
 
 action = Acción
-allow_changes_covered_for_worker = Hasta que termine este agente auxiliar, permitir modificar todo lo que figura en «Se aplica a»
-allow_changes_for_worker = Hasta que termine este agente auxiliar, permitir modificar { $file }
-allow_changes_in_for_worker = Hasta que termine este agente auxiliar, permitir modificar todo lo que hay en { $folder }
-allow_commands_in_for_worker = Hasta que termine este agente auxiliar, permitir ejecutar comandos en { $folder }
-allow_commands_like_for_worker = Hasta que termine este agente auxiliar, permitir ejecutar comandos como { $pattern }
-allow_every_command_for_worker = Hasta que termine este agente auxiliar, permitir ejecutar cualquier comando
+allow_changes_covered_for_worker = Permitir modificar todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
+allow_changes_for_worker = Permitir modificar { $file } hasta que este agente auxiliar termine su tarea
+allow_changes_in_for_worker = Permitir hacer cambios en { $folder } hasta que este agente auxiliar termine su tarea
+allow_commands_in_for_worker = Permitir ejecutar comandos en { $folder } hasta que este agente auxiliar termine su tarea
+allow_commands_like_for_worker = Permitir ejecutar comandos como { $pattern } hasta que este agente auxiliar termine su tarea
+allow_every_command_for_worker = Permitir ejecutar cualquier comando hasta que este agente auxiliar termine su tarea
 allow_once = Permitir una vez
-allow_reading_covered_for_worker = Hasta que termine este agente auxiliar, permitir leer todo lo que figura en «Se aplica a»
-allow_reading_for_worker = Hasta que termine este agente auxiliar, permitir leer { $file }
-allow_reading_in_for_worker = Hasta que termine este agente auxiliar, permitir leer todo lo que hay en { $folder }
-allow_this_command_for_worker = Hasta que termine este agente auxiliar, permitir ejecutar este comando
+allow_reading_covered_for_worker = Permitir leer todo lo que figura en «Se aplica a» hasta que este agente auxiliar termine su tarea
+allow_reading_for_worker = Permitir leer { $file } hasta que este agente auxiliar termine su tarea
+allow_reading_in_for_worker = Permitir la lectura dentro de { $folder } hasta que este agente auxiliar termine su tarea
+allow_this_command_for_worker = Permitir ejecutar este comando hasta que este agente auxiliar termine su tarea
 always_allow_changes = Permitir siempre modificar { $file }
 always_allow_changes_covered = Permitir siempre modificar todo lo que figura en «Se aplica a»
-always_allow_changes_in = Permitir siempre modificar todo lo que hay en { $folder }
+always_allow_changes_in = Permitir siempre hacer cambios en { $folder }
 always_allow_commands_in = Permitir siempre ejecutar comandos en { $folder }
 always_allow_commands_like = Permitir siempre ejecutar comandos como { $pattern }
 always_allow_every_command = Permitir siempre ejecutar cualquier comando
 always_allow_programs = Permitir siempre estos programas para este proyecto
 always_allow_reading = Permitir siempre leer { $file }
 always_allow_reading_covered = Permitir siempre leer todo lo que figura en «Se aplica a»
-always_allow_reading_in = Permitir siempre leer todo lo que hay en { $folder }
+always_allow_reading_in = Permitir siempre la lectura dentro de { $folder }
 always_allow_this_command = Permitir siempre ejecutar este comando
 changes_files = Modificar archivos
 command = Comando
@@ -93,19 +93,23 @@ wants_to_change = { $who ->
 wants_to_change_in = { $who ->
         [named] { $asker ->
             [missing] Un Fonso quiere modificar { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
            *[other] { $asker } quiere modificar { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
         }
         [session] Un chat rápido quiere modificar { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
        *[unnamed] Un Fonso quiere modificar { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
@@ -113,19 +117,23 @@ wants_to_change_in = { $who ->
 wants_to_change_these = { $who ->
         [named] { $asker ->
             [missing] Un Fonso quiere modificar { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
            *[other] { $asker } quiere modificar { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
         }
         [session] Un chat rápido quiere modificar { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
        *[unnamed] Un Fonso quiere modificar { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
@@ -149,19 +157,23 @@ wants_to_read = { $who ->
 wants_to_read_in = { $who ->
         [named] { $asker ->
             [missing] Un Fonso quiere leer { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
            *[other] { $asker } quiere leer { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
         }
         [session] Un chat rápido quiere leer { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
        *[unnamed] Un Fonso quiere leer { $count ->
+                [one] { $count } archivo o carpeta en { $folder }
                 [many] { $count } de archivos o carpetas en { $folder }
                *[other] { $count } archivos o carpetas en { $folder }
             }
@@ -169,19 +181,23 @@ wants_to_read_in = { $who ->
 wants_to_read_these = { $who ->
         [named] { $asker ->
             [missing] Un Fonso quiere leer { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
            *[other] { $asker } quiere leer { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
         }
         [session] Un chat rápido quiere leer { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }
        *[unnamed] Un Fonso quiere leer { $count ->
+                [one] { $count } archivo o carpeta: { $paths }
                 [many] { $count } de archivos o carpetas: { $paths }
                *[other] { $count } archivos o carpetas: { $paths }
             }

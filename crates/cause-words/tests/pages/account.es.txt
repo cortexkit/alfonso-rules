@@ -2,7 +2,7 @@ account_deleted
     all: Esta cuenta de CortexKit ya no existe.
 
 account_deletion_pending
-    all: Esta cuenta está pendiente de eliminarse.
+    all: La eliminación de esta cuenta está pendiente.
         help: Revisa la solicitud de eliminación antes de continuar.
 
 account_key_mismatch
@@ -67,7 +67,7 @@ enrollment_cancelled_wait
 
 enrollment_cooldown
     all: Una solicitud anterior se canceló o se rechazó.
-        help: Espera antes de volver a pedir unirte a la cuenta.
+        help: Espera antes de volver a solicitar que el equipo se una a la cuenta.
 
 enrollment_missing
     all: La cuenta ya no tiene la solicitud de este equipo.
@@ -122,20 +122,20 @@ nothing_to_resume
         help: Inicia sesión desde el principio.
 
 pair_reply_unconfirmed
-    all: Es posible que la solicitud para añadir este equipo haya llegado.
+    all: Es posible que ya se haya tramitado la solicitud para añadir este equipo.
         help: Continúa con la solicitud guardada para ver qué pasó.
-    on studio: Es posible que la solicitud para añadir studio haya llegado.
+    on studio: Es posible que ya se haya tramitado la solicitud para añadir studio.
         help: Continúa con la solicitud guardada para ver qué pasó.
-    on one without a name: Es posible que la solicitud para añadir un equipo haya llegado.
+    on one without a name: Es posible que ya se haya tramitado la solicitud para añadir un equipo.
         help: Continúa con la solicitud guardada para ver qué pasó.
 
 pair_request_held
     all: Tu solicitud para añadir este equipo está guardada, pero aún no se puede completar.
-        help: Revisa la solicitud antes de continuar con ella. Es posible que haya llegado de todos modos.
+        help: Revisa la solicitud antes de continuar con ella. Es posible que ya se haya tramitado.
     on studio: Tu solicitud para añadir studio está guardada, pero aún no se puede completar.
-        help: Revisa la solicitud antes de continuar con ella. Es posible que haya llegado de todos modos.
+        help: Revisa la solicitud antes de continuar con ella. Es posible que ya se haya tramitado.
     on one without a name: Tu solicitud para añadir un equipo está guardada, pero aún no se puede completar.
-        help: Revisa la solicitud antes de continuar con ella. Es posible que haya llegado de todos modos.
+        help: Revisa la solicitud antes de continuar con ella. Es posible que ya se haya tramitado.
 
 rate_limited
     all: El servicio de cuentas está recibiendo demasiadas solicitudes.

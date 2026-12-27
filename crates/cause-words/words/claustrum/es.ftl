@@ -8,12 +8,12 @@ account_link_requested = Alguien ha pedido vincular otra cuenta a la tuya.
     .help = Si no fuiste tú, detén la solicitud.
 account_removal_requested = Alguien ha pedido quitar un dispositivo de tu cuenta.
     .help = Si no fuiste tú, detén la solicitud.
-approval_declined = Rechazaste la confirmación.
+approval_declined = Rechazaste la solicitud de confirmación.
 approval_unavailable = La bóveda no pudo obtener la confirmación.
-    .help = Comprueba si el cambio se hizo antes de volver a intentarlo.
+    .help = Antes de volver a intentar el cambio, comprueba si ya se aplicó.
 bus_unreachable = Tus equipos no pueden compartir cambios en este momento.
     .help = Es posible que los cambios tarden más en llegar a tus otros equipos.
-claude_ended = Una sesión de Claude ya no es válida.
+claude_ended = Una sesión de Claude ha terminado.
     .help = Vuelve a iniciar sesión para seguir usándola.
 claude_ending = Una sesión de Claude caducará pronto.
     .help = Vuelve a iniciar sesión para seguir usándola.
@@ -21,12 +21,12 @@ earlier_recovery_key = Se está usando otra vez una clave de recuperación anter
     .help = Comprueba qué clave de recuperación abre esta bóveda. Es posible que una más reciente ya no funcione.
 empty_vault_key_missing = Falta la clave de esta bóveda.
     .help = No has guardado nada en esta bóveda. Empieza de nuevo con otra.
-grant_revocations_pending = La { -credential-vault } está comprobando los permisos que se revocaron mientras estaba apagada.
+grant_revocations_pending = «{ -credential-vault }» está comprobando los permisos que se revocaron mientras estaba apagada.
     .help = Algunos permisos ya concedidos tienen que esperar. Si sigue así, deja que CortexKit se revise a sí mismo.
-key_file_missing = El archivo de clave de la bóveda falta o no abre esta bóveda.
-    .help = Vuelve a poner el archivo de clave original en su sitio.
-key_file_recoverable = El archivo de clave de la bóveda falta o no abre esta bóveda.
-    .help = Vuelve a poner el archivo de clave original en su sitio o usa tu clave de recuperación.
+key_file_missing = Falta el archivo con la clave de la bóveda o el archivo que hay no la abre.
+    .help = Vuelve a poner el archivo original con la clave en su sitio.
+key_file_recoverable = Falta el archivo con la clave de la bóveda o el archivo que hay no la abre.
+    .help = Vuelve a poner el archivo original con la clave en su sitio o usa tu clave de recuperación.
 key_missing_recoverable = { $computer ->
         [here] Este equipo no encuentra ninguna clave que abra la bóveda.
         [unnamed] Un equipo no encuentra ninguna clave que abra la bóveda.
@@ -39,8 +39,8 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } no puede abrir la bóveda y no hay clave de recuperación.
     }
     .help = Sin la clave original, no se puede abrir lo que hay guardado en ella.
-key_source_unreadable = La bóveda no puede leer dónde se guarda su clave.
-    .help = Envía un informe de diagnóstico para que se pueda reparar.
+key_source_unreadable = La bóveda no puede leer el registro que indica dónde se guarda su clave.
+    .help = Envía un informe de diagnóstico para que se pueda reparar ese registro.
 key_store_unavailable = { $computer ->
         [here] El almacén de contraseñas de este equipo está bloqueado o no responde.
         [unnamed] El almacén de contraseñas de un equipo está bloqueado o no responde.
@@ -74,16 +74,16 @@ recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que
 recovery_key_wrong = Esta clave de recuperación no abre la copia de seguridad.
     .help = Introduce la que tenías cuando se hizo esta copia de seguridad. Es posible que sea más antigua que la que usas ahora.
 recovery_write_failed = La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
-    .help = Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la { -credential-vault }.
+    .help = Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia «{ -credential-vault }».
 renewal_delayed = La renovación de una sesión está tardando demasiado.
-    .help = Reinicia la { -credential-vault } para ver si tienes que volver a iniciar sesión.
+    .help = Reinicia «{ -credential-vault }» para ver si tienes que volver a iniciar sesión.
 renewal_failing = La bóveda lleva más de un día sin poder renovar una sesión.
-    .help = Si deja de funcionar, vuelve a iniciar sesión.
-renewal_interrupted = La { -credential-vault } se detuvo mientras renovaba una sesión.
+    .help = Si la sesión deja de funcionar, vuelve a iniciar sesión.
+renewal_interrupted = «{ -credential-vault }» se detuvo mientras renovaba una sesión.
     .help = Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
 restore_chat_key_conflict = { $count ->
-        [one] Es posible que algunos chats antiguos no se abran, porque una de sus claves no se pudo recuperar de la copia de seguridad.
-       *[other] Es posible que algunos chats antiguos no se abran, porque { $count } de sus claves no se pudieron recuperar de la copia de seguridad.
+        [one] Es posible que algunos chats antiguos no se abran, porque no se pudo incorporar una de sus claves desde la copia de seguridad.
+       *[other] Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar { $count } de sus claves desde la copia de seguridad.
     }
     .help = Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
 restore_not_accepted = { $count ->
@@ -91,7 +91,7 @@ restore_not_accepted = { $count ->
         [many] La bóveda no pudo recuperar { $count } de elementos guardados de la copia de seguridad.
        *[other] La bóveda no pudo recuperar { $count } elementos guardados de la copia de seguridad.
     }
-    .help = Conserva la copia de seguridad. Si un servicio ya no funciona, revisa su configuración o pide ayuda en cortexkit.io/support.
+    .help = Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.
 restore_sign_in_again = { $count ->
         [one] Una sesión de la copia de seguridad no se pudo recuperar de forma segura, porque es posible que haya terminado o cambiado desde entonces.
         [many] { $count } de sesiones de la copia de seguridad no se pudieron recuperar de forma segura, porque es posible que hayan terminado o cambiado desde entonces.
@@ -126,7 +126,7 @@ shared_login_update_needed = { $computer ->
     }
 store_damaged = Los datos de la bóveda están dañados.
     .help = Envía un informe de diagnóstico antes de cambiar nada. Una clave de recuperación no puede reparar datos dañados.
-store_newer = Estos datos se guardaron con una versión más reciente de la { -credential-vault }.
+store_newer = Estos datos se guardaron con una versión más reciente de «{ -credential-vault }».
     .help = Actualiza CortexKit para abrirlos.
 store_not_private = { $computer ->
         [here] Otras cuentas de este equipo pueden acceder a algunos archivos de la bóveda.
@@ -135,7 +135,7 @@ store_not_private = { $computer ->
     }
     .help = Limita el acceso a tu cuenta.
 store_unreadable = La bóveda no puede leer sus datos.
-    .help = Comprueba que el disco no esté lleno. Después, reinicia la { -credential-vault }.
+    .help = Comprueba que el disco no esté lleno. Después, reinicia «{ -credential-vault }».
 sync_failed = Las claves de API guardadas no se sincronizan con otro equipo.
     .help = Mira el estado de la sincronización para saber por qué.
 sync_item_unreadable = { $computer ->
@@ -163,14 +163,14 @@ vault_folder_moved = La clave de la bóveda solo funciona si la carpeta está en
 vault_folder_moved_recoverable = La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
     .help = Devuelve la carpeta a su ubicación original o usa tu clave de recuperación.
 vault_in_roaming_folder = La bóveda sigue en la carpeta Roaming de Windows.
-    .help = Muévela a la carpeta Local antes de iniciar la { -credential-vault }.
+    .help = Muévela a la carpeta Local antes de iniciar «{ -credential-vault }».
 vault_locked = La bóveda está bloqueada.
     .help = { $computer ->
         [here] Mira el estado de la bóveda en este equipo.
         [unnamed] Mira el estado de la bóveda en ese equipo.
        *[other] Mira el estado de la bóveda en { $computer }.
     }
-vault_stalled = La { -credential-vault } ha dejado de comprobar su propio estado.
-    .help = Reinicia la { -credential-vault }.
+vault_stalled = «{ -credential-vault }» ha dejado de comprobar su propio estado.
+    .help = Reinicia «{ -credential-vault }».
 writer_changed = Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.
-    .help = Reinicia la { -credential-vault }.
+    .help = Reinicia «{ -credential-vault }».

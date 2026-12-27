@@ -16,7 +16,7 @@ never_started = „{ -approvals }“ ist noch nie gestartet, deshalb gibt es nic
 not_verified = Es wurde nichts geändert, weil nicht bestätigt wurde, dass du es bist.
     .help = Versuch es noch einmal.
 permission_too_large = Diese Berechtigung lässt sich nicht bestätigen. Sie ist zu lang oder hat zu viele frühere ersetzt.
-    .help = Widerrufe sie und erlaube es noch einmal, wenn möglich mit weniger darin.
+    .help = Widerrufe sie und erteile sie erneut. Beschränke dabei nach Möglichkeit, was sie erlaubt.
 permissions_expired = { $count ->
         [one] Eine Berechtigung für deine anderen Computer ist abgelaufen, bevor sie gesendet werden konnte.
        *[other] { $count } Berechtigungen für deine anderen Computer sind abgelaufen, bevor sie gesendet werden konnten.
@@ -90,19 +90,43 @@ wants_to_change = { $who ->
     }
 wants_to_change_in = { $who ->
         [named] { $asker ->
-            [missing] Ein Fonso möchte ändern: { $count } Dateien oder Ordner in { $folder }
-           *[other] { $asker } möchte ändern: { $count } Dateien oder Ordner in { $folder }
+            [missing] { $count ->
+                [one] Ein Fonso möchte { $count } Datei oder Ordner in { $folder } ändern
+               *[other] Ein Fonso möchte { $count } Dateien oder Ordner in { $folder } ändern
+            }
+           *[other] { $count ->
+                [one] { $asker } möchte { $count } Datei oder Ordner in { $folder } ändern
+               *[other] { $asker } möchte { $count } Dateien oder Ordner in { $folder } ändern
+            }
         }
-        [session] Ein Schnellchat möchte ändern: { $count } Dateien oder Ordner in { $folder }
-       *[unnamed] Ein Fonso möchte ändern: { $count } Dateien oder Ordner in { $folder }
+        [session] { $count ->
+            [one] Ein Schnellchat möchte { $count } Datei oder Ordner in { $folder } ändern
+           *[other] Ein Schnellchat möchte { $count } Dateien oder Ordner in { $folder } ändern
+        }
+       *[unnamed] { $count ->
+            [one] Ein Fonso möchte { $count } Datei oder Ordner in { $folder } ändern
+           *[other] Ein Fonso möchte { $count } Dateien oder Ordner in { $folder } ändern
+        }
     }
 wants_to_change_these = { $who ->
         [named] { $asker ->
-            [missing] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
-           *[other] { $asker } möchte { $count } Dateien oder Ordner ändern: { $paths }
+            [missing] { $count ->
+                [one] Ein Fonso möchte { $count } Datei oder Ordner ändern: { $paths }
+               *[other] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
+            }
+           *[other] { $count ->
+                [one] { $asker } möchte { $count } Datei oder Ordner ändern: { $paths }
+               *[other] { $asker } möchte { $count } Dateien oder Ordner ändern: { $paths }
+            }
         }
-        [session] Ein Schnellchat möchte { $count } Dateien oder Ordner ändern: { $paths }
-       *[unnamed] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
+        [session] { $count ->
+            [one] Ein Schnellchat möchte { $count } Datei oder Ordner ändern: { $paths }
+           *[other] Ein Schnellchat möchte { $count } Dateien oder Ordner ändern: { $paths }
+        }
+       *[unnamed] { $count ->
+            [one] Ein Fonso möchte { $count } Datei oder Ordner ändern: { $paths }
+           *[other] Ein Fonso möchte { $count } Dateien oder Ordner ändern: { $paths }
+        }
     }
 wants_to_change_unknown = { $who ->
         [named] { $asker ->
@@ -122,19 +146,43 @@ wants_to_read = { $who ->
     }
 wants_to_read_in = { $who ->
         [named] { $asker ->
-            [missing] Ein Fonso möchte lesen: { $count } Dateien oder Ordner in { $folder }
-           *[other] { $asker } möchte lesen: { $count } Dateien oder Ordner in { $folder }
+            [missing] { $count ->
+                [one] Ein Fonso möchte { $count } Datei oder Ordner in { $folder } lesen
+               *[other] Ein Fonso möchte { $count } Dateien oder Ordner in { $folder } lesen
+            }
+           *[other] { $count ->
+                [one] { $asker } möchte { $count } Datei oder Ordner in { $folder } lesen
+               *[other] { $asker } möchte { $count } Dateien oder Ordner in { $folder } lesen
+            }
         }
-        [session] Ein Schnellchat möchte lesen: { $count } Dateien oder Ordner in { $folder }
-       *[unnamed] Ein Fonso möchte lesen: { $count } Dateien oder Ordner in { $folder }
+        [session] { $count ->
+            [one] Ein Schnellchat möchte { $count } Datei oder Ordner in { $folder } lesen
+           *[other] Ein Schnellchat möchte { $count } Dateien oder Ordner in { $folder } lesen
+        }
+       *[unnamed] { $count ->
+            [one] Ein Fonso möchte { $count } Datei oder Ordner in { $folder } lesen
+           *[other] Ein Fonso möchte { $count } Dateien oder Ordner in { $folder } lesen
+        }
     }
 wants_to_read_these = { $who ->
         [named] { $asker ->
-            [missing] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
-           *[other] { $asker } möchte { $count } Dateien oder Ordner lesen: { $paths }
+            [missing] { $count ->
+                [one] Ein Fonso möchte { $count } Datei oder Ordner lesen: { $paths }
+               *[other] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
+            }
+           *[other] { $count ->
+                [one] { $asker } möchte { $count } Datei oder Ordner lesen: { $paths }
+               *[other] { $asker } möchte { $count } Dateien oder Ordner lesen: { $paths }
+            }
         }
-        [session] Ein Schnellchat möchte { $count } Dateien oder Ordner lesen: { $paths }
-       *[unnamed] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
+        [session] { $count ->
+            [one] Ein Schnellchat möchte { $count } Datei oder Ordner lesen: { $paths }
+           *[other] Ein Schnellchat möchte { $count } Dateien oder Ordner lesen: { $paths }
+        }
+       *[unnamed] { $count ->
+            [one] Ein Fonso möchte { $count } Datei oder Ordner lesen: { $paths }
+           *[other] Ein Fonso möchte { $count } Dateien oder Ordner lesen: { $paths }
+        }
     }
 wants_to_read_unknown = { $who ->
         [named] { $asker ->

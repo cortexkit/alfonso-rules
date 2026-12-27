@@ -76,15 +76,15 @@ records_late
     without program: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von „Zugangsdaten-Tresor“ bekommen. Es wird weiter versucht.
 
 records_skipped
-    all: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code in „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben.
+    all: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code in „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         help: Sieh nach, ob es ein Update für CortexKit gibt.
-    module without a name: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code in „newer-than-this“ nicht lesen. Vielleicht fehlen Ausgaben.
+    module without a name: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code in „newer-than-this“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         help: Sieh nach, ob es ein Update für CortexKit gibt.
-    without module: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code nicht lesen. Vielleicht fehlen Ausgaben.
+    without module: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         help: Sieh nach, ob es ein Update für CortexKit gibt.
-    program without a name: „Ausgabenübersicht“ konnte einige neue Einträge von newer-than-this in „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben.
+    program without a name: „Ausgabenübersicht“ konnte einige neue Einträge von newer-than-this in „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         help: Sieh nach, ob es ein Update für CortexKit gibt.
-    without program: „Ausgabenübersicht“ konnte einige neue Einträge von „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben.
+    without program: „Ausgabenübersicht“ konnte einige neue Einträge von „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         help: Sieh nach, ob es ein Update für CortexKit gibt.
 
 reply_too_large
@@ -231,7 +231,7 @@ media_balance (value)
     all: Limit 20 USD; übrig 20 USD
 
 media_cost (value)
-    all: Geschätzt 20 USD; dafür werden 20 USD reserviert
+    all: Geschätzt 20 USD; vorgesehene Reservierung: 20 USD
 
 media_limit (label)
     all: Tageslimit insgesamt
@@ -241,7 +241,7 @@ media_limit (label)
     scope alfonso: Tageslimit des Fonso
 
 media_reservation (sentence)
-    all: Geschätzte Kosten: 20 USD. Dafür werden 20 USD reserviert.
+    all: Geschätzte Kosten: 20 USD. Dafür sollen 20 USD reserviert werden.
 
 media_title (title)
     all: Ausgaben für Medien genehmigen
@@ -306,8 +306,8 @@ run_above_limit (sentence)
     period month: Darf dieser Durchlauf das Limit diesen Monat um bis zu 20 USD überschreiten?
 
 run_above_total (sentence)
-    all: Darf dieser Durchlauf heute bis zu 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgehen?
-    period month: Darf dieser Durchlauf diesen Monat bis zu 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgehen?
+    all: Darf dieser Durchlauf die aktuelle Gesamtsumme von 20 USD heute um bis zu 20 USD erhöhen?
+    period month: Darf dieser Durchlauf die aktuelle Gesamtsumme von 20 USD diesen Monat um bis zu 20 USD erhöhen?
 
 run_title (title)
     all: Bis zu 20 USD extra für diesen Durchlauf erlauben?
@@ -320,8 +320,8 @@ step_above_limit (sentence)
     period month: Nur diesen Schritt erlauben, auch wenn er das Limit diesen Monat um 20 USD überschreitet?
 
 step_above_total (sentence)
-    all: Nur diesen Schritt erlauben, auch wenn er heute 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgeht?
-    period month: Nur diesen Schritt erlauben, auch wenn er diesen Monat 20 USD über die aktuelle Gesamtsumme von 20 USD hinausgeht?
+    all: Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von 20 USD heute um 20 USD erhöht?
+    period month: Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von 20 USD diesen Monat um 20 USD erhöht?
 
 step_cost (sentence)
     all: Der nächste Schritt könnte 20 USD kosten.

@@ -29,9 +29,9 @@ database_internal
         command: ck doctor --issue
 
 database_newer
-    all: Eine neuere Version von „Zugangsdaten-Tresor“ hat die Daten schon verändert, deshalb kann diese sie nicht lesen.
+    all: Eine neuere Version von „Zugangsdaten-Tresor“ hat die Daten verändert. Die Version, die hier läuft, kann sie nicht lesen.
         help: Sieh nach, ob es Updates gibt.
-    module without a name: Eine neuere Version von „newer-than-this“ hat die Daten schon verändert, deshalb kann diese sie nicht lesen.
+    module without a name: Eine neuere Version von „newer-than-this“ hat die Daten verändert. Die Version, die hier läuft, kann sie nicht lesen.
         help: Sieh nach, ob es Updates gibt.
 
 database_unavailable

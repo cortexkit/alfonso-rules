@@ -13,7 +13,7 @@ account_key_mismatch = { $computer ->
     }
 account_mismatch = Die Anmeldung passt nicht zum erwarteten Konto.
     .help = Prüfe das Konto und melde dich neu an.
-address_has_account = Zu dieser Adresse gibt es schon ein CortexKit-Konto.
+address_has_account = Zu dieser E-Mail-Adresse gibt es schon ein CortexKit-Konto.
     .help = Melde dich so an, wie du es bisher getan hast.
 already_waiting = { $computer ->
         [here] Eine andere Anfrage von diesem Computer ist noch offen.
@@ -28,7 +28,7 @@ connected_devices_unavailable = „{ -connected-devices }“ ist nicht bereit od
 credential_limit = Dieses Konto hat das Limit für GitHub-Verbindungen erreicht.
     .help = Sieh nach, welche Verbindungen du noch verwendest.
 enroll_limit = Für einen weiteren verbundenen Computer oder ein weiteres Telefon ist kein Platz mehr.
-    .help = Entferne einen Computer oder ein Telefon, das du nicht mehr verwendest, und melde dich dann neu an.
+    .help = Entferne ein Gerät, das du nicht mehr verwendest: einen Computer oder ein Telefon. Melde dich dann neu an.
 enrollment_cancelled = { $computer ->
         [here] Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
         [unnamed] Die Anfrage, einen Computer hinzuzufügen, wurde abgebrochen.
@@ -78,9 +78,9 @@ missing_machine_name = { $computer ->
 nothing_to_resume = Es gibt keine gespeicherte Anfrage, mit der du weitermachen kannst.
     .help = Fang mit dem Anmelden neu an.
 pair_reply_unconfirmed = { $computer ->
-        [here] Die Anfrage, diesen Computer hinzuzufügen, ist vielleicht angekommen.
-        [unnamed] Die Anfrage, einen Computer hinzuzufügen, ist vielleicht angekommen.
-       *[other] Die Anfrage, { $computer } hinzuzufügen, ist vielleicht angekommen.
+        [here] Die Anfrage, diesen Computer hinzuzufügen, wurde vielleicht schon bearbeitet.
+        [unnamed] Die Anfrage, einen Computer hinzuzufügen, wurde vielleicht schon bearbeitet.
+       *[other] Die Anfrage, { $computer } hinzuzufügen, wurde vielleicht schon bearbeitet.
     }
     .help = Mach mit der gespeicherten Anfrage weiter, um zu sehen, was passiert ist.
 pair_request_held = { $computer ->
@@ -88,7 +88,7 @@ pair_request_held = { $computer ->
         [unnamed] Deine Anfrage, einen Computer hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
        *[other] Deine Anfrage, { $computer } hinzuzufügen, ist gespeichert, kann aber noch nicht abgeschlossen werden.
     }
-    .help = Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht ist sie trotzdem angekommen.
+    .help = Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht wurde sie trotzdem schon bearbeitet.
 rate_limited = Der Kontodienst bekommt gerade zu viele Anfragen.
     .help = Warte etwas, bevor du weitermachst.
 signin_context_required = Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.

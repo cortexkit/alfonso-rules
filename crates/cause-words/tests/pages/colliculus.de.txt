@@ -7,7 +7,7 @@ app_request_unusable
         help: Aktualisiere CortexKit und die App.
 
 bus_unreachable
-    all: „Sprache und Medien“ kann den Nachrichtenbus nicht erreichen.
+    all: „Sprache und Medien“ kann den „Nachrichtenbus“ nicht erreichen.
         help: Alles funktioniert weiter, nur Ausgaben erscheinen vielleicht später.
 
 call_dropped
@@ -38,12 +38,12 @@ calls_full
         help: Beende eines davon und versuch es noch einmal.
 
 certificate_untrusted
-    all: Zu Z.AI gibt es keine sichere Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
-        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
-    provider without a name: Zu Newer Than This gibt es keine sichere Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
-        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
-    without provider: Zu diesem Anbieter gibt es keine sichere Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
-        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+    all: Zu Z.AI gibt es keine sichere Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dessen Zertifikat auf dem Computer als vertrauenswürdig hinterlegt sein.
+    provider without a name: Zu Newer Than This gibt es keine sichere Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dessen Zertifikat auf dem Computer als vertrauenswürdig hinterlegt sein.
+    without provider: Zu diesem Anbieter gibt es keine sichere Verbindung, weil sein Zertifikat nicht als vertrauenswürdig erkannt wird.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dessen Zertifikat auf dem Computer als vertrauenswürdig hinterlegt sein.
 
 engine_switched_off
     all: Claude Opus 5 ist für höchstens einen Tag ausgeschaltet, weil die Antworten nicht gelesen werden konnten.
@@ -98,7 +98,7 @@ key_refused
 
 key_spending_limit_reached
     all: Das Ausgabenlimit für diesen Schlüssel ist erreicht.
-        help: Erhöhe das Limit, wähle ein Modell eines anderen Anbieters oder warte bis 09:00, dann beginnt das Limit neu.
+        help: Erhöhe das Limit, wähle ein Modell eines anderen Anbieters oder warte bis 09:00. Dann beginnt der nächste Zeitraum.
     without resets_at: Das Ausgabenlimit für diesen Schlüssel ist erreicht.
         help: Erhöhe das Limit, warte auf den nächsten Zeitraum oder wähle ein Modell eines anderen Anbieters.
 
@@ -235,11 +235,11 @@ speech_model_missing
 
 spending_approval_open
     all: Das geht über eines deiner Ausgabenlimits hinaus und wartet auf deine Genehmigung.
-        help: Beantworte zuerst die Frage und versuch es dann noch einmal.
+        help: Beantworte zuerst die Frage und stell die ursprüngliche Anfrage dann noch einmal.
 
 spending_limit_reached
     all: Eines deiner Ausgabenlimits ist erreicht.
-        help: Erhöhe das Limit oder warte bis 09:00, dann beginnt es neu.
+        help: Erhöhe das Limit oder warte bis 09:00. Dann beginnt der nächste Zeitraum.
     without resets_at: Eines deiner Ausgabenlimits ist erreicht.
         help: Erhöhe das Limit oder warte auf den nächsten Zeitraum.
 

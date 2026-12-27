@@ -3,7 +3,7 @@ account_changed
         help: Sieh nach, welche Anmeldung du behalten willst. Es wurde nichts ersetzt.
 
 account_deletion_requested
-    all: Jemand möchte dein Konto löschen.
+    all: Jemand hat beantragt, dein Konto zu löschen.
         help: Wenn du das nicht warst, brich die Anfrage jetzt ab.
 
 account_device_requested
@@ -11,11 +11,11 @@ account_device_requested
         help: Wenn du es nicht kennst, stopp die Anfrage.
 
 account_link_requested
-    all: Jemand möchte ein weiteres Konto mit deinem verknüpfen.
+    all: Jemand hat beantragt, ein weiteres Konto mit deinem zu verknüpfen.
         help: Wenn du das nicht warst, stopp die Anfrage.
 
 account_removal_requested
-    all: Jemand möchte ein Gerät aus deinem Konto entfernen.
+    all: Jemand hat beantragt, ein Gerät aus deinem Konto zu entfernen.
         help: Wenn du das nicht warst, stopp die Anfrage.
 
 approval_declined
@@ -23,7 +23,7 @@ approval_declined
 
 approval_unavailable
     all: Der Tresor hat keine Bestätigung bekommen.
-        help: Sieh nach, ob die Änderung angekommen ist, bevor du es noch einmal versuchst.
+        help: Sieh nach, ob die Änderung wirksam wurde, bevor du es noch einmal versuchst.
 
 bus_unreachable
     all: Deine Computer können im Moment keine Änderungen austauschen.
@@ -47,7 +47,7 @@ empty_vault_key_missing
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
-    all: Der Zugangsdaten-Tresor prüft Berechtigungen, die widerrufen wurden, während er aus war.
+    all: Der „Zugangsdaten-Tresor“ prüft Berechtigungen, die widerrufen wurden, während er aus war.
         help: Einige Berechtigungen, die schon erteilt sind, müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -141,18 +141,18 @@ recovery_key_wrong
 
 recovery_write_failed
     all: Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
-        help: Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den Zugangsdaten-Tresor neu.
+        help: Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den „Zugangsdaten-Tresor“ neu.
 
 renewal_delayed
     all: Das Erneuern einer Anmeldung dauert zu lange.
-        help: Starte den Zugangsdaten-Tresor neu. Danach siehst du, ob du dich neu anmelden musst.
+        help: Starte den „Zugangsdaten-Tresor“ neu. Danach siehst du, ob du dich neu anmelden musst.
 
 renewal_failing
     all: Der Tresor kann eine Anmeldung seit mehr als einem Tag nicht erneuern.
         help: Falls die Anmeldung nicht mehr funktioniert, melde dich neu an.
 
 renewal_interrupted
-    all: Der Zugangsdaten-Tresor wurde beendet, während er eine Anmeldung erneuerte.
+    all: Der „Zugangsdaten-Tresor“ wurde beendet, während er eine Anmeldung erneuerte.
         help: Melde dich neu an. Vielleicht hat der Dienst die alte Anmeldung schon ersetzt.
 
 restore_chat_key_conflict
@@ -185,15 +185,15 @@ restore_not_accepted
         link: https://cortexkit.io/support
 
 restore_sign_in_again
-    all: 2 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+    all: 2 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gelten oder sich seit der Sicherung geändert haben.
         help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
-    count 0: 0 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+    count 0: 0 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gelten oder sich seit der Sicherung geändert haben.
         help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
-    count 1: Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen ist oder geändert wurde.
+    count 1: Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gilt oder sich seit der Sicherung geändert hat.
         help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
-    count 5: 5 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+    count 5: 5 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gelten oder sich seit der Sicherung geändert haben.
         help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
-    count 1000000: 1000000 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+    count 1000000: 1000000 Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gelten oder sich seit der Sicherung geändert haben.
         help: Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
 
 restore_unreadable
@@ -259,7 +259,7 @@ store_not_private
 
 store_unreadable
     all: Der Tresor kann seine Daten nicht lesen.
-        help: Prüfe, ob der Speicher voll ist. Starte dann den Zugangsdaten-Tresor neu.
+        help: Prüfe, ob noch Speicherplatz frei ist. Starte dann den „Zugangsdaten-Tresor“ neu.
 
 sync_failed
     all: Gespeicherte Schlüssel werden nicht mit einem anderen Computer synchronisiert.
@@ -307,7 +307,7 @@ vault_folder_moved_recoverable
 
 vault_in_roaming_folder
     all: Der Tresor liegt noch im Windows-Ordner „Roaming“.
-        help: Verschieb ihn in den Ordner „Local“, bevor du den Zugangsdaten-Tresor startest.
+        help: Verschieb ihn in den Ordner „Local“, bevor du den „Zugangsdaten-Tresor“ startest.
 
 vault_locked
     all: Der Tresor ist gesperrt.
@@ -318,10 +318,10 @@ vault_locked
         help: Sieh dir auf dem Computer den Zustand des Tresors an.
 
 vault_stalled
-    all: Der Zugangsdaten-Tresor prüft seinen eigenen Zustand nicht mehr.
-        help: Starte den Zugangsdaten-Tresor neu.
+    all: Der „Zugangsdaten-Tresor“ prüft seinen eigenen Zustand nicht mehr.
+        help: Starte den „Zugangsdaten-Tresor“ neu.
 
 writer_changed
     all: Ein anderes Programm hat die Daten des Tresors übernommen. Dieser Tresor speichert keine Änderungen mehr.
-        help: Starte den Zugangsdaten-Tresor neu.
+        help: Starte den „Zugangsdaten-Tresor“ neu.
 

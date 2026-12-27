@@ -26,7 +26,7 @@ not_verified
 
 permission_too_large
     all: Diese Berechtigung lässt sich nicht bestätigen. Sie ist zu lang oder hat zu viele frühere ersetzt.
-        help: Widerrufe sie und erlaube es noch einmal, wenn möglich mit weniger darin.
+        help: Widerrufe sie und erteile sie erneut. Beschränke dabei nach Möglichkeit, was sie erlaubt.
 
 permissions_expired
     all: 2 Berechtigungen für deine anderen Computer sind abgelaufen, bevor sie gesendet werden konnten.
@@ -203,18 +203,18 @@ wants_to_change (sentence)
     without asker: Ein Fonso möchte ändern: model.json
 
 wants_to_change_in (sentence)
-    all: model.json möchte ändern: 2 Dateien oder Ordner in model.json
-    without asker: Ein Fonso möchte ändern: 2 Dateien oder Ordner in model.json
-    count 0: model.json möchte ändern: 0 Dateien oder Ordner in model.json
-    count 1: model.json möchte ändern: 1 Dateien oder Ordner in model.json
-    count 5: model.json möchte ändern: 5 Dateien oder Ordner in model.json
-    count 1000000: model.json möchte ändern: 1000000 Dateien oder Ordner in model.json
+    all: model.json möchte 2 Dateien oder Ordner in model.json ändern
+    without asker: Ein Fonso möchte 2 Dateien oder Ordner in model.json ändern
+    count 0: model.json möchte 0 Dateien oder Ordner in model.json ändern
+    count 1: model.json möchte 1 Datei oder Ordner in model.json ändern
+    count 5: model.json möchte 5 Dateien oder Ordner in model.json ändern
+    count 1000000: model.json möchte 1000000 Dateien oder Ordner in model.json ändern
 
 wants_to_change_these (sentence)
     all: model.json möchte 2 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
     without asker: Ein Fonso möchte 2 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
     count 0: model.json möchte 0 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
-    count 1: model.json möchte 1 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
+    count 1: model.json möchte 1 Datei oder Ordner ändern: a.txt, b.txt und c.txt
     count 5: model.json möchte 5 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
     count 1000000: model.json möchte 1000000 Dateien oder Ordner ändern: a.txt, b.txt und c.txt
     paths 1 of 1: model.json möchte 2 Dateien oder Ordner ändern: a.txt
@@ -232,18 +232,18 @@ wants_to_read (sentence)
     without asker: Ein Fonso möchte lesen: model.json
 
 wants_to_read_in (sentence)
-    all: model.json möchte lesen: 2 Dateien oder Ordner in model.json
-    without asker: Ein Fonso möchte lesen: 2 Dateien oder Ordner in model.json
-    count 0: model.json möchte lesen: 0 Dateien oder Ordner in model.json
-    count 1: model.json möchte lesen: 1 Dateien oder Ordner in model.json
-    count 5: model.json möchte lesen: 5 Dateien oder Ordner in model.json
-    count 1000000: model.json möchte lesen: 1000000 Dateien oder Ordner in model.json
+    all: model.json möchte 2 Dateien oder Ordner in model.json lesen
+    without asker: Ein Fonso möchte 2 Dateien oder Ordner in model.json lesen
+    count 0: model.json möchte 0 Dateien oder Ordner in model.json lesen
+    count 1: model.json möchte 1 Datei oder Ordner in model.json lesen
+    count 5: model.json möchte 5 Dateien oder Ordner in model.json lesen
+    count 1000000: model.json möchte 1000000 Dateien oder Ordner in model.json lesen
 
 wants_to_read_these (sentence)
     all: model.json möchte 2 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
     without asker: Ein Fonso möchte 2 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
     count 0: model.json möchte 0 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
-    count 1: model.json möchte 1 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
+    count 1: model.json möchte 1 Datei oder Ordner lesen: a.txt, b.txt und c.txt
     count 5: model.json möchte 5 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
     count 1000000: model.json möchte 1000000 Dateien oder Ordner lesen: a.txt, b.txt und c.txt
     paths 1 of 1: model.json möchte 2 Dateien oder Ordner lesen: a.txt

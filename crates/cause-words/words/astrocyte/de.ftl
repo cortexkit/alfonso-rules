@@ -51,12 +51,12 @@ records_late = { $program ->
     }
 records_skipped = { $program ->
         [missing] { $module ->
-            [missing] „{ -spending-tracker }“ konnte einige neue Einträge nicht lesen. Vielleicht fehlen Ausgaben.
-           *[other] „{ -spending-tracker }“ konnte einige neue Einträge von „{ $module }“ nicht lesen. Vielleicht fehlen Ausgaben.
+            [missing] „{ -spending-tracker }“ konnte einige neue Einträge nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
+           *[other] „{ -spending-tracker }“ konnte einige neue Einträge von „{ $module }“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         }
        *[other] { $module ->
-            [missing] „{ -spending-tracker }“ konnte einige neue Einträge von { $program } nicht lesen. Vielleicht fehlen Ausgaben.
-           *[other] „{ -spending-tracker }“ konnte einige neue Einträge von { $program } in „{ $module }“ nicht lesen. Vielleicht fehlen Ausgaben.
+            [missing] „{ -spending-tracker }“ konnte einige neue Einträge von { $program } nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
+           *[other] „{ -spending-tracker }“ konnte einige neue Einträge von { $program } in „{ $module }“ nicht lesen. Vielleicht fehlen Ausgaben in der Übersicht.
         }
     }
     .help = Sieh nach, ob es ein Update für CortexKit gibt.
@@ -181,7 +181,7 @@ media_allowance = { $kind ->
         }
     }
 media_balance = Limit { $limit }; übrig { $left }
-media_cost = Geschätzt { $estimate }; dafür werden { $reserve } reserviert
+media_cost = Geschätzt { $estimate }; vorgesehene Reservierung: { $reserve }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Tageslimit insgesamt
@@ -196,7 +196,7 @@ media_limit = { $period ->
            *[alfonso] Monatslimit des Fonso
         }
     }
-media_reservation = Geschätzte Kosten: { $estimate }. Dafür werden { $reserve } reserviert.
+media_reservation = Geschätzte Kosten: { $estimate }. Dafür sollen { $reserve } reserviert werden.
 media_title = Ausgaben für Medien genehmigen
 model = Modell
 monthly_limit = Monatslimit
@@ -233,8 +233,8 @@ run_above_limit = { $period ->
        *[month] Darf dieser Durchlauf das Limit diesen Monat um bis zu { $extra } überschreiten?
     }
 run_above_total = { $period ->
-        [day] Darf dieser Durchlauf heute bis zu { $extra } über die aktuelle Gesamtsumme von { $total } hinausgehen?
-       *[month] Darf dieser Durchlauf diesen Monat bis zu { $extra } über die aktuelle Gesamtsumme von { $total } hinausgehen?
+        [day] Darf dieser Durchlauf die aktuelle Gesamtsumme von { $total } heute um bis zu { $extra } erhöhen?
+       *[month] Darf dieser Durchlauf die aktuelle Gesamtsumme von { $total } diesen Monat um bis zu { $extra } erhöhen?
     }
 run_title = Bis zu { $extra } extra für diesen Durchlauf erlauben?
 spending_limit = Ausgabenlimit
@@ -243,8 +243,8 @@ step_above_limit = { $period ->
        *[month] Nur diesen Schritt erlauben, auch wenn er das Limit diesen Monat um { $extra } überschreitet?
     }
 step_above_total = { $period ->
-        [day] Nur diesen Schritt erlauben, auch wenn er heute { $extra } über die aktuelle Gesamtsumme von { $total } hinausgeht?
-       *[month] Nur diesen Schritt erlauben, auch wenn er diesen Monat { $extra } über die aktuelle Gesamtsumme von { $total } hinausgeht?
+        [day] Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von { $total } heute um { $extra } erhöht?
+       *[month] Nur diesen Schritt erlauben, auch wenn er die aktuelle Gesamtsumme von { $total } diesen Monat um { $extra } erhöht?
     }
 step_cost = Der nächste Schritt könnte { $amount } kosten.
 step_title = { $extra } extra für diesen Schritt erlauben?

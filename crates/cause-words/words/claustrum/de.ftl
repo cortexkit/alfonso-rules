@@ -1,16 +1,16 @@
 account_changed = Die neue Anmeldung gehört zu einem anderen Konto, einer anderen Organisation, einem anderen Arbeitsbereich oder einer anderen Person.
     .help = Sieh nach, welche Anmeldung du behalten willst. Es wurde nichts ersetzt.
-account_deletion_requested = Jemand möchte dein Konto löschen.
+account_deletion_requested = Jemand hat beantragt, dein Konto zu löschen.
     .help = Wenn du das nicht warst, brich die Anfrage jetzt ab.
 account_device_requested = Ein neues Gerät möchte deinem Konto beitreten.
     .help = Wenn du es nicht kennst, stopp die Anfrage.
-account_link_requested = Jemand möchte ein weiteres Konto mit deinem verknüpfen.
+account_link_requested = Jemand hat beantragt, ein weiteres Konto mit deinem zu verknüpfen.
     .help = Wenn du das nicht warst, stopp die Anfrage.
-account_removal_requested = Jemand möchte ein Gerät aus deinem Konto entfernen.
+account_removal_requested = Jemand hat beantragt, ein Gerät aus deinem Konto zu entfernen.
     .help = Wenn du das nicht warst, stopp die Anfrage.
 approval_declined = Du hast die Bestätigung abgelehnt.
 approval_unavailable = Der Tresor hat keine Bestätigung bekommen.
-    .help = Sieh nach, ob die Änderung angekommen ist, bevor du es noch einmal versuchst.
+    .help = Sieh nach, ob die Änderung wirksam wurde, bevor du es noch einmal versuchst.
 bus_unreachable = Deine Computer können im Moment keine Änderungen austauschen.
     .help = Änderungen kommen auf deinen anderen Computern vielleicht später an.
 claude_ended = Eine Anmeldung für Claude gilt nicht mehr.
@@ -21,7 +21,7 @@ earlier_recovery_key = Ein früherer Wiederherstellungsschlüssel ist wieder in 
     .help = Prüfe, welcher Wiederherstellungsschlüssel diesen Tresor öffnet. Ein neuerer funktioniert vielleicht nicht mehr.
 empty_vault_key_missing = Der Schlüssel dieses Tresors fehlt.
     .help = Du hast in diesem Tresor noch nichts gespeichert. Fang mit einem neuen Tresor von vorn an.
-grant_revocations_pending = Der { -credential-vault } prüft Berechtigungen, die widerrufen wurden, während er aus war.
+grant_revocations_pending = Der „{ -credential-vault }“ prüft Berechtigungen, die widerrufen wurden, während er aus war.
     .help = Einige Berechtigungen, die schon erteilt sind, müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
 key_file_missing = Die Schlüsseldatei des Tresors fehlt oder öffnet diesen Tresor nicht.
     .help = Leg die ursprüngliche Schlüsseldatei wieder an ihren Platz.
@@ -74,12 +74,12 @@ recovery_key_unreadable = Der Tresor kann seinen gespeicherten Wiederherstellung
 recovery_key_wrong = Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
     .help = Gib den ein, den du hattest, als diese Sicherung gemacht wurde. Vielleicht ist er älter als der, den du jetzt verwendest.
 recovery_write_failed = Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
-    .help = Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den { -credential-vault } neu.
+    .help = Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den „{ -credential-vault }“ neu.
 renewal_delayed = Das Erneuern einer Anmeldung dauert zu lange.
-    .help = Starte den { -credential-vault } neu. Danach siehst du, ob du dich neu anmelden musst.
+    .help = Starte den „{ -credential-vault }“ neu. Danach siehst du, ob du dich neu anmelden musst.
 renewal_failing = Der Tresor kann eine Anmeldung seit mehr als einem Tag nicht erneuern.
     .help = Falls die Anmeldung nicht mehr funktioniert, melde dich neu an.
-renewal_interrupted = Der { -credential-vault } wurde beendet, während er eine Anmeldung erneuerte.
+renewal_interrupted = Der „{ -credential-vault }“ wurde beendet, während er eine Anmeldung erneuerte.
     .help = Melde dich neu an. Vielleicht hat der Dienst die alte Anmeldung schon ersetzt.
 restore_chat_key_conflict = { $count ->
         [one] Einige ältere Chats lassen sich vielleicht nicht öffnen, weil einer ihrer Schlüssel nicht aus der Sicherung übernommen werden konnte.
@@ -92,8 +92,8 @@ restore_not_accepted = { $count ->
     }
     .help = Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.
 restore_sign_in_again = { $count ->
-        [one] Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen ist oder geändert wurde.
-       *[other] { $count } Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie seitdem vielleicht abgelaufen sind oder geändert wurden.
+        [one] Eine Anmeldung aus der Sicherung wurde sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gilt oder sich seit der Sicherung geändert hat.
+       *[other] { $count } Anmeldungen aus der Sicherung wurden sicherheitshalber nicht übernommen, weil sie vielleicht nicht mehr gelten oder sich seit der Sicherung geändert haben.
     }
     .help = Sieh bei deinen Anmeldungen und Schlüsseln nach, welche Dienste fehlen, und melde dich dort neu an.
 restore_unreadable = { $count ->
@@ -132,7 +132,7 @@ store_not_private = { $computer ->
     }
     .help = Beschränke den Zugriff auf dein Benutzerkonto.
 store_unreadable = Der Tresor kann seine Daten nicht lesen.
-    .help = Prüfe, ob der Speicher voll ist. Starte dann den { -credential-vault } neu.
+    .help = Prüfe, ob noch Speicherplatz frei ist. Starte dann den „{ -credential-vault }“ neu.
 sync_failed = Gespeicherte Schlüssel werden nicht mit einem anderen Computer synchronisiert.
     .help = Sieh dir den Stand der Synchronisierung an. Dort steht der Grund.
 sync_item_unreadable = { $computer ->
@@ -160,14 +160,14 @@ vault_folder_moved = Der Schlüssel des Tresors funktioniert nur, wenn der Ordne
 vault_folder_moved_recoverable = Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
     .help = Leg den Ordner wieder an seinen ursprünglichen Ort oder verwende deinen Wiederherstellungsschlüssel.
 vault_in_roaming_folder = Der Tresor liegt noch im Windows-Ordner „Roaming“.
-    .help = Verschieb ihn in den Ordner „Local“, bevor du den { -credential-vault } startest.
+    .help = Verschieb ihn in den Ordner „Local“, bevor du den „{ -credential-vault }“ startest.
 vault_locked = Der Tresor ist gesperrt.
     .help = { $computer ->
         [here] Sieh dir auf diesem Computer den Zustand des Tresors an.
         [unnamed] Sieh dir auf dem Computer den Zustand des Tresors an.
        *[other] Sieh dir auf { $computer } den Zustand des Tresors an.
     }
-vault_stalled = Der { -credential-vault } prüft seinen eigenen Zustand nicht mehr.
-    .help = Starte den { -credential-vault } neu.
+vault_stalled = Der „{ -credential-vault }“ prüft seinen eigenen Zustand nicht mehr.
+    .help = Starte den „{ -credential-vault }“ neu.
 writer_changed = Ein anderes Programm hat die Daten des Tresors übernommen. Dieser Tresor speichert keine Änderungen mehr.
-    .help = Starte den { -credential-vault } neu.
+    .help = Starte den „{ -credential-vault }“ neu.

@@ -25,7 +25,7 @@ agent_bad_command
 
 agent_busy
     all: Der Diagnoseassistent antwortet noch.
-        help: Warte auf seine Antwort oder stopp sie.
+        help: Warte auf seine Antwort oder stopp den Assistenten.
 
 agent_failed
     all: Der Diagnoseassistent konnte nicht weitermachen.
@@ -270,7 +270,7 @@ doctor_nested_fix_refused
         command: ck doctor
 
 doctor_usage
-    all: Die Prüfung wurde mit Optionen gestartet, die fehlen oder nicht zusammenpassen.
+    all: Beim Start der Prüfung haben Optionen gefehlt oder die gewählten Optionen passen nicht zusammen.
         help: Sieh nach, welche Optionen es gibt.
         command: ck doctor --help
 
@@ -360,19 +360,19 @@ folder_permissions
 
 fonso_stays_behind
     all: Lark kommt nicht mit.
-        help: Er läuft auf studio.
+        help: Dieser Fonso läuft auf studio.
     fonso without a name: Ein Fonso kommt nicht mit.
-        help: Er läuft auf studio.
+        help: Dieser Fonso läuft auf studio.
     without fonso: model.json kommt nicht mit.
-        help: Er läuft auf studio.
+        help: Dieser Fonso läuft auf studio.
     computer without a name: Lark kommt nicht mit.
-        help: Er läuft auf einem anderen Computer.
+        help: Dieser Fonso läuft auf einem anderen Computer.
     without computer: Lark kommt nicht mit.
-        help: Er läuft auf model.json.
+        help: Dieser Fonso läuft auf model.json.
 
 hub_change_refused
     all: „Verbundene Geräte“ hat den Wechsel zum anderen Hauptcomputer abgelehnt.
-        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+        help: Sieh nach, ob es auf allen deinen Computern Updates gibt, und versuch es dann noch einmal.
 
 hub_change_unconfirmed
     all: Es ist nicht klar, welchen Hauptcomputer du jetzt verwendest.
@@ -401,13 +401,13 @@ hub_peer_away
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist.
 
 hub_signed_out
-    all: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+    all: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr. Deshalb gibt es keine Verbindung zu deinem Hauptcomputer studio.
         help: Melde dich auf diesem Computer neu an.
-    on studio: Die Anmeldung von studio bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+    on studio: Die Anmeldung von studio bei deinem CortexKit-Konto gilt nicht mehr. Deshalb gibt es keine Verbindung zu deinem Hauptcomputer studio.
         help: Melde dich auf studio neu an.
-    on one without a name: Die Anmeldung des Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer studio nicht.
+    on one without a name: Die Anmeldung des Computers bei deinem CortexKit-Konto gilt nicht mehr. Deshalb gibt es keine Verbindung zu deinem Hauptcomputer studio.
         help: Melde dich auf dem Computer neu an.
-    main_computer without a name: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr, deshalb erreicht er deinen Hauptcomputer nicht.
+    main_computer without a name: Die Anmeldung dieses Computers bei deinem CortexKit-Konto gilt nicht mehr. Deshalb gibt es keine Verbindung zu deinem Hauptcomputer.
         help: Melde dich auf diesem Computer neu an.
 
 hub_unavailable
@@ -418,12 +418,12 @@ hub_unavailable
 
 hub_unknown
     all: Es ist nicht klar, welchen Hauptcomputer studio verwendet.
-        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+        help: Sieh nach, ob es auf allen deinen Computern Updates gibt, und versuch es dann noch einmal.
     computer without a name: Es ist nicht klar, welchen Hauptcomputer der andere Computer verwendet.
-        help: Sieh nach, ob es auf deinen Computern Updates gibt, und versuch es dann noch einmal.
+        help: Sieh nach, ob es auf allen deinen Computern Updates gibt, und versuch es dann noch einmal.
 
 hub_verify_busy
-    all: Ein früheres „Bestätige, dass du es bist“ ist noch nicht beantwortet.
+    all: CortexKit wartet noch auf eine Antwort im vorherigen Fenster „Bestätige, dass du es bist“.
         help: Beantworte oder schließ diese Frage und versuch es dann noch einmal.
 
 hub_verify_needs_password
@@ -555,12 +555,12 @@ join_hub_replaced
         help: Wähle wieder den früheren Hauptcomputer und versuch es dann noch einmal.
 
 join_member_removed
-    all: Dieser Computer wurde vor einiger Zeit bei deinen anderen Computern entfernt.
-        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
-    on studio: studio wurde vor einiger Zeit bei deinen anderen Computern entfernt.
-        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
-    on one without a name: Der Computer wurde vor einiger Zeit bei deinen anderen Computern entfernt.
-        help: Erlaube ihn auf einem davon wieder und versuch es dann noch einmal.
+    all: Dieser Computer wurde vor einiger Zeit aus dem Verbund deiner Computer entfernt.
+        help: Erlaube den Beitritt auf einem deiner anderen Computer wieder und versuch es dann noch einmal.
+    on studio: studio wurde vor einiger Zeit aus dem Verbund deiner Computer entfernt.
+        help: Erlaube den Beitritt auf einem deiner anderen Computer wieder und versuch es dann noch einmal.
+    on one without a name: Der Computer wurde vor einiger Zeit aus dem Verbund deiner Computer entfernt.
+        help: Erlaube den Beitritt auf einem deiner anderen Computer wieder und versuch es dann noch einmal.
 
 join_not_cancellable
     all: Das Zusammenführen deiner Computer hat schon begonnen und lässt sich nicht mehr abbrechen.
@@ -609,7 +609,7 @@ module_admission_refused
         link: https://cortexkit.io/support
 
 module_checks_local_only
-    all: Die Teile von CortexKit wurden nicht geprüft, weil das nur auf ihrem eigenen Computer geht.
+    all: Die Teile von CortexKit wurden nicht geprüft, weil das nur auf dem Computer geht, auf dem sie installiert sind.
         help: Lass CortexKit sich dort selbst prüfen.
         command: ck doctor
 
@@ -792,13 +792,13 @@ module_unknown_state
         help: Sieh nach, ob es Updates gibt.
 
 module_unrecognized
-    all: CortexKit erkennt „Zugangsdaten-Tresor“ so, wie es installiert ist, nicht.
+    all: „Zugangsdaten-Tresor“ ist installiert, aber dieser Installation von CortexKit nicht bekannt.
         help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
         command: ck setup
-    module without a name: CortexKit erkennt „newer-than-this“ so, wie es installiert ist, nicht.
+    module without a name: „newer-than-this“ ist installiert, aber dieser Installation von CortexKit nicht bekannt.
         help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
         command: ck setup
-    without module: Es ist ein Teil installiert, den dieses CortexKit nicht kennt.
+    without module: Es ist ein Teil installiert, den diese Installation von CortexKit nicht kennt.
         help: Führ die Einrichtung noch einmal aus. Sie bringt den richtigen Teil zurück.
         command: ck setup
 
@@ -838,14 +838,14 @@ needs_pairing_again
         help: Kopple die beiden Computer.
 
 network_inspected
-    all: Etwas in deinem Netzwerk sieht in verschlüsselte Verbindungen hinein. CortexKit kann sich trotzdem verbinden.
+    all: Etwas in deinem Netzwerk prüft den Inhalt verschlüsselter Verbindungen. CortexKit kann sich trotzdem verbinden.
 
 network_inspection_blocks
-    all: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+    all: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk den Inhalt verschlüsselter Verbindungen prüft und sein Zertifikat nicht als vertrauenswürdig erkannt wird.
         help: Dieser Computer muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
-    on studio: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+    on studio: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk den Inhalt verschlüsselter Verbindungen prüft und sein Zertifikat nicht als vertrauenswürdig erkannt wird.
         help: studio muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
-    on one without a name: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk in verschlüsselte Verbindungen hineinsieht und sein Zertifikat nicht vertrauenswürdig ist.
+    on one without a name: CortexKit kann sich nicht verbinden, weil etwas in deinem Netzwerk den Inhalt verschlüsselter Verbindungen prüft und sein Zertifikat nicht als vertrauenswürdig erkannt wird.
         help: Der Computer muss diesem Zertifikat vertrauen. Frag die Person, die dein Netzwerk verwaltet.
 
 new_version_not_proved
@@ -872,7 +872,7 @@ new_version_put_back
         help: Aktualisiere wieder, wenn es eine neuere Version gibt.
 
 no_join_pending
-    all: Es gibt keine Anfrage mehr, Computer zusammenzuführen, die auf deine Antwort wartet.
+    all: Es wartet keine Anfrage zum Zusammenführen von Computern mehr auf deine Antwort.
         help: Wenn du sie immer noch zusammenführen willst, fang von vorn an.
 
 no_module_checks
@@ -941,7 +941,7 @@ other_copy_is_open
         help: Beende diese Kopie und versuch es dann noch einmal.
 
 other_installation
-    all: Die Einrichtung hat ein anderes CortexKit gefunden als das, das sie gerade installiert hatte. Deshalb hat sie die App nicht geöffnet.
+    all: Die Einrichtung hat eine andere Installation von CortexKit gefunden als die, die sie gerade eingerichtet hat. Deshalb hat sie die App nicht geöffnet.
         help: Öffne die App selbst.
 
 other_installer_running
@@ -1192,9 +1192,9 @@ proxy_setting_invalid
 
 proxy_sign_in
     all: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
-        help: Prüfe den Namen und das Passwort in der Einstellung model.json.
+        help: Prüfe den Benutzernamen und das Passwort in der Einstellung model.json.
     without setting: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
-        help: Prüfe den Namen und das Passwort in den Proxy-Einstellungen.
+        help: Prüfe den Benutzernamen und das Passwort in den Proxy-Einstellungen.
 
 proxy_sign_in_unsupported
     all: Der Proxy deines Netzwerks verlangt eine Art der Anmeldung, die CortexKit nicht beherrscht. Deshalb gibt es keine Verbindung.
@@ -1227,7 +1227,7 @@ report_changed
         help: Versuch es noch einmal und sieh dir dabei die neue Liste an.
 
 report_of_another_hub
-    all: Diese Liste, was mitkommt, gilt für einen anderen Hauptcomputer als den, den du verwendest.
+    all: Die Liste mit allem, was beim Zusammenführen mitkommt, gehört zu einem anderen Hauptcomputer als dem, den du verwendest.
         help: Sieh nach, welchen Hauptcomputer du verwendest, bevor du es noch einmal versuchst.
 
 report_timeout
@@ -1241,7 +1241,7 @@ report_timeout
         help: Prüfe, ob dein Hauptcomputer eingeschaltet und verbunden ist, und versuch es dann noch einmal.
 
 report_unreadable
-    all: Die Liste, was mitkommt, ließ sich nicht lesen.
+    all: Die Liste mit allem, was beim Zusammenführen mitkommt, ließ sich nicht lesen.
         help: Versuch es gleich noch einmal.
 
 safety_level_failed
@@ -1293,7 +1293,7 @@ service_port_in_use
         help: Gib den Port frei oder wähle in den Einstellungen einen anderen.
 
 service_start_blocked
-    all: Der CortexKit-Dienst kann nicht starten, weil ein Update noch nicht fertig rückgängig gemacht ist.
+    all: Der CortexKit-Dienst kann nicht starten, weil ein Update noch nicht vollständig rückgängig gemacht wurde.
         help: Bring das zuerst zu Ende.
         command: ck upgrade --undo
 
@@ -1309,7 +1309,7 @@ service_stopped
         command: ck stack start
 
 settings_change_refused
-    all: CortexKit erlaubt diesem Benutzerkonto nicht, seine Einstellungen zu ändern.
+    all: CortexKit lässt mit diesem Benutzerkonto keine Änderungen an den eigenen Einstellungen zu.
         help: Verwende das Benutzerkonto, mit dem CortexKit läuft.
 
 settings_protection_off
@@ -1383,11 +1383,11 @@ stack_manager_error
         command: ck doctor
 
 stack_presence_declined
-    all: CortexKit wurde nicht gestartet oder gestoppt, weil nicht bestätigt wurde, dass du es bist.
+    all: CortexKit wurde weder gestartet noch gestoppt, weil nicht bestätigt wurde, dass du es bist.
         help: Versuch es noch einmal und beantworte dann die Frage.
 
 stack_presence_unavailable
-    all: CortexKit wurde nicht gestartet oder gestoppt, weil „Bestätige, dass du es bist“ nicht funktioniert hat.
+    all: CortexKit wurde weder gestartet noch gestoppt, weil „Bestätige, dass du es bist“ nicht funktioniert hat.
         help: Versuch es direkt am Bildschirm des Computers noch einmal.
 
 stack_roster_malformed
@@ -1574,7 +1574,7 @@ unfinished_vault_protection
 
 update_cleanup_blocked
     all: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen.
-        help: Schaff an anderer Stelle etwas Platz.
+        help: Schaff auf demselben Laufwerk an anderer Stelle etwas Platz.
 
 update_closed_low_space
     all: Der Speicher war fast voll, deshalb wurden die gespeicherten Daten eines Updates früher als geplant gelöscht. Dieses Update lässt sich nicht mehr rückgängig machen.
@@ -1688,7 +1688,7 @@ update_running
     all: Ein Update läuft noch.
 
 update_undo_interrupted
-    all: Ein Update sollte rückgängig gemacht werden, aber das ist stehen geblieben, bevor es fertig war.
+    all: Das Rückgängigmachen eines Updates wurde unterbrochen.
         help: Sieh dir das Update an oder setz das Rückgängigmachen fort.
         command: ck upgrade --undo
 
@@ -1700,7 +1700,7 @@ update_undo_unconfirmed
         help: Sieh dir das Update noch einmal an, bevor du CortexKit startest.
 
 vault_did_not_restart
-    all: Der Zugangsdaten-Tresor wurde beendet und ist nicht wieder gestartet.
+    all: Der „Zugangsdaten-Tresor“ wurde beendet und ist nicht wieder gestartet.
         help: Starte den CortexKit-Dienst noch einmal. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
         command: ck stack start
 
@@ -1742,7 +1742,7 @@ vault_waits_for_password
         command: ck auth unlock
 
 verify_cancelled
-    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort zählte.
+    all: „Bestätige, dass du es bist“ wurde geschlossen, bevor eine Antwort übernommen wurde.
         help: Versuch es noch einmal, falls du es noch willst.
 
 verify_declined

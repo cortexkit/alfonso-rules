@@ -2,7 +2,7 @@ account_not_confirmed = Das Konto, das dafür nötig ist, konnte nicht rechtzeit
     .help = Versuch es noch einmal.
 app_request_unusable = Die App wollte etwas, das diese Version von „{ -voice-and-media }“ nicht kann.
     .help = Aktualisiere { -cortexkit } und die App.
-bus_unreachable = „{ -voice-and-media }“ kann den { -message-bus } nicht erreichen.
+bus_unreachable = „{ -voice-and-media }“ kann den „{ -message-bus }“ nicht erreichen.
     .help = Alles funktioniert weiter, nur Ausgaben erscheinen vielleicht später.
 call_dropped = { $company ->
         [missing] Die Verbindung ist während des Anrufs abgebrochen.
@@ -19,10 +19,10 @@ call_over = Dieser Anruf ist schon beendet.
 calls_full = Es laufen zu viele Anrufe und Diktate gleichzeitig.
     .help = Beende eines davon und versuch es noch einmal.
 certificate_untrusted = { $company ->
-        [missing] Zu diesem Anbieter gibt es keine sichere Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
-       *[other] Zu { $company } gibt es keine sichere Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        [missing] Zu diesem Anbieter gibt es keine sichere Verbindung, weil sein Zertifikat nicht als vertrauenswürdig erkannt wird.
+       *[other] Zu { $company } gibt es keine sichere Verbindung, weil das Zertifikat nicht als vertrauenswürdig erkannt wird.
     }
-    .help = Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+    .help = Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm den Inhalt von Verbindungen prüft, muss dessen Zertifikat auf dem Computer als vertrauenswürdig hinterlegt sein.
 engine_switched_off = { $model ->
         [missing] Ein Modell ist für höchstens einen Tag ausgeschaltet, weil seine Antworten nicht gelesen werden konnten.
        *[other] { $model } ist für höchstens einen Tag ausgeschaltet, weil die Antworten nicht gelesen werden konnten.
@@ -66,7 +66,7 @@ key_refused = { $company ->
 key_spending_limit_reached = Das Ausgabenlimit für diesen Schlüssel ist erreicht.
     .help = { $resets_at ->
         [missing] Erhöhe das Limit, warte auf den nächsten Zeitraum oder wähle ein Modell eines anderen Anbieters.
-       *[other] Erhöhe das Limit, wähle ein Modell eines anderen Anbieters oder warte bis { $resets_at }, dann beginnt das Limit neu.
+       *[other] Erhöhe das Limit, wähle ein Modell eines anderen Anbieters oder warte bis { $resets_at }. Dann beginnt der nächste Zeitraum.
     }
 keys_unreadable = Die gespeicherten Schlüssel können im Moment nicht gelesen werden.
     .help = Falls der Tresor gesperrt ist, entsperre ihn.
@@ -144,11 +144,11 @@ speech_model_missing = { $model ->
     }
     .help = Lade es noch einmal herunter oder wähle ein anderes.
 spending_approval_open = Das geht über eines deiner Ausgabenlimits hinaus und wartet auf deine Genehmigung.
-    .help = Beantworte zuerst die Frage und versuch es dann noch einmal.
+    .help = Beantworte zuerst die Frage und stell die ursprüngliche Anfrage dann noch einmal.
 spending_limit_reached = Eines deiner Ausgabenlimits ist erreicht.
     .help = { $resets_at ->
         [missing] Erhöhe das Limit oder warte auf den nächsten Zeitraum.
-       *[other] Erhöhe das Limit oder warte bis { $resets_at }, dann beginnt es neu.
+       *[other] Erhöhe das Limit oder warte bis { $resets_at }. Dann beginnt der nächste Zeitraum.
     }
 spending_not_checked = Deine Ausgabenlimits konnten nicht geprüft werden.
     .help = Versuch es gleich noch einmal.

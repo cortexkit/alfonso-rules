@@ -515,6 +515,16 @@ pub struct SpendingFor {
 }
 
 impl What {
+    /// Whether the person would read the same. A field to type in and a button on the computer are there only while a card waits.
+    pub(crate) fn says_the_same(&self, other: &Self) -> bool {
+        let said = |what: &Self| Self {
+            field: None,
+            has_sign_in: false,
+            ..what.clone()
+        };
+        said(self) == said(other)
+    }
+
     /// Nothing but the sort of the request.
     pub(crate) fn only(kind: Kind) -> Self {
         Self {

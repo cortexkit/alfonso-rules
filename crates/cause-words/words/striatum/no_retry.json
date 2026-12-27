@@ -1,0 +1,7 @@
+[
+  "effort_unavailable",
+  "model_choice_invalid",
+  "model_retired",
+  "prompt_too_large",
+  "task_not_allowed"
+]

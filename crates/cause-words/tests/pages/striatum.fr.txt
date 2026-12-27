@@ -32,6 +32,23 @@ catalog_unreadable
 catalog_withdrawn
     all: La liste des modèles a été retirée par sécurité, donc aucun modèle n’est disponible. Dès qu’une liste corrigée existera, elle sera chargée automatiquement.
 
+concurrent_limit
+    all: Trop de demandes sont en cours en même temps, donc celle-ci n’a pas pu commencer.
+        help: Réessayez dans 1:30.
+    without delay: Trop de demandes sont en cours en même temps, donc celle-ci n’a pas pu commencer.
+        help: Réessayez quand l’une d’elles sera terminée.
+
+effort_unavailable
+    all: Le modèle Z.AI choisi ne propose pas le niveau de réflexion réglé pour lui.
+        help: Choisissez un autre niveau ou un autre modèle.
+    provider without a name: Le modèle Newer Than This choisi ne propose pas le niveau de réflexion réglé pour lui.
+        help: Choisissez un autre niveau ou un autre modèle.
+    without provider: Le modèle choisi ne propose pas le niveau de réflexion réglé pour lui.
+        help: Choisissez un autre niveau ou un autre modèle.
+
+engine_unavailable
+    all: Aucun de vos modèles pour les images, la vidéo et la voix ne peut s’en charger en ce moment.
+
 keys_withheld
     all: « Routage des modèles d’IA » n’a pas l’autorisation de voir quelles clés sont enregistrées pour des services comme OpenRouter, qui transmettent les demandes à de nombreux fournisseurs d’IA.
         help: Autorisez-le sur cet ordinateur, dans les réglages de « Routage des modèles d’IA ».
@@ -68,9 +85,109 @@ logins_stale
     on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
         help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur l’ordinateur.
 
+model_choice_invalid
+    all: Aucun modèle ne porte le nom choisi pour cela.
+        help: Choisissez un autre modèle.
+    field pin_slot: Le choix de modèle enregistré pour cela est introuvable.
+        help: Choisissez à nouveau un modèle dans les réglages de « Routage des modèles d’IA ».
+    without field: Le modèle choisi pour cela ne peut pas être utilisé.
+        help: Choisissez un autre modèle.
+
+model_missing
+    all: Le modèle Z.AI choisi n’est pas dans la liste des modèles.
+        help: Choisissez un autre modèle.
+    provider without a name: Le modèle Newer Than This choisi n’est pas dans la liste des modèles.
+        help: Choisissez un autre modèle.
+    without provider: Le modèle choisi n’est pas dans la liste des modèles.
+        help: Choisissez un autre modèle.
+
+model_paused
+    all: Le modèle Z.AI prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
+        help: Réessayez dans 1:30 ou choisissez un autre modèle.
+    without delay: Le modèle Z.AI prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
+        help: Réessayez plus tard ou choisissez un autre modèle.
+    provider without a name: Le modèle Newer Than This prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
+        help: Réessayez dans 1:30 ou choisissez un autre modèle.
+    without provider: Le modèle prévu pour cela a rencontré des erreurs, donc il est en pause pour un moment.
+        help: Réessayez dans 1:30 ou choisissez un autre modèle.
+
+model_retired
+    all: Z.AI ne propose plus le modèle choisi.
+        help: Choisissez un autre modèle.
+    provider without a name: Newer Than This ne propose plus le modèle choisi.
+        help: Choisissez un autre modèle.
+    without provider: Le modèle choisi n’est plus proposé.
+        help: Choisissez un autre modèle.
+
+no_suitable_model
+    all: Aucun des modèles qui pourraient faire cela n’est utilisable en ce moment.
+        help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
+
+paid_use_not_allowed
+    all: Un modèle capable de faire cela a besoin de votre clé Z.AI, dont chaque utilisation coûte de l’argent. Vous n’avez pas autorisé l’utilisation automatique de cette clé, donc rien n’a été dépensé.
+        help: Si vous le souhaitez, autorisez-la dans les réglages de « Routage des modèles d’IA ».
+    provider without a name: Un modèle capable de faire cela a besoin de votre clé Newer Than This, dont chaque utilisation coûte de l’argent. Vous n’avez pas autorisé l’utilisation automatique de cette clé, donc rien n’a été dépensé.
+        help: Si vous le souhaitez, autorisez-la dans les réglages de « Routage des modèles d’IA ».
+    without provider: Un modèle capable de faire cela a besoin d’une clé dont chaque utilisation coûte de l’argent. Vous n’avez pas autorisé l’utilisation automatique de cette clé, donc rien n’a été dépensé.
+        help: Si vous le souhaitez, autorisez-la dans les réglages de « Routage des modèles d’IA ».
+
 prices_pending
     all: Les prix des modèles ne sont pas encore chargés, donc rien de nouveau ne peut commencer.
         help: Réessayez dans un instant.
+
+prompt_too_large
+    all: C’est trop long pour tous les modèles utilisables en ce moment.
+        help: Raccourcissez le texte ou choisissez un modèle qui peut en lire plus.
+
+provider_verification_required
+    all: Z.AI demande que vous validiez d’abord votre compte.
+        help: Allez dans votre compte Z.AI et faites ce qui y est demandé. Réessayez ensuite.
+    provider without a name: Newer Than This demande que vous validiez d’abord votre compte.
+        help: Allez dans votre compte Newer Than This et faites ce qui y est demandé. Réessayez ensuite.
+    without provider: Le fournisseur de ce modèle demande que vous validiez d’abord votre compte.
+        help: Allez dans votre compte sur le site du fournisseur et faites ce qui y est demandé. Réessayez ensuite.
+
+quality_unavailable
+    all: Aucun des modèles utilisables en ce moment n’est assez bon pour cela.
+        help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
+
+quota_exhausted
+    all: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    provider without a name: La limite de votre abonnement Newer Than This est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    without provider: La limite de votre abonnement est atteinte.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    without when: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+        help: Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
+
+quota_reserved
+    all: Ce qui reste de votre abonnement Z.AI est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
+        help: Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « Routage des modèles d’IA ».
+    provider without a name: Ce qui reste de votre abonnement Newer Than This est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
+        help: Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « Routage des modèles d’IA ».
+    without provider: Ce qui reste de votre abonnement est gardé pour d’autres travaux, donc cela n’a pas été utilisé ici. C’est un réglage que vous avez choisi.
+        help: Attendez la réinitialisation, choisissez un autre modèle ou gardez-en moins dans les réglages de « Routage des modèles d’IA ».
+
+required_feature_missing
+    all: Aucun des modèles utilisables en ce moment n’a tout ce qu’il faut pour cela.
+        help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
+
+reset_in_progress
+    all: La limite de votre abonnement Z.AI est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+        help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
+    provider without a name: La limite de votre abonnement Newer Than This est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+        help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
+    without provider: La limite de votre abonnement est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+        help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
+
+runner_unavailable
+    all: Aucun des programmes autorisés sur cet ordinateur ne peut s’en charger.
+        help: Vérifiez que « Exécution des modèles » est en marche et regardez dans les réglages de « Routage des modèles d’IA » quels programmes sont autorisés.
+    on studio: Aucun des programmes autorisés sur studio ne peut s’en charger.
+        help: Vérifiez que « Exécution des modèles » est en marche et regardez dans les réglages de « Routage des modèles d’IA » quels programmes sont autorisés.
+    on one without a name: Aucun des programmes autorisés sur l’ordinateur ne peut s’en charger.
+        help: Vérifiez que « Exécution des modèles » est en marche et regardez dans les réglages de « Routage des modèles d’IA » quels programmes sont autorisés.
 
 settings_invalid
     all: La dernière modification des réglages de « Routage des modèles d’IA » contient une erreur, donc elle n’est pas prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
@@ -105,4 +222,14 @@ spending_limit
 spending_totals_unavailable
     all: Les dépenses sur d’autres ordinateurs n’ont pas pu être vérifiées.
         help: Vérifiez la connexion de ces ordinateurs.
+
+task_missing
+    all: « Routage des modèles d’IA » ne sait pas à quoi cela sert, donc aucun modèle n’a été choisi. L’erreur vient de nous, pas de vous.
+        help: Réessayez dans un instant. Si cela continue, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
+
+task_not_allowed
+    all: Une partie de CortexKit a demandé un modèle pour quelque chose qui ne la concerne pas, donc elle n’en a pas reçu. L’erreur vient de nous, pas de vous.
+        help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        command: ck doctor --issue
 

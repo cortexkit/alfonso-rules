@@ -32,6 +32,23 @@ catalog_unreadable
 catalog_withdrawn
     all: Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
 
+concurrent_limit
+    all: Gerade laufen zu viele Anfragen gleichzeitig, deshalb konnte diese nicht starten.
+        help: Versuch es in 1:30 noch einmal.
+    without delay: Gerade laufen zu viele Anfragen gleichzeitig, deshalb konnte diese nicht starten.
+        help: Versuch es noch einmal, wenn eine davon fertig ist.
+
+effort_unavailable
+    all: Das gewählte Modell von Z.AI gibt es nicht mit dem Denkaufwand, der dafür eingestellt ist.
+        help: Wähle einen anderen Denkaufwand oder ein anderes Modell.
+    provider without a name: Das gewählte Modell von Newer Than This gibt es nicht mit dem Denkaufwand, der dafür eingestellt ist.
+        help: Wähle einen anderen Denkaufwand oder ein anderes Modell.
+    without provider: Das gewählte Modell gibt es nicht mit dem Denkaufwand, der dafür eingestellt ist.
+        help: Wähle einen anderen Denkaufwand oder ein anderes Modell.
+
+engine_unavailable
+    all: Keines deiner Modelle für Bilder, Videos und Sprache kann das im Moment übernehmen.
+
 keys_withheld
     all: „KI-Modell-Routing“ darf nicht sehen, welche Schlüssel für Dienste wie OpenRouter gespeichert sind, die Anfragen an viele KI-Anbieter weitergeben.
         help: Erlaube es auf diesem Computer in den Einstellungen von „KI-Modell-Routing“.
@@ -68,9 +85,109 @@ logins_stale
     on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft und entsperrt ist.
 
+model_choice_invalid
+    all: Es gibt kein Modell mit dem Namen, der dafür gewählt wurde.
+        help: Wähle ein anderes Modell.
+    field pin_slot: Die gespeicherte Modellauswahl dafür ist nicht zu finden.
+        help: Wähle in den Einstellungen von „KI-Modell-Routing“ noch einmal ein Modell.
+    without field: Das Modell, das dafür gewählt wurde, kann nicht verwendet werden.
+        help: Wähle ein anderes Modell.
+
+model_missing
+    all: Das gewählte Modell von Z.AI steht nicht in der Liste der Modelle.
+        help: Wähle ein anderes Modell.
+    provider without a name: Das gewählte Modell von Newer Than This steht nicht in der Liste der Modelle.
+        help: Wähle ein anderes Modell.
+    without provider: Das gewählte Modell steht nicht in der Liste der Modelle.
+        help: Wähle ein anderes Modell.
+
+model_paused
+    all: Das Modell von Z.AI, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
+        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
+    without delay: Das Modell von Z.AI, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
+        help: Versuch es später noch einmal oder wähle ein anderes Modell.
+    provider without a name: Das Modell von Newer Than This, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
+        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
+    without provider: Das Modell, das dafür vorgesehen ist, hatte Fehler und pausiert deshalb eine Weile.
+        help: Versuch es in 1:30 noch einmal oder wähle ein anderes Modell.
+
+model_retired
+    all: Z.AI bietet das gewählte Modell nicht mehr an.
+        help: Wähle ein anderes Modell.
+    provider without a name: Newer Than This bietet das gewählte Modell nicht mehr an.
+        help: Wähle ein anderes Modell.
+    without provider: Das gewählte Modell wird nicht mehr angeboten.
+        help: Wähle ein anderes Modell.
+
+no_suitable_model
+    all: Keines der Modelle, die das könnten, lässt sich gerade verwenden.
+        help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
+
+paid_use_not_allowed
+    all: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Z.AI, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+        help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
+    provider without a name: Ein Modell, das dafür geeignet ist, braucht deinen Schlüssel für Newer Than This, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+        help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
+    without provider: Ein Modell, das dafür geeignet ist, braucht einen Schlüssel, bei dem jede Nutzung Geld kostet. Du hast nicht erlaubt, dass er automatisch verwendet wird, deshalb wurde nichts ausgegeben.
+        help: Wenn du das möchtest, erlaube es in den Einstellungen von „KI-Modell-Routing“.
+
 prices_pending
     all: Die Preise der Modelle sind noch nicht geladen, deshalb kann nichts Neues starten.
         help: Versuch es gleich noch einmal.
+
+prompt_too_large
+    all: Das ist zu lang für alle Modelle, die gerade verwendet werden können.
+        help: Kürze es oder wähle ein Modell, das mehr lesen kann.
+
+provider_verification_required
+    all: Z.AI verlangt, dass du zuerst dein Konto bestätigst.
+        help: Geh zu deinem Konto bei Z.AI und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+    provider without a name: Newer Than This verlangt, dass du zuerst dein Konto bestätigst.
+        help: Geh zu deinem Konto bei Newer Than This und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+    without provider: Der Anbieter dieses Modells verlangt, dass du zuerst dein Konto bestätigst.
+        help: Geh auf der Website des Anbieters zu deinem Konto und erledige, was dort verlangt wird. Versuch es dann noch einmal.
+
+quality_unavailable
+    all: Keines der Modelle, die gerade verwendet werden können, ist gut genug dafür.
+        help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
+
+quota_exhausted
+    all: Dein Abo für Z.AI ist vorerst aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
+    provider without a name: Dein Abo für Newer Than This ist vorerst aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
+    without provider: Das Limit deines Abos ist aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
+    without when: Dein Abo für Z.AI ist vorerst aufgebraucht.
+        help: Warte, bis das Limit zurückgesetzt wird, oder wähle ein Modell aus einem anderen Abo.
+
+quota_reserved
+    all: Was von deinem Abo für Z.AI übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
+        help: Warte, bis das Limit zurückgesetzt wird, wähle ein anderes Modell oder halte in den Einstellungen von „KI-Modell-Routing“ weniger frei.
+    provider without a name: Was von deinem Abo für Newer Than This übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
+        help: Warte, bis das Limit zurückgesetzt wird, wähle ein anderes Modell oder halte in den Einstellungen von „KI-Modell-Routing“ weniger frei.
+    without provider: Was von deinem Abo übrig ist, wird für andere Arbeit freigehalten und deshalb hierfür nicht verwendet. Das hast du so eingestellt.
+        help: Warte, bis das Limit zurückgesetzt wird, wähle ein anderes Modell oder halte in den Einstellungen von „KI-Modell-Routing“ weniger frei.
+
+required_feature_missing
+    all: Keines der Modelle, die gerade verwendet werden können, kann alles, was dafür nötig ist.
+        help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
+
+reset_in_progress
+    all: Dein Abo für Z.AI ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+    provider without a name: Dein Abo für Newer Than This ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+    without provider: Dein Abo ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+        help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
+
+runner_unavailable
+    all: Keines der erlaubten Programme auf diesem Computer kann das übernehmen.
+        help: Prüfe, ob die „Modellausführung“ läuft, und sieh in den Einstellungen von „KI-Modell-Routing“ nach, welche Programme erlaubt sind.
+    on studio: Keines der erlaubten Programme auf studio kann das übernehmen.
+        help: Prüfe, ob die „Modellausführung“ läuft, und sieh in den Einstellungen von „KI-Modell-Routing“ nach, welche Programme erlaubt sind.
+    on one without a name: Keines der erlaubten Programme auf dem Computer kann das übernehmen.
+        help: Prüfe, ob die „Modellausführung“ läuft, und sieh in den Einstellungen von „KI-Modell-Routing“ nach, welche Programme erlaubt sind.
 
 settings_invalid
     all: Die letzte Änderung an den Einstellungen von „KI-Modell-Routing“ enthält einen Fehler und gilt deshalb nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
@@ -105,4 +222,14 @@ spending_limit
 spending_totals_unavailable
     all: Die Ausgaben auf anderen Computern konnten nicht geprüft werden.
         help: Prüfe die Verbindung dieser Computer.
+
+task_missing
+    all: „KI-Modell-Routing“ weiß nicht, wofür das ist, und hat deshalb kein Modell gewählt. Der Fehler liegt bei uns, nicht bei dir.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
+
+task_not_allowed
+    all: Ein Teil von CortexKit wollte ein Modell für etwas, das nicht zu ihm gehört, und hat deshalb keines bekommen. Der Fehler liegt bei uns, nicht bei dir.
+        help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        command: ck doctor --issue
 

@@ -19,6 +19,17 @@ catalog_unreadable = En este momento no se puede comprobar si la lista de modelo
        *[other] Vuelve a intentarlo en un minuto. Si sigue así, mira el estado de «{ -model-catalog }» en { $computer }.
     }
 catalog_withdrawn = La lista de modelos se retiró por seguridad, así que no hay modelos disponibles. Cuando haya una corregida, se cargará automáticamente.
+concurrent_limit = Hay demasiadas solicitudes en curso a la vez, así que esta no pudo empezar.
+    .help = { $delay ->
+        [missing] Vuelve a intentarlo cuando termine alguna.
+       *[other] Vuelve a intentarlo dentro de { $delay }.
+    }
+effort_unavailable = { $provider ->
+        [missing] El modelo elegido no tiene el nivel de razonamiento que se ha fijado para él.
+       *[other] El modelo elegido de { $provider } no tiene el nivel de razonamiento que se ha fijado para él.
+    }
+    .help = Elige otro nivel u otro modelo.
+engine_unavailable = Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
 keys_withheld = { $category ->
         [llm-gateway] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
         [media-provider] «{ -ai-model-routing }» no tiene permiso para ver qué claves de API hay guardadas para imágenes, vídeo y voz.
@@ -43,8 +54,83 @@ logins_stale = «{ -ai-model-routing }» no puede usar su lista de sesiones y cl
         [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en ese equipo.
        *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en { $computer }.
     }
+model_choice_invalid = { $field ->
+        [missing] El modelo que se eligió para esto no se puede usar.
+        [pin] No hay ningún modelo con el nombre que se eligió para esto.
+        [pin_slot] No se encuentra la elección de modelo que se guardó para esto.
+       *[other] El modelo que se eligió para esto no se puede usar.
+    }
+    .help = { $field ->
+        [missing] Elige otro modelo.
+        [pin] Elige otro modelo.
+        [pin_slot] Vuelve a elegir un modelo en los ajustes de «{ -ai-model-routing }».
+       *[other] Elige otro modelo.
+    }
+model_missing = { $provider ->
+        [missing] El modelo elegido no está en la lista de modelos.
+       *[other] El modelo elegido de { $provider } no está en la lista de modelos.
+    }
+    .help = Elige otro modelo.
+model_paused = { $provider ->
+        [missing] El modelo previsto para esto tuvo errores, así que está en pausa durante un rato.
+       *[other] El modelo de { $provider } previsto para esto tuvo errores, así que está en pausa durante un rato.
+    }
+    .help = { $delay ->
+        [missing] Vuelve a intentarlo más tarde o elige otro modelo.
+       *[other] Vuelve a intentarlo dentro de { $delay } o elige otro modelo.
+    }
+model_retired = { $company ->
+        [missing] El modelo elegido ya no se ofrece.
+       *[other] { $company } ya no ofrece el modelo elegido.
+    }
+    .help = Elige otro modelo.
+no_suitable_model = Ninguno de los modelos que podrían hacer esto se puede usar en este momento.
+    .help = Permite más modelos en los ajustes de «{ -ai-model-routing }» o inicia sesión en otra cuenta.
+paid_use_not_allowed = { $provider ->
+        [missing] Un modelo que puede hacer esto necesita una clave de API que cuesta dinero cada vez que se usa. No has permitido que la clave se use automáticamente, así que no se ha gastado nada.
+       *[other] Un modelo que puede hacer esto necesita tu clave de API de { $provider }, que cuesta dinero cada vez que se usa. No has permitido que la clave se use automáticamente, así que no se ha gastado nada.
+    }
+    .help = Si quieres, permítelo en los ajustes de «{ -ai-model-routing }».
 prices_pending = Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.
     .help = Vuelve a intentarlo en un momento.
+prompt_too_large = Esto es demasiado largo para todos los modelos que se pueden usar en este momento.
+    .help = Acórtalo o elige un modelo que pueda leer más.
+provider_verification_required = { $company ->
+        [missing] El proveedor de este modelo pide que verifiques primero tu cuenta.
+       *[other] { $company } pide que verifiques primero tu cuenta.
+    }
+    .help = { $company ->
+        [missing] Entra en tu cuenta en el sitio web del proveedor y haz lo que te pida allí. Después, vuelve a intentarlo.
+       *[other] Entra en tu cuenta de { $company } y haz lo que te pida allí. Después, vuelve a intentarlo.
+    }
+quality_unavailable = Ninguno de los modelos que se pueden usar en este momento es lo bastante bueno para esto.
+    .help = Permite más modelos en los ajustes de «{ -ai-model-routing }» o inicia sesión en otra cuenta.
+quota_exhausted = { $provider ->
+        [missing] Se ha agotado el límite de tu suscripción.
+       *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+    }
+    .help = { $when ->
+        [missing] Espera a que el límite se renueve o elige un modelo de otra suscripción.
+       *[other] Volverá a estar disponible en este momento: { $when }. Hasta entonces puedes elegir un modelo de otra suscripción.
+    }
+quota_reserved = { $provider ->
+        [missing] Lo que queda de tu suscripción se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
+       *[other] Lo que queda de tu suscripción de { $provider } se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
+    }
+    .help = Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «{ -ai-model-routing }».
+required_feature_missing = Ninguno de los modelos que se pueden usar en este momento tiene todo lo que hace falta para esto.
+    .help = Permite más modelos en los ajustes de «{ -ai-model-routing }» o inicia sesión en otra cuenta.
+reset_in_progress = { $provider ->
+        [missing] Tu suscripción se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+       *[other] Tu suscripción de { $provider } se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+    }
+    .help = Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
+runner_unavailable = { $computer ->
+        [here] Ninguno de los programas permitidos en este equipo puede encargarse de esto.
+        [unnamed] Ninguno de los programas permitidos en ese equipo puede encargarse de esto.
+       *[other] Ninguno de los programas permitidos en { $computer } puede encargarse de esto.
+    }
+    .help = Comprueba que «{ -model-runner }» esté en marcha y mira en los ajustes de «{ -ai-model-routing }» qué programas están permitidos.
 settings_invalid = { $previous ->
         [kept] El último cambio en los ajustes de «{ -ai-model-routing }» tiene un error, así que no se aplica. Todo funciona como antes, con los ajustes anteriores.
        *[other] «{ -ai-model-routing }» no puede iniciarse, porque sus ajustes tienen un error.
@@ -69,3 +155,7 @@ spending_limit = { $until ->
     .help = Revisa el límite o espera al siguiente periodo de gasto.
 spending_totals_unavailable = No se pudieron comprobar los gastos de otros equipos.
     .help = Comprueba la conexión de esos equipos.
+task_missing = «{ -ai-model-routing }» no sabe para qué es esto, así que no eligió ningún modelo. El error es nuestro, no tuyo.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, envía un informe de diagnóstico para que se pueda encontrar la causa.
+task_not_allowed = Una parte de { -cortexkit } pidió un modelo para algo que no le corresponde, así que no recibió ninguno. El error es nuestro, no tuyo.
+    .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.

@@ -28,6 +28,36 @@
       "about": "The model list was withdrawn. No new choices are made until a trusted list is available."
     },
     {
+      "code": "concurrent_limit",
+      "group": "limit",
+      "about": "All suitable places are in use. Wait for one to become free.",
+      "values": [
+        {
+          "name": "delay",
+          "type": "duration",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "effort_unavailable",
+      "group": "input",
+      "about": "The chosen model does not offer that reasoning effort.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "engine_unavailable",
+      "group": "other",
+      "about": "No eligible engine can handle this request."
+    },
+    {
       "code": "keys_withheld",
       "group": "permission",
       "about": "Routing lacks permission to list this category of keys. Review permissions.",
@@ -69,9 +99,164 @@
       "about": "The last list of sign-ins and keys is too old to use. Routing keeps trying to get a new one."
     },
     {
+      "code": "model_choice_invalid",
+      "group": "settings",
+      "about": "The saved model choice cannot be used. Review the selection rule.",
+      "values": [
+        {
+          "name": "field",
+          "type": "choice",
+          "options": [
+            "pin",
+            "pin_slot"
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "model_missing",
+      "group": "not_found",
+      "about": "The named model or service is not in the current list. Check the choice.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "model_paused",
+      "group": "wait",
+      "about": "The model is paused after earlier failures. Wait or choose another one.",
+      "values": [
+        {
+          "name": "delay",
+          "type": "duration",
+          "optional": true
+        },
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "model_retired",
+      "group": "provider",
+      "about": "The provider stopped serving the model. Choose another one.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "no_suitable_model",
+      "group": "other",
+      "about": "No available model can handle this task."
+    },
+    {
+      "code": "paid_use_not_allowed",
+      "group": "permission",
+      "about": "Automatic paid use has not been allowed for a model that meets the request. Review the key’s automatic-use setting.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "prices_pending",
       "group": "wait",
       "about": "New requests must wait for prices from the Model Catalog."
+    },
+    {
+      "code": "prompt_too_large",
+      "group": "limit",
+      "about": "The input does not fit an available model. Reduce it or choose a model with more room."
+    },
+    {
+      "code": "provider_verification_required",
+      "group": "provider",
+      "about": "The AI service requires verification before this sign-in can be used.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "quality_unavailable",
+      "group": "other",
+      "about": "No available model meets the task’s quality requirement."
+    },
+    {
+      "code": "quota_exhausted",
+      "group": "limit",
+      "about": "No eligible account has allowance left. Wait for a reset or choose another service.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        },
+        {
+          "name": "when",
+          "type": "time",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "quota_reserved",
+      "group": "settings",
+      "about": "The remaining quota is reserved. Review the reserve or wait for more quota.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "required_feature_missing",
+      "group": "input",
+      "about": "No available model offers all the features this task needs."
+    },
+    {
+      "code": "reset_in_progress",
+      "group": "wait",
+      "about": "Usage Limits is applying a saved reset. Wait for the new reading.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "runner_unavailable",
+      "group": "settings",
+      "about": "No allowed chat program can start this task with the required features."
     },
     {
       "code": "settings_invalid",
@@ -129,6 +314,16 @@
       "code": "spending_totals_unavailable",
       "group": "connection",
       "about": "Spending on other computers could not be checked. This does not mean the spending limit has been reached."
+    },
+    {
+      "code": "task_missing",
+      "group": "not_found",
+      "about": "The task is not registered. Check that the program providing it is running."
+    },
+    {
+      "code": "task_not_allowed",
+      "group": "permission",
+      "about": "This program cannot act for the task it named."
     }
   ]
 }

@@ -1,5 +1,9 @@
 {
   "logins_missing": "open_sign_ins",
+  "model_choice_invalid": "open_settings",
+  "paid_use_not_allowed": "open_settings",
+  "quota_reserved": "open_settings",
+  "runner_unavailable": "open_settings",
   "settings_invalid": "open_settings",
   "spending_approval_pending": "open_approvals",
   "spending_limit": "raise_limit"

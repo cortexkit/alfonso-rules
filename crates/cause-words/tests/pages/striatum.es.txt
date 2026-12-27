@@ -32,6 +32,23 @@ catalog_unreadable
 catalog_withdrawn
     all: La lista de modelos se retiró por seguridad, así que no hay modelos disponibles. Cuando haya una corregida, se cargará automáticamente.
 
+concurrent_limit
+    all: Hay demasiadas solicitudes en curso a la vez, así que esta no pudo empezar.
+        help: Vuelve a intentarlo dentro de 1:30.
+    without delay: Hay demasiadas solicitudes en curso a la vez, así que esta no pudo empezar.
+        help: Vuelve a intentarlo cuando termine alguna.
+
+effort_unavailable
+    all: El modelo elegido de Z.AI no tiene el nivel de razonamiento que se ha fijado para él.
+        help: Elige otro nivel u otro modelo.
+    provider without a name: El modelo elegido de Newer Than This no tiene el nivel de razonamiento que se ha fijado para él.
+        help: Elige otro nivel u otro modelo.
+    without provider: El modelo elegido no tiene el nivel de razonamiento que se ha fijado para él.
+        help: Elige otro nivel u otro modelo.
+
+engine_unavailable
+    all: Ninguno de tus modelos para imágenes, vídeo y voz puede encargarse de esto en este momento.
+
 keys_withheld
     all: «Enrutamiento de modelos de IA» no tiene permiso para ver qué claves de API hay guardadas para servicios como OpenRouter, que pasan las solicitudes a muchos proveedores de IA.
         help: Permítelo en este equipo, en los ajustes de «Enrutamiento de modelos de IA».
@@ -68,9 +85,109 @@ logins_stale
     on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en ese equipo.
 
+model_choice_invalid
+    all: No hay ningún modelo con el nombre que se eligió para esto.
+        help: Elige otro modelo.
+    field pin_slot: No se encuentra la elección de modelo que se guardó para esto.
+        help: Vuelve a elegir un modelo en los ajustes de «Enrutamiento de modelos de IA».
+    without field: El modelo que se eligió para esto no se puede usar.
+        help: Elige otro modelo.
+
+model_missing
+    all: El modelo elegido de Z.AI no está en la lista de modelos.
+        help: Elige otro modelo.
+    provider without a name: El modelo elegido de Newer Than This no está en la lista de modelos.
+        help: Elige otro modelo.
+    without provider: El modelo elegido no está en la lista de modelos.
+        help: Elige otro modelo.
+
+model_paused
+    all: El modelo de Z.AI previsto para esto tuvo errores, así que está en pausa durante un rato.
+        help: Vuelve a intentarlo dentro de 1:30 o elige otro modelo.
+    without delay: El modelo de Z.AI previsto para esto tuvo errores, así que está en pausa durante un rato.
+        help: Vuelve a intentarlo más tarde o elige otro modelo.
+    provider without a name: El modelo de Newer Than This previsto para esto tuvo errores, así que está en pausa durante un rato.
+        help: Vuelve a intentarlo dentro de 1:30 o elige otro modelo.
+    without provider: El modelo previsto para esto tuvo errores, así que está en pausa durante un rato.
+        help: Vuelve a intentarlo dentro de 1:30 o elige otro modelo.
+
+model_retired
+    all: Z.AI ya no ofrece el modelo elegido.
+        help: Elige otro modelo.
+    provider without a name: Newer Than This ya no ofrece el modelo elegido.
+        help: Elige otro modelo.
+    without provider: El modelo elegido ya no se ofrece.
+        help: Elige otro modelo.
+
+no_suitable_model
+    all: Ninguno de los modelos que podrían hacer esto se puede usar en este momento.
+        help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
+
+paid_use_not_allowed
+    all: Un modelo que puede hacer esto necesita tu clave de API de Z.AI, que cuesta dinero cada vez que se usa. No has permitido que la clave se use automáticamente, así que no se ha gastado nada.
+        help: Si quieres, permítelo en los ajustes de «Enrutamiento de modelos de IA».
+    provider without a name: Un modelo que puede hacer esto necesita tu clave de API de Newer Than This, que cuesta dinero cada vez que se usa. No has permitido que la clave se use automáticamente, así que no se ha gastado nada.
+        help: Si quieres, permítelo en los ajustes de «Enrutamiento de modelos de IA».
+    without provider: Un modelo que puede hacer esto necesita una clave de API que cuesta dinero cada vez que se usa. No has permitido que la clave se use automáticamente, así que no se ha gastado nada.
+        help: Si quieres, permítelo en los ajustes de «Enrutamiento de modelos de IA».
+
 prices_pending
     all: Los precios de los modelos aún no se han cargado, así que no puede empezar nada nuevo.
         help: Vuelve a intentarlo en un momento.
+
+prompt_too_large
+    all: Esto es demasiado largo para todos los modelos que se pueden usar en este momento.
+        help: Acórtalo o elige un modelo que pueda leer más.
+
+provider_verification_required
+    all: Z.AI pide que verifiques primero tu cuenta.
+        help: Entra en tu cuenta de Z.AI y haz lo que te pida allí. Después, vuelve a intentarlo.
+    provider without a name: Newer Than This pide que verifiques primero tu cuenta.
+        help: Entra en tu cuenta de Newer Than This y haz lo que te pida allí. Después, vuelve a intentarlo.
+    without provider: El proveedor de este modelo pide que verifiques primero tu cuenta.
+        help: Entra en tu cuenta en el sitio web del proveedor y haz lo que te pida allí. Después, vuelve a intentarlo.
+
+quality_unavailable
+    all: Ninguno de los modelos que se pueden usar en este momento es lo bastante bueno para esto.
+        help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
+
+quota_exhausted
+    all: Tu suscripción de Z.AI se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    provider without a name: Tu suscripción de Newer Than This se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    without provider: Se ha agotado el límite de tu suscripción.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    without when: Tu suscripción de Z.AI se ha agotado por ahora.
+        help: Espera a que el límite se renueve o elige un modelo de otra suscripción.
+
+quota_reserved
+    all: Lo que queda de tu suscripción de Z.AI se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
+        help: Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «Enrutamiento de modelos de IA».
+    provider without a name: Lo que queda de tu suscripción de Newer Than This se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
+        help: Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «Enrutamiento de modelos de IA».
+    without provider: Lo que queda de tu suscripción se reserva para otros trabajos, así que no se usó para esto. Es un ajuste tuyo.
+        help: Espera a que el límite se renueve, elige otro modelo o reserva menos en los ajustes de «Enrutamiento de modelos de IA».
+
+required_feature_missing
+    all: Ninguno de los modelos que se pueden usar en este momento tiene todo lo que hace falta para esto.
+        help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
+
+reset_in_progress
+    all: Tu suscripción de Z.AI se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+        help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
+    provider without a name: Tu suscripción de Newer Than This se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+        help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
+    without provider: Tu suscripción se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+        help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
+
+runner_unavailable
+    all: Ninguno de los programas permitidos en este equipo puede encargarse de esto.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha y mira en los ajustes de «Enrutamiento de modelos de IA» qué programas están permitidos.
+    on studio: Ninguno de los programas permitidos en studio puede encargarse de esto.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha y mira en los ajustes de «Enrutamiento de modelos de IA» qué programas están permitidos.
+    on one without a name: Ninguno de los programas permitidos en ese equipo puede encargarse de esto.
+        help: Comprueba que «Ejecutor de modelos» esté en marcha y mira en los ajustes de «Enrutamiento de modelos de IA» qué programas están permitidos.
 
 settings_invalid
     all: El último cambio en los ajustes de «Enrutamiento de modelos de IA» tiene un error, así que no se aplica. Todo funciona como antes, con los ajustes anteriores.
@@ -105,4 +222,14 @@ spending_limit
 spending_totals_unavailable
     all: No se pudieron comprobar los gastos de otros equipos.
         help: Comprueba la conexión de esos equipos.
+
+task_missing
+    all: «Enrutamiento de modelos de IA» no sabe para qué es esto, así que no eligió ningún modelo. El error es nuestro, no tuyo.
+        help: Vuelve a intentarlo en un momento. Si sigue así, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
+
+task_not_allowed
+    all: Una parte de CortexKit pidió un modelo para algo que no le corresponde, así que no recibió ninguno. El error es nuestro, no tuyo.
+        help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
+        command: ck doctor --issue
 

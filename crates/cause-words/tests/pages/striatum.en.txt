@@ -32,6 +32,23 @@ catalog_unreadable
 catalog_withdrawn
     all: The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
 
+concurrent_limit
+    all: Too many requests are running at once, so this one couldn’t start.
+        help: Try again in 1:30.
+    without delay: Too many requests are running at once, so this one couldn’t start.
+        help: Try again when one of them has finished.
+
+effort_unavailable
+    all: The chosen Z.AI model doesn’t have the thinking effort that’s set for it.
+        help: Choose another effort or another model.
+    provider without a name: The chosen Newer Than This model doesn’t have the thinking effort that’s set for it.
+        help: Choose another effort or another model.
+    without provider: The chosen model doesn’t have the thinking effort that’s set for it.
+        help: Choose another effort or another model.
+
+engine_unavailable
+    all: None of your models for images, video and speech can do this right now.
+
 keys_withheld
     all: AI Model Routing isn’t allowed to see which keys are saved for services such as OpenRouter, which pass requests on to many AI providers.
         help: Allow it on this computer, in the settings of AI Model Routing.
@@ -68,9 +85,109 @@ logins_stale
     on one without a name: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
         help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on that computer.
 
+model_choice_invalid
+    all: There’s no model with the name that was chosen for this.
+        help: Choose another model.
+    field pin_slot: The saved choice of a model for this can’t be found.
+        help: Choose a model again in the settings of AI Model Routing.
+    without field: The model that was chosen for this can’t be used.
+        help: Choose another model.
+
+model_missing
+    all: The chosen Z.AI model isn’t in the list of models.
+        help: Choose another model.
+    provider without a name: The chosen Newer Than This model isn’t in the list of models.
+        help: Choose another model.
+    without provider: The chosen model isn’t in the list of models.
+        help: Choose another model.
+
+model_paused
+    all: The Z.AI model for this had errors, so it’s paused for a while.
+        help: Try again in 1:30, or choose another model.
+    without delay: The Z.AI model for this had errors, so it’s paused for a while.
+        help: Try again later, or choose another model.
+    provider without a name: The Newer Than This model for this had errors, so it’s paused for a while.
+        help: Try again in 1:30, or choose another model.
+    without provider: The model for this had errors, so it’s paused for a while.
+        help: Try again in 1:30, or choose another model.
+
+model_retired
+    all: Z.AI doesn’t offer the chosen model any more.
+        help: Choose another model.
+    provider without a name: Newer Than This doesn’t offer the chosen model any more.
+        help: Choose another model.
+    without provider: The chosen model isn’t offered any more.
+        help: Choose another model.
+
+no_suitable_model
+    all: No model that could do this can be used right now.
+        help: Allow more models in the settings of AI Model Routing, or sign in to another account.
+
+paid_use_not_allowed
+    all: A model that can do this needs your key for Z.AI, which costs money for each use. You haven’t allowed the key to be used automatically, so nothing was spent.
+        help: If you want that, allow it in the settings of AI Model Routing.
+    provider without a name: A model that can do this needs your key for Newer Than This, which costs money for each use. You haven’t allowed the key to be used automatically, so nothing was spent.
+        help: If you want that, allow it in the settings of AI Model Routing.
+    without provider: A model that can do this needs a key that costs money for each use. You haven’t allowed the key to be used automatically, so nothing was spent.
+        help: If you want that, allow it in the settings of AI Model Routing.
+
 prices_pending
     all: The prices of the models aren’t loaded yet, so nothing new can start.
         help: Try again in a moment.
+
+prompt_too_large
+    all: This is too long for every model that can be used right now.
+        help: Shorten it, or choose a model that reads more.
+
+provider_verification_required
+    all: Z.AI asks you to confirm your account first.
+        help: Go to your account at Z.AI and do what it asks there. Then try again.
+    provider without a name: Newer Than This asks you to confirm your account first.
+        help: Go to your account at Newer Than This and do what it asks there. Then try again.
+    without provider: The company behind this model asks you to confirm your account first.
+        help: Go to your account on the company’s website and do what it asks there. Then try again.
+
+quality_unavailable
+    all: No model that can be used right now is good enough for this.
+        help: Allow more models in the settings of AI Model Routing, or sign in to another account.
+
+quota_exhausted
+    all: Your plan for Z.AI is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    provider without a name: Your plan for Newer Than This is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    without provider: Your plan’s limit is used up.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    without when: Your plan for Z.AI is used up for now.
+        help: Wait for the reset, or choose a model of another plan.
+
+quota_reserved
+    all: What’s left of your plan for Z.AI is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
+        help: Wait for the reset, choose another model, or keep less free in the settings of AI Model Routing.
+    provider without a name: What’s left of your plan for Newer Than This is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
+        help: Wait for the reset, choose another model, or keep less free in the settings of AI Model Routing.
+    without provider: What’s left of your plan is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
+        help: Wait for the reset, choose another model, or keep less free in the settings of AI Model Routing.
+
+required_feature_missing
+    all: No model that can be used right now has everything that this needs.
+        help: Allow more models in the settings of AI Model Routing, or sign in to another account.
+
+reset_in_progress
+    all: Your plan for Z.AI is used up, so a saved reset is being used right now.
+        help: It makes the limits start anew. Try again in a moment.
+    provider without a name: Your plan for Newer Than This is used up, so a saved reset is being used right now.
+        help: It makes the limits start anew. Try again in a moment.
+    without provider: Your plan is used up, so a saved reset is being used right now.
+        help: It makes the limits start anew. Try again in a moment.
+
+runner_unavailable
+    all: None of the allowed programs on this computer can do this.
+        help: Check that Model Runner is running, and look in the settings of AI Model Routing which programs are allowed.
+    on studio: None of the allowed programs on studio can do this.
+        help: Check that Model Runner is running, and look in the settings of AI Model Routing which programs are allowed.
+    on one without a name: None of the allowed programs on that computer can do this.
+        help: Check that Model Runner is running, and look in the settings of AI Model Routing which programs are allowed.
 
 settings_invalid
     all: The last change to the settings of AI Model Routing has a mistake, so it doesn’t count. Everything works as before, with the previous settings.
@@ -105,4 +222,14 @@ spending_limit
 spending_totals_unavailable
     all: Spending on other computers couldn’t be checked.
         help: Check the connection on those computers.
+
+task_missing
+    all: AI Model Routing doesn’t know what this is for, so it chose no model. That’s our mistake, not yours.
+        help: Try again in a moment. If this continues, send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
+
+task_not_allowed
+    all: A part of CortexKit asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
+        help: Send a diagnostic report, so that the cause can be found.
+        command: ck doctor --issue
 

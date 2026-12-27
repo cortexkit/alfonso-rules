@@ -19,6 +19,17 @@ catalog_unreadable = Model listesinin hâlâ geçerli olup olmadığı şu anda 
        *[other] Bir dakika sonra yeniden deneyin. Sorun sürerse { $computer } bilgisayarında { -model-catalog } bölümünün durumuna bakın.
     }
 catalog_withdrawn = Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
+concurrent_limit = Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
+    .help = { $delay ->
+        [missing] İsteklerden biri bitince yeniden deneyin.
+       *[other] { $delay } sonra yeniden deneyin.
+    }
+effort_unavailable = { $provider ->
+        [missing] Seçilen modelde, bu model için ayarlanan düşünme düzeyi yok.
+       *[other] Seçilen { $provider } modelinde, bu model için ayarlanan düşünme düzeyi yok.
+    }
+    .help = Başka bir düşünme düzeyi veya başka bir model seçin.
+engine_unavailable = Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
 keys_withheld = { $category ->
         [llm-gateway] { -ai-model-routing } bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         [media-provider] { -ai-model-routing } bölümünün resim, video ve konuşma için hangi anahtarların kayıtlı olduğunu görme izni yok.
@@ -43,8 +54,83 @@ logins_stale = { -ai-model-routing } elindeki oturum ve anahtar listesini kullan
         [unnamed] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün { $computer } bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     }
+model_choice_invalid = { $field ->
+        [missing] Bunun için seçilen model kullanılamıyor.
+        [pin] Bunun için seçilen adda bir model yok.
+        [pin_slot] Bunun için kaydedilen model seçimi bulunamıyor.
+       *[other] Bunun için seçilen model kullanılamıyor.
+    }
+    .help = { $field ->
+        [missing] Başka bir model seçin.
+        [pin] Başka bir model seçin.
+        [pin_slot] { -ai-model-routing } ayarlarında yeniden bir model seçin.
+       *[other] Başka bir model seçin.
+    }
+model_missing = { $provider ->
+        [missing] Seçilen model, model listesinde yok.
+       *[other] Seçilen { $provider } modeli, model listesinde yok.
+    }
+    .help = Başka bir model seçin.
+model_paused = { $provider ->
+        [missing] Bunun için kullanılacak model hata verdi, bu yüzden bir süreliğine duraklatıldı.
+       *[other] Bunun için kullanılacak { $provider } modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
+    }
+    .help = { $delay ->
+        [missing] Daha sonra yeniden deneyin veya başka bir model seçin.
+       *[other] { $delay } sonra yeniden deneyin veya başka bir model seçin.
+    }
+model_retired = { $company ->
+        [missing] Seçilen model artık sunulmuyor.
+       *[other] { $company } seçilen modeli artık sunmuyor.
+    }
+    .help = Başka bir model seçin.
+no_suitable_model = Bunu yapabilecek modellerden hiçbiri şu anda kullanılamıyor.
+    .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+paid_use_not_allowed = { $provider ->
+        [missing] Bunu yapabilecek bir model, her kullanımı ücretli olan bir anahtar gerektiriyor. Anahtarın otomatik olarak kullanılmasına izin vermediniz, bu yüzden hiç para harcanmadı.
+       *[other] Bunu yapabilecek bir model, her kullanımı ücretli olan { $provider } anahtarınızı gerektiriyor. Anahtarın otomatik olarak kullanılmasına izin vermediniz, bu yüzden hiç para harcanmadı.
+    }
+    .help = İsterseniz buna { -ai-model-routing } ayarlarında izin verin.
 prices_pending = Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
     .help = Biraz sonra yeniden deneyin.
+prompt_too_large = Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.
+    .help = Kısaltın veya daha uzun metinleri okuyabilen bir model seçin.
+provider_verification_required = { $company ->
+        [missing] Bu modelin sağlayıcısı önce hesabınızı doğrulamanızı istiyor.
+       *[other] { $company } önce hesabınızı doğrulamanızı istiyor.
+    }
+    .help = { $company ->
+        [missing] Sağlayıcının web sitesinde hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+       *[other] { $company } üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+    }
+quality_unavailable = Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.
+    .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+quota_exhausted = { $provider ->
+        [missing] Aboneliğinizin sınırı doldu.
+       *[other] { $provider } aboneliğinizin sınırı şimdilik doldu.
+    }
+    .help = { $when ->
+        [missing] Sınırın sıfırlanmasını bekleyin veya başka bir aboneliğin modelini seçin.
+       *[other] Yeniden kullanabileceğiniz zaman: { $when }. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
+    }
+quota_reserved = { $provider ->
+        [missing] Aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
+       *[other] { $provider } aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
+    }
+    .help = Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya { -ai-model-routing } ayarlarında ayrılan payı azaltın.
+required_feature_missing = Şu anda kullanılabilen modellerden hiçbirinde bunun için gereken her şey yok.
+    .help = { -ai-model-routing } ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+reset_in_progress = { $provider ->
+        [missing] Aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+       *[other] { $provider } aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+    }
+    .help = Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
+runner_unavailable = { $computer ->
+        [here] Bu bilgisayarda izin verilen programlardan hiçbiri bunu yapamıyor.
+        [unnamed] O bilgisayarda izin verilen programlardan hiçbiri bunu yapamıyor.
+       *[other] { $computer } bilgisayarında izin verilen programlardan hiçbiri bunu yapamıyor.
+    }
+    .help = { -model-runner } bölümünün çalıştığını kontrol edin ve { -ai-model-routing } ayarlarında hangi programlara izin verildiğine bakın.
 settings_invalid = { $previous ->
         [kept] { -ai-model-routing } ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
        *[other] { -ai-model-routing } ayarlarında bir hata var, bu yüzden bu bölüm başlatılamıyor.
@@ -69,3 +155,7 @@ spending_limit = { $until ->
     .help = Sınıra bakın veya sonraki harcama dönemini bekleyin.
 spending_totals_unavailable = Diğer bilgisayarlardaki harcamalar kontrol edilemedi.
     .help = O bilgisayarların bağlantısını kontrol edin.
+task_missing = { -ai-model-routing } bunun ne için olduğunu bilmiyor, bu yüzden bir model seçmedi. Bu bizim hatamız, sizin değil.
+    .help = Biraz sonra yeniden deneyin. Sorun sürerse nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+task_not_allowed = Bir { -cortexkit } bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
+    .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.

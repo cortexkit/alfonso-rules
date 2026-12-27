@@ -22,6 +22,19 @@ catalog_unreadable = It can’t be checked at the moment whether the list of mod
     }
     .command = ck health fusiform
 catalog_withdrawn = The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
+# The accounts, or a setting, allow only so many requests at the same time. They can belong to other Fonsos and automations.
+concurrent_limit = Too many requests are running at once, so this one couldn’t start.
+    .help = { $delay ->
+        [missing] Try again when one of them has finished.
+       *[other] Try again in { $delay }.
+    }
+effort_unavailable = { $provider ->
+        [missing] The chosen model doesn’t have the thinking effort that’s set for it.
+       *[other] The chosen { $provider } model doesn’t have the thinking effort that’s set for it.
+    }
+    .help = Choose another effort or another model.
+# Only for making or understanding images, video and speech, for example when a voice message is to become text.
+engine_unavailable = None of your models for images, video and speech can do this right now.
 # Nobody knows whether such a key is saved: this part may not even look. So no sentence may say that there is one, or none. The last form is
 # for the companies with models of their own.
 keys_withheld = { $category ->
@@ -49,9 +62,93 @@ logins_stale = { -ai-model-routing } can’t use its list of sign-ins and keys, 
         [unnamed] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on that computer.
        *[other] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on { $computer }.
     }
+# The model’s name can come from the person, from an automation or from a Fonso, so no form says who chose it. [pin] is a name that can’t be
+# read as a model. [pin_slot] is a choice that should be in the settings and isn’t.
+model_choice_invalid = { $field ->
+        [missing] The model that was chosen for this can’t be used.
+        [pin] There’s no model with the name that was chosen for this.
+        [pin_slot] The saved choice of a model for this can’t be found.
+       *[other] The model that was chosen for this can’t be used.
+    }
+    .help = { $field ->
+        [missing] Choose another model.
+        [pin] Choose another model.
+        [pin_slot] Choose a model again in the settings of { -ai-model-routing }.
+       *[other] Choose another model.
+    }
+model_missing = { $provider ->
+        [missing] The chosen model isn’t in the list of models.
+       *[other] The chosen { $provider } model isn’t in the list of models.
+    }
+    .help = Choose another model.
+# Some requests to the model have failed, so it gets none for a short time. The pause ends by itself, but the request doesn’t go out then.
+model_paused = { $provider ->
+        [missing] The model for this had errors, so it’s paused for a while.
+       *[other] The { $provider } model for this had errors, so it’s paused for a while.
+    }
+    .help = { $delay ->
+        [missing] Try again later, or choose another model.
+       *[other] Try again in { $delay }, or choose another model.
+    }
+model_retired = { $company ->
+        [missing] The chosen model isn’t offered any more.
+       *[other] { $company } doesn’t offer the chosen model any more.
+    }
+    .help = Choose another model.
+# Models that could do it may exist, but none has a sign-in or a key, is allowed and works at the moment.
+no_suitable_model = No model that could do this can be used right now.
+    .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
+# About money: the person decides whether a key that costs money for each use may be used without them choosing its model.
+paid_use_not_allowed = { $provider ->
+        [missing] A model that can do this needs a key that costs money for each use. You haven’t allowed the key to be used automatically, so nothing was spent.
+       *[other] A model that can do this needs your key for { $provider }, which costs money for each use. You haven’t allowed the key to be used automatically, so nothing was spent.
+    }
+    .help = If you want that, allow it in the settings of { -ai-model-routing }.
 # Without a price nobody can say what a request will cost, so none is sent.
 prices_pending = The prices of the models aren’t loaded yet, so nothing new can start.
     .help = Try again in a moment.
+# Everything that the model would have to read counts, so in a chat also its earlier messages.
+prompt_too_large = This is too long for every model that can be used right now.
+    .help = Shorten it, or choose a model that reads more.
+# The company does this on its own website. It isn’t “Verify it’s you” on a computer.
+provider_verification_required = { $company ->
+        [missing] The company behind this model asks you to confirm your account first.
+       *[other] { $company } asks you to confirm your account first.
+    }
+    .help = { $company ->
+        [missing] Go to your account on the company’s website and do what it asks there. Then try again.
+       *[other] Go to your account at { $company } and do what it asks there. Then try again.
+    }
+quality_unavailable = No model that can be used right now is good enough for this.
+    .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
+quota_exhausted = { $provider ->
+        [missing] Your plan’s limit is used up.
+       *[other] Your plan for { $provider } is used up for now.
+    }
+    .help = { $when ->
+        [missing] Wait for the reset, or choose a model of another plan.
+       *[other] It’s there again at { $when }. Until then, you can choose a model of another plan.
+    }
+# The person has set a share of the plan that background work doesn’t touch. A model that somebody chooses by name may still use it.
+quota_reserved = { $provider ->
+        [missing] What’s left of your plan is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
+       *[other] What’s left of your plan for { $provider } is kept free for other work, so it wasn’t used for this. That’s a setting of yours.
+    }
+    .help = Wait for the reset, choose another model, or keep less free in the settings of { -ai-model-routing }.
+required_feature_missing = No model that can be used right now has everything that this needs.
+    .help = Allow more models in the settings of { -ai-model-routing }, or sign in to another account.
+# A saved reset is one that the provider lets the person keep and use later. It’s used by itself here, because a setting allows it.
+reset_in_progress = { $provider ->
+        [missing] Your plan is used up, so a saved reset is being used right now.
+       *[other] Your plan for { $provider } is used up, so a saved reset is being used right now.
+    }
+    .help = It makes the limits start anew. Try again in a moment.
+runner_unavailable = { $computer ->
+        [here] None of the allowed programs on this computer can do this.
+        [unnamed] None of the allowed programs on that computer can do this.
+       *[other] None of the allowed programs on { $computer } can do this.
+    }
+    .help = Check that { -model-runner } is running, and look in the settings of { -ai-model-routing } which programs are allowed.
 # Here and in the next one: with [kept] nothing has stopped, and only the last change has no effect. The other form is for a start without any
 # settings.
 settings_invalid = { $previous ->
@@ -81,3 +178,11 @@ spending_limit = { $until ->
     .help = Check the limit or wait for the next spending period.
 spending_totals_unavailable = Spending on other computers couldn’t be checked.
     .help = Check the connection on those computers.
+# This and the next one are faults of ours: a part of CortexKit asked in a way that it shouldn’t. This one can also happen shortly after a
+# start, before all parts are there.
+task_missing = { -ai-model-routing } doesn’t know what this is for, so it chose no model. That’s our mistake, not yours.
+    .help = Try again in a moment. If this continues, send a diagnostic report, so that the cause can be found.
+    .command = ck doctor --issue
+task_not_allowed = A part of { -cortexkit } asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
+    .help = Send a diagnostic report, so that the cause can be found.
+    .command = ck doctor --issue

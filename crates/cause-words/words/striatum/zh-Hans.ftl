@@ -19,6 +19,17 @@ catalog_unreadable = 目前无法检查模型列表是否仍然有效，因此�
        *[other] 请一分钟后重试。如果一直这样，请在 { $computer } 上查看“{ -model-catalog }”的状态。
     }
 catalog_withdrawn = 出于安全原因，模型列表已被撤回，因此没有可用的模型。修正后的列表一发布就会自动加载。
+concurrent_limit = 同时进行的请求太多，因此这个请求未能开始。
+    .help = { $delay ->
+        [missing] 请等其中一个完成后重试。
+       *[other] 请在 { $delay } 后重试。
+    }
+effort_unavailable = { $provider ->
+        [missing] 所选的模型不支持为它设置的思考强度。
+       *[other] 所选的 { $provider } 模型不支持为它设置的思考强度。
+    }
+    .help = 请选择另一个思考强度或另一个模型。
+engine_unavailable = 你用于图像、视频和语音的模型目前都做不了这件事。
 keys_withheld = { $category ->
         [llm-gateway] “{ -ai-model-routing }”没有权限查看你为 OpenRouter 等服务保存了哪些密钥。这类服务会把请求转给多家 AI 提供商。
         [media-provider] “{ -ai-model-routing }”没有权限查看你为图像、视频和语音保存了哪些密钥。
@@ -43,8 +54,83 @@ logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥�
         [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行，并且已解锁。
        *[other] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在 { $computer } 上运行，并且已解锁。
     }
+model_choice_invalid = { $field ->
+        [missing] 为此选择的模型无法使用。
+        [pin] 所选的模型名称不对应任何模型。
+        [pin_slot] 找不到为此保存的模型选择。
+       *[other] 为此选择的模型无法使用。
+    }
+    .help = { $field ->
+        [missing] 请选择另一个模型。
+        [pin] 请选择另一个模型。
+        [pin_slot] 请在“{ -ai-model-routing }”的设置中重新选择一个模型。
+       *[other] 请选择另一个模型。
+    }
+model_missing = { $provider ->
+        [missing] 所选的模型不在模型列表中。
+       *[other] 所选的 { $provider } 模型不在模型列表中。
+    }
+    .help = 请选择另一个模型。
+model_paused = { $provider ->
+        [missing] 要用的模型出过错，因此暂停使用一段时间。
+       *[other] 要用的 { $provider } 模型出过错，因此暂停使用一段时间。
+    }
+    .help = { $delay ->
+        [missing] 请稍后重试，或选择另一个模型。
+       *[other] 请在 { $delay } 后重试，或选择另一个模型。
+    }
+model_retired = { $company ->
+        [missing] 所选的模型已不再提供。
+       *[other] { $company } 不再提供所选的模型。
+    }
+    .help = 请选择另一个模型。
+no_suitable_model = 能做这件事的模型目前都无法使用。
+    .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
+paid_use_not_allowed = { $provider ->
+        [missing] 有模型可以做这件事，但它需要一个每次使用都要花钱的密钥。你没有允许自动使用这个密钥，因此没有产生任何费用。
+       *[other] 有模型可以做这件事，但它需要你的 { $provider } 密钥，而这个密钥每次使用都要花钱。你没有允许自动使用这个密钥，因此没有产生任何费用。
+    }
+    .help = 如果你愿意，请在“{ -ai-model-routing }”的设置中允许。
 prices_pending = 模型的价格还没有加载，因此无法开始新的请求。
     .help = 请稍后重试。
+prompt_too_large = 内容太长，目前可用的模型都读不完。
+    .help = 请缩短内容，或选择能阅读更多内容的模型。
+provider_verification_required = { $company ->
+        [missing] 这个模型的提供商要求你先验证账户。
+       *[other] { $company } 要求你先验证账户。
+    }
+    .help = { $company ->
+        [missing] 请在提供商的网站上进入你的账户，按那里的要求操作，然后重试。
+       *[other] 请进入你在 { $company } 的账户，按那里的要求操作，然后重试。
+    }
+quality_unavailable = 目前可用的模型都不够好，做不了这件事。
+    .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
+quota_exhausted = { $provider ->
+        [missing] 你的订阅限额已用完。
+       *[other] 你的 { $provider } 订阅限额暂时用完了。
+    }
+    .help = { $when ->
+        [missing] 请等待限额重置，或选择其他订阅中的模型。
+       *[other] 限额将在 { $when } 恢复。在此之前，你可以选择其他订阅中的模型。
+    }
+quota_reserved = { $provider ->
+        [missing] 你的订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+       *[other] 你的 { $provider } 订阅剩余的用量留给了其他工作，因此没有用在这里。这是你自己的设置。
+    }
+    .help = 请等待限额重置，选择另一个模型，或在“{ -ai-model-routing }”的设置中减少预留的用量。
+required_feature_missing = 目前可用的模型都不具备这件事所需的全部功能。
+    .help = 请在“{ -ai-model-routing }”的设置中允许更多模型，或登录另一个账户。
+reset_in_progress = { $provider ->
+        [missing] 你的订阅限额已用完，因此正在使用一次已存的重置机会。
+       *[other] 你的 { $provider } 订阅限额已用完，因此正在使用一次已存的重置机会。
+    }
+    .help = 限额会随之重新开始。请稍后重试。
+runner_unavailable = { $computer ->
+        [here] 这台电脑上允许使用的程序都做不了这件事。
+        [unnamed] 那台电脑上允许使用的程序都做不了这件事。
+       *[other] { $computer } 上允许使用的程序都做不了这件事。
+    }
+    .help = 请检查“{ -model-runner }”是否正在运行，并在“{ -ai-model-routing }”的设置中查看允许使用哪些程序。
 settings_invalid = { $previous ->
         [kept] “{ -ai-model-routing }”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
        *[other] “{ -ai-model-routing }”的设置有错误，因此无法启动。
@@ -69,3 +155,7 @@ spending_limit = { $until ->
     .help = 请查看限额，或等待下一个支出周期。
 spending_totals_unavailable = 未能检查其他电脑上的支出。
     .help = 请检查那些电脑的连接。
+task_missing = “{ -ai-model-routing }”不知道这是用来做什么的，因此没有选择模型。这是我们的问题，不是你的问题。
+    .help = 请稍后重试。如果一直这样，请发送一份诊断报告，以便找出原因。
+task_not_allowed = { -cortexkit } 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。
+    .help = 请发送一份诊断报告，以便找出原因。

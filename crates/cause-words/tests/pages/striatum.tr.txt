@@ -32,6 +32,23 @@ catalog_unreadable
 catalog_withdrawn
     all: Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
 
+concurrent_limit
+    all: Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
+        help: 1:30 sonra yeniden deneyin.
+    without delay: Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
+        help: İsteklerden biri bitince yeniden deneyin.
+
+effort_unavailable
+    all: Seçilen Z.AI modelinde, bu model için ayarlanan düşünme düzeyi yok.
+        help: Başka bir düşünme düzeyi veya başka bir model seçin.
+    provider without a name: Seçilen Newer Than This modelinde, bu model için ayarlanan düşünme düzeyi yok.
+        help: Başka bir düşünme düzeyi veya başka bir model seçin.
+    without provider: Seçilen modelde, bu model için ayarlanan düşünme düzeyi yok.
+        help: Başka bir düşünme düzeyi veya başka bir model seçin.
+
+engine_unavailable
+    all: Resim, video ve konuşma modellerinizden hiçbiri şu anda bunu yapamıyor.
+
 keys_withheld
     all: Yapay Zekâ Modeli Yönlendirme bölümünün, istekleri birçok yapay zekâ sağlayıcısına ileten OpenRouter gibi hizmetler için hangi anahtarların kayıtlı olduğunu görme izni yok.
         help: Buna bu bilgisayarda, Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
@@ -68,9 +85,109 @@ logins_stale
     on one without a name: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
         help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
 
+model_choice_invalid
+    all: Bunun için seçilen adda bir model yok.
+        help: Başka bir model seçin.
+    field pin_slot: Bunun için kaydedilen model seçimi bulunamıyor.
+        help: Yapay Zekâ Modeli Yönlendirme ayarlarında yeniden bir model seçin.
+    without field: Bunun için seçilen model kullanılamıyor.
+        help: Başka bir model seçin.
+
+model_missing
+    all: Seçilen Z.AI modeli, model listesinde yok.
+        help: Başka bir model seçin.
+    provider without a name: Seçilen Newer Than This modeli, model listesinde yok.
+        help: Başka bir model seçin.
+    without provider: Seçilen model, model listesinde yok.
+        help: Başka bir model seçin.
+
+model_paused
+    all: Bunun için kullanılacak Z.AI modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
+        help: 1:30 sonra yeniden deneyin veya başka bir model seçin.
+    without delay: Bunun için kullanılacak Z.AI modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
+        help: Daha sonra yeniden deneyin veya başka bir model seçin.
+    provider without a name: Bunun için kullanılacak Newer Than This modeli hata verdi, bu yüzden bir süreliğine duraklatıldı.
+        help: 1:30 sonra yeniden deneyin veya başka bir model seçin.
+    without provider: Bunun için kullanılacak model hata verdi, bu yüzden bir süreliğine duraklatıldı.
+        help: 1:30 sonra yeniden deneyin veya başka bir model seçin.
+
+model_retired
+    all: Z.AI seçilen modeli artık sunmuyor.
+        help: Başka bir model seçin.
+    provider without a name: Newer Than This seçilen modeli artık sunmuyor.
+        help: Başka bir model seçin.
+    without provider: Seçilen model artık sunulmuyor.
+        help: Başka bir model seçin.
+
+no_suitable_model
+    all: Bunu yapabilecek modellerden hiçbiri şu anda kullanılamıyor.
+        help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+
+paid_use_not_allowed
+    all: Bunu yapabilecek bir model, her kullanımı ücretli olan Z.AI anahtarınızı gerektiriyor. Anahtarın otomatik olarak kullanılmasına izin vermediniz, bu yüzden hiç para harcanmadı.
+        help: İsterseniz buna Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    provider without a name: Bunu yapabilecek bir model, her kullanımı ücretli olan Newer Than This anahtarınızı gerektiriyor. Anahtarın otomatik olarak kullanılmasına izin vermediniz, bu yüzden hiç para harcanmadı.
+        help: İsterseniz buna Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+    without provider: Bunu yapabilecek bir model, her kullanımı ücretli olan bir anahtar gerektiriyor. Anahtarın otomatik olarak kullanılmasına izin vermediniz, bu yüzden hiç para harcanmadı.
+        help: İsterseniz buna Yapay Zekâ Modeli Yönlendirme ayarlarında izin verin.
+
 prices_pending
     all: Modellerin fiyatları henüz yüklenmedi, bu yüzden yeni bir şey başlatılamıyor.
         help: Biraz sonra yeniden deneyin.
+
+prompt_too_large
+    all: Bu, şu anda kullanılabilen modellerin hepsi için çok uzun.
+        help: Kısaltın veya daha uzun metinleri okuyabilen bir model seçin.
+
+provider_verification_required
+    all: Z.AI önce hesabınızı doğrulamanızı istiyor.
+        help: Z.AI üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+    provider without a name: Newer Than This önce hesabınızı doğrulamanızı istiyor.
+        help: Newer Than This üzerindeki hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+    without provider: Bu modelin sağlayıcısı önce hesabınızı doğrulamanızı istiyor.
+        help: Sağlayıcının web sitesinde hesabınıza girin ve orada istenenleri yapın. Ardından yeniden deneyin.
+
+quality_unavailable
+    all: Şu anda kullanılabilen modellerden hiçbiri bunun için yeterince iyi değil.
+        help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+
+quota_exhausted
+    all: Z.AI aboneliğinizin sınırı şimdilik doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
+    provider without a name: Newer Than This aboneliğinizin sınırı şimdilik doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
+    without provider: Aboneliğinizin sınırı doldu.
+        help: Yeniden kullanabileceğiniz zaman: 09:00. O zamana kadar başka bir aboneliğin modelini seçebilirsiniz.
+    without when: Z.AI aboneliğinizin sınırı şimdilik doldu.
+        help: Sınırın sıfırlanmasını bekleyin veya başka bir aboneliğin modelini seçin.
+
+quota_reserved
+    all: Z.AI aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
+        help: Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya Yapay Zekâ Modeli Yönlendirme ayarlarında ayrılan payı azaltın.
+    provider without a name: Newer Than This aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
+        help: Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya Yapay Zekâ Modeli Yönlendirme ayarlarında ayrılan payı azaltın.
+    without provider: Aboneliğinizden kalan miktar başka işlere ayrılıyor, bu yüzden bunun için kullanılmadı. Bu sizin yaptığınız bir ayar.
+        help: Sınırın sıfırlanmasını bekleyin, başka bir model seçin veya Yapay Zekâ Modeli Yönlendirme ayarlarında ayrılan payı azaltın.
+
+required_feature_missing
+    all: Şu anda kullanılabilen modellerden hiçbirinde bunun için gereken her şey yok.
+        help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
+
+reset_in_progress
+    all: Z.AI aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+        help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
+    provider without a name: Newer Than This aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+        help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
+    without provider: Aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+        help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
+
+runner_unavailable
+    all: Bu bilgisayarda izin verilen programlardan hiçbiri bunu yapamıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin ve Yapay Zekâ Modeli Yönlendirme ayarlarında hangi programlara izin verildiğine bakın.
+    on studio: studio bilgisayarında izin verilen programlardan hiçbiri bunu yapamıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin ve Yapay Zekâ Modeli Yönlendirme ayarlarında hangi programlara izin verildiğine bakın.
+    on one without a name: O bilgisayarda izin verilen programlardan hiçbiri bunu yapamıyor.
+        help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin ve Yapay Zekâ Modeli Yönlendirme ayarlarında hangi programlara izin verildiğine bakın.
 
 settings_invalid
     all: Yapay Zekâ Modeli Yönlendirme ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
@@ -105,4 +222,14 @@ spending_limit
 spending_totals_unavailable
     all: Diğer bilgisayarlardaki harcamalar kontrol edilemedi.
         help: O bilgisayarların bağlantısını kontrol edin.
+
+task_missing
+    all: Yapay Zekâ Modeli Yönlendirme bunun ne için olduğunu bilmiyor, bu yüzden bir model seçmedi. Bu bizim hatamız, sizin değil.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
+
+task_not_allowed
+    all: Bir CortexKit bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
+        help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        command: ck doctor --issue
 

@@ -66,6 +66,10 @@ The button that lasts says "use this tool" in the five translations, where the E
 
 A sentence about bringing data back speaks only of its own part of CortexKit, because other parts may be back already. Where the check of an installation left out a database that was in use, the command is `ck doctor --full` now: it asks, stops the part, checks its database and starts it again.
 
+The list of AI Model Routing has 19 causes more: why no model could be chosen for a message, a worker or an automation. Five of them come without
+“Try again”, because the same request would end in the same way: `effort_unavailable`, `model_choice_invalid`, `model_retired`, `prompt_too_large`
+and `task_not_allowed`.
+
 ### Moving to 0.24.0
 
 **A part of CortexKit that this version doesn’t know is “Unnamed service” on an approval’s page**, in the middle of a sentence as well as at its beginning. It stands like a name, so no language has to bend it. The key

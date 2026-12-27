@@ -1204,7 +1204,7 @@ settings/effect_waits_start
   $module=wernicke → Sohbet Botları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
 
 settings/file_adopts
-  Bu dosyanın elle değiştirilmiş hâlini kabul eder
+  Bu dosyayı şu anki hâliyle kabul eder
 
 settings/file_gone
   Bu dosyanın zaten kaldırıldığını kabul eder

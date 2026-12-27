@@ -1216,7 +1216,7 @@ settings/effect_waits_start
   $module=wernicke → «Bots de chat» no está en marcha, así que esto no se aplica hasta que se inicie.
 
 settings/file_adopts
-  Se acepta este archivo tal como se modificó a mano
+  Se acepta este archivo tal como está ahora
 
 settings/file_gone
   Se acepta que este archivo ya no está

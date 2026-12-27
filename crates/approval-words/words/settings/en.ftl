@@ -318,8 +318,9 @@ effect_waits_start = { $module ->
 }
 
 # Row label for what the plan does to one settings file: adopt the edits already made outside this approval.
+# A person or a Fonso made them, so don’t say who.
 # The next two labels distinguish accepting a removal and writing a file.
-file_adopts = Accepts this file as it was changed by hand
+file_adopts = Accepts this file as it is now
 
 # The plan accepts a file that has already been removed; it does not newly delete it.
 file_gone = Accepts that this file was already removed

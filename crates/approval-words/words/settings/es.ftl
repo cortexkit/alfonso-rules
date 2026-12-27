@@ -264,7 +264,7 @@ effect_waits_start = { $module ->
     [thalamus] «{ -third-party-harnesses }» no está en marcha, así que esto no se aplica hasta que se inicie.
     [wernicke] «{ -chat-bots }» no está en marcha, así que esto no se aplica hasta que se inicie.
 }
-file_adopts = Se acepta este archivo tal como se modificó a mano
+file_adopts = Se acepta este archivo tal como está ahora
 file_gone = Se acepta que este archivo ya no está
 file_writes = Se modifica este archivo
 folders_projects = Proyectos

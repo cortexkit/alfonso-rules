@@ -1204,7 +1204,7 @@ settings/effect_waits_start
   $module=wernicke → Chat Bots isn’t running, so this waits until it starts.
 
 settings/file_adopts
-  Accepts this file as it was changed by hand
+  Accepts this file as it is now
 
 settings/file_gone
   Accepts that this file was already removed

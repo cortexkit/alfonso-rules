@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: 选择账户时出了错。这是我们的问题，不是你的问题。
-        help: 请重试。如果再次出现，请发送一份诊断报告，以便找出原因。
+        help: 如果再次出现，请发送一份诊断报告，以便找出原因。
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: 请在“AI 模型路由”的设置中允许更多模型，或登录另一个账户。
 
 reset_in_progress
-    all: 你的 Z.AI 订阅限额已用完，因此正在使用一次已存的重置机会。
+    all: 你的 Z.AI 订阅中，这个模型的限额已用完，因此正在使用一次已存的重置机会。
         help: 限额会随之重新开始。请稍后重试。
-    provider without a name: 你的 Newer Than This 订阅限额已用完，因此正在使用一次已存的重置机会。
+    provider without a name: 你的 Newer Than This 订阅中，这个模型的限额已用完，因此正在使用一次已存的重置机会。
         help: 限额会随之重新开始。请稍后重试。
-    without provider: 你的订阅限额已用完，因此正在使用一次已存的重置机会。
+    without provider: 这个模型的限额已用完，因此正在使用一次已存的重置机会。
         help: 限额会随之重新开始。请稍后重试。
 
 runner_unavailable

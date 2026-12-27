@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: Bir hesap seçilirken bir şeyler ters gitti. Bu bizim hatamız, sizin değil.
-        help: Yeniden deneyin. Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        help: Aynı şey yeniden olursa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: Yapay Zekâ Modeli Yönlendirme ayarlarında daha fazla modele izin verin veya başka bir hesapta oturum açın.
 
 reset_in_progress
-    all: Z.AI aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+    all: Z.AI aboneliğinizde bu modelin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
         help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
-    provider without a name: Newer Than This aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+    provider without a name: Newer Than This aboneliğinizde bu modelin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
         help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
-    without provider: Aboneliğinizin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
+    without provider: Bu modelin sınırı doldu, bu yüzden şu anda bir sıfırlama hakkı kullanılıyor.
         help: Sınırlar bununla sıfırdan başlar. Biraz sonra yeniden deneyin.
 
 runner_unavailable

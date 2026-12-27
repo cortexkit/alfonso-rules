@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: Beim Auswählen eines Kontos ist etwas schiefgegangen. Der Fehler liegt bei uns, nicht bei dir.
-        help: Versuch es noch einmal. Falls das wieder passiert, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        help: Falls das wieder passiert, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: Erlaube in den Einstellungen von „KI-Modell-Routing“ mehr Modelle oder melde dich bei einem weiteren Konto an.
 
 reset_in_progress
-    all: Dein Abo für Z.AI ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+    all: Das Limit für dieses Modell in deinem Abo für Z.AI ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
         help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
-    provider without a name: Dein Abo für Newer Than This ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+    provider without a name: Das Limit für dieses Modell in deinem Abo für Newer Than This ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
         help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
-    without provider: Dein Abo ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
+    without provider: Das Limit für dieses Modell ist aufgebraucht, deshalb wird gerade ein gespeicherter Reset verwendet.
         help: Damit beginnen die Limits neu. Versuch es gleich noch einmal.
 
 runner_unavailable

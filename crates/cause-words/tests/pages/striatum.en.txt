@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: Something went wrong while an account was being chosen. That’s our mistake, not yours.
-        help: Try again. If this happens again, send a diagnostic report, so that the cause can be found.
+        help: If this happens again, send a diagnostic report, so that the cause can be found.
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: Allow more models in the settings of AI Model Routing, or sign in to another account.
 
 reset_in_progress
-    all: Your plan for Z.AI is used up, so a saved reset is being used right now.
+    all: The limit for this model in your plan for Z.AI is used up, so a saved reset is being used right now.
         help: It makes the limits start anew. Try again in a moment.
-    provider without a name: Your plan for Newer Than This is used up, so a saved reset is being used right now.
+    provider without a name: The limit for this model in your plan for Newer Than This is used up, so a saved reset is being used right now.
         help: It makes the limits start anew. Try again in a moment.
-    without provider: Your plan is used up, so a saved reset is being used right now.
+    without provider: The limit for this model is used up, so a saved reset is being used right now.
         help: It makes the limits start anew. Try again in a moment.
 
 runner_unavailable

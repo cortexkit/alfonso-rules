@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: Un problème est survenu lors du choix d’un compte. L’erreur vient de nous, pas de vous.
-        help: Réessayez. Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        help: Si cela se reproduit, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: Autorisez davantage de modèles dans les réglages de « Routage des modèles d’IA » ou connectez-vous à un autre compte.
 
 reset_in_progress
-    all: La limite de votre abonnement Z.AI est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+    all: La limite pour ce modèle avec votre abonnement Z.AI est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
         help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
-    provider without a name: La limite de votre abonnement Newer Than This est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+    provider without a name: La limite pour ce modèle avec votre abonnement Newer Than This est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
         help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
-    without provider: La limite de votre abonnement est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
+    without provider: La limite pour ce modèle est atteinte, donc une réinitialisation en réserve est en cours d’utilisation.
         help: Elle fait repartir les limites à zéro. Réessayez dans un instant.
 
 runner_unavailable

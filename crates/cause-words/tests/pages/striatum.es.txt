@@ -24,7 +24,7 @@ account_unavailable
 
 admission_conflict
     all: Algo falló al elegir una cuenta. El error es nuestro, no tuyo.
-        help: Vuelve a intentarlo. Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        help: Si vuelve a pasar, envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
 
 caller_not_allowed
@@ -246,11 +246,11 @@ required_feature_missing
         help: Permite más modelos en los ajustes de «Enrutamiento de modelos de IA» o inicia sesión en otra cuenta.
 
 reset_in_progress
-    all: Tu suscripción de Z.AI se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+    all: El límite de este modelo en tu suscripción de Z.AI se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
         help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
-    provider without a name: Tu suscripción de Newer Than This se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+    provider without a name: El límite de este modelo en tu suscripción de Newer Than This se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
         help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
-    without provider: Tu suscripción se ha agotado, así que ahora mismo se está usando un restablecimiento guardado.
+    without provider: Se ha agotado el límite de este modelo, así que ahora mismo se está usando un restablecimiento guardado.
         help: Con él, los límites empiezan de cero. Vuelve a intentarlo en un momento.
 
 runner_unavailable

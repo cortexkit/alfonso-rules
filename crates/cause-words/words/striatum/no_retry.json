@@ -6,5 +6,6 @@
   "model_retired",
   "prompt_too_large",
   "requested_speed_unavailable",
+  "spending_placement_changed",
   "task_not_allowed"
 ]

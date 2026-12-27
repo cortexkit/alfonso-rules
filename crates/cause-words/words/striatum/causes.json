@@ -369,6 +369,11 @@
       "about": "No allowed chat program can start this task with the required features."
     },
     {
+      "code": "runner_update_needed",
+      "group": "update",
+      "about": "The program running the model needs an update before the spending check can continue."
+    },
+    {
       "code": "settings_invalid",
       "group": "settings",
       "about": "The settings failed validation. Correct them using `ck config status` for details.",
@@ -421,9 +426,19 @@
       ]
     },
     {
+      "code": "spending_placement_changed",
+      "group": "input",
+      "about": "An earlier spending check does not cover this account or price. A new request needs its own check."
+    },
+    {
       "code": "spending_totals_unavailable",
       "group": "connection",
       "about": "Spending on other computers could not be checked. This does not mean the spending limit has been reached."
+    },
+    {
+      "code": "spending_tracker_update_needed",
+      "group": "update",
+      "about": "The Spending Tracker needs an update before it can check this request."
     },
     {
       "code": "task_missing",

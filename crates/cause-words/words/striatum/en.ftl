@@ -54,6 +54,7 @@ catalog_unreadable = It can’t be checked at the moment whether the list of mod
     }
     .command = ck health fusiform
 catalog_withdrawn = The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
+    .help = If this lasts, check for updates.
 # The accounts, or a setting, allow only so many requests at the same time. They can belong to other Fonsos and automations.
 concurrent_limit = Too many requests are running at once, so this one couldn’t start.
     .help = { $delay ->
@@ -218,6 +219,9 @@ runner_unavailable = { $computer ->
        *[other] None of the allowed programs on { $computer } can do this.
     }
     .help = Check that { -model-runner } is running, and look in the settings of { -ai-model-routing } which programs are allowed.
+# It’s the program in which the model runs, such as Model Runner, and not the model.
+runner_update_needed = The program that runs this model is too old for the check of your spending, so nothing was sent.
+    .help = Check for updates.
 # Here and in the next one: with [kept] nothing has stopped, and only the last change has no effect. The other form is for a start without any
 # settings.
 settings_invalid = { $previous ->
@@ -245,8 +249,14 @@ spending_limit = { $until ->
        *[other] A spending limit prevents this request. The next period begins at { $until }.
     }
     .help = Check the limit or wait for the next spending period.
+# The same event, and the same words, as in the list of `llm-runner`. Exactly this request is refused every time, so there’s no “Try again”. A
+# message that is sent anew gets a check of its own.
+spending_placement_changed = The price or the key changed after the spending limit was checked, so this wasn’t sent.
+    .help = Send your message again. The limit is checked anew.
 spending_totals_unavailable = Spending on other computers couldn’t be checked.
     .help = Check the connection on those computers.
+spending_tracker_update_needed = { -spending-tracker } is too old to check this request, so nothing was sent.
+    .help = Check for updates.
 # This and the next one are faults of ours: a part of CortexKit asked in a way that it shouldn’t. This one can also happen shortly after a
 # start, before all parts are there.
 task_missing = { -ai-model-routing } doesn’t know what this is for, so it chose no model. That’s our mistake, not yours.

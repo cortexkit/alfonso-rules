@@ -65,6 +65,7 @@ catalog_unreadable
 
 catalog_withdrawn
     all: 出于安全原因，模型列表已被撤回，因此没有可用的模型。修正后的列表一发布就会自动加载。
+        help: 如果一直这样，请检查是否有更新。
 
 concurrent_limit
     all: 同时进行的请求太多，因此这个请求未能开始。
@@ -261,6 +262,10 @@ runner_unavailable
     on one without a name: 那台电脑上允许使用的程序都做不了这件事。
         help: 请检查“模型运行器”是否正在运行，并在“AI 模型路由”的设置中查看允许使用哪些程序。
 
+runner_update_needed
+    all: 运行这个模型的程序版本太旧，无法进行支出检查，因此没有发送任何内容。
+        help: 请检查是否有更新。
+
 settings_invalid
     all: “AI 模型路由”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
         help: 请查看哪里有问题，并更正。
@@ -291,9 +296,17 @@ spending_limit
     without until: 支出限额阻止了这个请求。
         help: 请查看限额，或等待下一个支出周期。
 
+spending_placement_changed
+    all: 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
+        help: 请重新发送消息。限额会重新检查。
+
 spending_totals_unavailable
     all: 未能检查其他电脑上的支出。
         help: 请检查那些电脑的连接。
+
+spending_tracker_update_needed
+    all: “支出跟踪”的版本太旧，无法检查这个请求，因此没有发送任何内容。
+        help: 请检查是否有更新。
 
 task_missing
     all: “AI 模型路由”不知道这是用来做什么的，因此没有选择模型。这是我们的问题，不是你的问题。

@@ -39,6 +39,7 @@ catalog_unreadable = Model listesinin hâlâ geçerli olup olmadığı şu anda 
        *[other] Bir dakika sonra yeniden deneyin. Sorun sürerse { $computer } bilgisayarında { -model-catalog } bölümünün durumuna bakın.
     }
 catalog_withdrawn = Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
+    .help = Sorun sürerse güncelleme olup olmadığına bakın.
 concurrent_limit = Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
     .help = { $delay ->
         [missing] İsteklerden biri bitince yeniden deneyin.
@@ -181,6 +182,8 @@ runner_unavailable = { $computer ->
        *[other] { $computer } bilgisayarında izin verilen programlardan hiçbiri bunu yapamıyor.
     }
     .help = { -model-runner } bölümünün çalıştığını kontrol edin ve { -ai-model-routing } ayarlarında hangi programlara izin verildiğine bakın.
+runner_update_needed = Bu modeli çalıştıran program, harcama denetimi için çok eski, bu yüzden hiçbir şey gönderilmedi.
+    .help = Güncelleme olup olmadığına bakın.
 settings_invalid = { $previous ->
         [kept] { -ai-model-routing } ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
        *[other] { -ai-model-routing } ayarlarında bir hata var, bu yüzden bu bölüm başlatılamıyor.
@@ -203,8 +206,12 @@ spending_limit = { $until ->
        *[other] Bir harcama sınırı bu isteği engelliyor. Sonraki dönemin başlangıcı: { $until }.
     }
     .help = Sınıra bakın veya sonraki harcama dönemini bekleyin.
+spending_placement_changed = Harcama sınırı kontrol edildikten sonra fiyat veya anahtar değişti, bu yüzden hiçbir şey gönderilmedi.
+    .help = Mesajınızı yeniden gönderin. Sınır yeniden kontrol edilecek.
 spending_totals_unavailable = Diğer bilgisayarlardaki harcamalar kontrol edilemedi.
     .help = O bilgisayarların bağlantısını kontrol edin.
+spending_tracker_update_needed = { -spending-tracker } bu isteği kontrol edemeyecek kadar eski, bu yüzden hiçbir şey gönderilmedi.
+    .help = Güncelleme olup olmadığına bakın.
 task_missing = { -ai-model-routing } bunun ne için olduğunu bilmiyor, bu yüzden bir model seçmedi. Bu bizim hatamız, sizin değil.
     .help = Biraz sonra yeniden deneyin. Sorun sürerse nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 task_not_allowed = Bir { -cortexkit } bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.

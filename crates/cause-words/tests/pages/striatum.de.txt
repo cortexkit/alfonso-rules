@@ -65,6 +65,7 @@ catalog_unreadable
 
 catalog_withdrawn
     all: Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
+        help: Falls das so bleibt, sieh nach, ob es Updates gibt.
 
 concurrent_limit
     all: Gerade laufen zu viele Anfragen gleichzeitig, deshalb konnte diese nicht starten.
@@ -261,6 +262,10 @@ runner_unavailable
     on one without a name: Keines der erlaubten Programme auf dem Computer kann das übernehmen.
         help: Prüfe, ob die „Modellausführung“ läuft, und sieh in den Einstellungen von „KI-Modell-Routing“ nach, welche Programme erlaubt sind.
 
+runner_update_needed
+    all: Das Programm, das dieses Modell ausführt, ist zu alt für die Prüfung der Ausgaben, deshalb wurde nichts gesendet.
+        help: Sieh nach, ob es Updates gibt.
+
 settings_invalid
     all: Die letzte Änderung an den Einstellungen von „KI-Modell-Routing“ enthält einen Fehler und gilt deshalb nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
         help: Sieh nach, was nicht stimmt, und korrigiere es.
@@ -291,9 +296,17 @@ spending_limit
     without until: Ein Ausgabenlimit verhindert diese Anfrage.
         help: Prüfe das Limit oder warte, bis der nächste Zeitraum beginnt.
 
+spending_placement_changed
+    all: Nach der Prüfung des Ausgabenlimits hat sich der Preis oder der Schlüssel geändert, deshalb wurde nichts gesendet.
+        help: Sende deine Nachricht noch einmal. Das Limit wird dann neu geprüft.
+
 spending_totals_unavailable
     all: Die Ausgaben auf anderen Computern konnten nicht geprüft werden.
         help: Prüfe die Verbindung dieser Computer.
+
+spending_tracker_update_needed
+    all: „Ausgabenübersicht“ ist zu alt, um diese Anfrage zu prüfen, deshalb wurde nichts gesendet.
+        help: Sieh nach, ob es Updates gibt.
 
 task_missing
     all: „KI-Modell-Routing“ weiß nicht, wofür das ist, und hat deshalb kein Modell gewählt. Der Fehler liegt bei uns, nicht bei dir.

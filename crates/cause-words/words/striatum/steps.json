@@ -1,6 +1,7 @@
 {
   "account_lists_differ": "open_settings",
   "account_unavailable": "choose_model",
+  "catalog_withdrawn": "open_updates",
   "credit_exhausted": "choose_model",
   "current_speed_unavailable": "choose_model",
   "effort_unavailable": "choose_model",
@@ -21,7 +22,9 @@
   "requested_speed_unavailable": "choose_model",
   "required_feature_missing": "open_settings",
   "runner_unavailable": "open_settings",
+  "runner_update_needed": "open_updates",
   "settings_invalid": "open_settings",
   "spending_approval_pending": "open_approvals",
-  "spending_limit": "raise_limit"
+  "spending_limit": "raise_limit",
+  "spending_tracker_update_needed": "open_updates"
 }

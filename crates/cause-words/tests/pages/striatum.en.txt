@@ -65,6 +65,7 @@ catalog_unreadable
 
 catalog_withdrawn
     all: The list of models was withdrawn for safety, so no models are offered. A corrected one is loaded by itself once it is there.
+        help: If this lasts, check for updates.
 
 concurrent_limit
     all: Too many requests are running at once, so this one couldn’t start.
@@ -261,6 +262,10 @@ runner_unavailable
     on one without a name: None of the allowed programs on that computer can do this.
         help: Check that Model Runner is running, and look in the settings of AI Model Routing which programs are allowed.
 
+runner_update_needed
+    all: The program that runs this model is too old for the check of your spending, so nothing was sent.
+        help: Check for updates.
+
 settings_invalid
     all: The last change to the settings of AI Model Routing has a mistake, so it doesn’t count. Everything works as before, with the previous settings.
         help: Look at what is wrong, and correct it.
@@ -291,9 +296,17 @@ spending_limit
     without until: A spending limit prevents this request.
         help: Check the limit or wait for the next spending period.
 
+spending_placement_changed
+    all: The price or the key changed after the spending limit was checked, so this wasn’t sent.
+        help: Send your message again. The limit is checked anew.
+
 spending_totals_unavailable
     all: Spending on other computers couldn’t be checked.
         help: Check the connection on those computers.
+
+spending_tracker_update_needed
+    all: Spending Tracker is too old to check this request, so nothing was sent.
+        help: Check for updates.
 
 task_missing
     all: AI Model Routing doesn’t know what this is for, so it chose no model. That’s our mistake, not yours.

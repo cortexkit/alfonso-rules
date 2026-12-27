@@ -65,6 +65,7 @@ catalog_unreadable
 
 catalog_withdrawn
     all: Model listesi güvenlik nedeniyle geri çekildi, bu yüzden model sunulmuyor. Düzeltilmiş liste çıkınca otomatik olarak yüklenir.
+        help: Sorun sürerse güncelleme olup olmadığına bakın.
 
 concurrent_limit
     all: Aynı anda çok fazla istek işleniyor, bu yüzden bu istek başlayamadı.
@@ -261,6 +262,10 @@ runner_unavailable
     on one without a name: O bilgisayarda izin verilen programlardan hiçbiri bunu yapamıyor.
         help: Model Çalıştırıcı bölümünün çalıştığını kontrol edin ve Yapay Zekâ Modeli Yönlendirme ayarlarında hangi programlara izin verildiğine bakın.
 
+runner_update_needed
+    all: Bu modeli çalıştıran program, harcama denetimi için çok eski, bu yüzden hiçbir şey gönderilmedi.
+        help: Güncelleme olup olmadığına bakın.
+
 settings_invalid
     all: Yapay Zekâ Modeli Yönlendirme ayarlarında yapılan son değişiklikte bir hata var, bu yüzden değişiklik geçerli değil. Her şey önceki ayarlarla, eskisi gibi çalışıyor.
         help: Neyin yanlış olduğuna bakın ve düzeltin.
@@ -291,9 +296,17 @@ spending_limit
     without until: Bir harcama sınırı bu isteği engelliyor.
         help: Sınıra bakın veya sonraki harcama dönemini bekleyin.
 
+spending_placement_changed
+    all: Harcama sınırı kontrol edildikten sonra fiyat veya anahtar değişti, bu yüzden hiçbir şey gönderilmedi.
+        help: Mesajınızı yeniden gönderin. Sınır yeniden kontrol edilecek.
+
 spending_totals_unavailable
     all: Diğer bilgisayarlardaki harcamalar kontrol edilemedi.
         help: O bilgisayarların bağlantısını kontrol edin.
+
+spending_tracker_update_needed
+    all: Harcama Takibi bu isteği kontrol edemeyecek kadar eski, bu yüzden hiçbir şey gönderilmedi.
+        help: Güncelleme olup olmadığına bakın.
 
 task_missing
     all: Yapay Zekâ Modeli Yönlendirme bunun ne için olduğunu bilmiyor, bu yüzden bir model seçmedi. Bu bizim hatamız, sizin değil.

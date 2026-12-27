@@ -65,6 +65,7 @@ catalog_unreadable
 
 catalog_withdrawn
     all: La liste des modèles a été retirée par sécurité, donc aucun modèle n’est disponible. Dès qu’une liste corrigée existera, elle sera chargée automatiquement.
+        help: Si cela continue, regardez s’il y a des mises à jour.
 
 concurrent_limit
     all: Trop de demandes sont en cours en même temps, donc celle-ci n’a pas pu commencer.
@@ -261,6 +262,10 @@ runner_unavailable
     on one without a name: Aucun des programmes autorisés sur l’ordinateur ne peut s’en charger.
         help: Vérifiez que « Exécution des modèles » est en marche et regardez dans les réglages de « Routage des modèles d’IA » quels programmes sont autorisés.
 
+runner_update_needed
+    all: Le programme qui exécute ce modèle est trop ancien pour le contrôle des dépenses, donc rien n’a été envoyé.
+        help: Regardez s’il y a des mises à jour.
+
 settings_invalid
     all: La dernière modification des réglages de « Routage des modèles d’IA » contient une erreur, donc elle n’est pas prise en compte. Tout fonctionne comme avant, avec les réglages précédents.
         help: Regardez ce qui ne va pas, puis corrigez-le.
@@ -291,9 +296,17 @@ spending_limit
     without until: Une limite de dépenses empêche cette demande.
         help: Vérifiez la limite ou attendez la prochaine période de dépenses.
 
+spending_placement_changed
+    all: Le prix ou la clé a changé après la vérification de la limite de dépenses, donc rien n’a été envoyé.
+        help: Envoyez à nouveau votre message. La limite sera vérifiée une nouvelle fois.
+
 spending_totals_unavailable
     all: Les dépenses sur d’autres ordinateurs n’ont pas pu être vérifiées.
         help: Vérifiez la connexion de ces ordinateurs.
+
+spending_tracker_update_needed
+    all: La version de « Suivi des dépenses » est trop ancienne pour vérifier cette demande, donc rien n’a été envoyé.
+        help: Regardez s’il y a des mises à jour.
 
 task_missing
     all: « Routage des modèles d’IA » ne sait pas à quoi cela sert, donc aucun modèle n’a été choisi. L’erreur vient de nous, pas de vous.

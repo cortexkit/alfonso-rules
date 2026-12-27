@@ -39,6 +39,7 @@ catalog_unreadable = 目前无法检查模型列表是否仍然有效，因此�
        *[other] 请一分钟后重试。如果一直这样，请在 { $computer } 上查看“{ -model-catalog }”的状态。
     }
 catalog_withdrawn = 出于安全原因，模型列表已被撤回，因此没有可用的模型。修正后的列表一发布就会自动加载。
+    .help = 如果一直这样，请检查是否有更新。
 concurrent_limit = 同时进行的请求太多，因此这个请求未能开始。
     .help = { $delay ->
         [missing] 请等其中一个完成后重试。
@@ -181,6 +182,8 @@ runner_unavailable = { $computer ->
        *[other] { $computer } 上允许使用的程序都做不了这件事。
     }
     .help = 请检查“{ -model-runner }”是否正在运行，并在“{ -ai-model-routing }”的设置中查看允许使用哪些程序。
+runner_update_needed = 运行这个模型的程序版本太旧，无法进行支出检查，因此没有发送任何内容。
+    .help = 请检查是否有更新。
 settings_invalid = { $previous ->
         [kept] “{ -ai-model-routing }”的设置最近一次更改有错误，因此没有生效。一切仍按之前的设置照常运行。
        *[other] “{ -ai-model-routing }”的设置有错误，因此无法启动。
@@ -203,8 +206,12 @@ spending_limit = { $until ->
        *[other] 支出限额阻止了这个请求。下一个周期开始于 { $until }。
     }
     .help = 请查看限额，或等待下一个支出周期。
+spending_placement_changed = 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
+    .help = 请重新发送消息。限额会重新检查。
 spending_totals_unavailable = 未能检查其他电脑上的支出。
     .help = 请检查那些电脑的连接。
+spending_tracker_update_needed = “{ -spending-tracker }”的版本太旧，无法检查这个请求，因此没有发送任何内容。
+    .help = 请检查是否有更新。
 task_missing = “{ -ai-model-routing }”不知道这是用来做什么的，因此没有选择模型。这是我们的问题，不是你的问题。
     .help = 请稍后重试。如果一直这样，请发送一份诊断报告，以便找出原因。
 task_not_allowed = { -cortexkit } 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。

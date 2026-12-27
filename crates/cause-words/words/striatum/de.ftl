@@ -39,6 +39,7 @@ catalog_unreadable = Im Moment lässt sich nicht prüfen, ob die Liste der Model
        *[other] Versuch es in einer Minute noch einmal. Falls das so bleibt, sieh dir auf { $computer } den Zustand von „{ -model-catalog }“ an.
     }
 catalog_withdrawn = Die Liste der Modelle wurde aus Sicherheitsgründen zurückgezogen, deshalb gibt es keine Modelle. Sobald eine korrigierte da ist, wird sie automatisch geladen.
+    .help = Falls das so bleibt, sieh nach, ob es Updates gibt.
 concurrent_limit = Gerade laufen zu viele Anfragen gleichzeitig, deshalb konnte diese nicht starten.
     .help = { $delay ->
         [missing] Versuch es noch einmal, wenn eine davon fertig ist.
@@ -181,6 +182,8 @@ runner_unavailable = { $computer ->
        *[other] Keines der erlaubten Programme auf { $computer } kann das übernehmen.
     }
     .help = Prüfe, ob die „{ -model-runner }“ läuft, und sieh in den Einstellungen von „{ -ai-model-routing }“ nach, welche Programme erlaubt sind.
+runner_update_needed = Das Programm, das dieses Modell ausführt, ist zu alt für die Prüfung der Ausgaben, deshalb wurde nichts gesendet.
+    .help = Sieh nach, ob es Updates gibt.
 settings_invalid = { $previous ->
         [kept] Die letzte Änderung an den Einstellungen von „{ -ai-model-routing }“ enthält einen Fehler und gilt deshalb nicht. Alles läuft wie bisher, mit den vorherigen Einstellungen.
        *[other] „{ -ai-model-routing }“ kann nicht starten, weil die Einstellungen einen Fehler enthalten.
@@ -203,8 +206,12 @@ spending_limit = { $until ->
        *[other] Ein Ausgabenlimit verhindert diese Anfrage. Beginn des nächsten Zeitraums: { $until }.
     }
     .help = Prüfe das Limit oder warte, bis der nächste Zeitraum beginnt.
+spending_placement_changed = Nach der Prüfung des Ausgabenlimits hat sich der Preis oder der Schlüssel geändert, deshalb wurde nichts gesendet.
+    .help = Sende deine Nachricht noch einmal. Das Limit wird dann neu geprüft.
 spending_totals_unavailable = Die Ausgaben auf anderen Computern konnten nicht geprüft werden.
     .help = Prüfe die Verbindung dieser Computer.
+spending_tracker_update_needed = „{ -spending-tracker }“ ist zu alt, um diese Anfrage zu prüfen, deshalb wurde nichts gesendet.
+    .help = Sieh nach, ob es Updates gibt.
 task_missing = „{ -ai-model-routing }“ weiß nicht, wofür das ist, und hat deshalb kein Modell gewählt. Der Fehler liegt bei uns, nicht bei dir.
     .help = Versuch es gleich noch einmal. Falls das so bleibt, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 task_not_allowed = Ein Teil von { -cortexkit } wollte ein Modell für etwas, das nicht zu ihm gehört, und hat deshalb keines bekommen. Der Fehler liegt bei uns, nicht bei dir.

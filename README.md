@@ -72,6 +72,8 @@ The list of AI Model Routing has 13 causes more: why no account could be used. T
 
 The first form of a system reason follows what macOS really writes in front of it. That changes how it is written in Turkish and German ([how](docs/words.md#phrases)), so an app with phrases of its own looks at those two.
 
+The list of AI Model Routing has three causes more: `runner_update_needed` and `spending_tracker_update_needed` lead to the updates, and `spending_placement_changed` comes without “Try again”. `catalog_withdrawn` leads to the updates now, too.
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

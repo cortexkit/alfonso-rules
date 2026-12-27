@@ -505,7 +505,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = La nouvelle version de « { $module } » ne peut pas démarrer tant que vous ne l’avez pas approuvée.
     .help = Regardez les modifications qui attendent votre approbation.
 modules_unavailable = Les parties de { -cortexkit } n’ont pas pu être vérifiées, car son service ne répond pas.
-    .help = Redémarrez le service. Laissez ensuite { -cortexkit } se vérifier lui-même encore une fois.
+    .help = Redémarrez le service ; vos Fonsos s’interrompent pendant une minute. Laissez ensuite { -cortexkit } se vérifier lui-même encore une fois.
 move_wait_expired = Le changement d’ordinateur principal prend plus de temps que prévu. Il ne s’est pas arrêté.
     .help = Regardez un peu plus tard quel ordinateur principal vous utilisez.
 move_waits_for_join = Le changement d’ordinateur principal ne peut pas se terminer, car le nouveau ne sait pas encore que vos ordinateurs vont ensemble.
@@ -1048,7 +1048,7 @@ update_undo_running = Une mise à jour est en cours d’annulation.
 update_undo_unconfirmed = On ne sait pas si une mise à jour est encore en cours d’annulation.
     .help = Regardez à nouveau la mise à jour avant de démarrer { -cortexkit }.
 vault_did_not_restart = Le { -credential-vault } s’est arrêté et n’a pas redémarré.
-    .help = Redémarrez le service { -cortexkit }. Si cela n’aide pas, laissez { -cortexkit } se vérifier lui-même.
+    .help = Démarrez de nouveau le service { -cortexkit }. Si cela n’aide pas, laissez { -cortexkit } se vérifier lui-même.
 vault_key_missing = { $computer ->
         [here] Cet ordinateur ne trouve aucune clé qui ouvre le coffre.
         [unnamed] L’ordinateur ne trouve aucune clé qui ouvre le coffre.

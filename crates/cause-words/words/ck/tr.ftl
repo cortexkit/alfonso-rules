@@ -505,7 +505,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = Siz onaylayana kadar yeni { $module } sürümü başlatılamıyor.
     .help = Onayınızı bekleyen değişikliklere bakın.
 modules_unavailable = { -cortexkit } hizmeti yanıt vermediği için bölümleri denetlenemedi.
-    .help = Hizmeti yeniden başlatın. Ardından { -cortexkit } kendini bir kez daha denetlesin.
+    .help = Hizmeti yeniden başlatın; bu sırada Fonsolarınız bir dakika kadar duraklar. Ardından { -cortexkit } kendini bir kez daha denetlesin.
 move_wait_expired = Ana bilgisayarın değiştirilmesi beklenenden uzun sürüyor. İşlem durmadı.
     .help = Biraz sonra hangi ana bilgisayarı kullandığınıza bakın.
 move_waits_for_join = Yeni ana bilgisayar, bilgisayarlarınızın birbirine ait olduğunu henüz bilmiyor. Bu yüzden ana bilgisayar değişikliği tamamlanamıyor.
@@ -1041,7 +1041,7 @@ update_undo_running = Bir güncelleme şu anda geri alınıyor.
 update_undo_unconfirmed = Bir güncellemenin geri alınmasının hâlâ sürüp sürmediği belli değil.
     .help = { -cortexkit } yazılımını başlatmadan önce güncellemeye yeniden bakın.
 vault_did_not_restart = { -credential-vault } durduruldu ve yeniden başlamadı.
-    .help = { -cortexkit } hizmetini yeniden başlatın. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
+    .help = { -cortexkit } hizmetini yeniden başlatmayı deneyin. Bu işe yaramazsa { -cortexkit } kendini denetlesin.
 vault_key_missing = { $computer ->
         [here] Bu bilgisayar kasayı açan bir anahtar bulamıyor.
         [unnamed] O bilgisayar kasayı açan bir anahtar bulamıyor.

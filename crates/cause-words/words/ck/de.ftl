@@ -505,7 +505,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = Die neue Version von „{ $module }“ kann erst starten, wenn du sie genehmigst.
     .help = Sieh dir die Änderungen an, die auf deine Genehmigung warten.
 modules_unavailable = Die Teile von { -cortexkit } konnten nicht geprüft werden, weil der Dienst nicht antwortet.
-    .help = Starte den Dienst neu. Lass { -cortexkit } sich dann noch einmal selbst prüfen.
+    .help = Starte den Dienst neu; deine Fonsos pausieren dabei eine Minute lang. Lass { -cortexkit } sich dann noch einmal selbst prüfen.
 move_wait_expired = Der Wechsel des Hauptcomputers dauert länger als erwartet. Er ist nicht abgebrochen.
     .help = Sieh etwas später nach, welchen Hauptcomputer du verwendest.
 move_waits_for_join = Der Wechsel des Hauptcomputers lässt sich nicht abschließen, weil der neue noch nicht weiß, dass deine Computer zusammengehören.
@@ -1041,7 +1041,7 @@ update_undo_running = Ein Update wird gerade rückgängig gemacht.
 update_undo_unconfirmed = Es ist nicht klar, ob ein Update noch rückgängig gemacht wird.
     .help = Sieh dir das Update noch einmal an, bevor du { -cortexkit } startest.
 vault_did_not_restart = Der { -credential-vault } wurde beendet und ist nicht wieder gestartet.
-    .help = Starte den { -cortexkit }-Dienst neu. Falls das nicht hilft, lass { -cortexkit } sich selbst prüfen.
+    .help = Starte den { -cortexkit }-Dienst noch einmal. Falls das nicht hilft, lass { -cortexkit } sich selbst prüfen.
 vault_key_missing = { $computer ->
         [here] Dieser Computer findet keinen Schlüssel, der den Tresor öffnet.
         [unnamed] Der Computer findet keinen Schlüssel, der den Tresor öffnet.

@@ -505,7 +505,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = La nueva versión de «{ $module }» no puede iniciarse hasta que la apruebes.
     .help = Revisa los cambios que esperan tu aprobación.
 modules_unavailable = Las partes de { -cortexkit } no se pudieron revisar, porque su servicio no responde.
-    .help = Reinicia el servicio. Después, deja que { -cortexkit } se revise a sí mismo otra vez.
+    .help = Reinicia el servicio; mientras tanto, tus Fonsos se detienen durante un minuto. Después, deja que { -cortexkit } se revise a sí mismo otra vez.
 move_wait_expired = El cambio de equipo principal está tardando más de lo esperado. No se ha detenido.
     .help = Mira un poco más tarde qué equipo principal estás usando.
 move_waits_for_join = El cambio de equipo principal no puede terminar, porque el nuevo aún no sabe que tus equipos van juntos.
@@ -1048,7 +1048,7 @@ update_undo_running = Se está deshaciendo una actualización en este momento.
 update_undo_unconfirmed = No está claro si todavía se está deshaciendo una actualización.
     .help = Vuelve a mirar la actualización antes de iniciar { -cortexkit }.
 vault_did_not_restart = La { -credential-vault } se detuvo y no volvió a iniciarse.
-    .help = Reinicia el servicio de { -cortexkit }. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
+    .help = Vuelve a iniciar el servicio de { -cortexkit }. Si eso no ayuda, deja que { -cortexkit } se revise a sí mismo.
 vault_key_missing = { $computer ->
         [here] Este equipo no encuentra ninguna clave que abra la bóveda.
         [unnamed] Ese equipo no encuentra ninguna clave que abra la bóveda.

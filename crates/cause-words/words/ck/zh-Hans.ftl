@@ -505,7 +505,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = 你批准之后，“{ $module }”的新版本才能启动。
     .help = 请查看正在等待你批准的更改。
 modules_unavailable = 未能检查 { -cortexkit } 的各个部分，因为它的服务没有回应。
-    .help = 请重新启动这项服务，然后让 { -cortexkit } 再次自行检查。
+    .help = 请重新启动这项服务，其间你的 Fonso 会暂停一分钟。然后让 { -cortexkit } 再次自行检查。
 move_wait_expired = 更换主电脑花的时间比预期长。它并没有停止。
     .help = 请稍后查看你正在使用哪台主电脑。
 move_waits_for_join = 主电脑的更换无法完成，因为新的主电脑还不知道你的这些电脑是一起的。
@@ -1034,7 +1034,7 @@ update_undo_running = 正在撤销一次更新。
 update_undo_unconfirmed = 无法确定是否仍在撤销某次更新。
     .help = 启动 { -cortexkit } 之前，请再查看一下这次更新。
 vault_did_not_restart = “{ -credential-vault }”停止后没有重新启动。
-    .help = 请重新启动 { -cortexkit } 服务。如果不起作用，请让 { -cortexkit } 自行检查。
+    .help = 请再次启动 { -cortexkit } 服务。如果不起作用，请让 { -cortexkit } 自行检查。
 vault_key_missing = { $computer ->
         [here] 这台电脑找不到能打开保险库的密钥。
         [unnamed] 那台电脑找不到能打开保险库的密钥。

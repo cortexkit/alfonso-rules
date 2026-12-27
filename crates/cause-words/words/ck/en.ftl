@@ -568,7 +568,7 @@ module_unresponsive = { $module ->
 module_waits_for_approval = The new version of { $module } can’t start until you approve it.
     .help = Look at the changes that wait for your approval.
 modules_unavailable = The parts of { -cortexkit } couldn’t be checked, because its service isn’t answering.
-    .help = Restart the service. Then let { -cortexkit } check itself again.
+    .help = Restart the service; your Fonsos pause for a minute meanwhile. Then let { -cortexkit } check itself again.
     .command = ck stack restart
 move_wait_expired = Changing the main computer is taking longer than expected. It hasn’t stopped.
     .help = Look a little later which main computer you’re using.
@@ -910,6 +910,7 @@ service_port_in_use = Another program uses the port that the { -cortexkit } serv
     .help = Free the port, or choose another one in the settings.
 service_start_blocked = The { -cortexkit } service can’t start, because undoing an update isn’t finished.
     .help = Finish undoing the update first.
+    .command = ck upgrade --undo
 service_state_unknown = The check couldn’t find out whether the { -cortexkit } service is running.
 service_stop_marker_stale = The { -cortexkit } service is running, although it’s still noted down as stopped. You don’t have to do anything.
 service_stopped = The { -cortexkit } service was stopped on purpose.
@@ -1157,8 +1158,8 @@ update_undo_running = An update is being undone right now.
 update_undo_unconfirmed = It isn’t clear whether an update is still being undone.
     .help = Look at the update again before you start { -cortexkit }.
 vault_did_not_restart = The { -credential-vault } was stopped and didn’t start again.
-    .help = Restart the { -cortexkit } service. If that doesn’t help, let { -cortexkit } check itself.
-    .command = ck stack restart
+    .help = Start the { -cortexkit } service again. If that doesn’t help, let { -cortexkit } check itself.
+    .command = ck stack start
 vault_key_missing = { $computer ->
         [here] This computer can’t find a key that opens the vault.
         [unnamed] That computer can’t find a key that opens the vault.

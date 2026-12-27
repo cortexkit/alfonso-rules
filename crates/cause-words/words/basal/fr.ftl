@@ -17,7 +17,7 @@ bus_unreachable = { $duration ->
     .help = Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
 event_reader_retrying = « { -automations } » essaie à nouveau de recevoir des événements. Certaines automatisations démarreront peut-être en retard.
     .help = Certains événements seront peut-être trop anciens pour servir quand ils arriveront.
-flow_change_unknown = « { -automations } » n’a pas pu confirmer que la modification a été appliquée.
+flow_change_unknown = « { -automations } » n’a pas pu déterminer si la modification a été appliquée.
     .help = Regardez l’automatisation avant de réessayer.
 flow_needs_reconcile = On ne sait pas si une étape de cette automatisation est terminée.
     .help = Regardez ce que l’étape a fait avant de la recommencer.
@@ -31,14 +31,14 @@ key_not_granted = Cette automatisation n’a pas reçu l’autorisation d’util
 managed_copy = Vous ne pouvez pas retirer cette automatisation de la liste des automatisations.
     .help = Modifiez-la là où elle a été configurée.
 module_not_running = { $computer ->
-        [here] « { $module } » n’est pas lancé sur cet ordinateur.
-        [unnamed] « { $module } » n’est pas lancé sur l’ordinateur.
-       *[other] « { $module } » n’est pas lancé sur { $computer }.
+        [here] « { $module } » ne tourne pas sur cet ordinateur.
+        [unnamed] « { $module } » ne tourne pas sur l’ordinateur.
+       *[other] « { $module } » ne tourne pas sur { $computer }.
     }
     .help = { $computer ->
-        [here] Vérifiez qu’il est bien installé ici.
-        [unnamed] Vérifiez qu’il y est bien installé.
-       *[other] Vérifiez qu’il est bien installé sur { $computer }.
+        [here] Vérifiez que cette fonction est bien installée ici.
+        [unnamed] Vérifiez que cette fonction y est bien installée.
+       *[other] Vérifiez que cette fonction est bien installée sur { $computer }.
     }
 move_check_pending = La vérification de cette automatisation sur le nouvel ordinateur n’a pas pu se terminer.
     .help = « { -automations } » réessaiera.
@@ -71,16 +71,19 @@ permissions_refused = { $computer ->
         [here] { $count ->
             [missing] Cet ordinateur a refusé une demande d’autorisations pour des automatisations.
             [one] Cet ordinateur a refusé { $count } demande d’autorisations pour des automatisations.
+            [many] Cet ordinateur a refusé { $count } de demandes d’autorisations pour des automatisations.
            *[other] Cet ordinateur a refusé { $count } demandes d’autorisations pour des automatisations.
         }
         [unnamed] { $count ->
             [missing] Un ordinateur a refusé une demande d’autorisations pour des automatisations.
             [one] Un ordinateur a refusé { $count } demande d’autorisations pour des automatisations.
+            [many] Un ordinateur a refusé { $count } de demandes d’autorisations pour des automatisations.
            *[other] Un ordinateur a refusé { $count } demandes d’autorisations pour des automatisations.
         }
        *[other] { $count ->
             [missing] { $computer } a refusé une demande d’autorisations pour des automatisations.
             [one] { $computer } a refusé { $count } demande d’autorisations pour des automatisations.
+            [many] { $computer } a refusé { $count } de demandes d’autorisations pour des automatisations.
            *[other] { $computer } a refusé { $count } demandes d’autorisations pour des automatisations.
         }
     }
@@ -91,33 +94,36 @@ persona_unknown = Ce paquet n’a pas d’automatisation pour ce persona.
     .help = Actualisez la liste.
 rate_paused = Cette automatisation est en pause, car elle a atteint sa limite plusieurs fois.
     .help = Elle reste en pause jusqu’à ce que vous la réactiviez.
-restarting_after_error = « { -automations } » s’est arrêté après une erreur et doit redémarrer.
-    .help = CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+restarting_after_error = La fonction « { -automations } » s’est arrêtée après une erreur et doit redémarrer.
+    .help = CortexKit essaiera de la redémarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
 restore_automations_paused = { $count ->
-        [one] Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
+        [0] Après une restauration, des automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
+        [1] Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
         [many] Après une restauration, { $count } d’automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
        *[other] Après une restauration, { $count } automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
     }
     .help = { $count ->
-        [one] Elle reste en pause jusqu’à ce que vous la réactiviez.
+        [1] Elle reste en pause jusqu’à ce que vous la réactiviez.
        *[other] Elles restent en pause jusqu’à ce que vous les réactiviez.
     }
 restore_reminders_due = { $count ->
-        [one] Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
+        [0] Des rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
+        [1] Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
         [many] { $count } de rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
        *[other] { $count } rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
     }
     .help = { $count ->
-        [one] Vérifiez si vous l’avez reçu avant de le redemander.
+        [1] Vérifiez si vous l’avez reçu avant de le redemander.
        *[other] Vérifiez lesquels vous avez reçus avant d’en redemander un.
     }
 restore_reminders_unfinished = { $count ->
-        [one] D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
+        [0] D’après la sauvegarde, des rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
+        [1] D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
         [many] D’après la sauvegarde, { $count } de rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
        *[other] D’après la sauvegarde, { $count } rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
     }
     .help = { $count ->
-        [one] Vérifiez si vous l’avez reçu avant de le redemander.
+        [1] Vérifiez si vous l’avez reçu avant de le redemander.
        *[other] Vérifiez lesquels vous avez reçus avant d’en redemander un.
     }
 restore_stage_failed = La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
@@ -126,7 +132,7 @@ run_cancelled = L’exécution a été annulée. Certaines étapes sont peut-êt
 run_engine_mismatch = Cette exécution ne peut pas continuer, car le programme qui s’en charge a changé.
 run_failed = L’exécution a échoué. Certaines étapes sont peut-être déjà terminées.
 run_log_damaged = « { -automations } » ne peut pas démarrer, car son registre des exécutions inachevées est endommagé.
-    .help = Laissez CortexKit se vérifier lui-même. Il vous dira ce que vous pouvez faire pour le récupérer.
+    .help = Laissez CortexKit se vérifier lui-même. Il vous indiquera comment rétablir le fonctionnement.
 start_failed = « { -automations } » n’a pas pu démarrer.
     .help = CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
 starting = « { -automations } » démarre.

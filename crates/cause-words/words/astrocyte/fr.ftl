@@ -17,9 +17,9 @@ hour_offset_unsupported = Les chiffres par heure n’existent que si le décalag
 invalid_date_range = Le rapport doit commencer avant sa date de fin.
 limits_not_updated = « { -spending-tracker } » n’a pas pu mettre à jour les totaux. Les dépenses pourraient dépasser une limite.
 limits_use_utc = { $computer ->
-        [here] Le fuseau horaire de cet ordinateur n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
-        [unnamed] Le fuseau horaire d’un ordinateur n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
-       *[other] Le fuseau horaire de { $computer } n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
+        [here] Le fuseau horaire de cet ordinateur n’est pas connu. Les compteurs des limites de dépenses quotidiennes et mensuelles y sont remis à zéro à minuit UTC.
+        [unnamed] Le fuseau horaire d’un ordinateur n’est pas connu. Les compteurs des limites de dépenses quotidiennes et mensuelles y sont remis à zéro à minuit UTC.
+       *[other] Le fuseau horaire de { $computer } n’est pas connu. Les compteurs des limites de dépenses quotidiennes et mensuelles y sont remis à zéro à minuit UTC.
     }
     .help = { $computer ->
         [here] Vérifiez le fuseau horaire de cet ordinateur.
@@ -84,7 +84,7 @@ spending_history_here = { $computer ->
        *[other] Des dépenses sont déjà enregistrées sur { $computer }. Elles ont été gardées, et celles de la sauvegarde n’ont pas été ajoutées.
     }
     .help = Restaurez celles de la sauvegarde sur un ordinateur où aucune dépense n’est encore enregistrée.
-step_position_expired = La position enregistrée n’existe plus dans l’historique en direct.
+step_position_expired = La position enregistrée n’est plus disponible dans l’historique en direct.
     .help = Rechargez les étapes.
 unknown_time_zone = « { -spending-tracker } » ne reconnaît pas ce fuseau horaire.
     .help = Choisissez un autre fuseau horaire.
@@ -115,13 +115,13 @@ limit_balance = Limite { $limit } ; comptabilisé { $counted } ; restant { $
 limit_remaining = { $period ->
         [day] { $scope ->
             [overall] Il reste { $left } sur votre limite quotidienne de { $limit }, réservations déduites.
-            [sign_in] Il reste { $left } sur la limite quotidienne de { $limit } de ce compte connecté, réservations déduites.
+            [sign_in] Il reste { $left } sur la limite quotidienne de { $limit } de cette session, réservations déduites.
             [project] Il reste { $left } sur la limite quotidienne de { $limit } de ce projet, réservations déduites.
            *[alfonso] Il reste { $left } sur la limite quotidienne de { $limit } de ce Fonso, réservations déduites.
         }
        *[month] { $scope ->
             [overall] Il reste { $left } sur votre limite mensuelle de { $limit }, réservations déduites.
-            [sign_in] Il reste { $left } sur la limite mensuelle de { $limit } de ce compte connecté, réservations déduites.
+            [sign_in] Il reste { $left } sur la limite mensuelle de { $limit } de cette session, réservations déduites.
             [project] Il reste { $left } sur la limite mensuelle de { $limit } de ce projet, réservations déduites.
            *[alfonso] Il reste { $left } sur la limite mensuelle de { $limit } de ce Fonso, réservations déduites.
         }
@@ -129,13 +129,13 @@ limit_remaining = { $period ->
 limit_used = { $period ->
         [day] { $scope ->
             [overall] Votre limite quotidienne de { $limit } est épuisée.
-            [sign_in] La limite quotidienne de { $limit } de ce compte connecté est épuisée.
+            [sign_in] La limite quotidienne de { $limit } de cette session est épuisée.
             [project] La limite quotidienne de { $limit } de ce projet est épuisée.
            *[alfonso] La limite quotidienne de { $limit } de ce Fonso est épuisée.
         }
        *[month] { $scope ->
             [overall] Votre limite mensuelle de { $limit } est épuisée.
-            [sign_in] La limite mensuelle de { $limit } de ce compte connecté est épuisée.
+            [sign_in] La limite mensuelle de { $limit } de cette session est épuisée.
             [project] La limite mensuelle de { $limit } de ce projet est épuisée.
            *[alfonso] La limite mensuelle de { $limit } de ce Fonso est épuisée.
         }
@@ -181,22 +181,22 @@ media_allowance = { $kind ->
         }
     }
 media_balance = Limite { $limit } ; restant { $left }
-media_cost = Estimé à { $estimate } ; { $reserve } seront réservés pour cela
+media_cost = Coût estimé : { $estimate } ; montant à réserver : { $reserve }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Limite quotidienne globale
-            [sign_in] Limite quotidienne du compte connecté
+            [sign_in] Limite quotidienne de la session
             [project] Limite quotidienne du projet
            *[alfonso] Limite quotidienne du Fonso
         }
        *[month] { $scope ->
             [overall] Limite mensuelle globale
-            [sign_in] Limite mensuelle du compte connecté
+            [sign_in] Limite mensuelle de la session
             [project] Limite mensuelle du projet
            *[alfonso] Limite mensuelle du Fonso
         }
     }
-media_reservation = Coût estimé : { $estimate }. Pour cela, { $reserve } seront réservés.
+media_reservation = Coût estimé : { $estimate }. Montant à réserver pour cette demande : { $reserve }.
 media_title = Approuver une dépense pour des médias
 model = Modèle
 monthly_limit = Limite mensuelle
@@ -206,13 +206,13 @@ not_known = Inconnu
 other_limit = { $period ->
         [day] { $scope ->
             [overall] Limite quotidienne globale
-            [sign_in] Limite quotidienne du compte connecté
+            [sign_in] Limite quotidienne de la session
             [project] Limite quotidienne du projet
            *[alfonso] Limite quotidienne du Fonso
         }
        *[month] { $scope ->
             [overall] Limite mensuelle globale
-            [sign_in] Limite mensuelle du compte connecté
+            [sign_in] Limite mensuelle de la session
             [project] Limite mensuelle du projet
            *[alfonso] Limite mensuelle du Fonso
         }
@@ -226,26 +226,26 @@ price_unknown = Le prix de cette demande n’est pas connu.
 provider = Fournisseur
 request_cost = Cette demande pourrait coûter { $amount }.
 reserved = Réservé
-resume_search = Si le Fonso n’attend plus, la recherche se fera quand il la reprendra.
+resume_search = Si l’agent n’attend plus le résultat, la recherche sera lancée quand il la reprendra.
 rule_asks = Une règle sur les médias exige une approbation.
 run_above_limit = { $period ->
-        [day] Autoriser cette exécution à aller aujourd’hui jusqu’à { $extra } au-dessus de la limite ?
-       *[month] Autoriser cette exécution à aller ce mois-ci jusqu’à { $extra } au-dessus de la limite ?
+        [day] Autoriser cette exécution à dépasser la limite d’au plus { $extra } aujourd’hui ?
+       *[month] Autoriser cette exécution à dépasser la limite d’au plus { $extra } ce mois-ci ?
     }
 run_above_total = { $period ->
-        [day] Autoriser cette exécution à aller aujourd’hui jusqu’à { $extra } au-dessus du total actuel de { $total } ?
-       *[month] Autoriser cette exécution à aller ce mois-ci jusqu’à { $extra } au-dessus du total actuel de { $total } ?
+        [day] Autoriser une hausse du total actuel ({ $total }) d’au plus { $extra } aujourd’hui pour cette exécution ?
+       *[month] Autoriser une hausse du total actuel ({ $total }) d’au plus { $extra } ce mois-ci pour cette exécution ?
     }
 run_title = Autoriser jusqu’à { $extra } de plus pour cette exécution ?
 spending_limit = Limite de dépenses
 step_above_limit = { $period ->
-        [day] Autoriser seulement cette étape, même si elle va aujourd’hui { $extra } au-dessus de la limite ?
-       *[month] Autoriser seulement cette étape, même si elle va ce mois-ci { $extra } au-dessus de la limite ?
+        [day] Autoriser seulement cette étape, qui dépasserait la limite de { $extra } aujourd’hui ?
+       *[month] Autoriser seulement cette étape, qui dépasserait la limite de { $extra } ce mois-ci ?
     }
 step_above_total = { $period ->
-        [day] Autoriser seulement cette étape, même si elle va aujourd’hui { $extra } au-dessus du total actuel de { $total } ?
-       *[month] Autoriser seulement cette étape, même si elle va ce mois-ci { $extra } au-dessus du total actuel de { $total } ?
+        [day] Autoriser seulement cette étape, qui ajouterait { $extra } au total actuel ({ $total }) aujourd’hui ?
+       *[month] Autoriser seulement cette étape, qui ajouterait { $extra } au total actuel ({ $total }) ce mois-ci ?
     }
 step_cost = La prochaine étape pourrait coûter { $amount }.
 step_title = Autoriser { $extra } de plus pour cette étape ?
-tracker = { -spending-tracker }
+tracker = « { -spending-tracker } »

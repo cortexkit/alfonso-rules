@@ -37,7 +37,7 @@ binding_pending
         help: Regardez à nouveau dans une minute.
 
 connected_devices_unavailable
-    all: « Appareils connectés » n’est pas prêt ou n’a pas répondu.
+    all: La fonction « Appareils connectés » n’est pas prête ou n’a pas répondu.
         help: Attendez un instant et vérifiez à nouveau la connexion. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
@@ -119,23 +119,23 @@ missing_machine_name
 
 nothing_to_resume
     all: Aucune demande enregistrée ne peut être reprise.
-        help: Recommencez à vous connecter.
+        help: Lancez une nouvelle connexion.
 
 pair_reply_unconfirmed
-    all: La demande d’ajout de cet ordinateur est peut-être bien arrivée.
+    all: La demande d’ajout de cet ordinateur a peut-être été traitée.
         help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
-    on studio: La demande d’ajout de studio est peut-être bien arrivée.
+    on studio: La demande d’ajout de studio a peut-être été traitée.
         help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
-    on one without a name: La demande d’ajout d’un ordinateur est peut-être bien arrivée.
+    on one without a name: La demande d’ajout d’un ordinateur a peut-être été traitée.
         help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
 
 pair_request_held
     all: Votre demande d’ajout de cet ordinateur est enregistrée, mais ne peut pas encore aboutir.
-        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
+        help: Regardez la demande avant de la reprendre. Elle a peut-être déjà abouti.
     on studio: Votre demande d’ajout de studio est enregistrée, mais ne peut pas encore aboutir.
-        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
+        help: Regardez la demande avant de la reprendre. Elle a peut-être déjà abouti.
     on one without a name: Votre demande d’ajout d’un ordinateur est enregistrée, mais ne peut pas encore aboutir.
-        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
+        help: Regardez la demande avant de la reprendre. Elle a peut-être déjà abouti.
 
 rate_limited
     all: Le service des comptes reçoit trop de demandes.

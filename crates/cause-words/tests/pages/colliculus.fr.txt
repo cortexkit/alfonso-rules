@@ -7,7 +7,7 @@ app_request_unusable
         help: Mettez CortexKit et l’application à jour.
 
 bus_unreachable
-    all: « Voix et médias » n’arrive pas à joindre le Bus de messages.
+    all: « Voix et médias » n’arrive pas à joindre « Bus de messages ».
         help: Tout continue de fonctionner, mais les dépenses s’afficheront peut-être plus tard.
 
 call_dropped
@@ -35,14 +35,14 @@ call_over
 
 calls_full
     all: Trop d’appels et de dictées sont en cours en même temps.
-        help: Mettez fin à l’un d’eux, puis réessayez.
+        help: Mettez fin à un appel ou à une dictée, puis réessayez.
 
 certificate_untrusted
-    all: Aucune connexion sûre à Z.AI n’est possible, car son certificat n’est pas fiable.
+    all: Impossible d’établir une connexion sécurisée à Z.AI : l’ordinateur ne fait pas confiance à son certificat.
         help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
-    provider without a name: Aucune connexion sûre à Newer Than This n’est possible, car son certificat n’est pas fiable.
+    provider without a name: Impossible d’établir une connexion sécurisée à Newer Than This : l’ordinateur ne fait pas confiance à son certificat.
         help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
-    without provider: Aucune connexion sûre à ce fournisseur n’est possible, car son certificat n’est pas fiable.
+    without provider: Impossible d’établir une connexion sécurisée à ce fournisseur : l’ordinateur ne fait pas confiance à son certificat.
         help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
 
 engine_switched_off
@@ -98,7 +98,7 @@ key_refused
 
 key_spending_limit_reached
     all: La limite de dépenses de cette clé est atteinte.
-        help: Augmentez la limite, choisissez un modèle d’un autre fournisseur ou attendez que la limite reparte à zéro : 09:00.
+        help: Augmentez la limite, choisissez un modèle d’un autre fournisseur ou attendez le début de la prochaine période : 09:00.
     without resets_at: La limite de dépenses de cette clé est atteinte.
         help: Augmentez la limite, attendez la prochaine période ou choisissez un modèle d’un autre fournisseur.
 
@@ -202,11 +202,11 @@ proxy_refused
 
 proxy_sign_in
     all: Le proxy de votre réseau demande de se connecter avec un compte, donc Z.AI n’est pas joignable.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
     provider without a name: Le proxy de votre réseau demande de se connecter avec un compte, donc Newer Than This n’est pas joignable.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
     without provider: Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
 
 proxy_unreachable
     all: Le proxy de votre réseau ne répond pas, donc Z.AI n’est pas joignable.
@@ -217,7 +217,7 @@ proxy_unreachable
         help: Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
 
 restarted
-    all: « Voix et médias » s’est arrêté ou a redémarré avant la fin.
+    all: La fonction « Voix et médias » s’est arrêtée ou a redémarré avant la fin.
 
 result_gone
     all: Ce résultat n’est plus conservé.
@@ -234,12 +234,12 @@ speech_model_missing
         help: Téléchargez-le à nouveau ou choisissez-en un autre.
 
 spending_approval_open
-    all: Cela dépasse l’une de vos limites de dépenses et attend votre approbation.
+    all: Cette demande dépasserait l’une de vos limites de dépenses. Elle attend votre approbation.
         help: Répondez d’abord à la question, puis refaites votre demande.
 
 spending_limit_reached
     all: L’une de vos limites de dépenses est atteinte.
-        help: Augmentez la limite ou attendez qu’elle reparte à zéro : 09:00.
+        help: Augmentez la limite ou attendez le début de la prochaine période : 09:00.
     without resets_at: L’une de vos limites de dépenses est atteinte.
         help: Augmentez la limite ou attendez la prochaine période.
 

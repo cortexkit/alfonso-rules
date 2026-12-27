@@ -1,4 +1,4 @@
-folder_unreadable = Les données de cette partie ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Les données qui sont sur l’ordinateur n’ont donc pas été remplacées.
+folder_unreadable = Les données de cette partie ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Les données de cette partie sur l’ordinateur n’ont donc pas été remplacées.
     .help = Relancez la restauration de vos données. Elles seront alors récupérées à nouveau depuis la sauvegarde.
 here_unreadable = { $computer ->
         [here] Il y a déjà des données de cette partie sur cet ordinateur, mais elles ne peuvent pas être lues. Elles n’ont donc pas été remplacées.
@@ -21,9 +21,9 @@ no_room = Il n’y a pas assez d’espace libre sur le disque pour les données 
 other_module = Ce qui est venu de la sauvegarde appartient à une autre partie de { -cortexkit } et n’a donc pas été utilisé. L’erreur vient de nous, pas de vous.
     .help = Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 plan_changed = { $computer ->
-        [here] Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
-        [unnamed] Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
-       *[other] Quelque chose a changé sur { $computer } depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+        [here] Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+        [unnamed] Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+       *[other] Quelque chose a changé sur { $computer } depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
     }
     .help = Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
 run_unknown = { -cortexkit } ne trouve pas la restauration dont cette étape fait partie, donc rien n’a été remplacé dans cette partie. L’erreur vient de nous, pas de vous.
@@ -54,7 +54,7 @@ undelivered = { $computer ->
            *[other] Quelque chose sur { $computer } doit encore partir vers « { $module } ». Pour que cela ne se perde pas, rien n’a été remplacé.
         }
     }
-    .help = Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+    .help = Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
 update_required = { $computer ->
         [here] La sauvegarde vient d’une version de { -cortexkit } plus récente que celle de cet ordinateur, donc ces données ne peuvent pas encore être restaurées.
         [unnamed] La sauvegarde vient d’une version de { -cortexkit } plus récente que celle de l’ordinateur, donc ces données ne peuvent pas encore être restaurées.

@@ -25,14 +25,14 @@ agent_bad_command
 
 agent_busy
     all: L’assistant de diagnostic est encore en train de répondre.
-        help: Attendez sa réponse ou arrêtez-la.
+        help: Attendez sa réponse ou arrêtez l’assistant.
 
 agent_failed
     all: L’assistant de diagnostic n’a pas pu continuer.
         help: Si vous avez encore besoin d’aide, commencez une nouvelle conversation avec lui.
 
 agent_provider_failed
-    all: Le fournisseur d’IA n’a pas répondu à votre question à l’assistant de diagnostic.
+    all: Le fournisseur d’IA n’a pas répondu à la question que vous avez posée à l’assistant de diagnostic.
         help: Réessayez plus tard.
 
 agent_setup_failed
@@ -112,9 +112,9 @@ approved_settings_unreadable
         help: Approuvez à nouveau les réglages.
 
 asked_too_often
-    all: Il vient d’être répondu non à « Confirmez que c’est vous », donc la prochaine question doit attendre.
+    all: La réponse à « Confirmez que c’est vous » vient d’être négative. Il faut donc attendre avant d’afficher une nouvelle question.
         help: Réessayez dans 1:30.
-    without wait: Il vient d’être répondu non à « Confirmez que c’est vous », donc la prochaine question doit attendre.
+    without wait: La réponse à « Confirmez que c’est vous » vient d’être négative. Il faut donc attendre avant d’afficher une nouvelle question.
         help: Réessayez dans un instant.
 
 backup_not_possible
@@ -143,11 +143,11 @@ cancel_verify_declined
 
 cancel_verify_unavailable
     all: Le regroupement de vos ordinateurs n’a pas été annulé, car « Confirmez que c’est vous » n’a pas pu s’afficher sur cet ordinateur.
-        help: Réessayez quand vous serez devant cet ordinateur.
+        help: Réessayez quand vous serez devant l’ordinateur concerné.
     on studio: Le regroupement de vos ordinateurs n’a pas été annulé, car « Confirmez que c’est vous » n’a pas pu s’afficher sur studio.
-        help: Réessayez quand vous serez devant cet ordinateur.
+        help: Réessayez quand vous serez devant l’ordinateur concerné.
     on one without a name: Le regroupement de vos ordinateurs n’a pas été annulé, car « Confirmez que c’est vous » n’a pas pu s’afficher sur l’ordinateur.
-        help: Réessayez quand vous serez devant cet ordinateur.
+        help: Réessayez quand vous serez devant l’ordinateur concerné.
 
 cannot_verify
     all: « Confirmez que c’est vous » n’a pas pu s’afficher sur cet ordinateur, donc rien n’a été approuvé.
@@ -303,7 +303,7 @@ fix_finding_gone
 
 fix_no_result
     all: On ne sait pas si la réparation a fonctionné, car la partie n’a pas signalé de résultat.
-        help: Laissez CortexKit se vérifier lui-même encore une fois avant de refaire la réparation.
+        help: Laissez CortexKit se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
         command: ck doctor
 
 fix_not_available
@@ -312,7 +312,7 @@ fix_not_available
 
 fix_not_safe_to_run
     all: La réparation n’a pas été faite, car cela aurait été risqué.
-        help: Laissez CortexKit se vérifier lui-même encore une fois avant de refaire la réparation.
+        help: Laissez CortexKit se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
         command: ck doctor
 
 fix_not_verified
@@ -326,12 +326,12 @@ fix_plan_changed
 
 fix_program_changed
     all: Le programme de la partie a changé entre-temps, donc la réparation n’a pas été lancée.
-        help: Laissez CortexKit se vérifier lui-même encore une fois avant de refaire la réparation.
+        help: Laissez CortexKit se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
         command: ck doctor
 
 fix_refused
     all: La partie a refusé de faire la réparation.
-        help: Laissez CortexKit se vérifier lui-même encore une fois avant de refaire la réparation.
+        help: Laissez CortexKit se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
         command: ck doctor
 
 fix_restart_failed
@@ -344,7 +344,7 @@ fix_risky_not_allowed
 
 fix_stop_failed
     all: La partie n’a pas pu être arrêtée pour la réparation.
-        help: Laissez CortexKit se vérifier lui-même encore une fois avant de refaire la réparation.
+        help: Laissez CortexKit se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
         command: ck doctor
 
 folder_has_unknown_files
@@ -359,16 +359,16 @@ folder_permissions
         help: Limitez l’accès à votre compte.
 
 fonso_stays_behind
-    all: Lark ne vient pas avec les autres et reste où il est.
-        help: Il fonctionne sur studio.
-    fonso without a name: Un Fonso ne vient pas avec les autres et reste où il est.
-        help: Il fonctionne sur studio.
-    without fonso: model.json ne vient pas avec les autres et reste où il est.
-        help: Il fonctionne sur studio.
-    computer without a name: Lark ne vient pas avec les autres et reste où il est.
-        help: Il fonctionne sur un autre ordinateur.
-    without computer: Lark ne vient pas avec les autres et reste où il est.
-        help: Il fonctionne sur model.json.
+    all: Lark ne fait pas partie du regroupement et reste au même endroit.
+        help: Ce Fonso fonctionne sur studio.
+    fonso without a name: Un Fonso ne fait pas partie du regroupement et reste au même endroit.
+        help: Ce Fonso fonctionne sur studio.
+    without fonso: model.json ne fait pas partie du regroupement et reste au même endroit.
+        help: Ce Fonso fonctionne sur studio.
+    computer without a name: Lark ne fait pas partie du regroupement et reste au même endroit.
+        help: Ce Fonso fonctionne sur un autre ordinateur.
+    without computer: Lark ne fait pas partie du regroupement et reste au même endroit.
+        help: Ce Fonso fonctionne sur model.json.
 
 hub_change_refused
     all: « Appareils connectés » a refusé de passer à l’autre ordinateur principal.
@@ -401,13 +401,13 @@ hub_peer_away
         help: Vérifiez que votre ordinateur principal est allumé et connecté.
 
 hub_signed_out
-    all: La session de votre compte CortexKit sur cet ordinateur n’est plus valable, donc studio, votre ordinateur principal, n’est pas joignable.
+    all: La session de votre compte CortexKit sur cet ordinateur a pris fin, ce qui empêche la connexion à studio, votre ordinateur principal.
         help: Reconnectez-vous à votre compte sur cet ordinateur.
-    on studio: La session de votre compte CortexKit sur studio n’est plus valable, donc studio, votre ordinateur principal, n’est pas joignable.
+    on studio: La session de votre compte CortexKit sur studio a pris fin, ce qui empêche la connexion à studio, votre ordinateur principal.
         help: Reconnectez-vous à votre compte sur studio.
-    on one without a name: La session de votre compte CortexKit sur l’ordinateur n’est plus valable, donc studio, votre ordinateur principal, n’est pas joignable.
+    on one without a name: La session de votre compte CortexKit sur l’ordinateur a pris fin, ce qui empêche la connexion à studio, votre ordinateur principal.
         help: Reconnectez-vous à votre compte sur l’ordinateur.
-    main_computer without a name: La session de votre compte CortexKit sur cet ordinateur n’est plus valable, donc votre ordinateur principal n’est pas joignable.
+    main_computer without a name: La session de votre compte CortexKit sur cet ordinateur a pris fin, ce qui empêche la connexion à votre ordinateur principal.
         help: Reconnectez-vous à votre compte sur cet ordinateur.
 
 hub_unavailable
@@ -516,7 +516,7 @@ issue_sign_in_unavailable
 
 join_agent_archived_in_fleet
     all: Un Fonso qui devait venir aussi est archivé sur un autre de vos ordinateurs.
-        help: Faites-le revenir là-bas, puis réessayez.
+        help: Sortez-le des archives sur cet autre ordinateur, puis réessayez.
 
 join_agent_conflict
     all: Un Fonso qui devait venir a un autre rôle sur vos autres ordinateurs, ou y dépend d’un autre Fonso.
@@ -555,11 +555,11 @@ join_hub_replaced
         help: Choisissez à nouveau l’ordinateur principal précédent, puis réessayez.
 
 join_member_removed
-    all: Cet ordinateur a été retiré de vos autres ordinateurs il y a quelque temps.
+    all: Cet ordinateur a été retiré du groupe de vos ordinateurs il y a quelque temps.
         help: Autorisez-le à nouveau sur l’un d’eux, puis réessayez.
-    on studio: studio a été retiré de vos autres ordinateurs il y a quelque temps.
+    on studio: studio a été retiré du groupe de vos ordinateurs il y a quelque temps.
         help: Autorisez-le à nouveau sur l’un d’eux, puis réessayez.
-    on one without a name: L’ordinateur a été retiré de vos autres ordinateurs il y a quelque temps.
+    on one without a name: L’ordinateur a été retiré du groupe de vos ordinateurs il y a quelque temps.
         help: Autorisez-le à nouveau sur l’un d’eux, puis réessayez.
 
 join_not_cancellable
@@ -641,10 +641,10 @@ module_draining
     without module: Une partie de CortexKit termine son travail avant de s’arrêter.
 
 module_failed
-    all: « Coffre d’identifiants » n’a pas pu démarrer ou s’est à nouveau arrêté.
+    all: « Coffre d’identifiants » n’a pas pu démarrer ou a de nouveau cessé de fonctionner.
         help: Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    module without a name: « newer-than-this » n’a pas pu démarrer ou s’est à nouveau arrêté.
+    module without a name: « newer-than-this » n’a pas pu démarrer ou a de nouveau cessé de fonctionner.
         help: Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     without module: Une partie de CortexKit n’a pas pu démarrer ou s’est à nouveau arrêtée.
@@ -666,13 +666,13 @@ module_needs_service_update
         help: Mettez d’abord CortexKit à jour.
 
 module_not_serving
-    all: « Coffre d’identifiants » n’est pas prêt à travailler.
+    all: « Coffre d’identifiants » ne peut pas traiter les demandes pour le moment.
         help: Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    module without a name: « newer-than-this » n’est pas prêt à travailler.
+    module without a name: « newer-than-this » ne peut pas traiter les demandes pour le moment.
         help: Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    without module: Une partie de CortexKit n’est pas prête à travailler.
+    without module: Une partie de CortexKit ne peut pas traiter les demandes pour le moment.
         help: Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
 
@@ -765,18 +765,18 @@ module_starting
     without module: Une partie de CortexKit est encore en train de démarrer.
 
 module_stopped_by_operator
-    all: « Coffre d’identifiants » a été arrêté volontairement.
+    all: « Coffre d’identifiants » ne fonctionne plus : l’arrêt était volontaire.
         help: Relancez cette partie quand vous en aurez besoin.
-    module without a name: « newer-than-this » a été arrêté volontairement.
+    module without a name: « newer-than-this » ne fonctionne plus : l’arrêt était volontaire.
         help: Relancez cette partie quand vous en aurez besoin.
     without module: Une partie de CortexKit a été arrêtée volontairement.
         help: Relancez cette partie quand vous en aurez besoin.
 
 module_unhealthy
-    all: « Coffre d’identifiants » signale un problème qui l’empêche de fonctionner.
+    all: « Coffre d’identifiants » signale ne pas fonctionner.
         help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    module without a name: « newer-than-this » signale un problème qui l’empêche de fonctionner.
+    module without a name: « newer-than-this » signale ne pas fonctionner.
         help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     without module: Une partie de CortexKit signale qu’elle ne fonctionne pas.
@@ -841,11 +841,11 @@ network_inspected
     all: Quelque chose sur votre réseau inspecte les connexions chiffrées. CortexKit peut quand même se connecter.
 
 network_inspection_blocks
-    all: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées avec un certificat qui n’est pas fiable.
+    all: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées et l’ordinateur ne fait pas confiance au certificat utilisé.
         help: Cet ordinateur doit faire confiance à ce certificat. Demandez à la personne qui gère votre réseau.
-    on studio: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées avec un certificat qui n’est pas fiable.
+    on studio: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées et l’ordinateur ne fait pas confiance au certificat utilisé.
         help: studio doit faire confiance à ce certificat. Demandez à la personne qui gère votre réseau.
-    on one without a name: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées avec un certificat qui n’est pas fiable.
+    on one without a name: CortexKit ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées et l’ordinateur ne fait pas confiance au certificat utilisé.
         help: L’ordinateur doit faire confiance à ce certificat. Demandez à la personne qui gère votre réseau.
 
 new_version_not_proved
@@ -976,17 +976,17 @@ part_not_running
         command: ck doctor
 
 parts_are_needed
-    all: CortexKit a aussi besoin de : a.txt, b.txt et c.txt.
+    all: Éléments également nécessaires à CortexKit : a.txt, b.txt et c.txt.
         help: Sélectionnez ce qui manque.
-    parts 1 of 1: CortexKit a aussi besoin de : a.txt.
+    parts 1 of 1: Éléments également nécessaires à CortexKit : a.txt.
         help: Sélectionnez ce qui manque.
-    parts 2 of 2: CortexKit a aussi besoin de : a.txt et b.txt.
+    parts 2 of 2: Éléments également nécessaires à CortexKit : a.txt et b.txt.
         help: Sélectionnez ce qui manque.
-    parts 2 of 3: CortexKit a aussi besoin de : a.txt, b.txt et 1 autre.
+    parts 2 of 3: Éléments également nécessaires à CortexKit : a.txt, b.txt et 1 autre.
         help: Sélectionnez ce qui manque.
-    parts 2 of 7: CortexKit a aussi besoin de : a.txt, b.txt et 5 autres.
+    parts 2 of 7: Éléments également nécessaires à CortexKit : a.txt, b.txt et 5 autres.
         help: Sélectionnez ce qui manque.
-    parts 2 of 1000002: CortexKit a aussi besoin de : a.txt, b.txt et 1000000 d’autres.
+    parts 2 of 1000002: Éléments également nécessaires à CortexKit : a.txt, b.txt et 1000000 d’autres.
         help: Sélectionnez ce qui manque.
 
 parts_cannot_be_chosen
@@ -1008,9 +1008,9 @@ pending_writes
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
     computer without a name: 2 modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
         help: Choisissez à nouveau l’ordinateur principal précédent et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
-    count 0: 0 modification n’est pas encore arrivée sur votre ordinateur principal précédent.
+    count 0: Aucune modification ne reste à transmettre à votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
-    count 1: 1 modification n’est pas encore arrivée sur votre ordinateur principal précédent.
+    count 1: Une modification n’est pas encore arrivée sur votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
     count 5: 5 modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
@@ -1076,13 +1076,13 @@ programs_emulated
         help: Retirez CortexKit de l’ordinateur, puis installez-le à nouveau. Vos réglages et vos données sont conservés.
 
 programs_unprotected
-    all: Sur cet ordinateur, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
+    all: Sur cet ordinateur, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
         help: Relancez la configuration initiale. Elle activera la protection qui manque pour cela.
         command: ck setup
-    on studio: Sur studio, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
+    on studio: Sur studio, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
         help: Relancez la configuration initiale. Elle activera la protection qui manque pour cela.
         command: ck setup
-    on one without a name: Sur l’ordinateur, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
+    on one without a name: Sur l’ordinateur, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
         help: Relancez la configuration initiale. Elle activera la protection qui manque pour cela.
         command: ck setup
 
@@ -1198,9 +1198,9 @@ proxy_sign_in
 
 proxy_sign_in_unsupported
     all: Le proxy de votre réseau demande une forme d’identification que CortexKit ne connaît pas, donc aucune connexion n’est possible.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte. Le proxy vient du réglage model.json.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy. Le proxy vient du réglage model.json.
     without setting: Le proxy de votre réseau demande une forme d’identification que CortexKit ne connaît pas, donc aucune connexion n’est possible.
-        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+        help: Demandez à la personne qui gère votre réseau d’autoriser CortexKit à se connecter sans avoir à s’identifier auprès du proxy.
 
 proxy_terminal_only
     all: Seul ce terminal utilise le proxy du réglage model.json. Les parties de CortexKit se connectent sans lui.
@@ -1220,7 +1220,7 @@ release_not_published
 
 release_withdrawn
     all: La nouvelle version qui était en attente n’est plus proposée.
-        help: La prochaine mise à jour apportera la version actuelle.
+        help: La prochaine mise à jour apportera la version désormais proposée.
 
 report_changed
     all: Ce qui vient avec l’ordinateur a changé entre-temps.
@@ -1319,9 +1319,9 @@ settings_protection_off
 settings_waiting
     all: 2 modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
-    count 0: 0 modification de réglage attend votre approbation.
+    count 0: Aucune modification de réglage n’attend votre approbation.
         help: Regardez ce qui change avant de l’approuver.
-    count 1: 1 modification de réglage attend votre approbation.
+    count 1: Une modification de réglage attend votre approbation.
         help: Regardez ce qui change avant de l’approuver.
     count 5: 5 modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
@@ -1634,31 +1634,31 @@ update_module_unhealthy
         command: ck upgrade --undo
 
 update_not_finished
-    all: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt, b.txt et c.txt.
+    all: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    not_updated 1 of 1: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt.
+    not_updated 1 of 1: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt.
         help: Relancez la mise à jour pour la terminer.
-    not_updated 2 of 2: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt et b.txt.
+    not_updated 2 of 2: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt et b.txt.
         help: Relancez la mise à jour pour la terminer.
-    not_updated 2 of 3: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt, b.txt et 1 autre.
+    not_updated 2 of 3: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 1 autre.
         help: Relancez la mise à jour pour la terminer.
-    not_updated 2 of 7: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt, b.txt et 5 autres.
+    not_updated 2 of 7: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 5 autres.
         help: Relancez la mise à jour pour la terminer.
-    not_updated 2 of 1000002: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt. Pas encore à jour : a.txt, b.txt et 1000000 d’autres.
+    not_updated 2 of 1000002: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 1000000 d’autres.
         help: Relancez la mise à jour pour la terminer.
-    without not_updated: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et c.txt.
+    without not_updated: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    updated 1 of 1: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt. Pas encore à jour : a.txt, b.txt et c.txt.
+    updated 1 of 1: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    updated 2 of 2: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt et b.txt. Pas encore à jour : a.txt, b.txt et c.txt.
+    updated 2 of 2: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt et b.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    updated 2 of 3: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et 1 autre. Pas encore à jour : a.txt, b.txt et c.txt.
+    updated 2 of 3: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et 1 autre. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    updated 2 of 7: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et 5 autres. Pas encore à jour : a.txt, b.txt et c.txt.
+    updated 2 of 7: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et 5 autres. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    updated 2 of 1000002: La mise à jour ne s’est pas terminée. Déjà à jour : a.txt, b.txt et 1000000 d’autres. Pas encore à jour : a.txt, b.txt et c.txt.
+    updated 2 of 1000002: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et 1000000 d’autres. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
-    without updated: La mise à jour ne s’est pas terminée. Pas encore à jour : a.txt, b.txt et c.txt.
+    without updated: La mise à jour ne s’est pas terminée. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
         help: Relancez la mise à jour pour la terminer.
 
 update_plan_not_possible
@@ -1700,7 +1700,7 @@ update_undo_unconfirmed
         help: Regardez à nouveau la mise à jour avant de démarrer CortexKit.
 
 vault_did_not_restart
-    all: Le Coffre d’identifiants s’est arrêté et n’a pas redémarré.
+    all: Le service « Coffre d’identifiants » a été arrêté et n’a pas redémarré.
         help: Démarrez de nouveau le service CortexKit. Si cela n’aide pas, laissez CortexKit se vérifier lui-même.
         command: ck stack start
 
@@ -1742,7 +1742,7 @@ vault_waits_for_password
         command: ck auth unlock
 
 verify_cancelled
-    all: « Confirmez que c’est vous » s’est fermé avant qu’une réponse soit prise en compte.
+    all: La fenêtre « Confirmez que c’est vous » a été fermée avant qu’une réponse soit prise en compte.
         help: Réessayez si vous le voulez toujours.
 
 verify_declined

@@ -21,17 +21,17 @@ never_started
     all: « Approbations » n’a encore jamais démarré, donc il n’y a rien à vérifier.
 
 not_verified
-    all: Rien n’a été modifié, car il n’a pas été confirmé que c’est vous.
+    all: Rien n’a été modifié, car la vérification de votre identité n’a pas abouti.
         help: Réessayez.
 
 permission_too_large
     all: Cette autorisation ne peut pas être confirmée. Elle est trop longue ou en a remplacé trop d’anciennes.
-        help: Révoquez-la et accordez-la à nouveau, si possible avec moins de contenu.
+        help: Révoquez-la, puis accordez une autorisation plus restreinte si possible.
 
 permissions_expired
     all: 2 autorisations pour vos autres ordinateurs ont expiré avant de pouvoir être envoyées.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
-    count 0: Des autorisations pour vos autres ordinateurs ont expiré avant de pouvoir être envoyées.
+    count 0: Aucune autorisation pour vos autres ordinateurs n’a expiré avant d’avoir pu être envoyée.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
     count 1: Une autorisation pour vos autres ordinateurs a expiré avant de pouvoir être envoyée.
         help: Vérifiez que ces ordinateurs sont en ligne et autorisez à nouveau quand la question vous sera posée.
@@ -42,17 +42,17 @@ permissions_expired
 
 removals_waiting
     all: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
-        help: Lancez « Coffre d’identifiants », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
-    count 0: Vous avez révoqué des autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
-        help: Lancez « Coffre d’identifiants », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
+        help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
+    count 0: Aucune révocation de plus de six jours n’est en attente de confirmation par « Coffre d’identifiants ».
+        help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     count 1: Vous avez révoqué une autorisation il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elle y est peut-être encore utilisée.
-        help: Lancez « Coffre d’identifiants », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
+        help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     count 5: Vous avez révoqué 5 autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
-        help: Lancez « Coffre d’identifiants », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
+        help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     count 1000000: Vous avez révoqué 1000000 d’autorisations il y a plus de six jours, mais « Coffre d’identifiants » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
-        help: Lancez « Coffre d’identifiants », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
+        help: Démarrez la fonction « Coffre d’identifiants » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
     module without a name: Vous avez révoqué 2 autorisations il y a plus de six jours, mais « newer-than-this » ne l’a pas encore confirmé. D’ici là, elles y sont peut-être encore utilisées.
-        help: Lancez « newer-than-this », ou redémarrez-le s’il est déjà lancé. Si vous l’avez désinstallé, vous n’avez rien à faire.
+        help: Démarrez la fonction « newer-than-this » ou relancez-la si elle est déjà en marche. Si vous l’avez désinstallée, vous n’avez rien à faire.
 
 settings_unreadable
     all: « Approbations » n’arrive pas à lire ses réglages. En attendant, vous devrez confirmer que c’est vous, même pour les approbations courantes.
@@ -119,7 +119,7 @@ always_allow_every_command (button)
     all: Toujours autoriser : exécuter n’importe quelle commande
 
 always_allow_programs (button)
-    all: Toujours autoriser : ces programmes pour ce projet
+    all: Toujours autoriser ces programmes hors du bac à sable pour ce projet
 
 always_allow_reading (button)
     all: Toujours autoriser : lire model.json
@@ -205,16 +205,16 @@ wants_to_change (sentence)
 wants_to_change_in (sentence)
     all: model.json veut modifier 2 fichiers ou dossiers dans model.json
     without asker: Un Fonso veut modifier 2 fichiers ou dossiers dans model.json
-    count 0: model.json veut modifier 0 fichiers ou dossiers dans model.json
-    count 1: model.json veut modifier 1 fichiers ou dossiers dans model.json
+    count 0: model.json veut modifier 0 fichier ou dossier dans model.json
+    count 1: model.json veut modifier 1 fichier ou dossier dans model.json
     count 5: model.json veut modifier 5 fichiers ou dossiers dans model.json
     count 1000000: model.json veut modifier 1000000 de fichiers ou dossiers dans model.json
 
 wants_to_change_these (sentence)
     all: model.json veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
     without asker: Un Fonso veut modifier 2 fichiers ou dossiers : a.txt, b.txt et c.txt
-    count 0: model.json veut modifier 0 fichiers ou dossiers : a.txt, b.txt et c.txt
-    count 1: model.json veut modifier 1 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: model.json veut modifier 0 fichier ou dossier : a.txt, b.txt et c.txt
+    count 1: model.json veut modifier 1 fichier ou dossier : a.txt, b.txt et c.txt
     count 5: model.json veut modifier 5 fichiers ou dossiers : a.txt, b.txt et c.txt
     count 1000000: model.json veut modifier 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
     paths 1 of 1: model.json veut modifier 2 fichiers ou dossiers : a.txt
@@ -234,16 +234,16 @@ wants_to_read (sentence)
 wants_to_read_in (sentence)
     all: model.json veut lire 2 fichiers ou dossiers dans model.json
     without asker: Un Fonso veut lire 2 fichiers ou dossiers dans model.json
-    count 0: model.json veut lire 0 fichiers ou dossiers dans model.json
-    count 1: model.json veut lire 1 fichiers ou dossiers dans model.json
+    count 0: model.json veut lire 0 fichier ou dossier dans model.json
+    count 1: model.json veut lire 1 fichier ou dossier dans model.json
     count 5: model.json veut lire 5 fichiers ou dossiers dans model.json
     count 1000000: model.json veut lire 1000000 de fichiers ou dossiers dans model.json
 
 wants_to_read_these (sentence)
     all: model.json veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
     without asker: Un Fonso veut lire 2 fichiers ou dossiers : a.txt, b.txt et c.txt
-    count 0: model.json veut lire 0 fichiers ou dossiers : a.txt, b.txt et c.txt
-    count 1: model.json veut lire 1 fichiers ou dossiers : a.txt, b.txt et c.txt
+    count 0: model.json veut lire 0 fichier ou dossier : a.txt, b.txt et c.txt
+    count 1: model.json veut lire 1 fichier ou dossier : a.txt, b.txt et c.txt
     count 5: model.json veut lire 5 fichiers ou dossiers : a.txt, b.txt et c.txt
     count 1000000: model.json veut lire 1000000 de fichiers ou dossiers : a.txt, b.txt et c.txt
     paths 1 of 1: model.json veut lire 2 fichiers ou dossiers : a.txt
@@ -257,8 +257,8 @@ wants_to_read_unknown (sentence)
     without asker: Un Fonso veut lire un fichier, mais n’a pas dit lequel
 
 wants_to_run (sentence)
-    all: model.json veut exécuter : model.json
-    without asker: Un Fonso veut exécuter : model.json
+    all: model.json veut exécuter cette commande : model.json
+    without asker: Un Fonso veut exécuter cette commande : model.json
 
 worker_permission (title)
     all: Autorisation pour un agent auxiliaire

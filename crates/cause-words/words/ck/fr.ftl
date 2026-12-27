@@ -17,10 +17,10 @@ administrator_needed = { $computer ->
     .help = Une personne qui a un compte administrateur sur l’ordinateur peut terminer la configuration initiale.
 agent_bad_command = L’assistant de diagnostic ne peut pas faire cela en ce moment.
 agent_busy = L’assistant de diagnostic est encore en train de répondre.
-    .help = Attendez sa réponse ou arrêtez-la.
+    .help = Attendez sa réponse ou arrêtez l’assistant.
 agent_failed = L’assistant de diagnostic n’a pas pu continuer.
     .help = Si vous avez encore besoin d’aide, commencez une nouvelle conversation avec lui.
-agent_provider_failed = Le fournisseur d’IA n’a pas répondu à votre question à l’assistant de diagnostic.
+agent_provider_failed = Le fournisseur d’IA n’a pas répondu à la question que vous avez posée à l’assistant de diagnostic.
     .help = Réessayez plus tard.
 agent_setup_failed = L’assistant de diagnostic n’a pas pu être installé.
     .help = Vérifiez la connexion internet, puis réessayez.
@@ -62,7 +62,7 @@ approval_timed_out = Personne n’a répondu à temps à « Confirmez que c’
     .help = Réessayez et répondez à la question.
 approved_settings_unreadable = { -cortexkit } n’arrive pas à lire les réglages que vous avez approuvés.
     .help = Approuvez à nouveau les réglages.
-asked_too_often = Il vient d’être répondu non à « Confirmez que c’est vous », donc la prochaine question doit attendre.
+asked_too_often = La réponse à « Confirmez que c’est vous » vient d’être négative. Il faut donc attendre avant d’afficher une nouvelle question.
     .help = { $wait ->
         [missing] Réessayez dans un instant.
        *[other] Réessayez dans { $wait }.
@@ -84,7 +84,7 @@ cancel_verify_unavailable = { $computer ->
         [unnamed] Le regroupement de vos ordinateurs n’a pas été annulé, car « Confirmez que c’est vous » n’a pas pu s’afficher sur l’ordinateur.
        *[other] Le regroupement de vos ordinateurs n’a pas été annulé, car « Confirmez que c’est vous » n’a pas pu s’afficher sur { $computer }.
     }
-    .help = Réessayez quand vous serez devant cet ordinateur.
+    .help = Réessayez quand vous serez devant l’ordinateur concerné.
 cannot_verify = { $computer ->
         [here] « Confirmez que c’est vous » n’a pas pu s’afficher sur cet ordinateur, donc rien n’a été approuvé.
         [unnamed] « Confirmez que c’est vous » n’a pas pu s’afficher sur l’ordinateur, donc rien n’a été approuvé.
@@ -166,25 +166,25 @@ fix_failed = La partie n’a pas pu faire la réparation.
     .help = Laissez { -cortexkit } se vérifier lui-même encore une fois.
 fix_finding_gone = Le problème que cette réparation devait régler n’existe plus.
 fix_no_result = On ne sait pas si la réparation a fonctionné, car la partie n’a pas signalé de résultat.
-    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de refaire la réparation.
+    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
 fix_not_available = Il n’y a pas de réparation à choisir pour ce problème.
     .help = Lisez ce que la vérification conseille.
 fix_not_safe_to_run = La réparation n’a pas été faite, car cela aurait été risqué.
-    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de refaire la réparation.
+    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
 fix_not_verified = La partie n’a pas pu être arrêtée pour la réparation, car il n’a pas été confirmé que c’est vous.
     .help = Réessayez et répondez à la question.
 fix_plan_changed = La réparation ferait maintenant autre chose que ce que vous avez regardé.
     .help = Laissez { -cortexkit } se vérifier lui-même encore une fois et regardez la nouvelle réparation.
 fix_program_changed = Le programme de la partie a changé entre-temps, donc la réparation n’a pas été lancée.
-    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de refaire la réparation.
+    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
 fix_refused = La partie a refusé de faire la réparation.
-    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de refaire la réparation.
+    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
 fix_restart_failed = Après la réparation, la partie n’a pas pu être remise dans son état d’avant : en marche ou arrêtée.
     .help = Regardez si elle est en marche, et démarrez-la si vous en avez besoin.
 fix_risky_not_allowed = Cette réparation comporte des risques, donc elle ne se fait que si vous l’autorisez.
     .help = Lisez ce qu’elle fait avant de l’autoriser.
 fix_stop_failed = La partie n’a pas pu être arrêtée pour la réparation.
-    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de refaire la réparation.
+    .help = Laissez { -cortexkit } se vérifier lui-même encore une fois avant de tenter à nouveau la réparation.
 folder_has_unknown_files = Le dossier prévu pour { -cortexkit } n’est pas vide, et la configuration initiale ne reconnaît pas ce qu’il contient.
 folder_permissions = { $computer ->
         [here] D’autres comptes de cet ordinateur ont peut-être accès à des fichiers de { -cortexkit }.
@@ -194,19 +194,19 @@ folder_permissions = { $computer ->
     .help = Limitez l’accès à votre compte.
 fonso_stays_behind = { $fonso ->
         [missing] { $name ->
-                [missing] Un Fonso ne vient pas avec les autres et reste où il est.
-               *[other] { $name } ne vient pas avec les autres et reste où il est.
+                [missing] Un Fonso ne fait pas partie du regroupement et reste au même endroit.
+               *[other] { $name } ne fait pas partie du regroupement et reste au même endroit.
             }
-        [unnamed] Un Fonso ne vient pas avec les autres et reste où il est.
-       *[other] { $fonso } ne vient pas avec les autres et reste où il est.
+        [unnamed] Un Fonso ne fait pas partie du regroupement et reste au même endroit.
+       *[other] { $fonso } ne fait pas partie du regroupement et reste au même endroit.
     }
     .help = { $computer ->
         [missing] { $computer_name ->
-                [missing] Il fonctionne sur un autre ordinateur.
-               *[other] Il fonctionne sur { $computer_name }.
+                [missing] Ce Fonso fonctionne sur un autre ordinateur.
+               *[other] Ce Fonso fonctionne sur { $computer_name }.
             }
-        [unnamed] Il fonctionne sur un autre ordinateur.
-       *[other] Il fonctionne sur { $computer }.
+        [unnamed] Ce Fonso fonctionne sur un autre ordinateur.
+       *[other] Ce Fonso fonctionne sur { $computer }.
     }
 hub_change_refused = « { -connected-devices } » a refusé de passer à l’autre ordinateur principal.
     .help = Regardez s’il y a des mises à jour sur tous vos ordinateurs, puis réessayez.
@@ -244,19 +244,19 @@ hub_peer_away = { $computer ->
     .help = Vérifiez que votre ordinateur principal est allumé et connecté.
 hub_signed_out = { $computer ->
         [here] { $main_computer ->
-                [missing] La session de votre compte { -cortexkit } sur cet ordinateur n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-                [unnamed] La session de votre compte { -cortexkit } sur cet ordinateur n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-               *[other] La session de votre compte { -cortexkit } sur cet ordinateur n’est plus valable, donc { $main_computer }, votre ordinateur principal, n’est pas joignable.
+                [missing] La session de votre compte { -cortexkit } sur cet ordinateur a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+                [unnamed] La session de votre compte { -cortexkit } sur cet ordinateur a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+               *[other] La session de votre compte { -cortexkit } sur cet ordinateur a pris fin, ce qui empêche la connexion à { $main_computer }, votre ordinateur principal.
             }
         [unnamed] { $main_computer ->
-                [missing] La session de votre compte { -cortexkit } sur l’ordinateur n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-                [unnamed] La session de votre compte { -cortexkit } sur l’ordinateur n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-               *[other] La session de votre compte { -cortexkit } sur l’ordinateur n’est plus valable, donc { $main_computer }, votre ordinateur principal, n’est pas joignable.
+                [missing] La session de votre compte { -cortexkit } sur l’ordinateur a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+                [unnamed] La session de votre compte { -cortexkit } sur l’ordinateur a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+               *[other] La session de votre compte { -cortexkit } sur l’ordinateur a pris fin, ce qui empêche la connexion à { $main_computer }, votre ordinateur principal.
             }
        *[other] { $main_computer ->
-                [missing] La session de votre compte { -cortexkit } sur { $computer } n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-                [unnamed] La session de votre compte { -cortexkit } sur { $computer } n’est plus valable, donc votre ordinateur principal n’est pas joignable.
-               *[other] La session de votre compte { -cortexkit } sur { $computer } n’est plus valable, donc { $main_computer }, votre ordinateur principal, n’est pas joignable.
+                [missing] La session de votre compte { -cortexkit } sur { $computer } a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+                [unnamed] La session de votre compte { -cortexkit } sur { $computer } a pris fin, ce qui empêche la connexion à votre ordinateur principal.
+               *[other] La session de votre compte { -cortexkit } sur { $computer } a pris fin, ce qui empêche la connexion à { $main_computer }, votre ordinateur principal.
             }
     }
     .help = { $computer ->
@@ -330,7 +330,7 @@ issue_preview_changed = Le rapport a changé depuis l’aperçu, ou il irait mai
 issue_sign_in_unavailable = Le rapport n’a pas pu être publié, car GitHub CLI n’est connecté à aucun compte.
     .help = Connectez-vous dans GitHub CLI, puis réessayez.
 join_agent_archived_in_fleet = Un Fonso qui devait venir aussi est archivé sur un autre de vos ordinateurs.
-    .help = Faites-le revenir là-bas, puis réessayez.
+    .help = Sortez-le des archives sur cet autre ordinateur, puis réessayez.
 join_agent_conflict = Un Fonso qui devait venir a un autre rôle sur vos autres ordinateurs, ou y dépend d’un autre Fonso.
     .help = Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
 join_agent_held_in_fleet = Un Fonso qui devait venir fonctionne déjà sur un autre de vos ordinateurs.
@@ -360,9 +360,9 @@ join_archived_agents_present = { $computer ->
 join_hub_replaced = Vous utilisez maintenant un autre ordinateur principal qu’au début du regroupement de vos ordinateurs.
     .help = Choisissez à nouveau l’ordinateur principal précédent, puis réessayez.
 join_member_removed = { $computer ->
-        [here] Cet ordinateur a été retiré de vos autres ordinateurs il y a quelque temps.
-        [unnamed] L’ordinateur a été retiré de vos autres ordinateurs il y a quelque temps.
-       *[other] { $computer } a été retiré de vos autres ordinateurs il y a quelque temps.
+        [here] Cet ordinateur a été retiré du groupe de vos ordinateurs il y a quelque temps.
+        [unnamed] L’ordinateur a été retiré du groupe de vos ordinateurs il y a quelque temps.
+       *[other] { $computer } a été retiré du groupe de vos ordinateurs il y a quelque temps.
     }
     .help = Autorisez-le à nouveau sur l’un d’eux, puis réessayez.
 join_not_cancellable = Le regroupement de vos ordinateurs a déjà commencé et ne peut plus être annulé.
@@ -410,7 +410,7 @@ module_draining = { $module ->
     }
 module_failed = { $module ->
         [missing] Une partie de { -cortexkit } n’a pas pu démarrer ou s’est à nouveau arrêtée.
-       *[other] « { $module } » n’a pas pu démarrer ou s’est à nouveau arrêté.
+       *[other] « { $module } » n’a pas pu démarrer ou a de nouveau cessé de fonctionner.
     }
     .help = Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
 module_needs_approval = { $module ->
@@ -421,8 +421,8 @@ module_needs_approval = { $module ->
 module_needs_service_update = « { $module } » a besoin d’une version plus récente du service { -cortexkit }.
     .help = Mettez d’abord { -cortexkit } à jour.
 module_not_serving = { $module ->
-        [missing] Une partie de { -cortexkit } n’est pas prête à travailler.
-       *[other] « { $module } » n’est pas prêt à travailler.
+        [missing] Une partie de { -cortexkit } ne peut pas traiter les demandes pour le moment.
+       *[other] « { $module } » ne peut pas traiter les demandes pour le moment.
     }
     .help = Relancez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
 module_observed_unhealthy = { $module ->
@@ -479,12 +479,12 @@ module_starting = { $module ->
     }
 module_stopped_by_operator = { $module ->
         [missing] Une partie de { -cortexkit } a été arrêtée volontairement.
-       *[other] « { $module } » a été arrêté volontairement.
+       *[other] « { $module } » ne fonctionne plus : l’arrêt était volontaire.
     }
     .help = Relancez cette partie quand vous en aurez besoin.
 module_unhealthy = { $module ->
         [missing] Une partie de { -cortexkit } signale qu’elle ne fonctionne pas.
-       *[other] « { $module } » signale un problème qui l’empêche de fonctionner.
+       *[other] « { $module } » signale ne pas fonctionner.
     }
     .help = Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
 module_unknown_state = { $module ->
@@ -521,7 +521,7 @@ needs_pairing_again = { $computer ->
     }
     .help = Associez les deux ordinateurs.
 network_inspected = Quelque chose sur votre réseau inspecte les connexions chiffrées. { -cortexkit } peut quand même se connecter.
-network_inspection_blocks = { -cortexkit } ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées avec un certificat qui n’est pas fiable.
+network_inspection_blocks = { -cortexkit } ne peut pas se connecter, car quelque chose sur votre réseau inspecte les connexions chiffrées et l’ordinateur ne fait pas confiance au certificat utilisé.
     .help = { $computer ->
         [here] Cet ordinateur doit faire confiance à ce certificat. Demandez à la personne qui gère votre réseau.
         [unnamed] L’ordinateur doit faire confiance à ce certificat. Demandez à la personne qui gère votre réseau.
@@ -602,13 +602,14 @@ part_cannot_be_used = Une partie mise à jour ne peut pas encore être utilisée
     .help = Laissez { -cortexkit } se vérifier lui-même pour savoir laquelle.
 part_not_running = « { $module } » ne fonctionne toujours pas après la mise à jour.
     .help = Laissez { -cortexkit } se vérifier lui-même pour trouver le problème.
-parts_are_needed = { -cortexkit } a aussi besoin de : { $parts }.
+parts_are_needed = Éléments également nécessaires à { -cortexkit } : { $parts }.
     .help = Sélectionnez ce qui manque.
 parts_cannot_be_chosen = Cette configuration initiale ne propose pas : { $parts }.
     .help = Retirez cela de la sélection.
 pending_writes = { $count ->
         [missing] Certaines modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
-        [one] { $count } modification n’est pas encore arrivée sur votre ordinateur principal précédent.
+        [0] Des modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
+        [1] Une modification n’est pas encore arrivée sur votre ordinateur principal précédent.
         [many] { $count } de modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
        *[other] { $count } modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
     }
@@ -649,9 +650,9 @@ programs_emulated = { $computer ->
     }
     .help = Retirez { -cortexkit } de l’ordinateur, puis installez-le à nouveau. Vos réglages et vos données sont conservés.
 programs_unprotected = { $computer ->
-        [here] Sur cet ordinateur, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
-        [unnamed] Sur l’ordinateur, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
-       *[other] Sur { $computer }, d’autres programmes peuvent regarder à l’intérieur des programmes en marche, donc le coffre ne donne aucune clé enregistrée.
+        [here] Sur cet ordinateur, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
+        [unnamed] Sur l’ordinateur, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
+       *[other] Sur { $computer }, d’autres programmes peuvent accéder aux données des programmes en cours d’exécution, donc le coffre ne donne aucune clé enregistrée.
     }
     .help = Relancez la configuration initiale. Elle activera la protection qui manque pour cela.
 project_limit_unused = { $project ->
@@ -761,8 +762,8 @@ proxy_sign_in = Le proxy de votre réseau demande de se connecter avec un compte
     }
 proxy_sign_in_unsupported = Le proxy de votre réseau demande une forme d’identification que { -cortexkit } ne connaît pas, donc aucune connexion n’est possible.
     .help = { $setting ->
-        [missing] Demandez à la personne qui gère votre réseau de laisser passer { -cortexkit } sans compte.
-       *[other] Demandez à la personne qui gère votre réseau de laisser passer { -cortexkit } sans compte. Le proxy vient du réglage { $setting }.
+        [missing] Demandez à la personne qui gère votre réseau d’autoriser { -cortexkit } à se connecter sans avoir à s’identifier auprès du proxy.
+       *[other] Demandez à la personne qui gère votre réseau d’autoriser { -cortexkit } à se connecter sans avoir à s’identifier auprès du proxy. Le proxy vient du réglage { $setting }.
     }
 proxy_terminal_only = { $setting ->
         [missing] Seul ce terminal utilise un proxy. Les parties de { -cortexkit } se connectent sans lui.
@@ -774,7 +775,7 @@ release_list_too_old = La liste des nouvelles versions n’est pas à jour, donc
 release_not_published = La mise à jour n’est pas encore disponible en entier pour ce système.
     .help = Réessayez plus tard.
 release_withdrawn = La nouvelle version qui était en attente n’est plus proposée.
-    .help = La prochaine mise à jour apportera la version actuelle.
+    .help = La prochaine mise à jour apportera la version désormais proposée.
 report_changed = Ce qui vient avec l’ordinateur a changé entre-temps.
     .help = Réessayez et regardez la nouvelle liste.
 report_of_another_hub = Cette liste de ce qui vient avec l’ordinateur concerne un autre ordinateur principal que celui que vous utilisez.
@@ -837,7 +838,8 @@ settings_protection_off = La protection des réglages est désactivée.
     .help = Activez-la si les modifications des réglages doivent attendre votre approbation.
 settings_waiting = { $count ->
         [missing] Des modifications de réglages attendent votre approbation.
-        [one] { $count } modification de réglage attend votre approbation.
+        [0] Des modifications de réglages attendent votre approbation.
+        [1] Une modification de réglage attend votre approbation.
         [many] { $count } de modifications de réglages attendent votre approbation.
        *[other] { $count } modifications de réglages attendent votre approbation.
     }
@@ -1023,11 +1025,11 @@ update_module_unhealthy = { $module ->
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] La mise à jour ne s’est pas terminée.
-               *[other] La mise à jour ne s’est pas terminée. Pas encore à jour : { $not_updated }.
+               *[other] La mise à jour ne s’est pas terminée. Parties pas encore mises à jour : { $not_updated }.
             }
        *[other] { $not_updated ->
-                [missing] La mise à jour ne s’est pas terminée. Déjà à jour : { $updated }.
-               *[other] La mise à jour ne s’est pas terminée. Déjà à jour : { $updated }. Pas encore à jour : { $not_updated }.
+                [missing] La mise à jour ne s’est pas terminée. Parties déjà mises à jour : { $updated }.
+               *[other] La mise à jour ne s’est pas terminée. Parties déjà mises à jour : { $updated }. Parties pas encore mises à jour : { $not_updated }.
             }
     }
     .help = Relancez la mise à jour pour la terminer.
@@ -1047,7 +1049,7 @@ update_undo_interrupted = L’annulation d’une mise à jour s’est arrêtée 
 update_undo_running = Une mise à jour est en cours d’annulation.
 update_undo_unconfirmed = On ne sait pas si une mise à jour est encore en cours d’annulation.
     .help = Regardez à nouveau la mise à jour avant de démarrer { -cortexkit }.
-vault_did_not_restart = Le { -credential-vault } s’est arrêté et n’a pas redémarré.
+vault_did_not_restart = Le service « { -credential-vault } » a été arrêté et n’a pas redémarré.
     .help = Démarrez de nouveau le service { -cortexkit }. Si cela n’aide pas, laissez { -cortexkit } se vérifier lui-même.
 vault_key_missing = { $computer ->
         [here] Cet ordinateur ne trouve aucune clé qui ouvre le coffre.
@@ -1071,7 +1073,7 @@ vault_password_needed = Le coffre ne peut pas lire vos clés enregistrées tant 
     .help = Saisissez le mot de passe du coffre.
 vault_waits_for_password = Le coffre attend son mot de passe.
     .help = Déverrouillez le coffre, puis réessayez.
-verify_cancelled = « Confirmez que c’est vous » s’est fermé avant qu’une réponse soit prise en compte.
+verify_cancelled = La fenêtre « Confirmez que c’est vous » a été fermée avant qu’une réponse soit prise en compte.
     .help = Réessayez si vous le voulez toujours.
 verify_declined = La réponse à « Confirmez que c’est vous » a été non.
 verify_setup_needed = { $computer ->

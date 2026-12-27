@@ -23,7 +23,7 @@ already_waiting = { $computer ->
     .help = Regardez-la avant d’en commencer une nouvelle.
 binding_pending = La connexion à GitHub est encore en cours de confirmation.
     .help = Regardez à nouveau dans une minute.
-connected_devices_unavailable = « { -connected-devices } » n’est pas prêt ou n’a pas répondu.
+connected_devices_unavailable = La fonction « { -connected-devices } » n’est pas prête ou n’a pas répondu.
     .help = Attendez un instant et vérifiez à nouveau la connexion. Si cela continue, laissez CortexKit se vérifier lui-même.
 credential_limit = Ce compte a atteint sa limite de connexions à GitHub.
     .help = Regardez quelles connexions vous utilisez encore.
@@ -76,11 +76,11 @@ missing_machine_name = { $computer ->
     }
     .help = Donnez un nom à l’ordinateur dans les réglages du système, puis reconnectez-vous.
 nothing_to_resume = Aucune demande enregistrée ne peut être reprise.
-    .help = Recommencez à vous connecter.
+    .help = Lancez une nouvelle connexion.
 pair_reply_unconfirmed = { $computer ->
-        [here] La demande d’ajout de cet ordinateur est peut-être bien arrivée.
-        [unnamed] La demande d’ajout d’un ordinateur est peut-être bien arrivée.
-       *[other] La demande d’ajout de { $computer } est peut-être bien arrivée.
+        [here] La demande d’ajout de cet ordinateur a peut-être été traitée.
+        [unnamed] La demande d’ajout d’un ordinateur a peut-être été traitée.
+       *[other] La demande d’ajout de { $computer } a peut-être été traitée.
     }
     .help = Reprenez la demande enregistrée pour voir ce qui s’est passé.
 pair_request_held = { $computer ->
@@ -88,7 +88,7 @@ pair_request_held = { $computer ->
         [unnamed] Votre demande d’ajout d’un ordinateur est enregistrée, mais ne peut pas encore aboutir.
        *[other] Votre demande d’ajout de { $computer } est enregistrée, mais ne peut pas encore aboutir.
     }
-    .help = Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
+    .help = Regardez la demande avant de la reprendre. Elle a peut-être déjà abouti.
 rate_limited = Le service des comptes reçoit trop de demandes.
     .help = Attendez un peu avant de continuer.
 signin_context_required = Cette session est trop ancienne ou ne permet pas d’ajouter un ordinateur.

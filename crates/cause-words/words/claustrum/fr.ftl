@@ -21,7 +21,7 @@ earlier_recovery_key = Une ancienne clé de récupération est de nouveau utilis
     .help = Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
 empty_vault_key_missing = La clé de ce coffre est introuvable.
     .help = Vous n’avez rien enregistré dans ce coffre. Recommencez avec un nouveau coffre.
-grant_revocations_pending = Le { -credential-vault } vérifie les autorisations révoquées pendant qu’il était arrêté.
+grant_revocations_pending = « { -credential-vault } » vérifie les autorisations révoquées pendant qu’il était arrêté.
     .help = Certaines autorisations déjà accordées doivent attendre. Si cela continue, laissez CortexKit se vérifier lui-même.
 key_file_missing = Le fichier de clé du coffre est introuvable ou n’ouvre pas ce coffre.
     .help = Remettez le fichier de clé d’origine à sa place.
@@ -39,7 +39,7 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
     }
     .help = Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
-key_source_unreadable = Le coffre n’arrive pas à lire où sa clé est gardée.
+key_source_unreadable = Le coffre ne peut pas lire l’information qui indique où sa clé est conservée.
     .help = Envoyez un rapport de diagnostic pour que cela puisse être réparé.
 key_store_unavailable = { $computer ->
         [here] Le trousseau de mots de passe de cet ordinateur est verrouillé ou ne répond pas.
@@ -74,32 +74,36 @@ recovery_key_unreadable = Le coffre ne peut pas lire sa clé de récupération e
 recovery_key_wrong = Cette clé de récupération n’ouvre pas la sauvegarde.
     .help = Saisissez celle que vous aviez quand cette sauvegarde a été faite. Elle est peut-être plus ancienne que celle que vous utilisez maintenant.
 recovery_write_failed = Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
-    .help = Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le { -credential-vault }.
+    .help = Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez « { -credential-vault } ».
 renewal_delayed = Le renouvellement d’une session prend trop de temps.
-    .help = Redémarrez le { -credential-vault } pour savoir si vous devez vous reconnecter.
+    .help = Redémarrez « { -credential-vault } » pour savoir si vous devez vous reconnecter.
 renewal_failing = Depuis plus d’un jour, le coffre n’arrive pas à renouveler une session.
     .help = Si elle ne fonctionne plus, reconnectez-vous.
-renewal_interrupted = Le { -credential-vault } s’est arrêté pendant le renouvellement d’une session.
+renewal_interrupted = « { -credential-vault } » s’est arrêté pendant le renouvellement d’une session.
     .help = Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
 restore_chat_key_conflict = { $count ->
-        [one] Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
+        [0] Certaines anciennes discussions ne s’ouvriront peut-être pas, car certaines de leurs clés n’ont pas pu être reprises de la sauvegarde.
+        [1] Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
        *[other] Certaines anciennes discussions ne s’ouvriront peut-être pas, car { $count } de leurs clés n’ont pas pu être reprises de la sauvegarde.
     }
     .help = Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
 restore_not_accepted = { $count ->
-        [one] Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
+        [0] Le coffre n’a pas pu reprendre des éléments enregistrés de la sauvegarde.
+        [1] Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
         [many] Le coffre n’a pas pu reprendre { $count } d’éléments enregistrés de la sauvegarde.
        *[other] Le coffre n’a pas pu reprendre { $count } éléments enregistrés de la sauvegarde.
     }
     .help = Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
 restore_sign_in_again = { $count ->
-        [one] Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
+        [0] Par sécurité, des sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
+        [1] Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
         [many] Par sécurité, { $count } de sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
        *[other] Par sécurité, { $count } sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
     }
     .help = Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
 restore_unreadable = { $count ->
-        [one] Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
+        [0] Le coffre n’a pas pu lire certains éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
+        [1] Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
         [many] Le coffre n’a pas pu lire { $count } d’éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
        *[other] Le coffre n’a pas pu lire { $count } éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
     }
@@ -126,7 +130,7 @@ shared_login_update_needed = { $computer ->
     }
 store_damaged = Les données du coffre sont endommagées.
     .help = Envoyez un rapport de diagnostic avant de changer quoi que ce soit. Une clé de récupération ne peut pas réparer des données endommagées.
-store_newer = Ces données ont été enregistrées par une version plus récente du { -credential-vault }.
+store_newer = Ces données ont été enregistrées par une version plus récente de « { -credential-vault } ».
     .help = Mettez CortexKit à jour pour les ouvrir.
 store_not_private = { $computer ->
         [here] D’autres comptes de cet ordinateur ont accès à certains fichiers du coffre.
@@ -135,7 +139,7 @@ store_not_private = { $computer ->
     }
     .help = Limitez l’accès à votre compte.
 store_unreadable = Le coffre ne peut pas lire ses données.
-    .help = Vérifiez que le disque n’est pas plein, puis redémarrez le { -credential-vault }.
+    .help = Vérifiez que le disque n’est pas plein, puis redémarrez « { -credential-vault } ».
 sync_failed = Les clés enregistrées ne se synchronisent pas avec un autre ordinateur.
     .help = Regardez l’état de la synchronisation pour savoir pourquoi.
 sync_item_unreadable = { $computer ->
@@ -163,14 +167,14 @@ vault_folder_moved = La clé du coffre ne fonctionne que si le dossier est à so
 vault_folder_moved_recoverable = La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
     .help = Remettez le dossier à son emplacement d’origine ou utilisez votre clé de récupération.
 vault_in_roaming_folder = Le coffre est encore dans le dossier Roaming de Windows.
-    .help = Déplacez-le dans le dossier Local avant de démarrer le { -credential-vault }.
+    .help = Déplacez-le dans le dossier Local avant de démarrer « { -credential-vault } ».
 vault_locked = Le coffre est verrouillé.
     .help = { $computer ->
         [here] Regardez l’état du coffre sur cet ordinateur.
         [unnamed] Regardez l’état du coffre sur l’ordinateur.
        *[other] Regardez l’état du coffre sur { $computer }.
     }
-vault_stalled = Le { -credential-vault } ne vérifie plus son propre état.
-    .help = Redémarrez le { -credential-vault }.
+vault_stalled = « { -credential-vault } » ne vérifie plus son propre état.
+    .help = Redémarrez « { -credential-vault } ».
 writer_changed = Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.
-    .help = Redémarrez le { -credential-vault }.
+    .help = Redémarrez « { -credential-vault } ».

@@ -104,6 +104,10 @@ fn module(module: &str, language: Language) -> String {
                     object.entry("name").or_insert(id);
                 }
             }
+            // Only a sign-in in the browser has a profile, and nobody sends one with another kind.
+            if definition.code == "sign_in_with" && values["how"] != "oauth" {
+                values.remove("profile");
+            }
             // A present but deliberately unused optional value has no words by design.
             if definition.code == "card_ignored_optional" && values.contains_key("folder") {
                 continue;
@@ -277,16 +281,17 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
             .collect(),
         ValueType::Choices => {
             let words = value.options.as_deref().unwrap();
-            vec![
-                (
-                    "all".to_owned(),
-                    json!({"choices": words, "total": words.len()}),
-                ),
-                (
-                    "cut".to_owned(),
-                    json!({"choices": &words[..1], "total": 2}),
-                ),
-            ]
+            // One value has at most 20 words.
+            let parts = words.chunks(20).map(|part| {
+                let label = if part.len() == words.len() {
+                    "all".to_owned()
+                } else {
+                    format!("from {}", part[0])
+                };
+                (label, json!({"choices": part, "total": part.len()}))
+            });
+            let cut = json!({"choices": &words[..1], "total": 2});
+            parts.chain([("cut".to_owned(), cut)]).collect()
         }
         ValueType::Count => [2_u32, 0, 1, 5, 1_000_000]
             .map(|count| (count.to_string(), json!(count)))

@@ -1,0 +1,503 @@
+=== access-google
+
+Cedar a besoin d’une autorisation sur Google
+
+Vous avez ouvert une session sur Google, mais il y manque encore la coche pour : « Voir et télécharger tous vos fichiers Google Drive » et « Lire vos e-mails ». Birch veut utiliser « Read events » dans Cedar. C’est vous qui décidez, sur la page de Google. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Voir et télécharger tous vos fichiers Google Drive » et « Lire vos e-mails »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez la case de chaque autorisation ; Google ne le fera peut-être pas pour vous
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-hosted-before-sign-in
+
+Cedar a besoin d’une autorisation sur Google
+
+Birch veut utiliser « Read events » dans Cedar. Votre session pour Google ne le permet pas encore. C’est vous qui décidez, sur la page de Google. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Voir et télécharger tous vos fichiers Google Drive » et « Lire vos e-mails »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez la case de chaque autorisation ; Google ne le fera peut-être pas pour vous
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-mcp
+
+Cedar a besoin d’un accès plus large
+
+Birch veut utiliser « Read events » dans Cedar. La session ne le permet pas encore. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | events:read
+        events:write
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez les 2 autorisations qui manquent ; Cedar ne le fera peut-être pas pour vous
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-mcp-missing
+
+Cedar a besoin d’un accès plus large
+
+Vous avez ouvert une session sur Cedar, mais il y manque encore la coche pour : events:read et events:write. Un Fonso veut utiliser « Read events » dans Cedar. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | events:read
+        events:write
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez les 2 autorisations qui manquent ; Cedar ne le fera peut-être pas pour vous
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-mcp-overflow
+
+Cedar a besoin d’un accès plus large
+
+Birch veut utiliser « Read events » dans Cedar. La session ne le permet pas encore. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | s00
+        s01
+        s02
+        s03
+        s04
+        s05
+        s06
+        s07
+        s08
+        s09
+        s10
+        s11
+        s12
+        s13
+        s14
+        s15
+        s16
+        s17
+        s18
+        s19
+        s20
+        s21
+        s22
+        s23
+        s24
+        s25
+        s26
+        s27
+        s28
+        s29
+        s30
+        et 4 autres
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez les 35 autorisations qui manquent ; Cedar ne le fera peut-être pas pour vous
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-mcp-tools
+
+Cedar a besoin d’un accès plus large
+
+Vous avez ouvert une session sur Cedar, mais il y manque encore la coche pour : events:read, events:write et Read calendar. Birch veut utiliser « Read events » dans Cedar. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | Read calendar
+        events:read
+        events:write
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez ce qui manque, et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-no-asker
+
+Cedar a besoin d’un accès plus large
+
+Vous avez ouvert une session sur Cedar, mais il y manque encore la coche pour : Read calendar. Un Fonso veut utiliser Cedar. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | Read calendar
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez « Read calendar », et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-one-tool
+
+Cedar a besoin d’un accès plus large
+
+Vous avez ouvert une session sur Cedar, mais il y manque encore la coche pour : Read calendar. Birch veut utiliser « Read events » dans Cedar. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | Read calendar
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez « Read calendar », et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+    Aussi en attente | 1 Fonso
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-slack
+
+Slack a besoin d’une autre autorisation
+
+Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé : « Envoyer des messages en votre nom ». Birch veut utiliser « Read events » dans Slack. C’est vous qui décidez, sur la page de Slack. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Envoyer des messages en votre nom »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Slack
+    Sur cette page-là | Choisissez « Autoriser »
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-waiting
+
+Cedar a besoin d’un accès plus large
+
+Vous avez ouvert une session sur Cedar, mais il y manque encore la coche pour : Read calendar. Birch veut utiliser « Read events » dans Cedar. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | Read calendar
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez « Read calendar », et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+    Aussi en attente | Cedar
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== email-lasting
+
+Envoyer un e-mail avec Cedar
+
+Envoyer cet e-mail avec Cedar ?
+
+    Signature | Aucune ajoutée
+
+    E-mail
+        Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
+
+[ Envoyer ]
+[ Toujours autoriser les e-mails à birch@example.com sur cet ordinateur ]
+[ Ne pas envoyer ]
+
+
+=== email-send
+
+Envoyer un e-mail avec Cedar
+
+Envoyer cet e-mail avec Cedar ?
+
+    Signature | Aucune ajoutée
+
+    E-mail
+        Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
+
+[ Envoyer ]
+[ Ne pas envoyer ]
+
+
+=== tool-cut-secret-service-asked
+
+Read events dans Cedar
+
+Autoriser Read events à s’exécuter une fois dans Cedar ? Ce qui sera envoyé n’est pas entièrement affiché ici, car c’est trop long. Quelque chose qui ressemble à un mot de passe ou à une clé sera aussi envoyé, même si c’est masqué ici. L’outil peut supprimer ou écraser des données dans Cedar, et cela ne pourra peut-être pas être annulé. Cedar vous demande une confirmation avant de répondre.
+
+    Action | Utiliser « Cedar » pour Read events
+    Effet | Peut supprimer des données
+
+    Read events dans Cedar
+        Tout n’est pas affiché ici, seulement les premiers 82 KB sur 82 KB
+        Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
+
+[ Autoriser une fois ]
+[ Toujours autoriser Birch à utiliser cet outil ]
+[ Ne pas autoriser ]
+
+
+=== tool-read
+
+Read events dans Cedar
+
+Autoriser Read events à s’exécuter une fois dans Cedar avec les informations affichées ? L’outil ne fait que lire des données dans Cedar et ne modifie rien.
+
+    Action | Utiliser « Cedar » pour Read events
+    Effet | Ne fait que lire
+
+    Ce qui est envoyé
+        (aucune information envoyée)
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== tool-unnamed-local-label
+
+Read events dans Cedar
+
+Autoriser Read events à s’exécuter une fois dans Cedar avec les informations affichées ? L’outil modifie des données dans Cedar.
+
+    Action | Utiliser « Cedar » pour Read events
+    Effet | Modifie des données
+
+    Sera envoyé
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à utiliser cet outil ]
+    Toujours autoriser ce Fonso à utiliser cet outil sur cet ordinateur
+[ Ne pas autoriser ]
+
+
+=== install-check-1
+
+Birch
+
+Birch
+Se connecte à : mcp_remote · birch.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+Cedar
+Se connecte à : mcp_remote · cedar.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft.
+
+Fir
+Se connecte à : mcp_remote · fir.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+
+    Quels Fonsos peuvent utiliser Cedar et Fir ?
+        ( ) Birch
+
+    Quels Fonsos peuvent utiliser Birch après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+        ( ) Birch
+
+[ Pas maintenant ]
+
+
+=== install-check-2
+
+Birch
+
+Birch
+Se connecte à : mcp_remote · birch.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+Cedar
+Se connecte à : mcp_remote · cedar.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft.
+
+Fir
+Se connecte à : mcp_remote · fir.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+
+[ Pas maintenant ]
+
+
+=== install-check-3
+
+Birch
+
+Birch
+Se connecte à : mcp_remote · birch.example.com
+Connexion : OAuth (mcp)
+Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+
+    Quels Fonsos peuvent utiliser Birch après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+        ( ) Birch
+
+[ Pas maintenant ]
+
+
+=== permissions-mail-and-files
+
+Cedar a besoin d’une autorisation sur Google
+
+Vous avez ouvert une session sur Google, mais il y manque encore la coche pour : « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application ». Birch veut utiliser « Look it up » dans Cedar. C’est vous qui décidez, sur la page de Google. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Gérer vos brouillons et envoyer des e-mails », « Lire et modifier vos e-mails, et envoyer des e-mails », « Lire vos e-mails », « Voir et modifier vos réglages et vos filtres de messagerie », « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application », « Voir et télécharger tous vos fichiers Google Drive », « Créer, voir, modifier et supprimer vos documents », « Lire vos documents », « Créer, voir, modifier et supprimer vos feuilles de calcul », « Lire vos feuilles de calcul », « Créer, voir, modifier et supprimer vos présentations » et « Voir vos présentations »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez la case de chaque autorisation ; Google ne le fera peut-être pas pour vous
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== permissions-calendar-and-chat
+
+Cedar a besoin d’une autorisation sur Google
+
+Vous avez ouvert une session sur Google, mais il y manque encore la coche pour : « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès » et « Créer des discussions et des groupes, et voir ou modifier leurs réglages ». Birch veut utiliser « Look it up » dans Cedar. C’est vous qui décidez, sur la page de Google. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Voir la liste de vos agendas », « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès », « Voir les événements de votre agenda », « Voir et modifier les événements de votre agenda », « Voir et modifier qui fait partie de vos discussions et de vos groupes », « Voir qui fait partie de vos discussions et de vos groupes », « Écrire et envoyer des messages dans les discussions », « Lire vos messages de discussion et voir les réactions », « Créer des discussions et des groupes, et voir ou modifier leurs réglages », « Voir vos discussions et vos groupes », « Voir et modifier jusqu’où vous avez lu vos discussions », « Voir et modifier les réglages de vos groupes de discussion », « Créer, modifier, organiser et supprimer vos tâches », « Voir vos tâches », « Voir et télécharger vos contacts », « Voir et télécharger l’annuaire de votre organisation » et « Voir vos informations de profil personnelles et publiques »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez la case de chaque autorisation ; Google ne le fera peut-être pas pour vous
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== permissions-slack-messages
+
+Slack a besoin d’une autre autorisation
+
+Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé : « Créer, modifier et supprimer des canvas en votre nom ». Birch veut utiliser « Look it up » dans Slack. C’est vous qui décidez, sur la page de Slack. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Lire les canvas auxquels vous avez accès », « Créer, modifier et supprimer des canvas en votre nom », « Lire les messages de vos canaux publics », « Voir les détails des canaux publics », « Créer et gérer vos canaux publics », « Envoyer des messages en votre nom », « Voir les emojis personnalisés de votre espace de travail », « Lire les fichiers partagés dans vos conversations Slack », « Importer, modifier et supprimer des fichiers en votre nom », « Lire les messages de vos canaux privés », « Voir les détails de vos canaux privés », « Créer et gérer vos canaux privés », « Lire vos messages directs », « Voir les détails de vos conversations directes », « Commencer des conversations directes en votre nom », « Voir les listes auxquelles vous avez accès » et « Créer, modifier et supprimer des listes en votre nom »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Slack
+    Sur cette page-là | Choisissez « Autoriser »
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== permissions-slack-people
+
+Slack a besoin d’une autre autorisation
+
+Vous avez ouvert une session sur Slack, mais cela n’y est pas encore autorisé : « Voir les détails de vos conversations directes de groupe » et « Épingler et détacher des messages et des fichiers en votre nom ». Birch veut utiliser « Look it up » dans Slack. C’est vous qui décidez, sur la page de Slack. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | « Lire vos messages directs de groupe », « Voir les détails de vos conversations directes de groupe », « Commencer des conversations directes de groupe en votre nom », « Voir les éléments épinglés dans vos conversations », « Épingler et détacher des messages et des fichiers en votre nom », « Voir les réactions par emoji dans vos conversations », « Ajouter et modifier vos réactions par emoji », « Rechercher des fichiers dans votre espace de travail », « Rechercher dans vos messages directs », « Rechercher dans vos messages directs de groupe », « Rechercher dans vos canaux privés », « Rechercher dans les canaux publics auxquels vous avez accès », « Rechercher des personnes dans votre espace de travail », « Voir ce que vous avez à faire », « Créer et mettre à jour ce que vous avez à faire », « Voir les personnes de votre espace de travail » et « Voir les adresses e-mail des personnes de votre espace de travail »
+    Valable pour | Tous les Fonsos qui peuvent utiliser Slack
+    Sur cette page-là | Choisissez « Autoriser »
+
+[ Ajouter une autorisation… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== access-one-missing
+
+Cedar a besoin d’un accès plus large
+
+Birch veut utiliser « Read events » dans Cedar. La session ne le permet pas encore. C’est vous qui décidez, sur la page de Cedar. Une autorisation n’est ajoutée que là-bas.
+
+    Ce qui manque | events:read
+        et 1 autre
+    Valable pour | Tous les Fonsos qui peuvent utiliser Cedar
+    Sur cette page-là | Cochez l’autorisation qui manque ; Cedar ne le fera peut-être pas pour vous
+    Aussi en attente | 3 Fonsos
+    Aussi en attente | Ada, Fir et 3 autres
+
+[ Ajouter un accès… ]
+[ Pas maintenant ]
+[ Ne plus demander ]
+    « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+
+=== tool-changes-on-this-computer
+
+Create issue dans Linear
+
+Autoriser Create issue à s’exécuter une fois dans Linear avec les informations affichées ? Quelque chose qui ressemble à un mot de passe ou à une clé sera aussi envoyé, même si c’est masqué ici. L’outil modifie des données dans Linear.
+
+    Action | Utiliser « Linear » pour Create issue
+    Effet | Modifie des données
+
+    Sera envoyé
+
+[ Autoriser une fois ]
+[ Toujours autoriser Birch à utiliser cet outil sur cet ordinateur ]
+[ Ne pas autoriser ]
+
+
+=== email-everywhere
+
+Envoyer un e-mail avec Gmail
+
+Envoyer cet e-mail avec Gmail ?
+
+    Signature | Aucune ajoutée
+
+    E-mail
+
+[ Envoyer ]
+[ Toujours autoriser les e-mails à fir@example.com ]
+[ Ne pas envoyer ]
+
+
+=== install-several-kinds
+
+Install five plugins
+
+Cedar
+L’extension Cedar est déjà installée et ne change pas.
+Les Fonsos qui l’utilisent déjà gardent leur accès.
+
+Fir
+N’ajoute aucune connexion à un service.
+La compétence « Letters » contient des fichiers de script. Ils ne s’exécutent pas tout seuls.
+
+Maple
+Se connecte à : mcp_remote · maple.example.com
+Connexion : OAuth
+Autorisations de la session : « Lire vos e-mails » et « Voir vos tâches »
+Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft et Add label.
+
+Ada
+Se connecte à : mcp_remote · ada.example.com
+Connexion : clé d’API
+Autorisations de la session : events:read et events:write
+
+Willow
+Se connecte à : mcp_remote · willow.example.com
+Connexion : pas nécessaire
+Ces compétences contiennent des fichiers de script : Letters et Invoices. Ils ne s’exécutent pas tout seuls.
+
+
+    Donner accès à Cedar à d’autres Fonsos ?
+        ( ) Birch
+        ( ) Fir
+
+    Quels Fonsos peuvent utiliser Maple ?
+        ( ) Birch
+
+    Quels Fonsos peuvent utiliser Ada et Willow après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+        ( ) Birch
+
+[ Pas maintenant ]
+
+

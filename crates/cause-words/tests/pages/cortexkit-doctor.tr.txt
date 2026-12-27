@@ -8,36 +8,36 @@ not_checked_elsewhere
 
 not_checked_in_use
     all: Kimlik Bilgileri Kasası veritabanı o sırada kullanıldığı için denetlenmedi.
-        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölüm çalışırken bu normaldir. Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     module without a name: newer-than-this veritabanı o sırada kullanıldığı için denetlenmedi.
-        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölüm çalışırken bu normaldir. Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     without module: Bir CortexKit bölümünün veritabanı o sırada kullanıldığı için denetlenmedi.
-        help: Bölüm çalışırken bu normaldir. Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölüm çalışırken bu normaldir. Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
 
 not_checked_maybe_in_use
     all: Kimlik Bilgileri Kasası veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
-        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     module without a name: newer-than-this veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
-        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     without module: Bir CortexKit bölümünün veritabanı o sırada kullanılıyor olabileceği için denetlenmedi.
-        help: Denetlenmesini istiyorsanız bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Veritabanını denetlemek için CortexKit bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
 
 not_checked_needs_start
     all: Kimlik Bilgileri Kasası veritabanı, ancak bu bölüm bir kez daha başladıktan sonra denetlenebilir.
-        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölümü başlatın. Ardından CortexKit, veritabanını denetlemek için bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     module without a name: newer-than-this veritabanı, ancak bu bölüm bir kez daha başladıktan sonra denetlenebilir.
-        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölümü başlatın. Ardından CortexKit, veritabanını denetlemek için bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
     without module: Bir CortexKit bölümünün veritabanı, ancak o bölüm bir kez daha başladıktan sonra denetlenebilir.
-        help: Bölümü başlatın, sonra yeniden durdurun. Ardından CortexKit kendini bir kez daha denetlesin.
-        command: ck doctor
+        help: Bölümü başlatın. Ardından CortexKit, veritabanını denetlemek için bu bölümü bir süreliğine durdurmak zorunda. Bunu yapmadan önce size sorar.
+        command: ck doctor --full
 
 not_checked_network_disk
     all: Kimlik Bilgileri Kasası veritabanı bir ağ diskinde olduğu için denetlenemiyor.
@@ -53,12 +53,12 @@ not_checked_network_disk
 
 not_checked_unreadable
     all: Kimlik Bilgileri Kasası veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
-        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        help: CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
     module without a name: newer-than-this veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
-        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        help: CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
     without module: Bir CortexKit bölümünün veritabanı denetlenemedi. Bu, veritabanında bir sorun olduğu anlamına gelmez.
-        help: Bölümü durdurun, ardından CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+        help: CortexKit kendini bir kez daha denetlesin. Bu işe yaramazsa nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
 

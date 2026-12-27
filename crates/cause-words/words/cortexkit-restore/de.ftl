@@ -1,16 +1,16 @@
-folder_unreadable = Die Daten wurden aus der Sicherung geholt, aber diese Kopie lässt sich nicht lesen. Deshalb wurde nichts ersetzt.
+folder_unreadable = Die Daten dieses Teils wurden aus der Sicherung geholt, aber diese Kopie lässt sich nicht lesen. Deshalb wurden seine Daten auf dem Computer nicht ersetzt.
     .help = Starte die Wiederherstellung deiner Daten noch einmal. Dann werden sie neu aus der Sicherung geholt.
 here_unreadable = { $computer ->
-        [here] Auf diesem Computer sind schon Daten, aber sie lassen sich nicht lesen. Deshalb wurde nichts ersetzt.
-        [unnamed] Auf dem Computer sind schon Daten, aber sie lassen sich nicht lesen. Deshalb wurde nichts ersetzt.
-       *[other] Auf { $computer } sind schon Daten, aber sie lassen sich nicht lesen. Deshalb wurde nichts ersetzt.
+        [here] Auf diesem Computer sind schon Daten dieses Teils, aber sie lassen sich nicht lesen. Deshalb wurden sie nicht ersetzt.
+        [unnamed] Auf dem Computer sind schon Daten dieses Teils, aber sie lassen sich nicht lesen. Deshalb wurden sie nicht ersetzt.
+       *[other] Auf { $computer } sind schon Daten dieses Teils, aber sie lassen sich nicht lesen. Deshalb wurden sie nicht ersetzt.
     }
     .help = Lass { -cortexkit } sich selbst prüfen, um herauszufinden, woran es liegt.
-in_use = Die Daten sind noch in Gebrauch, deshalb wurde nichts ersetzt.
+in_use = Die Daten dieses Teils sind noch in Gebrauch, deshalb wurden sie nicht ersetzt.
     .help = Versuch es gleich noch einmal.
-no_destination = { -cortexkit } weiß nicht, wohin die Daten aus der Sicherung gehören, deshalb wurde nichts ersetzt. Der Fehler liegt bei uns, nicht bei dir.
+no_destination = { -cortexkit } weiß nicht, wohin die Daten dieses Teils aus der Sicherung gehören, deshalb wurde von diesem Teil nichts ersetzt. Der Fehler liegt bei uns, nicht bei dir.
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
-no_room = Für die Daten aus der Sicherung ist nicht genug Speicherplatz frei.
+no_room = Für die Daten dieses Teils aus der Sicherung ist nicht genug Speicherplatz frei.
     .help = { $needs_bytes ->
         [missing] Schaff etwas Platz und versuch es dann noch einmal.
        *[other] { $free_bytes ->
@@ -21,19 +21,19 @@ no_room = Für die Daten aus der Sicherung ist nicht genug Speicherplatz frei.
 other_module = Was aus der Sicherung kam, gehört zu einem anderen Teil von { -cortexkit }, deshalb wurde es nicht verwendet. Der Fehler liegt bei uns, nicht bei dir.
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 plan_changed = { $computer ->
-        [here] Auf diesem Computer hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurde nichts gelöscht.
-        [unnamed] Auf dem Computer hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurde nichts gelöscht.
-       *[other] Auf { $computer } hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurde nichts gelöscht.
+        [here] Auf diesem Computer hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurden die Daten dieses Teils nicht gelöscht.
+        [unnamed] Auf dem Computer hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurden die Daten dieses Teils nicht gelöscht.
+       *[other] Auf { $computer } hat sich etwas geändert, seit du bestätigt hast, was gelöscht wird. Deshalb wurden die Daten dieses Teils nicht gelöscht.
     }
     .help = Sieh dir an, was jetzt gelöscht würde, und bestätige es noch einmal, wenn du nichts davon brauchst.
-run_unknown = { -cortexkit } findet die Wiederherstellung nicht, zu der dieser Schritt gehört, deshalb wurde nichts ersetzt. Der Fehler liegt bei uns, nicht bei dir.
+run_unknown = { -cortexkit } findet die Wiederherstellung nicht, zu der dieser Schritt gehört, deshalb wurde von diesem Teil nichts ersetzt. Der Fehler liegt bei uns, nicht bei dir.
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 undelivered = { $computer ->
         [here] Auf diesem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
         [unnamed] Auf dem Computer wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
        *[other] Auf { $computer } wartet noch etwas, das zu einem anderen Teil von { -cortexkit } oder auf einen anderen Computer soll. Damit es nicht verloren geht, wurde nichts ersetzt.
     }
-    .help = Warte, bis es dort angekommen ist, und versuch es dann noch einmal.
+    .help = Du verlierst nichts, wenn du wartest. Versuch es noch einmal, sobald es dort angekommen ist.
 update_required = { $computer ->
         [here] Die Sicherung stammt von einer neueren Version von { -cortexkit } als der auf diesem Computer, deshalb lassen sich diese Daten noch nicht wiederherstellen.
         [unnamed] Die Sicherung stammt von einer neueren Version von { -cortexkit } als der auf dem Computer, deshalb lassen sich diese Daten noch nicht wiederherstellen.
@@ -41,8 +41,8 @@ update_required = { $computer ->
     }
     .help = Sieh nach, ob es Updates gibt.
 would_delete = { $computer ->
-        [here] Auf diesem Computer sind Daten, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurde nichts gelöscht.
-        [unnamed] Auf dem Computer sind Daten, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurde nichts gelöscht.
-       *[other] Auf { $computer } sind Daten, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurde nichts gelöscht.
+        [here] Auf diesem Computer sind Daten dieses Teils, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurden sie nicht gelöscht.
+        [unnamed] Auf dem Computer sind Daten dieses Teils, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurden sie nicht gelöscht.
+       *[other] Auf { $computer } sind Daten dieses Teils, die gelöscht würden, und du hast das noch nicht bestätigt. Deshalb wurden sie nicht gelöscht.
     }
     .help = Sieh dir an, was gelöscht würde, und bestätige es, wenn du nichts mehr davon brauchst.

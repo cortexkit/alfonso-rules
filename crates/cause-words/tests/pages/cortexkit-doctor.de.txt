@@ -8,36 +8,36 @@ not_checked_elsewhere
 
 not_checked_in_use
     all: Die Datenbank von „Zugangsdaten-Tresor“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Das ist normal, solange der Teil läuft. Falls die Datenbank geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Das ist normal, solange der Teil läuft. Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     module without a name: Die Datenbank von „newer-than-this“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Das ist normal, solange der Teil läuft. Falls die Datenbank geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Das ist normal, solange der Teil läuft. Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     without module: Die Datenbank eines Teils von CortexKit war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Das ist normal, solange der Teil läuft. Falls die Datenbank geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Das ist normal, solange der Teil läuft. Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
 
 not_checked_maybe_in_use
     all: Die Datenbank von „Zugangsdaten-Tresor“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Falls sie geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     module without a name: Die Datenbank von „newer-than-this“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Falls sie geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     without module: Die Datenbank eines Teils von CortexKit war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
-        help: Falls sie geprüft werden soll, stopp den Teil und lass CortexKit sich noch einmal selbst prüfen.
-        command: ck doctor
+        help: Um die Datenbank zu prüfen, muss CortexKit diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
 
 not_checked_needs_start
     all: Die Datenbank von „Zugangsdaten-Tresor“ lässt sich erst prüfen, wenn „Zugangsdaten-Tresor“ noch einmal gestartet wurde.
-        help: Starte den Teil und stopp ihn wieder. Lass CortexKit sich danach noch einmal selbst prüfen.
-        command: ck doctor
+        help: Starte den Teil. Um die Datenbank danach zu prüfen, muss CortexKit ihn eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     module without a name: Die Datenbank von „newer-than-this“ lässt sich erst prüfen, wenn „newer-than-this“ noch einmal gestartet wurde.
-        help: Starte den Teil und stopp ihn wieder. Lass CortexKit sich danach noch einmal selbst prüfen.
-        command: ck doctor
+        help: Starte den Teil. Um die Datenbank danach zu prüfen, muss CortexKit ihn eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
     without module: Die Datenbank eines Teils von CortexKit lässt sich erst prüfen, wenn dieser Teil noch einmal gestartet wurde.
-        help: Starte den Teil und stopp ihn wieder. Lass CortexKit sich danach noch einmal selbst prüfen.
-        command: ck doctor
+        help: Starte den Teil. Um die Datenbank danach zu prüfen, muss CortexKit ihn eine Zeit lang stoppen. Du wirst vorher gefragt.
+        command: ck doctor --full
 
 not_checked_network_disk
     all: Die Datenbank von „Zugangsdaten-Tresor“ liegt auf einem Netzlaufwerk, deshalb lässt sie sich nicht prüfen.
@@ -53,12 +53,12 @@ not_checked_network_disk
 
 not_checked_unreadable
     all: Die Datenbank von „Zugangsdaten-Tresor“ konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
-        help: Stopp den Teil und lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
     module without a name: Die Datenbank von „newer-than-this“ konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
-        help: Stopp den Teil und lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
     without module: Die Datenbank eines Teils von CortexKit konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
-        help: Stopp den Teil und lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+        help: Lass CortexKit sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
 

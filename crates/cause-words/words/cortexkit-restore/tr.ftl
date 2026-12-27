@@ -1,16 +1,16 @@
-folder_unreadable = Veriler yedekten alındı, ama alınan kopya okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+folder_unreadable = Bu bölümün verileri yedekten alındı, ama alınan kopya okunamıyor. Bu yüzden bölümün bilgisayardaki verileri değiştirilmedi.
     .help = Verilerinizi geri yüklemeyi bir kez daha başlatın. Veriler yedekten yeniden alınır.
 here_unreadable = { $computer ->
-        [here] Bu bilgisayarda zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
-        [unnamed] O bilgisayarda zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
-       *[other] { $computer } bilgisayarında zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+        [here] Bu bilgisayarda bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
+        [unnamed] O bilgisayarda bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
+       *[other] { $computer } bilgisayarında bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
     }
     .help = Sorunun ne olduğunu bulmak için { -cortexkit } kendini denetlesin.
-in_use = Veriler hâlâ kullanılıyor, bu yüzden hiçbir şey değiştirilmedi.
+in_use = Bu bölümün verileri hâlâ kullanılıyor, bu yüzden değiştirilmedi.
     .help = Biraz sonra yeniden deneyin.
-no_destination = { -cortexkit } yedekteki verilerin nereye ait olduğunu bilmiyor, bu yüzden hiçbir şey değiştirilmedi. Bu bizim hatamız, sizin değil.
+no_destination = { -cortexkit } bu bölümün yedekteki verilerinin nereye ait olduğunu bilmiyor, bu yüzden bölümün verileri değiştirilmedi. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
-no_room = Diskte yedekteki veriler için yeterli boş yer yok.
+no_room = Diskte bu bölümün yedekteki verileri için yeterli boş yer yok.
     .help = { $needs_bytes ->
         [missing] Biraz yer açın, sonra yeniden deneyin.
        *[other] { $free_bytes ->
@@ -21,19 +21,19 @@ no_room = Diskte yedekteki veriler için yeterli boş yer yok.
 other_module = Yedekten gelen veriler başka bir { -cortexkit } bölümüne ait, bu yüzden kullanılmadı. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 plan_changed = { $computer ->
-        [here] Siz silinecekleri onayladıktan sonra bu bilgisayarda bir şey değişti. Bu yüzden hiçbir şey silinmedi.
-        [unnamed] Siz silinecekleri onayladıktan sonra o bilgisayarda bir şey değişti. Bu yüzden hiçbir şey silinmedi.
-       *[other] Siz silinecekleri onayladıktan sonra { $computer } bilgisayarında bir şey değişti. Bu yüzden hiçbir şey silinmedi.
+        [here] Siz silinecekleri onayladıktan sonra bu bilgisayarda bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
+        [unnamed] Siz silinecekleri onayladıktan sonra o bilgisayarda bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
+       *[other] Siz silinecekleri onayladıktan sonra { $computer } bilgisayarında bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
     }
     .help = Şimdi nelerin silineceğine bakın. Hiçbirine ihtiyacınız yoksa bir kez daha onaylayın.
-run_unknown = { -cortexkit } bu adımın hangi geri yüklemeye ait olduğunu bulamıyor, bu yüzden hiçbir şey değiştirilmedi. Bu bizim hatamız, sizin değil.
+run_unknown = { -cortexkit } bu adımın hangi geri yüklemeye ait olduğunu bulamıyor, bu yüzden bu bölümün verileri değiştirilmedi. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 undelivered = { $computer ->
         [here] Bu bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
         [unnamed] O bilgisayarda, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
        *[other] { $computer } bilgisayarında, başka bir { -cortexkit } bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
     }
-    .help = Yerine ulaşmasını bekleyin, sonra yeniden deneyin.
+    .help = Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
 update_required = { $computer ->
         [here] Yedek, bu bilgisayardakinden daha yeni bir { -cortexkit } sürümüyle alınmış. Bu yüzden bu veriler henüz geri yüklenemiyor.
         [unnamed] Yedek, o bilgisayardakinden daha yeni bir { -cortexkit } sürümüyle alınmış. Bu yüzden bu veriler henüz geri yüklenemiyor.
@@ -41,8 +41,8 @@ update_required = { $computer ->
     }
     .help = Güncelleme olup olmadığına bakın.
 would_delete = { $computer ->
-        [here] Bu bilgisayarda silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
-        [unnamed] O bilgisayarda silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
-       *[other] { $computer } bilgisayarında silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
+        [here] Bu bilgisayarda bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
+        [unnamed] O bilgisayarda bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
+       *[other] { $computer } bilgisayarında bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
     }
     .help = Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.

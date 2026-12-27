@@ -613,3 +613,301 @@ watching_through_app
     watched 5: 5 of 2 repositories are watched through the GitHub app of CortexKit.
     watched 1000000: 1000000 of 2 repositories are watched through the GitHub app of CortexKit.
 
+Phrases
+
+a_fonso_wants_plugin (sentence)
+    all: A Fonso wants to use Bike Rides.
+
+a_fonso_wants_tool (sentence)
+    all: A Fonso wants to use “model.json” in Bike Rides.
+
+action (label)
+    all: Action
+
+add_access (button)
+    all: Add access…
+
+add_permission (button)
+    all: Add permission…
+
+after_do_not_ask (sentence)
+    all: “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+
+allow_once (button)
+    all: Allow once
+
+allow_tool_once (sentence)
+    all: Allow model.json to run once on Bike Rides with the arguments shown?
+
+allow_tool_once_cut (sentence)
+    all: Allow model.json to run once on Bike Rides? Its arguments are too long to show in full.
+
+already_installed (sentence)
+    all: model.json: already installed, unchanged.
+
+also_waiting (label)
+    all: Also waiting
+
+always_allow_emails (button)
+    all: Always allow emails to model.json on this computer
+    without where: Always allow emails to model.json
+
+always_allow_this (button)
+    all: Always allow f1 to do this on this computer
+    fonso without a name: Always allow f2 to do this on this computer
+    without where: Always allow f1 to do this
+
+always_allow_this_fonso (button)
+    all: Always allow this Fonso to do this on this computer
+    without where: Always allow this Fonso to do this
+
+and_more (value)
+    all: and 2 more
+    count 0: and 0 more
+    count 1: and 1 more
+    count 5: and 5 more
+    count 1000000: and 1000000 more
+
+calls_service (label)
+    all: Calls: mcp_remote · model.json
+
+can_delete_data (sentence)
+    all: It can delete or overwrite data in Bike Rides and may not be undoable.
+
+changes_data (sentence)
+    all: It changes data in Bike Rides.
+
+choose_allow (value)
+    all: Choose “Allow”
+
+counts_for (label)
+    all: Counts for
+
+do_not_allow (button)
+    all: Don’t allow
+
+do_not_ask_again (button)
+    all: Don’t ask again
+
+do_not_send (button)
+    all: Don’t send
+
+effect (label)
+    all: Effect
+
+effect_changes (value)
+    all: Changes data
+
+effect_deletes (value)
+    all: Can delete data
+
+effect_reads (value)
+    all: Reads only
+
+email (label)
+    all: Email
+
+every_fonso_with (value)
+    all: Every Fonso that may use Bike Rides
+
+keep_their_access (sentence)
+    all: Fonsos that already use it keep their access.
+
+missing (label)
+    all: Missing
+
+missing_permissions (value)
+    all: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”
+    permissions from chat_spaces: “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory”, “See your personal and public profile information”, “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels” and “See details of your private channels”
+    permissions from groups_write: “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access”, “Create, edit, and delete lists as you”, “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace” and “See your to-dos”
+    permissions from todos_write: “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”
+    permissions cut: “Manage your drafts and send email” and 1 more
+
+more_fonsos_may_use (label)
+    all: Give more Fonsos access to model.json?
+
+needs_another_permission (title)
+    all: Bike Rides needs another permission
+
+needs_more_access (title)
+    all: Bike Rides needs more access
+
+needs_permission_at (title)
+    all: Bike Rides needs permission at model.json
+
+no_service_connection (sentence)
+    all: Adds no service connection.
+
+none_added (value)
+    all: None added
+
+not_now (button)
+    all: Not now
+
+on_that_page (label)
+    all: On that page
+
+preview_is_cut (sentence)
+    all: Showing the first 5 MB of 5 MB
+
+reads_only (sentence)
+    all: It reads data from Bike Rides and changes nothing.
+
+secret_is_hidden (sentence)
+    all: Something that looks like a password or key is hidden here, but will be sent.
+
+send (button)
+    all: Send
+
+send_email_with (title)
+    all: Send email with Bike Rides
+
+send_this_email_with (sentence)
+    all: Send this email with Bike Rides?
+
+sends_nothing (sentence)
+    all: (no arguments)
+
+server_tools_ask_first (sentence)
+    all: Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+
+server_tools_with_exceptions (sentence)
+    all: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt, b.txt and c.txt.
+    tools 1 of 1: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt.
+    tools 2 of 2: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt and b.txt.
+    tools 2 of 3: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt, b.txt and 1 more.
+    tools 2 of 7: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt, b.txt and 5 more.
+    tools 2 of 1000002: Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: a.txt, b.txt and 1000000 more.
+
+service_asks_too (sentence)
+    all: Bike Rides asks for your confirmation before it answers this.
+
+sign_in_access (label)
+    all: Sign-in access: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”
+    permissions from chat_spaces: Sign-in access: “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory”, “See your personal and public profile information”, “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels” and “See details of your private channels”
+    permissions from groups_write: Sign-in access: “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access”, “Create, edit, and delete lists as you”, “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace” and “See your to-dos”
+    permissions from todos_write: Sign-in access: “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”
+    permissions cut: Sign-in access: “Manage your drafts and send email” and 1 more
+
+sign_in_access_names (label)
+    all: Sign-in access: a.txt, b.txt and c.txt
+    names 1 of 1: Sign-in access: a.txt
+    names 2 of 2: Sign-in access: a.txt and b.txt
+    names 2 of 3: Sign-in access: a.txt, b.txt and 1 more
+    names 2 of 7: Sign-in access: a.txt, b.txt and 5 more
+    names 2 of 1000002: Sign-in access: a.txt, b.txt and 1000000 more
+
+sign_in_lacks_it (sentence)
+    all: The sign-in doesn’t allow that yet.
+
+sign_in_with (label)
+    all: Sign-in: oauth (model.json)
+    how api_key: Sign-in: api_key
+    how none: Sign-in: none
+    without profile: Sign-in: oauth
+
+signature (label)
+    all: Signature
+
+signed_in_without (sentence)
+    all: You signed in at model.json, but this isn’t ticked there yet: a.txt, b.txt and c.txt.
+    missing 1 of 1: You signed in at model.json, but this isn’t ticked there yet: a.txt.
+    missing 2 of 2: You signed in at model.json, but this isn’t ticked there yet: a.txt and b.txt.
+    missing 2 of 3: You signed in at model.json, but this isn’t ticked there yet: a.txt, b.txt and 1 more.
+    missing 2 of 7: You signed in at model.json, but this isn’t ticked there yet: a.txt, b.txt and 5 more.
+    missing 2 of 1000002: You signed in at model.json, but this isn’t ticked there yet: a.txt, b.txt and 1000000 more.
+
+signed_in_without_permissions (sentence)
+    all: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
+    how allow: You signed in at model.json, but this isn’t allowed there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
+    permissions from chat_spaces: You signed in at model.json, but this isn’t ticked there yet: “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory”, “See your personal and public profile information”, “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels” and “See details of your private channels”.
+    permissions from groups_write: You signed in at model.json, but this isn’t ticked there yet: “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access”, “Create, edit, and delete lists as you”, “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace” and “See your to-dos”.
+    permissions from todos_write: You signed in at model.json, but this isn’t ticked there yet: “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”.
+    permissions cut: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email” and 1 more.
+
+skill_has_scripts (sentence)
+    all: The skill “model.json” includes script files. Nothing runs them by itself.
+
+skills_have_scripts (sentence)
+    all: These skills include script files: a.txt, b.txt and c.txt. Nothing runs them by itself.
+    skills 1 of 1: These skills include script files: a.txt. Nothing runs them by itself.
+    skills 2 of 2: These skills include script files: a.txt and b.txt. Nothing runs them by itself.
+    skills 2 of 3: These skills include script files: a.txt, b.txt and 1 more. Nothing runs them by itself.
+    skills 2 of 7: These skills include script files: a.txt, b.txt and 5 more. Nothing runs them by itself.
+    skills 2 of 1000002: These skills include script files: a.txt, b.txt and 1000000 more. Nothing runs them by itself.
+
+tick_again (value)
+    all: Tick “model.json”, and again what you allowed before. The page may not remember it.
+
+tick_all_again (value)
+    all: Tick what is missing, and again what you allowed before. The page may not remember it.
+
+tick_each_box (value)
+    all: Tick the box for each permission; model.json may not do it by itself
+
+tick_the_missing (value)
+    all: Tick the 2 missing permissions; model.json may not do it by itself
+    count 0: Tick the 0 missing permissions; model.json may not do it by itself
+    count 1: Tick the missing permission; model.json may not do it by itself
+    count 5: Tick the 5 missing permissions; model.json may not do it by itself
+    count 1000000: Tick the 1000000 missing permissions; model.json may not do it by itself
+
+tool_in_plugin (label)
+    all: model.json in Bike Rides
+
+tool_on_plugin (title)
+    all: model.json on Bike Rides
+
+unseen_characters (sentence)
+    all: Characters that can’t be seen are shown as codes, such as \u202e.
+
+use_plugin_for (value)
+    all: use “Bike Rides” for model.json
+
+waiting_count (value)
+    all: 2 Fonsos
+    count 0: 0 Fonsos
+    count 1: 1 Fonso
+    count 5: 5 Fonsos
+    count 1000000: 1000000 Fonsos
+
+waiting_fonsos (value)
+    all: a.txt, b.txt and c.txt
+    fonsos 1 of 1: a.txt
+    fonsos 2 of 2: a.txt and b.txt
+    fonsos 2 of 3: a.txt, b.txt and 1 more
+    fonsos 2 of 7: a.txt, b.txt and 5 more
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more
+
+wants_to_use_tool (sentence)
+    all: f1 wants to use “model.json” in Bike Rides.
+    fonso without a name: f2 wants to use “model.json” in Bike Rides.
+
+what_it_sends (label)
+    all: What it sends
+
+which_fonsos_after_update (label)
+    all: Which Fonsos may use a.txt, b.txt and c.txt after this update? Access ends for anyone not picked.
+    plugins 1 of 1: Which Fonsos may use a.txt after this update? Access ends for anyone not picked.
+    plugins 2 of 2: Which Fonsos may use a.txt and b.txt after this update? Access ends for anyone not picked.
+    plugins 2 of 3: Which Fonsos may use a.txt, b.txt and 1 more after this update? Access ends for anyone not picked.
+    plugins 2 of 7: Which Fonsos may use a.txt, b.txt and 5 more after this update? Access ends for anyone not picked.
+    plugins 2 of 1000002: Which Fonsos may use a.txt, b.txt and 1000000 more after this update? Access ends for anyone not picked.
+
+which_fonsos_may_use (label)
+    all: Which Fonsos may use a.txt, b.txt and c.txt?
+    plugins 1 of 1: Which Fonsos may use a.txt?
+    plugins 2 of 2: Which Fonsos may use a.txt and b.txt?
+    plugins 2 of 3: Which Fonsos may use a.txt, b.txt and 1 more?
+    plugins 2 of 7: Which Fonsos may use a.txt, b.txt and 5 more?
+    plugins 2 of 1000002: Which Fonsos may use a.txt, b.txt and 1000000 more?
+
+will_send (label)
+    all: Will send
+
+you_decide_there (sentence)
+    all: You decide on model.json’s own page, and only there a permission is added.
+
+your_sign_in_lacks_it (sentence)
+    all: Your model.json sign-in doesn’t allow that yet.
+

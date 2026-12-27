@@ -1,33 +1,33 @@
 folder_unreadable
-    all: Veriler yedekten alındı, ama alınan kopya okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+    all: Bu bölümün verileri yedekten alındı, ama alınan kopya okunamıyor. Bu yüzden bölümün bilgisayardaki verileri değiştirilmedi.
         help: Verilerinizi geri yüklemeyi bir kez daha başlatın. Veriler yedekten yeniden alınır.
 
 here_unreadable
-    all: Bu bilgisayarda zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+    all: Bu bilgisayarda bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
         help: Sorunun ne olduğunu bulmak için CortexKit kendini denetlesin.
         command: ck doctor
-    on studio: studio bilgisayarında zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+    on studio: studio bilgisayarında bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
         help: Sorunun ne olduğunu bulmak için CortexKit kendini denetlesin.
         command: ck doctor
-    on one without a name: O bilgisayarda zaten veri var, ama okunamıyor. Bu yüzden hiçbir şey değiştirilmedi.
+    on one without a name: O bilgisayarda bu bölüme ait veriler zaten var, ama okunamıyor. Bu yüzden bu veriler değiştirilmedi.
         help: Sorunun ne olduğunu bulmak için CortexKit kendini denetlesin.
         command: ck doctor
 
 in_use
-    all: Veriler hâlâ kullanılıyor, bu yüzden hiçbir şey değiştirilmedi.
+    all: Bu bölümün verileri hâlâ kullanılıyor, bu yüzden değiştirilmedi.
         help: Biraz sonra yeniden deneyin.
 
 no_destination
-    all: CortexKit yedekteki verilerin nereye ait olduğunu bilmiyor, bu yüzden hiçbir şey değiştirilmedi. Bu bizim hatamız, sizin değil.
+    all: CortexKit bu bölümün yedekteki verilerinin nereye ait olduğunu bilmiyor, bu yüzden bölümün verileri değiştirilmedi. Bu bizim hatamız, sizin değil.
         help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
 
 no_room
-    all: Diskte yedekteki veriler için yeterli boş yer yok.
+    all: Diskte bu bölümün yedekteki verileri için yeterli boş yer yok.
         help: Gereken yer: 5 MB, boş yer: 5 MB. Biraz yer açın, sonra yeniden deneyin.
-    without needs_bytes: Diskte yedekteki veriler için yeterli boş yer yok.
+    without needs_bytes: Diskte bu bölümün yedekteki verileri için yeterli boş yer yok.
         help: Biraz yer açın, sonra yeniden deneyin.
-    without free_bytes: Diskte yedekteki veriler için yeterli boş yer yok.
+    without free_bytes: Diskte bu bölümün yedekteki verileri için yeterli boş yer yok.
         help: Gereken yer: 5 MB. Biraz yer açın, sonra yeniden deneyin.
 
 other_module
@@ -36,25 +36,25 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: Siz silinecekleri onayladıktan sonra bu bilgisayarda bir şey değişti. Bu yüzden hiçbir şey silinmedi.
+    all: Siz silinecekleri onayladıktan sonra bu bilgisayarda bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
         help: Şimdi nelerin silineceğine bakın. Hiçbirine ihtiyacınız yoksa bir kez daha onaylayın.
-    on studio: Siz silinecekleri onayladıktan sonra studio bilgisayarında bir şey değişti. Bu yüzden hiçbir şey silinmedi.
+    on studio: Siz silinecekleri onayladıktan sonra studio bilgisayarında bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
         help: Şimdi nelerin silineceğine bakın. Hiçbirine ihtiyacınız yoksa bir kez daha onaylayın.
-    on one without a name: Siz silinecekleri onayladıktan sonra o bilgisayarda bir şey değişti. Bu yüzden hiçbir şey silinmedi.
+    on one without a name: Siz silinecekleri onayladıktan sonra o bilgisayarda bir şey değişti. Bu yüzden bu bölümün verileri silinmedi.
         help: Şimdi nelerin silineceğine bakın. Hiçbirine ihtiyacınız yoksa bir kez daha onaylayın.
 
 run_unknown
-    all: CortexKit bu adımın hangi geri yüklemeye ait olduğunu bulamıyor, bu yüzden hiçbir şey değiştirilmedi. Bu bizim hatamız, sizin değil.
+    all: CortexKit bu adımın hangi geri yüklemeye ait olduğunu bulamıyor, bu yüzden bu bölümün verileri değiştirilmedi. Bu bizim hatamız, sizin değil.
         help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
 
 undelivered
     all: Bu bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
-        help: Yerine ulaşmasını bekleyin, sonra yeniden deneyin.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
     on studio: studio bilgisayarında, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
-        help: Yerine ulaşmasını bekleyin, sonra yeniden deneyin.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
     on one without a name: O bilgisayarda, başka bir CortexKit bölümüne veya başka bir bilgisayara gitmeyi bekleyen bir şey var. Kaybolmasın diye hiçbir şey değiştirilmedi.
-        help: Yerine ulaşmasını bekleyin, sonra yeniden deneyin.
+        help: Beklemekle hiçbir şey kaybetmezsiniz. Yerine ulaştıktan sonra yeniden deneyin.
 
 update_required
     all: Yedek, bu bilgisayardakinden daha yeni bir CortexKit sürümüyle alınmış. Bu yüzden bu veriler henüz geri yüklenemiyor.
@@ -65,10 +65,10 @@ update_required
         help: Güncelleme olup olmadığına bakın.
 
 would_delete
-    all: Bu bilgisayarda silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
+    all: Bu bilgisayarda bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
         help: Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.
-    on studio: studio bilgisayarında silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
+    on studio: studio bilgisayarında bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
         help: Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.
-    on one without a name: O bilgisayarda silinecek veriler var ve siz bunu henüz onaylamadınız. Bu yüzden hiçbir şey silinmedi.
+    on one without a name: O bilgisayarda bu bölümün silinecek verileri var ve siz bunu henüz onaylamadınız. Bu yüzden bu veriler silinmedi.
         help: Nelerin silineceğine bakın. Artık hiçbirine ihtiyacınız yoksa onaylayın.
 

@@ -1,33 +1,33 @@
 folder_unreadable
-    all: The data was fetched from the backup, but this copy can’t be read. So nothing was replaced.
+    all: This part’s data was fetched from the backup, but this copy can’t be read. So its data on the computer wasn’t replaced.
         help: Start bringing your data back once more. Then it’s fetched from the backup again.
 
 here_unreadable
-    all: There’s already data on this computer, but it can’t be read. So nothing was replaced.
+    all: There’s already data of this part on this computer, but it can’t be read. So this data wasn’t replaced.
         help: Let CortexKit check itself to find out what’s wrong.
         command: ck doctor
-    on studio: There’s already data on studio, but it can’t be read. So nothing was replaced.
+    on studio: There’s already data of this part on studio, but it can’t be read. So this data wasn’t replaced.
         help: Let CortexKit check itself to find out what’s wrong.
         command: ck doctor
-    on one without a name: There’s already data on that computer, but it can’t be read. So nothing was replaced.
+    on one without a name: There’s already data of this part on that computer, but it can’t be read. So this data wasn’t replaced.
         help: Let CortexKit check itself to find out what’s wrong.
         command: ck doctor
 
 in_use
-    all: The data is still in use, so nothing was replaced.
+    all: This part’s data is still in use, so it wasn’t replaced.
         help: Try again in a moment.
 
 no_destination
-    all: CortexKit doesn’t know where the data from the backup belongs, so nothing was replaced. That’s our mistake, not yours.
+    all: CortexKit doesn’t know where this part’s data from the backup belongs, so nothing of this part was replaced. That’s our mistake, not yours.
         help: Send a diagnostic report, so that the cause can be found.
         command: ck doctor --issue
 
 no_room
-    all: There isn’t enough free space on the disk for the data from the backup.
+    all: There isn’t enough free space on the disk for this part’s data from the backup.
         help: It needs 5 MB, and 5 MB is free. Free up some space, then try again.
-    without needs_bytes: There isn’t enough free space on the disk for the data from the backup.
+    without needs_bytes: There isn’t enough free space on the disk for this part’s data from the backup.
         help: Free up some space, then try again.
-    without free_bytes: There isn’t enough free space on the disk for the data from the backup.
+    without free_bytes: There isn’t enough free space on the disk for this part’s data from the backup.
         help: It needs 5 MB. Free up some space, then try again.
 
 other_module
@@ -36,25 +36,25 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: Something on this computer has changed since you confirmed what will be deleted. So nothing was deleted.
+    all: Something on this computer has changed since you confirmed what will be deleted. So this part’s data wasn’t deleted.
         help: Look at what would be deleted now, and confirm it once more if you don’t need any of it.
-    on studio: Something on studio has changed since you confirmed what will be deleted. So nothing was deleted.
+    on studio: Something on studio has changed since you confirmed what will be deleted. So this part’s data wasn’t deleted.
         help: Look at what would be deleted now, and confirm it once more if you don’t need any of it.
-    on one without a name: Something on that computer has changed since you confirmed what will be deleted. So nothing was deleted.
+    on one without a name: Something on that computer has changed since you confirmed what will be deleted. So this part’s data wasn’t deleted.
         help: Look at what would be deleted now, and confirm it once more if you don’t need any of it.
 
 run_unknown
-    all: CortexKit can’t find the restore that this step belongs to, so nothing was replaced. That’s our mistake, not yours.
+    all: CortexKit can’t find the restore that this step belongs to, so nothing of this part was replaced. That’s our mistake, not yours.
         help: Send a diagnostic report, so that the cause can be found.
         command: ck doctor --issue
 
 undelivered
     all: Something on this computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
-        help: Wait until it has arrived, then try again.
+        help: Nothing is lost by waiting. Try again once it has arrived.
     on studio: Something on studio is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
-        help: Wait until it has arrived, then try again.
+        help: Nothing is lost by waiting. Try again once it has arrived.
     on one without a name: Something on that computer is still waiting to go to another part of CortexKit or to another computer. So that it doesn’t get lost, nothing was replaced.
-        help: Wait until it has arrived, then try again.
+        help: Nothing is lost by waiting. Try again once it has arrived.
 
 update_required
     all: The backup comes from a newer version of CortexKit than the one on this computer, so this data can’t be brought back yet.
@@ -65,10 +65,10 @@ update_required
         help: Check for updates.
 
 would_delete
-    all: There’s data on this computer that would be deleted, and you haven’t confirmed that yet. So nothing was deleted.
+    all: There’s data of this part on this computer that would be deleted, and you haven’t confirmed that yet. So this part’s data wasn’t deleted.
         help: Look at what would be deleted, and confirm it if you don’t need any of it any more.
-    on studio: There’s data on studio that would be deleted, and you haven’t confirmed that yet. So nothing was deleted.
+    on studio: There’s data of this part on studio that would be deleted, and you haven’t confirmed that yet. So this part’s data wasn’t deleted.
         help: Look at what would be deleted, and confirm it if you don’t need any of it any more.
-    on one without a name: There’s data on that computer that would be deleted, and you haven’t confirmed that yet. So nothing was deleted.
+    on one without a name: There’s data of this part on that computer that would be deleted, and you haven’t confirmed that yet. So this part’s data wasn’t deleted.
         help: Look at what would be deleted, and confirm it if you don’t need any of it any more.
 

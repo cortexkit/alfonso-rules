@@ -613,3 +613,301 @@ watching_through_app
     watched 5: 2 depodan 5 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
     watched 1000000: 2 depodan 1000000 tanesi, CortexKit için kullanılan GitHub uygulaması üzerinden izleniyor.
 
+Phrases
+
+a_fonso_wants_plugin (sentence)
+    all: Bir Fonso, Bike Rides eklentisini kullanmak istiyor.
+
+a_fonso_wants_tool (sentence)
+    all: Bir Fonso, Bike Rides içindeki “model.json” aracını kullanmak istiyor.
+
+action (label)
+    all: İşlem
+
+add_access (button)
+    all: Erişim ekle…
+
+add_permission (button)
+    all: İzin ekle…
+
+after_do_not_ask (sentence)
+    all: “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+allow_once (button)
+    all: Bir kez izin ver
+
+allow_tool_once (sentence)
+    all: model.json aracının Bike Rides üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi?
+
+allow_tool_once_cut (sentence)
+    all: model.json aracının Bike Rides üzerinde bir kez çalışmasına izin verilsin mi? Gönderilecek bilgilerin tamamı burada gösterilmiyor, çünkü çok uzun.
+
+already_installed (sentence)
+    all: model.json: zaten yüklü, değişmiyor.
+
+also_waiting (label)
+    all: Bekleyen diğer Fonsolar
+
+always_allow_emails (button)
+    all: model.json adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    without where: model.json adresine e-posta göndermeye her zaman izin ver
+
+always_allow_this (button)
+    all: f1 için bu araca bu bilgisayarda her zaman izin ver
+    fonso without a name: f2 için bu araca bu bilgisayarda her zaman izin ver
+    without where: f1 için bu araca her zaman izin ver
+
+always_allow_this_fonso (button)
+    all: Bu Fonso için bu araca bu bilgisayarda her zaman izin ver
+    without where: Bu Fonso için bu araca her zaman izin ver
+
+and_more (value)
+    all: ve 2 tane daha
+    count 0: ve 0 tane daha
+    count 1: ve 1 tane daha
+    count 5: ve 5 tane daha
+    count 1000000: ve 1000000 tane daha
+
+calls_service (label)
+    all: Bağlandığı yer: mcp_remote · model.json
+
+can_delete_data (sentence)
+    all: Bu araç, Bike Rides verilerini silebilir veya üzerlerine yazabilir. Bu, geri alınamayabilir.
+
+changes_data (sentence)
+    all: Bu araç, Bike Rides verilerini değiştirir.
+
+choose_allow (value)
+    all: “İzin ver” seçeneğini seçin
+
+counts_for (label)
+    all: Kimler için geçerli
+
+do_not_allow (button)
+    all: İzin verme
+
+do_not_ask_again (button)
+    all: Bir daha sorma
+
+do_not_send (button)
+    all: Gönderme
+
+effect (label)
+    all: Etkisi
+
+effect_changes (value)
+    all: Verileri değiştirir
+
+effect_deletes (value)
+    all: Verileri silebilir
+
+effect_reads (value)
+    all: Yalnızca okur
+
+email (label)
+    all: E-posta
+
+every_fonso_with (value)
+    all: Bike Rides eklentisini kullanabilen tüm Fonsolar
+
+keep_their_access (sentence)
+    all: Bunu zaten kullanan Fonsolar erişimini korur.
+
+missing (label)
+    all: Eksik olan
+
+missing_permissions (value)
+    all: “Taslaklarınızı yönetme ve e-posta gönderme”, “E-postalarınızı okuma ve değiştirme, e-posta gönderme”, “E-postalarınızı okuma”, “E-posta ayarlarınızı ve filtrelerinizi görme ve değiştirme”, “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”, “Tüm Google Drive dosyalarınızı görme ve indirme”, “Belgelerinizi oluşturma, görme, düzenleme ve silme”, “Belgelerinizi okuma”, “E-tablolarınızı oluşturma, görme, düzenleme ve silme”, “E-tablolarınızı okuma”, “Sunularınızı oluşturma, görme, düzenleme ve silme”, “Sunularınızı görme”, “Takvim listenizi görme”, “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme”, “Takvim etkinliklerinizi görme”, “Takvim etkinliklerinizi görme ve düzenleme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme ve değiştirme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme”, “Sohbet mesajları yazma ve gönderme” ve “Sohbet mesajlarınızı okuma ve ifadeleri görme”
+    permissions from chat_spaces: “Sohbet ve grup oluşturma, bunların ayarlarını görme veya değiştirme”, “Sohbetlerinizi ve gruplarınızı görme”, “Sohbetlerinizde en son nereye kadar okuduğunuzu görme ve değiştirme”, “Sohbet gruplarınızın ayarlarını görme ve değiştirme”, “Görevlerinizi oluşturma, düzenleme, sıralama ve silme”, “Görevlerinizi görme”, “Kişilerinizi görme ve indirme”, “Kuruluşunuzun dizinini görme ve indirme”, “Kişisel ve herkese açık profil bilgilerinizi görme”, “Erişebildiğiniz canvas sayfalarını okuma”, “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”, “Herkese açık kanallarınızdaki mesajları okuma”, “Herkese açık kanalların ayrıntılarını görme”, “Herkese açık kanallarınızı oluşturma ve yönetme”, “Sizin adınıza mesaj gönderme”, “Çalışma alanınızdaki özel emojileri görme”, “Slack konuşmalarınızda paylaşılan dosyaları okuma”, “Sizin adınıza dosya yükleme, düzenleme ve silme”, “Özel kanallarınızdaki mesajları okuma” ve “Özel kanallarınızın ayrıntılarını görme”
+    permissions from groups_write: “Özel kanallarınızı oluşturma ve yönetme”, “Doğrudan mesajlarınızı okuma”, “Doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza doğrudan görüşme başlatma”, “Erişebildiğiniz listeleri görme”, “Sizin adınıza liste oluşturma, düzenleme ve silme”, “Grup içi doğrudan mesajlarınızı okuma”, “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza grup içi doğrudan görüşme başlatma”, “Konuşmalarınızda sabitlenen öğeleri görme”, “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”, “Konuşmalarınızdaki emoji ifadelerini görme”, “Emoji ifadelerinizi ekleme ve değiştirme”, “Çalışma alanınızdaki dosyalarda arama yapma”, “Doğrudan mesajlarınızda arama yapma”, “Grup içi doğrudan mesajlarınızda arama yapma”, “Özel kanallarınızda arama yapma”, “Erişebildiğiniz herkese açık kanallarda arama yapma”, “Çalışma alanınızdaki kişileri arama” ve “Yapılacaklarınızı görme”
+    permissions from todos_write: “Yapılacaklarınızı oluşturma ve güncelleme”, “Çalışma alanınızdaki kişileri görme” ve “Çalışma alanınızdaki kişilerin e-posta adreslerini görme”
+    permissions cut: “Taslaklarınızı yönetme ve e-posta gönderme” ve 1 tane daha
+
+more_fonsos_may_use (label)
+    all: Başka Fonsolara da model.json erişimi verilsin mi?
+
+needs_another_permission (title)
+    all: Bike Rides için bir izin daha gerekiyor
+
+needs_more_access (title)
+    all: Bike Rides için daha fazla erişim gerekiyor
+
+needs_permission_at (title)
+    all: Bike Rides için model.json üzerinde izin gerekiyor
+
+no_service_connection (sentence)
+    all: Hiçbir hizmete bağlantı eklemez.
+
+none_added (value)
+    all: Eklenmedi
+
+not_now (button)
+    all: Şimdi değil
+
+on_that_page (label)
+    all: O sayfada yapılacaklar
+
+preview_is_cut (sentence)
+    all: Burada tamamı gösterilmiyor, yalnızca ilk 5 MB var. Toplam: 5 MB
+
+reads_only (sentence)
+    all: Bu araç, Bike Rides verilerini yalnızca okur ve hiçbir şeyi değiştirmez.
+
+secret_is_hidden (sentence)
+    all: Parolaya veya anahtara benzeyen bir bilgi de gönderilecek. Bu bilgi yalnızca burada gizlendi.
+
+send (button)
+    all: Gönder
+
+send_email_with (title)
+    all: Bike Rides ile e-posta gönderme
+
+send_this_email_with (sentence)
+    all: Bu e-posta Bike Rides ile gönderilsin mi?
+
+sends_nothing (sentence)
+    all: (gönderilecek bilgi yok)
+
+server_tools_ask_first (sentence)
+    all: Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+server_tools_with_exceptions (sentence)
+    all: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt, b.txt ve c.txt.
+    tools 1 of 1: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt.
+    tools 2 of 2: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt ve b.txt.
+    tools 2 of 3: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt, b.txt ve 1 tane daha.
+    tools 2 of 7: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt, b.txt ve 5 tane daha.
+    tools 2 of 1000002: Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: a.txt, b.txt ve 1000000 tane daha.
+
+service_asks_too (sentence)
+    all: Bike Rides, bu isteğe yanıt vermeden önce sizden onay istiyor.
+
+sign_in_access (label)
+    all: Oturumun izinleri: “Taslaklarınızı yönetme ve e-posta gönderme”, “E-postalarınızı okuma ve değiştirme, e-posta gönderme”, “E-postalarınızı okuma”, “E-posta ayarlarınızı ve filtrelerinizi görme ve değiştirme”, “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”, “Tüm Google Drive dosyalarınızı görme ve indirme”, “Belgelerinizi oluşturma, görme, düzenleme ve silme”, “Belgelerinizi okuma”, “E-tablolarınızı oluşturma, görme, düzenleme ve silme”, “E-tablolarınızı okuma”, “Sunularınızı oluşturma, görme, düzenleme ve silme”, “Sunularınızı görme”, “Takvim listenizi görme”, “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme”, “Takvim etkinliklerinizi görme”, “Takvim etkinliklerinizi görme ve düzenleme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme ve değiştirme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme”, “Sohbet mesajları yazma ve gönderme” ve “Sohbet mesajlarınızı okuma ve ifadeleri görme”
+    permissions from chat_spaces: Oturumun izinleri: “Sohbet ve grup oluşturma, bunların ayarlarını görme veya değiştirme”, “Sohbetlerinizi ve gruplarınızı görme”, “Sohbetlerinizde en son nereye kadar okuduğunuzu görme ve değiştirme”, “Sohbet gruplarınızın ayarlarını görme ve değiştirme”, “Görevlerinizi oluşturma, düzenleme, sıralama ve silme”, “Görevlerinizi görme”, “Kişilerinizi görme ve indirme”, “Kuruluşunuzun dizinini görme ve indirme”, “Kişisel ve herkese açık profil bilgilerinizi görme”, “Erişebildiğiniz canvas sayfalarını okuma”, “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”, “Herkese açık kanallarınızdaki mesajları okuma”, “Herkese açık kanalların ayrıntılarını görme”, “Herkese açık kanallarınızı oluşturma ve yönetme”, “Sizin adınıza mesaj gönderme”, “Çalışma alanınızdaki özel emojileri görme”, “Slack konuşmalarınızda paylaşılan dosyaları okuma”, “Sizin adınıza dosya yükleme, düzenleme ve silme”, “Özel kanallarınızdaki mesajları okuma” ve “Özel kanallarınızın ayrıntılarını görme”
+    permissions from groups_write: Oturumun izinleri: “Özel kanallarınızı oluşturma ve yönetme”, “Doğrudan mesajlarınızı okuma”, “Doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza doğrudan görüşme başlatma”, “Erişebildiğiniz listeleri görme”, “Sizin adınıza liste oluşturma, düzenleme ve silme”, “Grup içi doğrudan mesajlarınızı okuma”, “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza grup içi doğrudan görüşme başlatma”, “Konuşmalarınızda sabitlenen öğeleri görme”, “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”, “Konuşmalarınızdaki emoji ifadelerini görme”, “Emoji ifadelerinizi ekleme ve değiştirme”, “Çalışma alanınızdaki dosyalarda arama yapma”, “Doğrudan mesajlarınızda arama yapma”, “Grup içi doğrudan mesajlarınızda arama yapma”, “Özel kanallarınızda arama yapma”, “Erişebildiğiniz herkese açık kanallarda arama yapma”, “Çalışma alanınızdaki kişileri arama” ve “Yapılacaklarınızı görme”
+    permissions from todos_write: Oturumun izinleri: “Yapılacaklarınızı oluşturma ve güncelleme”, “Çalışma alanınızdaki kişileri görme” ve “Çalışma alanınızdaki kişilerin e-posta adreslerini görme”
+    permissions cut: Oturumun izinleri: “Taslaklarınızı yönetme ve e-posta gönderme” ve 1 tane daha
+
+sign_in_access_names (label)
+    all: Oturumun izinleri: a.txt, b.txt ve c.txt
+    names 1 of 1: Oturumun izinleri: a.txt
+    names 2 of 2: Oturumun izinleri: a.txt ve b.txt
+    names 2 of 3: Oturumun izinleri: a.txt, b.txt ve 1 tane daha
+    names 2 of 7: Oturumun izinleri: a.txt, b.txt ve 5 tane daha
+    names 2 of 1000002: Oturumun izinleri: a.txt, b.txt ve 1000000 tane daha
+
+sign_in_lacks_it (sentence)
+    all: Açılmış olan oturum buna henüz izin vermiyor.
+
+sign_in_with (label)
+    all: Oturum: OAuth (model.json)
+    how api_key: Oturum: API anahtarı
+    how none: Oturum: gerekmiyor
+    without profile: Oturum: OAuth
+
+signature (label)
+    all: İmza
+
+signed_in_without (sentence)
+    all: model.json üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: a.txt, b.txt ve c.txt.
+    missing 1 of 1: model.json üzerinde oturum açtınız, ama orada şu henüz işaretli değil: a.txt.
+    missing 2 of 2: model.json üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: a.txt ve b.txt.
+    missing 2 of 3: model.json üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: a.txt, b.txt ve 1 tane daha.
+    missing 2 of 7: model.json üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: a.txt, b.txt ve 5 tane daha.
+    missing 2 of 1000002: model.json üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: a.txt, b.txt ve 1000000 tane daha.
+
+signed_in_without_permissions (sentence)
+    all: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Taslaklarınızı yönetme ve e-posta gönderme”, “E-postalarınızı okuma ve değiştirme, e-posta gönderme”, “E-postalarınızı okuma”, “E-posta ayarlarınızı ve filtrelerinizi görme ve değiştirme”, “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”, “Tüm Google Drive dosyalarınızı görme ve indirme”, “Belgelerinizi oluşturma, görme, düzenleme ve silme”, “Belgelerinizi okuma”, “E-tablolarınızı oluşturma, görme, düzenleme ve silme”, “E-tablolarınızı okuma”, “Sunularınızı oluşturma, görme, düzenleme ve silme”, “Sunularınızı görme”, “Takvim listenizi görme”, “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme”, “Takvim etkinliklerinizi görme”, “Takvim etkinliklerinizi görme ve düzenleme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme ve değiştirme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme”, “Sohbet mesajları yazma ve gönderme” ve “Sohbet mesajlarınızı okuma ve ifadeleri görme”.
+    how allow: model.json üzerinde oturum açtınız, ama orada şu izinler henüz verilmedi: “Taslaklarınızı yönetme ve e-posta gönderme”, “E-postalarınızı okuma ve değiştirme, e-posta gönderme”, “E-postalarınızı okuma”, “E-posta ayarlarınızı ve filtrelerinizi görme ve değiştirme”, “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”, “Tüm Google Drive dosyalarınızı görme ve indirme”, “Belgelerinizi oluşturma, görme, düzenleme ve silme”, “Belgelerinizi okuma”, “E-tablolarınızı oluşturma, görme, düzenleme ve silme”, “E-tablolarınızı okuma”, “Sunularınızı oluşturma, görme, düzenleme ve silme”, “Sunularınızı görme”, “Takvim listenizi görme”, “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme”, “Takvim etkinliklerinizi görme”, “Takvim etkinliklerinizi görme ve düzenleme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme ve değiştirme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme”, “Sohbet mesajları yazma ve gönderme” ve “Sohbet mesajlarınızı okuma ve ifadeleri görme”.
+    permissions from chat_spaces: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Sohbet ve grup oluşturma, bunların ayarlarını görme veya değiştirme”, “Sohbetlerinizi ve gruplarınızı görme”, “Sohbetlerinizde en son nereye kadar okuduğunuzu görme ve değiştirme”, “Sohbet gruplarınızın ayarlarını görme ve değiştirme”, “Görevlerinizi oluşturma, düzenleme, sıralama ve silme”, “Görevlerinizi görme”, “Kişilerinizi görme ve indirme”, “Kuruluşunuzun dizinini görme ve indirme”, “Kişisel ve herkese açık profil bilgilerinizi görme”, “Erişebildiğiniz canvas sayfalarını okuma”, “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”, “Herkese açık kanallarınızdaki mesajları okuma”, “Herkese açık kanalların ayrıntılarını görme”, “Herkese açık kanallarınızı oluşturma ve yönetme”, “Sizin adınıza mesaj gönderme”, “Çalışma alanınızdaki özel emojileri görme”, “Slack konuşmalarınızda paylaşılan dosyaları okuma”, “Sizin adınıza dosya yükleme, düzenleme ve silme”, “Özel kanallarınızdaki mesajları okuma” ve “Özel kanallarınızın ayrıntılarını görme”.
+    permissions from groups_write: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Özel kanallarınızı oluşturma ve yönetme”, “Doğrudan mesajlarınızı okuma”, “Doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza doğrudan görüşme başlatma”, “Erişebildiğiniz listeleri görme”, “Sizin adınıza liste oluşturma, düzenleme ve silme”, “Grup içi doğrudan mesajlarınızı okuma”, “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza grup içi doğrudan görüşme başlatma”, “Konuşmalarınızda sabitlenen öğeleri görme”, “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”, “Konuşmalarınızdaki emoji ifadelerini görme”, “Emoji ifadelerinizi ekleme ve değiştirme”, “Çalışma alanınızdaki dosyalarda arama yapma”, “Doğrudan mesajlarınızda arama yapma”, “Grup içi doğrudan mesajlarınızda arama yapma”, “Özel kanallarınızda arama yapma”, “Erişebildiğiniz herkese açık kanallarda arama yapma”, “Çalışma alanınızdaki kişileri arama” ve “Yapılacaklarınızı görme”.
+    permissions from todos_write: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Yapılacaklarınızı oluşturma ve güncelleme”, “Çalışma alanınızdaki kişileri görme” ve “Çalışma alanınızdaki kişilerin e-posta adreslerini görme”.
+    permissions cut: model.json üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Taslaklarınızı yönetme ve e-posta gönderme” ve 1 tane daha.
+
+skill_has_scripts (sentence)
+    all: “model.json” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
+
+skills_have_scripts (sentence)
+    all: Şu becerilerde betik dosyaları var: a.txt, b.txt ve c.txt. Bunlar kendiliğinden çalışmaz.
+    skills 1 of 1: Şu becerilerde betik dosyaları var: a.txt. Bunlar kendiliğinden çalışmaz.
+    skills 2 of 2: Şu becerilerde betik dosyaları var: a.txt ve b.txt. Bunlar kendiliğinden çalışmaz.
+    skills 2 of 3: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1 tane daha. Bunlar kendiliğinden çalışmaz.
+    skills 2 of 7: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 5 tane daha. Bunlar kendiliğinden çalışmaz.
+    skills 2 of 1000002: Şu becerilerde betik dosyaları var: a.txt, b.txt ve 1000000 tane daha. Bunlar kendiliğinden çalışmaz.
+
+tick_again (value)
+    all: “model.json” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+
+tick_all_again (value)
+    all: Eksik olanları işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+
+tick_each_box (value)
+    all: Her iznin kutusunu işaretleyin; model.json kutuları sizin yerinize işaretlemeyebilir
+
+tick_the_missing (value)
+    all: Eksik 2 izni işaretleyin; model.json bunu sizin yerinize yapmayabilir
+    count 0: Eksik 0 izni işaretleyin; model.json bunu sizin yerinize yapmayabilir
+    count 1: Eksik izni işaretleyin; model.json bunu sizin yerinize yapmayabilir
+    count 5: Eksik 5 izni işaretleyin; model.json bunu sizin yerinize yapmayabilir
+    count 1000000: Eksik 1000000 izni işaretleyin; model.json bunu sizin yerinize yapmayabilir
+
+tool_in_plugin (label)
+    all: Bike Rides içinde model.json
+
+tool_on_plugin (title)
+    all: Bike Rides üzerinde model.json
+
+unseen_characters (sentence)
+    all: Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
+
+use_plugin_for (value)
+    all: model.json için “Bike Rides” kullanma
+
+waiting_count (value)
+    all: 2 Fonso
+    count 0: 0 Fonso
+    count 1: 1 Fonso
+    count 5: 5 Fonso
+    count 1000000: 1000000 Fonso
+
+waiting_fonsos (value)
+    all: a.txt, b.txt ve c.txt
+    fonsos 1 of 1: a.txt
+    fonsos 2 of 2: a.txt ve b.txt
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha
+
+wants_to_use_tool (sentence)
+    all: f1, Bike Rides içindeki “model.json” aracını kullanmak istiyor.
+    fonso without a name: f2, Bike Rides içindeki “model.json” aracını kullanmak istiyor.
+
+what_it_sends (label)
+    all: Gönderdiği bilgiler
+
+which_fonsos_after_update (label)
+    all: Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve c.txt? Seçmediğiniz Fonsoların erişimi sona erer.
+    plugins 1 of 1: Bu güncellemeden sonra hangi Fonsolar a.txt eklentisini kullanabilsin? Seçmediğiniz Fonsoların erişimi sona erer.
+    plugins 2 of 2: Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: a.txt ve b.txt? Seçmediğiniz Fonsoların erişimi sona erer.
+    plugins 2 of 3: Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 1 tane daha? Seçmediğiniz Fonsoların erişimi sona erer.
+    plugins 2 of 7: Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 5 tane daha? Seçmediğiniz Fonsoların erişimi sona erer.
+    plugins 2 of 1000002: Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 1000000 tane daha? Seçmediğiniz Fonsoların erişimi sona erer.
+
+which_fonsos_may_use (label)
+    all: Hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve c.txt?
+    plugins 1 of 1: Hangi Fonsolar a.txt eklentisini kullanabilsin?
+    plugins 2 of 2: Hangi Fonsolar şu eklentileri kullanabilsin: a.txt ve b.txt?
+    plugins 2 of 3: Hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 1 tane daha?
+    plugins 2 of 7: Hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 5 tane daha?
+    plugins 2 of 1000002: Hangi Fonsolar şu eklentileri kullanabilsin: a.txt, b.txt ve 1000000 tane daha?
+
+will_send (label)
+    all: Gönderilecek bilgiler
+
+you_decide_there (sentence)
+    all: Kararı model.json sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+your_sign_in_lacks_it (sentence)
+    all: model.json oturumunuz buna henüz izin vermiyor.
+

@@ -1,33 +1,33 @@
 folder_unreadable
-    all: 数据已从备份中取出，但取出的这份副本无法读取，因此没有替换任何内容。
+    all: 这个部分的数据已从备份中取出，但取出的这份副本无法读取，因此没有替换它在电脑上的数据。
         help: 请重新开始恢复你的数据，这样会再次从备份中取出数据。
 
 here_unreadable
-    all: 这台电脑上已经有数据，但无法读取，因此没有替换任何内容。
+    all: 这台电脑上已经有这个部分的数据，但无法读取，因此没有替换这些数据。
         help: 请让 CortexKit 自行检查，找出问题所在。
         command: ck doctor
-    on studio: studio 上已经有数据，但无法读取，因此没有替换任何内容。
+    on studio: studio 上已经有这个部分的数据，但无法读取，因此没有替换这些数据。
         help: 请让 CortexKit 自行检查，找出问题所在。
         command: ck doctor
-    on one without a name: 那台电脑上已经有数据，但无法读取，因此没有替换任何内容。
+    on one without a name: 那台电脑上已经有这个部分的数据，但无法读取，因此没有替换这些数据。
         help: 请让 CortexKit 自行检查，找出问题所在。
         command: ck doctor
 
 in_use
-    all: 数据仍在使用中，因此没有替换任何内容。
+    all: 这个部分的数据仍在使用中，因此没有替换这些数据。
         help: 请稍后重试。
 
 no_destination
-    all: CortexKit 不知道备份中的数据应该放到哪里，因此没有替换任何内容。这是我们的问题，不是你的问题。
+    all: CortexKit 不知道备份中这个部分的数据应该放到哪里，因此没有替换这个部分的数据。这是我们的问题，不是你的问题。
         help: 请发送一份诊断报告，以便找出原因。
         command: ck doctor --issue
 
 no_room
-    all: 磁盘上没有足够的可用空间，放不下备份中的数据。
+    all: 磁盘上没有足够的可用空间，放不下备份中这个部分的数据。
         help: 它需要 5 MB，目前可用 5 MB。请腾出一些空间，然后重试。
-    without needs_bytes: 磁盘上没有足够的可用空间，放不下备份中的数据。
+    without needs_bytes: 磁盘上没有足够的可用空间，放不下备份中这个部分的数据。
         help: 请腾出一些空间，然后重试。
-    without free_bytes: 磁盘上没有足够的可用空间，放不下备份中的数据。
+    without free_bytes: 磁盘上没有足够的可用空间，放不下备份中这个部分的数据。
         help: 它需要 5 MB。请腾出一些空间，然后重试。
 
 other_module
@@ -36,25 +36,25 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: 在你确认要删除的内容之后，这台电脑上有了变化，因此没有删除任何内容。
+    all: 在你确认要删除的内容之后，这台电脑上有了变化，因此没有删除这个部分的数据。
         help: 请查看现在会删除哪些内容。如果全都不需要，请再确认一次。
-    on studio: 在你确认要删除的内容之后，studio 上有了变化，因此没有删除任何内容。
+    on studio: 在你确认要删除的内容之后，studio 上有了变化，因此没有删除这个部分的数据。
         help: 请查看现在会删除哪些内容。如果全都不需要，请再确认一次。
-    on one without a name: 在你确认要删除的内容之后，那台电脑上有了变化，因此没有删除任何内容。
+    on one without a name: 在你确认要删除的内容之后，那台电脑上有了变化，因此没有删除这个部分的数据。
         help: 请查看现在会删除哪些内容。如果全都不需要，请再确认一次。
 
 run_unknown
-    all: CortexKit 找不到这一步属于哪次恢复，因此没有替换任何内容。这是我们的问题，不是你的问题。
+    all: CortexKit 找不到这一步属于哪次恢复，因此没有替换这个部分的数据。这是我们的问题，不是你的问题。
         help: 请发送一份诊断报告，以便找出原因。
         command: ck doctor --issue
 
 undelivered
     all: 这台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
-        help: 请等它送达，然后重试。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
     on studio: studio 上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
-        help: 请等它送达，然后重试。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
     on one without a name: 那台电脑上还有内容没有送达 CortexKit 的另一个部分或另一台电脑。为了不丢失它，没有替换任何内容。
-        help: 请等它送达，然后重试。
+        help: 等待不会让你丢失任何内容。请等它送达后重试。
 
 update_required
     all: 创建备份的 CortexKit 版本比这台电脑上的版本新，因此这些数据暂时还不能恢复。
@@ -65,10 +65,10 @@ update_required
         help: 请检查是否有更新。
 
 would_delete
-    all: 这台电脑上有数据会被删除，而你还没有确认，因此没有删除任何内容。
+    all: 这台电脑上有这个部分的数据会被删除，而你还没有确认，因此没有删除这些数据。
         help: 请查看会删除哪些内容。如果全都不再需要，请确认。
-    on studio: studio 上有数据会被删除，而你还没有确认，因此没有删除任何内容。
+    on studio: studio 上有这个部分的数据会被删除，而你还没有确认，因此没有删除这些数据。
         help: 请查看会删除哪些内容。如果全都不再需要，请确认。
-    on one without a name: 那台电脑上有数据会被删除，而你还没有确认，因此没有删除任何内容。
+    on one without a name: 那台电脑上有这个部分的数据会被删除，而你还没有确认，因此没有删除这些数据。
         help: 请查看会删除哪些内容。如果全都不再需要，请确认。
 

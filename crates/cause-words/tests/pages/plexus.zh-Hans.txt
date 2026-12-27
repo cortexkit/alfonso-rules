@@ -613,3 +613,301 @@ watching_through_app
     watched 5: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 5 个。
     watched 1000000: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1000000 个。
 
+Phrases
+
+a_fonso_wants_plugin (sentence)
+    all: 有一个 Fonso 想使用 Bike Rides。
+
+a_fonso_wants_tool (sentence)
+    all: 有一个 Fonso 想使用 Bike Rides 中的“model.json”。
+
+action (label)
+    all: 操作
+
+add_access (button)
+    all: 添加访问权限…
+
+add_permission (button)
+    all: 添加权限…
+
+after_do_not_ask (sentence)
+    all: “不再询问”对所有 Fonso 都有效。此后，需要这项权限的工具会从它们的工具列表中消失，直到你在插件的页面上重新开启询问。
+
+allow_once (button)
+    all: 允许一次
+
+allow_tool_once (sentence)
+    all: 要允许 model.json 用这里显示的内容在 Bike Rides 中运行一次吗？
+
+allow_tool_once_cut (sentence)
+    all: 要允许 model.json 在 Bike Rides 中运行一次吗？要发送的内容太长，这里没有全部显示。
+
+already_installed (sentence)
+    all: model.json：已安装，不会改变。
+
+also_waiting (label)
+    all: 也在等待
+
+always_allow_emails (button)
+    all: 始终允许在这台电脑上向 model.json 发送邮件
+    without where: 始终允许向 model.json 发送邮件
+
+always_allow_this (button)
+    all: 始终允许 f1 在这台电脑上使用这个工具
+    fonso without a name: 始终允许 f2 在这台电脑上使用这个工具
+    without where: 始终允许 f1 使用这个工具
+
+always_allow_this_fonso (button)
+    all: 始终允许这个 Fonso 在这台电脑上使用这个工具
+    without where: 始终允许这个 Fonso 使用这个工具
+
+and_more (value)
+    all: 以及另外 2 项
+    count 0: 以及另外 0 项
+    count 1: 以及另外 1 项
+    count 5: 以及另外 5 项
+    count 1000000: 以及另外 1000000 项
+
+calls_service (label)
+    all: 连接到：mcp_remote · model.json
+
+can_delete_data (sentence)
+    all: 这个工具可能会删除或覆盖 Bike Rides 中的数据，而且可能无法恢复。
+
+changes_data (sentence)
+    all: 这个工具会更改 Bike Rides 中的数据。
+
+choose_allow (value)
+    all: 请选择“允许”
+
+counts_for (label)
+    all: 适用于
+
+do_not_allow (button)
+    all: 不允许
+
+do_not_ask_again (button)
+    all: 不再询问
+
+do_not_send (button)
+    all: 不发送
+
+effect (label)
+    all: 影响
+
+effect_changes (value)
+    all: 会更改数据
+
+effect_deletes (value)
+    all: 可能会删除数据
+
+effect_reads (value)
+    all: 只读取数据
+
+email (label)
+    all: 邮件
+
+every_fonso_with (value)
+    all: 所有可以使用 Bike Rides 的 Fonso
+
+keep_their_access (sentence)
+    all: 已经在使用它的 Fonso 会保留访问权限。
+
+missing (label)
+    all: 缺少的内容
+
+missing_permissions (value)
+    all: “管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”
+    permissions from chat_spaces: “创建聊天和群组，并查看或更改它们的设置”、“查看你的聊天和群组”、“查看和更改你的聊天读到了哪里”、“查看和更改你的聊天群组设置”、“创建、编辑、整理和删除你的任务”、“查看你的任务”、“查看和下载你的通讯录”、“查看和下载你所在组织的目录”、“查看你的个人资料信息，包括公开的内容”、“读取你有权访问的 Canvas”、“以你的身份创建、编辑和删除 Canvas”、“读取你的公开频道中的消息”、“查看公开频道的详细信息”、“创建和管理你的公开频道”、“以你的身份发送消息”、“查看你工作区中的自定义表情符号”、“读取你的 Slack 对话中共享的文件”、“以你的身份上传、编辑和删除文件”、“读取你的私密频道中的消息”和“查看你的私密频道的详细信息”
+    permissions from groups_write: “创建和管理你的私密频道”、“读取你的私信”、“查看你的私信对话的详细信息”、“以你的身份发起私信对话”、“查看你有权访问的列表”、“以你的身份创建、编辑和删除列表”、“读取你的群组私信”、“查看你的群组私信对话的详细信息”、“以你的身份发起群组私信对话”、“查看你的对话中已置顶的内容”、“以你的身份置顶消息和文件，或取消置顶”、“查看你的对话中的表情回应”、“添加和更改你的表情回应”、“搜索你工作区中的文件”、“搜索你的私信”、“搜索你的群组私信”、“搜索你的私密频道”、“搜索你有权访问的公开频道”、“搜索你工作区中的成员”和“查看你的待办事项”
+    permissions from todos_write: “创建和更新你的待办事项”、“查看你工作区中的成员”和“查看你工作区中成员的邮箱地址”
+    permissions cut: “管理你的草稿并发送邮件”以及另外 1 个
+
+more_fonsos_may_use (label)
+    all: 要让更多 Fonso 访问 model.json 吗？
+
+needs_another_permission (title)
+    all: Bike Rides 还需要一项权限
+
+needs_more_access (title)
+    all: Bike Rides 需要更多访问权限
+
+needs_permission_at (title)
+    all: Bike Rides 需要在 model.json 上获得权限
+
+no_service_connection (sentence)
+    all: 不会添加与任何服务的连接。
+
+none_added (value)
+    all: 未添加
+
+not_now (button)
+    all: 暂不
+
+on_that_page (label)
+    all: 在那个页面上
+
+preview_is_cut (sentence)
+    all: 这里没有显示全部内容，只显示了前 5 MB，总共 5 MB
+
+reads_only (sentence)
+    all: 这个工具只读取 Bike Rides 中的数据，不会更改任何内容。
+
+secret_is_hidden (sentence)
+    all: 有一处看起来像密码或密钥的内容也会发送，只是在这里隐藏了。
+
+send (button)
+    all: 发送
+
+send_email_with (title)
+    all: 用 Bike Rides 发送邮件
+
+send_this_email_with (sentence)
+    all: 要用 Bike Rides 发送这封邮件吗？
+
+sends_nothing (sentence)
+    all: （不发送任何内容）
+
+server_tools_ask_first (sentence)
+    all: 连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
+
+server_tools_with_exceptions (sentence)
+    all: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt和c.txt。
+    tools 1 of 1: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt。
+    tools 2 of 2: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt和b.txt。
+    tools 2 of 3: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 1 个。
+    tools 2 of 7: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 5 个。
+    tools 2 of 1000002: 连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：a.txt、b.txt以及另外 1000000 个。
+
+service_asks_too (sentence)
+    all: Bike Rides 要求你先确认，然后才会回应。
+
+sign_in_access (label)
+    all: 登录的权限：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”
+    permissions from chat_spaces: 登录的权限：“创建聊天和群组，并查看或更改它们的设置”、“查看你的聊天和群组”、“查看和更改你的聊天读到了哪里”、“查看和更改你的聊天群组设置”、“创建、编辑、整理和删除你的任务”、“查看你的任务”、“查看和下载你的通讯录”、“查看和下载你所在组织的目录”、“查看你的个人资料信息，包括公开的内容”、“读取你有权访问的 Canvas”、“以你的身份创建、编辑和删除 Canvas”、“读取你的公开频道中的消息”、“查看公开频道的详细信息”、“创建和管理你的公开频道”、“以你的身份发送消息”、“查看你工作区中的自定义表情符号”、“读取你的 Slack 对话中共享的文件”、“以你的身份上传、编辑和删除文件”、“读取你的私密频道中的消息”和“查看你的私密频道的详细信息”
+    permissions from groups_write: 登录的权限：“创建和管理你的私密频道”、“读取你的私信”、“查看你的私信对话的详细信息”、“以你的身份发起私信对话”、“查看你有权访问的列表”、“以你的身份创建、编辑和删除列表”、“读取你的群组私信”、“查看你的群组私信对话的详细信息”、“以你的身份发起群组私信对话”、“查看你的对话中已置顶的内容”、“以你的身份置顶消息和文件，或取消置顶”、“查看你的对话中的表情回应”、“添加和更改你的表情回应”、“搜索你工作区中的文件”、“搜索你的私信”、“搜索你的群组私信”、“搜索你的私密频道”、“搜索你有权访问的公开频道”、“搜索你工作区中的成员”和“查看你的待办事项”
+    permissions from todos_write: 登录的权限：“创建和更新你的待办事项”、“查看你工作区中的成员”和“查看你工作区中成员的邮箱地址”
+    permissions cut: 登录的权限：“管理你的草稿并发送邮件”以及另外 1 个
+
+sign_in_access_names (label)
+    all: 登录的权限：a.txt、b.txt和c.txt
+    names 1 of 1: 登录的权限：a.txt
+    names 2 of 2: 登录的权限：a.txt和b.txt
+    names 2 of 3: 登录的权限：a.txt、b.txt以及另外 1 个
+    names 2 of 7: 登录的权限：a.txt、b.txt以及另外 5 个
+    names 2 of 1000002: 登录的权限：a.txt、b.txt以及另外 1000000 个
+
+sign_in_lacks_it (sentence)
+    all: 目前的登录还不允许这样做。
+
+sign_in_with (label)
+    all: 登录：OAuth（model.json）
+    how api_key: 登录：API 密钥
+    how none: 登录：不需要
+    without profile: 登录：OAuth
+
+signature (label)
+    all: 签名
+
+signed_in_without (sentence)
+    all: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt和c.txt。
+    missing 1 of 1: 你已登录 model.json，但那里还没有勾选：a.txt。
+    missing 2 of 2: 你已登录 model.json，但那里还没有勾选：a.txt和b.txt。
+    missing 2 of 3: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 1 个。
+    missing 2 of 7: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 5 个。
+    missing 2 of 1000002: 你已登录 model.json，但那里还没有勾选：a.txt、b.txt以及另外 1000000 个。
+
+signed_in_without_permissions (sentence)
+    all: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”。
+    how allow: 你已登录 model.json，但那里还没有允许：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”。
+    permissions from chat_spaces: 你已登录 model.json，但那里还没有勾选：“创建聊天和群组，并查看或更改它们的设置”、“查看你的聊天和群组”、“查看和更改你的聊天读到了哪里”、“查看和更改你的聊天群组设置”、“创建、编辑、整理和删除你的任务”、“查看你的任务”、“查看和下载你的通讯录”、“查看和下载你所在组织的目录”、“查看你的个人资料信息，包括公开的内容”、“读取你有权访问的 Canvas”、“以你的身份创建、编辑和删除 Canvas”、“读取你的公开频道中的消息”、“查看公开频道的详细信息”、“创建和管理你的公开频道”、“以你的身份发送消息”、“查看你工作区中的自定义表情符号”、“读取你的 Slack 对话中共享的文件”、“以你的身份上传、编辑和删除文件”、“读取你的私密频道中的消息”和“查看你的私密频道的详细信息”。
+    permissions from groups_write: 你已登录 model.json，但那里还没有勾选：“创建和管理你的私密频道”、“读取你的私信”、“查看你的私信对话的详细信息”、“以你的身份发起私信对话”、“查看你有权访问的列表”、“以你的身份创建、编辑和删除列表”、“读取你的群组私信”、“查看你的群组私信对话的详细信息”、“以你的身份发起群组私信对话”、“查看你的对话中已置顶的内容”、“以你的身份置顶消息和文件，或取消置顶”、“查看你的对话中的表情回应”、“添加和更改你的表情回应”、“搜索你工作区中的文件”、“搜索你的私信”、“搜索你的群组私信”、“搜索你的私密频道”、“搜索你有权访问的公开频道”、“搜索你工作区中的成员”和“查看你的待办事项”。
+    permissions from todos_write: 你已登录 model.json，但那里还没有勾选：“创建和更新你的待办事项”、“查看你工作区中的成员”和“查看你工作区中成员的邮箱地址”。
+    permissions cut: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”以及另外 1 个。
+
+skill_has_scripts (sentence)
+    all: 技能“model.json”包含脚本文件。它们不会自行运行。
+
+skills_have_scripts (sentence)
+    all: 以下技能包含脚本文件：a.txt、b.txt和c.txt。它们不会自行运行。
+    skills 1 of 1: 以下技能包含脚本文件：a.txt。它们不会自行运行。
+    skills 2 of 2: 以下技能包含脚本文件：a.txt和b.txt。它们不会自行运行。
+    skills 2 of 3: 以下技能包含脚本文件：a.txt、b.txt以及另外 1 个。它们不会自行运行。
+    skills 2 of 7: 以下技能包含脚本文件：a.txt、b.txt以及另外 5 个。它们不会自行运行。
+    skills 2 of 1000002: 以下技能包含脚本文件：a.txt、b.txt以及另外 1000000 个。它们不会自行运行。
+
+tick_again (value)
+    all: 请勾选“model.json”，并重新勾选你以前允许过的内容。页面可能没有记住它们。
+
+tick_all_again (value)
+    all: 请勾选缺少的内容，并重新勾选你以前允许过的内容。页面可能没有记住它们。
+
+tick_each_box (value)
+    all: 请勾选每项权限；model.json 可能不会替你勾选
+
+tick_the_missing (value)
+    all: 请勾选缺少的 2 项权限；model.json 可能不会替你勾选
+    count 0: 请勾选缺少的 0 项权限；model.json 可能不会替你勾选
+    count 1: 请勾选缺少的权限；model.json 可能不会替你勾选
+    count 5: 请勾选缺少的 5 项权限；model.json 可能不会替你勾选
+    count 1000000: 请勾选缺少的 1000000 项权限；model.json 可能不会替你勾选
+
+tool_in_plugin (label)
+    all: Bike Rides 中的 model.json
+
+tool_on_plugin (title)
+    all: Bike Rides 中的 model.json
+
+unseen_characters (sentence)
+    all: 看不见的字符会显示为代码，例如 \u202e。
+
+use_plugin_for (value)
+    all: 用“Bike Rides”执行 model.json
+
+waiting_count (value)
+    all: 2 个 Fonso
+    count 0: 0 个 Fonso
+    count 1: 1 个 Fonso
+    count 5: 5 个 Fonso
+    count 1000000: 1000000 个 Fonso
+
+waiting_fonsos (value)
+    all: a.txt、b.txt和c.txt
+    fonsos 1 of 1: a.txt
+    fonsos 2 of 2: a.txt和b.txt
+    fonsos 2 of 3: a.txt、b.txt以及另外 1 个
+    fonsos 2 of 7: a.txt、b.txt以及另外 5 个
+    fonsos 2 of 1000002: a.txt、b.txt以及另外 1000000 个
+
+wants_to_use_tool (sentence)
+    all: f1 想使用 Bike Rides 中的“model.json”。
+    fonso without a name: f2 想使用 Bike Rides 中的“model.json”。
+
+what_it_sends (label)
+    all: 发送的内容
+
+which_fonsos_after_update (label)
+    all: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt和c.txt？没有选中的 Fonso 会失去访问权限。
+    plugins 1 of 1: 这次更新后，哪些 Fonso 可以使用 a.txt？没有选中的 Fonso 会失去访问权限。
+    plugins 2 of 2: 这次更新后，哪些 Fonso 可以使用 a.txt和b.txt？没有选中的 Fonso 会失去访问权限。
+    plugins 2 of 3: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 1 个？没有选中的 Fonso 会失去访问权限。
+    plugins 2 of 7: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 5 个？没有选中的 Fonso 会失去访问权限。
+    plugins 2 of 1000002: 这次更新后，哪些 Fonso 可以使用 a.txt、b.txt以及另外 1000000 个？没有选中的 Fonso 会失去访问权限。
+
+which_fonsos_may_use (label)
+    all: 哪些 Fonso 可以使用 a.txt、b.txt和c.txt？
+    plugins 1 of 1: 哪些 Fonso 可以使用 a.txt？
+    plugins 2 of 2: 哪些 Fonso 可以使用 a.txt和b.txt？
+    plugins 2 of 3: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 1 个？
+    plugins 2 of 7: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 5 个？
+    plugins 2 of 1000002: 哪些 Fonso 可以使用 a.txt、b.txt以及另外 1000000 个？
+
+will_send (label)
+    all: 将要发送
+
+you_decide_there (sentence)
+    all: 由你在 model.json 自己的页面上决定，只有在那里才能添加权限。
+
+your_sign_in_lacks_it (sentence)
+    all: 你的 model.json 登录还不允许这样做。
+

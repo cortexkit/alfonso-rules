@@ -8,36 +8,36 @@ not_checked_elsewhere
 
 not_checked_in_use
     all: La base de datos de «Bóveda de credenciales» estaba en uso, así que no se ha revisado.
-        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Es normal mientras esa parte está en marcha. Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     module without a name: La base de datos de «newer-than-this» estaba en uso, así que no se ha revisado.
-        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Es normal mientras esa parte está en marcha. Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     without module: La base de datos de una parte de CortexKit estaba en uso, así que no se ha revisado.
-        help: Es normal mientras esa parte está en marcha. Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Es normal mientras esa parte está en marcha. Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
 
 not_checked_maybe_in_use
     all: Es posible que la base de datos de «Bóveda de credenciales» estuviera en uso, así que no se ha revisado.
-        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     module without a name: Es posible que la base de datos de «newer-than-this» estuviera en uso, así que no se ha revisado.
-        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     without module: Es posible que la base de datos de una parte de CortexKit estuviera en uso, así que no se ha revisado.
-        help: Si quieres que se revise, detén esa parte y deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
 
 not_checked_needs_start
     all: La base de datos de «Bóveda de credenciales» solo se puede revisar después de que «Bóveda de credenciales» se inicie una vez más.
-        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Inicia esa parte. Después, para revisar la base de datos, CortexKit tiene que detenerla durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     module without a name: La base de datos de «newer-than-this» solo se puede revisar después de que «newer-than-this» se inicie una vez más.
-        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Inicia esa parte. Después, para revisar la base de datos, CortexKit tiene que detenerla durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
     without module: La base de datos de una parte de CortexKit solo se puede revisar después de que esa parte se inicie una vez más.
-        help: Inicia esa parte y vuelve a detenerla. Después, deja que CortexKit se revise a sí mismo otra vez.
-        command: ck doctor
+        help: Inicia esa parte. Después, para revisar la base de datos, CortexKit tiene que detenerla durante un tiempo. Antes te pregunta.
+        command: ck doctor --full
 
 not_checked_network_disk
     all: La base de datos de «Bóveda de credenciales» está en un disco de red, así que no se puede revisar.
@@ -53,12 +53,12 @@ not_checked_network_disk
 
 not_checked_unreadable
     all: No se ha podido revisar la base de datos de «Bóveda de credenciales». Eso no significa que tenga algún problema.
-        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        help: Deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
     module without a name: No se ha podido revisar la base de datos de «newer-than-this». Eso no significa que tenga algún problema.
-        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        help: Deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
     without module: No se ha podido revisar la base de datos de una parte de CortexKit. Eso no significa que tenga algún problema.
-        help: Detén esa parte y deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
+        help: Deja que CortexKit se revise a sí mismo otra vez. Si eso no ayuda, envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
 

@@ -8,36 +8,36 @@ not_checked_elsewhere
 
 not_checked_in_use
     all: La base de données de « Coffre d’identifiants » était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: C’est normal quand cette partie est en marche. Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     module without a name: La base de données de « newer-than-this » était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: C’est normal quand cette partie est en marche. Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     without module: La base de données d’une partie de CortexKit était utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: C’est normal quand cette partie est en marche. Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: C’est normal quand cette partie est en marche. Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
 
 not_checked_maybe_in_use
     all: La base de données de « Coffre d’identifiants » était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     module without a name: La base de données de « newer-than-this » était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     without module: La base de données d’une partie de CortexKit était peut-être utilisée à ce moment-là, donc elle n’a pas été vérifiée.
-        help: Si vous voulez la faire vérifier, arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Pour vérifier la base de données, CortexKit doit arrêter cette partie pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
 
 not_checked_needs_start
     all: La base de données de « Coffre d’identifiants » ne peut être vérifiée qu’après un nouveau démarrage de « Coffre d’identifiants ».
-        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Démarrez cette partie. Pour vérifier ensuite la base de données, CortexKit doit l’arrêter pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     module without a name: La base de données de « newer-than-this » ne peut être vérifiée qu’après un nouveau démarrage de « newer-than-this ».
-        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Démarrez cette partie. Pour vérifier ensuite la base de données, CortexKit doit l’arrêter pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
     without module: La base de données d’une partie de CortexKit ne peut être vérifiée qu’après un nouveau démarrage de cette partie.
-        help: Démarrez cette partie, puis arrêtez-la. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
-        command: ck doctor
+        help: Démarrez cette partie. Pour vérifier ensuite la base de données, CortexKit doit l’arrêter pendant un certain temps. Il vous demande d’abord.
+        command: ck doctor --full
 
 not_checked_network_disk
     all: La base de données de « Coffre d’identifiants » se trouve sur un disque réseau, donc elle ne peut pas être vérifiée.
@@ -53,12 +53,12 @@ not_checked_network_disk
 
 not_checked_unreadable
     all: La base de données de « Coffre d’identifiants » n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
-        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        help: Laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
     module without a name: La base de données de « newer-than-this » n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
-        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        help: Laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
     without module: La base de données d’une partie de CortexKit n’a pas pu être vérifiée. Cela ne veut pas dire qu’elle a un problème.
-        help: Arrêtez cette partie et laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
+        help: Laissez CortexKit se vérifier lui-même encore une fois. Si cela n’aide pas, envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
 

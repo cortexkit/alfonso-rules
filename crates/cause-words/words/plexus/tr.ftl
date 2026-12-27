@@ -361,3 +361,120 @@ list_damaged = Geri alınan izinlerin listesi ({ $files }) bozulduğu için { -s
         [one] Bozuk dosyayı { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
        *[other] Bozuk dosyaları { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     }
+
+tool_on_plugin = { $plugin } üzerinde { $tool }
+allow_tool_once = { $tool } aracının { $plugin } üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi?
+allow_tool_once_cut = { $tool } aracının { $plugin } üzerinde bir kez çalışmasına izin verilsin mi? Gönderilecek bilgilerin tamamı burada gösterilmiyor, çünkü çok uzun.
+secret_is_hidden = Parolaya veya anahtara benzeyen bir bilgi de gönderilecek. Bu bilgi yalnızca burada gizlendi.
+reads_only = Bu araç, { $plugin } verilerini yalnızca okur ve hiçbir şeyi değiştirmez.
+changes_data = Bu araç, { $plugin } verilerini değiştirir.
+can_delete_data = Bu araç, { $plugin } verilerini silebilir veya üzerlerine yazabilir. Bu, geri alınamayabilir.
+service_asks_too = { $plugin }, bu isteğe yanıt vermeden önce sizden onay istiyor.
+action = İşlem
+use_plugin_for = { $tool } için “{ $plugin }” kullanma
+effect = Etkisi
+effect_reads = Yalnızca okur
+effect_changes = Verileri değiştirir
+effect_deletes = Verileri silebilir
+allow_once = Bir kez izin ver
+do_not_allow = İzin verme
+always_allow_this = { $where ->
+        [missing] { $fonso } için bu araca her zaman izin ver
+       *[this_computer] { $fonso } için bu araca bu bilgisayarda her zaman izin ver
+    }
+always_allow_this_fonso = { $where ->
+        [missing] Bu Fonso için bu araca her zaman izin ver
+       *[this_computer] Bu Fonso için bu araca bu bilgisayarda her zaman izin ver
+    }
+will_send = Gönderilecek bilgiler
+what_it_sends = Gönderdiği bilgiler
+tool_in_plugin = { $plugin } içinde { $tool }
+preview_is_cut = Burada tamamı gösterilmiyor, yalnızca ilk { $shown } var. Toplam: { $total }
+unseen_characters = Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
+sends_nothing = (gönderilecek bilgi yok)
+
+send_email_with = { $plugin } ile e-posta gönderme
+send_this_email_with = Bu e-posta { $plugin } ile gönderilsin mi?
+send = Gönder
+do_not_send = Gönderme
+always_allow_emails = { $where ->
+        [missing] { $address } adresine e-posta göndermeye her zaman izin ver
+       *[this_computer] { $address } adresine e-posta göndermeye bu bilgisayarda her zaman izin ver
+    }
+signature = İmza
+none_added = Eklenmedi
+email = E-posta
+
+needs_more_access = { $plugin } için daha fazla erişim gerekiyor
+needs_permission_at = { $plugin } için { $service } üzerinde izin gerekiyor
+needs_another_permission = { $plugin } için bir izin daha gerekiyor
+wants_to_use_tool = { $fonso }, { $plugin } içindeki “{ $tool }” aracını kullanmak istiyor.
+a_fonso_wants_tool = Bir Fonso, { $plugin } içindeki “{ $tool }” aracını kullanmak istiyor.
+a_fonso_wants_plugin = Bir Fonso, { $plugin } eklentisini kullanmak istiyor.
+sign_in_lacks_it = Açılmış olan oturum buna henüz izin vermiyor.
+your_sign_in_lacks_it = { $service } oturumunuz buna henüz izin vermiyor.
+signed_in_without = { $missing ->
+        [one] { $service } üzerinde oturum açtınız, ama orada şu henüz işaretli değil: { $missing }.
+       *[other] { $service } üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: { $missing }.
+    }
+signed_in_without_permissions = { $how ->
+        [tick] { $permissions ->
+                [one] { $service } üzerinde oturum açtınız, ama orada şu izin henüz işaretli değil: { WORDS($permissions, -plexus-permission) }.
+               *[other] { $service } üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: { WORDS($permissions, -plexus-permission) }.
+            }
+       *[allow] { $permissions ->
+                [one] { $service } üzerinde oturum açtınız, ama orada şu izin henüz verilmedi: { WORDS($permissions, -plexus-permission) }.
+               *[other] { $service } üzerinde oturum açtınız, ama orada şu izinler henüz verilmedi: { WORDS($permissions, -plexus-permission) }.
+            }
+    }
+you_decide_there = Kararı { $service } sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+missing = Eksik olan
+missing_permissions = { WORDS($permissions, -plexus-permission) }
+and_more = ve { $count } tane daha
+counts_for = Kimler için geçerli
+every_fonso_with = { $plugin } eklentisini kullanabilen tüm Fonsolar
+on_that_page = O sayfada yapılacaklar
+tick_each_box = Her iznin kutusunu işaretleyin; { $service } kutuları sizin yerinize işaretlemeyebilir
+choose_allow = “İzin ver” seçeneğini seçin
+tick_the_missing = { $count ->
+        [1] Eksik izni işaretleyin; { $service } bunu sizin yerinize yapmayabilir
+       *[other] Eksik { $count } izni işaretleyin; { $service } bunu sizin yerinize yapmayabilir
+    }
+tick_again = “{ $missing }” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+tick_all_again = Eksik olanları işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+also_waiting = Bekleyen diğer Fonsolar
+waiting_fonsos = { $fonsos }
+waiting_count = { $count } Fonso
+add_permission = İzin ekle…
+add_access = Erişim ekle…
+not_now = Şimdi değil
+do_not_ask_again = Bir daha sorma
+after_do_not_ask = “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+calls_service = Bağlandığı yer: mcp_remote · { $host }
+sign_in_with = { $how ->
+       *[oauth] { $profile ->
+                [missing] Oturum: OAuth
+               *[other] Oturum: OAuth ({ $profile })
+            }
+        [api_key] Oturum: API anahtarı
+        [none] Oturum: gerekmiyor
+    }
+server_tools_ask_first = Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+server_tools_with_exceptions = Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: { $tools }.
+sign_in_access = Oturumun izinleri: { WORDS($permissions, -plexus-permission) }
+sign_in_access_names = Oturumun izinleri: { $names }
+already_installed = { $plugin }: zaten yüklü, değişmiyor.
+no_service_connection = Hiçbir hizmete bağlantı eklemez.
+skill_has_scripts = “{ $skill }” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
+skills_have_scripts = Şu becerilerde betik dosyaları var: { $skills }. Bunlar kendiliğinden çalışmaz.
+which_fonsos_may_use = { $plugins ->
+        [one] Hangi Fonsolar { $plugins } eklentisini kullanabilsin?
+       *[other] Hangi Fonsolar şu eklentileri kullanabilsin: { $plugins }?
+    }
+which_fonsos_after_update = { $plugins ->
+        [one] Bu güncellemeden sonra hangi Fonsolar { $plugins } eklentisini kullanabilsin? Seçmediğiniz Fonsoların erişimi sona erer.
+       *[other] Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: { $plugins }? Seçmediğiniz Fonsoların erişimi sona erer.
+    }
+more_fonsos_may_use = Başka Fonsolara da { $plugin } erişimi verilsin mi?
+keep_their_access = Bunu zaten kullanan Fonsolar erişimini korur.

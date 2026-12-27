@@ -1,0 +1,503 @@
+=== access-google
+
+Cedar için Google üzerinde izin gerekiyor
+
+Google üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Tüm Google Drive dosyalarınızı görme ve indirme” ve “E-postalarınızı okuma”. Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Kararı Google sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Tüm Google Drive dosyalarınızı görme ve indirme” ve “E-postalarınızı okuma”
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Her iznin kutusunu işaretleyin; Google kutuları sizin yerinize işaretlemeyebilir
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-hosted-before-sign-in
+
+Cedar için Google üzerinde izin gerekiyor
+
+Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Google oturumunuz buna henüz izin vermiyor. Kararı Google sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Tüm Google Drive dosyalarınızı görme ve indirme” ve “E-postalarınızı okuma”
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Her iznin kutusunu işaretleyin; Google kutuları sizin yerinize işaretlemeyebilir
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-mcp
+
+Cedar için daha fazla erişim gerekiyor
+
+Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Açılmış olan oturum buna henüz izin vermiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | events:read
+        events:write
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Eksik 2 izni işaretleyin; Cedar bunu sizin yerinize yapmayabilir
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-mcp-missing
+
+Cedar için daha fazla erişim gerekiyor
+
+Cedar üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: events:read ve events:write. Bir Fonso, Cedar içindeki “Read events” aracını kullanmak istiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | events:read
+        events:write
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Eksik 2 izni işaretleyin; Cedar bunu sizin yerinize yapmayabilir
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-mcp-overflow
+
+Cedar için daha fazla erişim gerekiyor
+
+Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Açılmış olan oturum buna henüz izin vermiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | s00
+        s01
+        s02
+        s03
+        s04
+        s05
+        s06
+        s07
+        s08
+        s09
+        s10
+        s11
+        s12
+        s13
+        s14
+        s15
+        s16
+        s17
+        s18
+        s19
+        s20
+        s21
+        s22
+        s23
+        s24
+        s25
+        s26
+        s27
+        s28
+        s29
+        s30
+        ve 4 tane daha
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Eksik 35 izni işaretleyin; Cedar bunu sizin yerinize yapmayabilir
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-mcp-tools
+
+Cedar için daha fazla erişim gerekiyor
+
+Cedar üzerinde oturum açtınız, ama orada şunlar henüz işaretli değil: events:read, events:write ve Read calendar. Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | Read calendar
+        events:read
+        events:write
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Eksik olanları işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-no-asker
+
+Cedar için daha fazla erişim gerekiyor
+
+Cedar üzerinde oturum açtınız, ama orada şu henüz işaretli değil: Read calendar. Bir Fonso, Cedar eklentisini kullanmak istiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | Read calendar
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “Read calendar” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-one-tool
+
+Cedar için daha fazla erişim gerekiyor
+
+Cedar üzerinde oturum açtınız, ama orada şu henüz işaretli değil: Read calendar. Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | Read calendar
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “Read calendar” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+    Bekleyen diğer Fonsolar | 1 Fonso
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-slack
+
+Slack için bir izin daha gerekiyor
+
+Slack üzerinde oturum açtınız, ama orada şu izin henüz verilmedi: “Sizin adınıza mesaj gönderme”. Birch, Slack içindeki “Read events” aracını kullanmak istiyor. Kararı Slack sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Sizin adınıza mesaj gönderme”
+    Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-waiting
+
+Cedar için daha fazla erişim gerekiyor
+
+Cedar üzerinde oturum açtınız, ama orada şu henüz işaretli değil: Read calendar. Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | Read calendar
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “Read calendar” kutusunu işaretleyin. Daha önce izin verdiklerinizi de yeniden işaretleyin. Sayfa bunları hatırlamayabilir.
+    Bekleyen diğer Fonsolar | Cedar
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== email-lasting
+
+Cedar ile e-posta gönderme
+
+Bu e-posta Cedar ile gönderilsin mi?
+
+    İmza | Eklenmedi
+
+    E-posta
+        Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
+
+[ Gönder ]
+[ birch@example.com adresine e-posta göndermeye bu bilgisayarda her zaman izin ver ]
+[ Gönderme ]
+
+
+=== email-send
+
+Cedar ile e-posta gönderme
+
+Bu e-posta Cedar ile gönderilsin mi?
+
+    İmza | Eklenmedi
+
+    E-posta
+        Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
+
+[ Gönder ]
+[ Gönderme ]
+
+
+=== tool-cut-secret-service-asked
+
+Cedar üzerinde Read events
+
+Read events aracının Cedar üzerinde bir kez çalışmasına izin verilsin mi? Gönderilecek bilgilerin tamamı burada gösterilmiyor, çünkü çok uzun. Parolaya veya anahtara benzeyen bir bilgi de gönderilecek. Bu bilgi yalnızca burada gizlendi. Bu araç, Cedar verilerini silebilir veya üzerlerine yazabilir. Bu, geri alınamayabilir. Cedar, bu isteğe yanıt vermeden önce sizden onay istiyor.
+
+    İşlem | Read events için “Cedar” kullanma
+    Etkisi | Verileri silebilir
+
+    Cedar içinde Read events
+        Burada tamamı gösterilmiyor, yalnızca ilk 82 KB var. Toplam: 82 KB
+        Görünmeyen karakterler \u202e gibi kodlarla gösterilir.
+
+[ Bir kez izin ver ]
+[ Birch için bu araca her zaman izin ver ]
+[ İzin verme ]
+
+
+=== tool-read
+
+Cedar üzerinde Read events
+
+Read events aracının Cedar üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi? Bu araç, Cedar verilerini yalnızca okur ve hiçbir şeyi değiştirmez.
+
+    İşlem | Read events için “Cedar” kullanma
+    Etkisi | Yalnızca okur
+
+    Gönderdiği bilgiler
+        (gönderilecek bilgi yok)
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== tool-unnamed-local-label
+
+Cedar üzerinde Read events
+
+Read events aracının Cedar üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi? Bu araç, Cedar verilerini değiştirir.
+
+    İşlem | Read events için “Cedar” kullanma
+    Etkisi | Verileri değiştirir
+
+    Gönderilecek bilgiler
+
+[ Bir kez izin ver ]
+[ Bu Fonso için bu araca her zaman izin ver ]
+    Bu Fonso için bu araca bu bilgisayarda her zaman izin ver
+[ İzin verme ]
+
+
+=== install-check-1
+
+Birch
+
+Birch
+Bağlandığı yer: mcp_remote · birch.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+Cedar
+Bağlandığı yer: mcp_remote · cedar.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft.
+
+Fir
+Bağlandığı yer: mcp_remote · fir.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+
+    Hangi Fonsolar şu eklentileri kullanabilsin: Cedar ve Fir?
+        ( ) Birch
+
+    Bu güncellemeden sonra hangi Fonsolar Birch eklentisini kullanabilsin? Seçmediğiniz Fonsoların erişimi sona erer.
+        ( ) Birch
+
+[ Şimdi değil ]
+
+
+=== install-check-2
+
+Birch
+
+Birch
+Bağlandığı yer: mcp_remote · birch.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+Cedar
+Bağlandığı yer: mcp_remote · cedar.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft.
+
+Fir
+Bağlandığı yer: mcp_remote · fir.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+
+[ Şimdi değil ]
+
+
+=== install-check-3
+
+Birch
+
+Birch
+Bağlandığı yer: mcp_remote · birch.example.com
+Oturum: OAuth (mcp)
+Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+
+    Bu güncellemeden sonra hangi Fonsolar Birch eklentisini kullanabilsin? Seçmediğiniz Fonsoların erişimi sona erer.
+        ( ) Birch
+
+[ Şimdi değil ]
+
+
+=== permissions-mail-and-files
+
+Cedar için Google üzerinde izin gerekiyor
+
+Google üzerinde oturum açtınız, ama orada şu izin henüz işaretli değil: “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”. Birch, Cedar içindeki “Look it up” aracını kullanmak istiyor. Kararı Google sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Taslaklarınızı yönetme ve e-posta gönderme”, “E-postalarınızı okuma ve değiştirme, e-posta gönderme”, “E-postalarınızı okuma”, “E-posta ayarlarınızı ve filtrelerinizi görme ve değiştirme”, “Bu uygulamayla kullandığınız dosyaları oluşturma, görme, düzenleme ve silme”, “Tüm Google Drive dosyalarınızı görme ve indirme”, “Belgelerinizi oluşturma, görme, düzenleme ve silme”, “Belgelerinizi okuma”, “E-tablolarınızı oluşturma, görme, düzenleme ve silme”, “E-tablolarınızı okuma”, “Sunularınızı oluşturma, görme, düzenleme ve silme” ve “Sunularınızı görme”
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Her iznin kutusunu işaretleyin; Google kutuları sizin yerinize işaretlemeyebilir
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== permissions-calendar-and-chat
+
+Cedar için Google üzerinde izin gerekiyor
+
+Google üzerinde oturum açtınız, ama orada şu izinler henüz işaretli değil: “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme” ve “Sohbet ve grup oluşturma, bunların ayarlarını görme veya değiştirme”. Birch, Cedar içindeki “Look it up” aracını kullanmak istiyor. Kararı Google sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Takvim listenizi görme”, “Erişebildiğiniz takvimlerde ne zaman müsait veya meşgul olduğunuzu görme”, “Takvim etkinliklerinizi görme”, “Takvim etkinliklerinizi görme ve düzenleme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme ve değiştirme”, “Sohbetlerinizde ve gruplarınızda kimlerin olduğunu görme”, “Sohbet mesajları yazma ve gönderme”, “Sohbet mesajlarınızı okuma ve ifadeleri görme”, “Sohbet ve grup oluşturma, bunların ayarlarını görme veya değiştirme”, “Sohbetlerinizi ve gruplarınızı görme”, “Sohbetlerinizde en son nereye kadar okuduğunuzu görme ve değiştirme”, “Sohbet gruplarınızın ayarlarını görme ve değiştirme”, “Görevlerinizi oluşturma, düzenleme, sıralama ve silme”, “Görevlerinizi görme”, “Kişilerinizi görme ve indirme”, “Kuruluşunuzun dizinini görme ve indirme” ve “Kişisel ve herkese açık profil bilgilerinizi görme”
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Her iznin kutusunu işaretleyin; Google kutuları sizin yerinize işaretlemeyebilir
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== permissions-slack-messages
+
+Slack için bir izin daha gerekiyor
+
+Slack üzerinde oturum açtınız, ama orada şu izin henüz verilmedi: “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”. Birch, Slack içindeki “Look it up” aracını kullanmak istiyor. Kararı Slack sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Erişebildiğiniz canvas sayfalarını okuma”, “Sizin adınıza canvas sayfası oluşturma, düzenleme ve silme”, “Herkese açık kanallarınızdaki mesajları okuma”, “Herkese açık kanalların ayrıntılarını görme”, “Herkese açık kanallarınızı oluşturma ve yönetme”, “Sizin adınıza mesaj gönderme”, “Çalışma alanınızdaki özel emojileri görme”, “Slack konuşmalarınızda paylaşılan dosyaları okuma”, “Sizin adınıza dosya yükleme, düzenleme ve silme”, “Özel kanallarınızdaki mesajları okuma”, “Özel kanallarınızın ayrıntılarını görme”, “Özel kanallarınızı oluşturma ve yönetme”, “Doğrudan mesajlarınızı okuma”, “Doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza doğrudan görüşme başlatma”, “Erişebildiğiniz listeleri görme” ve “Sizin adınıza liste oluşturma, düzenleme ve silme”
+    Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== permissions-slack-people
+
+Slack için bir izin daha gerekiyor
+
+Slack üzerinde oturum açtınız, ama orada şu izinler henüz verilmedi: “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme” ve “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”. Birch, Slack içindeki “Look it up” aracını kullanmak istiyor. Kararı Slack sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | “Grup içi doğrudan mesajlarınızı okuma”, “Grup içi doğrudan görüşmelerinizin ayrıntılarını görme”, “Sizin adınıza grup içi doğrudan görüşme başlatma”, “Konuşmalarınızda sabitlenen öğeleri görme”, “Sizin adınıza mesaj ve dosya sabitleme veya sabitlemeyi kaldırma”, “Konuşmalarınızdaki emoji ifadelerini görme”, “Emoji ifadelerinizi ekleme ve değiştirme”, “Çalışma alanınızdaki dosyalarda arama yapma”, “Doğrudan mesajlarınızda arama yapma”, “Grup içi doğrudan mesajlarınızda arama yapma”, “Özel kanallarınızda arama yapma”, “Erişebildiğiniz herkese açık kanallarda arama yapma”, “Çalışma alanınızdaki kişileri arama”, “Yapılacaklarınızı görme”, “Yapılacaklarınızı oluşturma ve güncelleme”, “Çalışma alanınızdaki kişileri görme” ve “Çalışma alanınızdaki kişilerin e-posta adreslerini görme”
+    Kimler için geçerli | Slack eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | “İzin ver” seçeneğini seçin
+
+[ İzin ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== access-one-missing
+
+Cedar için daha fazla erişim gerekiyor
+
+Birch, Cedar içindeki “Read events” aracını kullanmak istiyor. Açılmış olan oturum buna henüz izin vermiyor. Kararı Cedar sayfasında siz verirsiniz. İzin yalnızca orada eklenir.
+
+    Eksik olan | events:read
+        ve 1 tane daha
+    Kimler için geçerli | Cedar eklentisini kullanabilen tüm Fonsolar
+    O sayfada yapılacaklar | Eksik izni işaretleyin; Cedar bunu sizin yerinize yapmayabilir
+    Bekleyen diğer Fonsolar | 3 Fonso
+    Bekleyen diğer Fonsolar | Ada, Fir ve 3 tane daha
+
+[ Erişim ekle… ]
+[ Şimdi değil ]
+[ Bir daha sorma ]
+    “Bir daha sorma” tüm Fonsolar için geçerlidir. Bu izni gerektiren araçlar, siz eklentinin sayfasında soruları yeniden açana kadar Fonsoların araç listesinde yer almaz.
+
+
+=== tool-changes-on-this-computer
+
+Linear üzerinde Create issue
+
+Create issue aracının Linear üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi? Parolaya veya anahtara benzeyen bir bilgi de gönderilecek. Bu bilgi yalnızca burada gizlendi. Bu araç, Linear verilerini değiştirir.
+
+    İşlem | Create issue için “Linear” kullanma
+    Etkisi | Verileri değiştirir
+
+    Gönderilecek bilgiler
+
+[ Bir kez izin ver ]
+[ Birch için bu araca bu bilgisayarda her zaman izin ver ]
+[ İzin verme ]
+
+
+=== email-everywhere
+
+Gmail ile e-posta gönderme
+
+Bu e-posta Gmail ile gönderilsin mi?
+
+    İmza | Eklenmedi
+
+    E-posta
+
+[ Gönder ]
+[ fir@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönderme ]
+
+
+=== install-several-kinds
+
+Install five plugins
+
+Cedar
+Cedar: zaten yüklü, değişmiyor.
+Bunu zaten kullanan Fonsolar erişimini korur.
+
+Fir
+Hiçbir hizmete bağlantı eklemez.
+“Letters” becerisinde betik dosyaları var. Bunlar kendiliğinden çalışmaz.
+
+Maple
+Bağlandığı yer: mcp_remote · maple.example.com
+Oturum: OAuth
+Oturumun izinleri: “E-postalarınızı okuma” ve “Görevlerinizi görme”
+Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft ve Add label.
+
+Ada
+Bağlandığı yer: mcp_remote · ada.example.com
+Oturum: API anahtarı
+Oturumun izinleri: events:read ve events:write
+
+Willow
+Bağlandığı yer: mcp_remote · willow.example.com
+Oturum: gerekmiyor
+Şu becerilerde betik dosyaları var: Letters ve Invoices. Bunlar kendiliğinden çalışmaz.
+
+
+    Başka Fonsolara da Cedar erişimi verilsin mi?
+        ( ) Birch
+        ( ) Fir
+
+    Hangi Fonsolar Maple eklentisini kullanabilsin?
+        ( ) Birch
+
+    Bu güncellemeden sonra hangi Fonsolar şu eklentileri kullanabilsin: Ada ve Willow? Seçmediğiniz Fonsoların erişimi sona erer.
+        ( ) Birch
+
+[ Şimdi değil ]
+
+

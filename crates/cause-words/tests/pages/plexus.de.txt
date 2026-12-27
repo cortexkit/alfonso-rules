@@ -613,3 +613,301 @@ watching_through_app
     watched 5: 5 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     watched 1000000: 1000000 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
 
+Phrases
+
+a_fonso_wants_plugin (sentence)
+    all: Ein Fonso möchte Bike Rides verwenden.
+
+a_fonso_wants_tool (sentence)
+    all: Ein Fonso möchte „model.json“ in Bike Rides verwenden.
+
+action (label)
+    all: Aktion
+
+add_access (button)
+    all: Zugriff hinzufügen…
+
+add_permission (button)
+    all: Berechtigung hinzufügen…
+
+after_do_not_ask (sentence)
+    all: „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+
+allow_once (button)
+    all: Einmal erlauben
+
+allow_tool_once (sentence)
+    all: Erlauben, dass model.json mit den gezeigten Angaben einmal in Bike Rides ausgeführt wird?
+
+allow_tool_once_cut (sentence)
+    all: Erlauben, dass model.json einmal in Bike Rides ausgeführt wird? Hier ist nicht alles zu sehen, was gesendet wird, weil es zu lang ist.
+
+already_installed (sentence)
+    all: model.json: schon installiert, bleibt unverändert.
+
+also_waiting (label)
+    all: Ebenfalls wartend
+
+always_allow_emails (button)
+    all: E-Mails an model.json auf diesem Computer immer erlauben
+    without where: E-Mails an model.json immer erlauben
+
+always_allow_this (button)
+    all: f1 dieses Werkzeug auf diesem Computer immer erlauben
+    fonso without a name: f2 dieses Werkzeug auf diesem Computer immer erlauben
+    without where: f1 dieses Werkzeug immer erlauben
+
+always_allow_this_fonso (button)
+    all: Diesem Fonso dieses Werkzeug auf diesem Computer immer erlauben
+    without where: Diesem Fonso dieses Werkzeug immer erlauben
+
+and_more (value)
+    all: und noch 2
+    count 0: und noch 0
+    count 1: und noch 1
+    count 5: und noch 5
+    count 1000000: und noch 1000000
+
+calls_service (label)
+    all: Verbindet sich mit: mcp_remote · model.json
+
+can_delete_data (sentence)
+    all: Das Werkzeug kann Daten in Bike Rides löschen oder überschreiben. Das lässt sich vielleicht nicht rückgängig machen.
+
+changes_data (sentence)
+    all: Das Werkzeug ändert Daten in Bike Rides.
+
+choose_allow (value)
+    all: Wähle „Erlauben“
+
+counts_for (label)
+    all: Gilt für
+
+do_not_allow (button)
+    all: Nicht erlauben
+
+do_not_ask_again (button)
+    all: Nicht mehr fragen
+
+do_not_send (button)
+    all: Nicht senden
+
+effect (label)
+    all: Auswirkung
+
+effect_changes (value)
+    all: Ändert Daten
+
+effect_deletes (value)
+    all: Kann Daten löschen
+
+effect_reads (value)
+    all: Liest nur
+
+email (label)
+    all: E-Mail
+
+every_fonso_with (value)
+    all: Alle Fonsos, die Bike Rides verwenden dürfen
+
+keep_their_access (sentence)
+    all: Fonsos, die es schon verwenden, behalten ihren Zugriff.
+
+missing (label)
+    all: Was fehlt
+
+missing_permissions (value)
+    all: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“
+    permissions from chat_spaces: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“
+    permissions from groups_write: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“
+    permissions from todos_write: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“
+    permissions cut: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1
+
+more_fonsos_may_use (label)
+    all: Weiteren Fonsos Zugriff auf model.json geben?
+
+needs_another_permission (title)
+    all: Bike Rides braucht noch eine Berechtigung
+
+needs_more_access (title)
+    all: Bike Rides braucht mehr Zugriff
+
+needs_permission_at (title)
+    all: Bike Rides braucht eine Berechtigung bei model.json
+
+no_service_connection (sentence)
+    all: Fügt keine Verbindung zu einem Dienst hinzu.
+
+none_added (value)
+    all: Keine hinzugefügt
+
+not_now (button)
+    all: Nicht jetzt
+
+on_that_page (label)
+    all: Auf der Seite dort
+
+preview_is_cut (sentence)
+    all: Hier ist nicht alles zu sehen, nur die ersten 5 MB von 5 MB
+
+reads_only (sentence)
+    all: Das Werkzeug liest nur Daten aus Bike Rides und ändert nichts.
+
+secret_is_hidden (sentence)
+    all: Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist.
+
+send (button)
+    all: Senden
+
+send_email_with (title)
+    all: E-Mail mit Bike Rides senden
+
+send_this_email_with (sentence)
+    all: Diese E-Mail mit Bike Rides senden?
+
+sends_nothing (sentence)
+    all: (es werden keine Angaben gesendet)
+
+server_tools_ask_first (sentence)
+    all: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
+
+server_tools_with_exceptions (sentence)
+    all: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und c.txt.
+    tools 1 of 1: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt.
+    tools 2 of 2: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt und b.txt.
+    tools 2 of 3: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 1.
+    tools 2 of 7: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 5.
+    tools 2 of 1000002: Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: a.txt, b.txt und noch 1000000.
+
+service_asks_too (sentence)
+    all: Bike Rides verlangt deine Bestätigung, bevor eine Antwort kommt.
+
+sign_in_access (label)
+    all: Berechtigungen der Anmeldung: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“
+    permissions from chat_spaces: Berechtigungen der Anmeldung: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“
+    permissions from groups_write: Berechtigungen der Anmeldung: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“
+    permissions from todos_write: Berechtigungen der Anmeldung: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“
+    permissions cut: Berechtigungen der Anmeldung: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1
+
+sign_in_access_names (label)
+    all: Berechtigungen der Anmeldung: a.txt, b.txt und c.txt
+    names 1 of 1: Berechtigungen der Anmeldung: a.txt
+    names 2 of 2: Berechtigungen der Anmeldung: a.txt und b.txt
+    names 2 of 3: Berechtigungen der Anmeldung: a.txt, b.txt und noch 1
+    names 2 of 7: Berechtigungen der Anmeldung: a.txt, b.txt und noch 5
+    names 2 of 1000002: Berechtigungen der Anmeldung: a.txt, b.txt und noch 1000000
+
+sign_in_lacks_it (sentence)
+    all: Die Anmeldung erlaubt das noch nicht.
+
+sign_in_with (label)
+    all: Anmeldung: OAuth (model.json)
+    how api_key: Anmeldung: API-Schlüssel
+    how none: Anmeldung: nicht nötig
+    without profile: Anmeldung: OAuth
+
+signature (label)
+    all: Signatur
+
+signed_in_without (sentence)
+    all: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und c.txt.
+    missing 1 of 1: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt.
+    missing 2 of 2: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt und b.txt.
+    missing 2 of 3: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 1.
+    missing 2 of 7: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 5.
+    missing 2 of 1000002: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: a.txt, b.txt und noch 1000000.
+
+signed_in_without_permissions (sentence)
+    all: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
+    how allow: Du hast dich bei model.json angemeldet, aber das ist dort noch nicht erlaubt: „Deine Entwürfe verwalten und E-Mails senden“, „Deine E-Mails lesen und ändern und E-Mails senden“, „Deine E-Mails lesen“, „Deine E-Mail-Einstellungen und Filter ansehen und ändern“, „Dateien erstellen, ansehen, bearbeiten und löschen, die du mit dieser App verwendest“, „Alle deine Google Drive-Dateien ansehen und herunterladen“, „Deine Dokumente erstellen, ansehen, bearbeiten und löschen“, „Deine Dokumente lesen“, „Deine Tabellen erstellen, ansehen, bearbeiten und löschen“, „Deine Tabellen lesen“, „Deine Präsentationen erstellen, ansehen, bearbeiten und löschen“, „Deine Präsentationen ansehen“, „Deine Kalenderliste ansehen“, „Sehen, wann du in Kalendern, auf die du Zugriff hast, frei oder beschäftigt bist“, „Deine Kalendertermine ansehen“, „Deine Kalendertermine ansehen und bearbeiten“, „Sehen und ändern, wer in deinen Chats und Gruppen ist“, „Sehen, wer in deinen Chats und Gruppen ist“, „Chatnachrichten schreiben und senden“ und „Deine Chatnachrichten lesen und Reaktionen ansehen“.
+    permissions from chat_spaces: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Chats und Gruppen erstellen und ihre Einstellungen ansehen oder ändern“, „Deine Chats und Gruppen ansehen“, „Sehen und ändern, bis wohin du deine Chats gelesen hast“, „Die Einstellungen deiner Chatgruppen ansehen und ändern“, „Deine Aufgaben erstellen, bearbeiten, ordnen und löschen“, „Deine Aufgaben ansehen“, „Deine Kontakte ansehen und herunterladen“, „Das Verzeichnis deiner Organisation ansehen und herunterladen“, „Deine persönlichen und öffentlichen Profilinformationen ansehen“, „Canvases lesen, auf die du Zugriff hast“, „Canvases in deinem Namen erstellen, bearbeiten und löschen“, „Nachrichten in deinen öffentlichen Channels lesen“, „Details zu öffentlichen Channels ansehen“, „Deine öffentlichen Channels erstellen und verwalten“, „Nachrichten in deinem Namen senden“, „Benutzerdefinierte Emojis in deinem Workspace ansehen“, „Dateien lesen, die in deinen Slack-Unterhaltungen geteilt wurden“, „Dateien in deinem Namen hochladen, bearbeiten und löschen“, „Nachrichten in deinen privaten Channels lesen“ und „Details zu deinen privaten Channels ansehen“.
+    permissions from groups_write: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine privaten Channels erstellen und verwalten“, „Deine Direktnachrichten lesen“, „Details zu deinen direkten Unterhaltungen ansehen“, „Direkte Unterhaltungen in deinem Namen beginnen“, „Listen ansehen, auf die du Zugriff hast“, „Listen in deinem Namen erstellen, bearbeiten und löschen“, „Deine Gruppen-Direktnachrichten lesen“, „Details zu deinen direkten Gruppenunterhaltungen ansehen“, „Direkte Gruppenunterhaltungen in deinem Namen beginnen“, „Angepinnte Elemente in deinen Unterhaltungen ansehen“, „Nachrichten und Dateien in deinem Namen anpinnen und lösen“, „Emoji-Reaktionen in deinen Unterhaltungen ansehen“, „Deine Emoji-Reaktionen hinzufügen und ändern“, „Dateien in deinem Workspace durchsuchen“, „Deine Direktnachrichten durchsuchen“, „Deine Gruppen-Direktnachrichten durchsuchen“, „Deine privaten Channels durchsuchen“, „Öffentliche Channels durchsuchen, auf die du Zugriff hast“, „Nach Personen in deinem Workspace suchen“ und „Deine To-dos ansehen“.
+    permissions from todos_write: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine To-dos erstellen und aktualisieren“, „Personen in deinem Workspace ansehen“ und „E-Mail-Adressen von Personen in deinem Workspace ansehen“.
+    permissions cut: Du hast dich bei model.json angemeldet, aber dort fehlt noch das Häkchen bei: „Deine Entwürfe verwalten und E-Mails senden“ und noch 1.
+
+skill_has_scripts (sentence)
+    all: Der Skill „model.json“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
+
+skills_have_scripts (sentence)
+    all: Diese Skills enthalten Skriptdateien: a.txt, b.txt und c.txt. Sie werden nicht von selbst ausgeführt.
+    skills 1 of 1: Diese Skills enthalten Skriptdateien: a.txt. Sie werden nicht von selbst ausgeführt.
+    skills 2 of 2: Diese Skills enthalten Skriptdateien: a.txt und b.txt. Sie werden nicht von selbst ausgeführt.
+    skills 2 of 3: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1. Sie werden nicht von selbst ausgeführt.
+    skills 2 of 7: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 5. Sie werden nicht von selbst ausgeführt.
+    skills 2 of 1000002: Diese Skills enthalten Skriptdateien: a.txt, b.txt und noch 1000000. Sie werden nicht von selbst ausgeführt.
+
+tick_again (value)
+    all: Setz das Häkchen bei „model.json“ und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
+
+tick_all_again (value)
+    all: Setz das Häkchen bei allem, was fehlt, und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
+
+tick_each_box (value)
+    all: Setz bei jeder Berechtigung das Häkchen; model.json macht das vielleicht nicht für dich
+
+tick_the_missing (value)
+    all: Setz bei den 2 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+    count 0: Setz bei den 0 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+    count 1: Setz bei der fehlenden Berechtigung das Häkchen; model.json macht das vielleicht nicht für dich
+    count 5: Setz bei den 5 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+    count 1000000: Setz bei den 1000000 fehlenden Berechtigungen das Häkchen; model.json macht das vielleicht nicht für dich
+
+tool_in_plugin (label)
+    all: model.json in Bike Rides
+
+tool_on_plugin (title)
+    all: model.json in Bike Rides
+
+unseen_characters (sentence)
+    all: Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
+
+use_plugin_for (value)
+    all: „Bike Rides“ für model.json verwenden
+
+waiting_count (value)
+    all: 2 Fonsos
+    count 0: 0 Fonsos
+    count 1: 1 Fonso
+    count 5: 5 Fonsos
+    count 1000000: 1000000 Fonsos
+
+waiting_fonsos (value)
+    all: a.txt, b.txt und c.txt
+    fonsos 1 of 1: a.txt
+    fonsos 2 of 2: a.txt und b.txt
+    fonsos 2 of 3: a.txt, b.txt und noch 1
+    fonsos 2 of 7: a.txt, b.txt und noch 5
+    fonsos 2 of 1000002: a.txt, b.txt und noch 1000000
+
+wants_to_use_tool (sentence)
+    all: f1 möchte „model.json“ in Bike Rides verwenden.
+    fonso without a name: f2 möchte „model.json“ in Bike Rides verwenden.
+
+what_it_sends (label)
+    all: Was gesendet wird
+
+which_fonsos_after_update (label)
+    all: Welche Fonsos dürfen a.txt, b.txt und c.txt nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+    plugins 1 of 1: Welche Fonsos dürfen a.txt nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+    plugins 2 of 2: Welche Fonsos dürfen a.txt und b.txt nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+    plugins 2 of 3: Welche Fonsos dürfen a.txt, b.txt und noch 1 nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+    plugins 2 of 7: Welche Fonsos dürfen a.txt, b.txt und noch 5 nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+    plugins 2 of 1000002: Welche Fonsos dürfen a.txt, b.txt und noch 1000000 nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+
+which_fonsos_may_use (label)
+    all: Welche Fonsos dürfen a.txt, b.txt und c.txt verwenden?
+    plugins 1 of 1: Welche Fonsos dürfen a.txt verwenden?
+    plugins 2 of 2: Welche Fonsos dürfen a.txt und b.txt verwenden?
+    plugins 2 of 3: Welche Fonsos dürfen a.txt, b.txt und noch 1 verwenden?
+    plugins 2 of 7: Welche Fonsos dürfen a.txt, b.txt und noch 5 verwenden?
+    plugins 2 of 1000002: Welche Fonsos dürfen a.txt, b.txt und noch 1000000 verwenden?
+
+will_send (label)
+    all: Wird gesendet
+
+you_decide_there (sentence)
+    all: Du entscheidest auf der Seite von model.json selbst, und nur dort kommt eine Berechtigung hinzu.
+
+your_sign_in_lacks_it (sentence)
+    all: Deine Anmeldung bei model.json erlaubt das noch nicht.
+

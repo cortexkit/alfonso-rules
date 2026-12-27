@@ -7,17 +7,17 @@ not_checked_in_use = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
        *[other] Die Datenbank von „{ $module }“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.
     }
-    .help = Das ist normal, solange der Teil läuft. Falls die Datenbank geprüft werden soll, stopp den Teil und lass { -cortexkit } sich noch einmal selbst prüfen.
+    .help = Das ist normal, solange der Teil läuft. Um die Datenbank zu prüfen, muss { -cortexkit } diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
 not_checked_maybe_in_use = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
        *[other] Die Datenbank von „{ $module }“ war vielleicht gerade in Gebrauch, deshalb wurde sie nicht geprüft.
     }
-    .help = Falls sie geprüft werden soll, stopp den Teil und lass { -cortexkit } sich noch einmal selbst prüfen.
+    .help = Um die Datenbank zu prüfen, muss { -cortexkit } diesen Teil eine Zeit lang stoppen. Du wirst vorher gefragt.
 not_checked_needs_start = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } lässt sich erst prüfen, wenn dieser Teil noch einmal gestartet wurde.
        *[other] Die Datenbank von „{ $module }“ lässt sich erst prüfen, wenn „{ $module }“ noch einmal gestartet wurde.
     }
-    .help = Starte den Teil und stopp ihn wieder. Lass { -cortexkit } sich danach noch einmal selbst prüfen.
+    .help = Starte den Teil. Um die Datenbank danach zu prüfen, muss { -cortexkit } ihn eine Zeit lang stoppen. Du wirst vorher gefragt.
 not_checked_network_disk = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } liegt auf einem Netzlaufwerk, deshalb lässt sie sich nicht prüfen.
        *[other] Die Datenbank von „{ $module }“ liegt auf einem Netzlaufwerk, deshalb lässt sie sich nicht prüfen.
@@ -31,4 +31,4 @@ not_checked_unreadable = { $module ->
         [missing] Die Datenbank eines Teils von { -cortexkit } konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
        *[other] Die Datenbank von „{ $module }“ konnte nicht geprüft werden. Das heißt nicht, dass damit etwas nicht stimmt.
     }
-    .help = Stopp den Teil und lass { -cortexkit } sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+    .help = Lass { -cortexkit } sich noch einmal selbst prüfen. Falls das nicht hilft, schick einen Diagnosebericht, damit sich die Ursache finden lässt.

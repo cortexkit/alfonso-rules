@@ -613,3 +613,301 @@ watching_through_app
     watched 5: Dépôts surveillés par l’application GitHub de CortexKit : 5 sur 2.
     watched 1000000: Dépôts surveillés par l’application GitHub de CortexKit : 1000000 sur 2.
 
+Phrases
+
+a_fonso_wants_plugin (sentence)
+    all: Un Fonso veut utiliser Bike Rides.
+
+a_fonso_wants_tool (sentence)
+    all: Un Fonso veut utiliser « model.json » dans Bike Rides.
+
+action (label)
+    all: Action
+
+add_access (button)
+    all: Ajouter un accès…
+
+add_permission (button)
+    all: Ajouter une autorisation…
+
+after_do_not_ask (sentence)
+    all: « Ne plus demander » vaut pour tous les Fonsos. Les outils qui en ont besoin disparaissent alors de leurs listes jusqu’à ce que vous réactiviez les demandes sur la page de l’extension.
+
+allow_once (button)
+    all: Autoriser une fois
+
+allow_tool_once (sentence)
+    all: Autoriser model.json à s’exécuter une fois dans Bike Rides avec les informations affichées ?
+
+allow_tool_once_cut (sentence)
+    all: Autoriser model.json à s’exécuter une fois dans Bike Rides ? Ce qui sera envoyé n’est pas entièrement affiché ici, car c’est trop long.
+
+already_installed (sentence)
+    all: L’extension model.json est déjà installée et ne change pas.
+
+also_waiting (label)
+    all: Aussi en attente
+
+always_allow_emails (button)
+    all: Toujours autoriser les e-mails à model.json sur cet ordinateur
+    without where: Toujours autoriser les e-mails à model.json
+
+always_allow_this (button)
+    all: Toujours autoriser f1 à utiliser cet outil sur cet ordinateur
+    fonso without a name: Toujours autoriser f2 à utiliser cet outil sur cet ordinateur
+    without where: Toujours autoriser f1 à utiliser cet outil
+
+always_allow_this_fonso (button)
+    all: Toujours autoriser ce Fonso à utiliser cet outil sur cet ordinateur
+    without where: Toujours autoriser ce Fonso à utiliser cet outil
+
+and_more (value)
+    all: et 2 autres
+    count 0: et 0 autre
+    count 1: et 1 autre
+    count 5: et 5 autres
+    count 1000000: et 1000000 d’autres
+
+calls_service (label)
+    all: Se connecte à : mcp_remote · model.json
+
+can_delete_data (sentence)
+    all: L’outil peut supprimer ou écraser des données dans Bike Rides, et cela ne pourra peut-être pas être annulé.
+
+changes_data (sentence)
+    all: L’outil modifie des données dans Bike Rides.
+
+choose_allow (value)
+    all: Choisissez « Autoriser »
+
+counts_for (label)
+    all: Valable pour
+
+do_not_allow (button)
+    all: Ne pas autoriser
+
+do_not_ask_again (button)
+    all: Ne plus demander
+
+do_not_send (button)
+    all: Ne pas envoyer
+
+effect (label)
+    all: Effet
+
+effect_changes (value)
+    all: Modifie des données
+
+effect_deletes (value)
+    all: Peut supprimer des données
+
+effect_reads (value)
+    all: Ne fait que lire
+
+email (label)
+    all: E-mail
+
+every_fonso_with (value)
+    all: Tous les Fonsos qui peuvent utiliser Bike Rides
+
+keep_their_access (sentence)
+    all: Les Fonsos qui l’utilisent déjà gardent leur accès.
+
+missing (label)
+    all: Ce qui manque
+
+missing_permissions (value)
+    all: « Gérer vos brouillons et envoyer des e-mails », « Lire et modifier vos e-mails, et envoyer des e-mails », « Lire vos e-mails », « Voir et modifier vos réglages et vos filtres de messagerie », « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application », « Voir et télécharger tous vos fichiers Google Drive », « Créer, voir, modifier et supprimer vos documents », « Lire vos documents », « Créer, voir, modifier et supprimer vos feuilles de calcul », « Lire vos feuilles de calcul », « Créer, voir, modifier et supprimer vos présentations », « Voir vos présentations », « Voir la liste de vos agendas », « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès », « Voir les événements de votre agenda », « Voir et modifier les événements de votre agenda », « Voir et modifier qui fait partie de vos discussions et de vos groupes », « Voir qui fait partie de vos discussions et de vos groupes », « Écrire et envoyer des messages dans les discussions » et « Lire vos messages de discussion et voir les réactions »
+    permissions from chat_spaces: « Créer des discussions et des groupes, et voir ou modifier leurs réglages », « Voir vos discussions et vos groupes », « Voir et modifier jusqu’où vous avez lu vos discussions », « Voir et modifier les réglages de vos groupes de discussion », « Créer, modifier, organiser et supprimer vos tâches », « Voir vos tâches », « Voir et télécharger vos contacts », « Voir et télécharger l’annuaire de votre organisation », « Voir vos informations de profil personnelles et publiques », « Lire les canvas auxquels vous avez accès », « Créer, modifier et supprimer des canvas en votre nom », « Lire les messages de vos canaux publics », « Voir les détails des canaux publics », « Créer et gérer vos canaux publics », « Envoyer des messages en votre nom », « Voir les emojis personnalisés de votre espace de travail », « Lire les fichiers partagés dans vos conversations Slack », « Importer, modifier et supprimer des fichiers en votre nom », « Lire les messages de vos canaux privés » et « Voir les détails de vos canaux privés »
+    permissions from groups_write: « Créer et gérer vos canaux privés », « Lire vos messages directs », « Voir les détails de vos conversations directes », « Commencer des conversations directes en votre nom », « Voir les listes auxquelles vous avez accès », « Créer, modifier et supprimer des listes en votre nom », « Lire vos messages directs de groupe », « Voir les détails de vos conversations directes de groupe », « Commencer des conversations directes de groupe en votre nom », « Voir les éléments épinglés dans vos conversations », « Épingler et détacher des messages et des fichiers en votre nom », « Voir les réactions par emoji dans vos conversations », « Ajouter et modifier vos réactions par emoji », « Rechercher des fichiers dans votre espace de travail », « Rechercher dans vos messages directs », « Rechercher dans vos messages directs de groupe », « Rechercher dans vos canaux privés », « Rechercher dans les canaux publics auxquels vous avez accès », « Rechercher des personnes dans votre espace de travail » et « Voir ce que vous avez à faire »
+    permissions from todos_write: « Créer et mettre à jour ce que vous avez à faire », « Voir les personnes de votre espace de travail » et « Voir les adresses e-mail des personnes de votre espace de travail »
+    permissions cut: « Gérer vos brouillons et envoyer des e-mails » et 1 autre
+
+more_fonsos_may_use (label)
+    all: Donner accès à model.json à d’autres Fonsos ?
+
+needs_another_permission (title)
+    all: Bike Rides a besoin d’une autre autorisation
+
+needs_more_access (title)
+    all: Bike Rides a besoin d’un accès plus large
+
+needs_permission_at (title)
+    all: Bike Rides a besoin d’une autorisation sur model.json
+
+no_service_connection (sentence)
+    all: N’ajoute aucune connexion à un service.
+
+none_added (value)
+    all: Aucune ajoutée
+
+not_now (button)
+    all: Pas maintenant
+
+on_that_page (label)
+    all: Sur cette page-là
+
+preview_is_cut (sentence)
+    all: Tout n’est pas affiché ici, seulement les premiers 5 MB sur 5 MB
+
+reads_only (sentence)
+    all: L’outil ne fait que lire des données dans Bike Rides et ne modifie rien.
+
+secret_is_hidden (sentence)
+    all: Quelque chose qui ressemble à un mot de passe ou à une clé sera aussi envoyé, même si c’est masqué ici.
+
+send (button)
+    all: Envoyer
+
+send_email_with (title)
+    all: Envoyer un e-mail avec Bike Rides
+
+send_this_email_with (sentence)
+    all: Envoyer cet e-mail avec Bike Rides ?
+
+sends_nothing (sentence)
+    all: (aucune information envoyée)
+
+server_tools_ask_first (sentence)
+    all: Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+server_tools_with_exceptions (sentence)
+    all: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt, b.txt et c.txt.
+    tools 1 of 1: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt.
+    tools 2 of 2: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt et b.txt.
+    tools 2 of 3: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt, b.txt et 1 autre.
+    tools 2 of 7: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt, b.txt et 5 autres.
+    tools 2 of 1000002: Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : a.txt, b.txt et 1000000 d’autres.
+
+service_asks_too (sentence)
+    all: Bike Rides vous demande une confirmation avant de répondre.
+
+sign_in_access (label)
+    all: Autorisations de la session : « Gérer vos brouillons et envoyer des e-mails », « Lire et modifier vos e-mails, et envoyer des e-mails », « Lire vos e-mails », « Voir et modifier vos réglages et vos filtres de messagerie », « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application », « Voir et télécharger tous vos fichiers Google Drive », « Créer, voir, modifier et supprimer vos documents », « Lire vos documents », « Créer, voir, modifier et supprimer vos feuilles de calcul », « Lire vos feuilles de calcul », « Créer, voir, modifier et supprimer vos présentations », « Voir vos présentations », « Voir la liste de vos agendas », « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès », « Voir les événements de votre agenda », « Voir et modifier les événements de votre agenda », « Voir et modifier qui fait partie de vos discussions et de vos groupes », « Voir qui fait partie de vos discussions et de vos groupes », « Écrire et envoyer des messages dans les discussions » et « Lire vos messages de discussion et voir les réactions »
+    permissions from chat_spaces: Autorisations de la session : « Créer des discussions et des groupes, et voir ou modifier leurs réglages », « Voir vos discussions et vos groupes », « Voir et modifier jusqu’où vous avez lu vos discussions », « Voir et modifier les réglages de vos groupes de discussion », « Créer, modifier, organiser et supprimer vos tâches », « Voir vos tâches », « Voir et télécharger vos contacts », « Voir et télécharger l’annuaire de votre organisation », « Voir vos informations de profil personnelles et publiques », « Lire les canvas auxquels vous avez accès », « Créer, modifier et supprimer des canvas en votre nom », « Lire les messages de vos canaux publics », « Voir les détails des canaux publics », « Créer et gérer vos canaux publics », « Envoyer des messages en votre nom », « Voir les emojis personnalisés de votre espace de travail », « Lire les fichiers partagés dans vos conversations Slack », « Importer, modifier et supprimer des fichiers en votre nom », « Lire les messages de vos canaux privés » et « Voir les détails de vos canaux privés »
+    permissions from groups_write: Autorisations de la session : « Créer et gérer vos canaux privés », « Lire vos messages directs », « Voir les détails de vos conversations directes », « Commencer des conversations directes en votre nom », « Voir les listes auxquelles vous avez accès », « Créer, modifier et supprimer des listes en votre nom », « Lire vos messages directs de groupe », « Voir les détails de vos conversations directes de groupe », « Commencer des conversations directes de groupe en votre nom », « Voir les éléments épinglés dans vos conversations », « Épingler et détacher des messages et des fichiers en votre nom », « Voir les réactions par emoji dans vos conversations », « Ajouter et modifier vos réactions par emoji », « Rechercher des fichiers dans votre espace de travail », « Rechercher dans vos messages directs », « Rechercher dans vos messages directs de groupe », « Rechercher dans vos canaux privés », « Rechercher dans les canaux publics auxquels vous avez accès », « Rechercher des personnes dans votre espace de travail » et « Voir ce que vous avez à faire »
+    permissions from todos_write: Autorisations de la session : « Créer et mettre à jour ce que vous avez à faire », « Voir les personnes de votre espace de travail » et « Voir les adresses e-mail des personnes de votre espace de travail »
+    permissions cut: Autorisations de la session : « Gérer vos brouillons et envoyer des e-mails » et 1 autre
+
+sign_in_access_names (label)
+    all: Autorisations de la session : a.txt, b.txt et c.txt
+    names 1 of 1: Autorisations de la session : a.txt
+    names 2 of 2: Autorisations de la session : a.txt et b.txt
+    names 2 of 3: Autorisations de la session : a.txt, b.txt et 1 autre
+    names 2 of 7: Autorisations de la session : a.txt, b.txt et 5 autres
+    names 2 of 1000002: Autorisations de la session : a.txt, b.txt et 1000000 d’autres
+
+sign_in_lacks_it (sentence)
+    all: La session ne le permet pas encore.
+
+sign_in_with (label)
+    all: Connexion : OAuth (model.json)
+    how api_key: Connexion : clé d’API
+    how none: Connexion : pas nécessaire
+    without profile: Connexion : OAuth
+
+signature (label)
+    all: Signature
+
+signed_in_without (sentence)
+    all: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt, b.txt et c.txt.
+    missing 1 of 1: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt.
+    missing 2 of 2: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt et b.txt.
+    missing 2 of 3: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt, b.txt et 1 autre.
+    missing 2 of 7: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt, b.txt et 5 autres.
+    missing 2 of 1000002: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : a.txt, b.txt et 1000000 d’autres.
+
+signed_in_without_permissions (sentence)
+    all: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : « Gérer vos brouillons et envoyer des e-mails », « Lire et modifier vos e-mails, et envoyer des e-mails », « Lire vos e-mails », « Voir et modifier vos réglages et vos filtres de messagerie », « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application », « Voir et télécharger tous vos fichiers Google Drive », « Créer, voir, modifier et supprimer vos documents », « Lire vos documents », « Créer, voir, modifier et supprimer vos feuilles de calcul », « Lire vos feuilles de calcul », « Créer, voir, modifier et supprimer vos présentations », « Voir vos présentations », « Voir la liste de vos agendas », « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès », « Voir les événements de votre agenda », « Voir et modifier les événements de votre agenda », « Voir et modifier qui fait partie de vos discussions et de vos groupes », « Voir qui fait partie de vos discussions et de vos groupes », « Écrire et envoyer des messages dans les discussions » et « Lire vos messages de discussion et voir les réactions ».
+    how allow: Vous avez ouvert une session sur model.json, mais cela n’y est pas encore autorisé : « Gérer vos brouillons et envoyer des e-mails », « Lire et modifier vos e-mails, et envoyer des e-mails », « Lire vos e-mails », « Voir et modifier vos réglages et vos filtres de messagerie », « Créer, voir, modifier et supprimer les fichiers que vous utilisez avec cette application », « Voir et télécharger tous vos fichiers Google Drive », « Créer, voir, modifier et supprimer vos documents », « Lire vos documents », « Créer, voir, modifier et supprimer vos feuilles de calcul », « Lire vos feuilles de calcul », « Créer, voir, modifier et supprimer vos présentations », « Voir vos présentations », « Voir la liste de vos agendas », « Voir quand vous êtes libre ou occupé dans les agendas auxquels vous avez accès », « Voir les événements de votre agenda », « Voir et modifier les événements de votre agenda », « Voir et modifier qui fait partie de vos discussions et de vos groupes », « Voir qui fait partie de vos discussions et de vos groupes », « Écrire et envoyer des messages dans les discussions » et « Lire vos messages de discussion et voir les réactions ».
+    permissions from chat_spaces: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : « Créer des discussions et des groupes, et voir ou modifier leurs réglages », « Voir vos discussions et vos groupes », « Voir et modifier jusqu’où vous avez lu vos discussions », « Voir et modifier les réglages de vos groupes de discussion », « Créer, modifier, organiser et supprimer vos tâches », « Voir vos tâches », « Voir et télécharger vos contacts », « Voir et télécharger l’annuaire de votre organisation », « Voir vos informations de profil personnelles et publiques », « Lire les canvas auxquels vous avez accès », « Créer, modifier et supprimer des canvas en votre nom », « Lire les messages de vos canaux publics », « Voir les détails des canaux publics », « Créer et gérer vos canaux publics », « Envoyer des messages en votre nom », « Voir les emojis personnalisés de votre espace de travail », « Lire les fichiers partagés dans vos conversations Slack », « Importer, modifier et supprimer des fichiers en votre nom », « Lire les messages de vos canaux privés » et « Voir les détails de vos canaux privés ».
+    permissions from groups_write: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : « Créer et gérer vos canaux privés », « Lire vos messages directs », « Voir les détails de vos conversations directes », « Commencer des conversations directes en votre nom », « Voir les listes auxquelles vous avez accès », « Créer, modifier et supprimer des listes en votre nom », « Lire vos messages directs de groupe », « Voir les détails de vos conversations directes de groupe », « Commencer des conversations directes de groupe en votre nom », « Voir les éléments épinglés dans vos conversations », « Épingler et détacher des messages et des fichiers en votre nom », « Voir les réactions par emoji dans vos conversations », « Ajouter et modifier vos réactions par emoji », « Rechercher des fichiers dans votre espace de travail », « Rechercher dans vos messages directs », « Rechercher dans vos messages directs de groupe », « Rechercher dans vos canaux privés », « Rechercher dans les canaux publics auxquels vous avez accès », « Rechercher des personnes dans votre espace de travail » et « Voir ce que vous avez à faire ».
+    permissions from todos_write: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : « Créer et mettre à jour ce que vous avez à faire », « Voir les personnes de votre espace de travail » et « Voir les adresses e-mail des personnes de votre espace de travail ».
+    permissions cut: Vous avez ouvert une session sur model.json, mais il y manque encore la coche pour : « Gérer vos brouillons et envoyer des e-mails » et 1 autre.
+
+skill_has_scripts (sentence)
+    all: La compétence « model.json » contient des fichiers de script. Ils ne s’exécutent pas tout seuls.
+
+skills_have_scripts (sentence)
+    all: Ces compétences contiennent des fichiers de script : a.txt, b.txt et c.txt. Ils ne s’exécutent pas tout seuls.
+    skills 1 of 1: Ces compétences contiennent des fichiers de script : a.txt. Ils ne s’exécutent pas tout seuls.
+    skills 2 of 2: Ces compétences contiennent des fichiers de script : a.txt et b.txt. Ils ne s’exécutent pas tout seuls.
+    skills 2 of 3: Ces compétences contiennent des fichiers de script : a.txt, b.txt et 1 autre. Ils ne s’exécutent pas tout seuls.
+    skills 2 of 7: Ces compétences contiennent des fichiers de script : a.txt, b.txt et 5 autres. Ils ne s’exécutent pas tout seuls.
+    skills 2 of 1000002: Ces compétences contiennent des fichiers de script : a.txt, b.txt et 1000000 d’autres. Ils ne s’exécutent pas tout seuls.
+
+tick_again (value)
+    all: Cochez « model.json », et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+
+tick_all_again (value)
+    all: Cochez ce qui manque, et cochez à nouveau ce que vous aviez déjà autorisé. La page ne s’en souvient peut-être pas.
+
+tick_each_box (value)
+    all: Cochez la case de chaque autorisation ; model.json ne le fera peut-être pas pour vous
+
+tick_the_missing (value)
+    all: Cochez les 2 autorisations qui manquent ; model.json ne le fera peut-être pas pour vous
+    count 0: Cochez les 0 autorisations qui manquent ; model.json ne le fera peut-être pas pour vous
+    count 1: Cochez l’autorisation qui manque ; model.json ne le fera peut-être pas pour vous
+    count 5: Cochez les 5 autorisations qui manquent ; model.json ne le fera peut-être pas pour vous
+    count 1000000: Cochez les 1000000 d’autorisations qui manquent ; model.json ne le fera peut-être pas pour vous
+
+tool_in_plugin (label)
+    all: model.json dans Bike Rides
+
+tool_on_plugin (title)
+    all: model.json dans Bike Rides
+
+unseen_characters (sentence)
+    all: Les caractères invisibles sont affichés sous forme de codes, par exemple \u202e.
+
+use_plugin_for (value)
+    all: Utiliser « Bike Rides » pour model.json
+
+waiting_count (value)
+    all: 2 Fonsos
+    count 0: 0 Fonso
+    count 1: 1 Fonso
+    count 5: 5 Fonsos
+    count 1000000: 1000000 de Fonsos
+
+waiting_fonsos (value)
+    all: a.txt, b.txt et c.txt
+    fonsos 1 of 1: a.txt
+    fonsos 2 of 2: a.txt et b.txt
+    fonsos 2 of 3: a.txt, b.txt et 1 autre
+    fonsos 2 of 7: a.txt, b.txt et 5 autres
+    fonsos 2 of 1000002: a.txt, b.txt et 1000000 d’autres
+
+wants_to_use_tool (sentence)
+    all: f1 veut utiliser « model.json » dans Bike Rides.
+    fonso without a name: f2 veut utiliser « model.json » dans Bike Rides.
+
+what_it_sends (label)
+    all: Ce qui est envoyé
+
+which_fonsos_after_update (label)
+    all: Quels Fonsos peuvent utiliser a.txt, b.txt et c.txt après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+    plugins 1 of 1: Quels Fonsos peuvent utiliser a.txt après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+    plugins 2 of 2: Quels Fonsos peuvent utiliser a.txt et b.txt après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+    plugins 2 of 3: Quels Fonsos peuvent utiliser a.txt, b.txt et 1 autre après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+    plugins 2 of 7: Quels Fonsos peuvent utiliser a.txt, b.txt et 5 autres après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+    plugins 2 of 1000002: Quels Fonsos peuvent utiliser a.txt, b.txt et 1000000 d’autres après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+
+which_fonsos_may_use (label)
+    all: Quels Fonsos peuvent utiliser a.txt, b.txt et c.txt ?
+    plugins 1 of 1: Quels Fonsos peuvent utiliser a.txt ?
+    plugins 2 of 2: Quels Fonsos peuvent utiliser a.txt et b.txt ?
+    plugins 2 of 3: Quels Fonsos peuvent utiliser a.txt, b.txt et 1 autre ?
+    plugins 2 of 7: Quels Fonsos peuvent utiliser a.txt, b.txt et 5 autres ?
+    plugins 2 of 1000002: Quels Fonsos peuvent utiliser a.txt, b.txt et 1000000 d’autres ?
+
+will_send (label)
+    all: Sera envoyé
+
+you_decide_there (sentence)
+    all: C’est vous qui décidez, sur la page de model.json. Une autorisation n’est ajoutée que là-bas.
+
+your_sign_in_lacks_it (sentence)
+    all: Votre session pour model.json ne le permet pas encore.
+

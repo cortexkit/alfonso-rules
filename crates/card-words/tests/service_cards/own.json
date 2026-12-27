@@ -1,0 +1,1287 @@
+{
+  "permissions-mail-and-files": {
+    "kind": "consent",
+    "title": "Cedar needs permission at Google",
+    "prompt": "You signed in at Google, but this isn't ticked there yet: “Create, see, edit, and delete files you use with this app”. Birch wants to use “Look it up” in Cedar. You decide on Google's own page, and only there a permission is added.",
+    "facts": [
+      {
+        "label": "Missing",
+        "value": "“Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your stored files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations” and “See your presentations”"
+      },
+      {
+        "label": "Counts for",
+        "value": "Every Fonso that may use Cedar"
+      },
+      {
+        "label": "On that page",
+        "value": "Tick the box for each permission; Google may not do it by itself"
+      }
+    ],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      },
+      {
+        "id": "dont_ask",
+        "label": "Don't ask again",
+        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "needs_permission_at",
+        "values": {
+          "plugin": {
+            "id": "@example/cedar",
+            "name": "Cedar"
+          },
+          "service": "Google"
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "signed_in_without_permissions",
+            "values": {
+              "how": "tick",
+              "permissions": {
+                "choices": [
+                  "drive_file"
+                ],
+                "total": 1
+              },
+              "service": "Google"
+            }
+          },
+          {
+            "code": "wants_to_use_tool",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              },
+              "tool": "Look it up"
+            }
+          },
+          {
+            "code": "you_decide_there",
+            "values": {
+              "service": "Google"
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "missing"
+          },
+          "value": {
+            "code": "missing_permissions",
+            "values": {
+              "permissions": {
+                "choices": [
+                  "gmail_compose",
+                  "gmail_modify",
+                  "gmail_readonly",
+                  "gmail_settings_basic",
+                  "drive_file",
+                  "drive_readonly",
+                  "documents",
+                  "documents_readonly",
+                  "spreadsheets",
+                  "spreadsheets_readonly",
+                  "presentations",
+                  "presentations_readonly"
+                ],
+                "total": 12
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "counts_for"
+          },
+          "value": {
+            "code": "every_fonso_with",
+            "values": {
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "on_that_page"
+          },
+          "value": {
+            "code": "tick_each_box",
+            "values": {
+              "service": "Google"
+            }
+          }
+        }
+      ],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        },
+        "dont_ask": {
+          "label": {
+            "code": "do_not_ask_again"
+          },
+          "detail": {
+            "code": "after_do_not_ask"
+          }
+        }
+      },
+      "sign_in": {
+        "label": {
+          "code": "add_permission"
+        }
+      }
+    },
+    "sign_in": {
+      "label": "Add permission…"
+    }
+  },
+  "permissions-calendar-and-chat": {
+    "kind": "consent",
+    "title": "Cedar needs permission at Google",
+    "prompt": "You signed in at Google, but this isn't ticked there yet: “See when you’re free or busy on calendars you can access” and “Create chats and groups, and see or change their settings”. Birch wants to use “Look it up” in Cedar. You decide on Google's own page, and only there a permission is added.",
+    "facts": [
+      {
+        "label": "Missing",
+        "value": "“See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages”, “Read your chat messages and see reactions”, “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory” and “See your personal and public profile information”"
+      },
+      {
+        "label": "Counts for",
+        "value": "Every Fonso that may use Cedar"
+      },
+      {
+        "label": "On that page",
+        "value": "Tick the box for each permission; Google may not do it by itself"
+      }
+    ],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      },
+      {
+        "id": "dont_ask",
+        "label": "Don't ask again",
+        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "needs_permission_at",
+        "values": {
+          "plugin": {
+            "id": "@example/cedar",
+            "name": "Cedar"
+          },
+          "service": "Google"
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "signed_in_without_permissions",
+            "values": {
+              "how": "tick",
+              "permissions": {
+                "choices": [
+                  "calendar_events_freebusy",
+                  "chat_spaces"
+                ],
+                "total": 2
+              },
+              "service": "Google"
+            }
+          },
+          {
+            "code": "wants_to_use_tool",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              },
+              "tool": "Look it up"
+            }
+          },
+          {
+            "code": "you_decide_there",
+            "values": {
+              "service": "Google"
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "missing"
+          },
+          "value": {
+            "code": "missing_permissions",
+            "values": {
+              "permissions": {
+                "choices": [
+                  "calendar_calendarlist_readonly",
+                  "calendar_events_freebusy",
+                  "calendar_events_readonly",
+                  "calendar_events",
+                  "chat_memberships",
+                  "chat_memberships_readonly",
+                  "chat_messages_create",
+                  "chat_messages_readonly",
+                  "chat_spaces",
+                  "chat_spaces_readonly",
+                  "chat_users_readstate",
+                  "chat_users_spacesettings",
+                  "tasks",
+                  "tasks_readonly",
+                  "contacts_readonly",
+                  "directory_readonly",
+                  "userinfo_profile"
+                ],
+                "total": 17
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "counts_for"
+          },
+          "value": {
+            "code": "every_fonso_with",
+            "values": {
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "on_that_page"
+          },
+          "value": {
+            "code": "tick_each_box",
+            "values": {
+              "service": "Google"
+            }
+          }
+        }
+      ],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        },
+        "dont_ask": {
+          "label": {
+            "code": "do_not_ask_again"
+          },
+          "detail": {
+            "code": "after_do_not_ask"
+          }
+        }
+      },
+      "sign_in": {
+        "label": {
+          "code": "add_permission"
+        }
+      }
+    },
+    "sign_in": {
+      "label": "Add permission…"
+    }
+  },
+  "permissions-slack-messages": {
+    "kind": "consent",
+    "title": "Slack needs another permission",
+    "prompt": "You signed in at Slack, but this isn't allowed there yet: “Create, edit, and delete canvases as you”. Birch wants to use “Look it up” in Slack. You decide on Slack's own page, and only there a permission is added.",
+    "facts": [
+      {
+        "label": "Missing",
+        "value": "“Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels”, “See details of your private channels”, “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access” and “Create, edit, and delete lists as you”"
+      },
+      {
+        "label": "Counts for",
+        "value": "Every Fonso that may use Slack"
+      },
+      {
+        "label": "On that page",
+        "value": "Choose “Allow”"
+      }
+    ],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      },
+      {
+        "id": "dont_ask",
+        "label": "Don't ask again",
+        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "needs_another_permission",
+        "values": {
+          "plugin": {
+            "id": "@example/slack",
+            "name": "Slack"
+          }
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "signed_in_without_permissions",
+            "values": {
+              "how": "allow",
+              "permissions": {
+                "choices": [
+                  "canvases_write"
+                ],
+                "total": 1
+              },
+              "service": "Slack"
+            }
+          },
+          {
+            "code": "wants_to_use_tool",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "plugin": {
+                "id": "@example/slack",
+                "name": "Slack"
+              },
+              "tool": "Look it up"
+            }
+          },
+          {
+            "code": "you_decide_there",
+            "values": {
+              "service": "Slack"
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "missing"
+          },
+          "value": {
+            "code": "missing_permissions",
+            "values": {
+              "permissions": {
+                "choices": [
+                  "canvases_read",
+                  "canvases_write",
+                  "channels_history",
+                  "channels_read",
+                  "channels_write",
+                  "chat_write",
+                  "emoji_read",
+                  "files_read",
+                  "files_write",
+                  "groups_history",
+                  "groups_read",
+                  "groups_write",
+                  "im_history",
+                  "im_read",
+                  "im_write",
+                  "lists_read",
+                  "lists_write"
+                ],
+                "total": 17
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "counts_for"
+          },
+          "value": {
+            "code": "every_fonso_with",
+            "values": {
+              "plugin": {
+                "id": "@example/slack",
+                "name": "Slack"
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "on_that_page"
+          },
+          "value": {
+            "code": "choose_allow"
+          }
+        }
+      ],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        },
+        "dont_ask": {
+          "label": {
+            "code": "do_not_ask_again"
+          },
+          "detail": {
+            "code": "after_do_not_ask"
+          }
+        }
+      },
+      "sign_in": {
+        "label": {
+          "code": "add_permission"
+        }
+      }
+    },
+    "sign_in": {
+      "label": "Add permission…"
+    }
+  },
+  "permissions-slack-people": {
+    "kind": "consent",
+    "title": "Slack needs another permission",
+    "prompt": "You signed in at Slack, but this isn't allowed there yet: “See details of your group direct conversations” and “Pin and unpin messages and files as you”. Birch wants to use “Look it up” in Slack. You decide on Slack's own page, and only there a permission is added.",
+    "facts": [
+      {
+        "label": "Missing",
+        "value": "“Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace”, “See your to-dos”, “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”"
+      },
+      {
+        "label": "Counts for",
+        "value": "Every Fonso that may use Slack"
+      },
+      {
+        "label": "On that page",
+        "value": "Choose “Allow”"
+      }
+    ],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      },
+      {
+        "id": "dont_ask",
+        "label": "Don't ask again",
+        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "needs_another_permission",
+        "values": {
+          "plugin": {
+            "id": "@example/slack",
+            "name": "Slack"
+          }
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "signed_in_without_permissions",
+            "values": {
+              "how": "allow",
+              "permissions": {
+                "choices": [
+                  "mpim_read",
+                  "pins_write"
+                ],
+                "total": 2
+              },
+              "service": "Slack"
+            }
+          },
+          {
+            "code": "wants_to_use_tool",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "plugin": {
+                "id": "@example/slack",
+                "name": "Slack"
+              },
+              "tool": "Look it up"
+            }
+          },
+          {
+            "code": "you_decide_there",
+            "values": {
+              "service": "Slack"
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "missing"
+          },
+          "value": {
+            "code": "missing_permissions",
+            "values": {
+              "permissions": {
+                "choices": [
+                  "mpim_history",
+                  "mpim_read",
+                  "mpim_write",
+                  "pins_read",
+                  "pins_write",
+                  "reactions_read",
+                  "reactions_write",
+                  "search_read_files",
+                  "search_read_im",
+                  "search_read_mpim",
+                  "search_read_private",
+                  "search_read_public",
+                  "search_read_users",
+                  "todos_read",
+                  "todos_write",
+                  "users_read",
+                  "users_read_email"
+                ],
+                "total": 17
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "counts_for"
+          },
+          "value": {
+            "code": "every_fonso_with",
+            "values": {
+              "plugin": {
+                "id": "@example/slack",
+                "name": "Slack"
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "on_that_page"
+          },
+          "value": {
+            "code": "choose_allow"
+          }
+        }
+      ],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        },
+        "dont_ask": {
+          "label": {
+            "code": "do_not_ask_again"
+          },
+          "detail": {
+            "code": "after_do_not_ask"
+          }
+        }
+      },
+      "sign_in": {
+        "label": {
+          "code": "add_permission"
+        }
+      }
+    },
+    "sign_in": {
+      "label": "Add permission…"
+    }
+  },
+  "access-one-missing": {
+    "kind": "consent",
+    "title": "Cedar needs more access",
+    "prompt": "Birch wants to use “Read events” in Cedar. The sign-in doesn't allow that yet. You decide on Cedar's own page, and only there a permission is added.",
+    "facts": [
+      {
+        "label": "Missing",
+        "value": "events:read\nand 1 more"
+      },
+      {
+        "label": "Counts for",
+        "value": "Every Fonso that may use Cedar"
+      },
+      {
+        "label": "On that page",
+        "value": "Tick the missing permission; Cedar may not do it by itself"
+      },
+      {
+        "label": "Also waiting",
+        "value": "3 Fonsos"
+      },
+      {
+        "label": "Also waiting",
+        "value": "Ada, Fir and 3 more"
+      }
+    ],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      },
+      {
+        "id": "dont_ask",
+        "label": "Don't ask again",
+        "detail": "\"Don't ask again\" counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin's page."
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "needs_more_access",
+        "values": {
+          "plugin": {
+            "id": "@example/cedar",
+            "name": "Cedar"
+          }
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "wants_to_use_tool",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              },
+              "tool": "Read events"
+            }
+          },
+          {
+            "code": "sign_in_lacks_it"
+          },
+          {
+            "code": "you_decide_there",
+            "values": {
+              "service": "Cedar"
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "missing"
+          },
+          "value": {
+            "join": "lines",
+            "of": [
+              {
+                "written": "events:read"
+              },
+              {
+                "code": "and_more",
+                "values": {
+                  "count": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": {
+            "code": "counts_for"
+          },
+          "value": {
+            "code": "every_fonso_with",
+            "values": {
+              "plugin": {
+                "id": "@example/cedar",
+                "name": "Cedar"
+              }
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "on_that_page"
+          },
+          "value": {
+            "code": "tick_the_missing",
+            "values": {
+              "count": 1,
+              "service": "Cedar"
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "also_waiting"
+          },
+          "value": {
+            "code": "waiting_count",
+            "values": {
+              "count": 3
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "also_waiting"
+          },
+          "value": {
+            "code": "waiting_fonsos",
+            "values": {
+              "fonsos": {
+                "names": [
+                  "Ada",
+                  "Fir"
+                ],
+                "total": 5
+              }
+            }
+          }
+        }
+      ],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        },
+        "dont_ask": {
+          "label": {
+            "code": "do_not_ask_again"
+          },
+          "detail": {
+            "code": "after_do_not_ask"
+          }
+        }
+      },
+      "sign_in": {
+        "label": {
+          "code": "add_access"
+        }
+      }
+    },
+    "sign_in": {
+      "label": "Add access…"
+    }
+  },
+  "tool-changes-on-this-computer": {
+    "kind": "consent",
+    "title": "Create issue on Linear",
+    "prompt": "Allow Create issue to run once on Linear with the arguments shown? Something that looks like a password or key is hidden here, but will be sent. It changes data in Linear.",
+    "facts": [
+      {
+        "label": "Action",
+        "value": "use “Linear” for Create issue"
+      },
+      {
+        "label": "Effect",
+        "value": "Changes data"
+      }
+    ],
+    "options": [
+      {
+        "id": "approve",
+        "label": "Allow once"
+      },
+      {
+        "id": "always_action",
+        "label": "Always allow Birch to do this on this computer"
+      },
+      {
+        "id": "deny",
+        "label": "Don't allow"
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "tool_on_plugin",
+        "values": {
+          "plugin": {
+            "id": "@example/linear",
+            "name": "Linear"
+          },
+          "tool": "Create issue"
+        }
+      },
+      "prompt": {
+        "join": "sentences",
+        "of": [
+          {
+            "code": "allow_tool_once",
+            "values": {
+              "plugin": {
+                "id": "@example/linear",
+                "name": "Linear"
+              },
+              "tool": "Create issue"
+            }
+          },
+          {
+            "code": "secret_is_hidden"
+          },
+          {
+            "code": "changes_data",
+            "values": {
+              "plugin": {
+                "id": "@example/linear",
+                "name": "Linear"
+              }
+            }
+          }
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "action"
+          },
+          "value": {
+            "code": "use_plugin_for",
+            "values": {
+              "plugin": {
+                "id": "@example/linear",
+                "name": "Linear"
+              },
+              "tool": "Create issue"
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "effect"
+          },
+          "value": {
+            "code": "effect_changes"
+          }
+        }
+      ],
+      "options": {
+        "approve": {
+          "label": {
+            "code": "allow_once"
+          }
+        },
+        "always_action": {
+          "label": {
+            "code": "always_allow_this",
+            "values": {
+              "fonso": {
+                "id": "agent_birch",
+                "name": "Birch"
+              },
+              "where": "this_computer"
+            }
+          }
+        },
+        "deny": {
+          "label": {
+            "code": "do_not_allow"
+          }
+        }
+      },
+      "transient_preview": {
+        "label": {
+          "code": "will_send"
+        }
+      }
+    },
+    "transient_preview": {
+      "label": "Will send",
+      "text": "title: Pay the florist\npassword: [withheld]"
+    }
+  },
+  "email-everywhere": {
+    "kind": "consent",
+    "title": "Send email with Gmail",
+    "prompt": "Send this email with Gmail?",
+    "facts": [
+      {
+        "label": "Signature",
+        "value": "None added"
+      }
+    ],
+    "options": [
+      {
+        "id": "approve",
+        "label": "Send"
+      },
+      {
+        "id": "always_exact",
+        "label": "Always allow emails to fir@example.com"
+      },
+      {
+        "id": "deny",
+        "label": "Don't send"
+      }
+    ],
+    "words": {
+      "title": {
+        "code": "send_email_with",
+        "values": {
+          "plugin": {
+            "id": "@example/gmail",
+            "name": "Gmail"
+          }
+        }
+      },
+      "prompt": {
+        "code": "send_this_email_with",
+        "values": {
+          "plugin": {
+            "id": "@example/gmail",
+            "name": "Gmail"
+          }
+        }
+      },
+      "facts": [
+        {
+          "label": {
+            "code": "signature"
+          },
+          "value": {
+            "code": "none_added"
+          }
+        }
+      ],
+      "options": {
+        "approve": {
+          "label": {
+            "code": "send"
+          }
+        },
+        "always_exact": {
+          "label": {
+            "code": "always_allow_emails",
+            "values": {
+              "address": "fir@example.com"
+            }
+          }
+        },
+        "deny": {
+          "label": {
+            "code": "do_not_send"
+          }
+        }
+      },
+      "transient_preview": {
+        "label": {
+          "code": "email"
+        }
+      }
+    },
+    "transient_preview": {
+      "label": "Email",
+      "text": "To: fir@example.com\nSubject: Flowers"
+    }
+  },
+  "install-several-kinds": {
+    "kind": "consent",
+    "title": "Install five plugins",
+    "prompt": "Cedar\nCedar: already installed, unchanged.\nFonsos that already use it keep their access.\n\nFir\nAdds no service connection.\nThe skill \"Letters\" includes script files. Nothing runs them by itself.\n\nMaple\nCalls: mcp_remote · maple.example.com\nSign-in: oauth\nSign-in access: “Read your email” and “See your tasks”\nIts tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: Create draft and Add label.\n\nAda\nCalls: mcp_remote · ada.example.com\nSign-in: api_key\nSign-in access: events:read and events:write\n\nWillow\nCalls: mcp_remote · willow.example.com\nSign-in: none\nThese skills include script files: Letters and Invoices. Nothing runs them by itself.",
+    "facts": [],
+    "options": [
+      {
+        "id": "not_now",
+        "label": "Not now"
+      }
+    ],
+    "words": {
+      "title": "as_written",
+      "prompt": {
+        "join": "paragraphs",
+        "of": [
+          {
+            "join": "lines",
+            "of": [
+              {
+                "written": "Cedar"
+              },
+              {
+                "code": "already_installed",
+                "values": {
+                  "plugin": "Cedar"
+                }
+              },
+              {
+                "code": "keep_their_access"
+              }
+            ]
+          },
+          {
+            "join": "lines",
+            "of": [
+              {
+                "written": "Fir"
+              },
+              {
+                "code": "no_service_connection"
+              },
+              {
+                "code": "skill_has_scripts",
+                "values": {
+                  "skill": "Letters"
+                }
+              }
+            ]
+          },
+          {
+            "join": "lines",
+            "of": [
+              {
+                "written": "Maple"
+              },
+              {
+                "code": "calls_service",
+                "values": {
+                  "host": "maple.example.com"
+                }
+              },
+              {
+                "code": "sign_in_with",
+                "values": {
+                  "how": "oauth"
+                }
+              },
+              {
+                "code": "sign_in_access",
+                "values": {
+                  "permissions": {
+                    "choices": [
+                      "gmail_readonly",
+                      "tasks_readonly"
+                    ],
+                    "total": 2
+                  }
+                }
+              },
+              {
+                "code": "server_tools_with_exceptions",
+                "values": {
+                  "tools": {
+                    "names": [
+                      "Create draft",
+                      "Add label"
+                    ],
+                    "total": 2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "join": "lines",
+            "of": [
+              {
+                "written": "Ada"
+              },
+              {
+                "code": "calls_service",
+                "values": {
+                  "host": "ada.example.com"
+                }
+              },
+              {
+                "code": "sign_in_with",
+                "values": {
+                  "how": "api_key"
+                }
+              },
+              {
+                "code": "sign_in_access_names",
+                "values": {
+                  "names": {
+                    "names": [
+                      "events:read",
+                      "events:write"
+                    ],
+                    "total": 2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "join": "lines",
+            "of": [
+              {
+                "written": "Willow"
+              },
+              {
+                "code": "calls_service",
+                "values": {
+                  "host": "willow.example.com"
+                }
+              },
+              {
+                "code": "sign_in_with",
+                "values": {
+                  "how": "none"
+                }
+              },
+              {
+                "code": "skills_have_scripts",
+                "values": {
+                  "skills": {
+                    "names": [
+                      "Letters",
+                      "Invoices"
+                    ],
+                    "total": 2
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "facts": [],
+      "options": {
+        "not_now": {
+          "label": {
+            "code": "not_now"
+          }
+        }
+      },
+      "picks": {
+        "more": {
+          "label": {
+            "code": "more_fonsos_may_use",
+            "values": {
+              "plugin": "Cedar"
+            }
+          },
+          "rows": {
+            "agent_birch": {
+              "label": "as_written"
+            },
+            "agent_fir": {
+              "label": "as_written"
+            }
+          }
+        },
+        "new": {
+          "label": {
+            "code": "which_fonsos_may_use",
+            "values": {
+              "plugins": {
+                "names": [
+                  "Maple"
+                ],
+                "total": 1
+              }
+            }
+          },
+          "rows": {
+            "agent_birch": {
+              "label": "as_written"
+            }
+          }
+        },
+        "update": {
+          "label": {
+            "code": "which_fonsos_after_update",
+            "values": {
+              "plugins": {
+                "names": [
+                  "Ada",
+                  "Willow"
+                ],
+                "total": 2
+              }
+            }
+          },
+          "rows": {
+            "agent_birch": {
+              "label": "as_written"
+            }
+          }
+        }
+      }
+    },
+    "card_picks": {
+      "sections": [
+        {
+          "key": "more",
+          "label": "Give more Fonsos access to Cedar?",
+          "options": [
+            {
+              "id": "agent_birch",
+              "label": "Birch"
+            },
+            {
+              "id": "agent_fir",
+              "label": "Fir"
+            }
+          ]
+        },
+        {
+          "key": "new",
+          "label": "Which Fonsos may use Maple?",
+          "options": [
+            {
+              "id": "agent_birch",
+              "label": "Birch"
+            }
+          ]
+        },
+        {
+          "key": "update",
+          "label": "Which Fonsos may use Ada and Willow after this update? Access ends for anyone not picked.",
+          "options": [
+            {
+              "id": "agent_birch",
+              "label": "Birch"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

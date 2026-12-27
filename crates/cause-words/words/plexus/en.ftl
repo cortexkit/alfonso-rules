@@ -377,3 +377,127 @@ list_damaged = { -service-connections } can’t start, because its list of revok
         [one] Move the damaged file out of { $folder }, then start { -service-connections } again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
        *[other] Move the damaged files out of { $folder }, then start { -service-connections } again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     }
+
+# --- Approval cards
+
+# { $tool } is a tool’s name as the service has it, such as “Create issue”. { $plugin } is the plugin, such as Linear.
+tool_on_plugin = { $tool } on { $plugin }
+allow_tool_once = Allow { $tool } to run once on { $plugin } with the arguments shown?
+allow_tool_once_cut = Allow { $tool } to run once on { $plugin }? Its arguments are too long to show in full.
+secret_is_hidden = Something that looks like a password or key is hidden here, but will be sent.
+reads_only = It reads data from { $plugin } and changes nothing.
+changes_data = It changes data in { $plugin }.
+can_delete_data = It can delete or overwrite data in { $plugin } and may not be undoable.
+# The service stopped the call and wants to know from the person whether it should go on.
+service_asks_too = { $plugin } asks for your confirmation before it answers this.
+action = Action
+use_plugin_for = use “{ $plugin }” for { $tool }
+effect = Effect
+effect_reads = Reads only
+effect_changes = Changes data
+effect_deletes = Can delete data
+allow_once = Allow once
+do_not_allow = Don’t allow
+# “This” is the tool of the card, with whatever it sends later, and not only what the card shows. The other languages say “use this tool”, so that nobody
+# believes that they allow only what they see. That’s on purpose: the English stays as it is, because the recorded cards have to prove it.
+# With { $where } it counts on this computer only. Without it the card says nothing about where.
+always_allow_this = { $where ->
+        [missing] Always allow { $fonso } to do this
+       *[this_computer] Always allow { $fonso } to do this on this computer
+    }
+always_allow_this_fonso = { $where ->
+        [missing] Always allow this Fonso to do this
+       *[this_computer] Always allow this Fonso to do this on this computer
+    }
+# Above the values that go to the service.
+will_send = Will send
+what_it_sends = What it sends
+tool_in_plugin = { $tool } in { $plugin }
+# These three stand above what will be sent.
+preview_is_cut = Showing the first { $shown } of { $total }
+unseen_characters = Characters that can’t be seen are shown as codes, such as \u202e.
+sends_nothing = (no arguments)
+
+# --- Approval card for an email
+
+send_email_with = Send email with { $plugin }
+send_this_email_with = Send this email with { $plugin }?
+send = Send
+do_not_send = Don’t send
+always_allow_emails = { $where ->
+        [missing] Always allow emails to { $address }
+       *[this_computer] Always allow emails to { $address } on this computer
+    }
+# The signature below an email.
+signature = Signature
+none_added = None added
+email = Email
+
+# --- Card for more access at a service. It has a button to the service’s own page, and nothing on it allows anything.
+
+needs_more_access = { $plugin } needs more access
+needs_permission_at = { $plugin } needs permission at { $service }
+needs_another_permission = { $plugin } needs another permission
+wants_to_use_tool = { $fonso } wants to use “{ $tool }” in { $plugin }.
+a_fonso_wants_tool = A Fonso wants to use “{ $tool }” in { $plugin }.
+a_fonso_wants_plugin = A Fonso wants to use { $plugin }.
+sign_in_lacks_it = The sign-in doesn’t allow that yet.
+your_sign_in_lacks_it = Your { $service } sign-in doesn’t allow that yet.
+# { $missing } are names of permissions as the service writes them on its page.
+signed_in_without = You signed in at { $service }, but this isn’t ticked there yet: { $missing }.
+signed_in_without_permissions = { $how ->
+        [tick] You signed in at { $service }, but this isn’t ticked there yet: { WORDS($permissions, -plexus-permission) }.
+       *[allow] You signed in at { $service }, but this isn’t allowed there yet: { WORDS($permissions, -plexus-permission) }.
+    }
+you_decide_there = You decide on { $service }’s own page, and only there a permission is added.
+missing = Missing
+missing_permissions = { WORDS($permissions, -plexus-permission) }
+and_more = and { $count } more
+counts_for = Counts for
+every_fonso_with = Every Fonso that may use { $plugin }
+on_that_page = On that page
+tick_each_box = Tick the box for each permission; { $service } may not do it by itself
+choose_allow = Choose “Allow”
+tick_the_missing = { $count ->
+        [1] Tick the missing permission; { $service } may not do it by itself
+       *[other] Tick the { $count } missing permissions; { $service } may not do it by itself
+    }
+tick_again = Tick “{ $missing }”, and again what you allowed before. The page may not remember it.
+tick_all_again = Tick what is missing, and again what you allowed before. The page may not remember it.
+also_waiting = Also waiting
+waiting_fonsos = { $fonsos }
+waiting_count = { $count ->
+        [one] { $count } Fonso
+       *[other] { $count } Fonsos
+    }
+add_permission = Add permission…
+add_access = Add access…
+not_now = Not now
+do_not_ask_again = Don’t ask again
+after_do_not_ask = “Don’t ask again” counts for every Fonso. Tools that need this then leave their lists until you turn asking on again on the plugin’s page.
+
+# --- Card for installing a plugin
+
+# { $host } is a computer’s name on the internet, such as mcp.linear.app.
+calls_service = Calls: mcp_remote · { $host }
+# { $profile } is a technical name, such as mcp.
+sign_in_with = { $how ->
+       *[oauth] { $profile ->
+                [missing] Sign-in: oauth
+               *[other] Sign-in: oauth ({ $profile })
+            }
+        [api_key] Sign-in: api_key
+        [none] Sign-in: none
+    }
+server_tools_ask_first = Its tools are listed after you connect. Each one asks you first unless the service marks it read-only.
+server_tools_with_exceptions = Its tools are listed after you connect. Writes ask you first, except for these tools when the service marks them as non-destructive writes: { $tools }.
+sign_in_access = Sign-in access: { WORDS($permissions, -plexus-permission) }
+sign_in_access_names = Sign-in access: { $names }
+already_installed = { $plugin }: already installed, unchanged.
+no_service_connection = Adds no service connection.
+skill_has_scripts = The skill “{ $skill }” includes script files. Nothing runs them by itself.
+skills_have_scripts = These skills include script files: { $skills }. Nothing runs them by itself.
+which_fonsos_may_use = Which Fonsos may use { $plugins }?
+which_fonsos_after_update = Which Fonsos may use { $plugins } after this update? Access ends for anyone not picked.
+more_fonsos_may_use = Give more Fonsos access to { $plugin }?
+keep_their_access = Fonsos that already use it keep their access.

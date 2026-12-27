@@ -58,6 +58,14 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.25.0
+
+**The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.
+
+The button that lasts says "use this tool" in the five translations, where the English has "do this". The yes is for the tool, whatever it sends later, and not only for what the card shows.
+
+A sentence about bringing data back speaks only of its own part of CortexKit, because other parts may be back already. Where the check of an installation left out a database that was in use, the command is `ck doctor --full` now: it asks, stops the part, checks its database and starts it again.
+
 ### Moving to 0.24.0
 
 **A part of CortexKit that this version doesn’t know is “Unnamed service” on an approval’s page**, in the middle of a sentence as well as at its beginning. It stands like a name, so no language has to bend it. The key

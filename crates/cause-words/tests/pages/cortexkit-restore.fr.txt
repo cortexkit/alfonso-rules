@@ -1,33 +1,33 @@
 folder_unreadable
-    all: Les données ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Rien n’a donc été remplacé.
+    all: Les données de cette partie ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Les données qui sont sur l’ordinateur n’ont donc pas été remplacées.
         help: Relancez la restauration de vos données. Elles seront alors récupérées à nouveau depuis la sauvegarde.
 
 here_unreadable
-    all: Il y a déjà des données sur cet ordinateur, mais elles ne peuvent pas être lues. Rien n’a donc été remplacé.
+    all: Il y a déjà des données de cette partie sur cet ordinateur, mais elles ne peuvent pas être lues. Elles n’ont donc pas été remplacées.
         help: Laissez CortexKit se vérifier lui-même pour trouver le problème.
         command: ck doctor
-    on studio: Il y a déjà des données sur studio, mais elles ne peuvent pas être lues. Rien n’a donc été remplacé.
+    on studio: Il y a déjà des données de cette partie sur studio, mais elles ne peuvent pas être lues. Elles n’ont donc pas été remplacées.
         help: Laissez CortexKit se vérifier lui-même pour trouver le problème.
         command: ck doctor
-    on one without a name: Il y a déjà des données sur l’ordinateur, mais elles ne peuvent pas être lues. Rien n’a donc été remplacé.
+    on one without a name: Il y a déjà des données de cette partie sur l’ordinateur, mais elles ne peuvent pas être lues. Elles n’ont donc pas été remplacées.
         help: Laissez CortexKit se vérifier lui-même pour trouver le problème.
         command: ck doctor
 
 in_use
-    all: Les données sont encore utilisées, donc rien n’a été remplacé.
+    all: Les données de cette partie sont encore utilisées, donc elles n’ont pas été remplacées.
         help: Réessayez dans un instant.
 
 no_destination
-    all: CortexKit ne sait pas où vont les données de la sauvegarde, donc rien n’a été remplacé. L’erreur vient de nous, pas de vous.
+    all: CortexKit ne sait pas où vont les données de cette partie qui sont dans la sauvegarde, donc rien n’a été remplacé dans cette partie. L’erreur vient de nous, pas de vous.
         help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
 
 no_room
-    all: Il n’y a pas assez d’espace libre sur le disque pour les données de la sauvegarde.
+    all: Il n’y a pas assez d’espace libre sur le disque pour les données de cette partie qui sont dans la sauvegarde.
         help: Il faut 5 MB, et il reste 5 MB. Libérez de la place, puis réessayez.
-    without needs_bytes: Il n’y a pas assez d’espace libre sur le disque pour les données de la sauvegarde.
+    without needs_bytes: Il n’y a pas assez d’espace libre sur le disque pour les données de cette partie qui sont dans la sauvegarde.
         help: Libérez de la place, puis réessayez.
-    without free_bytes: Il n’y a pas assez d’espace libre sur le disque pour les données de la sauvegarde.
+    without free_bytes: Il n’y a pas assez d’espace libre sur le disque pour les données de cette partie qui sont dans la sauvegarde.
         help: Il faut 5 MB. Libérez de la place, puis réessayez.
 
 other_module
@@ -36,25 +36,25 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui va être supprimé. Rien n’a donc été supprimé.
+    all: Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
-    on studio: Quelque chose a changé sur studio depuis que vous avez confirmé ce qui va être supprimé. Rien n’a donc été supprimé.
+    on studio: Quelque chose a changé sur studio depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
-    on one without a name: Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui va être supprimé. Rien n’a donc été supprimé.
+    on one without a name: Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
 
 run_unknown
-    all: CortexKit ne trouve pas la restauration dont cette étape fait partie, donc rien n’a été remplacé. L’erreur vient de nous, pas de vous.
+    all: CortexKit ne trouve pas la restauration dont cette étape fait partie, donc rien n’a été remplacé dans cette partie. L’erreur vient de nous, pas de vous.
         help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
 
 undelivered
     all: Quelque chose sur cet ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Attendez que ce soit arrivé, puis réessayez.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
     on studio: Quelque chose sur studio doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Attendez que ce soit arrivé, puis réessayez.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
     on one without a name: Quelque chose sur l’ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Attendez que ce soit arrivé, puis réessayez.
+        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
 
 update_required
     all: La sauvegarde vient d’une version de CortexKit plus récente que celle de cet ordinateur, donc ces données ne peuvent pas encore être restaurées.
@@ -65,10 +65,10 @@ update_required
         help: Regardez s’il y a des mises à jour.
 
 would_delete
-    all: Des données sur cet ordinateur seraient supprimées, et vous ne l’avez pas encore confirmé. Rien n’a donc été supprimé.
+    all: Des données de cette partie sur cet ordinateur seraient supprimées, et vous ne l’avez pas encore confirmé. Elles n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé, et confirmez-le si plus rien de tout cela ne vous est utile.
-    on studio: Des données sur studio seraient supprimées, et vous ne l’avez pas encore confirmé. Rien n’a donc été supprimé.
+    on studio: Des données de cette partie sur studio seraient supprimées, et vous ne l’avez pas encore confirmé. Elles n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé, et confirmez-le si plus rien de tout cela ne vous est utile.
-    on one without a name: Des données sur l’ordinateur seraient supprimées, et vous ne l’avez pas encore confirmé. Rien n’a donc été supprimé.
+    on one without a name: Des données de cette partie sur l’ordinateur seraient supprimées, et vous ne l’avez pas encore confirmé. Elles n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé, et confirmez-le si plus rien de tout cela ne vous est utile.
 

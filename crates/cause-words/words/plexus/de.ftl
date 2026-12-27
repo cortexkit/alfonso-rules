@@ -345,3 +345,108 @@ list_damaged = „{ -service-connections }“ kann nicht starten, weil die Liste
         [one] Nimm die beschädigte Datei aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
        *[other] Nimm die beschädigten Dateien aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     }
+
+tool_on_plugin = { $tool } in { $plugin }
+allow_tool_once = Erlauben, dass { $tool } mit den gezeigten Angaben einmal in { $plugin } ausgeführt wird?
+allow_tool_once_cut = Erlauben, dass { $tool } einmal in { $plugin } ausgeführt wird? Hier ist nicht alles zu sehen, was gesendet wird, weil es zu lang ist.
+secret_is_hidden = Etwas, das wie ein Passwort oder ein Schlüssel aussieht, wird mitgesendet, auch wenn es hier nicht zu sehen ist.
+reads_only = Das Werkzeug liest nur Daten aus { $plugin } und ändert nichts.
+changes_data = Das Werkzeug ändert Daten in { $plugin }.
+can_delete_data = Das Werkzeug kann Daten in { $plugin } löschen oder überschreiben. Das lässt sich vielleicht nicht rückgängig machen.
+service_asks_too = { $plugin } verlangt deine Bestätigung, bevor eine Antwort kommt.
+action = Aktion
+use_plugin_for = „{ $plugin }“ für { $tool } verwenden
+effect = Auswirkung
+effect_reads = Liest nur
+effect_changes = Ändert Daten
+effect_deletes = Kann Daten löschen
+allow_once = Einmal erlauben
+do_not_allow = Nicht erlauben
+always_allow_this = { $where ->
+        [missing] { $fonso } dieses Werkzeug immer erlauben
+       *[this_computer] { $fonso } dieses Werkzeug auf diesem Computer immer erlauben
+    }
+always_allow_this_fonso = { $where ->
+        [missing] Diesem Fonso dieses Werkzeug immer erlauben
+       *[this_computer] Diesem Fonso dieses Werkzeug auf diesem Computer immer erlauben
+    }
+will_send = Wird gesendet
+what_it_sends = Was gesendet wird
+tool_in_plugin = { $tool } in { $plugin }
+preview_is_cut = Hier ist nicht alles zu sehen, nur die ersten { $shown } von { $total }
+unseen_characters = Zeichen, die man nicht sehen kann, stehen hier als Codes, zum Beispiel \u202e.
+sends_nothing = (es werden keine Angaben gesendet)
+
+send_email_with = E-Mail mit { $plugin } senden
+send_this_email_with = Diese E-Mail mit { $plugin } senden?
+send = Senden
+do_not_send = Nicht senden
+always_allow_emails = { $where ->
+        [missing] E-Mails an { $address } immer erlauben
+       *[this_computer] E-Mails an { $address } auf diesem Computer immer erlauben
+    }
+signature = Signatur
+none_added = Keine hinzugefügt
+email = E-Mail
+
+needs_more_access = { $plugin } braucht mehr Zugriff
+needs_permission_at = { $plugin } braucht eine Berechtigung bei { $service }
+needs_another_permission = { $plugin } braucht noch eine Berechtigung
+wants_to_use_tool = { $fonso } möchte „{ $tool }“ in { $plugin } verwenden.
+a_fonso_wants_tool = Ein Fonso möchte „{ $tool }“ in { $plugin } verwenden.
+a_fonso_wants_plugin = Ein Fonso möchte { $plugin } verwenden.
+sign_in_lacks_it = Die Anmeldung erlaubt das noch nicht.
+your_sign_in_lacks_it = Deine Anmeldung bei { $service } erlaubt das noch nicht.
+signed_in_without = Du hast dich bei { $service } angemeldet, aber dort fehlt noch das Häkchen bei: { $missing }.
+signed_in_without_permissions = { $how ->
+        [tick] Du hast dich bei { $service } angemeldet, aber dort fehlt noch das Häkchen bei: { WORDS($permissions, -plexus-permission) }.
+       *[allow] Du hast dich bei { $service } angemeldet, aber das ist dort noch nicht erlaubt: { WORDS($permissions, -plexus-permission) }.
+    }
+you_decide_there = Du entscheidest auf der Seite von { $service } selbst, und nur dort kommt eine Berechtigung hinzu.
+missing = Was fehlt
+missing_permissions = { WORDS($permissions, -plexus-permission) }
+and_more = und noch { $count }
+counts_for = Gilt für
+every_fonso_with = Alle Fonsos, die { $plugin } verwenden dürfen
+on_that_page = Auf der Seite dort
+tick_each_box = Setz bei jeder Berechtigung das Häkchen; { $service } macht das vielleicht nicht für dich
+choose_allow = Wähle „Erlauben“
+tick_the_missing = { $count ->
+        [1] Setz bei der fehlenden Berechtigung das Häkchen; { $service } macht das vielleicht nicht für dich
+       *[other] Setz bei den { $count } fehlenden Berechtigungen das Häkchen; { $service } macht das vielleicht nicht für dich
+    }
+tick_again = Setz das Häkchen bei „{ $missing }“ und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
+tick_all_again = Setz das Häkchen bei allem, was fehlt, und noch einmal bei allem, was du vorher erlaubt hast. Die Seite hat es sich vielleicht nicht gemerkt.
+also_waiting = Ebenfalls wartend
+waiting_fonsos = { $fonsos }
+waiting_count = { $count ->
+        [one] { $count } Fonso
+       *[other] { $count } Fonsos
+    }
+add_permission = Berechtigung hinzufügen…
+add_access = Zugriff hinzufügen…
+not_now = Nicht jetzt
+do_not_ask_again = Nicht mehr fragen
+after_do_not_ask = „Nicht mehr fragen“ gilt für jeden Fonso. Werkzeuge, die das brauchen, verschwinden dann aus den Werkzeuglisten der Fonsos, bis du das Fragen auf der Seite des Plugins wieder einschaltest.
+
+calls_service = Verbindet sich mit: mcp_remote · { $host }
+sign_in_with = { $how ->
+       *[oauth] { $profile ->
+                [missing] Anmeldung: OAuth
+               *[other] Anmeldung: OAuth ({ $profile })
+            }
+        [api_key] Anmeldung: API-Schlüssel
+        [none] Anmeldung: nicht nötig
+    }
+server_tools_ask_first = Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
+server_tools_with_exceptions = Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Werkzeuge, die Daten ändern, fragen dich zuerst. Wenn der Dienst angibt, dass sie nichts löschen oder überschreiben, fragen diese nicht: { $tools }.
+sign_in_access = Berechtigungen der Anmeldung: { WORDS($permissions, -plexus-permission) }
+sign_in_access_names = Berechtigungen der Anmeldung: { $names }
+already_installed = { $plugin }: schon installiert, bleibt unverändert.
+no_service_connection = Fügt keine Verbindung zu einem Dienst hinzu.
+skill_has_scripts = Der Skill „{ $skill }“ enthält Skriptdateien. Sie werden nicht von selbst ausgeführt.
+skills_have_scripts = Diese Skills enthalten Skriptdateien: { $skills }. Sie werden nicht von selbst ausgeführt.
+which_fonsos_may_use = Welche Fonsos dürfen { $plugins } verwenden?
+which_fonsos_after_update = Welche Fonsos dürfen { $plugins } nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+more_fonsos_may_use = Weiteren Fonsos Zugriff auf { $plugin } geben?
+keep_their_access = Fonsos, die es schon verwenden, behalten ihren Zugriff.

@@ -242,7 +242,10 @@ fn a_sentence_says_on_which_computer_it_is() {
         "studio bilgisayarında Claude Code programını başlatın."
     );
     let nameless = on_computer("\u{200b}", None, ENGLISH);
-    assert_eq!(help(ENGLISH, nameless), "Start Claude Code on a computer.");
+    assert_eq!(
+        help(ENGLISH, nameless),
+        "Start Claude Code on that computer."
+    );
 }
 
 #[test]

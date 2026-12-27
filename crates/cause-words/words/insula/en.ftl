@@ -2,6 +2,7 @@ account_gone = This account isn’t there any more.
 address_not_allowed = The address for { $provider } in the settings can’t be used.
     .help = Correct it. { $computer ->
         [here] An address outside this computer has to begin with https://
+        [unnamed] An address outside that computer has to begin with https://
        *[other] An address outside { $computer } has to begin with https://
     }
 answer_not_understood = { $company } answered in a way that this version of { -usage-limits } can’t read.
@@ -21,11 +22,13 @@ kind_needed = This account has several kinds of saved resets.
 local_file_unreadable = The sign-in file of { $program } can’t be read.
     .help = { $computer ->
         [here] Sign in again in { $program } on this computer.
+        [unnamed] Sign in again in { $program } on that computer.
        *[other] Sign in again in { $program } on { $computer }.
     }
 local_login_ended = The sign-in of { $program } for { $provider } has ended.
     .help = { $computer ->
         [here] Sign in again in { $program } on this computer.
+        [unnamed] Sign in again in { $program } on that computer.
        *[other] Sign in again in { $program } on { $computer }.
     }
 # The account belongs to a member of an organization.
@@ -36,6 +39,7 @@ no_limits = { $company } states no limits for this account.
 no_recent_reading = There are no recent figures from { $program }.
     .help = { $computer ->
         [here] Open { $program } on this computer.
+        [unnamed] Open { $program } on that computer.
        *[other] Open { $program } on { $computer }.
     }
 no_reset_left = This { $provider } account has no saved reset left.
@@ -50,6 +54,7 @@ person_needed = Several people share this workspace.
 program_not_running = { $program } isn’t running, so its limits can’t be read.
     .help = { $computer ->
         [here] Start { $program } on this computer.
+        [unnamed] Start { $program } on that computer.
        *[other] Start { $program } on { $computer }.
     }
 # Usage Limits has asked too often.

@@ -64,8 +64,8 @@ module_not_running
         help: Comprueba que esté instalado aquí.
     on studio: «Bóveda de credenciales» no está en marcha en studio.
         help: Comprueba que esté instalado en studio.
-    on one without a name: «Bóveda de credenciales» no está en marcha en un equipo.
-        help: Comprueba que esté instalado en un equipo.
+    on one without a name: «Bóveda de credenciales» no está en marcha en ese equipo.
+        help: Comprueba que esté instalado allí.
     module without a name: «newer-than-this» no está en marcha en este equipo.
         help: Comprueba que esté instalado aquí.
 
@@ -85,8 +85,8 @@ move_package_missing
         help: Instala el paquete en este equipo.
     on studio: En studio no hay ninguna versión aprobada del paquete que necesita esta automatización.
         help: Instala el paquete en studio.
-    on one without a name: En un equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
-        help: Instala el paquete en un equipo.
+    on one without a name: En ese equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
+        help: Instala el paquete en ese equipo.
 
 move_reason_unknown
     all: No se sabe por qué esta automatización sigue esperando después del traslado.
@@ -101,7 +101,7 @@ move_version_mismatch
         help: Actualiza el paquete.
     on studio: La misma versión del paquete contiene otras instrucciones en studio.
         help: Actualiza el paquete.
-    on one without a name: La misma versión del paquete contiene otras instrucciones en un equipo.
+    on one without a name: La misma versión del paquete contiene otras instrucciones en ese equipo.
         help: Actualiza el paquete.
 
 permission_lost

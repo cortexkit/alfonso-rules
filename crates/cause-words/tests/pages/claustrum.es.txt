@@ -125,7 +125,7 @@ recovery_key_elsewhere
     on studio: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
         help: Usa en studio la misma clave de recuperación.
     on one without a name: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
-        help: Usa en un equipo la misma clave de recuperación.
+        help: Usa la misma clave de recuperación para esta bóveda.
 
 recovery_key_unreadable
     all: La bóveda no puede leer la clave de recuperación que tiene guardada.
@@ -173,7 +173,7 @@ shared_login_update_needed
     on studio: En studio faltan algunas sesiones compartidas o no están al día.
         help: Actualiza CortexKit en studio.
     on one without a name: En un equipo faltan algunas sesiones compartidas o no están al día.
-        help: Actualiza CortexKit en un equipo.
+        help: Actualiza CortexKit en ese equipo.
 
 store_damaged
     all: Los datos de la bóveda están dañados.
@@ -188,7 +188,7 @@ store_not_private
         help: Limita el acceso a tu cuenta.
     on studio: Otras cuentas de studio pueden acceder a algunos archivos de la bóveda.
         help: Limita el acceso a tu cuenta.
-    on one without a name: Otras cuentas de un equipo pueden acceder a algunos archivos de la bóveda.
+    on one without a name: Otras cuentas de ese equipo pueden acceder a algunos archivos de la bóveda.
         help: Limita el acceso a tu cuenta.
 
 store_unreadable
@@ -229,7 +229,7 @@ sync_update_needed
     on studio: Esta bóveda no puede leer un cambio hecho en otro equipo.
         help: Actualiza CortexKit en studio.
     on one without a name: Esta bóveda no puede leer un cambio hecho en otro equipo.
-        help: Actualiza CortexKit en un equipo.
+        help: Actualiza CortexKit en el equipo donde está esta bóveda.
 
 vault_folder_moved
     all: La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
@@ -249,7 +249,7 @@ vault_locked
     on studio: La bóveda está bloqueada.
         help: Mira el estado de la bóveda en studio.
     on one without a name: La bóveda está bloqueada.
-        help: Mira el estado de la bóveda en un equipo.
+        help: Mira el estado de la bóveda en ese equipo.
 
 vault_stalled
     all: La Bóveda de credenciales ha dejado de comprobar su propio estado.

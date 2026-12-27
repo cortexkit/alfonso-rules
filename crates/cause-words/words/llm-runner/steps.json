@@ -1,0 +1,21 @@
+{
+  "access_ended": "open_provider",
+  "credit_used_up": "open_provider",
+  "effort_not_available": "choose_model",
+  "file_kind_not_read": "choose_model",
+  "key_refused": "replace_key",
+  "model_missing": "choose_model",
+  "model_retired": "choose_model",
+  "newer_part_needed": "open_updates",
+  "no_account_fits": "choose_model",
+  "no_sign_in": "open_sign_ins",
+  "plan_used_up": "choose_model",
+  "program_not_there": "install_program",
+  "program_off": "open_settings",
+  "sign_in_ended": "sign_in_again",
+  "speed_not_available": "choose_model",
+  "spending_approval_pending": "open_approvals",
+  "spending_limit": "raise_limit",
+  "waits_for_plan": "choose_model",
+  "waits_for_sign_in": "sign_in_again"
+}

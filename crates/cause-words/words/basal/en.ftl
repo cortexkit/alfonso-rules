@@ -35,10 +35,12 @@ managed_copy = You can’t remove this automation from the list of automations.
     .help = Change it where it was set up.
 module_not_running = { $computer ->
         [here] { $module } isn’t running on this computer.
+        [unnamed] { $module } isn’t running on that computer.
        *[other] { $module } isn’t running on { $computer }.
     }
     .help = { $computer ->
         [here] Check that it’s installed here.
+        [unnamed] Check that it’s installed there.
        *[other] Check that it’s installed on { $computer }.
     }
 # A Fonso has moved to another computer, and its automations move along.
@@ -49,10 +51,12 @@ move_install_failed = This automation couldn’t be installed on the new compute
 move_not_checked = { -automations } hasn’t checked this automation on the new computer yet.
 move_package_missing = { $computer ->
         [here] This computer has no approved version of the package this automation needs.
+        [unnamed] That computer has no approved version of the package this automation needs.
        *[other] { $computer } has no approved version of the package this automation needs.
     }
     .help = { $computer ->
         [here] Install the package on this computer.
+        [unnamed] Install the package on that computer.
        *[other] Install the package on { $computer }.
     }
 move_reason_unknown = { -automations } couldn’t tell why this automation is still waiting after the move.
@@ -61,6 +65,7 @@ move_settings_invalid = The settings of this automation don’t work on the new 
     .help = Ask the Fonso to start it with different settings.
 move_version_mismatch = { $computer ->
         [here] The same package version contains different instructions on this computer.
+        [unnamed] The same package version contains different instructions on that computer.
        *[other] The same package version contains different instructions on { $computer }.
     }
     .help = Update the package.
@@ -71,6 +76,11 @@ permissions_refused = { $computer ->
             [missing] This computer refused a request for automation permissions.
             [one] This computer refused one request for automation permissions.
            *[other] This computer refused { $count } requests for automation permissions.
+        }
+        [unnamed] { $count ->
+            [missing] A computer refused a request for automation permissions.
+            [one] A computer refused one request for automation permissions.
+           *[other] A computer refused { $count } requests for automation permissions.
         }
        *[other] { $count ->
             [missing] { $computer } refused a request for automation permissions.

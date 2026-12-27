@@ -5,7 +5,7 @@ app_too_old
 approvals_unavailable
     all: En este momento no se puede aprobar nada. Tus permisos se quedan como están.
     on studio: En este momento no se puede aprobar nada en studio. Tus permisos se quedan como están.
-    on one without a name: En este momento no se puede aprobar nada en un equipo. Tus permisos se quedan como están.
+    on one without a name: En este momento no se puede aprobar nada en ese equipo. Tus permisos se quedan como están.
 
 database_open_to_others
     all: Otras personas con una cuenta en el equipo pueden leer los datos de «Aprobaciones» en model.json.

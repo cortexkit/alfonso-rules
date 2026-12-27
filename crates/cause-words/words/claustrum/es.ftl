@@ -29,11 +29,13 @@ key_file_recoverable = El archivo de clave de la bóveda falta o no abre esta b�
     .help = Vuelve a poner el archivo de clave original en su sitio o usa tu clave de recuperación.
 key_missing_recoverable = { $computer ->
         [here] Este equipo no encuentra ninguna clave que abra la bóveda.
+        [unnamed] Un equipo no encuentra ninguna clave que abra la bóveda.
        *[other] { $computer } no encuentra ninguna clave que abra la bóveda.
     }
     .help = Abre la bóveda con tu clave de recuperación.
 key_missing_without_recovery = { $computer ->
         [here] Este equipo no puede abrir la bóveda y no hay clave de recuperación.
+        [unnamed] Un equipo no puede abrir la bóveda y no hay clave de recuperación.
        *[other] { $computer } no puede abrir la bóveda y no hay clave de recuperación.
     }
     .help = Sin la clave original, no se puede abrir lo que hay guardado en ella.
@@ -41,6 +43,7 @@ key_source_unreadable = La bóveda no puede leer dónde se guarda su clave.
     .help = Envía un informe de diagnóstico para que se pueda reparar.
 key_store_unavailable = { $computer ->
         [here] El almacén de contraseñas de este equipo está bloqueado o no responde.
+        [unnamed] El almacén de contraseñas de un equipo está bloqueado o no responde.
        *[other] El almacén de contraseñas de { $computer } está bloqueado o no responde.
     }
     .help = Desbloquéalo para que la bóveda pueda leer su clave.
@@ -61,6 +64,7 @@ recovery_key_absent = Esta bóveda no tiene clave de recuperación.
 recovery_key_elsewhere = Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
     .help = { $computer ->
         [here] Usa aquí la misma clave de recuperación.
+        [unnamed] Usa la misma clave de recuperación para esta bóveda.
        *[other] Usa en { $computer } la misma clave de recuperación.
     }
 recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que tiene guardada.
@@ -85,10 +89,12 @@ secret_key_unsendable = La clave de API contiene un carácter que no se puede en
     .help = Vuelve a copiar la clave y comprueba que no sobren caracteres.
 shared_login_update_needed = { $computer ->
         [here] En este equipo faltan algunas sesiones compartidas o no están al día.
+        [unnamed] En un equipo faltan algunas sesiones compartidas o no están al día.
        *[other] En { $computer } faltan algunas sesiones compartidas o no están al día.
     }
     .help = { $computer ->
         [here] Actualiza CortexKit en este equipo.
+        [unnamed] Actualiza CortexKit en ese equipo.
        *[other] Actualiza CortexKit en { $computer }.
     }
 store_damaged = Los datos de la bóveda están dañados.
@@ -97,6 +103,7 @@ store_newer = Estos datos se guardaron con una versión más reciente de la { -c
     .help = Actualiza CortexKit para abrirlos.
 store_not_private = { $computer ->
         [here] Otras cuentas de este equipo pueden acceder a algunos archivos de la bóveda.
+        [unnamed] Otras cuentas de ese equipo pueden acceder a algunos archivos de la bóveda.
        *[other] Otras cuentas de { $computer } pueden acceder a algunos archivos de la bóveda.
     }
     .help = Limita el acceso a tu cuenta.
@@ -106,6 +113,7 @@ sync_failed = Las claves de API guardadas no se sincronizan con otro equipo.
     .help = Mira el estado de la sincronización para saber por qué.
 sync_item_unreadable = { $computer ->
         [here] Una clave de API guardada no se puede abrir aquí, así que este equipo no envía cambios.
+        [unnamed] Una clave de API guardada no se puede abrir en un equipo, así que desde allí no se envían cambios.
        *[other] Una clave de API guardada no se puede abrir en { $computer }, así que desde allí no se envían cambios.
     }
     .help = Mira el estado de la sincronización para ver cuál es el problema.
@@ -113,12 +121,14 @@ sync_key_unverified = La bóveda no puede verificar la clave que se usa para sin
     .help = Actualiza CortexKit en los dos equipos.
 sync_too_many_keys = { $computer ->
         [here] Este equipo tiene demasiadas claves de API guardadas para sincronizarlas.
+        [unnamed] Un equipo tiene demasiadas claves de API guardadas para sincronizarlas.
        *[other] { $computer } tiene demasiadas claves de API guardadas para sincronizarlas.
     }
     .help = Mira qué claves de API ya no necesitas.
 sync_update_needed = Esta bóveda no puede leer un cambio hecho en otro equipo.
     .help = { $computer ->
         [here] Actualiza CortexKit en este equipo.
+        [unnamed] Actualiza CortexKit en el equipo donde está esta bóveda.
        *[other] Actualiza CortexKit en { $computer }.
     }
 vault_folder_moved = La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
@@ -130,6 +140,7 @@ vault_in_roaming_folder = La bóveda sigue en la carpeta Roaming de Windows.
 vault_locked = La bóveda está bloqueada.
     .help = { $computer ->
         [here] Mira el estado de la bóveda en este equipo.
+        [unnamed] Mira el estado de la bóveda en ese equipo.
        *[other] Mira el estado de la bóveda en { $computer }.
     }
 vault_stalled = La { -credential-vault } ha dejado de comprobar su propio estado.

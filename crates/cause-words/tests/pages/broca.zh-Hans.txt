@@ -1,8 +1,8 @@
 chat_address_in_use
-    all: 有一个聊天无法恢复，因为它的 ID 已被占用。
+    all: 有一个聊天的 ID 已被使用，因此“模型运行器”没有恢复任何聊天。
         help: 请保留备份和这台电脑上的聊天。
-    on studio: 有一个聊天无法恢复，因为它的 ID 已被占用。
+    on studio: 有一个聊天的 ID 已被使用，因此“模型运行器”没有恢复任何聊天。
         help: 请保留备份和 studio 上的聊天。
-    on one without a name: 有一个聊天无法恢复，因为它的 ID 已被占用。
+    on one without a name: 有一个聊天的 ID 已被使用，因此“模型运行器”没有恢复任何聊天。
         help: 请保留备份和那台电脑上的聊天。
 

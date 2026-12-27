@@ -1,5 +1,6 @@
 approvals_unavailable
     all: «Aprobaciones» no está disponible, así que no puede empezar ningún trabajo de pago que necesite aprobación.
+        help: Vuelve a intentarlo en un momento.
 
 breakdown_unavailable
     all: Esta categoría no está disponible para este informe.
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: Elige otra combinación.
 
 call_not_found
-    all: «Control de gastos» no encontró esta llamada al modelo.
+    all: «Control de gastos» no encontró esta solicitud.
 
 combined_read_unavailable
     all: «Control de gastos» no pudo reunir los datos de todos tus equipos.
@@ -36,7 +37,7 @@ invalid_date_range
     all: El informe debe empezar antes de su fecha de fin.
 
 limits_not_updated
-    all: «Control de gastos» no pudo actualizar los totales de los límites de gasto. Es posible que siga usando cifras anteriores.
+    all: «Control de gastos» no pudo actualizar los totales. Los gastos podrían superar un límite.
 
 limits_use_utc
     all: No se conoce la zona horaria de este equipo. Los límites de gasto por día y por mes se renuevan a medianoche UTC.
@@ -44,35 +45,35 @@ limits_use_utc
     on studio: No se conoce la zona horaria de studio. Los límites de gasto por día y por mes se renuevan allí a medianoche UTC.
         help: Revisa la zona horaria de studio.
     on one without a name: No se conoce la zona horaria de un equipo. Los límites de gasto por día y por mes se renuevan allí a medianoche UTC.
-        help: Revisa la zona horaria de un equipo.
+        help: Revisa la zona horaria de ese equipo.
 
 period_too_long
     all: El periodo elegido es demasiado largo para este informe.
         help: Elige un periodo más corto.
 
 recording_failed
-    all: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code en «Bóveda de credenciales» a los modelos.
+    all: «Control de gastos» tuvo problemas para registrar las solicitudes nuevas de Claude Code en «Bóveda de credenciales».
         help: Mira el estado de «Control de gastos» para ver los detalles.
         command: ck health astrocyte --verbose
-    module without a name: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code en «newer-than-this» a los modelos.
+    module without a name: «Control de gastos» tuvo problemas para registrar las solicitudes nuevas de Claude Code en «newer-than-this».
         help: Mira el estado de «Control de gastos» para ver los detalles.
         command: ck health astrocyte --verbose
-    without module: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code a los modelos.
+    without module: «Control de gastos» tuvo problemas para registrar las solicitudes nuevas de Claude Code.
         help: Mira el estado de «Control de gastos» para ver los detalles.
         command: ck health astrocyte --verbose
-    program without a name: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de newer-than-this en «Bóveda de credenciales» a los modelos.
+    program without a name: «Control de gastos» tuvo problemas para registrar las solicitudes nuevas de newer-than-this en «Bóveda de credenciales».
         help: Mira el estado de «Control de gastos» para ver los detalles.
         command: ck health astrocyte --verbose
-    without program: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de «Bóveda de credenciales» a los modelos.
+    without program: «Control de gastos» tuvo problemas para registrar las solicitudes nuevas de «Bóveda de credenciales».
         help: Mira el estado de «Control de gastos» para ver los detalles.
         command: ck health astrocyte --verbose
 
 records_late
-    all: «Control de gastos» no ha recibido datos recientes de Claude Code en «Bóveda de credenciales».
-    module without a name: «Control de gastos» no ha recibido datos recientes de Claude Code en «newer-than-this».
-    without module: «Control de gastos» no ha recibido datos recientes de Claude Code.
-    program without a name: «Control de gastos» no ha recibido datos recientes de newer-than-this en «Bóveda de credenciales».
-    without program: «Control de gastos» no ha recibido datos recientes de «Bóveda de credenciales».
+    all: «Control de gastos» no ha recibido datos recientes de Claude Code en «Bóveda de credenciales». Lo sigue intentando.
+    module without a name: «Control de gastos» no ha recibido datos recientes de Claude Code en «newer-than-this». Lo sigue intentando.
+    without module: «Control de gastos» no ha recibido datos recientes de Claude Code. Lo sigue intentando.
+    program without a name: «Control de gastos» no ha recibido datos recientes de newer-than-this en «Bóveda de credenciales». Lo sigue intentando.
+    without program: «Control de gastos» no ha recibido datos recientes de «Bóveda de credenciales». Lo sigue intentando.
 
 records_skipped
     all: «Control de gastos» no pudo leer algunos registros nuevos de Claude Code en «Bóveda de credenciales». Es posible que falten gastos.
@@ -91,7 +92,8 @@ reply_too_large
         help: Pide menos datos de una vez.
 
 run_not_found
-    all: «Control de gastos» no encontró esta ejecución.
+    all: No se encontró esta ejecución.
+        help: Es posible que su equipo ya no esté en la lista.
 
 settings_not_applied
     all: «Control de gastos» no pudo aplicar los ajustes nuevos. Los anteriores siguen vigentes.
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: Este equipo no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Comprueba la conexión con el equipo principal. Los trabajos de pago con límite se podrán reanudar cuando los totales de gasto estén al día.
     on studio: studio no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Comprueba la conexión con el equipo principal. Los trabajos de pago con límite se podrán reanudar cuando los totales de gasto estén al día.
     on one without a name: Un equipo no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Comprueba la conexión con el equipo principal. Los trabajos de pago con límite se podrán reanudar cuando los totales de gasto estén al día.
 
 shared_totals_unreadable
     all: Este equipo no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.

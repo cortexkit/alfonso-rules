@@ -64,8 +64,8 @@ module_not_running
         help: Check that it’s installed here.
     on studio: Credential Vault isn’t running on studio.
         help: Check that it’s installed on studio.
-    on one without a name: Credential Vault isn’t running on a computer.
-        help: Check that it’s installed on a computer.
+    on one without a name: Credential Vault isn’t running on that computer.
+        help: Check that it’s installed there.
     module without a name: newer-than-this isn’t running on this computer.
         help: Check that it’s installed here.
 
@@ -85,8 +85,8 @@ move_package_missing
         help: Install the package on this computer.
     on studio: studio has no approved version of the package this automation needs.
         help: Install the package on studio.
-    on one without a name: A computer has no approved version of the package this automation needs.
-        help: Install the package on a computer.
+    on one without a name: That computer has no approved version of the package this automation needs.
+        help: Install the package on that computer.
 
 move_reason_unknown
     all: Automations couldn’t tell why this automation is still waiting after the move.
@@ -101,7 +101,7 @@ move_version_mismatch
         help: Update the package.
     on studio: The same package version contains different instructions on studio.
         help: Update the package.
-    on one without a name: The same package version contains different instructions on a computer.
+    on one without a name: The same package version contains different instructions on that computer.
         help: Update the package.
 
 permission_lost

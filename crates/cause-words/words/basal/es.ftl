@@ -32,10 +32,12 @@ managed_copy = No puedes quitar esta automatización de la lista de automatizaci
     .help = Cámbiala donde se configuró.
 module_not_running = { $computer ->
         [here] «{ $module }» no está en marcha en este equipo.
+        [unnamed] «{ $module }» no está en marcha en ese equipo.
        *[other] «{ $module }» no está en marcha en { $computer }.
     }
     .help = { $computer ->
         [here] Comprueba que esté instalado aquí.
+        [unnamed] Comprueba que esté instalado allí.
        *[other] Comprueba que esté instalado en { $computer }.
     }
 move_check_pending = No se pudo terminar de comprobar esta automatización en el equipo nuevo.
@@ -45,10 +47,12 @@ move_install_failed = Esta automatización no se pudo instalar en el equipo nuev
 move_not_checked = Esta automatización aún no se ha comprobado en el equipo nuevo.
 move_package_missing = { $computer ->
         [here] En este equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
+        [unnamed] En ese equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
        *[other] En { $computer } no hay ninguna versión aprobada del paquete que necesita esta automatización.
     }
     .help = { $computer ->
         [here] Instala el paquete en este equipo.
+        [unnamed] Instala el paquete en ese equipo.
        *[other] Instala el paquete en { $computer }.
     }
 move_reason_unknown = No se sabe por qué esta automatización sigue esperando después del traslado.
@@ -57,6 +61,7 @@ move_settings_invalid = Los ajustes de esta automatización no funcionan en el e
     .help = Pídele al Fonso que la inicie con otros ajustes.
 move_version_mismatch = { $computer ->
         [here] La misma versión del paquete contiene otras instrucciones en este equipo.
+        [unnamed] La misma versión del paquete contiene otras instrucciones en ese equipo.
        *[other] La misma versión del paquete contiene otras instrucciones en { $computer }.
     }
     .help = Actualiza el paquete.
@@ -67,6 +72,11 @@ permissions_refused = { $computer ->
             [missing] Este equipo rechazó una solicitud de permisos para automatizaciones.
             [one] Este equipo rechazó una solicitud de permisos para automatizaciones.
            *[other] Este equipo rechazó { $count } solicitudes de permisos para automatizaciones.
+        }
+        [unnamed] { $count ->
+            [missing] Un equipo rechazó una solicitud de permisos para automatizaciones.
+            [one] Un equipo rechazó una solicitud de permisos para automatizaciones.
+           *[other] Un equipo rechazó { $count } solicitudes de permisos para automatizaciones.
         }
        *[other] { $count ->
             [missing] { $computer } rechazó una solicitud de permisos para automatizaciones.

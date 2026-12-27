@@ -1,7 +1,6 @@
 account_not_enabled
     all: „Remote-Builds“ ist für dieses Konto nicht verfügbar.
         help: Melde dich mit einem Konto an, das Zugriff hat.
-        command: ck account login
 
 account_unavailable
     all: Der Kontodienst konnte deine Anmeldung für „Remote-Builds“ nicht bestätigen.
@@ -9,10 +8,11 @@ account_unavailable
 
 build_service_unavailable
     all: Der Build-Dienst ist nicht verfügbar. Neue Builds können nicht starten.
-        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.
+        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht weiter, dein Konto zu prüfen. Diese Prüfung stoppt keine Builds, die schon laufen.
 
 checking_sign_in
     all: „Remote-Builds“ prüft gerade deine Anmeldung.
+        help: Diese Prüfung stoppt keine Builds, die schon laufen.
 
 clock_behind
     all: Neue Builds können nicht starten, weil die Uhr dieses Computers nachgeht.
@@ -28,12 +28,11 @@ job_records_kept
 
 job_store_missing
     all: Die Hauptdatei des Build-Verlaufs fehlt.
-        help: Beim nächsten Start legt „Remote-Builds“ die übrigen Dateien in einen eigenen Ordner und beginnt einen neuen Verlauf.
+        help: Beim nächsten Start legt „Remote-Builds“ die übrigen Dateien in einen eigenen Ordner und beginnt einen neuen Verlauf. Die früheren Builds stehen dann nicht im neuen Verlauf.
 
 job_store_newer
     all: Eine neuere Version von „Remote-Builds“ hat den Build-Verlauf geschrieben. Diese Version kann ihn nicht öffnen.
         help: Aktualisiere „Remote-Builds“.
-        command: ck upgrade
 
 job_store_not_created
     all: Auf diesem Computer gibt es noch keinen Build-Verlauf, der sich prüfen lässt.
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: „Remote-Builds“ ist noch nicht bereit, Builds zu starten.
         help: Warte kurz. Falls das so bleibt, starte „Remote-Builds“ neu.
-        command: ck module restart motor
 
 sign_in_required
     all: Um Builds zu starten, musst du bei CortexKit angemeldet sein.
-        help: Melde dich an und versuch es dann noch einmal.
-        command: ck account login
+        help: Melde dich an, um neue Builds zu starten.
 
 sign_in_unconfirmed
     all: „Remote-Builds“ konnte deine Anmeldung nicht bestätigen.
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: Die Build-Server akzeptieren diese Version von „Remote-Builds“ nicht mehr.
         help: Aktualisiere „Remote-Builds“.
-        command: ck upgrade
 
 vault_locked
     all: Solange der Tresor gesperrt ist, können keine neuen Builds starten.
         help: Entsperre den Tresor.
-        command: ck auth unlock
 

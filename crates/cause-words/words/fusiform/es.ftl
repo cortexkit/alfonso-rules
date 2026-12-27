@@ -21,11 +21,13 @@ checks_stopped = «{ -model-catalog }» ha dejado de buscar modelos y precios nu
     .help = Reinicia «{ -model-catalog }».
 clock_behind = { $computer ->
         [here] El reloj de este equipo va { $behind } atrasado, así que los precios nuevos pueden aplicarse aquí demasiado tarde.
+        [unnamed] El reloj de un equipo va { $behind } atrasado, así que los precios nuevos pueden aplicarse allí demasiado tarde.
        *[other] El reloj de { $computer } va { $behind } atrasado, así que los precios nuevos pueden aplicarse allí demasiado tarde.
     }
     .help = Pon el reloj en hora.
 clock_or_certificate_date = { $computer ->
         [here] «{ -model-catalog }» no puede conectarse. Es posible que la fecha o la hora de este equipo no sean correctas.
+        [unnamed] «{ -model-catalog }» no puede conectarse. Es posible que la fecha o la hora de ese equipo no sean correctas.
        *[other] «{ -model-catalog }» no puede conectarse. Es posible que la fecha o la hora de { $computer } no sean correctas.
     }
     .help = Pon el reloj en hora. Después se conectará automáticamente.

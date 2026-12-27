@@ -1,7 +1,6 @@
 account_not_enabled
     all: «Compilaciones remotas» no está disponible para esta cuenta.
         help: Inicia sesión con una cuenta que tenga acceso.
-        command: ck account login
 
 account_unavailable
     all: El servicio de cuentas no pudo confirmar tu sesión para «Compilaciones remotas».
@@ -9,10 +8,11 @@ account_unavailable
 
 build_service_unavailable
     all: El servicio de compilación no está disponible. No se pueden iniciar compilaciones nuevas.
-        help: Comprueba la conexión de red. «Compilaciones remotas» lo seguirá intentando.
+        help: Comprueba la conexión de red. «Compilaciones remotas» seguirá intentando comprobar tu cuenta. Esta comprobación no detiene las compilaciones que ya están en marcha.
 
 checking_sign_in
     all: «Compilaciones remotas» está comprobando tu sesión.
+        help: Esta comprobación no detiene las compilaciones que ya están en marcha.
 
 clock_behind
     all: No se pueden iniciar compilaciones nuevas porque el reloj de este equipo va atrasado.
@@ -28,17 +28,16 @@ job_records_kept
 
 job_store_missing
     all: Falta el archivo principal del historial de compilaciones.
-        help: La próxima vez que se inicie, «Compilaciones remotas» guardará los demás archivos en una carpeta aparte y empezará un historial nuevo.
+        help: La próxima vez que se inicie, «Compilaciones remotas» guardará los demás archivos en una carpeta aparte y empezará un historial nuevo. Las compilaciones anteriores no estarán en el historial nuevo.
 
 job_store_newer
     all: El historial de compilaciones se guardó con una versión más reciente de «Compilaciones remotas». Esta versión no puede abrirlo.
         help: Actualiza «Compilaciones remotas».
-        command: ck upgrade
 
 job_store_not_created
     all: En este equipo aún no hay ningún historial de compilaciones que comprobar.
     on studio: En studio aún no hay ningún historial de compilaciones que comprobar.
-    on one without a name: En un equipo aún no hay ningún historial de compilaciones que comprobar.
+    on one without a name: En ese equipo aún no hay ningún historial de compilaciones que comprobar.
 
 job_store_unreadable
     all: «Compilaciones remotas» no puede iniciarse porque no puede leer el historial de compilaciones.
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: «Compilaciones remotas» no está listo para iniciar compilaciones.
         help: Espera un momento. Si sigue así, reinicia «Compilaciones remotas».
-        command: ck module restart motor
 
 sign_in_required
     all: Tienes que iniciar sesión en CortexKit para iniciar compilaciones.
-        help: Inicia sesión y vuelve a intentarlo.
-        command: ck account login
+        help: Inicia sesión para empezar compilaciones nuevas.
 
 sign_in_unconfirmed
     all: «Compilaciones remotas» no pudo confirmar tu sesión.
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: Los servidores de compilación ya no aceptan esta versión de «Compilaciones remotas».
         help: Actualiza «Compilaciones remotas».
-        command: ck upgrade
 
 vault_locked
     all: No se pueden iniciar compilaciones nuevas mientras la bóveda esté bloqueada.
         help: Desbloquea la bóveda.
-        command: ck auth unlock
 

@@ -1,8 +1,8 @@
 chat_address_in_use
-    all: Ein Chat kann nicht wiederhergestellt werden, weil seine ID schon vergeben ist.
+    all: „Modellausführung“ hat keine Chats wiederhergestellt, weil die ID eines Chats schon verwendet wird.
         help: Behalte die Sicherung und alle Chats auf diesem Computer.
-    on studio: Ein Chat kann nicht wiederhergestellt werden, weil seine ID schon vergeben ist.
+    on studio: „Modellausführung“ hat keine Chats wiederhergestellt, weil die ID eines Chats schon verwendet wird.
         help: Behalte die Sicherung und alle Chats auf studio.
-    on one without a name: Ein Chat kann nicht wiederhergestellt werden, weil seine ID schon vergeben ist.
+    on one without a name: „Modellausführung“ hat keine Chats wiederhergestellt, weil die ID eines Chats schon verwendet wird.
         help: Behalte die Sicherung und alle Chats auf dem Computer.
 

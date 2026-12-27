@@ -1,5 +1,6 @@
 approvals_unavailable
     all: « Approbations » n’est pas disponible, donc aucun travail payant qui demande une approbation ne peut commencer.
+        help: Réessayez dans un instant.
 
 breakdown_unavailable
     all: Cette catégorie n’est pas disponible pour ce rapport.
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: Choisissez une autre combinaison.
 
 call_not_found
-    all: « Suivi des dépenses » n’a pas trouvé cet appel au modèle.
+    all: « Suivi des dépenses » n’a pas trouvé cette demande.
 
 combined_read_unavailable
     all: « Suivi des dépenses » n’a pas pu réunir les chiffres de tous vos ordinateurs.
@@ -36,7 +37,7 @@ invalid_date_range
     all: Le rapport doit commencer avant sa date de fin.
 
 limits_not_updated
-    all: « Suivi des dépenses » n’a pas pu mettre à jour les totaux des limites de dépenses. Des chiffres plus anciens sont peut-être encore utilisés.
+    all: « Suivi des dépenses » n’a pas pu mettre à jour les totaux. Les dépenses pourraient dépasser une limite.
 
 limits_use_utc
     all: Le fuseau horaire de cet ordinateur n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
@@ -51,28 +52,28 @@ period_too_long
         help: Choisissez une période plus courte.
 
 recording_failed
-    all: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code dans « Coffre d’identifiants » à des modèles.
+    all: « Suivi des dépenses » a eu du mal à enregistrer de nouvelles demandes de Claude Code dans « Coffre d’identifiants ».
         help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
         command: ck health astrocyte --verbose
-    module without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code dans « newer-than-this » à des modèles.
+    module without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouvelles demandes de Claude Code dans « newer-than-this ».
         help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
         command: ck health astrocyte --verbose
-    without module: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code à des modèles.
+    without module: « Suivi des dépenses » a eu du mal à enregistrer de nouvelles demandes de Claude Code.
         help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
         command: ck health astrocyte --verbose
-    program without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de newer-than-this dans « Coffre d’identifiants » à des modèles.
+    program without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouvelles demandes de newer-than-this dans « Coffre d’identifiants ».
         help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
         command: ck health astrocyte --verbose
-    without program: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de « Coffre d’identifiants » à des modèles.
+    without program: « Suivi des dépenses » a eu du mal à enregistrer de nouvelles demandes de « Coffre d’identifiants ».
         help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
         command: ck health astrocyte --verbose
 
 records_late
-    all: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « Coffre d’identifiants ».
-    module without a name: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « newer-than-this ».
-    without module: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code.
-    program without a name: « Suivi des dépenses » n’a pas reçu de données récentes de newer-than-this dans « Coffre d’identifiants ».
-    without program: « Suivi des dépenses » n’a pas reçu de données récentes de « Coffre d’identifiants ».
+    all: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « Coffre d’identifiants ». Les essais se poursuivent.
+    module without a name: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « newer-than-this ». Les essais se poursuivent.
+    without module: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code. Les essais se poursuivent.
+    program without a name: « Suivi des dépenses » n’a pas reçu de données récentes de newer-than-this dans « Coffre d’identifiants ». Les essais se poursuivent.
+    without program: « Suivi des dépenses » n’a pas reçu de données récentes de « Coffre d’identifiants ». Les essais se poursuivent.
 
 records_skipped
     all: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de Claude Code dans « Coffre d’identifiants ». Il manque peut-être des dépenses.
@@ -91,7 +92,8 @@ reply_too_large
         help: Demandez moins de données à la fois.
 
 run_not_found
-    all: « Suivi des dépenses » n’a pas trouvé cette exécution.
+    all: Cette exécution est introuvable.
+        help: Son ordinateur ne figure peut-être plus dans la liste.
 
 settings_not_applied
     all: « Suivi des dépenses » n’a pas pu appliquer les nouveaux réglages. Les précédents restent valables.
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: Cet ordinateur n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+        help: Vérifiez la connexion à l’ordinateur principal. Le travail payant soumis à une limite pourra reprendre quand les totaux des dépenses seront à jour.
     on studio: studio n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Aucun nouveau travail payant soumis à une limite de dépenses n’y sera autorisé.
+        help: Vérifiez la connexion à l’ordinateur principal. Le travail payant soumis à une limite pourra reprendre quand les totaux des dépenses seront à jour.
     on one without a name: Un ordinateur n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+        help: Vérifiez la connexion à l’ordinateur principal. Le travail payant soumis à une limite pourra reprendre quand les totaux des dépenses seront à jour.
 
 shared_totals_unreadable
     all: Cet ordinateur n’a pas pu lire les totaux des dépenses d’un autre ordinateur. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.

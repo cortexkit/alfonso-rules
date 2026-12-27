@@ -53,6 +53,21 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.14.0
+
+`sentences-build` now refuses a sentence that chooses by a computer and has no `[unnamed]` form in **every** language, so in English and
+Spanish, too. "Update CortexKit on a computer." can be any computer; "on that computer" can't ([how to write it](docs/words.md)). An app with
+sentences of its own adds the form to each of these choices in its English and Spanish files.
+
+Six causes of Remote Builds come without a command now (`Told::command`), because their button does the same thing. An app that has no page
+for one of these steps shows only the sentence.
+
+Two lists are new: `llm-runner` (what a message, an answer or a chat can meet) and `thalamus-harness` (agent programs). `llm-runner` is a library
+inside of Model Runner and Third-Party Harnesses. The words are found by the module that a cause names, or else by `Asked::module`. So a cause of
+that library has to come with `"module": "llm-runner"`, or the app asks with that id. With `broca` or `thalamus-harness` in its place, the person
+reads only the general sentence. Where the program has recorded that something continues without the person, the sentence says "This goes on by
+itself". Don't write that, or anything like it, below another cause.
+
 ### Moving to 0.13.0
 
 `cause_words::Step` has four more: `OpenApprovals`, `SignInToCortexkit`, `UpdateApp` and

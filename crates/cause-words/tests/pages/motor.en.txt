@@ -1,7 +1,6 @@
 account_not_enabled
     all: Remote Builds isn’t available for this account.
         help: Sign in with an account that has access.
-        command: ck account login
 
 account_unavailable
     all: The account service couldn’t confirm your sign-in for Remote Builds.
@@ -9,17 +8,18 @@ account_unavailable
 
 build_service_unavailable
     all: The build service is unavailable. New builds can’t start.
-        help: Check the network connection. Remote Builds will keep trying.
+        help: Check the network connection. Remote Builds will keep trying to check your account. This check doesn’t stop builds that are already running.
 
 checking_sign_in
     all: Remote Builds is checking your sign-in.
+        help: This check doesn’t stop builds that are already running.
 
 clock_behind
     all: New builds can’t start because this computer’s clock is behind.
         help: Set the correct date and time.
     on studio: New builds can’t start because the clock of studio is behind.
         help: Set the correct date and time.
-    on one without a name: New builds can’t start because the clock of a computer is behind.
+    on one without a name: New builds can’t start because a computer’s clock is behind.
         help: Set the correct date and time.
 
 job_records_kept
@@ -28,17 +28,16 @@ job_records_kept
 
 job_store_missing
     all: The main file of the build history is missing.
-        help: When Remote Builds next starts, it will save the remaining files in a separate folder and start a new history.
+        help: When Remote Builds next starts, it will save the remaining files in a separate folder and start a new history. The earlier builds won’t be in the new history.
 
 job_store_newer
     all: A newer version of Remote Builds wrote the build history. This version can’t open it.
         help: Update Remote Builds.
-        command: ck upgrade
 
 job_store_not_created
     all: There’s no build history to check on this computer yet.
     on studio: There’s no build history to check on studio yet.
-    on one without a name: There’s no build history to check on a computer yet.
+    on one without a name: There’s no build history to check on that computer yet.
 
 job_store_unreadable
     all: Remote Builds can’t start because it can’t read the build history.
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: Remote Builds isn’t ready to start builds.
         help: Wait a moment. If the problem continues, restart Remote Builds.
-        command: ck module restart motor
 
 sign_in_required
     all: You need to sign in to CortexKit to start builds.
-        help: Sign in, then try again.
-        command: ck account login
+        help: Sign in to start new builds.
 
 sign_in_unconfirmed
     all: Remote Builds couldn’t confirm your sign-in.
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: The build servers no longer accept this version of Remote Builds.
         help: Update Remote Builds.
-        command: ck upgrade
 
 vault_locked
     all: New builds can’t start while the vault is locked.
         help: Unlock the vault.
-        command: ck auth unlock
 

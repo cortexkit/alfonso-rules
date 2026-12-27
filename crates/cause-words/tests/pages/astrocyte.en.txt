@@ -1,5 +1,6 @@
 approvals_unavailable
     all: Approvals isn’t available, so paid work that needs approval can’t start.
+        help: Try again in a moment.
 
 breakdown_unavailable
     all: This category isn’t available for this report.
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: Choose a different combination.
 
 call_not_found
-    all: Spending Tracker couldn’t find this call.
+    all: Spending Tracker couldn’t find this request.
 
 combined_read_unavailable
     all: Spending Tracker couldn’t get figures for all your computers.
@@ -36,7 +37,7 @@ invalid_date_range
     all: The report needs a start date before the end date.
 
 limits_not_updated
-    all: Spending Tracker couldn’t update the totals for spending limits. It may still use earlier figures.
+    all: Spending Tracker couldn’t update the totals. Spending could go over a limit.
 
 limits_use_utc
     all: This computer’s time zone is unknown. Daily and monthly spending limits reset at midnight UTC.
@@ -44,35 +45,35 @@ limits_use_utc
     on studio: The time zone of studio is unknown. Daily and monthly spending limits reset at midnight UTC there.
         help: Check the time zone of studio.
     on one without a name: The time zone of a computer is unknown. Daily and monthly spending limits reset at midnight UTC there.
-        help: Check the time zone of a computer.
+        help: Check that computer’s time zone.
 
 period_too_long
     all: The selected period is too long for this report.
         help: Choose a shorter period.
 
 recording_failed
-    all: Spending Tracker had trouble recording new calls from Claude Code in Credential Vault.
+    all: Spending Tracker had trouble recording new requests from Claude Code in Credential Vault.
         help: Look at the state of Spending Tracker to see the details.
         command: ck health astrocyte --verbose
-    module without a name: Spending Tracker had trouble recording new calls from Claude Code in newer-than-this.
+    module without a name: Spending Tracker had trouble recording new requests from Claude Code in newer-than-this.
         help: Look at the state of Spending Tracker to see the details.
         command: ck health astrocyte --verbose
-    without module: Spending Tracker had trouble recording new calls from Claude Code.
+    without module: Spending Tracker had trouble recording new requests from Claude Code.
         help: Look at the state of Spending Tracker to see the details.
         command: ck health astrocyte --verbose
-    program without a name: Spending Tracker had trouble recording new calls from newer-than-this in Credential Vault.
+    program without a name: Spending Tracker had trouble recording new requests from newer-than-this in Credential Vault.
         help: Look at the state of Spending Tracker to see the details.
         command: ck health astrocyte --verbose
-    without program: Spending Tracker had trouble recording new calls from Credential Vault.
+    without program: Spending Tracker had trouble recording new requests from Credential Vault.
         help: Look at the state of Spending Tracker to see the details.
         command: ck health astrocyte --verbose
 
 records_late
-    all: Spending Tracker hasn’t received a recent update from Claude Code in Credential Vault.
-    module without a name: Spending Tracker hasn’t received a recent update from Claude Code in newer-than-this.
-    without module: Spending Tracker hasn’t received a recent update from Claude Code.
-    program without a name: Spending Tracker hasn’t received a recent update from newer-than-this in Credential Vault.
-    without program: Spending Tracker hasn’t received a recent update from Credential Vault.
+    all: Spending Tracker hasn’t received a recent update from Claude Code in Credential Vault. It keeps trying.
+    module without a name: Spending Tracker hasn’t received a recent update from Claude Code in newer-than-this. It keeps trying.
+    without module: Spending Tracker hasn’t received a recent update from Claude Code. It keeps trying.
+    program without a name: Spending Tracker hasn’t received a recent update from newer-than-this in Credential Vault. It keeps trying.
+    without program: Spending Tracker hasn’t received a recent update from Credential Vault. It keeps trying.
 
 records_skipped
     all: Spending Tracker couldn’t read some new records from Claude Code in Credential Vault. Spending may be missing.
@@ -91,7 +92,8 @@ reply_too_large
         help: Request less data at a time.
 
 run_not_found
-    all: Spending Tracker couldn’t find this run.
+    all: This run wasn’t found.
+        help: Its computer may no longer be listed.
 
 settings_not_applied
     all: Spending Tracker couldn’t apply the new settings. The previous settings still apply.
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: This computer couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+        help: Check the connection to the main computer. Paid work under a limit can resume when spending totals are up to date.
     on studio: studio couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+        help: Check the connection to the main computer. Paid work under a limit can resume when spending totals are up to date.
     on one without a name: A computer couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+        help: Check the connection to the main computer. Paid work under a limit can resume when spending totals are up to date.
 
 shared_totals_unreadable
     all: This computer couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.

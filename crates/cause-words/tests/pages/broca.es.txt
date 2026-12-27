@@ -1,8 +1,8 @@
 chat_address_in_use
-    all: No se puede restaurar un chat porque su ID ya está en uso.
+    all: «Ejecutor de modelos» no restauró ningún chat, porque el ID de un chat ya está en uso.
         help: Conserva la copia de seguridad y los chats de este equipo.
-    on studio: No se puede restaurar un chat porque su ID ya está en uso.
+    on studio: «Ejecutor de modelos» no restauró ningún chat, porque el ID de un chat ya está en uso.
         help: Conserva la copia de seguridad y los chats de studio.
-    on one without a name: No se puede restaurar un chat porque su ID ya está en uso.
-        help: Conserva la copia de seguridad y los chats de un equipo.
+    on one without a name: «Ejecutor de modelos» no restauró ningún chat, porque el ID de un chat ya está en uso.
+        help: Conserva la copia de seguridad y los chats de ese equipo.
 

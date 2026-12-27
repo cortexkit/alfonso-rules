@@ -1,0 +1,443 @@
+access_ended
+    all: Z.AI 已终止这个账户的使用权限。
+        help: 只有 Z.AI 才能更改。在此之前，请选择另一个模型。
+    provider without a name: Newer Than This 已终止这个账户的使用权限。
+        help: 只有 Newer Than This 才能更改。在此之前，请选择另一个模型。
+    without provider: 这个账户不能再使用这个模型了。
+        help: 只有这个模型的提供商才能更改。在此之前，请选择另一个模型。
+
+answer_too_long
+    all: 回复达到了长度上限，因此中断了。
+        help: 请让它接着写。
+
+chat_at_its_ceiling
+    all: 这个聊天已达到为它设定的长度。
+        help: 请开始新的聊天。
+
+chat_at_work
+    all: 这个聊天正在写回复。你要做的事只能在它空闲时进行。
+        help: 请等待回复，或将它停止。
+
+chat_deleted
+    all: 这个聊天已被删除。
+
+chat_elsewhere
+    all: 这个聊天现在在 studio 上。
+    place without a name: 这个聊天现在在你的另一台电脑上。
+
+chat_moving
+    all: 这个聊天正在迁移。
+        help: 请在迁移完成后重新发送消息。
+
+chat_on_hold
+    all: 这个聊天已暂停。你的消息会等到暂停结束。
+
+chat_switched
+    all: 这个聊天现在在 Claude Code 中。
+        help: 请重新打开它，查看最新消息。
+    program without a name: 这个聊天现在在 newer-than-this 中。
+        help: 请重新打开它，查看最新消息。
+    without program: 这个聊天现在在另一个程序中。
+        help: 请重新打开它，查看最新消息。
+
+chat_too_long
+    all: 这个聊天对 Claude Opus 5 来说太长了。
+        help: 请选择能阅读更多内容的模型，或开始新的聊天。
+    without model: 这个聊天对模型来说太长了。
+        help: 请选择能阅读更多内容的模型，或开始新的聊天。
+
+chat_without_fonso
+    all: 在这台电脑上，没有谁在负责这个聊天。
+        help: 请先把它交给一个 Fonso。
+    on studio: 在 studio 上，没有谁在负责这个聊天。
+        help: 请先把它交给一个 Fonso。
+    on one without a name: 在那台电脑上，没有谁在负责这个聊天。
+        help: 请先把它交给一个 Fonso。
+
+content_refused
+    all: Z.AI 有关计算机安全的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    provider without a name: Newer Than This 有关计算机安全的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    without provider: 这个模型有关计算机安全的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    about biology: Z.AI 有关生物学的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+    about other: Z.AI 的规则阻止了回复。
+        help: 请换一种说法，或选择另一个模型。
+
+credit_used_up
+    all: 你在 Z.AI 的余额已用完。
+        help: 请在那里充值，或选择另一个模型。
+    provider without a name: 你在 Newer Than This 的余额已用完。
+        help: 请在那里充值，或选择另一个模型。
+    without provider: 这个密钥的余额已用完。
+        help: 请充值，或选择另一个模型。
+
+cut_by_restart
+    all: 重新启动打断了这条回复，它没能接着写下去。
+        help: 请先查看已有的内容，再让它接着写。
+
+effort_not_available
+    all: Claude Opus 5 没有你选择的思考强度。
+        help: 请选择另一个思考强度。
+    without model: 这个模型没有你选择的思考强度。
+        help: 请选择另一个思考强度。
+
+file_kind_not_read
+    all: 这个模型看不了图片。
+        help: 请选择另一个模型，或不带这个文件发送消息。
+    kind pdf: 这个模型读不了 PDF。
+        help: 请选择另一个模型，或不带这个文件发送消息。
+    kind sound: 这个模型听不了录音。
+        help: 请选择另一个模型，或不带这个文件发送消息。
+    kind video: 这个模型看不了视频。
+        help: 请选择另一个模型，或不带这个文件发送消息。
+    kind other: 这个模型读不了这种文件。
+        help: 请选择另一个模型，或不带这个文件发送消息。
+
+file_too_large
+    all: 这个文件太大。最多可发送 5 MB。
+        help: 请发送小一些的文件。
+    without limit: 这个文件太大。
+        help: 请发送小一些的文件。
+
+file_unreadable
+    all: 这个聊天中的一个文件已无法读取。
+        help: 请重新发送这个文件。
+
+folder_missing
+    all: 找不到项目的文件夹：model.json。
+        help: 请把它放回原处，连接它所在的磁盘，或选择另一个文件夹。
+
+key_refused
+    all: Z.AI 不接受你的密钥。
+        help: 请保存一个新密钥。
+    provider without a name: Newer Than This 不接受你的密钥。
+        help: 请保存一个新密钥。
+    without provider: 这个模型的密钥不被接受。
+        help: 请保存一个新密钥。
+
+memory_unavailable
+    all: 未能为回复准备好这个聊天之前的消息，因此回复中断了。
+        help: 请稍后重试。
+
+message_already_started
+    all: 现在更改这条消息已经太晚了。它已在途中，或正在得到回复。
+
+message_expired
+    all: 这条消息等待的时间超过了允许的时间，因此没有发送。
+
+message_not_delivered
+    all: 这条消息没有送达 Claude Code。
+    program without a name: 这条消息没有送达 newer-than-this。
+    without program: 这条消息没有送达模型。
+
+message_too_long
+    all: 这条消息太长。最多可发送 5 MB。
+        help: 请发送短一些的消息，或把文字放进文件。
+    without limit: 这条消息太长。
+        help: 请发送短一些的消息，或把文字放进文件。
+
+message_uncertain
+    all: 无法确定这条消息是否已送达。它不会自动重新发送。
+        help: 重新发送之前，请先查看聊天。
+
+message_withdrawn
+    all: 这条消息在被读取之前已撤回。
+
+model_list_changed
+    all: 写这条回复时，模型列表被替换了，因此回复中断了。
+        help: 请重新提问。
+
+model_list_waits
+    all: 目前无法检查模型列表，因此不会开始新的回复。恢复正常后会自动继续。
+
+model_missing
+    all: Claude Opus 5 在这里不可用。
+        help: 请选择另一个模型。
+    on studio: Claude Opus 5 在 studio 上不可用。
+        help: 请选择另一个模型。
+    on one without a name: Claude Opus 5 在那台电脑上不可用。
+        help: 请选择另一个模型。
+
+model_retired
+    all: Z.AI 不再提供 Claude Opus 5。
+        help: 请选择另一个模型。
+    provider without a name: Newer Than This 不再提供 Claude Opus 5。
+        help: 请选择另一个模型。
+    without provider: Claude Opus 5 已不再提供。
+        help: 请选择另一个模型。
+
+newer_part_needed
+    all: “凭据保险库”的版本太旧，无法这样做。
+        help: 请安装更新。
+    part without a name: “newer-than-this”的版本太旧，无法这样做。
+        help: 请安装更新。
+    without part: CortexKit 的某个部分版本太旧，无法这样做。
+        help: 请安装更新。
+
+no_account_fits
+    all: 你的 Z.AI 账户都不能使用这个模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+    provider without a name: 你的 Newer Than This 账户都不能使用这个模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+    without provider: 你的账户都不能使用这个模型。
+        help: 请选择另一个模型，或添加可以使用它的账户。
+
+no_account_yet
+    all: 未能及时为这条回复找到账户。
+        help: 请稍后重试。
+
+no_network
+    all: 这台电脑没有连接互联网。恢复连接后会自动继续。
+    on studio: studio 没有连接互联网。恢复连接后会自动继续。
+    on one without a name: 那台电脑没有连接互联网。恢复连接后会自动继续。
+
+no_sign_in
+    all: 没有 Z.AI 的登录或密钥。
+        help: 请添加一个，或选择已有登录的模型。
+    provider without a name: 没有 Newer Than This 的登录或密钥。
+        help: 请添加一个，或选择已有登录的模型。
+
+part_not_answering
+    all: “凭据保险库”没有回应，而这个聊天需要它。
+        help: 请稍后重试。
+    part without a name: “newer-than-this”没有回应，而这个聊天需要它。
+        help: 请稍后重试。
+
+part_refused
+    all: “凭据保险库”拒绝了这个聊天需要的某项请求。
+        help: 请稍后重试。
+    part without a name: “newer-than-this”拒绝了这个聊天需要的某项请求。
+        help: 请稍后重试。
+
+places_taken
+    all: 这个模型同时在写的回复太多，因此这条回复未能开始。
+        help: 请等其中一条完成后重试。
+
+plan_used_up
+    all: 你的 Z.AI 订阅限额暂时用完了。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
+    provider without a name: 你的 Newer Than This 订阅限额暂时用完了。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
+    without provider: 你的订阅限额已用完。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
+    without until: 你的 Z.AI 订阅限额暂时用完了。
+        help: 请等待限额重置，或选择其他订阅中的模型。
+
+program_broken
+    all: 这个聊天使用 Claude Code，但它无法启动。
+        help: 请让 CortexKit 自行检查。它会告诉你哪里出了问题。
+        command: ck doctor
+    program without a name: 这个聊天使用 newer-than-this，但它无法启动。
+        help: 请让 CortexKit 自行检查。它会告诉你哪里出了问题。
+        command: ck doctor
+
+program_ended
+    all: 回复写到一半时，Claude Code 退出了。
+        help: 请先查看已有的内容，再让它接着写。
+    program without a name: 回复写到一半时，newer-than-this 退出了。
+        help: 请先查看已有的内容，再让它接着写。
+    without program: 回复写到一半时，这个聊天使用的程序退出了。
+        help: 请先查看已有的内容，再让它接着写。
+
+program_not_allowed
+    all: 你公司的规定不允许这个聊天使用 Claude Code。
+        help: 请询问管理电脑的人，或在另一个程序中开始聊天。
+    program without a name: 你公司的规定不允许这个聊天使用 newer-than-this。
+        help: 请询问管理电脑的人，或在另一个程序中开始聊天。
+
+program_not_there
+    all: 这个聊天使用 Claude Code，但这台电脑上没有安装它。
+        help: 请安装它，然后重新发送消息。
+    on studio: 这个聊天使用 Claude Code，但 studio 上没有安装它。
+        help: 请安装它，然后重新发送消息。
+    on one without a name: 这个聊天使用 Claude Code，但那台电脑上没有安装它。
+        help: 请安装它，然后重新发送消息。
+    program without a name: 这个聊天使用 newer-than-this，但这台电脑上没有安装它。
+        help: 请安装它，然后重新发送消息。
+
+program_off
+    all: 这个聊天使用 Claude Code，但它已关闭。
+        help: 请开启它，然后重新发送消息。
+    program without a name: 这个聊天使用 newer-than-this，但它已关闭。
+        help: 请开启它，然后重新发送消息。
+
+program_starting
+    all: Claude Code 正在启动。启动后会自动继续。
+    program without a name: newer-than-this 正在启动。启动后会自动继续。
+    without program: 这个聊天使用的程序正在启动。启动后会自动继续。
+
+provider_busy
+    all: Z.AI 目前请求太多。
+        help: 请几分钟后重试，或选择另一个模型。
+    provider without a name: Newer Than This 目前请求太多。
+        help: 请几分钟后重试，或选择另一个模型。
+    without provider: 这个模型的提供商目前请求太多。
+        help: 请几分钟后重试，或选择另一个模型。
+
+provider_has_a_fault
+    all: Z.AI 出了问题。
+        help: 请稍后重试，或选择另一个模型。
+    provider without a name: Newer Than This 出了问题。
+        help: 请稍后重试，或选择另一个模型。
+    without provider: 这个模型的提供商出了问题。
+        help: 请稍后重试，或选择另一个模型。
+
+provider_refused
+    all: Z.AI 拒绝了请求。
+        help: 请重试，或选择另一个模型。
+    provider without a name: Newer Than This 拒绝了请求。
+        help: 请重试，或选择另一个模型。
+    without provider: 这个模型的提供商拒绝了请求。
+        help: 请重试，或选择另一个模型。
+
+provider_silent
+    all: Z.AI 太久没有回应。
+        help: 请重试，或选择另一个模型。
+    provider without a name: Newer Than This 太久没有回应。
+        help: 请重试，或选择另一个模型。
+    without provider: 这个模型太久没有回应。
+        help: 请重试，或选择另一个模型。
+
+provider_unreachable
+    all: 连接不上 Z.AI。
+        help: 请检查这台电脑的网络连接。
+    on studio: 连接不上 Z.AI。
+        help: 请检查 studio 的网络连接。
+    on one without a name: 连接不上 Z.AI。
+        help: 请检查那台电脑的网络连接。
+    provider without a name: 连接不上 Newer Than This。
+        help: 请检查这台电脑的网络连接。
+    without provider: 连接不上这个模型的提供商。
+        help: 请检查这台电脑的网络连接。
+
+repeats_itself
+    all: 模型一再以同样的方式使用 model.json，因此回复已停止。
+        help: 请换一种说法告诉它你想要什么。
+    without tool: 模型一再重复同一个步骤，因此回复已停止。
+        help: 请换一种说法告诉它你想要什么。
+
+restarting
+    all: CortexKit 正在重新启动。启动后会自动继续。
+
+runner_fault
+    all: CortexKit 内部出了错。
+        help: 请重试。如果再次出现，请让 CortexKit 自行检查。
+        command: ck doctor
+
+sign_in_ended
+    all: 你的 Z.AI 登录已失效。
+        help: 请重新登录。
+    provider without a name: 你的 Newer Than This 登录已失效。
+        help: 请重新登录。
+    without provider: 这个模型的登录已失效。
+        help: 请重新登录。
+
+speed_not_available
+    all: Claude Opus 5 无法以你选择的速度运行。
+        help: 请选择另一个速度。
+    without model: 这个模型无法以你选择的速度运行。
+        help: 请选择另一个速度。
+
+spending_approval_pending
+    all: 正在等待你回答有关支出限额的问题。
+
+spending_check_away
+    all: 这需要花钱，而“支出跟踪”没有回应，因此还没有发送。它会自动重试。
+
+spending_limit
+    all: 你的支出限额已用完。
+        help: 请提高限额，或等到 09:00 限额重新开始。
+    without until: 你的支出限额已用完。
+        help: 请提高限额，或等待它重新开始。
+
+spending_placement_changed
+    all: 检查支出限额之后，价格或密钥发生了变化，因此没有发送。
+        help: 请重新发送消息。限额会重新检查。
+
+steps_used_up
+    all: 回复已达到为它设定的 2 个步骤。
+        help: 请让它接着写。
+    limit 0: 回复已达到为它设定的 0 个步骤。
+        help: 请让它接着写。
+    limit 1: 回复已达到为它设定的 1 个步骤。
+        help: 请让它接着写。
+    limit 5: 回复已达到为它设定的 5 个步骤。
+        help: 请让它接着写。
+    limit 1000000: 回复已达到为它设定的 1000000 个步骤。
+        help: 请让它接着写。
+    without limit: 回复已达到为它设定的步骤数。
+        help: 请让它接着写。
+
+stop_not_finished
+    all: 还有 2 个聊天未能停止。
+        help: 请再停止一次。
+    chats 0: 还有 0 个聊天未能停止。
+        help: 请再停止一次。
+    chats 1: 还有 1 个聊天未能停止。
+        help: 请再停止一次。
+    chats 5: 还有 5 个聊天未能停止。
+        help: 请再停止一次。
+    chats 1000000: 还有 1000000 个聊天未能停止。
+        help: 请再停止一次。
+    without chats: 还没有全部停止。
+        help: 请再停止一次。
+
+stop_too_old
+    all: 你按下“停止”之后，又有新的内容开始了，它仍在进行。
+        help: 如果也要结束它，请再按一次“停止”。
+
+time_used_up
+    all: 为这条回复设定的时间已用完。
+        help: 请让它接着写。
+
+too_much_attached
+    all: 模型一次最多接受图片或文件共 2 个。
+        help: 请少发送一些，或开始新的聊天。
+    limit 0: 模型一次最多接受图片或文件共 0 个。
+        help: 请少发送一些，或开始新的聊天。
+    limit 1: 模型一次最多接受图片或文件共 1 个。
+        help: 请少发送一些，或开始新的聊天。
+    limit 5: 模型一次最多接受图片或文件共 5 个。
+        help: 请少发送一些，或开始新的聊天。
+    limit 1000000: 模型一次最多接受图片或文件共 1000000 个。
+        help: 请少发送一些，或开始新的聊天。
+    without limit: 这个聊天中的图片或文件超出了模型一次能接受的数量。
+        help: 请少发送一些，或开始新的聊天。
+
+tool_not_run
+    all: model.json 没有被使用。
+    without tool: 工具没有被使用。
+
+tool_uncertain
+    all: 无法确定 model.json 是否完成了工作。
+        help: 再做一次之前，请先查看结果。
+    without tool: 无法确定工具是否完成了工作。
+        help: 再做一次之前，请先查看结果。
+
+waits_for_account
+    all: 目前还没有空闲的账户。有空闲账户后会自动继续。
+
+waits_for_place
+    all: 这个模型同时在写的回复太多。有空位后会自动继续。
+
+waits_for_plan
+    all: 你的 Z.AI 订阅限额已用完。限额重置后会自动继续。
+        help: 限额将在 09:00 重置。你也可以选择其他订阅中的模型。
+    provider without a name: 你的 Newer Than This 订阅限额已用完。限额重置后会自动继续。
+        help: 限额将在 09:00 重置。你也可以选择其他订阅中的模型。
+    without provider: 你的订阅限额已用完。限额重置后会自动继续。
+        help: 限额将在 09:00 重置。你也可以选择其他订阅中的模型。
+    without until: 你的 Z.AI 订阅限额已用完。限额重置后会自动继续。
+        help: 你也可以选择其他订阅中的模型。
+
+waits_for_sign_in
+    all: 你的 Z.AI 登录已失效。你重新登录后会自动继续。
+    provider without a name: 你的 Newer Than This 登录已失效。你重新登录后会自动继续。
+    without provider: 这个模型的登录已失效。你重新登录后会自动继续。
+
+work_ended
+    all: 它所属的工作已结束，因此它也结束了。
+

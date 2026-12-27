@@ -1,7 +1,6 @@
 account_not_enabled
     all: « Compilations à distance » n’est pas disponible pour ce compte.
         help: Connectez-vous avec un compte qui y a accès.
-        command: ck account login
 
 account_unavailable
     all: Le service des comptes n’a pas pu confirmer votre session pour « Compilations à distance ».
@@ -9,10 +8,11 @@ account_unavailable
 
 build_service_unavailable
     all: Le service de compilation n’est pas disponible. Aucune nouvelle compilation ne peut démarrer.
-        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.
+        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer de vérifier votre compte. Cette vérification n’arrête pas les compilations déjà en cours.
 
 checking_sign_in
     all: « Compilations à distance » vérifie votre session.
+        help: Cette vérification n’arrête pas les compilations déjà en cours.
 
 clock_behind
     all: Aucune nouvelle compilation ne peut démarrer, car l’horloge de cet ordinateur retarde.
@@ -28,12 +28,11 @@ job_records_kept
 
 job_store_missing
     all: Le fichier principal de l’historique des compilations est introuvable.
-        help: Au prochain démarrage, « Compilations à distance » mettra les autres fichiers dans un dossier à part et commencera un nouvel historique.
+        help: Au prochain démarrage, « Compilations à distance » mettra les autres fichiers dans un dossier à part et commencera un nouvel historique. Les compilations précédentes n’y figureront pas.
 
 job_store_newer
     all: L’historique des compilations a été écrit par une version plus récente de « Compilations à distance ». Cette version ne peut pas l’ouvrir.
         help: Mettez « Compilations à distance » à jour.
-        command: ck upgrade
 
 job_store_not_created
     all: Il n’y a pas encore d’historique des compilations à vérifier sur cet ordinateur.
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: « Compilations à distance » n’est pas prêt à lancer des compilations.
         help: Attendez un instant. Si cela continue, redémarrez « Compilations à distance ».
-        command: ck module restart motor
 
 sign_in_required
     all: Vous devez vous connecter à CortexKit pour lancer des compilations.
-        help: Connectez-vous, puis réessayez.
-        command: ck account login
+        help: Connectez-vous pour lancer de nouvelles compilations.
 
 sign_in_unconfirmed
     all: « Compilations à distance » n’a pas pu confirmer votre session.
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: Les serveurs de compilation n’acceptent plus cette version de « Compilations à distance ».
         help: Mettez « Compilations à distance » à jour.
-        command: ck upgrade
 
 vault_locked
     all: Aucune nouvelle compilation ne peut démarrer tant que le coffre est verrouillé.
         help: Déverrouillez le coffre.
-        command: ck auth unlock
 

@@ -5,7 +5,7 @@ app_too_old
 approvals_unavailable
     all: Nothing can be approved at the moment. Your permissions stay as they are.
     on studio: Nothing can be approved on studio at the moment. Your permissions stay as they are.
-    on one without a name: Nothing can be approved on a computer at the moment. Your permissions stay as they are.
+    on one without a name: Nothing can be approved on that computer at the moment. Your permissions stay as they are.
 
 database_open_to_others
     all: Other people with an account on the computer can read the data of Approvals in model.json.

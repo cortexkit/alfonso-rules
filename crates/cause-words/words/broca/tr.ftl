@@ -1,4 +1,4 @@
-chat_address_in_use = Bir sohbetin kimliği zaten kullanımda olduğu için sohbet geri yüklenemiyor.
+chat_address_in_use = Bir sohbetin kimliği zaten kullanımda olduğu için { -model-runner } hiçbir sohbeti geri yüklemedi.
     .help = { $computer ->
         [here] Yedeği ve bu bilgisayardaki sohbetleri saklayın.
         [unnamed] Yedeği ve o bilgisayardaki sohbetleri saklayın.

@@ -1,5 +1,6 @@
 approvals_unavailable
     all: Onaylar kullanılamıyor, bu yüzden onay gerektiren ücretli işler başlayamıyor.
+        help: Biraz sonra yeniden deneyin.
 
 breakdown_unavailable
     all: Bu kategori bu raporda kullanılamıyor.
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: Başka bir kategori birleşimi seçin.
 
 call_not_found
-    all: Bu model çağrısı Harcama Takibi kayıtlarında bulunamadı.
+    all: Bu istek Harcama Takibi kayıtlarında bulunamadı.
 
 combined_read_unavailable
     all: Harcama Takibi tüm bilgisayarlarınızın verilerini bir araya getiremedi.
@@ -36,7 +37,7 @@ invalid_date_range
     all: Raporun başlangıç tarihi bitiş tarihinden önce olmalı.
 
 limits_not_updated
-    all: Harcama Takibi, harcama sınırlarının toplamlarını güncelleyemedi. Hâlâ eski rakamları kullanıyor olabilir.
+    all: Harcama Takibi toplamları güncelleyemedi. Harcamalar bir sınırı aşabilir.
 
 limits_use_utc
     all: Bu bilgisayarın saat dilimi bilinmiyor. Günlük ve aylık harcama sınırları UTC saatiyle gece yarısı yeniden başlıyor.
@@ -51,28 +52,28 @@ period_too_long
         help: Daha kısa bir dönem seçin.
 
 recording_failed
-    all: Harcama Takibi, Kimlik Bilgileri Kasası içindeki Claude Code programından gelen yeni model çağrılarını kaydederken sorun yaşadı.
+    all: Harcama Takibi, Kimlik Bilgileri Kasası içindeki Claude Code programından gelen yeni istekleri kaydederken sorun yaşadı.
         help: Ayrıntıları görmek için Harcama Takibi bölümünün durumuna bakın.
         command: ck health astrocyte --verbose
-    module without a name: Harcama Takibi, newer-than-this içindeki Claude Code programından gelen yeni model çağrılarını kaydederken sorun yaşadı.
+    module without a name: Harcama Takibi, newer-than-this içindeki Claude Code programından gelen yeni istekleri kaydederken sorun yaşadı.
         help: Ayrıntıları görmek için Harcama Takibi bölümünün durumuna bakın.
         command: ck health astrocyte --verbose
-    without module: Harcama Takibi, Claude Code programından gelen yeni model çağrılarını kaydederken sorun yaşadı.
+    without module: Harcama Takibi, Claude Code programından gelen yeni istekleri kaydederken sorun yaşadı.
         help: Ayrıntıları görmek için Harcama Takibi bölümünün durumuna bakın.
         command: ck health astrocyte --verbose
-    program without a name: Harcama Takibi, Kimlik Bilgileri Kasası içindeki newer-than-this programından gelen yeni model çağrılarını kaydederken sorun yaşadı.
+    program without a name: Harcama Takibi, Kimlik Bilgileri Kasası içindeki newer-than-this programından gelen yeni istekleri kaydederken sorun yaşadı.
         help: Ayrıntıları görmek için Harcama Takibi bölümünün durumuna bakın.
         command: ck health astrocyte --verbose
-    without program: Harcama Takibi, Kimlik Bilgileri Kasası bölümünden gelen yeni model çağrılarını kaydederken sorun yaşadı.
+    without program: Harcama Takibi, Kimlik Bilgileri Kasası bölümünden gelen yeni istekleri kaydederken sorun yaşadı.
         help: Ayrıntıları görmek için Harcama Takibi bölümünün durumuna bakın.
         command: ck health astrocyte --verbose
 
 records_late
-    all: Harcama Takibi, Kimlik Bilgileri Kasası içindeki Claude Code programından bir süredir yeni veri almadı.
-    module without a name: Harcama Takibi, newer-than-this içindeki Claude Code programından bir süredir yeni veri almadı.
-    without module: Harcama Takibi, Claude Code programından bir süredir yeni veri almadı.
-    program without a name: Harcama Takibi, Kimlik Bilgileri Kasası içindeki newer-than-this programından bir süredir yeni veri almadı.
-    without program: Harcama Takibi, Kimlik Bilgileri Kasası bölümünden bir süredir yeni veri almadı.
+    all: Harcama Takibi, Kimlik Bilgileri Kasası içindeki Claude Code programından bir süredir yeni veri almadı. Denemeye devam ediyor.
+    module without a name: Harcama Takibi, newer-than-this içindeki Claude Code programından bir süredir yeni veri almadı. Denemeye devam ediyor.
+    without module: Harcama Takibi, Claude Code programından bir süredir yeni veri almadı. Denemeye devam ediyor.
+    program without a name: Harcama Takibi, Kimlik Bilgileri Kasası içindeki newer-than-this programından bir süredir yeni veri almadı. Denemeye devam ediyor.
+    without program: Harcama Takibi, Kimlik Bilgileri Kasası bölümünden bir süredir yeni veri almadı. Denemeye devam ediyor.
 
 records_skipped
     all: Harcama Takibi, Kimlik Bilgileri Kasası içindeki Claude Code programından gelen bazı yeni kayıtları okuyamadı. Harcamalar eksik olabilir.
@@ -91,7 +92,8 @@ reply_too_large
         help: Tek seferde daha az veri isteyin.
 
 run_not_found
-    all: Bu çalıştırma Harcama Takibi kayıtlarında bulunamadı.
+    all: Bu çalıştırma bulunamadı.
+        help: Çalıştığı bilgisayar artık listede olmayabilir.
 
 settings_not_applied
     all: Harcama Takibi yeni ayarları uygulayamadı. Önceki ayarlar geçerli kalıyor.
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: Bu bilgisayar, harcama toplamlarını diğer bilgisayarlarınızla paylaşamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.
+        help: Ana bilgisayarla bağlantıyı kontrol edin. Sınırı olan ücretli işler, harcama toplamları güncel olduğunda yeniden yapılabilir.
     on studio: studio bilgisayarı, harcama toplamlarını diğer bilgisayarlarınızla paylaşamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.
+        help: Ana bilgisayarla bağlantıyı kontrol edin. Sınırı olan ücretli işler, harcama toplamları güncel olduğunda yeniden yapılabilir.
     on one without a name: Bir bilgisayar, harcama toplamlarını diğer bilgisayarlarınızla paylaşamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.
+        help: Ana bilgisayarla bağlantıyı kontrol edin. Sınırı olan ücretli işler, harcama toplamları güncel olduğunda yeniden yapılabilir.
 
 shared_totals_unreadable
     all: Bu bilgisayar, başka bir bilgisayarın harcama toplamlarını okuyamadı. Harcama sınırı olan yeni ücretli işlere izin vermeyecek.

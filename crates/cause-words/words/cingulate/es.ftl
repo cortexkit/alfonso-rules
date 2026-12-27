@@ -2,6 +2,7 @@ app_too_old = Para esto hace falta una versión más reciente de Alfonso.
     .help = Actualiza Alfonso y vuelve a intentarlo.
 approvals_unavailable = { $computer ->
         [here] En este momento no se puede aprobar nada. Tus permisos se quedan como están.
+        [unnamed] En este momento no se puede aprobar nada en ese equipo. Tus permisos se quedan como están.
        *[other] En este momento no se puede aprobar nada en { $computer }. Tus permisos se quedan como están.
     }
 database_open_to_others = { $folder ->

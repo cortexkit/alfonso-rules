@@ -1,7 +1,6 @@
 account_not_enabled
     all: 这个账户无法使用“远程构建”。
         help: 请用有权使用的账户登录。
-        command: ck account login
 
 account_unavailable
     all: 账户服务未能确认你用于“远程构建”的登录。
@@ -9,10 +8,11 @@ account_unavailable
 
 build_service_unavailable
     all: 构建服务不可用，无法开始新的构建。
-        help: 请检查网络连接。“远程构建”会继续尝试。
+        help: 请检查网络连接。“远程构建”会继续尝试检查你的账户。这项检查不会停止已在运行的构建。
 
 checking_sign_in
     all: “远程构建”正在检查你的登录。
+        help: 这项检查不会停止已在运行的构建。
 
 clock_behind
     all: 这台电脑的时钟慢了，因此无法开始新的构建。
@@ -28,12 +28,11 @@ job_records_kept
 
 job_store_missing
     all: 构建历史记录的主文件缺失。
-        help: “远程构建”下次启动时，会把其余文件存到单独的文件夹，并开始一份新的历史记录。
+        help: “远程构建”下次启动时，会把其余文件存到单独的文件夹，并开始一份新的历史记录。以前的构建不会出现在新的历史记录中。
 
 job_store_newer
     all: 构建历史记录由更新版本的“远程构建”写入，这个版本打不开它。
         help: 请更新“远程构建”。
-        command: ck upgrade
 
 job_store_not_created
     all: 这台电脑上还没有可检查的构建历史记录。
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: “远程构建”还没有准备好开始构建。
         help: 请稍等片刻。如果一直这样，请重新启动“远程构建”。
-        command: ck module restart motor
 
 sign_in_required
     all: 你需要登录 CortexKit 才能开始构建。
-        help: 请登录后重试。
-        command: ck account login
+        help: 请登录，然后开始新的构建。
 
 sign_in_unconfirmed
     all: “远程构建”未能确认你的登录。
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: 构建服务器不再接受这个版本的“远程构建”。
         help: 请更新“远程构建”。
-        command: ck upgrade
 
 vault_locked
     all: 保险库锁定时，无法开始新的构建。
         help: 请解锁保险库。
-        command: ck auth unlock
 

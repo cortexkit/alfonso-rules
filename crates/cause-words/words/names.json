@@ -17,6 +17,7 @@
     "fusiform": "model-catalog",
     "inspect": "process-inspector",
     "insula": "usage-limits",
+    "llm-runner": "cortexkit",
     "magic-context": "context-and-memory-manager",
     "motor": "remote-builds",
     "nats-hub": "message-bus-hub",
@@ -31,6 +32,7 @@
     "subc-mcp": "mcp-gateway",
     "synapse": "local-ai-engine",
     "thalamus": "third-party-harnesses",
+    "thalamus-harness": "third-party-harnesses",
     "wernicke": "chat-bots"
   },
   "program": {

@@ -1,0 +1,326 @@
+backup_waits
+    all: 2 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 0: 0 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 1: Ein Chat wurde seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 5: 5 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 1000000: 1000000 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    without chats: Einige Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+
+bus_not_reachable
+    all: Der Nachrichtenbus ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
+
+cleanup_waits
+    all: Die Kopien gelöschter Chats in Claude Code sind noch nicht entfernt. Es wird automatisch noch einmal versucht.
+    program without a name: Die Kopien gelöschter Chats in newer-than-this sind noch nicht entfernt. Es wird automatisch noch einmal versucht.
+    without program: Die Kopien gelöschter Chats in einem Agentenprogramm sind noch nicht entfernt. Es wird automatisch noch einmal versucht.
+
+clock_wrong
+    all: Die Uhr dieses Computers geht anscheinend falsch. Sie zeigt 09:00.
+        help: Stell Datum und Uhrzeit richtig ein.
+    on studio: Die Uhr von studio geht anscheinend falsch. Sie zeigt 09:00.
+        help: Stell Datum und Uhrzeit richtig ein.
+    on one without a name: Die Uhr eines Computers geht anscheinend falsch. Sie zeigt 09:00.
+        help: Stell Datum und Uhrzeit richtig ein.
+
+company_forbids
+    all: Die Regeln deiner Firma erlauben nicht, was CortexKit braucht, um Claude Code zu starten.
+        help: Frag die Person, die den Computer verwaltet.
+    program without a name: Die Regeln deiner Firma erlauben nicht, was CortexKit braucht, um newer-than-this zu starten.
+        help: Frag die Person, die den Computer verwaltet.
+
+data_from_much_older
+    all: Diese Chats kommen aus einer Version, die für diese hier zu alt ist.
+        help: Installiere zuerst eine Version dazwischen, dann diese. Deine Chats bleiben erhalten.
+
+data_not_open
+    all: Die Chats sind noch nicht geöffnet. Nach einem Update kann das einen Moment dauern.
+
+download_damaged
+    all: Was für Claude Code heruntergeladen wurde, ist nicht die geprüfte Datei. Deshalb wurde es nicht verwendet.
+        help: Versuch es noch einmal. In einem Firmennetzwerk ändert vielleicht etwas unterwegs die Dateien.
+    program without a name: Was für newer-than-this heruntergeladen wurde, ist nicht die geprüfte Datei. Deshalb wurde es nicht verwendet.
+        help: Versuch es noch einmal. In einem Firmennetzwerk ändert vielleicht etwas unterwegs die Dateien.
+
+download_failed
+    all: Claude Code konnte nicht heruntergeladen werden.
+        help: Prüfe die Internetverbindung dieses Computers und versuch es dann noch einmal.
+    on studio: Claude Code konnte nicht heruntergeladen werden.
+        help: Prüfe die Internetverbindung von studio und versuch es dann noch einmal.
+    on one without a name: Claude Code konnte nicht heruntergeladen werden.
+        help: Prüfe die Internetverbindung des Computers und versuch es dann noch einmal.
+    program without a name: newer-than-this konnte nicht heruntergeladen werden.
+        help: Prüfe die Internetverbindung dieses Computers und versuch es dann noch einmal.
+
+events_not_kept
+    all: Einige Neuigkeiten über Chats konnten nicht aufgezeichnet werden. Eine Liste zeigt vielleicht etwas Veraltetes.
+        help: Öffne den Chat, um zu sehen, wie es wirklich steht.
+
+extension_not_loaded
+    all: Ein Teil von CortexKit konnte nicht in Claude Code geladen werden.
+        help: Installiere die Updates. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    program without a name: Ein Teil von CortexKit konnte nicht in newer-than-this geladen werden.
+        help: Installiere die Updates. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+    without program: Ein Teil von CortexKit konnte nicht in ein Agentenprogramm geladen werden.
+        help: Installiere die Updates. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+folder_closed
+    all: model.json lässt sich mit deinem Benutzerkonto nicht öffnen.
+        help: Gib deinem Benutzerkonto das Recht, dort zu lesen und zu schreiben.
+
+install_already_running
+    all: Claude Code wird schon installiert oder entfernt.
+        help: Warte, bis das fertig ist.
+    program without a name: newer-than-this wird schon installiert oder entfernt.
+        help: Warte, bis das fertig ist.
+
+install_folder_unsafe
+    all: Andere Personen dürfen in den Ordner für installierte Programme schreiben, deshalb verwendet CortexKit ihn nicht: model.json.
+        help: Nimm allen außer dir das Recht, dort zu schreiben.
+
+install_records_damaged
+    all: Die Aufzeichnungen über die installierten Agentenprogramme sind beschädigt.
+        help: Installiere die Programme noch einmal. Deine Chats bleiben erhalten.
+
+install_took_too_long
+    all: Das Installieren von Claude Code hat zu lange gedauert und wurde gestoppt.
+        help: Schließ andere Programme und versuch es dann noch einmal.
+    program without a name: Das Installieren von newer-than-this hat zu lange gedauert und wurde gestoppt.
+        help: Schließ andere Programme und versuch es dann noch einmal.
+
+installation_damaged
+    all: Ein Teil von „Agentenprogramme von Drittanbietern“ fehlt oder wurde verändert.
+        help: Installiere es noch einmal. Deine Chats bleiben erhalten.
+
+login_part_failed
+    all: Claude Code konnte sich bei Z.AI nicht anmelden.
+        help: Prüfe deine Anmeldung und versuch es dann noch einmal.
+    program without a name: newer-than-this konnte sich bei Z.AI nicht anmelden.
+        help: Prüfe deine Anmeldung und versuch es dann noch einmal.
+    provider without a name: Claude Code konnte sich bei Newer Than This nicht anmelden.
+        help: Prüfe deine Anmeldung und versuch es dann noch einmal.
+    without provider: Claude Code konnte sich nicht anmelden.
+        help: Prüfe deine Anmeldung und versuch es dann noch einmal.
+
+machine_settings_in_way
+    all: Claude Code wird nicht gestartet, weil Einstellungen für den ganzen Computer sein Verhalten ändern würden: model.json.
+        help: Leg diese Datei an einen anderen Ort oder frag die Person, die den Computer verwaltet.
+    program without a name: newer-than-this wird nicht gestartet, weil Einstellungen für den ganzen Computer sein Verhalten ändern würden: model.json.
+        help: Leg diese Datei an einen anderen Ort oder frag die Person, die den Computer verwaltet.
+
+moved_chats_differ
+    all: 2 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    chats 0: 0 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    chats 1: Ein verschobener Chat ist anders angekommen, als er gesendet wurde. Deshalb bleibt er geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    chats 5: 5 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    chats 1000000: 1000000 verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+    without chats: Einige verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
+        help: Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
+
+newer_cortexkit_needed
+    all: Claude Code braucht eine neuere Version von CortexKit.
+        help: Installiere die Updates.
+    program without a name: newer-than-this braucht eine neuere Version von CortexKit.
+        help: Installiere die Updates.
+    without program: Dafür ist eine neuere Version von CortexKit nötig.
+        help: Installiere die Updates.
+
+older_programs_running
+    all: Agentenprogramme, die eine frühere Version gestartet hat, arbeiten noch. Neue Chats starten automatisch, wenn diese Programme fertig sind.
+
+others_can_read
+    all: Andere Personen, die diesen Computer verwenden, können deine Chats lesen: model.json.
+        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+    on studio: Andere Personen, die studio verwenden, können deine Chats lesen: model.json.
+        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+    on one without a name: Andere Personen, die den Computer verwenden, können deine Chats lesen: model.json.
+        help: Nimm allen außer dir das Recht, diesen Ordner zu lesen.
+
+pi_from_npm_needed
+    all: Pi musst du selbst installieren. CortexKit kann das nicht für dich tun.
+        help: Installiere es mit diesem Befehl und versuch es dann noch einmal: model.json
+
+program_does_not_start
+    all: Claude Code ist installiert, startet aber nicht.
+        help: Installiere es noch einmal.
+    program without a name: newer-than-this ist installiert, startet aber nicht.
+        help: Installiere es noch einmal.
+
+program_has_fault
+    all: Claude Code model.json hat einen bekannten Fehler und wird deshalb nicht verwendet.
+        help: Installiere eine andere Version von Claude Code.
+    program without a name: newer-than-this model.json hat einen bekannten Fehler und wird deshalb nicht verwendet.
+        help: Installiere eine andere Version von newer-than-this.
+
+program_in_use
+    all: Claude Code kann noch nicht entfernt werden, weil Chats es verwenden.
+        help: Warte, bis sie fertig sind, oder stoppe sie.
+    program without a name: newer-than-this kann noch nicht entfernt werden, weil Chats es verwenden.
+        help: Warte, bis sie fertig sind, oder stoppe sie.
+
+program_incomplete
+    all: Dateien von Claude Code fehlen oder wurden verändert.
+        help: Installiere es noch einmal.
+    program without a name: Dateien von newer-than-this fehlen oder wurden verändert.
+        help: Installiere es noch einmal.
+
+program_missing
+    all: Claude Code ist nicht installiert.
+        help: Installiere es, um damit zu chatten.
+    program without a name: newer-than-this ist nicht installiert.
+        help: Installiere es, um damit zu chatten.
+
+program_missing_for_chats
+    all: Du hast Chats in Claude Code, aber es ist nicht installiert, deshalb können sie nicht fortgesetzt werden.
+        help: Installiere Claude Code.
+    program without a name: Du hast Chats in newer-than-this, aber es ist nicht installiert, deshalb können sie nicht fortgesetzt werden.
+        help: Installiere newer-than-this.
+
+program_missing_for_plan
+    all: Dein Abo für Z.AI funktioniert nur mit Claude Code, und das ist nicht installiert.
+        help: Installiere Claude Code.
+    program without a name: Dein Abo für Z.AI funktioniert nur mit newer-than-this, und das ist nicht installiert.
+        help: Installiere newer-than-this.
+    provider without a name: Dein Abo für Newer Than This funktioniert nur mit Claude Code, und das ist nicht installiert.
+        help: Installiere Claude Code.
+    without provider: Dein Abo funktioniert nur mit Claude Code, und das ist nicht installiert.
+        help: Installiere Claude Code.
+
+program_not_for_system
+    all: Claude Code gibt es für diese Art von Computer nicht.
+    program without a name: newer-than-this gibt es für diese Art von Computer nicht.
+
+program_not_offered
+    all: CortexKit hat keine geprüfte Version von Claude Code, die es installieren könnte.
+        help: Versuch es später noch einmal oder installiere Claude Code selbst.
+    program without a name: CortexKit hat keine geprüfte Version von newer-than-this, die es installieren könnte.
+        help: Versuch es später noch einmal oder installiere newer-than-this selbst.
+
+program_not_ready
+    all: Claude Code läuft noch nicht. Es wird automatisch noch einmal versucht.
+    program without a name: newer-than-this läuft noch nicht. Es wird automatisch noch einmal versucht.
+    without program: Eines der Agentenprogramme läuft noch nicht. Es wird automatisch noch einmal versucht.
+
+program_silent
+    all: In 2 Chats hat Claude Code schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    program without a name: In 2 Chats hat newer-than-this schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    without program: In 2 Chats hat ein Agentenprogramm schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    chats 0: In 0 Chats hat Claude Code schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    chats 1: In einem Chat hat Claude Code schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    chats 5: In 5 Chats hat Claude Code schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+    chats 1000000: In 1000000 Chats hat Claude Code schon lange nichts mehr von sich hören lassen.
+        help: Warte oder stoppe, was nicht vorankommt.
+
+program_switched_off
+    all: Claude Code ist ausgeschaltet.
+        help: Schalte es ein, um damit zu chatten.
+    program without a name: newer-than-this ist ausgeschaltet.
+        help: Schalte es ein, um damit zu chatten.
+
+program_too_old
+    all: Claude Code ist zu alt für CortexKit. Nötig ist model.json oder neuer.
+        help: Aktualisiere Claude Code.
+    program without a name: newer-than-this ist zu alt für CortexKit. Nötig ist model.json oder neuer.
+        help: Aktualisiere newer-than-this.
+    without needed: Claude Code ist zu alt für CortexKit.
+        help: Aktualisiere Claude Code.
+
+restore_unfinished
+    all: Das Wiederherstellen der Chats aus der Sicherung ist auf halbem Weg stehen geblieben. Kein Chat ist verloren.
+        help: Starte dieselbe Wiederherstellung noch einmal.
+
+restored_chats_unread
+    all: 2 Chats aus der Sicherung lassen sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+    chats 0: 0 Chats aus der Sicherung lassen sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+    chats 1: Ein Chat aus der Sicherung lässt sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+    chats 5: 5 Chats aus der Sicherung lassen sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+    chats 1000000: 1000000 Chats aus der Sicherung lassen sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+    without chats: Einige Chats aus der Sicherung lassen sich nicht lesen, deshalb kannst du dort nichts schreiben.
+        help: Hol sie noch einmal aus der Sicherung zurück.
+
+service_not_connected
+    all: „Agentenprogramme von Drittanbietern“ hat die Verbindung zu CortexKit verloren. Sie wird automatisch wiederhergestellt.
+
+service_too_old
+    all: CortexKit ist zu alt für diese Version von „Agentenprogramme von Drittanbietern“.
+        help: Installiere die Updates.
+
+setting_unusable
+    all: Die Einstellung model.json kann nicht verwendet werden, deshalb startet in den Agentenprogrammen kein Chat.
+        help: Korrigiere sie in den Einstellungen.
+    without setting: Eine Einstellung von „Agentenprogramme von Drittanbietern“ kann nicht verwendet werden, deshalb startet in den Agentenprogrammen kein Chat.
+        help: Korrigiere sie in den Einstellungen.
+    effect defaults: Die Einstellung model.json kann nicht verwendet werden, deshalb gilt der Standard.
+        help: Korrigiere sie in den Einstellungen.
+    effect part_left_out: Die Einstellung model.json kann nicht verwendet werden, deshalb wird dieser Teil weggelassen.
+        help: Korrigiere sie in den Einstellungen.
+
+settings_not_approved
+    all: Die Einstellungen von „Agentenprogramme von Drittanbietern“ warten auf deine Genehmigung. Bis dahin gelten die Standardwerte.
+        help: Sieh sie dir an und genehmige sie.
+
+start_failed
+    all: „Agentenprogramme von Drittanbietern“ konnte nicht starten. Es wird automatisch noch einmal versucht.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+start_unclear
+    all: „Agentenprogramme von Drittanbietern“ startet nicht, und der Grund ist nicht zu finden.
+        help: Lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+steps_refused
+    all: 2 Chats sind mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+    chats 0: 0 Chats sind mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+    chats 1: Ein Chat ist mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+    chats 5: 5 Chats sind mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+    chats 1000000: 1000000 Chats sind mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+    without chats: Einige Chats sind mehrmals hintereinander nicht vorangekommen.
+        help: Sieh im Chat nach. Dort steht, warum.
+
+usage_records_closed
+    all: Was die Antworten der Agentenprogramme kosten, kann gerade nicht aufgezeichnet werden. „Ausgabenübersicht“ zeigt vielleicht zu wenig.
+        help: Prüfe, ob auf dem Datenträger noch Platz ist.
+
+usage_reports_wait
+    all: Berichte über deine Konten warten auf „KI-Modell-Routing“. Sie werden später automatisch gesendet.
+
+vault_not_answering
+    all: „Agentenprogramme von Drittanbietern“ wartet auf den Zugangsdaten-Tresor, deshalb startet in den Agentenprogrammen noch kein Chat.
+        help: Falls der Tresor gesperrt ist, entsperre ihn.
+
+version_list_damaged
+    all: Der Liste der geprüften Agentenprogramme ist nicht zu trauen, deshalb wird nichts daraus installiert.
+        help: Versuch es später noch einmal.
+
+version_list_missing
+    all: Die Liste der geprüften Agentenprogramme konnte noch nicht geladen werden.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+version_list_old
+    all: Die Liste der geprüften Agentenprogramme ist abgelaufen, und seit 09:00 konnte keine neuere geladen werden.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+

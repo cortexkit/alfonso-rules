@@ -1,5 +1,6 @@
 approvals_unavailable
     all: „Genehmigungen“ ist nicht verfügbar, deshalb kann keine kostenpflichtige Arbeit starten, die eine Genehmigung braucht.
+        help: Versuch es gleich noch einmal.
 
 breakdown_unavailable
     all: Diese Kategorie gibt es für diesen Bericht nicht.
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: Wähle eine andere Kombination.
 
 call_not_found
-    all: „Ausgabenübersicht“ hat diesen Modellaufruf nicht gefunden.
+    all: „Ausgabenübersicht“ hat diese Anfrage nicht gefunden.
 
 combined_read_unavailable
     all: „Ausgabenübersicht“ konnte keine Zahlen für alle deine Computer zusammenstellen.
@@ -36,7 +37,7 @@ invalid_date_range
     all: Der Bericht muss vor seinem Enddatum beginnen.
 
 limits_not_updated
-    all: „Ausgabenübersicht“ konnte die Summen für die Ausgabenlimits nicht aktualisieren. Vielleicht werden noch ältere Zahlen verwendet.
+    all: „Ausgabenübersicht“ konnte die Summen nicht aktualisieren. Die Ausgaben könnten ein Limit überschreiten.
 
 limits_use_utc
     all: Die Zeitzone dieses Computers ist nicht bekannt. Ausgabenlimits pro Tag und pro Monat beginnen hier um Mitternacht UTC neu.
@@ -51,28 +52,28 @@ period_too_long
         help: Wähle einen kürzeren Zeitraum.
 
 recording_failed
-    all: „Ausgabenübersicht“ konnte neue Modellaufrufe von Claude Code in „Zugangsdaten-Tresor“ nicht richtig erfassen.
+    all: „Ausgabenübersicht“ konnte neue Anfragen von Claude Code in „Zugangsdaten-Tresor“ nicht richtig erfassen.
         help: Sieh dir den Zustand von „Ausgabenübersicht“ an. Dort stehen die Einzelheiten.
         command: ck health astrocyte --verbose
-    module without a name: „Ausgabenübersicht“ konnte neue Modellaufrufe von Claude Code in „newer-than-this“ nicht richtig erfassen.
+    module without a name: „Ausgabenübersicht“ konnte neue Anfragen von Claude Code in „newer-than-this“ nicht richtig erfassen.
         help: Sieh dir den Zustand von „Ausgabenübersicht“ an. Dort stehen die Einzelheiten.
         command: ck health astrocyte --verbose
-    without module: „Ausgabenübersicht“ konnte neue Modellaufrufe von Claude Code nicht richtig erfassen.
+    without module: „Ausgabenübersicht“ konnte neue Anfragen von Claude Code nicht richtig erfassen.
         help: Sieh dir den Zustand von „Ausgabenübersicht“ an. Dort stehen die Einzelheiten.
         command: ck health astrocyte --verbose
-    program without a name: „Ausgabenübersicht“ konnte neue Modellaufrufe von newer-than-this in „Zugangsdaten-Tresor“ nicht richtig erfassen.
+    program without a name: „Ausgabenübersicht“ konnte neue Anfragen von newer-than-this in „Zugangsdaten-Tresor“ nicht richtig erfassen.
         help: Sieh dir den Zustand von „Ausgabenübersicht“ an. Dort stehen die Einzelheiten.
         command: ck health astrocyte --verbose
-    without program: „Ausgabenübersicht“ konnte neue Modellaufrufe von „Zugangsdaten-Tresor“ nicht richtig erfassen.
+    without program: „Ausgabenübersicht“ konnte neue Anfragen von „Zugangsdaten-Tresor“ nicht richtig erfassen.
         help: Sieh dir den Zustand von „Ausgabenübersicht“ an. Dort stehen die Einzelheiten.
         command: ck health astrocyte --verbose
 
 records_late
-    all: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code in „Zugangsdaten-Tresor“ bekommen.
-    module without a name: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code in „newer-than-this“ bekommen.
-    without module: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code bekommen.
-    program without a name: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von newer-than-this in „Zugangsdaten-Tresor“ bekommen.
-    without program: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von „Zugangsdaten-Tresor“ bekommen.
+    all: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code in „Zugangsdaten-Tresor“ bekommen. Es wird weiter versucht.
+    module without a name: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code in „newer-than-this“ bekommen. Es wird weiter versucht.
+    without module: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von Claude Code bekommen. Es wird weiter versucht.
+    program without a name: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von newer-than-this in „Zugangsdaten-Tresor“ bekommen. Es wird weiter versucht.
+    without program: „Ausgabenübersicht“ hat in letzter Zeit nichts Neues von „Zugangsdaten-Tresor“ bekommen. Es wird weiter versucht.
 
 records_skipped
     all: „Ausgabenübersicht“ konnte einige neue Einträge von Claude Code in „Zugangsdaten-Tresor“ nicht lesen. Vielleicht fehlen Ausgaben.
@@ -91,7 +92,8 @@ reply_too_large
         help: Frag weniger Daten auf einmal ab.
 
 run_not_found
-    all: „Ausgabenübersicht“ hat diesen Durchlauf nicht gefunden.
+    all: Dieser Durchlauf wurde nicht gefunden.
+        help: Vielleicht steht sein Computer nicht mehr in der Liste.
 
 settings_not_applied
     all: „Ausgabenübersicht“ konnte die neuen Einstellungen nicht übernehmen. Die bisherigen gelten weiter.
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: Dieser Computer konnte die Summen der Ausgaben nicht mit deinen anderen Computern austauschen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird hier nicht zugelassen.
+        help: Prüfe die Verbindung zum Hauptcomputer. Kostenpflichtige Arbeit mit einem Limit ist wieder möglich, wenn die Summen der Ausgaben aktuell sind.
     on studio: studio konnte die Summen der Ausgaben nicht mit deinen anderen Computern austauschen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird dort nicht zugelassen.
+        help: Prüfe die Verbindung zum Hauptcomputer. Kostenpflichtige Arbeit mit einem Limit ist wieder möglich, wenn die Summen der Ausgaben aktuell sind.
     on one without a name: Ein Computer konnte die Summen der Ausgaben nicht mit deinen anderen Computern austauschen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird dort nicht zugelassen.
+        help: Prüfe die Verbindung zum Hauptcomputer. Kostenpflichtige Arbeit mit einem Limit ist wieder möglich, wenn die Summen der Ausgaben aktuell sind.
 
 shared_totals_unreadable
     all: Dieser Computer konnte die Summe der Ausgaben eines anderen Computers nicht lesen. Neue kostenpflichtige Arbeit, für die ein Ausgabenlimit gilt, wird hier nicht zugelassen.

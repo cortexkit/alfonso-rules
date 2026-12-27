@@ -1,4 +1,4 @@
-chat_address_in_use = Ein Chat kann nicht wiederhergestellt werden, weil seine ID schon vergeben ist.
+chat_address_in_use = „{ -model-runner }“ hat keine Chats wiederhergestellt, weil die ID eines Chats schon verwendet wird.
     .help = { $computer ->
         [here] Behalte die Sicherung und alle Chats auf diesem Computer.
         [unnamed] Behalte die Sicherung und alle Chats auf dem Computer.

@@ -7,7 +7,7 @@ address_not_allowed
     on studio: La dirección de Z.AI en los ajustes no se puede usar.
         help: Corrígela. Una dirección fuera de studio debe empezar por https://
     on one without a name: La dirección de Z.AI en los ajustes no se puede usar.
-        help: Corrígela. Una dirección fuera de un equipo debe empezar por https://
+        help: Corrígela. Una dirección fuera de ese equipo debe empezar por https://
     provider without a name: La dirección de Newer Than This en los ajustes no se puede usar.
         help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
 
@@ -48,7 +48,7 @@ local_file_unreadable
     on studio: El archivo de sesión de Claude Code no se puede leer.
         help: Vuelve a iniciar sesión en Claude Code en studio.
     on one without a name: El archivo de sesión de Claude Code no se puede leer.
-        help: Vuelve a iniciar sesión en Claude Code en un equipo.
+        help: Vuelve a iniciar sesión en Claude Code en ese equipo.
     program without a name: El archivo de sesión de newer-than-this no se puede leer.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
 
@@ -58,7 +58,7 @@ local_login_ended
     on studio: La sesión de Z.AI en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en studio.
     on one without a name: La sesión de Z.AI en Claude Code ya no es válida.
-        help: Vuelve a iniciar sesión en Claude Code en un equipo.
+        help: Vuelve a iniciar sesión en Claude Code en ese equipo.
     program without a name: La sesión de Z.AI en newer-than-this ya no es válida.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
     provider without a name: La sesión de Newer Than This en Claude Code ya no es válida.
@@ -80,7 +80,7 @@ no_recent_reading
     on studio: No hay datos recientes de Claude Code.
         help: Abre Claude Code en studio.
     on one without a name: No hay datos recientes de Claude Code.
-        help: Abre Claude Code en un equipo.
+        help: Abre Claude Code en ese equipo.
     program without a name: No hay datos recientes de newer-than-this.
         help: Abre newer-than-this en este equipo.
 
@@ -111,7 +111,7 @@ program_not_running
     on studio: Claude Code no está en marcha, así que no se pueden leer sus límites.
         help: Inicia Claude Code en studio.
     on one without a name: Claude Code no está en marcha, así que no se pueden leer sus límites.
-        help: Inicia Claude Code en un equipo.
+        help: Inicia Claude Code en ese equipo.
     program without a name: newer-than-this no está en marcha, así que no se pueden leer sus límites.
         help: Inicia newer-than-this en este equipo.
 

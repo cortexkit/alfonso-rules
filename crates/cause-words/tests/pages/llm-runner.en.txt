@@ -1,0 +1,443 @@
+access_ended
+    all: Z.AI has ended the access of this account.
+        help: Only Z.AI can change that. Choose another model until then.
+    provider without a name: Newer Than This has ended the access of this account.
+        help: Only Newer Than This can change that. Choose another model until then.
+    without provider: This account isn’t allowed to use the model any more.
+        help: Only the company behind this model can change that. Choose another model until then.
+
+answer_too_long
+    all: The answer reached its length limit, so it breaks off.
+        help: Ask it to go on.
+
+chat_at_its_ceiling
+    all: This chat has reached the length that’s set for it.
+        help: Start a new chat.
+
+chat_at_work
+    all: This chat is working, and this is only possible when it rests.
+        help: Wait for the answer, or stop it.
+
+chat_deleted
+    all: This chat was deleted.
+
+chat_elsewhere
+    all: This chat goes on at studio.
+    place without a name: This chat goes on at another of your computers.
+
+chat_moving
+    all: This chat is moving at the moment.
+        help: Send your message again when it has arrived.
+
+chat_on_hold
+    all: This chat is on hold. Your message waits until the chat goes on.
+
+chat_switched
+    all: This chat goes on in Claude Code now.
+        help: Open it again to see the newest messages.
+    program without a name: This chat goes on in newer-than-this now.
+        help: Open it again to see the newest messages.
+    without program: This chat goes on in another program now.
+        help: Open it again to see the newest messages.
+
+chat_too_long
+    all: This chat is too long for Claude Opus 5.
+        help: Choose a model that reads more, or start a new chat.
+    without model: This chat is too long for the model.
+        help: Choose a model that reads more, or start a new chat.
+
+chat_without_fonso
+    all: Nobody runs this chat on this computer.
+        help: Give it to a Fonso first.
+    on studio: Nobody runs this chat on studio.
+        help: Give it to a Fonso first.
+    on one without a name: Nobody runs this chat on that computer.
+        help: Give it to a Fonso first.
+
+content_refused
+    all: Z.AI’s rules on computer security stopped the answer.
+        help: Put it in other words, or choose another model.
+    provider without a name: Newer Than This’s rules on computer security stopped the answer.
+        help: Put it in other words, or choose another model.
+    without provider: The rules for this model on computer security stopped the answer.
+        help: Put it in other words, or choose another model.
+    about biology: Z.AI’s rules on biology stopped the answer.
+        help: Put it in other words, or choose another model.
+    about other: Z.AI’s rules stopped the answer.
+        help: Put it in other words, or choose another model.
+
+credit_used_up
+    all: Your credit with Z.AI is used up.
+        help: Top it up there, or choose another model.
+    provider without a name: Your credit with Newer Than This is used up.
+        help: Top it up there, or choose another model.
+    without provider: The credit of this key is used up.
+        help: Top it up, or choose another model.
+
+cut_by_restart
+    all: A restart cut this answer off, and it couldn’t be continued.
+        help: Look at what’s there, then ask it to go on.
+
+effort_not_available
+    all: Claude Opus 5 doesn’t have the thinking effort you chose.
+        help: Choose another effort.
+    without model: This model doesn’t have the thinking effort you chose.
+        help: Choose another effort.
+
+file_kind_not_read
+    all: This model can’t read pictures.
+        help: Choose another model, or send it without the file.
+    kind pdf: This model can’t read PDFs.
+        help: Choose another model, or send it without the file.
+    kind sound: This model can’t listen to recordings.
+        help: Choose another model, or send it without the file.
+    kind video: This model can’t watch videos.
+        help: Choose another model, or send it without the file.
+    kind other: This model can’t read this kind of file.
+        help: Choose another model, or send it without the file.
+
+file_too_large
+    all: This file is too large. At most 5 MB can be sent.
+        help: Send a smaller one.
+    without limit: This file is too large.
+        help: Send a smaller one.
+
+file_unreadable
+    all: A file in this chat can’t be read any more.
+        help: Send the file again.
+
+folder_missing
+    all: The project’s folder isn’t there: model.json.
+        help: Put it back, connect the drive that it’s on, or choose another folder.
+
+key_refused
+    all: Z.AI doesn’t accept your key.
+        help: Save a new key.
+    provider without a name: Newer Than This doesn’t accept your key.
+        help: Save a new key.
+    without provider: The key for this model isn’t accepted.
+        help: Save a new key.
+
+memory_unavailable
+    all: The earlier messages of this chat couldn’t be prepared for the answer, so it ended.
+        help: Try again in a moment.
+
+message_already_started
+    all: It’s too late to change this message. It’s being answered or on its way.
+
+message_expired
+    all: This message waited longer than it was allowed to, so it wasn’t sent.
+
+message_not_delivered
+    all: This message didn’t reach Claude Code.
+    program without a name: This message didn’t reach newer-than-this.
+    without program: This message didn’t reach the model.
+
+message_too_long
+    all: This message is too long. At most 5 MB can be sent.
+        help: Send a shorter one, or put the text into a file.
+    without limit: This message is too long.
+        help: Send a shorter one, or put the text into a file.
+
+message_uncertain
+    all: It isn’t certain whether this message has arrived. It isn’t sent again by itself.
+        help: Look at the chat before you send it again.
+
+message_withdrawn
+    all: This message was taken back before it was read.
+
+model_list_changed
+    all: The list of models was replaced while this answer was written, so it ended.
+        help: Ask again.
+
+model_list_waits
+    all: The list of models can’t be checked right now, so nothing new starts. This goes on by itself.
+
+model_missing
+    all: Claude Opus 5 isn’t available here.
+        help: Choose another model.
+    on studio: Claude Opus 5 isn’t available on studio.
+        help: Choose another model.
+    on one without a name: Claude Opus 5 isn’t available on that computer.
+        help: Choose another model.
+
+model_retired
+    all: Z.AI doesn’t offer Claude Opus 5 any more.
+        help: Choose another model.
+    provider without a name: Newer Than This doesn’t offer Claude Opus 5 any more.
+        help: Choose another model.
+    without provider: Claude Opus 5 isn’t offered any more.
+        help: Choose another model.
+
+newer_part_needed
+    all: Credential Vault is too old for this.
+        help: Install the updates.
+    part without a name: newer-than-this is too old for this.
+        help: Install the updates.
+    without part: A part of CortexKit is too old for this.
+        help: Install the updates.
+
+no_account_fits
+    all: None of your accounts for Z.AI can use this model.
+        help: Choose another model, or add an account that has it.
+    provider without a name: None of your accounts for Newer Than This can use this model.
+        help: Choose another model, or add an account that has it.
+    without provider: None of your accounts can use this model.
+        help: Choose another model, or add an account that has it.
+
+no_account_yet
+    all: No account was found for this answer in time.
+        help: Try again in a moment.
+
+no_network
+    all: This computer has no internet connection. This goes on by itself when it’s back.
+    on studio: studio has no internet connection. This goes on by itself when it’s back.
+    on one without a name: That computer has no internet connection. This goes on by itself when it’s back.
+
+no_sign_in
+    all: There’s no sign-in or key for Z.AI.
+        help: Add one, or choose a model that you have a sign-in for.
+    provider without a name: There’s no sign-in or key for Newer Than This.
+        help: Add one, or choose a model that you have a sign-in for.
+
+part_not_answering
+    all: Credential Vault doesn’t answer, and this chat needs it.
+        help: Try again in a moment.
+    part without a name: newer-than-this doesn’t answer, and this chat needs it.
+        help: Try again in a moment.
+
+part_refused
+    all: Credential Vault refused something that this chat needs.
+        help: Try again in a moment.
+    part without a name: newer-than-this refused something that this chat needs.
+        help: Try again in a moment.
+
+places_taken
+    all: Too many answers of this model are running at once, so this one couldn’t start.
+        help: Try again when one of them has finished.
+
+plan_used_up
+    all: Your plan for Z.AI is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    provider without a name: Your plan for Newer Than This is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    without provider: Your plan’s limit is used up.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    without until: Your plan for Z.AI is used up for now.
+        help: Wait for the reset, or choose a model of another plan.
+
+program_broken
+    all: Claude Code, which runs this chat, doesn’t start.
+        help: Let CortexKit check itself. It says what’s wrong.
+        command: ck doctor
+    program without a name: newer-than-this, which runs this chat, doesn’t start.
+        help: Let CortexKit check itself. It says what’s wrong.
+        command: ck doctor
+
+program_ended
+    all: Claude Code ended in the middle of the answer.
+        help: Look at what’s there, then ask it to go on.
+    program without a name: newer-than-this ended in the middle of the answer.
+        help: Look at what’s there, then ask it to go on.
+    without program: The program that runs this chat ended in the middle of the answer.
+        help: Look at what’s there, then ask it to go on.
+
+program_not_allowed
+    all: Your company’s rules don’t let Claude Code run for this chat.
+        help: Ask whoever manages the computer, or start a chat in another program.
+    program without a name: Your company’s rules don’t let newer-than-this run for this chat.
+        help: Ask whoever manages the computer, or start a chat in another program.
+
+program_not_there
+    all: Claude Code, which runs this chat, isn’t installed on this computer.
+        help: Install it, then send your message again.
+    on studio: Claude Code, which runs this chat, isn’t installed on studio.
+        help: Install it, then send your message again.
+    on one without a name: Claude Code, which runs this chat, isn’t installed on that computer.
+        help: Install it, then send your message again.
+    program without a name: newer-than-this, which runs this chat, isn’t installed on this computer.
+        help: Install it, then send your message again.
+
+program_off
+    all: Claude Code, which runs this chat, is switched off.
+        help: Switch it on, then send your message again.
+    program without a name: newer-than-this, which runs this chat, is switched off.
+        help: Switch it on, then send your message again.
+
+program_starting
+    all: Claude Code is starting. This goes on by itself.
+    program without a name: newer-than-this is starting. This goes on by itself.
+    without program: The program that runs this chat is starting. This goes on by itself.
+
+provider_busy
+    all: Z.AI has too many requests at the moment.
+        help: Try again in a few minutes, or choose another model.
+    provider without a name: Newer Than This has too many requests at the moment.
+        help: Try again in a few minutes, or choose another model.
+    without provider: The company behind this model has too many requests at the moment.
+        help: Try again in a few minutes, or choose another model.
+
+provider_has_a_fault
+    all: Z.AI has a problem.
+        help: Try again later, or choose another model.
+    provider without a name: Newer Than This has a problem.
+        help: Try again later, or choose another model.
+    without provider: The company behind this model has a problem.
+        help: Try again later, or choose another model.
+
+provider_refused
+    all: Z.AI refused the request.
+        help: Try again, or choose another model.
+    provider without a name: Newer Than This refused the request.
+        help: Try again, or choose another model.
+    without provider: The company behind this model refused the request.
+        help: Try again, or choose another model.
+
+provider_silent
+    all: Z.AI took too long to answer.
+        help: Try again, or choose another model.
+    provider without a name: Newer Than This took too long to answer.
+        help: Try again, or choose another model.
+    without provider: The model took too long to answer.
+        help: Try again, or choose another model.
+
+provider_unreachable
+    all: Z.AI can’t be reached.
+        help: Check the internet connection of this computer.
+    on studio: Z.AI can’t be reached.
+        help: Check the internet connection of studio.
+    on one without a name: Z.AI can’t be reached.
+        help: Check the internet connection of that computer.
+    provider without a name: Newer Than This can’t be reached.
+        help: Check the internet connection of this computer.
+    without provider: The company behind this model can’t be reached.
+        help: Check the internet connection of this computer.
+
+repeats_itself
+    all: The model used model.json the same way again and again, so the answer was stopped.
+        help: Say in other words what you want.
+    without tool: The model repeated the same step again and again, so the answer was stopped.
+        help: Say in other words what you want.
+
+restarting
+    all: CortexKit is restarting. This goes on by itself afterwards.
+
+runner_fault
+    all: Something went wrong inside CortexKit.
+        help: Try again. If it happens again, let CortexKit check itself.
+        command: ck doctor
+
+sign_in_ended
+    all: Your sign-in for Z.AI has ended.
+        help: Sign in again.
+    provider without a name: Your sign-in for Newer Than This has ended.
+        help: Sign in again.
+    without provider: The sign-in for this model has ended.
+        help: Sign in again.
+
+speed_not_available
+    all: Claude Opus 5 can’t run at the speed you chose.
+        help: Choose another speed.
+    without model: This model can’t run at the speed you chose.
+        help: Choose another speed.
+
+spending_approval_pending
+    all: This waits for your answer about the spending limit.
+
+spending_check_away
+    all: This costs money, and Spending Tracker doesn’t answer, so nothing is sent yet. It’s tried again by itself.
+
+spending_limit
+    all: Your spending limit is reached.
+        help: Raise the limit, or wait until it starts anew at 09:00.
+    without until: Your spending limit is reached.
+        help: Raise the limit, or wait until it starts anew.
+
+spending_placement_changed
+    all: The price or the key changed after the spending limit was checked, so this wasn’t sent.
+        help: Send your message again. The limit is checked anew.
+
+steps_used_up
+    all: The answer reached the 2 steps that are set for it.
+        help: Ask it to go on.
+    limit 0: The answer reached the 0 steps that are set for it.
+        help: Ask it to go on.
+    limit 1: The answer reached the one step that’s set for it.
+        help: Ask it to go on.
+    limit 5: The answer reached the 5 steps that are set for it.
+        help: Ask it to go on.
+    limit 1000000: The answer reached the 1000000 steps that are set for it.
+        help: Ask it to go on.
+    without limit: The answer reached the number of steps that’s set for it.
+        help: Ask it to go on.
+
+stop_not_finished
+    all: 2 chats couldn’t be stopped yet.
+        help: Stop once more.
+    chats 0: 0 chats couldn’t be stopped yet.
+        help: Stop once more.
+    chats 1: One chat couldn’t be stopped yet.
+        help: Stop once more.
+    chats 5: 5 chats couldn’t be stopped yet.
+        help: Stop once more.
+    chats 1000000: 1000000 chats couldn’t be stopped yet.
+        help: Stop once more.
+    without chats: Not everything could be stopped yet.
+        help: Stop once more.
+
+stop_too_old
+    all: Something newer has started since you pressed Stop, so it goes on.
+        help: Press Stop again to end that, too.
+
+time_used_up
+    all: The answer reached the time that’s set for it.
+        help: Ask it to go on.
+
+too_much_attached
+    all: The model takes at most 2 pictures or files at once.
+        help: Send fewer, or start a new chat.
+    limit 0: The model takes at most 0 pictures or files at once.
+        help: Send fewer, or start a new chat.
+    limit 1: The model takes only one picture or file at once.
+        help: Send fewer, or start a new chat.
+    limit 5: The model takes at most 5 pictures or files at once.
+        help: Send fewer, or start a new chat.
+    limit 1000000: The model takes at most 1000000 pictures or files at once.
+        help: Send fewer, or start a new chat.
+    without limit: This chat has more pictures or files than the model takes at once.
+        help: Send fewer, or start a new chat.
+
+tool_not_run
+    all: model.json wasn’t used.
+    without tool: The tool wasn’t used.
+
+tool_uncertain
+    all: It isn’t certain whether model.json did its work.
+        help: Look at the result before it’s done again.
+    without tool: It isn’t certain whether the tool did its work.
+        help: Look at the result before it’s done again.
+
+waits_for_account
+    all: No account is free yet. This goes on by itself as soon as there’s one.
+
+waits_for_place
+    all: Too many answers of this model are running at once. This goes on by itself when there’s room.
+
+waits_for_plan
+    all: Your plan for Z.AI is used up. This goes on by itself after the reset.
+        help: The reset is at 09:00. You can also choose a model of another plan.
+    provider without a name: Your plan for Newer Than This is used up. This goes on by itself after the reset.
+        help: The reset is at 09:00. You can also choose a model of another plan.
+    without provider: Your plan’s limit is used up. This goes on by itself after the reset.
+        help: The reset is at 09:00. You can also choose a model of another plan.
+    without until: Your plan for Z.AI is used up. This goes on by itself after the reset.
+        help: You can also choose a model of another plan.
+
+waits_for_sign_in
+    all: Your sign-in for Z.AI has ended. This goes on by itself after you sign in again.
+    provider without a name: Your sign-in for Newer Than This has ended. This goes on by itself after you sign in again.
+    without provider: The sign-in for this model has ended. This goes on by itself after you sign in again.
+
+work_ended
+    all: The work that this belonged to has ended, so this ended, too.
+

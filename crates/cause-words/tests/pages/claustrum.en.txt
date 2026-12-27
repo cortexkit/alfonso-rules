@@ -87,7 +87,7 @@ key_store_unavailable
         help: Unlock the password store so that the vault can read its key.
     on studio: The password store of studio is locked or isn’t responding.
         help: Unlock the password store so that the vault can read its key.
-    on one without a name: The password store of a computer is locked or isn’t responding.
+    on one without a name: A computer’s password store is locked or isn’t responding.
         help: Unlock the password store so that the vault can read its key.
 
 needs_sign_in
@@ -125,7 +125,7 @@ recovery_key_elsewhere
     on studio: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key on studio.
     on one without a name: Another computer has a recovery key this vault doesn’t use yet.
-        help: Use the same recovery key on a computer.
+        help: Use the same recovery key for this vault.
 
 recovery_key_unreadable
     all: The vault can’t read its saved recovery key.
@@ -173,7 +173,7 @@ shared_login_update_needed
     on studio: Some shared sign-ins are missing or out of date on studio.
         help: Update CortexKit on studio.
     on one without a name: Some shared sign-ins are missing or out of date on a computer.
-        help: Update CortexKit on a computer.
+        help: Update CortexKit on that computer.
 
 store_damaged
     all: The vault’s data is damaged.
@@ -188,7 +188,7 @@ store_not_private
         help: Restrict access to your account.
     on studio: Other accounts on studio can access some vault files.
         help: Restrict access to your account.
-    on one without a name: Other accounts on a computer can access some vault files.
+    on one without a name: Other accounts on that computer can access some vault files.
         help: Restrict access to your account.
 
 store_unreadable
@@ -229,7 +229,7 @@ sync_update_needed
     on studio: This vault can’t read a change made on another computer.
         help: Update CortexKit on studio.
     on one without a name: This vault can’t read a change made on another computer.
-        help: Update CortexKit on a computer.
+        help: Update CortexKit on the computer with this vault.
 
 vault_folder_moved
     all: The vault’s key only works at the folder’s original location.
@@ -249,7 +249,7 @@ vault_locked
     on studio: The vault is locked.
         help: Check the vault’s status on studio.
     on one without a name: The vault is locked.
-        help: Check the vault’s status on a computer.
+        help: Check the vault’s status on that computer.
 
 vault_stalled
     all: The Credential Vault stopped checking its own status.

@@ -1,0 +1,443 @@
+access_ended
+    all: Z.AI le ha retirado el acceso a esta cuenta.
+        help: Solo Z.AI puede cambiarlo. Mientras tanto, elige otro modelo.
+    provider without a name: Newer Than This le ha retirado el acceso a esta cuenta.
+        help: Solo Newer Than This puede cambiarlo. Mientras tanto, elige otro modelo.
+    without provider: Esta cuenta ya no tiene permiso para usar el modelo.
+        help: Solo el proveedor de este modelo puede cambiarlo. Mientras tanto, elige otro modelo.
+
+answer_too_long
+    all: La respuesta llegó a su longitud máxima y por eso se corta.
+        help: Pídele que siga.
+
+chat_at_its_ceiling
+    all: Este chat ha llegado a la longitud máxima que tiene fijada.
+        help: Empieza un chat nuevo.
+
+chat_at_work
+    all: En este chat se está preparando una respuesta. Lo que quieres hacer solo es posible cuando está en reposo.
+        help: Espera la respuesta o detenla.
+
+chat_deleted
+    all: Este chat se eliminó.
+
+chat_elsewhere
+    all: Este chat está ahora en studio.
+    place without a name: Este chat está ahora en otro de tus equipos.
+
+chat_moving
+    all: Este chat se está trasladando.
+        help: Vuelve a enviar tu mensaje cuando haya llegado.
+
+chat_on_hold
+    all: Este chat está en pausa. Tu mensaje espera hasta que se reanude.
+
+chat_switched
+    all: Este chat está ahora en Claude Code.
+        help: Vuelve a abrirlo para ver los mensajes más recientes.
+    program without a name: Este chat está ahora en newer-than-this.
+        help: Vuelve a abrirlo para ver los mensajes más recientes.
+    without program: Este chat está ahora en otro programa.
+        help: Vuelve a abrirlo para ver los mensajes más recientes.
+
+chat_too_long
+    all: Este chat es demasiado largo para Claude Opus 5.
+        help: Elige un modelo que pueda leer más o empieza un chat nuevo.
+    without model: Este chat es demasiado largo para el modelo.
+        help: Elige un modelo que pueda leer más o empieza un chat nuevo.
+
+chat_without_fonso
+    all: Nadie lleva este chat en este equipo.
+        help: Primero, asígnaselo a un Fonso.
+    on studio: Nadie lleva este chat en studio.
+        help: Primero, asígnaselo a un Fonso.
+    on one without a name: Nadie lleva este chat en ese equipo.
+        help: Primero, asígnaselo a un Fonso.
+
+content_refused
+    all: Las normas de Z.AI sobre seguridad informática detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    provider without a name: Las normas de Newer Than This sobre seguridad informática detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    without provider: Las normas de este modelo sobre seguridad informática detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    about biology: Las normas de Z.AI sobre biología detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+    about other: Las normas de Z.AI detuvieron la respuesta.
+        help: Dilo con otras palabras o elige otro modelo.
+
+credit_used_up
+    all: No te queda saldo en Z.AI.
+        help: Añade saldo allí o elige otro modelo.
+    provider without a name: No te queda saldo en Newer Than This.
+        help: Añade saldo allí o elige otro modelo.
+    without provider: A esta clave de API no le queda saldo.
+        help: Añade saldo o elige otro modelo.
+
+cut_by_restart
+    all: Un reinicio cortó esta respuesta y no se pudo retomar.
+        help: Mira lo que hay y pídele que siga.
+
+effort_not_available
+    all: Claude Opus 5 no tiene el nivel de razonamiento que elegiste.
+        help: Elige otro nivel.
+    without model: Este modelo no tiene el nivel de razonamiento que elegiste.
+        help: Elige otro nivel.
+
+file_kind_not_read
+    all: Este modelo no puede ver imágenes.
+        help: Elige otro modelo o envía el mensaje sin el archivo.
+    kind pdf: Este modelo no puede leer archivos PDF.
+        help: Elige otro modelo o envía el mensaje sin el archivo.
+    kind sound: Este modelo no puede escuchar grabaciones.
+        help: Elige otro modelo o envía el mensaje sin el archivo.
+    kind video: Este modelo no puede ver vídeos.
+        help: Elige otro modelo o envía el mensaje sin el archivo.
+    kind other: Este modelo no puede leer este tipo de archivo.
+        help: Elige otro modelo o envía el mensaje sin el archivo.
+
+file_too_large
+    all: Este archivo es demasiado grande. Se pueden enviar como máximo 5 MB.
+        help: Envía uno más pequeño.
+    without limit: Este archivo es demasiado grande.
+        help: Envía uno más pequeño.
+
+file_unreadable
+    all: Un archivo de este chat ya no se puede leer.
+        help: Vuelve a enviar el archivo.
+
+folder_missing
+    all: La carpeta del proyecto no está: model.json.
+        help: Devuélvela a su sitio, conecta la unidad en la que está o elige otra carpeta.
+
+key_refused
+    all: Z.AI no acepta tu clave de API.
+        help: Guarda una clave nueva.
+    provider without a name: Newer Than This no acepta tu clave de API.
+        help: Guarda una clave nueva.
+    without provider: La clave de API para este modelo no se acepta.
+        help: Guarda una clave nueva.
+
+memory_unavailable
+    all: No se pudieron preparar los mensajes anteriores de este chat para la respuesta, así que la respuesta se interrumpió.
+        help: Vuelve a intentarlo en un momento.
+
+message_already_started
+    all: Ya es tarde para cambiar este mensaje. Está en camino o ya se está respondiendo.
+
+message_expired
+    all: Este mensaje esperó más de lo permitido, así que no se envió.
+
+message_not_delivered
+    all: Este mensaje no llegó a Claude Code.
+    program without a name: Este mensaje no llegó a newer-than-this.
+    without program: Este mensaje no llegó al modelo.
+
+message_too_long
+    all: Este mensaje es demasiado largo. Se pueden enviar como máximo 5 MB.
+        help: Envía uno más corto o pon el texto en un archivo.
+    without limit: Este mensaje es demasiado largo.
+        help: Envía uno más corto o pon el texto en un archivo.
+
+message_uncertain
+    all: No se sabe si este mensaje llegó. No se volverá a enviar automáticamente.
+        help: Mira el chat antes de volver a enviarlo.
+
+message_withdrawn
+    all: Este mensaje se retiró antes de que se leyera.
+
+model_list_changed
+    all: La lista de modelos se reemplazó mientras se escribía esta respuesta, así que la respuesta se interrumpió.
+        help: Vuelve a preguntar.
+
+model_list_waits
+    all: En este momento no se puede comprobar la lista de modelos, así que no empieza nada nuevo. Esto continuará por sí solo.
+
+model_missing
+    all: Claude Opus 5 no está disponible aquí.
+        help: Elige otro modelo.
+    on studio: Claude Opus 5 no está disponible en studio.
+        help: Elige otro modelo.
+    on one without a name: Claude Opus 5 no está disponible en ese equipo.
+        help: Elige otro modelo.
+
+model_retired
+    all: Z.AI ya no ofrece Claude Opus 5.
+        help: Elige otro modelo.
+    provider without a name: Newer Than This ya no ofrece Claude Opus 5.
+        help: Elige otro modelo.
+    without provider: Claude Opus 5 ya no se ofrece.
+        help: Elige otro modelo.
+
+newer_part_needed
+    all: La versión de «Bóveda de credenciales» es demasiado antigua para esto.
+        help: Instala las actualizaciones.
+    part without a name: La versión de «newer-than-this» es demasiado antigua para esto.
+        help: Instala las actualizaciones.
+    without part: Una parte de CortexKit es demasiado antigua para esto.
+        help: Instala las actualizaciones.
+
+no_account_fits
+    all: Ninguna de tus cuentas de Z.AI puede usar este modelo.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+    provider without a name: Ninguna de tus cuentas de Newer Than This puede usar este modelo.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+    without provider: Ninguna de tus cuentas puede usar este modelo.
+        help: Elige otro modelo o añade una cuenta que lo tenga.
+
+no_account_yet
+    all: No se encontró a tiempo una cuenta para esta respuesta.
+        help: Vuelve a intentarlo en un momento.
+
+no_network
+    all: Este equipo no tiene conexión a internet. Esto continuará por sí solo cuando vuelva la conexión.
+    on studio: studio no tiene conexión a internet. Esto continuará por sí solo cuando vuelva la conexión.
+    on one without a name: Ese equipo no tiene conexión a internet. Esto continuará por sí solo cuando vuelva la conexión.
+
+no_sign_in
+    all: No hay ninguna sesión ni ninguna clave de API de Z.AI.
+        help: Añade una o elige un modelo para el que ya tengas una sesión.
+    provider without a name: No hay ninguna sesión ni ninguna clave de API de Newer Than This.
+        help: Añade una o elige un modelo para el que ya tengas una sesión.
+
+part_not_answering
+    all: «Bóveda de credenciales» no responde, y este chat lo necesita.
+        help: Vuelve a intentarlo en un momento.
+    part without a name: «newer-than-this» no responde, y este chat lo necesita.
+        help: Vuelve a intentarlo en un momento.
+
+part_refused
+    all: «Bóveda de credenciales» rechazó algo que este chat necesita.
+        help: Vuelve a intentarlo en un momento.
+    part without a name: «newer-than-this» rechazó algo que este chat necesita.
+        help: Vuelve a intentarlo en un momento.
+
+places_taken
+    all: Este modelo está escribiendo demasiadas respuestas a la vez, así que esta no pudo empezar.
+        help: Vuelve a intentarlo cuando termine alguna.
+
+plan_used_up
+    all: Tu suscripción de Z.AI se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    provider without a name: Tu suscripción de Newer Than This se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    without provider: Se ha agotado el límite de tu suscripción.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    without until: Tu suscripción de Z.AI se ha agotado por ahora.
+        help: Espera a que el límite se renueve o elige un modelo de otra suscripción.
+
+program_broken
+    all: Este chat funciona con Claude Code, que no se inicia.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué falla.
+        command: ck doctor
+    program without a name: Este chat funciona con newer-than-this, que no se inicia.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué falla.
+        command: ck doctor
+
+program_ended
+    all: Claude Code se cerró en mitad de la respuesta.
+        help: Mira lo que hay y pídele que siga.
+    program without a name: newer-than-this se cerró en mitad de la respuesta.
+        help: Mira lo que hay y pídele que siga.
+    without program: El programa con el que funciona este chat se cerró en mitad de la respuesta.
+        help: Mira lo que hay y pídele que siga.
+
+program_not_allowed
+    all: Las normas de tu empresa no permiten usar Claude Code en este chat.
+        help: Pregunta a la persona que administra el equipo o empieza un chat en otro programa.
+    program without a name: Las normas de tu empresa no permiten usar newer-than-this en este chat.
+        help: Pregunta a la persona que administra el equipo o empieza un chat en otro programa.
+
+program_not_there
+    all: Este chat funciona con Claude Code, que no está instalado en este equipo.
+        help: Instálalo y vuelve a enviar tu mensaje.
+    on studio: Este chat funciona con Claude Code, que no está instalado en studio.
+        help: Instálalo y vuelve a enviar tu mensaje.
+    on one without a name: Este chat funciona con Claude Code, que no está instalado en ese equipo.
+        help: Instálalo y vuelve a enviar tu mensaje.
+    program without a name: Este chat funciona con newer-than-this, que no está instalado en este equipo.
+        help: Instálalo y vuelve a enviar tu mensaje.
+
+program_off
+    all: Este chat funciona con Claude Code, que está desactivado.
+        help: Actívalo y vuelve a enviar tu mensaje.
+    program without a name: Este chat funciona con newer-than-this, que está desactivado.
+        help: Actívalo y vuelve a enviar tu mensaje.
+
+program_starting
+    all: Claude Code se está iniciando. Esto continuará por sí solo.
+    program without a name: newer-than-this se está iniciando. Esto continuará por sí solo.
+    without program: El programa con el que funciona este chat se está iniciando. Esto continuará por sí solo.
+
+provider_busy
+    all: Z.AI tiene demasiadas solicitudes en este momento.
+        help: Vuelve a intentarlo en unos minutos o elige otro modelo.
+    provider without a name: Newer Than This tiene demasiadas solicitudes en este momento.
+        help: Vuelve a intentarlo en unos minutos o elige otro modelo.
+    without provider: El proveedor de este modelo tiene demasiadas solicitudes en este momento.
+        help: Vuelve a intentarlo en unos minutos o elige otro modelo.
+
+provider_has_a_fault
+    all: Z.AI tiene un problema.
+        help: Vuelve a intentarlo más tarde o elige otro modelo.
+    provider without a name: Newer Than This tiene un problema.
+        help: Vuelve a intentarlo más tarde o elige otro modelo.
+    without provider: El proveedor de este modelo tiene un problema.
+        help: Vuelve a intentarlo más tarde o elige otro modelo.
+
+provider_refused
+    all: Z.AI rechazó la solicitud.
+        help: Vuelve a intentarlo o elige otro modelo.
+    provider without a name: Newer Than This rechazó la solicitud.
+        help: Vuelve a intentarlo o elige otro modelo.
+    without provider: El proveedor de este modelo rechazó la solicitud.
+        help: Vuelve a intentarlo o elige otro modelo.
+
+provider_silent
+    all: Z.AI tardó demasiado en responder.
+        help: Vuelve a intentarlo o elige otro modelo.
+    provider without a name: Newer Than This tardó demasiado en responder.
+        help: Vuelve a intentarlo o elige otro modelo.
+    without provider: El modelo tardó demasiado en responder.
+        help: Vuelve a intentarlo o elige otro modelo.
+
+provider_unreachable
+    all: No se puede conectar con Z.AI.
+        help: Comprueba la conexión a internet de este equipo.
+    on studio: No se puede conectar con Z.AI.
+        help: Comprueba la conexión a internet de studio.
+    on one without a name: No se puede conectar con Z.AI.
+        help: Comprueba la conexión a internet de ese equipo.
+    provider without a name: No se puede conectar con Newer Than This.
+        help: Comprueba la conexión a internet de este equipo.
+    without provider: No se puede conectar con el proveedor de este modelo.
+        help: Comprueba la conexión a internet de este equipo.
+
+repeats_itself
+    all: El modelo usó model.json de la misma forma una y otra vez, así que la respuesta se detuvo.
+        help: Di con otras palabras lo que quieres.
+    without tool: El modelo repitió el mismo paso una y otra vez, así que la respuesta se detuvo.
+        help: Di con otras palabras lo que quieres.
+
+restarting
+    all: CortexKit se está reiniciando. Esto continuará por sí solo cuando termine.
+
+runner_fault
+    all: Algo falló en CortexKit.
+        help: Vuelve a intentarlo. Si vuelve a pasar, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+sign_in_ended
+    all: Tu sesión de Z.AI ya no es válida.
+        help: Vuelve a iniciar sesión.
+    provider without a name: Tu sesión de Newer Than This ya no es válida.
+        help: Vuelve a iniciar sesión.
+    without provider: La sesión para este modelo ya no es válida.
+        help: Vuelve a iniciar sesión.
+
+speed_not_available
+    all: Claude Opus 5 no puede funcionar a la velocidad que elegiste.
+        help: Elige otra velocidad.
+    without model: Este modelo no puede funcionar a la velocidad que elegiste.
+        help: Elige otra velocidad.
+
+spending_approval_pending
+    all: Esto espera tu respuesta a la pregunta sobre el límite de gasto.
+
+spending_check_away
+    all: Esto cuesta dinero y «Control de gastos» no responde, así que aún no se ha enviado nada. Se volverá a intentar automáticamente.
+
+spending_limit
+    all: Has alcanzado tu límite de gasto.
+        help: Sube el límite o espera a que se renueve: 09:00.
+    without until: Has alcanzado tu límite de gasto.
+        help: Sube el límite o espera a que se renueve.
+
+spending_placement_changed
+    all: El precio o la clave de API cambió después de comprobar el límite de gasto, así que esto no se envió.
+        help: Vuelve a enviar tu mensaje. El límite se comprobará de nuevo.
+
+steps_used_up
+    all: La respuesta llegó a los 2 pasos que tiene fijados.
+        help: Pídele que siga.
+    limit 0: La respuesta llegó a los 0 pasos que tiene fijados.
+        help: Pídele que siga.
+    limit 1: La respuesta ya dio el único paso que tiene fijado.
+        help: Pídele que siga.
+    limit 5: La respuesta llegó a los 5 pasos que tiene fijados.
+        help: Pídele que siga.
+    limit 1000000: La respuesta llegó a los 1000000 de pasos que tiene fijados.
+        help: Pídele que siga.
+    without limit: La respuesta llegó al número de pasos que tiene fijado.
+        help: Pídele que siga.
+
+stop_not_finished
+    all: Aún no se han podido detener 2 chats.
+        help: Pulsa «Detener» otra vez.
+    chats 0: Aún no se han podido detener 0 chats.
+        help: Pulsa «Detener» otra vez.
+    chats 1: Aún no se ha podido detener un chat.
+        help: Pulsa «Detener» otra vez.
+    chats 5: Aún no se han podido detener 5 chats.
+        help: Pulsa «Detener» otra vez.
+    chats 1000000: Aún no se han podido detener 1000000 de chats.
+        help: Pulsa «Detener» otra vez.
+    without chats: Aún no se ha podido detener todo.
+        help: Pulsa «Detener» otra vez.
+
+stop_too_old
+    all: Desde que pulsaste «Detener» ha empezado algo más reciente, y eso sigue en marcha.
+        help: Pulsa «Detener» otra vez para terminarlo también.
+
+time_used_up
+    all: La respuesta agotó el tiempo que tiene fijado.
+        help: Pídele que siga.
+
+too_much_attached
+    all: El modelo admite como máximo 2 imágenes o archivos a la vez.
+        help: Envía menos o empieza un chat nuevo.
+    limit 0: El modelo admite como máximo 0 imágenes o archivos a la vez.
+        help: Envía menos o empieza un chat nuevo.
+    limit 1: El modelo solo admite una imagen o un archivo a la vez.
+        help: Envía menos o empieza un chat nuevo.
+    limit 5: El modelo admite como máximo 5 imágenes o archivos a la vez.
+        help: Envía menos o empieza un chat nuevo.
+    limit 1000000: El modelo admite como máximo 1000000 de imágenes o archivos a la vez.
+        help: Envía menos o empieza un chat nuevo.
+    without limit: Este chat tiene más imágenes o archivos de los que el modelo admite a la vez.
+        help: Envía menos o empieza un chat nuevo.
+
+tool_not_run
+    all: No se usó model.json.
+    without tool: La herramienta no se usó.
+
+tool_uncertain
+    all: No se sabe si model.json hizo su trabajo.
+        help: Mira el resultado antes de que se vuelva a hacer.
+    without tool: No se sabe si la herramienta hizo su trabajo.
+        help: Mira el resultado antes de que se vuelva a hacer.
+
+waits_for_account
+    all: Aún no hay ninguna cuenta libre. Esto continuará por sí solo cuando haya una.
+
+waits_for_place
+    all: Este modelo está escribiendo demasiadas respuestas a la vez. Esto continuará por sí solo cuando haya sitio.
+
+waits_for_plan
+    all: Tu suscripción de Z.AI se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
+        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
+    provider without a name: Tu suscripción de Newer Than This se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
+        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
+    without provider: Se ha agotado el límite de tu suscripción. Esto continuará por sí solo cuando el límite se renueve.
+        help: El límite se renueva en este momento: 09:00. También puedes elegir un modelo de otra suscripción.
+    without until: Tu suscripción de Z.AI se ha agotado. Esto continuará por sí solo cuando el límite se renueve.
+        help: También puedes elegir un modelo de otra suscripción.
+
+waits_for_sign_in
+    all: Tu sesión de Z.AI ya no es válida. Esto continuará por sí solo cuando vuelvas a iniciar sesión.
+    provider without a name: Tu sesión de Newer Than This ya no es válida. Esto continuará por sí solo cuando vuelvas a iniciar sesión.
+    without provider: La sesión para este modelo ya no es válida. Esto continuará por sí solo cuando vuelvas a iniciar sesión.
+
+work_ended
+    all: El trabajo del que esto formaba parte ha terminado, así que esto también se terminó.
+

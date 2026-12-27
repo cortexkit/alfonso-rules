@@ -37,10 +37,12 @@ fonso_cannot_take_calls = { $fonso ->
 fonso_has_no_chat = { $fonso ->
         [missing] { $computer ->
             [here] Este Fonso no tiene aquí ningún chat al que se pueda unir una llamada.
+            [unnamed] Este Fonso no tiene en ese equipo ningún chat al que se pueda unir una llamada.
            *[other] Este Fonso no tiene en { $computer } ningún chat al que se pueda unir una llamada.
         }
        *[other] { $computer ->
             [here] { $fonso } no tiene aquí ningún chat al que se pueda unir una llamada.
+            [unnamed] { $fonso } no tiene en ese equipo ningún chat al que se pueda unir una llamada.
            *[other] { $fonso } no tiene en { $computer } ningún chat al que se pueda unir una llamada.
         }
     }

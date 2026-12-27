@@ -1,8 +1,8 @@
 chat_address_in_use
-    all: Bir sohbetin kimliği zaten kullanımda olduğu için sohbet geri yüklenemiyor.
+    all: Bir sohbetin kimliği zaten kullanımda olduğu için Model Çalıştırıcı hiçbir sohbeti geri yüklemedi.
         help: Yedeği ve bu bilgisayardaki sohbetleri saklayın.
-    on studio: Bir sohbetin kimliği zaten kullanımda olduğu için sohbet geri yüklenemiyor.
+    on studio: Bir sohbetin kimliği zaten kullanımda olduğu için Model Çalıştırıcı hiçbir sohbeti geri yüklemedi.
         help: Yedeği ve studio bilgisayarındaki sohbetleri saklayın.
-    on one without a name: Bir sohbetin kimliği zaten kullanımda olduğu için sohbet geri yüklenemiyor.
+    on one without a name: Bir sohbetin kimliği zaten kullanımda olduğu için Model Çalıştırıcı hiçbir sohbeti geri yüklemedi.
         help: Yedeği ve o bilgisayardaki sohbetleri saklayın.
 

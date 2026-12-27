@@ -2,6 +2,7 @@ account_gone = Esta cuenta ya no existe.
 address_not_allowed = La dirección de { $provider } en los ajustes no se puede usar.
     .help = Corrígela. { $computer ->
         [here] Una dirección fuera de este equipo debe empezar por https://
+        [unnamed] Una dirección fuera de ese equipo debe empezar por https://
        *[other] Una dirección fuera de { $computer } debe empezar por https://
     }
 answer_not_understood = { $company } respondió de una forma que esta versión de «{ -usage-limits }» no puede leer.
@@ -18,11 +19,13 @@ kind_needed = Esta cuenta tiene varios tipos de restablecimientos guardados.
 local_file_unreadable = El archivo de sesión de { $program } no se puede leer.
     .help = { $computer ->
         [here] Vuelve a iniciar sesión en { $program } en este equipo.
+        [unnamed] Vuelve a iniciar sesión en { $program } en ese equipo.
        *[other] Vuelve a iniciar sesión en { $program } en { $computer }.
     }
 local_login_ended = La sesión de { $provider } en { $program } ya no es válida.
     .help = { $computer ->
         [here] Vuelve a iniciar sesión en { $program } en este equipo.
+        [unnamed] Vuelve a iniciar sesión en { $program } en ese equipo.
        *[other] Vuelve a iniciar sesión en { $program } en { $computer }.
     }
 needs_owner = Esta cuenta no tiene permiso para ver la facturación de { $provider }.
@@ -31,6 +34,7 @@ no_limits = { $company } no indica límites para esta cuenta.
 no_recent_reading = No hay datos recientes de { $program }.
     .help = { $computer ->
         [here] Abre { $program } en este equipo.
+        [unnamed] Abre { $program } en ese equipo.
        *[other] Abre { $program } en { $computer }.
     }
 no_reset_left = A esta cuenta de { $provider } no le quedan restablecimientos guardados.
@@ -43,6 +47,7 @@ person_needed = Varias personas comparten este espacio de trabajo.
 program_not_running = { $program } no está en marcha, así que no se pueden leer sus límites.
     .help = { $computer ->
         [here] Inicia { $program } en este equipo.
+        [unnamed] Inicia { $program } en ese equipo.
        *[other] Inicia { $program } en { $computer }.
     }
 provider_asks_to_wait = { $until ->

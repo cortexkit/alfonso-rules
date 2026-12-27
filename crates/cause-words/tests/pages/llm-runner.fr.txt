@@ -1,0 +1,437 @@
+access_ended
+    all: Z.AI a mis fin à l’accès de ce compte.
+        help: Seul Z.AI peut changer cela. En attendant, choisissez un autre modèle.
+    provider without a name: Newer Than This a mis fin à l’accès de ce compte.
+        help: Seul Newer Than This peut changer cela. En attendant, choisissez un autre modèle.
+    without provider: Ce compte n’a plus le droit d’utiliser le modèle.
+        help: Seul le fournisseur de ce modèle peut changer cela. En attendant, choisissez un autre modèle.
+
+answer_too_long
+    all: La réponse a atteint sa longueur maximale, donc elle s’interrompt.
+        help: Demandez la suite.
+
+chat_at_its_ceiling
+    all: Cette discussion a atteint la longueur qui lui est fixée.
+        help: Commencez une nouvelle discussion.
+
+chat_at_work
+    all: Une réponse est en préparation dans cette discussion. Ce que vous voulez faire n’est possible que quand elle est au repos.
+        help: Attendez la réponse ou arrêtez-la.
+
+chat_deleted
+    all: Cette discussion a été supprimée.
+
+chat_elsewhere
+    all: Cette discussion se trouve maintenant sur studio.
+    place without a name: Cette discussion se trouve maintenant sur un autre de vos ordinateurs.
+
+chat_moving
+    all: Cette discussion est en cours de déplacement.
+        help: Envoyez à nouveau votre message quand elle sera arrivée.
+
+chat_on_hold
+    all: Cette discussion est en pause. Votre message attend la fin de la pause.
+
+chat_switched
+    all: Cette discussion se trouve maintenant dans Claude Code.
+        help: Rouvrez-la pour voir les messages les plus récents.
+    program without a name: Cette discussion se trouve maintenant dans newer-than-this.
+        help: Rouvrez-la pour voir les messages les plus récents.
+    without program: Cette discussion se trouve maintenant dans un autre programme.
+        help: Rouvrez-la pour voir les messages les plus récents.
+
+chat_too_long
+    all: Cette discussion est trop longue pour Claude Opus 5.
+        help: Choisissez un modèle qui peut en lire plus ou commencez une nouvelle discussion.
+    without model: Cette discussion est trop longue pour le modèle.
+        help: Choisissez un modèle qui peut en lire plus ou commencez une nouvelle discussion.
+
+chat_without_fonso
+    all: Personne ne s’occupe de cette discussion sur cet ordinateur.
+        help: Confiez-la d’abord à un Fonso.
+    on studio: Personne ne s’occupe de cette discussion sur studio.
+        help: Confiez-la d’abord à un Fonso.
+    on one without a name: Personne ne s’occupe de cette discussion sur l’ordinateur.
+        help: Confiez-la d’abord à un Fonso.
+
+content_refused
+    all: Z.AI a arrêté la réponse à cause de ses règles sur la sécurité informatique.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    provider without a name: Newer Than This a arrêté la réponse à cause de ses règles sur la sécurité informatique.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    without provider: Les règles de ce modèle sur la sécurité informatique ont arrêté la réponse.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    about biology: Z.AI a arrêté la réponse à cause de ses règles sur la biologie.
+        help: Dites-le autrement ou choisissez un autre modèle.
+    about other: Z.AI a arrêté la réponse à cause de ses règles.
+        help: Dites-le autrement ou choisissez un autre modèle.
+
+credit_used_up
+    all: Votre crédit chez Z.AI est épuisé.
+        help: Rechargez-le là-bas ou choisissez un autre modèle.
+    provider without a name: Votre crédit chez Newer Than This est épuisé.
+        help: Rechargez-le là-bas ou choisissez un autre modèle.
+    without provider: Le crédit de cette clé est épuisé.
+        help: Rechargez-le ou choisissez un autre modèle.
+
+cut_by_restart
+    all: Un redémarrage a coupé cette réponse, et elle n’a pas pu être reprise.
+        help: Regardez ce qui est déjà là, puis demandez la suite.
+
+effort_not_available
+    all: Claude Opus 5 ne propose pas le niveau de réflexion choisi.
+        help: Choisissez un autre niveau.
+    without model: Ce modèle ne propose pas le niveau de réflexion choisi.
+        help: Choisissez un autre niveau.
+
+file_kind_not_read
+    all: Ce modèle ne peut pas voir les images.
+        help: Choisissez un autre modèle ou envoyez le message sans le fichier.
+    kind pdf: Ce modèle ne peut pas lire les PDF.
+        help: Choisissez un autre modèle ou envoyez le message sans le fichier.
+    kind sound: Ce modèle ne peut pas écouter les enregistrements.
+        help: Choisissez un autre modèle ou envoyez le message sans le fichier.
+    kind video: Ce modèle ne peut pas regarder les vidéos.
+        help: Choisissez un autre modèle ou envoyez le message sans le fichier.
+    kind other: Ce modèle ne peut pas lire ce type de fichier.
+        help: Choisissez un autre modèle ou envoyez le message sans le fichier.
+
+file_too_large
+    all: Ce fichier est trop volumineux. Taille maximale : 5 MB.
+        help: Envoyez-en un plus petit.
+    without limit: Ce fichier est trop volumineux.
+        help: Envoyez-en un plus petit.
+
+file_unreadable
+    all: Un fichier de cette discussion ne peut plus être lu.
+        help: Envoyez à nouveau le fichier.
+
+folder_missing
+    all: Le dossier du projet est introuvable : model.json.
+        help: Remettez-le en place, branchez le disque sur lequel il se trouve ou choisissez un autre dossier.
+
+key_refused
+    all: Z.AI n’accepte pas votre clé.
+        help: Enregistrez une nouvelle clé.
+    provider without a name: Newer Than This n’accepte pas votre clé.
+        help: Enregistrez une nouvelle clé.
+    without provider: La clé pour ce modèle n’est pas acceptée.
+        help: Enregistrez une nouvelle clé.
+
+memory_unavailable
+    all: Les messages précédents de cette discussion n’ont pas pu être préparés, donc la réponse a été interrompue.
+        help: Réessayez dans un instant.
+
+message_already_started
+    all: Il est trop tard pour modifier ce message. Il est en route ou une réponse est déjà en cours.
+
+message_expired
+    all: Ce message a attendu plus longtemps que permis, donc il n’a pas été envoyé.
+
+message_not_delivered
+    all: Ce message n’est pas arrivé à Claude Code.
+    program without a name: Ce message n’est pas arrivé à newer-than-this.
+    without program: Ce message n’est pas arrivé au modèle.
+
+message_too_long
+    all: Ce message est trop long. Taille maximale : 5 MB.
+        help: Envoyez-en un plus court ou mettez le texte dans un fichier.
+    without limit: Ce message est trop long.
+        help: Envoyez-en un plus court ou mettez le texte dans un fichier.
+
+message_uncertain
+    all: On ne sait pas si ce message est arrivé. Il ne sera pas renvoyé automatiquement.
+        help: Regardez la discussion avant de l’envoyer à nouveau.
+
+message_withdrawn
+    all: Ce message a été retiré avant d’être lu.
+
+model_list_changed
+    all: La liste des modèles a été remplacée pendant l’écriture de cette réponse, donc la réponse a été interrompue.
+        help: Reposez votre question.
+
+model_list_waits
+    all: La liste des modèles ne peut pas être vérifiée en ce moment, donc rien de nouveau ne commence. Cela continuera tout seul.
+
+model_missing
+    all: Claude Opus 5 n’est pas disponible ici.
+        help: Choisissez un autre modèle.
+    on studio: Claude Opus 5 n’est pas disponible sur studio.
+        help: Choisissez un autre modèle.
+    on one without a name: Claude Opus 5 n’est pas disponible sur l’ordinateur.
+        help: Choisissez un autre modèle.
+
+model_retired
+    all: Z.AI ne propose plus Claude Opus 5.
+        help: Choisissez un autre modèle.
+    provider without a name: Newer Than This ne propose plus Claude Opus 5.
+        help: Choisissez un autre modèle.
+    without provider: Claude Opus 5 n’est plus proposé.
+        help: Choisissez un autre modèle.
+
+newer_part_needed
+    all: La version de « Coffre d’identifiants » est trop ancienne pour cela.
+        help: Installez les mises à jour.
+    part without a name: La version de « newer-than-this » est trop ancienne pour cela.
+        help: Installez les mises à jour.
+    without part: Une partie de CortexKit est trop ancienne pour cela.
+        help: Installez les mises à jour.
+
+no_account_fits
+    all: Aucun de vos comptes Z.AI ne peut utiliser ce modèle.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+    provider without a name: Aucun de vos comptes Newer Than This ne peut utiliser ce modèle.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+    without provider: Aucun de vos comptes ne peut utiliser ce modèle.
+        help: Choisissez un autre modèle ou ajoutez un compte qui y a accès.
+
+no_account_yet
+    all: Aucun compte n’a été trouvé à temps pour cette réponse.
+        help: Réessayez dans un instant.
+
+no_network
+    all: Cet ordinateur n’a pas de connexion à internet. Cela continuera tout seul dès qu’elle sera rétablie.
+    on studio: studio n’a pas de connexion à internet. Cela continuera tout seul dès qu’elle sera rétablie.
+    on one without a name: L’ordinateur n’a pas de connexion à internet. Cela continuera tout seul dès qu’elle sera rétablie.
+
+no_sign_in
+    all: Il n’y a ni session ni clé pour Z.AI.
+        help: Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
+    provider without a name: Il n’y a ni session ni clé pour Newer Than This.
+        help: Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
+
+part_not_answering
+    all: « Coffre d’identifiants » ne répond pas, et cette discussion en a besoin.
+        help: Réessayez dans un instant.
+    part without a name: « newer-than-this » ne répond pas, et cette discussion en a besoin.
+        help: Réessayez dans un instant.
+
+part_refused
+    all: « Coffre d’identifiants » a refusé quelque chose dont cette discussion a besoin.
+        help: Réessayez dans un instant.
+    part without a name: « newer-than-this » a refusé quelque chose dont cette discussion a besoin.
+        help: Réessayez dans un instant.
+
+places_taken
+    all: Ce modèle écrit trop de réponses en même temps, donc celle-ci n’a pas pu commencer.
+        help: Réessayez quand l’une d’elles sera terminée.
+
+plan_used_up
+    all: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    provider without a name: La limite de votre abonnement Newer Than This est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    without provider: La limite de votre abonnement est atteinte.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    without until: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+        help: Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
+
+program_broken
+    all: Cette discussion utilise Claude Code, qui ne démarre pas.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira ce qui ne va pas.
+        command: ck doctor
+    program without a name: Cette discussion utilise newer-than-this, qui ne démarre pas.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira ce qui ne va pas.
+        command: ck doctor
+
+program_ended
+    all: Claude Code s’est arrêté au milieu de la réponse.
+        help: Regardez ce qui est déjà là, puis demandez la suite.
+    program without a name: newer-than-this s’est arrêté au milieu de la réponse.
+        help: Regardez ce qui est déjà là, puis demandez la suite.
+    without program: Le programme utilisé par cette discussion s’est arrêté au milieu de la réponse.
+        help: Regardez ce qui est déjà là, puis demandez la suite.
+
+program_not_allowed
+    all: Les règles de votre entreprise n’autorisent pas Claude Code pour cette discussion.
+        help: Demandez à la personne qui gère l’ordinateur ou commencez une discussion dans un autre programme.
+    program without a name: Les règles de votre entreprise n’autorisent pas newer-than-this pour cette discussion.
+        help: Demandez à la personne qui gère l’ordinateur ou commencez une discussion dans un autre programme.
+
+program_not_there
+    all: Cette discussion utilise Claude Code, qui n’est pas installé sur cet ordinateur.
+        help: Installez-le, puis envoyez à nouveau votre message.
+    on studio: Cette discussion utilise Claude Code, qui n’est pas installé sur studio.
+        help: Installez-le, puis envoyez à nouveau votre message.
+    on one without a name: Cette discussion utilise Claude Code, qui n’est pas installé sur l’ordinateur.
+        help: Installez-le, puis envoyez à nouveau votre message.
+    program without a name: Cette discussion utilise newer-than-this, qui n’est pas installé sur cet ordinateur.
+        help: Installez-le, puis envoyez à nouveau votre message.
+
+program_off
+    all: Cette discussion utilise Claude Code, qui est désactivé.
+        help: Activez-le, puis envoyez à nouveau votre message.
+    program without a name: Cette discussion utilise newer-than-this, qui est désactivé.
+        help: Activez-le, puis envoyez à nouveau votre message.
+
+program_starting
+    all: Claude Code démarre. Cela continuera tout seul.
+    program without a name: newer-than-this démarre. Cela continuera tout seul.
+    without program: Le programme utilisé par cette discussion démarre. Cela continuera tout seul.
+
+provider_busy
+    all: Z.AI reçoit trop de demandes en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un autre modèle.
+    provider without a name: Newer Than This reçoit trop de demandes en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un autre modèle.
+    without provider: Le fournisseur de ce modèle reçoit trop de demandes en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un autre modèle.
+
+provider_has_a_fault
+    all: Z.AI a un problème.
+        help: Réessayez plus tard ou choisissez un autre modèle.
+    provider without a name: Newer Than This a un problème.
+        help: Réessayez plus tard ou choisissez un autre modèle.
+    without provider: Le fournisseur de ce modèle a un problème.
+        help: Réessayez plus tard ou choisissez un autre modèle.
+
+provider_refused
+    all: Z.AI a refusé la demande.
+        help: Réessayez ou choisissez un autre modèle.
+    provider without a name: Newer Than This a refusé la demande.
+        help: Réessayez ou choisissez un autre modèle.
+    without provider: Le fournisseur de ce modèle a refusé la demande.
+        help: Réessayez ou choisissez un autre modèle.
+
+provider_silent
+    all: Z.AI a mis trop de temps à répondre.
+        help: Réessayez ou choisissez un autre modèle.
+    provider without a name: Newer Than This a mis trop de temps à répondre.
+        help: Réessayez ou choisissez un autre modèle.
+    without provider: Le modèle a mis trop de temps à répondre.
+        help: Réessayez ou choisissez un autre modèle.
+
+provider_unreachable
+    all: Z.AI n’est pas joignable.
+        help: Vérifiez la connexion à internet de cet ordinateur.
+    on studio: Z.AI n’est pas joignable.
+        help: Vérifiez la connexion à internet de studio.
+    on one without a name: Z.AI n’est pas joignable.
+        help: Vérifiez la connexion à internet de l’ordinateur.
+    provider without a name: Newer Than This n’est pas joignable.
+        help: Vérifiez la connexion à internet de cet ordinateur.
+    without provider: Le fournisseur de ce modèle n’est pas joignable.
+        help: Vérifiez la connexion à internet de cet ordinateur.
+
+repeats_itself
+    all: Le modèle a utilisé model.json sans cesse de la même façon, donc la réponse a été arrêtée.
+        help: Dites autrement ce que vous voulez.
+    without tool: Le modèle a répété sans cesse la même étape, donc la réponse a été arrêtée.
+        help: Dites autrement ce que vous voulez.
+
+restarting
+    all: CortexKit redémarre. Cela continuera tout seul après le redémarrage.
+
+runner_fault
+    all: Un problème est survenu dans CortexKit.
+        help: Réessayez. Si cela se reproduit, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+sign_in_ended
+    all: Votre session Z.AI n’est plus valable.
+        help: Reconnectez-vous.
+    provider without a name: Votre session Newer Than This n’est plus valable.
+        help: Reconnectez-vous.
+    without provider: La session pour ce modèle n’est plus valable.
+        help: Reconnectez-vous.
+
+speed_not_available
+    all: Claude Opus 5 ne peut pas fonctionner à la vitesse choisie.
+        help: Choisissez une autre vitesse.
+    without model: Ce modèle ne peut pas fonctionner à la vitesse choisie.
+        help: Choisissez une autre vitesse.
+
+spending_approval_pending
+    all: Votre réponse à la question sur la limite de dépenses est attendue.
+
+spending_check_away
+    all: Cela coûte de l’argent et « Suivi des dépenses » ne répond pas, donc rien n’est encore envoyé. Un nouvel essai se fera automatiquement.
+
+spending_limit
+    all: Votre limite de dépenses est atteinte.
+        help: Augmentez la limite ou attendez qu’elle reparte à zéro : 09:00.
+    without until: Votre limite de dépenses est atteinte.
+        help: Augmentez la limite ou attendez qu’elle reparte à zéro.
+
+spending_placement_changed
+    all: Le prix ou la clé a changé après la vérification de la limite de dépenses, donc rien n’a été envoyé.
+        help: Envoyez à nouveau votre message. La limite sera vérifiée une nouvelle fois.
+
+steps_used_up
+    all: La réponse a atteint les 2 étapes qui lui sont fixées.
+        help: Demandez la suite.
+    limit 0: La réponse a fait la seule étape qui lui est fixée.
+        help: Demandez la suite.
+    limit 5: La réponse a atteint les 5 étapes qui lui sont fixées.
+        help: Demandez la suite.
+    limit 1000000: La réponse a atteint les 1000000 d’étapes qui lui sont fixées.
+        help: Demandez la suite.
+    without limit: La réponse a atteint le nombre d’étapes qui lui est fixé.
+        help: Demandez la suite.
+
+stop_not_finished
+    all: 2 discussions n’ont pas encore pu être arrêtées.
+        help: Appuyez encore une fois sur « Arrêter ».
+    chats 0: Une discussion n’a pas encore pu être arrêtée.
+        help: Appuyez encore une fois sur « Arrêter ».
+    chats 5: 5 discussions n’ont pas encore pu être arrêtées.
+        help: Appuyez encore une fois sur « Arrêter ».
+    chats 1000000: 1000000 de discussions n’ont pas encore pu être arrêtées.
+        help: Appuyez encore une fois sur « Arrêter ».
+    without chats: Tout n’a pas encore pu être arrêté.
+        help: Appuyez encore une fois sur « Arrêter ».
+
+stop_too_old
+    all: Depuis que vous avez appuyé sur « Arrêter », quelque chose de plus récent a commencé, et cela se poursuit.
+        help: Appuyez à nouveau sur « Arrêter » pour y mettre fin aussi.
+
+time_used_up
+    all: La réponse a épuisé le temps qui lui est fixé.
+        help: Demandez la suite.
+
+too_much_attached
+    all: Le modèle accepte au maximum 2 images ou fichiers à la fois.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+    limit 0: Le modèle n’accepte qu’une image ou un fichier à la fois.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+    limit 5: Le modèle accepte au maximum 5 images ou fichiers à la fois.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+    limit 1000000: Le modèle accepte au maximum 1000000 d’images ou de fichiers à la fois.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+    without limit: Cette discussion contient plus d’images ou de fichiers que le modèle n’en accepte à la fois.
+        help: Envoyez-en moins ou commencez une nouvelle discussion.
+
+tool_not_run
+    all: model.json n’a pas été utilisé.
+    without tool: L’outil n’a pas été utilisé.
+
+tool_uncertain
+    all: On ne sait pas si model.json a fait son travail.
+        help: Regardez le résultat avant que cela soit refait.
+    without tool: On ne sait pas si l’outil a fait son travail.
+        help: Regardez le résultat avant que cela soit refait.
+
+waits_for_account
+    all: Aucun compte n’est encore libre. Cela continuera tout seul dès qu’il y en aura un.
+
+waits_for_place
+    all: Ce modèle écrit trop de réponses en même temps. Cela continuera tout seul dès qu’une place sera libre.
+
+waits_for_plan
+    all: La limite de votre abonnement Z.AI est atteinte. Cela continuera tout seul après la réinitialisation.
+        help: La réinitialisation aura lieu à ce moment : 09:00. Vous pouvez aussi choisir un modèle d’un autre abonnement.
+    provider without a name: La limite de votre abonnement Newer Than This est atteinte. Cela continuera tout seul après la réinitialisation.
+        help: La réinitialisation aura lieu à ce moment : 09:00. Vous pouvez aussi choisir un modèle d’un autre abonnement.
+    without provider: La limite de votre abonnement est atteinte. Cela continuera tout seul après la réinitialisation.
+        help: La réinitialisation aura lieu à ce moment : 09:00. Vous pouvez aussi choisir un modèle d’un autre abonnement.
+    without until: La limite de votre abonnement Z.AI est atteinte. Cela continuera tout seul après la réinitialisation.
+        help: Vous pouvez aussi choisir un modèle d’un autre abonnement.
+
+waits_for_sign_in
+    all: Votre session Z.AI n’est plus valable. Cela continuera tout seul après votre reconnexion.
+    provider without a name: Votre session Newer Than This n’est plus valable. Cela continuera tout seul après votre reconnexion.
+    without provider: La session pour ce modèle n’est plus valable. Cela continuera tout seul après votre reconnexion.
+
+work_ended
+    all: Le travail dont cela faisait partie est terminé, donc cela s’est arrêté aussi.
+

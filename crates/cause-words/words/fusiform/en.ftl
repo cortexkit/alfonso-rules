@@ -23,11 +23,13 @@ checks_stopped = { -model-catalog } has stopped looking for new models and price
     .help = Restart { -model-catalog }.
 clock_behind = { $computer ->
         [here] The clock of this computer is { $behind } behind, so new prices can start too late here.
+        [unnamed] The clock of a computer is { $behind } behind, so new prices can start too late there.
        *[other] The clock of { $computer } is { $behind } behind, so new prices can start too late there.
     }
     .help = Set the clock.
 clock_or_certificate_date = { $computer ->
         [here] { -model-catalog } can’t connect, because the date or time of this computer may be wrong.
+        [unnamed] { -model-catalog } can’t connect, because the date or time of that computer may be wrong.
        *[other] { -model-catalog } can’t connect, because the date or time of { $computer } may be wrong.
     }
     .help = Set the clock. It then connects by itself.

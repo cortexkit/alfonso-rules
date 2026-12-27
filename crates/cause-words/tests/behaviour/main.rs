@@ -1,6 +1,7 @@
 //! What the crate promises, one file for each part.
 
 mod details;
+mod goes_on;
 mod hostile;
 mod pages;
 mod refused;

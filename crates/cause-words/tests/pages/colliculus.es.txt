@@ -63,7 +63,7 @@ fonso_cannot_take_calls
 fonso_has_no_chat
     all: Lark no tiene aquí ningún chat al que se pueda unir una llamada.
     on studio: Lark no tiene en studio ningún chat al que se pueda unir una llamada.
-    on one without a name: Lark no tiene en un equipo ningún chat al que se pueda unir una llamada.
+    on one without a name: Lark no tiene en ese equipo ningún chat al que se pueda unir una llamada.
     fonso without a name: Un Fonso no tiene aquí ningún chat al que se pueda unir una llamada.
     without fonso: Este Fonso no tiene aquí ningún chat al que se pueda unir una llamada.
 

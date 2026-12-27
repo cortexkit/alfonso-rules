@@ -1,5 +1,6 @@
-chat_address_in_use = No se puede restaurar un chat porque su ID ya está en uso.
+chat_address_in_use = «{ -model-runner }» no restauró ningún chat, porque el ID de un chat ya está en uso.
     .help = { $computer ->
         [here] Conserva la copia de seguridad y los chats de este equipo.
+        [unnamed] Conserva la copia de seguridad y los chats de ese equipo.
        *[other] Conserva la copia de seguridad y los chats de { $computer }.
     }

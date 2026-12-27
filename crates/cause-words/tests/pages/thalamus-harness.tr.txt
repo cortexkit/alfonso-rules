@@ -1,0 +1,326 @@
+backup_waits
+    all: 2 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    chats 0: 0 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    chats 1: Bir sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    chats 5: 5 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    chats 1000000: 1000000 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    without chats: Bazı sohbetler bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+
+bus_not_reachable
+    all: Mesaj Yolu bölümüne ulaşılamıyor. Sohbetler sürüyor, ama onlarla ilgili haberler geç gelebilir.
+
+cleanup_waits
+    all: Silinen sohbetlerin Claude Code programındaki kopyaları henüz kaldırılmadı. Otomatik olarak yeniden denenecek.
+    program without a name: Silinen sohbetlerin newer-than-this programındaki kopyaları henüz kaldırılmadı. Otomatik olarak yeniden denenecek.
+    without program: Silinen sohbetlerin bir ajan programındaki kopyaları henüz kaldırılmadı. Otomatik olarak yeniden denenecek.
+
+clock_wrong
+    all: Bu bilgisayarın saati yanlış görünüyor. Gösterdiği zaman: 09:00.
+        help: Tarihi ve saati ayarlayın.
+    on studio: studio bilgisayarının saati yanlış görünüyor. Gösterdiği zaman: 09:00.
+        help: Tarihi ve saati ayarlayın.
+    on one without a name: Bir bilgisayarın saati yanlış görünüyor. Gösterdiği zaman: 09:00.
+        help: Tarihi ve saati ayarlayın.
+
+company_forbids
+    all: Şirketinizin kuralları, CortexKit yazılımının Claude Code programını çalıştırmak için ihtiyaç duyduğu şeye izin vermiyor.
+        help: Bilgisayarı yöneten kişiye sorun.
+    program without a name: Şirketinizin kuralları, CortexKit yazılımının newer-than-this programını çalıştırmak için ihtiyaç duyduğu şeye izin vermiyor.
+        help: Bilgisayarı yöneten kişiye sorun.
+
+data_from_much_older
+    all: Bu sohbetler, bu sürüm için çok eski bir sürümden geliyor.
+        help: Önce ikisinin arasındaki bir sürümü, sonra bu sürümü yükleyin. Sohbetleriniz korunur.
+
+data_not_open
+    all: Sohbetler henüz açılmadı. Bir güncellemeden sonra bu biraz sürebilir.
+
+download_damaged
+    all: Claude Code için indirilen dosya, test edilmiş dosya değil, bu yüzden kullanılmadı.
+        help: Yeniden deneyin. Bir şirket ağındaysanız yolda bir şey dosyaları değiştiriyor olabilir.
+    program without a name: newer-than-this için indirilen dosya, test edilmiş dosya değil, bu yüzden kullanılmadı.
+        help: Yeniden deneyin. Bir şirket ağındaysanız yolda bir şey dosyaları değiştiriyor olabilir.
+
+download_failed
+    all: Claude Code indirilemedi.
+        help: Bu bilgisayarın internet bağlantısını kontrol edip yeniden deneyin.
+    on studio: Claude Code indirilemedi.
+        help: studio bilgisayarının internet bağlantısını kontrol edip yeniden deneyin.
+    on one without a name: Claude Code indirilemedi.
+        help: O bilgisayarın internet bağlantısını kontrol edip yeniden deneyin.
+    program without a name: newer-than-this indirilemedi.
+        help: Bu bilgisayarın internet bağlantısını kontrol edip yeniden deneyin.
+
+events_not_kept
+    all: Sohbetlerle ilgili bazı haberler kaydedilemedi, bu yüzden bir liste eski bir durumu gösterebilir.
+        help: Gerçek durumu görmek için sohbeti açın.
+
+extension_not_loaded
+    all: CortexKit bölümlerinden biri Claude Code programına yüklenemedi.
+        help: Güncellemeleri yükleyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+    program without a name: CortexKit bölümlerinden biri newer-than-this programına yüklenemedi.
+        help: Güncellemeleri yükleyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+    without program: CortexKit bölümlerinden biri bir ajan programına yüklenemedi.
+        help: Güncellemeleri yükleyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+folder_closed
+    all: Kullanıcı hesabınızla model.json açılamıyor.
+        help: Kullanıcı hesabınıza bu klasörü okuma ve değiştirme izni verin.
+
+install_already_running
+    all: Claude Code zaten yükleniyor veya kaldırılıyor.
+        help: Bitmesini bekleyin.
+    program without a name: newer-than-this zaten yükleniyor veya kaldırılıyor.
+        help: Bitmesini bekleyin.
+
+install_folder_unsafe
+    all: Yüklü programların klasöründe başkaları da değişiklik yapabiliyor, bu yüzden CortexKit onu kullanmıyor: model.json.
+        help: Klasörü değiştirme iznini sizden başka herkesten kaldırın.
+
+install_records_damaged
+    all: Yüklü ajan programlarının kayıtları bozulmuş.
+        help: Programları yeniden yükleyin. Sohbetleriniz korunur.
+
+install_took_too_long
+    all: Claude Code yüklemesi çok uzun sürdüğü için durduruldu.
+        help: Diğer programları kapatıp yeniden deneyin.
+    program without a name: newer-than-this yüklemesi çok uzun sürdüğü için durduruldu.
+        help: Diğer programları kapatıp yeniden deneyin.
+
+installation_damaged
+    all: Üçüncü Taraf Ajan Programları bölümünün bir parçası eksik veya değiştirilmiş.
+        help: Bölümü yeniden yükleyin. Sohbetleriniz korunur.
+
+login_part_failed
+    all: Claude Code, Z.AI hesabında oturum açamadı.
+        help: Oturumunuzu kontrol edip yeniden deneyin.
+    program without a name: newer-than-this, Z.AI hesabında oturum açamadı.
+        help: Oturumunuzu kontrol edip yeniden deneyin.
+    provider without a name: Claude Code, Newer Than This hesabında oturum açamadı.
+        help: Oturumunuzu kontrol edip yeniden deneyin.
+    without provider: Claude Code oturum açamadı.
+        help: Oturumunuzu kontrol edip yeniden deneyin.
+
+machine_settings_in_way
+    all: Claude Code başlatılmıyor, çünkü bilgisayarın tamamı için geçerli ayarlar programın çalışma biçimini değiştirir: model.json.
+        help: Bu dosyayı başka bir yere taşıyın veya bilgisayarı yöneten kişiye sorun.
+    program without a name: newer-than-this başlatılmıyor, çünkü bilgisayarın tamamı için geçerli ayarlar programın çalışma biçimini değiştirir: model.json.
+        help: Bu dosyayı başka bir yere taşıyın veya bilgisayarı yöneten kişiye sorun.
+
+moved_chats_differ
+    all: Taşınan 2 sohbet, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+    chats 0: Taşınan 0 sohbet, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+    chats 1: Taşınan bir sohbet, gönderildiğinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+    chats 5: Taşınan 5 sohbet, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+    chats 1000000: Taşınan 1000000 sohbet, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+    without chats: Taşınan bazı sohbetler, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
+        help: Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
+
+newer_cortexkit_needed
+    all: Claude Code için daha yeni bir CortexKit sürümü gerekiyor.
+        help: Güncellemeleri yükleyin.
+    program without a name: newer-than-this için daha yeni bir CortexKit sürümü gerekiyor.
+        help: Güncellemeleri yükleyin.
+    without program: Bunun için daha yeni bir CortexKit sürümü gerekiyor.
+        help: Güncellemeleri yükleyin.
+
+older_programs_running
+    all: Önceki bir sürümün başlattığı ajan programları hâlâ çalışıyor. İşleri bitince yeni sohbetler otomatik olarak başlayacak.
+
+others_can_read
+    all: Bu bilgisayarı kullanan başka kişiler sohbetlerinizi okuyabiliyor: model.json.
+        help: Bu klasörü okuma iznini sizden başka herkesten kaldırın.
+    on studio: studio bilgisayarını kullanan başka kişiler sohbetlerinizi okuyabiliyor: model.json.
+        help: Bu klasörü okuma iznini sizden başka herkesten kaldırın.
+    on one without a name: O bilgisayarı kullanan başka kişiler sohbetlerinizi okuyabiliyor: model.json.
+        help: Bu klasörü okuma iznini sizden başka herkesten kaldırın.
+
+pi_from_npm_needed
+    all: Pi programını sizin yüklemeniz gerekiyor. CortexKit bunu yapamıyor.
+        help: Şu komutla yükleyip yeniden deneyin: model.json
+
+program_does_not_start
+    all: Claude Code yüklü, ama başlamıyor.
+        help: Programı yeniden yükleyin.
+    program without a name: newer-than-this yüklü, ama başlamıyor.
+        help: Programı yeniden yükleyin.
+
+program_has_fault
+    all: Claude Code model.json sürümünde bilinen bir hata var, bu yüzden kullanılmıyor.
+        help: Başka bir Claude Code sürümü yükleyin.
+    program without a name: newer-than-this model.json sürümünde bilinen bir hata var, bu yüzden kullanılmıyor.
+        help: Başka bir newer-than-this sürümü yükleyin.
+
+program_in_use
+    all: Sohbetler Claude Code programını kullandığı için program henüz kaldırılamıyor.
+        help: Sohbetlerin bitmesini bekleyin veya onları durdurun.
+    program without a name: Sohbetler newer-than-this programını kullandığı için program henüz kaldırılamıyor.
+        help: Sohbetlerin bitmesini bekleyin veya onları durdurun.
+
+program_incomplete
+    all: Claude Code dosyalarının bir kısmı eksik veya değiştirilmiş.
+        help: Programı yeniden yükleyin.
+    program without a name: newer-than-this dosyalarının bir kısmı eksik veya değiştirilmiş.
+        help: Programı yeniden yükleyin.
+
+program_missing
+    all: Claude Code yüklü değil.
+        help: Sohbetlerde kullanmak için yükleyin.
+    program without a name: newer-than-this yüklü değil.
+        help: Sohbetlerde kullanmak için yükleyin.
+
+program_missing_for_chats
+    all: Claude Code programında sohbetleriniz var, ama program yüklü olmadığı için onları sürdüremezsiniz.
+        help: Claude Code programını yükleyin.
+    program without a name: newer-than-this programında sohbetleriniz var, ama program yüklü olmadığı için onları sürdüremezsiniz.
+        help: newer-than-this programını yükleyin.
+
+program_missing_for_plan
+    all: Z.AI aboneliğiniz yalnızca Claude Code ile çalışıyor, ama program yüklü değil.
+        help: Claude Code programını yükleyin.
+    program without a name: Z.AI aboneliğiniz yalnızca newer-than-this ile çalışıyor, ama program yüklü değil.
+        help: newer-than-this programını yükleyin.
+    provider without a name: Newer Than This aboneliğiniz yalnızca Claude Code ile çalışıyor, ama program yüklü değil.
+        help: Claude Code programını yükleyin.
+    without provider: Aboneliğiniz yalnızca Claude Code ile çalışıyor, ama program yüklü değil.
+        help: Claude Code programını yükleyin.
+
+program_not_for_system
+    all: Claude Code programının bu tür bilgisayarlar için sürümü yok.
+    program without a name: newer-than-this programının bu tür bilgisayarlar için sürümü yok.
+
+program_not_offered
+    all: CortexKit için yüklenebilecek, test edilmiş bir Claude Code sürümü yok.
+        help: Daha sonra yeniden deneyin veya Claude Code programını kendiniz yükleyin.
+    program without a name: CortexKit için yüklenebilecek, test edilmiş bir newer-than-this sürümü yok.
+        help: Daha sonra yeniden deneyin veya newer-than-this programını kendiniz yükleyin.
+
+program_not_ready
+    all: Claude Code henüz çalışmıyor. Otomatik olarak yeniden denenecek.
+    program without a name: newer-than-this henüz çalışmıyor. Otomatik olarak yeniden denenecek.
+    without program: Ajan programlarından biri henüz çalışmıyor. Otomatik olarak yeniden denenecek.
+
+program_silent
+    all: Claude Code programından 2 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    program without a name: newer-than-this programından 2 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    without program: Bir ajan programından 2 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    chats 0: Claude Code programından 0 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    chats 1: Claude Code programından bir sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    chats 5: Claude Code programından 5 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+    chats 1000000: Claude Code programından 1000000 sohbette uzun süredir ses çıkmıyor.
+        help: Bekleyin veya ilerlemeyeni durdurun.
+
+program_switched_off
+    all: Claude Code kapatılmış.
+        help: Sohbetlerde kullanmak için açın.
+    program without a name: newer-than-this kapatılmış.
+        help: Sohbetlerde kullanmak için açın.
+
+program_too_old
+    all: Claude Code, CortexKit için çok eski. Gereken sürüm: model.json veya daha yenisi.
+        help: Claude Code programını güncelleyin.
+    program without a name: newer-than-this, CortexKit için çok eski. Gereken sürüm: model.json veya daha yenisi.
+        help: newer-than-this programını güncelleyin.
+    without needed: Claude Code, CortexKit için çok eski.
+        help: Claude Code programını güncelleyin.
+
+restore_unfinished
+    all: Sohbetlerin yedekten geri yüklenmesi yarıda kaldı. Hiçbir sohbet kaybolmadı.
+        help: Aynı geri yüklemeyi yeniden başlatın.
+
+restored_chats_unread
+    all: Yedekten gelen 2 sohbet okunamıyor, bu yüzden onlara yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+    chats 0: Yedekten gelen 0 sohbet okunamıyor, bu yüzden onlara yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+    chats 1: Yedekten gelen bir sohbet okunamıyor, bu yüzden ona yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+    chats 5: Yedekten gelen 5 sohbet okunamıyor, bu yüzden onlara yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+    chats 1000000: Yedekten gelen 1000000 sohbet okunamıyor, bu yüzden onlara yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+    without chats: Yedekten gelen bazı sohbetler okunamıyor, bu yüzden onlara yazamazsınız.
+        help: Yedekten bir kez daha geri yükleyin.
+
+service_not_connected
+    all: Üçüncü Taraf Ajan Programları ile CortexKit arasındaki bağlantı koptu. Otomatik olarak yeniden kurulacak.
+
+service_too_old
+    all: CortexKit, bu Üçüncü Taraf Ajan Programları sürümü için çok eski.
+        help: Güncellemeleri yükleyin.
+
+setting_unusable
+    all: model.json ayarı kullanılamıyor, bu yüzden ajan programlarında hiçbir sohbet başlamıyor.
+        help: Bu ayarı düzeltin.
+    without setting: Üçüncü Taraf Ajan Programları ayarlarından biri kullanılamıyor, bu yüzden ajan programlarında hiçbir sohbet başlamıyor.
+        help: Bu ayarı düzeltin.
+    effect defaults: model.json ayarı kullanılamıyor, bu yüzden varsayılan değer geçerli.
+        help: Bu ayarı düzeltin.
+    effect part_left_out: model.json ayarı kullanılamıyor, bu yüzden o kısım atlanıyor.
+        help: Bu ayarı düzeltin.
+
+settings_not_approved
+    all: Üçüncü Taraf Ajan Programları ayarları onayınızı bekliyor. O zamana kadar varsayılan değerler geçerli.
+        help: Ayarlara bakıp onaylayın.
+
+start_failed
+    all: Üçüncü Taraf Ajan Programları başlatılamadı. Otomatik olarak yeniden denenecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
+start_unclear
+    all: Üçüncü Taraf Ajan Programları başlamıyor ve nedeni bulunamadı.
+        help: CortexKit kendini denetlesin.
+        command: ck doctor
+
+steps_refused
+    all: 2 sohbet art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+    chats 0: 0 sohbet art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+    chats 1: Bir sohbet art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+    chats 5: 5 sohbet art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+    chats 1000000: 1000000 sohbet art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+    without chats: Bazı sohbetler art arda birkaç kez ilerleyemedi.
+        help: Sohbeti açın. Nedeni orada yazıyor.
+
+usage_records_closed
+    all: Ajan programlarının yanıtlarının ne kadar tuttuğu şu anda kaydedilemiyor, bu yüzden Harcama Takibi eksik gösterebilir.
+        help: Diskin dolu olup olmadığına bakın.
+
+usage_reports_wait
+    all: Hesaplarınızla ilgili raporlar Yapay Zekâ Modeli Yönlendirme bölümünü bekliyor. Daha sonra otomatik olarak gönderilecek.
+
+vault_not_answering
+    all: Üçüncü Taraf Ajan Programları, Kimlik Bilgileri Kasası bölümünü bekliyor, bu yüzden ajan programlarında henüz hiçbir sohbet başlamıyor.
+        help: Kasa kilitliyse kilidini açın.
+
+version_list_damaged
+    all: Test edilmiş ajan programlarının listesine güvenilemiyor, bu yüzden o listeden hiçbir şey yüklenmiyor.
+        help: Daha sonra yeniden deneyin.
+
+version_list_missing
+    all: Test edilmiş ajan programlarının listesi henüz alınamadı.
+        help: İnternet bağlantısını kontrol edip yeniden deneyin.
+
+version_list_old
+    all: Test edilmiş ajan programları listesinin süresi doldu. Şu zamandan beri daha yenisi alınamıyor: 09:00.
+        help: İnternet bağlantısını kontrol edip yeniden deneyin.
+

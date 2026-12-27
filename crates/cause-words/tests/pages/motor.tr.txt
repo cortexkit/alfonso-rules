@@ -1,7 +1,6 @@
 account_not_enabled
     all: Uzak Derlemeler bu hesapta kullanılamıyor.
         help: Erişimi olan bir hesapla oturum açın.
-        command: ck account login
 
 account_unavailable
     all: Hesap hizmeti Uzak Derlemeler için oturumunuzu doğrulayamadı.
@@ -9,10 +8,11 @@ account_unavailable
 
 build_service_unavailable
     all: Derleme hizmeti kullanılamıyor. Yeni derlemeler başlayamıyor.
-        help: Ağ bağlantısını kontrol edin. Uzak Derlemeler denemeye devam edecek.
+        help: Ağ bağlantısını kontrol edin. Uzak Derlemeler hesabınızı kontrol etmek için yeniden deneyecek. Bu kontrol, çalışmakta olan derlemeleri durdurmaz.
 
 checking_sign_in
     all: Uzak Derlemeler oturumunuzu kontrol ediyor.
+        help: Bu kontrol, çalışmakta olan derlemeleri durdurmaz.
 
 clock_behind
     all: Bu bilgisayarın saati geri kaldığı için yeni derlemeler başlayamıyor.
@@ -28,12 +28,11 @@ job_records_kept
 
 job_store_missing
     all: Derleme geçmişinin ana dosyası bulunamıyor.
-        help: Uzak Derlemeler bir sonraki başlangıcında kalan dosyaları ayrı bir klasöre kaydedip yeni bir geçmiş başlatacak.
+        help: Uzak Derlemeler bir sonraki başlangıcında kalan dosyaları ayrı bir klasöre kaydedip yeni bir geçmiş başlatacak. Önceki derlemeler yeni geçmişte yer almayacak.
 
 job_store_newer
     all: Derleme geçmişi daha yeni bir Uzak Derlemeler sürümüyle yazılmış. Bu sürüm onu açamıyor.
         help: Uzak Derlemeler bölümünü güncelleyin.
-        command: ck upgrade
 
 job_store_not_created
     all: Bu bilgisayarda henüz kontrol edilecek bir derleme geçmişi yok.
@@ -55,12 +54,10 @@ low_disk_space
 module_not_ready
     all: Uzak Derlemeler derleme başlatmaya hazır değil.
         help: Biraz bekleyin. Sorun sürerse Uzak Derlemeler bölümünü yeniden başlatın.
-        command: ck module restart motor
 
 sign_in_required
     all: Derleme başlatmak için CortexKit hesabınızda oturum açmanız gerekiyor.
-        help: Oturum açtıktan sonra yeniden deneyin.
-        command: ck account login
+        help: Yeni derlemeler başlatmak için oturum açın.
 
 sign_in_unconfirmed
     all: Uzak Derlemeler oturumunuzu doğrulayamadı.
@@ -69,10 +66,8 @@ sign_in_unconfirmed
 update_required
     all: Derleme sunucuları bu Uzak Derlemeler sürümünü artık kabul etmiyor.
         help: Uzak Derlemeler bölümünü güncelleyin.
-        command: ck upgrade
 
 vault_locked
     all: Kasa kilitliyken yeni derlemeler başlayamaz.
         help: Kasanın kilidini açın.
-        command: ck auth unlock
 

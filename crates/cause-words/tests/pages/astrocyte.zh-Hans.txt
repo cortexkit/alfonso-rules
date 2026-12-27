@@ -1,5 +1,6 @@
 approvals_unavailable
     all: “批准”不可用，因此需要批准的付费工作无法开始。
+        help: 请稍后重试。
 
 breakdown_unavailable
     all: 这份报告无法使用这个类别。
@@ -10,7 +11,7 @@ breakdowns_incompatible
         help: 请选择其他组合。
 
 call_not_found
-    all: “支出跟踪”找不到这次模型调用。
+    all: “支出跟踪”找不到这个请求。
 
 combined_read_unavailable
     all: “支出跟踪”未能汇总你所有电脑的数据。
@@ -36,7 +37,7 @@ invalid_date_range
     all: 报告的开始日期必须早于结束日期。
 
 limits_not_updated
-    all: “支出跟踪”未能更新支出限额的总额，可能仍在使用较早的数字。
+    all: “支出跟踪”未能更新总额。支出可能会超出某项限额。
 
 limits_use_utc
     all: 这台电脑的时区未知。每日和每月的支出限额在 UTC 午夜重新开始。
@@ -51,28 +52,28 @@ period_too_long
         help: 请选择较短的时段。
 
 recording_failed
-    all: “支出跟踪”记录来自“凭据保险库”中 Claude Code 的新模型调用时出了问题。
+    all: “支出跟踪”记录来自“凭据保险库”中 Claude Code 的新请求时出了问题。
         help: 请查看“支出跟踪”的状态，了解详情。
         command: ck health astrocyte --verbose
-    module without a name: “支出跟踪”记录来自“newer-than-this”中 Claude Code 的新模型调用时出了问题。
+    module without a name: “支出跟踪”记录来自“newer-than-this”中 Claude Code 的新请求时出了问题。
         help: 请查看“支出跟踪”的状态，了解详情。
         command: ck health astrocyte --verbose
-    without module: “支出跟踪”记录来自 Claude Code 的新模型调用时出了问题。
+    without module: “支出跟踪”记录来自 Claude Code 的新请求时出了问题。
         help: 请查看“支出跟踪”的状态，了解详情。
         command: ck health astrocyte --verbose
-    program without a name: “支出跟踪”记录来自“凭据保险库”中 newer-than-this 的新模型调用时出了问题。
+    program without a name: “支出跟踪”记录来自“凭据保险库”中 newer-than-this 的新请求时出了问题。
         help: 请查看“支出跟踪”的状态，了解详情。
         command: ck health astrocyte --verbose
-    without program: “支出跟踪”记录来自“凭据保险库”的新模型调用时出了问题。
+    without program: “支出跟踪”记录来自“凭据保险库”的新请求时出了问题。
         help: 请查看“支出跟踪”的状态，了解详情。
         command: ck health astrocyte --verbose
 
 records_late
-    all: “支出跟踪”最近没有收到来自“凭据保险库”中 Claude Code 的新数据。
-    module without a name: “支出跟踪”最近没有收到来自“newer-than-this”中 Claude Code 的新数据。
-    without module: “支出跟踪”最近没有收到来自 Claude Code 的新数据。
-    program without a name: “支出跟踪”最近没有收到来自“凭据保险库”中 newer-than-this 的新数据。
-    without program: “支出跟踪”最近没有收到来自“凭据保险库”的新数据。
+    all: “支出跟踪”最近没有收到来自“凭据保险库”中 Claude Code 的新数据。它会继续尝试。
+    module without a name: “支出跟踪”最近没有收到来自“newer-than-this”中 Claude Code 的新数据。它会继续尝试。
+    without module: “支出跟踪”最近没有收到来自 Claude Code 的新数据。它会继续尝试。
+    program without a name: “支出跟踪”最近没有收到来自“凭据保险库”中 newer-than-this 的新数据。它会继续尝试。
+    without program: “支出跟踪”最近没有收到来自“凭据保险库”的新数据。它会继续尝试。
 
 records_skipped
     all: “支出跟踪”未能读取来自“凭据保险库”中 Claude Code 的一些新记录。支出可能不完整。
@@ -91,7 +92,8 @@ reply_too_large
         help: 请减少每次请求的数据。
 
 run_not_found
-    all: “支出跟踪”找不到这次运行。
+    all: 找不到这次运行。
+        help: 它所在的电脑可能已不在列表中。
 
 settings_not_applied
     all: “支出跟踪”未能应用新设置，之前的设置仍然有效。
@@ -99,8 +101,11 @@ settings_not_applied
 
 shared_totals_unavailable
     all: 这台电脑未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请检查与主电脑的连接。支出总额更新后，受限额约束的付费工作就可以继续进行。
     on studio: studio 未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请检查与主电脑的连接。支出总额更新后，受限额约束的付费工作就可以继续进行。
     on one without a name: 那台电脑未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请检查与主电脑的连接。支出总额更新后，受限额约束的付费工作就可以继续进行。
 
 shared_totals_unreadable
     all: 这台电脑未能读取另一台电脑的支出总额，因此不允许受支出限额约束的新付费工作。

@@ -55,7 +55,7 @@ clock_or_certificate_date
         help: Pon el reloj en hora. Después se conectará automáticamente.
     on studio: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de studio no sean correctas.
         help: Pon el reloj en hora. Después se conectará automáticamente.
-    on one without a name: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de un equipo no sean correctas.
+    on one without a name: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de ese equipo no sean correctas.
         help: Pon el reloj en hora. Después se conectará automáticamente.
 
 connection_not_secure

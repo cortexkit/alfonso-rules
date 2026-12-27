@@ -109,19 +109,6 @@ pub(crate) fn compile(
     compiled
 }
 
-/// Whether the words for a computer without a name change with their place in a sentence, so that they can't stand where a name
-/// stands: Turkish says "studio bilgisayarında" and "bir bilgisayarda", German "auf studio" and "auf einem Computer", French
-/// "de studio" and "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words,
-/// "在那台电脑上".
-fn bends_a_computer(language: Language) -> bool {
-    match language {
-        Language::Turkish | Language::German | Language::French | Language::SimplifiedChinese => {
-            true
-        }
-        Language::English | Language::Spanish => false,
-    }
-}
-
 /// What the branches around a place say about the values.
 type States = BTreeMap<usize, State>;
 
@@ -409,15 +396,18 @@ impl Writer<'_> {
                 format!("this choice needs `[here]`, for when `${name}` is this computer"),
             );
         }
+        // "Update it on a computer" can be any computer, and in most languages these words don't even fit where a name stands: German
+        // says "auf studio" and "auf einem Computer". So a sentence says it in its own way.
         if (is_place || value.kind == Kind::Thing(Of::Computer))
-            && bends_a_computer(self.file.language)
             && !branches
                 .iter()
                 .any(|(branch, _)| *branch == Branch::Unnamed)
         {
             self.report(
                 name,
-                format!("in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `${name}` has none"),
+                format!(
+                    "this choice needs `[unnamed]`, for when `${name}` is a computer without a name"
+                ),
             );
         }
         // An exact number wins over a plural word, and `other` comes last.

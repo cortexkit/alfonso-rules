@@ -1,0 +1,15 @@
+{
+  "extension_not_loaded": "open_updates",
+  "login_part_failed": "open_sign_ins",
+  "newer_cortexkit_needed": "open_updates",
+  "program_does_not_start": "install_program",
+  "program_incomplete": "install_program",
+  "program_missing": "install_program",
+  "program_missing_for_chats": "install_program",
+  "program_missing_for_plan": "install_program",
+  "program_switched_off": "open_settings",
+  "service_too_old": "open_updates",
+  "setting_unusable": "open_settings",
+  "settings_not_approved": "open_settings",
+  "vault_not_answering": "unlock_vault"
+}

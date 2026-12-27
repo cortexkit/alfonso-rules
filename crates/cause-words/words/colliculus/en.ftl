@@ -40,10 +40,12 @@ fonso_cannot_take_calls = { $fonso ->
 fonso_has_no_chat = { $fonso ->
         [missing] { $computer ->
             [here] This Fonso has no chat here that a call could join.
+            [unnamed] This Fonso has no chat on that computer that a call could join.
            *[other] This Fonso has no chat on { $computer } that a call could join.
         }
        *[other] { $computer ->
             [here] { $fonso } has no chat here that a call could join.
+            [unnamed] { $fonso } has no chat on that computer that a call could join.
            *[other] { $fonso } has no chat on { $computer } that a call could join.
         }
     }

@@ -1,8 +1,8 @@
 chat_address_in_use
-    all: Une discussion ne peut pas être restaurée, car son identifiant est déjà utilisé.
+    all: « Exécution des modèles » n’a restauré aucune discussion, car l’identifiant d’une discussion est déjà utilisé.
         help: Gardez la sauvegarde et les discussions de cet ordinateur.
-    on studio: Une discussion ne peut pas être restaurée, car son identifiant est déjà utilisé.
+    on studio: « Exécution des modèles » n’a restauré aucune discussion, car l’identifiant d’une discussion est déjà utilisé.
         help: Gardez la sauvegarde et les discussions de studio.
-    on one without a name: Une discussion ne peut pas être restaurée, car son identifiant est déjà utilisé.
+    on one without a name: « Exécution des modèles » n’a restauré aucune discussion, car l’identifiant d’une discussion est déjà utilisé.
         help: Gardez la sauvegarde et les discussions de l’ordinateur.
 

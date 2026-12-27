@@ -4,6 +4,7 @@ app_too_old = This needs a newer version of Alfonso.
 # Approvals can't open or write its database. The reason comes as a second entry, from the shared list for databases. The permissions are kept by the other parts, so they stay.
 approvals_unavailable = { $computer ->
         [here] Nothing can be approved at the moment. Your permissions stay as they are.
+        [unnamed] Nothing can be approved on that computer at the moment. Your permissions stay as they are.
        *[other] Nothing can be approved on { $computer } at the moment. Your permissions stay as they are.
     }
 # Other accounts of the same computer have the right to read the folder. $folder is a path.

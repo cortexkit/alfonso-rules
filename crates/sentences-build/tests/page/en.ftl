@@ -23,6 +23,7 @@ answered = { $computer ->
 vaults = The { -vault(case: "possessive") } door
 start = { $computer ->
         [here] Start it on this computer.
+        [unnamed] Start it on that computer.
        *[other] Start it on { $computer }.
     }
 maybe = { $n ->

@@ -1,0 +1,317 @@
+backup_waits
+    all: 2 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+    chats 0: Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+    chats 5: 5 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+    chats 1000000: 1000000 de discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+    without chats: Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+
+bus_not_reachable
+    all: Le Bus de messages n’est pas joignable. Les discussions se poursuivent, mais leurs nouvelles arriveront peut-être en retard.
+
+cleanup_waits
+    all: Les copies de discussions supprimées ne sont pas encore retirées de Claude Code. Un nouvel essai se fera automatiquement.
+    program without a name: Les copies de discussions supprimées ne sont pas encore retirées de newer-than-this. Un nouvel essai se fera automatiquement.
+    without program: Les copies de discussions supprimées ne sont pas encore retirées d’un programme d’agents. Un nouvel essai se fera automatiquement.
+
+clock_wrong
+    all: L’horloge de cet ordinateur semble mal réglée. Elle indique ceci : 09:00.
+        help: Réglez la date et l’heure.
+    on studio: L’horloge de studio semble mal réglée. Elle indique ceci : 09:00.
+        help: Réglez la date et l’heure.
+    on one without a name: L’horloge d’un ordinateur semble mal réglée. Elle indique ceci : 09:00.
+        help: Réglez la date et l’heure.
+
+company_forbids
+    all: Les règles de votre entreprise n’autorisent pas ce dont CortexKit a besoin pour utiliser Claude Code.
+        help: Demandez à la personne qui gère l’ordinateur.
+    program without a name: Les règles de votre entreprise n’autorisent pas ce dont CortexKit a besoin pour utiliser newer-than-this.
+        help: Demandez à la personne qui gère l’ordinateur.
+
+data_from_much_older
+    all: Ces discussions viennent d’une version trop ancienne pour celle-ci.
+        help: Installez d’abord une version intermédiaire, puis celle-ci. Vos discussions sont conservées.
+
+data_not_open
+    all: Les discussions ne sont pas encore ouvertes. Après une mise à jour, cela peut prendre un moment.
+
+download_damaged
+    all: Ce qui a été téléchargé pour Claude Code n’est pas le fichier testé, donc il n’a pas été utilisé.
+        help: Réessayez. Sur le réseau d’une entreprise, quelque chose modifie peut-être les fichiers en chemin.
+    program without a name: Ce qui a été téléchargé pour newer-than-this n’est pas le fichier testé, donc il n’a pas été utilisé.
+        help: Réessayez. Sur le réseau d’une entreprise, quelque chose modifie peut-être les fichiers en chemin.
+
+download_failed
+    all: Claude Code n’a pas pu être téléchargé.
+        help: Vérifiez la connexion à internet de cet ordinateur, puis réessayez.
+    on studio: Claude Code n’a pas pu être téléchargé.
+        help: Vérifiez la connexion à internet de studio, puis réessayez.
+    on one without a name: Claude Code n’a pas pu être téléchargé.
+        help: Vérifiez la connexion à internet de l’ordinateur, puis réessayez.
+    program without a name: newer-than-this n’a pas pu être téléchargé.
+        help: Vérifiez la connexion à internet de cet ordinateur, puis réessayez.
+
+events_not_kept
+    all: Certaines nouvelles des discussions n’ont pas pu être enregistrées, donc une liste montre peut-être quelque chose d’ancien.
+        help: Ouvrez la discussion pour voir où elle en est vraiment.
+
+extension_not_loaded
+    all: Une partie de CortexKit n’a pas pu être chargée dans Claude Code.
+        help: Installez les mises à jour. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    program without a name: Une partie de CortexKit n’a pas pu être chargée dans newer-than-this.
+        help: Installez les mises à jour. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+    without program: Une partie de CortexKit n’a pas pu être chargée dans un programme d’agents.
+        help: Installez les mises à jour. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+folder_closed
+    all: model.json ne peut pas être ouvert avec votre compte utilisateur.
+        help: Donnez à votre compte utilisateur le droit d’y lire et d’y écrire.
+
+install_already_running
+    all: Claude Code est déjà en cours d’installation ou de retrait.
+        help: Attendez que ce soit terminé.
+    program without a name: newer-than-this est déjà en cours d’installation ou de retrait.
+        help: Attendez que ce soit terminé.
+
+install_folder_unsafe
+    all: D’autres personnes peuvent écrire dans le dossier des programmes installés, donc CortexKit ne l’utilise pas : model.json.
+        help: Retirez à tous sauf à vous le droit d’y écrire.
+
+install_records_damaged
+    all: Les données sur les programmes d’agents installés sont endommagées.
+        help: Réinstallez les programmes. Vos discussions sont conservées.
+
+install_took_too_long
+    all: L’installation de Claude Code a pris trop de temps et a été arrêtée.
+        help: Fermez d’autres programmes, puis réessayez.
+    program without a name: L’installation de newer-than-this a pris trop de temps et a été arrêtée.
+        help: Fermez d’autres programmes, puis réessayez.
+
+installation_damaged
+    all: Une partie de « Programmes d’agents tiers » manque ou a été modifiée.
+        help: Réinstallez-le. Vos discussions sont conservées.
+
+login_part_failed
+    all: Claude Code n’a pas pu se connecter au compte chez Z.AI.
+        help: Vérifiez votre session, puis réessayez.
+    program without a name: newer-than-this n’a pas pu se connecter au compte chez Z.AI.
+        help: Vérifiez votre session, puis réessayez.
+    provider without a name: Claude Code n’a pas pu se connecter au compte chez Newer Than This.
+        help: Vérifiez votre session, puis réessayez.
+    without provider: Claude Code n’a pas pu se connecter à un compte.
+        help: Vérifiez votre session, puis réessayez.
+
+machine_settings_in_way
+    all: Claude Code n’est pas lancé, car des réglages valables pour tout l’ordinateur changeraient son fonctionnement : model.json.
+        help: Déplacez ce fichier ailleurs ou demandez à la personne qui gère l’ordinateur.
+    program without a name: newer-than-this n’est pas lancé, car des réglages valables pour tout l’ordinateur changeraient son fonctionnement : model.json.
+        help: Déplacez ce fichier ailleurs ou demandez à la personne qui gère l’ordinateur.
+
+moved_chats_differ
+    all: 2 discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
+        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    chats 0: Une discussion déplacée est arrivée différente de ce qui a été envoyé, donc elle reste fermée.
+        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    chats 5: 5 discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
+        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    chats 1000000: 1000000 de discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
+        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+    without chats: Certaines discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
+        help: Tout est encore complet là d’où elles viennent. Refaites le déplacement.
+
+newer_cortexkit_needed
+    all: Claude Code a besoin d’une version plus récente de CortexKit.
+        help: Installez les mises à jour.
+    program without a name: newer-than-this a besoin d’une version plus récente de CortexKit.
+        help: Installez les mises à jour.
+    without program: Pour cela, il faut une version plus récente de CortexKit.
+        help: Installez les mises à jour.
+
+older_programs_running
+    all: Des programmes d’agents lancés par une version précédente travaillent encore. Quand ils auront fini, les nouvelles discussions démarreront automatiquement.
+
+others_can_read
+    all: D’autres personnes qui utilisent cet ordinateur peuvent lire vos discussions : model.json.
+        help: Retirez à tous sauf à vous le droit de lire ce dossier.
+    on studio: D’autres personnes qui utilisent studio peuvent lire vos discussions : model.json.
+        help: Retirez à tous sauf à vous le droit de lire ce dossier.
+    on one without a name: D’autres personnes qui utilisent l’ordinateur peuvent lire vos discussions : model.json.
+        help: Retirez à tous sauf à vous le droit de lire ce dossier.
+
+pi_from_npm_needed
+    all: C’est à vous d’installer Pi. CortexKit ne peut pas le faire.
+        help: Installez-le avec cette commande, puis réessayez : model.json
+
+program_does_not_start
+    all: Claude Code est installé, mais ne démarre pas.
+        help: Réinstallez-le.
+    program without a name: newer-than-this est installé, mais ne démarre pas.
+        help: Réinstallez-le.
+
+program_has_fault
+    all: Claude Code model.json a un défaut connu, donc cette version n’est pas utilisée.
+        help: Installez une autre version de Claude Code.
+    program without a name: newer-than-this model.json a un défaut connu, donc cette version n’est pas utilisée.
+        help: Installez une autre version de newer-than-this.
+
+program_in_use
+    all: Claude Code ne peut pas encore être retiré, car des discussions l’utilisent.
+        help: Attendez qu’elles soient terminées ou arrêtez-les.
+    program without a name: newer-than-this ne peut pas encore être retiré, car des discussions l’utilisent.
+        help: Attendez qu’elles soient terminées ou arrêtez-les.
+
+program_incomplete
+    all: Des fichiers de Claude Code manquent ou ont été modifiés.
+        help: Réinstallez-le.
+    program without a name: Des fichiers de newer-than-this manquent ou ont été modifiés.
+        help: Réinstallez-le.
+
+program_missing
+    all: Claude Code n’est pas installé.
+        help: Installez-le pour l’utiliser dans vos discussions.
+    program without a name: newer-than-this n’est pas installé.
+        help: Installez-le pour l’utiliser dans vos discussions.
+
+program_missing_for_chats
+    all: Vous avez des discussions dans Claude Code, mais il n’est pas installé, donc elles ne peuvent pas continuer.
+        help: Installez Claude Code.
+    program without a name: Vous avez des discussions dans newer-than-this, mais il n’est pas installé, donc elles ne peuvent pas continuer.
+        help: Installez newer-than-this.
+
+program_missing_for_plan
+    all: Votre abonnement Z.AI ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+        help: Installez Claude Code.
+    program without a name: Votre abonnement Z.AI ne fonctionne qu’avec newer-than-this, qui n’est pas installé.
+        help: Installez newer-than-this.
+    provider without a name: Votre abonnement Newer Than This ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+        help: Installez Claude Code.
+    without provider: Votre abonnement ne fonctionne qu’avec Claude Code, qui n’est pas installé.
+        help: Installez Claude Code.
+
+program_not_for_system
+    all: Claude Code n’existe pas pour ce type d’ordinateur.
+    program without a name: newer-than-this n’existe pas pour ce type d’ordinateur.
+
+program_not_offered
+    all: CortexKit n’a pas de version testée de Claude Code à installer.
+        help: Réessayez plus tard ou installez Claude Code vous-même.
+    program without a name: CortexKit n’a pas de version testée de newer-than-this à installer.
+        help: Réessayez plus tard ou installez newer-than-this vous-même.
+
+program_not_ready
+    all: Claude Code n’est pas encore lancé. Un nouvel essai se fera automatiquement.
+    program without a name: newer-than-this n’est pas encore lancé. Un nouvel essai se fera automatiquement.
+    without program: L’un des programmes d’agents n’est pas encore lancé. Un nouvel essai se fera automatiquement.
+
+program_silent
+    all: Claude Code ne donne plus signe de vie depuis longtemps dans 2 discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    program without a name: newer-than-this ne donne plus signe de vie depuis longtemps dans 2 discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    without program: Un programme d’agents ne donne plus signe de vie depuis longtemps dans 2 discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    chats 0: Claude Code ne donne plus signe de vie depuis longtemps dans une discussion.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    chats 5: Claude Code ne donne plus signe de vie depuis longtemps dans 5 discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+    chats 1000000: Claude Code ne donne plus signe de vie depuis longtemps dans 1000000 de discussions.
+        help: Attendez ou arrêtez ce qui n’avance pas.
+
+program_switched_off
+    all: Claude Code est désactivé.
+        help: Activez-le pour l’utiliser dans vos discussions.
+    program without a name: newer-than-this est désactivé.
+        help: Activez-le pour l’utiliser dans vos discussions.
+
+program_too_old
+    all: Claude Code est trop ancien pour CortexKit. Il faut la version model.json ou une plus récente.
+        help: Mettez Claude Code à jour.
+    program without a name: newer-than-this est trop ancien pour CortexKit. Il faut la version model.json ou une plus récente.
+        help: Mettez newer-than-this à jour.
+    without needed: Claude Code est trop ancien pour CortexKit.
+        help: Mettez Claude Code à jour.
+
+restore_unfinished
+    all: La restauration des discussions depuis la sauvegarde s’est arrêtée en cours de route. Aucune discussion n’est perdue.
+        help: Relancez la même restauration.
+
+restored_chats_unread
+    all: 2 discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+    chats 0: Une discussion de la sauvegarde ne peut pas être lue, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+    chats 5: 5 discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+    chats 1000000: 1000000 de discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+    without chats: Certaines discussions de la sauvegarde ne peuvent pas être lues, donc vous ne pouvez pas y écrire.
+        help: Restaurez-les encore une fois depuis la sauvegarde.
+
+service_not_connected
+    all: « Programmes d’agents tiers » a perdu sa connexion à CortexKit. Elle se rétablira automatiquement.
+
+service_too_old
+    all: CortexKit est trop ancien pour cette version de « Programmes d’agents tiers ».
+        help: Installez les mises à jour.
+
+setting_unusable
+    all: Le réglage model.json ne peut pas être utilisé, donc aucune discussion ne démarre dans les programmes d’agents.
+        help: Corrigez-le dans les réglages.
+    without setting: Un réglage de « Programmes d’agents tiers » ne peut pas être utilisé, donc aucune discussion ne démarre dans les programmes d’agents.
+        help: Corrigez-le dans les réglages.
+    effect defaults: Le réglage model.json ne peut pas être utilisé, donc la valeur par défaut s’applique.
+        help: Corrigez-le dans les réglages.
+    effect part_left_out: Le réglage model.json ne peut pas être utilisé, donc cette partie est ignorée.
+        help: Corrigez-le dans les réglages.
+
+settings_not_approved
+    all: Les réglages de « Programmes d’agents tiers » attendent votre approbation. D’ici là, les valeurs par défaut s’appliquent.
+        help: Regardez-les et approuvez-les.
+
+start_failed
+    all: « Programmes d’agents tiers » n’a pas pu démarrer. Un nouvel essai se fera automatiquement.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+start_unclear
+    all: « Programmes d’agents tiers » ne démarre pas, et la raison est introuvable.
+        help: Laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+steps_refused
+    all: 2 discussions n’ont pas pu avancer plusieurs fois de suite.
+        help: Regardez dans la discussion. La raison y est indiquée.
+    chats 0: Une discussion n’a pas pu avancer plusieurs fois de suite.
+        help: Regardez dans la discussion. La raison y est indiquée.
+    chats 5: 5 discussions n’ont pas pu avancer plusieurs fois de suite.
+        help: Regardez dans la discussion. La raison y est indiquée.
+    chats 1000000: 1000000 de discussions n’ont pas pu avancer plusieurs fois de suite.
+        help: Regardez dans la discussion. La raison y est indiquée.
+    without chats: Certaines discussions n’ont pas pu avancer plusieurs fois de suite.
+        help: Regardez dans la discussion. La raison y est indiquée.
+
+usage_records_closed
+    all: Le coût des réponses des programmes d’agents ne peut pas être enregistré en ce moment, donc « Suivi des dépenses » affiche peut-être trop peu.
+        help: Vérifiez que le disque n’est pas plein.
+
+usage_reports_wait
+    all: Des rapports sur vos comptes attendent « Routage des modèles d’IA ». Ils seront envoyés automatiquement plus tard.
+
+vault_not_answering
+    all: « Programmes d’agents tiers » attend le Coffre d’identifiants, donc aucune discussion ne démarre encore dans les programmes d’agents.
+        help: Si le coffre est verrouillé, déverrouillez-le.
+
+version_list_damaged
+    all: La liste des programmes d’agents testés n’est pas fiable, donc rien n’est installé à partir d’elle.
+        help: Réessayez plus tard.
+
+version_list_missing
+    all: La liste des programmes d’agents testés n’a pas encore pu être obtenue.
+        help: Vérifiez la connexion à internet, puis réessayez.
+
+version_list_old
+    all: La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue depuis ce moment : 09:00.
+        help: Vérifiez la connexion à internet, puis réessayez.
+

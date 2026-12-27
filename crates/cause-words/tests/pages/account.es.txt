@@ -26,7 +26,7 @@ already_waiting
         help: Revísala antes de empezar una nueva.
     on studio: Otra solicitud de studio sigue abierta.
         help: Revísala antes de empezar una nueva.
-    on one without a name: Otra solicitud de un equipo sigue abierta.
+    on one without a name: Otra solicitud de ese equipo sigue abierta.
         help: Revísala antes de empezar una nueva.
 
 binding_pending
@@ -71,7 +71,7 @@ enrollment_missing
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
     on studio: La cuenta ya no tiene la solicitud de studio.
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
-    on one without a name: La cuenta ya no tiene la solicitud de un equipo.
+    on one without a name: La cuenta ya no tiene la solicitud de ese equipo.
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
 
 github_not_linked
@@ -91,7 +91,7 @@ invalid_machine_name
         help: Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
     on studio: El nombre de studio no se puede usar en tu cuenta.
         help: Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
-    on one without a name: El nombre de un equipo no se puede usar en tu cuenta.
+    on one without a name: El nombre de ese equipo no se puede usar en tu cuenta.
         help: Cambia el nombre del equipo en los ajustes del sistema y vuelve a iniciar sesión.
 
 key_limit
@@ -103,7 +103,7 @@ key_retired
         help: Es posible que el equipo se haya quitado de la cuenta o que la cuenta se haya restablecido. Vuelve a iniciar sesión para obtener una clave nueva.
     on studio: La cuenta ya no acepta la clave antigua de studio.
         help: Es posible que el equipo se haya quitado de la cuenta o que la cuenta se haya restablecido. Vuelve a iniciar sesión para obtener una clave nueva.
-    on one without a name: La cuenta ya no acepta la clave antigua de un equipo.
+    on one without a name: La cuenta ya no acepta la clave antigua de ese equipo.
         help: Es posible que el equipo se haya quitado de la cuenta o que la cuenta se haya restablecido. Vuelve a iniciar sesión para obtener una clave nueva.
 
 missing_machine_name
@@ -111,7 +111,7 @@ missing_machine_name
         help: Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
     on studio: En los ajustes del sistema de studio falta el nombre del equipo.
         help: Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
-    on one without a name: En los ajustes del sistema de un equipo falta el nombre del equipo.
+    on one without a name: Un equipo no tiene nombre.
         help: Ponle un nombre al equipo en los ajustes del sistema y vuelve a iniciar sesión.
 
 nothing_to_resume
@@ -159,6 +159,6 @@ vault_key_gone
         help: Vuelve a iniciar sesión.
     on studio: La clave de cuenta de studio ya no está en la bóveda.
         help: Vuelve a iniciar sesión.
-    on one without a name: La clave de cuenta de un equipo ya no está en la bóveda.
+    on one without a name: La clave de cuenta de ese equipo ya no está en la bóveda.
         help: Vuelve a iniciar sesión.
 

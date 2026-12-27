@@ -27,6 +27,7 @@ A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`,
 - **A name doesn't change its form.** Nobody can put an ending on "studio" or "Claude Code". So build the sentence around the name: in Turkish "studio bilgisayarında" and not "studio'da", in German "Einstellung in model.json" and not "model.jsons Einstellung".
 - **A time stands where any time can stand.** The app writes "14:05" today and a date with a time on other days. "Prochaine lecture : …" works with both, "à 14:05" doesn't.
 - **The same word for the same thing.** The names of the parts, and words such as "saved key", have one translation.
+- **"This goes on by itself" is a promise.** People wait because of it. It stands only where the program has recorded that it goes on without them, each language has one form for it, and no other sentence sounds like it. "It’s tried again by itself" is something else, so it has other words. The test `goes_on.rs` has the form of each language.
 - **How the app addresses the person:** "du" in German, "vous" in French, "tú" in Spanish, "siz" in Turkish, "你" in Chinese.
 - **What stays as it is:** CortexKit, Alfonso, Fonso, names such as Claude, and ids. A command for a terminal has a line of its own, as `.command`.
 
@@ -99,11 +100,12 @@ gone = { $why ->
 }
 ```
 
-**The computer that it's about.** Every sentence can use `{ $computer }`, and then it has a form for this very computer.
+**The computer that it's about.** Every sentence can use `{ $computer }`, and then it has a form for this very computer and one for a computer whose name the app doesn't know.
 
 ```
 start = { $computer ->
     [here] Start it on this computer.
+    [unnamed] Start it on that computer.
    *[other] Start it on { $computer }.
 }
 ```
@@ -125,7 +127,7 @@ in_project = { $project ->
 }
 ```
 
-In Turkish, German, French and Chinese, a choice over a computer always has this form, because "a computer" doesn't fit everywhere where a name does: "studio bilgisayarında" but "bir bilgisayarda", "auf studio" but "auf einem Computer", "de studio" but "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words, "在那台电脑上". Say "a computer" where the sentence mentions it for the first time, and "that computer" or "the computer" afterwards, or where it's the one that the page is about.
+A choice over a computer always has this form, in every language. "Update CortexKit on a computer." can be any computer. And in most languages "a computer" doesn't even fit everywhere where a name does: "studio bilgisayarında" but "bir bilgisayarda", "auf studio" but "auf einem Computer", "de studio" but "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words, "在那台电脑上". Say "a computer" where the sentence mentions it for the first time, and "that computer" or "the computer" afterwards, or where it's the one that the page is about.
 
 ```
 start_there = { $computer ->
@@ -176,7 +178,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a value, a term, a form of a term or a word of a choice that doesn't exist
 - a value that can be missing, outside of a choice with `[missing]`
 - `{ $computer }` outside of a choice with `[here]`
-- in Turkish, German, French and Chinese: a choice over a computer without `[unnamed]`
+- a choice over a computer without `[unnamed]`
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`
 - a choice without `*[other]`, or with the plural word of another language
@@ -198,7 +200,7 @@ A missing translation doesn't stop it. `scripts/translations.sh` counts the sent
 
 1. Make a folder with the part's id in `crates/cause-words/words`, and put its list there as `causes.json`.
 2. Write `en.ftl` and `steps.json` (`{}` if there's no button). The steps are listed in `crates/cause-words/src/listed.rs`.
-3. If its name isn't there yet, add a term in each language and its id in `names.json`.
+3. If its name isn't there yet, add a term in each language and its id in `names.json`. A library that several parts share is no part that a person knows, so its id gets the name `cortexkit`.
 4. Add its id to the test `pages.rs`, so that its sentences can be read.
 
 ## Sentences without a list

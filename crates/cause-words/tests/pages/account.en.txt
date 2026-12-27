@@ -26,7 +26,7 @@ already_waiting
         help: Check that request before starting another one.
     on studio: Another request from studio is still open.
         help: Check that request before starting another one.
-    on one without a name: Another request from a computer is still open.
+    on one without a name: Another request from that computer is still open.
         help: Check that request before starting another one.
 
 binding_pending
@@ -71,7 +71,7 @@ enrollment_missing
         help: Sign in again to start a new request.
     on studio: The account no longer has the request of studio.
         help: Sign in again to start a new request.
-    on one without a name: The account no longer has the request of a computer.
+    on one without a name: The account no longer has that computer’s request.
         help: Sign in again to start a new request.
 
 github_not_linked
@@ -91,7 +91,7 @@ invalid_machine_name
         help: Rename the computer in system settings, then sign in again.
     on studio: The name of studio can’t be used for your account.
         help: Rename the computer in system settings, then sign in again.
-    on one without a name: The name of a computer can’t be used for your account.
+    on one without a name: That computer’s name can’t be used for your account.
         help: Rename the computer in system settings, then sign in again.
 
 key_limit
@@ -103,7 +103,7 @@ key_retired
         help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
     on studio: The account no longer accepts the old key of studio.
         help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
-    on one without a name: The account no longer accepts the old key of a computer.
+    on one without a name: The account no longer accepts that computer’s old key.
         help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
 
 missing_machine_name
@@ -111,7 +111,7 @@ missing_machine_name
         help: Give the computer a name in system settings, then sign in again.
     on studio: studio has no name in its system settings.
         help: Give the computer a name in system settings, then sign in again.
-    on one without a name: A computer has no name in its system settings.
+    on one without a name: A computer has no name.
         help: Give the computer a name in system settings, then sign in again.
 
 nothing_to_resume
@@ -159,6 +159,6 @@ vault_key_gone
         help: Sign in again.
     on studio: The vault no longer has the account key of studio.
         help: Sign in again.
-    on one without a name: The vault no longer has the account key of a computer.
+    on one without a name: The vault no longer has that computer’s account key.
         help: Sign in again.
 

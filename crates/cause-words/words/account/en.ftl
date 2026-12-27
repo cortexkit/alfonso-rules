@@ -4,6 +4,7 @@ account_deletion_pending = This account is waiting to be deleted.
 # The account signs with a key of its own. A new key is right only if the person has reset the account.
 account_key_mismatch = { $computer ->
         [here] This computer doesn’t recognize the account’s signing key.
+        [unnamed] A computer doesn’t recognize the account’s signing key.
        *[other] { $computer } doesn’t recognize the account’s signing key.
     }
     .help = Accept the new key only if you reset the account. Otherwise, stop and ask for help.
@@ -14,6 +15,7 @@ address_has_account = This address already has a CortexKit account.
     .help = Use the method you used to sign in before.
 already_waiting = { $computer ->
         [here] Another request from this computer is still open.
+        [unnamed] Another request from that computer is still open.
        *[other] Another request from { $computer } is still open.
     }
     .help = Check that request before starting another one.
@@ -28,11 +30,13 @@ enroll_limit = There’s no room for another connected computer or phone.
     .help = Remove a computer or a phone you no longer use, then sign in again.
 enrollment_cancelled = { $computer ->
         [here] The request to add this computer was cancelled.
+        [unnamed] The request to add a computer was cancelled.
        *[other] The request to add { $computer } was cancelled.
     }
     .help = Sign in again to start a new request.
 enrollment_cancelled_wait = { $computer ->
         [here] The request to add this computer was cancelled.
+        [unnamed] The request to add a computer was cancelled.
        *[other] The request to add { $computer } was cancelled.
     }
     .help = Sign in again once 24 hours have passed since the cancellation.
@@ -40,6 +44,7 @@ enrollment_cooldown = An earlier request was cancelled or declined.
     .help = Wait before requesting to join again.
 enrollment_missing = { $computer ->
         [here] The account no longer has this computer’s request.
+        [unnamed] The account no longer has that computer’s request.
        *[other] The account no longer has the request of { $computer }.
     }
     .help = Sign in again to start a new request.
@@ -51,6 +56,7 @@ installation_not_authorized = Your GitHub account can’t manage this organizati
     .help = Ask an owner of the organization to connect it.
 invalid_machine_name = { $computer ->
         [here] This computer’s name can’t be used for your account.
+        [unnamed] That computer’s name can’t be used for your account.
        *[other] The name of { $computer } can’t be used for your account.
     }
     .help = Rename the computer in system settings, then sign in again.
@@ -58,12 +64,14 @@ key_limit = There’s no room for another computer in your CortexKit account.
     .help = Remove a computer you no longer use from your account, then sign in again.
 key_retired = { $computer ->
         [here] The account no longer accepts this computer’s old key.
+        [unnamed] The account no longer accepts that computer’s old key.
        *[other] The account no longer accepts the old key of { $computer }.
     }
     .help = The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
 # The app itself may still know a name for the other computer.
 missing_machine_name = { $computer ->
         [here] This computer has no name.
+        [unnamed] A computer has no name.
        *[other] { $computer } has no name in its system settings.
     }
     .help = Give the computer a name in system settings, then sign in again.
@@ -71,11 +79,13 @@ nothing_to_resume = There’s no saved request to continue.
     .help = Start a new sign-in.
 pair_reply_unconfirmed = { $computer ->
         [here] The request to add this computer may have gone through.
+        [unnamed] The request to add a computer may have gone through.
        *[other] The request to add { $computer } may have gone through.
     }
     .help = Continue the saved request to check what happened.
 pair_request_held = { $computer ->
         [here] Your request to add this computer is saved but can’t be finished yet.
+        [unnamed] Your request to add a computer is saved but can’t be finished yet.
        *[other] Your request to add { $computer } is saved but can’t be finished yet.
     }
     .help = Check the request before you continue it. It may have gone through all the same.
@@ -88,11 +98,13 @@ too_many_waiting = Too many devices are waiting to join your account.
 # A code that came by email.
 unsupported_method = { $computer ->
         [here] An email code alone can’t add this computer.
+        [unnamed] An email code alone can’t add a computer.
        *[other] An email code alone can’t add { $computer }.
     }
     .help = Use GitHub, Google, Apple or a passkey linked to your account.
 vault_key_gone = { $computer ->
         [here] The vault no longer has this computer’s account key.
+        [unnamed] The vault no longer has that computer’s account key.
        *[other] The vault no longer has the account key of { $computer }.
     }
     .help = Sign in again.

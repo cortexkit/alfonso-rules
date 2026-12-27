@@ -26,9 +26,11 @@ fn all_sentences_read_as_they_did() {
             ("colliculus", module("colliculus", language)),
             ("fusiform", module("fusiform", language)),
             ("insula", module("insula", language)),
+            ("llm-runner", module("llm-runner", language)),
             ("motor", module("motor", language)),
             ("occipital", module("occipital", language)),
             ("striatum", module("striatum", language)),
+            ("thalamus-harness", module("thalamus-harness", language)),
             ("example", module("example", language)),
         ] {
             let name = format!("{module}.{}.txt", language.tag());

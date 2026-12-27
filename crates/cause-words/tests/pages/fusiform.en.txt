@@ -55,7 +55,7 @@ clock_or_certificate_date
         help: Set the clock. It then connects by itself.
     on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
         help: Set the clock. It then connects by itself.
-    on one without a name: Model Catalog can’t connect, because the date or time of a computer may be wrong.
+    on one without a name: Model Catalog can’t connect, because the date or time of that computer may be wrong.
         help: Set the clock. It then connects by itself.
 
 connection_not_secure

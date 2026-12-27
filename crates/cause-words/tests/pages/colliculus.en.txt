@@ -63,7 +63,7 @@ fonso_cannot_take_calls
 fonso_has_no_chat
     all: Lark has no chat here that a call could join.
     on studio: Lark has no chat on studio that a call could join.
-    on one without a name: Lark has no chat on a computer that a call could join.
+    on one without a name: Lark has no chat on that computer that a call could join.
     fonso without a name: A Fonso has no chat here that a call could join.
     without fonso: This Fonso has no chat here that a call could join.
 

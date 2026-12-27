@@ -34,12 +34,14 @@ key_file_recoverable = The vault’s key file is missing or doesn’t open this 
     .help = Put the original key file back or use your recovery key.
 key_missing_recoverable = { $computer ->
         [here] This computer can’t find a key that opens the vault.
+        [unnamed] A computer can’t find a key that opens the vault.
        *[other] { $computer } can’t find a key that opens the vault.
     }
     .help = Open the vault with your recovery key.
     .command = ck auth recover
 key_missing_without_recovery = { $computer ->
         [here] This computer can’t open the vault, and there’s no recovery key.
+        [unnamed] A computer can’t open the vault, and there’s no recovery key.
        *[other] { $computer } can’t open the vault, and there’s no recovery key.
     }
     .help = Without the original key, the saved items can’t be opened.
@@ -48,6 +50,7 @@ key_source_unreadable = The vault can’t read the record of where its key is ke
 # Where the system itself keeps passwords, such as the keychain of macOS.
 key_store_unavailable = { $computer ->
         [here] This computer’s password store is locked or isn’t responding.
+        [unnamed] A computer’s password store is locked or isn’t responding.
        *[other] The password store of { $computer } is locked or isn’t responding.
     }
     .help = Unlock the password store so that the vault can read its key.
@@ -70,6 +73,7 @@ recovery_key_absent = This vault doesn’t have a recovery key.
 recovery_key_elsewhere = Another computer has a recovery key this vault doesn’t use yet.
     .help = { $computer ->
         [here] Use the same recovery key here.
+        [unnamed] Use the same recovery key for this vault.
        *[other] Use the same recovery key on { $computer }.
     }
 recovery_key_unreadable = The vault can’t read its saved recovery key.
@@ -95,10 +99,12 @@ secret_key_unsendable = The key contains a character that can’t be sent to the
     .help = Copy the key again and check for extra characters.
 shared_login_update_needed = { $computer ->
         [here] Some shared sign-ins are missing or out of date here.
+        [unnamed] Some shared sign-ins are missing or out of date on a computer.
        *[other] Some shared sign-ins are missing or out of date on { $computer }.
     }
     .help = { $computer ->
         [here] Update CortexKit on this computer.
+        [unnamed] Update CortexKit on that computer.
        *[other] Update CortexKit on { $computer }.
     }
 store_damaged = The vault’s data is damaged.
@@ -107,6 +113,7 @@ store_newer = A newer version of the { -credential-vault } saved this data.
     .help = Update CortexKit to open it.
 store_not_private = { $computer ->
         [here] Other accounts on this computer can access some vault files.
+        [unnamed] Other accounts on that computer can access some vault files.
        *[other] Other accounts on { $computer } can access some vault files.
     }
     .help = Restrict access to your account.
@@ -117,6 +124,7 @@ sync_failed = Saved keys aren’t syncing with another computer.
     .command = ck auth sync status
 sync_item_unreadable = { $computer ->
         [here] A saved key can’t be opened here, so this computer isn’t sending changes.
+        [unnamed] A saved key can’t be opened on a computer, so no changes are sent from there.
        *[other] A saved key can’t be opened on { $computer }, so no changes are sent from there.
     }
     .help = Look at the state of the sync to check the problem.
@@ -125,12 +133,14 @@ sync_key_unverified = The vault can’t verify the key used to sync with another
     .help = Update CortexKit on both computers.
 sync_too_many_keys = { $computer ->
         [here] This computer has too many saved keys to sync.
+        [unnamed] A computer has too many saved keys to sync.
        *[other] { $computer } has too many saved keys to sync.
     }
     .help = Check which keys you no longer need.
 sync_update_needed = This vault can’t read a change made on another computer.
     .help = { $computer ->
         [here] Update CortexKit here.
+        [unnamed] Update CortexKit on the computer with this vault.
        *[other] Update CortexKit on { $computer }.
     }
 vault_folder_moved = The vault’s key only works at the folder’s original location.
@@ -143,6 +153,7 @@ vault_in_roaming_folder = The vault is still in the Windows Roaming folder.
 vault_locked = The vault is locked.
     .help = { $computer ->
         [here] Check the vault’s status on this computer.
+        [unnamed] Check the vault’s status on that computer.
        *[other] Check the vault’s status on { $computer }.
     }
 vault_stalled = The { -credential-vault } stopped checking its own status.

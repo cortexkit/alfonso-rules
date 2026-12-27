@@ -240,7 +240,9 @@ fn is_han(ch: char) -> bool {
 
 /// A letter or number of a script that is written with spaces.
 fn is_latin_like(ch: char) -> bool {
-    ch.is_alphanumeric() && !is_han(ch) && !matches!(ch, '\u{3040}'..='\u{30ff}' | '\u{ac00}'..='\u{d7af}')
+    ch.is_alphanumeric()
+        && !is_han(ch)
+        && !matches!(ch, '\u{3040}'..='\u{30ff}' | '\u{ac00}'..='\u{d7af}')
 }
 
 /// Spanish says "e" instead of "y" before the sound of an i: "Ana e Inés", "madre e hija". Before "hielo" or "Iowa" the i is only

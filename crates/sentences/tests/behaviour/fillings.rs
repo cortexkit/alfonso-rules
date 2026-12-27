@@ -51,8 +51,14 @@ fn chinese_has_a_space_only_beside_latin_letters_and_numbers() {
     assert_eq!(list(&["“周报”", "Ada"]), "“周报”和 Ada");
     let more = |name: &str| {
         let names = vec![Filling::names(Language::SimplifiedChinese, [name], Of::Other).unwrap()];
-        let pieces = Filling::named_list(Language::SimplifiedChinese, names, 3).unwrap().pieces().to_vec();
-        text(&Sentence { language: Language::SimplifiedChinese, pieces })
+        let pieces = Filling::named_list(Language::SimplifiedChinese, names, 3)
+            .unwrap()
+            .pieces()
+            .to_vec();
+        text(&Sentence {
+            language: Language::SimplifiedChinese,
+            pieces,
+        })
     };
     assert_eq!(more("studio"), "studio 以及另外 3 个");
     assert_eq!(more("书房"), "书房以及另外 3 个");

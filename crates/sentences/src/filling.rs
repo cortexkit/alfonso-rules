@@ -105,7 +105,10 @@ impl Filling {
                 } else {
                     before
                 };
-                let (left, right) = (pieces.last().map_or("", text_of), name.pieces.first().map_or("", text_of));
+                let (left, right) = (
+                    pieces.last().map_or("", text_of),
+                    name.pieces.first().map_or("", text_of),
+                );
                 pieces.push(Piece::Words(language.beside_names(left, join, right)));
             }
             pieces.extend(name.pieces);

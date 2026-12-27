@@ -26,7 +26,7 @@ pub(crate) fn check(language: Language, nodes: &[Node], values: &[Wanted<String>
                 Some(value) if value.kind == Kind::Quote => Sign::Quote,
                 _ => Sign::Unknown,
             }),
-            Node::Choose(..) => signs.push(Sign::Unknown),
+            Node::Choose(..) | Node::Choices(..) => signs.push(Sign::Unknown),
         }
     }
     let mut wrong = Vec::new();

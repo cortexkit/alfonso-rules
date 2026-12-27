@@ -4,8 +4,7 @@
 //! sentence needs. [`tell`] turns them into sentences. A code that these words don't know, because the program is newer than the app,
 //! gets the general sentence of its group.
 //!
-//! **Never on an approval.** What a card says decides what a person allows, and an app says that from facts that it has checked. No
-//! sentence of this crate stands beside a button that allows something.
+//! An approval never shows a cause or a general fallback. Its own texts are [`Phrase`]s, read by `card-words` all together or not at all.
 //!
 //! ```
 //! use cause_words::{Asked, Causes, Reader, Where, tell};
@@ -53,6 +52,7 @@
 
 mod fill;
 mod known;
+mod phrase;
 // The build uses the rest of it.
 #[allow(dead_code)]
 mod listed;
@@ -61,13 +61,14 @@ mod lists;
 
 use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_up_to};
 
-pub use cortexkit_causes::{Cause, Causes, Group, Started};
+pub use cortexkit_causes::{Cause, Causes, Group, Phrase, Started};
 #[cfg(feature = "lists")]
 pub use known::lists;
 pub use known::{known_name, provider_page, table};
 pub use listed::Step;
 #[cfg(feature = "lists")]
 pub use lists::{line_of, line_of_error};
+pub use phrase::{PhraseProblem, phrase, system_reason};
 pub use sentences::Where;
 
 use listed::{Note, known_group};
@@ -207,6 +208,8 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
             step: None,
             is_retired: false,
             never_again: false,
+            is_phrase: false,
+            system_reason: false,
         };
         let said = general(note.group, module, reader);
         known::Words {

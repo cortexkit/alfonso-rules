@@ -161,5 +161,343 @@
         }
       ]
     }
+  ],
+  "phrases": [
+    {
+      "code": "about_report",
+      "as": "label",
+      "about": "About report."
+    },
+    {
+      "code": "allow_once",
+      "as": "button",
+      "about": "Allow once."
+    },
+    {
+      "code": "allow_over_limit",
+      "as": "button",
+      "about": "Allow over limit.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "always_allow_recipient",
+      "as": "button",
+      "about": "Always allow recipient.",
+      "values": [
+        {
+          "name": "recipient",
+          "type": "name"
+        },
+        {
+          "name": "where",
+          "type": "choice",
+          "options": [
+            "signed_computers",
+            "this_computer"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "amount",
+      "as": "value",
+      "about": "Amount.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "calendar_heading",
+      "as": "label",
+      "about": "Calendar heading."
+    },
+    {
+      "code": "calendar_noun",
+      "as": "label",
+      "about": "Calendar noun."
+    },
+    {
+      "code": "card_count",
+      "as": "value",
+      "about": "Card count.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "card_ignored_optional",
+      "as": "sentence",
+      "about": "Card ignored optional.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "card_names",
+      "as": "value",
+      "about": "Card names.",
+      "values": [
+        {
+          "name": "names",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "card_optional",
+      "as": "sentence",
+      "about": "Card optional.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "card_quote",
+      "as": "sentence",
+      "about": "Card quote.",
+      "values": [
+        {
+          "name": "quote",
+          "type": "quote"
+        }
+      ]
+    },
+    {
+      "code": "card_set",
+      "as": "value",
+      "about": "Card set.",
+      "values": [
+        {
+          "name": "permissions",
+          "type": "choices",
+          "options": [
+            "read_mail",
+            "send_mail",
+            "delete_mail"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "card_system",
+      "as": "system_reason",
+      "about": "Card system."
+    },
+    {
+      "code": "card_time",
+      "as": "value",
+      "about": "Card time.",
+      "values": [
+        {
+          "name": "at",
+          "type": "time"
+        }
+      ]
+    },
+    {
+      "code": "card_untranslated",
+      "as": "label",
+      "about": "Card untranslated."
+    },
+    {
+      "code": "choose_calendars",
+      "as": "title",
+      "about": "Choose calendars."
+    },
+    {
+      "code": "confirm_amount_over_limit",
+      "as": "title",
+      "about": "Confirm amount over limit.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "daily",
+      "as": "value",
+      "about": "Daily."
+    },
+    {
+      "code": "daily_limit",
+      "as": "label",
+      "about": "Daily limit."
+    },
+    {
+      "code": "dont_send",
+      "as": "button",
+      "about": "Dont send."
+    },
+    {
+      "code": "dry_run",
+      "as": "label",
+      "about": "Dry run."
+    },
+    {
+      "code": "enter_one_use_password",
+      "as": "title",
+      "about": "Enter one use password."
+    },
+    {
+      "code": "hourly",
+      "as": "value",
+      "about": "Hourly."
+    },
+    {
+      "code": "interval",
+      "as": "label",
+      "about": "Interval."
+    },
+    {
+      "code": "may_send_more_mail",
+      "as": "sentence",
+      "about": "May send more mail."
+    },
+    {
+      "code": "not_now",
+      "as": "button",
+      "about": "Not now."
+    },
+    {
+      "code": "over_daily_limit",
+      "as": "title",
+      "about": "Over daily limit.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "password_opens_for_this_command",
+      "as": "sentence",
+      "about": "Password opens for this command."
+    },
+    {
+      "code": "report_interval",
+      "as": "sentence",
+      "about": "Report interval.",
+      "values": [
+        {
+          "name": "interval",
+          "type": "duration"
+        }
+      ]
+    },
+    {
+      "code": "run_over_daily_limit",
+      "as": "sentence",
+      "about": "Run over daily limit.",
+      "values": [
+        {
+          "name": "amount",
+          "type": "money"
+        }
+      ]
+    },
+    {
+      "code": "send",
+      "as": "button",
+      "about": "Send."
+    },
+    {
+      "code": "send_email",
+      "as": "title",
+      "about": "Send email."
+    },
+    {
+      "code": "send_one_email",
+      "as": "sentence",
+      "about": "Send one email.",
+      "values": [
+        {
+          "name": "recipient",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "sudo_password",
+      "as": "label",
+      "about": "Sudo password."
+    },
+    {
+      "code": "total_with_run",
+      "as": "label",
+      "about": "Total with run."
+    },
+    {
+      "code": "update_report",
+      "as": "title",
+      "about": "Update report.",
+      "values": [
+        {
+          "name": "report",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "version",
+      "as": "value",
+      "about": "Version.",
+      "values": [
+        {
+          "name": "number",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "wants_to_send_email",
+      "as": "sentence",
+      "about": "Wants to send email.",
+      "values": [
+        {
+          "name": "sender",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "which_calendars_to_read",
+      "as": "sentence",
+      "about": "Which calendars to read.",
+      "values": [
+        {
+          "name": "agent",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    }
   ]
 }

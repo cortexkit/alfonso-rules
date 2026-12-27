@@ -28,3 +28,50 @@ two_keys_stored = { $count ->
     .short = 多个密钥，一个提供商
 wrong_setting = { $program } 不认识 { $file } 中的一项设置。
     .help = 让 CortexKit 检查哪里出了问题。
+
+# Approval card phrases.
+about_report = 关于这份报告
+allow_once = 允许一次
+allow_over_limit = 允许超出限额 { $amount }
+always_allow_recipient = { $where ->
+    [this_computer] 始终允许在此电脑上向 { $recipient } 发送邮件
+   *[signed_computers] 始终允许向 { $recipient } 发送邮件
+}
+amount = { $amount }
+calendar_heading = 日历
+calendar_noun = 日历
+card_count = { $count } 个日历
+card_ignored_optional = 继续。
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] 继续。
+   *[other] 在 { $folder } 中继续。
+}
+card_quote = 内容是“{ $quote }”。
+card_set = { WORDS($permissions, -example-permission) }
+card_system = 发送一条消息
+card_time = { $at }
+choose_calendars = 选择日历
+confirm_amount_over_limit = 确认超出每日限额 { $amount } 吗？
+daily = 每天
+daily_limit = 每日限额
+dont_send = 不发送
+dry_run = 试运行
+enter_one_use_password = 输入一次性密码
+hourly = 每小时
+interval = 间隔
+may_send_more_mail = 这份报告可能会发送更多邮件。
+not_now = 暂不
+over_daily_limit = 超出每日限额 { $amount } 吗？
+password_opens_for_this_command = 密码仅对此命令开放。
+report_interval = 报告现在每隔 { $interval } 运行一次。
+run_over_daily_limit = 允许此次运行超出今天的限额 { $amount } 吗？
+send = 发送
+send_email = 发送邮件
+send_one_email = 向 { $recipient } 发送一封邮件
+sudo_password = sudo 密码
+total_with_run = 计入此次运行的总额
+update_report = 更新 { $report } 吗？
+version = 第 { $number } 版
+wants_to_send_email = { $sender } 想通过 { $plugin } 发送一封邮件。
+which_calendars_to_read = { $agent } 可以读取哪些日历？

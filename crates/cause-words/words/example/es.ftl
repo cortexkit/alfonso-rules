@@ -33,3 +33,50 @@ two_keys_stored = { $count ->
     .short = Varias claves, un proveedor
 wrong_setting = { $program } no conoce un ajuste de { $file }.
     .help = Deja que CortexKit busque qué falla.
+
+# Approval card phrases.
+about_report = Sobre el informe
+allow_once = Permitir una vez
+allow_over_limit = Permitir { $amount } por encima del límite
+always_allow_recipient = { $where ->
+    [this_computer] Permitir siempre correos a { $recipient } en este equipo
+   *[signed_computers] Permitir siempre correos a { $recipient }
+}
+amount = { $amount }
+calendar_heading = Calendarios
+calendar_noun = calendarios
+card_count = { $count } calendarios
+card_ignored_optional = Continúa.
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] Continúa.
+   *[other] Continúa en { $folder }.
+}
+card_quote = Dice «{ $quote }».
+card_set = { WORDS($permissions, -example-permission) }
+card_system = enviar un mensaje
+card_time = { $at }
+choose_calendars = Elige calendarios
+confirm_amount_over_limit = ¿Confirmas un gasto de { $amount } por encima del límite diario?
+daily = Cada día
+daily_limit = Límite diario
+dont_send = No enviar
+dry_run = Simulación
+enter_one_use_password = Introduce una contraseña de un solo uso
+hourly = Cada hora
+interval = Intervalo
+may_send_more_mail = Este informe puede enviar más correos.
+not_now = Ahora no
+over_daily_limit = ¿Superar el límite diario en { $amount }?
+password_opens_for_this_command = La contraseña solo se abre para este comando.
+report_interval = El informe ahora se ejecuta cada { $interval }.
+run_over_daily_limit = ¿Permitir que esta ejecución gaste { $amount } por encima del límite de hoy?
+send = Enviar
+send_email = Enviar un correo
+send_one_email = Enviar un correo a { $recipient }
+sudo_password = Contraseña de sudo
+total_with_run = Total con esta ejecución
+update_report = ¿Actualizar { $report }?
+version = Versión { $number }
+wants_to_send_email = { $sender } quiere enviar un correo con { $plugin }.
+which_calendars_to_read = ¿Qué calendarios puede leer { $agent }?

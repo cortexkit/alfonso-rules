@@ -1,1 +1,1 @@
-lamp/causes.json: invalid list JSON: unknown variant `colour`, expected one of `thing`, `name`, `names`, `quote`, `choice`, `count`, `size`, `money`, `time`, `duration` at line 12 column 26
+lamp/causes.json: invalid list JSON: unknown variant `colour`, expected one of `thing`, `name`, `names`, `quote`, `choice`, `count`, `size`, `money`, `time`, `duration`, `choices` at line 12 column 26

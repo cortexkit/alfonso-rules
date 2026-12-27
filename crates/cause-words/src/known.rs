@@ -43,6 +43,10 @@ pub(crate) struct Words {
 /// The words for a cause, if this crate has them and all values fit.
 pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>) -> Option<Words> {
     let entry = words::TABLE.find(&format!("{module}/{}", cause.code))?;
+    let note = Note::from_number(entry.note());
+    if note.is_phrase {
+        return None;
+    }
     let message = entry.message(reader.language)?;
     let language = message.language;
     let wants = entry.wants();
@@ -63,6 +67,13 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
             (_, None) if wanted.is_optional => None,
             // A value that is missing, or that has another form than the list says, makes it a code that nobody knows here.
             (_, None) => return None,
+            (Kind::Choices(options), Some(Value::Choices { choices, total })) => {
+                let filling = fill::choices_value(options, choices, *total, false)?;
+                if filling.is_none() && !wanted.is_optional {
+                    return None;
+                }
+                filling
+            }
             (kind, Some(value)) => Some(fill::value(kind, value, language, reader.names)?),
         });
     }
@@ -81,7 +92,7 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
             _ => None,
         });
     Some(Words {
-        note: Note::from_number(entry.note()),
+        note,
         said,
         command: entry.command(),
         link: entry.link(),

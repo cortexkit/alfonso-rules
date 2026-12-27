@@ -20,8 +20,14 @@ pub(crate) enum Picks {
     Count(u64),
     /// By one word of a fixed set.
     Word(String),
+    Choices {
+        words: Vec<usize>,
+        total: u64,
+    },
     /// It has no name, and a neutral word stands for it. This is the same word at the beginning of a sentence.
-    Unnamed { at_start: String },
+    Unnamed {
+        at_start: String,
+    },
     /// This very computer, for which each sentence has its own words.
     Here,
 }
@@ -190,6 +196,15 @@ impl Filling {
         Self {
             pieces: Vec::new(),
             picks: Picks::Word(word.to_owned()),
+        }
+    }
+
+    /// A set of words as indices into the list's options, in the order to show them.
+    /// `total` includes words left out of the list.
+    pub fn choices(words: Vec<usize>, total: u64) -> Self {
+        Self {
+            pieces: Vec::new(),
+            picks: Picks::Choices { words, total },
         }
     }
 

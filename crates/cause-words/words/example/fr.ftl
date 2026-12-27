@@ -33,3 +33,50 @@ two_keys_stored = { $count ->
     .short = Plusieurs clés, un fournisseur
 wrong_setting = { $program } ne connaît pas un réglage de { $file }.
     .help = Laissez CortexKit chercher ce qui ne va pas.
+
+# Approval card phrases.
+about_report = À propos du rapport
+allow_once = Autoriser une fois
+allow_over_limit = Autoriser { $amount } au-delà de la limite
+always_allow_recipient = { $where ->
+    [this_computer] Toujours autoriser les e-mails à { $recipient } sur cet ordinateur
+   *[signed_computers] Toujours autoriser les e-mails à { $recipient }
+}
+amount = { $amount }
+calendar_heading = Calendriers
+calendar_noun = calendriers
+card_count = { $count } calendriers
+card_ignored_optional = Continuez.
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] Continuez.
+   *[other] Continuez dans { $folder }.
+}
+card_quote = Le message dit « { $quote } ».
+card_set = { WORDS($permissions, -example-permission) }
+card_system = envoyer un message
+card_time = { $at }
+choose_calendars = Choisir les calendriers
+confirm_amount_over_limit = Confirmer un dépassement de { $amount } de la limite quotidienne ?
+daily = Tous les jours
+daily_limit = Limite quotidienne
+dont_send = Ne pas envoyer
+dry_run = Simulation
+enter_one_use_password = Saisir un mot de passe à usage unique
+hourly = Toutes les heures
+interval = Intervalle
+may_send_more_mail = Ce rapport peut envoyer plus d’e-mails.
+not_now = Pas maintenant
+over_daily_limit = Dépasser la limite quotidienne de { $amount } ?
+password_opens_for_this_command = Le mot de passe n’est ouvert que pour cette commande.
+report_interval = Le rapport s’exécute désormais toutes les { $interval }.
+run_over_daily_limit = Autoriser cette exécution à dépasser la limite du jour de { $amount } ?
+send = Envoyer
+send_email = Envoyer un e-mail
+send_one_email = Envoyer un e-mail à { $recipient }
+sudo_password = Mot de passe sudo
+total_with_run = Total avec cette exécution
+update_report = Mettre à jour { $report } ?
+version = Version { $number }
+wants_to_send_email = { $sender } souhaite envoyer un e-mail avec { $plugin }.
+which_calendars_to_read = Quels calendriers { $agent } peut-il lire ?

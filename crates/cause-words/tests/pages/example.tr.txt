@@ -74,3 +74,143 @@ wrong_setting
         help: Sorunun nerede olduğuna CortexKit baksın.
         command: ck doctor
 
+Phrases
+
+about_report (label)
+    all: Rapor hakkında
+
+allow_once (button)
+    all: Bir kez izin ver
+
+allow_over_limit (button)
+    all: Sınırın 20 USD üzerine çıkmaya izin ver
+
+always_allow_recipient (button)
+    all: model.json adresine e-posta göndermeye her zaman izin ver
+    where this_computer: Bu bilgisayarda model.json adresine e-posta göndermeye her zaman izin ver
+
+amount (value)
+    all: 20 USD
+
+calendar_heading (label)
+    all: Takvimler
+
+calendar_noun (label)
+    all: takvim
+
+card_count (value)
+    all: 2 takvim
+    count 0: 0 takvim
+    count 1: 1 takvim
+    count 5: 5 takvim
+    count 1000000: 1000000 takvim
+
+card_ignored_optional (sentence)
+    without folder: Devam edin.
+
+card_names (value)
+    all: a.txt, b.txt ve c.txt
+    names 1 of 1: a.txt
+    names 2 of 2: a.txt ve b.txt
+    names 2 of 3: a.txt, b.txt ve 1 tane daha
+    names 2 of 7: a.txt, b.txt ve 5 tane daha
+    names 2 of 1000002: a.txt, b.txt ve 1000000 tane daha
+
+card_optional (sentence)
+    all: model.json klasöründe devam edin.
+    without folder: Devam edin.
+
+card_quote (sentence)
+    all: Şunu diyor: “Not today.”.
+
+card_set (value)
+    all: e-posta okumak, e-posta göndermek ve e-posta silmek
+    permissions cut: e-posta okumak ve 1 tane daha
+
+card_system (system_reason)
+    all: bir mesaj göndermeye
+
+card_time (value)
+    all: 09:00
+
+card_untranslated (label)
+    all: (not translated)
+
+choose_calendars (title)
+    all: Takvim seçin
+
+confirm_amount_over_limit (title)
+    all: Günlük sınırın 20 USD üzerine çıkmayı onaylıyor musunuz?
+
+daily (value)
+    all: Günlük
+
+daily_limit (label)
+    all: Günlük sınır
+
+dont_send (button)
+    all: Gönderme
+
+dry_run (label)
+    all: Deneme çalıştırması
+
+enter_one_use_password (title)
+    all: Tek kullanımlık parola girin
+
+hourly (value)
+    all: Saatlik
+
+interval (label)
+    all: Aralık
+
+may_send_more_mail (sentence)
+    all: Bu rapor daha fazla e-posta gönderebilir.
+
+not_now (button)
+    all: Şimdi değil
+
+over_daily_limit (title)
+    all: Günlük sınır 20 USD aşılsın mı?
+
+password_opens_for_this_command (sentence)
+    all: Parola yalnızca bu komut için açılır.
+
+report_interval (sentence)
+    all: Rapor artık 1:30 arayla çalışır.
+
+run_over_daily_limit (sentence)
+    all: Bu çalıştırmanın bugünkü sınırı 20 USD aşmasına izin verilsin mi?
+
+send (button)
+    all: Gönder
+
+send_email (title)
+    all: E-posta gönder
+
+send_one_email (sentence)
+    all: model.json adresine bir e-posta gönder
+
+sudo_password (label)
+    all: Sudo parolası
+
+total_with_run (label)
+    all: Bu çalıştırma dahil toplam
+
+update_report (title)
+    all: model.json güncellensin mi?
+
+version (value)
+    all: Sürüm 2
+    number 0: Sürüm 0
+    number 1: Sürüm 1
+    number 5: Sürüm 5
+    number 1000000: Sürüm 1000000
+
+wants_to_send_email (sentence)
+    all: f1, Bike Rides ile bir e-posta göndermek istiyor.
+    sender without a name: f2, Bike Rides ile bir e-posta göndermek istiyor.
+
+which_calendars_to_read (sentence)
+    all: f1 hangi takvimleri okuyabilir?
+    agent without a name: f2 hangi takvimleri okuyabilir?
+

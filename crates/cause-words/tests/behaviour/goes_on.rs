@@ -42,6 +42,9 @@ fn only_what_is_recorded_as_waiting_says_that_it_goes_on_by_itself() {
             };
             let page = fs::read_to_string(&path).unwrap();
             for cause in page.trim_end().split("\n\n") {
+                if cause == "Phrases" {
+                    continue;
+                }
                 let (code, forms) = cause.split_once('\n').unwrap();
                 let waits = module == "llm-runner" && GOES_ON.contains(&code);
                 for line in forms.lines() {

@@ -1,5 +1,7 @@
 //! Runs the program over lists that differ from the words in one thing.
 
+mod cards;
+
 use std::{fs, path::PathBuf, process::Command};
 
 use serde_json::{Value, json};

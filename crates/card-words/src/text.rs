@@ -1,0 +1,156 @@
+//! Renders a bounded text tree as paragraphs and lines of finished pieces.
+
+use cortexkit_causes::Text as Filed;
+use sentences::{JoinMark, Language, Piece, Sentence, is_visible, outside};
+use serde_json::Value;
+
+use crate::{Paragraph, Reader, Text, Unreadable, Why, below, failure};
+
+pub(crate) fn read(
+    word: &Value,
+    filed_by: &str,
+    reader: &Reader<'_>,
+    path: &str,
+) -> Result<Text, Unreadable> {
+    if word.as_str() == Some("as_written") {
+        return Ok(Text::AsWritten);
+    }
+    paragraphs(word, filed_by, reader, path, 0).map(|p| Text::Ours(p.0))
+}
+
+pub(crate) fn note(
+    word: &Value,
+    filed_by: &str,
+    reader: &Reader<'_>,
+    path: &str,
+) -> Result<Text, Unreadable> {
+    phrase(word, filed_by, reader, path).map(|one| Text::Ours(one.0))
+}
+
+struct Paragraphs(Vec<Paragraph>);
+
+impl Paragraphs {
+    fn line(line: Sentence) -> Self {
+        Self(vec![Paragraph { lines: vec![line] }])
+    }
+
+    fn append(&mut self, next: Self, join: &str, language: Language) {
+        if join == "paragraphs" {
+            self.0.extend(next.0);
+            return;
+        }
+        let mut paragraphs = next.0.into_iter();
+        let Some(first) = paragraphs.next() else {
+            return;
+        };
+        let Some(last) = self.0.last_mut() else {
+            return;
+        };
+        let mut lines = first.lines.into_iter();
+        if join != "lines"
+            && let (Some(last), Some(first)) = (last.lines.last_mut(), lines.next())
+        {
+            let mark = match join {
+                "dots" => JoinMark::Dots,
+                "commas" => JoinMark::Commas,
+                "semicolons" => JoinMark::Semicolons,
+                _ => JoinMark::Sentences,
+            };
+            let separator = language.join_mark(mark);
+            if !separator.is_empty() {
+                last.pieces.push(Piece::Words(separator.to_owned()));
+            }
+            last.pieces.extend(first.pieces);
+        }
+        last.lines.extend(lines);
+        self.0.extend(paragraphs);
+    }
+}
+
+fn paragraphs(
+    word: &Value,
+    filed_by: &str,
+    reader: &Reader<'_>,
+    path: &str,
+    depth: usize,
+) -> Result<Paragraphs, Unreadable> {
+    let bad = || failure(path, Why::BadText);
+    let fields = word.as_object().ok_or_else(bad)?;
+    if fields.contains_key("code") {
+        return phrase(word, filed_by, reader, path);
+    }
+    if let Some(join) = fields.get("join") {
+        let join = join.as_str().ok_or_else(bad)?;
+        if depth >= 2
+            || fields.len() != 2
+            || !matches!(
+                join,
+                "sentences" | "paragraphs" | "dots" | "commas" | "semicolons" | "lines"
+            )
+        {
+            return Err(bad());
+        }
+        let parts = fields
+            .get("of")
+            .and_then(Value::as_array)
+            .filter(|parts| (1..=32).contains(&parts.len()))
+            .ok_or_else(bad)?;
+        let (first, rest) = parts.split_first().ok_or_else(bad)?;
+        let path = below(path, "of");
+        let mut out = paragraphs(first, filed_by, reader, &below(&path, "0"), depth + 1)?;
+        for (index, part) in rest.iter().enumerate() {
+            let next = paragraphs(
+                part,
+                filed_by,
+                reader,
+                &below(&path, &(index + 1).to_string()),
+                depth + 1,
+            )?;
+            out.append(next, join, reader.language);
+        }
+        return Ok(out);
+    }
+    if depth == 0 || fields.len() != 1 {
+        return Err(bad());
+    }
+    let piece = fields
+        .get("written")
+        .and_then(Value::as_str)
+        .filter(|part| {
+            (1..=sentences::LONGEST).contains(&part.chars().count()) && part.chars().all(is_visible)
+        })
+        .ok_or_else(bad)?;
+    // Keep every original space, but isolate bidirectional text just as we do for names.
+    let safe = outside(piece).ok_or_else(bad)?;
+    let text = if safe.starts_with('\u{2068}') {
+        format!("\u{2068}{piece}\u{2069}")
+    } else {
+        piece.to_owned()
+    };
+    Ok(Paragraphs::line(Sentence {
+        language: reader.language,
+        pieces: vec![Piece::Quote { text, from: None }],
+    }))
+}
+
+fn phrase(
+    word: &Value,
+    filed_by: &str,
+    reader: &Reader<'_>,
+    path: &str,
+) -> Result<Paragraphs, Unreadable> {
+    let bad = || failure(path, Why::BadText);
+    let fields = word.as_object().ok_or_else(bad)?;
+    if !fields
+        .keys()
+        .all(|key| matches!(key.as_str(), "code" | "values" | "module"))
+    {
+        return Err(bad());
+    }
+    let Filed::Phrase(phrase) = Filed::from_json(word).map_err(|_| bad())? else {
+        return Err(bad());
+    };
+    cause_words::phrase(&phrase, filed_by, reader)
+        .map(Paragraphs::line)
+        .map_err(|why| failure(path, Why::Phrase(why)))
+}

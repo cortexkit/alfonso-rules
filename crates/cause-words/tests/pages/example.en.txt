@@ -73,3 +73,143 @@ wrong_setting
         help: Let CortexKit look for what is wrong.
         command: ck doctor
 
+Phrases
+
+about_report (label)
+    all: About the report
+
+allow_once (button)
+    all: Allow once
+
+allow_over_limit (button)
+    all: Allow 20 USD over the limit
+
+always_allow_recipient (button)
+    all: Always allow emails to model.json
+    where this_computer: Always allow emails to model.json on this computer
+
+amount (value)
+    all: 20 USD
+
+calendar_heading (label)
+    all: Calendars
+
+calendar_noun (label)
+    all: calendars
+
+card_count (value)
+    all: 2 calendars
+    count 0: 0 calendars
+    count 1: 1 calendars
+    count 5: 5 calendars
+    count 1000000: 1000000 calendars
+
+card_ignored_optional (sentence)
+    without folder: Continue.
+
+card_names (value)
+    all: a.txt, b.txt and c.txt
+    names 1 of 1: a.txt
+    names 2 of 2: a.txt and b.txt
+    names 2 of 3: a.txt, b.txt and 1 more
+    names 2 of 7: a.txt, b.txt and 5 more
+    names 2 of 1000002: a.txt, b.txt and 1000000 more
+
+card_optional (sentence)
+    all: Continue in model.json.
+    without folder: Continue.
+
+card_quote (sentence)
+    all: It says “Not today.”.
+
+card_set (value)
+    all: read mail, send mail and delete mail
+    permissions cut: read mail and 1 more
+
+card_system (system_reason)
+    all: send a message
+
+card_time (value)
+    all: 09:00
+
+card_untranslated (label)
+    all: Details
+
+choose_calendars (title)
+    all: Choose calendars
+
+confirm_amount_over_limit (title)
+    all: Confirm spending 20 USD over the daily limit?
+
+daily (value)
+    all: Daily
+
+daily_limit (label)
+    all: Daily limit
+
+dont_send (button)
+    all: Don’t send
+
+dry_run (label)
+    all: Dry run
+
+enter_one_use_password (title)
+    all: Enter a one-use password
+
+hourly (value)
+    all: Hourly
+
+interval (label)
+    all: Interval
+
+may_send_more_mail (sentence)
+    all: This report may send more mail.
+
+not_now (button)
+    all: Not now
+
+over_daily_limit (title)
+    all: Go over the daily limit by 20 USD?
+
+password_opens_for_this_command (sentence)
+    all: The password opens only for this command.
+
+report_interval (sentence)
+    all: The report now runs every 1:30.
+
+run_over_daily_limit (sentence)
+    all: Allow this run to spend 20 USD over today’s limit?
+
+send (button)
+    all: Send
+
+send_email (title)
+    all: Send an email
+
+send_one_email (sentence)
+    all: Send one email to model.json
+
+sudo_password (label)
+    all: Sudo password
+
+total_with_run (label)
+    all: Total with this run
+
+update_report (title)
+    all: Update model.json?
+
+version (value)
+    all: Version 2
+    number 0: Version 0
+    number 1: Version 1
+    number 5: Version 5
+    number 1000000: Version 1000000
+
+wants_to_send_email (sentence)
+    all: f1 wants to send an email with Bike Rides.
+    sender without a name: f2 wants to send an email with Bike Rides.
+
+which_calendars_to_read (sentence)
+    all: Which calendars may f1 read?
+    agent without a name: Which calendars may f2 read?
+

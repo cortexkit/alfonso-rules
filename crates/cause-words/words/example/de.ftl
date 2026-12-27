@@ -36,3 +36,50 @@ two_keys_stored = { $count ->
     .short = Mehrere Schlüssel, ein Anbieter
 wrong_setting = { $program } kennt eine Einstellung in { $file } nicht.
     .help = Lass CortexKit nachsehen, was nicht stimmt.
+
+# Approval card phrases.
+about_report = Über den Bericht
+allow_once = Einmal erlauben
+allow_over_limit = { $amount } über dem Limit erlauben
+always_allow_recipient = { $where ->
+    [this_computer] E-Mails an { $recipient } auf diesem Computer immer erlauben
+   *[signed_computers] E-Mails an { $recipient } immer erlauben
+}
+amount = { $amount }
+calendar_heading = Kalender
+calendar_noun = Kalender
+card_count = { $count } Kalender
+card_ignored_optional = Mach weiter.
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] Mach weiter.
+   *[other] Mach in { $folder } weiter.
+}
+card_quote = Dort steht „{ $quote }“.
+card_set = { WORDS($permissions, -example-permission) }
+card_system = eine Nachricht zu senden
+card_time = { $at }
+choose_calendars = Kalender auswählen
+confirm_amount_over_limit = { $amount } über dem Tageslimit bestätigen?
+daily = Täglich
+daily_limit = Tageslimit
+dont_send = Nicht senden
+dry_run = Probelauf
+enter_one_use_password = Einmalpasswort eingeben
+hourly = Stündlich
+interval = Intervall
+may_send_more_mail = Dieser Bericht verschickt möglicherweise mehr E-Mails.
+not_now = Nicht jetzt
+over_daily_limit = Das Tageslimit um { $amount } überschreiten?
+password_opens_for_this_command = Das Passwort wird nur für diesen Befehl geöffnet.
+report_interval = Der Bericht läuft jetzt alle { $interval }.
+run_over_daily_limit = Diesem Lauf { $amount } über dem heutigen Limit erlauben?
+send = Senden
+send_email = Eine E-Mail senden
+send_one_email = Eine E-Mail an { $recipient } senden
+sudo_password = Sudo-Passwort
+total_with_run = Gesamt mit diesem Lauf
+update_report = { $report } aktualisieren?
+version = Version { $number }
+wants_to_send_email = { $sender } möchte mit { $plugin } eine E-Mail senden.
+which_calendars_to_read = Welche Kalender darf { $agent } lesen?

@@ -1,0 +1,1 @@
+es.ftl:1: sample: `$at` must show the same time form as English (moment, `DAY` or `LEFT`)

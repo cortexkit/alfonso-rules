@@ -1,0 +1,98 @@
+title
+    Elige calendarios
+
+prompt
+    Continúa.
+    keep  two spaces
+
+    Continúa.
+
+no_answer
+    Continúa.
+
+facts/0/label
+    Límite diario
+
+facts/0/value
+    $10.00
+
+facts/1/label
+    Calendarios
+
+facts/1/value
+    2 calendarios
+
+options/a~1b~0c/label
+    Permitir una vez
+
+options/a~1b~0c/detail
+    Continúa.
+
+options/a~1b~0c/local_label
+    Ahora no
+
+inputs/password/label
+    Contraseña de sudo
+
+target/label
+    [as written] Calendar
+
+picks/calendars/label
+    Calendarios
+
+picks/calendars/rows/work/label
+    [as written] Work
+
+picks/calendars/rows/work/name
+    [as written] Cedar
+
+picks/calendars/rows/work/detail
+    [as written] cedar@example.com
+
+preview/label
+    Simulación
+
+transient_preview/label
+    Simulación
+
+sign_in/label
+    Permitir una vez
+
+warnings/0
+    Este informe puede enviar más correos.
+
+comparison/against
+    Versión 1
+
+comparison/note
+    Continúa.
+
+comparison/rows/0/label
+    Intervalo
+
+comparison/rows/0/before
+    Cada día
+
+comparison/rows/0/after
+    Cada hora
+
+capabilities/rows/0/label
+    Límite diario
+
+capabilities/rows/0/value
+    $10.00
+
+explanation/label
+    Sobre el informe
+
+changes/label
+    Sobre el informe
+
+dry_run_text/summary
+    Simulación
+
+dry_run_text/would/0
+    Enviar un correo a cedar@example.com
+
+preview_notes/0
+    Este informe puede enviar más correos.

@@ -4,8 +4,8 @@
 
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
-use cause_words::{Asked, Group, Told, Where, command_title, link_title};
-use cortexkit_causes::{CauseList, ThingOf, ValueSpec, ValueType};
+use cause_words::{Asked, Group, Reader, Told, Where, command_title, link_title, phrase};
+use cortexkit_causes::{CauseList, Text, ThingOf, ValueSpec, ValueType};
 use sentences::{Language, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
 
@@ -87,6 +87,43 @@ fn module(module: &str, language: Language) -> String {
             let told = told_when(language, &entry, &asked);
             assert!(told.is_known, "{module}/{} with {entry}", cause.code);
             write(&mut page, &label, &told, language, &mut before);
+        }
+        page.push('\n');
+    }
+    if !list.phrases.is_empty() {
+        page.push_str("Phrases\n\n");
+    }
+    for definition in list.phrases.iter().filter(|phrase| !phrase.retired) {
+        let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
+        let mut before = BTreeSet::new();
+        for (label, mut values, _) in samples(&definition.values, language) {
+            for value in values.values_mut() {
+                if let Some(object) = value.as_object_mut()
+                    && let Some(id) = object.get("id").cloned()
+                {
+                    object.entry("name").or_insert(id);
+                }
+            }
+            // A present but deliberately unused optional value has no words by design.
+            if definition.code == "card_ignored_optional" && values.contains_key("folder") {
+                continue;
+            }
+            let source = json!({"code": definition.code, "values": values});
+            let Text::Phrase(source) = Text::from_json(&source).unwrap() else {
+                unreachable!()
+            };
+            let reader = Reader {
+                language,
+                names: &(),
+            };
+            let line = match phrase(&source, module, &reader) {
+                Ok(sentence) => shown(&sentence),
+                Err(cause_words::PhraseProblem::Untranslated) => "(not translated)".to_owned(),
+                Err(error) => panic!("{}: {error:?}", definition.code),
+            };
+            if before.insert(line.clone()) {
+                let _ = writeln!(page, "    {label}: {line}");
+            }
         }
         page.push('\n');
     }
@@ -238,6 +275,19 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
             .flatten()
             .map(|option| (option.clone(), json!(option)))
             .collect(),
+        ValueType::Choices => {
+            let words = value.options.as_deref().unwrap();
+            vec![
+                (
+                    "all".to_owned(),
+                    json!({"choices": words, "total": words.len()}),
+                ),
+                (
+                    "cut".to_owned(),
+                    json!({"choices": &words[..1], "total": 2}),
+                ),
+            ]
+        }
         ValueType::Count => [2_u32, 0, 1, 5, 1_000_000]
             .map(|count| (count.to_string(), json!(count)))
             .to_vec(),

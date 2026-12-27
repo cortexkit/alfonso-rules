@@ -112,7 +112,17 @@ gone = { $why ->
 }
 ```
 
-**The computer that it's about.** Every sentence can use `{ $computer }`, and then it has a form for this very computer and one for a computer whose name the app doesn't know.
+**A set of words (`choices`).** In `WORDS($permissions, -example-permission)`, the term gives the words in the order they came. They are joined like names, with “and 3 more” if the list was cut. Write the term in the module's `terms` folder. Each language needs exactly the listed words; use another term if a different form fits another sentence. A term of this kind has no nested choice or other value.
+
+```
+-example-permission = { $word ->
+    [read_mail] read mail
+    [send_mail] send mail
+   *[delete_mail] delete mail
+}
+```
+
+**The computer that it's about.** Every cause can use `{ $computer }`, and then it has a form for this very computer and one for a computer whose name the app doesn't know.
 
 ```
 start = { $computer ->
@@ -181,6 +191,23 @@ because = Because of { -usage-limits(case: "genitive") } rules.
 An apostrophe is `’`. French has the narrow space U+202F before `;`, `!`, `?` and inside of « », and the space U+00A0 before a colon. If you can't type them, copy them from a line that has them.
 
 In German, Spanish, French and Chinese the name of a part stands between quotation marks, because it's an ordinary word there: „Nutzungslimits“ hat ein Problem. These marks belong to the language and not to the name, so write them into the sentence and never into the list of names.
+
+## Phrases
+
+The list can also have `phrases`: texts such as the question, facts and buttons of an approval. They go in the same files as causes. The `as` in the list says how the text is used. Write a title or a label without a final full stop; a title can ask a question. A value answers the label beside it. A button is an action, not the name of the action. A sentence stands on its own. A system reason fits after the system's “Alfonso is trying to” and has no final full stop.
+
+| `as` | English | Turkish | Spanish | German | French | Simplified Chinese |
+|---|---|---|---|---|---|---|
+| `title` | Allow access? | Erişime izin verilsin mi? | ¿Permitir el acceso? | Zugriff erlauben? | Autoriser l’accès ? | 允许访问吗？ |
+| `label` | Access | Erişim | Acceso | Zugriff | Accès | 访问权限 |
+| `value` | Until you revoke it | Siz geri alana kadar | Hasta que lo revoques | Bis du ihn widerrufst | Jusqu’à ce que vous le révoquiez | 直到你撤销为止 |
+| `button` | Allow | İzin ver | Permitir | Erlauben | Autoriser | 允许 |
+| `sentence` | The request is ready. | İstek hazır. | La solicitud está lista. | Die Anfrage ist bereit. | La demande est prête. | 请求已就绪。 |
+| `system_reason` | send a message | bir mesaj göndermeye | enviar un mensaje | eine Nachricht zu senden | envoyer un message | 发送一条消息 |
+
+Every form in every language must use each required value, including in `.short`. For a `choice`, choosing by the value counts: write one branch for each listed word and put the `*` on one of those branches, not on a catch-all. For a count, show the number unless the branch is for an exact number, such as `[1]`. `[one]` is not exact. Use a time in the same form as English: a moment, `DAY` or `LEFT`. A phrase has no `.help`, `.command`, `.link` or step.
+
+If the reader cannot show every text of a card, the whole card stays English. That includes optional values sent by the filer but not used by the translation.
 
 ## What stops a build
 

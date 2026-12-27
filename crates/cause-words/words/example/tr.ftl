@@ -32,3 +32,50 @@ two_keys_stored = { $count ->
     .short = Birkaç anahtar, tek sağlayıcı
 wrong_setting = { $file } dosyasındaki bir ayarı { $program } tanımıyor.
     .help = Sorunun nerede olduğuna CortexKit baksın.
+
+# Approval card phrases.
+about_report = Rapor hakkında
+allow_once = Bir kez izin ver
+allow_over_limit = Sınırın { $amount } üzerine çıkmaya izin ver
+always_allow_recipient = { $where ->
+    [this_computer] Bu bilgisayarda { $recipient } adresine e-posta göndermeye her zaman izin ver
+   *[signed_computers] { $recipient } adresine e-posta göndermeye her zaman izin ver
+}
+amount = { $amount }
+calendar_heading = Takvimler
+calendar_noun = takvim
+card_count = { $count } takvim
+card_ignored_optional = Devam edin.
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] Devam edin.
+   *[other] { $folder } klasöründe devam edin.
+}
+card_quote = Şunu diyor: “{ $quote }”.
+card_set = { WORDS($permissions, -example-permission) }
+card_system = bir mesaj göndermeye
+card_time = { $at }
+choose_calendars = Takvim seçin
+confirm_amount_over_limit = Günlük sınırın { $amount } üzerine çıkmayı onaylıyor musunuz?
+daily = Günlük
+daily_limit = Günlük sınır
+dont_send = Gönderme
+dry_run = Deneme çalıştırması
+enter_one_use_password = Tek kullanımlık parola girin
+hourly = Saatlik
+interval = Aralık
+may_send_more_mail = Bu rapor daha fazla e-posta gönderebilir.
+not_now = Şimdi değil
+over_daily_limit = Günlük sınır { $amount } aşılsın mı?
+password_opens_for_this_command = Parola yalnızca bu komut için açılır.
+report_interval = Rapor artık { $interval } arayla çalışır.
+run_over_daily_limit = Bu çalıştırmanın bugünkü sınırı { $amount } aşmasına izin verilsin mi?
+send = Gönder
+send_email = E-posta gönder
+send_one_email = { $recipient } adresine bir e-posta gönder
+sudo_password = Sudo parolası
+total_with_run = Bu çalıştırma dahil toplam
+update_report = { $report } güncellensin mi?
+version = Sürüm { $number }
+wants_to_send_email = { $sender }, { $plugin } ile bir e-posta göndermek istiyor.
+which_calendars_to_read = { $agent } hangi takvimleri okuyabilir?

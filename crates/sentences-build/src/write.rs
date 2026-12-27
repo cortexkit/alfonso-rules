@@ -56,7 +56,7 @@ impl Writer {
             self.code.push(
                 number(value.name.len()) | value.kind.number() << 16 | number(of) << 24 | optional,
             );
-            if let Kind::Choice(options) = &value.kind {
+            if let Kind::Choice(options) | Kind::Choices(options) = &value.kind {
                 self.code.push(number(options.len()));
                 for option in options {
                     let start = self.words(option);
@@ -89,6 +89,15 @@ impl Writer {
                 Node::Words(words) => {
                     let start = self.words(words);
                     out.extend([layout::WORDS << layout::STEP | number(words.len()), start]);
+                }
+                Node::Choices(which, options) => {
+                    out.extend([
+                        layout::CHOICES << layout::STEP | number(*which),
+                        number(options.len()),
+                    ]);
+                    for option in options {
+                        out.extend([self.words(option), number(option.len())]);
+                    }
                 }
                 Node::Value(which, form) => {
                     out.push(layout::VALUE << layout::STEP | form << layout::FORM | number(*which))

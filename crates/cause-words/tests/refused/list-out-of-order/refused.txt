@@ -1,1 +1,1 @@
-lamp/causes.json:11: causes in a list file must be sorted by code: "on" stands before "off"
+lamp/causes.json:11: entries in a list file must be sorted by code: "on" stands before "off"

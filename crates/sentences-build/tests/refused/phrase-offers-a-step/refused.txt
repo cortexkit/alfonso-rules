@@ -1,0 +1,4 @@
+en.ftl:2: a phrase has no `.help`
+en.ftl:3: a phrase has no `.command`
+en.ftl:4: a phrase has no `.link`
+steps.json:1: the phrase `sample` has no step

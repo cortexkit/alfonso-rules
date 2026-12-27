@@ -37,3 +37,51 @@ two_keys_stored = { $count ->
 wrong_setting = { $program } doesn’t know a setting in { $file }.
     .help = Let CortexKit look for what is wrong.
     .command = ck doctor
+
+# Approval card phrases.
+about_report = About the report
+allow_once = Allow once
+allow_over_limit = Allow { $amount } over the limit
+always_allow_recipient = { $where ->
+    [this_computer] Always allow emails to { $recipient } on this computer
+   *[signed_computers] Always allow emails to { $recipient }
+}
+amount = { $amount }
+calendar_heading = Calendars
+calendar_noun = calendars
+card_count = { $count } calendars
+card_ignored_optional = Continue.
+card_names = { $names }
+card_optional = { $folder ->
+    [missing] Continue.
+   *[other] Continue in { $folder }.
+}
+card_quote = It says “{ $quote }”.
+card_set = { WORDS($permissions, -example-permission) }
+card_system = send a message
+card_time = { $at }
+card_untranslated = Details
+choose_calendars = Choose calendars
+confirm_amount_over_limit = Confirm spending { $amount } over the daily limit?
+daily = Daily
+daily_limit = Daily limit
+dont_send = Don’t send
+dry_run = Dry run
+enter_one_use_password = Enter a one-use password
+hourly = Hourly
+interval = Interval
+may_send_more_mail = This report may send more mail.
+not_now = Not now
+over_daily_limit = Go over the daily limit by { $amount }?
+password_opens_for_this_command = The password opens only for this command.
+report_interval = The report now runs every { $interval }.
+run_over_daily_limit = Allow this run to spend { $amount } over today’s limit?
+send = Send
+send_email = Send an email
+send_one_email = Send one email to { $recipient }
+sudo_password = Sudo password
+total_with_run = Total with this run
+update_report = Update { $report }?
+version = Version { $number }
+wants_to_send_email = { $sender } wants to send an email with { $plugin }.
+which_calendars_to_read = Which calendars may { $agent } read?

@@ -1,0 +1,406 @@
+//! The served texts of an approval, either all in the requested language or left as filed.
+//!
+//! This crate neither checks nor answers an approval. A button's effect is still decided by the
+//! card. Where [`read`] gives `None`, show the English card as it came, with its own screen reader language.
+
+#![cfg_attr(
+    not(test),
+    deny(
+        clippy::expect_used,
+        clippy::indexing_slicing,
+        clippy::panic,
+        clippy::todo,
+        clippy::unimplemented,
+        clippy::unreachable,
+        clippy::unwrap_used
+    )
+)]
+
+mod shape;
+mod text;
+
+use cause_words::PhraseProblem;
+pub use cause_words::{Reader, system_reason};
+use sentences::{EnglishZone, Language, Sentence, english};
+use serde_json::Value;
+use std::fmt;
+
+/// Everything that a card says in its own words, in one language.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct CardWords {
+    /// What language a screen reader should use for our texts.
+    pub language: Language,
+    texts: Vec<At>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+struct At {
+    path: String,
+    text: Text,
+    filed: Option<String>,
+}
+
+/// What stands in one place on a card.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Text {
+    /// Show the card's text itself as it stands, set apart.
+    AsWritten,
+    /// Draw these paragraphs, with no punctuation or space added between pieces.
+    Ours(Vec<Paragraph>),
+}
+
+/// A paragraph of one or more lines.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Paragraph {
+    /// Its lines, in order.
+    pub lines: Vec<Sentence>,
+}
+
+/// Which text of an option to read.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum OfOption {
+    /// Its button label as offered by Approvals.
+    Label,
+    /// What it says below the label.
+    Detail,
+    /// The alternative label, if the card still carries one.
+    LocalLabel,
+}
+
+/// A text of one row in the card's list of things to pick.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum OfPick {
+    /// What labels the pick.
+    Label,
+    /// The name of the thing itself.
+    Name,
+    /// The text beside the name or label.
+    Detail,
+}
+
+/// A text of one row of a before-and-after comparison.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum OfComparison {
+    /// What was compared.
+    Label,
+    /// The text on the old side of the comparison.
+    Before,
+    /// The text on the new side of the comparison.
+    After,
+}
+
+impl CardWords {
+    /// The title. An empty filed title can stay as written.
+    pub fn title(&self) -> &Text {
+        self.get("title").unwrap_or(&Text::AsWritten)
+    }
+    /// The question, if nonempty on the card.
+    pub fn prompt(&self) -> Option<&Text> {
+        self.get("prompt")
+    }
+    /// What happens without an answer, if the card says so.
+    pub fn no_answer(&self) -> Option<&Text> {
+        self.get("no_answer")
+    }
+    /// The label and value of a fact, in the order of the card. Use [`Self::get`] for just one cell.
+    pub fn fact(&self, at: usize) -> Option<(&Text, &Text)> {
+        Some((
+            self.get(&format!("facts/{at}/label"))?,
+            self.get(&format!("facts/{at}/value"))?,
+        ))
+    }
+    /// A text of the option with this id, not its position on the card.
+    pub fn option(&self, id: &str, of: OfOption) -> Option<&Text> {
+        let name = match of {
+            OfOption::Label => "label",
+            OfOption::Detail => "detail",
+            OfOption::LocalLabel => "local_label",
+        };
+        self.get(&format!("options/{}/{name}", segment(id)))
+    }
+    /// The label of the input with this id.
+    pub fn input(&self, id: &str) -> Option<&Text> {
+        self.get(&format!("inputs/{}/label", segment(id)))
+    }
+    /// The target's label, if nonempty.
+    pub fn target(&self) -> Option<&Text> {
+        self.get("target/label")
+    }
+    /// The heading of a section of things to pick, by the section's key.
+    pub fn pick_section(&self, key: &str) -> Option<&Text> {
+        self.get(&format!("picks/{}/label", segment(key)))
+    }
+    /// One text of the pick with this id in the named section.
+    pub fn pick_row(&self, key: &str, id: &str, of: OfPick) -> Option<&Text> {
+        let name = match of {
+            OfPick::Label => "label",
+            OfPick::Name => "name",
+            OfPick::Detail => "detail",
+        };
+        self.get(&format!(
+            "picks/{}/rows/{}/{name}",
+            segment(key),
+            segment(id)
+        ))
+    }
+    /// The label of the preview, if nonempty on the card.
+    pub fn preview(&self) -> Option<&Text> {
+        self.get("preview/label")
+    }
+    /// The label of the temporary preview, if nonempty on the card.
+    pub fn transient_preview(&self) -> Option<&Text> {
+        self.get("transient_preview/label")
+    }
+    /// A note to put above the preview, in filing order.
+    pub fn preview_note(&self, at: usize) -> Option<&Text> {
+        self.get(&format!("preview_notes/{at}"))
+    }
+    /// The label for the sign-in, if nonempty on the card.
+    pub fn sign_in(&self) -> Option<&Text> {
+        self.get("sign_in/label")
+    }
+    /// A warning, in filing order.
+    pub fn warning(&self, at: usize) -> Option<&Text> {
+        self.get(&format!("warnings/{at}"))
+    }
+    /// What the card is compared against.
+    pub fn compared_against(&self) -> Option<&Text> {
+        self.get("comparison/against")
+    }
+    /// A note about the comparison.
+    pub fn comparison_note(&self) -> Option<&Text> {
+        self.get("comparison/note")
+    }
+    /// A text in a comparison row, in filing order.
+    pub fn comparison(&self, at: usize, of: OfComparison) -> Option<&Text> {
+        let name = match of {
+            OfComparison::Label => "label",
+            OfComparison::Before => "before",
+            OfComparison::After => "after",
+        };
+        self.get(&format!("comparison/rows/{at}/{name}"))
+    }
+    /// The label and value of a capability row, in filing order.
+    pub fn capability(&self, at: usize) -> Option<(&Text, &Text)> {
+        Some((
+            self.get(&format!("capabilities/rows/{at}/label"))?,
+            self.get(&format!("capabilities/rows/{at}/value"))?,
+        ))
+    }
+    /// The label above the author's explanation.
+    pub fn explanation(&self) -> Option<&Text> {
+        self.get("explanation/label")
+    }
+    /// The label above the author's description of the changes.
+    pub fn changes(&self) -> Option<&Text> {
+        self.get("changes/label")
+    }
+    /// The summary of the trial run, if supplied.
+    pub fn dry_run_summary(&self) -> Option<&Text> {
+        self.get("dry_run_text/summary")
+    }
+    /// One thing the trial run would do, in filing order.
+    pub fn dry_run_would(&self, at: usize) -> Option<&Text> {
+        self.get(&format!("dry_run_text/would/{at}"))
+    }
+    /// One problem the trial run found, in filing order.
+    pub fn dry_run_problem(&self, at: usize) -> Option<&Text> {
+        self.get(&format!("dry_run_text/problems/{at}"))
+    }
+    /// A text at a path such as `picks/calendars/rows/work/label`.
+    pub fn get(&self, path: &str) -> Option<&Text> {
+        self.texts
+            .iter()
+            .find(|at| at.path == path)
+            .map(|at| &at.text)
+    }
+    /// All texts, with filing names and paths relative to `words`. Within a path, ids escape `~`
+    /// as `~0` and `/` as `~1`. Array indices start at zero.
+    pub fn all(&self) -> impl Iterator<Item = (&str, &Text)> {
+        self.texts.iter().map(|at| (at.path.as_str(), &at.text))
+    }
+    /// The filed text in a result from [`explain`]. A preview note has no matching filed text.
+    pub fn filed(&self, path: &str) -> Option<&str> {
+        self.texts
+            .iter()
+            .find(|at| at.path == path)?
+            .filed
+            .as_deref()
+    }
+
+    /// The first text that differs from its filed English in a result from [`explain`] in English.
+    /// Straight and curly English apostrophes and quotation marks count as the same character.
+    /// Stand-alone preview notes and texts shown as written are not compared.
+    pub fn first_difference(&self, zone: EnglishZone) -> Option<Difference<'_>> {
+        if self.language != Language::English {
+            return None;
+        }
+        self.texts.iter().find_map(|at| {
+            let filed = at.filed.as_deref()?;
+            let Text::Ours(paragraphs) = &at.text else {
+                return None;
+            };
+            let rendered = paragraphs
+                .iter()
+                .map(|p| {
+                    p.lines
+                        .iter()
+                        .map(|line| english(line, zone))
+                        .collect::<Vec<_>>()
+                        .join("\n")
+                })
+                .collect::<Vec<_>>()
+                .join("\n\n");
+            let index = different_at(filed, &rendered)?;
+            Some(Difference {
+                path: &at.path,
+                filed,
+                rendered,
+                index,
+            })
+        })
+    }
+}
+
+/// A mismatch between filed English and the English produced from a card's facts.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Difference<'a> {
+    /// The path in `words`.
+    pub path: &'a str,
+    /// The card's own English.
+    pub filed: &'a str,
+    /// The English made from `words`.
+    pub rendered: String,
+    /// The zero-based character index of the first difference (not a byte offset).
+    pub index: usize,
+}
+
+fn different_at(filed: &str, rendered: &str) -> Option<usize> {
+    let mark = |ch| match ch {
+        '’' => '\'',
+        '“' | '”' => '"',
+        _ => ch,
+    };
+    let mut filed = filed.chars();
+    let mut rendered = rendered.chars();
+    let mut at = 0;
+    loop {
+        match (filed.next(), rendered.next()) {
+            (None, None) => return None,
+            (Some(one), Some(two)) if mark(one) == mark(two) => at += 1,
+            _ => return Some(at),
+        }
+    }
+}
+
+/// Why the card cannot be read, with the first place that kept it in English.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Unreadable {
+    /// The path in `words`, or an empty string for the whole card.
+    pub path: String,
+    /// What could not be read.
+    pub reason: Why,
+}
+
+/// Reasons for keeping the whole card as it came.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Why {
+    /// The card has no accompanying words.
+    MissingWords,
+    /// This kind of approval cannot carry words.
+    UnsupportedKind,
+    /// A nonempty card text has no words.
+    MissingText,
+    /// There are words without a matching, known place on the card.
+    ExtraText,
+    /// A card member has an unexpected JSON shape.
+    Shape,
+    /// Two card members share an id in the same list.
+    DuplicateId,
+    /// The card, its words, or their nesting exceeds the reader's limits.
+    TooLarge,
+    /// A text is not a known, well-formed phrase, join or outside text.
+    BadText,
+    /// The phrase could not be said as written in the requested language.
+    Phrase(PhraseProblem),
+}
+
+impl fmt::Display for Unreadable {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        if !self.path.is_empty() {
+            write!(f, "{}: ", self.path.escape_debug())?;
+        }
+        match &self.reason {
+            Why::MissingWords => f.write_str("the card has no words"),
+            Why::UnsupportedKind => f.write_str("this kind of card does not take words"),
+            Why::MissingText => f.write_str("a card text has no words"),
+            Why::ExtraText => f.write_str("words have no matching known text on the card"),
+            Why::Shape => f.write_str("this member has the wrong form"),
+            Why::DuplicateId => f.write_str("two entries have the same id"),
+            Why::TooLarge => f.write_str("the card or its words exceed the reader's limits"),
+            Why::BadText => f.write_str("these words are not a well-formed phrase or join"),
+            Why::Phrase(PhraseProblem::Unknown) => f.write_str("there is no such phrase"),
+            Why::Phrase(PhraseProblem::Untranslated) => {
+                f.write_str("the phrase has no translation in this language")
+            }
+            Why::Phrase(PhraseProblem::Value(name)) => write!(
+                f,
+                "the value `{}` is missing, unlisted, or has the wrong form",
+                name.escape_debug()
+            ),
+            Why::Phrase(PhraseProblem::Changed(name)) => write!(
+                f,
+                "the value `{}` would change when shown",
+                name.escape_debug()
+            ),
+            Why::Phrase(PhraseProblem::Unused(name)) => write!(
+                f,
+                "the phrase doesn't use the supplied value `{}`",
+                name.escape_debug()
+            ),
+        }
+    }
+}
+
+impl std::error::Error for Unreadable {}
+
+/// Reads the whole card in the person's language. For English, the filed text already says it all.
+pub fn read(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Option<CardWords> {
+    if reader.language == Language::English {
+        return None;
+    }
+    shape::read(card, filed_by, reader, false).ok()
+}
+
+/// Reads for a test or a filer's proof, including in English. Uses only the filed names, and keeps
+/// the filed text with the result so it can be compared letter for letter.
+pub fn explain(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Result<CardWords, Unreadable> {
+    shape::read(
+        card,
+        filed_by,
+        &Reader {
+            language: reader.language,
+            names: &(),
+        },
+        true,
+    )
+}
+
+fn segment(name: &str) -> String {
+    name.replace('~', "~0").replace('/', "~1")
+}
+
+fn below(path: &str, child: &str) -> String {
+    if path.is_empty() {
+        segment(child)
+    } else {
+        format!("{path}/{}", segment(child))
+    }
+}
+
+fn failure(path: &str, reason: Why) -> Unreadable {
+    Unreadable {
+        path: path.to_owned(),
+        reason,
+    }
+}

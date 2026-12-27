@@ -1,0 +1,1 @@
+de.ftl:1: sample: every form of a phrase must use `$provider`

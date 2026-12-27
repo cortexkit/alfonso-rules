@@ -24,9 +24,10 @@
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
+| [`card-words`](crates/card-words) | All the texts an approval card carries in the person's language, or none | any Alfonso app that draws approval cards |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
 | [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
-| [`cause-check`](crates/cause-check) | A program: does a release send anything that these words don't know? | the release of an app |
+| [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from a card's facts with the English on the card | the release of an app |
 
 [Words in every language](docs/words.md) is for whoever writes a sentence or translates one.
 
@@ -59,7 +60,15 @@ page of `phone-approval`, and an app draws it in a look of its own. How each rec
 
 ### Moving to 0.23.0
 
+**An approval card can speak the person’s language.** `card-words::read` takes the served card, the filing module's id and the app's `Reader`. Draw all `Text::Ours` from the pieces it gives, and keep `Text::AsWritten` in the card's own words, set apart. On `None`, show the whole card as it came, marked English for the screen reader. Do not mix the card's filed English with partial translations. The reader does not decide what an option allows; use the option's `id` and `effect` as before. Use the system's language for a `system_reason`.
+
+`causes.json` can now have `phrases` beside `causes`. `cause_words::tell` still reads only causes. The [translator guide](docs/words.md#phrases) describes the extra phrase checks, and the [owner's check](crates/cause-check/README.md#prove-the-english-of-approval-cards) compares rendered English with recorded cards.
+
+A match over `sentences::Kind` needs `Choices` now, for an ordered set of words. A match over `sentences_build::Schema` needs `WithPhrases`.
+
 Four lists are new, from libraries that several parts share: `cortexkit-store` (why a part can't use its database), `cortexkit-tls` (certificates and proxies), `cortexkit-doctor` (why the check of an installation left out a database) and `cortexkit-restore` (why the data of a part wasn't brought back from a backup). The lists of the Credential Vault, Automations and the Spending Tracker have ten codes more, for what a restore leaves to the person.
+
+A match over `cause_words::Step` needs `OpenAutomations` now: the page with the person’s automations, where a restore has left some of them paused.
 
 ### Moving to 0.22.0
 

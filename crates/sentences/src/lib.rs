@@ -39,13 +39,15 @@
 )]
 
 mod door;
+mod english;
 mod filling;
 mod language;
 mod piece;
 mod table;
 
 pub use door::{LONGEST, is_visible, outside, outside_up_to};
+pub use english::{EnglishZone, english};
 pub use filling::{Filling, Where};
-pub use language::{Language, Plural, Quotes};
+pub use language::{JoinMark, Language, Plural, Quotes};
 pub use piece::{Millis, Of, Piece, Sentence, TimeForm, text};
 pub use table::{Entry, Kind, Message, Said, Size, Table, Wanted, layout};

@@ -3,6 +3,7 @@
 //! ```text
 //! cause-check causes-insula.json causes-….json    before a release: every cause for which the words are missing or no longer fit
 //! cause-check --translations                      how much each language has, and what is missing
+//! cause-check --cards <folder> <causes.json> --now-ms <ms> --offset-minutes <minutes>
 //! ```
 //!
 //! It ends with 0 if everything is right, with 1 if it has found something, and with 2 if it couldn't look.
@@ -13,17 +14,23 @@ use cause_words::{line_of, line_of_error, lists};
 use cortexkit_causes::{CauseList, Problem, compatible};
 use sentences::Language;
 
+mod cards;
+
 fn main() -> ExitCode {
     let arguments: Vec<String> = env::args().skip(1).collect();
     match arguments.as_slice() {
         [] => {
-            eprintln!("cause-check <causes-….json>…\ncause-check --translations");
+            eprintln!(
+                "cause-check <causes-….json>…\ncause-check --translations\n{}",
+                cards::USAGE
+            );
             ExitCode::from(2)
         }
         [only] if only == "--translations" => {
             translations();
             ExitCode::SUCCESS
         }
+        [option, args @ ..] if option == "--cards" => cards::run(args),
         files => files
             .iter()
             .map(|file| check(file))

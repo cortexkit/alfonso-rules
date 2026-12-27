@@ -1,6 +1,6 @@
 [package]
 name = "cause-check"
-description = "Compares the lists of causes in a release with the words that the apps have for them"
+description = "Checks a release's cause lists and proves the English of its approval cards"
 version.workspace = true
 license.workspace = true
 repository.workspace = true
@@ -8,12 +8,15 @@ edition.workspace = true
 publish.workspace = true
 
 [dependencies]
+card-words.workspace = true
 cause-words = { workspace = true, features = ["lists"] }
+chrono.workspace = true
 cortexkit-causes.workspace = true
 sentences.workspace = true
+serde_json.workspace = true
 
 [dev-dependencies]
-serde_json.workspace = true
+cause-words = { workspace = true, features = ["example"] }
 
 [lints]
 workspace = true

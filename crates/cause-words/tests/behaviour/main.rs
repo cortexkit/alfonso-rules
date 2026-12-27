@@ -50,3 +50,21 @@ fn told_when(language: Language, entry: &Value, asked: &Asked<'_>) -> Told {
     assert_eq!(all.len(), 1, "{entry} is an entry");
     all.remove(0)
 }
+
+#[test]
+fn tell_never_tells_a_phrase_as_a_cause() {
+    let asked = Asked {
+        module: "example",
+        changes: false,
+        same_again: false,
+        on: Where::Here,
+    };
+    assert!(
+        !told_when(
+            Language::English,
+            &json!({"code":"allow_once","group":"other"}),
+            &asked
+        )
+        .is_known
+    );
+}

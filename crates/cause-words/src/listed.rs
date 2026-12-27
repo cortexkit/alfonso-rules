@@ -77,14 +77,7 @@ pub const PAGE: &str = "page";
 
 /// The values of a code as a table of words has them.
 pub fn wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
-    let mut wants: Vec<Wanted<String>> = values
-        .iter()
-        .map(|value| Wanted {
-            name: value.name.clone(),
-            kind: kind(value),
-            is_optional: value.optional,
-        })
-        .collect();
+    let mut wants = phrase_wants(values);
     // A list may use these two names for something of its own, and then its sentences mean that.
     let provider = wants
         .iter()
@@ -108,6 +101,18 @@ pub fn wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
     wants
 }
 
+/// A phrase takes exactly the values declared in its module's `causes.json`, never an inferred computer or company.
+pub fn phrase_wants(values: &[ValueSpec]) -> Vec<Wanted<String>> {
+    values
+        .iter()
+        .map(|value| Wanted {
+            name: value.name.clone(),
+            kind: kind(value),
+            is_optional: value.optional,
+        })
+        .collect()
+}
+
 fn kind(value: &ValueSpec) -> Kind<String> {
     match value.value_type {
         ValueType::Thing => Kind::Thing(match value.of.as_ref().map(ThingOf::as_str) {
@@ -123,6 +128,7 @@ fn kind(value: &ValueSpec) -> Kind<String> {
         ValueType::Names => Kind::Names,
         ValueType::Quote => Kind::Quote,
         ValueType::Choice => Kind::Choice(value.options.clone().unwrap_or_default()),
+        ValueType::Choices => Kind::Choices(value.options.clone().unwrap_or_default()),
         ValueType::Count => Kind::Count,
         ValueType::Size => Kind::Size,
         ValueType::Money => Kind::Money,
@@ -144,6 +150,10 @@ pub struct Note {
     pub is_retired: bool,
     /// Whether another try can't help, although nothing was started.
     pub never_again: bool,
+    /// Whether this entry is a phrase rather than a cause.
+    pub is_phrase: bool,
+    /// Whether the phrase belongs in the system's authentication prompt.
+    pub system_reason: bool,
 }
 
 const NO_STEP: u32 = 0xff;
@@ -158,6 +168,8 @@ impl Note {
             | place(step).unwrap_or(NO_STEP) << 8
             | u32::from(self.is_retired) << 16
             | u32::from(self.never_again) << 17
+            | u32::from(self.is_phrase) << 18
+            | u32::from(self.system_reason) << 19
     }
 
     /// From that number.
@@ -168,6 +180,8 @@ impl Note {
             step: Step::ALL.get(place(8)).copied(),
             is_retired: number >> 16 & 1 == 1,
             never_again: number >> 17 & 1 == 1,
+            is_phrase: number >> 18 & 1 == 1,
+            system_reason: number >> 19 & 1 == 1,
         }
     }
 }

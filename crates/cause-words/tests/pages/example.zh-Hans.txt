@@ -74,3 +74,143 @@ wrong_setting
         help: 让 CortexKit 检查哪里出了问题。
         command: ck doctor
 
+Phrases
+
+about_report (label)
+    all: 关于这份报告
+
+allow_once (button)
+    all: 允许一次
+
+allow_over_limit (button)
+    all: 允许超出限额 20 USD
+
+always_allow_recipient (button)
+    all: 始终允许向 model.json 发送邮件
+    where this_computer: 始终允许在此电脑上向 model.json 发送邮件
+
+amount (value)
+    all: 20 USD
+
+calendar_heading (label)
+    all: 日历
+
+calendar_noun (label)
+    all: 日历
+
+card_count (value)
+    all: 2 个日历
+    count 0: 0 个日历
+    count 1: 1 个日历
+    count 5: 5 个日历
+    count 1000000: 1000000 个日历
+
+card_ignored_optional (sentence)
+    without folder: 继续。
+
+card_names (value)
+    all: a.txt、b.txt和c.txt
+    names 1 of 1: a.txt
+    names 2 of 2: a.txt和b.txt
+    names 2 of 3: a.txt、b.txt以及另外 1 个
+    names 2 of 7: a.txt、b.txt以及另外 5 个
+    names 2 of 1000002: a.txt、b.txt以及另外 1000000 个
+
+card_optional (sentence)
+    all: 在 model.json 中继续。
+    without folder: 继续。
+
+card_quote (sentence)
+    all: 内容是“Not today.”。
+
+card_set (value)
+    all: 读取邮件、发送邮件和删除邮件
+    permissions cut: 读取邮件以及另外 1 个
+
+card_system (system_reason)
+    all: 发送一条消息
+
+card_time (value)
+    all: 09:00
+
+card_untranslated (label)
+    all: (not translated)
+
+choose_calendars (title)
+    all: 选择日历
+
+confirm_amount_over_limit (title)
+    all: 确认超出每日限额 20 USD 吗？
+
+daily (value)
+    all: 每天
+
+daily_limit (label)
+    all: 每日限额
+
+dont_send (button)
+    all: 不发送
+
+dry_run (label)
+    all: 试运行
+
+enter_one_use_password (title)
+    all: 输入一次性密码
+
+hourly (value)
+    all: 每小时
+
+interval (label)
+    all: 间隔
+
+may_send_more_mail (sentence)
+    all: 这份报告可能会发送更多邮件。
+
+not_now (button)
+    all: 暂不
+
+over_daily_limit (title)
+    all: 超出每日限额 20 USD 吗？
+
+password_opens_for_this_command (sentence)
+    all: 密码仅对此命令开放。
+
+report_interval (sentence)
+    all: 报告现在每隔 1:30 运行一次。
+
+run_over_daily_limit (sentence)
+    all: 允许此次运行超出今天的限额 20 USD 吗？
+
+send (button)
+    all: 发送
+
+send_email (title)
+    all: 发送邮件
+
+send_one_email (sentence)
+    all: 向 model.json 发送一封邮件
+
+sudo_password (label)
+    all: sudo 密码
+
+total_with_run (label)
+    all: 计入此次运行的总额
+
+update_report (title)
+    all: 更新 model.json 吗？
+
+version (value)
+    all: 第 2 版
+    number 0: 第 0 版
+    number 1: 第 1 版
+    number 5: 第 5 版
+    number 1000000: 第 1000000 版
+
+wants_to_send_email (sentence)
+    all: f1 想通过 Bike Rides 发送一封邮件。
+    sender without a name: f2 想通过 Bike Rides 发送一封邮件。
+
+which_calendars_to_read (sentence)
+    all: f1 可以读取哪些日历？
+    agent without a name: f2 可以读取哪些日历？
+

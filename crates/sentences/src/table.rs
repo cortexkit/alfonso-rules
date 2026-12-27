@@ -22,7 +22,7 @@ pub struct Table<'a> {
 /// link: start, length (0 if there is none)
 /// for each language: the place of its message, or 0
 /// then for each value: start of its name · length | kind << 16 | of << 24 | optional << 31
-///      and for a choice: how many words, and for each word: start, length
+///      and for a choice or set of choices: how many words, and for each word: start, length
 /// ```
 ///
 /// A message is three patterns: the sentence, its short form and what to do. Each begins with its length, and 0 means that it
@@ -45,6 +45,8 @@ pub mod layout {
     pub const VALUE: u32 = 2;
     /// A choice: which value, and from bit 16 how many branches. The branches follow.
     pub const CHOOSE: u32 = 3;
+    /// A set: which value, then the number of options and for each its text start and length.
+    pub const CHOICES: u32 = 4;
     /// Where the form of a time stands.
     pub const FORM: u32 = 24;
     /// Where the number of branches stands.
@@ -145,6 +147,8 @@ pub enum Kind<S> {
     Any,
     /// The computer that the sentence is about: this one, or one with a name.
     Place,
+    /// Several of these words, each named by a term in the sentence.
+    Choices(Vec<S>),
 }
 
 impl<S> Kind<S> {
@@ -163,6 +167,7 @@ impl<S> Kind<S> {
             Self::Duration => 9,
             Self::Any => 10,
             Self::Place => 11,
+            Self::Choices(_) => 12,
         }
     }
 }
@@ -337,14 +342,18 @@ impl<'a> Entry<'a> {
                 1 => Kind::Name,
                 2 => Kind::Names,
                 3 => Kind::Quote,
-                4 => {
+                kind @ (4 | 12) => {
                     let words = next()?;
                     let mut options = Vec::new();
                     for _ in 0..words {
                         let start = next()?;
                         options.push(self.table.words(start, next()?)?);
                     }
-                    Kind::Choice(options)
+                    if kind == 4 {
+                        Kind::Choice(options)
+                    } else {
+                        Kind::Choices(options)
+                    }
                 }
                 5 => Kind::Count,
                 6 => Kind::Size,
@@ -366,26 +375,42 @@ impl<'a> Entry<'a> {
 }
 
 impl Message<'_> {
+    /// Reads only the main text, with which values were shown or selected exactly in that text.
+    pub fn primary(&self, values: &[Option<Filling>]) -> Option<(Sentence, Vec<bool>)> {
+        let mut shows = vec![false; values.len()];
+        let sentence = self.lay(self.pattern(0)?, values, &mut shows, true)?;
+        Some((sentence, shows))
+    }
+
+    fn lay(
+        &self,
+        pattern: &[u32],
+        values: &[Option<Filling>],
+        shows: &mut [bool],
+        exact_shows: bool,
+    ) -> Option<Sentence> {
+        let mut laid = Laid {
+            table: self.table,
+            language: self.language,
+            values,
+            shows,
+            pieces: Vec::new(),
+            exact_shows,
+        };
+        laid.lay(pattern, 0)?;
+        Some(Sentence {
+            language: self.language,
+            pieces: laid.pieces,
+        })
+    }
+
     /// The words with these values in their places, in the order of [`Entry::wants`]. `None` if one of the sentences needs a value
     /// that isn't there: a sentence never has a hole.
     pub fn say(&self, values: &[Option<Filling>]) -> Option<Said> {
         let mut shows = vec![false; values.len()];
         let mut part = |part| match self.pattern(part) {
             None => Some(None),
-            Some(pattern) => {
-                let mut laid = Laid {
-                    table: self.table,
-                    language: self.language,
-                    values,
-                    shows: &mut shows,
-                    pieces: Vec::new(),
-                };
-                laid.lay(pattern, 0)?;
-                Some(Some(Sentence {
-                    language: self.language,
-                    pieces: laid.pieces,
-                }))
-            }
+            Some(pattern) => Some(Some(self.lay(pattern, values, &mut shows, false)?)),
         };
         let says = part(0)??;
         let short = part(1)?;
@@ -418,6 +443,7 @@ struct Laid<'a> {
     values: &'a [Option<Filling>],
     shows: &'a mut [bool],
     pieces: Vec<Piece>,
+    exact_shows: bool,
 }
 
 impl Laid<'_> {
@@ -439,6 +465,7 @@ impl Laid<'_> {
                     self.add_value(which, rest >> layout::FORM)?;
                 }
                 layout::CHOOSE => pattern = self.choose(pattern, rest, depth)?,
+                layout::CHOICES => pattern = self.choices(pattern, rest)?,
                 _ => return None,
             }
         }
@@ -454,7 +481,8 @@ impl Laid<'_> {
             let (&head, behind) = pattern.split_first()?;
             pattern = behind;
             let picks = value.map(|value| &value.picks);
-            let fits = match head >> layout::STEP {
+            let kind = head >> layout::STEP;
+            let fits = match kind {
                 layout::OTHER => value.is_some(),
                 layout::MISSING => value.is_none(),
                 layout::UNNAMED => matches!(picks, Some(Picks::Unnamed { .. })),
@@ -464,7 +492,7 @@ impl Laid<'_> {
                 layout::EXACT => {
                     let (&number, behind) = pattern.split_first()?;
                     pattern = behind;
-                    matches!(picks, Some(&Picks::Count(count)) if count == u64::from(number))
+                    matches!(picks, Some(&Picks::Count(count) | &Picks::Choices { total: count, .. }) if count == u64::from(number))
                 }
                 layout::WORD => {
                     let (&start, behind) = pattern.split_first()?;
@@ -480,6 +508,15 @@ impl Laid<'_> {
             pattern = pattern.get(length..)?;
             if fits && taken.is_none() {
                 taken = Some(branch);
+                if self.exact_shows
+                    && (kind == layout::WORD
+                        || kind == layout::EXACT
+                            && value.is_some_and(|value| {
+                                matches!(value.pieces.as_slice(), [Piece::Count(_)])
+                            }))
+                {
+                    *self.shows.get_mut(which)? = true;
+                }
             }
         }
         self.lay(taken?, depth + 1)?;
@@ -487,7 +524,43 @@ impl Laid<'_> {
     }
 
     fn has_plural(&self, picks: Option<&Picks>, plural: Plural) -> bool {
-        matches!(picks, Some(&Picks::Count(count)) if self.language.plural(count) == plural)
+        matches!(picks, Some(&Picks::Count(count) | &Picks::Choices { total: count, .. }) if self.language.plural(count) == plural)
+    }
+
+    fn choices<'p>(&mut self, pattern: &'p [u32], rest: u32) -> Option<&'p [u32]> {
+        let which = usize::try_from(rest).ok()?;
+        let (&len, choices) = pattern.split_first()?;
+        let len = usize::try_from(len).ok()?.checked_mul(2)?;
+        let options = choices.get(..len)?;
+        let Picks::Choices { words, total } = &self.values.get(which)?.as_ref()?.picks else {
+            return None;
+        };
+        let more = total.checked_sub(u64::try_from(words.len()).ok()?)?;
+        let (last, _) = words.split_last()?;
+        let table = self.table;
+        let translated = |word: usize| {
+            let at = word.checked_mul(2)?;
+            table.words(*options.get(at)?, *options.get(at.checked_add(1)?)?)
+        };
+        let (before_last, before) = self.language.between_names(translated(*last)?);
+        for (at, word) in words.iter().enumerate() {
+            if at != 0 {
+                self.add_words(if at + 1 == words.len() && more == 0 {
+                    before_last
+                } else {
+                    before
+                });
+            }
+            self.add_words(translated(*word)?);
+        }
+        if more != 0 {
+            let (before, after) = self.language.more_words(more);
+            self.add_words(before);
+            self.pieces.push(Piece::Count(more));
+            self.add_words(after);
+        }
+        *self.shows.get_mut(which)? = true;
+        choices.get(len..)
     }
 
     fn add_value(&mut self, which: usize, form: u32) -> Option<()> {

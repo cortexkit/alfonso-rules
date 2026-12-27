@@ -1,0 +1,98 @@
+title
+    选择日历
+
+prompt
+    继续。
+    keep  two spaces
+
+    继续。
+
+no_answer
+    继续。
+
+facts/0/label
+    每日限额
+
+facts/0/value
+    $10.00
+
+facts/1/label
+    日历
+
+facts/1/value
+    2 个日历
+
+options/a~1b~0c/label
+    允许一次
+
+options/a~1b~0c/detail
+    继续。
+
+options/a~1b~0c/local_label
+    暂不
+
+inputs/password/label
+    sudo 密码
+
+target/label
+    [as written] Calendar
+
+picks/calendars/label
+    日历
+
+picks/calendars/rows/work/label
+    [as written] Work
+
+picks/calendars/rows/work/name
+    [as written] Cedar
+
+picks/calendars/rows/work/detail
+    [as written] cedar@example.com
+
+preview/label
+    试运行
+
+transient_preview/label
+    试运行
+
+sign_in/label
+    允许一次
+
+warnings/0
+    这份报告可能会发送更多邮件。
+
+comparison/against
+    第 1 版
+
+comparison/note
+    继续。
+
+comparison/rows/0/label
+    间隔
+
+comparison/rows/0/before
+    每天
+
+comparison/rows/0/after
+    每小时
+
+capabilities/rows/0/label
+    每日限额
+
+capabilities/rows/0/value
+    $10.00
+
+explanation/label
+    关于这份报告
+
+changes/label
+    关于这份报告
+
+dry_run_text/summary
+    试运行
+
+dry_run_text/would/0
+    向 cedar@example.com 发送一封邮件
+
+preview_notes/0
+    这份报告可能会发送更多邮件。

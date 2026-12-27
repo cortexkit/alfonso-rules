@@ -28,6 +28,7 @@ pub(crate) enum Node {
     Words(String),
     /// A value, and the form of a time.
     Value(usize, u32),
+    Choices(usize, Vec<String>),
     Choose(usize, Vec<(Branch, Vec<Node>)>),
 }
 
@@ -64,6 +65,7 @@ pub(crate) fn compile(
     values: &[Wanted<String>],
     terms: &Terms,
     problems: &mut Vec<Problem>,
+    phrase: bool,
 ) -> Compiled {
     let mut writer = Writer {
         file,
@@ -71,6 +73,7 @@ pub(crate) fn compile(
         terms,
         problems,
         uses: BTreeMap::new(),
+        phrase,
     };
     let mut compiled = Compiled::default();
     match &message.value {
@@ -83,6 +86,10 @@ pub(crate) fn compile(
     let mut seen = BTreeSet::new();
     for attribute in &message.attributes {
         let name = attribute.id.name;
+        if phrase && matches!(name, "help" | "command" | "link") {
+            writer.report(name, format!("a phrase has no `.{name}`"));
+            continue;
+        }
         if !seen.insert(name) {
             writer.report(name, format!("`.{name}` is there twice"));
             continue;
@@ -140,6 +147,7 @@ struct Writer<'a> {
     terms: &'a Terms,
     problems: &'a mut Vec<Problem>,
     uses: BTreeMap<usize, &'static str>,
+    phrase: bool,
 }
 
 impl Writer<'_> {
@@ -268,6 +276,53 @@ impl Writer<'_> {
             }
             InlineExpression::VariableReference { .. }
             | InlineExpression::FunctionReference { .. } => {
+                if let InlineExpression::FunctionReference { id, arguments } = expression
+                    && id.name == "WORDS"
+                {
+                    let (
+                        [
+                            InlineExpression::VariableReference { id: value },
+                            InlineExpression::TermReference {
+                                id: term,
+                                attribute: None,
+                                arguments: None,
+                            },
+                        ],
+                        [],
+                    ) = (arguments.positional.as_slice(), arguments.named.as_slice())
+                    else {
+                        self.report(id.name, "`WORDS` takes a set and a term, as in `WORDS($permissions, -permission)`");
+                        return None;
+                    };
+                    let (which, name, _) = self.value(
+                        &InlineExpression::VariableReference { id: value.clone() },
+                        line,
+                    )?;
+                    let wanted = self.values.get(which)?;
+                    let Kind::Choices(options) = &wanted.kind else {
+                        self.report(
+                            name,
+                            format!("`WORDS` needs a set of words, and `${name}` isn’t one"),
+                        );
+                        return None;
+                    };
+                    if states.get(&which) == Some(&State::Hidden)
+                        || wanted.is_optional && !states.contains_key(&which)
+                    {
+                        self.report(
+                            name,
+                            format!("`${name}` may only be shown where it is present"),
+                        );
+                        return None;
+                    }
+                    return match self.terms.words(self.file.language, term.name, options) {
+                        Ok(options) => Some(Node::Choices(which, options)),
+                        Err(says) => {
+                            self.report(term.name, says);
+                            None
+                        }
+                    };
+                }
                 let (which, name, form) = self.value(expression, line)?;
                 match (self.values.get(which)?, states.get(&which)) {
                     (_, Some(State::Hidden)) => {
@@ -284,6 +339,9 @@ impl Writer<'_> {
                     (value, _) if matches!(value.kind, Kind::Choice(_)) => self.report(
                         name,
                         format!("`${name}` is a word for programs: a sentence chooses by it and doesn’t show it"),
+                    ),
+                    (value, _) if matches!(value.kind, Kind::Choices(_)) => self.report(
+                        name, format!("`${name}` is a set of words; show it with `WORDS` and a term"),
                     ),
                     _ => {}
                 }
@@ -379,6 +437,10 @@ impl Writer<'_> {
     ) -> Option<Node> {
         let (which, name, _) = self.value(selector, line)?;
         let value = self.values.get(which)?.clone();
+        let phrase_choice = match &value.kind {
+            Kind::Choice(options) if self.phrase => Some(options),
+            _ => None,
+        };
         let can_be_missing = value.is_optional && !states.contains_key(&which);
         let mut branches: Vec<(Branch, Vec<Node>)> = Vec::new();
         for variant in variants {
@@ -391,7 +453,14 @@ impl Writer<'_> {
                     continue;
                 }
             };
-            if variant.default != (branch == Branch::Other) {
+            if let Some(options) = phrase_choice {
+                if variant.default && !options.iter().any(|option| option == key) {
+                    self.report(
+                        key,
+                        "a phrase ends a choice with `*` on one of its listed words",
+                    );
+                }
+            } else if variant.default != (branch == Branch::Other) {
                 self.report(
                     key,
                     "a choice ends with `*[other]`, for everything that no other branch took",
@@ -412,6 +481,19 @@ impl Writer<'_> {
             );
             let nodes = self.pattern(&variant.value, key, &states, depth + 1);
             branches.push((branch, nodes));
+        }
+        if let Some(options) = phrase_choice {
+            for option in options {
+                if !branches
+                    .iter()
+                    .any(|(branch, _)| matches!(branch, Branch::Word(word) if word == option))
+                {
+                    self.report(
+                        name,
+                        format!("the phrase’s choice `${name}` needs a form for `[{option}]`"),
+                    );
+                }
+            }
         }
         if can_be_missing
             && !branches
@@ -458,8 +540,10 @@ impl Writer<'_> {
         let name = match *key {
             VariantKey::NumberLiteral { value: number } => {
                 return match (&value.kind, number.parse()) {
-                    (Kind::Count | Kind::Names, Ok(number)) => Ok(Branch::Exact(number)),
-                    (Kind::Count | Kind::Names, Err(_)) => Err(format!(
+                    (Kind::Count | Kind::Names | Kind::Choices(_), Ok(number)) => {
+                        Ok(Branch::Exact(number))
+                    }
+                    (Kind::Count | Kind::Names | Kind::Choices(_), Err(_)) => Err(format!(
                         "`[{number}]` isn’t a whole number below 4294967296"
                     )),
                     _ => Err(format!("`${}` isn’t a number", value.name)),
@@ -475,16 +559,19 @@ impl Writer<'_> {
         match (name, &value.kind) {
             // Before `missing` and `other`, because a list may have these words for something else.
             (name, Kind::Choice(options))
-                if name != "other" && options.iter().any(|one| one == name) =>
+                if (self.phrase || name != "other") && options.iter().any(|one| one == name) =>
             {
                 Ok(Branch::Word(name.to_owned()))
+            }
+            ("other", Kind::Choice(_)) if self.phrase => {
+                Err(format!("`${}` has no word `other`", value.name))
             }
             ("other", _) => Ok(Branch::Other),
             ("missing", _) if can_be_missing => Ok(Branch::Missing),
             ("missing", _) => Err(format!("`${}` is always there", value.name)),
             ("here", Kind::Place) => Ok(Branch::Here),
             ("unnamed", _) if can_be_unnamed => Ok(Branch::Unnamed),
-            (_, Kind::Count | Kind::Names) => {
+            (_, Kind::Count | Kind::Names | Kind::Choices(_)) => {
                 let own = self.file.language.plurals();
                 let own: Vec<&str> = own.iter().map(|plural: &Plural| plural.word()).collect();
                 match own.iter().find(|word| **word == name) {

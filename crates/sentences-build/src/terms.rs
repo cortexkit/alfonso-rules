@@ -24,6 +24,50 @@ enum Part {
 }
 
 impl Terms {
+    pub(crate) fn words(
+        &self,
+        language: Language,
+        id: &str,
+        options: &[String],
+    ) -> Result<Vec<String>, String> {
+        let Some([Part::Forms { by, usual, forms }]) = self
+            .known
+            .get(&(language, id.to_owned()))
+            .map(Vec::as_slice)
+        else {
+            return Err(format!(
+                "`-{id}` in {}.ftl must have one choice by `$word`",
+                language.tag()
+            ));
+        };
+        if by != "word" || !options.contains(usual) {
+            return Err(format!(
+                "`-{id}` must choose by `$word` and mark one of its words with `*`"
+            ));
+        }
+        if let Some(extra) = forms.keys().find(|word| !options.contains(word)) {
+            return Err(format!(
+                "`-{id}` has `[{extra}]`, which is not a word of this set"
+            ));
+        }
+        options
+            .iter()
+            .map(|word| {
+                let parts = forms
+                    .get(word)
+                    .ok_or_else(|| format!("`-{id}` needs `[{word}]`"))?;
+                if parts.is_empty() || !parts.iter().all(|part| matches!(part, Part::Text(_))) {
+                    return Err(format!(
+                        "`[{word}]` of `-{id}` must be words without a choice"
+                    ));
+                }
+                let mut out = String::new();
+                choose(parts, id, &BTreeMap::new(), &mut Vec::new(), &mut out)?;
+                Ok(out)
+            })
+            .collect()
+    }
+
     pub(crate) fn read(folders: &[PathBuf], problems: &mut Vec<Problem>) -> Self {
         let mut known = BTreeMap::new();
         for folder in folders {
@@ -137,10 +181,19 @@ fn parts(
                     if variant.default {
                         usual = (*name).to_owned();
                     }
-                    forms.insert(
-                        (*name).to_owned(),
-                        self::parts(file, id, &variant.value, problems),
-                    );
+                    if forms
+                        .insert(
+                            (*name).to_owned(),
+                            self::parts(file, id, &variant.value, problems),
+                        )
+                        .is_some()
+                        && by.name == "word"
+                    {
+                        problems.push(Problem {
+                            at: file.place(name),
+                            says: format!("`[{name}]` is there twice"),
+                        });
+                    }
                 }
                 parts.push(Part::Forms {
                     by: by.name.to_owned(),

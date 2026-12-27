@@ -3,7 +3,7 @@
 use std::fs;
 
 use sentences::{Kind, Of, Wanted};
-use sentences_build::{Folder, Listed, Name, Place, Schema, Sources, build};
+use sentences_build::{Folder, Listed, Name, Phrase, Place, Schema, Sources, build};
 
 use crate::{folder, same_as_file};
 
@@ -47,6 +47,27 @@ fn each_broken_file_is_refused_with_its_line() {
         let name = path.file_name().unwrap().to_str().unwrap().to_owned();
         let schema = if name.starts_with("page-") {
             Schema::FromEnglish
+        } else if let Some(case) = name.strip_prefix("phrase-") {
+            let mut entry = listed().remove(0);
+            let field = match case {
+                "omits-fact" => "provider",
+                "incomplete-choice" => "reason",
+                "hides-count" => "total",
+                "another-time-form" => "at",
+                _ => "",
+            };
+            entry.values.retain(|one| one.name == field);
+            Schema::WithPhrases {
+                causes: vec![],
+                phrases: vec![Phrase {
+                    listed: entry,
+                    usage: "sentence".to_owned(),
+                    step: (case == "offers-a-step").then(|| Place {
+                        file: path.join("steps.json"),
+                        line: 1,
+                    }),
+                }],
+            }
         } else {
             Schema::Listed(listed())
         };

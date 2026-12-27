@@ -74,3 +74,143 @@ wrong_setting
         help: Laissez CortexKit chercher ce qui ne va pas.
         command: ck doctor
 
+Phrases
+
+about_report (label)
+    all: À propos du rapport
+
+allow_once (button)
+    all: Autoriser une fois
+
+allow_over_limit (button)
+    all: Autoriser 20 USD au-delà de la limite
+
+always_allow_recipient (button)
+    all: Toujours autoriser les e-mails à model.json
+    where this_computer: Toujours autoriser les e-mails à model.json sur cet ordinateur
+
+amount (value)
+    all: 20 USD
+
+calendar_heading (label)
+    all: Calendriers
+
+calendar_noun (label)
+    all: calendriers
+
+card_count (value)
+    all: 2 calendriers
+    count 0: 0 calendriers
+    count 1: 1 calendriers
+    count 5: 5 calendriers
+    count 1000000: 1000000 calendriers
+
+card_ignored_optional (sentence)
+    without folder: Continuez.
+
+card_names (value)
+    all: a.txt, b.txt et c.txt
+    names 1 of 1: a.txt
+    names 2 of 2: a.txt et b.txt
+    names 2 of 3: a.txt, b.txt et 1 autre
+    names 2 of 7: a.txt, b.txt et 5 autres
+    names 2 of 1000002: a.txt, b.txt et 1000000 d’autres
+
+card_optional (sentence)
+    all: Continuez dans model.json.
+    without folder: Continuez.
+
+card_quote (sentence)
+    all: Le message dit « Not today. ».
+
+card_set (value)
+    all: lire des e-mails, envoyer des e-mails et supprimer des e-mails
+    permissions cut: lire des e-mails et 1 autre
+
+card_system (system_reason)
+    all: envoyer un message
+
+card_time (value)
+    all: 09:00
+
+card_untranslated (label)
+    all: (not translated)
+
+choose_calendars (title)
+    all: Choisir les calendriers
+
+confirm_amount_over_limit (title)
+    all: Confirmer un dépassement de 20 USD de la limite quotidienne ?
+
+daily (value)
+    all: Tous les jours
+
+daily_limit (label)
+    all: Limite quotidienne
+
+dont_send (button)
+    all: Ne pas envoyer
+
+dry_run (label)
+    all: Simulation
+
+enter_one_use_password (title)
+    all: Saisir un mot de passe à usage unique
+
+hourly (value)
+    all: Toutes les heures
+
+interval (label)
+    all: Intervalle
+
+may_send_more_mail (sentence)
+    all: Ce rapport peut envoyer plus d’e-mails.
+
+not_now (button)
+    all: Pas maintenant
+
+over_daily_limit (title)
+    all: Dépasser la limite quotidienne de 20 USD ?
+
+password_opens_for_this_command (sentence)
+    all: Le mot de passe n’est ouvert que pour cette commande.
+
+report_interval (sentence)
+    all: Le rapport s’exécute désormais toutes les 1:30.
+
+run_over_daily_limit (sentence)
+    all: Autoriser cette exécution à dépasser la limite du jour de 20 USD ?
+
+send (button)
+    all: Envoyer
+
+send_email (title)
+    all: Envoyer un e-mail
+
+send_one_email (sentence)
+    all: Envoyer un e-mail à model.json
+
+sudo_password (label)
+    all: Mot de passe sudo
+
+total_with_run (label)
+    all: Total avec cette exécution
+
+update_report (title)
+    all: Mettre à jour model.json ?
+
+version (value)
+    all: Version 2
+    number 0: Version 0
+    number 1: Version 1
+    number 5: Version 5
+    number 1000000: Version 1000000
+
+wants_to_send_email (sentence)
+    all: f1 souhaite envoyer un e-mail avec Bike Rides.
+    sender without a name: f2 souhaite envoyer un e-mail avec Bike Rides.
+
+which_calendars_to_read (sentence)
+    all: Quels calendriers f1 peut-il lire ?
+    agent without a name: Quels calendriers f2 peut-il lire ?
+

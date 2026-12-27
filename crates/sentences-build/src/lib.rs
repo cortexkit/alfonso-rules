@@ -35,6 +35,7 @@ mod files;
 mod functions;
 mod infer;
 mod marks;
+mod phrases;
 mod terms;
 mod write;
 
@@ -77,8 +78,26 @@ pub struct Folder {
 pub enum Schema {
     /// From this list.
     Listed(Vec<Listed>),
+    /// Causes and phrases in the same folder and table, with stricter checks for phrases.
+    WithPhrases {
+        /// The causes.
+        causes: Vec<Listed>,
+        /// The phrases.
+        phrases: Vec<Phrase>,
+    },
     /// From the English file.
     FromEnglish,
+}
+
+/// A listed text that never stands beside a recovery step.
+#[derive(Clone, Debug)]
+pub struct Phrase {
+    /// Its entry in the list of texts.
+    pub listed: Listed,
+    /// Where it stands, such as `title` or `button`.
+    pub usage: String,
+    /// Where a step was supplied, if any. A step is only allowed on a cause.
+    pub step: Option<Place>,
 }
 
 /// One sentence that has to be there.
@@ -255,8 +274,21 @@ fn read_folder(
         });
         return;
     };
+    let mut phrases = BTreeSet::new();
     let listed = match &folder.schema {
         Schema::Listed(listed) => listed.clone(),
+        Schema::WithPhrases {
+            causes,
+            phrases: definitions,
+        } => {
+            let mut listed = causes.clone();
+            for phrase in definitions {
+                phrases::listed(phrase, problems);
+                phrases.insert(phrase.listed.id.clone());
+                listed.push(phrase.listed.clone());
+            }
+            listed
+        }
         Schema::FromEnglish => {
             let listed = infer::listed(&english, problems);
             functions.push(functions::Module::new(folder, &english, &listed, problems));
@@ -284,7 +316,11 @@ fn read_folder(
             }
             continue;
         };
-        let compiled = compile(&english, message, &one.values, terms, problems);
+        let phrase = phrases.contains(&one.id);
+        let compiled = compile(&english, message, &one.values, terms, problems, phrase);
+        if phrase {
+            phrases::check(&english, message, &one, &compiled, None, problems);
+        }
         known.insert(one.id.clone(), (one, compiled));
     }
 
@@ -298,7 +334,11 @@ fn read_folder(
                 });
                 continue;
             };
-            let compiled = compile(file, message, &one.values, terms, problems);
+            let phrase = phrases.contains(&one.id);
+            let compiled = compile(file, message, &one.values, terms, problems, phrase);
+            if phrase {
+                phrases::check(file, message, one, &compiled, Some(english), problems);
+            }
             compare(
                 file,
                 message.id.name,

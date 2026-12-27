@@ -42,7 +42,34 @@ pub struct Quotes {
     pub inner_close: char,
 }
 
+/// How several texts on the same line are joined.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum JoinMark {
+    /// Full sentences (the sentences already carry their own punctuation).
+    Sentences,
+    /// Middle dots.
+    Dots,
+    /// Commas.
+    Commas,
+    /// Semicolons.
+    Semicolons,
+}
+
 impl Language {
+    /// The separator, with its spaces, between two texts on the same line.
+    pub const fn join_mark(self, mark: JoinMark) -> &'static str {
+        match (self, mark) {
+            (Self::SimplifiedChinese, JoinMark::Sentences) => "",
+            (_, JoinMark::Sentences) => " ",
+            (_, JoinMark::Dots) => " · ",
+            (Self::SimplifiedChinese, JoinMark::Commas) => "，",
+            (_, JoinMark::Commas) => ", ",
+            (Self::SimplifiedChinese, JoinMark::Semicolons) => "；",
+            (Self::French, JoinMark::Semicolons) => " ; ",
+            (_, JoinMark::Semicolons) => "; ",
+        }
+    }
+
     /// All languages, English first. The table keeps its columns in this order.
     pub const ALL: [Self; 6] = [
         Self::English,
@@ -149,6 +176,25 @@ impl Language {
             Self::German => (" und ", ", "),
             Self::French => (" et ", ", "),
             Self::SimplifiedChinese => ("和", "、"),
+        }
+    }
+
+    /// What surrounds the number of unlisted members of a translated set.
+    pub(crate) fn more_words(self, count: u64) -> (&'static str, &'static str) {
+        match self {
+            Self::English => (" and ", " more"),
+            Self::Turkish => (" ve ", " tane daha"),
+            Self::Spanish => (" y ", " más"),
+            Self::German => (" und noch ", ""),
+            Self::French => (
+                " et ",
+                match self.plural(count) {
+                    Plural::One => " autre",
+                    Plural::Many => " d’autres",
+                    Plural::Other => " autres",
+                },
+            ),
+            Self::SimplifiedChinese => ("以及另外 ", " 个"),
         }
     }
 }

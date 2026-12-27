@@ -8,13 +8,13 @@ use std::{
 };
 
 use sentences::{Kind, Of, Wanted};
-use sentences_build::{Built, Folder, Listed, Name, Place, Problem, Schema, Sources};
+use sentences_build::{Built, Folder, Listed, Name, Phrase, Place, Problem, Schema, Sources};
 use serde_json::Value;
 
 use cortexkit_causes::{CauseList, Group, ThingOf};
 
 use super::{
-    listed::{COMPANY, COMPUTER, Note, PAGE, Step, known_group, wants},
+    listed::{COMPANY, COMPUTER, Note, PAGE, Step, known_group, phrase_wants, wants},
     lists,
 };
 
@@ -40,6 +40,18 @@ pub fn build(root: &Path, terms: PathBuf, with_example: bool) -> Result<Words, V
         names: names.parts,
     };
     let mut lists = Vec::new();
+    if with_example {
+        // The recorded approvals can prove their English here before the words are whole in
+        // every language. Production catalogs, read below, take precedence over this English.
+        for path in folders(&root.join("example")) {
+            if let Some(name) = path.file_name().and_then(|name| name.to_str())
+                && path.join("causes.json").is_file()
+                && let Some((folder, _)) = module(&path, name, &mut problems)
+            {
+                sources.folders.push(folder);
+            }
+        }
+    }
     for path in folders(root) {
         let name = path
             .file_name()
@@ -62,6 +74,9 @@ pub fn build(root: &Path, terms: PathBuf, with_example: bool) -> Result<Words, V
             ));
         }
         if let Some((folder, list)) = module(&path, &name, &mut problems) {
+            if path.join("terms").is_dir() {
+                sources.terms.push(path.join("terms"));
+            }
             sources.folders.push(folder);
             lists.push(list);
         }
@@ -110,6 +125,8 @@ pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(F
             step: steps.get(&cause.code).copied(),
             is_retired: cause.retired,
             never_again: no_retry.contains(&cause.code),
+            is_phrase: false,
+            system_reason: false,
         }
         .to_number(),
         is_retired: cause.retired,
@@ -118,10 +135,38 @@ pub fn module(path: &Path, name: &str, problems: &mut Vec<Problem>) -> Option<(F
             line: lists::line_of(&text, &cause.code),
         },
     });
+    let phrases = list.phrases.iter().map(|phrase| Phrase {
+        listed: Listed {
+            id: phrase.code.clone(),
+            values: phrase_wants(&phrase.values),
+            note: Note {
+                group: Group::OTHER,
+                step: None,
+                is_retired: phrase.retired,
+                never_again: false,
+                is_phrase: true,
+                system_reason: phrase.r#as.as_str() == "system_reason",
+            }
+            .to_number(),
+            is_retired: phrase.retired,
+            at: Place {
+                file: file.clone(),
+                line: lists::line_of(&text, &phrase.code),
+            },
+        },
+        usage: phrase.r#as.as_str().to_owned(),
+        step: steps.contains_key(&phrase.code).then(|| Place {
+            file: path.join("steps.json"),
+            line: step_line(&path.join("steps.json"), &phrase.code),
+        }),
+    });
     let folder = Folder {
         path: path.to_owned(),
         name: name.to_owned(),
-        schema: Schema::Listed(listed.collect()),
+        schema: Schema::WithPhrases {
+            causes: listed.collect(),
+            phrases: phrases.collect(),
+        },
     };
     Some((folder, text))
 }
@@ -131,6 +176,7 @@ fn steps(file: &Path, list: &CauseList, problems: &mut Vec<Problem>) -> BTreeMap
         .causes
         .iter()
         .map(|cause| cause.code.as_str())
+        .chain(list.phrases.iter().map(|phrase| phrase.code.as_str()))
         .collect();
     let mut steps = BTreeMap::new();
     let Some((text, json)) = json(file, problems) else {
@@ -152,6 +198,10 @@ fn steps(file: &Path, list: &CauseList, problems: &mut Vec<Problem>) -> BTreeMap
         }
     }
     steps
+}
+
+fn step_line(file: &Path, code: &str) -> usize {
+    fs::read_to_string(file).map_or(0, |text| line_of(&text, code))
 }
 
 /// The codes for which another try can't help. Most lists have none, and then the file isn't there.

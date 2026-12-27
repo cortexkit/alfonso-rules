@@ -1,0 +1,98 @@
+title
+    Choose calendars
+
+prompt
+    Continue.
+    keep  two spaces
+
+    Continue.
+
+no_answer
+    Continue.
+
+facts/0/label
+    Daily limit
+
+facts/0/value
+    $10.00
+
+facts/1/label
+    Calendars
+
+facts/1/value
+    2 calendars
+
+options/a~1b~0c/label
+    Allow once
+
+options/a~1b~0c/detail
+    Continue.
+
+options/a~1b~0c/local_label
+    Not now
+
+inputs/password/label
+    Sudo password
+
+target/label
+    [as written] Calendar
+
+picks/calendars/label
+    Calendars
+
+picks/calendars/rows/work/label
+    [as written] Work
+
+picks/calendars/rows/work/name
+    [as written] Cedar
+
+picks/calendars/rows/work/detail
+    [as written] cedar@example.com
+
+preview/label
+    Dry run
+
+transient_preview/label
+    Dry run
+
+sign_in/label
+    Allow once
+
+warnings/0
+    This report may send more mail.
+
+comparison/against
+    Version 1
+
+comparison/note
+    Continue.
+
+comparison/rows/0/label
+    Interval
+
+comparison/rows/0/before
+    Daily
+
+comparison/rows/0/after
+    Hourly
+
+capabilities/rows/0/label
+    Daily limit
+
+capabilities/rows/0/value
+    $10.00
+
+explanation/label
+    About the report
+
+changes/label
+    About the report
+
+dry_run_text/summary
+    Dry run
+
+dry_run_text/would/0
+    Send one email to cedar@example.com
+
+preview_notes/0
+    This report may send more mail.

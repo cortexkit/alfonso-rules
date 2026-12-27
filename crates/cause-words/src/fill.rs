@@ -23,6 +23,9 @@ pub(crate) fn value(
         (Kind::Choice(options), Value::String(word)) => options
             .contains(&word.as_str())
             .then(|| Filling::choice(word)),
+        (Kind::Choices(options), Value::Choices { choices, total }) => {
+            choices_value(options, choices, *total, false).flatten()
+        }
         (Kind::Money, Value::Money { nanos, currency }) => Filling::money(exact(*nanos)?, currency),
         (Kind::Count, Value::Integer(count)) => exact(*count).map(Filling::count),
         (Kind::Size, Value::Integer(bytes)) => exact(*bytes).map(Filling::size),
@@ -30,6 +33,30 @@ pub(crate) fn value(
         (Kind::Duration, Value::Integer(took)) => millis(*took).map(Filling::duration),
         _ => None,
     }
+}
+
+pub(crate) fn choices_value(
+    options: &[&str],
+    words: &[String],
+    total: u64,
+    strict: bool,
+) -> Option<Option<Filling>> {
+    let total = exact(total)?;
+    if words.is_empty() || words.len() > cortexkit_causes::MAX_NAMES || total < words.len() as u64 {
+        return None;
+    }
+    let mut shown = Vec::new();
+    for (at, word) in words.iter().enumerate() {
+        if words.iter().take(at).any(|before| before == word) {
+            return None;
+        }
+        match options.iter().position(|option| *option == word) {
+            Some(index) => shown.push(index),
+            None if strict => return None,
+            None => {}
+        }
+    }
+    Some((!shown.is_empty()).then(|| Filling::choices(shown, total)))
 }
 
 /// A thing by the best name that somebody has for it: the app, this crate, the program that sent it. What has none gets a neutral

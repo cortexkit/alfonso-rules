@@ -777,4 +777,7 @@ d6753b0746dfc7eb6593a7552f19022eeb63e12f6f55c03820da3b27d5393f85  phone-reader-w
 a5d8b843d9809f2f1e07ec50d1bc7846e7799f3392be908888a686bee2a26bad  phone-reader-wake-records-v1/02-wake-records.request.json
 37bee4971370139032294346a44d59b7ec9a656d7ca137000b27361cd958ecfa  phone-reader-wake-records-v1/03-notices-riding-wake.json
 182c4345f7e300fc92d3b9fcb50ee68c139d4b5939c873a5aeca613d58a0f4d0  phone-reader-wake-records-v1/03-notices-riding-wake.request.json
+008dea07c7e2f8cb9bceabe5d675a50f1bc489226b81c21faca302b0f022031f  spend-check-wait-v1/bounded.json
+c855f641e233cfc138ddaaa9dc52d84f95241a47101e1c5832d0bcd3afdb0c87  spend-check-wait-v1/paused.json
+99a4d41d9d88115f6e3c672268f7ea9e43c47b24bd83b1cc6c0a0a9690915891  spend-check-wait-v1/queued.json
 385334f547d7cd16fb805f35518ec6607f33057d442203ed630db42108638a44  phone-reader/opencode-failed-assistant.json

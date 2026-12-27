@@ -1,6 +1,6 @@
 //! The line under the last message: why the run stopped or what it waits for.
 
-use super::{Awaits, LastRun, Naming, RunSpendLimit, Said, Whose, Zone};
+use super::{Awaits, LastRun, Naming, RunSpendLimit, SPEND_CHECK_UNAVAILABLE, Said, Whose, Zone};
 
 /// What a chat says of a reply that the person stopped.
 pub const WAS_STOPPED: &str = "The reply was stopped before it finished.";
@@ -55,6 +55,22 @@ impl LastRun {
         computer: &str,
         naming: Naming<'_>,
     ) -> Option<Ending> {
+        if self.state == "error"
+            && self
+                .error
+                .as_ref()
+                .and_then(|error| error.provider_code.as_deref())
+                == Some(SPEND_CHECK_UNAVAILABLE)
+        {
+            return Some(Ending {
+                tone: Tone::Stopped,
+                words: "Stopped: your spending couldn’t be checked.".into(),
+                said: None,
+            });
+        }
+        if let Some(ending) = self.spend_check_ending(now, zone) {
+            return Some(ending);
+        }
         if let Some(words) = self.model_list_stop(computer) {
             return Some(Ending {
                 tone: Tone::Stopped,
@@ -79,7 +95,8 @@ impl LastRun {
     /// Whether the run waits because it reached a spending limit, by the
     /// run's own reason or its wait's.
     fn at_spend_limit(&self) -> bool {
-        matches!(self.state.as_str(), "active" | "paused")
+        self.is_open()
+            && !self.at_spend_check()
             && (self.spend_limit.is_some()
                 || self.reason.as_deref() == Some("spend_limit")
                 || self

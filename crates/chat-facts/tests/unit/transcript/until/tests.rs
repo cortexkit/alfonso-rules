@@ -64,6 +64,12 @@ fn a_held_message_says_what_ends_its_wait() {
         ),
         (
             SIGN_IN,
+            ("auth_required", "spend_check"),
+            reply,
+            "This Fonso’s last reply waits until your spending can be checked.",
+        ),
+        (
+            SIGN_IN,
             ("auth_required", "tool_held"),
             reply,
             "This Fonso\u{2019}s last reply waits for an approval.",

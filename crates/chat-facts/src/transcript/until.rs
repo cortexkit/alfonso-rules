@@ -7,6 +7,7 @@
 use serde::{Deserialize, Serialize};
 
 use super::ending::{account_words, sign_in_words};
+use super::spend_check::{self, SPEND_CHECK};
 use super::{Awaits, QueuedSend, Restoring, Zone};
 use crate::phrases::sentence;
 
@@ -25,7 +26,7 @@ pub enum Until {
     /// The chat is back from the backup.
     ChatIsBack,
     /// The chat's last reply, which is paused, goes on or is stopped: the pause
-    /// waits for something of the person's, or for room at an account.
+    /// can wait for the person, the runner or a service it needs.
     ReplyGoesOn,
 }
 
@@ -36,7 +37,7 @@ impl Until {
     pub fn of_pause(cause: Option<&str>) -> Option<Self> {
         matches!(
             cause,
-            Some("auth_required" | "account_limit" | "spend_limit" | "tool_held")
+            Some("auth_required" | "account_limit" | "spend_limit" | SPEND_CHECK | "tool_held")
         )
         .then_some(Self::ReplyGoesOn)
     }
@@ -64,6 +65,7 @@ pub fn paused_words(cause: Option<&str>) -> &'static str {
             "this Fonso\u{2019}s last reply is paused until a model account has room"
         }
         Some("spend_limit") => "a spending limit pauses this Fonso\u{2019}s last reply",
+        Some(SPEND_CHECK) => "this Fonso’s last reply waits until your spending can be checked",
         Some("tool_held") => "this Fonso\u{2019}s last reply waits for an approval",
         Some("restart") => "this Fonso\u{2019}s last reply goes on after a restart",
         _ => "this Fonso\u{2019}s last reply is paused",
@@ -74,7 +76,7 @@ pub fn paused_words(cause: Option<&str>) -> &'static str {
 /// it.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Waits {
-    /// Only the runner's next check has a time. A hold can keep moving.
+    /// Shows the next check or deadline when it helps explain when the wait ends.
     pub line: String,
     /// What has to happen first. Only a wait for one of [`Until`] has it.
     pub reason: Option<String>,
@@ -108,6 +110,12 @@ impl QueuedSend {
         }
     }
 
+    fn spend_check(&self, now: i64, zone: Zone) -> Option<String> {
+        let wait = self.awaits.as_ref().filter(|_| self.state == "queued")?;
+        (wait.party == "runner" && wait.reason.as_deref() == Some(SPEND_CHECK))
+            .then(|| spend_check::wait_words(Some(wait), now, zone))
+    }
+
     /// Everything that can stand under this message in the place of "Sending…",
     /// or of the turn it waits for: a sleeping Fonso, called `whose`
     /// ([`Self::sleep_words`]), a wait without an end ([`Self::held_until`]), or
@@ -121,6 +129,7 @@ impl QueuedSend {
         }
         let line = self
             .sleep_words(whose)
+            .or_else(|| self.spend_check(now, zone))
             .or_else(|| self.account_wait(now, zone))
             .or_else(|| self.wait_words().map(str::to_owned))?;
         Some(Waits { line, reason: None })

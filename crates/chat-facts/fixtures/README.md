@@ -57,3 +57,4 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `phone-reader-wake-ask-answer-v1` | Chat Views | `phone-reader-wake-ask-answer-v1` |
 | `phone-reader-wake-notice-record-v2` | Chat Views | `phone-reader-wake-notice-record-v2` |
 | `phone-reader-wake-records-v1` | Chat Views | `phone-reader-wake-records-v1` |
+| `spend-check-wait-v1` | Chat Views | Invented chats from a simulated runner: an open-ended pause, a bounded pause and a queued send |

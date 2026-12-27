@@ -19,6 +19,7 @@ mod part;
 mod queued;
 mod reply_method;
 mod running;
+mod spend_check;
 pub mod turn;
 mod until;
 pub use account_limit::AccountLimitReset;
@@ -31,6 +32,7 @@ pub use model_list::{ModelList, computer_label, computer_within};
 pub use queued::{FOLDER_GONE, HoldWindow, QueuedSend, folder_gone};
 pub use reply_method::ReplyMethod;
 pub use running::{CallFacts, NoFacts, Running, moving_words};
+pub use spend_check::{SPEND_CHECK_UNAVAILABLE, SPEND_CHECK_UNSENT};
 pub use until::{KEY_UNAVAILABLE, RUN_PAUSED, Until, VAULT_LOCKED, Waits, paused_words};
 
 #[cfg(test)]
@@ -1088,7 +1090,15 @@ impl RunSpendLimit {
 }
 
 fn optional_awaits<'de, D: Deserializer<'de>>(d: D) -> Result<Option<Awaits>, D::Error> {
-    Ok(serde_json::from_value(Value::deserialize(d)?).ok())
+    let mut value = Value::deserialize(d)?;
+    if let Some(wait) = value.as_object_mut()
+        && wait.get("reason").and_then(Value::as_str) == Some(spend_check::SPEND_CHECK)
+        && wait.get("sinceMs").is_none_or(Value::is_null)
+    {
+        // The reason and deadline still count, but an undated wait has no age.
+        wait.insert("sinceMs".into(), spend_check::UNDATED.into());
+    }
+    Ok(serde_json::from_value(value).ok())
 }
 
 /// What a run waits on: who ends the wait, why, and when it moves.
@@ -1112,7 +1122,8 @@ pub struct Awaits {
     /// the person to choose one.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub path: Option<String>,
-    /// When the wait began, in milliseconds since the epoch.
+    /// When the wait began, in milliseconds since the epoch. An undated
+    /// spending check uses `i64::MAX` and doesn't count down from it.
     pub since_ms: i64,
     /// When the wait is expected to move by itself, if known.
     pub next_ms: Option<i64>,

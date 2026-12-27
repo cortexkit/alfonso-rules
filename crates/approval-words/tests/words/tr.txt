@@ -1,0 +1,2566 @@
+Approval words — tr
+Values are examples; bracketed times stand for the app’s clock display.
+
+approval/act_decline
+  Reddet
+
+approval/approval_access_added
+  Erişim eklendi
+
+approval/approval_allowed
+  İzin verildi
+
+approval/approval_already
+  $choice=Allow once → Zaten cevaplandı: “Allow once”
+
+approval/approval_always_allowed
+  Her zaman için izin verildi
+
+approval/approval_asked_on
+  $home=[unnamed] → Bilgisayarda soruldu
+  $home=studio → studio bilgisayarında soruldu
+
+approval/approval_away
+  $home=[unnamed] → Bilgisayar yeniden yanıt verir vermez bu onay isteği açılır.
+  $home=studio → studio yeniden yanıt verir vermez bu onay isteği açılır.
+
+approval/approval_by_fonso
+  $choice=Allow once → Bir Fonso cevapladı: “Allow once”
+
+approval/approval_continue
+  $until=30 s → Hemen devam edebilmesi için ⟨30 s⟩ içinde cevaplayın
+
+approval/approval_declined
+  Reddedildi
+
+approval/approval_elsewhere
+  Bunu başka bir cihazda cevaplayın.
+
+approval/approval_end_unknown
+  $device=android_phone → Hâlâ açık. Bu telefon ne zamana kadar açık kalacağını bilmiyor.
+  $device=computer → Hâlâ açık. Bu bilgisayar ne zamana kadar açık kalacağını bilmiyor.
+  $device=ipad → Hâlâ açık. Bu iPad ne zamana kadar açık kalacağını bilmiyor.
+  $device=iphone → Hâlâ açık. Bu iPhone ne zamana kadar açık kalacağını bilmiyor.
+
+approval/approval_everywhere
+  Tüm bilgisayarlarda
+
+approval/approval_expired
+  Süresi doldu
+
+approval/approval_expired_unanswered
+  Cevaplanmadan süresi doldu
+
+approval/approval_expires_in
+  $until=30 s → Süresi ⟨30 s⟩ sonra doluyor
+
+approval/approval_filed_by
+  $part=Browser and Computer Use → Gönderen: Browser and Computer Use
+
+approval/approval_fonso_allowed
+  Bir Fonso izin verdi
+
+approval/approval_fonso_decides
+  Buna bir Fonso karar verecek. Sizin bir şey yapmanız gerekmiyor.
+
+approval/approval_fonso_declined
+  Bir Fonso reddetti
+
+approval/approval_gone
+  Bu onay isteği bulunamıyor
+
+approval/approval_gone_from
+  $home=[unnamed] → İstek artık bilgisayarda yok. Cevaplanmış, geri çekilmiş veya süresi dolmuş olabilir.
+  $home=studio → İstek artık studio bilgisayarında yok. Cevaplanmış, geri çekilmiş veya süresi dolmuş olabilir.
+
+approval/approval_informs
+  Burada cevaplanacak bir şey yok. Ne yapmanız gerektiği aşağıdaki ayrıntılarda yazıyor.
+
+approval/approval_needed
+  Onay gerekiyor
+
+approval/approval_not_built
+  Alfonso uygulamasının bu sürümünde bu tür isteklere izin verilemiyor. Yine de reddedebilirsiniz.
+
+approval/approval_not_known
+  $home=[unnamed] → Buna izin verilip verilmediği bilinmiyor. Bilgisayara bakın.
+  $home=studio → Buna izin verilip verilmediği bilinmiyor. studio bilgisayarına bakın.
+
+approval/approval_on
+  $home=[unnamed] → Bilgisayarda
+  $home=studio → studio bilgisayarında
+
+approval/approval_open_newer
+  Daha yeni olanı aç
+
+approval/approval_open_permissions
+  İzinler sayfasını aç
+
+approval/approval_opening
+  Onay isteği açılıyor
+
+approval/approval_other_device
+  $choice=Allow once → Başka bir cihazda cevaplandı: “Allow once”
+
+approval/approval_other_device_allowed
+  Başka bir cihazda izin verildi
+
+approval/approval_other_device_declined
+  Başka bir cihazda reddedildi
+
+approval/approval_replaced
+  Bu isteğin yerini daha yeni bir istek aldı
+
+approval/approval_sending
+  Cevabınız gönderiliyor…
+
+approval/approval_sign_in_on
+  $home=[unnamed] → Bilgisayarda oturum açın
+  $home=studio → studio bilgisayarında oturum açın
+
+approval/approval_silence
+  $choice=Allow once → Cevaplamazsanız: “Allow once”
+
+approval/approval_trial
+  Denemenin sonucu
+
+approval/approval_unclear
+  Zaten cevaplandı: bu uygulamanın adını bilmediği bir seçenek
+
+approval/approval_unsure
+  Cevabınız kontrol ediliyor…
+
+approval/approval_verifying
+  Siz olduğunuzu doğrulamanız bekleniyor…
+
+approval/approval_withdrawn
+  Siz cevaplamadan geri çekildi
+
+approval/approval_worker_title
+  $text=Sort my photos → Bunu isteyen yardımcı ajan: “Sort my photos”
+
+approval/approval_you_allowed
+  İzin verdiniz
+
+approval/approval_you_chose
+  $choice=Allow once → Seçiminiz: “Allow once”
+
+approval/approval_you_declined
+  Reddettiniz
+
+approval/cant_reach
+  $home=[unnamed] → Bilgisayara ulaşılamıyor
+  $home=studio → studio bilgisayarına ulaşılamıyor
+
+approval/capabilities_title
+  Neler yapabilir
+
+approval/check_line
+  $choice=Allow once, $place=on studio, $who=Juniper → Juniper · “Allow once” · on studio
+
+approval/check_line_nobody
+  $choice=Allow once, $place=on studio → “Allow once” · on studio
+
+approval/check_on
+  $home=[unnamed] → bilgisayarda
+  $home=studio → studio bilgisayarında
+
+approval/check_title
+  Siz olduğunuzu doğrulayın
+
+approval/choice_always
+  Her zaman izin ver
+
+approval/choice_for_now
+  İzin ver
+
+approval/choice_then_a_tap
+  O andan sonra bunun gibi gündelik izinler için bir dokunuş yeter.
+
+approval/choice_unreadable
+  Alfonso uygulamasının bu sürümü bu seçeneği okuyamıyor.
+
+approval/comparison_rest
+  $version=2.1.0 → Geri kalan her şey 2.1.0 sürümüyle aynı.
+
+approval/comparison_rest_quoted
+  $version=2.1 Beta → Geri kalan her şey “2.1 Beta” sürümüyle aynı.
+
+approval/comparison_title
+  Neler değişti
+
+approval/details
+  Ayrıntılar
+
+approval/entry_added
+  Eklendi
+
+approval/entry_changed
+  Değişti
+
+approval/entry_removed
+  Kaldırıldı
+
+approval/escape_keeps_running
+  Siz cevapladıktan sonra da çalışmaya devam eder.
+
+approval/escape_lookalikes
+  Altı çizili karakterler başka karakterlere benzeyebilir. “Bir kez çalıştır” düğmesine dokunmadan önce onları kontrol edin.
+
+approval/escape_lookalikes_always
+  Altı çizili karakterler başka karakterlere benzeyebilir. “Bir kez çalıştır” veya “Her zaman izin ver” düğmesine dokunmadan önce onları kontrol edin.
+
+approval/escape_lookalikes_only
+  Altı çizili karakterler başka karakterlere benzeyebilir.
+
+approval/escape_title
+  Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+approval/escape_warning
+  Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+approval/field_cleared
+  Yazdıklarınız bu ekrandan silindi, bu yüzden yeniden yazın.
+
+approval/field_sealed
+  $device=android_phone, $home=[unnamed], $requester=Backup Helper → Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca bilgisayardaki Backup Helper açabilir.
+  $device=android_phone, $home=studio, $requester=Backup Helper → Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca studio bilgisayarındaki Backup Helper açabilir.
+  $device=computer, $home=[unnamed], $requester=Backup Helper → Yazdıklarınız bu bilgisayarda şifrelenir. Onları yalnızca o bilgisayardaki Backup Helper açabilir.
+  $device=computer, $home=studio, $requester=Backup Helper → Yazdıklarınız bu bilgisayarda şifrelenir. Onları yalnızca studio bilgisayarındaki Backup Helper açabilir.
+  $device=ipad, $home=[unnamed], $requester=Backup Helper → Yazdıklarınız bu iPad’de şifrelenir. Onları yalnızca bilgisayardaki Backup Helper açabilir.
+  $device=ipad, $home=studio, $requester=Backup Helper → Yazdıklarınız bu iPad’de şifrelenir. Onları yalnızca studio bilgisayarındaki Backup Helper açabilir.
+  $device=iphone, $home=[unnamed], $requester=Backup Helper → Yazdıklarınız bu iPhone’da şifrelenir. Onları yalnızca bilgisayardaki Backup Helper açabilir.
+  $device=iphone, $home=studio, $requester=Backup Helper → Yazdıklarınız bu iPhone’da şifrelenir. Onları yalnızca studio bilgisayarındaki Backup Helper açabilir.
+
+approval/field_sealed_nobody
+  $device=android_phone, $home=[unnamed] → Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca bilgisayar açabilir.
+  $device=android_phone, $home=studio → Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca studio açabilir.
+  $device=computer, $home=[unnamed] → Yazdıklarınız bu bilgisayarda şifrelenir. Onları yalnızca o bilgisayar açabilir.
+  $device=computer, $home=studio → Yazdıklarınız bu bilgisayarda şifrelenir. Onları yalnızca studio açabilir.
+  $device=ipad, $home=[unnamed] → Yazdıklarınız bu iPad’de şifrelenir. Onları yalnızca bilgisayar açabilir.
+  $device=ipad, $home=studio → Yazdıklarınız bu iPad’de şifrelenir. Onları yalnızca studio açabilir.
+  $device=iphone, $home=[unnamed] → Yazdıklarınız bu iPhone’da şifrelenir. Onları yalnızca bilgisayar açabilir.
+  $device=iphone, $home=studio → Yazdıklarınız bu iPhone’da şifrelenir. Onları yalnızca studio açabilir.
+
+approval/field_too_long
+  Bu istek için çok uzun.
+
+approval/field_type_first
+  Önce metni yazın.
+
+approval/field_type_here
+  Buraya yazın
+
+approval/install_you_allow
+  Nelere izin veriyorsunuz
+
+approval/line_changed
+  İstek değişti. Yeniden gözden geçirin.
+
+approval/line_choice_gone
+  $choice=Allow once → Siz seçim yaparken bu istek değişti. “Allow once” artık yok, diğer seçimleriniz duruyor.
+
+approval/line_choices_gone
+  $choices=Inbox + Work + 3 more → Siz seçim yaparken bu istek değişti. “Inbox”, “Work” ve 3 tane daha artık yok, diğer seçimleriniz duruyor.
+
+approval/line_choices_gone_unnamed
+  $count=0 → Siz seçim yaparken bu istek değişti. Seçtiklerinizden 0 tanesi artık yok, diğerleri duruyor.
+  $count=1 → Siz seçim yaparken bu istek değişti. Seçtiklerinizden biri artık yok, diğerleri duruyor.
+  $count=2 → Siz seçim yaparken bu istek değişti. Seçtiklerinizden 2 tanesi artık yok, diğerleri duruyor.
+  $count=5 → Siz seçim yaparken bu istek değişti. Seçtiklerinizden 5 tanesi artık yok, diğerleri duruyor.
+
+approval/line_confirmation_now_needed
+  Hiçbir şey onaylanmadı. Bu istek için artık siz olduğunuzu doğrulamanız gerekiyor.
+
+approval/line_key_gone
+  $device=android_phone → Android bu telefonun onay anahtarını sildi. Bunun nedeni, örneğin ekran kilidinin değişmesi olabilir. Telefonu onay vermek için yeniden ayarlayın.
+  $device=computer → Bu bilgisayar onay anahtarını artık kullanamıyor. Onay vermek için yeniden ayarlayın.
+  $device=ipad → Bu iPad onay anahtarını artık kullanamıyor. Onay vermek için yeniden ayarlayın.
+  $device=iphone → Bu iPhone onay anahtarını artık kullanamıyor. Onay vermek için yeniden ayarlayın.
+
+approval/line_no_check
+  $device=android_phone → Bu telefon siz olduğunuzu doğrulayamadı. Yeniden deneyin.
+  $device=computer → Bu bilgisayar siz olduğunuzu doğrulayamadı. Yeniden deneyin.
+  $device=ipad → Bu iPad siz olduğunuzu doğrulayamadı. Yeniden deneyin.
+  $device=iphone → Bu iPhone siz olduğunuzu doğrulayamadı. Yeniden deneyin.
+
+approval/line_no_finger
+  $device=android_phone → Bu telefonun siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor, yalnızca ekran kilidi yetmez. Birini Android ayarlarında ekleyin.
+  $device=computer → Bu bilgisayarın siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor, yalnızca parola yetmez. Birini bilgisayarınızın ayarlarında ekleyin.
+  $device=ipad → Bu iPad’in siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor, yalnızca parola yetmez. Birini Ayarlar uygulamasında ekleyin.
+  $device=iphone → Bu iPhone’un siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor, yalnızca parola yetmez. Birini Ayarlar uygulamasında ekleyin.
+
+approval/line_no_screen_lock
+  $device=android_phone → Bu telefonda ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Android ayarlarında bir ekran kilidi ayarlayın.
+  $device=computer → Bu bilgisayarda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Bilgisayarınızın ayarlarında bir parola ayarlayın.
+  $device=ipad → Bu iPad’de parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Ayarlar uygulamasında bir parola ayarlayın.
+  $device=iphone → Bu iPhone’da parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Ayarlar uygulamasında bir parola ayarlayın.
+
+approval/line_no_sensor
+  $device=android_phone → Bu telefon siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=computer → Bu bilgisayar siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=ipad → Bu iPad siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=iphone → Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+
+approval/line_not_answered
+  İstek cevaplanmadı. Yeniden deneyin.
+
+approval/line_not_offered
+  Bu seçenek artık sunulmuyor. Kartı yeniden açın.
+
+approval/line_not_sent
+  $home=[unnamed] → Hiçbir şey gönderilmedi. Bilgisayara ulaşılamadı.
+  $home=studio → Hiçbir şey gönderilmedi. studio bilgisayarına ulaşılamadı.
+
+approval/line_nothing_approved
+  Hiçbir şey onaylanmadı. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+
+approval/line_phone_not_accepted
+  $device=android_phone, $home=[unnamed] → Bu telefon, o bilgisayardaki onay isteklerini cevaplayamıyor.
+  $device=android_phone, $home=studio → Bu telefon, studio bilgisayarındaki onay isteklerini cevaplayamıyor.
+  $device=computer, $home=[unnamed] → Bu bilgisayar, o bilgisayardaki onay isteklerini cevaplayamıyor.
+  $device=computer, $home=studio → Bu bilgisayar, studio bilgisayarındaki onay isteklerini cevaplayamıyor.
+  $device=ipad, $home=[unnamed] → Bu iPad, o bilgisayardaki onay isteklerini cevaplayamıyor.
+  $device=ipad, $home=studio → Bu iPad, studio bilgisayarındaki onay isteklerini cevaplayamıyor.
+  $device=iphone, $home=[unnamed] → Bu iPhone, o bilgisayardaki onay isteklerini cevaplayamıyor.
+  $device=iphone, $home=studio → Bu iPhone, studio bilgisayarındaki onay isteklerini cevaplayamıyor.
+
+approval/line_replaced
+  Bu istek, siz kartı açtıktan sonra değişti. Yeniden bakın.
+
+approval/line_wrong_choices
+  Bu seçim gönderilemedi. Kartı kontrol edip yeniden seçin.
+
+approval/media_allow_once
+  Bir kez onayla
+
+approval/media_deny
+  Reddet
+
+approval/name_alone
+  $text=Harbour Studio → Harbour Studio
+
+approval/no_not_read_yet
+  $home=[unnamed] → İstek bilgisayarda kontrol ediliyor…
+  $home=studio → İstek studio bilgisayarında kontrol ediliyor…
+
+approval/no_too_old
+  $home=[unnamed] → Bunu burada onaylamak için bilgisayarda CortexKit yazılımını güncelleyin.
+  $home=studio → Bunu burada onaylamak için studio bilgisayarında CortexKit yazılımını güncelleyin.
+
+approval/offer_armed
+  İzin vermek için yeniden dokunun
+
+approval/offer_armed_danger
+  Bu çok daha geniş erişime izin vermek için yeniden dokunun
+
+approval/offer_armed_decline
+  Bunu seçmek için yeniden dokunun
+
+approval/offer_checks
+  Onaylamak için siz olduğunuzu doğrulayın
+
+approval/offer_danger
+  Tehlikeli seçenekler
+
+approval/offer_danger_explained
+  Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+
+approval/only_app_not_proven
+  $device=android_phone → Bu telefon resmî Alfonso uygulamasını çalıştırdığını kanıtlayamıyor, bu yüzden bu komutun çalışması buradan onaylanamıyor. Yine de reddedebilirsiniz.
+  $device=computer → Bu bilgisayar resmî Alfonso uygulamasını çalıştırdığını kanıtlayamıyor, bu yüzden bu komutun çalışması buradan onaylanamıyor. Yine de reddedebilirsiniz.
+  $device=ipad → Bu iPad resmî Alfonso uygulamasını çalıştırdığını kanıtlayamıyor, bu yüzden bu komutun çalışması buradan onaylanamıyor. Yine de reddedebilirsiniz.
+  $device=iphone → Bu iPhone resmî Alfonso uygulamasını çalıştırdığını kanıtlayamıyor, bu yüzden bu komutun çalışması buradan onaylanamıyor. Yine de reddedebilirsiniz.
+
+approval/only_hidden
+  $device=android_phone → Bu istekte bu telefonun gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=computer → Bu istekte bu bilgisayarın gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=ipad → Bu istekte bu iPad’in gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=iphone → Bu istekte bu iPhone’un gösteremediği karakterler var, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+
+approval/only_input
+  Bunun için bir şey yazılması gerekiyor ve Alfonso uygulamasının bu sürümü bunu henüz yapamıyor. Yine de reddedebilirsiniz.
+
+approval/only_no_computer
+  $device=android_phone → Bu telefon bu isteğin hangi bilgisayarla ilgili olduğunu bilmiyor, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=computer → Bu bilgisayar bu isteğin hangi bilgisayarla ilgili olduğunu bilmiyor, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=ipad → Bu iPad bu isteğin hangi bilgisayarla ilgili olduğunu bilmiyor, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+  $device=iphone → Bu iPhone bu isteğin hangi bilgisayarla ilgili olduğunu bilmiyor, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+
+approval/only_unanswerable
+  Alfonso uygulamasının bu sürümü bu isteği okuyamıyor, bu yüzden istek burada cevaplanamıyor.
+
+approval/only_unreadable
+  $asker=fonso, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=fonso, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper adlı Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=nobody → Alfonso uygulamasının bu sürümü bu isteği okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=program, $program=Backup Helper → Alfonso uygulamasının bu sürümü, Backup Helper programının ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=program_on_home, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=program_on_home, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper adlı Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=quick → Alfonso uygulamasının bu sürümü, bir hızlı sohbetin ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=something_on_home, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=something_on_home, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper adlı Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=unknown_fonso, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=unknown_fonso, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper adlı Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=unknown_worker, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=unknown_worker, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper adlı Fonsonun ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=worker, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun yardımcı ajanının ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+  $asker=worker, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper için çalışan bir yardımcı ajanın ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
+
+approval/outcome_chat_ended
+  Onaylandı, ama yapılmadı: Fonsonun sohbeti bundan önce sona erdi.
+
+approval/outcome_done
+  Yapıldı
+
+approval/outcome_newer
+  Onaylandı. Sonrasında ne olduğunu görmek için uygulamayı güncelleyin.
+
+approval/outcome_not_done
+  Onaylandı, ama yapılmadı.
+
+approval/outcome_not_recorded
+  Onaylandı, ama yapılmadı: bilgisayar izni kaydedemedi.
+
+approval/outcome_refused
+  Onaylandı, ama yapılmadı: tam başlayacakken reddedildi.
+
+approval/outcome_settings_allowed
+  Bilgisayar, herhangi bir şeyi değiştirmeden önce onayı kontrol eder.
+
+approval/outcome_target_gone
+  Onaylandı, ama yapılmadı: ilgili olduğu şey artık yok.
+
+approval/outcome_unknown
+  Onaylandı, sonucu bilinmiyor
+
+approval/outcome_vault_access_allowed
+  Bu erişimi artık kullanabilir.
+
+approval/outcome_vault_access_new_plugin
+  Eklenti artık oturum açabilir.
+
+approval/outcome_waiting
+  Fonsonun bu izni kullanması bekleniyor.
+
+approval/parts
+  $first=Allow, $second=For a day → Allow · For a day
+
+approval/pick_at_least
+  $minimum=0 → En az 0 tane seçin
+  $minimum=1 → En az 1 tane seçin
+  $minimum=2 → En az 2 tane seçin
+  $minimum=5 → En az 5 tane seçin
+
+approval/pick_between
+  $maximum=0, $minimum=0 → En az 0, en fazla 0 tane seçin
+  $maximum=0, $minimum=1 → En az 1, en fazla 0 tane seçin
+  $maximum=0, $minimum=2 → En az 2, en fazla 0 tane seçin
+  $maximum=0, $minimum=5 → En az 5, en fazla 0 tane seçin
+  $maximum=1, $minimum=0 → En az 0, en fazla 1 tane seçin
+  $maximum=1, $minimum=1 → En az 1, en fazla 1 tane seçin
+  $maximum=1, $minimum=2 → En az 2, en fazla 1 tane seçin
+  $maximum=1, $minimum=5 → En az 5, en fazla 1 tane seçin
+  $maximum=2, $minimum=0 → En az 0, en fazla 2 tane seçin
+  $maximum=2, $minimum=1 → En az 1, en fazla 2 tane seçin
+  $maximum=2, $minimum=2 → En az 2, en fazla 2 tane seçin
+  $maximum=2, $minimum=5 → En az 5, en fazla 2 tane seçin
+  $maximum=5, $minimum=0 → En az 0, en fazla 5 tane seçin
+  $maximum=5, $minimum=1 → En az 1, en fazla 5 tane seçin
+  $maximum=5, $minimum=2 → En az 2, en fazla 5 tane seçin
+  $maximum=5, $minimum=5 → En az 5, en fazla 5 tane seçin
+
+approval/pick_exactly
+  $count=0 → 0 tane seçin
+  $count=1 → 1 tane seçin
+  $count=2 → 2 tane seçin
+  $count=5 → 5 tane seçin
+
+approval/pick_first_in
+  $section=Accounts → Önce “Accounts” bölümünde seçim yapın.
+
+approval/pick_first_one
+  $noun=mailbox → Önce bir mailbox seçin.
+
+approval/pick_first_some
+  $noun=mailbox → Önce en az bir mailbox seçin.
+
+approval/pick_more
+  $count=0 → 0 tane daha var, yalnızca tümünü seçerseniz dahil edilir.
+  $count=1 → 1 tane daha var, yalnızca tümünü seçerseniz dahil edilir.
+  $count=2 → 2 tane daha var, yalnızca tümünü seçerseniz dahil edilir.
+  $count=5 → 5 tane daha var, yalnızca tümünü seçerseniz dahil edilir.
+
+approval/pick_more_mailboxes
+  $count=0 → 0 posta kutusu daha var, yalnızca hesabın tamamını seçerseniz dahil edilir.
+  $count=1 → 1 posta kutusu daha var, yalnızca hesabın tamamını seçerseniz dahil edilir.
+  $count=2 → 2 posta kutusu daha var, yalnızca hesabın tamamını seçerseniz dahil edilir.
+  $count=5 → 5 posta kutusu daha var, yalnızca hesabın tamamını seçerseniz dahil edilir.
+
+approval/pick_no_new
+  $thing=Photo Library → Photo Library içine sonradan eklenenler artık dahil edilmez.
+
+approval/pick_no_new_mailboxes
+  $account=Work Mail → Work Mail hesabına sonradan eklenen posta kutuları artık dahil edilmez.
+
+approval/pick_no_new_mailboxes_nor_more
+  $account=Work Mail, $count=0 → Work Mail hesabına sonradan eklenen posta kutuları ve listede olmayan 0 tanesi artık dahil edilmez.
+  $account=Work Mail, $count=1 → Work Mail hesabına sonradan eklenen posta kutuları ve listede olmayan 1 tanesi artık dahil edilmez.
+  $account=Work Mail, $count=2 → Work Mail hesabına sonradan eklenen posta kutuları ve listede olmayan 2 tanesi artık dahil edilmez.
+  $account=Work Mail, $count=5 → Work Mail hesabına sonradan eklenen posta kutuları ve listede olmayan 5 tanesi artık dahil edilmez.
+
+approval/pick_no_new_nor_more
+  $count=0, $thing=Photo Library → Photo Library içine sonradan eklenenler ve listede olmayan 0 tanesi artık dahil edilmez.
+  $count=1, $thing=Photo Library → Photo Library içine sonradan eklenenler ve listede olmayan 1 tanesi artık dahil edilmez.
+  $count=2, $thing=Photo Library → Photo Library içine sonradan eklenenler ve listede olmayan 2 tanesi artık dahil edilmez.
+  $count=5, $thing=Photo Library → Photo Library içine sonradan eklenenler ve listede olmayan 5 tanesi artık dahil edilmez.
+
+approval/pick_none
+  Hiçbirini seçmeyin
+
+approval/pick_one_or_two
+  1 veya 2 tane seçin
+
+approval/pick_stays_out
+  Siz işaretlemedikçe dahil edilmez
+
+approval/pick_too_many
+  $maximum=0 → Tek tek en fazla 0 tane işaretlenebilir.
+  $maximum=1 → Tek tek en fazla 1 tane işaretlenebilir.
+  $maximum=2 → Tek tek en fazla 2 tane işaretlenebilir.
+  $maximum=5 → Tek tek en fazla 5 tane işaretlenebilir.
+
+approval/pick_up_to
+  $maximum=0 → En fazla 0 tane seçin
+  $maximum=1 → En fazla 1 tane seçin
+  $maximum=2 → En fazla 2 tane seçin
+  $maximum=5 → En fazla 5 tane seçin
+
+approval/programs_ask
+  Her zaman bu programlara bu proje için izin verilsin mi?
+
+approval/programs_ask_worktrees
+  Her zaman bu programlara bu proje ve projenin diğer çalışma kopyaları için izin verilsin mi?
+
+approval/programs_from_now_on
+  Bundan böyle
+
+approval/programs_hidden
+  $device=android_phone → Bu programların veya klasörlerin adlarında bu telefonun gösteremediği karakterler var, bu yüzden onlara buradan izin verilemiyor.
+  $device=computer → Bu programların veya klasörlerin adlarında bu bilgisayarın gösteremediği karakterler var, bu yüzden onlara buradan izin verilemiyor.
+  $device=ipad → Bu programların veya klasörlerin adlarında bu iPad’in gösteremediği karakterler var, bu yüzden onlara buradan izin verilemiyor.
+  $device=iphone → Bu programların veya klasörlerin adlarında bu iPhone’un gösteremediği karakterler var, bu yüzden onlara buradan izin verilemiyor.
+
+approval/programs_not_plain
+  Bu programların veya klasörlerin yeri düz bir dosya yolu olarak yazılmamış, bu yüzden onlara buradan izin verilemiyor.
+
+approval/programs_programs
+  Programlar
+
+approval/programs_project
+  Proje
+
+approval/programs_warning
+  Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+
+approval/programs_worktrees
+  Bu projenin diğer çalışma kopyalarında da
+
+approval/quick_project
+  $project=Orchard Photos → “Orchard Photos” projesinde
+
+approval/quoted
+  $text=Harbour Studio → “Harbour Studio”
+
+approval/request_calls_itself
+  $name=Harbour → İstek kendini “Harbour” olarak tanıtıyor.
+
+approval/send_answer_again
+  Cevabı yeniden gönder
+
+approval/settings_expired
+  Bu istek cevaplanmadan sona erdi
+
+approval/settings_keep
+  Onaylı ayarları koru
+
+approval/settings_still_wait
+  Değişiklikler hâlâ bekliyor, onlar için yeni bir istek gelecek.
+
+approval/settings_undo
+  $count=0 → Değişiklikleri geri al
+  $count=1 → Değişikliği geri al
+  $count=2 → Değişiklikleri geri al
+  $count=5 → Değişiklikleri geri al
+
+approval/sign_in_button_there
+  Bu kartın düğmesi orada, Alfonso uygulamasında.
+
+approval/source_in
+  $programming_language=TypeScript → Kaynak kod (TypeScript)
+
+approval/text_changed
+  Metin değişti. Yeniden okuyun.
+
+approval/text_not_opened
+  Metin açılamadı.
+
+approval/text_opening
+  Açılıyor…
+
+approval/text_scroll
+  İzin vermek için sona kadar kaydırın
+
+approval/text_shown_here
+  $label=Details → Details · Yalnızca burada gösteriliyor
+
+approval/ticks_not_read
+  Bunun nelere izin verdiği okunamadı. Yeniden deneyin.
+
+approval/ticks_reading
+  Bunun nelere izin verdiği okunuyor…
+
+approval/ticks_to_the_end
+  Nelere izin verdiğinizi görmek için sona kadar kaydırın.
+
+approval/try_again
+  Yeniden dene
+
+approval/vault_asking
+  $home=[unnamed] → Bilgisayardaki kasaya soruluyor…
+  $home=studio → studio bilgisayarındaki kasaya soruluyor…
+
+approval/vault_can_close
+  Bu sayfayı kapatabilirsiniz.
+
+approval/vault_maybe
+  Buna zaten izin verilmiş olabilir. Hâlâ gerekiyorsa size yeniden sorulur. İzinler sayfasına bakın.
+
+approval/vault_not_heard
+  $asker=fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=nobody → Buna izin verildi, ama Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=program, $program=Backup Helper → Buna izin verildi, ama Backup Helper programına henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=program_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=program_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=quick → Buna izin verildi, ama bir hızlı sohbete henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=something_on_home, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=something_on_home, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=unknown_fonso, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=unknown_fonso, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=unknown_worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=unknown_worker, $fonso=Juniper → Buna izin verildi, ama Juniper adlı Fonsoya henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=worker, $fonso=[unnamed] → Buna izin verildi, ama bir Fonsonun yardımcı ajanına henüz haber verilmedi. İzinler sayfasına bakın.
+  $asker=worker, $fonso=Juniper → Buna izin verildi, ama Juniper için çalışan bir yardımcı ajana henüz haber verilmedi. İzinler sayfasına bakın.
+
+approval/vault_telling
+  $asker=fonso, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
+  $asker=fonso, $fonso=Juniper → Juniper adlı Fonsoya haber veriliyor…
+  $asker=nobody → Fonsoya haber veriliyor…
+  $asker=program, $program=Backup Helper → Backup Helper programına haber veriliyor…
+  $asker=program_on_home, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
+  $asker=program_on_home, $fonso=Juniper → Juniper adlı Fonsoya haber veriliyor…
+  $asker=quick → Bir hızlı sohbete haber veriliyor…
+  $asker=something_on_home, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
+  $asker=something_on_home, $fonso=Juniper → Juniper adlı Fonsoya haber veriliyor…
+  $asker=unknown_fonso, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
+  $asker=unknown_fonso, $fonso=Juniper → Juniper adlı Fonsoya haber veriliyor…
+  $asker=unknown_worker, $fonso=[unnamed] → Bir Fonsoya haber veriliyor…
+  $asker=unknown_worker, $fonso=Juniper → Juniper adlı Fonsoya haber veriliyor…
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanına haber veriliyor…
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajana haber veriliyor…
+
+approval/vault_unsure
+  $home=[unnamed] → Bilgisayar buna zaten izin vermiş olabilir. Aynı cevap yeniden gönderiliyor ve yalnızca bir kez sayılıyor.
+  $home=studio → studio buna zaten izin vermiş olabilir. Aynı cevap yeniden gönderiliyor ve yalnızca bir kez sayılıyor.
+
+approval/who_asks
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso onay istiyor
+  $asker=fonso, $fonso=Juniper → Juniper onay istiyor
+  $asker=nobody → Onay gerekiyor
+  $asker=program, $program=Backup Helper → Backup Helper onay istiyor
+  $asker=program_on_home, $fonso=[unnamed] → Bir Fonso onay istiyor
+  $asker=program_on_home, $fonso=Juniper → Juniper onay istiyor
+  $asker=quick → Bir hızlı sohbet onay istiyor
+  $asker=something_on_home, $fonso=[unnamed] → Bir Fonso onay istiyor
+  $asker=something_on_home, $fonso=Juniper → Juniper onay istiyor
+  $asker=unknown_fonso, $fonso=[unnamed] → Bir Fonso onay istiyor
+  $asker=unknown_fonso, $fonso=Juniper → Juniper onay istiyor
+  $asker=unknown_worker, $fonso=[unnamed] → Bir Fonso onay istiyor
+  $asker=unknown_worker, $fonso=Juniper → Juniper onay istiyor
+  $asker=worker, $fonso=[unnamed] → Bir yardımcı ajan onay istiyor
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan onay istiyor
+
+approval/why_in_words
+  $fonso=[unnamed] → Fonso nedenini şöyle açıklıyor
+  $fonso=Juniper → Juniper nedenini şöyle açıklıyor
+
+approval/check_requester
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → Bir Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $program=Backup Helper → Backup Helper
+  $asker=program_on_home, $fonso=[unnamed] → Bir Fonso
+  $asker=program_on_home, $fonso=Juniper → Juniper
+  $asker=quick → Hızlı sohbet
+  $asker=something_on_home, $fonso=[unnamed] → Bir Fonso
+  $asker=something_on_home, $fonso=Juniper → Juniper
+  $asker=unknown_fonso, $fonso=[unnamed] → Bir Fonso
+  $asker=unknown_fonso, $fonso=Juniper → Juniper
+  $asker=unknown_worker, $fonso=[unnamed] → Bir Fonso
+  $asker=unknown_worker, $fonso=Juniper → Juniper
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan
+
+glance/glance_from
+  $home=[unnamed] → Bilgisayardan
+  $home=studio → studio bilgisayarından
+
+glance/glance_media
+  $cost=Cost: USD 0.04, $fonso=[unnamed], $output=one 10-second video → Cost: USD 0.04 · Bir Fonso: “one 10-second video”
+  $cost=Cost: USD 0.04, $fonso=Juniper, $output=one 10-second video → Cost: USD 0.04 · Juniper: “one 10-second video”
+
+glance/glance_media_no_output
+  $cost=Cost: USD 0.04, $fonso=[unnamed] → Cost: USD 0.04 · Bir Fonso
+  $cost=Cost: USD 0.04, $fonso=Juniper → Cost: USD 0.04 · Juniper
+
+glance/glance_recovery_file
+  Geçiş anahtarlı kurtarma dosyası oluşturulsun mu?
+
+glance/glance_spending
+  Harcama sınırına ulaşıldı.
+
+glance/glance_unreadable
+  Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+glance/module_asks
+  $module=aft → Temel Ajan Araçları bölümü onay istiyor
+  $module=astrocyte → Harcama Takibi bölümü onay istiyor
+  $module=basal → Otomasyonlar bölümü onay istiyor
+  $module=broca → Model Çalıştırıcı bölümü onay istiyor
+  $module=callosum → Bağlı Cihazlar bölümü onay istiyor
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü onay istiyor
+  $module=cingulate → Onaylar bölümü onay istiyor
+  $module=ckbus → Mesaj Yolu bölümü onay istiyor
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü onay istiyor
+  $module=colliculus → Ses ve Medya bölümü onay istiyor
+  $module=core → CortexKit onay istiyor
+  $module=engram → Yedekleme ve Geri Yükleme bölümü onay istiyor
+  $module=entorhinal → Fonsolar ve Projeler bölümü onay istiyor
+  $module=fusiform → Model Kataloğu bölümü onay istiyor
+  $module=inspect → İşlem İnceleyici bölümü onay istiyor
+  $module=insula → Kullanım Sınırları bölümü onay istiyor
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü onay istiyor
+  $module=mcp → MCP Ağ Geçidi bölümü onay istiyor
+  $module=motor → Uzak Derlemeler bölümü onay istiyor
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü onay istiyor
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü onay istiyor
+  $module=occipital → Sohbet Görünümleri bölümü onay istiyor
+  $module=other_service → Adsız hizmet onay istiyor
+  $module=plexus → Hizmet Bağlantıları bölümü onay istiyor
+  $module=prefrontal → Ajan Koordinasyonu bölümü onay istiyor
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü onay istiyor
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü onay istiyor
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü onay istiyor
+  $module=wernicke → Sohbet Botları bölümü onay istiyor
+
+media/media_a_day
+  $amount=USD 0.04 → Günde USD 0.04
+
+media/media_a_month
+  $amount=USD 0.04 → Ayda USD 0.04
+
+media/media_a_project
+  Bir proje
+
+media/media_a_provider
+  $device=android_phone → bu telefonun tanımadığı bir sağlayıcı
+  $device=computer → bu bilgisayarın tanımadığı bir sağlayıcı
+  $device=ipad → bu iPad’in tanımadığı bir sağlayıcı
+  $device=iphone → bu iPhone’un tanımadığı bir sağlayıcı
+
+media/media_a_sign_in
+  Bir oturum
+
+media/media_a_workspace
+  Bir çalışma alanı
+
+media/media_all
+  Üretilen tüm medya
+
+media/media_ask_every_time
+  Her seferinde sor
+
+media/media_asked_by
+  Neden soruluyor
+
+media/media_cost
+  Maliyet
+
+media/media_cost_short
+  $amount=USD 0.04 → Maliyet: USD 0.04
+
+media/media_default_ask
+  Medya bütçesi belirlenmemiş · Her seferinde sor (varsayılan)
+
+media/media_estimate_short
+  $amount=USD 0.04, $reserved=USD 0.05 → Tahmini: USD 0.04 · Ayrılacak: USD 0.05
+
+media/media_estimated_cost
+  Tahmini maliyet
+
+media/media_everyone
+  Herkes
+
+media/media_exceeds
+  $allowances=0, $limits=0 → Bu istek 0 harcama sınırını aşıyor.
+  $allowances=0, $limits=1 → Bu istek bir harcama sınırını aşıyor.
+  $allowances=0, $limits=2 → Bu istek 2 harcama sınırını aşıyor.
+  $allowances=0, $limits=5 → Bu istek 5 harcama sınırını aşıyor.
+  $allowances=1, $limits=0 → Bu istek bir medya bütçesini aşıyor.
+  $allowances=1, $limits=1 → Bu istek bir medya bütçesini ve bir harcama sınırını aşıyor.
+  $allowances=1, $limits=2 → Bu istek bir medya bütçesini ve 2 harcama sınırını aşıyor.
+  $allowances=1, $limits=5 → Bu istek bir medya bütçesini ve 5 harcama sınırını aşıyor.
+  $allowances=2, $limits=0 → Bu istek 2 medya bütçesini aşıyor.
+  $allowances=2, $limits=1 → Bu istek 2 medya bütçesini ve bir harcama sınırını aşıyor.
+  $allowances=2, $limits=2 → Bu istek 2 medya bütçesini ve 2 harcama sınırını aşıyor.
+  $allowances=2, $limits=5 → Bu istek 2 medya bütçesini ve 5 harcama sınırını aşıyor.
+  $allowances=5, $limits=0 → Bu istek 5 medya bütçesini aşıyor.
+  $allowances=5, $limits=1 → Bu istek 5 medya bütçesini ve bir harcama sınırını aşıyor.
+  $allowances=5, $limits=2 → Bu istek 5 medya bütçesini ve 2 harcama sınırını aşıyor.
+  $allowances=5, $limits=5 → Bu istek 5 medya bütçesini ve 5 harcama sınırını aşıyor.
+
+media/media_images
+  Resimler
+
+media/media_left
+  $amount=USD 0.04 → USD 0.04 kaldı
+
+media/media_may_cost_more
+  Sağlayıcı, ayrılan tutardan daha fazla ücret alabilir.
+
+media/media_model
+  Model
+
+media/media_fonso_label
+  $fonso=[unnamed] → Bir Fonso
+  $fonso=Juniper → Juniper
+
+media/media_music
+  Müzik
+
+media/media_one_off
+  $amount=USD 0.04 → Tek seferlik USD 0.04
+
+media/media_only_this_one
+  “Bir kez onayla” yalnızca bu istek için geçerlidir.
+
+media/media_other
+  Diğer medya
+
+media/media_speech
+  Seslendirme
+
+media/media_spending_limit
+  Harcama sınırı
+
+media/media_to_reserve
+  $amount=USD 0.04, $reserved=USD 0.05 → USD 0.04 · ayrılacak: USD 0.05
+
+media/media_transcription
+  Yazıya dökme
+
+media/media_unshown
+  $device=android_phone → Bu telefonda gösterilemiyor
+  $device=computer → Bu bilgisayarda gösterilemiyor
+  $device=ipad → Bu iPad’de gösterilemiyor
+  $device=iphone → Bu iPhone’da gösterilemiyor
+
+media/media_video
+  Video
+
+media/media_wants
+  $fonso=[unnamed], $output=one 10-second video → Bir Fonso şunu oluşturmak istiyor: “one 10-second video”
+  $fonso=Juniper, $output=one 10-second video → Juniper şunu oluşturmak istiyor: “one 10-second video”
+
+media/media_wants_unnamed
+  $fonso=[unnamed] → Bir Fonso medya oluşturmak istiyor
+  $fonso=Juniper → Juniper medya oluşturmak istiyor
+
+media/spending_for
+  $fonso=Juniper → Juniper için
+
+settings/applies_core
+  $home=[unnamed] → Bilgisayarda CortexKit yeniden başlayınca geçerli olur
+  $home=studio → studio bilgisayarında CortexKit yeniden başlayınca geçerli olur
+
+settings/applies_new_chats
+  Yeni sohbetlerde geçerli olur
+
+settings/applies_next
+  $module=aft → Temel Ajan Araçları bölümü bir sonraki kez başlayınca geçerli olur
+  $module=astrocyte → Harcama Takibi bölümü bir sonraki kez başlayınca geçerli olur
+  $module=basal → Otomasyonlar bölümü bir sonraki kez başlayınca geçerli olur
+  $module=broca → Model Çalıştırıcı bölümü bir sonraki kez başlayınca geçerli olur
+  $module=callosum → Bağlı Cihazlar bölümü bir sonraki kez başlayınca geçerli olur
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü bir sonraki kez başlayınca geçerli olur
+  $module=cingulate → Onaylar bölümü bir sonraki kez başlayınca geçerli olur
+  $module=ckbus → Mesaj Yolu bölümü bir sonraki kez başlayınca geçerli olur
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü bir sonraki kez başlayınca geçerli olur
+  $module=colliculus → Ses ve Medya bölümü bir sonraki kez başlayınca geçerli olur
+  $module=core → CortexKit bir sonraki kez başlayınca geçerli olur
+  $module=engram → Yedekleme ve Geri Yükleme bölümü bir sonraki kez başlayınca geçerli olur
+  $module=entorhinal → Fonsolar ve Projeler bölümü bir sonraki kez başlayınca geçerli olur
+  $module=fusiform → Model Kataloğu bölümü bir sonraki kez başlayınca geçerli olur
+  $module=inspect → İşlem İnceleyici bölümü bir sonraki kez başlayınca geçerli olur
+  $module=insula → Kullanım Sınırları bölümü bir sonraki kez başlayınca geçerli olur
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü bir sonraki kez başlayınca geçerli olur
+  $module=mcp → MCP Ağ Geçidi bölümü bir sonraki kez başlayınca geçerli olur
+  $module=motor → Uzak Derlemeler bölümü bir sonraki kez başlayınca geçerli olur
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü bir sonraki kez başlayınca geçerli olur
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü bir sonraki kez başlayınca geçerli olur
+  $module=occipital → Sohbet Görünümleri bölümü bir sonraki kez başlayınca geçerli olur
+  $module=other_service → Adsız hizmet bir sonraki kez başlayınca geçerli olur
+  $module=plexus → Hizmet Bağlantıları bölümü bir sonraki kez başlayınca geçerli olur
+  $module=prefrontal → Ajan Koordinasyonu bölümü bir sonraki kez başlayınca geçerli olur
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü bir sonraki kez başlayınca geçerli olur
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü bir sonraki kez başlayınca geçerli olur
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü bir sonraki kez başlayınca geçerli olur
+  $module=wernicke → Sohbet Botları bölümü bir sonraki kez başlayınca geçerli olur
+
+settings/applies_now
+  Hemen geçerli olur
+
+settings/applies_reconnect
+  $module=aft → Temel Ajan Araçları bölümü yeniden bağlanınca geçerli olur
+  $module=astrocyte → Harcama Takibi bölümü yeniden bağlanınca geçerli olur
+  $module=basal → Otomasyonlar bölümü yeniden bağlanınca geçerli olur
+  $module=broca → Model Çalıştırıcı bölümü yeniden bağlanınca geçerli olur
+  $module=callosum → Bağlı Cihazlar bölümü yeniden bağlanınca geçerli olur
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden bağlanınca geçerli olur
+  $module=cingulate → Onaylar bölümü yeniden bağlanınca geçerli olur
+  $module=ckbus → Mesaj Yolu bölümü yeniden bağlanınca geçerli olur
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü yeniden bağlanınca geçerli olur
+  $module=colliculus → Ses ve Medya bölümü yeniden bağlanınca geçerli olur
+  $module=core → CortexKit yeniden bağlanınca geçerli olur
+  $module=engram → Yedekleme ve Geri Yükleme bölümü yeniden bağlanınca geçerli olur
+  $module=entorhinal → Fonsolar ve Projeler bölümü yeniden bağlanınca geçerli olur
+  $module=fusiform → Model Kataloğu bölümü yeniden bağlanınca geçerli olur
+  $module=inspect → İşlem İnceleyici bölümü yeniden bağlanınca geçerli olur
+  $module=insula → Kullanım Sınırları bölümü yeniden bağlanınca geçerli olur
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü yeniden bağlanınca geçerli olur
+  $module=mcp → MCP Ağ Geçidi bölümü yeniden bağlanınca geçerli olur
+  $module=motor → Uzak Derlemeler bölümü yeniden bağlanınca geçerli olur
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden bağlanınca geçerli olur
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden bağlanınca geçerli olur
+  $module=occipital → Sohbet Görünümleri bölümü yeniden bağlanınca geçerli olur
+  $module=other_service → Adsız hizmet yeniden bağlanınca geçerli olur
+  $module=plexus → Hizmet Bağlantıları bölümü yeniden bağlanınca geçerli olur
+  $module=prefrontal → Ajan Koordinasyonu bölümü yeniden bağlanınca geçerli olur
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden bağlanınca geçerli olur
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü yeniden bağlanınca geçerli olur
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü yeniden bağlanınca geçerli olur
+  $module=wernicke → Sohbet Botları bölümü yeniden bağlanınca geçerli olur
+
+settings/applies_restart
+  $module=aft → Temel Ajan Araçları bölümü yeniden başlayınca geçerli olur
+  $module=astrocyte → Harcama Takibi bölümü yeniden başlayınca geçerli olur
+  $module=basal → Otomasyonlar bölümü yeniden başlayınca geçerli olur
+  $module=broca → Model Çalıştırıcı bölümü yeniden başlayınca geçerli olur
+  $module=callosum → Bağlı Cihazlar bölümü yeniden başlayınca geçerli olur
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlayınca geçerli olur
+  $module=cingulate → Onaylar bölümü yeniden başlayınca geçerli olur
+  $module=ckbus → Mesaj Yolu bölümü yeniden başlayınca geçerli olur
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü yeniden başlayınca geçerli olur
+  $module=colliculus → Ses ve Medya bölümü yeniden başlayınca geçerli olur
+  $module=core → CortexKit yeniden başlayınca geçerli olur
+  $module=engram → Yedekleme ve Geri Yükleme bölümü yeniden başlayınca geçerli olur
+  $module=entorhinal → Fonsolar ve Projeler bölümü yeniden başlayınca geçerli olur
+  $module=fusiform → Model Kataloğu bölümü yeniden başlayınca geçerli olur
+  $module=inspect → İşlem İnceleyici bölümü yeniden başlayınca geçerli olur
+  $module=insula → Kullanım Sınırları bölümü yeniden başlayınca geçerli olur
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü yeniden başlayınca geçerli olur
+  $module=mcp → MCP Ağ Geçidi bölümü yeniden başlayınca geçerli olur
+  $module=motor → Uzak Derlemeler bölümü yeniden başlayınca geçerli olur
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden başlayınca geçerli olur
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden başlayınca geçerli olur
+  $module=occipital → Sohbet Görünümleri bölümü yeniden başlayınca geçerli olur
+  $module=other_service → Adsız hizmet yeniden başlayınca geçerli olur
+  $module=plexus → Hizmet Bağlantıları bölümü yeniden başlayınca geçerli olur
+  $module=prefrontal → Ajan Koordinasyonu bölümü yeniden başlayınca geçerli olur
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden başlayınca geçerli olur
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü yeniden başlayınca geçerli olur
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü yeniden başlayınca geçerli olur
+  $module=wernicke → Sohbet Botları bölümü yeniden başlayınca geçerli olur
+
+settings/applies_unknown
+  Ne zaman geçerli olacağı bilinmiyor
+
+settings/changed_by
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=fonso, $fonso=Juniper → Juniper değiştirdi
+  $asker=nobody, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=nobody, $fonso=Juniper → Juniper değiştirdi
+  $asker=program, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=program, $fonso=Juniper → Juniper değiştirdi
+  $asker=program_on_home, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=program_on_home, $fonso=Juniper → Juniper değiştirdi
+  $asker=quick → Bir hızlı sohbette değiştirildi
+  $asker=something_on_home, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=something_on_home, $fonso=Juniper → Juniper değiştirdi
+  $asker=unknown_fonso, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=unknown_fonso, $fonso=Juniper → Juniper değiştirdi
+  $asker=unknown_worker, $fonso=[unnamed] → Bir Fonso değiştirdi
+  $asker=unknown_worker, $fonso=Juniper → Juniper değiştirdi
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı değiştirdi
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan değiştirdi
+
+settings/changed_others
+  Bunu bir kişi veya başka bir program da değiştirdi.
+
+settings/changed_unknown
+  Bunu kimin değiştirdiği bilinmiyor.
+
+settings/changed_while
+  $asker=fonso, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=fonso, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=nobody, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=nobody, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=program, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=program, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=program_on_home, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=program_on_home, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=quick → Bir hızlı sohbetin komutu çalışırken değişti.
+  $asker=something_on_home, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=something_on_home, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=unknown_fonso, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=unknown_fonso, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=unknown_worker, $fonso=[unnamed] → Bir Fonsonun komutu çalışırken değişti.
+  $asker=unknown_worker, $fonso=Juniper → Juniper adlı Fonsonun komutu çalışırken değişti.
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanının komutu çalışırken değişti.
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajanın komutu çalışırken değişti.
+
+settings/changed_wrote
+  $asker=fonso, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=nobody, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=nobody, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=program, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=program, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=program_on_home, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=program_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=quick, $text=Set the limit to 5 → Hızlı sohbette şu yazıldı: “Set the limit to 5”
+  $asker=something_on_home, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=something_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=unknown_fonso, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=unknown_fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=unknown_worker, $fonso=[unnamed], $text=Set the limit to 5 → Bir Fonso şunu yazdı: “Set the limit to 5”
+  $asker=unknown_worker, $fonso=Juniper, $text=Set the limit to 5 → Juniper şunu yazdı: “Set the limit to 5”
+  $asker=worker, $text=Set the limit to 5 → Yardımcı ajan şunu yazdı: “Set the limit to 5”
+
+settings/effect_core
+  $home=[unnamed] → Bilgisayarda CortexKit yeniden başlatılır
+  $home=studio → studio bilgisayarında CortexKit yeniden başlatılır
+
+settings/effect_goes_back
+  Ayarlar daha eski bir sürüme döner.
+
+settings/effect_matches
+  Ardından bilgisayar yeni ayarları uygular. Ayarlara uymak için bazı CortexKit bölümleri başlayabilir, durabilir veya yeniden başlayabilir.
+
+settings/effect_reconnect
+  $module=aft → Temel Ajan Araçları bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=astrocyte → Harcama Takibi bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=basal → Otomasyonlar bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=broca → Model Çalıştırıcı bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=callosum → Bağlı Cihazlar bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=cingulate → Onaylar bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=ckbus → Mesaj Yolu bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=claustrum → Kimlik Bilgileri Kasası bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=colliculus → Ses ve Medya bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=core → CortexKit yazılımının açık bağlantıları kapanıp yeniden açılır.
+  $module=engram → Yedekleme ve Geri Yükleme bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=entorhinal → Fonsolar ve Projeler bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=fusiform → Model Kataloğu bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=inspect → İşlem İnceleyici bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=insula → Kullanım Sınırları bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=mcp → MCP Ağ Geçidi bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=motor → Uzak Derlemeler bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=nats_hub → Mesaj Yolu Merkezi bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=nats_server → Mesaj Yolu Sunucusu bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=occipital → Sohbet Görünümleri bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=other_service → Adsız hizmetin açık bağlantıları kapanıp yeniden açılır.
+  $module=plexus → Hizmet Bağlantıları bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=prefrontal → Ajan Koordinasyonu bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümünün açık bağlantıları kapanıp yeniden açılır.
+  $module=wernicke → Sohbet Botları bölümünün açık bağlantıları kapanıp yeniden açılır.
+
+settings/effect_restart
+  $module=aft → Temel Ajan Araçları bölümü yeniden başlatılır
+  $module=astrocyte → Harcama Takibi bölümü yeniden başlatılır
+  $module=basal → Otomasyonlar bölümü yeniden başlatılır
+  $module=broca → Model Çalıştırıcı bölümü yeniden başlatılır
+  $module=callosum → Bağlı Cihazlar bölümü yeniden başlatılır
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlatılır
+  $module=cingulate → Onaylar bölümü yeniden başlatılır
+  $module=ckbus → Mesaj Yolu bölümü yeniden başlatılır
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü yeniden başlatılır
+  $module=colliculus → Ses ve Medya bölümü yeniden başlatılır
+  $module=core → CortexKit yeniden başlatılır
+  $module=engram → Yedekleme ve Geri Yükleme bölümü yeniden başlatılır
+  $module=entorhinal → Fonsolar ve Projeler bölümü yeniden başlatılır
+  $module=fusiform → Model Kataloğu bölümü yeniden başlatılır
+  $module=inspect → İşlem İnceleyici bölümü yeniden başlatılır
+  $module=insula → Kullanım Sınırları bölümü yeniden başlatılır
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü yeniden başlatılır
+  $module=mcp → MCP Ağ Geçidi bölümü yeniden başlatılır
+  $module=motor → Uzak Derlemeler bölümü yeniden başlatılır
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden başlatılır
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden başlatılır
+  $module=occipital → Sohbet Görünümleri bölümü yeniden başlatılır
+  $module=other_service → Adsız hizmet yeniden başlatılır
+  $module=plexus → Hizmet Bağlantıları bölümü yeniden başlatılır
+  $module=prefrontal → Ajan Koordinasyonu bölümü yeniden başlatılır
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden başlatılır
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü yeniden başlatılır
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü yeniden başlatılır
+  $module=wernicke → Sohbet Botları bölümü yeniden başlatılır
+
+settings/effect_together
+  $module=aft → Temel Ajan Araçları bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=astrocyte → Harcama Takibi bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=basal → Otomasyonlar bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=broca → Model Çalıştırıcı bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=callosum → Bağlı Cihazlar bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=cingulate → Onaylar bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=ckbus → Mesaj Yolu bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=claustrum → Kimlik Bilgileri Kasası bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=colliculus → Ses ve Medya bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=core → CortexKit yazılımının tüm yeni ayarları aynı anda geçerli olur.
+  $module=engram → Yedekleme ve Geri Yükleme bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=entorhinal → Fonsolar ve Projeler bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=fusiform → Model Kataloğu bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=inspect → İşlem İnceleyici bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=insula → Kullanım Sınırları bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=mcp → MCP Ağ Geçidi bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=motor → Uzak Derlemeler bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=nats_hub → Mesaj Yolu Merkezi bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=nats_server → Mesaj Yolu Sunucusu bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=occipital → Sohbet Görünümleri bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=other_service → Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+  $module=plexus → Hizmet Bağlantıları bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=prefrontal → Ajan Koordinasyonu bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümünün tüm yeni ayarları aynı anda geçerli olur.
+  $module=wernicke → Sohbet Botları bölümünün tüm yeni ayarları aynı anda geçerli olur.
+
+settings/effect_waits_core
+  $home=[unnamed] → Bilgisayarda CortexKit yeniden başlayana kadar bekler.
+  $home=studio → studio bilgisayarında CortexKit yeniden başlayana kadar bekler.
+
+settings/effect_waits_start
+  $module=aft → Temel Ajan Araçları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=astrocyte → Harcama Takibi bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=basal → Otomasyonlar bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=broca → Model Çalıştırıcı bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=callosum → Bağlı Cihazlar bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=cingulate → Onaylar bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=ckbus → Mesaj Yolu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=claustrum → Kimlik Bilgileri Kasası bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=colliculus → Ses ve Medya bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=core → CortexKit çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=engram → Yedekleme ve Geri Yükleme bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=entorhinal → Fonsolar ve Projeler bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=fusiform → Model Kataloğu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=inspect → İşlem İnceleyici bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=insula → Kullanım Sınırları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=mcp → MCP Ağ Geçidi bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=motor → Uzak Derlemeler bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=nats_hub → Mesaj Yolu Merkezi bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=nats_server → Mesaj Yolu Sunucusu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=occipital → Sohbet Görünümleri bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=other_service → Adsız hizmet çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=plexus → Hizmet Bağlantıları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=prefrontal → Ajan Koordinasyonu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=wernicke → Sohbet Botları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+
+settings/file_adopts
+  Bu dosyanın elle değiştirilmiş halini kabul eder
+
+settings/file_gone
+  Bu dosyanın silinmiş olmasını kabul eder
+
+settings/file_writes
+  Bu dosyayı değiştirir
+
+settings/folders_projects
+  Projeler
+
+settings/policy_file
+  $module=aft → Temel Ajan Araçları bölümünün ayar dosyası
+  $module=astrocyte → Harcama Takibi bölümünün ayar dosyası
+  $module=basal → Otomasyonlar bölümünün ayar dosyası
+  $module=broca → Model Çalıştırıcı bölümünün ayar dosyası
+  $module=callosum → Bağlı Cihazlar bölümünün ayar dosyası
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümünün ayar dosyası
+  $module=cingulate → Onaylar bölümünün ayar dosyası
+  $module=ckbus → Mesaj Yolu bölümünün ayar dosyası
+  $module=claustrum → Kimlik Bilgileri Kasası bölümünün ayar dosyası
+  $module=colliculus → Ses ve Medya bölümünün ayar dosyası
+  $module=core → CortexKit yazılımının ayar dosyası
+  $module=engram → Yedekleme ve Geri Yükleme bölümünün ayar dosyası
+  $module=entorhinal → Fonsolar ve Projeler bölümünün ayar dosyası
+  $module=fusiform → Model Kataloğu bölümünün ayar dosyası
+  $module=inspect → İşlem İnceleyici bölümünün ayar dosyası
+  $module=insula → Kullanım Sınırları bölümünün ayar dosyası
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümünün ayar dosyası
+  $module=mcp → MCP Ağ Geçidi bölümünün ayar dosyası
+  $module=motor → Uzak Derlemeler bölümünün ayar dosyası
+  $module=nats_hub → Mesaj Yolu Merkezi bölümünün ayar dosyası
+  $module=nats_server → Mesaj Yolu Sunucusu bölümünün ayar dosyası
+  $module=occipital → Sohbet Görünümleri bölümünün ayar dosyası
+  $module=other_service → Adsız hizmetin ayar dosyası
+  $module=plexus → Hizmet Bağlantıları bölümünün ayar dosyası
+  $module=prefrontal → Ajan Koordinasyonu bölümünün ayar dosyası
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün ayar dosyası
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümünün ayar dosyası
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümünün ayar dosyası
+  $module=wernicke → Sohbet Botları bölümünün ayar dosyası
+
+settings/policy_hidden
+  Değişiyor. İçeriği gizli, bu yüzden burada gösterilemiyor.
+
+settings/policy_own
+  CortexKit yazılımının kendi ayarları
+
+settings/policy_permissions
+  $module=aft → Temel Ajan Araçları bölümünün bildirdiği ihtiyaçlar
+  $module=astrocyte → Harcama Takibi bölümünün bildirdiği ihtiyaçlar
+  $module=basal → Otomasyonlar bölümünün bildirdiği ihtiyaçlar
+  $module=broca → Model Çalıştırıcı bölümünün bildirdiği ihtiyaçlar
+  $module=callosum → Bağlı Cihazlar bölümünün bildirdiği ihtiyaçlar
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümünün bildirdiği ihtiyaçlar
+  $module=cingulate → Onaylar bölümünün bildirdiği ihtiyaçlar
+  $module=ckbus → Mesaj Yolu bölümünün bildirdiği ihtiyaçlar
+  $module=claustrum → Kimlik Bilgileri Kasası bölümünün bildirdiği ihtiyaçlar
+  $module=colliculus → Ses ve Medya bölümünün bildirdiği ihtiyaçlar
+  $module=core → CortexKit yazılımının bildirdiği ihtiyaçlar
+  $module=engram → Yedekleme ve Geri Yükleme bölümünün bildirdiği ihtiyaçlar
+  $module=entorhinal → Fonsolar ve Projeler bölümünün bildirdiği ihtiyaçlar
+  $module=fusiform → Model Kataloğu bölümünün bildirdiği ihtiyaçlar
+  $module=inspect → İşlem İnceleyici bölümünün bildirdiği ihtiyaçlar
+  $module=insula → Kullanım Sınırları bölümünün bildirdiği ihtiyaçlar
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümünün bildirdiği ihtiyaçlar
+  $module=mcp → MCP Ağ Geçidi bölümünün bildirdiği ihtiyaçlar
+  $module=motor → Uzak Derlemeler bölümünün bildirdiği ihtiyaçlar
+  $module=nats_hub → Mesaj Yolu Merkezi bölümünün bildirdiği ihtiyaçlar
+  $module=nats_server → Mesaj Yolu Sunucusu bölümünün bildirdiği ihtiyaçlar
+  $module=occipital → Sohbet Görünümleri bölümünün bildirdiği ihtiyaçlar
+  $module=other_service → Adsız hizmetin bildirdiği ihtiyaçlar
+  $module=plexus → Hizmet Bağlantıları bölümünün bildirdiği ihtiyaçlar
+  $module=prefrontal → Ajan Koordinasyonu bölümünün bildirdiği ihtiyaçlar
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün bildirdiği ihtiyaçlar
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümünün bildirdiği ihtiyaçlar
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümünün bildirdiği ihtiyaçlar
+  $module=wernicke → Sohbet Botları bölümünün bildirdiği ihtiyaçlar
+
+settings/policy_program
+  $module=aft → Temel Ajan Araçları bölümünün onaylı programı
+  $module=astrocyte → Harcama Takibi bölümünün onaylı programı
+  $module=basal → Otomasyonlar bölümünün onaylı programı
+  $module=broca → Model Çalıştırıcı bölümünün onaylı programı
+  $module=callosum → Bağlı Cihazlar bölümünün onaylı programı
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümünün onaylı programı
+  $module=cingulate → Onaylar bölümünün onaylı programı
+  $module=ckbus → Mesaj Yolu bölümünün onaylı programı
+  $module=claustrum → Kimlik Bilgileri Kasası bölümünün onaylı programı
+  $module=colliculus → Ses ve Medya bölümünün onaylı programı
+  $module=core → CortexKit yazılımının onaylı programı
+  $module=engram → Yedekleme ve Geri Yükleme bölümünün onaylı programı
+  $module=entorhinal → Fonsolar ve Projeler bölümünün onaylı programı
+  $module=fusiform → Model Kataloğu bölümünün onaylı programı
+  $module=inspect → İşlem İnceleyici bölümünün onaylı programı
+  $module=insula → Kullanım Sınırları bölümünün onaylı programı
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümünün onaylı programı
+  $module=mcp → MCP Ağ Geçidi bölümünün onaylı programı
+  $module=motor → Uzak Derlemeler bölümünün onaylı programı
+  $module=nats_hub → Mesaj Yolu Merkezi bölümünün onaylı programı
+  $module=nats_server → Mesaj Yolu Sunucusu bölümünün onaylı programı
+  $module=occipital → Sohbet Görünümleri bölümünün onaylı programı
+  $module=other_service → Adsız hizmetin onaylı programı
+  $module=plexus → Hizmet Bağlantıları bölümünün onaylı programı
+  $module=prefrontal → Ajan Koordinasyonu bölümünün onaylı programı
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün onaylı programı
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümünün onaylı programı
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümünün onaylı programı
+  $module=wernicke → Sohbet Botları bölümünün onaylı programı
+
+settings/policy_same
+  Hiçbir ayar değişmiyor.
+
+settings/program_none
+  Program yok
+
+settings/program_unreadable
+  Bu uygulamanın gösteremediği bir şey
+
+settings/replaces_unreadable
+  $home=[unnamed], $module=aft → Bilgisayardaki Temel Ajan Araçları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=astrocyte → Bilgisayardaki Harcama Takibi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=basal → Bilgisayardaki Otomasyonlar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=broca → Bilgisayardaki Model Çalıştırıcı bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=callosum → Bilgisayardaki Bağlı Cihazlar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=cerebellum → Bilgisayardaki Tarayıcı ve Bilgisayar Kullanımı bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=cingulate → Bilgisayardaki Onaylar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=ckbus → Bilgisayardaki Mesaj Yolu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=claustrum → Bilgisayardaki Kimlik Bilgileri Kasası bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=colliculus → Bilgisayardaki Ses ve Medya bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=core → Bilgisayardaki CortexKit yazılımının ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=engram → Bilgisayardaki Yedekleme ve Geri Yükleme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=entorhinal → Bilgisayardaki Fonsolar ve Projeler bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=fusiform → Bilgisayardaki Model Kataloğu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=inspect → Bilgisayardaki İşlem İnceleyici bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=insula → Bilgisayardaki Kullanım Sınırları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=magic_context → Bilgisayardaki Bağlam ve Bellek Yöneticisi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=mcp → Bilgisayardaki MCP Ağ Geçidi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=motor → Bilgisayardaki Uzak Derlemeler bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=nats_hub → Bilgisayardaki Mesaj Yolu Merkezi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=nats_server → Bilgisayardaki Mesaj Yolu Sunucusu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=occipital → Bilgisayardaki Sohbet Görünümleri bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=other_service → Bilgisayardaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=plexus → Bilgisayardaki Hizmet Bağlantıları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=prefrontal → Bilgisayardaki Ajan Koordinasyonu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=striatum → Bilgisayardaki Yapay Zekâ Modeli Yönlendirme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=synapse → Bilgisayardaki Yerel Yapay Zekâ Motoru bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=thalamus → Bilgisayardaki Üçüncü Taraf Ajan Programları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=wernicke → Bilgisayardaki Sohbet Botları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=aft → studio bilgisayarındaki Temel Ajan Araçları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=astrocyte → studio bilgisayarındaki Harcama Takibi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=basal → studio bilgisayarındaki Otomasyonlar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=broca → studio bilgisayarındaki Model Çalıştırıcı bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=callosum → studio bilgisayarındaki Bağlı Cihazlar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=cerebellum → studio bilgisayarındaki Tarayıcı ve Bilgisayar Kullanımı bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=cingulate → studio bilgisayarındaki Onaylar bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=ckbus → studio bilgisayarındaki Mesaj Yolu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=claustrum → studio bilgisayarındaki Kimlik Bilgileri Kasası bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=colliculus → studio bilgisayarındaki Ses ve Medya bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=core → studio bilgisayarındaki CortexKit yazılımının ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=engram → studio bilgisayarındaki Yedekleme ve Geri Yükleme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=entorhinal → studio bilgisayarındaki Fonsolar ve Projeler bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=fusiform → studio bilgisayarındaki Model Kataloğu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=inspect → studio bilgisayarındaki İşlem İnceleyici bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=insula → studio bilgisayarındaki Kullanım Sınırları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=magic_context → studio bilgisayarındaki Bağlam ve Bellek Yöneticisi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=mcp → studio bilgisayarındaki MCP Ağ Geçidi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=motor → studio bilgisayarındaki Uzak Derlemeler bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=nats_hub → studio bilgisayarındaki Mesaj Yolu Merkezi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=nats_server → studio bilgisayarındaki Mesaj Yolu Sunucusu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=occipital → studio bilgisayarındaki Sohbet Görünümleri bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=other_service → studio bilgisayarındaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=plexus → studio bilgisayarındaki Hizmet Bağlantıları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=prefrontal → studio bilgisayarındaki Ajan Koordinasyonu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=striatum → studio bilgisayarındaki Yapay Zekâ Modeli Yönlendirme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=synapse → studio bilgisayarındaki Yerel Yapay Zekâ Motoru bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=thalamus → studio bilgisayarındaki Üçüncü Taraf Ajan Programları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=wernicke → studio bilgisayarındaki Sohbet Botları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+
+settings/safety_from_to
+  $after=balanced, $before=balanced → Dengeli → Dengeli
+  $after=balanced, $before=careful → Dikkatli → Dengeli
+  $after=balanced, $before=custom → Özel → Dengeli
+  $after=balanced, $before=locked → Kilitli → Dengeli
+  $after=balanced, $before=open → Açık → Dengeli
+  $after=careful, $before=balanced → Dengeli → Dikkatli
+  $after=careful, $before=careful → Dikkatli → Dikkatli
+  $after=careful, $before=custom → Özel → Dikkatli
+  $after=careful, $before=locked → Kilitli → Dikkatli
+  $after=careful, $before=open → Açık → Dikkatli
+  $after=custom, $before=balanced → Dengeli → Özel
+  $after=custom, $before=careful → Dikkatli → Özel
+  $after=custom, $before=custom → Özel → Özel
+  $after=custom, $before=locked → Kilitli → Özel
+  $after=custom, $before=open → Açık → Özel
+  $after=locked, $before=balanced → Dengeli → Kilitli
+  $after=locked, $before=careful → Dikkatli → Kilitli
+  $after=locked, $before=custom → Özel → Kilitli
+  $after=locked, $before=locked → Kilitli → Kilitli
+  $after=locked, $before=open → Açık → Kilitli
+  $after=open, $before=balanced → Dengeli → Açık
+  $after=open, $before=careful → Dikkatli → Açık
+  $after=open, $before=custom → Özel → Açık
+  $after=open, $before=locked → Kilitli → Açık
+  $after=open, $before=open → Açık → Açık
+
+settings/safety_value
+  $after=balanced → Dengeli
+  $after=careful → Dikkatli
+  $after=custom → Özel
+  $after=locked → Kilitli
+  $after=open → Açık
+
+settings/scope_project
+  Proje
+
+settings/scope_workspace
+  Çalışma alanı
+
+settings/settings_empty
+  boş
+
+settings/settings_exact
+  Değerlerin tam hali
+
+settings/settings_files
+  Ayar dosyaları
+
+settings/settings_hidden
+  gizli bir değer
+
+settings/settings_hidden_other
+  başka bir gizli değer
+
+settings/settings_hidden_same
+  aynı gizli değer
+
+settings/settings_hidden_unknown
+  gizli, değişti mi bilinmiyor
+
+settings/settings_keep_note
+  Onaylı ayarları korursanız dosya olduğu gibi kalır, içindeki yeni değerler ise geçerli olmaz.
+
+settings/settings_loosens
+  Bir korumayı zayıflatır
+
+settings/settings_no
+  kapalı
+
+settings/settings_not_set
+  ayarlanmamış
+
+settings/settings_not_shown
+  Bu uygulamanın gösteremediği bölümler
+
+settings/settings_programs
+  Çalışacak programlar
+
+settings/settings_safety
+  Güvenlik düzeyi
+
+settings/settings_when
+  Ne zaman geçerli olur
+
+settings/settings_yes
+  açık
+
+settings/source
+  Kaynak kod
+
+settings/source_default
+  Varsayılan
+
+settings/source_project
+  Proje ayarı
+
+settings/source_unknown
+  Bu uygulamanın bilmediği bir yerden geliyor
+
+settings/source_workspace
+  Çalışma alanı ayarı
+
+settings/source_yours
+  Sizin ayarınız
+
+settings/starts_changed_active
+  Şu anda daha eski bir programla çalışıyor. Bu plandaki programla yeniden başlatılır.
+
+settings/starts_changed_target
+  Programı o sürümden bu yana değişti. Şu anda diskte olan programla yeniden başlatılır.
+
+settings/module_title
+  $module=aft → Temel Ajan Araçları
+  $module=astrocyte → Harcama Takibi
+  $module=basal → Otomasyonlar
+  $module=broca → Model Çalıştırıcı
+  $module=callosum → Bağlı Cihazlar
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı
+  $module=cingulate → Onaylar
+  $module=ckbus → Mesaj Yolu
+  $module=claustrum → Kimlik Bilgileri Kasası
+  $module=colliculus → Ses ve Medya
+  $module=core → CortexKit
+  $module=engram → Yedekleme ve Geri Yükleme
+  $module=entorhinal → Fonsolar ve Projeler
+  $module=fusiform → Model Kataloğu
+  $module=inspect → İşlem İnceleyici
+  $module=insula → Kullanım Sınırları
+  $module=magic_context → Bağlam ve Bellek Yöneticisi
+  $module=mcp → MCP Ağ Geçidi
+  $module=motor → Uzak Derlemeler
+  $module=nats_hub → Mesaj Yolu Merkezi
+  $module=nats_server → Mesaj Yolu Sunucusu
+  $module=occipital → Sohbet Görünümleri
+  $module=other_service → Adsız hizmet
+  $module=plexus → Hizmet Bağlantıları
+  $module=prefrontal → Ajan Koordinasyonu
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme
+  $module=synapse → Yerel Yapay Zekâ Motoru
+  $module=thalamus → Üçüncü Taraf Ajan Programları
+  $module=wernicke → Sohbet Botları
+
+signed/access_add
+  $name=Harbour → “Harbour” eklentisi eklensin mi?
+
+signed/access_asked_name
+  $name=Harbour → “Harbour” adını istemişti.
+
+signed/access_can
+  Şunları yapabilecek:
+
+signed/access_give
+  $name=Harbour → “Harbour” eklentisine daha fazla erişim verilsin mi?
+
+signed/access_give_part
+  $module=aft → Temel Ajan Araçları bölümüne daha fazla erişim verilsin mi?
+  $module=astrocyte → Harcama Takibi bölümüne daha fazla erişim verilsin mi?
+  $module=basal → Otomasyonlar bölümüne daha fazla erişim verilsin mi?
+  $module=broca → Model Çalıştırıcı bölümüne daha fazla erişim verilsin mi?
+  $module=callosum → Bağlı Cihazlar bölümüne daha fazla erişim verilsin mi?
+  $module=cerebellum → Tarayıcı ve Bilgisayar Kullanımı bölümüne daha fazla erişim verilsin mi?
+  $module=cingulate → Onaylar bölümüne daha fazla erişim verilsin mi?
+  $module=ckbus → Mesaj Yolu bölümüne daha fazla erişim verilsin mi?
+  $module=claustrum → Kimlik Bilgileri Kasası bölümüne daha fazla erişim verilsin mi?
+  $module=colliculus → Ses ve Medya bölümüne daha fazla erişim verilsin mi?
+  $module=core → CortexKit yazılımına daha fazla erişim verilsin mi?
+  $module=engram → Yedekleme ve Geri Yükleme bölümüne daha fazla erişim verilsin mi?
+  $module=entorhinal → Fonsolar ve Projeler bölümüne daha fazla erişim verilsin mi?
+  $module=fusiform → Model Kataloğu bölümüne daha fazla erişim verilsin mi?
+  $module=inspect → İşlem İnceleyici bölümüne daha fazla erişim verilsin mi?
+  $module=insula → Kullanım Sınırları bölümüne daha fazla erişim verilsin mi?
+  $module=magic_context → Bağlam ve Bellek Yöneticisi bölümüne daha fazla erişim verilsin mi?
+  $module=mcp → MCP Ağ Geçidi bölümüne daha fazla erişim verilsin mi?
+  $module=motor → Uzak Derlemeler bölümüne daha fazla erişim verilsin mi?
+  $module=nats_hub → Mesaj Yolu Merkezi bölümüne daha fazla erişim verilsin mi?
+  $module=nats_server → Mesaj Yolu Sunucusu bölümüne daha fazla erişim verilsin mi?
+  $module=occipital → Sohbet Görünümleri bölümüne daha fazla erişim verilsin mi?
+  $module=other_service → Adsız hizmete daha fazla erişim verilsin mi?
+  $module=plexus → Hizmet Bağlantıları bölümüne daha fazla erişim verilsin mi?
+  $module=prefrontal → Ajan Koordinasyonu bölümüne daha fazla erişim verilsin mi?
+  $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümüne daha fazla erişim verilsin mi?
+  $module=synapse → Yerel Yapay Zekâ Motoru bölümüne daha fazla erişim verilsin mi?
+  $module=thalamus → Üçüncü Taraf Ajan Programları bölümüne daha fazla erişim verilsin mi?
+  $module=wernicke → Sohbet Botları bölümüne daha fazla erişim verilsin mi?
+
+signed/access_give_unknown
+  $name=Harbour → “Harbour” bölümüne daha fazla erişim verilsin mi?
+
+signed/access_list_all
+  $name=Work Logins → Şu gruptaki gizli bilgileri, içeriklerini okumadan görmek: “Work Logins”
+
+signed/access_list_one
+  $name=Harbour token → Şu gizli bilginin var olduğunu, içeriğini okumadan görmek: “Harbour token”
+
+signed/access_nothing
+  Hiçbir erişim istemiyor. Daha sonra erişim verebilirsiniz.
+
+signed/access_read_all
+  $name=Work Logins → Şu gruptaki tüm gizli bilgileri okumak: “Work Logins”
+
+signed/access_read_one
+  $name=Harbour token → Şu gizli bilgiyi okumak: “Harbour token”
+
+signed/act_allow_revoked
+  Siz geri alana kadar izin ver
+
+signed/another_computer
+  başka bir bilgisayar
+
+signed/asked_from
+  $home=[unnamed] → İstek başka bir bilgisayardan geldi
+  $home=studio → İstek studio bilgisayarından geldi
+
+signed/asker_not_yours
+  Sizin Fonsolarınızdan biri değil.
+
+signed/check_everywhere
+  tüm bilgisayarlarda
+
+signed/code_changed
+  Bu kart hazırlandığından beri bilgisayarda bir şey değişti. İşlemi, başlattığınız yerden yeniden başlatın.
+
+signed/code_decided
+  Bu istek zaten cevaplandı.
+
+signed/code_expired
+  Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
+
+signed/code_grant_conflict
+  Başka bir izin bu izne engel oluyor. İzinler sayfasına bakın.
+
+signed/code_home_elsewhere
+  Gizli bilgiler başka bir bilgisayarda saklanıyor.
+
+signed/code_invalid
+  Bilgisayar onayı kabul etmedi. İsteğin süresi dolmuş veya istek zaten cevaplanmış olabilir.
+
+signed/code_key_unproven
+  $device=android_phone → Bilgisayar, bu telefonun onay anahtarını henüz doğrulamadı. Biraz sonra yeniden deneyin.
+  $device=computer → O bilgisayar, bu bilgisayarın onay anahtarını henüz doğrulamadı. Biraz sonra yeniden deneyin.
+  $device=ipad → Bilgisayar, bu iPad’in onay anahtarını henüz doğrulamadı. Biraz sonra yeniden deneyin.
+  $device=iphone → Bilgisayar, bu iPhone’un onay anahtarını henüz doğrulamadı. Biraz sonra yeniden deneyin.
+
+signed/code_name_used
+  Başka bir eklenti zaten bu adı kullanıyor. İşlemi başka bir adla yeniden başlatın.
+
+signed/code_no_keys
+  $device=android_phone → Bilgisayarda bu telefonun anahtarları henüz yok. Yeniden deneyin.
+  $device=computer → O bilgisayarda bu bilgisayarın anahtarları henüz yok. Yeniden deneyin.
+  $device=ipad → Bilgisayarda bu iPad’in anahtarları henüz yok. Yeniden deneyin.
+  $device=iphone → Bilgisayarda bu iPhone’un anahtarları henüz yok. Yeniden deneyin.
+
+signed/code_no_pairing
+  $device=android_phone → Bilgisayar, bu telefonun eşleştirmesini şu anda kontrol edemedi. Yeniden deneyin.
+  $device=computer → O bilgisayar, bu bilgisayarın eşleştirmesini şu anda kontrol edemedi. Yeniden deneyin.
+  $device=ipad → Bilgisayar, bu iPad’in eşleştirmesini şu anda kontrol edemedi. Yeniden deneyin.
+  $device=iphone → Bilgisayar, bu iPhone’un eşleştirmesini şu anda kontrol edemedi. Yeniden deneyin.
+
+signed/code_no_programs
+  $home=[unnamed] → Bilgisayar henüz sudo parolalarını kabul etmiyor.
+  $home=studio → studio henüz sudo parolalarını kabul etmiyor.
+
+signed/code_not_found
+  $device=android_phone → Bilgisayarda böyle bir gizli bilgi yok veya bilgisayar, bu telefonun gizli bilgileri kullanmasına izin vermiyor.
+  $device=computer → O bilgisayarda böyle bir gizli bilgi yok veya o bilgisayar, bu bilgisayarın gizli bilgileri kullanmasına izin vermiyor.
+  $device=ipad → Bilgisayarda böyle bir gizli bilgi yok veya bilgisayar, bu iPad’in gizli bilgileri kullanmasına izin vermiyor.
+  $device=iphone → Bilgisayarda böyle bir gizli bilgi yok veya bilgisayar, bu iPhone’un gizli bilgileri kullanmasına izin vermiyor.
+
+signed/code_not_genuine
+  Bunu yalnızca Alfonso uygulamasının yayımlanmış bir sürümü onaylayabilir.
+
+signed/code_not_understood
+  Bilgisayar isteği kabul etmedi. Alfonso uygulamasının bu sürümü bilgisayardakiyle uyuşmuyor olabilir.
+
+signed/code_other
+  Bilgisayar isteği reddetti.
+
+signed/code_other_keys
+  $device=android_phone → Bilgisayarda bu telefon için başka anahtarlar kayıtlı. Bu telefon yeniden eşleştirilene kadar gizli bilgi kaydedemez ve onaylayamaz.
+  $device=computer → O bilgisayarda bu bilgisayar için başka anahtarlar kayıtlı. Bu bilgisayar yeniden eşleştirilene kadar gizli bilgi kaydedemez ve onaylayamaz.
+  $device=ipad → Bilgisayarda bu iPad için başka anahtarlar kayıtlı. Bu iPad yeniden eşleştirilene kadar gizli bilgi kaydedemez ve onaylayamaz.
+  $device=iphone → Bilgisayarda bu iPhone için başka anahtarlar kayıtlı. Bu iPhone yeniden eşleştirilene kadar gizli bilgi kaydedemez ve onaylayamaz.
+
+signed/code_remote_setup
+  Bilgisayar, gizli bilgilerin hangi bilgisayarda saklandığını belirleyemiyor.
+
+signed/code_replaced
+  Kayıtlı anahtar değişti veya kaldırıldı.
+
+signed/code_revoking
+  Bilgisayar hâlâ başka izinleri geri alıyor. Biraz sonra yeniden deneyin.
+
+signed/code_setup
+  Bilgisayar, gizli bilgileri saklamak için henüz ayarlanmadı.
+
+signed/code_store
+  Bilgisayar bunu kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyin.
+
+signed/code_sync_not_ready
+  $home=[unnamed] → Bilgisayar, anahtarları henüz diğer bilgisayarlarınızla paylaşmıyor.
+  $home=studio → studio, anahtarları henüz diğer bilgisayarlarınızla paylaşmıyor.
+
+signed/code_too_large
+  Bu, bilgisayarın kabul ettiğinden daha büyük.
+
+signed/covers_fonso
+  Yalnızca bu Fonso için geçerli, yardımcı ajanları için değil.
+
+signed/covers_what_asked
+  Yalnızca isteği gönderen için geçerli.
+
+signed/covers_worker
+  Yalnızca bu yardımcı ajan için geçerli.
+
+signed/covers_workers
+  Fonso ve tüm yardımcı ajanları için geçerli.
+
+signed/effect_change
+  Değiştirme
+
+signed/effect_read
+  Okuma
+
+signed/effect_send
+  Gönderme
+
+signed/expects_in_words
+  $fonso=[unnamed] → Fonsonun beklediği sonuç
+  $fonso=Juniper → Juniper adlı Fonsonun beklediği sonuç
+
+signed/far_text
+  $asker=fonso, $fonso=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=fonso, $fonso=Juniper, $secret=Harbour token → Siz izni geri alana kadar Juniper, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=nobody, $fonso=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=nobody, $fonso=Juniper, $secret=Harbour token → Siz izni geri alana kadar Juniper, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program, $fonso=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program, $fonso=Juniper, $secret=Harbour token → Siz izni geri alana kadar Juniper, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program_on_home, $home=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bilgisayardaki bir program, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program_on_home, $home=studio, $secret=Harbour token → Siz izni geri alana kadar studio bilgisayarındaki bir program, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=quick, $fonso=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=quick, $fonso=Juniper, $secret=Harbour token → Siz izni geri alana kadar Juniper, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=something_on_home, $home=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bilgisayardaki bir şey, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=something_on_home, $home=studio, $secret=Harbour token → Siz izni geri alana kadar studio bilgisayarındaki bir şey, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=android_phone, $secret=Harbour token → Siz izni geri alana kadar bu telefonun tanımadığı bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=computer, $secret=Harbour token → Siz izni geri alana kadar bu bilgisayarın tanımadığı bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=ipad, $secret=Harbour token → Siz izni geri alana kadar bu iPad’in tanımadığı bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=iphone, $secret=Harbour token → Siz izni geri alana kadar bu iPhone’un tanımadığı bir Fonso, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_worker, $secret=Harbour token → Siz izni geri alana kadar bir yardımcı ajan, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=worker, $fonso=[unnamed], $secret=Harbour token → Siz izni geri alana kadar bir Fonsonun yardımcı ajanı, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=worker, $fonso=Juniper, $secret=Harbour token → Siz izni geri alana kadar Juniper için çalışan bir yardımcı ajan, “Harbour token” adlı gizli bilgiyi kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+
+signed/far_text_many
+  $asker=fonso, $fonso=[unnamed] → Siz izni geri alana kadar bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=fonso, $fonso=Juniper → Siz izni geri alana kadar Juniper, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=nobody, $fonso=[unnamed] → Siz izni geri alana kadar bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=nobody, $fonso=Juniper → Siz izni geri alana kadar Juniper, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program, $fonso=[unnamed] → Siz izni geri alana kadar bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program, $fonso=Juniper → Siz izni geri alana kadar Juniper, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program_on_home, $home=[unnamed] → Siz izni geri alana kadar bilgisayardaki bir program, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=program_on_home, $home=studio → Siz izni geri alana kadar studio bilgisayarındaki bir program, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=quick, $fonso=[unnamed] → Siz izni geri alana kadar bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=quick, $fonso=Juniper → Siz izni geri alana kadar Juniper, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=something_on_home, $home=[unnamed] → Siz izni geri alana kadar bilgisayardaki bir şey, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=something_on_home, $home=studio → Siz izni geri alana kadar studio bilgisayarındaki bir şey, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=android_phone → Siz izni geri alana kadar bu telefonun tanımadığı bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=computer → Siz izni geri alana kadar bu bilgisayarın tanımadığı bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=ipad → Siz izni geri alana kadar bu iPad’in tanımadığı bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_fonso, $device=iphone → Siz izni geri alana kadar bu iPhone’un tanımadığı bir Fonso, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=unknown_worker → Siz izni geri alana kadar bir yardımcı ajan, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=worker, $fonso=[unnamed] → Siz izni geri alana kadar bir Fonsonun yardımcı ajanı, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+  $asker=worker, $fonso=Juniper → Siz izni geri alana kadar Juniper için çalışan bir yardımcı ajan, bu gizli bilgileri kullanabilecek. Bu, isteğin şu anda gerektirdiğinden daha fazla. İzni, İzinler sayfasında geri alabilirsiniz.
+
+signed/far_title
+  Siz geri alana kadar geçerli
+
+signed/here_away
+  $home=[unnamed] → Bilgisayara ulaşılamıyor.
+  $home=studio → studio bilgisayarına ulaşılamıyor.
+
+signed/here_confirm
+  $device=android_phone, $home=[unnamed] → Önce bilgisayarda bu telefonu onaylayın. O zamana kadar oradaki gizli bilgiler bu telefondan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu telefon için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=android_phone, $home=studio → Önce studio bilgisayarında bu telefonu onaylayın. O zamana kadar oradaki gizli bilgiler bu telefondan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu telefon için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=computer, $home=[unnamed] → Önce o bilgisayarda bu bilgisayarı onaylayın. O zamana kadar oradaki gizli bilgiler bu bilgisayardan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu bilgisayar için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=computer, $home=studio → Önce studio bilgisayarında bu bilgisayarı onaylayın. O zamana kadar oradaki gizli bilgiler bu bilgisayardan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu bilgisayar için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=ipad, $home=[unnamed] → Önce bilgisayarda bu iPad’i onaylayın. O zamana kadar oradaki gizli bilgiler bu iPad’den kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu iPad için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=ipad, $home=studio → Önce studio bilgisayarında bu iPad’i onaylayın. O zamana kadar oradaki gizli bilgiler bu iPad’den kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu iPad için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=iphone, $home=[unnamed] → Önce bilgisayarda bu iPhone’u onaylayın. O zamana kadar oradaki gizli bilgiler bu iPhone’dan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu iPhone için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+  $device=iphone, $home=studio → Önce studio bilgisayarında bu iPhone’u onaylayın. O zamana kadar oradaki gizli bilgiler bu iPhone’dan kullanılamaz. Orada “Bilgisayarlar” sayfasını açıp bu iPhone için kasa kullanımına izin verin veya aşağıdaki komutu çalıştırın.
+
+signed/here_elsewhere
+  $device=android_phone → Bu istek, bu telefonla eşleştirilmemiş bir bilgisayarla ilgili. Bir bilgisayarda cevaplayın.
+  $device=computer → Bu istek, bu bilgisayarla eşleştirilmemiş bir bilgisayarla ilgili. Bir bilgisayarda cevaplayın.
+  $device=ipad → Bu istek, bu iPad ile eşleştirilmemiş bir bilgisayarla ilgili. Bir bilgisayarda cevaplayın.
+  $device=iphone → Bu istek, bu iPhone ile eşleştirilmemiş bir bilgisayarla ilgili. Bir bilgisayarda cevaplayın.
+
+signed/here_no_finger
+  $device=android_phone → Bunu onaylamak için Android ayarlarında parmak izinizi veya yüzünüzü ekleyin. Bu telefonda yalnızca ekran kilidi yetmez.
+  $device=computer → Bunu onaylamak için bilgisayarınızın ayarlarında parmak izinizi veya yüzünüzü ekleyin. Bu bilgisayarda yalnızca parola yetmez.
+  $device=ipad → Bunu onaylamak için Ayarlar uygulamasında parmak izinizi veya yüzünüzü ekleyin. Bu iPad’de yalnızca parola yetmez.
+  $device=iphone → Bunu onaylamak için Ayarlar uygulamasında parmak izinizi veya yüzünüzü ekleyin. Bu iPhone’da yalnızca parola yetmez.
+
+signed/here_no_lock
+  $device=android_phone → Bunu onaylamak için bu telefonda bir ekran kilidi ayarlayın.
+  $device=computer → Bunu onaylamak için bu bilgisayarda bir parola ayarlayın.
+  $device=ipad → Bunu onaylamak için bu iPad’de bir parola ayarlayın.
+  $device=iphone → Bunu onaylamak için bu iPhone’da bir parola ayarlayın.
+
+signed/here_no_phones
+  $home=[unnamed] → Bilgisayardaki kasa için telefon erişimi kapalı.
+  $home=studio → studio bilgisayarındaki kasa için telefon erişimi kapalı.
+
+signed/here_no_sensor
+  $device=android_phone → Bu telefon bunu onaylayamıyor. Siz olduğunuzu doğrulamak için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=computer → Bu bilgisayar bunu onaylayamıyor. Siz olduğunuzu doğrulamak için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=ipad → Bu iPad bunu onaylayamıyor. Siz olduğunuzu doğrulamak için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  $device=iphone → Bu iPhone bunu onaylayamıyor. Siz olduğunuzu doğrulamak için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+
+signed/here_not_accepted
+  $device=android_phone, $home=[unnamed] → Bu telefon, o bilgisayar için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=android_phone, $home=studio → Bu telefon, studio bilgisayarı için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=computer, $home=[unnamed] → Bu bilgisayar, o bilgisayar için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=computer, $home=studio → Bu bilgisayar, studio bilgisayarı için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=ipad, $home=[unnamed] → Bu iPad, o bilgisayar için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=ipad, $home=studio → Bu iPad, studio bilgisayarı için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=iphone, $home=[unnamed] → Bu iPhone, o bilgisayar için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+  $device=iphone, $home=studio → Bu iPhone, studio bilgisayarı için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+
+signed/here_preparing
+  $device=android_phone, $home=[unnamed] → Bu telefon, o bilgisayar için onay vermeye ayarlanıyor…
+  $device=android_phone, $home=studio → Bu telefon, studio bilgisayarı için onay vermeye ayarlanıyor…
+  $device=computer, $home=[unnamed] → Bu bilgisayar, o bilgisayar için onay vermeye ayarlanıyor…
+  $device=computer, $home=studio → Bu bilgisayar, studio bilgisayarı için onay vermeye ayarlanıyor…
+  $device=ipad, $home=[unnamed] → Bu iPad, o bilgisayar için onay vermeye ayarlanıyor…
+  $device=ipad, $home=studio → Bu iPad, studio bilgisayarı için onay vermeye ayarlanıyor…
+  $device=iphone, $home=[unnamed] → Bu iPhone, o bilgisayar için onay vermeye ayarlanıyor…
+  $device=iphone, $home=studio → Bu iPhone, studio bilgisayarı için onay vermeye ayarlanıyor…
+
+signed/here_refused
+  $device=android_phone → Bu telefon bu kasa için onay veremez. Bir bilgisayar kullanın.
+  $device=computer → Bu bilgisayar bu kasa için onay veremez. Bir bilgisayar kullanın.
+  $device=ipad → Bu iPad bu kasa için onay veremez. Bir bilgisayar kullanın.
+  $device=iphone → Bu iPhone bu kasa için onay veremez. Bir bilgisayar kullanın.
+
+signed/holder_automation
+  $flow=Daily Briefing, $version=4 → “Daily Briefing” otomasyonu, sürüm 4
+
+signed/holder_computer
+  Her bilgisayar
+
+signed/holder_package
+  $package=Harbour Reporter → “Harbour Reporter” paketi
+
+signed/holder_project
+  $project=Orchard Photos → “Orchard Photos” projesindeki herkes
+
+signed/holder_fonso
+  $device=android_phone, $fonso=[unnamed], $workers=with_workers → Bu telefonun tanımadığı bir Fonso ve yardımcı ajanları
+  $device=android_phone, $fonso=[unnamed], $workers=only → Yalnızca bu telefonun tanımadığı bir Fonso, yardımcı ajanları hariç
+  $device=android_phone, $fonso=[unnamed], $workers=other → Bu telefonun tanımadığı bir Fonso
+  $fonso=Juniper, $workers=with_workers → Juniper ve yardımcı ajanları
+  $fonso=Juniper, $workers=only → Yalnızca Juniper
+  $fonso=Juniper, $workers=other → Juniper
+  $device=computer, $fonso=[unnamed], $workers=with_workers → Bu bilgisayarın tanımadığı bir Fonso ve yardımcı ajanları
+  $device=computer, $fonso=[unnamed], $workers=only → Yalnızca bu bilgisayarın tanımadığı bir Fonso, yardımcı ajanları hariç
+  $device=computer, $fonso=[unnamed], $workers=other → Bu bilgisayarın tanımadığı bir Fonso
+  $device=ipad, $fonso=[unnamed], $workers=with_workers → Bu iPad’in tanımadığı bir Fonso ve yardımcı ajanları
+  $device=ipad, $fonso=[unnamed], $workers=only → Yalnızca bu iPad’in tanımadığı bir Fonso, yardımcı ajanları hariç
+  $device=ipad, $fonso=[unnamed], $workers=other → Bu iPad’in tanımadığı bir Fonso
+  $device=iphone, $fonso=[unnamed], $workers=with_workers → Bu iPhone’un tanımadığı bir Fonso ve yardımcı ajanları
+  $device=iphone, $fonso=[unnamed], $workers=only → Yalnızca bu iPhone’un tanımadığı bir Fonso, yardımcı ajanları hariç
+  $device=iphone, $fonso=[unnamed], $workers=other → Bu iPhone’un tanımadığı bir Fonso
+
+signed/how_long
+  Geçerlilik süresi
+
+signed/install_runs_elsewhere
+  Başka bir bilgisayarda çalışır
+
+signed/install_runs_on
+  $home=[unnamed] → Bilgisayarda çalışır
+  $home=studio → studio bilgisayarında çalışır
+
+signed/install_says_itself
+  Kendisi hakkında söyledikleri
+
+signed/install_text
+  İzin verirseniz otomasyonun bu sürümü yüklenir ve listedeki her şeyi kullanabilir. Bu izin, otomasyon kaldırılana veya sürümü değişene kadar sürer.
+
+signed/install_title
+  $flow=Daily Briefing → “Daily Briefing” otomasyonu yüklensin mi?
+
+signed/install_version
+  $version=4 → Sürüm 4
+
+signed/key_basic
+  $name=build → Bu token ile “build” adıyla oturum açılır
+
+signed/key_bearer
+  Anahtar, Authorization başlığında bearer token olarak gönderilir
+
+signed/key_header
+  $name=X-API-Key → Anahtar “X-API-Key” başlığında gönderilir
+
+signed/key_json
+  $name=/auth/key → Anahtar, JSON gövdesinde şu yerde gönderilir: “/auth/key”
+
+signed/key_place_unknown
+  Anahtar, bu uygulamanın bilmediği bir yerde gönderilir.
+
+signed/key_query
+  $name=api_key → Anahtar “api_key” sorgu parametresinde gönderilir
+
+signed/lasts_day
+  Bir günlüğüne
+
+signed/lasts_hour
+  Bir saatliğine
+
+signed/lasts_hour_from_now
+  İzin verdikten sonra bir saatliğine
+
+signed/lasts_installed
+  Bu sürüm yüklü olduğu sürece
+
+signed/lasts_once
+  Bir kez
+
+signed/lasts_revoked
+  Siz geri alana kadar
+
+signed/lasts_until
+  $time=14:05 → Şu zamana kadar: ⟨14:05⟩
+
+signed/login_never_seen
+  Fonso parolayı hiçbir zaman görmez. Parolayı oturum açma formuna bilgisayar yazar.
+
+signed/login_pressed
+  Fonso parolayı hiçbir zaman görmez. Bilgisayar parolayı oturum açma formuna yazar ve oturum açma düğmesine basar.
+
+signed/login_presses
+  Oturum açma düğmesine de basar
+
+signed/neither_never_seen
+  Fonso bu gizli bilgileri hiçbir zaman görmez.
+
+signed/no_contradicts
+  Bu istek kendi içinde çelişiyor, bu yüzden isteğe izin verilemiyor. İsteği reddedin.
+
+signed/no_fonso
+  Bu istekte hangi Fonsonun onay istediği belirtilmemiş, bu yüzden isteğe izin verilemiyor.
+
+signed/no_hidden_value
+  $device=android_phone → Bu istekteki bir değer gizli ve bu telefon bu değerin değişip değişmediğini anlayamıyor. Bu yüzden isteğe burada izin verilemiyor.
+  $device=computer → Bu istekteki bir değer gizli ve bu bilgisayar bu değerin değişip değişmediğini anlayamıyor. Bu yüzden isteğe burada izin verilemiyor.
+  $device=ipad → Bu istekteki bir değer gizli ve bu iPad bu değerin değişip değişmediğini anlayamıyor. Bu yüzden isteğe burada izin verilemiyor.
+  $device=iphone → Bu istekteki bir değer gizli ve bu iPhone bu değerin değişip değişmediğini anlayamıyor. Bu yüzden isteğe burada izin verilemiyor.
+
+signed/no_more_than_shown
+  Bu istekte, Alfonso uygulamasının bu sürümünün gösterebildiğinden fazlası var, bu yüzden isteğe burada izin verilemiyor.
+
+signed/no_needs_more
+  Bu istek için onayınızın yanında başka bir şey daha gerekiyor ve Alfonso uygulamasının bu sürümü bunu sizden isteyemiyor.
+
+signed/no_newer
+  Bu istek için Alfonso uygulamasının daha yeni bir sürümü gerekiyor. Uygulamayı güncelleyin veya isteği başka bir cihazda cevaplayın.
+
+signed/no_other_computer
+  Bu otomasyon başka bir bilgisayarda çalışıyor, bu yüzden otomasyona burada izin verilemiyor.
+
+signed/no_other_vault
+  Bu istekte başka bir bilgisayarın kasası belirtilmiş, bu yüzden isteği yalnızca reddedebilirsiniz.
+
+signed/no_request_over
+  Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
+
+signed/no_too_many
+  $count=0 → Bunun için 0 imza gerekiyor. Bir bilgisayarda cevaplayın.
+  $count=1 → Bunun için 1 imza gerekiyor. Bir bilgisayarda cevaplayın.
+  $count=2 → Bunun için 2 imza gerekiyor. Bir bilgisayarda cevaplayın.
+  $count=5 → Bunun için 5 imza gerekiyor. Bir bilgisayarda cevaplayın.
+
+signed/no_unreadable
+  Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+signed/no_words_unreadable
+  Bu otomasyonun kendisi hakkında söyledikleri okunamıyor, bu yüzden otomasyona burada izin verilemiyor.
+
+signed/nothing_allowed
+  $reason=The request has expired. → Hiçbir şeye izin verilmedi. The request has expired.
+
+signed/on_no_length
+  Dahil edilen isteklerin ortak bir geçerlilik süresi yok. Geri kalanlara izin vermek için birini çıkarın.
+
+signed/on_none
+  İzin vermek için en az bir isteği dahil edin.
+
+signed/on_not_usable
+  Bu istek değişti. Yeniden açın.
+
+signed/only_methods
+  $methods=GET + POST → Yalnızca GET ve POST istekleri
+
+signed/open_settings
+  Ayarları aç
+
+signed/perm_sheet_on
+  $computers=studio + laptop → Şurada geçerli: studio ve laptop
+
+signed/permission_install
+  Bu otomasyon yüklensin mi?
+
+signed/permission_install_use
+  Otomasyon yüklensin ve bu erişime izin verilsin mi?
+
+signed/permission_keep
+  Zaten verilmiş bu izinler korunsun mu?
+
+signed/permission_many
+  $count=0 → Bu 0 izin verilsin mi?
+  $count=1 → Bu 1 izin verilsin mi?
+  $count=2 → Bu 2 izin verilsin mi?
+  $count=5 → Bu 5 izin verilsin mi?
+
+signed/permission_many_install
+  $count=0 → Otomasyon yüklensin ve 0 izin verilsin mi?
+  $count=1 → Otomasyon yüklensin ve 1 izin verilsin mi?
+  $count=2 → Otomasyon yüklensin ve 2 izin verilsin mi?
+  $count=5 → Otomasyon yüklensin ve 5 izin verilsin mi?
+
+signed/permission_many_keep
+  $count=0 → Zaten verilmiş bu 0 izin korunsun mu?
+  $count=1 → Zaten verilmiş bu 1 izin korunsun mu?
+  $count=2 → Zaten verilmiş bu 2 izin korunsun mu?
+  $count=5 → Zaten verilmiş bu 5 izin korunsun mu?
+
+signed/permission_replaces
+  $count=0 → Daha önceki 0 iznin yerine geçer
+  $count=1 → Daha önceki bir iznin yerine geçer
+  $count=2 → Daha önceki 2 iznin yerine geçer
+  $count=5 → Daha önceki 5 iznin yerine geçer
+
+signed/permission_use
+  Bu erişime izin verilsin mi?
+
+signed/reach_only
+  $home=[unnamed] → Yalnızca bilgisayarda
+  $home=studio → Yalnızca studio bilgisayarında
+
+signed/resource_account
+  Hesap
+
+signed/resource_email
+  E-posta
+
+signed/resource_folder
+  Klasör
+
+signed/resource_host
+  Sunucu
+
+signed/resource_mail_domain
+  E-posta alan adı
+
+signed/resource_repository
+  Depo
+
+signed/resource_target
+  Hedef
+
+signed/resource_website
+  Web sitesi
+
+signed/secret_never_seen
+  Fonso gizli bilgiyi hiçbir zaman görmez. Gizli bilgiyi Fonsonun gönderdiği isteklere bilgisayar ekler.
+
+signed/secret_sent_only
+  Yalnızca şuraya gönderilir
+
+signed/secret_signs_in
+  Şurada oturum açar
+
+signed/secret_sudo_on
+  $home=[unnamed] → Bilgisayardaki sudo programı kullanır
+  $home=studio → studio bilgisayarındaki sudo programı kullanır
+
+signed/secrets_never_seen
+  Fonso onları hiçbir zaman görmez. Onları Fonsonun gönderdiği isteklere bilgisayar ekler.
+
+signed/settings_changed_in_files
+  $count=0 → CortexKit dosyalarında 0 ayar değiştirildi
+  $count=1 → CortexKit dosyalarında bir ayar değiştirildi
+  $count=2 → CortexKit dosyalarında 2 ayar değiştirildi
+  $count=5 → CortexKit dosyalarında 5 ayar değiştirildi
+
+signed/settings_not_yet
+  $count=0 → Siz onaylayana kadar geçerli değiller.
+  $count=1 → Siz onaylayana kadar geçerli değil.
+  $count=2 → Siz onaylayana kadar geçerli değiller.
+  $count=5 → Siz onaylayana kadar geçerli değiller.
+
+signed/settings_on
+  $home=[unnamed] → Bilgisayardaki ayarlar
+  $home=studio → studio bilgisayarındaki ayarlar
+
+signed/sign_settings_title
+  Bu ayar değişikliği onaylansın mı?
+
+signed/signed_cannot
+  $device=android_phone → Bu istek bu telefonda onaylanamıyor.
+  $device=computer → Bu istek bu bilgisayarda onaylanamıyor.
+  $device=ipad → Bu istek bu iPad’de onaylanamıyor.
+  $device=iphone → Bu istek bu iPhone’da onaylanamıyor.
+
+signed/signed_changed
+  İstek değişti. Hiçbir şey gönderilmedi.
+
+signed/signed_check_clock
+  $device=android_phone → Bu telefonun tarih ve saatini kontrol edin.
+  $device=computer → Bu bilgisayarın tarih ve saatini kontrol edin.
+  $device=ipad → Bu iPad’in tarih ve saatini kontrol edin.
+  $device=iphone → Bu iPhone’un tarih ve saatini kontrol edin.
+
+signed/signed_delivery_over
+  Onayın bilgisayara ulaşması için tanınan süre geçti.
+
+signed/signed_not_verified
+  Onay doğrulanamadı. Hiçbir şey değiştirilmedi.
+
+signed/signed_permission_over
+  Bu iznin süresi doldu.
+
+signed/signed_tap_not_set_up
+  $home=[unnamed] → Bu, bilgisayarda ayarlanamadı. Yeniden deneyin.
+  $home=studio → Bu, studio bilgisayarında ayarlanamadı. Yeniden deneyin.
+
+signed/signed_vault_away
+  Kasaya zamanında ulaşılamadı. Hiçbir şeye izin verilmedi.
+
+signed/signed_vault_not_all
+  Kasa, bu otomasyon için gerekenlerin tümüne izin vermedi, bu yüzden otomasyon yüklenmedi.
+
+signed/signed_vault_refused
+  Kasa buna izin vermedi. Hiçbir şey değişmedi.
+
+signed/signed_wrong
+  İmzada bir sorun çıktı. Hiçbir şey gönderilmedi.
+
+signed/subject_ability
+  Yetenek
+
+signed/subject_bot
+  Bot
+
+signed/subject_connection
+  Bağlantı
+
+signed/subject_credential
+  Kayıtlı anahtar
+
+signed/subject_package
+  Paket
+
+signed/subject_secret
+  Gizli bilgi
+
+signed/thing_left_out
+  Dahil edilmedi. Bilgisayar buna izin vermeyecek.
+
+signed/thing_over
+  Bu isteğin süresi doldu.
+
+signed/undo_no
+  $fonso=[unnamed] → Fonso bunun geri dönüşü olmadığını söylüyor
+  $fonso=Juniper → Juniper bunun geri dönüşü olmadığını söylüyor
+
+signed/undo_unknown
+  $fonso=[unnamed] → Fonso bunun geri alınıp alınamayacağını bilmiyor
+  $fonso=Juniper → Juniper bunun geri alınıp alınamayacağını bilmiyor
+
+signed/undo_yes
+  $fonso=[unnamed] → Fonso bunun geri alınabileceğini söylüyor
+  $fonso=Juniper → Juniper bunun geri alınabileceğini söylüyor
+
+signed/unnamed_thing
+  $device=android_phone → Bu telefonun kontrol edebileceği bir adı yok.
+  $device=computer → Bu bilgisayarın kontrol edebileceği bir adı yok.
+  $device=ipad → Bu iPad’in kontrol edebileceği bir adı yok.
+  $device=iphone → Bu iPhone’un kontrol edebileceği bir adı yok.
+
+signed/wants_login
+  $login=Harbour, $site=harbour.example → harbour.example sitesinde oturum açılsın mı? Kayıtlı giriş bilgisi: “Harbour”
+
+signed/wants_login_quoted_site
+  $login=Harbour, $site=Local Site → “Local Site” sitesinde oturum açılsın mı? Kayıtlı giriş bilgisi: “Harbour”
+
+signed/wants_login_several
+  $login=Harbour → “Harbour” adlı kayıtlı giriş bilgisiyle oturum açılsın mı?
+
+signed/wants_secret
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=fonso, $fonso=Juniper → Juniper bir gizli bilgi kullanmak istiyor
+  $asker=nobody, $fonso=[unnamed] → Bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=nobody, $fonso=Juniper → Juniper bir gizli bilgi kullanmak istiyor
+  $asker=program, $fonso=[unnamed] → Bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=program, $fonso=Juniper → Juniper bir gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $home=[unnamed] → Bilgisayardaki bir program bir gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $home=studio → studio bilgisayarındaki bir program bir gizli bilgi kullanmak istiyor
+  $asker=quick, $fonso=[unnamed] → Bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=quick, $fonso=Juniper → Juniper bir gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $home=[unnamed] → Bilgisayardaki bir şey bir gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $home=studio → studio bilgisayarındaki bir şey bir gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $device=android_phone → Bu telefonun tanımadığı bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $device=computer → Bu bilgisayarın tanımadığı bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $device=ipad → Bu iPad’in tanımadığı bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $device=iphone → Bu iPhone’un tanımadığı bir Fonso bir gizli bilgi kullanmak istiyor
+  $asker=unknown_worker → Bir yardımcı ajan bir gizli bilgi kullanmak istiyor
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı bir gizli bilgi kullanmak istiyor
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan bir gizli bilgi kullanmak istiyor
+
+signed/wants_secrets
+  $asker=fonso, $count=0, $fonso=[unnamed] → Bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=0, $fonso=Juniper → Juniper 0 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=1, $fonso=[unnamed] → Bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper 1 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=2, $fonso=[unnamed] → Bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=2, $fonso=Juniper → Juniper 2 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=5, $fonso=[unnamed] → Bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=fonso, $count=5, $fonso=Juniper → Juniper 5 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=0, $fonso=[unnamed] → Bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=0, $fonso=Juniper → Juniper 0 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=1, $fonso=[unnamed] → Bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper 1 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=2, $fonso=[unnamed] → Bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=2, $fonso=Juniper → Juniper 2 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=5, $fonso=[unnamed] → Bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=nobody, $count=5, $fonso=Juniper → Juniper 5 gizli bilgi kullanmak istiyor
+  $asker=program, $count=0, $fonso=[unnamed] → Bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=program, $count=0, $fonso=Juniper → Juniper 0 gizli bilgi kullanmak istiyor
+  $asker=program, $count=1, $fonso=[unnamed] → Bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=program, $count=1, $fonso=Juniper → Juniper 1 gizli bilgi kullanmak istiyor
+  $asker=program, $count=2, $fonso=[unnamed] → Bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=program, $count=2, $fonso=Juniper → Juniper 2 gizli bilgi kullanmak istiyor
+  $asker=program, $count=5, $fonso=[unnamed] → Bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=program, $count=5, $fonso=Juniper → Juniper 5 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=0, $home=[unnamed] → Bilgisayardaki bir program 0 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=0, $home=studio → studio bilgisayarındaki bir program 0 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=1, $home=[unnamed] → Bilgisayardaki bir program 1 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=1, $home=studio → studio bilgisayarındaki bir program 1 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=2, $home=[unnamed] → Bilgisayardaki bir program 2 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=2, $home=studio → studio bilgisayarındaki bir program 2 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=5, $home=[unnamed] → Bilgisayardaki bir program 5 gizli bilgi kullanmak istiyor
+  $asker=program_on_home, $count=5, $home=studio → studio bilgisayarındaki bir program 5 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=0, $fonso=[unnamed] → Bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=0, $fonso=Juniper → Juniper 0 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=1, $fonso=[unnamed] → Bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=1, $fonso=Juniper → Juniper 1 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=2, $fonso=[unnamed] → Bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=2, $fonso=Juniper → Juniper 2 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=5, $fonso=[unnamed] → Bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=quick, $count=5, $fonso=Juniper → Juniper 5 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=0, $home=[unnamed] → Bilgisayardaki bir şey 0 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=0, $home=studio → studio bilgisayarındaki bir şey 0 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=1, $home=[unnamed] → Bilgisayardaki bir şey 1 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=1, $home=studio → studio bilgisayarındaki bir şey 1 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=2, $home=[unnamed] → Bilgisayardaki bir şey 2 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=2, $home=studio → studio bilgisayarındaki bir şey 2 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=5, $home=[unnamed] → Bilgisayardaki bir şey 5 gizli bilgi kullanmak istiyor
+  $asker=something_on_home, $count=5, $home=studio → studio bilgisayarındaki bir şey 5 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=0, $device=android_phone → Bu telefonun tanımadığı bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=0, $device=computer → Bu bilgisayarın tanımadığı bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=0, $device=ipad → Bu iPad’in tanımadığı bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=0, $device=iphone → Bu iPhone’un tanımadığı bir Fonso 0 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=1, $device=android_phone → Bu telefonun tanımadığı bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=1, $device=computer → Bu bilgisayarın tanımadığı bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=1, $device=ipad → Bu iPad’in tanımadığı bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=1, $device=iphone → Bu iPhone’un tanımadığı bir Fonso 1 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=2, $device=android_phone → Bu telefonun tanımadığı bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=2, $device=computer → Bu bilgisayarın tanımadığı bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=2, $device=ipad → Bu iPad’in tanımadığı bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=2, $device=iphone → Bu iPhone’un tanımadığı bir Fonso 2 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=5, $device=android_phone → Bu telefonun tanımadığı bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=5, $device=computer → Bu bilgisayarın tanımadığı bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=5, $device=ipad → Bu iPad’in tanımadığı bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=unknown_fonso, $count=5, $device=iphone → Bu iPhone’un tanımadığı bir Fonso 5 gizli bilgi kullanmak istiyor
+  $asker=unknown_worker, $count=0 → Bir yardımcı ajan 0 gizli bilgi kullanmak istiyor
+  $asker=unknown_worker, $count=1 → Bir yardımcı ajan 1 gizli bilgi kullanmak istiyor
+  $asker=unknown_worker, $count=2 → Bir yardımcı ajan 2 gizli bilgi kullanmak istiyor
+  $asker=unknown_worker, $count=5 → Bir yardımcı ajan 5 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=0, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı 0 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=0, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan 0 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=1, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı 1 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=1, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan 1 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=2, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı 2 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=2, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan 2 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=5, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı 5 gizli bilgi kullanmak istiyor
+  $asker=worker, $count=5, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan 5 gizli bilgi kullanmak istiyor
+
+signed/wants_ssh
+  $asker=fonso, $fonso=[unnamed], $host=build.example → Bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=fonso, $fonso=Juniper, $host=build.example → Juniper “build.example” sunucusunda oturum açmak istiyor
+  $asker=nobody, $fonso=[unnamed], $host=build.example → Bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=nobody, $fonso=Juniper, $host=build.example → Juniper “build.example” sunucusunda oturum açmak istiyor
+  $asker=program, $fonso=[unnamed], $host=build.example → Bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=program, $fonso=Juniper, $host=build.example → Juniper “build.example” sunucusunda oturum açmak istiyor
+  $asker=program_on_home, $home=[unnamed], $host=build.example → Bilgisayardaki bir program “build.example” sunucusunda oturum açmak istiyor
+  $asker=program_on_home, $home=studio, $host=build.example → studio bilgisayarındaki bir program “build.example” sunucusunda oturum açmak istiyor
+  $asker=quick, $fonso=[unnamed], $host=build.example → Bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=quick, $fonso=Juniper, $host=build.example → Juniper “build.example” sunucusunda oturum açmak istiyor
+  $asker=something_on_home, $home=[unnamed], $host=build.example → Bilgisayardaki bir şey “build.example” sunucusunda oturum açmak istiyor
+  $asker=something_on_home, $home=studio, $host=build.example → studio bilgisayarındaki bir şey “build.example” sunucusunda oturum açmak istiyor
+  $asker=unknown_fonso, $device=android_phone, $host=build.example → Bu telefonun tanımadığı bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=unknown_fonso, $device=computer, $host=build.example → Bu bilgisayarın tanımadığı bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=unknown_fonso, $device=ipad, $host=build.example → Bu iPad’in tanımadığı bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=unknown_fonso, $device=iphone, $host=build.example → Bu iPhone’un tanımadığı bir Fonso “build.example” sunucusunda oturum açmak istiyor
+  $asker=unknown_worker, $host=build.example → Bir yardımcı ajan “build.example” sunucusunda oturum açmak istiyor
+  $asker=worker, $fonso=[unnamed], $host=build.example → Bir Fonsonun yardımcı ajanı “build.example” sunucusunda oturum açmak istiyor
+  $asker=worker, $fonso=Juniper, $host=build.example → Juniper için çalışan bir yardımcı ajan “build.example” sunucusunda oturum açmak istiyor
+
+signed/wants_sudo
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=fonso, $fonso=Juniper → Juniper yönetici olarak bir komut çalıştırmak istiyor
+  $asker=nobody, $fonso=[unnamed] → Bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=nobody, $fonso=Juniper → Juniper yönetici olarak bir komut çalıştırmak istiyor
+  $asker=program, $fonso=[unnamed] → Bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=program, $fonso=Juniper → Juniper yönetici olarak bir komut çalıştırmak istiyor
+  $asker=program_on_home, $home=[unnamed] → Bilgisayardaki bir program yönetici olarak bir komut çalıştırmak istiyor
+  $asker=program_on_home, $home=studio → studio bilgisayarındaki bir program yönetici olarak bir komut çalıştırmak istiyor
+  $asker=quick, $fonso=[unnamed] → Bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=quick, $fonso=Juniper → Juniper yönetici olarak bir komut çalıştırmak istiyor
+  $asker=something_on_home, $home=[unnamed] → Bilgisayardaki bir şey yönetici olarak bir komut çalıştırmak istiyor
+  $asker=something_on_home, $home=studio → studio bilgisayarındaki bir şey yönetici olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=android_phone → Bu telefonun tanımadığı bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=computer → Bu bilgisayarın tanımadığı bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=ipad → Bu iPad’in tanımadığı bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=iphone → Bu iPhone’un tanımadığı bir Fonso yönetici olarak bir komut çalıştırmak istiyor
+  $asker=unknown_worker → Bir yardımcı ajan yönetici olarak bir komut çalıştırmak istiyor
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı yönetici olarak bir komut çalıştırmak istiyor
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan yönetici olarak bir komut çalıştırmak istiyor
+
+signed/wants_sudo_as
+  $asker=fonso, $fonso=[unnamed], $user=build → Bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=fonso, $fonso=Juniper, $user=build → Juniper “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=nobody, $fonso=[unnamed], $user=build → Bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=nobody, $fonso=Juniper, $user=build → Juniper “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=program, $fonso=[unnamed], $user=build → Bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=program, $fonso=Juniper, $user=build → Juniper “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=program_on_home, $home=[unnamed], $user=build → Bilgisayardaki bir program “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=program_on_home, $home=studio, $user=build → studio bilgisayarındaki bir program “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=quick, $fonso=[unnamed], $user=build → Bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=quick, $fonso=Juniper, $user=build → Juniper “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=something_on_home, $home=[unnamed], $user=build → Bilgisayardaki bir şey “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=something_on_home, $home=studio, $user=build → studio bilgisayarındaki bir şey “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=android_phone, $user=build → Bu telefonun tanımadığı bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=computer, $user=build → Bu bilgisayarın tanımadığı bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=ipad, $user=build → Bu iPad’in tanımadığı bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=unknown_fonso, $device=iphone, $user=build → Bu iPhone’un tanımadığı bir Fonso “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=unknown_worker, $user=build → Bir yardımcı ajan “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=worker, $fonso=[unnamed], $user=build → Bir Fonsonun yardımcı ajanı “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+  $asker=worker, $fonso=Juniper, $user=build → Juniper için çalışan bir yardımcı ajan “build” kullanıcısı olarak bir komut çalıştırmak istiyor
+
+signed/confirm_action
+  $action=allow, $check_by=face → Yüzünüzle izin ver
+  $action=allow, $check_by=face_id → Face ID ile izin ver
+  $action=allow, $check_by=fingerprint → Parmak izinizle izin ver
+  $action=allow, $check_by=password → Parolanızla izin ver
+  $action=allow, $check_by=screen_lock → Ekran kilidinizle izin ver
+  $action=allow, $check_by=then_verify → Kimlik doğrulamasıyla izin ver
+  $action=allow, $check_by=touch_id → Touch ID ile izin ver
+  $action=allow, $check_by=windows_hello → Windows Hello ile izin ver
+  $action=allow_all, $check_by=face, $total=0 → Tümüne (0) yüzünüzle izin ver
+  $action=allow_all, $check_by=face, $total=1 → Tümüne (1) yüzünüzle izin ver
+  $action=allow_all, $check_by=face, $total=2 → Tümüne (2) yüzünüzle izin ver
+  $action=allow_all, $check_by=face, $total=5 → Tümüne (5) yüzünüzle izin ver
+  $action=allow_all, $check_by=face_id, $total=0 → Tümüne (0) Face ID ile izin ver
+  $action=allow_all, $check_by=face_id, $total=1 → Tümüne (1) Face ID ile izin ver
+  $action=allow_all, $check_by=face_id, $total=2 → Tümüne (2) Face ID ile izin ver
+  $action=allow_all, $check_by=face_id, $total=5 → Tümüne (5) Face ID ile izin ver
+  $action=allow_all, $check_by=fingerprint, $total=0 → Tümüne (0) parmak izinizle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=1 → Tümüne (1) parmak izinizle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=2 → Tümüne (2) parmak izinizle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=5 → Tümüne (5) parmak izinizle izin ver
+  $action=allow_all, $check_by=password, $total=0 → Tümüne (0) parolanızla izin ver
+  $action=allow_all, $check_by=password, $total=1 → Tümüne (1) parolanızla izin ver
+  $action=allow_all, $check_by=password, $total=2 → Tümüne (2) parolanızla izin ver
+  $action=allow_all, $check_by=password, $total=5 → Tümüne (5) parolanızla izin ver
+  $action=allow_all, $check_by=screen_lock, $total=0 → Tümüne (0) ekran kilidinizle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=1 → Tümüne (1) ekran kilidinizle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=2 → Tümüne (2) ekran kilidinizle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=5 → Tümüne (5) ekran kilidinizle izin ver
+  $action=allow_all, $check_by=then_verify, $total=0 → Tümüne (0) kimlik doğrulamasıyla izin ver
+  $action=allow_all, $check_by=then_verify, $total=1 → Tümüne (1) kimlik doğrulamasıyla izin ver
+  $action=allow_all, $check_by=then_verify, $total=2 → Tümüne (2) kimlik doğrulamasıyla izin ver
+  $action=allow_all, $check_by=then_verify, $total=5 → Tümüne (5) kimlik doğrulamasıyla izin ver
+  $action=allow_all, $check_by=touch_id, $total=0 → Tümüne (0) Touch ID ile izin ver
+  $action=allow_all, $check_by=touch_id, $total=1 → Tümüne (1) Touch ID ile izin ver
+  $action=allow_all, $check_by=touch_id, $total=2 → Tümüne (2) Touch ID ile izin ver
+  $action=allow_all, $check_by=touch_id, $total=5 → Tümüne (5) Touch ID ile izin ver
+  $action=allow_all, $check_by=windows_hello, $total=0 → Tümüne (0) Windows Hello ile izin ver
+  $action=allow_all, $check_by=windows_hello, $total=1 → Tümüne (1) Windows Hello ile izin ver
+  $action=allow_all, $check_by=windows_hello, $total=2 → Tümüne (2) Windows Hello ile izin ver
+  $action=allow_all, $check_by=windows_hello, $total=5 → Tümüne (5) Windows Hello ile izin ver
+  $action=allow_both, $check_by=face → İkisine de yüzünüzle izin ver
+  $action=allow_both, $check_by=face_id → İkisine de Face ID ile izin ver
+  $action=allow_both, $check_by=fingerprint → İkisine de parmak izinizle izin ver
+  $action=allow_both, $check_by=password → İkisine de parolanızla izin ver
+  $action=allow_both, $check_by=screen_lock → İkisine de ekran kilidinizle izin ver
+  $action=allow_both, $check_by=then_verify → İkisine de kimlik doğrulamasıyla izin ver
+  $action=allow_both, $check_by=touch_id → İkisine de Touch ID ile izin ver
+  $action=allow_both, $check_by=windows_hello → İkisine de Windows Hello ile izin ver
+  $action=allow_once, $check_by=face → Yüzünüzle bir kez izin ver
+  $action=allow_once, $check_by=face_id → Face ID ile bir kez izin ver
+  $action=allow_once, $check_by=fingerprint → Parmak izinizle bir kez izin ver
+  $action=allow_once, $check_by=password → Parolanızla bir kez izin ver
+  $action=allow_once, $check_by=screen_lock → Ekran kilidinizle bir kez izin ver
+  $action=allow_once, $check_by=then_verify → Kimlik doğrulamasıyla bir kez izin ver
+  $action=allow_once, $check_by=touch_id → Touch ID ile bir kez izin ver
+  $action=allow_once, $check_by=windows_hello → Windows Hello ile bir kez izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=0 → 0 istekten 0 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=1 → 1 istekten 0 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=2 → 2 istekten 0 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=5 → 5 istekten 0 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=0 → 0 istekten 1 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=1 → 1 istekten 1 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=2 → 2 istekten 1 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=5 → 5 istekten 1 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=0 → 0 istekten 2 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=1 → 1 istekten 2 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=2 → 2 istekten 2 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=5 → 5 istekten 2 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=0 → 0 istekten 5 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=1 → 1 istekten 5 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=2 → 2 istekten 5 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=5 → 5 istekten 5 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face_id, $selected=0, $total=0 → 0 istekten 0 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=0, $total=1 → 1 istekten 0 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=0, $total=2 → 2 istekten 0 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=0, $total=5 → 5 istekten 0 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=1, $total=0 → 0 istekten 1 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=1, $total=1 → 1 istekten 1 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=1, $total=2 → 2 istekten 1 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=1, $total=5 → 5 istekten 1 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=2, $total=0 → 0 istekten 2 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=2, $total=1 → 1 istekten 2 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=2, $total=2 → 2 istekten 2 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=2, $total=5 → 5 istekten 2 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=5, $total=0 → 0 istekten 5 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=5, $total=1 → 1 istekten 5 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=5, $total=2 → 2 istekten 5 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=face_id, $selected=5, $total=5 → 5 istekten 5 tanesine Face ID ile izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=0 → 0 istekten 0 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=1 → 1 istekten 0 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=2 → 2 istekten 0 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=5 → 5 istekten 0 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=0 → 0 istekten 1 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=1 → 1 istekten 1 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=2 → 2 istekten 1 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=5 → 5 istekten 1 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=0 → 0 istekten 2 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=1 → 1 istekten 2 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=2 → 2 istekten 2 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=5 → 5 istekten 2 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=0 → 0 istekten 5 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 1 istekten 5 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 2 istekten 5 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 5 istekten 5 tanesine parmak izinizle izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=0 → 0 istekten 0 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=1 → 1 istekten 0 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=2 → 2 istekten 0 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=5 → 5 istekten 0 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=0 → 0 istekten 1 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=1 → 1 istekten 1 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=2 → 2 istekten 1 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=5 → 5 istekten 1 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=0 → 0 istekten 2 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=1 → 1 istekten 2 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=2 → 2 istekten 2 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=5 → 5 istekten 2 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=0 → 0 istekten 5 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=1 → 1 istekten 5 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=2 → 2 istekten 5 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=5 → 5 istekten 5 tanesine parolanızla izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=0 → 0 istekten 0 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=1 → 1 istekten 0 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=2 → 2 istekten 0 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=5 → 5 istekten 0 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=0 → 0 istekten 1 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=1 → 1 istekten 1 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=2 → 2 istekten 1 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=5 → 5 istekten 1 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=0 → 0 istekten 2 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=1 → 1 istekten 2 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=2 → 2 istekten 2 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=5 → 5 istekten 2 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=0 → 0 istekten 5 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=1 → 1 istekten 5 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=2 → 2 istekten 5 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=5 → 5 istekten 5 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=0 → 0 istekten 0 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=1 → 1 istekten 0 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=2 → 2 istekten 0 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=5 → 5 istekten 0 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=0 → 0 istekten 1 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=1 → 1 istekten 1 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=2 → 2 istekten 1 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=5 → 5 istekten 1 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=0 → 0 istekten 2 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=1 → 1 istekten 2 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=2 → 2 istekten 2 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=5 → 5 istekten 2 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=0 → 0 istekten 5 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=1 → 1 istekten 5 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=2 → 2 istekten 5 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=5 → 5 istekten 5 tanesine kimlik doğrulamasıyla izin ver
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=0 → 0 istekten 0 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=1 → 1 istekten 0 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=2 → 2 istekten 0 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=5 → 5 istekten 0 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=0 → 0 istekten 1 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=1 → 1 istekten 1 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=2 → 2 istekten 1 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=5 → 5 istekten 1 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=0 → 0 istekten 2 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=1 → 1 istekten 2 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=2 → 2 istekten 2 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=5 → 5 istekten 2 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=0 → 0 istekten 5 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=1 → 1 istekten 5 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=2 → 2 istekten 5 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=5 → 5 istekten 5 tanesine Touch ID ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=0 → 0 istekten 0 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=1 → 1 istekten 0 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=2 → 2 istekten 0 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=5 → 5 istekten 0 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=0 → 0 istekten 1 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=1 → 1 istekten 1 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=2 → 2 istekten 1 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=5 → 5 istekten 1 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=0 → 0 istekten 2 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=1 → 1 istekten 2 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=2 → 2 istekten 2 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=5 → 5 istekten 2 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=0 → 0 istekten 5 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=1 → 1 istekten 5 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=2 → 2 istekten 5 tanesine Windows Hello ile izin ver
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=5 → 5 istekten 5 tanesine Windows Hello ile izin ver
+  $action=approve, $check_by=face → Yüzünüzle onayla
+  $action=approve, $check_by=face_id → Face ID ile onayla
+  $action=approve, $check_by=fingerprint → Parmak izinizle onayla
+  $action=approve, $check_by=password → Parolanızla onayla
+  $action=approve, $check_by=screen_lock → Ekran kilidinizle onayla
+  $action=approve, $check_by=then_verify → Kimlik doğrulamasıyla onayla
+  $action=approve, $check_by=touch_id → Touch ID ile onayla
+  $action=approve, $check_by=windows_hello → Windows Hello ile onayla
+  $action=use_new, $check_by=face → Yeni ayarları yüzünüzle kullan
+  $action=use_new, $check_by=face_id → Yeni ayarları Face ID ile kullan
+  $action=use_new, $check_by=fingerprint → Yeni ayarları parmak izinizle kullan
+  $action=use_new, $check_by=password → Yeni ayarları parolanızla kullan
+  $action=use_new, $check_by=screen_lock → Yeni ayarları ekran kilidinizle kullan
+  $action=use_new, $check_by=then_verify → Yeni ayarları kimlik doğrulamasıyla kullan
+  $action=use_new, $check_by=touch_id → Yeni ayarları Touch ID ile kullan
+  $action=use_new, $check_by=windows_hello → Yeni ayarları Windows Hello ile kullan
+
+signed/requester_label
+  $asker=fonso, $fonso=[unnamed] → Bir Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → Bir Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $fonso=[unnamed] → Bir Fonso
+  $asker=program, $fonso=Juniper → Juniper
+  $asker=program_on_home, $home=[unnamed] → Bilgisayardaki bir program
+  $asker=program_on_home, $home=studio → studio bilgisayarındaki bir program
+  $asker=quick, $fonso=[unnamed] → Bir Fonso
+  $asker=quick, $fonso=Juniper → Juniper
+  $asker=something_on_home, $home=[unnamed] → Bilgisayardaki bir şey
+  $asker=something_on_home, $home=studio → studio bilgisayarındaki bir şey
+  $asker=unknown_fonso, $device=android_phone → Bu telefonun tanımadığı bir Fonso
+  $asker=unknown_fonso, $device=computer → Bu bilgisayarın tanımadığı bir Fonso
+  $asker=unknown_fonso, $device=ipad → Bu iPad’in tanımadığı bir Fonso
+  $asker=unknown_fonso, $device=iphone → Bu iPhone’un tanımadığı bir Fonso
+  $asker=unknown_worker → Bir yardımcı ajan
+  $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı
+  $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan
+
+Terms not reached by a message
+  -check-method[then_verify] → kimlik doğrulamasıyla
+  -check-method-first[then_verify] → Kimlik doğrulamasıyla

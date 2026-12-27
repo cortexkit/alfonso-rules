@@ -1,0 +1,322 @@
+{
+  "rules": [
+    {
+      "tool": "bash",
+      "when": null,
+      "kind": "commands"
+    },
+    {
+      "tool": "bash_watch",
+      "when": null,
+      "kind": "commands"
+    },
+    {
+      "tool": "bash_kill",
+      "when": null,
+      "kind": "commands"
+    },
+    {
+      "tool": "bash_write",
+      "when": null,
+      "kind": "commands"
+    },
+    {
+      "tool": "edit",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "write",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "patch",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "apply_patch",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "aft_delete",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "delete",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "aft_move",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "move",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "ast_grep_replace",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "ast_replace",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "aft_import",
+      "when": null,
+      "kind": "edits"
+    },
+    {
+      "tool": "read",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "grep",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "glob",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_outline",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "outline",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_zoom",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "zoom",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_callgraph",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "callgraph",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_inspect",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "inspect",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "aft_conflicts",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "conflicts",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "ast_grep_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "ast_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "web_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "code_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "github_code_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "ctx_search",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "ctx_expand",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "knowhow",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "room_wait",
+      "when": null,
+      "kind": "reads"
+    },
+    {
+      "tool": "sidekick",
+      "when": null,
+      "kind": "workers"
+    },
+    {
+      "tool": "athena",
+      "when": null,
+      "kind": "workers"
+    },
+    {
+      "tool": "bash_status",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "ctx_reduce",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "ctx_memory",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "ctx_note",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "board",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "inbox",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "peer_list",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "athena_view",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "ask",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "work",
+      "when": {
+        "field": "action",
+        "any_of": [
+          "run",
+          "prompt",
+          "resume",
+          "pause",
+          "cancel",
+          "wait"
+        ]
+      },
+      "kind": "workers"
+    },
+    {
+      "tool": "work",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "peer_inbox",
+      "when": {
+        "field": "action",
+        "any_of": [
+          "read"
+        ]
+      },
+      "kind": "reads"
+    },
+    {
+      "tool": "peer_inbox",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "aft_safety",
+      "when": {
+        "field": "op",
+        "any_of": [
+          "undo",
+          "restore"
+        ]
+      },
+      "kind": "edits"
+    },
+    {
+      "tool": "safety",
+      "when": {
+        "field": "op",
+        "any_of": [
+          "undo",
+          "restore"
+        ]
+      },
+      "kind": "edits"
+    },
+    {
+      "tool": "aft_safety",
+      "when": null,
+      "kind": "housekeeping"
+    },
+    {
+      "tool": "safety",
+      "when": null,
+      "kind": "housekeeping"
+    }
+  ],
+  "fallback": "other"
+}

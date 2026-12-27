@@ -17,6 +17,9 @@
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 | [`phone-approval-fakes`](crates/phone-approval-fakes) | Only for tests: a pretend phone with a clock, invented cards, and the recorded answers for an approval page | the tests of the apps |
 | [`chat-outbox`](crates/chat-outbox) | Messages to a Fonso and posts in a room that have to arrive, and only once: what is stored, what is sent when, what is shown, and what a person can still do with a message | computers, Android; the iPhone next |
+| [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
+| [`alfonso-chat-rows`](crates/chat-rows) | The rows a chat has and the words they show, from its messages and calls | `alfonso-chat` |
+| [`alfonso-chat-facts`](crates/chat-facts) | What a chat's records say: messages, calls, activity, limits and time | `alfonso-chat`, `alfonso-chat-rows` |
 | [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
@@ -53,6 +56,15 @@ A name says whose it is, so a face or a symbol can stand beside it. Numbers and 
 of money exactly as it comes. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.16.1
+
+Three crates are new: `alfonso-chat`, `alfonso-chat-rows` and `alfonso-chat-facts`. Nothing else changed.
+
+If the app has its own copy of the chat rules, take `alfonso-chat` from the same commit as its other Alfonso Rules dependencies. Remove the
+local copies and import `alfonso_chat::{list, rows, words}` and the fact modules directly from `alfonso_chat`; apps do not need to depend on
+the two lower crates. Enable `samples` if the app builds a chat from stored messages for a screen without a live connection. Keep the app's
+connection and drawing code: pass service replies and events to the chat rules and draw what they return.
 
 ### Moving to 0.16.0
 

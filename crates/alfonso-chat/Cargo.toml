@@ -1,0 +1,28 @@
+[package]
+name = "alfonso-chat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+alfonso-chat-facts = { path = "../chat-facts" }
+alfonso-chat-rows = { path = "../chat-rows" }
+cortexkit-occipital-chat-list.workspace = true
+cortexkit-occipital-lang.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["preserve_order", "raw_value"] }
+subc-protocol.workspace = true
+
+[features]
+test-support = ["samples", "alfonso-chat-facts/test-support", "alfonso-chat-rows/test-support"]
+# Stored messages for screens drawn without a live connection.
+samples = ["alfonso-chat-facts/samples"]
+
+[dev-dependencies]
+alfonso-chat-facts = { path = "../chat-facts", features = ["test-support"] }
+alfonso-chat-rows = { path = "../chat-rows", features = ["test-support"] }
+
+[lints]
+workspace = true

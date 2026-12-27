@@ -525,6 +525,24 @@ fn a_card_without_an_end_waits_as_long_as_it_takes() {
     assert_eq!(params["expectedRound"], 1);
 }
 
+/// The answer got lost, and what was read afterwards is a copy from the round before. It doesn't say that nothing was answered.
+#[test]
+fn a_copy_of_an_old_round_does_not_settle_a_lost_answer() {
+    let mut phone = Phone::signs(&settings(1));
+    phone.is_ready();
+    let (number, _) = answer_of(&phone.taps("decline")).unwrap();
+    phone.waits(SECOND);
+    let old = phone.came(&settings(0));
+    phone.does(Event::Answered(number, Answered::NotKnown(Some(old))));
+    assert_eq!(phone.state(), State::Unsure);
+    assert_eq!(phone.offered(), [""; 0]);
+    phone.reads(&settings(1));
+    assert_eq!(
+        (phone.state(), phone.page().line),
+        (OPEN, Some(Line::NotAnswered))
+    );
+}
+
 /// The settings are filed again under the same id while the page gives way. That is news, and an old round isn't.
 #[test]
 fn a_new_round_ends_the_wait() {

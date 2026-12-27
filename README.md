@@ -58,6 +58,13 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.28.0
+
+**The page of an approval is there in all six languages.** Pass the app's language as before; nothing else changes. Where a value goes into a
+Chinese list, a space stands beside Latin letters now: "studio 和 laptop".
+
+**A refused key isn't a missing sign-in.** The line of a reply that waits, and that of a queued message with the same wait, says "The provider refused the key. Check it in Sign-ins & keys." `PersonAction` has `cause` for it. A message *behind* such a reply can't tell the two apart: its line says "until its sign-in or key works again", and an app that has its own words for `PausedBy::SignIn` should say something that is true for both, too.
+
 ### Moving to 0.27.0
 
 Approval pages use the same drawing types as errors, cards and notices. The page's fields are unchanged; switch its drawing code to `sentences`:

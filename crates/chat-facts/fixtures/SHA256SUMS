@@ -18,6 +18,14 @@ f3bf8ed43350a02862adbe25e88f16e40b9e474c8f3fb6c702da35b965c64ec7  chat-levels-v1
 f9b360396beb543881264afea496b8965a28d9211bf97ab6a53f1215884df165  chat-list-holds-v1-pretag/locked-vault.json
 2e0a367e85b0acccebe1a74fa27deee97bcccd61647fa09dd6d8896543a28902  chat-list-holds-v1-pretag/paused-at-a-limit.json
 030e7b0170f1b05cf0e594055abe275e39830ff1c8ed2f699fb214d2435bc5d8  chat-list-holds-v1-pretag/paused-for-a-sign-in.json
+15abb39d3d1edc5f8f1e8d4cbd99104d14a9aadde83ead3dffdc2b77c783fafc  chat-list-key-refused-v1/README.md
+f143127bf482d061d02a82eeccfb38b801a940150d8353d30dacc450b4252266  chat-list-key-refused-v1/SHA256SUMS
+ea699471480e966aecd9ab5ef77ef6e8ad63a00973d927100e8ffc6fe9cfe9a6  chat-list-key-refused-v1/api-key-live.json
+ea699471480e966aecd9ab5ef77ef6e8ad63a00973d927100e8ffc6fe9cfe9a6  chat-list-key-refused-v1/api-key-reopened.json
+71344fd0a6a98191d5b3c499cc34d9358e559b42bfab0a257016834606afe675  chat-list-key-refused-v1/gateway-live.json
+71344fd0a6a98191d5b3c499cc34d9358e559b42bfab0a257016834606afe675  chat-list-key-refused-v1/gateway-reopened.json
+c0101b62ba52346dc03bc1dfc68638b331e31e3cda54e8ab79f3d7f7b1bdc528  chat-list-key-refused-v1/login-live.json
+c0101b62ba52346dc03bc1dfc68638b331e31e3cda54e8ab79f3d7f7b1bdc528  chat-list-key-refused-v1/login-reopened.json
 022833a936a777840d432db7a25cfa077a3251cafbf3775bc1256134bdaa343a  chat-list-restoring-v1-pretag/read-failing.json
 ab6e42f19e2770a635119bc2592b03ccf489bce586ba68f3a04070f80d3dc687  chat-list-restoring-v1-pretag/read-failing.request.json
 e9d63f2a495262978e0d432566f2f5f7a5926ded760f84018e5d2ceabde0cda3  chat-list-restoring-v1-pretag/read-needs-folder.json

@@ -1144,6 +1144,10 @@ pub struct Awaits {
 pub struct PersonAction {
     /// `sign_in`, `approve` or `answer`. Open.
     pub action: String,
+    /// `key_refused` distinguishes a rejected key from a sign-in. Older
+    /// replies and ordinary sign-in requests omit the cause.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cause: Option<String>,
     /// What to act on, as a label to show, such as an account's name.
     pub on: Option<String>,
 }

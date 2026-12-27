@@ -54,7 +54,7 @@ fn a_held_message_says_what_ends_its_wait() {
             SIGN_IN,
             ("auth_required", "auth_required"),
             reply,
-            "This Fonso\u{2019}s last reply is paused until you sign in again.",
+            "This Fonso\u{2019}s last reply is paused until its sign-in or key works again.",
         ),
         (
             SIGN_IN,

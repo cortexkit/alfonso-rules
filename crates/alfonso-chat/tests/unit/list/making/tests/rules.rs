@@ -206,7 +206,7 @@ fn a_recorded_message_held_without_an_end_says_what_it_waits_for() {
         (
             &shared_fixture("chat-list-holds-v1-pretag/paused-for-a-sign-in.json"),
             "Waiting for the reply before it",
-            "This Fonso\u{2019}s last reply is paused until you sign in again.",
+            "This Fonso\u{2019}s last reply is paused until its sign-in or key works again.",
         ),
         (
             &shared_fixture("chat-list-holds-v1-pretag/paused-at-a-limit.json"),

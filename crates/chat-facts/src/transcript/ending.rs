@@ -1,6 +1,9 @@
 //! The line under the last message: why the run stopped or what it waits for.
 
-use super::{Awaits, LastRun, Naming, RunSpendLimit, SPEND_CHECK_UNAVAILABLE, Said, Whose, Zone};
+use super::{
+    Awaits, LastRun, Naming, PersonAction, RunSpendLimit, SPEND_CHECK_UNAVAILABLE, Said, Whose,
+    Zone,
+};
 
 /// What a chat says of a reply that the person stopped.
 pub const WAS_STOPPED: &str = "The reply was stopped before it finished.";
@@ -183,17 +186,12 @@ impl LastRun {
             }
             // What the person is asked to do, in the Alfonso phone app's
             // words.
-            "person" if goes_on => {
-                let on = awaits.person.as_ref().and_then(|p| p.on.as_deref());
-                waiting(
-                    match (awaits.person.as_ref().map(|p| p.action.as_str()), on) {
-                        (Some("sign_in"), _) => sign_in_words(on),
-                        (Some("approve"), _) => "Waiting for your approval.".into(),
-                        (Some("answer"), _) => "Waiting for your answer.".into(),
-                        _ => "Waiting for you.".into(),
-                    },
-                )
-            }
+            "person" if goes_on => waiting(match &awaits.person {
+                Some(person) if person.action == "sign_in" => person.sign_in_words(),
+                Some(person) if person.action == "approve" => "Waiting for your approval.".into(),
+                Some(person) if person.action == "answer" => "Waiting for your answer.".into(),
+                _ => "Waiting for you.".into(),
+            }),
             // A tool that kept running through a restart answers later, and
             // nothing tells it from a lost one. Its own row already shows it
             // running and Stop stays offered, so no line: the Alfonso phone
@@ -584,6 +582,18 @@ pub(super) const ACCOUNT_SEARCH: [&str; 4] = [
     "routing_hold",
     "account_selection_unavailable",
 ];
+
+impl PersonAction {
+    /// A run and a queued message can both be waiting for this action.
+    /// Signing in again cannot fix a key that the provider rejected.
+    pub(super) fn sign_in_words(&self) -> String {
+        if self.cause.as_deref() == Some("key_refused") {
+            "The provider refused the key. Check it in Sign-ins & keys.".into()
+        } else {
+            sign_in_words(self.on.as_deref())
+        }
+    }
+}
 
 pub(super) fn sign_in_words(on: Option<&str>) -> String {
     match on.filter(|label| !label.trim().is_empty()) {

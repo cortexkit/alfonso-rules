@@ -8,6 +8,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `broca-model-refused-v1-pretag` | Model Runner | `broca-model-refused-v1` (before tagging) |
 | `chat-levels-v1` | Alfonso desktop chat-level export | `chat-levels-v1` (generated table) |
 | `chat-list-holds-v1-pretag` | Chat Views | `chat-list-holds-v1` (before tagging, [recording commit `723cb597`](https://github.com/cortexkit/occipital/commit/723cb597)) |
+| `chat-list-key-refused-v1` | Chat Views | `chat-list-key-refused-v1` |
 | `chat-list-restoring-v1-pretag` | Chat Views | `chat-list-restoring-v1` (before tagging, [recording commit `147eb3d8`](https://github.com/cortexkit/occipital/commit/147eb3d8)) |
 | `chat-list-spending-placement-v1` | Chat Views | `chat-list-spending-placement-v1` |
 | `ck-setup-stream-v1` | CortexKit Setup | `ck-setup-stream-v1-v1.13` |

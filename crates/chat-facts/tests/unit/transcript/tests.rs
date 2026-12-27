@@ -1371,6 +1371,48 @@ fn a_turn_that_lost_its_link_to_cortexkit_blames_nobody() {
     }
 }
 
+#[test]
+fn a_refused_key_is_not_a_sign_in_even_after_reopening() {
+    const KEY: &str = "The provider refused the key. Check it in Sign-ins & keys.";
+    const LOGIN: &str = "Waiting for you to sign in to the model’s provider.";
+    for (sample, expected) in [
+        (fixture!("chat-list-key-refused-v1/api-key-live.json"), KEY),
+        (
+            fixture!("chat-list-key-refused-v1/api-key-reopened.json"),
+            KEY,
+        ),
+        (fixture!("chat-list-key-refused-v1/gateway-live.json"), KEY),
+        (
+            fixture!("chat-list-key-refused-v1/gateway-reopened.json"),
+            KEY,
+        ),
+        (fixture!("chat-list-key-refused-v1/login-live.json"), LOGIN),
+        (
+            fixture!("chat-list-key-refused-v1/login-reopened.json"),
+            LOGIN,
+        ),
+    ] {
+        let body: serde_json::Value = serde_json::from_str(sample).unwrap();
+        let run: LastRun = serde_json::from_value(body["lastRun"].clone()).unwrap();
+        let ending = run.ending(0, crate::clock::Zone::Local).unwrap();
+        assert_eq!(ending.tone, Tone::Waiting);
+        assert_eq!(ending.words, expected);
+
+        // The same wait attached to this send, not a hold behind another turn.
+        let queued: QueuedSend = serde_json::from_value(serde_json::json!({
+            "clientMessageId": "c-1", "state": "queued", "awaits": body["lastRun"]["awaits"]
+        }))
+        .unwrap();
+        assert_eq!(
+            queued
+                .waits("Alma", 0, crate::clock::Zone::Local)
+                .unwrap()
+                .line,
+            expected
+        );
+    }
+}
+
 /// A code this app has no words for, on an error of another class,
 /// keeps that class's line: a new cause that needs a sign-in still says
 /// so.

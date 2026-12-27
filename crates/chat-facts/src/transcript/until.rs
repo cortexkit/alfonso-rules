@@ -6,7 +6,7 @@
 
 use serde::{Deserialize, Serialize};
 
-use super::ending::{account_words, sign_in_words};
+use super::ending::account_words;
 use super::spend_check::{self, SPEND_CHECK};
 use super::{Awaits, QueuedSend, Restoring, Zone};
 use crate::phrases::sentence;
@@ -60,7 +60,10 @@ pub const VAULT_LOCKED: &str = "It\u{2019}s locked or still starting on the Fons
 /// frees the chat at once.
 pub fn paused_words(cause: Option<&str>) -> &'static str {
     match cause {
-        Some("auth_required") => "this Fonso\u{2019}s last reply is paused until you sign in again",
+        // A refused key gives the same cause as a missing sign-in, and only the reply's own line can tell them apart.
+        Some("auth_required") => {
+            "this Fonso\u{2019}s last reply is paused until its sign-in or key works again"
+        }
         Some("account_limit" | "account_limit_exhausted" | "concurrency_full") => {
             "this Fonso\u{2019}s last reply is paused until a model account has room"
         }
@@ -104,7 +107,7 @@ impl QueuedSend {
             ("runner", "account_limit") => Some(account_words(wait.next_ms, now, zone)),
             ("person", "auth_required") => {
                 let person = wait.person.as_ref().filter(|p| p.action == "sign_in")?;
-                Some(sign_in_words(person.on.as_deref()))
+                Some(person.sign_in_words())
             }
             _ => None,
         }

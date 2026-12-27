@@ -1,6 +1,6 @@
 //! Words beside the signed settings facts. The computer's prose remains separate and can never stand in for the plan itself.
 
-use phone_approval::ChangeRow;
+use phone_approval::{Author, ChangeRow, ChangedBy, Fonso, NoDoes, Who};
 use phone_signed::{
     Applies, Compared, Entry, FileOperation, FileScope, Launch, ModuleEffect, Policy, ProgramFile,
     SafetyLevel, Settings, Source, Transition, Value,
@@ -9,7 +9,7 @@ use phone_signed::{
 use crate::{
     Key, Sentence,
     en::{say, words},
-    parts::{Filling, computer},
+    parts::{Filling, Whose, computer, marked, name},
 };
 
 /// Words around the changes and their effects, in the order of the page and the settings facts.
@@ -45,6 +45,8 @@ pub struct SettingsWords {
     pub rollback: Vec<RollbackWords>,
     /// The heading above the things that aren't shown.
     pub not_shown: Option<Sentence>,
+    /// What the no means where it doesn't put the approved settings back. It stands right above the buttons.
+    pub no_note: Option<Sentence>,
 }
 
 /// The app's words for a single change.
@@ -60,6 +62,26 @@ pub struct ChangeWords {
     pub applies: Option<Sentence>,
     /// The warning that a protection is loosened.
     pub loosens: Option<Sentence>,
+    /// Who changed it, below the values. Nobody signed it. `None` if the computer says nothing about it.
+    pub changed_by: Option<ChangedByWords>,
+}
+
+/// Who changed a setting: [`changed_by`] makes it.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct ChangedByWords {
+    /// One for each of [`ChangedBy::authors`], in the same order, so a face can stand beside it.
+    pub authors: Vec<AuthorWords>,
+    /// That somebody else had a part in it, or that nobody knows who it was. It has to stand there: the names alone say too much.
+    pub others: Option<Sentence>,
+}
+
+/// One of those who changed a setting.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct AuthorWords {
+    /// What they did.
+    pub line: Sentence,
+    /// What they wrote about their command, as a quotation below it.
+    pub wrote: Option<Sentence>,
 }
 
 /// A setting written by the app or by its author.
@@ -117,7 +139,67 @@ pub struct RollbackWords {
     pub on_disk_now: SettingValue,
 }
 
-pub(crate) fn show(settings: &Settings, rows: &[ChangeRow], home: Option<&str>) -> SettingsWords {
+/// Who changed a setting, for the page of an approval and for every other place that lists changed settings.
+pub fn changed_by(by: &ChangedBy) -> ChangedByWords {
+    ChangedByWords {
+        authors: by.authors.iter().map(author).collect(),
+        others: match (by.authors.is_empty(), by.others) {
+            (true, _) => Some(words(Key::ChangedUnknown)),
+            (false, true) => Some(words(Key::ChangedOthers)),
+            (false, false) => None,
+        },
+    }
+}
+
+fn author(author: &Author) -> AuthorWords {
+    let named = |fonso: &Fonso| name(fonso.name.as_deref(), Whose::Fonso(Some(fonso.id.clone())));
+    let text = |wrote: &phone_approval::CardText| marked(Some(&wrote.0));
+    let wrote = author.wrote.as_ref();
+    match &author.who {
+        Who::Fonso(fonso) => {
+            let who = named(fonso).unwrap_or_else(|| words(Key::AFonso).parts);
+            let first = named(fonso).unwrap_or_else(|| words(Key::AFonsoFirst).parts);
+            AuthorWords {
+                line: say(
+                    if author.by_command {
+                        Key::ChangedWhile
+                    } else {
+                        Key::ChangedBy
+                    },
+                    [who],
+                ),
+                wrote: wrote.map(|it| say(Key::ChangedWrote, [first, text(it)])),
+            }
+        }
+        Who::Worker { of, .. } => AuthorWords {
+            line: say(
+                if author.by_command {
+                    Key::ChangedWhileWorker
+                } else {
+                    Key::ChangedByWorker
+                },
+                [named(of).unwrap_or_else(|| words(Key::AFonso).parts)],
+            ),
+            wrote: wrote.map(|it| say(Key::ChangedWroteWorker, [text(it)])),
+        },
+        // A program never comes here: the computer names only Fonsos, their workers and quick sessions.
+        Who::QuickSession { .. } | Who::Program(_) | Who::NotNamed => AuthorWords {
+            line: words(if author.by_command {
+                Key::ChangedWhileQuick
+            } else {
+                Key::ChangedQuick
+            }),
+            wrote: wrote.map(|it| say(Key::ChangedWroteQuick, [text(it)])),
+        },
+    }
+}
+
+pub(crate) fn show(
+    settings: &Settings,
+    rows: &[ChangeRow],
+    no_does: NoDoes,
+    home: Option<&str>,
+) -> SettingsWords {
     let safety = settings.safety_level.map(|level| {
         let new = words(level_key(level.new)).parts;
         let value = match level.old {
@@ -180,6 +262,7 @@ pub(crate) fn show(settings: &Settings, rows: &[ChangeRow], home: Option<&str>) 
             .collect(),
         projects_title: (!settings.projects.is_empty()).then(|| words(Key::FoldersProjects)),
         not_shown: (!settings.not_shown.is_empty()).then(|| words(Key::SettingsNotShown)),
+        no_note: (no_does == NoDoes::LeavesTheFile).then(|| words(Key::SettingsKeepNote)),
         ..SettingsWords::default()
     };
     if let Some(effect) = &settings.effect {
@@ -233,6 +316,7 @@ fn change(row: &ChangeRow, settings: &Settings, home: Option<&str>) -> ChangeWor
             Applies::Other(_) => words(Key::AppliesUnknown),
         }),
         loosens: row.loosens.then(|| words(Key::SettingsLoosens)),
+        changed_by: row.changed_by.as_ref().map(changed_by),
     }
 }
 

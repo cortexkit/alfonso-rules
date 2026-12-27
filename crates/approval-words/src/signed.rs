@@ -1,7 +1,8 @@
 //! Words on a card whose yes is a signature. Only the signed facts describe what is allowed.
 
 use phone_approval::{
-    NoYes, NotHere, Page, Place, SignWords, Signed, SignedLine, State, StaysOff, Switch, Yes,
+    NoDoes, NoYes, NotHere, Page, Place, SignWords, Signed, SignedLine, State, StaysOff, Switch,
+    Yes,
 };
 use phone_signed::{
     Asker, Choice, Computer, Decision, Destination, Effect, Facts, Holder, Install, InstallRequest,
@@ -239,7 +240,12 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
                 .collect()
         }
         Facts::Settings(settings) => {
-            result.settings = Some(settings::show(settings, &signed.changes, computer_name))
+            let mut its = settings::show(settings, &signed.changes, signed.no_does, computer_name);
+            if matches!(page.state, State::Settled(_)) {
+                // There's no button any more that it could explain.
+                its.no_note = None;
+            }
+            result.settings = Some(its);
         }
         Facts::Install(install) => {
             result.permissions = install
@@ -796,7 +802,11 @@ fn yes(yes: &Yes, signed: &Signed, check: CheckBy) -> Sentence {
     }
     let (on, all) = (yes.things.len(), signed.things.len());
     let action = if matches!(signed.facts.as_deref(), Some(Facts::Settings(_))) {
-        words(Key::ActApprove)
+        words(if signed.no_does == NoDoes::LeavesTheFile {
+            Key::SettingsUseNew
+        } else {
+            Key::ActApprove
+        })
     } else if all > 1 && on < all {
         say(Key::ActAllowSome, [number(on), number(all)])
     } else if all == 2 {

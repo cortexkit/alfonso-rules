@@ -2,9 +2,9 @@
 
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
-    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, Offer, OnlyDecline, Outcome,
-    Page, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs, Thing,
-    Ticked, TicksAllow, ToRead, What, Who, Without,
+    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, NoDoes, Offer, OnlyDecline,
+    Outcome, Page, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs,
+    Thing, Ticked, TicksAllow, ToRead, What, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
@@ -1135,10 +1135,11 @@ fn option(offer: &Offer, page: &Page, device: Device) -> OptionWords {
             )
             | None => 0,
         };
-        Some(if changes == 0 {
-            words(Key::ActDecline)
-        } else {
-            count(Key::SettingsUndo, changes)
+        let no_does = page.signed.as_ref().map(|signed| signed.no_does);
+        Some(match no_does {
+            Some(NoDoes::LeavesTheFile) => words(Key::SettingsKeep),
+            Some(NoDoes::PutsBack) if changes > 0 => count(Key::SettingsUndo, changes),
+            Some(NoDoes::PutsBack | NoDoes::NotKnown) | None => words(Key::ActDecline),
         })
     } else {
         lasting.map(|lasting| {

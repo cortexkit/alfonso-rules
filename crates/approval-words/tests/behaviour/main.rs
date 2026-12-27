@@ -13,7 +13,7 @@ mod two_layers;
 
 use std::collections::BTreeSet;
 
-use approval_words::{App, CheckBy, Device, Language, Part, Sentence};
+use approval_words::{App, CheckBy, Device, Language, Part, Sentence, text};
 use phone_approval::{ChoicesVersion, End, Page, Place, Signed, Silence, State, Version, What};
 
 const APP: App<'_> = App {
@@ -85,6 +85,7 @@ fn signed() -> Signed {
         only_no: Vec::new(),
         says_itself: None,
         changes: [].into(),
+        no_does: phone_approval::NoDoes::PutsBack,
         things: Vec::new(),
         lengths: Vec::new(),
         length: None,
@@ -146,4 +147,87 @@ fn every_pattern_has_exactly_the_places_that_its_fillings_name() {
         assert_eq!(places, used, "unused filling in {key}");
     }
     assert!(keys.len() > 300, "parsed only {} keys", keys.len());
+}
+
+/// The English of who changed a setting. Another program that lists changed settings asks for it without a card.
+#[test]
+fn who_changed_a_setting_is_said_for_each_kind_of_author() {
+    use phone_approval::{Author, CardText, ChangedBy, Fonso, Who};
+    let fonso = |name: Option<&str>| Fonso {
+        id: "agent_1".to_owned(),
+        name: name.map(str::to_owned),
+        needs_id: name.is_none(),
+    };
+    let said = |who: Who, by_command: bool, others: bool| {
+        let all = approval_words::changed_by(&ChangedBy {
+            authors: vec![Author {
+                who,
+                by_command,
+                wrote: by_command.then(|| CardText("Tidy up".to_owned())),
+            }],
+            others,
+        });
+        let author = &all.authors[0];
+        [
+            Some(&author.line),
+            author.wrote.as_ref(),
+            all.others.as_ref(),
+        ]
+        .into_iter()
+        .flatten()
+        .map(text)
+        .collect::<Vec<_>>()
+        .join(" / ")
+    };
+    let worker = |name| Who::Worker {
+        of: fonso(name),
+        title: None,
+    };
+    let quick = || Who::QuickSession { project: None };
+    let cedar = || Who::Fonso(fonso(Some("Cedar")));
+    for (who, by_command, others, expected) in [
+        (cedar(), false, false, "Changed by Cedar"),
+        (
+            cedar(),
+            true,
+            true,
+            "Changed while a command of Cedar ran. / Cedar wrote: “Tidy up” / A person or another program changed it, too.",
+        ),
+        (
+            Who::Fonso(fonso(None)),
+            true,
+            false,
+            "Changed while a command of a Fonso ran. / A Fonso wrote: “Tidy up”",
+        ),
+        (
+            worker(Some("Cedar")),
+            false,
+            false,
+            "Changed by one of Cedar’s workers",
+        ),
+        (
+            worker(None),
+            true,
+            false,
+            "Changed while a command of one of a Fonso’s workers ran. / The worker wrote: “Tidy up”",
+        ),
+        (quick(), false, false, "Changed in a quick session"),
+        (
+            quick(),
+            true,
+            false,
+            "Changed while a command of a quick session ran. / The quick session wrote: “Tidy up”",
+        ),
+    ] {
+        assert_eq!(said(who, by_command, others), expected);
+    }
+    let nobody = approval_words::changed_by(&ChangedBy {
+        authors: Vec::new(),
+        others: true,
+    });
+    assert!(nobody.authors.is_empty());
+    assert_eq!(
+        text(&nobody.others.unwrap()),
+        "It isn’t known who changed it."
+    );
 }

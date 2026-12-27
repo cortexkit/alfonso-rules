@@ -13,6 +13,7 @@ use serde_json::value::RawValue;
 use serde_json::{Map, Value};
 use service_answers::{ApprovalState, Json};
 
+use crate::authors::NoDoes;
 use crate::changes::{self, ChangeRow};
 use crate::hidden::{is_blank, is_faithful};
 use crate::lasting::ForGood;
@@ -74,6 +75,8 @@ pub(crate) struct Signed {
     pub words_are_broken: bool,
     /// On the card of changed settings, the changes as the page shows them.
     pub changes: Arc<[ChangeRow]>,
+    /// What the no does on such a card.
+    pub no_does: NoDoes,
     /// Whether its computer takes one signature for several things. `None` if this card came inside the reply to an answer,
     /// which never says it.
     pub takes_a_list: Option<bool>,
@@ -198,8 +201,9 @@ const SETTINGS_YES: &str = "approve";
 
 /// Every member that is read here, or that is known and isn't shown. `scope`, `duration` and `argsDigest` are the asker's own
 /// data: whatever a yes allows is in the title, the prompt, the facts and the texts of the options.
-const KNOWN: [&str; 91] = [
+const KNOWN: [&str; 93] = [
     "answerSeq",
+    "answerNote",
     "answeredAtMs",
     "answeredBy",
     "answeredChoiceId",
@@ -213,6 +217,7 @@ const KNOWN: [&str; 91] = [
     "callKey",
     "capabilities",
     "cardPicks",
+    "changedBy",
     "changes",
     "code",
     "command",
@@ -474,17 +479,33 @@ impl Card {
                 // they end here. An automation may say something about itself, in a place of its own.
                 let all = std::mem::replace(&mut what, What::only(Kind::from(kind_word.clone())));
                 let is_install = all.kind == Kind::Install;
-                let changes = match signed.facts() {
+                let (changes, no_does) = match signed.facts() {
                     Some(Facts::Settings(settings)) => {
-                        changes::rows(card, &settings.changes, &mut unknown)
+                        let label = |id: &str| {
+                            let mut its = options.iter().filter(|option| option.id == id);
+                            its.next().map(|option| option.label.as_str())
+                        };
+                        (
+                            changes::rows(card, &settings.changes, &mut unknown),
+                            NoDoes::read(card, label, &mut unknown),
+                        )
                     }
-                    _ => Vec::new(),
+                    _ => {
+                        // Only a card of settings has these. On another one nobody reads them, so note their names.
+                        for name in ["changedBy", "answerNote"] {
+                            if card.has(name) {
+                                unknown.push(format!("card.{name}"));
+                            }
+                        }
+                        (Vec::new(), NoDoes::default())
+                    }
                 };
                 let claimed_fonso = matches!(signed.facts(), Some(Facts::SecretUse(_)))
                     .then(|| card.object("subject")?.glance("label"))
                     .flatten();
                 Some(Box::new(Signed {
                     changes: changes.into(),
+                    no_does,
                     no: no_of(&signed, &options),
                     takes_a_list: Some(signed.takes_a_list()),
                     card: *signed,
@@ -669,6 +690,7 @@ impl Card {
                     && one.says_itself == two.says_itself
                     && one.words_are_broken == two.words_are_broken
                     && one.changes == two.changes
+                    && one.no_does == two.no_does
                     && self.terms.every_computer == other.terms.every_computer
                     && self.terms.only_decline == other.terms.only_decline
             }

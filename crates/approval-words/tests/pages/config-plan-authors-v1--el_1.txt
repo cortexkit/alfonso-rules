@@ -10,12 +10,16 @@ New exact: on
 Old source: Default
 New source: Your setting
 Applies: Applies right away
+Changed: Changed by a Fonso
 Module: Unnamed service
 Old exact: 1800
 New exact: 8100
 Old source: Default
 New source: Project setting
 Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
 Module: Unnamed service
 Old exact: on
 New exact: off
@@ -46,6 +50,32 @@ Applies: Applies right away
 Projects: Projects
 Yes: Approve with your fingerprint
 
+=== added-in-place.json/watch/items/1/card ===
+Who: Approval needed
+Place: On studio
+Option: Keep the approved ones
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Module: Unnamed service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
+Projects: Projects
+If not: If you keep the approved ones, the file stays as it is and its new values have no effect.
+Yes: Use the new settings with your fingerprint
+
 === approve.json/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
@@ -59,12 +89,16 @@ New exact: on
 Old source: Default
 New source: Your setting
 Applies: Applies right away
+Changed: Changed by a Fonso
 Module: Unnamed service
 Old exact: 1800
 New exact: 8100
 Old source: Default
 New source: Project setting
 Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
 Projects: Projects
 
 === decline.json/answer/reply/result/elicitation ===
@@ -79,10 +113,39 @@ New exact: on
 Old source: Default
 New source: Your setting
 Applies: Applies right away
+Changed: Changed by a Fonso
 Module: Unnamed service
 Old exact: 1800
 New exact: 8100
 Old source: Default
 New source: Project setting
 Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
 Projects: Projects
+
+=== two-changes.json/operator_reads/0/reply/result/records/0 ===
+Who: Approval needed
+Place: On studio
+Option: Undo the changes
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Module: Unnamed service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
+Projects: Projects
+Yes: Approve with your fingerprint

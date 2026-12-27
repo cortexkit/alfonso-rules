@@ -9,6 +9,7 @@ use phone_signed::Change;
 use serde::Deserialize;
 use serde_json::value::RawValue;
 
+use crate::authors::{self, ChangedBy};
 use crate::hidden::is_blank;
 use crate::path::one_line;
 use crate::raw::Object;
@@ -30,6 +31,8 @@ pub struct ChangeRow {
     /// The change in words. `None` if the computer hasn't said them, or if they don't fit the plan. Then path and raw values
     /// stand here. Either all changes of a card have words or none has.
     pub words: Option<ChangeWords>,
+    /// Who changed the file that it stands in. `None` if the computer says nothing about it.
+    pub changed_by: Option<ChangedBy>,
 }
 
 /// A change in words, each on one line. A character that nobody can see is a code.
@@ -72,6 +75,7 @@ pub(crate) fn rows(
     changes: &[Change],
     unknown: &mut Vec<String>,
 ) -> Vec<ChangeRow> {
+    let mut changed_by = authors::read(card, changes, unknown).into_iter();
     let mut note = |name: &str| {
         if card.has(name) {
             unknown.push(format!("{name} beside the plan"));
@@ -94,6 +98,7 @@ pub(crate) fn rows(
             change,
             loosens: directions.next().unwrap_or(false),
             words: words.next(),
+            changed_by: changed_by.next().flatten(),
         })
         .collect();
 

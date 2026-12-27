@@ -76,6 +76,15 @@ The list of AI Model Routing has three causes more: `runner_update_needed` and `
 
 `undelivered` of `cortexkit-restore` can say who hasn’t received something yet: `module` or `to_computer`. The place where it waits is still the computer that the app gives in `Asked::on`.
 
+**The page of changed settings says who changed them.** `ChangeRow::changed_by` in `phone-approval` has the Fonsos, workers and quick sessions
+that the computer knows of, and `ChangeWords::changed_by` in `approval-words` their sentences, one for each in the same order, so a face can
+stand beside it. Draw them below the values, and always draw `others`, too: it says that the names alone aren't the whole story. A place
+that lists changed settings without a card, such as the page on the computer itself, asks `approval_words::changed_by`.
+
+**On the card for a project's own file, the "no" leaves the file as it is.** `Signed::no_does` says so, the two buttons have other words, and
+`SettingsWords::no_note` belongs right above them. Nobody signs what the computer writes on these buttons, so none of its texts gets
+there: the app says the same in its own words, and with a text that it doesn't know the "no" is just "Decline".
+
 ### Moving to 0.25.0
 
 **The cards of Service Connections can be read in all six languages:** what a tool may do in the person's own accounts, an email before it's sent, a permission that is missing at Google or Slack, and what a new plugin brings. An app that calls `card-words::read` gets them without any change of its own. A card for installing plugins stays English until whoever files it says `"as_written"` for the names in its lists.

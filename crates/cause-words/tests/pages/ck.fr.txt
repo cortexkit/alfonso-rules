@@ -1008,7 +1008,7 @@ pending_writes
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
     computer without a name: 2 modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
         help: Choisissez à nouveau l’ordinateur principal précédent et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
-    count 0: Aucune modification ne reste à transmettre à votre ordinateur principal précédent.
+    count 0: Des modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
     count 1: Une modification n’est pas encore arrivée sur votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
@@ -1319,15 +1319,13 @@ settings_protection_off
 settings_waiting
     all: 2 modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
-    count 0: Aucune modification de réglage n’attend votre approbation.
+    count 0: Des modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
     count 1: Une modification de réglage attend votre approbation.
         help: Regardez ce qui change avant de l’approuver.
     count 5: 5 modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
     count 1000000: 1000000 de modifications de réglages attendent votre approbation.
-        help: Regardez ce qui change avant de l’approuver.
-    without count: Des modifications de réglages attendent votre approbation.
         help: Regardez ce qui change avant de l’approuver.
 
 setup_did_not_start

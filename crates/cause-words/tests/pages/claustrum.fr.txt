@@ -158,7 +158,7 @@ renewal_interrupted
 restore_chat_key_conflict
     all: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 2 de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
-    count 0: Aucune clé d’ancienne discussion n’est concernée.
+    count 0: Certaines anciennes discussions ne s’ouvriront peut-être pas, car certaines de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
     count 1: Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
@@ -171,7 +171,7 @@ restore_not_accepted
     all: Le coffre n’a pas pu reprendre 2 éléments enregistrés de la sauvegarde.
         help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    count 0: Aucun élément enregistré de la sauvegarde n’a été refusé.
+    count 0: Le coffre n’a pas pu reprendre des éléments enregistrés de la sauvegarde.
         help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     count 1: Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
@@ -187,7 +187,7 @@ restore_not_accepted
 restore_sign_in_again
     all: Par sécurité, 2 sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
-    count 0: Aucune session de la sauvegarde n’a été écartée pour cette raison.
+    count 0: Par sécurité, des sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
     count 1: Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
@@ -200,7 +200,7 @@ restore_unreadable
     all: Le coffre n’a pas pu lire 2 éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
         help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    count 0: Aucun élément enregistré de la sauvegarde n’a été laissé de côté faute de pouvoir être lu.
+    count 0: Le coffre n’a pas pu lire certains éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
         help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     count 1: Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.

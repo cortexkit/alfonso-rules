@@ -2,14 +2,14 @@
 
 Approuver une dépense pour des médias
 
-Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Cela dépasserait un budget médias. L’autoriser une fois ?
+Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Cela dépasserait un budget médias. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Résultat | one 10-second video
     Fournisseur | example-provider
     Modèle | example-model
-    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Coût | Coût estimé : $1.12 ; montant à réserver : $1.68
     Pourquoi une approbation est nécessaire | Cela dépasserait un budget médias.
     Budget vidéo du Fonso | Limite $2.00 ; restant $0.12
     Budget médias du projet | Limite $3.00 ; restant $1.12
@@ -23,14 +23,14 @@ Suivi des dépenses
 
 Approuver une dépense pour des médias
 
-Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Aucun budget médias n’est défini. L’autoriser une fois ?
+Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Aucun budget médias n’est défini. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Résultat | one 10-second video
     Fournisseur | example-provider
     Modèle | example-model
-    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Coût | Coût estimé : $1.12 ; montant à réserver : $1.68
     Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
 
 [ Autoriser une fois ]
@@ -43,7 +43,7 @@ Approuver une dépense pour des médias
 
 Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Résultat | one 10-second video
     Fournisseur | example-provider
@@ -60,14 +60,14 @@ Suivi des dépenses
 
 Approuver une dépense pour des médias
 
-Créer « one 10-second video » ? Coût estimé : $1.12. Pour cela, $1.68 seront réservés. Une règle sur les médias exige une approbation. L’autoriser une fois ?
+Créer « one 10-second video » ? Coût estimé : $1.12. Montant à réserver pour cette demande : $1.68. Une règle sur les médias exige une approbation. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Résultat | one 10-second video
     Fournisseur | example-provider
     Modèle | example-model
-    Coût | Estimé à $1.12 ; $1.68 seront réservés pour cela
+    Coût | Coût estimé : $1.12 ; montant à réserver : $1.68
     Pourquoi une approbation est nécessaire | Une règle sur les médias exige une approbation.
 
 [ Autoriser une fois ]
@@ -80,7 +80,7 @@ Approuver une dépense pour des médias
 
 Créer « one 10-second video » pour $1.12 ? Cela dépasserait une limite de dépenses. L’autoriser une fois ?
 
-Suivi des dépenses
+« Suivi des dépenses »
 
     Résultat | one 10-second video
     Fournisseur | example-provider

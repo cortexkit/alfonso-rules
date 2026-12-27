@@ -3,11 +3,11 @@ account_not_confirmed
         help: Vuelve a intentarlo.
 
 app_request_unusable
-    all: La aplicación pidió algo que esta versión de «Voz y multimedia» no puede hacer.
+    all: La aplicación pidió algo que la versión en uso de «Voz y multimedia» no puede hacer.
         help: Actualiza CortexKit y la aplicación.
 
 bus_unreachable
-    all: «Voz y multimedia» no puede conectar con el Bus de mensajes.
+    all: «Voz y multimedia» no puede conectar con «Bus de mensajes».
         help: Todo sigue funcionando, pero es posible que los gastos aparezcan más tarde.
 
 call_dropped
@@ -19,11 +19,11 @@ call_dropped
         help: Vuelve a llamar.
 
 call_model_needs_app_update
-    all: Esta versión de la aplicación no puede usar el modelo de llamadas elegido.
+    all: La versión en uso de la aplicación no puede usar el modelo de llamadas elegido.
         help: Actualiza la aplicación o elige otro modelo de llamadas.
 
 call_model_needs_update
-    all: Las llamadas están desactivadas porque esta versión de CortexKit no puede usar el modelo de llamadas elegido.
+    all: Las llamadas están desactivadas porque la versión en uso de CortexKit no puede usar el modelo de llamadas elegido.
         help: Actualiza CortexKit o elige el modelo de llamadas predeterminado.
 
 call_model_not_ready
@@ -35,18 +35,18 @@ call_over
 
 calls_full
     all: Hay demasiadas llamadas y dictados al mismo tiempo.
-        help: Termina uno de ellos y vuelve a intentarlo.
+        help: Termina una llamada o un dictado y vuelve a intentar lo que estabas haciendo.
 
 certificate_untrusted
-    all: No hay una conexión segura con Z.AI, porque su certificado no es de confianza.
+    all: No hay una conexión segura con Z.AI porque el equipo no confía en su certificado.
         help: Comprueba la fecha y la hora del equipo. Si tu red o un antivirus inspecciona las conexiones, su certificado tiene que estar entre los certificados de confianza del equipo.
-    provider without a name: No hay una conexión segura con Newer Than This, porque su certificado no es de confianza.
+    provider without a name: No hay una conexión segura con Newer Than This porque el equipo no confía en su certificado.
         help: Comprueba la fecha y la hora del equipo. Si tu red o un antivirus inspecciona las conexiones, su certificado tiene que estar entre los certificados de confianza del equipo.
-    without provider: No hay una conexión segura con este proveedor, porque su certificado no es de confianza.
+    without provider: No hay una conexión segura con este proveedor porque el equipo no confía en su certificado.
         help: Comprueba la fecha y la hora del equipo. Si tu red o un antivirus inspecciona las conexiones, su certificado tiene que estar entre los certificados de confianza del equipo.
 
 engine_switched_off
-    all: Claude Opus 5 está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
+    all: El modelo Claude Opus 5 está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
         help: Mientras tanto, elige otro modelo.
     without model: Un modelo está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
         help: Mientras tanto, elige otro modelo.
@@ -131,7 +131,7 @@ no_model_available
         help: Vuelve a intentarlo más tarde o elige otro modelo.
 
 no_words_found
-    all: No se oye ninguna palabra en la grabación.
+    all: No se detectaron palabras en la grabación.
         help: Habla más cerca del micrófono y vuelve a intentarlo.
 
 not_allowed_here
@@ -153,11 +153,11 @@ provider_answer_unusable
         help: Es posible que haya tenido un coste. Puedes elegir otro modelo.
 
 provider_credit_used_up
-    all: A la cuenta de Z.AI no le queda saldo o falló un pago.
+    all: No queda saldo en la cuenta con Z.AI o ha fallado un pago.
         help: Añade saldo allí o elige un modelo de otro proveedor.
-    provider without a name: A la cuenta de Newer Than This no le queda saldo o falló un pago.
+    provider without a name: No queda saldo en la cuenta con Newer Than This o ha fallado un pago.
         help: Añade saldo allí o elige un modelo de otro proveedor.
-    without provider: A la cuenta del proveedor no le queda saldo o falló un pago.
+    without provider: No queda saldo en la cuenta con el proveedor o ha fallado un pago.
         help: Añade saldo allí o elige un modelo de otro proveedor.
 
 provider_limit_reached
@@ -234,7 +234,7 @@ speech_model_missing
         help: Vuelve a descargarlo o elige otro.
 
 spending_approval_open
-    all: Esto supera uno de tus límites de gasto y espera tu aprobación.
+    all: La solicitud supera uno de tus límites de gasto y está pendiente de tu aprobación.
         help: Responde primero a la pregunta y después vuelve a pedirlo.
 
 spending_limit_reached
@@ -282,6 +282,6 @@ too_many_waiting
         help: Vuelve a intentarlo en unos minutos.
 
 upload_incomplete
-    all: La grabación o el archivo no llegó completo.
-        help: Vuelve a enviarlo.
+    all: La grabación o el archivo solo se recibió en parte.
+        help: Vuelve a enviar la grabación o el archivo.
 

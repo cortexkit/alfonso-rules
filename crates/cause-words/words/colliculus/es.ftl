@@ -1,31 +1,31 @@
 account_not_confirmed = No se pudo confirmar a tiempo la cuenta necesaria para esto.
     .help = Vuelve a intentarlo.
-app_request_unusable = La aplicación pidió algo que esta versión de «{ -voice-and-media }» no puede hacer.
+app_request_unusable = La aplicación pidió algo que la versión en uso de «{ -voice-and-media }» no puede hacer.
     .help = Actualiza { -cortexkit } y la aplicación.
-bus_unreachable = «{ -voice-and-media }» no puede conectar con el { -message-bus }.
+bus_unreachable = «{ -voice-and-media }» no puede conectar con «{ -message-bus }».
     .help = Todo sigue funcionando, pero es posible que los gastos aparezcan más tarde.
 call_dropped = { $company ->
         [missing] Se perdió la conexión de esta llamada.
        *[other] Se perdió la conexión de esta llamada con { $company }.
     }
     .help = Vuelve a llamar.
-call_model_needs_app_update = Esta versión de la aplicación no puede usar el modelo de llamadas elegido.
+call_model_needs_app_update = La versión en uso de la aplicación no puede usar el modelo de llamadas elegido.
     .help = Actualiza la aplicación o elige otro modelo de llamadas.
-call_model_needs_update = Las llamadas están desactivadas porque esta versión de { -cortexkit } no puede usar el modelo de llamadas elegido.
+call_model_needs_update = Las llamadas están desactivadas porque la versión en uso de { -cortexkit } no puede usar el modelo de llamadas elegido.
     .help = Actualiza { -cortexkit } o elige el modelo de llamadas predeterminado.
 call_model_not_ready = El modelo de llamadas elegido aún no está listo.
     .help = Suele tardar menos de un minuto.
 call_over = Esta llamada ya ha terminado.
 calls_full = Hay demasiadas llamadas y dictados al mismo tiempo.
-    .help = Termina uno de ellos y vuelve a intentarlo.
+    .help = Termina una llamada o un dictado y vuelve a intentar lo que estabas haciendo.
 certificate_untrusted = { $company ->
-        [missing] No hay una conexión segura con este proveedor, porque su certificado no es de confianza.
-       *[other] No hay una conexión segura con { $company }, porque su certificado no es de confianza.
+        [missing] No hay una conexión segura con este proveedor porque el equipo no confía en su certificado.
+       *[other] No hay una conexión segura con { $company } porque el equipo no confía en su certificado.
     }
     .help = Comprueba la fecha y la hora del equipo. Si tu red o un antivirus inspecciona las conexiones, su certificado tiene que estar entre los certificados de confianza del equipo.
 engine_switched_off = { $model ->
         [missing] Un modelo está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
-       *[other] { $model } está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
+       *[other] El modelo { $model } está desactivado durante un día como máximo, porque no se pudieron leer sus respuestas.
     }
     .help = Mientras tanto, elige otro modelo.
 file_kind_unusable = Este modelo no puede usar este tipo de archivo.
@@ -82,7 +82,7 @@ model_list_withdrawn = La lista de modelos se retiró para protegerte y ya no se
     .help = Actualiza «{ -model-catalog }».
 no_model_available = Ningún modelo puede encargarse de esto en este momento.
     .help = Vuelve a intentarlo más tarde o elige otro modelo.
-no_words_found = No se oye ninguna palabra en la grabación.
+no_words_found = No se detectaron palabras en la grabación.
     .help = Habla más cerca del micrófono y vuelve a intentarlo.
 not_allowed_here = Esta aplicación no tiene permiso para hacer esto.
 out_of_time = Esto tardó más de lo permitido.
@@ -94,8 +94,8 @@ provider_answer_unusable = { $company ->
     }
     .help = Es posible que haya tenido un coste. Puedes elegir otro modelo.
 provider_credit_used_up = { $company ->
-        [missing] A la cuenta del proveedor no le queda saldo o falló un pago.
-       *[other] A la cuenta de { $company } no le queda saldo o falló un pago.
+        [missing] No queda saldo en la cuenta con el proveedor o ha fallado un pago.
+       *[other] No queda saldo en la cuenta con { $company } o ha fallado un pago.
     }
     .help = Añade saldo allí o elige un modelo de otro proveedor.
 provider_limit_reached = { $company ->
@@ -143,7 +143,7 @@ speech_model_missing = { $model ->
        *[other] { $model }, el modelo que convierte los mensajes de voz en texto, ya no está instalado.
     }
     .help = Vuelve a descargarlo o elige otro.
-spending_approval_open = Esto supera uno de tus límites de gasto y espera tu aprobación.
+spending_approval_open = La solicitud supera uno de tus límites de gasto y está pendiente de tu aprobación.
     .help = Responde primero a la pregunta y después vuelve a pedirlo.
 spending_limit_reached = Se ha alcanzado uno de tus límites de gasto.
     .help = { $resets_at ->
@@ -172,5 +172,5 @@ too_large_for_model = Esto es demasiado grande o demasiado largo para este model
     .help = Elige otro modelo o divídelo en partes.
 too_many_waiting = Hay demasiadas solicitudes en espera.
     .help = Vuelve a intentarlo en unos minutos.
-upload_incomplete = La grabación o el archivo no llegó completo.
-    .help = Vuelve a enviarlo.
+upload_incomplete = La grabación o el archivo solo se recibió en parte.
+    .help = Vuelve a enviar la grabación o el archivo.

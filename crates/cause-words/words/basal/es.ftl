@@ -18,7 +18,7 @@ bus_unreachable = { $duration ->
 event_reader_retrying = «{ -automations }» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
     .help = Es posible que algunos eventos ya sean demasiado antiguos cuando lleguen.
 flow_change_unknown = «{ -automations }» no pudo confirmar si el cambio se aplicó.
-    .help = Mira la automatización antes de volver a intentarlo.
+    .help = Revisa la automatización antes de volver a intentar el cambio.
 flow_needs_reconcile = No se sabe si un paso de esta automatización terminó.
     .help = Mira qué hizo el paso antes de repetirlo.
 flow_not_found = No se encontró esta automatización.
@@ -43,7 +43,7 @@ module_not_running = { $computer ->
 move_check_pending = No se pudo terminar de comprobar esta automatización en el equipo nuevo.
     .help = «{ -automations }» lo volverá a intentar.
 move_install_failed = Esta automatización no se pudo instalar en el equipo nuevo.
-    .help = «{ -automations }» lo volverá a intentar en menos de una hora.
+    .help = «{ -automations }» lo volverá a intentar en el plazo de una hora.
 move_not_checked = Esta automatización aún no se ha comprobado en el equipo nuevo.
 move_package_missing = { $computer ->
         [here] En este equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
@@ -71,16 +71,19 @@ permissions_refused = { $computer ->
         [here] { $count ->
             [missing] Este equipo rechazó una solicitud de permisos para automatizaciones.
             [one] Este equipo rechazó una solicitud de permisos para automatizaciones.
+            [many] Este equipo rechazó { $count } de solicitudes de permisos para automatizaciones.
            *[other] Este equipo rechazó { $count } solicitudes de permisos para automatizaciones.
         }
         [unnamed] { $count ->
             [missing] Un equipo rechazó una solicitud de permisos para automatizaciones.
             [one] Un equipo rechazó una solicitud de permisos para automatizaciones.
+            [many] Un equipo rechazó { $count } de solicitudes de permisos para automatizaciones.
            *[other] Un equipo rechazó { $count } solicitudes de permisos para automatizaciones.
         }
        *[other] { $count ->
             [missing] { $computer } rechazó una solicitud de permisos para automatizaciones.
             [one] { $computer } rechazó una solicitud de permisos para automatizaciones.
+            [many] { $computer } rechazó { $count } de solicitudes de permisos para automatizaciones.
            *[other] { $computer } rechazó { $count } solicitudes de permisos para automatizaciones.
         }
     }
@@ -92,7 +95,7 @@ persona_unknown = Este paquete no tiene ninguna automatización para esa «perso
 rate_paused = Esta automatización está en pausa porque alcanzó su límite varias veces.
     .help = Seguirá en pausa hasta que vuelvas a activarla.
 restarting_after_error = «{ -automations }» se detuvo por un error y tiene que reiniciarse.
-    .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+    .help = CortexKit intentará que vuelva a ponerse en marcha. Si sigue fallando, deja que CortexKit se revise a sí mismo.
 restore_automations_paused = { $count ->
         [one] Tras una restauración hay una automatización en pausa, para que puedas revisarla antes.
         [many] Tras una restauración hay { $count } de automatizaciones en pausa, para que puedas revisarlas antes.
@@ -126,9 +129,9 @@ run_cancelled = La ejecución se canceló. Es posible que algunos pasos ya se ha
 run_engine_mismatch = Esta ejecución no puede continuar porque ha cambiado el programa que la lleva a cabo.
 run_failed = La ejecución falló. Es posible que algunos pasos ya se hayan completado.
 run_log_damaged = «{ -automations }» no puede iniciarse porque su registro de ejecuciones sin terminar está dañado.
-    .help = Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para recuperarlo.
+    .help = Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para resolver el problema.
 start_failed = «{ -automations }» no pudo iniciarse.
-    .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+    .help = CortexKit intentará que vuelva a ponerse en marcha. Si sigue fallando, deja que CortexKit se revise a sí mismo.
 starting = «{ -automations }» se está iniciando.
 stopping = «{ -automations }» se está cerrando.
 waiting_for_card = Esta automatización necesita tu aprobación.

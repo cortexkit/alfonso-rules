@@ -10,7 +10,7 @@ removal_refused = { $computer ->
     }
 shared_change_not_saved = { $computer ->
         [here] No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en este equipo aún valen los anteriores.
-        [unnamed] No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en uno de esos equipos aún valen los anteriores.
+        [unnamed] No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en ese equipo aún valen los anteriores.
        *[other] No se pudo guardar un cambio en los permisos que comparten tus equipos, así que en { $computer } aún valen los anteriores.
     }
     .help = { $computer ->
@@ -24,14 +24,14 @@ removal_unfinished = { $computer ->
        *[other] Es posible que un permiso que revocaste aún valga en { $computer }, porque la revocación no ha terminado. Mientras tanto, lo que permitiste en tarjetas de aprobación tiene que esperar.
     }
     .help = { $computer ->
-        [here] Desactiva «{ -browser-and-computer-use }» hasta que termine. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
-        [unnamed] Desactiva «{ -browser-and-computer-use }» en ese equipo hasta que termine. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
-       *[other] Desactiva «{ -browser-and-computer-use }» en { $computer } hasta que termine. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
+        [here] Desactiva «{ -browser-and-computer-use }» hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
+        [unnamed] Desactiva «{ -browser-and-computer-use }» en ese equipo hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
+       *[other] Desactiva «{ -browser-and-computer-use }» en { $computer } hasta que se complete la revocación. Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
     }
 deny_unread = { $computer ->
-        [here] Algo que has prohibido en varios equipos no está prohibido en este equipo, porque esta versión de «{ -browser-and-computer-use }» no puede leer la prohibición.
-        [unnamed] Algo que has prohibido en varios equipos no está prohibido en uno de ellos, porque esta versión de «{ -browser-and-computer-use }» no puede leer la prohibición.
-       *[other] Algo que has prohibido en varios equipos no está prohibido en { $computer }, porque esta versión de «{ -browser-and-computer-use }» no puede leer la prohibición.
+        [here] Algo que has prohibido en varios equipos no está prohibido en este equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer la prohibición.
+        [unnamed] Algo que has prohibido en varios equipos no está prohibido en ese equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer la prohibición.
+       *[other] Algo que has prohibido en varios equipos no está prohibido en { $computer }, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer la prohibición.
     }
     .help = { $computer ->
         [here] Actualiza «{ -browser-and-computer-use }». Hasta entonces, desactívalo si ningún Fonso debe hacer eso.
@@ -40,7 +40,7 @@ deny_unread = { $computer ->
     }
 deny_of_another_group = { $computer ->
         [here] Algo que has prohibido en varios equipos ya no está prohibido en este equipo, porque este ya no pertenece a ese grupo de equipos.
-        [unnamed] Algo que has prohibido en varios equipos ya no está prohibido en uno de ellos, porque ese equipo ya no pertenece al grupo.
+        [unnamed] Algo que has prohibido en varios equipos ya no está prohibido en ese equipo, porque ese equipo ya no pertenece al grupo.
        *[other] Algo que has prohibido en varios equipos ya no está prohibido en { $computer }, porque { $computer } ya no pertenece a ese grupo de equipos.
     }
     .help = { $computer ->
@@ -49,14 +49,14 @@ deny_of_another_group = { $computer ->
        *[other] Si todavía quieres prohibirlo, desactiva en { $computer } la capacidad de tus Fonsos de escribir correos con Apple Mail.
     }
 deny_without_effect = { $computer ->
-        [here] Algo que has prohibido en varios equipos no está prohibido en este equipo, o solo en parte.
-        [unnamed] Algo que has prohibido en varios equipos no está prohibido en uno de ellos, o solo en parte.
-       *[other] Algo que has prohibido en varios equipos no está prohibido en { $computer }, o solo en parte.
+        [here] La prohibición que configuraste en varios equipos no se aplica en este equipo o se aplica solo en parte.
+        [unnamed] La prohibición que configuraste en varios equipos no se aplica en ese equipo o se aplica solo en parte.
+       *[other] La prohibición que configuraste en varios equipos no se aplica en { $computer } o se aplica solo en parte.
     }
     .help = { $computer ->
-        [here] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en este equipo.
-        [unnamed] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en ese equipo.
-       *[other] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, revoca el permiso o desactiva la capacidad en { $computer }.
+        [here] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en este equipo revoca el permiso o desactiva la capacidad.
+        [unnamed] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en ese equipo revoca el permiso o desactiva la capacidad.
+       *[other] En varios equipos a la vez solo puedes prohibir el envío de correos con Apple Mail, y solo para todas las cuentas de correo juntas. Para lo demás, en { $computer } revoca el permiso o desactiva la capacidad.
     }
 permissions_were_open = { $computer ->
         [here] Otras cuentas de este equipo podían modificar tus permisos guardados. Ahora ya no pueden.
@@ -65,9 +65,9 @@ permissions_were_open = { $computer ->
     }
     .help = Revisa tus permisos, porque es posible que otra cuenta los haya modificado.
 signer_unread = { $computer ->
-        [here] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en este equipo, porque esta versión de «{ -browser-and-computer-use }» no puede comprobarlo.
-        [unnamed] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en uno de tus equipos, porque esta versión de «{ -browser-and-computer-use }» no puede comprobarlo.
-       *[other] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que eso aún no valga en { $computer }, porque esta versión de «{ -browser-and-computer-use }» no puede comprobarlo.
+        [here] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en este equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede comprobarla.
+        [unnamed] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en ese equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede comprobarla.
+       *[other] Si permites, prohíbes o revocas algo con uno de tus teléfonos o equipos, es posible que tu decisión aún no se aplique en { $computer }, porque la versión en uso de «{ -browser-and-computer-use }» no puede comprobarla.
     }
     .help = { $computer ->
         [here] Actualiza «{ -browser-and-computer-use }». Hasta entonces, permítelo o revócalo directamente en este equipo.
@@ -105,9 +105,9 @@ permission_files_unsafe = { $computer ->
 permissions_unreadable = No se pueden leer tus permisos guardados, así que tus Fonsos vuelven a preguntar por lo que ya habías permitido.
     .help = Deja que { -cortexkit } se revise a sí mismo. Te dirá qué hacer.
 removal_newer = { $computer ->
-        [here] Lo que permitiste en tarjetas de aprobación no vale en este equipo, porque esta versión de «{ -browser-and-computer-use }» no puede leer algo que revocaste.
-        [unnamed] Lo que permitiste en tarjetas de aprobación no vale en ese equipo, porque esta versión de «{ -browser-and-computer-use }» no puede leer algo que revocaste.
-       *[other] Lo que permitiste en tarjetas de aprobación no vale en { $computer }, porque esta versión de «{ -browser-and-computer-use }» no puede leer algo que revocaste.
+        [here] Lo que permitiste en tarjetas de aprobación no vale en este equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer una de tus revocaciones.
+        [unnamed] Lo que permitiste en tarjetas de aprobación no vale en ese equipo, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer una de tus revocaciones.
+       *[other] Lo que permitiste en tarjetas de aprobación no vale en { $computer }, porque la versión en uso de «{ -browser-and-computer-use }» no puede leer una de tus revocaciones.
     }
     .help = Actualiza «{ -browser-and-computer-use }».
 removal_not_saved = Lo que permitiste en tarjetas de aprobación no vale por ahora, porque no se pudo guardar una de tus revocaciones.
@@ -132,36 +132,36 @@ permission_change_interrupted = Se interrumpió un cambio en tus permisos, así 
     .help = Reinicia «{ -browser-and-computer-use }» para completar el cambio. Si eso no ayuda, pide ayuda en cortexkit.io/support.
 shared_permissions_unreadable = { $computer ->
         [here] No se pueden leer los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        [unnamed] No se pueden leer los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+        [unnamed] No se pueden leer los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
        *[other] No se pueden leer los permisos que comparten tus equipos, así que en { $computer } no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
     }
     .help = Reinicia «{ -browser-and-computer-use }». Si eso no ayuda, pide ayuda en cortexkit.io/support.
 shared_permissions_newer = { $computer ->
         [here] Una versión más reciente de «{ -browser-and-computer-use }» guardó los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        [unnamed] Una versión más reciente de «{ -browser-and-computer-use }» guardó los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+        [unnamed] Una versión más reciente de «{ -browser-and-computer-use }» guardó los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
        *[other] Una versión más reciente de «{ -browser-and-computer-use }» guardó los permisos que comparten tus equipos, así que en { $computer } no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
     }
     .help = Actualiza «{ -browser-and-computer-use }».
 shared_permissions_not_opened = { $computer ->
         [here] No se pudieron guardar los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        [unnamed] No se pudieron guardar los permisos que comparten tus equipos, así que en uno de esos equipos no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+        [unnamed] No se pudieron guardar los permisos que comparten tus equipos, así que en ese equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
        *[other] No se pudieron guardar los permisos que comparten tus equipos, así que en { $computer } no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
     }
     .help = { $computer ->
-        [here] Comprueba que el disco de este equipo no esté lleno. Se volverá a intentar automáticamente.
-        [unnamed] Comprueba que el disco de ese equipo no esté lleno. Se volverá a intentar automáticamente.
-       *[other] Comprueba que el disco de { $computer } no esté lleno. Se volverá a intentar automáticamente.
+        [here] Comprueba que el disco de este equipo no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
+        [unnamed] Comprueba que el disco de ese equipo no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
+       *[other] Comprueba que el disco de { $computer } no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
     }
 shared_permissions_missing = { $computer ->
         [here] En este equipo faltan los permisos que comparten tus equipos, así que aquí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
-        [unnamed] En uno de tus equipos faltan los permisos que comparten todos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
+        [unnamed] En ese equipo faltan los permisos que comparten tus equipos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
        *[other] En { $computer } faltan los permisos que comparten tus equipos, así que allí no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.
     }
     .help = Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
 shared_permissions_paused = { $computer ->
-        [here] Los permisos que comparten tus equipos no valen en este equipo hasta que llegue aquí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
-        [unnamed] Los permisos que comparten tus equipos no valen en uno de esos equipos hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
-       *[other] Los permisos que comparten tus equipos no valen en { $computer } hasta que llegue allí todo lo que has revocado, así que tus Fonsos vuelven a preguntar.
+        [here] Los permisos que comparten tus equipos no valen en este equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
+        [unnamed] Los permisos que comparten tus equipos no valen en ese equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
+       *[other] Los permisos que comparten tus equipos no valen en { $computer } hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
     }
     .help = { $computer ->
         [here] Si sigue así, comprueba que este equipo esté conectado.
@@ -175,14 +175,14 @@ email_still_handed_over = Lo que permitiste en tarjetas de aprobación no vale p
        *[other] Si esto dura más de unos minutos, cierra Mail en { $computer } y vuelve a abrirlo.
     }
 deleted_fonso_browser_left = { $computer ->
-        [here] Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en este equipo.
-        [unnamed] Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en ese equipo.
-       *[other] Aún no se pudo quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en { $computer }.
+        [here] Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en este equipo.
+        [unnamed] Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en ese equipo.
+       *[other] Aún no se ha podido quitar el navegador de un Fonso eliminado, así que es posible que sus sesiones sigan en { $computer }.
     }
     .help = { $computer ->
-        [here] Reinicia este equipo. Después se volverá a intentar.
-        [unnamed] Reinicia ese equipo. Después se volverá a intentar.
-       *[other] Reinicia { $computer }. Después se volverá a intentar.
+        [here] Reinicia este equipo. Después se volverá a intentar quitar el navegador.
+        [unnamed] Reinicia ese equipo. Después se volverá a intentar quitar el navegador.
+       *[other] Reinicia { $computer }. Después se volverá a intentar quitar el navegador.
     }
 mail_text_left_no_permission = Es posible que el texto de un correo siga en Mail, y Alfonso no tiene permiso para quitarlo.
     .help = { $computer ->
@@ -260,11 +260,11 @@ ability_changed = Esta capacidad, o lo que puedes elegir para ella, ha cambiado 
     .help = Vuelve a mirarla antes de activarla.
 ability_copy_invalid = Esta capacidad no funciona, porque sus archivos faltan o se han modificado.
     .help = Quita la capacidad y vuelve a instalarla.
-ability_host_unavailable = Esta versión de «{ -browser-and-computer-use }» solo puede usar capacidades integradas, no las que se instalan aparte.
+ability_host_unavailable = La versión en uso de «{ -browser-and-computer-use }» solo puede usar capacidades integradas, no las que se instalan aparte.
     .help = Usa una capacidad integrada o actualiza «{ -browser-and-computer-use }».
 ability_not_installed = Esta capacidad ya no está instalada.
     .help = Vuelve a instalarla si todavía quieres usarla.
-ability_permissions_newer = Una versión más reciente de «{ -browser-and-computer-use }» guardó qué capacidades están activadas, y esta no puede leerlo.
+ability_permissions_newer = Una versión más reciente de «{ -browser-and-computer-use }» guardó qué capacidades están activadas y la versión en uso no puede leer esa información.
     .help = Actualiza «{ -browser-and-computer-use }».
 ability_permissions_not_saved = No se pudo guardar el cambio.
     .help = { $computer ->
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] «{ -browser-and-computer-use }» no puede garantizar que esta capacidad use en { $computer } solo las aplicaciones y los sitios web permitidos, así que sigue desactivada.
     }
     .help = Usa esta capacidad en otro equipo.
-mail_may_still_finish = El acceso está desactivado. Como mucho, Apple Mail terminará un correo o un borrador que ya tenía.
+mail_may_still_finish = El acceso está desactivado. Como mucho, Apple Mail podría terminar de enviar un correo o de guardar un borrador que ya tenía.
 store_setup_needed = { $store ->
         [calendar] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus calendarios.
         [contacts] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus contactos.
@@ -368,12 +368,12 @@ store_unsupported = { $computer ->
     }
     .help = Puede que ayude actualizar el sistema. Si no, usa otro equipo.
 store_format_unknown = { $store ->
-        [calendar] No se pueden leer tus calendarios, porque esta versión de «{ -browser-and-computer-use }» no sabe cómo están guardados.
-        [contacts] No se pueden leer tus contactos, porque esta versión de «{ -browser-and-computer-use }» no sabe cómo están guardados.
-        [mail] No se puede leer tu correo, porque esta versión de «{ -browser-and-computer-use }» no sabe cómo está guardado.
-        [messages] No se pueden leer tus chats de «Mensajes», porque esta versión de «{ -browser-and-computer-use }» no sabe cómo están guardados.
-        [reminders] No se pueden leer tus recordatorios, porque esta versión de «{ -browser-and-computer-use }» no sabe cómo están guardados.
-       *[other] No se puede leer esto, porque esta versión de «{ -browser-and-computer-use }» no sabe cómo está guardado.
+        [calendar] No se pueden leer tus calendarios, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
+        [contacts] No se pueden leer tus contactos, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
+        [mail] No se puede leer tu correo, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo está guardado.
+        [messages] No se pueden leer tus chats de «Mensajes», porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
+        [reminders] No se pueden leer tus recordatorios, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
+       *[other] No se puede leer esto, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo está guardado.
     }
     .help = Actualiza «{ -browser-and-computer-use }».
 store_failed = { $store ->
@@ -386,14 +386,14 @@ store_failed = { $store ->
     }
     .help = Vuelve a intentarlo en un momento. Si sigue así, comprueba que la aplicación con estos datos todavía funcione.
 reader_unverified = { $store ->
-        [calendar] No se pueden leer tus calendarios, porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
-        [contacts] No se pueden leer tus contactos, porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
-        [mail] No se puede leer tu correo, porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
-        [messages] No se pueden leer tus chats de «Mensajes», porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
-        [reminders] No se pueden leer tus recordatorios, porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
-       *[other] No se puede leer esto, porque un componente de «{ -browser-and-computer-use }» no corresponde a esta versión.
+        [calendar] No se pueden leer tus calendarios, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+        [contacts] No se pueden leer tus contactos, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+        [mail] No se puede leer tu correo, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+        [messages] No se pueden leer tus chats de «Mensajes», porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+        [reminders] No se pueden leer tus recordatorios, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+       *[other] No se puede leer esto, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
     }
-    .help = Actualiza «{ -browser-and-computer-use }» o vuelve a instalarlo.
+    .help = Actualiza «{ -browser-and-computer-use }» o repite su instalación.
 mail_missing = { $computer ->
         [here] En este equipo no hay correos en Apple Mail.
         [unnamed] En ese equipo no hay correos en Apple Mail.
@@ -460,13 +460,13 @@ permission_gone = Este permiso ya no existe, o no vale en varios equipos.
     .help = Vuelve a mirar tus permisos.
 permission_not_removed = No se pudo guardar la revocación, así que es posible que este permiso aún valga.
     .help = { $computer ->
-        [here] Comprueba que el disco de este equipo no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
-        [unnamed] Comprueba que el disco de ese equipo no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
-       *[other] Comprueba que el disco de { $computer } no esté lleno y vuelve a intentarlo. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        [here] Comprueba que el disco de este equipo no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+        [unnamed] Comprueba que el disco de ese equipo no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
+       *[other] Comprueba que el disco de { $computer } no esté lleno y vuelve a intentar revocar el permiso. Si eso no ayuda, pide ayuda en cortexkit.io/support.
     }
 shared_permission_unusable = { $computer ->
         [here] Tus equipos comparten este permiso, pero este equipo no puede usarlo.
-        [unnamed] Tus equipos comparten este permiso, pero uno de ellos no puede usarlo.
+        [unnamed] Tus equipos comparten este permiso, pero ese equipo no puede usarlo.
        *[other] Tus equipos comparten este permiso, pero { $computer } no puede usarlo.
     }
     .help = { $computer ->
@@ -475,9 +475,9 @@ shared_permission_unusable = { $computer ->
        *[other] Comprueba que { $computer } siga conectado con tus otros equipos.
     }
 data_newer = { $computer ->
-        [here] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en este equipo, y esta versión no puede abrirlos.
-        [unnamed] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en ese equipo, y esta versión no puede abrirlos.
-       *[other] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en { $computer }, y esta versión no puede abrirlos.
+        [here] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en este equipo y la versión en uso no puede abrirlos.
+        [unnamed] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en ese equipo y la versión en uso no puede abrirlos.
+       *[other] Una versión más reciente de «{ -browser-and-computer-use }» guardó sus datos en { $computer } y la versión en uso no puede abrirlos.
     }
     .help = Actualiza «{ -browser-and-computer-use }».
 data_unreadable = { $computer ->
@@ -508,17 +508,17 @@ fonso_browser_moved = { $computer ->
     }
     .help = Pide a un Fonso que use su navegador. Recibirás una tarjeta de aprobación en la que puedes indicar que la carpeta es correcta.
 calendar_reader_missing = { $computer ->
-        [here] En este equipo falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
-        [unnamed] En ese equipo falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
-       *[other] En { $computer } falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+        [here] En este equipo falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+        [unnamed] En ese equipo falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
+       *[other] En { $computer } falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tus calendarios, recordatorios ni contactos.
     }
-    .help = Vuelve a configurar «{ -browser-and-computer-use }». Así se recupera el componente que falta.
+    .help = Vuelve a configurar «{ -browser-and-computer-use }». Así se vuelve a instalar el programa que falta.
 mail_reader_missing = { $computer ->
-        [here] En este equipo falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
-        [unnamed] En ese equipo falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
-       *[other] En { $computer } falta un componente de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+        [here] En este equipo falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+        [unnamed] En ese equipo falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
+       *[other] En { $computer } falta uno de los programas de «{ -browser-and-computer-use }», así que tus Fonsos no pueden leer tu correo ni tus chats de «Mensajes».
     }
-    .help = Vuelve a configurar «{ -browser-and-computer-use }». Así se recupera el componente que falta.
+    .help = Vuelve a configurar «{ -browser-and-computer-use }». Así se vuelve a instalar el programa que falta.
 mail_text_may_be_left = { $computer ->
         [here] Es posible que el texto de un correo siga en Mail en este equipo, como la firma «Alfonso temporary text».
         [unnamed] Es posible que el texto de un correo siga en Mail en ese equipo, como la firma «Alfonso temporary text».
@@ -534,7 +534,7 @@ chrome_folder_open = { $computer ->
         [unnamed] Otros programas de ese equipo pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.
        *[other] Otros programas de { $computer } pueden modificar el Chrome que usan tus Fonsos. Alfonso solo comprueba el archivo principal de Chrome, así que no notaría todos los cambios.
     }
-    .help = Instala Chrome para todos los usuarios del equipo. Así queda protegido.
+    .help = Instala Chrome para todos los usuarios del equipo. Así se protege esa instalación contra esos cambios.
 chrome_folder_not_checked = { $computer ->
         [here] No se pudo comprobar si otros programas de este equipo pueden modificar el Chrome que usan tus Fonsos. Eso no significa que haya un problema.
         [unnamed] No se pudo comprobar si otros programas de ese equipo pueden modificar el Chrome que usan tus Fonsos. Eso no significa que haya un problema.

@@ -22,19 +22,19 @@ filter_empty
         help: Selecciona un valor o quita el filtro.
 
 freshness_unknown
-    all: «Control de gastos» no pudo comprobar si sus registros están al día.
+    all: «Control de gastos» no pudo comprobar hasta qué punto están al día sus registros.
         help: Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 history_not_supported
-    all: Esta versión de «Control de gastos» no puede mostrar el historial de la caché de ese programa.
+    all: La versión en uso de «Control de gastos» no puede mostrar el historial de la caché de ese programa.
 
 hour_offset_unsupported
     all: Solo hay datos por hora si la diferencia con UTC es de horas completas durante todo el periodo.
         help: Elige datos por día o usa UTC.
 
 invalid_date_range
-    all: El informe debe empezar antes de su fecha de fin.
+    all: La fecha de inicio del informe debe ser anterior a la fecha de fin.
 
 limits_not_updated
     all: «Control de gastos» no pudo actualizar los totales. Los gastos podrían superar un límite.
@@ -182,7 +182,7 @@ estimated_step (label)
     all: Coste estimado del paso
 
 exceeds_allowance (sentence)
-    all: Esto superaría un presupuesto de multimedia.
+    all: Esto superaría un presupuesto de contenido multimedia.
 
 exceeds_limit (sentence)
     all: Esto superaría un límite de gasto.
@@ -199,14 +199,14 @@ limit_balance (value)
 limit_remaining (sentence)
     all: De tu límite diario de 20 USD quedan 20 USD tras descontar las reservas.
     period month: De tu límite mensual de 20 USD quedan 20 USD tras descontar las reservas.
-    scope sign_in: Del límite diario de 20 USD de esta cuenta conectada quedan 20 USD tras descontar las reservas.
+    scope sign_in: Del límite diario de 20 USD de esta sesión quedan 20 USD tras descontar las reservas.
     scope project: Del límite diario de 20 USD de este proyecto quedan 20 USD tras descontar las reservas.
     scope alfonso: Del límite diario de 20 USD de este Fonso quedan 20 USD tras descontar las reservas.
 
 limit_used (sentence)
     all: Tu límite diario de 20 USD está agotado.
     period month: Tu límite mensual de 20 USD está agotado.
-    scope sign_in: El límite diario de 20 USD de esta cuenta conectada está agotado.
+    scope sign_in: El límite diario de 20 USD de esta sesión está agotado.
     scope project: El límite diario de 20 USD de este proyecto está agotado.
     scope alfonso: El límite diario de 20 USD de este Fonso está agotado.
 
@@ -217,34 +217,34 @@ make_output (sentence)
     all: ¿Crear «model.json»?
 
 media_allowance (label)
-    all: Presupuesto general de multimedia
+    all: Presupuesto general de contenido multimedia
     kind image: Presupuesto general de imágenes
     kind video: Presupuesto general de vídeo
     kind speech: Presupuesto general de voz
     kind transcription: Presupuesto general de transcripción
     kind music: Presupuesto general de música
-    media_scope project: Presupuesto de multimedia del proyecto
-    media_scope alfonso: Presupuesto de multimedia del Fonso
-    media_scope workspace: Presupuesto de multimedia del espacio de trabajo
+    media_scope project: Presupuesto de contenido multimedia del proyecto
+    media_scope alfonso: Presupuesto de contenido multimedia del Fonso
+    media_scope workspace: Presupuesto de contenido multimedia del espacio de trabajo
 
 media_balance (value)
     all: Límite 20 USD; restante 20 USD
 
 media_cost (value)
-    all: Estimado 20 USD; para ello se reservarán 20 USD
+    all: Coste estimado: 20 USD; importe que se reservaría: 20 USD
 
 media_limit (label)
     all: Límite diario general
     period month: Límite mensual general
-    scope sign_in: Límite diario de la cuenta conectada
+    scope sign_in: Límite diario de la sesión
     scope project: Límite diario del proyecto
     scope alfonso: Límite diario del Fonso
 
 media_reservation (sentence)
-    all: Coste estimado: 20 USD. Para ello se reservarán 20 USD.
+    all: Coste estimado: 20 USD. Importe que se reservaría: 20 USD.
 
 media_title (title)
-    all: Aprobar gasto en multimedia
+    all: Aprobar el gasto en contenido multimedia
 
 model (label)
     all: Modelo
@@ -256,7 +256,7 @@ need_approval (label)
     all: Por qué se necesita aprobación
 
 no_allowance (sentence)
-    all: No hay ningún presupuesto de multimedia fijado.
+    all: No hay ningún presupuesto de contenido multimedia fijado.
 
 not_known (value)
     all: Desconocido
@@ -264,7 +264,7 @@ not_known (value)
 other_limit (label)
     all: Límite diario general
     period month: Límite mensual general
-    scope sign_in: Límite diario de la cuenta conectada
+    scope sign_in: Límite diario de la sesión
     scope project: Límite diario del proyecto
     scope alfonso: Límite diario del Fonso
 
@@ -278,7 +278,7 @@ paid_today (label)
     all: Pagado hoy
 
 pending_price (label)
-    all: Estimado, a la espera del precio
+    all: Estimación, a la espera del precio definitivo
 
 price (label)
     all: Precio
@@ -296,10 +296,10 @@ reserved (label)
     all: Reservado
 
 resume_search (sentence)
-    all: Si el Fonso ya no está esperando, la búsqueda se hará cuando él la retome.
+    all: Si el Fonso ya no está esperando, la búsqueda se hará cuando la retome.
 
 rule_asks (sentence)
-    all: Una regla de multimedia exige aprobación.
+    all: Una regla sobre contenido multimedia exige aprobación.
 
 run_above_limit (sentence)
     all: ¿Permitir que esta ejecución supere hoy el límite hasta en 20 USD?

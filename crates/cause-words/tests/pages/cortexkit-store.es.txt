@@ -29,9 +29,9 @@ database_internal
         command: ck doctor --issue
 
 database_newer
-    all: Una versión más reciente de «Bóveda de credenciales» ya ha modificado sus datos, así que esta no puede leerlos.
+    all: Una versión más reciente de «Bóveda de credenciales» ya ha modificado sus datos y la versión en uso no puede leerlos.
         help: Mira si hay actualizaciones.
-    module without a name: Una versión más reciente de «newer-than-this» ya ha modificado sus datos, así que esta no puede leerlos.
+    module without a name: Una versión más reciente de «newer-than-this» ya ha modificado sus datos y la versión en uso no puede leerlos.
         help: Mira si hay actualizaciones.
 
 database_unavailable

@@ -1,10 +1,10 @@
 not_checked_elsewhere
     all: La base de datos de «Bóveda de credenciales» está en otra carpeta, así que no se ha revisado.
-        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla, y una actualización que antes tenga que guardar una copia se detendrá.
+        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla y se detendrá cualquier actualización que necesite guardar antes una copia de la base de datos.
     module without a name: La base de datos de «newer-than-this» está en otra carpeta, así que no se ha revisado.
-        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla, y una actualización que antes tenga que guardar una copia se detendrá.
+        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla y se detendrá cualquier actualización que necesite guardar antes una copia de la base de datos.
     without module: La base de datos de una parte de CortexKit está en otra carpeta, así que no se ha revisado.
-        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla, y una actualización que antes tenga que guardar una copia se detendrá.
+        help: Detén CortexKit, vuelve a poner la base de datos en la carpeta de esa parte e inicia CortexKit de nuevo. Hasta entonces, CortexKit no puede revisarla y se detendrá cualquier actualización que necesite guardar antes una copia de la base de datos.
 
 not_checked_in_use
     all: La base de datos de «Bóveda de credenciales» estaba en uso, así que no se ha revisado.
@@ -18,13 +18,13 @@ not_checked_in_use
         command: ck doctor --full
 
 not_checked_maybe_in_use
-    all: Es posible que la base de datos de «Bóveda de credenciales» estuviera en uso, así que no se ha revisado.
+    all: Es posible que la base de datos de «Bóveda de credenciales» esté en uso, así que no se ha revisado.
         help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
         command: ck doctor --full
-    module without a name: Es posible que la base de datos de «newer-than-this» estuviera en uso, así que no se ha revisado.
+    module without a name: Es posible que la base de datos de «newer-than-this» esté en uso, así que no se ha revisado.
         help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
         command: ck doctor --full
-    without module: Es posible que la base de datos de una parte de CortexKit estuviera en uso, así que no se ha revisado.
+    without module: Es posible que la base de datos de una parte de CortexKit esté en uso, así que no se ha revisado.
         help: Para revisar la base de datos, CortexKit tiene que detener esa parte durante un tiempo. Antes te pregunta.
         command: ck doctor --full
 

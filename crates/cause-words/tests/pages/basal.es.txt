@@ -34,7 +34,7 @@ event_reader_retrying
 
 flow_change_unknown
     all: «Automatizaciones» no pudo confirmar si el cambio se aplicó.
-        help: Mira la automatización antes de volver a intentarlo.
+        help: Revisa la automatización antes de volver a intentar el cambio.
 
 flow_needs_reconcile
     all: No se sabe si un paso de esta automatización terminó.
@@ -75,7 +75,7 @@ move_check_pending
 
 move_install_failed
     all: Esta automatización no se pudo instalar en el equipo nuevo.
-        help: «Automatizaciones» lo volverá a intentar en menos de una hora.
+        help: «Automatizaciones» lo volverá a intentar en el plazo de una hora.
 
 move_not_checked
     all: Esta automatización aún no se ha comprobado en el equipo nuevo.
@@ -121,7 +121,7 @@ permissions_refused
         help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     count 5: Este equipo rechazó 5 solicitudes de permisos para automatizaciones.
         help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
-    count 1000000: Este equipo rechazó 1000000 solicitudes de permisos para automatizaciones.
+    count 1000000: Este equipo rechazó 1000000 de solicitudes de permisos para automatizaciones.
         help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
 
 persona_off
@@ -138,7 +138,7 @@ rate_paused
 
 restarting_after_error
     all: «Automatizaciones» se detuvo por un error y tiene que reiniciarse.
-        help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+        help: CortexKit intentará que vuelva a ponerse en marcha. Si sigue fallando, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 restore_automations_paused
@@ -192,12 +192,12 @@ run_failed
 
 run_log_damaged
     all: «Automatizaciones» no puede iniciarse porque su registro de ejecuciones sin terminar está dañado.
-        help: Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para recuperarlo.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para resolver el problema.
         command: ck doctor
 
 start_failed
     all: «Automatizaciones» no pudo iniciarse.
-        help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+        help: CortexKit intentará que vuelva a ponerse en marcha. Si sigue fallando, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
 starting

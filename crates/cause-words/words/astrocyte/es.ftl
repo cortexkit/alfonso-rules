@@ -9,12 +9,12 @@ combined_read_unavailable = «{ -spending-tracker }» no pudo reunir los datos d
     .help = Elige un solo equipo o vuelve a intentarlo más tarde.
 filter_empty = Un filtro no tiene ningún valor seleccionado.
     .help = Selecciona un valor o quita el filtro.
-freshness_unknown = «{ -spending-tracker }» no pudo comprobar si sus registros están al día.
+freshness_unknown = «{ -spending-tracker }» no pudo comprobar hasta qué punto están al día sus registros.
     .help = Si sigue así, deja que CortexKit se revise a sí mismo.
-history_not_supported = Esta versión de «{ -spending-tracker }» no puede mostrar el historial de la caché de ese programa.
+history_not_supported = La versión en uso de «{ -spending-tracker }» no puede mostrar el historial de la caché de ese programa.
 hour_offset_unsupported = Solo hay datos por hora si la diferencia con UTC es de horas completas durante todo el periodo.
     .help = Elige datos por día o usa UTC.
-invalid_date_range = El informe debe empezar antes de su fecha de fin.
+invalid_date_range = La fecha de inicio del informe debe ser anterior a la fecha de fin.
 limits_not_updated = «{ -spending-tracker }» no pudo actualizar los totales. Los gastos podrían superar un límite.
 limits_use_utc = { $computer ->
         [here] No se conoce la zona horaria de este equipo. Los límites de gasto por día y por mes se renuevan a medianoche UTC.
@@ -107,7 +107,7 @@ daily_limit = Límite diario
 deny = No permitir
 estimated_request = Coste estimado de la solicitud
 estimated_step = Coste estimado del paso
-exceeds_allowance = Esto superaría un presupuesto de multimedia.
+exceeds_allowance = Esto superaría un presupuesto de contenido multimedia.
 exceeds_limit = Esto superaría un límite de gasto.
 extra_run = Extra solo para esta ejecución
 extra_step = Extra solo para este paso
@@ -115,13 +115,13 @@ limit_balance = Límite { $limit }; contabilizado { $counted }; restante { $left
 limit_remaining = { $period ->
         [day] { $scope ->
             [overall] De tu límite diario de { $limit } quedan { $left } tras descontar las reservas.
-            [sign_in] Del límite diario de { $limit } de esta cuenta conectada quedan { $left } tras descontar las reservas.
+            [sign_in] Del límite diario de { $limit } de esta sesión quedan { $left } tras descontar las reservas.
             [project] Del límite diario de { $limit } de este proyecto quedan { $left } tras descontar las reservas.
            *[alfonso] Del límite diario de { $limit } de este Fonso quedan { $left } tras descontar las reservas.
         }
        *[month] { $scope ->
             [overall] De tu límite mensual de { $limit } quedan { $left } tras descontar las reservas.
-            [sign_in] Del límite mensual de { $limit } de esta cuenta conectada quedan { $left } tras descontar las reservas.
+            [sign_in] Del límite mensual de { $limit } de esta sesión quedan { $left } tras descontar las reservas.
             [project] Del límite mensual de { $limit } de este proyecto quedan { $left } tras descontar las reservas.
            *[alfonso] Del límite mensual de { $limit } de este Fonso quedan { $left } tras descontar las reservas.
         }
@@ -129,13 +129,13 @@ limit_remaining = { $period ->
 limit_used = { $period ->
         [day] { $scope ->
             [overall] Tu límite diario de { $limit } está agotado.
-            [sign_in] El límite diario de { $limit } de esta cuenta conectada está agotado.
+            [sign_in] El límite diario de { $limit } de esta sesión está agotado.
             [project] El límite diario de { $limit } de este proyecto está agotado.
            *[alfonso] El límite diario de { $limit } de este Fonso está agotado.
         }
        *[month] { $scope ->
             [overall] Tu límite mensual de { $limit } está agotado.
-            [sign_in] El límite mensual de { $limit } de esta cuenta conectada está agotado.
+            [sign_in] El límite mensual de { $limit } de esta sesión está agotado.
             [project] El límite mensual de { $limit } de este proyecto está agotado.
            *[alfonso] El límite mensual de { $limit } de este Fonso está agotado.
         }
@@ -144,10 +144,10 @@ make_for = ¿Crear «{ $output }» por { $amount }?
 make_output = ¿Crear «{ $output }»?
 media_allowance = { $kind ->
         [media] { $media_scope ->
-            [overall] Presupuesto general de multimedia
-            [project] Presupuesto de multimedia del proyecto
-            [alfonso] Presupuesto de multimedia del Fonso
-           *[workspace] Presupuesto de multimedia del espacio de trabajo
+            [overall] Presupuesto general de contenido multimedia
+            [project] Presupuesto de contenido multimedia del proyecto
+            [alfonso] Presupuesto de contenido multimedia del Fonso
+           *[workspace] Presupuesto de contenido multimedia del espacio de trabajo
         }
         [image] { $media_scope ->
             [overall] Presupuesto general de imágenes
@@ -181,38 +181,38 @@ media_allowance = { $kind ->
         }
     }
 media_balance = Límite { $limit }; restante { $left }
-media_cost = Estimado { $estimate }; para ello se reservarán { $reserve }
+media_cost = Coste estimado: { $estimate }; importe que se reservaría: { $reserve }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Límite diario general
-            [sign_in] Límite diario de la cuenta conectada
+            [sign_in] Límite diario de la sesión
             [project] Límite diario del proyecto
            *[alfonso] Límite diario del Fonso
         }
        *[month] { $scope ->
             [overall] Límite mensual general
-            [sign_in] Límite mensual de la cuenta conectada
+            [sign_in] Límite mensual de la sesión
             [project] Límite mensual del proyecto
            *[alfonso] Límite mensual del Fonso
         }
     }
-media_reservation = Coste estimado: { $estimate }. Para ello se reservarán { $reserve }.
-media_title = Aprobar gasto en multimedia
+media_reservation = Coste estimado: { $estimate }. Importe que se reservaría: { $reserve }.
+media_title = Aprobar el gasto en contenido multimedia
 model = Modelo
 monthly_limit = Límite mensual
 need_approval = Por qué se necesita aprobación
-no_allowance = No hay ningún presupuesto de multimedia fijado.
+no_allowance = No hay ningún presupuesto de contenido multimedia fijado.
 not_known = Desconocido
 other_limit = { $period ->
         [day] { $scope ->
             [overall] Límite diario general
-            [sign_in] Límite diario de la cuenta conectada
+            [sign_in] Límite diario de la sesión
             [project] Límite diario del proyecto
            *[alfonso] Límite diario del Fonso
         }
        *[month] { $scope ->
             [overall] Límite mensual general
-            [sign_in] Límite mensual de la cuenta conectada
+            [sign_in] Límite mensual de la sesión
             [project] Límite mensual del proyecto
            *[alfonso] Límite mensual del Fonso
         }
@@ -220,14 +220,14 @@ other_limit = { $period ->
 output = Resultado
 paid_month = Pagado este mes
 paid_today = Pagado hoy
-pending_price = Estimado, a la espera del precio
+pending_price = Estimación, a la espera del precio definitivo
 price = Precio
 price_unknown = No se conoce el precio de esta solicitud.
 provider = Proveedor
 request_cost = Esta solicitud podría costar { $amount }.
 reserved = Reservado
-resume_search = Si el Fonso ya no está esperando, la búsqueda se hará cuando él la retome.
-rule_asks = Una regla de multimedia exige aprobación.
+resume_search = Si el Fonso ya no está esperando, la búsqueda se hará cuando la retome.
+rule_asks = Una regla sobre contenido multimedia exige aprobación.
 run_above_limit = { $period ->
         [day] ¿Permitir que esta ejecución supere hoy el límite hasta en { $extra }?
        *[month] ¿Permitir que esta ejecución supere este mes el límite hasta en { $extra }?

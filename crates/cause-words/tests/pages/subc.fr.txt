@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: Redémarrer « Coffre d’identifiants » pour que cette partie relise ses réglages ? Attention : un programme inconnu le demande.
 
 ask_remove_parts (system_reason)
-    all: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par Alfonso
-        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par Alfonso.
-    parts one: retirer « Limites d’utilisation » de CortexKit. Demandé par Alfonso
-        alone: Retirer « Limites d’utilisation » de CortexKit ? Demandé par Alfonso.
-    parts two: retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par Alfonso
-        alone: Retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par Alfonso.
-    parts three of five: retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit. Demandé par Alfonso
-        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit ? Demandé par Alfonso.
+    all: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Les données restent sur cet ordinateur. Demandé par Alfonso
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Les données restent sur cet ordinateur. Demandé par Alfonso.
+    parts one: retirer « Limites d’utilisation » de CortexKit. Les données restent sur cet ordinateur. Demandé par Alfonso
+        alone: Retirer « Limites d’utilisation » de CortexKit ? Les données restent sur cet ordinateur. Demandé par Alfonso.
+    parts two: retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Les données restent sur cet ordinateur. Demandé par Alfonso
+        alone: Retirer « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Les données restent sur cet ordinateur. Demandé par Alfonso.
+    parts three of five: retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit. Les données restent sur cet ordinateur. Demandé par Alfonso
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation », « Sauvegarde et restauration » et 2 autres de CortexKit ? Les données restent sur cet ordinateur. Demandé par Alfonso.
     parts with a part of somebody else: (stays English)
-    who program: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Attention : un programme inconnu le demande
-        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Attention : un programme inconnu le demande.
+    who program: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Les données restent sur cet ordinateur. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Les données restent sur cet ordinateur. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit. Les données restent sur cet ordinateur. Attention : un programme inconnu le demande
+        alone: Retirer « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » de CortexKit ? Les données restent sur cet ordinateur. Attention : un programme inconnu le demande.
 
 ask_repair_parts (system_reason)
     all: réparer les entrées de « Coffre d’identifiants », « Limites d’utilisation » et « Sauvegarde et restauration » dans les réglages de CortexKit. Demandé par Alfonso

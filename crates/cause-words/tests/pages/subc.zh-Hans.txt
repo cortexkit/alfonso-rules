@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: 重新启动“凭据保险库”，让它重新读取自己的设置吗？警告：请求来自未知程序。
 
 ask_remove_parts (system_reason)
-    all: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。请求来自 Alfonso
-        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？请求来自 Alfonso。
-    parts one: 从 CortexKit 中移除“用量限额”。请求来自 Alfonso
-        alone: 从 CortexKit 中移除“用量限额”吗？请求来自 Alfonso。
-    parts two: 从 CortexKit 中移除“用量限额”和“备份与恢复”。请求来自 Alfonso
-        alone: 从 CortexKit 中移除“用量限额”和“备份与恢复”吗？请求来自 Alfonso。
-    parts three of five: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个。请求来自 Alfonso
-        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个吗？请求来自 Alfonso。
+    all: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。数据会保留在这台电脑上。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？数据会保留在这台电脑上。请求来自 Alfonso。
+    parts one: 从 CortexKit 中移除“用量限额”。数据会保留在这台电脑上。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“用量限额”吗？数据会保留在这台电脑上。请求来自 Alfonso。
+    parts two: 从 CortexKit 中移除“用量限额”和“备份与恢复”。数据会保留在这台电脑上。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“用量限额”和“备份与恢复”吗？数据会保留在这台电脑上。请求来自 Alfonso。
+    parts three of five: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个。数据会保留在这台电脑上。请求来自 Alfonso
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”、“备份与恢复”以及另外 2 个吗？数据会保留在这台电脑上。请求来自 Alfonso。
     parts with a part of somebody else: (stays English)
-    who program: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。请求来自程序“~/bin/alfonso-helper”
-        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？请求来自程序“~/bin/alfonso-helper”。
-    who unknown: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。警告：请求来自未知程序
-        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？警告：请求来自未知程序。
+    who program: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。数据会保留在这台电脑上。请求来自程序“~/bin/alfonso-helper”
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？数据会保留在这台电脑上。请求来自程序“~/bin/alfonso-helper”。
+    who unknown: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”。数据会保留在这台电脑上。警告：请求来自未知程序
+        alone: 从 CortexKit 中移除“凭据保险库”、“用量限额”和“备份与恢复”吗？数据会保留在这台电脑上。警告：请求来自未知程序。
 
 ask_repair_parts (system_reason)
     all: 修复 CortexKit 设置中“凭据保险库”、“用量限额”和“备份与恢复”的条目。请求来自 Alfonso

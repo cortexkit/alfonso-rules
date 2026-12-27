@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: Restart Credential Vault so that it reads its settings again? Warning: an unknown program wants this.
 
 ask_remove_parts (system_reason)
-    all: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Requested by Alfonso
-        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Requested by Alfonso.
-    parts one: remove “Usage Limits” from CortexKit. Requested by Alfonso
-        alone: Remove “Usage Limits” from CortexKit? Requested by Alfonso.
-    parts two: remove “Usage Limits” and “Backup and Restore” from CortexKit. Requested by Alfonso
-        alone: Remove “Usage Limits” and “Backup and Restore” from CortexKit? Requested by Alfonso.
-    parts three of five: remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit. Requested by Alfonso
-        alone: Remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit? Requested by Alfonso.
+    all: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. The data stays on this computer. Requested by Alfonso
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? The data stays on this computer. Requested by Alfonso.
+    parts one: remove “Usage Limits” from CortexKit. The data stays on this computer. Requested by Alfonso
+        alone: Remove “Usage Limits” from CortexKit? The data stays on this computer. Requested by Alfonso.
+    parts two: remove “Usage Limits” and “Backup and Restore” from CortexKit. The data stays on this computer. Requested by Alfonso
+        alone: Remove “Usage Limits” and “Backup and Restore” from CortexKit? The data stays on this computer. Requested by Alfonso.
+    parts three of five: remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit. The data stays on this computer. Requested by Alfonso
+        alone: Remove “Credential Vault”, “Usage Limits”, “Backup and Restore” and 2 more from CortexKit? The data stays on this computer. Requested by Alfonso.
     parts with a part of somebody else: (stays English)
-    who program: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Requested by the program “~/bin/alfonso-helper”
-        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Requested by the program “~/bin/alfonso-helper”.
-    who unknown: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. Warning: an unknown program wants this
-        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? Warning: an unknown program wants this.
+    who program: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. The data stays on this computer. Requested by the program “~/bin/alfonso-helper”
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? The data stays on this computer. Requested by the program “~/bin/alfonso-helper”.
+    who unknown: remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit. The data stays on this computer. Warning: an unknown program wants this
+        alone: Remove “Credential Vault”, “Usage Limits” and “Backup and Restore” from CortexKit? The data stays on this computer. Warning: an unknown program wants this.
 
 ask_repair_parts (system_reason)
     all: repair the entries for “Credential Vault”, “Usage Limits” and “Backup and Restore” in CortexKit’s settings. Requested by Alfonso

@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: Kimlik Bilgileri Kasası bölümü, ayarlarını yeniden okuması için yeniden başlatılsın mı? Dikkat: Bilinmeyen bir program istiyor.
 
 ask_remove_parts (system_reason)
-    all: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
-        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
-    parts one: CortexKit kurulumundan “Kullanım Sınırları” bölümünü kaldırmak. İsteyen: Alfonso
-        alone: CortexKit kurulumundan “Kullanım Sınırları” bölümü kaldırılsın mı? İsteyen: Alfonso.
-    parts two: CortexKit kurulumundan şu bölümleri kaldırmak: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso
-        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen: Alfonso.
-    parts three of five: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha. İsteyen: Alfonso
-        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha? İsteyen: Alfonso.
+    all: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Verileri silinmez. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Verileri silinmez. İsteyen: Alfonso.
+    parts one: CortexKit kurulumundan “Kullanım Sınırları” bölümünü kaldırmak. Verileri silinmez. İsteyen: Alfonso
+        alone: CortexKit kurulumundan “Kullanım Sınırları” bölümü kaldırılsın mı? Verileri silinmez. İsteyen: Alfonso.
+    parts two: CortexKit kurulumundan şu bölümleri kaldırmak: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Verileri silinmez. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Verileri silinmez. İsteyen: Alfonso.
+    parts three of five: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha. Verileri silinmez. İsteyen: Alfonso
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları”, “Yedekleme ve Geri Yükleme” ve 2 tane daha? Verileri silinmez. İsteyen: Alfonso.
     parts with a part of somebody else: (stays English)
-    who program: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen program: “~/bin/alfonso-helper”
-        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? İsteyen program: “~/bin/alfonso-helper”.
-    who unknown: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Dikkat: Bilinmeyen bir program istiyor
-        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Dikkat: Bilinmeyen bir program istiyor.
+    who program: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Verileri silinmez. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Verileri silinmez. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit kurulumundan şu bölümleri kaldırmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. Verileri silinmez. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit kurulumundan şu bölümler kaldırılsın mı: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”? Verileri silinmez. Dikkat: Bilinmeyen bir program istiyor.
 
 ask_repair_parts (system_reason)
     all: CortexKit ayarlarında şu bölümlerin kayıtlarını onarmak: “Kimlik Bilgileri Kasası”, “Kullanım Sınırları” ve “Yedekleme ve Geri Yükleme”. İsteyen: Alfonso

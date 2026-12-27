@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: ¿Reiniciar «Bóveda de credenciales» para que vuelva a leer sus ajustes? Atención: lo pide un programa desconocido.
 
 ask_remove_parts (system_reason)
-    all: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide Alfonso
-        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide Alfonso.
-    parts one: quitar «Límites de uso» de CortexKit. Lo pide Alfonso
-        alone: ¿Quitar «Límites de uso» de CortexKit? Lo pide Alfonso.
-    parts two: quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide Alfonso
-        alone: ¿Quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide Alfonso.
-    parts three of five: quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit. Lo pide Alfonso
-        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit? Lo pide Alfonso.
+    all: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Los datos se quedan en este equipo. Lo pide Alfonso
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Los datos se quedan en este equipo. Lo pide Alfonso.
+    parts one: quitar «Límites de uso» de CortexKit. Los datos se quedan en este equipo. Lo pide Alfonso
+        alone: ¿Quitar «Límites de uso» de CortexKit? Los datos se quedan en este equipo. Lo pide Alfonso.
+    parts two: quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Los datos se quedan en este equipo. Lo pide Alfonso
+        alone: ¿Quitar «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Los datos se quedan en este equipo. Lo pide Alfonso.
+    parts three of five: quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit. Los datos se quedan en este equipo. Lo pide Alfonso
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso», «Copia de seguridad y restauración» y 2 más de CortexKit? Los datos se quedan en este equipo. Lo pide Alfonso.
     parts with a part of somebody else: (stays English)
-    who program: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Atención: lo pide un programa desconocido
-        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Atención: lo pide un programa desconocido.
+    who program: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Los datos se quedan en este equipo. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Los datos se quedan en este equipo. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit. Los datos se quedan en este equipo. Atención: lo pide un programa desconocido
+        alone: ¿Quitar «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» de CortexKit? Los datos se quedan en este equipo. Atención: lo pide un programa desconocido.
 
 ask_repair_parts (system_reason)
     all: reparar las entradas de «Bóveda de credenciales», «Límites de uso» y «Copia de seguridad y restauración» en los ajustes de CortexKit. Lo pide Alfonso

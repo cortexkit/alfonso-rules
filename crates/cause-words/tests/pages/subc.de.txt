@@ -252,19 +252,19 @@ ask_reload (system_reason)
         alone: „Zugangsdaten-Tresor“ neu starten, damit dieser Teil seine Einstellungen neu liest? Achtung: Das will ein unbekanntes Programm.
 
 ask_remove_parts (system_reason)
-    all: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert von Alfonso
-        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert von Alfonso.
-    parts one: „Nutzungslimits“ aus CortexKit entfernen. Angefordert von Alfonso
-        alone: „Nutzungslimits“ aus CortexKit entfernen? Angefordert von Alfonso.
-    parts two: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert von Alfonso
-        alone: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert von Alfonso.
-    parts three of five: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen. Angefordert von Alfonso
-        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen? Angefordert von Alfonso.
+    all: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Angefordert von Alfonso.
+    parts one: „Nutzungslimits“ aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Angefordert von Alfonso
+        alone: „Nutzungslimits“ aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Angefordert von Alfonso.
+    parts two: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Angefordert von Alfonso
+        alone: „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Angefordert von Alfonso.
+    parts three of five: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Angefordert von Alfonso
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“, „Sichern und Wiederherstellen“ und noch 2 aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Angefordert von Alfonso.
     parts with a part of somebody else: (stays English)
-    who program: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Angefordert vom Programm „~/bin/alfonso-helper“
-        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Angefordert vom Programm „~/bin/alfonso-helper“.
-    who unknown: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Achtung: Das will ein unbekanntes Programm
-        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Achtung: Das will ein unbekanntes Programm.
+    who program: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Angefordert vom Programm „~/bin/alfonso-helper“
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Angefordert vom Programm „~/bin/alfonso-helper“.
+    who unknown: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen. Die Daten bleiben auf diesem Computer. Achtung: Das will ein unbekanntes Programm
+        alone: „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ aus CortexKit entfernen? Die Daten bleiben auf diesem Computer. Achtung: Das will ein unbekanntes Programm.
 
 ask_repair_parts (system_reason)
     all: die Einträge für „Zugangsdaten-Tresor“, „Nutzungslimits“ und „Sichern und Wiederherstellen“ in den Einstellungen von CortexKit reparieren. Angefordert von Alfonso

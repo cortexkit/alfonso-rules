@@ -287,6 +287,84 @@ fn a_step_without_anything_to_show_says_why() {
 }
 
 #[test]
+fn spend_check_in_the_chat_distinguishes_waiting_refused_and_delivered_words() {
+    let raw = include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../chat-facts/fixtures/spend-check-wait-v1/queued.json"
+    ));
+    let opened: Answer = serde_json::from_str(raw).unwrap();
+    let mut bench = Bench::new();
+    let mut waiting = opened
+        .entries
+        .iter()
+        .find(|entry| entry.id == "c-1")
+        .unwrap()
+        .clone();
+    bench.setting.now = 1_797_940_800_000;
+    bench.setting.zone = crate::clock::Zone::Utc;
+    assert_eq!(bench.held.opened(&opened), Taken::Done);
+    bench.draw();
+    let things = bench.things();
+    let queued = things
+        .iter()
+        .find_map(|thing| {
+            let Thing::Item(item) = thing else {
+                return None;
+            };
+            let Item::User(user) = item.as_ref() else {
+                return None;
+            };
+            user.sending.as_ref()
+        })
+        .unwrap();
+    assert_eq!(queued.kind, SendingKind::Floating);
+    assert_eq!(
+        queued.text,
+        "Waiting: your spending can’t be checked right now. It gives up at 12:01."
+    );
+
+    waiting.content.remove("awaits");
+    waiting
+        .content
+        .insert("reason".into(), "spend_check_unavailable".into());
+    let Item::User(refused) = alone(in_state(waiting.clone(), State::Refused)) else {
+        panic!("the refused message should stay visible");
+    };
+    let refused = refused.sending.unwrap();
+    assert_eq!(refused.kind, SendingKind::Failed);
+    assert_eq!(
+        refused.text,
+        "Your spending couldn’t be checked, so this wasn’t sent."
+    );
+    assert!(
+        refused
+            .actions
+            .iter()
+            .any(|action| action.label == "Send again")
+    );
+
+    let Item::User(delivered) = alone(in_state(waiting, State::Settled)) else {
+        panic!("the delivered message should stay visible");
+    };
+    assert!(delivered.sending.is_none());
+    let run = serde_json::from_value(json!({
+        "runId": "r1", "state": "error",
+        "error": {"class": "transient", "providerCode": "spend_check_unavailable"},
+    }))
+    .unwrap();
+    let line = crate::rows::ending::run_ending(
+        &run,
+        bench.setting.now,
+        bench.setting.zone,
+        "this computer",
+    )
+    .unwrap();
+    assert_eq!(line.tone, LineTone::Stopped);
+    assert_eq!(line.text, "Stopped: your spending couldn’t be checked.");
+    assert!(line.actions.is_empty());
+}
+
+#[test]
 fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
     let mut sent = person("p", 1, "> You said\n> this\n\nReally?");
     sent.content.insert(

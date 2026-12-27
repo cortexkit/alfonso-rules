@@ -47,7 +47,7 @@ empty_vault_key_missing
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
-    all: Le Coffre d’identifiants vérifie les autorisations révoquées pendant qu’il était arrêté.
+    all: « Coffre d’identifiants » vérifie les autorisations révoquées pendant qu’il était arrêté.
         help: Certaines autorisations déjà accordées doivent attendre. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
@@ -79,7 +79,7 @@ key_missing_without_recovery
         help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
 
 key_source_unreadable
-    all: Le coffre n’arrive pas à lire où sa clé est gardée.
+    all: Le coffre ne peut pas lire l’information qui indique où sa clé est conservée.
         help: Envoyez un rapport de diagnostic pour que cela puisse être réparé.
 
 key_store_unavailable
@@ -141,24 +141,26 @@ recovery_key_wrong
 
 recovery_write_failed
     all: Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
-        help: Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le Coffre d’identifiants.
+        help: Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez « Coffre d’identifiants ».
 
 renewal_delayed
     all: Le renouvellement d’une session prend trop de temps.
-        help: Redémarrez le Coffre d’identifiants pour savoir si vous devez vous reconnecter.
+        help: Redémarrez « Coffre d’identifiants » pour savoir si vous devez vous reconnecter.
 
 renewal_failing
     all: Depuis plus d’un jour, le coffre n’arrive pas à renouveler une session.
         help: Si elle ne fonctionne plus, reconnectez-vous.
 
 renewal_interrupted
-    all: Le Coffre d’identifiants s’est arrêté pendant le renouvellement d’une session.
+    all: « Coffre d’identifiants » s’est arrêté pendant le renouvellement d’une session.
         help: Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
 
 restore_chat_key_conflict
     all: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 2 de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
-    count 0: Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
+    count 0: Aucune clé d’ancienne discussion n’est concernée.
+        help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+    count 1: Certaines anciennes discussions ne s’ouvriront peut-être pas, car une de leurs clés n’a pas pu être reprise de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
     count 5: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 5 de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
@@ -169,7 +171,10 @@ restore_not_accepted
     all: Le coffre n’a pas pu reprendre 2 éléments enregistrés de la sauvegarde.
         help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    count 0: Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
+    count 0: Aucun élément enregistré de la sauvegarde n’a été refusé.
+        help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.
         help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     count 5: Le coffre n’a pas pu reprendre 5 éléments enregistrés de la sauvegarde.
@@ -182,7 +187,9 @@ restore_not_accepted
 restore_sign_in_again
     all: Par sécurité, 2 sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
-    count 0: Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
+    count 0: Aucune session de la sauvegarde n’a été écartée pour cette raison.
+        help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
+    count 1: Par sécurité, une session de la sauvegarde n’a pas été reprise, car elle a peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
     count 5: Par sécurité, 5 sessions de la sauvegarde n’ont pas été reprises, car elles ont peut-être pris fin ou changé depuis.
         help: Regardez quels services manquent parmi vos sessions et vos clés, puis reconnectez-vous à ces services.
@@ -193,7 +200,10 @@ restore_unreadable
     all: Le coffre n’a pas pu lire 2 éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
         help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    count 0: Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
+    count 0: Aucun élément enregistré de la sauvegarde n’a été laissé de côté faute de pouvoir être lu.
+        help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+    count 1: Le coffre n’a pas pu lire un élément enregistré dans la sauvegarde. Il l’a laissé de côté et a continué avec les autres.
         help: Gardez la sauvegarde. S’il manque quelque chose dont vous avez besoin, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
     count 5: Le coffre n’a pas pu lire 5 éléments enregistrés dans la sauvegarde. Il les a laissés de côté et a continué avec les autres.
@@ -236,7 +246,7 @@ store_damaged
         help: Envoyez un rapport de diagnostic avant de changer quoi que ce soit. Une clé de récupération ne peut pas réparer des données endommagées.
 
 store_newer
-    all: Ces données ont été enregistrées par une version plus récente du Coffre d’identifiants.
+    all: Ces données ont été enregistrées par une version plus récente de « Coffre d’identifiants ».
         help: Mettez CortexKit à jour pour les ouvrir.
 
 store_not_private
@@ -249,7 +259,7 @@ store_not_private
 
 store_unreadable
     all: Le coffre ne peut pas lire ses données.
-        help: Vérifiez que le disque n’est pas plein, puis redémarrez le Coffre d’identifiants.
+        help: Vérifiez que le disque n’est pas plein, puis redémarrez « Coffre d’identifiants ».
 
 sync_failed
     all: Les clés enregistrées ne se synchronisent pas avec un autre ordinateur.
@@ -297,7 +307,7 @@ vault_folder_moved_recoverable
 
 vault_in_roaming_folder
     all: Le coffre est encore dans le dossier Roaming de Windows.
-        help: Déplacez-le dans le dossier Local avant de démarrer le Coffre d’identifiants.
+        help: Déplacez-le dans le dossier Local avant de démarrer « Coffre d’identifiants ».
 
 vault_locked
     all: Le coffre est verrouillé.
@@ -308,10 +318,10 @@ vault_locked
         help: Regardez l’état du coffre sur l’ordinateur.
 
 vault_stalled
-    all: Le Coffre d’identifiants ne vérifie plus son propre état.
-        help: Redémarrez le Coffre d’identifiants.
+    all: « Coffre d’identifiants » ne vérifie plus son propre état.
+        help: Redémarrez « Coffre d’identifiants ».
 
 writer_changed
     all: Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.
-        help: Redémarrez le Coffre d’identifiants.
+        help: Redémarrez « Coffre d’identifiants ».
 

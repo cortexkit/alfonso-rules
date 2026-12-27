@@ -9,13 +9,13 @@ certificate_expired
         help: Vérifiez que la date et l’heure de cet ordinateur sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
 
 certificate_not_trusted
-    all: Aucune connexion à model.json n’est possible, car son certificat n’est pas fiable.
+    all: La connexion à model.json a échoué : l’ordinateur ne fait pas confiance à son certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat. La personne qui gère votre réseau peut s’en occuper.
-    on studio: Aucune connexion à model.json n’est possible, car son certificat n’est pas fiable.
+    on studio: La connexion à model.json a échoué : l’ordinateur ne fait pas confiance à son certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, studio doit aussi faire confiance à son certificat. La personne qui gère votre réseau peut s’en occuper.
-    on one without a name: Aucune connexion à model.json n’est possible, car son certificat n’est pas fiable.
+    on one without a name: La connexion à model.json a échoué : l’ordinateur ne fait pas confiance à son certificat.
         help: Si votre réseau ou un antivirus inspecte les connexions, l’ordinateur doit aussi faire confiance à son certificat. La personne qui gère votre réseau peut s’en occuper.
-    without host: Aucune connexion n’est possible, car le certificat d’un serveur n’est pas fiable.
+    without host: La connexion a échoué : l’ordinateur ne fait pas confiance au certificat d’un serveur.
         help: Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat. La personne qui gère votre réseau peut s’en occuper.
 
 certificate_wrong_address
@@ -25,9 +25,9 @@ certificate_wrong_address
         help: Vérifiez l’adresse. Si elle est juste, la personne qui gère le serveur doit corriger le certificat.
 
 no_secure_connection
-    all: Aucune connexion sûre à model.json n’a pu être établie.
+    all: Aucune connexion sécurisée à model.json n’a pu être établie.
         help: Vérifiez la connexion internet, puis réessayez.
-    without host: Aucune connexion sûre n’a pu être établie.
+    without host: Aucune connexion sécurisée n’a pu être établie.
         help: Vérifiez la connexion internet, puis réessayez.
 
 proxy_needs_sign_in

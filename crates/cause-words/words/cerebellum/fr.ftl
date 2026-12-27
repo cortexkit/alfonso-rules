@@ -10,7 +10,7 @@ removal_refused = { $computer ->
     }
 shared_change_not_saved = { $computer ->
         [here] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur cet ordinateur.
-        [unnamed] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’un de ces ordinateurs.
+        [unnamed] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’ordinateur concerné.
        *[other] Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur { $computer }.
     }
     .help = { $computer ->
@@ -29,18 +29,18 @@ removal_unfinished = { $computer ->
        *[other] D’ici là, désactivez « { -browser-and-computer-use } » sur { $computer }. Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
     }
 deny_unread = { $computer ->
-        [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
-        [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
-       *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur { $computer }, car cette version de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
+        [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car la version installée de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
+        [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car la version installée de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
+       *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur { $computer }, car la version installée de « { -browser-and-computer-use } » ne peut pas lire l’interdiction.
     }
     .help = { $computer ->
-        [here] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le si aucun Fonso ne doit faire cela.
-        [unnamed] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le là-bas si aucun Fonso ne doit faire cela.
-       *[other] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez-le sur { $computer } si aucun Fonso ne doit faire cela.
+        [here] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez cette fonction si aucun Fonso ne doit faire cela.
+        [unnamed] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez cette fonction sur l’ordinateur concerné si aucun Fonso ne doit faire cela.
+       *[other] Mettez « { -browser-and-computer-use } » à jour. D’ici là, désactivez cette fonction sur { $computer } si aucun Fonso ne doit faire cela.
     }
 deny_of_another_group = { $computer ->
         [here] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur cet ordinateur, car celui-ci ne fait plus partie de ce groupe d’ordinateurs.
-        [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’un d’eux, car celui-ci ne fait plus partie du groupe.
+        [unnamed] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’ordinateur concerné, car il ne fait plus partie du groupe.
        *[other] Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur { $computer }, car { $computer } ne fait plus partie de ce groupe d’ordinateurs.
     }
     .help = { $computer ->
@@ -132,19 +132,19 @@ permission_change_interrupted = Une modification de vos autorisations a été in
     .help = Redémarrez « { -browser-and-computer-use } » pour terminer la modification. Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
 shared_permissions_unreadable = { $computer ->
         [here] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
-        [unnamed] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
        *[other] Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Redémarrez « { -browser-and-computer-use } ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
 shared_permissions_newer = { $computer ->
         [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
-        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
        *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré les autorisations partagées entre vos ordinateurs, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Mettez « { -browser-and-computer-use } » à jour.
 shared_permissions_not_opened = { $computer ->
         [here] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
-        [unnamed] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
        *[other] Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc { $computer } n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = { $computer ->
@@ -154,14 +154,14 @@ shared_permissions_not_opened = { $computer ->
     }
 shared_permissions_missing = { $computer ->
         [here] Les autorisations partagées entre vos ordinateurs manquent sur cet ordinateur, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
-        [unnamed] Les autorisations partagées entre vos ordinateurs manquent sur l’un de ces ordinateurs, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+        [unnamed] Les autorisations partagées entre vos ordinateurs manquent sur l’ordinateur concerné, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
        *[other] Les autorisations partagées entre vos ordinateurs manquent sur { $computer }, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
     }
     .help = Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
 shared_permissions_paused = { $computer ->
-        [here] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
-        [unnamed] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’un de ces ordinateurs tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
-       *[other] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur { $computer } tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+        [here] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
+        [unnamed] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’ordinateur concerné tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
+       *[other] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur { $computer } tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
     }
     .help = { $computer ->
         [here] Si cela continue, vérifiez que cet ordinateur est en ligne.
@@ -264,7 +264,7 @@ ability_host_unavailable = Cette version de « { -browser-and-computer-use }�
     .help = Utilisez une capacité intégrée ou mettez « { -browser-and-computer-use } » à jour.
 ability_not_installed = Cette capacité n’est plus installée.
     .help = Installez-la à nouveau si vous voulez toujours l’utiliser.
-ability_permissions_newer = Une version plus récente de « { -browser-and-computer-use } » a enregistré quelles capacités sont activées, et celle-ci ne peut pas le lire.
+ability_permissions_newer = Une version plus récente de « { -browser-and-computer-use } » a enregistré quelles capacités sont activées, mais la version en cours d’utilisation ne peut pas lire cette liste.
     .help = Mettez « { -browser-and-computer-use } » à jour.
 ability_permissions_not_saved = La modification n’a pas pu être enregistrée.
     .help = { $computer ->
@@ -282,7 +282,7 @@ ability_unknown = { $computer ->
     .help = Regardez à nouveau la liste des capacités.
 ability_version_revoked = L’éditeur a retiré cette version de la capacité.
     .help = Retirez la capacité ou installez une version corrigée.
-address_invalid = Ce n’est pas une adresse e-mail unique et complète.
+address_invalid = Il faut une seule adresse e-mail, écrite en entier.
     .help = Saisissez une seule adresse e-mail, par exemple billing@example.com.
 address_taken = Un autre Fonso a déjà cette adresse.
     .help = Saisissez-en une autre, ou désactivez d’abord la capacité pour l’autre Fonso.
@@ -304,7 +304,7 @@ reach_unenforceable = { $computer ->
        *[other] « { -browser-and-computer-use } » ne peut pas garantir que cette capacité n’utilise sur { $computer } que les applications et les sites web autorisés. Elle reste donc désactivée.
     }
     .help = Utilisez cette capacité sur un autre ordinateur.
-mail_may_still_finish = L’accès est désactivé. Tout au plus, Apple Mail terminera un e-mail ou un brouillon qu’il avait déjà.
+mail_may_still_finish = L’accès est désactivé. Apple Mail peut encore envoyer un e-mail ou enregistrer un brouillon, mais seulement s’il l’avait déjà reçu.
 store_setup_needed = { $store ->
         [calendar] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos calendriers.
         [contacts] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos contacts.
@@ -314,9 +314,9 @@ store_setup_needed = { $store ->
        *[other] « { -browser-and-computer-use } » n’a pas encore le droit de lire cela.
     }
     .help = { $computer ->
-        [here] Autorisez-le directement sur cet ordinateur, puis réessayez.
-        [unnamed] Autorisez-le directement sur l’ordinateur, puis réessayez.
-       *[other] Autorisez-le directement sur { $computer }, puis réessayez.
+        [here] Accordez cet accès directement sur cet ordinateur, puis réessayez.
+        [unnamed] Accordez cet accès directement sur l’ordinateur, puis réessayez.
+       *[other] Accordez cet accès directement sur { $computer }, puis réessayez.
     }
 store_setup_declined = { $store ->
         [calendar] L’accès à vos calendriers n’a pas été accordé à « { -browser-and-computer-use } ».
@@ -327,9 +327,9 @@ store_setup_declined = { $store ->
        *[other] L’accès à cela n’a pas été accordé à « { -browser-and-computer-use } ».
     }
     .help = { $computer ->
-        [here] Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
-        [unnamed] Autorisez-le dans les réglages du système de l’ordinateur, puis réessayez.
-       *[other] Autorisez-le dans les réglages du système de { $computer }, puis réessayez.
+        [here] Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
+        [unnamed] Accordez cet accès dans les réglages du système de l’ordinateur, puis réessayez.
+       *[other] Accordez cet accès dans les réglages du système de { $computer }, puis réessayez.
     }
 store_slow = { $store ->
         [calendar] La lecture de vos calendriers a pris trop de temps.
@@ -434,7 +434,7 @@ contacts_missing = { $computer ->
     .help = Installez GNOME Contacts ou Evolution et ajoutez un carnet d’adresses. Puis réessayez.
 check_declined = La réponse à « Confirmez que c’est vous » a été non, ou la vérification a échoué trop souvent.
     .help = Réessayez si vous voulez toujours activer la capacité.
-check_not_completed = « Confirmez que c’est vous » s’est fermé, ou personne n’a répondu à temps.
+check_not_completed = La fenêtre « Confirmez que c’est vous » a été fermée ou est restée sans réponse trop longtemps.
     .help = Réessayez et répondez à la question.
 check_unavailable = { $computer ->
         [here] « Confirmez que c’est vous » ne peut pas s’afficher sur cet ordinateur en ce moment.
@@ -475,9 +475,9 @@ shared_permission_unusable = { $computer ->
        *[other] Vérifiez que { $computer } est toujours connecté à vos autres ordinateurs.
     }
 data_newer = { $computer ->
-        [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur cet ordinateur, et celle-ci ne peut pas les ouvrir.
-        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur l’ordinateur, et celle-ci ne peut pas les ouvrir.
-       *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur { $computer }, et celle-ci ne peut pas les ouvrir.
+        [here] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur cet ordinateur, mais la version en cours d’utilisation ne peut pas les ouvrir.
+        [unnamed] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur l’ordinateur, mais la version en cours d’utilisation ne peut pas les ouvrir.
+       *[other] Une version plus récente de « { -browser-and-computer-use } » a enregistré ses données sur { $computer }, mais la version en cours d’utilisation ne peut pas les ouvrir.
     }
     .help = Mettez « { -browser-and-computer-use } » à jour.
 data_unreadable = { $computer ->
@@ -534,7 +534,7 @@ chrome_folder_open = { $computer ->
         [unnamed] D’autres programmes de l’ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
        *[other] D’autres programmes de { $computer } peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
     }
-    .help = Installez Chrome pour tous les utilisateurs de l’ordinateur. Il sera alors protégé.
+    .help = Installez Chrome pour tous les utilisateurs de l’ordinateur. Cette installation sera alors protégée contre ces modifications.
 chrome_folder_not_checked = { $computer ->
         [here] Il n’a pas été possible de vérifier si d’autres programmes de cet ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Cela ne veut pas dire qu’il y a un problème.
         [unnamed] Il n’a pas été possible de vérifier si d’autres programmes de l’ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Cela ne veut pas dire qu’il y a un problème.
@@ -551,7 +551,7 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur l’ordinateur.
        *[other] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur { $computer }.
     }
-    .help = Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « { -browser-and-computer-use } ».
+    .help = Elle ne contient ni vos favoris ni vos sessions. Fermez-la ou redémarrez « { -browser-and-computer-use } ».
 fonso_chrome_not_checked = { $computer ->
         [here] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur cet ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
         [unnamed] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur l’ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.

@@ -2,7 +2,7 @@ account_not_confirmed = Le compte nécessaire pour cela n’a pas pu être confi
     .help = Réessayez.
 app_request_unusable = L’application a demandé quelque chose que cette version de « { -voice-and-media } » ne sait pas faire.
     .help = Mettez { -cortexkit } et l’application à jour.
-bus_unreachable = « { -voice-and-media } » n’arrive pas à joindre le { -message-bus }.
+bus_unreachable = « { -voice-and-media } » n’arrive pas à joindre « { -message-bus } ».
     .help = Tout continue de fonctionner, mais les dépenses s’afficheront peut-être plus tard.
 call_dropped = { $company ->
         [missing] La connexion de cet appel a été perdue.
@@ -17,10 +17,10 @@ call_model_not_ready = Le modèle d’appel choisi n’est pas encore prêt.
     .help = Cela prend en général moins d’une minute.
 call_over = Cet appel est déjà terminé.
 calls_full = Trop d’appels et de dictées sont en cours en même temps.
-    .help = Mettez fin à l’un d’eux, puis réessayez.
+    .help = Mettez fin à un appel ou à une dictée, puis réessayez.
 certificate_untrusted = { $company ->
-        [missing] Aucune connexion sûre à ce fournisseur n’est possible, car son certificat n’est pas fiable.
-       *[other] Aucune connexion sûre à { $company } n’est possible, car son certificat n’est pas fiable.
+        [missing] Impossible d’établir une connexion sécurisée à ce fournisseur : l’ordinateur ne fait pas confiance à son certificat.
+       *[other] Impossible d’établir une connexion sécurisée à { $company } : l’ordinateur ne fait pas confiance à son certificat.
     }
     .help = Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
 engine_switched_off = { $model ->
@@ -66,7 +66,7 @@ key_refused = { $company ->
 key_spending_limit_reached = La limite de dépenses de cette clé est atteinte.
     .help = { $resets_at ->
         [missing] Augmentez la limite, attendez la prochaine période ou choisissez un modèle d’un autre fournisseur.
-       *[other] Augmentez la limite, choisissez un modèle d’un autre fournisseur ou attendez que la limite reparte à zéro : { $resets_at }.
+       *[other] Augmentez la limite, choisissez un modèle d’un autre fournisseur ou attendez le début de la prochaine période : { $resets_at }.
     }
 keys_unreadable = Les clés enregistrées ne peuvent pas être lues en ce moment.
     .help = Si le coffre est verrouillé, déverrouillez-le.
@@ -127,13 +127,13 @@ proxy_sign_in = { $company ->
         [missing] Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
        *[other] Le proxy de votre réseau demande de se connecter avec un compte, donc { $company } n’est pas joignable.
     }
-    .help = Demandez à la personne qui gère votre réseau de laisser passer { -cortexkit } sans compte.
+    .help = Demandez à la personne qui gère votre réseau d’autoriser { -cortexkit } à se connecter sans avoir à s’identifier auprès du proxy.
 proxy_unreachable = { $company ->
         [missing] Le proxy de votre réseau ne répond pas, donc aucune connexion n’est possible.
        *[other] Le proxy de votre réseau ne répond pas, donc { $company } n’est pas joignable.
     }
     .help = Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
-restarted = « { -voice-and-media } » s’est arrêté ou a redémarré avant la fin.
+restarted = La fonction « { -voice-and-media } » s’est arrêtée ou a redémarré avant la fin.
 result_gone = Ce résultat n’est plus conservé.
     .help = Les résultats sont conservés pendant un jour.
 routing_unavailable = « { -ai-model-routing } » ne répond pas, donc aucun modèle n’a pu être choisi.
@@ -143,12 +143,12 @@ speech_model_missing = { $model ->
        *[other] { $model }, le modèle qui transforme les messages vocaux en texte, n’est plus installé.
     }
     .help = Téléchargez-le à nouveau ou choisissez-en un autre.
-spending_approval_open = Cela dépasse l’une de vos limites de dépenses et attend votre approbation.
+spending_approval_open = Cette demande dépasserait l’une de vos limites de dépenses. Elle attend votre approbation.
     .help = Répondez d’abord à la question, puis refaites votre demande.
 spending_limit_reached = L’une de vos limites de dépenses est atteinte.
     .help = { $resets_at ->
         [missing] Augmentez la limite ou attendez la prochaine période.
-       *[other] Augmentez la limite ou attendez qu’elle reparte à zéro : { $resets_at }.
+       *[other] Augmentez la limite ou attendez le début de la prochaine période : { $resets_at }.
     }
 spending_not_checked = Vos limites de dépenses n’ont pas pu être vérifiées.
     .help = Réessayez dans un instant.

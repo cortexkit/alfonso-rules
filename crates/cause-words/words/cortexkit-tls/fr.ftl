@@ -8,8 +8,8 @@ certificate_expired = { $host ->
        *[other] Vérifiez que la date et l’heure de { $computer } sont justes. Si elles le sont, la personne qui gère le serveur doit renouveler le certificat.
     }
 certificate_not_trusted = { $host ->
-        [missing] Aucune connexion n’est possible, car le certificat d’un serveur n’est pas fiable.
-       *[other] Aucune connexion à { $host } n’est possible, car son certificat n’est pas fiable.
+        [missing] La connexion a échoué : l’ordinateur ne fait pas confiance au certificat d’un serveur.
+       *[other] La connexion à { $host } a échoué : l’ordinateur ne fait pas confiance à son certificat.
     }
     .help = { $computer ->
         [here] Si votre réseau ou un antivirus inspecte les connexions, cet ordinateur doit aussi faire confiance à son certificat. La personne qui gère votre réseau peut s’en occuper.
@@ -22,8 +22,8 @@ certificate_wrong_address = { $host ->
     }
     .help = Vérifiez l’adresse. Si elle est juste, la personne qui gère le serveur doit corriger le certificat.
 no_secure_connection = { $host ->
-        [missing] Aucune connexion sûre n’a pu être établie.
-       *[other] Aucune connexion sûre à { $host } n’a pu être établie.
+        [missing] Aucune connexion sécurisée n’a pu être établie.
+       *[other] Aucune connexion sécurisée à { $host } n’a pu être établie.
     }
     .help = Vérifiez la connexion internet, puis réessayez.
 proxy_needs_sign_in = { $host ->

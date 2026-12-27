@@ -29,9 +29,9 @@ database_internal
         command: ck doctor --issue
 
 database_newer
-    all: Une version plus récente de « Coffre d’identifiants » a déjà modifié ses données, donc celle-ci ne peut pas les lire.
+    all: Une version plus récente de « Coffre d’identifiants » a modifié les données. La version en cours d’utilisation ne peut pas les lire.
         help: Regardez s’il y a des mises à jour.
-    module without a name: Une version plus récente de « newer-than-this » a déjà modifié ses données, donc celle-ci ne peut pas les lire.
+    module without a name: Une version plus récente de « newer-than-this » a modifié les données. La version en cours d’utilisation ne peut pas les lire.
         help: Regardez s’il y a des mises à jour.
 
 database_unavailable

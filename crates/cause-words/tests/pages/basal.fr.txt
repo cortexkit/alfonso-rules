@@ -33,7 +33,7 @@ event_reader_retrying
         help: Certains événements seront peut-être trop anciens pour servir quand ils arriveront.
 
 flow_change_unknown
-    all: « Automatisations » n’a pas pu confirmer que la modification a été appliquée.
+    all: « Automatisations » n’a pas pu déterminer si la modification a été appliquée.
         help: Regardez l’automatisation avant de réessayer.
 
 flow_needs_reconcile
@@ -60,14 +60,14 @@ managed_copy
         help: Modifiez-la là où elle a été configurée.
 
 module_not_running
-    all: « Coffre d’identifiants » n’est pas lancé sur cet ordinateur.
-        help: Vérifiez qu’il est bien installé ici.
-    on studio: « Coffre d’identifiants » n’est pas lancé sur studio.
-        help: Vérifiez qu’il est bien installé sur studio.
-    on one without a name: « Coffre d’identifiants » n’est pas lancé sur l’ordinateur.
-        help: Vérifiez qu’il y est bien installé.
-    module without a name: « newer-than-this » n’est pas lancé sur cet ordinateur.
-        help: Vérifiez qu’il est bien installé ici.
+    all: « Coffre d’identifiants » ne tourne pas sur cet ordinateur.
+        help: Vérifiez que cette fonction est bien installée ici.
+    on studio: « Coffre d’identifiants » ne tourne pas sur studio.
+        help: Vérifiez que cette fonction est bien installée sur studio.
+    on one without a name: « Coffre d’identifiants » ne tourne pas sur l’ordinateur.
+        help: Vérifiez que cette fonction y est bien installée.
+    module without a name: « newer-than-this » ne tourne pas sur cet ordinateur.
+        help: Vérifiez que cette fonction est bien installée ici.
 
 move_check_pending
     all: La vérification de cette automatisation sur le nouvel ordinateur n’a pas pu se terminer.
@@ -121,7 +121,7 @@ permissions_refused
         help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     count 5: Cet ordinateur a refusé 5 demandes d’autorisations pour des automatisations.
         help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
-    count 1000000: Cet ordinateur a refusé 1000000 demandes d’autorisations pour des automatisations.
+    count 1000000: Cet ordinateur a refusé 1000000 de demandes d’autorisations pour des automatisations.
         help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     without count: Cet ordinateur a refusé une demande d’autorisations pour des automatisations.
         help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
@@ -139,14 +139,16 @@ rate_paused
         help: Elle reste en pause jusqu’à ce que vous la réactiviez.
 
 restarting_after_error
-    all: « Automatisations » s’est arrêté après une erreur et doit redémarrer.
-        help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+    all: La fonction « Automatisations » s’est arrêtée après une erreur et doit redémarrer.
+        help: CortexKit essaiera de la redémarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
 restore_automations_paused
     all: Après une restauration, 2 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
         help: Elles restent en pause jusqu’à ce que vous les réactiviez.
-    count 0: Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
+    count 0: Après une restauration, aucune automatisation n’est en pause.
+        help: Aucune automatisation à réactiver.
+    count 1: Après une restauration, une automatisation est en pause, pour que vous puissiez d’abord la vérifier.
         help: Elle reste en pause jusqu’à ce que vous la réactiviez.
     count 5: Après une restauration, 5 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
         help: Elles restent en pause jusqu’à ce que vous les réactiviez.
@@ -156,7 +158,9 @@ restore_automations_paused
 restore_reminders_due
     all: 2 rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
-    count 0: Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
+    count 0: Aucun rappel n’était prévu avant la restauration.
+        help: Aucun de ces rappels à vérifier.
+    count 1: Un rappel était prévu avant la restauration, et il ne vous est peut-être jamais parvenu.
         help: Vérifiez si vous l’avez reçu avant de le redemander.
     count 5: 5 rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
@@ -166,7 +170,9 @@ restore_reminders_due
 restore_reminders_unfinished
     all: D’après la sauvegarde, 2 rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
-    count 0: D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
+    count 0: D’après la sauvegarde, aucun rappel n’a démarré sans résultat connu.
+        help: Aucun de ces rappels à vérifier.
+    count 1: D’après la sauvegarde, un rappel a démarré, mais elle ne dit pas s’il s’est terminé. Il ne vous est peut-être jamais parvenu.
         help: Vérifiez si vous l’avez reçu avant de le redemander.
     count 5: D’après la sauvegarde, 5 rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
@@ -188,7 +194,7 @@ run_failed
 
 run_log_damaged
     all: « Automatisations » ne peut pas démarrer, car son registre des exécutions inachevées est endommagé.
-        help: Laissez CortexKit se vérifier lui-même. Il vous dira ce que vous pouvez faire pour le récupérer.
+        help: Laissez CortexKit se vérifier lui-même. Il vous indiquera comment rétablir le fonctionnement.
         command: ck doctor
 
 start_failed

@@ -19,7 +19,7 @@ ability_not_installed
         help: Installez-la à nouveau si vous voulez toujours l’utiliser.
 
 ability_permissions_newer
-    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré quelles capacités sont activées, et celle-ci ne peut pas le lire.
+    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré quelles capacités sont activées, mais la version en cours d’utilisation ne peut pas lire cette liste.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
 
 ability_permissions_not_saved
@@ -64,7 +64,7 @@ activity_not_saved
         help: Vérifiez que le disque de l’ordinateur n’est pas plein.
 
 address_invalid
-    all: Ce n’est pas une adresse e-mail unique et complète.
+    all: Il faut une seule adresse e-mail, écrite en entier.
         help: Saisissez une seule adresse e-mail, par exemple billing@example.com.
 
 address_taken
@@ -117,7 +117,7 @@ check_failed
         help: Réessayez. Si cela continue, regardez s’il existe une version plus récente.
 
 check_not_completed
-    all: « Confirmez que c’est vous » s’est fermé, ou personne n’a répondu à temps.
+    all: La fenêtre « Confirmez que c’est vous » a été fermée ou est restée sans réponse trop longtemps.
         help: Réessayez et répondez à la question.
 
 check_unavailable
@@ -135,11 +135,11 @@ chrome_folder_not_checked
 
 chrome_folder_open
     all: D’autres programmes de cet ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
-        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Il sera alors protégé.
+        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Cette installation sera alors protégée contre ces modifications.
     on studio: D’autres programmes de studio peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
-        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Il sera alors protégé.
+        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Cette installation sera alors protégée contre ces modifications.
     on one without a name: D’autres programmes de l’ordinateur peuvent modifier le Chrome que vos Fonsos utilisent. Alfonso ne vérifie que le fichier principal de Chrome, donc il ne remarquerait pas toutes les modifications.
-        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Il sera alors protégé.
+        help: Installez Chrome pour tous les utilisateurs de l’ordinateur. Cette installation sera alors protégée contre ces modifications.
 
 chrome_for_everyone_not_used
     all: Il y a sur cet ordinateur un Chrome protégé contre les modifications, mais vos Fonsos en utilisent un autre.
@@ -196,11 +196,11 @@ data_folder_open
         command: ck doctor
 
 data_newer
-    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur cet ordinateur, et celle-ci ne peut pas les ouvrir.
+    all: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur cet ordinateur, mais la version en cours d’utilisation ne peut pas les ouvrir.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
-    on studio: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur studio, et celle-ci ne peut pas les ouvrir.
+    on studio: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur studio, mais la version en cours d’utilisation ne peut pas les ouvrir.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
-    on one without a name: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur l’ordinateur, et celle-ci ne peut pas les ouvrir.
+    on one without a name: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré ses données sur l’ordinateur, mais la version en cours d’utilisation ne peut pas les ouvrir.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
 
 data_unreadable
@@ -228,16 +228,16 @@ deny_of_another_group
         help: Si vous le voulez toujours, désactivez sur cet ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
     on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur studio, car studio ne fait plus partie de ce groupe d’ordinateurs.
         help: Si vous le voulez toujours, désactivez sur studio la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
-    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’un d’eux, car celui-ci ne fait plus partie du groupe.
+    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est plus interdit sur l’ordinateur concerné, car il ne fait plus partie du groupe.
         help: Si vous le voulez toujours, désactivez sur l’ordinateur la capacité de vos Fonsos à écrire des e-mails avec Apple Mail.
 
 deny_unread
-    all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
-        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez-le si aucun Fonso ne doit faire cela.
-    on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur studio, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
-        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez-le sur studio si aucun Fonso ne doit faire cela.
-    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car cette version de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
-        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez-le là-bas si aucun Fonso ne doit faire cela.
+    all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, car la version installée de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez cette fonction si aucun Fonso ne doit faire cela.
+    on studio: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur studio, car la version installée de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez cette fonction sur studio si aucun Fonso ne doit faire cela.
+    on one without a name: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur l’un d’eux, car la version installée de « Utilisation du navigateur et de l’ordinateur » ne peut pas lire l’interdiction.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour. D’ici là, désactivez cette fonction sur l’ordinateur concerné si aucun Fonso ne doit faire cela.
 
 deny_without_effect
     all: Quelque chose que vous avez interdit sur plusieurs ordinateurs n’est pas interdit sur cet ordinateur, ou seulement en partie.
@@ -273,11 +273,11 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur cet ordinateur.
-        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos sessions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on studio: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur studio.
-        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos sessions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on one without a name: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur l’ordinateur.
-        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos sessions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
 fonso_chrome_not_checked
     all: Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur cet ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
@@ -288,7 +288,7 @@ fonso_chrome_not_checked
         help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
 mail_may_still_finish
-    all: L’accès est désactivé. Tout au plus, Apple Mail terminera un e-mail ou un brouillon qu’il avait déjà.
+    all: L’accès est désactivé. Apple Mail peut encore envoyer un e-mail ou enregistrer un brouillon, mais seulement s’il l’avait déjà reçu.
 
 mail_missing
     all: Il n’y a pas d’e-mails dans Apple Mail sur cet ordinateur.
@@ -543,7 +543,7 @@ shared_change_not_saved
         help: Vérifiez que le disque de cet ordinateur n’est pas plein.
     on studio: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur studio.
         help: Vérifiez que le disque de studio n’est pas plein.
-    on one without a name: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’un de ces ordinateurs.
+    on one without a name: Une modification des autorisations partagées entre vos ordinateurs n’a pas pu être enregistrée, donc les anciennes s’appliquent encore sur l’ordinateur concerné.
         help: Vérifiez que le disque de l’ordinateur n’est pas plein.
 
 shared_permission_unusable
@@ -559,7 +559,7 @@ shared_permissions_missing
         help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
     on studio: Les autorisations partagées entre vos ordinateurs manquent sur studio, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
-    on one without a name: Les autorisations partagées entre vos ordinateurs manquent sur l’un de ces ordinateurs, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+    on one without a name: Les autorisations partagées entre vos ordinateurs manquent sur l’ordinateur concerné, donc aucune ne s’y applique. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Si cela dure plus de quelques minutes, redémarrez « Appareils connectés ».
 
 shared_permissions_nearly_full
@@ -572,7 +572,7 @@ shared_permissions_newer
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
     on studio: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
-    on one without a name: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+    on one without a name: Une version plus récente de « Utilisation du navigateur et de l’ordinateur » a enregistré les autorisations partagées entre vos ordinateurs, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
 
 shared_permissions_not_opened
@@ -580,15 +580,15 @@ shared_permissions_not_opened
         help: Vérifiez que le disque de cet ordinateur n’est pas plein. Un nouvel essai se fera automatiquement.
     on studio: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Vérifiez que le disque de studio n’est pas plein. Un nouvel essai se fera automatiquement.
-    on one without a name: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+    on one without a name: Les autorisations partagées entre vos ordinateurs n’ont pas pu être enregistrées, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Vérifiez que le disque de l’ordinateur n’est pas plein. Un nouvel essai se fera automatiquement.
 
 shared_permissions_paused
-    all: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+    all: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
         help: Si cela continue, vérifiez que cet ordinateur est en ligne.
-    on studio: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur studio tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+    on studio: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur studio tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
         help: Si cela continue, vérifiez que studio est en ligne.
-    on one without a name: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’un de ces ordinateurs tant que tout ce que vous avez révoqué n’y est pas arrivé, donc vos Fonsos vous demandent à nouveau.
+    on one without a name: Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’ordinateur concerné tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
         help: Si cela continue, vérifiez que l’ordinateur est en ligne.
 
 shared_permissions_unreadable
@@ -598,7 +598,7 @@ shared_permissions_unreadable
     on studio: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc studio n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
-    on one without a name: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’un de ces ordinateurs n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
+    on one without a name: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc l’ordinateur concerné n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.
         help: Redémarrez « Utilisation du navigateur et de l’ordinateur ». Si cela n’aide pas, demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
 
@@ -641,35 +641,35 @@ store_format_unknown
 
 store_setup_declined
     all: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     on studio: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de studio, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de studio, puis réessayez.
     on one without a name: L’accès à vos calendriers n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de l’ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de l’ordinateur, puis réessayez.
     store contacts: L’accès à vos contacts n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     store mail: L’accès à vos e-mails n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     store messages: L’accès à vos discussions dans « Messages » n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     store reminders: L’accès à vos rappels n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
-        help: Autorisez-le dans les réglages du système de cet ordinateur, puis réessayez.
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
 
 store_setup_needed
     all: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
-        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     on studio: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
-        help: Autorisez-le directement sur studio, puis réessayez.
+        help: Accordez cet accès directement sur studio, puis réessayez.
     on one without a name: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos calendriers.
-        help: Autorisez-le directement sur l’ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur l’ordinateur, puis réessayez.
     store contacts: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos contacts.
-        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     store mail: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos e-mails.
-        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     store messages: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos discussions dans « Messages ».
-        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     store reminders: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos rappels.
-        help: Autorisez-le directement sur cet ordinateur, puis réessayez.
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
 
 store_slow
     all: La lecture de vos calendriers a pris trop de temps.

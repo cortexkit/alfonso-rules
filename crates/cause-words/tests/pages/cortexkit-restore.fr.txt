@@ -1,5 +1,5 @@
 folder_unreadable
-    all: Les données de cette partie ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Les données qui sont sur l’ordinateur n’ont donc pas été remplacées.
+    all: Les données de cette partie ont été récupérées depuis la sauvegarde, mais cette copie ne peut pas être lue. Les données de cette partie sur l’ordinateur n’ont donc pas été remplacées.
         help: Relancez la restauration de vos données. Elles seront alors récupérées à nouveau depuis la sauvegarde.
 
 here_unreadable
@@ -36,11 +36,11 @@ other_module
         command: ck doctor --issue
 
 plan_changed
-    all: Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+    all: Quelque chose a changé sur cet ordinateur depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
-    on studio: Quelque chose a changé sur studio depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+    on studio: Quelque chose a changé sur studio depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
-    on one without a name: Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui va être supprimé. Les données de cette partie n’ont donc pas été supprimées.
+    on one without a name: Quelque chose a changé sur l’ordinateur depuis que vous avez confirmé ce qui devait être supprimé. Les données de cette partie n’ont donc pas été supprimées.
         help: Regardez ce qui serait supprimé maintenant, et confirmez-le encore une fois si rien de tout cela ne vous est utile.
 
 run_unknown
@@ -50,29 +50,29 @@ run_unknown
 
 undelivered
     without to_computer: Quelque chose sur cet ordinateur doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     here, for attic: Quelque chose sur cet ordinateur doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     here, for one without a name: Quelque chose sur cet ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     here, for nobody it names: Quelque chose sur cet ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on studio, for a part: Quelque chose sur studio doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on studio, for attic: Quelque chose sur studio doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on studio, for one without a name: Quelque chose sur studio doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on studio, for nobody it names: Quelque chose sur studio doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on one without a name, for a part: Quelque chose sur l’ordinateur doit encore partir vers « Coffre d’identifiants ». Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on one without a name, for attic: Quelque chose sur l’ordinateur doit encore partir vers attic. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on one without a name, for one without a name: Quelque chose sur l’ordinateur doit encore partir vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
     on one without a name, for nobody it names: Quelque chose sur l’ordinateur doit encore partir vers une autre partie de CortexKit ou vers un autre ordinateur. Pour que cela ne se perde pas, rien n’a été remplacé.
-        help: Vous ne perdez rien à attendre. Réessayez quand ce sera arrivé.
+        help: Vous ne perdez rien à attendre. Relancez la restauration une fois le transfert terminé.
 
 update_required
     all: La sauvegarde vient d’une version de CortexKit plus récente que celle de cet ordinateur, donc ces données ne peuvent pas encore être restaurées.

@@ -1,0 +1,120 @@
+approvals_unavailable
+    all: « Approbations » n’est pas disponible, donc aucun travail payant qui demande une approbation ne peut commencer.
+
+breakdown_unavailable
+    all: Cette catégorie n’est pas disponible pour ce rapport.
+        help: Choisissez une autre catégorie.
+
+breakdowns_incompatible
+    all: Ces catégories ne peuvent pas être utilisées ensemble dans un rapport.
+        help: Choisissez une autre combinaison.
+
+call_not_found
+    all: « Suivi des dépenses » n’a pas trouvé cet appel au modèle.
+
+combined_read_unavailable
+    all: « Suivi des dépenses » n’a pas pu réunir les chiffres de tous vos ordinateurs.
+        help: Choisissez un seul ordinateur ou réessayez plus tard.
+
+filter_empty
+    all: Aucune valeur n’est sélectionnée dans l’un des filtres.
+        help: Sélectionnez une valeur ou retirez le filtre.
+
+freshness_unknown
+    all: « Suivi des dépenses » n’a pas pu vérifier si ses données sont à jour.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+history_not_supported
+    all: Cette version de « Suivi des dépenses » ne peut pas afficher l’historique du cache de ce programme.
+
+hour_offset_unsupported
+    all: Les chiffres par heure n’existent que si le décalage avec UTC est un nombre entier d’heures pendant toute la période.
+        help: Choisissez les chiffres par jour ou utilisez UTC.
+
+invalid_date_range
+    all: Le rapport doit commencer avant sa date de fin.
+
+limits_not_updated
+    all: « Suivi des dépenses » n’a pas pu mettre à jour les totaux des limites de dépenses. Des chiffres plus anciens sont peut-être encore utilisés.
+
+limits_use_utc
+    all: Le fuseau horaire de cet ordinateur n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
+        help: Vérifiez le fuseau horaire de cet ordinateur.
+    on studio: Le fuseau horaire de studio n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
+        help: Vérifiez le fuseau horaire de studio.
+    on one without a name: Le fuseau horaire d’un ordinateur n’est pas connu. Les limites de dépenses par jour et par mois y repartent à zéro à minuit UTC.
+        help: Vérifiez le fuseau horaire de l’ordinateur.
+
+period_too_long
+    all: La période choisie est trop longue pour ce rapport.
+        help: Choisissez une période plus courte.
+
+recording_failed
+    all: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code dans « Coffre d’identifiants » à des modèles.
+        help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
+        command: ck health astrocyte --verbose
+    module without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code dans « newer-than-this » à des modèles.
+        help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
+        command: ck health astrocyte --verbose
+    without module: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de Claude Code à des modèles.
+        help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
+        command: ck health astrocyte --verbose
+    program without a name: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de newer-than-this dans « Coffre d’identifiants » à des modèles.
+        help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
+        command: ck health astrocyte --verbose
+    without program: « Suivi des dépenses » a eu du mal à enregistrer de nouveaux appels de « Coffre d’identifiants » à des modèles.
+        help: Regardez l’état de « Suivi des dépenses » pour voir les détails.
+        command: ck health astrocyte --verbose
+
+records_late
+    all: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « Coffre d’identifiants ».
+    module without a name: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code dans « newer-than-this ».
+    without module: « Suivi des dépenses » n’a pas reçu de données récentes de Claude Code.
+    program without a name: « Suivi des dépenses » n’a pas reçu de données récentes de newer-than-this dans « Coffre d’identifiants ».
+    without program: « Suivi des dépenses » n’a pas reçu de données récentes de « Coffre d’identifiants ».
+
+records_skipped
+    all: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de Claude Code dans « Coffre d’identifiants ». Il manque peut-être des dépenses.
+        help: Regardez s’il existe une mise à jour de CortexKit.
+    module without a name: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de Claude Code dans « newer-than-this ». Il manque peut-être des dépenses.
+        help: Regardez s’il existe une mise à jour de CortexKit.
+    without module: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de Claude Code. Il manque peut-être des dépenses.
+        help: Regardez s’il existe une mise à jour de CortexKit.
+    program without a name: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de newer-than-this dans « Coffre d’identifiants ». Il manque peut-être des dépenses.
+        help: Regardez s’il existe une mise à jour de CortexKit.
+    without program: « Suivi des dépenses » n’a pas pu lire certains nouveaux enregistrements de « Coffre d’identifiants ». Il manque peut-être des dépenses.
+        help: Regardez s’il existe une mise à jour de CortexKit.
+
+reply_too_large
+    all: Le résultat est trop volumineux pour une seule réponse.
+        help: Demandez moins de données à la fois.
+
+run_not_found
+    all: « Suivi des dépenses » n’a pas trouvé cette exécution.
+
+settings_not_applied
+    all: « Suivi des dépenses » n’a pas pu appliquer les nouveaux réglages. Les précédents restent valables.
+        help: Vérifiez vos réglages de dépenses.
+
+shared_totals_unavailable
+    all: Cet ordinateur n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+    on studio: studio n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Aucun nouveau travail payant soumis à une limite de dépenses n’y sera autorisé.
+    on one without a name: Un ordinateur n’a pas pu échanger les totaux des dépenses avec vos autres ordinateurs. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+
+shared_totals_unreadable
+    all: Cet ordinateur n’a pas pu lire les totaux des dépenses d’un autre ordinateur. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+        help: Regardez sur tous vos ordinateurs s’il existe une mise à jour de CortexKit.
+    on studio: studio n’a pas pu lire les totaux des dépenses d’un autre ordinateur. Aucun nouveau travail payant soumis à une limite de dépenses n’y sera autorisé.
+        help: Regardez sur tous vos ordinateurs s’il existe une mise à jour de CortexKit.
+    on one without a name: Un ordinateur n’a pas pu lire les totaux des dépenses d’un autre. Il n’autorisera aucun nouveau travail payant soumis à une limite de dépenses.
+        help: Regardez sur tous vos ordinateurs s’il existe une mise à jour de CortexKit.
+
+step_position_expired
+    all: La position enregistrée n’existe plus dans l’historique en direct.
+        help: Rechargez les étapes.
+
+unknown_time_zone
+    all: « Suivi des dépenses » ne reconnaît pas ce fuseau horaire.
+        help: Choisissez un autre fuseau horaire.
+

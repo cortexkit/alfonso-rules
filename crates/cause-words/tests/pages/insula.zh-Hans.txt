@@ -6,6 +6,8 @@ address_not_allowed
         help: 请更正。这台电脑以外的地址必须以 https:// 开头。
     on studio: 设置中 Z.AI 的地址无法使用。
         help: 请更正。studio 以外的地址必须以 https:// 开头。
+    on one without a name: 设置中 Z.AI 的地址无法使用。
+        help: 请更正。那台电脑以外的地址必须以 https:// 开头。
     provider without a name: 设置中 Newer Than This 的地址无法使用。
         help: 请更正。这台电脑以外的地址必须以 https:// 开头。
 
@@ -45,6 +47,8 @@ local_file_unreadable
         help: 请在这台电脑上的 Claude Code 中重新登录。
     on studio: 无法读取 Claude Code 的登录文件。
         help: 请在 studio 上的 Claude Code 中重新登录。
+    on one without a name: 无法读取 Claude Code 的登录文件。
+        help: 请在那台电脑上的 Claude Code 中重新登录。
     program without a name: 无法读取 newer-than-this 的登录文件。
         help: 请在这台电脑上的 newer-than-this 中重新登录。
 
@@ -53,6 +57,8 @@ local_login_ended
         help: 请在这台电脑上的 Claude Code 中重新登录。
     on studio: Claude Code 中的 Z.AI 登录已失效。
         help: 请在 studio 上的 Claude Code 中重新登录。
+    on one without a name: Claude Code 中的 Z.AI 登录已失效。
+        help: 请在那台电脑上的 Claude Code 中重新登录。
     program without a name: newer-than-this 中的 Z.AI 登录已失效。
         help: 请在这台电脑上的 newer-than-this 中重新登录。
     provider without a name: Claude Code 中的 Newer Than This 登录已失效。
@@ -73,6 +79,8 @@ no_recent_reading
         help: 请在这台电脑上打开 Claude Code。
     on studio: 没有来自 Claude Code 的最新数据。
         help: 请在 studio 上打开 Claude Code。
+    on one without a name: 没有来自 Claude Code 的最新数据。
+        help: 请在那台电脑上打开 Claude Code。
     program without a name: 没有来自 newer-than-this 的最新数据。
         help: 请在这台电脑上打开 newer-than-this。
 
@@ -102,6 +110,8 @@ program_not_running
         help: 请在这台电脑上启动 Claude Code。
     on studio: Claude Code 没有运行，因此无法读取它的限额。
         help: 请在 studio 上启动 Claude Code。
+    on one without a name: Claude Code 没有运行，因此无法读取它的限额。
+        help: 请在那台电脑上启动 Claude Code。
     program without a name: newer-than-this 没有运行，因此无法读取它的限额。
         help: 请在这台电脑上启动 newer-than-this。
 
@@ -170,7 +180,7 @@ vault_locked
         help: 请解锁。
 
 vault_no_access
-    all: “凭据保险库”不允许“用量限额”读取任何登录信息。
+    all: “凭据保险库”不允许“用量限额”读取任何登录。
         help: 请查看“用量限额”的权限。
 
 vault_refused
@@ -184,13 +194,13 @@ vault_silent
 
 web_login_ended
     all: Z.AI 的网页登录已失效。
-        help: 请在它的网站上登录，然后重新保存登录信息。
+        help: 请在它的网站上登录，然后重新保存这个登录。
     provider without a name: Newer Than This 的网页登录已失效。
-        help: 请在它的网站上登录，然后重新保存登录信息。
+        help: 请在它的网站上登录，然后重新保存这个登录。
 
 workspace_closed
     all: 这个 Z.AI 工作区已关闭。
-        help: 请移除它的登录信息。
+        help: 请移除它的登录。
     provider without a name: 这个 Newer Than This 工作区已关闭。
-        help: 请移除它的登录信息。
+        help: 请移除它的登录。
 

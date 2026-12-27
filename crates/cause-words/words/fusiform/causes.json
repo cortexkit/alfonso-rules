@@ -13,6 +13,11 @@
       "about": "The catalog is checked or loaded again, and no models are offered until then. If it takes more than 15 minutes, a restart of Model Catalog can help."
     },
     {
+      "code": "catalog_problem",
+      "group": "other",
+      "about": "Model Catalog found a problem with its stored catalog and hasn't loaded it again yet. Models that are there already may stay available. It goes on checking by itself."
+    },
+    {
       "code": "catalog_rechecking",
       "group": "wait",
       "about": "The catalog is being checked again, and the models stay available meanwhile. If it takes more than 15 minutes, a restart of Model Catalog can help."
@@ -21,6 +26,11 @@
       "code": "catalog_reloaded",
       "group": "other",
       "about": "A fault was found in the stored catalog, and it was loaded again by itself. The person checks that their own grades are complete."
+    },
+    {
+      "code": "catalog_trust_problem",
+      "group": "other",
+      "about": "Model Catalog couldn't find out or save whether its catalog can still be trusted, for a reason that isn't known more exactly. It keeps trying by itself."
     },
     {
       "code": "catalog_update_slow",
@@ -106,7 +116,7 @@
     {
       "code": "file_not_saved",
       "group": "disk",
-      "about": "One of the small files beside the database can't be read or written, so other parts may not learn whether the catalog can be trusted. It keeps trying by itself."
+      "about": "A small file beside the database, which says whether the catalog can be trusted, can't be read or written, so other parts may not learn the newest state. It keeps trying by itself."
     },
     {
       "code": "first_catalog_loading",
@@ -121,7 +131,7 @@
     {
       "code": "own_entries_not_backed_up",
       "group": "disk",
-      "about": "The file that enrolls Model Catalog in the backup couldn't be written, so own grades, marks and corrections aren't backed up. After there is space, a restart writes it."
+      "about": "Model Catalog couldn't make sure that it is enrolled in the backup, so own grades, marks and corrections may not be backed up. The person checks the space and the rights of its data folder, then restarts it."
     },
     {
       "code": "proxy_unreachable",

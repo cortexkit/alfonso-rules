@@ -2,10 +2,14 @@ cannot_read_data = “{ -model-catalog }”无权打开自己的数据，因此�
     .help = 请确认你的用户账户可以打开和修改这些文件，然后重新启动“{ -model-catalog }”。
 catalog_installing = “{ -model-catalog }”正在检查并加载目录。完成之前没有可用的模型。
     .help = 如果超过 15 分钟仍未完成，请重新启动“{ -model-catalog }”。
+catalog_problem = “{ -model-catalog }”发现目录有问题，会继续自动检查。
+    .help = 如果一直这样，请重新启动“{ -model-catalog }”。
 catalog_rechecking = “{ -model-catalog }”正在重新检查目录。你的模型仍可使用。
     .help = 如果超过 15 分钟仍未完成，请重新启动“{ -model-catalog }”。
 catalog_reloaded = “{ -model-catalog }”发现自己的数据有错误，已重新加载目录。
     .help = 请检查你自己的评分是否完整。
+catalog_trust_problem = “{ -model-catalog }”未能检查目录是否仍然可信，会继续自动重试。
+    .help = 如果一直这样，请重新启动“{ -model-catalog }”。
 catalog_update_slow = 这次目录更新比平时慢。你的模型仍可使用。
     .help = 如果超过 15 分钟仍未完成，请重新启动“{ -model-catalog }”。
 catalog_update_unusable = “{ -model-catalog }”无法使用最新的目录更新，会继续自动重试。
@@ -17,11 +21,13 @@ checks_stopped = “{ -model-catalog }”已停止查找新的模型和价格。
     .help = 请重新启动“{ -model-catalog }”。
 clock_behind = { $computer ->
         [here] 这台电脑的时钟慢了 { $behind }，因此新价格在这里可能会晚生效。
+        [unnamed] 那台电脑的时钟慢了 { $behind }，因此新价格在那里可能会晚生效。
        *[other] { $computer } 的时钟慢了 { $behind }，因此新价格在那里可能会晚生效。
     }
     .help = 请校准时钟。
 clock_or_certificate_date = { $computer ->
         [here] “{ -model-catalog }”无法连接。这台电脑的日期或时间可能不对。
+        [unnamed] “{ -model-catalog }”无法连接。那台电脑的日期或时间可能不对。
        *[other] “{ -model-catalog }”无法连接。{ $computer } 的日期或时间可能不对。
     }
     .help = 请校准时钟，之后会自动连接。
@@ -45,8 +51,8 @@ file_not_saved = “{ -model-catalog }”有一个文件无法保存，会继续
     .help = 请确认你的用户账户可以修改它的数据文件夹中的文件。
 first_catalog_loading = “{ -model-catalog }”正在首次加载目录。模型通常一分钟内就能使用。
 news_delayed = 目前，模型和价格的变动可能会稍晚才传到 CortexKit 的其他部分。
-own_entries_not_backed_up = 你自己的评分、标记和更正目前没有备份。
-    .help = 请检查磁盘是否还有空间，然后重新启动“{ -model-catalog }”。
+own_entries_not_backed_up = 你自己的评分、标记和更正目前可能没有备份。
+    .help = 请检查磁盘是否还有空间，以及你的用户账户能否修改“{ -model-catalog }”的文件，然后重新启动“{ -model-catalog }”。
 proxy_unreachable = “{ -model-catalog }”无法通过这个网络的代理服务器。
     .help = 请检查设置中的代理地址。如果是公司网络，可以找 IT 部门帮忙。
 server_answer_unusable = “{ -model-catalog }”没有收到服务器的有效回应，会继续自动重试。

@@ -3,8 +3,9 @@ agent_archived = Bu otomasyonun sahibi olan Fonso arşivlenmiş.
 agent_moved = Fonso başka bir bilgisayara taşındı.
     .help = Bu otomasyonu o bilgisayarda yönetin.
 agent_moving = Fonso başka bir bilgisayara taşınıyor.
-    .help = Taşınma bitince yeniden deneyin.
+    .help = Taşınma sırasında yeni çalıştırma başlamaz. Sonrasında bazı otomasyonlar için onayınız gerekebilir.
 agent_retired = Bu otomasyona gereken Fonso emekli edilmiş.
+    .help = Bir Fonso ile konuşup otomasyonu emekli Fonso olmadan kurmasını isteyin.
 approval_declined = Bu otomasyonu çalıştırma isteğini reddettiniz.
     .help = Fikriniz değiştiyse Fonso ile konuşup yeni bir sürüm yüklemesini isteyin.
 approval_expired = Onay isteği cevaplanmadan sona erdi.
@@ -13,23 +14,30 @@ bus_unreachable = { $duration ->
         [missing] { -automations } olay alamıyor.
        *[other] { -automations } olay alamıyor. Geçen süre: { $duration }.
     }
+    .help = Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
 event_reader_retrying = { -automations } yeniden olay almaya çalışıyor. Bazı otomasyonlar geç başlayabilir.
+    .help = Bazı olaylar geldiğinde artık işe yaramayacak kadar eski olabilir.
 flow_change_unknown = { -automations } değişikliğin yapılıp yapılmadığını doğrulayamadı.
     .help = Yeniden denemeden önce otomasyona bakın.
 flow_needs_reconcile = Bu otomasyonun bir adımının tamamlanıp tamamlanmadığı bilinmiyor.
-    .help = Adımı tekrarlamadan önce isteğe bakın.
+    .help = Adımı tekrarlamadan önce ne yaptığına bakın.
 flow_not_found = Bu otomasyon bulunamadı.
+    .help = Listeyi yenileyin.
 flow_read_failed = { -automations } istenen bilgileri okuyamadı.
+    .help = Biraz sonra yeniden deneyin.
 flow_removed = Bu otomasyon kaldırıldı.
 key_not_granted = Bu otomasyona, gereken bir anahtarı kullanma izni verilmedi.
     .help = Anahtarı ekleyin, sonra Fonso ile konuşup otomasyonun yeni bir sürümünü yüklemesini isteyin.
 managed_copy = Bu otomasyonu otomasyon listesinden kaldıramazsınız.
+    .help = Onu kurulduğu yerde değiştirin.
 module_not_running = { $computer ->
         [here] { $module } bu bilgisayarda çalışmıyor.
+        [unnamed] { $module } o bilgisayarda çalışmıyor.
        *[other] { $module }, { $computer } bilgisayarında çalışmıyor.
     }
     .help = { $computer ->
         [here] Burada yüklü olup olmadığına bakın.
+        [unnamed] O bilgisayarda yüklü olup olmadığına bakın.
        *[other] { $computer } bilgisayarında yüklü olup olmadığına bakın.
     }
 move_check_pending = Bu otomasyonun yeni bilgisayardaki kontrolü tamamlanamadı.
@@ -39,45 +47,63 @@ move_install_failed = Bu otomasyon yeni bilgisayara yüklenemedi.
 move_not_checked = Bu otomasyon yeni bilgisayarda henüz kontrol edilmedi.
 move_package_missing = { $computer ->
         [here] Bu otomasyona gereken paketin onaylanmış bir sürümü bu bilgisayarda yok.
+        [unnamed] Bu otomasyona gereken paketin onaylanmış bir sürümü o bilgisayarda yok.
        *[other] Bu otomasyona gereken paketin onaylanmış bir sürümü { $computer } bilgisayarında yok.
     }
     .help = { $computer ->
         [here] Paketi bu bilgisayara yükleyin.
+        [unnamed] Paketi o bilgisayara yükleyin.
        *[other] Paketi { $computer } bilgisayarına yükleyin.
     }
 move_reason_unknown = Bu otomasyonun taşındıktan sonra neden hâlâ beklediği anlaşılamadı.
+    .help = Biraz sonra yeniden deneyin.
 move_settings_invalid = Bu otomasyonun ayarları yeni bilgisayarda çalışmıyor.
     .help = Fonso ile konuşup otomasyonu başka ayarlarla başlatmasını isteyin.
 move_version_mismatch = { $computer ->
         [here] Paketin aynı sürümü bu bilgisayarda farklı talimatlar içeriyor.
+        [unnamed] Paketin aynı sürümü o bilgisayarda farklı talimatlar içeriyor.
        *[other] Paketin aynı sürümü { $computer } bilgisayarında farklı talimatlar içeriyor.
     }
     .help = Paketi güncelleyin.
 permission_lost = Bu otomasyon, gereken izinlerden birini kaybetti.
+    .help = İzinlerini kontrol edin. İzinleri geri verdiğiniz hâlde duraklatılmış kalırsa “Devam et” düğmesini seçin.
 permissions_refused = { $computer ->
         [here] { $count ->
             [missing] Bu bilgisayar, otomasyon izinleriyle ilgili bir isteği reddetti.
            *[other] Bu bilgisayar, otomasyon izinleriyle ilgili { $count } isteği reddetti.
+        }
+        [unnamed] { $count ->
+            [missing] Bir bilgisayar, otomasyon izinleriyle ilgili bir isteği reddetti.
+           *[other] Bir bilgisayar, otomasyon izinleriyle ilgili { $count } isteği reddetti.
         }
        *[other] { $count ->
             [missing] { $computer } bilgisayarı, otomasyon izinleriyle ilgili bir isteği reddetti.
            *[other] { $computer } bilgisayarı, otomasyon izinleriyle ilgili { $count } isteği reddetti.
         }
     }
+    .help = Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
 persona_off = Bu otomasyonun geldiği persona kapalı.
+    .help = Personayı yeniden açın.
 persona_unknown = Bu pakette o persona için otomasyon yok.
+    .help = Listeyi yenileyin.
 rate_paused = Bu otomasyon, sınırına tekrar tekrar ulaştığı için duraklatıldı.
+    .help = Siz yeniden açana kadar duraklatılmış kalır.
 restarting_after_error = { -automations } bir hatadan sonra durdu, yeniden başlatılması gerekiyor.
+    .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
 run_cancelled = Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
 run_engine_mismatch = Otomasyonu çalıştıran program değiştiği için bu çalıştırma devam edemiyor.
 run_failed = Çalıştırma başarısız oldu. Bazı adımlar tamamlanmış olabilir.
 run_log_damaged = Yarım kalan çalıştırmaların kaydı bozulduğu için { -automations } başlatılamıyor.
+    .help = CortexKit kendini denetlesin. Kurtarmak için ne yapabileceğinizi size söyler.
 start_failed = { -automations } başlatılamadı.
+    .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
 starting = { -automations } başlatılıyor.
 stopping = { -automations } kapanıyor.
 waiting_for_card = Bu otomasyon onayınızı bekliyor.
     .help = Onay isteğine bakın.
 waiting_for_key = Bu otomasyona gereken bir anahtar henüz onaylanmadı.
+    .help = Anahtarı eklemeniz gerekip gerekmediğine bakın.
 worker_missing = Otomasyonlarınızı çalıştıran program bulunamıyor.
     .help = Programı yeniden yükleyin.
 worker_start_failed = Otomasyonlarınızı çalıştıran program başlatılamadı.
+    .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.

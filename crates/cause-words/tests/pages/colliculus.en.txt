@@ -1,0 +1,278 @@
+account_not_confirmed
+    all: The account for this couldn’t be confirmed in time.
+        help: Try again.
+
+app_request_unusable
+    all: The app asked for something that this version of Voice and Media can’t do.
+        help: Update CortexKit and the app.
+
+bus_unreachable
+    all: Voice and Media can’t reach the Message Bus.
+        help: Everything goes on working, but costs may show up later.
+
+call_dropped
+    all: The connection of this call to Z.AI was lost.
+        help: Call again.
+    provider without a name: The connection of this call to Newer Than This was lost.
+        help: Call again.
+    without provider: The connection of this call was lost.
+        help: Call again.
+
+call_model_needs_app_update
+    all: This version of the app can’t use the chosen call model.
+        help: Update the app, or choose another call model.
+
+call_model_needs_update
+    all: Calls are off, because this version of CortexKit can’t use the chosen call model.
+        help: Update CortexKit, or choose the default call model.
+
+call_model_not_ready
+    all: The chosen call model isn’t ready yet.
+        help: Try again in a moment.
+
+call_over
+    all: This call has already ended.
+
+calls_full
+    all: Too many calls and dictations are running at the same time.
+        help: End one of them, then try again.
+
+certificate_untrusted
+    all: There’s no safe connection to Z.AI, because its certificate can’t be trusted.
+        help: Check the date and the time of the computer. If your network or an antivirus program looks into connections, its certificate has to be on the computer’s list of trusted ones.
+    provider without a name: There’s no safe connection to Newer Than This, because its certificate can’t be trusted.
+        help: Check the date and the time of the computer. If your network or an antivirus program looks into connections, its certificate has to be on the computer’s list of trusted ones.
+    without provider: There’s no safe connection to this provider, because its certificate can’t be trusted.
+        help: Check the date and the time of the computer. If your network or an antivirus program looks into connections, its certificate has to be on the computer’s list of trusted ones.
+
+engine_switched_off
+    all: Claude Opus 5 is switched off for up to a day, because its answers couldn’t be read.
+        help: Choose another model until then.
+    without model: A model is switched off for up to a day, because its answers couldn’t be read.
+        help: Choose another model until then.
+
+file_kind_unusable
+    all: This model can’t use this kind of file.
+        help: Choose another model, or save the file in another format.
+
+fonso_cannot_take_calls
+    all: Lark can’t take calls yet.
+    fonso without a name: A Fonso can’t take calls yet.
+    without fonso: This Fonso can’t take calls yet.
+
+fonso_has_no_chat
+    all: Lark has no chat here that a call could join.
+    on studio: Lark has no chat on studio that a call could join.
+    on one without a name: Lark has no chat on a computer that a call could join.
+    fonso without a name: A Fonso has no chat here that a call could join.
+    without fonso: This Fonso has no chat here that a call could join.
+
+fonso_not_ready_for_call
+    all: Lark can’t take calls right now.
+        help: Try again in a moment.
+    fonso without a name: A Fonso can’t take calls right now.
+        help: Try again in a moment.
+    without fonso: This Fonso can’t take calls right now.
+        help: Try again in a moment.
+
+internal_fault
+    all: Voice and Media couldn’t do this because of a fault of its own.
+        help: If it happens again, let CortexKit check itself.
+        command: ck doctor
+
+key_not_for_this
+    all: The key saved for Z.AI can’t be used for this.
+        help: Save a new key, or choose a model of another provider.
+    provider without a name: The key saved for Newer Than This can’t be used for this.
+        help: Save a new key, or choose a model of another provider.
+    without provider: The saved key can’t be used for this.
+        help: Save a new key, or choose a model of another provider.
+
+key_refused
+    all: Z.AI doesn’t accept the saved key.
+        help: Save a new key.
+    provider without a name: Newer Than This doesn’t accept the saved key.
+        help: Save a new key.
+    without provider: The provider doesn’t accept the saved key.
+        help: Save a new key.
+
+key_spending_limit_reached
+    all: The spending limit for this key is reached.
+        help: Raise the limit, wait until 09:00, when it starts anew, or choose a model of another provider.
+    without resets_at: The spending limit for this key is reached.
+        help: Raise the limit, wait for its next period, or choose a model of another provider.
+
+keys_unreadable
+    all: The saved keys can’t be read at the moment.
+        help: If the vault is locked, unlock it.
+
+language_unknown_to_model
+    all: This model doesn’t know the language.
+        help: Choose another model.
+
+local_engine_busy
+    all: Local AI Engine has no room for this at the moment.
+        help: Try again in a few minutes.
+
+local_engine_unavailable
+    all: Local AI Engine can’t turn this into text at the moment.
+        help: Check that it’s running, or use an online service for voice messages.
+
+model_list_unchecked
+    all: It can’t be checked at the moment whether the list of models is still valid, so it isn’t used.
+        help: Try again in a few minutes.
+
+model_list_withdrawn
+    all: The list of models was withdrawn to protect you, so it isn’t used any more.
+        help: Update Model Catalog.
+
+no_model_available
+    all: No model can take this at the moment.
+
+no_words_found
+    all: No words were found in the recording.
+        help: Speak closer to the microphone, then try again.
+
+not_allowed_here
+    all: This app isn’t allowed to do this.
+
+out_of_time
+    all: This took longer than it was allowed to.
+
+provider_answer_unusable
+    all: Z.AI didn’t send a usable result.
+        help: Try again, or choose another model.
+    provider without a name: Newer Than This didn’t send a usable result.
+        help: Try again, or choose another model.
+    without provider: The provider didn’t send a usable result.
+        help: Try again, or choose another model.
+
+provider_credit_used_up
+    all: The account at Z.AI has no credit left, or a payment failed.
+        help: Add credit there, or choose a model of another provider.
+    provider without a name: The account at Newer Than This has no credit left, or a payment failed.
+        help: Add credit there, or choose a model of another provider.
+    without provider: The account at the provider has no credit left, or a payment failed.
+        help: Add credit there, or choose a model of another provider.
+
+provider_limit_reached
+    all: Z.AI takes no more requests from this account for now.
+        help: Try again in a few minutes.
+    provider without a name: Newer Than This takes no more requests from this account for now.
+        help: Try again in a few minutes.
+    without provider: The provider takes no more requests from this account for now.
+        help: Try again in a few minutes.
+
+provider_refused
+    all: Z.AI refused this.
+        help: Change what you asked for, or choose another model.
+    provider without a name: Newer Than This refused this.
+        help: Change what you asked for, or choose another model.
+    without provider: The provider refused this.
+        help: Change what you asked for, or choose another model.
+
+provider_too_slow
+    all: Z.AI took too long, so this was stopped.
+    provider without a name: Newer Than This took too long, so this was stopped.
+    without provider: The provider took too long, so this was stopped.
+
+provider_unavailable
+    all: Z.AI can’t be reached, or has a fault at the moment.
+        help: Try again in a few minutes, or choose a model of another provider.
+    provider without a name: Newer Than This can’t be reached, or has a fault at the moment.
+        help: Try again in a few minutes, or choose a model of another provider.
+    without provider: The provider can’t be reached, or has a fault at the moment.
+        help: Try again in a few minutes, or choose a model of another provider.
+
+proxy_refused
+    all: Your network’s proxy doesn’t let connections to Z.AI through.
+        help: Ask whoever runs your network to allow it.
+    provider without a name: Your network’s proxy doesn’t let connections to Newer Than This through.
+        help: Ask whoever runs your network to allow it.
+    without provider: Your network’s proxy doesn’t let this connection through.
+        help: Ask whoever runs your network to allow it.
+
+proxy_sign_in
+    all: Your network’s proxy wants a sign-in, so Z.AI can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    provider without a name: Your network’s proxy wants a sign-in, so Newer Than This can’t be reached.
+        help: Ask whoever runs your network to let CortexKit through without one.
+    without provider: Your network’s proxy wants a sign-in, so there’s no connection.
+        help: Ask whoever runs your network to let CortexKit through without one.
+
+proxy_unreachable
+    all: Your network’s proxy doesn’t answer, so Z.AI can’t be reached.
+        help: Check its address in the network settings of the computer, or ask whoever runs your network.
+    provider without a name: Your network’s proxy doesn’t answer, so Newer Than This can’t be reached.
+        help: Check its address in the network settings of the computer, or ask whoever runs your network.
+    without provider: Your network’s proxy doesn’t answer, so there’s no connection.
+        help: Check its address in the network settings of the computer, or ask whoever runs your network.
+
+restarted
+    all: Voice and Media stopped or restarted before this was finished.
+
+result_gone
+    all: This result isn’t kept any more.
+        help: Results are kept for one day.
+
+routing_unavailable
+    all: AI Model Routing doesn’t answer, so no model could be chosen.
+        help: Try again in a moment.
+
+speech_model_missing
+    all: The speech model Claude Opus 5 isn’t installed any more.
+        help: Download it again, or choose another one.
+    without model: The chosen speech model isn’t installed any more.
+        help: Download it again, or choose another one.
+
+spending_approval_open
+    all: This goes over one of your spending limits and waits for your approval.
+        help: Answer the question first, then ask for it again.
+
+spending_limit_reached
+    all: One of your spending limits is reached.
+        help: Raise the limit, or wait until 09:00, when it starts anew.
+    without resets_at: One of your spending limits is reached.
+        help: Raise the limit, or wait for its next period.
+
+spending_not_checked
+    all: Your spending limits couldn’t be checked.
+        help: Try again in a moment.
+
+spending_refused
+    all: Spending Tracker didn’t allow this.
+
+spending_total_unknown
+    all: It isn’t known at the moment what your other computers have spent, so your limit can’t be checked.
+        help: Try again when your other computers are connected.
+
+starting
+    all: Voice and Media is starting.
+        help: Try again in a moment.
+
+stays_on_devices
+    all: Your privacy settings keep voice messages on your own devices.
+        help: To use an online service for it, change that setting.
+    kind dictation: Your privacy settings keep dictation on your own devices.
+        help: To use an online service for it, change that setting.
+    kind speech: Your privacy settings keep texts to be read aloud on your own devices.
+        help: To use an online service for it, change that setting.
+    kind image: Your privacy settings keep what you ask pictures for on your own devices.
+        help: To use an online service for it, change that setting.
+    kind video: Your privacy settings keep what you ask videos for on your own devices.
+        help: To use an online service for it, change that setting.
+    without kind: Your privacy settings keep this on your own devices.
+        help: To use an online service for it, change that setting.
+
+too_large_for_model
+    all: This is too large or too long for this model.
+        help: Choose another model, or split it.
+
+too_many_waiting
+    all: Too many requests are waiting.
+        help: Try again in a few minutes.
+
+upload_incomplete
+    all: The recording or the file didn’t arrive completely.
+        help: Send it again.
+

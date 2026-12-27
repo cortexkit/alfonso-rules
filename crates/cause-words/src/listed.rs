@@ -36,14 +36,22 @@ steps! {
     OpenSettings "open_settings",
     /// Its permissions.
     OpenPermissions "open_permissions",
+    /// The approvals that wait for the person.
+    OpenApprovals "open_approvals",
+    /// Signing that computer in to the CortexKit account once more. [`Step::SignInAgain`] is for a provider.
+    SignInToCortexkit "sign_in_to_cortexkit",
     /// The updates of CortexKit on that computer.
     OpenUpdates "open_updates",
+    /// The update of the app itself: the store of a phone, or the computer app's own update.
+    UpdateApp "update_app",
     /// Starting that part of CortexKit anew.
     RestartModule "restart_module",
     /// Installing the program that the cause names.
     InstallProgram "install_program",
     /// Choosing another model.
     ChooseModel "choose_model",
+    /// A page where a model that runs on that computer is downloaded.
+    DownloadModel "download_model",
     /// The page with the limit that is used up.
     RaiseLimit "raise_limit",
     /// The provider's own page on the web.

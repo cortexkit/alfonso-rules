@@ -266,6 +266,29 @@ fn words_of_the_provider_that_no_sentence_has_stand_by_themselves() {
     assert_eq!(told(ENGLISH, &entry).quotes, []);
 }
 
+/// A part that says no doesn't know what the one before it has done already. So only the first cause speaks of the whole.
+#[test]
+fn a_later_cause_neither_offers_another_try_nor_doubts() {
+    let entry = |started: &str| json!({"code": "x", "group": "connection", "started": started});
+    for (first, later) in [("no", "unknown"), ("unknown", "no"), ("yes", "no")] {
+        let causes = json!({"causes": [entry(first), entry(later)]});
+        let causes = Causes::from_object(&causes).unwrap();
+        let asked = Asked {
+            module: "insula",
+            changes: true,
+            on: Where::Here,
+        };
+        let reader = Reader {
+            language: ENGLISH,
+            names: &(),
+        };
+        let told = tell(&causes, &asked, &reader);
+        assert_eq!(told[0].can_try_again, first == "no");
+        assert_eq!(told[0].doubt.is_some(), first == "unknown");
+        assert!(!told[1].can_try_again && told[1].doubt.is_none(), "{later}");
+    }
+}
+
 #[test]
 fn only_what_cannot_harm_is_offered_again() {
     let ask = |started: Option<&str>, changes| {

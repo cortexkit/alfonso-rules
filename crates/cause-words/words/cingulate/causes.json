@@ -1,0 +1,85 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "cingulate",
+  "causes": [
+    {
+      "code": "app_too_old",
+      "group": "update",
+      "about": "The app does not understand this request. Update the app and try again."
+    },
+    {
+      "code": "approvals_unavailable",
+      "group": "disk",
+      "about": "Approvals cannot use its database, so nothing can be approved. The entry behind it says why, and what helps."
+    },
+    {
+      "code": "database_open_to_others",
+      "group": "other",
+      "about": "Other accounts on this computer can read the folder with the Approvals database. Take that right away from them.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "modules_unknown",
+      "group": "wait",
+      "about": "Approvals could not get the list of services on this computer. Try again in a moment."
+    },
+    {
+      "code": "never_started",
+      "group": "other",
+      "about": "Approvals has not started on this computer yet, so there is nothing to check. There is nothing to do."
+    },
+    {
+      "code": "not_verified",
+      "group": "permission",
+      "about": "The check that it was you did not finish, so nothing was changed. Try again and complete the check."
+    },
+    {
+      "code": "permission_too_large",
+      "group": "limit",
+      "about": "A permission is too long to be confirmed, or it took the place of too many earlier ones. Remove it and allow it again, with less in it if you can."
+    },
+    {
+      "code": "permissions_expired",
+      "group": "connection",
+      "about": "Permissions for other computers expired before they could be sent. Make sure those computers are online, and allow it again when asked.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "removals_waiting",
+      "group": "connection",
+      "about": "Permissions were removed over six days ago, but the service that keeps them has not run since. They end when it runs again. If it was uninstalled, there is nothing to do.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        },
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
+        }
+      ]
+    },
+    {
+      "code": "settings_unreadable",
+      "group": "settings",
+      "about": "Approvals could not read its settings and will ask you to verify it is you for everyday approvals. Check that the settings file can be read."
+    },
+    {
+      "code": "too_many_permissions",
+      "group": "limit",
+      "about": "There are too many permissions to confirm at once. Choose fewer and try again."
+    }
+  ]
+}

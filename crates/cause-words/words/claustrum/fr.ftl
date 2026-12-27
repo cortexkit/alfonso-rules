@@ -1,4 +1,4 @@
-account_changed = La nouvelle identification concerne un autre compte, une autre organisation, un autre espace de travail ou une autre personne.
+account_changed = La nouvelle session concerne un autre compte, une autre organisation, un autre espace de travail ou une autre personne.
     .help = Regardez laquelle vous voulez garder. Rien n’a été remplacé.
 account_deletion_requested = Quelqu’un a demandé la suppression de votre compte.
     .help = Si ce n’était pas vous, annulez la demande maintenant.
@@ -12,10 +12,10 @@ approval_declined = Vous avez refusé la confirmation.
 approval_unavailable = Le coffre n’a pas pu obtenir de confirmation.
     .help = Vérifiez si la modification a été faite avant de réessayer.
 bus_unreachable = Vos ordinateurs ne peuvent pas échanger leurs modifications en ce moment.
-    .help = Si cela continue, laissez CortexKit se vérifier lui-même.
-claude_ended = Une identification Claude n’est plus valable.
+    .help = Les modifications mettront peut-être plus de temps à arriver sur vos autres ordinateurs.
+claude_ended = Une session Claude n’est plus valable.
     .help = Reconnectez-vous pour continuer à l’utiliser.
-claude_ending = Une identification Claude va bientôt expirer.
+claude_ending = Une session Claude va bientôt expirer.
     .help = Reconnectez-vous pour continuer à l’utiliser.
 earlier_recovery_key = Une ancienne clé de récupération est de nouveau utilisée.
     .help = Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
@@ -29,11 +29,13 @@ key_file_recoverable = Le fichier de clé du coffre est introuvable ou n’ouvre
     .help = Remettez le fichier de clé d’origine à sa place ou utilisez votre clé de récupération.
 key_missing_recoverable = { $computer ->
         [here] Cet ordinateur ne trouve aucune clé qui ouvre le coffre.
+        [unnamed] Un ordinateur ne trouve aucune clé qui ouvre le coffre.
        *[other] { $computer } ne trouve aucune clé qui ouvre le coffre.
     }
     .help = Ouvrez le coffre avec votre clé de récupération.
 key_missing_without_recovery = { $computer ->
         [here] Cet ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
+        [unnamed] Un ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
        *[other] { $computer } ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
     }
     .help = Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
@@ -41,10 +43,11 @@ key_source_unreadable = Le coffre n’arrive pas à lire où sa clé est gardée
     .help = Envoyez un rapport de diagnostic pour que cela puisse être réparé.
 key_store_unavailable = { $computer ->
         [here] Le trousseau de mots de passe de cet ordinateur est verrouillé ou ne répond pas.
+        [unnamed] Le trousseau de mots de passe d’un ordinateur est verrouillé ou ne répond pas.
        *[other] Le trousseau de mots de passe de { $computer } est verrouillé ou ne répond pas.
     }
-    .help = Déverrouillez-le. Le coffre s’ouvrira automatiquement dès qu’il pourra lire la clé.
-needs_sign_in = Il y a un problème avec une clé ou une identification enregistrée.
+    .help = Déverrouillez-le pour que le coffre puisse lire sa clé.
+needs_sign_in = Il y a un problème avec une clé ou une session enregistrée.
     .help = Regardez quelle clé remplacer ou à quel compte vous reconnecter.
 password_needed = Le coffre a besoin de son mot de passe.
     .help = Saisissez le mot de passe du coffre, pas celui d’un fichier de récupération.
@@ -61,19 +64,20 @@ recovery_key_absent = Ce coffre n’a pas de clé de récupération.
 recovery_key_elsewhere = Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
     .help = { $computer ->
         [here] Utilisez la même clé de récupération ici.
+        [unnamed] Utilisez la même clé de récupération pour ce coffre.
        *[other] Utilisez la même clé de récupération sur { $computer }.
     }
 recovery_key_unreadable = Le coffre ne peut pas lire sa clé de récupération enregistrée.
     .help = Vérifiez la clé de récupération avant de compter dessus.
 recovery_write_failed = Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
     .help = Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le { -credential-vault }.
-renewal_delayed = Le renouvellement d’une identification prend trop de temps.
+renewal_delayed = Le renouvellement d’une session prend trop de temps.
     .help = Redémarrez le { -credential-vault } pour savoir si vous devez vous reconnecter.
-renewal_failing = Depuis plus d’un jour, le coffre n’arrive pas à renouveler une identification.
+renewal_failing = Depuis plus d’un jour, le coffre n’arrive pas à renouveler une session.
     .help = Si elle ne fonctionne plus, reconnectez-vous.
-renewal_interrupted = Le { -credential-vault } s’est arrêté pendant le renouvellement d’une identification.
-    .help = Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne identification.
-saved_account_unknown = Le coffre ne sait pas à quel compte appartient l’identification enregistrée.
+renewal_interrupted = Le { -credential-vault } s’est arrêté pendant le renouvellement d’une session.
+    .help = Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
+saved_account_unknown = Le coffre ne sait pas à quel compte appartient la session enregistrée.
     .help = Vérifiez avant de la remplacer. Rien n’a été remplacé.
 saved_item_unreadable = Le coffre ne peut pas lire un élément enregistré.
     .help = Regardez quel élément il faut remplacer.
@@ -84,11 +88,13 @@ secret_key_too_short = Cette clé est trop courte.
 secret_key_unsendable = La clé contient un caractère qui ne peut pas être envoyé au service.
     .help = Copiez à nouveau la clé et vérifiez qu’il n’y a pas de caractères en trop.
 shared_login_update_needed = { $computer ->
-        [here] Des identifications partagées manquent ici ou ne sont pas à jour.
-       *[other] Des identifications partagées manquent sur { $computer } ou ne sont pas à jour.
+        [here] Des sessions partagées manquent ici ou ne sont pas à jour.
+        [unnamed] Des sessions partagées manquent sur un ordinateur ou n’y sont pas à jour.
+       *[other] Des sessions partagées manquent sur { $computer } ou ne sont pas à jour.
     }
     .help = { $computer ->
         [here] Mettez CortexKit à jour sur cet ordinateur.
+        [unnamed] Mettez CortexKit à jour sur l’ordinateur.
        *[other] Mettez CortexKit à jour sur { $computer }.
     }
 store_damaged = Les données du coffre sont endommagées.
@@ -97,6 +103,7 @@ store_newer = Ces données ont été enregistrées par une version plus récente
     .help = Mettez CortexKit à jour pour les ouvrir.
 store_not_private = { $computer ->
         [here] D’autres comptes de cet ordinateur ont accès à certains fichiers du coffre.
+        [unnamed] D’autres comptes de l’ordinateur ont accès à certains fichiers du coffre.
        *[other] D’autres comptes de { $computer } ont accès à certains fichiers du coffre.
     }
     .help = Limitez l’accès à votre compte.
@@ -106,6 +113,7 @@ sync_failed = Les clés enregistrées ne se synchronisent pas avec un autre ordi
     .help = Regardez l’état de la synchronisation pour savoir pourquoi.
 sync_item_unreadable = { $computer ->
         [here] Une clé enregistrée ne peut pas être ouverte ici, donc cet ordinateur n’envoie pas de modifications.
+        [unnamed] Une clé enregistrée ne peut pas être ouverte sur un ordinateur, donc aucune modification n’en part.
        *[other] Une clé enregistrée ne peut pas être ouverte sur { $computer }, donc aucune modification n’en part.
     }
     .help = Regardez l’état de la synchronisation pour trouver le problème.
@@ -113,12 +121,14 @@ sync_key_unverified = Le coffre ne peut pas vérifier la clé qui sert à la syn
     .help = Mettez CortexKit à jour sur les deux ordinateurs.
 sync_too_many_keys = { $computer ->
         [here] Cet ordinateur a trop de clés enregistrées pour les synchroniser.
+        [unnamed] Un ordinateur a trop de clés enregistrées pour les synchroniser.
        *[other] { $computer } a trop de clés enregistrées pour les synchroniser.
     }
     .help = Regardez de quelles clés vous n’avez plus besoin.
 sync_update_needed = Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
     .help = { $computer ->
         [here] Mettez CortexKit à jour sur cet ordinateur.
+        [unnamed] Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
        *[other] Mettez CortexKit à jour sur { $computer }.
     }
 vault_folder_moved = La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
@@ -130,6 +140,7 @@ vault_in_roaming_folder = Le coffre est encore dans le dossier Roaming de Window
 vault_locked = Le coffre est verrouillé.
     .help = { $computer ->
         [here] Regardez l’état du coffre sur cet ordinateur.
+        [unnamed] Regardez l’état du coffre sur l’ordinateur.
        *[other] Regardez l’état du coffre sur { $computer }.
     }
 vault_stalled = Le { -credential-vault } ne vérifie plus son propre état.

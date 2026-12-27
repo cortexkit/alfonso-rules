@@ -2,6 +2,7 @@ account_gone = 这个账户已经不存在了。
 address_not_allowed = 设置中 { $provider } 的地址无法使用。
     .help = 请更正。{ $computer ->
         [here] 这台电脑以外的地址必须以 https:// 开头。
+        [unnamed] 那台电脑以外的地址必须以 https:// 开头。
        *[other] { $computer } 以外的地址必须以 https:// 开头。
     }
 answer_not_understood = 这个版本的“{ -usage-limits }”读不懂 { $company } 的回应。
@@ -18,11 +19,13 @@ kind_needed = 这个账户有多种已存的重置机会。
 local_file_unreadable = 无法读取 { $program } 的登录文件。
     .help = { $computer ->
         [here] 请在这台电脑上的 { $program } 中重新登录。
+        [unnamed] 请在那台电脑上的 { $program } 中重新登录。
        *[other] 请在 { $computer } 上的 { $program } 中重新登录。
     }
 local_login_ended = { $program } 中的 { $provider } 登录已失效。
     .help = { $computer ->
         [here] 请在这台电脑上的 { $program } 中重新登录。
+        [unnamed] 请在那台电脑上的 { $program } 中重新登录。
        *[other] 请在 { $computer } 上的 { $program } 中重新登录。
     }
 needs_owner = 这个账户无权查看 { $provider } 的账单。
@@ -31,6 +34,7 @@ no_limits = { $company } 没有给出这个账户的限额。
 no_recent_reading = 没有来自 { $program } 的最新数据。
     .help = { $computer ->
         [here] 请在这台电脑上打开 { $program }。
+        [unnamed] 请在那台电脑上打开 { $program }。
        *[other] 请在 { $computer } 上打开 { $program }。
     }
 no_reset_left = 这个 { $provider } 账户没有剩余的已存重置机会了。
@@ -43,6 +47,7 @@ person_needed = 这个工作区由多人共用。
 program_not_running = { $program } 没有运行，因此无法读取它的限额。
     .help = { $computer ->
         [here] 请在这台电脑上启动 { $program }。
+        [unnamed] 请在那台电脑上启动 { $program }。
        *[other] 请在 { $computer } 上启动 { $program }。
     }
 provider_asks_to_wait = { $until ->
@@ -73,12 +78,12 @@ sign_in_ended = { $provider } 的登录已失效。
     .help = 请重新登录。
 vault_locked = “{ -credential-vault }”已锁定，因此限额缺失或不是最新的。
     .help = 请解锁。
-vault_no_access = “{ -credential-vault }”不允许“{ -usage-limits }”读取任何登录信息。
+vault_no_access = “{ -credential-vault }”不允许“{ -usage-limits }”读取任何登录。
     .help = 请查看“{ -usage-limits }”的权限。
 vault_refused = “{ -credential-vault }”不提供为 { $provider } 保存的内容。
     .help = 请重新登录，或重新保存密钥。
 vault_silent = “{ -credential-vault }”没有回应，因此限额缺失或不是最新的。
 web_login_ended = { $provider } 的网页登录已失效。
-    .help = 请在它的网站上登录，然后重新保存登录信息。
+    .help = 请在它的网站上登录，然后重新保存这个登录。
 workspace_closed = 这个 { $provider } 工作区已关闭。
-    .help = 请移除它的登录信息。
+    .help = 请移除它的登录。

@@ -1,0 +1,278 @@
+account_not_confirmed
+    all: Bunun için kullanılacak hesap zamanında doğrulanamadı.
+        help: Yeniden deneyin.
+
+app_request_unusable
+    all: Uygulama, Ses ve Medya bölümünün bu sürümünün yapamadığı bir şey istedi.
+        help: CortexKit yazılımını ve uygulamayı güncelleyin.
+
+bus_unreachable
+    all: Ses ve Medya, Mesaj Yolu bölümüne ulaşamıyor.
+        help: Her şey çalışmaya devam eder, yalnızca harcamalar daha geç görünebilir.
+
+call_dropped
+    all: Bu aramanın Z.AI ile bağlantısı koptu.
+        help: Yeniden arayın.
+    provider without a name: Bu aramanın Newer Than This ile bağlantısı koptu.
+        help: Yeniden arayın.
+    without provider: Bu aramanın bağlantısı koptu.
+        help: Yeniden arayın.
+
+call_model_needs_app_update
+    all: Uygulamanın bu sürümü seçilen arama modelini kullanamıyor.
+        help: Uygulamayı güncelleyin veya başka bir arama modeli seçin.
+
+call_model_needs_update
+    all: CortexKit yazılımının bu sürümü seçilen arama modelini kullanamadığı için aramalar kapalı.
+        help: CortexKit yazılımını güncelleyin veya varsayılan arama modelini seçin.
+
+call_model_not_ready
+    all: Seçilen arama modeli henüz hazır değil.
+        help: Biraz sonra yeniden deneyin.
+
+call_over
+    all: Bu arama sona ermiş.
+
+calls_full
+    all: Aynı anda çok fazla arama ve dikte sürüyor.
+        help: Birini bitirip yeniden deneyin.
+
+certificate_untrusted
+    all: Z.AI sertifikasına güvenilemediği için güvenli bir bağlantı kurulamıyor.
+        help: Bilgisayarın tarihini ve saatini kontrol edin. Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa onun sertifikası, bilgisayarın güvendiği sertifikalar arasında olmalı.
+    provider without a name: Newer Than This sertifikasına güvenilemediği için güvenli bir bağlantı kurulamıyor.
+        help: Bilgisayarın tarihini ve saatini kontrol edin. Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa onun sertifikası, bilgisayarın güvendiği sertifikalar arasında olmalı.
+    without provider: Bu sağlayıcının sertifikasına güvenilemediği için güvenli bir bağlantı kurulamıyor.
+        help: Bilgisayarın tarihini ve saatini kontrol edin. Ağınız veya bir antivirüs programı bağlantıların içine bakıyorsa onun sertifikası, bilgisayarın güvendiği sertifikalar arasında olmalı.
+
+engine_switched_off
+    all: Yanıtları okunamadığı için Claude Opus 5 en fazla bir günlüğüne kapatıldı.
+        help: O zamana kadar başka bir model seçin.
+    without model: Yanıtları okunamadığı için bir model en fazla bir günlüğüne kapatıldı.
+        help: O zamana kadar başka bir model seçin.
+
+file_kind_unusable
+    all: Bu model bu tür bir dosyayı kullanamıyor.
+        help: Başka bir model seçin veya dosyayı başka bir biçimde kaydedin.
+
+fonso_cannot_take_calls
+    all: Lark henüz arama kabul edemiyor.
+    fonso without a name: Bir Fonso henüz arama kabul edemiyor.
+    without fonso: Bu Fonso henüz arama kabul edemiyor.
+
+fonso_has_no_chat
+    all: Lark için burada arama yapılabilecek bir sohbet yok.
+    on studio: Lark için studio bilgisayarında arama yapılabilecek bir sohbet yok.
+    on one without a name: Lark için o bilgisayarda arama yapılabilecek bir sohbet yok.
+    fonso without a name: Bir Fonso için burada arama yapılabilecek bir sohbet yok.
+    without fonso: Bu Fonso için burada arama yapılabilecek bir sohbet yok.
+
+fonso_not_ready_for_call
+    all: Lark şu anda arama kabul edemiyor.
+        help: Biraz sonra yeniden deneyin.
+    fonso without a name: Bir Fonso şu anda arama kabul edemiyor.
+        help: Biraz sonra yeniden deneyin.
+    without fonso: Bu Fonso şu anda arama kabul edemiyor.
+        help: Biraz sonra yeniden deneyin.
+
+internal_fault
+    all: Ses ve Medya, kendi içindeki bir hata yüzünden bunu yapamadı.
+        help: Aynı şey yeniden olursa CortexKit kendini denetlesin.
+        command: ck doctor
+
+key_not_for_this
+    all: Z.AI için kayıtlı anahtar burada kullanılamıyor.
+        help: Yeni bir anahtar kaydedin veya başka bir sağlayıcının modelini seçin.
+    provider without a name: Newer Than This için kayıtlı anahtar burada kullanılamıyor.
+        help: Yeni bir anahtar kaydedin veya başka bir sağlayıcının modelini seçin.
+    without provider: Kayıtlı anahtar bunun için kullanılamıyor.
+        help: Yeni bir anahtar kaydedin veya başka bir sağlayıcının modelini seçin.
+
+key_refused
+    all: Z.AI kayıtlı anahtarı kabul etmiyor.
+        help: Yeni bir anahtar kaydedin.
+    provider without a name: Newer Than This kayıtlı anahtarı kabul etmiyor.
+        help: Yeni bir anahtar kaydedin.
+    without provider: Sağlayıcı, kayıtlı anahtarı kabul etmiyor.
+        help: Yeni bir anahtar kaydedin.
+
+key_spending_limit_reached
+    all: Bu anahtarın harcama sınırı doldu.
+        help: Sınırı yükseltin, başka bir sağlayıcının modelini seçin veya sınırın yeniden başlamasını bekleyin: 09:00.
+    without resets_at: Bu anahtarın harcama sınırı doldu.
+        help: Sınırı yükseltin, sonraki dönemi bekleyin veya başka bir sağlayıcının modelini seçin.
+
+keys_unreadable
+    all: Kayıtlı anahtarlar şu anda okunamıyor.
+        help: Kasa kilitliyse kilidini açın.
+
+language_unknown_to_model
+    all: Bu model bu dili bilmiyor.
+        help: Başka bir model seçin.
+
+local_engine_busy
+    all: Yerel Yapay Zekâ Motoru şu anda çok meşgul, bunu yapamıyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+
+local_engine_unavailable
+    all: Yerel Yapay Zekâ Motoru şu anda bunu metne dönüştüremiyor.
+        help: Çalışıp çalışmadığına bakın veya sesli mesajlar için çevrim içi bir hizmet kullanın.
+
+model_list_unchecked
+    all: Model listesinin hâlâ geçerli olup olmadığı şu anda kontrol edilemiyor, bu yüzden liste kullanılmıyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+
+model_list_withdrawn
+    all: Model listesi güvenliğiniz için geri çekildi, artık kullanılmıyor.
+        help: Model Kataloğu bölümünü güncelleyin.
+
+no_model_available
+    all: Şu anda bunu yapabilecek bir model yok.
+
+no_words_found
+    all: Kayıtta konuşma bulunamadı.
+        help: Mikrofona daha yakından konuşup yeniden deneyin.
+
+not_allowed_here
+    all: Bu uygulamanın bunu yapma izni yok.
+
+out_of_time
+    all: Bu iş, izin verilen süreden uzun sürdü.
+
+provider_answer_unusable
+    all: Z.AI işe yarar bir sonuç göndermedi.
+        help: Yeniden deneyin veya başka bir model seçin.
+    provider without a name: Newer Than This işe yarar bir sonuç göndermedi.
+        help: Yeniden deneyin veya başka bir model seçin.
+    without provider: Sağlayıcı işe yarar bir sonuç göndermedi.
+        help: Yeniden deneyin veya başka bir model seçin.
+
+provider_credit_used_up
+    all: Z.AI hesabında kredi kalmadı veya bir ödeme başarısız oldu.
+        help: Oradaki hesaba kredi ekleyin veya başka bir sağlayıcının modelini seçin.
+    provider without a name: Newer Than This hesabında kredi kalmadı veya bir ödeme başarısız oldu.
+        help: Oradaki hesaba kredi ekleyin veya başka bir sağlayıcının modelini seçin.
+    without provider: Sağlayıcıdaki hesapta kredi kalmadı veya bir ödeme başarısız oldu.
+        help: Oradaki hesaba kredi ekleyin veya başka bir sağlayıcının modelini seçin.
+
+provider_limit_reached
+    all: Z.AI şimdilik bu hesaptan yeni istek kabul etmiyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+    provider without a name: Newer Than This şimdilik bu hesaptan yeni istek kabul etmiyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+    without provider: Sağlayıcı şimdilik bu hesaptan yeni istek kabul etmiyor.
+        help: Birkaç dakika sonra yeniden deneyin.
+
+provider_refused
+    all: Z.AI bunu reddetti.
+        help: İsteğinizi değiştirin veya başka bir model seçin.
+    provider without a name: Newer Than This bunu reddetti.
+        help: İsteğinizi değiştirin veya başka bir model seçin.
+    without provider: Sağlayıcı bunu reddetti.
+        help: İsteğinizi değiştirin veya başka bir model seçin.
+
+provider_too_slow
+    all: Z.AI çok geç kaldığı için bu iş durduruldu.
+    provider without a name: Newer Than This çok geç kaldığı için bu iş durduruldu.
+    without provider: Sağlayıcı çok geç kaldığı için bu iş durduruldu.
+
+provider_unavailable
+    all: Z.AI hizmetine ulaşılamıyor veya hizmet şu anda sorun yaşıyor.
+        help: Birkaç dakika sonra yeniden deneyin veya başka bir sağlayıcının modelini seçin.
+    provider without a name: Newer Than This hizmetine ulaşılamıyor veya hizmet şu anda sorun yaşıyor.
+        help: Birkaç dakika sonra yeniden deneyin veya başka bir sağlayıcının modelini seçin.
+    without provider: Sağlayıcıya ulaşılamıyor veya sağlayıcı şu anda sorun yaşıyor.
+        help: Birkaç dakika sonra yeniden deneyin veya başka bir sağlayıcının modelini seçin.
+
+proxy_refused
+    all: Ağınızın proxy sunucusu Z.AI bağlantılarına izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    provider without a name: Ağınızın proxy sunucusu Newer Than This bağlantılarına izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+    without provider: Ağınızın proxy sunucusu bu bağlantıya izin vermiyor.
+        help: Ağınızı yöneten kişiden buna izin vermesini isteyin.
+
+proxy_sign_in
+    all: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden Z.AI hizmetine ulaşılamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    provider without a name: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden Newer Than This hizmetine ulaşılamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+    without provider: Ağınızın proxy sunucusu oturum açılmasını istiyor, bu yüzden bağlantı kurulamıyor.
+        help: Ağınızı yöneten kişiden, CortexKit bağlantılarını oturum açılmadan geçirmesini isteyin.
+
+proxy_unreachable
+    all: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden Z.AI hizmetine ulaşılamıyor.
+        help: Bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    provider without a name: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden Newer Than This hizmetine ulaşılamıyor.
+        help: Bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+    without provider: Ağınızın proxy sunucusu yanıt vermiyor, bu yüzden bağlantı kurulamıyor.
+        help: Bilgisayarın ağ ayarlarındaki proxy adresini kontrol edin veya ağınızı yöneten kişiye sorun.
+
+restarted
+    all: Ses ve Medya, bu iş tamamlanmadan önce durdu veya yeniden başladı.
+
+result_gone
+    all: Bu sonuç artık saklanmıyor.
+        help: Sonuçlar bir gün saklanır.
+
+routing_unavailable
+    all: Yapay Zekâ Modeli Yönlendirme yanıt vermiyor, bu yüzden model seçilemedi.
+        help: Biraz sonra yeniden deneyin.
+
+speech_model_missing
+    all: Claude Opus 5 konuşma modeli artık yüklü değil.
+        help: Modeli yeniden indirin veya başka birini seçin.
+    without model: Seçilen konuşma modeli artık yüklü değil.
+        help: Modeli yeniden indirin veya başka birini seçin.
+
+spending_approval_open
+    all: Bu, harcama sınırlarınızdan birini aşıyor ve onayınızı bekliyor.
+        help: Önce soruyu cevaplayın, sonra yeniden isteyin.
+
+spending_limit_reached
+    all: Harcama sınırlarınızdan biri doldu.
+        help: Sınırı yükseltin veya yeniden başlamasını bekleyin: 09:00.
+    without resets_at: Harcama sınırlarınızdan biri doldu.
+        help: Sınırı yükseltin veya sonraki dönemi bekleyin.
+
+spending_not_checked
+    all: Harcama sınırlarınız kontrol edilemedi.
+        help: Biraz sonra yeniden deneyin.
+
+spending_refused
+    all: Harcama Takibi buna izin vermedi.
+
+spending_total_unknown
+    all: Diğer bilgisayarlarınızın ne kadar harcadığı şu anda bilinmiyor, bu yüzden sınırınız kontrol edilemiyor.
+        help: Diğer bilgisayarlarınız bağlandığında yeniden deneyin.
+
+starting
+    all: Ses ve Medya başlatılıyor.
+        help: Biraz sonra yeniden deneyin.
+
+stays_on_devices
+    all: Gizlilik ayarlarınız gereği sesli mesajlar kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+    kind dictation: Gizlilik ayarlarınız gereği dikteler kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+    kind speech: Gizlilik ayarlarınız gereği sesli okunacak metinler kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+    kind image: Gizlilik ayarlarınız gereği resim istekleriniz kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+    kind video: Gizlilik ayarlarınız gereği video istekleriniz kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+    without kind: Gizlilik ayarlarınız gereği bu, kendi cihazlarınızda kalıyor.
+        help: Bunun için çevrim içi bir hizmet kullanmak isterseniz bu ayarı değiştirin.
+
+too_large_for_model
+    all: Bu, model için çok büyük veya çok uzun.
+        help: Başka bir model seçin veya içeriği parçalara bölün.
+
+too_many_waiting
+    all: Bekleyen çok fazla istek var.
+        help: Birkaç dakika sonra yeniden deneyin.
+
+upload_incomplete
+    all: Kayıt veya dosya eksik ulaştı.
+        help: Yeniden gönderin.
+

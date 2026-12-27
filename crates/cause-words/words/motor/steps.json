@@ -1,0 +1,8 @@
+{
+  "account_not_enabled": "sign_in_to_cortexkit",
+  "job_store_newer": "open_updates",
+  "module_not_ready": "restart_module",
+  "sign_in_required": "sign_in_to_cortexkit",
+  "update_required": "open_updates",
+  "vault_locked": "unlock_vault"
+}

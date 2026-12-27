@@ -27,8 +27,7 @@ approval_unavailable
 
 bus_unreachable
     all: Bilgisayarlarınız şu anda değişiklikleri birbirine iletemiyor.
-        help: Sorun sürerse CortexKit kendini denetlesin.
-        command: ck doctor
+        help: Değişiklikler diğer bilgisayarlarınıza daha geç ulaşabilir.
 
 claude_ended
     all: Bir Claude oturumu sona erdi.
@@ -67,11 +66,16 @@ key_missing_recoverable
     on studio: studio bilgisayarı kasayı açan bir anahtar bulamıyor.
         help: Kasayı kurtarma anahtarınızla açın.
         command: ck auth recover
+    on one without a name: Bir bilgisayar kasayı açan bir anahtar bulamıyor.
+        help: Kasayı kurtarma anahtarınızla açın.
+        command: ck auth recover
 
 key_missing_without_recovery
     all: Bu bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
         help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
     on studio: studio bilgisayarı kasayı açamıyor ve kurtarma anahtarı da yok.
+        help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
+    on one without a name: Bir bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
         help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
 
 key_source_unreadable
@@ -80,9 +84,11 @@ key_source_unreadable
 
 key_store_unavailable
     all: Bu bilgisayarın parola deposu kilitli veya yanıt vermiyor.
-        help: Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+        help: Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
     on studio: studio bilgisayarının parola deposu kilitli veya yanıt vermiyor.
-        help: Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+        help: Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
+    on one without a name: Bir bilgisayarın parola deposu kilitli veya yanıt vermiyor.
+        help: Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
 
 needs_sign_in
     all: Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
@@ -93,7 +99,7 @@ password_needed
         help: Kurtarma dosyasının parolasını değil, kasanın parolasını girin.
 
 recovery_busy
-    all: Kasada şu anda başka bir kurtarma sürüyor.
+    all: Kasa şu anda başka bir kurtarmayla meşgul.
         help: Bitmesini bekleyin.
 
 recovery_change_unfinished
@@ -111,12 +117,15 @@ recovery_input_invalid
 recovery_key_absent
     all: Bu kasanın kurtarma anahtarı yok.
         help: Kasayı geri yüklemeniz gerekmeden bir tane oluşturun.
+        command: ck auth recovery-key create
 
 recovery_key_elsewhere
     all: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını burada da kullanın.
     on studio: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını studio bilgisayarında da kullanın.
+    on one without a name: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
+        help: Aynı kurtarma anahtarını bu kasa için de kullanın.
 
 recovery_key_unreadable
     all: Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
@@ -163,6 +172,8 @@ shared_login_update_needed
         help: Bu bilgisayarda CortexKit yazılımını güncelleyin.
     on studio: Paylaşılan bazı oturumlar studio bilgisayarında eksik veya güncel değil.
         help: studio bilgisayarında CortexKit yazılımını güncelleyin.
+    on one without a name: Paylaşılan bazı oturumlar bir bilgisayarda eksik veya güncel değil.
+        help: O bilgisayarda CortexKit yazılımını güncelleyin.
 
 store_damaged
     all: Kasanın verileri bozulmuş.
@@ -176,6 +187,8 @@ store_not_private
     all: Bu bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
         help: Erişimi kendi hesabınızla sınırlayın.
     on studio: studio bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+        help: Erişimi kendi hesabınızla sınırlayın.
+    on one without a name: O bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
         help: Erişimi kendi hesabınızla sınırlayın.
 
 store_unreadable
@@ -194,6 +207,9 @@ sync_item_unreadable
     on studio: Kayıtlı bir anahtar studio bilgisayarında açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
         help: Sorunu görmek için eşitleme durumuna bakın.
         command: ck auth sync status
+    on one without a name: Kayıtlı bir anahtar bir bilgisayarda açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
+        help: Sorunu görmek için eşitleme durumuna bakın.
+        command: ck auth sync status
 
 sync_key_unverified
     all: Kasa, başka bir bilgisayarla eşitlemede kullanılan anahtarı doğrulayamıyor.
@@ -204,12 +220,16 @@ sync_too_many_keys
         help: Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
     on studio: studio bilgisayarında eşitlenemeyecek kadar çok kayıtlı anahtar var.
         help: Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
+    on one without a name: Bir bilgisayarda eşitlenemeyecek kadar çok kayıtlı anahtar var.
+        help: Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
 
 sync_update_needed
     all: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
         help: Bu bilgisayarda CortexKit yazılımını güncelleyin.
     on studio: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
         help: studio bilgisayarında CortexKit yazılımını güncelleyin.
+    on one without a name: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+        help: Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
 
 vault_folder_moved
     all: Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
@@ -228,6 +248,8 @@ vault_locked
         help: Bu bilgisayarda kasanın durumuna bakın.
     on studio: Kasa kilitli.
         help: studio bilgisayarında kasanın durumuna bakın.
+    on one without a name: Kasa kilitli.
+        help: O bilgisayarda kasanın durumuna bakın.
 
 vault_stalled
     all: Kimlik Bilgileri Kasası kendi durumunu kontrol etmeyi bıraktı.

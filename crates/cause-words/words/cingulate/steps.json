@@ -1,0 +1,5 @@
+{
+  "app_too_old": "update_app",
+  "permission_too_large": "open_permissions",
+  "settings_unreadable": "open_settings"
+}

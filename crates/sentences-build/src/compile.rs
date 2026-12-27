@@ -5,7 +5,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use fluent_syntax::ast::{
     Expression, InlineExpression, Message, Pattern, PatternElement, Variant, VariantKey,
 };
-use sentences::{Kind, Language, Plural, Wanted, layout};
+use sentences::{Kind, Language, Of, Plural, Wanted, layout};
 
 use crate::{Problem, files::File, marks, terms::Terms};
 
@@ -107,6 +107,19 @@ pub(crate) fn compile(
     }
     compiled.uses = writer.uses;
     compiled
+}
+
+/// Whether the words for a computer without a name change with their place in a sentence, so that they can't stand where a name
+/// stands: Turkish says "studio bilgisayarında" and "bir bilgisayarda", German "auf studio" and "auf einem Computer", French
+/// "de studio" and "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words,
+/// "在那台电脑上".
+fn bends_a_computer(language: Language) -> bool {
+    match language {
+        Language::Turkish | Language::German | Language::French | Language::SimplifiedChinese => {
+            true
+        }
+        Language::English | Language::Spanish => false,
+    }
 }
 
 /// What the branches around a place say about the values.
@@ -394,6 +407,17 @@ impl Writer<'_> {
             self.report(
                 name,
                 format!("this choice needs `[here]`, for when `${name}` is this computer"),
+            );
+        }
+        if (is_place || value.kind == Kind::Thing(Of::Computer))
+            && bends_a_computer(self.file.language)
+            && !branches
+                .iter()
+                .any(|(branch, _)| *branch == Branch::Unnamed)
+        {
+            self.report(
+                name,
+                format!("in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `${name}` has none"),
             );
         }
         // An exact number wins over a plural word, and `other` comes last.

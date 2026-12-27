@@ -1,0 +1,11 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "broca",
+  "causes": [
+    {
+      "code": "chat_address_in_use",
+      "group": "other",
+      "about": "A chat in the backup needs an identifier or storage location that is already in use or reserved. The conflict can be within the backup or on this computer."
+    }
+  ]
+}

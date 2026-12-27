@@ -2,7 +2,17 @@ spending_approval_pending
     all: Esta solicitud espera permiso para gastar más.
         help: Revisa la aprobación pendiente.
 
+spending_check_refused
+    all: La comprobación de gastos no permitió esta solicitud.
+        help: Revisa los ajustes de gasto.
+
 spending_limit
-    all: Un límite de gasto impide esta solicitud.
+    all: Un límite de gasto impide esta solicitud. Inicio del siguiente periodo: 09:00.
         help: Revisa el límite o espera al siguiente periodo de gasto.
+    without until: Un límite de gasto impide esta solicitud.
+        help: Revisa el límite o espera al siguiente periodo de gasto.
+
+spending_totals_unavailable
+    all: No se pudieron comprobar los gastos de otros equipos.
+        help: Comprueba la conexión de esos equipos.
 

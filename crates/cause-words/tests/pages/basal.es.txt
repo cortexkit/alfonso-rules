@@ -8,10 +8,11 @@ agent_moved
 
 agent_moving
     all: El Fonso se está trasladando a otro equipo.
-        help: Vuelve a intentarlo cuando termine el traslado.
+        help: Durante el traslado no empiezan ejecuciones nuevas. Después, es posible que algunas automatizaciones necesiten aprobación.
 
 agent_retired
     all: Esta automatización necesita un Fonso que está jubilado.
+        help: Pídele a un Fonso que la configure sin el Fonso jubilado.
 
 approval_declined
     all: Rechazaste la solicitud para ejecutar esta automatización.
@@ -23,10 +24,13 @@ approval_expired
 
 bus_unreachable
     all: «Automatizaciones» lleva 1:30 sin poder recibir eventos.
+        help: Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
     without duration: «Automatizaciones» no puede recibir eventos.
+        help: Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
 
 event_reader_retrying
     all: «Automatizaciones» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
+        help: Es posible que algunos eventos ya sean demasiado antiguos cuando lleguen.
 
 flow_change_unknown
     all: «Automatizaciones» no pudo confirmar si el cambio se aplicó.
@@ -34,29 +38,34 @@ flow_change_unknown
 
 flow_needs_reconcile
     all: No se sabe si un paso de esta automatización terminó.
-        help: Revisa la solicitud antes de repetir el paso.
+        help: Mira qué hizo el paso antes de repetirlo.
 
 flow_not_found
     all: No se encontró esta automatización.
+        help: Actualiza la lista.
 
 flow_read_failed
     all: «Automatizaciones» no pudo leer la información solicitada.
+        help: Vuelve a intentarlo en un momento.
 
 flow_removed
     all: Esta automatización se ha quitado.
 
 key_not_granted
-    all: Esta automatización no obtuvo permiso para usar una clave que necesita.
+    all: Esta automatización no obtuvo permiso para usar una clave de API que necesita.
         help: Añade la clave y pídele al Fonso que instale una versión nueva de la automatización.
 
 managed_copy
     all: No puedes quitar esta automatización de la lista de automatizaciones.
+        help: Cámbiala donde se configuró.
 
 module_not_running
     all: «Bóveda de credenciales» no está en marcha en este equipo.
         help: Comprueba que esté instalado aquí.
     on studio: «Bóveda de credenciales» no está en marcha en studio.
         help: Comprueba que esté instalado en studio.
+    on one without a name: «Bóveda de credenciales» no está en marcha en un equipo.
+        help: Comprueba que esté instalado en un equipo.
     module without a name: «newer-than-this» no está en marcha en este equipo.
         help: Comprueba que esté instalado aquí.
 
@@ -76,9 +85,12 @@ move_package_missing
         help: Instala el paquete en este equipo.
     on studio: En studio no hay ninguna versión aprobada del paquete que necesita esta automatización.
         help: Instala el paquete en studio.
+    on one without a name: En un equipo no hay ninguna versión aprobada del paquete que necesita esta automatización.
+        help: Instala el paquete en un equipo.
 
 move_reason_unknown
     all: No se sabe por qué esta automatización sigue esperando después del traslado.
+        help: Vuelve a intentarlo en un momento.
 
 move_settings_invalid
     all: Los ajustes de esta automatización no funcionan en el equipo nuevo.
@@ -89,29 +101,45 @@ move_version_mismatch
         help: Actualiza el paquete.
     on studio: La misma versión del paquete contiene otras instrucciones en studio.
         help: Actualiza el paquete.
+    on one without a name: La misma versión del paquete contiene otras instrucciones en un equipo.
+        help: Actualiza el paquete.
 
 permission_lost
     all: Esta automatización ha perdido un permiso que necesita.
+        help: Revisa sus permisos. Si los restauras y la automatización sigue en pausa, elige «Reanudar».
 
 permissions_refused
     all: Este equipo rechazó 2 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     on studio: studio rechazó 2 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
+    on one without a name: Un equipo rechazó 2 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     count 0: Este equipo rechazó 0 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     count 1: Este equipo rechazó una solicitud de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     count 5: Este equipo rechazó 5 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
     count 1000000: Este equipo rechazó 1000000 solicitudes de permisos para automatizaciones.
+        help: Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
 
 persona_off
     all: La «persona» de la que viene esta automatización está desactivada.
+        help: Vuelve a activar la «persona».
 
 persona_unknown
     all: Este paquete no tiene ninguna automatización para esa «persona».
+        help: Actualiza la lista.
 
 rate_paused
     all: Esta automatización está en pausa porque alcanzó su límite varias veces.
+        help: Seguirá en pausa hasta que vuelvas a activarla.
 
 restarting_after_error
     all: «Automatizaciones» se detuvo por un error y tiene que reiniciarse.
+        help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 run_cancelled
     all: La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
@@ -124,9 +152,13 @@ run_failed
 
 run_log_damaged
     all: «Automatizaciones» no puede iniciarse porque su registro de ejecuciones sin terminar está dañado.
+        help: Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para recuperarlo.
+        command: ck doctor
 
 start_failed
     all: «Automatizaciones» no pudo iniciarse.
+        help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 starting
     all: «Automatizaciones» se está iniciando.
@@ -139,7 +171,8 @@ waiting_for_card
         help: Revisa la solicitud de aprobación.
 
 waiting_for_key
-    all: Una clave que necesita esta automatización aún no se ha confirmado.
+    all: Una clave de API que necesita esta automatización aún no se ha confirmado.
+        help: Comprueba si tienes que añadir la clave.
 
 worker_missing
     all: Falta el programa que ejecuta tus automatizaciones.
@@ -148,4 +181,6 @@ worker_missing
 
 worker_start_failed
     all: No se pudo iniciar el programa que ejecuta tus automatizaciones.
+        help: CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 

@@ -53,6 +53,19 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.13.0
+
+`cause_words::Step` has four more: `OpenApprovals`, `SignInToCortexkit`, `UpdateApp` and
+`DownloadModel`. **A `match` over the steps needs them.** An app that has no page for one of them shows the sentence without a button.
+
+`sentences-build` refuses a Turkish, German, French or Chinese sentence that chooses by a computer and has no `[unnamed]` form, also in an app's
+own files ([why](docs/words.md)).
+
+No cause of Automations comes with `Step::RestartModule` any more, because CortexKit starts it again by itself.
+
+"Try again" and the doubt ("It may have gone through") come only from the **first** cause of an answer: whoever sends the first one knows how it stands
+with the whole. `cause_words::tell` gives neither for a later one.
+
 ### Moving to 0.12.0
 
 An ordinary card of the Spending Tracker says only "This Alfonso reached its $1.00 daily limit". `phone_approval::What::spending` now has the

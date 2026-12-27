@@ -8,10 +8,11 @@ agent_moved
 
 agent_moving
     all: Der Fonso wird gerade auf einen anderen Computer verschoben.
-        help: Versuch es noch einmal, sobald er dort ist.
+        help: Bis er dort ist, beginnen keine neuen Durchläufe. Danach brauchen manche Automatisierungen vielleicht eine Genehmigung.
 
 agent_retired
     all: Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
+        help: Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.
 
 approval_declined
     all: Du hast es abgelehnt, diese Automatisierung auszuführen.
@@ -23,10 +24,13 @@ approval_expired
 
 bus_unreachable
     all: „Automatisierungen“ kann keine Ereignisse empfangen. Das dauert schon 1:30.
+        help: Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
     without duration: „Automatisierungen“ kann keine Ereignisse empfangen.
+        help: Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
 
 event_reader_retrying
     all: „Automatisierungen“ versucht wieder, Ereignisse zu empfangen. Einige Automatisierungen starten vielleicht verspätet.
+        help: Manche Ereignisse sind vielleicht zu alt, wenn sie ankommen.
 
 flow_change_unknown
     all: „Automatisierungen“ konnte nicht feststellen, ob die Änderung angekommen ist.
@@ -34,13 +38,15 @@ flow_change_unknown
 
 flow_needs_reconcile
     all: Es ist unklar, ob ein Schritt dieser Automatisierung fertig geworden ist.
-        help: Sieh dir die Anfrage an, bevor du den Schritt wiederholst.
+        help: Sieh nach, was der Schritt getan hat, bevor du ihn wiederholst.
 
 flow_not_found
     all: Diese Automatisierung wurde nicht gefunden.
+        help: Aktualisiere die Liste.
 
 flow_read_failed
     all: „Automatisierungen“ konnte die angeforderten Informationen nicht lesen.
+        help: Versuch es gleich noch einmal.
 
 flow_removed
     all: Diese Automatisierung wurde entfernt.
@@ -51,12 +57,15 @@ key_not_granted
 
 managed_copy
     all: Du kannst diese Automatisierung nicht aus der Liste der Automatisierungen entfernen.
+        help: Ändere sie dort, wo sie eingerichtet wurde.
 
 module_not_running
     all: „Zugangsdaten-Tresor“ läuft auf diesem Computer nicht.
         help: Sieh nach, ob es hier installiert ist.
     on studio: „Zugangsdaten-Tresor“ läuft auf studio nicht.
         help: Sieh nach, ob es auf studio installiert ist.
+    on one without a name: „Zugangsdaten-Tresor“ läuft auf dem Computer nicht.
+        help: Sieh nach, ob es dort installiert ist.
     module without a name: „newer-than-this“ läuft auf diesem Computer nicht.
         help: Sieh nach, ob es hier installiert ist.
 
@@ -76,9 +85,12 @@ move_package_missing
         help: Installiere das Paket auf diesem Computer.
     on studio: Auf studio gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
         help: Installiere das Paket auf studio.
+    on one without a name: Auf dem Computer gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
+        help: Installiere das Paket dort.
 
 move_reason_unknown
     all: Es ist unklar, warum diese Automatisierung nach dem Verschieben noch wartet.
+        help: Versuch es gleich noch einmal.
 
 move_settings_invalid
     all: Die Einstellungen dieser Automatisierung funktionieren auf dem neuen Computer nicht.
@@ -89,29 +101,45 @@ move_version_mismatch
         help: Aktualisiere das Paket.
     on studio: Dieselbe Version des Pakets enthält auf studio andere Anweisungen.
         help: Aktualisiere das Paket.
+    on one without a name: Dieselbe Version des Pakets enthält auf dem Computer andere Anweisungen.
+        help: Aktualisiere das Paket.
 
 permission_lost
     all: Diese Automatisierung hat eine Berechtigung verloren, die sie braucht.
+        help: Prüfe ihre Berechtigungen. Wenn du sie wieder erteilt hast und die Automatisierung angehalten bleibt, wähle „Fortsetzen“.
 
 permissions_refused
     all: Dieser Computer hat 2 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
     on studio: studio hat 2 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
+    on one without a name: Ein Computer hat 2 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
     count 0: Dieser Computer hat 0 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
     count 1: Dieser Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
     count 5: Dieser Computer hat 5 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
     count 1000000: Dieser Computer hat 1000000 Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        help: Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
 
 persona_off
     all: Die Persona, zu der diese Automatisierung gehört, ist ausgeschaltet.
+        help: Schalte die Persona wieder ein.
 
 persona_unknown
     all: In diesem Paket gibt es für diese Persona keine Automatisierung.
+        help: Aktualisiere die Liste.
 
 rate_paused
     all: Diese Automatisierung wurde angehalten, weil sie ihr Limit wiederholt erreicht hat.
+        help: Sie bleibt angehalten, bis du sie wieder einschaltest.
 
 restarting_after_error
     all: „Automatisierungen“ wurde nach einem Fehler beendet und muss neu starten.
+        help: CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 run_cancelled
     all: Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
@@ -124,9 +152,13 @@ run_failed
 
 run_log_damaged
     all: „Automatisierungen“ kann nicht starten, weil die Aufzeichnung der unvollendeten Durchläufe beschädigt ist.
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, wie du das wiederherstellen kannst.
+        command: ck doctor
 
 start_failed
     all: „Automatisierungen“ konnte nicht starten.
+        help: CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 starting
     all: „Automatisierungen“ startet gerade.
@@ -140,6 +172,7 @@ waiting_for_card
 
 waiting_for_key
     all: Ein Schlüssel, den diese Automatisierung braucht, ist noch nicht bestätigt.
+        help: Sieh nach, ob du den Schlüssel hinzufügen musst.
 
 worker_missing
     all: Das Programm, das deine Automatisierungen ausführt, fehlt.
@@ -148,4 +181,6 @@ worker_missing
 
 worker_start_failed
     all: Das Programm, das deine Automatisierungen ausführt, konnte nicht gestartet werden.
+        help: CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 

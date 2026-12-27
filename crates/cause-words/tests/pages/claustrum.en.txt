@@ -27,8 +27,7 @@ approval_unavailable
 
 bus_unreachable
     all: Your computers can’t share updates right now.
-        help: If this continues, let CortexKit check itself.
-        command: ck doctor
+        help: Changes may take longer to reach your other computers.
 
 claude_ended
     all: A Claude sign-in has ended.
@@ -67,11 +66,16 @@ key_missing_recoverable
     on studio: studio can’t find a key that opens the vault.
         help: Open the vault with your recovery key.
         command: ck auth recover
+    on one without a name: A computer can’t find a key that opens the vault.
+        help: Open the vault with your recovery key.
+        command: ck auth recover
 
 key_missing_without_recovery
     all: This computer can’t open the vault, and there’s no recovery key.
         help: Without the original key, the saved items can’t be opened.
     on studio: studio can’t open the vault, and there’s no recovery key.
+        help: Without the original key, the saved items can’t be opened.
+    on one without a name: A computer can’t open the vault, and there’s no recovery key.
         help: Without the original key, the saved items can’t be opened.
 
 key_source_unreadable
@@ -80,9 +84,11 @@ key_source_unreadable
 
 key_store_unavailable
     all: This computer’s password store is locked or isn’t responding.
-        help: Unlock the password store. The vault opens by itself when it can read the key.
+        help: Unlock the password store so that the vault can read its key.
     on studio: The password store of studio is locked or isn’t responding.
-        help: Unlock the password store. The vault opens by itself when it can read the key.
+        help: Unlock the password store so that the vault can read its key.
+    on one without a name: The password store of a computer is locked or isn’t responding.
+        help: Unlock the password store so that the vault can read its key.
 
 needs_sign_in
     all: A saved key or sign-in needs your attention.
@@ -110,13 +116,16 @@ recovery_input_invalid
 
 recovery_key_absent
     all: This vault doesn’t have a recovery key.
-        help: Set one up before you need to restore the vault.
+        help: Create one before you need to restore the vault.
+        command: ck auth recovery-key create
 
 recovery_key_elsewhere
     all: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key here.
     on studio: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key on studio.
+    on one without a name: Another computer has a recovery key this vault doesn’t use yet.
+        help: Use the same recovery key on a computer.
 
 recovery_key_unreadable
     all: The vault can’t read its saved recovery key.
@@ -163,9 +172,11 @@ shared_login_update_needed
         help: Update CortexKit on this computer.
     on studio: Some shared sign-ins are missing or out of date on studio.
         help: Update CortexKit on studio.
+    on one without a name: Some shared sign-ins are missing or out of date on a computer.
+        help: Update CortexKit on a computer.
 
 store_damaged
-    all: The vault’s data failed its integrity check.
+    all: The vault’s data is damaged.
         help: Send a diagnostic report before changing anything. A recovery key can’t repair damaged data.
 
 store_newer
@@ -176,6 +187,8 @@ store_not_private
     all: Other accounts on this computer can access some vault files.
         help: Restrict access to your account.
     on studio: Other accounts on studio can access some vault files.
+        help: Restrict access to your account.
+    on one without a name: Other accounts on a computer can access some vault files.
         help: Restrict access to your account.
 
 store_unreadable
@@ -194,6 +207,9 @@ sync_item_unreadable
     on studio: A saved key can’t be opened on studio, so no changes are sent from there.
         help: Look at the state of the sync to check the problem.
         command: ck auth sync status
+    on one without a name: A saved key can’t be opened on a computer, so no changes are sent from there.
+        help: Look at the state of the sync to check the problem.
+        command: ck auth sync status
 
 sync_key_unverified
     all: The vault can’t verify the key used to sync with another computer.
@@ -204,12 +220,16 @@ sync_too_many_keys
         help: Check which keys you no longer need.
     on studio: studio has too many saved keys to sync.
         help: Check which keys you no longer need.
+    on one without a name: A computer has too many saved keys to sync.
+        help: Check which keys you no longer need.
 
 sync_update_needed
     all: This vault can’t read a change made on another computer.
         help: Update CortexKit here.
     on studio: This vault can’t read a change made on another computer.
         help: Update CortexKit on studio.
+    on one without a name: This vault can’t read a change made on another computer.
+        help: Update CortexKit on a computer.
 
 vault_folder_moved
     all: The vault’s key only works at the folder’s original location.
@@ -228,6 +248,8 @@ vault_locked
         help: Check the vault’s status on this computer.
     on studio: The vault is locked.
         help: Check the vault’s status on studio.
+    on one without a name: The vault is locked.
+        help: Check the vault’s status on a computer.
 
 vault_stalled
     all: The Credential Vault stopped checking its own status.

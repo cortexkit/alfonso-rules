@@ -6,6 +6,8 @@ address_not_allowed
         help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
     on studio: La dirección de Z.AI en los ajustes no se puede usar.
         help: Corrígela. Una dirección fuera de studio debe empezar por https://
+    on one without a name: La dirección de Z.AI en los ajustes no se puede usar.
+        help: Corrígela. Una dirección fuera de un equipo debe empezar por https://
     provider without a name: La dirección de Newer Than This en los ajustes no se puede usar.
         help: Corrígela. Una dirección fuera de este equipo debe empezar por https://
 
@@ -19,21 +21,21 @@ internal_fault
     all: «Límites de uso» no pudo leer esta cuenta. Lo volverá a intentar automáticamente.
 
 key_lacks_right
-    all: Esta clave de Z.AI no tiene permiso para leer los límites.
+    all: Esta clave de API de Z.AI no tiene permiso para leer los límites.
         help: Dale ese permiso en Z.AI o guarda otra clave.
-    provider without a name: Esta clave de Newer Than This no tiene permiso para leer los límites.
+    provider without a name: Esta clave de API de Newer Than This no tiene permiso para leer los límites.
         help: Dale ese permiso en Newer Than This o guarda otra clave.
 
 key_refused
-    all: Z.AI no acepta esta clave.
+    all: Z.AI no acepta esta clave de API.
         help: Guarda una clave nueva.
-    provider without a name: Newer Than This no acepta esta clave.
+    provider without a name: Newer Than This no acepta esta clave de API.
         help: Guarda una clave nueva.
 
 key_unreadable
-    all: La clave guardada para Z.AI no se puede usar. Quizá se pegó otra cosa.
+    all: La clave de API guardada para Z.AI no se puede usar. Quizá se pegó otra cosa.
         help: Vuelve a guardar la clave.
-    provider without a name: La clave guardada para Newer Than This no se puede usar. Quizá se pegó otra cosa.
+    provider without a name: La clave de API guardada para Newer Than This no se puede usar. Quizá se pegó otra cosa.
         help: Vuelve a guardar la clave.
 
 kind_needed
@@ -41,11 +43,13 @@ kind_needed
         help: Elige cuál quieres usar.
 
 local_file_unreadable
-    all: El archivo de inicio de sesión de Claude Code no se puede leer.
+    all: El archivo de sesión de Claude Code no se puede leer.
         help: Vuelve a iniciar sesión en Claude Code en este equipo.
-    on studio: El archivo de inicio de sesión de Claude Code no se puede leer.
+    on studio: El archivo de sesión de Claude Code no se puede leer.
         help: Vuelve a iniciar sesión en Claude Code en studio.
-    program without a name: El archivo de inicio de sesión de newer-than-this no se puede leer.
+    on one without a name: El archivo de sesión de Claude Code no se puede leer.
+        help: Vuelve a iniciar sesión en Claude Code en un equipo.
+    program without a name: El archivo de sesión de newer-than-this no se puede leer.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
 
 local_login_ended
@@ -53,6 +57,8 @@ local_login_ended
         help: Vuelve a iniciar sesión en Claude Code en este equipo.
     on studio: La sesión de Z.AI en Claude Code ya no es válida.
         help: Vuelve a iniciar sesión en Claude Code en studio.
+    on one without a name: La sesión de Z.AI en Claude Code ya no es válida.
+        help: Vuelve a iniciar sesión en Claude Code en un equipo.
     program without a name: La sesión de Z.AI en newer-than-this ya no es válida.
         help: Vuelve a iniciar sesión en newer-than-this en este equipo.
     provider without a name: La sesión de Newer Than This en Claude Code ya no es válida.
@@ -73,6 +79,8 @@ no_recent_reading
         help: Abre Claude Code en este equipo.
     on studio: No hay datos recientes de Claude Code.
         help: Abre Claude Code en studio.
+    on one without a name: No hay datos recientes de Claude Code.
+        help: Abre Claude Code en un equipo.
     program without a name: No hay datos recientes de newer-than-this.
         help: Abre newer-than-this en este equipo.
 
@@ -84,8 +92,8 @@ not_from_here
     all: Los restablecimientos guardados solo se pueden usar en Alfonso.
 
 not_set_up
-    all: No hay ningún inicio de sesión ni ninguna clave de Z.AI.
-    provider without a name: No hay ningún inicio de sesión ni ninguna clave de Newer Than This.
+    all: No hay ninguna sesión ni ninguna clave de API de Z.AI.
+    provider without a name: No hay ninguna sesión ni ninguna clave de API de Newer Than This.
 
 payment_method_missing
     all: Z.AI pide primero un método de pago.
@@ -102,6 +110,8 @@ program_not_running
         help: Inicia Claude Code en este equipo.
     on studio: Claude Code no está en marcha, así que no se pueden leer sus límites.
         help: Inicia Claude Code en studio.
+    on one without a name: Claude Code no está en marcha, así que no se pueden leer sus límites.
+        help: Inicia Claude Code en un equipo.
     program without a name: newer-than-this no está en marcha, así que no se pueden leer sus límites.
         help: Inicia newer-than-this en este equipo.
 
@@ -170,14 +180,14 @@ vault_locked
         help: Desbloquéala.
 
 vault_no_access
-    all: La Bóveda de credenciales no deja que «Límites de uso» lea ningún inicio de sesión.
+    all: La Bóveda de credenciales no deja que «Límites de uso» lea ninguna sesión.
         help: Revisa los permisos de «Límites de uso».
 
 vault_refused
     all: La Bóveda de credenciales no entrega lo que está guardado para Z.AI.
-        help: Vuelve a iniciar sesión o vuelve a guardar la clave.
+        help: Vuelve a iniciar sesión o vuelve a guardar la clave de API.
     provider without a name: La Bóveda de credenciales no entrega lo que está guardado para Newer Than This.
-        help: Vuelve a iniciar sesión o vuelve a guardar la clave.
+        help: Vuelve a iniciar sesión o vuelve a guardar la clave de API.
 
 vault_silent
     all: La Bóveda de credenciales no responde, así que faltan límites o son antiguos.
@@ -190,7 +200,7 @@ web_login_ended
 
 workspace_closed
     all: Este espacio de trabajo de Z.AI está cerrado.
-        help: Quita su inicio de sesión.
+        help: Quita su sesión.
     provider without a name: Este espacio de trabajo de Newer Than This está cerrado.
-        help: Quita su inicio de sesión.
+        help: Quita su sesión.
 

@@ -128,7 +128,7 @@ pub struct Told {
     pub step: Option<Step>,
     /// Whether the same request can go out again without any harm.
     pub can_try_again: bool,
-    /// That it may have happened all the same.
+    /// That it may have happened all the same. As [`can_try_again`](Self::can_try_again), only the first cause has it.
     pub doubt: Option<Sentence>,
 }
 
@@ -142,11 +142,19 @@ pub struct Quote {
 }
 
 /// Puts words to causes, each by itself and in their order.
+///
+/// Only the first one can say [`Told::can_try_again`] or a [`Told::doubt`]. Each cause speaks of what its own sender knows, and
+/// whoever sends the first one knows how it stands with the whole.
 pub fn tell(causes: &[Cause], asked: &Asked<'_>, reader: &Reader<'_>) -> Vec<Told> {
-    causes
+    let mut all: Vec<Told> = causes
         .iter()
         .map(|cause| tell_one(cause, asked, reader))
-        .collect()
+        .collect();
+    for later in all.iter_mut().skip(1) {
+        later.can_try_again = false;
+        later.doubt = None;
+    }
+    all
 }
 
 fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {

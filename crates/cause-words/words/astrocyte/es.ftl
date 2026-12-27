@@ -1,0 +1,77 @@
+approvals_unavailable = «{ -approvals }» no está disponible, así que no puede empezar ningún trabajo de pago que necesite aprobación.
+breakdown_unavailable = Esta categoría no está disponible para este informe.
+    .help = Elige otra categoría.
+breakdowns_incompatible = Estas categorías no se pueden usar juntas en un informe.
+    .help = Elige otra combinación.
+call_not_found = «{ -spending-tracker }» no encontró esta llamada al modelo.
+combined_read_unavailable = «{ -spending-tracker }» no pudo reunir los datos de todos tus equipos.
+    .help = Elige un solo equipo o vuelve a intentarlo más tarde.
+filter_empty = Un filtro no tiene ningún valor seleccionado.
+    .help = Selecciona un valor o quita el filtro.
+freshness_unknown = «{ -spending-tracker }» no pudo comprobar si sus registros están al día.
+    .help = Si sigue así, deja que CortexKit se revise a sí mismo.
+history_not_supported = Esta versión de «{ -spending-tracker }» no puede mostrar el historial de la caché de ese programa.
+hour_offset_unsupported = Solo hay datos por hora si la diferencia con UTC es de horas completas durante todo el periodo.
+    .help = Elige datos por día o usa UTC.
+invalid_date_range = El informe debe empezar antes de su fecha de fin.
+limits_not_updated = «{ -spending-tracker }» no pudo actualizar los totales de los límites de gasto. Es posible que siga usando cifras anteriores.
+limits_use_utc = { $computer ->
+        [here] No se conoce la zona horaria de este equipo. Los límites de gasto por día y por mes se renuevan a medianoche UTC.
+       *[other] No se conoce la zona horaria de { $computer }. Los límites de gasto por día y por mes se renuevan allí a medianoche UTC.
+    }
+    .help = { $computer ->
+        [here] Revisa la zona horaria de este equipo.
+       *[other] Revisa la zona horaria de { $computer }.
+    }
+period_too_long = El periodo elegido es demasiado largo para este informe.
+    .help = Elige un periodo más corto.
+recording_failed = { $program ->
+        [missing] { $module ->
+            [missing] «{ -spending-tracker }» tuvo problemas para registrar las llamadas nuevas a los modelos.
+           *[other] «{ -spending-tracker }» tuvo problemas para registrar las llamadas nuevas de «{ $module }» a los modelos.
+        }
+       *[other] { $module ->
+            [missing] «{ -spending-tracker }» tuvo problemas para registrar las llamadas nuevas de { $program } a los modelos.
+           *[other] «{ -spending-tracker }» tuvo problemas para registrar las llamadas nuevas de { $program } en «{ $module }» a los modelos.
+        }
+    }
+    .help = Mira el estado de «{ -spending-tracker }» para ver los detalles.
+records_late = { $program ->
+        [missing] { $module ->
+            [missing] «{ -spending-tracker }» no ha recibido datos recientes.
+           *[other] «{ -spending-tracker }» no ha recibido datos recientes de «{ $module }».
+        }
+       *[other] { $module ->
+            [missing] «{ -spending-tracker }» no ha recibido datos recientes de { $program }.
+           *[other] «{ -spending-tracker }» no ha recibido datos recientes de { $program } en «{ $module }».
+        }
+    }
+records_skipped = { $program ->
+        [missing] { $module ->
+            [missing] «{ -spending-tracker }» no pudo leer algunos registros nuevos. Es posible que falten gastos.
+           *[other] «{ -spending-tracker }» no pudo leer algunos registros nuevos de «{ $module }». Es posible que falten gastos.
+        }
+       *[other] { $module ->
+            [missing] «{ -spending-tracker }» no pudo leer algunos registros nuevos de { $program }. Es posible que falten gastos.
+           *[other] «{ -spending-tracker }» no pudo leer algunos registros nuevos de { $program } en «{ $module }». Es posible que falten gastos.
+        }
+    }
+    .help = Mira si hay una actualización de CortexKit.
+reply_too_large = El resultado es demasiado grande para enviarlo en una sola respuesta.
+    .help = Pide menos datos de una vez.
+run_not_found = «{ -spending-tracker }» no encontró esta ejecución.
+settings_not_applied = «{ -spending-tracker }» no pudo aplicar los ajustes nuevos. Los anteriores siguen vigentes.
+    .help = Revisa tus ajustes de gasto.
+shared_totals_unavailable = { $computer ->
+        [here] Este equipo no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+       *[other] { $computer } no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+    }
+shared_totals_unreadable = { $computer ->
+        [here] Este equipo no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+       *[other] { $computer } no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+    }
+    .help = Mira en todos tus equipos si hay una actualización de CortexKit.
+step_position_expired = La posición guardada ya no está en el historial en directo.
+    .help = Vuelve a cargar los pasos.
+unknown_time_zone = «{ -spending-tracker }» no reconoce esta zona horaria.
+    .help = Elige otra zona horaria.

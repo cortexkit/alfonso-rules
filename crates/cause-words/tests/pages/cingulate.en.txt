@@ -1,0 +1,64 @@
+app_too_old
+    all: This needs a newer version of Alfonso.
+        help: Update Alfonso and try again.
+
+approvals_unavailable
+    all: Nothing can be approved at the moment. Your permissions stay as they are.
+    on studio: Nothing can be approved on studio at the moment. Your permissions stay as they are.
+    on one without a name: Nothing can be approved on a computer at the moment. Your permissions stay as they are.
+
+database_open_to_others
+    all: Other people with an account on the computer can read the data of Approvals in model.json.
+        help: Change the rights of that folder so that only you can open it.
+    without folder: Other people with an account on the computer can read the data of Approvals.
+        help: Change the rights of that folder so that only you can open it.
+
+modules_unknown
+    all: Approvals couldn’t find out which parts of CortexKit are there.
+        help: Try again in a moment.
+
+never_started
+    all: Approvals hasn’t started yet, so there’s nothing to check.
+
+not_verified
+    all: Nothing was changed, because verifying it’s you didn’t complete.
+        help: Try again.
+
+permission_too_large
+    all: This permission can’t be confirmed. It’s too long, or it took the place of too many earlier ones.
+        help: Revoke it and allow it again, with less in it if you can.
+
+permissions_expired
+    all: 2 permissions for your other computers expired before they could be sent.
+        help: Make sure that those computers are online, and allow it again when you’re asked.
+    count 0: 0 permissions for your other computers expired before they could be sent.
+        help: Make sure that those computers are online, and allow it again when you’re asked.
+    count 1: A permission for your other computers expired before it could be sent.
+        help: Make sure that those computers are online, and allow it again when you’re asked.
+    count 5: 5 permissions for your other computers expired before they could be sent.
+        help: Make sure that those computers are online, and allow it again when you’re asked.
+    count 1000000: 1000000 permissions for your other computers expired before they could be sent.
+        help: Make sure that those computers are online, and allow it again when you’re asked.
+
+removals_waiting
+    all: You revoked 2 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
+        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
+    count 0: You revoked 0 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
+        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
+    count 1: You revoked a permission more than six days ago, but Credential Vault hasn’t run since. The permission ends when it runs again.
+        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
+    count 5: You revoked 5 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
+        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
+    count 1000000: You revoked 1000000 permissions more than six days ago, but Credential Vault hasn’t run since. They end when it runs again.
+        help: Start Credential Vault. If you uninstalled it, there’s nothing to do.
+    module without a name: You revoked 2 permissions more than six days ago, but newer-than-this hasn’t run since. They end when it runs again.
+        help: Start newer-than-this. If you uninstalled it, there’s nothing to do.
+
+settings_unreadable
+    all: Approvals can’t read its settings. Until it can, everyday approvals ask you to verify it’s you, too.
+        help: Check the settings of Approvals.
+
+too_many_permissions
+    all: These are too many permissions to confirm at once.
+        help: Choose fewer.
+

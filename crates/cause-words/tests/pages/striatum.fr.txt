@@ -2,7 +2,17 @@ spending_approval_pending
     all: Cette demande attend l’autorisation de dépenser plus.
         help: Regardez l’approbation en attente.
 
+spending_check_refused
+    all: Le contrôle des dépenses n’a pas autorisé cette demande.
+        help: Vérifiez les réglages de dépenses.
+
 spending_limit
-    all: Une limite de dépenses empêche cette demande.
+    all: Une limite de dépenses empêche cette demande. Début de la prochaine période : 09:00.
         help: Vérifiez la limite ou attendez la prochaine période de dépenses.
+    without until: Une limite de dépenses empêche cette demande.
+        help: Vérifiez la limite ou attendez la prochaine période de dépenses.
+
+spending_totals_unavailable
+    all: Les dépenses sur d’autres ordinateurs n’ont pas pu être vérifiées.
+        help: Vérifiez la connexion de ces ordinateurs.
 

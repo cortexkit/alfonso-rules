@@ -6,6 +6,10 @@ catalog_installing
     all: Katalog kontrol edilip yükleniyor. Bu iş bitene kadar Model Kataloğu model sunamaz.
         help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
+catalog_problem
+    all: Model Kataloğu kataloğunda bir sorun buldu. Kendiliğinden kontrol etmeye devam ediyor.
+        help: Sorun sürerse Model Kataloğu bölümünü yeniden başlatın.
+
 catalog_rechecking
     all: Katalog yeniden kontrol ediliyor. Modellerinizi kullanmaya devam edebilirsiniz.
         help: 15 dakikadan uzun sürerse Model Kataloğu bölümünü yeniden başlatın.
@@ -13,6 +17,11 @@ catalog_rechecking
 catalog_reloaded
     all: Model Kataloğu kendi verilerinde bir hata buldu ve kataloğu yeniden yükledi.
         help: Kendi verdiğiniz puanlarda eksik olup olmadığına bakın.
+        command: ck models grades
+
+catalog_trust_problem
+    all: Model Kataloğu kataloğa hâlâ güvenilip güvenilemeyeceğini kontrol edemedi. Kendiliğinden denemeye devam ediyor.
+        help: Sorun sürerse Model Kataloğu bölümünü yeniden başlatın.
 
 catalog_update_slow
     all: Katalog güncellemesi her zamankinden uzun sürüyor. Modellerinizi kullanmaya devam edebilirsiniz.
@@ -38,11 +47,15 @@ clock_behind
         help: Saati ayarlayın.
     on studio: studio bilgisayarının saati 1:30 geri kalmış, bu yüzden yeni fiyatlar orada geç uygulanabilir.
         help: Saati ayarlayın.
+    on one without a name: Bir bilgisayarın saati 1:30 geri kalmış, bu yüzden yeni fiyatlar orada geç uygulanabilir.
+        help: Saati ayarlayın.
 
 clock_or_certificate_date
     all: Model Kataloğu bağlanamıyor. Bu bilgisayarın tarihi veya saati yanlış olabilir.
         help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
     on studio: Model Kataloğu bağlanamıyor. studio bilgisayarının tarihi veya saati yanlış olabilir.
+        help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
+    on one without a name: Model Kataloğu bağlanamıyor. O bilgisayarın tarihi veya saati yanlış olabilir.
         help: Tarihi ve saati ayarlayın. Ardından bağlantı kendiliğinden kurulur.
 
 connection_not_secure
@@ -88,8 +101,8 @@ news_delayed
     all: Modeller ve fiyatlarla ilgili yenilikler şu anda diğer CortexKit bölümlerine biraz geç ulaşabilir.
 
 own_entries_not_backed_up
-    all: Kendi puanlarınız, işaretleriniz ve düzeltmeleriniz şu anda yedeklenmiyor.
-        help: Diskte boş yer olup olmadığına bakın. Ardından Model Kataloğu bölümünü yeniden başlatın.
+    all: Kendi puanlarınız, işaretleriniz ve düzeltmeleriniz şu anda yedeklenmiyor olabilir.
+        help: Diskte boş yer olduğunu ve kullanıcı hesabınızın Model Kataloğu dosyalarını değiştirebildiğini kontrol edin. Ardından Model Kataloğu bölümünü yeniden başlatın.
 
 proxy_unreachable
     all: Model Kataloğu bu ağın proxy sunucusundan geçemiyor.

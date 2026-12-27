@@ -2,7 +2,17 @@ spending_approval_pending
     all: This request is waiting for permission to spend more.
         help: Review the pending approval.
 
+spending_check_refused
+    all: The spending check didn’t allow this request.
+        help: Check the spending settings.
+
 spending_limit
-    all: A spending limit prevents this request.
+    all: A spending limit prevents this request. The next period begins at 09:00.
         help: Check the limit or wait for the next spending period.
+    without until: A spending limit prevents this request.
+        help: Check the limit or wait for the next spending period.
+
+spending_totals_unavailable
+    all: Spending on other computers couldn’t be checked.
+        help: Check the connection on those computers.
 

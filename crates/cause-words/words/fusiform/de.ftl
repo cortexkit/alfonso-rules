@@ -2,10 +2,14 @@ cannot_read_data = „{ -model-catalog }“ darf die eigenen Daten nicht öffnen
     .help = Prüfe, ob dein Benutzerkonto diese Dateien öffnen und ändern darf. Starte dann „{ -model-catalog }“ neu.
 catalog_installing = „{ -model-catalog }“ prüft und lädt gerade den Katalog. So lange gibt es keine Modelle.
     .help = Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ neu.
+catalog_problem = „{ -model-catalog }“ hat ein Problem mit dem Katalog gefunden und prüft ihn automatisch weiter.
+    .help = Falls das so bleibt, starte „{ -model-catalog }“ neu.
 catalog_rechecking = „{ -model-catalog }“ prüft den Katalog noch einmal. Deine Modelle bleiben verfügbar.
     .help = Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ neu.
 catalog_reloaded = „{ -model-catalog }“ hat einen Fehler in den eigenen Daten gefunden und den Katalog neu geladen.
     .help = Prüfe, ob deine eigenen Bewertungen vollständig sind.
+catalog_trust_problem = „{ -model-catalog }“ konnte nicht prüfen, ob der Katalog noch vertrauenswürdig ist, und versucht es automatisch weiter.
+    .help = Falls das so bleibt, starte „{ -model-catalog }“ neu.
 catalog_update_slow = Ein Update des Katalogs dauert länger als sonst. Deine Modelle bleiben verfügbar.
     .help = Dauert das länger als 15 Minuten, starte „{ -model-catalog }“ neu.
 catalog_update_unusable = „{ -model-catalog }“ konnte das neueste Update des Katalogs nicht verwenden und versucht es automatisch weiter.
@@ -17,11 +21,13 @@ checks_stopped = „{ -model-catalog }“ sucht nicht mehr nach neuen Modellen u
     .help = Starte „{ -model-catalog }“ neu.
 clock_behind = { $computer ->
         [here] Die Uhr dieses Computers geht { $behind } nach, deshalb gelten neue Preise hier vielleicht zu spät.
+        [unnamed] Die Uhr eines Computers geht { $behind } nach, deshalb gelten neue Preise dort vielleicht zu spät.
        *[other] Die Uhr von { $computer } geht { $behind } nach, deshalb gelten neue Preise dort vielleicht zu spät.
     }
     .help = Stell die Uhr richtig.
 clock_or_certificate_date = { $computer ->
         [here] „{ -model-catalog }“ kann keine Verbindung herstellen. Vielleicht stimmt auf diesem Computer das Datum oder die Uhrzeit nicht.
+        [unnamed] „{ -model-catalog }“ kann keine Verbindung herstellen. Vielleicht stimmt auf dem Computer das Datum oder die Uhrzeit nicht.
        *[other] „{ -model-catalog }“ kann keine Verbindung herstellen. Vielleicht stimmt auf { $computer } das Datum oder die Uhrzeit nicht.
     }
     .help = Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
@@ -45,8 +51,8 @@ file_not_saved = „{ -model-catalog }“ kann eine Datei nicht speichern und ve
     .help = Prüfe, ob dein Benutzerkonto die Dateien im Datenordner von „{ -model-catalog }“ ändern darf.
 first_catalog_loading = „{ -model-catalog }“ lädt zum ersten Mal den Katalog. Die Modelle sind meist innerhalb einer Minute da.
 news_delayed = Neuigkeiten zu Modellen und Preisen kommen in anderen Teilen von CortexKit im Moment vielleicht etwas später an.
-own_entries_not_backed_up = Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment nicht gesichert.
-    .help = Prüfe, ob noch Speicherplatz frei ist. Starte dann „{ -model-catalog }“ neu.
+own_entries_not_backed_up = Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment vielleicht nicht gesichert.
+    .help = Prüfe, ob noch Speicherplatz frei ist und ob dein Benutzerkonto die Dateien von „{ -model-catalog }“ ändern darf. Starte dann „{ -model-catalog }“ neu.
 proxy_unreachable = „{ -model-catalog }“ kommt nicht durch den Proxy dieses Netzwerks.
     .help = Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk hilft dir die IT-Abteilung.
 server_answer_unusable = „{ -model-catalog }“ bekommt vom Server keine brauchbare Antwort und versucht es automatisch weiter.

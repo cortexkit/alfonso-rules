@@ -1,0 +1,120 @@
+approvals_unavailable
+    all: “批准”不可用，因此需要批准的付费工作无法开始。
+
+breakdown_unavailable
+    all: 这份报告无法使用这个类别。
+        help: 请选择另一个类别。
+
+breakdowns_incompatible
+    all: 这些类别不能在同一份报告中一起使用。
+        help: 请选择其他组合。
+
+call_not_found
+    all: “支出跟踪”找不到这次模型调用。
+
+combined_read_unavailable
+    all: “支出跟踪”未能汇总你所有电脑的数据。
+        help: 请只选择一台电脑，或稍后重试。
+
+filter_empty
+    all: 有一个筛选条件没有选择任何值。
+        help: 请选择一个值，或移除这个筛选条件。
+
+freshness_unknown
+    all: “支出跟踪”未能检查自己的记录是否最新。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+
+history_not_supported
+    all: 这个版本的“支出跟踪”无法显示该程序的缓存历史记录。
+
+hour_offset_unsupported
+    all: 只有整个时段内与 UTC 的时差都是整小时，才有按小时的数据。
+        help: 请选择按天的数据，或使用 UTC。
+
+invalid_date_range
+    all: 报告的开始日期必须早于结束日期。
+
+limits_not_updated
+    all: “支出跟踪”未能更新支出限额的总额，可能仍在使用较早的数字。
+
+limits_use_utc
+    all: 这台电脑的时区未知。每日和每月的支出限额在 UTC 午夜重新开始。
+        help: 请检查这台电脑的时区。
+    on studio: studio 的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
+        help: 请检查 studio 的时区。
+    on one without a name: 那台电脑的时区未知。那里每日和每月的支出限额在 UTC 午夜重新开始。
+        help: 请检查那台电脑的时区。
+
+period_too_long
+    all: 所选时段对这份报告来说太长。
+        help: 请选择较短的时段。
+
+recording_failed
+    all: “支出跟踪”记录来自“凭据保险库”中 Claude Code 的新模型调用时出了问题。
+        help: 请查看“支出跟踪”的状态，了解详情。
+        command: ck health astrocyte --verbose
+    module without a name: “支出跟踪”记录来自“newer-than-this”中 Claude Code 的新模型调用时出了问题。
+        help: 请查看“支出跟踪”的状态，了解详情。
+        command: ck health astrocyte --verbose
+    without module: “支出跟踪”记录来自 Claude Code 的新模型调用时出了问题。
+        help: 请查看“支出跟踪”的状态，了解详情。
+        command: ck health astrocyte --verbose
+    program without a name: “支出跟踪”记录来自“凭据保险库”中 newer-than-this 的新模型调用时出了问题。
+        help: 请查看“支出跟踪”的状态，了解详情。
+        command: ck health astrocyte --verbose
+    without program: “支出跟踪”记录来自“凭据保险库”的新模型调用时出了问题。
+        help: 请查看“支出跟踪”的状态，了解详情。
+        command: ck health astrocyte --verbose
+
+records_late
+    all: “支出跟踪”最近没有收到来自“凭据保险库”中 Claude Code 的新数据。
+    module without a name: “支出跟踪”最近没有收到来自“newer-than-this”中 Claude Code 的新数据。
+    without module: “支出跟踪”最近没有收到来自 Claude Code 的新数据。
+    program without a name: “支出跟踪”最近没有收到来自“凭据保险库”中 newer-than-this 的新数据。
+    without program: “支出跟踪”最近没有收到来自“凭据保险库”的新数据。
+
+records_skipped
+    all: “支出跟踪”未能读取来自“凭据保险库”中 Claude Code 的一些新记录。支出可能不完整。
+        help: 请查看 CortexKit 有没有更新。
+    module without a name: “支出跟踪”未能读取来自“newer-than-this”中 Claude Code 的一些新记录。支出可能不完整。
+        help: 请查看 CortexKit 有没有更新。
+    without module: “支出跟踪”未能读取来自 Claude Code 的一些新记录。支出可能不完整。
+        help: 请查看 CortexKit 有没有更新。
+    program without a name: “支出跟踪”未能读取来自“凭据保险库”中 newer-than-this 的一些新记录。支出可能不完整。
+        help: 请查看 CortexKit 有没有更新。
+    without program: “支出跟踪”未能读取来自“凭据保险库”的一些新记录。支出可能不完整。
+        help: 请查看 CortexKit 有没有更新。
+
+reply_too_large
+    all: 结果太大，无法一次发送。
+        help: 请减少每次请求的数据。
+
+run_not_found
+    all: “支出跟踪”找不到这次运行。
+
+settings_not_applied
+    all: “支出跟踪”未能应用新设置，之前的设置仍然有效。
+        help: 请检查你的支出设置。
+
+shared_totals_unavailable
+    all: 这台电脑未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+    on studio: studio 未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+    on one without a name: 那台电脑未能与你的其他电脑交换支出总额，因此不允许受支出限额约束的新付费工作。
+
+shared_totals_unreadable
+    all: 这台电脑未能读取另一台电脑的支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请查看你所有电脑上的 CortexKit 有没有更新。
+    on studio: studio 未能读取另一台电脑的支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请查看你所有电脑上的 CortexKit 有没有更新。
+    on one without a name: 那台电脑未能读取另一台电脑的支出总额，因此不允许受支出限额约束的新付费工作。
+        help: 请查看你所有电脑上的 CortexKit 有没有更新。
+
+step_position_expired
+    all: 已保存的位置已不在实时历史记录中。
+        help: 请重新加载步骤。
+
+unknown_time_zone
+    all: “支出跟踪”不认识这个时区。
+        help: 请选择另一个时区。
+

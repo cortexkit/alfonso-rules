@@ -12,7 +12,7 @@ approval_declined = Onaylamayı reddettiniz.
 approval_unavailable = Kasa onay alamadı.
     .help = Yeniden denemeden önce değişikliğin yapılıp yapılmadığına bakın.
 bus_unreachable = Bilgisayarlarınız şu anda değişiklikleri birbirine iletemiyor.
-    .help = Sorun sürerse CortexKit kendini denetlesin.
+    .help = Değişiklikler diğer bilgisayarlarınıza daha geç ulaşabilir.
 claude_ended = Bir Claude oturumu sona erdi.
     .help = Kullanmaya devam etmek için yeniden oturum açın.
 claude_ending = Bir Claude oturumu yakında sona erecek.
@@ -29,11 +29,13 @@ key_file_recoverable = Kasanın anahtar dosyası bulunamıyor veya bu kasayı a�
     .help = Asıl anahtar dosyasını yerine geri koyun veya kurtarma anahtarınızı kullanın.
 key_missing_recoverable = { $computer ->
         [here] Bu bilgisayar kasayı açan bir anahtar bulamıyor.
+        [unnamed] Bir bilgisayar kasayı açan bir anahtar bulamıyor.
        *[other] { $computer } bilgisayarı kasayı açan bir anahtar bulamıyor.
     }
     .help = Kasayı kurtarma anahtarınızla açın.
 key_missing_without_recovery = { $computer ->
         [here] Bu bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
+        [unnamed] Bir bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
        *[other] { $computer } bilgisayarı kasayı açamıyor ve kurtarma anahtarı da yok.
     }
     .help = Asıl anahtar olmadan kayıtlı öğeler açılamaz.
@@ -41,14 +43,15 @@ key_source_unreadable = Kasa, anahtarının nerede saklandığını gösteren ka
     .help = Kaydın onarılabilmesi için bir tanılama raporu gönderin.
 key_store_unavailable = { $computer ->
         [here] Bu bilgisayarın parola deposu kilitli veya yanıt vermiyor.
+        [unnamed] Bir bilgisayarın parola deposu kilitli veya yanıt vermiyor.
        *[other] { $computer } bilgisayarının parola deposu kilitli veya yanıt vermiyor.
     }
-    .help = Parola deposunun kilidini açın. Kasa, anahtarı okuyabildiği anda kendiliğinden açılır.
+    .help = Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
 needs_sign_in = Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.
     .help = Hangi anahtarı değiştirmeniz veya hangi hesapta yeniden oturum açmanız gerektiğine bakın.
 password_needed = Kasa için parola gerekiyor.
     .help = Kurtarma dosyasının parolasını değil, kasanın parolasını girin.
-recovery_busy = Kasada şu anda başka bir kurtarma sürüyor.
+recovery_busy = Kasa şu anda başka bir kurtarmayla meşgul.
     .help = Bitmesini bekleyin.
 recovery_change_unfinished = Kurtarma anahtarının değiştirilmesi tamamlanmadı.
     .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
@@ -61,6 +64,7 @@ recovery_key_absent = Bu kasanın kurtarma anahtarı yok.
 recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
     .help = { $computer ->
         [here] Aynı kurtarma anahtarını burada da kullanın.
+        [unnamed] Aynı kurtarma anahtarını bu kasa için de kullanın.
        *[other] Aynı kurtarma anahtarını { $computer } bilgisayarında da kullanın.
     }
 recovery_key_unreadable = Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
@@ -85,10 +89,12 @@ secret_key_unsendable = Anahtarda, hizmete gönderilemeyen bir karakter var.
     .help = Anahtarı yeniden kopyalayın ve fazladan karakter olup olmadığına bakın.
 shared_login_update_needed = { $computer ->
         [here] Paylaşılan bazı oturumlar bu bilgisayarda eksik veya güncel değil.
+        [unnamed] Paylaşılan bazı oturumlar bir bilgisayarda eksik veya güncel değil.
        *[other] Paylaşılan bazı oturumlar { $computer } bilgisayarında eksik veya güncel değil.
     }
     .help = { $computer ->
         [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
+        [unnamed] O bilgisayarda CortexKit yazılımını güncelleyin.
        *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
     }
 store_damaged = Kasanın verileri bozulmuş.
@@ -97,6 +103,7 @@ store_newer = Bu veriler daha yeni bir { -credential-vault } sürümüyle kayded
     .help = Açmak için CortexKit yazılımını güncelleyin.
 store_not_private = { $computer ->
         [here] Bu bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
+        [unnamed] O bilgisayardaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
        *[other] { $computer } bilgisayarındaki başka hesaplar bazı kasa dosyalarına erişebiliyor.
     }
     .help = Erişimi kendi hesabınızla sınırlayın.
@@ -106,6 +113,7 @@ sync_failed = Kayıtlı anahtarlar başka bir bilgisayarla eşitlenmiyor.
     .help = Nedenini görmek için eşitleme durumuna bakın.
 sync_item_unreadable = { $computer ->
         [here] Kayıtlı bir anahtar burada açılamıyor, bu yüzden bu bilgisayar değişiklik göndermiyor.
+        [unnamed] Kayıtlı bir anahtar bir bilgisayarda açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
        *[other] Kayıtlı bir anahtar { $computer } bilgisayarında açılamıyor, bu yüzden oradan değişiklik gönderilmiyor.
     }
     .help = Sorunu görmek için eşitleme durumuna bakın.
@@ -113,12 +121,14 @@ sync_key_unverified = Kasa, başka bir bilgisayarla eşitlemede kullanılan anah
     .help = CortexKit yazılımını her iki bilgisayarda da güncelleyin.
 sync_too_many_keys = { $computer ->
         [here] Bu bilgisayarda eşitlenemeyecek kadar çok kayıtlı anahtar var.
+        [unnamed] Bir bilgisayarda eşitlenemeyecek kadar çok kayıtlı anahtar var.
        *[other] { $computer } bilgisayarında eşitlenemeyecek kadar çok kayıtlı anahtar var.
     }
     .help = Hangi anahtarlara artık ihtiyacınız olmadığına bakın.
 sync_update_needed = Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
     .help = { $computer ->
         [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
+        [unnamed] Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
        *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
     }
 vault_folder_moved = Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
@@ -130,6 +140,7 @@ vault_in_roaming_folder = Kasa hâlâ Windows sisteminin Roaming klasöründe.
 vault_locked = Kasa kilitli.
     .help = { $computer ->
         [here] Bu bilgisayarda kasanın durumuna bakın.
+        [unnamed] O bilgisayarda kasanın durumuna bakın.
        *[other] { $computer } bilgisayarında kasanın durumuna bakın.
     }
 vault_stalled = { -credential-vault } kendi durumunu kontrol etmeyi bıraktı.

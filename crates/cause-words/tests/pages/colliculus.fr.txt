@@ -1,0 +1,278 @@
+account_not_confirmed
+    all: Le compte nécessaire pour cela n’a pas pu être confirmé à temps.
+        help: Réessayez.
+
+app_request_unusable
+    all: L’application a demandé quelque chose que cette version de « Voix et médias » ne sait pas faire.
+        help: Mettez CortexKit et l’application à jour.
+
+bus_unreachable
+    all: « Voix et médias » n’arrive pas à joindre le Bus de messages.
+        help: Tout continue de fonctionner, mais les dépenses s’afficheront peut-être plus tard.
+
+call_dropped
+    all: La connexion de cet appel avec Z.AI a été perdue.
+        help: Rappelez.
+    provider without a name: La connexion de cet appel avec Newer Than This a été perdue.
+        help: Rappelez.
+    without provider: La connexion de cet appel a été perdue.
+        help: Rappelez.
+
+call_model_needs_app_update
+    all: Cette version de l’application ne peut pas utiliser le modèle d’appel choisi.
+        help: Mettez l’application à jour ou choisissez un autre modèle d’appel.
+
+call_model_needs_update
+    all: Les appels sont désactivés, car cette version de CortexKit ne peut pas utiliser le modèle d’appel choisi.
+        help: Mettez CortexKit à jour ou choisissez le modèle d’appel par défaut.
+
+call_model_not_ready
+    all: Le modèle d’appel choisi n’est pas encore prêt.
+        help: Réessayez dans un instant.
+
+call_over
+    all: Cet appel est déjà terminé.
+
+calls_full
+    all: Trop d’appels et de dictées sont en cours en même temps.
+        help: Mettez fin à l’un d’eux, puis réessayez.
+
+certificate_untrusted
+    all: Aucune connexion sûre à Z.AI n’est possible, car son certificat n’est pas fiable.
+        help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
+    provider without a name: Aucune connexion sûre à Newer Than This n’est possible, car son certificat n’est pas fiable.
+        help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
+    without provider: Aucune connexion sûre à ce fournisseur n’est possible, car son certificat n’est pas fiable.
+        help: Vérifiez la date et l’heure de l’ordinateur. Si votre réseau ou un antivirus inspecte les connexions, son certificat doit faire partie des certificats de confiance de l’ordinateur.
+
+engine_switched_off
+    all: Claude Opus 5 est désactivé pour un jour au maximum, car ses réponses n’ont pas pu être lues.
+        help: En attendant, choisissez un autre modèle.
+    without model: Un modèle est désactivé pour un jour au maximum, car ses réponses n’ont pas pu être lues.
+        help: En attendant, choisissez un autre modèle.
+
+file_kind_unusable
+    all: Ce modèle ne peut pas utiliser ce type de fichier.
+        help: Choisissez un autre modèle ou enregistrez le fichier dans un autre format.
+
+fonso_cannot_take_calls
+    all: Lark ne peut pas encore prendre d’appels.
+    fonso without a name: Un Fonso ne peut pas encore prendre d’appels.
+    without fonso: Ce Fonso ne peut pas encore prendre d’appels.
+
+fonso_has_no_chat
+    all: Lark n’a ici aucune discussion qu’un appel pourrait rejoindre.
+    on studio: Lark n’a sur studio aucune discussion qu’un appel pourrait rejoindre.
+    on one without a name: Lark n’a sur l’ordinateur aucune discussion qu’un appel pourrait rejoindre.
+    fonso without a name: Un Fonso n’a ici aucune discussion qu’un appel pourrait rejoindre.
+    without fonso: Ce Fonso n’a ici aucune discussion qu’un appel pourrait rejoindre.
+
+fonso_not_ready_for_call
+    all: Lark ne peut pas prendre d’appels en ce moment.
+        help: Réessayez dans un instant.
+    fonso without a name: Un Fonso ne peut pas prendre d’appels en ce moment.
+        help: Réessayez dans un instant.
+    without fonso: Ce Fonso ne peut pas prendre d’appels en ce moment.
+        help: Réessayez dans un instant.
+
+internal_fault
+    all: « Voix et médias » n’a pas pu le faire à cause d’une erreur de sa part.
+        help: Si cela se reproduit, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
+key_not_for_this
+    all: La clé enregistrée pour Z.AI ne peut pas être utilisée pour cela.
+        help: Enregistrez une nouvelle clé ou choisissez un modèle d’un autre fournisseur.
+    provider without a name: La clé enregistrée pour Newer Than This ne peut pas être utilisée pour cela.
+        help: Enregistrez une nouvelle clé ou choisissez un modèle d’un autre fournisseur.
+    without provider: La clé enregistrée ne peut pas être utilisée pour cela.
+        help: Enregistrez une nouvelle clé ou choisissez un modèle d’un autre fournisseur.
+
+key_refused
+    all: Z.AI n’accepte pas la clé enregistrée.
+        help: Enregistrez une nouvelle clé.
+    provider without a name: Newer Than This n’accepte pas la clé enregistrée.
+        help: Enregistrez une nouvelle clé.
+    without provider: Le fournisseur n’accepte pas la clé enregistrée.
+        help: Enregistrez une nouvelle clé.
+
+key_spending_limit_reached
+    all: La limite de dépenses de cette clé est atteinte.
+        help: Augmentez la limite, choisissez un modèle d’un autre fournisseur ou attendez que la limite reparte à zéro : 09:00.
+    without resets_at: La limite de dépenses de cette clé est atteinte.
+        help: Augmentez la limite, attendez la prochaine période ou choisissez un modèle d’un autre fournisseur.
+
+keys_unreadable
+    all: Les clés enregistrées ne peuvent pas être lues en ce moment.
+        help: Si le coffre est verrouillé, déverrouillez-le.
+
+language_unknown_to_model
+    all: Ce modèle ne connaît pas la langue.
+        help: Choisissez un autre modèle.
+
+local_engine_busy
+    all: « Moteur d’IA local » est trop occupé pour cela en ce moment.
+        help: Réessayez dans quelques minutes.
+
+local_engine_unavailable
+    all: « Moteur d’IA local » ne peut pas transformer cela en texte en ce moment.
+        help: Vérifiez qu’il est bien lancé ou utilisez un service en ligne pour les messages vocaux.
+
+model_list_unchecked
+    all: Il est impossible de vérifier en ce moment si la liste des modèles est encore valable, donc elle n’est pas utilisée.
+        help: Réessayez dans quelques minutes.
+
+model_list_withdrawn
+    all: La liste des modèles a été retirée pour vous protéger et n’est plus utilisée.
+        help: Mettez « Catalogue de modèles » à jour.
+
+no_model_available
+    all: Aucun modèle ne peut s’en charger en ce moment.
+
+no_words_found
+    all: Aucune parole n’a été trouvée dans l’enregistrement.
+        help: Parlez plus près du micro, puis réessayez.
+
+not_allowed_here
+    all: Cette application n’a pas l’autorisation de faire cela.
+
+out_of_time
+    all: Cela a pris plus de temps que permis.
+
+provider_answer_unusable
+    all: Z.AI n’a pas envoyé de résultat utilisable.
+        help: Réessayez ou choisissez un autre modèle.
+    provider without a name: Newer Than This n’a pas envoyé de résultat utilisable.
+        help: Réessayez ou choisissez un autre modèle.
+    without provider: Le fournisseur n’a pas envoyé de résultat utilisable.
+        help: Réessayez ou choisissez un autre modèle.
+
+provider_credit_used_up
+    all: Le compte chez Z.AI n’a plus de crédit, ou un paiement a échoué.
+        help: Ajoutez-y du crédit ou choisissez un modèle d’un autre fournisseur.
+    provider without a name: Le compte chez Newer Than This n’a plus de crédit, ou un paiement a échoué.
+        help: Ajoutez-y du crédit ou choisissez un modèle d’un autre fournisseur.
+    without provider: Le compte chez le fournisseur n’a plus de crédit, ou un paiement a échoué.
+        help: Ajoutez-y du crédit ou choisissez un modèle d’un autre fournisseur.
+
+provider_limit_reached
+    all: Pour l’instant, Z.AI n’accepte plus de demandes de ce compte.
+        help: Réessayez dans quelques minutes.
+    provider without a name: Pour l’instant, Newer Than This n’accepte plus de demandes de ce compte.
+        help: Réessayez dans quelques minutes.
+    without provider: Pour l’instant, le fournisseur n’accepte plus de demandes de ce compte.
+        help: Réessayez dans quelques minutes.
+
+provider_refused
+    all: Z.AI a refusé cela.
+        help: Modifiez votre demande ou choisissez un autre modèle.
+    provider without a name: Newer Than This a refusé cela.
+        help: Modifiez votre demande ou choisissez un autre modèle.
+    without provider: Le fournisseur a refusé cela.
+        help: Modifiez votre demande ou choisissez un autre modèle.
+
+provider_too_slow
+    all: Z.AI a mis trop de temps, donc cela a été arrêté.
+    provider without a name: Newer Than This a mis trop de temps, donc cela a été arrêté.
+    without provider: Le fournisseur a mis trop de temps, donc cela a été arrêté.
+
+provider_unavailable
+    all: Z.AI n’est pas joignable ou a un problème en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un modèle d’un autre fournisseur.
+    provider without a name: Newer Than This n’est pas joignable ou a un problème en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un modèle d’un autre fournisseur.
+    without provider: Le fournisseur n’est pas joignable ou a un problème en ce moment.
+        help: Réessayez dans quelques minutes ou choisissez un modèle d’un autre fournisseur.
+
+proxy_refused
+    all: Le proxy de votre réseau ne laisse pas passer les connexions à Z.AI.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    provider without a name: Le proxy de votre réseau ne laisse pas passer les connexions à Newer Than This.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+    without provider: Le proxy de votre réseau ne laisse pas passer cette connexion.
+        help: Demandez à la personne qui gère votre réseau de l’autoriser.
+
+proxy_sign_in
+    all: Le proxy de votre réseau demande de se connecter avec un compte, donc Z.AI n’est pas joignable.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    provider without a name: Le proxy de votre réseau demande de se connecter avec un compte, donc Newer Than This n’est pas joignable.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+    without provider: Le proxy de votre réseau demande de se connecter avec un compte, donc aucune connexion n’est possible.
+        help: Demandez à la personne qui gère votre réseau de laisser passer CortexKit sans compte.
+
+proxy_unreachable
+    all: Le proxy de votre réseau ne répond pas, donc Z.AI n’est pas joignable.
+        help: Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
+    provider without a name: Le proxy de votre réseau ne répond pas, donc Newer Than This n’est pas joignable.
+        help: Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
+    without provider: Le proxy de votre réseau ne répond pas, donc aucune connexion n’est possible.
+        help: Vérifiez son adresse dans les réglages réseau de l’ordinateur ou demandez à la personne qui gère votre réseau.
+
+restarted
+    all: « Voix et médias » s’est arrêté ou a redémarré avant la fin.
+
+result_gone
+    all: Ce résultat n’est plus conservé.
+        help: Les résultats sont conservés pendant un jour.
+
+routing_unavailable
+    all: « Routage des modèles d’IA » ne répond pas, donc aucun modèle n’a pu être choisi.
+        help: Réessayez dans un instant.
+
+speech_model_missing
+    all: Le modèle vocal Claude Opus 5 n’est plus installé.
+        help: Téléchargez-le à nouveau ou choisissez-en un autre.
+    without model: Le modèle vocal choisi n’est plus installé.
+        help: Téléchargez-le à nouveau ou choisissez-en un autre.
+
+spending_approval_open
+    all: Cela dépasse l’une de vos limites de dépenses et attend votre approbation.
+        help: Répondez d’abord à la question, puis refaites votre demande.
+
+spending_limit_reached
+    all: L’une de vos limites de dépenses est atteinte.
+        help: Augmentez la limite ou attendez qu’elle reparte à zéro : 09:00.
+    without resets_at: L’une de vos limites de dépenses est atteinte.
+        help: Augmentez la limite ou attendez la prochaine période.
+
+spending_not_checked
+    all: Vos limites de dépenses n’ont pas pu être vérifiées.
+        help: Réessayez dans un instant.
+
+spending_refused
+    all: « Suivi des dépenses » n’a pas autorisé cela.
+
+spending_total_unknown
+    all: On ne sait pas en ce moment combien vos autres ordinateurs ont dépensé, donc votre limite ne peut pas être vérifiée.
+        help: Réessayez quand vos autres ordinateurs seront connectés.
+
+starting
+    all: « Voix et médias » démarre.
+        help: Réessayez dans un instant.
+
+stays_on_devices
+    all: D’après vos réglages de confidentialité, les messages vocaux restent sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+    kind dictation: D’après vos réglages de confidentialité, les dictées restent sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+    kind speech: D’après vos réglages de confidentialité, les textes à lire à voix haute restent sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+    kind image: D’après vos réglages de confidentialité, vos demandes d’images restent sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+    kind video: D’après vos réglages de confidentialité, vos demandes de vidéos restent sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+    without kind: D’après vos réglages de confidentialité, cela reste sur vos propres appareils.
+        help: Pour utiliser un service en ligne, modifiez ce réglage.
+
+too_large_for_model
+    all: C’est trop volumineux ou trop long pour ce modèle.
+        help: Choisissez un autre modèle ou divisez le contenu.
+
+too_many_waiting
+    all: Trop de demandes sont en attente.
+        help: Réessayez dans quelques minutes.
+
+upload_incomplete
+    all: L’enregistrement ou le fichier n’est pas arrivé en entier.
+        help: Envoyez-le à nouveau.
+

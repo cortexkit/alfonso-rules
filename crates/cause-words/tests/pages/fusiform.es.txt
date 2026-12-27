@@ -6,6 +6,10 @@ catalog_installing
     all: «Catálogo de modelos» está comprobando y cargando el catálogo. Hasta que termine, no hay modelos disponibles.
         help: Si tarda más de 15 minutos, reinicia «Catálogo de modelos».
 
+catalog_problem
+    all: «Catálogo de modelos» encontró un problema en su catálogo. Lo sigue comprobando automáticamente.
+        help: Si sigue así, reinicia «Catálogo de modelos».
+
 catalog_rechecking
     all: «Catálogo de modelos» está comprobando de nuevo el catálogo. Tus modelos siguen disponibles.
         help: Si tarda más de 15 minutos, reinicia «Catálogo de modelos».
@@ -13,6 +17,11 @@ catalog_rechecking
 catalog_reloaded
     all: «Catálogo de modelos» encontró un error en sus datos y volvió a cargar el catálogo.
         help: Comprueba que no falte ninguna de tus valoraciones.
+        command: ck models grades
+
+catalog_trust_problem
+    all: «Catálogo de modelos» no pudo comprobar si su catálogo sigue siendo de confianza. Lo sigue intentando automáticamente.
+        help: Si sigue así, reinicia «Catálogo de modelos».
 
 catalog_update_slow
     all: La actualización del catálogo está tardando más de lo normal. Tus modelos siguen disponibles.
@@ -38,11 +47,15 @@ clock_behind
         help: Pon el reloj en hora.
     on studio: El reloj de studio va 1:30 atrasado, así que los precios nuevos pueden aplicarse allí demasiado tarde.
         help: Pon el reloj en hora.
+    on one without a name: El reloj de un equipo va 1:30 atrasado, así que los precios nuevos pueden aplicarse allí demasiado tarde.
+        help: Pon el reloj en hora.
 
 clock_or_certificate_date
     all: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de este equipo no sean correctas.
         help: Pon el reloj en hora. Después se conectará automáticamente.
     on studio: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de studio no sean correctas.
+        help: Pon el reloj en hora. Después se conectará automáticamente.
+    on one without a name: «Catálogo de modelos» no puede conectarse. Es posible que la fecha o la hora de un equipo no sean correctas.
         help: Pon el reloj en hora. Después se conectará automáticamente.
 
 connection_not_secure
@@ -88,8 +101,8 @@ news_delayed
     all: En este momento, las novedades sobre modelos y precios pueden llegar un poco más tarde a otras partes de CortexKit.
 
 own_entries_not_backed_up
-    all: En este momento no se hace copia de seguridad de tus propias valoraciones, marcas y correcciones.
-        help: Comprueba que quede espacio en el disco. Después, reinicia «Catálogo de modelos».
+    all: Es posible que en este momento no se haga copia de seguridad de tus propias valoraciones, marcas y correcciones.
+        help: Comprueba que quede espacio en el disco y que tu cuenta de usuario pueda modificar los archivos de «Catálogo de modelos». Después, reinicia «Catálogo de modelos».
 
 proxy_unreachable
     all: «Catálogo de modelos» no puede pasar por el proxy de esta red.

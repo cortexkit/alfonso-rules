@@ -2,6 +2,7 @@ account_gone = Bu hesap artık yok.
 address_not_allowed = Ayarlardaki { $provider } adresi kullanılamıyor.
     .help = Düzeltin. { $computer ->
         [here] Bu bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
+        [unnamed] O bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
        *[other] { $computer } dışındaki bir adres https:// ile başlamalıdır.
     }
 answer_not_understood = { $company } yanıt verdi, ama { -usage-limits } bölümünün bu sürümü yanıtı okuyamıyor.
@@ -13,16 +14,18 @@ key_refused = { $company } bu anahtarı kabul etmiyor.
     .help = Yeni bir anahtar kaydedin.
 key_unreadable = { $provider } için kayıtlı anahtar kullanılamıyor. Belki başka bir şey yapıştırıldı.
     .help = Anahtarı yeniden kaydedin.
-kind_needed = Bu hesapta birkaç tür kayıtlı sıfırlama var.
+kind_needed = Bu hesapta birkaç tür sıfırlama hakkı var.
     .help = Hangisinin kullanılacağını seçin.
 local_file_unreadable = { $program } oturum dosyası okunamıyor.
     .help = { $computer ->
         [here] Bu bilgisayarda { $program } programında yeniden oturum açın.
+        [unnamed] O bilgisayarda { $program } programında yeniden oturum açın.
        *[other] { $computer } bilgisayarında { $program } programında yeniden oturum açın.
     }
 local_login_ended = { $program } programındaki { $provider } oturumu sona erdi.
     .help = { $computer ->
         [here] Bu bilgisayarda { $program } programında yeniden oturum açın.
+        [unnamed] O bilgisayarda { $program } programında yeniden oturum açın.
        *[other] { $computer } bilgisayarında { $program } programında yeniden oturum açın.
     }
 needs_owner = Bu hesabın { $provider } faturalarını görme izni yok.
@@ -31,18 +34,20 @@ no_limits = { $company } bu hesap için sınır bildirmiyor.
 no_recent_reading = { $program } programından yeni veri gelmedi.
     .help = { $computer ->
         [here] Bu bilgisayarda { $program } programını açın.
+        [unnamed] O bilgisayarda { $program } programını açın.
        *[other] { $computer } bilgisayarında { $program } programını açın.
     }
-no_reset_left = Bu { $provider } hesabında kayıtlı sıfırlama kalmadı.
-not_from_here = Kayıtlı sıfırlamalar yalnızca Alfonso uygulamasında kullanılabilir.
+no_reset_left = Bu { $provider } hesabında sıfırlama hakkı kalmadı.
+not_from_here = Sıfırlama hakları yalnızca Alfonso uygulamasında kullanılabilir.
 not_set_up = { $provider } için kayıtlı bir oturum veya anahtar yok.
 payment_method_missing = { $company } önce bir ödeme yöntemi istiyor.
     .help = { $company } üzerinde bir ödeme yöntemi ekleyin.
 person_needed = Bu çalışma alanını birkaç kişi paylaşıyor.
-    .help = Kimin sıfırlamasının kullanılacağını seçin.
+    .help = Kimin sıfırlama hakkının kullanılacağını seçin.
 program_not_running = { $program } çalışmıyor, bu yüzden sınırları okunamıyor.
     .help = { $computer ->
         [here] Bu bilgisayarda { $program } programını başlatın.
+        [unnamed] O bilgisayarda { $program } programını başlatın.
        *[other] { $computer } bilgisayarında { $program } programını başlatın.
     }
 provider_asks_to_wait = { $until ->
@@ -55,14 +60,14 @@ readings_stopped = Sınırlar en son şu zamanda okundu: { $since }.
     .help = { -usage-limits } bölümünü yeniden başlatın.
 refused = { $company } bu hesabın sınırlarını göstermeyi reddetti.
 reset_answer_missing = { $company } tarafından açık bir yanıt gelmedi.
-reset_not_recorded = { $provider } için sıfırlama kullanıldı, ama { -usage-limits } bunu kaydedemedi.
+reset_not_recorded = { $provider } için bir sıfırlama hakkı kullanıldı, ama { -usage-limits } bunu kaydedemedi.
     .help = Bir tane daha kullanmadan önce hesaba bakın.
-reset_refused = { $company } sıfırlamayı kullanmayı reddetti.
-reset_used_recently = Bu hesap için kısa süre önce kayıtlı bir sıfırlama kullanıldı. { $until ->
+reset_refused = { $company } sıfırlama hakkını kullanmayı reddetti.
+reset_used_recently = Bu hesap için kısa süre önce bir sıfırlama hakkı kullanıldı. { $until ->
         [missing] Bir sonraki için biraz bekleyin.
        *[other] Bir sonraki şu zamanda kullanılabilir: { $until }.
     }
-resets_held_back = Bir ayar okunamadığı için hiçbir kayıtlı sıfırlama kendiliğinden kullanılmıyor.
+resets_held_back = Bir ayar okunamadığı için hiçbir sıfırlama hakkı kendiliğinden kullanılmıyor.
     .help = { -usage-limits } ayarlarını düzeltin.
 settings_incomplete = { $setting ->
         [missing] { $provider } için bir ayar eksik.

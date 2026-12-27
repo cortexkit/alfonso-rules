@@ -1,0 +1,64 @@
+app_too_old
+    all: Para esto hace falta una versión más reciente de Alfonso.
+        help: Actualiza Alfonso y vuelve a intentarlo.
+
+approvals_unavailable
+    all: En este momento no se puede aprobar nada. Tus permisos se quedan como están.
+    on studio: En este momento no se puede aprobar nada en studio. Tus permisos se quedan como están.
+    on one without a name: En este momento no se puede aprobar nada en un equipo. Tus permisos se quedan como están.
+
+database_open_to_others
+    all: Otras personas con una cuenta en el equipo pueden leer los datos de «Aprobaciones» en model.json.
+        help: Cambia los permisos de esa carpeta para que solo tú puedas abrirla.
+    without folder: Otras personas con una cuenta en el equipo pueden leer los datos de «Aprobaciones».
+        help: Cambia los permisos de esa carpeta para que solo tú puedas abrirla.
+
+modules_unknown
+    all: «Aprobaciones» no pudo averiguar qué partes de CortexKit hay.
+        help: Vuelve a intentarlo en un momento.
+
+never_started
+    all: «Aprobaciones» aún no se ha iniciado nunca, así que no hay nada que comprobar.
+
+not_verified
+    all: No se ha cambiado nada, porque no se terminó de verificar que eres tú.
+        help: Vuelve a intentarlo.
+
+permission_too_large
+    all: Este permiso no se puede confirmar. Es demasiado largo o ha reemplazado demasiados permisos anteriores.
+        help: Revócalo y vuelve a permitirlo, si puedes con menos contenido.
+
+permissions_expired
+    all: 2 permisos para tus otros equipos caducaron antes de poder enviarse.
+        help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
+    count 0: 0 permisos para tus otros equipos caducaron antes de poder enviarse.
+        help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
+    count 1: Un permiso para tus otros equipos caducó antes de poder enviarse.
+        help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
+    count 5: 5 permisos para tus otros equipos caducaron antes de poder enviarse.
+        help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
+    count 1000000: 1000000 de permisos para tus otros equipos caducaron antes de poder enviarse.
+        help: Asegúrate de que esos equipos estén conectados y vuelve a permitirlo cuando se te pregunte.
+
+removals_waiting
+    all: Hace más de seis días que revocaste 2 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
+    count 0: Hace más de seis días que revocaste 0 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
+    count 1: Hace más de seis días que revocaste un permiso, pero «Bóveda de credenciales» no se ha iniciado desde entonces. El permiso terminará cuando vuelva a iniciarse.
+        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
+    count 5: Hace más de seis días que revocaste 5 permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
+    count 1000000: Hace más de seis días que revocaste 1000000 de permisos, pero «Bóveda de credenciales» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        help: Inicia «Bóveda de credenciales». Si lo desinstalaste, no tienes que hacer nada.
+    module without a name: Hace más de seis días que revocaste 2 permisos, pero «newer-than-this» no se ha iniciado desde entonces. Terminarán cuando vuelva a iniciarse.
+        help: Inicia «newer-than-this». Si lo desinstalaste, no tienes que hacer nada.
+
+settings_unreadable
+    all: «Aprobaciones» no puede leer sus ajustes. Mientras siga así, también tendrás que verificar que eres tú en las aprobaciones cotidianas.
+        help: Revisa los ajustes de «Aprobaciones».
+
+too_many_permissions
+    all: Son demasiados permisos para confirmarlos a la vez.
+        help: Elige menos.
+

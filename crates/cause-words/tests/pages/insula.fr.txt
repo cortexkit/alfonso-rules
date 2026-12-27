@@ -6,6 +6,8 @@ address_not_allowed
         help: Corrigez-la. Une adresse en dehors de cet ordinateur doit commencer par https://
     on studio: L’adresse de Z.AI dans les réglages ne peut pas être utilisée.
         help: Corrigez-la. Une adresse en dehors de studio doit commencer par https://
+    on one without a name: L’adresse de Z.AI dans les réglages ne peut pas être utilisée.
+        help: Corrigez-la. Une adresse en dehors de l’ordinateur doit commencer par https://
     provider without a name: L’adresse de Newer Than This dans les réglages ne peut pas être utilisée.
         help: Corrigez-la. Une adresse en dehors de cet ordinateur doit commencer par https://
 
@@ -41,21 +43,25 @@ kind_needed
         help: Choisissez celle que vous voulez utiliser.
 
 local_file_unreadable
-    all: Le fichier de connexion de Claude Code ne peut pas être lu.
+    all: Le fichier de session de Claude Code ne peut pas être lu.
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
-    on studio: Le fichier de connexion de Claude Code ne peut pas être lu.
+    on studio: Le fichier de session de Claude Code ne peut pas être lu.
         help: Reconnectez-vous dans Claude Code sur studio.
-    program without a name: Le fichier de connexion de newer-than-this ne peut pas être lu.
+    on one without a name: Le fichier de session de Claude Code ne peut pas être lu.
+        help: Reconnectez-vous dans Claude Code sur l’ordinateur.
+    program without a name: Le fichier de session de newer-than-this ne peut pas être lu.
         help: Reconnectez-vous dans newer-than-this sur cet ordinateur.
 
 local_login_ended
-    all: La connexion à Z.AI dans Claude Code n’est plus valable.
+    all: La session Z.AI dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
-    on studio: La connexion à Z.AI dans Claude Code n’est plus valable.
+    on studio: La session Z.AI dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur studio.
-    program without a name: La connexion à Z.AI dans newer-than-this n’est plus valable.
+    on one without a name: La session Z.AI dans Claude Code n’est plus valable.
+        help: Reconnectez-vous dans Claude Code sur l’ordinateur.
+    program without a name: La session Z.AI dans newer-than-this n’est plus valable.
         help: Reconnectez-vous dans newer-than-this sur cet ordinateur.
-    provider without a name: La connexion à Newer Than This dans Claude Code n’est plus valable.
+    provider without a name: La session Newer Than This dans Claude Code n’est plus valable.
         help: Reconnectez-vous dans Claude Code sur cet ordinateur.
 
 needs_owner
@@ -73,6 +79,8 @@ no_recent_reading
         help: Ouvrez Claude Code sur cet ordinateur.
     on studio: Il n’y a pas de chiffres récents de Claude Code.
         help: Ouvrez Claude Code sur studio.
+    on one without a name: Il n’y a pas de chiffres récents de Claude Code.
+        help: Ouvrez Claude Code sur l’ordinateur.
     program without a name: Il n’y a pas de chiffres récents de newer-than-this.
         help: Ouvrez newer-than-this sur cet ordinateur.
 
@@ -84,8 +92,8 @@ not_from_here
     all: Les réinitialisations en réserve ne peuvent être utilisées que dans Alfonso.
 
 not_set_up
-    all: Aucune connexion ni clé n’est enregistrée pour Z.AI.
-    provider without a name: Aucune connexion ni clé n’est enregistrée pour Newer Than This.
+    all: Aucune session ni clé n’est enregistrée pour Z.AI.
+    provider without a name: Aucune session ni clé n’est enregistrée pour Newer Than This.
 
 payment_method_missing
     all: Z.AI demande d’abord un moyen de paiement.
@@ -102,6 +110,8 @@ program_not_running
         help: Lancez Claude Code sur cet ordinateur.
     on studio: Claude Code n’est pas lancé, donc ses limites ne peuvent pas être lues.
         help: Lancez Claude Code sur studio.
+    on one without a name: Claude Code n’est pas lancé, donc ses limites ne peuvent pas être lues.
+        help: Lancez Claude Code sur l’ordinateur.
     program without a name: newer-than-this n’est pas lancé, donc ses limites ne peuvent pas être lues.
         help: Lancez newer-than-this sur cet ordinateur.
 
@@ -160,9 +170,9 @@ settings_incomplete
         help: Ajoutez-le.
 
 sign_in_ended
-    all: La connexion à Z.AI n’est plus valable.
+    all: La session Z.AI n’est plus valable.
         help: Reconnectez-vous.
-    provider without a name: La connexion à Newer Than This n’est plus valable.
+    provider without a name: La session Newer Than This n’est plus valable.
         help: Reconnectez-vous.
 
 vault_locked
@@ -170,7 +180,7 @@ vault_locked
         help: Déverrouillez-le.
 
 vault_no_access
-    all: Le Coffre d’identifiants ne laisse « Limites d’utilisation » lire aucune connexion.
+    all: Le Coffre d’identifiants ne laisse « Limites d’utilisation » lire aucune session.
         help: Vérifiez les autorisations de « Limites d’utilisation ».
 
 vault_refused
@@ -183,14 +193,14 @@ vault_silent
     all: Le Coffre d’identifiants ne répond pas, donc des limites manquent ou sont anciennes.
 
 web_login_ended
-    all: La connexion web à Z.AI n’est plus valable.
-        help: Connectez-vous sur son site web et enregistrez à nouveau la connexion.
-    provider without a name: La connexion web à Newer Than This n’est plus valable.
-        help: Connectez-vous sur son site web et enregistrez à nouveau la connexion.
+    all: La session web Z.AI n’est plus valable.
+        help: Connectez-vous sur son site web et enregistrez à nouveau la session.
+    provider without a name: La session web Newer Than This n’est plus valable.
+        help: Connectez-vous sur son site web et enregistrez à nouveau la session.
 
 workspace_closed
     all: Cet espace de travail Z.AI est fermé.
-        help: Supprimez sa connexion.
+        help: Retirez sa session.
     provider without a name: Cet espace de travail Newer Than This est fermé.
-        help: Supprimez sa connexion.
+        help: Retirez sa session.
 

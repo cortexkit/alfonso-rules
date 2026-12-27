@@ -6,6 +6,10 @@ catalog_installing
     all: „Modellkatalog“ prüft und lädt gerade den Katalog. So lange gibt es keine Modelle.
         help: Dauert das länger als 15 Minuten, starte „Modellkatalog“ neu.
 
+catalog_problem
+    all: „Modellkatalog“ hat ein Problem mit dem Katalog gefunden und prüft ihn automatisch weiter.
+        help: Falls das so bleibt, starte „Modellkatalog“ neu.
+
 catalog_rechecking
     all: „Modellkatalog“ prüft den Katalog noch einmal. Deine Modelle bleiben verfügbar.
         help: Dauert das länger als 15 Minuten, starte „Modellkatalog“ neu.
@@ -13,6 +17,11 @@ catalog_rechecking
 catalog_reloaded
     all: „Modellkatalog“ hat einen Fehler in den eigenen Daten gefunden und den Katalog neu geladen.
         help: Prüfe, ob deine eigenen Bewertungen vollständig sind.
+        command: ck models grades
+
+catalog_trust_problem
+    all: „Modellkatalog“ konnte nicht prüfen, ob der Katalog noch vertrauenswürdig ist, und versucht es automatisch weiter.
+        help: Falls das so bleibt, starte „Modellkatalog“ neu.
 
 catalog_update_slow
     all: Ein Update des Katalogs dauert länger als sonst. Deine Modelle bleiben verfügbar.
@@ -38,11 +47,15 @@ clock_behind
         help: Stell die Uhr richtig.
     on studio: Die Uhr von studio geht 1:30 nach, deshalb gelten neue Preise dort vielleicht zu spät.
         help: Stell die Uhr richtig.
+    on one without a name: Die Uhr eines Computers geht 1:30 nach, deshalb gelten neue Preise dort vielleicht zu spät.
+        help: Stell die Uhr richtig.
 
 clock_or_certificate_date
     all: „Modellkatalog“ kann keine Verbindung herstellen. Vielleicht stimmt auf diesem Computer das Datum oder die Uhrzeit nicht.
         help: Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
     on studio: „Modellkatalog“ kann keine Verbindung herstellen. Vielleicht stimmt auf studio das Datum oder die Uhrzeit nicht.
+        help: Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
+    on one without a name: „Modellkatalog“ kann keine Verbindung herstellen. Vielleicht stimmt auf dem Computer das Datum oder die Uhrzeit nicht.
         help: Stell die Uhr richtig. Die Verbindung kommt dann automatisch zustande.
 
 connection_not_secure
@@ -88,8 +101,8 @@ news_delayed
     all: Neuigkeiten zu Modellen und Preisen kommen in anderen Teilen von CortexKit im Moment vielleicht etwas später an.
 
 own_entries_not_backed_up
-    all: Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment nicht gesichert.
-        help: Prüfe, ob noch Speicherplatz frei ist. Starte dann „Modellkatalog“ neu.
+    all: Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment vielleicht nicht gesichert.
+        help: Prüfe, ob noch Speicherplatz frei ist und ob dein Benutzerkonto die Dateien von „Modellkatalog“ ändern darf. Starte dann „Modellkatalog“ neu.
 
 proxy_unreachable
     all: „Modellkatalog“ kommt nicht durch den Proxy dieses Netzwerks.

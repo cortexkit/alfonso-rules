@@ -1,1 +1,4 @@
-{}
+{
+  "spending_approval_pending": "open_approvals",
+  "spending_limit": "raise_limit"
+}

@@ -1,5 +1,5 @@
-sign_in = «{ $module }» tiene un problema con un inicio de sesión o una clave.
-vault_locked = «{ $module }» no puede leer tus claves guardadas hasta que las desbloquees.
+sign_in = «{ $module }» tiene un problema con una sesión o una clave de API.
+vault_locked = «{ $module }» no puede leer tus claves de API guardadas hasta que las desbloquees.
 permission = A «{ $module }» le falta un permiso.
 settings = «{ $module }» tiene un problema con un ajuste.
 limit = «{ $module }» se ha topado con un límite.

@@ -6,6 +6,8 @@ address_not_allowed
         help: Düzeltin. Bu bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
     on studio: Ayarlardaki Z.AI adresi kullanılamıyor.
         help: Düzeltin. studio dışındaki bir adres https:// ile başlamalıdır.
+    on one without a name: Ayarlardaki Z.AI adresi kullanılamıyor.
+        help: Düzeltin. O bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
     provider without a name: Ayarlardaki Newer Than This adresi kullanılamıyor.
         help: Düzeltin. Bu bilgisayarın dışındaki bir adres https:// ile başlamalıdır.
 
@@ -37,7 +39,7 @@ key_unreadable
         help: Anahtarı yeniden kaydedin.
 
 kind_needed
-    all: Bu hesapta birkaç tür kayıtlı sıfırlama var.
+    all: Bu hesapta birkaç tür sıfırlama hakkı var.
         help: Hangisinin kullanılacağını seçin.
 
 local_file_unreadable
@@ -45,6 +47,8 @@ local_file_unreadable
         help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
     on studio: Claude Code oturum dosyası okunamıyor.
         help: studio bilgisayarında Claude Code programında yeniden oturum açın.
+    on one without a name: Claude Code oturum dosyası okunamıyor.
+        help: O bilgisayarda Claude Code programında yeniden oturum açın.
     program without a name: newer-than-this oturum dosyası okunamıyor.
         help: Bu bilgisayarda newer-than-this programında yeniden oturum açın.
 
@@ -53,6 +57,8 @@ local_login_ended
         help: Bu bilgisayarda Claude Code programında yeniden oturum açın.
     on studio: Claude Code programındaki Z.AI oturumu sona erdi.
         help: studio bilgisayarında Claude Code programında yeniden oturum açın.
+    on one without a name: Claude Code programındaki Z.AI oturumu sona erdi.
+        help: O bilgisayarda Claude Code programında yeniden oturum açın.
     program without a name: newer-than-this programındaki Z.AI oturumu sona erdi.
         help: Bu bilgisayarda newer-than-this programında yeniden oturum açın.
     provider without a name: Claude Code programındaki Newer Than This oturumu sona erdi.
@@ -73,15 +79,17 @@ no_recent_reading
         help: Bu bilgisayarda Claude Code programını açın.
     on studio: Claude Code programından yeni veri gelmedi.
         help: studio bilgisayarında Claude Code programını açın.
+    on one without a name: Claude Code programından yeni veri gelmedi.
+        help: O bilgisayarda Claude Code programını açın.
     program without a name: newer-than-this programından yeni veri gelmedi.
         help: Bu bilgisayarda newer-than-this programını açın.
 
 no_reset_left
-    all: Bu Z.AI hesabında kayıtlı sıfırlama kalmadı.
-    provider without a name: Bu Newer Than This hesabında kayıtlı sıfırlama kalmadı.
+    all: Bu Z.AI hesabında sıfırlama hakkı kalmadı.
+    provider without a name: Bu Newer Than This hesabında sıfırlama hakkı kalmadı.
 
 not_from_here
-    all: Kayıtlı sıfırlamalar yalnızca Alfonso uygulamasında kullanılabilir.
+    all: Sıfırlama hakları yalnızca Alfonso uygulamasında kullanılabilir.
 
 not_set_up
     all: Z.AI için kayıtlı bir oturum veya anahtar yok.
@@ -95,13 +103,15 @@ payment_method_missing
 
 person_needed
     all: Bu çalışma alanını birkaç kişi paylaşıyor.
-        help: Kimin sıfırlamasının kullanılacağını seçin.
+        help: Kimin sıfırlama hakkının kullanılacağını seçin.
 
 program_not_running
     all: Claude Code çalışmıyor, bu yüzden sınırları okunamıyor.
         help: Bu bilgisayarda Claude Code programını başlatın.
     on studio: Claude Code çalışmıyor, bu yüzden sınırları okunamıyor.
         help: studio bilgisayarında Claude Code programını başlatın.
+    on one without a name: Claude Code çalışmıyor, bu yüzden sınırları okunamıyor.
+        help: O bilgisayarda Claude Code programını başlatın.
     program without a name: newer-than-this çalışmıyor, bu yüzden sınırları okunamıyor.
         help: Bu bilgisayarda newer-than-this programını başlatın.
 
@@ -131,24 +141,24 @@ reset_answer_missing
     provider without a name: Newer Than This tarafından açık bir yanıt gelmedi.
 
 reset_not_recorded
-    all: Z.AI için sıfırlama kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
+    all: Z.AI için bir sıfırlama hakkı kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
         help: Bir tane daha kullanmadan önce hesaba bakın.
-    provider without a name: Newer Than This için sıfırlama kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
+    provider without a name: Newer Than This için bir sıfırlama hakkı kullanıldı, ama Kullanım Sınırları bunu kaydedemedi.
         help: Bir tane daha kullanmadan önce hesaba bakın.
 
 reset_refused
-    all: Z.AI sıfırlamayı kullanmayı reddetti.
+    all: Z.AI sıfırlama hakkını kullanmayı reddetti.
         quote: Not today. (Some("the server"))
-    provider without a name: Newer Than This sıfırlamayı kullanmayı reddetti.
+    provider without a name: Newer Than This sıfırlama hakkını kullanmayı reddetti.
         quote: Not today. (Some("the server"))
-    without said: Z.AI sıfırlamayı kullanmayı reddetti.
+    without said: Z.AI sıfırlama hakkını kullanmayı reddetti.
 
 reset_used_recently
-    all: Bu hesap için kısa süre önce kayıtlı bir sıfırlama kullanıldı. Bir sonraki şu zamanda kullanılabilir: 09:00.
-    without until: Bu hesap için kısa süre önce kayıtlı bir sıfırlama kullanıldı. Bir sonraki için biraz bekleyin.
+    all: Bu hesap için kısa süre önce bir sıfırlama hakkı kullanıldı. Bir sonraki şu zamanda kullanılabilir: 09:00.
+    without until: Bu hesap için kısa süre önce bir sıfırlama hakkı kullanıldı. Bir sonraki için biraz bekleyin.
 
 resets_held_back
-    all: Bir ayar okunamadığı için hiçbir kayıtlı sıfırlama kendiliğinden kullanılmıyor.
+    all: Bir ayar okunamadığı için hiçbir sıfırlama hakkı kendiliğinden kullanılmıyor.
         help: Kullanım Sınırları ayarlarını düzeltin.
 
 settings_incomplete

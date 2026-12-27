@@ -2,6 +2,7 @@ account_gone = Ce compte n’existe plus.
 address_not_allowed = L’adresse de { $provider } dans les réglages ne peut pas être utilisée.
     .help = Corrigez-la. { $computer ->
         [here] Une adresse en dehors de cet ordinateur doit commencer par https://
+        [unnamed] Une adresse en dehors de l’ordinateur doit commencer par https://
        *[other] Une adresse en dehors de { $computer } doit commencer par https://
     }
 answer_not_understood = { $company } a répondu d’une façon que cette version de « { -usage-limits } » ne sait pas lire.
@@ -15,14 +16,16 @@ key_unreadable = La clé enregistrée pour { $provider } ne peut pas être utili
     .help = Enregistrez à nouveau la clé.
 kind_needed = Ce compte a plusieurs sortes de réinitialisations en réserve.
     .help = Choisissez celle que vous voulez utiliser.
-local_file_unreadable = Le fichier de connexion de { $program } ne peut pas être lu.
+local_file_unreadable = Le fichier de session de { $program } ne peut pas être lu.
     .help = { $computer ->
         [here] Reconnectez-vous dans { $program } sur cet ordinateur.
+        [unnamed] Reconnectez-vous dans { $program } sur l’ordinateur.
        *[other] Reconnectez-vous dans { $program } sur { $computer }.
     }
-local_login_ended = La connexion à { $provider } dans { $program } n’est plus valable.
+local_login_ended = La session { $provider } dans { $program } n’est plus valable.
     .help = { $computer ->
         [here] Reconnectez-vous dans { $program } sur cet ordinateur.
+        [unnamed] Reconnectez-vous dans { $program } sur l’ordinateur.
        *[other] Reconnectez-vous dans { $program } sur { $computer }.
     }
 needs_owner = Ce compte n’a pas le droit de voir la facturation de { $provider }.
@@ -31,11 +34,12 @@ no_limits = { $company } n’indique aucune limite pour ce compte.
 no_recent_reading = Il n’y a pas de chiffres récents de { $program }.
     .help = { $computer ->
         [here] Ouvrez { $program } sur cet ordinateur.
+        [unnamed] Ouvrez { $program } sur l’ordinateur.
        *[other] Ouvrez { $program } sur { $computer }.
     }
 no_reset_left = Ce compte { $provider } n’a plus de réinitialisation en réserve.
 not_from_here = Les réinitialisations en réserve ne peuvent être utilisées que dans Alfonso.
-not_set_up = Aucune connexion ni clé n’est enregistrée pour { $provider }.
+not_set_up = Aucune session ni clé n’est enregistrée pour { $provider }.
 payment_method_missing = { $company } demande d’abord un moyen de paiement.
     .help = Ajoutez-en un chez { $company }.
 person_needed = Plusieurs personnes partagent cet espace de travail.
@@ -43,6 +47,7 @@ person_needed = Plusieurs personnes partagent cet espace de travail.
 program_not_running = { $program } n’est pas lancé, donc ses limites ne peuvent pas être lues.
     .help = { $computer ->
         [here] Lancez { $program } sur cet ordinateur.
+        [unnamed] Lancez { $program } sur l’ordinateur.
        *[other] Lancez { $program } sur { $computer }.
     }
 provider_asks_to_wait = { $until ->
@@ -69,16 +74,16 @@ settings_incomplete = { $setting ->
        *[other] Il manque le réglage { $setting } pour { $provider }.
     }
     .help = Ajoutez-le.
-sign_in_ended = La connexion à { $provider } n’est plus valable.
+sign_in_ended = La session { $provider } n’est plus valable.
     .help = Reconnectez-vous.
 vault_locked = Le { -credential-vault } est verrouillé, donc des limites manquent ou sont anciennes.
     .help = Déverrouillez-le.
-vault_no_access = Le { -credential-vault } ne laisse « { -usage-limits } » lire aucune connexion.
+vault_no_access = Le { -credential-vault } ne laisse « { -usage-limits } » lire aucune session.
     .help = Vérifiez les autorisations de « { -usage-limits } ».
 vault_refused = Le { -credential-vault } ne donne pas ce qui est enregistré pour { $provider }.
     .help = Reconnectez-vous ou enregistrez à nouveau la clé.
 vault_silent = Le { -credential-vault } ne répond pas, donc des limites manquent ou sont anciennes.
-web_login_ended = La connexion web à { $provider } n’est plus valable.
-    .help = Connectez-vous sur son site web et enregistrez à nouveau la connexion.
+web_login_ended = La session web { $provider } n’est plus valable.
+    .help = Connectez-vous sur son site web et enregistrez à nouveau la session.
 workspace_closed = Cet espace de travail { $provider } est fermé.
-    .help = Supprimez sa connexion.
+    .help = Retirez sa session.

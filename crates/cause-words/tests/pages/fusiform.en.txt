@@ -6,6 +6,10 @@ catalog_installing
     all: Model Catalog is checking and loading its catalog. Until that is done, it offers no models.
         help: If this lasts for more than 15 minutes, restart Model Catalog.
 
+catalog_problem
+    all: Model Catalog found a problem with its catalog. It goes on checking by itself.
+        help: If this lasts, restart Model Catalog.
+
 catalog_rechecking
     all: Model Catalog is checking its catalog again. Your models stay available.
         help: If this lasts for more than 15 minutes, restart Model Catalog.
@@ -13,6 +17,11 @@ catalog_rechecking
 catalog_reloaded
     all: Model Catalog found a fault in its data and loaded the catalog again.
         help: Check that your own grades are complete.
+        command: ck models grades
+
+catalog_trust_problem
+    all: Model Catalog couldn’t check whether its catalog can still be trusted. It keeps trying by itself.
+        help: If this lasts, restart Model Catalog.
 
 catalog_update_slow
     all: An update of the catalog takes longer than usual. Your models stay available.
@@ -38,11 +47,15 @@ clock_behind
         help: Set the clock.
     on studio: The clock of studio is 1:30 behind, so new prices can start too late there.
         help: Set the clock.
+    on one without a name: The clock of a computer is 1:30 behind, so new prices can start too late there.
+        help: Set the clock.
 
 clock_or_certificate_date
     all: Model Catalog can’t connect, because the date or time of this computer may be wrong.
         help: Set the clock. It then connects by itself.
     on studio: Model Catalog can’t connect, because the date or time of studio may be wrong.
+        help: Set the clock. It then connects by itself.
+    on one without a name: Model Catalog can’t connect, because the date or time of a computer may be wrong.
         help: Set the clock. It then connects by itself.
 
 connection_not_secure
@@ -88,8 +101,8 @@ news_delayed
     all: News about models and prices can reach other parts of CortexKit a little later at the moment.
 
 own_entries_not_backed_up
-    all: Your own grades, marks and corrections aren’t backed up at the moment.
-        help: Check that the disk has free space. Then restart Model Catalog.
+    all: Your own grades, marks and corrections may not be backed up at the moment.
+        help: Check that the disk has free space and that your account may change the files of Model Catalog. Then restart Model Catalog.
 
 proxy_unreachable
     all: Model Catalog can’t get through this network’s proxy.

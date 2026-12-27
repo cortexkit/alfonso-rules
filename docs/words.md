@@ -125,6 +125,16 @@ in_project = { $project ->
 }
 ```
 
+In Turkish, German, French and Chinese, a choice over a computer always has this form, because "a computer" doesn't fit everywhere where a name does: "studio bilgisayarında" but "bir bilgisayarda", "auf studio" but "auf einem Computer", "de studio" but "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words, "在那台电脑上". Say "a computer" where the sentence mentions it for the first time, and "that computer" or "the computer" afterwards, or where it's the one that the page is about.
+
+```
+start_there = { $computer ->
+    [here] Bu bilgisayarda başlatın.
+    [unnamed] O bilgisayarda başlatın.
+   *[other] { $computer } bilgisayarında başlatın.
+}
+```
+
 **A moment** is `{ $at }`, only its day is `{ DAY($at) }`, and how long it is until then is `{ LEFT($at) }`. `{ NUMBER($count) }` is the same as `{ $count }`.
 
 ```
@@ -166,6 +176,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a value, a term, a form of a term or a word of a choice that doesn't exist
 - a value that can be missing, outside of a choice with `[missing]`
 - `{ $computer }` outside of a choice with `[here]`
+- in Turkish, German, French and Chinese: a choice over a computer without `[unnamed]`
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`
 - a choice without `*[other]`, or with the plural word of another language

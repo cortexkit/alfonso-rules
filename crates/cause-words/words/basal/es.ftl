@@ -3,8 +3,9 @@ agent_archived = El Fonso al que pertenece esta automatización está archivado.
 agent_moved = El Fonso se ha trasladado a otro equipo.
     .help = Gestiona esta automatización en ese equipo.
 agent_moving = El Fonso se está trasladando a otro equipo.
-    .help = Vuelve a intentarlo cuando termine el traslado.
+    .help = Durante el traslado no empiezan ejecuciones nuevas. Después, es posible que algunas automatizaciones necesiten aprobación.
 agent_retired = Esta automatización necesita un Fonso que está jubilado.
+    .help = Pídele a un Fonso que la configure sin el Fonso jubilado.
 approval_declined = Rechazaste la solicitud para ejecutar esta automatización.
     .help = Si ahora la quieres, pídele al Fonso que instale una versión nueva.
 approval_expired = La solicitud de aprobación terminó sin respuesta.
@@ -13,17 +14,22 @@ bus_unreachable = { $duration ->
         [missing] «{ -automations }» no puede recibir eventos.
        *[other] «{ -automations }» lleva { $duration } sin poder recibir eventos.
     }
+    .help = Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
 event_reader_retrying = «{ -automations }» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
+    .help = Es posible que algunos eventos ya sean demasiado antiguos cuando lleguen.
 flow_change_unknown = «{ -automations }» no pudo confirmar si el cambio se aplicó.
     .help = Mira la automatización antes de volver a intentarlo.
 flow_needs_reconcile = No se sabe si un paso de esta automatización terminó.
-    .help = Revisa la solicitud antes de repetir el paso.
+    .help = Mira qué hizo el paso antes de repetirlo.
 flow_not_found = No se encontró esta automatización.
+    .help = Actualiza la lista.
 flow_read_failed = «{ -automations }» no pudo leer la información solicitada.
+    .help = Vuelve a intentarlo en un momento.
 flow_removed = Esta automatización se ha quitado.
-key_not_granted = Esta automatización no obtuvo permiso para usar una clave que necesita.
+key_not_granted = Esta automatización no obtuvo permiso para usar una clave de API que necesita.
     .help = Añade la clave y pídele al Fonso que instale una versión nueva de la automatización.
 managed_copy = No puedes quitar esta automatización de la lista de automatizaciones.
+    .help = Cámbiala donde se configuró.
 module_not_running = { $computer ->
         [here] «{ $module }» no está en marcha en este equipo.
        *[other] «{ $module }» no está en marcha en { $computer }.
@@ -46,6 +52,7 @@ move_package_missing = { $computer ->
        *[other] Instala el paquete en { $computer }.
     }
 move_reason_unknown = No se sabe por qué esta automatización sigue esperando después del traslado.
+    .help = Vuelve a intentarlo en un momento.
 move_settings_invalid = Los ajustes de esta automatización no funcionan en el equipo nuevo.
     .help = Pídele al Fonso que la inicie con otros ajustes.
 move_version_mismatch = { $computer ->
@@ -54,6 +61,7 @@ move_version_mismatch = { $computer ->
     }
     .help = Actualiza el paquete.
 permission_lost = Esta automatización ha perdido un permiso que necesita.
+    .help = Revisa sus permisos. Si los restauras y la automatización sigue en pausa, elige «Reanudar».
 permissions_refused = { $computer ->
         [here] { $count ->
             [missing] Este equipo rechazó una solicitud de permisos para automatizaciones.
@@ -66,20 +74,29 @@ permissions_refused = { $computer ->
            *[other] { $computer } rechazó { $count } solicitudes de permisos para automatizaciones.
         }
     }
+    .help = Es posible que no se ejecuten las automatizaciones que necesitan esos permisos.
 persona_off = La «persona» de la que viene esta automatización está desactivada.
+    .help = Vuelve a activar la «persona».
 persona_unknown = Este paquete no tiene ninguna automatización para esa «persona».
+    .help = Actualiza la lista.
 rate_paused = Esta automatización está en pausa porque alcanzó su límite varias veces.
+    .help = Seguirá en pausa hasta que vuelvas a activarla.
 restarting_after_error = «{ -automations }» se detuvo por un error y tiene que reiniciarse.
+    .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
 run_cancelled = La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
 run_engine_mismatch = Esta ejecución no puede continuar porque ha cambiado el programa que la lleva a cabo.
 run_failed = La ejecución falló. Es posible que algunos pasos ya se hayan completado.
 run_log_damaged = «{ -automations }» no puede iniciarse porque su registro de ejecuciones sin terminar está dañado.
+    .help = Deja que CortexKit se revise a sí mismo. Te dirá qué puedes hacer para recuperarlo.
 start_failed = «{ -automations }» no pudo iniciarse.
+    .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
 starting = «{ -automations }» se está iniciando.
 stopping = «{ -automations }» se está cerrando.
 waiting_for_card = Esta automatización necesita tu aprobación.
     .help = Revisa la solicitud de aprobación.
-waiting_for_key = Una clave que necesita esta automatización aún no se ha confirmado.
+waiting_for_key = Una clave de API que necesita esta automatización aún no se ha confirmado.
+    .help = Comprueba si tienes que añadir la clave.
 worker_missing = Falta el programa que ejecuta tus automatizaciones.
     .help = Vuelve a instalarlo.
 worker_start_failed = No se pudo iniciar el programa que ejecuta tus automatizaciones.
+    .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.

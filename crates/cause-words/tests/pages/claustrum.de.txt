@@ -7,7 +7,7 @@ account_deletion_requested
         help: Wenn du das nicht warst, brich die Anfrage jetzt ab.
 
 account_device_requested
-    all: Ein neues Gerät soll zu deinem Konto hinzugefügt werden.
+    all: Ein neues Gerät möchte deinem Konto beitreten.
         help: Wenn du es nicht kennst, stopp die Anfrage.
 
 account_link_requested
@@ -27,8 +27,7 @@ approval_unavailable
 
 bus_unreachable
     all: Deine Computer können im Moment keine Änderungen austauschen.
-        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
-        command: ck doctor
+        help: Änderungen kommen auf deinen anderen Computern vielleicht später an.
 
 claude_ended
     all: Eine Anmeldung für Claude gilt nicht mehr.
@@ -48,7 +47,7 @@ empty_vault_key_missing
         command: ck auth bootstrap --replace-empty
 
 grant_revocations_pending
-    all: Der Zugangsdaten-Tresor prüft Berechtigungen, die zurückgenommen wurden, während er aus war.
+    all: Der Zugangsdaten-Tresor prüft Berechtigungen, die widerrufen wurden, während er aus war.
         help: Neue Berechtigungen müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
@@ -67,11 +66,16 @@ key_missing_recoverable
     on studio: studio findet keinen Schlüssel, der den Tresor öffnet.
         help: Öffne den Tresor mit deinem Wiederherstellungsschlüssel.
         command: ck auth recover
+    on one without a name: Ein Computer findet keinen Schlüssel, der den Tresor öffnet.
+        help: Öffne den Tresor mit deinem Wiederherstellungsschlüssel.
+        command: ck auth recover
 
 key_missing_without_recovery
     all: Dieser Computer kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
         help: Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
     on studio: studio kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
+        help: Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
+    on one without a name: Ein Computer kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
         help: Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
 
 key_source_unreadable
@@ -80,9 +84,11 @@ key_source_unreadable
 
 key_store_unavailable
     all: Der Passwortspeicher dieses Computers ist gesperrt oder antwortet nicht.
-        help: Entsperre den Passwortspeicher. Der Tresor öffnet sich automatisch, sobald er den Schlüssel lesen kann.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
     on studio: Der Passwortspeicher von studio ist gesperrt oder antwortet nicht.
-        help: Entsperre den Passwortspeicher. Der Tresor öffnet sich automatisch, sobald er den Schlüssel lesen kann.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+    on one without a name: Der Passwortspeicher eines Computers ist gesperrt oder antwortet nicht.
+        help: Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
 
 needs_sign_in
     all: Um einen gespeicherten Schlüssel oder eine Anmeldung musst du dich kümmern.
@@ -93,7 +99,7 @@ password_needed
         help: Gib das Passwort des Tresors ein, nicht das einer Wiederherstellungsdatei.
 
 recovery_busy
-    all: Im Tresor läuft gerade eine andere Wiederherstellung.
+    all: Der Tresor ist gerade mit einer anderen Wiederherstellung beschäftigt.
         help: Warte, bis sie fertig ist.
 
 recovery_change_unfinished
@@ -110,13 +116,16 @@ recovery_input_invalid
 
 recovery_key_absent
     all: Dieser Tresor hat keinen Wiederherstellungsschlüssel.
-        help: Richte einen ein, bevor du den Tresor einmal wiederherstellen musst.
+        help: Erstell einen, bevor du den Tresor einmal wiederherstellen musst.
+        command: ck auth recovery-key create
 
 recovery_key_elsewhere
     all: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende hier denselben Wiederherstellungsschlüssel.
     on studio: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende auf studio denselben Wiederherstellungsschlüssel.
+    on one without a name: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
+        help: Verwende für diesen Tresor denselben Wiederherstellungsschlüssel.
 
 recovery_key_unreadable
     all: Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
@@ -163,6 +172,8 @@ shared_login_update_needed
         help: Aktualisiere CortexKit auf diesem Computer.
     on studio: Einige geteilte Anmeldungen fehlen auf studio oder sind veraltet.
         help: Aktualisiere CortexKit auf studio.
+    on one without a name: Einige geteilte Anmeldungen fehlen auf einem Computer oder sind dort veraltet.
+        help: Aktualisiere CortexKit dort.
 
 store_damaged
     all: Die Daten des Tresors sind beschädigt.
@@ -176,6 +187,8 @@ store_not_private
     all: Andere Benutzerkonten auf diesem Computer haben Zugriff auf einige Dateien des Tresors.
         help: Beschränke den Zugriff auf dein Benutzerkonto.
     on studio: Andere Benutzerkonten auf studio haben Zugriff auf einige Dateien des Tresors.
+        help: Beschränke den Zugriff auf dein Benutzerkonto.
+    on one without a name: Andere Benutzerkonten auf dem Computer haben Zugriff auf einige Dateien des Tresors.
         help: Beschränke den Zugriff auf dein Benutzerkonto.
 
 store_unreadable
@@ -194,6 +207,9 @@ sync_item_unreadable
     on studio: Ein gespeicherter Schlüssel lässt sich auf studio nicht öffnen, deshalb werden von dort keine Änderungen gesendet.
         help: Sieh dir den Stand der Synchronisierung an, um das Problem zu finden.
         command: ck auth sync status
+    on one without a name: Ein gespeicherter Schlüssel lässt sich auf einem Computer nicht öffnen, deshalb werden von dort keine Änderungen gesendet.
+        help: Sieh dir den Stand der Synchronisierung an, um das Problem zu finden.
+        command: ck auth sync status
 
 sync_key_unverified
     all: Der Tresor kann den Schlüssel für die Synchronisierung mit einem anderen Computer nicht überprüfen.
@@ -204,12 +220,16 @@ sync_too_many_keys
         help: Sieh nach, welche Schlüssel du nicht mehr brauchst.
     on studio: Auf studio sind zu viele Schlüssel gespeichert, um sie zu synchronisieren.
         help: Sieh nach, welche Schlüssel du nicht mehr brauchst.
+    on one without a name: Auf einem Computer sind zu viele Schlüssel gespeichert, um sie zu synchronisieren.
+        help: Sieh nach, welche Schlüssel du nicht mehr brauchst.
 
 sync_update_needed
     all: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
         help: Aktualisiere CortexKit auf diesem Computer.
     on studio: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
         help: Aktualisiere CortexKit auf studio.
+    on one without a name: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+        help: Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
 
 vault_folder_moved
     all: Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
@@ -228,6 +248,8 @@ vault_locked
         help: Sieh dir auf diesem Computer den Zustand des Tresors an.
     on studio: Der Tresor ist gesperrt.
         help: Sieh dir auf studio den Zustand des Tresors an.
+    on one without a name: Der Tresor ist gesperrt.
+        help: Sieh dir auf dem Computer den Zustand des Tresors an.
 
 vault_stalled
     all: Der Zugangsdaten-Tresor prüft seinen eigenen Zustand nicht mehr.

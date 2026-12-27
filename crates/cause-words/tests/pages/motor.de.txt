@@ -1,0 +1,78 @@
+account_not_enabled
+    all: „Remote-Builds“ ist für dieses Konto nicht verfügbar.
+        help: Melde dich mit einem Konto an, das Zugriff hat.
+        command: ck account login
+
+account_unavailable
+    all: Der Kontodienst konnte deine Anmeldung für „Remote-Builds“ nicht bestätigen.
+        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.
+
+build_service_unavailable
+    all: Der Build-Dienst ist nicht verfügbar. Neue Builds können nicht starten.
+        help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.
+
+checking_sign_in
+    all: „Remote-Builds“ prüft gerade deine Anmeldung.
+
+clock_behind
+    all: Neue Builds können nicht starten, weil die Uhr dieses Computers nachgeht.
+        help: Stell Datum und Uhrzeit richtig ein.
+    on studio: Neue Builds können nicht starten, weil die Uhr von studio nachgeht.
+        help: Stell Datum und Uhrzeit richtig ein.
+    on one without a name: Neue Builds können nicht starten, weil die Uhr eines Computers nachgeht.
+        help: Stell Datum und Uhrzeit richtig ein.
+
+job_records_kept
+    all: „Remote-Builds“ hat einen neuen Build-Verlauf begonnen, weil die Hauptdatei fehlte.
+        help: Die übrigen Dateien liegen in dem Ordner, der im Bericht steht. Behalte sie, wenn du die früheren Einträge brauchst.
+
+job_store_missing
+    all: Die Hauptdatei des Build-Verlaufs fehlt.
+        help: Beim nächsten Start legt „Remote-Builds“ die übrigen Dateien in einen eigenen Ordner und beginnt einen neuen Verlauf.
+
+job_store_newer
+    all: Eine neuere Version von „Remote-Builds“ hat den Build-Verlauf geschrieben. Diese Version kann ihn nicht öffnen.
+        help: Aktualisiere „Remote-Builds“.
+        command: ck upgrade
+
+job_store_not_created
+    all: Auf diesem Computer gibt es noch keinen Build-Verlauf, der sich prüfen lässt.
+    on studio: Auf studio gibt es noch keinen Build-Verlauf, der sich prüfen lässt.
+    on one without a name: Auf dem Computer gibt es noch keinen Build-Verlauf, der sich prüfen lässt.
+
+job_store_unreadable
+    all: „Remote-Builds“ kann nicht starten, weil sich der Build-Verlauf nicht lesen lässt.
+        help: Behalte die Dateien und schick dem Support einen Diagnosebericht.
+
+low_disk_space
+    all: Auf diesem Computer sind für Build-Dateien nur noch 5 MB frei. Große Uploads schlagen vielleicht fehl.
+        help: Schaff Platz, bis mindestens 5 MB frei sind.
+    on studio: Auf studio sind für Build-Dateien nur noch 5 MB frei. Große Uploads schlagen vielleicht fehl.
+        help: Schaff Platz, bis mindestens 5 MB frei sind.
+    on one without a name: Auf einem Computer sind für Build-Dateien nur noch 5 MB frei. Große Uploads schlagen vielleicht fehl.
+        help: Schaff Platz, bis mindestens 5 MB frei sind.
+
+module_not_ready
+    all: „Remote-Builds“ ist noch nicht bereit, Builds zu starten.
+        help: Warte kurz. Falls das so bleibt, starte „Remote-Builds“ neu.
+        command: ck module restart motor
+
+sign_in_required
+    all: Um Builds zu starten, musst du bei CortexKit angemeldet sein.
+        help: Melde dich an und versuch es dann noch einmal.
+        command: ck account login
+
+sign_in_unconfirmed
+    all: „Remote-Builds“ konnte deine Anmeldung nicht bestätigen.
+        help: Prüfe die Netzwerkverbindung und ob du bei CortexKit angemeldet bist.
+
+update_required
+    all: Die Build-Server akzeptieren diese Version von „Remote-Builds“ nicht mehr.
+        help: Aktualisiere „Remote-Builds“.
+        command: ck upgrade
+
+vault_locked
+    all: Solange der Tresor gesperrt ist, können keine neuen Builds starten.
+        help: Entsperre den Tresor.
+        command: ck auth unlock
+

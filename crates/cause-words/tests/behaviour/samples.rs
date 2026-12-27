@@ -66,8 +66,8 @@ fn what_cannot_be_read_is_left_out_as_the_contract_says() {
     let told = told(&Causes::from_detail(&sample["detail"]).unwrap());
     let codes: Vec<&str> = told.iter().map(|told| told.code.as_str()).collect();
     assert_eq!(Value::from(codes), sample["kept_codes"]);
-    // "later_value" is no word for `started` that this crate knows, so nobody can say that nothing has happened.
-    assert!(told[1].doubt.is_some() && !told[1].can_try_again);
+    // Only the first one speaks of the whole.
+    assert!(told[1].doubt.is_none() && !told[1].can_try_again);
     assert_eq!(told[2].group, Group::OTHER);
     for (name, detail) in sample["none_details"].as_object().unwrap() {
         assert!(Causes::from_detail(detail).is_none(), "{name}");

@@ -8,10 +8,11 @@ agent_moved
 
 agent_moving
     all: Le Fonso est en cours de déplacement vers un autre ordinateur.
-        help: Réessayez quand le déplacement sera terminé.
+        help: Aucune nouvelle exécution ne commence pendant le déplacement. Ensuite, certaines automatisations auront peut-être besoin d’une approbation.
 
 agent_retired
     all: Cette automatisation a besoin d’un Fonso qui est à la retraite.
+        help: Demandez à un Fonso de la configurer sans le Fonso à la retraite.
 
 approval_declined
     all: Vous avez refusé que cette automatisation s’exécute.
@@ -23,10 +24,13 @@ approval_expired
 
 bus_unreachable
     all: « Automatisations » n’arrive plus à recevoir d’événements depuis 1:30.
+        help: Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
     without duration: « Automatisations » n’arrive pas à recevoir d’événements.
+        help: Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
 
 event_reader_retrying
     all: « Automatisations » essaie à nouveau de recevoir des événements. Certaines automatisations démarreront peut-être en retard.
+        help: Certains événements seront peut-être trop anciens pour servir quand ils arriveront.
 
 flow_change_unknown
     all: « Automatisations » n’a pas pu confirmer que la modification a été appliquée.
@@ -34,13 +38,15 @@ flow_change_unknown
 
 flow_needs_reconcile
     all: On ne sait pas si une étape de cette automatisation est terminée.
-        help: Regardez la demande avant de recommencer l’étape.
+        help: Regardez ce que l’étape a fait avant de la recommencer.
 
 flow_not_found
     all: Cette automatisation est introuvable.
+        help: Actualisez la liste.
 
 flow_read_failed
     all: « Automatisations » n’a pas pu lire les informations demandées.
+        help: Réessayez dans un instant.
 
 flow_removed
     all: Cette automatisation a été retirée.
@@ -51,12 +57,15 @@ key_not_granted
 
 managed_copy
     all: Vous ne pouvez pas retirer cette automatisation de la liste des automatisations.
+        help: Modifiez-la là où elle a été configurée.
 
 module_not_running
     all: « Coffre d’identifiants » n’est pas lancé sur cet ordinateur.
         help: Vérifiez qu’il est bien installé ici.
     on studio: « Coffre d’identifiants » n’est pas lancé sur studio.
         help: Vérifiez qu’il est bien installé sur studio.
+    on one without a name: « Coffre d’identifiants » n’est pas lancé sur l’ordinateur.
+        help: Vérifiez qu’il y est bien installé.
     module without a name: « newer-than-this » n’est pas lancé sur cet ordinateur.
         help: Vérifiez qu’il est bien installé ici.
 
@@ -76,9 +85,12 @@ move_package_missing
         help: Installez le paquet sur cet ordinateur.
     on studio: studio n’a pas de version approuvée du paquet dont cette automatisation a besoin.
         help: Installez le paquet sur studio.
+    on one without a name: L’ordinateur n’a pas de version approuvée du paquet dont cette automatisation a besoin.
+        help: Installez le paquet sur l’ordinateur.
 
 move_reason_unknown
     all: On ne sait pas pourquoi cette automatisation attend encore après le déplacement.
+        help: Réessayez dans un instant.
 
 move_settings_invalid
     all: Les réglages de cette automatisation ne fonctionnent pas sur le nouvel ordinateur.
@@ -89,30 +101,47 @@ move_version_mismatch
         help: Mettez le paquet à jour.
     on studio: La même version du paquet contient d’autres instructions sur studio.
         help: Mettez le paquet à jour.
+    on one without a name: La même version du paquet contient d’autres instructions sur l’ordinateur.
+        help: Mettez le paquet à jour.
 
 permission_lost
     all: Cette automatisation a perdu une autorisation dont elle a besoin.
+        help: Vérifiez ses autorisations. Si vous les rétablissez et que l’automatisation reste en pause, choisissez « Reprendre ».
 
 permissions_refused
     all: Cet ordinateur a refusé 2 demandes d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     on studio: studio a refusé 2 demandes d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
+    on one without a name: Un ordinateur a refusé 2 demandes d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     count 0: Cet ordinateur a refusé 0 demande d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     count 1: Cet ordinateur a refusé 1 demande d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     count 5: Cet ordinateur a refusé 5 demandes d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     count 1000000: Cet ordinateur a refusé 1000000 demandes d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
     without count: Cet ordinateur a refusé une demande d’autorisations pour des automatisations.
+        help: Les automatisations qui ont besoin de ces autorisations ne s’exécuteront peut-être pas.
 
 persona_off
     all: Le persona d’où vient cette automatisation est désactivé.
+        help: Réactivez le persona.
 
 persona_unknown
     all: Ce paquet n’a pas d’automatisation pour ce persona.
+        help: Actualisez la liste.
 
 rate_paused
     all: Cette automatisation est en pause, car elle a atteint sa limite plusieurs fois.
+        help: Elle reste en pause jusqu’à ce que vous la réactiviez.
 
 restarting_after_error
     all: « Automatisations » s’est arrêté après une erreur et doit redémarrer.
+        help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 run_cancelled
     all: L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.
@@ -125,9 +154,13 @@ run_failed
 
 run_log_damaged
     all: « Automatisations » ne peut pas démarrer, car son registre des exécutions inachevées est endommagé.
+        help: Laissez CortexKit se vérifier lui-même. Il vous dira ce que vous pouvez faire pour le récupérer.
+        command: ck doctor
 
 start_failed
     all: « Automatisations » n’a pas pu démarrer.
+        help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 starting
     all: « Automatisations » démarre.
@@ -141,6 +174,7 @@ waiting_for_card
 
 waiting_for_key
     all: Une clé dont cette automatisation a besoin n’est pas encore confirmée.
+        help: Vérifiez si vous devez ajouter la clé.
 
 worker_missing
     all: Le programme qui exécute vos automatisations est introuvable.
@@ -149,4 +183,6 @@ worker_missing
 
 worker_start_failed
     all: Le programme qui exécute vos automatisations n’a pas pu démarrer.
+        help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 

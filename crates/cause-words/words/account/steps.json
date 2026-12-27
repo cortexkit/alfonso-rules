@@ -1,1 +1,11 @@
-{}
+{
+  "account_mismatch": "sign_in_to_cortexkit",
+  "address_has_account": "sign_in_to_cortexkit",
+  "enrollment_cancelled": "sign_in_to_cortexkit",
+  "enrollment_missing": "sign_in_to_cortexkit",
+  "key_retired": "sign_in_to_cortexkit",
+  "nothing_to_resume": "sign_in_to_cortexkit",
+  "signin_context_required": "sign_in_to_cortexkit",
+  "unsupported_method": "sign_in_to_cortexkit",
+  "vault_key_gone": "sign_in_to_cortexkit"
+}

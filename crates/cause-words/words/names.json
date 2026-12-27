@@ -37,7 +37,12 @@
     "antigravity": "Antigravity",
     "claude-code": "Claude Code",
     "codex": "Codex",
+    "gemini": "Gemini CLI",
+    "goose": "Goose",
+    "kimi": "Kimi",
+    "omp": "Oh My Pi",
     "opencode": "OpenCode",
+    "opencode-v2": "OpenCode 2",
     "pi": "Pi"
   },
   "provider": {

@@ -1,8 +1,8 @@
 sign_in
-    insula: « Limites d’utilisation » a un problème avec la connexion à un compte ou avec une clé.
-    claustrum: « Coffre d’identifiants » a un problème avec la connexion à un compte ou avec une clé.
-    daemon: « CortexKit » a un problème avec la connexion à un compte ou avec une clé.
-    newer-than-this: « newer-than-this » a un problème avec la connexion à un compte ou avec une clé.
+    insula: « Limites d’utilisation » a un problème avec une session ou une clé.
+    claustrum: « Coffre d’identifiants » a un problème avec une session ou une clé.
+    daemon: « CortexKit » a un problème avec une session ou une clé.
+    newer-than-this: « newer-than-this » a un problème avec une session ou une clé.
 
 vault_locked
     insula: « Limites d’utilisation » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.

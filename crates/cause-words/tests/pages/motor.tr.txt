@@ -1,0 +1,78 @@
+account_not_enabled
+    all: Uzak Derlemeler bu hesapta kullanılamıyor.
+        help: Erişimi olan bir hesapla oturum açın.
+        command: ck account login
+
+account_unavailable
+    all: Hesap hizmeti Uzak Derlemeler için oturumunuzu doğrulayamadı.
+        help: Ağ bağlantısını kontrol edin. Uzak Derlemeler denemeye devam edecek.
+
+build_service_unavailable
+    all: Derleme hizmeti kullanılamıyor. Yeni derlemeler başlayamıyor.
+        help: Ağ bağlantısını kontrol edin. Uzak Derlemeler denemeye devam edecek.
+
+checking_sign_in
+    all: Uzak Derlemeler oturumunuzu kontrol ediyor.
+
+clock_behind
+    all: Bu bilgisayarın saati geri kaldığı için yeni derlemeler başlayamıyor.
+        help: Tarihi ve saati düzeltin.
+    on studio: studio bilgisayarının saati geri kaldığı için orada yeni derlemeler başlayamıyor.
+        help: Tarihi ve saati düzeltin.
+    on one without a name: Bir bilgisayarın saati geri kaldığı için orada yeni derlemeler başlayamıyor.
+        help: Tarihi ve saati düzeltin.
+
+job_records_kept
+    all: Ana dosya bulunamadığı için Uzak Derlemeler yeni bir derleme geçmişi başlattı.
+        help: Kalan dosyalar raporda gösterilen klasörde. Eski kayıtlara ihtiyacınız varsa bu dosyaları saklayın.
+
+job_store_missing
+    all: Derleme geçmişinin ana dosyası bulunamıyor.
+        help: Uzak Derlemeler bir sonraki başlangıcında kalan dosyaları ayrı bir klasöre kaydedip yeni bir geçmiş başlatacak.
+
+job_store_newer
+    all: Derleme geçmişi daha yeni bir Uzak Derlemeler sürümüyle yazılmış. Bu sürüm onu açamıyor.
+        help: Uzak Derlemeler bölümünü güncelleyin.
+        command: ck upgrade
+
+job_store_not_created
+    all: Bu bilgisayarda henüz kontrol edilecek bir derleme geçmişi yok.
+    on studio: studio bilgisayarında henüz kontrol edilecek bir derleme geçmişi yok.
+    on one without a name: O bilgisayarda henüz kontrol edilecek bir derleme geçmişi yok.
+
+job_store_unreadable
+    all: Uzak Derlemeler, derleme geçmişini okuyamadığı için başlayamıyor.
+        help: Dosyaları saklayın ve destek ekibine bir tanılama raporu gönderin.
+
+low_disk_space
+    all: Bu bilgisayarda derleme dosyaları için yalnızca 5 MB boş yer var. Büyük dosyalar gönderilemeyebilir.
+        help: En az 5 MB boş yer kalacak şekilde yer açın.
+    on studio: studio bilgisayarında derleme dosyaları için yalnızca 5 MB boş yer var. Büyük dosyalar gönderilemeyebilir.
+        help: En az 5 MB boş yer kalacak şekilde yer açın.
+    on one without a name: Bir bilgisayarda derleme dosyaları için yalnızca 5 MB boş yer var. Büyük dosyalar gönderilemeyebilir.
+        help: En az 5 MB boş yer kalacak şekilde yer açın.
+
+module_not_ready
+    all: Uzak Derlemeler derleme başlatmaya hazır değil.
+        help: Biraz bekleyin. Sorun sürerse Uzak Derlemeler bölümünü yeniden başlatın.
+        command: ck module restart motor
+
+sign_in_required
+    all: Derleme başlatmak için CortexKit hesabınızda oturum açmanız gerekiyor.
+        help: Oturum açtıktan sonra yeniden deneyin.
+        command: ck account login
+
+sign_in_unconfirmed
+    all: Uzak Derlemeler oturumunuzu doğrulayamadı.
+        help: Ağ bağlantısını kontrol edin ve CortexKit hesabınızda oturumunuzun açık olduğundan emin olun.
+
+update_required
+    all: Derleme sunucuları bu Uzak Derlemeler sürümünü artık kabul etmiyor.
+        help: Uzak Derlemeler bölümünü güncelleyin.
+        command: ck upgrade
+
+vault_locked
+    all: Kasa kilitliyken yeni derlemeler başlayamaz.
+        help: Kasanın kilidini açın.
+        command: ck auth unlock
+

@@ -2,7 +2,7 @@ account_changed = Die neue Anmeldung gehört zu einem anderen Konto, einer ander
     .help = Sieh nach, welche Anmeldung du behalten willst. Es wurde nichts ersetzt.
 account_deletion_requested = Jemand möchte dein Konto löschen.
     .help = Wenn du das nicht warst, brich die Anfrage jetzt ab.
-account_device_requested = Ein neues Gerät soll zu deinem Konto hinzugefügt werden.
+account_device_requested = Ein neues Gerät möchte deinem Konto beitreten.
     .help = Wenn du es nicht kennst, stopp die Anfrage.
 account_link_requested = Jemand möchte ein weiteres Konto mit deinem verknüpfen.
     .help = Wenn du das nicht warst, stopp die Anfrage.
@@ -12,7 +12,7 @@ approval_declined = Du hast die Bestätigung abgelehnt.
 approval_unavailable = Der Tresor hat keine Bestätigung bekommen.
     .help = Sieh nach, ob die Änderung angekommen ist, bevor du es noch einmal versuchst.
 bus_unreachable = Deine Computer können im Moment keine Änderungen austauschen.
-    .help = Falls das so bleibt, lass CortexKit sich selbst prüfen.
+    .help = Änderungen kommen auf deinen anderen Computern vielleicht später an.
 claude_ended = Eine Anmeldung für Claude gilt nicht mehr.
     .help = Melde dich neu an, um sie weiter zu verwenden.
 claude_ending = Eine Anmeldung für Claude läuft bald ab.
@@ -21,7 +21,7 @@ earlier_recovery_key = Ein früherer Wiederherstellungsschlüssel ist wieder in 
     .help = Prüfe, welcher Wiederherstellungsschlüssel diesen Tresor öffnet. Ein neuerer funktioniert vielleicht nicht mehr.
 empty_vault_key_missing = Der Schlüssel für diesen leeren Tresor fehlt.
     .help = Fang mit einem neuen Tresor von vorn an.
-grant_revocations_pending = Der { -credential-vault } prüft Berechtigungen, die zurückgenommen wurden, während er aus war.
+grant_revocations_pending = Der { -credential-vault } prüft Berechtigungen, die widerrufen wurden, während er aus war.
     .help = Neue Berechtigungen müssen so lange warten. Falls das so bleibt, lass CortexKit sich selbst prüfen.
 key_file_missing = Die Schlüsseldatei des Tresors fehlt oder öffnet diesen Tresor nicht.
     .help = Leg die ursprüngliche Schlüsseldatei wieder an ihren Platz.
@@ -29,11 +29,13 @@ key_file_recoverable = Die Schlüsseldatei des Tresors fehlt oder öffnet diesen
     .help = Leg die ursprüngliche Schlüsseldatei wieder an ihren Platz oder verwende deinen Wiederherstellungsschlüssel.
 key_missing_recoverable = { $computer ->
         [here] Dieser Computer findet keinen Schlüssel, der den Tresor öffnet.
+        [unnamed] Ein Computer findet keinen Schlüssel, der den Tresor öffnet.
        *[other] { $computer } findet keinen Schlüssel, der den Tresor öffnet.
     }
     .help = Öffne den Tresor mit deinem Wiederherstellungsschlüssel.
 key_missing_without_recovery = { $computer ->
         [here] Dieser Computer kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
+        [unnamed] Ein Computer kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
        *[other] { $computer } kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
     }
     .help = Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
@@ -41,14 +43,15 @@ key_source_unreadable = Der Tresor kann nicht lesen, wo sein Schlüssel aufbewah
     .help = Schick einen Diagnosebericht, damit sich das reparieren lässt.
 key_store_unavailable = { $computer ->
         [here] Der Passwortspeicher dieses Computers ist gesperrt oder antwortet nicht.
+        [unnamed] Der Passwortspeicher eines Computers ist gesperrt oder antwortet nicht.
        *[other] Der Passwortspeicher von { $computer } ist gesperrt oder antwortet nicht.
     }
-    .help = Entsperre den Passwortspeicher. Der Tresor öffnet sich automatisch, sobald er den Schlüssel lesen kann.
+    .help = Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
 needs_sign_in = Um einen gespeicherten Schlüssel oder eine Anmeldung musst du dich kümmern.
     .help = Sieh nach, welchen Schlüssel du ersetzen oder bei welchem Konto du dich neu anmelden musst.
 password_needed = Für den Tresor ist ein Passwort nötig.
     .help = Gib das Passwort des Tresors ein, nicht das einer Wiederherstellungsdatei.
-recovery_busy = Im Tresor läuft gerade eine andere Wiederherstellung.
+recovery_busy = Der Tresor ist gerade mit einer anderen Wiederherstellung beschäftigt.
     .help = Warte, bis sie fertig ist.
 recovery_change_unfinished = Der Wechsel des Wiederherstellungsschlüssels wurde nicht abgeschlossen.
     .help = Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
@@ -57,10 +60,11 @@ recovery_file_invalid = Der Tresor kann diese Wiederherstellungsdatei nicht lese
 recovery_input_invalid = Der Tresor konnte die Wiederherstellungsdaten nicht öffnen.
     .help = Prüfe deine Wiederherstellungswörter, das Passwort der Datei oder den Passkey. Vielleicht wurde auch die Datei verändert.
 recovery_key_absent = Dieser Tresor hat keinen Wiederherstellungsschlüssel.
-    .help = Richte einen ein, bevor du den Tresor einmal wiederherstellen musst.
+    .help = Erstell einen, bevor du den Tresor einmal wiederherstellen musst.
 recovery_key_elsewhere = Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
     .help = { $computer ->
         [here] Verwende hier denselben Wiederherstellungsschlüssel.
+        [unnamed] Verwende für diesen Tresor denselben Wiederherstellungsschlüssel.
        *[other] Verwende auf { $computer } denselben Wiederherstellungsschlüssel.
     }
 recovery_key_unreadable = Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
@@ -85,10 +89,12 @@ secret_key_unsendable = Der Schlüssel enthält ein Zeichen, das nicht an den Di
     .help = Kopiere den Schlüssel noch einmal und achte auf überflüssige Zeichen.
 shared_login_update_needed = { $computer ->
         [here] Einige geteilte Anmeldungen fehlen hier oder sind veraltet.
+        [unnamed] Einige geteilte Anmeldungen fehlen auf einem Computer oder sind dort veraltet.
        *[other] Einige geteilte Anmeldungen fehlen auf { $computer } oder sind veraltet.
     }
     .help = { $computer ->
         [here] Aktualisiere CortexKit auf diesem Computer.
+        [unnamed] Aktualisiere CortexKit dort.
        *[other] Aktualisiere CortexKit auf { $computer }.
     }
 store_damaged = Die Daten des Tresors sind beschädigt.
@@ -97,6 +103,7 @@ store_newer = Diese Daten hat eine neuere Version des Programms „{ -credential
     .help = Aktualisiere CortexKit, um sie zu öffnen.
 store_not_private = { $computer ->
         [here] Andere Benutzerkonten auf diesem Computer haben Zugriff auf einige Dateien des Tresors.
+        [unnamed] Andere Benutzerkonten auf dem Computer haben Zugriff auf einige Dateien des Tresors.
        *[other] Andere Benutzerkonten auf { $computer } haben Zugriff auf einige Dateien des Tresors.
     }
     .help = Beschränke den Zugriff auf dein Benutzerkonto.
@@ -106,6 +113,7 @@ sync_failed = Gespeicherte Schlüssel werden nicht mit einem anderen Computer sy
     .help = Sieh dir den Stand der Synchronisierung an. Dort steht der Grund.
 sync_item_unreadable = { $computer ->
         [here] Ein gespeicherter Schlüssel lässt sich hier nicht öffnen, deshalb sendet dieser Computer keine Änderungen.
+        [unnamed] Ein gespeicherter Schlüssel lässt sich auf einem Computer nicht öffnen, deshalb werden von dort keine Änderungen gesendet.
        *[other] Ein gespeicherter Schlüssel lässt sich auf { $computer } nicht öffnen, deshalb werden von dort keine Änderungen gesendet.
     }
     .help = Sieh dir den Stand der Synchronisierung an, um das Problem zu finden.
@@ -113,12 +121,14 @@ sync_key_unverified = Der Tresor kann den Schlüssel für die Synchronisierung m
     .help = Aktualisiere CortexKit auf beiden Computern.
 sync_too_many_keys = { $computer ->
         [here] Auf diesem Computer sind zu viele Schlüssel gespeichert, um sie zu synchronisieren.
+        [unnamed] Auf einem Computer sind zu viele Schlüssel gespeichert, um sie zu synchronisieren.
        *[other] Auf { $computer } sind zu viele Schlüssel gespeichert, um sie zu synchronisieren.
     }
     .help = Sieh nach, welche Schlüssel du nicht mehr brauchst.
 sync_update_needed = Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
     .help = { $computer ->
         [here] Aktualisiere CortexKit auf diesem Computer.
+        [unnamed] Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
        *[other] Aktualisiere CortexKit auf { $computer }.
     }
 vault_folder_moved = Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
@@ -130,6 +140,7 @@ vault_in_roaming_folder = Der Tresor liegt noch im Windows-Ordner „Roaming“.
 vault_locked = Der Tresor ist gesperrt.
     .help = { $computer ->
         [here] Sieh dir auf diesem Computer den Zustand des Tresors an.
+        [unnamed] Sieh dir auf dem Computer den Zustand des Tresors an.
        *[other] Sieh dir auf { $computer } den Zustand des Tresors an.
     }
 vault_stalled = Der { -credential-vault } prüft seinen eigenen Zustand nicht mehr.

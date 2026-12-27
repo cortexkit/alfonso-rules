@@ -10,12 +10,12 @@ account_key_mismatch
         help: N’acceptez la nouvelle clé que si vous avez réinitialisé le compte. Sinon, arrêtez-vous et demandez de l’aide.
     on studio: studio ne reconnaît pas la clé de signature du compte.
         help: N’acceptez la nouvelle clé que si vous avez réinitialisé le compte. Sinon, arrêtez-vous et demandez de l’aide.
+    on one without a name: Un ordinateur ne reconnaît pas la clé de signature du compte.
+        help: N’acceptez la nouvelle clé que si vous avez réinitialisé le compte. Sinon, arrêtez-vous et demandez de l’aide.
 
 account_mismatch
-    all: La connexion s’est faite avec un autre compte.
-        help: Utilisez le compte auquel vous avez ajouté cet ordinateur.
-    on studio: La connexion s’est faite avec un autre compte.
-        help: Utilisez le compte auquel vous avez ajouté studio.
+    all: La session ne correspond pas au compte attendu.
+        help: Vérifiez le compte et reconnectez-vous.
 
 address_has_account
     all: Cette adresse a déjà un compte CortexKit.
@@ -26,6 +26,8 @@ already_waiting
         help: Regardez-la avant d’en commencer une nouvelle.
     on studio: Une autre demande de studio est encore ouverte.
         help: Regardez-la avant d’en commencer une nouvelle.
+    on one without a name: Une autre demande de l’ordinateur est encore ouverte.
+        help: Regardez-la avant d’en commencer une nouvelle.
 
 binding_pending
     all: La connexion à GitHub est encore en cours de confirmation.
@@ -33,21 +35,44 @@ binding_pending
 
 connected_devices_unavailable
     all: « Appareils connectés » n’est pas prêt ou n’a pas répondu.
-        help: Attendez un instant et vérifiez à nouveau la connexion.
+        help: Attendez un instant et vérifiez à nouveau la connexion. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 credential_limit
     all: Ce compte a atteint sa limite de connexions à GitHub.
         help: Regardez quelles connexions vous utilisez encore.
 
 enroll_limit
-    all: Il n’y a plus de place pour un autre appareil connecté.
-        help: Retirez un appareil que vous n’utilisez plus, puis reconnectez-vous.
+    all: Il n’y a plus de place pour un autre ordinateur ou téléphone connecté.
+        help: Retirez un ordinateur ou un téléphone que vous n’utilisez plus, puis reconnectez-vous.
 
 enrollment_cancelled
-    all: La demande d’ajout de cet ordinateur n’est plus active.
-        help: Regardez la demande avant de vous reconnecter.
-    on studio: La demande d’ajout de studio n’est plus active.
-        help: Regardez la demande avant de vous reconnecter.
+    all: La demande d’ajout de cet ordinateur a été annulée.
+        help: Reconnectez-vous pour faire une nouvelle demande.
+    on studio: La demande d’ajout de studio a été annulée.
+        help: Reconnectez-vous pour faire une nouvelle demande.
+    on one without a name: La demande d’ajout d’un ordinateur a été annulée.
+        help: Reconnectez-vous pour faire une nouvelle demande.
+
+enrollment_cancelled_wait
+    all: La demande d’ajout de cet ordinateur a été annulée.
+        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
+    on studio: La demande d’ajout de studio a été annulée.
+        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
+    on one without a name: La demande d’ajout d’un ordinateur a été annulée.
+        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
+
+enrollment_cooldown
+    all: Une demande précédente a été annulée ou refusée.
+        help: Attendez avant de demander à nouveau à rejoindre le compte.
+
+enrollment_missing
+    all: Le compte n’a plus la demande de cet ordinateur.
+        help: Reconnectez-vous pour faire une nouvelle demande.
+    on studio: Le compte n’a plus la demande de studio.
+        help: Reconnectez-vous pour faire une nouvelle demande.
+    on one without a name: Le compte n’a plus la demande de l’ordinateur.
+        help: Reconnectez-vous pour faire une nouvelle demande.
 
 github_not_linked
     all: Votre compte CortexKit n’est pas lié à GitHub.
@@ -66,6 +91,8 @@ invalid_machine_name
         help: Renommez l’ordinateur dans les réglages du système, puis reconnectez-vous.
     on studio: Le nom de studio ne peut pas être utilisé pour votre compte.
         help: Renommez l’ordinateur dans les réglages du système, puis reconnectez-vous.
+    on one without a name: Le nom de l’ordinateur ne peut pas être utilisé pour votre compte.
+        help: Renommez l’ordinateur dans les réglages du système, puis reconnectez-vous.
 
 key_limit
     all: Il n’y a plus de place pour un autre ordinateur dans votre compte CortexKit.
@@ -73,14 +100,18 @@ key_limit
 
 key_retired
     all: Le compte n’accepte plus l’ancienne clé de cet ordinateur.
-        help: Reconnectez-vous pour obtenir une nouvelle clé.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
     on studio: Le compte n’accepte plus l’ancienne clé de studio.
-        help: Reconnectez-vous pour obtenir une nouvelle clé.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
+    on one without a name: Le compte n’accepte plus l’ancienne clé de l’ordinateur.
+        help: L’ordinateur a peut-être été retiré du compte, ou le compte a été réinitialisé. Reconnectez-vous pour obtenir une nouvelle clé.
 
 missing_machine_name
     all: Cet ordinateur n’a pas de nom.
         help: Donnez un nom à l’ordinateur dans les réglages du système, puis reconnectez-vous.
     on studio: Le nom de l’ordinateur manque dans les réglages du système de studio.
+        help: Donnez un nom à l’ordinateur dans les réglages du système, puis reconnectez-vous.
+    on one without a name: Un ordinateur n’a pas de nom.
         help: Donnez un nom à l’ordinateur dans les réglages du système, puis reconnectez-vous.
 
 nothing_to_resume
@@ -92,19 +123,23 @@ pair_reply_unconfirmed
         help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
     on studio: La demande d’ajout de studio est peut-être bien arrivée.
         help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
+    on one without a name: La demande d’ajout d’un ordinateur est peut-être bien arrivée.
+        help: Reprenez la demande enregistrée pour voir ce qui s’est passé.
 
 pair_request_held
     all: Votre demande d’ajout de cet ordinateur est enregistrée, mais ne peut pas encore aboutir.
-        help: Reprenez plus tard la demande enregistrée.
+        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
     on studio: Votre demande d’ajout de studio est enregistrée, mais ne peut pas encore aboutir.
-        help: Reprenez plus tard la demande enregistrée.
+        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
+    on one without a name: Votre demande d’ajout d’un ordinateur est enregistrée, mais ne peut pas encore aboutir.
+        help: Regardez la demande avant de la reprendre. Elle est peut-être arrivée malgré tout.
 
 rate_limited
     all: Le service des comptes reçoit trop de demandes.
-        help: Attendez un peu avant de continuer.
+        help: Attendez un peu, puis regardez la demande. Elle est peut-être arrivée malgré tout.
 
 signin_context_required
-    all: Cette identification est trop ancienne ou ne permet pas d’ajouter un ordinateur.
+    all: Cette session est trop ancienne ou ne permet pas d’ajouter un ordinateur.
         help: Reconnectez-vous.
 
 too_many_waiting
@@ -112,14 +147,18 @@ too_many_waiting
         help: Approuvez ou annulez une demande en attente depuis un autre de vos ordinateurs.
 
 unsupported_method
-    all: Un code reçu par e-mail ne suffit pas pour ajouter cet ordinateur.
+    all: Un code de connexion reçu par e-mail ne suffit pas pour ajouter cet ordinateur.
         help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
-    on studio: Un code reçu par e-mail ne suffit pas pour ajouter studio.
+    on studio: Un code de connexion reçu par e-mail ne suffit pas pour ajouter studio.
+        help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
+    on one without a name: Un code de connexion reçu par e-mail ne suffit pas pour ajouter un ordinateur.
         help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
 
 vault_key_gone
     all: La clé de compte de cet ordinateur n’est plus dans le coffre.
         help: Reconnectez-vous.
     on studio: La clé de compte de studio n’est plus dans le coffre.
+        help: Reconnectez-vous.
+    on one without a name: La clé de compte de l’ordinateur n’est plus dans le coffre.
         help: Reconnectez-vous.
 

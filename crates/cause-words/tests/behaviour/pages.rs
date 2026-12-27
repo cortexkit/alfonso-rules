@@ -18,10 +18,15 @@ fn all_sentences_read_as_they_did() {
         for (module, page) in [
             ("general", general(language)),
             ("account", module("account", language)),
+            ("astrocyte", module("astrocyte", language)),
             ("basal", module("basal", language)),
+            ("broca", module("broca", language)),
+            ("cingulate", module("cingulate", language)),
             ("claustrum", module("claustrum", language)),
+            ("colliculus", module("colliculus", language)),
             ("fusiform", module("fusiform", language)),
             ("insula", module("insula", language)),
+            ("motor", module("motor", language)),
             ("occipital", module("occipital", language)),
             ("striatum", module("striatum", language)),
             ("example", module("example", language)),
@@ -146,6 +151,8 @@ fn samples(values: &[ValueSpec], language: Language) -> Vec<(String, Map<String,
     let mut samples = vec![("all".to_owned(), full.clone(), Where::Here)];
     let studio = || cause_words::on_computer("studio", Some("c1"), language);
     samples.push(("on studio".to_owned(), full.clone(), studio()));
+    let unnamed = cause_words::on_computer("", None, language);
+    samples.push(("on one without a name".to_owned(), full.clone(), unnamed));
     for value in values {
         for (label, form) in forms(value).into_iter().skip(1) {
             let mut other = full.clone();

@@ -10,12 +10,12 @@ account_key_mismatch
         help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
     on studio: studio bilgisayarı hesabın imza anahtarını tanımıyor.
         help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
+    on one without a name: Bir bilgisayar hesabın imza anahtarını tanımıyor.
+        help: Yeni anahtarı yalnızca hesabı siz sıfırladıysanız kabul edin. Aksi hâlde durun ve yardım isteyin.
 
 account_mismatch
-    all: Başka bir hesapta oturum açtınız.
-        help: Bu bilgisayarı eklediğiniz hesabı kullanın.
-    on studio: Başka bir hesapta oturum açtınız.
-        help: studio bilgisayarını eklediğiniz hesabı kullanın.
+    all: Açılan oturum, beklenen hesaba ait değil.
+        help: Hesabı kontrol edip yeniden oturum açın.
 
 address_has_account
     all: Bu adresin zaten bir CortexKit hesabı var.
@@ -26,6 +26,8 @@ already_waiting
         help: Yeni bir istek başlatmadan önce ona bakın.
     on studio: studio bilgisayarının başka bir isteği hâlâ açık.
         help: Yeni bir istek başlatmadan önce ona bakın.
+    on one without a name: O bilgisayarın başka bir isteği hâlâ açık.
+        help: Yeni bir istek başlatmadan önce ona bakın.
 
 binding_pending
     all: GitHub bağlantısı henüz onaylanmadı.
@@ -33,21 +35,44 @@ binding_pending
 
 connected_devices_unavailable
     all: Bağlı Cihazlar hazır değil veya yanıt vermedi.
-        help: Biraz bekleyin ve bağlantıyı yeniden kontrol edin.
+        help: Biraz bekleyin ve bağlantıyı yeniden kontrol edin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 credential_limit
     all: Bu hesap GitHub bağlantısı sınırına ulaştı.
         help: Hangi bağlantıları hâlâ kullandığınıza bakın.
 
 enroll_limit
-    all: Yeni bir bağlı cihaz için yer kalmadı.
-        help: Artık kullanmadığınız bir cihazı kaldırın, ardından yeniden oturum açın.
+    all: Yeni bir bağlı bilgisayar veya telefon için yer kalmadı.
+        help: Artık kullanmadığınız bir bilgisayarı veya telefonu kaldırın, ardından yeniden oturum açın.
 
 enrollment_cancelled
-    all: Bu bilgisayarı ekleme isteği sona erdi.
-        help: Yeniden oturum açmadan önce isteğe bakın.
-    on studio: studio bilgisayarını ekleme isteği sona erdi.
-        help: Yeniden oturum açmadan önce isteğe bakın.
+    all: Bu bilgisayarı ekleme isteği iptal edildi.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
+    on studio: studio bilgisayarını ekleme isteği iptal edildi.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
+    on one without a name: Bir bilgisayarı ekleme isteği iptal edildi.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
+
+enrollment_cancelled_wait
+    all: Bu bilgisayarı ekleme isteği iptal edildi.
+        help: İptalin üzerinden 24 saat geçtikten sonra yeniden oturum açın.
+    on studio: studio bilgisayarını ekleme isteği iptal edildi.
+        help: İptalin üzerinden 24 saat geçtikten sonra yeniden oturum açın.
+    on one without a name: Bir bilgisayarı ekleme isteği iptal edildi.
+        help: İptalin üzerinden 24 saat geçtikten sonra yeniden oturum açın.
+
+enrollment_cooldown
+    all: Önceki bir istek iptal edildi veya reddedildi.
+        help: Hesaba katılmak için yeni bir istek göndermeden önce bekleyin.
+
+enrollment_missing
+    all: Bu bilgisayarın isteği artık hesapta yok.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
+    on studio: studio bilgisayarının isteği artık hesapta yok.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
+    on one without a name: O bilgisayarın isteği artık hesapta yok.
+        help: Yeni bir istek başlatmak için yeniden oturum açın.
 
 github_not_linked
     all: CortexKit hesabınız GitHub ile bağlantılı değil.
@@ -66,6 +91,8 @@ invalid_machine_name
         help: Bilgisayarın adını sistem ayarlarında değiştirin, ardından yeniden oturum açın.
     on studio: studio bilgisayarının adı hesabınızda kullanılamıyor.
         help: Bilgisayarın adını sistem ayarlarında değiştirin, ardından yeniden oturum açın.
+    on one without a name: O bilgisayarın adı hesabınızda kullanılamıyor.
+        help: Bilgisayarın adını sistem ayarlarında değiştirin, ardından yeniden oturum açın.
 
 key_limit
     all: CortexKit hesabınızda yeni bir bilgisayar için yer kalmadı.
@@ -73,14 +100,18 @@ key_limit
 
 key_retired
     all: Hesap, bu bilgisayarın eski anahtarını artık kabul etmiyor.
-        help: Yeni bir anahtar almak için yeniden oturum açın.
+        help: Bilgisayar hesaptan kaldırılmış veya hesap sıfırlanmış olabilir. Yeni bir anahtar almak için yeniden oturum açın.
     on studio: Hesap, studio bilgisayarının eski anahtarını artık kabul etmiyor.
-        help: Yeni bir anahtar almak için yeniden oturum açın.
+        help: Bilgisayar hesaptan kaldırılmış veya hesap sıfırlanmış olabilir. Yeni bir anahtar almak için yeniden oturum açın.
+    on one without a name: Hesap, o bilgisayarın eski anahtarını artık kabul etmiyor.
+        help: Bilgisayar hesaptan kaldırılmış veya hesap sıfırlanmış olabilir. Yeni bir anahtar almak için yeniden oturum açın.
 
 missing_machine_name
     all: Bu bilgisayarın adı yok.
         help: Sistem ayarlarında bilgisayara bir ad verin, ardından yeniden oturum açın.
     on studio: studio bilgisayarının sistem ayarlarında bir ad yazmıyor.
+        help: Sistem ayarlarında bilgisayara bir ad verin, ardından yeniden oturum açın.
+    on one without a name: Bir bilgisayarın adı yok.
         help: Sistem ayarlarında bilgisayara bir ad verin, ardından yeniden oturum açın.
 
 nothing_to_resume
@@ -92,16 +123,20 @@ pair_reply_unconfirmed
         help: Ne olduğunu görmek için kayıtlı isteğe devam edin.
     on studio: studio bilgisayarını ekleme isteği yerine ulaşmış olabilir.
         help: Ne olduğunu görmek için kayıtlı isteğe devam edin.
+    on one without a name: Bir bilgisayarı ekleme isteği yerine ulaşmış olabilir.
+        help: Ne olduğunu görmek için kayıtlı isteğe devam edin.
 
 pair_request_held
     all: Bu bilgisayarı ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
-        help: Kayıtlı isteğe daha sonra devam edin.
+        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
     on studio: studio bilgisayarını ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
-        help: Kayıtlı isteğe daha sonra devam edin.
+        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
+    on one without a name: Bir bilgisayarı ekleme isteğiniz kaydedildi, ama henüz tamamlanamıyor.
+        help: Devam etmeden önce isteğe bakın. Yine de yerine ulaşmış olabilir.
 
 rate_limited
     all: Hesap hizmetine çok fazla istek geliyor.
-        help: Devam etmeden önce biraz bekleyin.
+        help: Biraz bekleyin, sonra isteğe bakın. Yine de yerine ulaşmış olabilir.
 
 signin_context_required
     all: Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.
@@ -112,14 +147,18 @@ too_many_waiting
         help: Diğer bilgisayarlarınızdan birinde, bekleyen bir isteği onaylayın veya iptal edin.
 
 unsupported_method
-    all: E-postayla gelen kod, bu bilgisayarı eklemek için tek başına yetmiyor.
+    all: E-postayla gelen giriş kodu, bu bilgisayarı eklemek için tek başına yetmiyor.
         help: GitHub, Google, Apple veya hesabınıza bağlı bir geçiş anahtarı kullanın.
-    on studio: E-postayla gelen kod, studio bilgisayarını eklemek için tek başına yetmiyor.
+    on studio: E-postayla gelen giriş kodu, studio bilgisayarını eklemek için tek başına yetmiyor.
+        help: GitHub, Google, Apple veya hesabınıza bağlı bir geçiş anahtarı kullanın.
+    on one without a name: E-postayla gelen giriş kodu, bir bilgisayarı eklemek için tek başına yetmiyor.
         help: GitHub, Google, Apple veya hesabınıza bağlı bir geçiş anahtarı kullanın.
 
 vault_key_gone
     all: Bu bilgisayarın hesap anahtarı artık kasada yok.
         help: Yeniden oturum açın.
     on studio: studio bilgisayarının hesap anahtarı artık kasada yok.
+        help: Yeniden oturum açın.
+    on one without a name: O bilgisayarın hesap anahtarı artık kasada yok.
         help: Yeniden oturum açın.
 

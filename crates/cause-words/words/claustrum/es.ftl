@@ -1,5 +1,5 @@
-account_changed = El nuevo inicio de sesión es de otra cuenta, organización, espacio de trabajo o persona.
-    .help = Mira qué inicio de sesión quieres conservar. No se ha reemplazado nada.
+account_changed = La nueva sesión es de otra cuenta, organización, espacio de trabajo o persona.
+    .help = Mira qué sesión quieres conservar. No se ha reemplazado nada.
 account_deletion_requested = Alguien ha pedido eliminar tu cuenta.
     .help = Si no fuiste tú, cancela la solicitud ahora.
 account_device_requested = Un dispositivo nuevo quiere unirse a tu cuenta.
@@ -12,7 +12,7 @@ approval_declined = Rechazaste la confirmación.
 approval_unavailable = La bóveda no pudo obtener la confirmación.
     .help = Comprueba si el cambio se hizo antes de volver a intentarlo.
 bus_unreachable = Tus equipos no pueden compartir cambios en este momento.
-    .help = Si sigue así, deja que CortexKit se revise a sí mismo.
+    .help = Es posible que los cambios tarden más en llegar a tus otros equipos.
 claude_ended = Una sesión de Claude ya no es válida.
     .help = Vuelve a iniciar sesión para seguir usándola.
 claude_ending = Una sesión de Claude caducará pronto.
@@ -43,8 +43,8 @@ key_store_unavailable = { $computer ->
         [here] El almacén de contraseñas de este equipo está bloqueado o no responde.
        *[other] El almacén de contraseñas de { $computer } está bloqueado o no responde.
     }
-    .help = Desbloquéalo. La bóveda se abrirá automáticamente en cuanto pueda leer la clave.
-needs_sign_in = Hay un problema con una clave guardada o un inicio de sesión.
+    .help = Desbloquéalo para que la bóveda pueda leer su clave.
+needs_sign_in = Hay un problema con una clave de API guardada o una sesión.
     .help = Mira qué clave tienes que reemplazar o en qué cuenta tienes que volver a iniciar sesión.
 password_needed = La bóveda necesita su contraseña.
     .help = Escribe la contraseña de la bóveda, no la de un archivo de recuperación.
@@ -67,25 +67,25 @@ recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que
     .help = Comprueba la clave de recuperación antes de confiar en ella.
 recovery_write_failed = La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
     .help = Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia la { -credential-vault }.
-renewal_delayed = La renovación de un inicio de sesión está tardando demasiado.
+renewal_delayed = La renovación de una sesión está tardando demasiado.
     .help = Reinicia la { -credential-vault } para ver si tienes que volver a iniciar sesión.
-renewal_failing = La bóveda lleva más de un día sin poder renovar un inicio de sesión.
+renewal_failing = La bóveda lleva más de un día sin poder renovar una sesión.
     .help = Si deja de funcionar, vuelve a iniciar sesión.
-renewal_interrupted = La { -credential-vault } se detuvo mientras renovaba un inicio de sesión.
+renewal_interrupted = La { -credential-vault } se detuvo mientras renovaba una sesión.
     .help = Vuelve a iniciar sesión. Es posible que el servicio ya haya reemplazado la sesión anterior.
-saved_account_unknown = La bóveda no sabe de qué cuenta es el inicio de sesión guardado.
-    .help = Compruébalo antes de reemplazarlo. No se ha reemplazado nada.
+saved_account_unknown = La bóveda no sabe de qué cuenta es la sesión guardada.
+    .help = Compruébalo antes de reemplazarla. No se ha reemplazado nada.
 saved_item_unreadable = La bóveda no puede leer un elemento guardado.
     .help = Mira qué elemento hay que reemplazar.
-secret_key_placeholder = Esto parece más un texto de ejemplo que una clave.
+secret_key_placeholder = Esto parece más un texto de ejemplo que una clave de API.
     .help = Pega la clave que te dio el servicio.
-secret_key_too_short = Esta clave es demasiado corta.
+secret_key_too_short = Esta clave de API es demasiado corta.
     .help = Pega la clave completa que te dio el servicio.
-secret_key_unsendable = La clave contiene un carácter que no se puede enviar al servicio.
+secret_key_unsendable = La clave de API contiene un carácter que no se puede enviar al servicio.
     .help = Vuelve a copiar la clave y comprueba que no sobren caracteres.
 shared_login_update_needed = { $computer ->
-        [here] En este equipo faltan algunos inicios de sesión compartidos o no están al día.
-       *[other] En { $computer } faltan algunos inicios de sesión compartidos o no están al día.
+        [here] En este equipo faltan algunas sesiones compartidas o no están al día.
+       *[other] En { $computer } faltan algunas sesiones compartidas o no están al día.
     }
     .help = { $computer ->
         [here] Actualiza CortexKit en este equipo.
@@ -102,20 +102,20 @@ store_not_private = { $computer ->
     .help = Limita el acceso a tu cuenta.
 store_unreadable = La bóveda no puede leer sus datos.
     .help = Comprueba que el disco no esté lleno. Después, reinicia la { -credential-vault }.
-sync_failed = Las claves guardadas no se sincronizan con otro equipo.
+sync_failed = Las claves de API guardadas no se sincronizan con otro equipo.
     .help = Mira el estado de la sincronización para saber por qué.
 sync_item_unreadable = { $computer ->
-        [here] Una clave guardada no se puede abrir aquí, así que este equipo no envía cambios.
-       *[other] Una clave guardada no se puede abrir en { $computer }, así que desde allí no se envían cambios.
+        [here] Una clave de API guardada no se puede abrir aquí, así que este equipo no envía cambios.
+       *[other] Una clave de API guardada no se puede abrir en { $computer }, así que desde allí no se envían cambios.
     }
     .help = Mira el estado de la sincronización para ver cuál es el problema.
 sync_key_unverified = La bóveda no puede verificar la clave que se usa para sincronizar con otro equipo.
     .help = Actualiza CortexKit en los dos equipos.
 sync_too_many_keys = { $computer ->
-        [here] Este equipo tiene demasiadas claves guardadas para sincronizarlas.
-       *[other] { $computer } tiene demasiadas claves guardadas para sincronizarlas.
+        [here] Este equipo tiene demasiadas claves de API guardadas para sincronizarlas.
+       *[other] { $computer } tiene demasiadas claves de API guardadas para sincronizarlas.
     }
-    .help = Mira qué claves ya no necesitas.
+    .help = Mira qué claves de API ya no necesitas.
 sync_update_needed = Esta bóveda no puede leer un cambio hecho en otro equipo.
     .help = { $computer ->
         [here] Actualiza CortexKit en este equipo.

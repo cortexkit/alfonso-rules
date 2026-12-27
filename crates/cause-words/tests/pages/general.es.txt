@@ -1,14 +1,14 @@
 sign_in
-    insula: «Límites de uso» tiene un problema con un inicio de sesión o una clave.
-    claustrum: «Bóveda de credenciales» tiene un problema con un inicio de sesión o una clave.
-    daemon: «CortexKit» tiene un problema con un inicio de sesión o una clave.
-    newer-than-this: «newer-than-this» tiene un problema con un inicio de sesión o una clave.
+    insula: «Límites de uso» tiene un problema con una sesión o una clave de API.
+    claustrum: «Bóveda de credenciales» tiene un problema con una sesión o una clave de API.
+    daemon: «CortexKit» tiene un problema con una sesión o una clave de API.
+    newer-than-this: «newer-than-this» tiene un problema con una sesión o una clave de API.
 
 vault_locked
-    insula: «Límites de uso» no puede leer tus claves guardadas hasta que las desbloquees.
-    claustrum: «Bóveda de credenciales» no puede leer tus claves guardadas hasta que las desbloquees.
-    daemon: «CortexKit» no puede leer tus claves guardadas hasta que las desbloquees.
-    newer-than-this: «newer-than-this» no puede leer tus claves guardadas hasta que las desbloquees.
+    insula: «Límites de uso» no puede leer tus claves de API guardadas hasta que las desbloquees.
+    claustrum: «Bóveda de credenciales» no puede leer tus claves de API guardadas hasta que las desbloquees.
+    daemon: «CortexKit» no puede leer tus claves de API guardadas hasta que las desbloquees.
+    newer-than-this: «newer-than-this» no puede leer tus claves de API guardadas hasta que las desbloquees.
 
 permission
     insula: A «Límites de uso» le falta un permiso.

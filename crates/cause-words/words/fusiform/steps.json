@@ -1,7 +1,9 @@
 {
   "cannot_read_data": "restart_module",
   "catalog_installing": "restart_module",
+  "catalog_problem": "restart_module",
   "catalog_rechecking": "restart_module",
+  "catalog_trust_problem": "restart_module",
   "catalog_update_slow": "restart_module",
   "catalog_update_unusable": "open_updates",
   "catalog_withdrawn": "open_updates",

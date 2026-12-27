@@ -8,10 +8,11 @@ agent_moved
 
 agent_moving
     all: The Fonso is moving to another computer.
-        help: Try again when the move is complete.
+        help: No new runs start during the move. Some automations may need approval afterwards.
 
 agent_retired
     all: This automation needs a Fonso that has been retired.
+        help: Ask a Fonso to set it up without the retired Fonso.
 
 approval_declined
     all: You declined the request to run this automation.
@@ -23,10 +24,13 @@ approval_expired
 
 bus_unreachable
     all: Automations has been unable to receive events for 1:30.
+        help: It keeps trying. Some events may arrive late or be too old to use.
     without duration: Automations can’t receive events.
+        help: It keeps trying. Some events may arrive late or be too old to use.
 
 event_reader_retrying
     all: Automations is trying to receive events again. Some automations may start late.
+        help: Some events may be too old to use when they arrive.
 
 flow_change_unknown
     all: Automations couldn’t confirm whether the change took effect.
@@ -34,13 +38,15 @@ flow_change_unknown
 
 flow_needs_reconcile
     all: Automations can’t tell whether a step of this automation finished.
-        help: Review the request before repeating the step.
+        help: Check what the step did before you repeat it.
 
 flow_not_found
     all: Automations couldn’t find this automation.
+        help: Refresh the list.
 
 flow_read_failed
     all: Automations couldn’t read the requested information.
+        help: Try again in a moment.
 
 flow_removed
     all: This automation has been removed.
@@ -51,12 +57,15 @@ key_not_granted
 
 managed_copy
     all: You can’t remove this automation from the list of automations.
+        help: Change it where it was set up.
 
 module_not_running
     all: Credential Vault isn’t running on this computer.
         help: Check that it’s installed here.
     on studio: Credential Vault isn’t running on studio.
         help: Check that it’s installed on studio.
+    on one without a name: Credential Vault isn’t running on a computer.
+        help: Check that it’s installed on a computer.
     module without a name: newer-than-this isn’t running on this computer.
         help: Check that it’s installed here.
 
@@ -76,9 +85,12 @@ move_package_missing
         help: Install the package on this computer.
     on studio: studio has no approved version of the package this automation needs.
         help: Install the package on studio.
+    on one without a name: A computer has no approved version of the package this automation needs.
+        help: Install the package on a computer.
 
 move_reason_unknown
     all: Automations couldn’t tell why this automation is still waiting after the move.
+        help: Try again in a moment.
 
 move_settings_invalid
     all: The settings of this automation don’t work on the new computer.
@@ -89,30 +101,47 @@ move_version_mismatch
         help: Update the package.
     on studio: The same package version contains different instructions on studio.
         help: Update the package.
+    on one without a name: The same package version contains different instructions on a computer.
+        help: Update the package.
 
 permission_lost
     all: This automation lost a permission it needs.
+        help: Check its permissions. If it stays paused after you restore them, choose Resume.
 
 permissions_refused
     all: This computer refused 2 requests for automation permissions.
+        help: Automations that need those permissions may not run.
     on studio: studio refused 2 requests for automation permissions.
+        help: Automations that need those permissions may not run.
+    on one without a name: A computer refused 2 requests for automation permissions.
+        help: Automations that need those permissions may not run.
     count 0: This computer refused 0 requests for automation permissions.
+        help: Automations that need those permissions may not run.
     count 1: This computer refused one request for automation permissions.
+        help: Automations that need those permissions may not run.
     count 5: This computer refused 5 requests for automation permissions.
+        help: Automations that need those permissions may not run.
     count 1000000: This computer refused 1000000 requests for automation permissions.
+        help: Automations that need those permissions may not run.
     without count: This computer refused a request for automation permissions.
+        help: Automations that need those permissions may not run.
 
 persona_off
     all: The persona that provides this automation is off.
+        help: Turn the persona back on.
 
 persona_unknown
     all: This package has no automation for that persona.
+        help: Refresh the list.
 
 rate_paused
     all: Automations paused this automation because it repeatedly reached its limit.
+        help: It stays paused until you turn it back on.
 
 restarting_after_error
     all: Automations stopped after an error and needs to restart.
+        help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+        command: ck doctor
 
 run_cancelled
     all: The run was cancelled. Some steps may have finished.
@@ -125,9 +154,13 @@ run_failed
 
 run_log_damaged
     all: Automations can’t start because its record of unfinished runs is damaged.
+        help: Let CortexKit check itself. It tells you what you can do to recover.
+        command: ck doctor
 
 start_failed
     all: Automations couldn’t start.
+        help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+        command: ck doctor
 
 starting
     all: Automations is starting.
@@ -141,6 +174,7 @@ waiting_for_card
 
 waiting_for_key
     all: A key this automation needs hasn’t been confirmed yet.
+        help: Check whether you need to add the key.
 
 worker_missing
     all: The program that runs your automations is missing.
@@ -149,4 +183,6 @@ worker_missing
 
 worker_start_failed
     all: Automations couldn’t start the program that runs your automations.
+        help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+        command: ck doctor
 

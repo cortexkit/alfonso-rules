@@ -3,8 +3,9 @@ agent_archived = Der Fonso, dem diese Automatisierung gehört, ist archiviert.
 agent_moved = Der Fonso wurde auf einen anderen Computer verschoben.
     .help = Verwalte diese Automatisierung dort.
 agent_moving = Der Fonso wird gerade auf einen anderen Computer verschoben.
-    .help = Versuch es noch einmal, sobald er dort ist.
+    .help = Bis er dort ist, beginnen keine neuen Durchläufe. Danach brauchen manche Automatisierungen vielleicht eine Genehmigung.
 agent_retired = Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
+    .help = Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.
 approval_declined = Du hast es abgelehnt, diese Automatisierung auszuführen.
     .help = Wenn du sie jetzt doch willst, bitte den Fonso, eine neue Version zu installieren.
 approval_expired = Die Genehmigungsanfrage ist ohne Antwort zu Ende gegangen.
@@ -13,23 +14,30 @@ bus_unreachable = { $duration ->
         [missing] „{ -automations }“ kann keine Ereignisse empfangen.
        *[other] „{ -automations }“ kann keine Ereignisse empfangen. Das dauert schon { $duration }.
     }
+    .help = Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
 event_reader_retrying = „{ -automations }“ versucht wieder, Ereignisse zu empfangen. Einige Automatisierungen starten vielleicht verspätet.
+    .help = Manche Ereignisse sind vielleicht zu alt, wenn sie ankommen.
 flow_change_unknown = „{ -automations }“ konnte nicht feststellen, ob die Änderung angekommen ist.
     .help = Sieh dir die Automatisierung an, bevor du es noch einmal versuchst.
 flow_needs_reconcile = Es ist unklar, ob ein Schritt dieser Automatisierung fertig geworden ist.
-    .help = Sieh dir die Anfrage an, bevor du den Schritt wiederholst.
+    .help = Sieh nach, was der Schritt getan hat, bevor du ihn wiederholst.
 flow_not_found = Diese Automatisierung wurde nicht gefunden.
+    .help = Aktualisiere die Liste.
 flow_read_failed = „{ -automations }“ konnte die angeforderten Informationen nicht lesen.
+    .help = Versuch es gleich noch einmal.
 flow_removed = Diese Automatisierung wurde entfernt.
 key_not_granted = Diese Automatisierung darf einen Schlüssel nicht verwenden, den sie braucht.
     .help = Füge den Schlüssel hinzu und bitte den Fonso, eine neue Version der Automatisierung zu installieren.
 managed_copy = Du kannst diese Automatisierung nicht aus der Liste der Automatisierungen entfernen.
+    .help = Ändere sie dort, wo sie eingerichtet wurde.
 module_not_running = { $computer ->
         [here] „{ $module }“ läuft auf diesem Computer nicht.
+        [unnamed] „{ $module }“ läuft auf dem Computer nicht.
        *[other] „{ $module }“ läuft auf { $computer } nicht.
     }
     .help = { $computer ->
         [here] Sieh nach, ob es hier installiert ist.
+        [unnamed] Sieh nach, ob es dort installiert ist.
        *[other] Sieh nach, ob es auf { $computer } installiert ist.
     }
 move_check_pending = Diese Automatisierung konnte auf dem neuen Computer nicht fertig geprüft werden.
@@ -39,26 +47,36 @@ move_install_failed = Diese Automatisierung konnte auf dem neuen Computer nicht 
 move_not_checked = Diese Automatisierung wurde auf dem neuen Computer noch nicht geprüft.
 move_package_missing = { $computer ->
         [here] Auf diesem Computer gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
+        [unnamed] Auf dem Computer gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
        *[other] Auf { $computer } gibt es keine genehmigte Version des Pakets, das diese Automatisierung braucht.
     }
     .help = { $computer ->
         [here] Installiere das Paket auf diesem Computer.
+        [unnamed] Installiere das Paket dort.
        *[other] Installiere das Paket auf { $computer }.
     }
 move_reason_unknown = Es ist unklar, warum diese Automatisierung nach dem Verschieben noch wartet.
+    .help = Versuch es gleich noch einmal.
 move_settings_invalid = Die Einstellungen dieser Automatisierung funktionieren auf dem neuen Computer nicht.
     .help = Bitte den Fonso, sie mit anderen Einstellungen zu starten.
 move_version_mismatch = { $computer ->
         [here] Dieselbe Version des Pakets enthält auf diesem Computer andere Anweisungen.
+        [unnamed] Dieselbe Version des Pakets enthält auf dem Computer andere Anweisungen.
        *[other] Dieselbe Version des Pakets enthält auf { $computer } andere Anweisungen.
     }
     .help = Aktualisiere das Paket.
 permission_lost = Diese Automatisierung hat eine Berechtigung verloren, die sie braucht.
+    .help = Prüfe ihre Berechtigungen. Wenn du sie wieder erteilt hast und die Automatisierung angehalten bleibt, wähle „Fortsetzen“.
 permissions_refused = { $computer ->
         [here] { $count ->
             [missing] Dieser Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
             [one] Dieser Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
            *[other] Dieser Computer hat { $count } Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
+        }
+        [unnamed] { $count ->
+            [missing] Ein Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
+            [one] Ein Computer hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
+           *[other] Ein Computer hat { $count } Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
         }
        *[other] { $count ->
             [missing] { $computer } hat eine Anfrage nach Berechtigungen für Automatisierungen abgelehnt.
@@ -66,20 +84,29 @@ permissions_refused = { $computer ->
            *[other] { $computer } hat { $count } Anfragen nach Berechtigungen für Automatisierungen abgelehnt.
         }
     }
+    .help = Automatisierungen, die diese Berechtigungen brauchen, laufen vielleicht nicht.
 persona_off = Die Persona, zu der diese Automatisierung gehört, ist ausgeschaltet.
+    .help = Schalte die Persona wieder ein.
 persona_unknown = In diesem Paket gibt es für diese Persona keine Automatisierung.
+    .help = Aktualisiere die Liste.
 rate_paused = Diese Automatisierung wurde angehalten, weil sie ihr Limit wiederholt erreicht hat.
+    .help = Sie bleibt angehalten, bis du sie wieder einschaltest.
 restarting_after_error = „{ -automations }“ wurde nach einem Fehler beendet und muss neu starten.
+    .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
 run_cancelled = Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
 run_engine_mismatch = Dieser Durchlauf kann nicht weitergehen, weil sich das Programm dafür geändert hat.
 run_failed = Der Durchlauf ist fehlgeschlagen. Einige Schritte sind vielleicht schon erledigt.
 run_log_damaged = „{ -automations }“ kann nicht starten, weil die Aufzeichnung der unvollendeten Durchläufe beschädigt ist.
+    .help = Lass CortexKit sich selbst prüfen. Es sagt dir, wie du das wiederherstellen kannst.
 start_failed = „{ -automations }“ konnte nicht starten.
+    .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
 starting = „{ -automations }“ startet gerade.
 stopping = „{ -automations }“ wird gerade beendet.
 waiting_for_card = Diese Automatisierung braucht deine Genehmigung.
     .help = Sieh dir die Anfrage an.
 waiting_for_key = Ein Schlüssel, den diese Automatisierung braucht, ist noch nicht bestätigt.
+    .help = Sieh nach, ob du den Schlüssel hinzufügen musst.
 worker_missing = Das Programm, das deine Automatisierungen ausführt, fehlt.
     .help = Installiere es noch einmal.
 worker_start_failed = Das Programm, das deine Automatisierungen ausführt, konnte nicht gestartet werden.
+    .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.

@@ -2,11 +2,16 @@ cannot_read_data = { -model-catalog } isn’t allowed to open its data, so it of
     .help = Check that your account may open and change its files. Then restart { -model-catalog }.
 catalog_installing = { -model-catalog } is checking and loading its catalog. Until that is done, it offers no models.
     .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
+catalog_problem = { -model-catalog } found a problem with its catalog. It goes on checking by itself.
+    .help = If this lasts, restart { -model-catalog }.
 catalog_rechecking = { -model-catalog } is checking its catalog again. Your models stay available.
     .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
 # Grades are what the person thinks of a model, such as "good for code".
 catalog_reloaded = { -model-catalog } found a fault in its data and loaded the catalog again.
     .help = Check that your own grades are complete.
+    .command = ck models grades
+catalog_trust_problem = { -model-catalog } couldn’t check whether its catalog can still be trusted. It keeps trying by itself.
+    .help = If this lasts, restart { -model-catalog }.
 catalog_update_slow = An update of the catalog takes longer than usual. Your models stay available.
     .help = If this lasts for more than 15 minutes, restart { -model-catalog }.
 catalog_update_unusable = { -model-catalog } couldn’t use the newest update of the catalog. It keeps trying by itself.
@@ -49,8 +54,8 @@ file_not_saved = { -model-catalog } can’t save one of its files. It keeps tryi
     .help = Check that your account may change the files in its data folder.
 first_catalog_loading = { -model-catalog } is loading its first catalog. The models are usually there within a minute.
 news_delayed = News about models and prices can reach other parts of CortexKit a little later at the moment.
-own_entries_not_backed_up = Your own grades, marks and corrections aren’t backed up at the moment.
-    .help = Check that the disk has free space. Then restart { -model-catalog }.
+own_entries_not_backed_up = Your own grades, marks and corrections may not be backed up at the moment.
+    .help = Check that the disk has free space and that your account may change the files of { -model-catalog }. Then restart { -model-catalog }.
 # A proxy is a computer through which a network sends everything to the internet.
 proxy_unreachable = { -model-catalog } can’t get through this network’s proxy.
     .help = Check the proxy address in the settings. On a company network, your IT department can help.

@@ -1,0 +1,8 @@
+chat_address_in_use
+    all: A chat can’t be restored because its ID is already in use.
+        help: Keep the backup and any chats on this computer.
+    on studio: A chat can’t be restored because its ID is already in use.
+        help: Keep the backup and any chats on studio.
+    on one without a name: A chat can’t be restored because its ID is already in use.
+        help: Keep the backup and any chats on a computer.
+

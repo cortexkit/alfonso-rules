@@ -7,11 +7,8 @@ account_key_mismatch = { $computer ->
        *[other] { $computer } doesn’t recognize the account’s signing key.
     }
     .help = Accept the new key only if you reset the account. Otherwise, stop and ask for help.
-account_mismatch = You signed in to a different account.
-    .help = { $computer ->
-        [here] Use the account you added this computer to.
-       *[other] Use the account you added { $computer } to.
-    }
+account_mismatch = The sign-in doesn’t match the expected account.
+    .help = Check the account and sign in again.
 # The email address that the person has typed.
 address_has_account = This address already has a CortexKit account.
     .help = Use the method you used to sign in before.
@@ -23,16 +20,29 @@ already_waiting = { $computer ->
 binding_pending = The GitHub connection is still being confirmed.
     .help = Check again in a minute.
 connected_devices_unavailable = { -connected-devices } isn’t ready or didn’t answer.
-    .help = Wait a moment and check the connection again.
+    .help = Wait a moment and check the connection again. If this continues, let CortexKit check itself.
+    .command = ck doctor
 credential_limit = This account has reached its limit for GitHub connections.
     .help = Check which connections you still use.
-enroll_limit = There’s no room for another connected device.
-    .help = Remove a device you no longer use, then sign in again.
+enroll_limit = There’s no room for another connected computer or phone.
+    .help = Remove a computer or a phone you no longer use, then sign in again.
 enrollment_cancelled = { $computer ->
-        [here] The request to add this computer ended.
-       *[other] The request to add { $computer } ended.
+        [here] The request to add this computer was cancelled.
+       *[other] The request to add { $computer } was cancelled.
     }
-    .help = Check the request before signing in again.
+    .help = Sign in again to start a new request.
+enrollment_cancelled_wait = { $computer ->
+        [here] The request to add this computer was cancelled.
+       *[other] The request to add { $computer } was cancelled.
+    }
+    .help = Sign in again once 24 hours have passed since the cancellation.
+enrollment_cooldown = An earlier request was cancelled or declined.
+    .help = Wait before requesting to join again.
+enrollment_missing = { $computer ->
+        [here] The account no longer has this computer’s request.
+       *[other] The account no longer has the request of { $computer }.
+    }
+    .help = Sign in again to start a new request.
 github_not_linked = Your CortexKit account isn’t linked to GitHub.
     .help = Link GitHub to your account first.
 github_unavailable = GitHub isn’t available right now.
@@ -50,7 +60,7 @@ key_retired = { $computer ->
         [here] The account no longer accepts this computer’s old key.
        *[other] The account no longer accepts the old key of { $computer }.
     }
-    .help = Sign in again to get a new key.
+    .help = The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
 # The app itself may still know a name for the other computer.
 missing_machine_name = { $computer ->
         [here] This computer has no name.
@@ -68,9 +78,9 @@ pair_request_held = { $computer ->
         [here] Your request to add this computer is saved but can’t be finished yet.
        *[other] Your request to add { $computer } is saved but can’t be finished yet.
     }
-    .help = Continue the saved request later.
+    .help = Check the request before you continue it. It may have gone through all the same.
 rate_limited = The account service is getting too many requests.
-    .help = Wait a little before continuing.
+    .help = Wait a little, then check the request. It may have gone through all the same.
 signin_context_required = This sign-in is too old or can’t add a computer.
     .help = Sign in again.
 too_many_waiting = Too many devices are waiting to join your account.

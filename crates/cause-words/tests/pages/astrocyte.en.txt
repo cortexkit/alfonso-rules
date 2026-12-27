@@ -1,0 +1,120 @@
+approvals_unavailable
+    all: Approvals isn’t available, so paid work that needs approval can’t start.
+
+breakdown_unavailable
+    all: This category isn’t available for this report.
+        help: Choose another category.
+
+breakdowns_incompatible
+    all: These categories can’t be used together in one report.
+        help: Choose a different combination.
+
+call_not_found
+    all: Spending Tracker couldn’t find this call.
+
+combined_read_unavailable
+    all: Spending Tracker couldn’t get figures for all your computers.
+        help: Choose one computer or try again later.
+
+filter_empty
+    all: A filter has no values selected.
+        help: Select a value or remove the filter.
+
+freshness_unknown
+    all: Spending Tracker couldn’t check how up to date its records are.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
+
+history_not_supported
+    all: This version of Spending Tracker can’t show the cache history for that program.
+
+hour_offset_unsupported
+    all: Hourly figures are available only when the time difference from UTC is a whole number of hours throughout the period.
+        help: Choose daily figures or use UTC.
+
+invalid_date_range
+    all: The report needs a start date before the end date.
+
+limits_not_updated
+    all: Spending Tracker couldn’t update the totals for spending limits. It may still use earlier figures.
+
+limits_use_utc
+    all: This computer’s time zone is unknown. Daily and monthly spending limits reset at midnight UTC.
+        help: Check this computer’s time zone.
+    on studio: The time zone of studio is unknown. Daily and monthly spending limits reset at midnight UTC there.
+        help: Check the time zone of studio.
+    on one without a name: The time zone of a computer is unknown. Daily and monthly spending limits reset at midnight UTC there.
+        help: Check the time zone of a computer.
+
+period_too_long
+    all: The selected period is too long for this report.
+        help: Choose a shorter period.
+
+recording_failed
+    all: Spending Tracker had trouble recording new calls from Claude Code in Credential Vault.
+        help: Look at the state of Spending Tracker to see the details.
+        command: ck health astrocyte --verbose
+    module without a name: Spending Tracker had trouble recording new calls from Claude Code in newer-than-this.
+        help: Look at the state of Spending Tracker to see the details.
+        command: ck health astrocyte --verbose
+    without module: Spending Tracker had trouble recording new calls from Claude Code.
+        help: Look at the state of Spending Tracker to see the details.
+        command: ck health astrocyte --verbose
+    program without a name: Spending Tracker had trouble recording new calls from newer-than-this in Credential Vault.
+        help: Look at the state of Spending Tracker to see the details.
+        command: ck health astrocyte --verbose
+    without program: Spending Tracker had trouble recording new calls from Credential Vault.
+        help: Look at the state of Spending Tracker to see the details.
+        command: ck health astrocyte --verbose
+
+records_late
+    all: Spending Tracker hasn’t received a recent update from Claude Code in Credential Vault.
+    module without a name: Spending Tracker hasn’t received a recent update from Claude Code in newer-than-this.
+    without module: Spending Tracker hasn’t received a recent update from Claude Code.
+    program without a name: Spending Tracker hasn’t received a recent update from newer-than-this in Credential Vault.
+    without program: Spending Tracker hasn’t received a recent update from Credential Vault.
+
+records_skipped
+    all: Spending Tracker couldn’t read some new records from Claude Code in Credential Vault. Spending may be missing.
+        help: Check for updates to CortexKit.
+    module without a name: Spending Tracker couldn’t read some new records from Claude Code in newer-than-this. Spending may be missing.
+        help: Check for updates to CortexKit.
+    without module: Spending Tracker couldn’t read some new records from Claude Code. Spending may be missing.
+        help: Check for updates to CortexKit.
+    program without a name: Spending Tracker couldn’t read some new records from newer-than-this in Credential Vault. Spending may be missing.
+        help: Check for updates to CortexKit.
+    without program: Spending Tracker couldn’t read some new records from Credential Vault. Spending may be missing.
+        help: Check for updates to CortexKit.
+
+reply_too_large
+    all: The result is too large to send in one reply.
+        help: Request less data at a time.
+
+run_not_found
+    all: Spending Tracker couldn’t find this run.
+
+settings_not_applied
+    all: Spending Tracker couldn’t apply the new settings. The previous settings still apply.
+        help: Check your spending settings.
+
+shared_totals_unavailable
+    all: This computer couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+    on studio: studio couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+    on one without a name: A computer couldn’t exchange spending totals with your other computers. It won’t allow new paid work under a spending limit.
+
+shared_totals_unreadable
+    all: This computer couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.
+        help: Check for updates to CortexKit on all your computers.
+    on studio: studio couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.
+        help: Check for updates to CortexKit on all your computers.
+    on one without a name: A computer couldn’t read another computer’s spending totals. It won’t allow new paid work under a spending limit.
+        help: Check for updates to CortexKit on all your computers.
+
+step_position_expired
+    all: The saved position is no longer available in the live history.
+        help: Reload the steps.
+
+unknown_time_zone
+    all: Spending Tracker doesn’t recognize this time zone.
+        help: Choose another time zone.
+

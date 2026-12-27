@@ -10,12 +10,12 @@ account_key_mismatch
         help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
     on studio: studio doesn’t recognize the account’s signing key.
         help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
+    on one without a name: A computer doesn’t recognize the account’s signing key.
+        help: Accept the new key only if you reset the account. Otherwise, stop and ask for help.
 
 account_mismatch
-    all: You signed in to a different account.
-        help: Use the account you added this computer to.
-    on studio: You signed in to a different account.
-        help: Use the account you added studio to.
+    all: The sign-in doesn’t match the expected account.
+        help: Check the account and sign in again.
 
 address_has_account
     all: This address already has a CortexKit account.
@@ -26,6 +26,8 @@ already_waiting
         help: Check that request before starting another one.
     on studio: Another request from studio is still open.
         help: Check that request before starting another one.
+    on one without a name: Another request from a computer is still open.
+        help: Check that request before starting another one.
 
 binding_pending
     all: The GitHub connection is still being confirmed.
@@ -33,21 +35,44 @@ binding_pending
 
 connected_devices_unavailable
     all: Connected Devices isn’t ready or didn’t answer.
-        help: Wait a moment and check the connection again.
+        help: Wait a moment and check the connection again. If this continues, let CortexKit check itself.
+        command: ck doctor
 
 credential_limit
     all: This account has reached its limit for GitHub connections.
         help: Check which connections you still use.
 
 enroll_limit
-    all: There’s no room for another connected device.
-        help: Remove a device you no longer use, then sign in again.
+    all: There’s no room for another connected computer or phone.
+        help: Remove a computer or a phone you no longer use, then sign in again.
 
 enrollment_cancelled
-    all: The request to add this computer ended.
-        help: Check the request before signing in again.
-    on studio: The request to add studio ended.
-        help: Check the request before signing in again.
+    all: The request to add this computer was cancelled.
+        help: Sign in again to start a new request.
+    on studio: The request to add studio was cancelled.
+        help: Sign in again to start a new request.
+    on one without a name: The request to add a computer was cancelled.
+        help: Sign in again to start a new request.
+
+enrollment_cancelled_wait
+    all: The request to add this computer was cancelled.
+        help: Sign in again once 24 hours have passed since the cancellation.
+    on studio: The request to add studio was cancelled.
+        help: Sign in again once 24 hours have passed since the cancellation.
+    on one without a name: The request to add a computer was cancelled.
+        help: Sign in again once 24 hours have passed since the cancellation.
+
+enrollment_cooldown
+    all: An earlier request was cancelled or declined.
+        help: Wait before requesting to join again.
+
+enrollment_missing
+    all: The account no longer has this computer’s request.
+        help: Sign in again to start a new request.
+    on studio: The account no longer has the request of studio.
+        help: Sign in again to start a new request.
+    on one without a name: The account no longer has the request of a computer.
+        help: Sign in again to start a new request.
 
 github_not_linked
     all: Your CortexKit account isn’t linked to GitHub.
@@ -66,6 +91,8 @@ invalid_machine_name
         help: Rename the computer in system settings, then sign in again.
     on studio: The name of studio can’t be used for your account.
         help: Rename the computer in system settings, then sign in again.
+    on one without a name: The name of a computer can’t be used for your account.
+        help: Rename the computer in system settings, then sign in again.
 
 key_limit
     all: There’s no room for another computer in your CortexKit account.
@@ -73,14 +100,18 @@ key_limit
 
 key_retired
     all: The account no longer accepts this computer’s old key.
-        help: Sign in again to get a new key.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
     on studio: The account no longer accepts the old key of studio.
-        help: Sign in again to get a new key.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
+    on one without a name: The account no longer accepts the old key of a computer.
+        help: The computer may have been removed from the account, or the account was reset. Sign in again to get a new key.
 
 missing_machine_name
     all: This computer has no name.
         help: Give the computer a name in system settings, then sign in again.
     on studio: studio has no name in its system settings.
+        help: Give the computer a name in system settings, then sign in again.
+    on one without a name: A computer has no name in its system settings.
         help: Give the computer a name in system settings, then sign in again.
 
 nothing_to_resume
@@ -92,16 +123,20 @@ pair_reply_unconfirmed
         help: Continue the saved request to check what happened.
     on studio: The request to add studio may have gone through.
         help: Continue the saved request to check what happened.
+    on one without a name: The request to add a computer may have gone through.
+        help: Continue the saved request to check what happened.
 
 pair_request_held
     all: Your request to add this computer is saved but can’t be finished yet.
-        help: Continue the saved request later.
+        help: Check the request before you continue it. It may have gone through all the same.
     on studio: Your request to add studio is saved but can’t be finished yet.
-        help: Continue the saved request later.
+        help: Check the request before you continue it. It may have gone through all the same.
+    on one without a name: Your request to add a computer is saved but can’t be finished yet.
+        help: Check the request before you continue it. It may have gone through all the same.
 
 rate_limited
     all: The account service is getting too many requests.
-        help: Wait a little before continuing.
+        help: Wait a little, then check the request. It may have gone through all the same.
 
 signin_context_required
     all: This sign-in is too old or can’t add a computer.
@@ -116,10 +151,14 @@ unsupported_method
         help: Use GitHub, Google, Apple or a passkey linked to your account.
     on studio: An email code alone can’t add studio.
         help: Use GitHub, Google, Apple or a passkey linked to your account.
+    on one without a name: An email code alone can’t add a computer.
+        help: Use GitHub, Google, Apple or a passkey linked to your account.
 
 vault_key_gone
     all: The vault no longer has this computer’s account key.
         help: Sign in again.
     on studio: The vault no longer has the account key of studio.
+        help: Sign in again.
+    on one without a name: The vault no longer has the account key of a computer.
         help: Sign in again.
 

@@ -1,0 +1,5 @@
+de.ftl:1: in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `$place` has none
+fr.ftl:1: in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `$place` has none
+tr.ftl:1: in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `$place` has none
+tr.ftl:5: in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `$computer` has none
+zh-Hans.ftl:1: in this language “a computer” doesn’t fit into the place of a name, so this choice needs `[unnamed]`, for when `$place` has none

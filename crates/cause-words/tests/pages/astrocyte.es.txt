@@ -1,0 +1,120 @@
+approvals_unavailable
+    all: «Aprobaciones» no está disponible, así que no puede empezar ningún trabajo de pago que necesite aprobación.
+
+breakdown_unavailable
+    all: Esta categoría no está disponible para este informe.
+        help: Elige otra categoría.
+
+breakdowns_incompatible
+    all: Estas categorías no se pueden usar juntas en un informe.
+        help: Elige otra combinación.
+
+call_not_found
+    all: «Control de gastos» no encontró esta llamada al modelo.
+
+combined_read_unavailable
+    all: «Control de gastos» no pudo reunir los datos de todos tus equipos.
+        help: Elige un solo equipo o vuelve a intentarlo más tarde.
+
+filter_empty
+    all: Un filtro no tiene ningún valor seleccionado.
+        help: Selecciona un valor o quita el filtro.
+
+freshness_unknown
+    all: «Control de gastos» no pudo comprobar si sus registros están al día.
+        help: Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
+history_not_supported
+    all: Esta versión de «Control de gastos» no puede mostrar el historial de la caché de ese programa.
+
+hour_offset_unsupported
+    all: Solo hay datos por hora si la diferencia con UTC es de horas completas durante todo el periodo.
+        help: Elige datos por día o usa UTC.
+
+invalid_date_range
+    all: El informe debe empezar antes de su fecha de fin.
+
+limits_not_updated
+    all: «Control de gastos» no pudo actualizar los totales de los límites de gasto. Es posible que siga usando cifras anteriores.
+
+limits_use_utc
+    all: No se conoce la zona horaria de este equipo. Los límites de gasto por día y por mes se renuevan a medianoche UTC.
+        help: Revisa la zona horaria de este equipo.
+    on studio: No se conoce la zona horaria de studio. Los límites de gasto por día y por mes se renuevan allí a medianoche UTC.
+        help: Revisa la zona horaria de studio.
+    on one without a name: No se conoce la zona horaria de un equipo. Los límites de gasto por día y por mes se renuevan allí a medianoche UTC.
+        help: Revisa la zona horaria de un equipo.
+
+period_too_long
+    all: El periodo elegido es demasiado largo para este informe.
+        help: Elige un periodo más corto.
+
+recording_failed
+    all: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code en «Bóveda de credenciales» a los modelos.
+        help: Mira el estado de «Control de gastos» para ver los detalles.
+        command: ck health astrocyte --verbose
+    module without a name: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code en «newer-than-this» a los modelos.
+        help: Mira el estado de «Control de gastos» para ver los detalles.
+        command: ck health astrocyte --verbose
+    without module: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de Claude Code a los modelos.
+        help: Mira el estado de «Control de gastos» para ver los detalles.
+        command: ck health astrocyte --verbose
+    program without a name: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de newer-than-this en «Bóveda de credenciales» a los modelos.
+        help: Mira el estado de «Control de gastos» para ver los detalles.
+        command: ck health astrocyte --verbose
+    without program: «Control de gastos» tuvo problemas para registrar las llamadas nuevas de «Bóveda de credenciales» a los modelos.
+        help: Mira el estado de «Control de gastos» para ver los detalles.
+        command: ck health astrocyte --verbose
+
+records_late
+    all: «Control de gastos» no ha recibido datos recientes de Claude Code en «Bóveda de credenciales».
+    module without a name: «Control de gastos» no ha recibido datos recientes de Claude Code en «newer-than-this».
+    without module: «Control de gastos» no ha recibido datos recientes de Claude Code.
+    program without a name: «Control de gastos» no ha recibido datos recientes de newer-than-this en «Bóveda de credenciales».
+    without program: «Control de gastos» no ha recibido datos recientes de «Bóveda de credenciales».
+
+records_skipped
+    all: «Control de gastos» no pudo leer algunos registros nuevos de Claude Code en «Bóveda de credenciales». Es posible que falten gastos.
+        help: Mira si hay una actualización de CortexKit.
+    module without a name: «Control de gastos» no pudo leer algunos registros nuevos de Claude Code en «newer-than-this». Es posible que falten gastos.
+        help: Mira si hay una actualización de CortexKit.
+    without module: «Control de gastos» no pudo leer algunos registros nuevos de Claude Code. Es posible que falten gastos.
+        help: Mira si hay una actualización de CortexKit.
+    program without a name: «Control de gastos» no pudo leer algunos registros nuevos de newer-than-this en «Bóveda de credenciales». Es posible que falten gastos.
+        help: Mira si hay una actualización de CortexKit.
+    without program: «Control de gastos» no pudo leer algunos registros nuevos de «Bóveda de credenciales». Es posible que falten gastos.
+        help: Mira si hay una actualización de CortexKit.
+
+reply_too_large
+    all: El resultado es demasiado grande para enviarlo en una sola respuesta.
+        help: Pide menos datos de una vez.
+
+run_not_found
+    all: «Control de gastos» no encontró esta ejecución.
+
+settings_not_applied
+    all: «Control de gastos» no pudo aplicar los ajustes nuevos. Los anteriores siguen vigentes.
+        help: Revisa tus ajustes de gasto.
+
+shared_totals_unavailable
+    all: Este equipo no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+    on studio: studio no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+    on one without a name: Un equipo no pudo intercambiar los totales de gasto con tus otros equipos. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+
+shared_totals_unreadable
+    all: Este equipo no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Mira en todos tus equipos si hay una actualización de CortexKit.
+    on studio: studio no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Mira en todos tus equipos si hay una actualización de CortexKit.
+    on one without a name: Un equipo no pudo leer los totales de gasto de otro equipo. No permitirá trabajos de pago nuevos que tengan un límite de gasto.
+        help: Mira en todos tus equipos si hay una actualización de CortexKit.
+
+step_position_expired
+    all: La posición guardada ya no está en el historial en directo.
+        help: Vuelve a cargar los pasos.
+
+unknown_time_zone
+    all: «Control de gastos» no reconoce esta zona horaria.
+        help: Elige otra zona horaria.
+

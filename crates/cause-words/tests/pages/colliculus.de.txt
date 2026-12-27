@@ -1,0 +1,278 @@
+account_not_confirmed
+    all: Das Konto, das dafür nötig ist, konnte nicht rechtzeitig bestätigt werden.
+        help: Versuch es noch einmal.
+
+app_request_unusable
+    all: Die App wollte etwas, das diese Version von „Sprache und Medien“ nicht kann.
+        help: Aktualisiere CortexKit und die App.
+
+bus_unreachable
+    all: „Sprache und Medien“ kann den Nachrichtenbus nicht erreichen.
+        help: Alles funktioniert weiter, nur Ausgaben erscheinen vielleicht später.
+
+call_dropped
+    all: Die Verbindung zu Z.AI ist während des Anrufs abgebrochen.
+        help: Ruf noch einmal an.
+    provider without a name: Die Verbindung zu Newer Than This ist während des Anrufs abgebrochen.
+        help: Ruf noch einmal an.
+    without provider: Die Verbindung ist während des Anrufs abgebrochen.
+        help: Ruf noch einmal an.
+
+call_model_needs_app_update
+    all: Diese Version der App kann das gewählte Modell für Anrufe nicht verwenden.
+        help: Aktualisiere die App oder wähle ein anderes Modell für Anrufe.
+
+call_model_needs_update
+    all: Anrufe sind ausgeschaltet, weil diese Version von CortexKit das gewählte Modell für Anrufe nicht verwenden kann.
+        help: Aktualisiere CortexKit oder wähle das Standardmodell für Anrufe.
+
+call_model_not_ready
+    all: Das gewählte Modell für Anrufe ist noch nicht bereit.
+        help: Versuch es gleich noch einmal.
+
+call_over
+    all: Dieser Anruf ist schon beendet.
+
+calls_full
+    all: Es laufen zu viele Anrufe und Diktate gleichzeitig.
+        help: Beende eines davon und versuch es noch einmal.
+
+certificate_untrusted
+    all: Zu Z.AI gibt es keine sichere Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+    provider without a name: Zu Newer Than This gibt es keine sichere Verbindung, weil das Zertifikat nicht vertrauenswürdig ist.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+    without provider: Zu diesem Anbieter gibt es keine sichere Verbindung, weil sein Zertifikat nicht vertrauenswürdig ist.
+        help: Prüfe Datum und Uhrzeit des Computers. Falls dein Netzwerk oder ein Virenschutzprogramm in Verbindungen hineinsieht, muss der Computer auch dessen Zertifikat vertrauen.
+
+engine_switched_off
+    all: Claude Opus 5 ist für höchstens einen Tag ausgeschaltet, weil die Antworten nicht gelesen werden konnten.
+        help: Wähle so lange ein anderes Modell.
+    without model: Ein Modell ist für höchstens einen Tag ausgeschaltet, weil seine Antworten nicht gelesen werden konnten.
+        help: Wähle so lange ein anderes Modell.
+
+file_kind_unusable
+    all: Dieses Modell kann diese Art von Datei nicht verwenden.
+        help: Wähle ein anderes Modell oder speichere die Datei in einem anderen Format.
+
+fonso_cannot_take_calls
+    all: Lark kann noch keine Anrufe annehmen.
+    fonso without a name: Ein Fonso kann noch keine Anrufe annehmen.
+    without fonso: Dieser Fonso kann noch keine Anrufe annehmen.
+
+fonso_has_no_chat
+    all: Lark hat hier keinen Chat, in dem ein Anruf möglich wäre.
+    on studio: Lark hat auf studio keinen Chat, in dem ein Anruf möglich wäre.
+    on one without a name: Lark hat auf dem Computer keinen Chat, in dem ein Anruf möglich wäre.
+    fonso without a name: Ein Fonso hat hier keinen Chat, in dem ein Anruf möglich wäre.
+    without fonso: Dieser Fonso hat hier keinen Chat, in dem ein Anruf möglich wäre.
+
+fonso_not_ready_for_call
+    all: Lark kann gerade keine Anrufe annehmen.
+        help: Versuch es gleich noch einmal.
+    fonso without a name: Ein Fonso kann gerade keine Anrufe annehmen.
+        help: Versuch es gleich noch einmal.
+    without fonso: Dieser Fonso kann gerade keine Anrufe annehmen.
+        help: Versuch es gleich noch einmal.
+
+internal_fault
+    all: Das hat wegen eines Fehlers in „Sprache und Medien“ nicht geklappt.
+        help: Falls es noch einmal passiert, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
+key_not_for_this
+    all: Der für Z.AI gespeicherte Schlüssel kann dafür nicht verwendet werden.
+        help: Speichere einen neuen Schlüssel oder wähle ein Modell eines anderen Anbieters.
+    provider without a name: Der für Newer Than This gespeicherte Schlüssel kann dafür nicht verwendet werden.
+        help: Speichere einen neuen Schlüssel oder wähle ein Modell eines anderen Anbieters.
+    without provider: Der gespeicherte Schlüssel kann dafür nicht verwendet werden.
+        help: Speichere einen neuen Schlüssel oder wähle ein Modell eines anderen Anbieters.
+
+key_refused
+    all: Z.AI akzeptiert den gespeicherten Schlüssel nicht.
+        help: Speichere einen neuen Schlüssel.
+    provider without a name: Newer Than This akzeptiert den gespeicherten Schlüssel nicht.
+        help: Speichere einen neuen Schlüssel.
+    without provider: Der Anbieter akzeptiert den gespeicherten Schlüssel nicht.
+        help: Speichere einen neuen Schlüssel.
+
+key_spending_limit_reached
+    all: Das Ausgabenlimit für diesen Schlüssel ist erreicht.
+        help: Erhöhe das Limit, wähle ein Modell eines anderen Anbieters oder warte bis 09:00, dann beginnt das Limit neu.
+    without resets_at: Das Ausgabenlimit für diesen Schlüssel ist erreicht.
+        help: Erhöhe das Limit, warte auf den nächsten Zeitraum oder wähle ein Modell eines anderen Anbieters.
+
+keys_unreadable
+    all: Die gespeicherten Schlüssel können im Moment nicht gelesen werden.
+        help: Falls der Tresor gesperrt ist, entsperre ihn.
+
+language_unknown_to_model
+    all: Dieses Modell kann die Sprache nicht.
+        help: Wähle ein anderes Modell.
+
+local_engine_busy
+    all: „Lokale KI-Engine“ ist im Moment zu beschäftigt dafür.
+        help: Versuch es in ein paar Minuten noch einmal.
+
+local_engine_unavailable
+    all: „Lokale KI-Engine“ kann das im Moment nicht in Text umwandeln.
+        help: Sieh nach, ob „Lokale KI-Engine“ läuft, oder verwende für Sprachnachrichten einen Online-Dienst.
+
+model_list_unchecked
+    all: Im Moment lässt sich nicht prüfen, ob die Liste der Modelle noch gültig ist, deshalb wird sie nicht verwendet.
+        help: Versuch es in ein paar Minuten noch einmal.
+
+model_list_withdrawn
+    all: Die Liste der Modelle wurde zu deinem Schutz zurückgezogen und wird nicht mehr verwendet.
+        help: Aktualisiere „Modellkatalog“.
+
+no_model_available
+    all: Im Moment kann kein Modell das übernehmen.
+
+no_words_found
+    all: In der Aufnahme ist nichts Gesprochenes zu finden.
+        help: Sprich näher am Mikrofon und versuch es noch einmal.
+
+not_allowed_here
+    all: Diese App darf das nicht.
+
+out_of_time
+    all: Das hat länger gedauert als erlaubt.
+
+provider_answer_unusable
+    all: Z.AI hat kein brauchbares Ergebnis geschickt.
+        help: Versuch es noch einmal oder wähle ein anderes Modell.
+    provider without a name: Newer Than This hat kein brauchbares Ergebnis geschickt.
+        help: Versuch es noch einmal oder wähle ein anderes Modell.
+    without provider: Der Anbieter hat kein brauchbares Ergebnis geschickt.
+        help: Versuch es noch einmal oder wähle ein anderes Modell.
+
+provider_credit_used_up
+    all: Das Konto bei Z.AI hat kein Guthaben mehr, oder eine Zahlung ist fehlgeschlagen.
+        help: Lade dort Guthaben auf oder wähle ein Modell eines anderen Anbieters.
+    provider without a name: Das Konto bei Newer Than This hat kein Guthaben mehr, oder eine Zahlung ist fehlgeschlagen.
+        help: Lade dort Guthaben auf oder wähle ein Modell eines anderen Anbieters.
+    without provider: Das Konto beim Anbieter hat kein Guthaben mehr, oder eine Zahlung ist fehlgeschlagen.
+        help: Lade dort Guthaben auf oder wähle ein Modell eines anderen Anbieters.
+
+provider_limit_reached
+    all: Z.AI nimmt von diesem Konto vorerst keine Anfragen mehr an.
+        help: Versuch es in ein paar Minuten noch einmal.
+    provider without a name: Newer Than This nimmt von diesem Konto vorerst keine Anfragen mehr an.
+        help: Versuch es in ein paar Minuten noch einmal.
+    without provider: Der Anbieter nimmt von diesem Konto vorerst keine Anfragen mehr an.
+        help: Versuch es in ein paar Minuten noch einmal.
+
+provider_refused
+    all: Z.AI hat das abgelehnt.
+        help: Ändere deine Anfrage oder wähle ein anderes Modell.
+    provider without a name: Newer Than This hat das abgelehnt.
+        help: Ändere deine Anfrage oder wähle ein anderes Modell.
+    without provider: Der Anbieter hat das abgelehnt.
+        help: Ändere deine Anfrage oder wähle ein anderes Modell.
+
+provider_too_slow
+    all: Z.AI hat zu lange gebraucht, deshalb wurde das gestoppt.
+    provider without a name: Newer Than This hat zu lange gebraucht, deshalb wurde das gestoppt.
+    without provider: Der Anbieter hat zu lange gebraucht, deshalb wurde das gestoppt.
+
+provider_unavailable
+    all: Z.AI ist nicht erreichbar oder hat im Moment ein Problem.
+        help: Versuch es in ein paar Minuten noch einmal oder wähle ein Modell eines anderen Anbieters.
+    provider without a name: Newer Than This ist nicht erreichbar oder hat im Moment ein Problem.
+        help: Versuch es in ein paar Minuten noch einmal oder wähle ein Modell eines anderen Anbieters.
+    without provider: Der Anbieter ist nicht erreichbar oder hat im Moment ein Problem.
+        help: Versuch es in ein paar Minuten noch einmal oder wähle ein Modell eines anderen Anbieters.
+
+proxy_refused
+    all: Der Proxy deines Netzwerks lässt keine Verbindungen zu Z.AI durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    provider without a name: Der Proxy deines Netzwerks lässt keine Verbindungen zu Newer Than This durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+    without provider: Der Proxy deines Netzwerks lässt diese Verbindung nicht durch.
+        help: Bitte die Person, die dein Netzwerk verwaltet, das zu erlauben.
+
+proxy_sign_in
+    all: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb ist Z.AI nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    provider without a name: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb ist Newer Than This nicht erreichbar.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+    without provider: Der Proxy deines Netzwerks verlangt eine Anmeldung, deshalb gibt es keine Verbindung.
+        help: Bitte die Person, die dein Netzwerk verwaltet, CortexKit ohne Anmeldung durchzulassen.
+
+proxy_unreachable
+    all: Der Proxy deines Netzwerks antwortet nicht, deshalb ist Z.AI nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen des Computers oder frag die Person, die dein Netzwerk verwaltet.
+    provider without a name: Der Proxy deines Netzwerks antwortet nicht, deshalb ist Newer Than This nicht erreichbar.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen des Computers oder frag die Person, die dein Netzwerk verwaltet.
+    without provider: Der Proxy deines Netzwerks antwortet nicht, deshalb gibt es keine Verbindung.
+        help: Prüfe seine Adresse in den Netzwerkeinstellungen des Computers oder frag die Person, die dein Netzwerk verwaltet.
+
+restarted
+    all: „Sprache und Medien“ wurde beendet oder neu gestartet, bevor das fertig war.
+
+result_gone
+    all: Dieses Ergebnis wird nicht mehr aufbewahrt.
+        help: Ergebnisse werden einen Tag lang aufbewahrt.
+
+routing_unavailable
+    all: „KI-Modell-Routing“ antwortet nicht, deshalb konnte kein Modell gewählt werden.
+        help: Versuch es gleich noch einmal.
+
+speech_model_missing
+    all: Claude Opus 5, das Modell für gesprochene Sprache, ist nicht mehr installiert.
+        help: Lade es noch einmal herunter oder wähle ein anderes.
+    without model: Das gewählte Modell für gesprochene Sprache ist nicht mehr installiert.
+        help: Lade es noch einmal herunter oder wähle ein anderes.
+
+spending_approval_open
+    all: Das geht über eines deiner Ausgabenlimits hinaus und wartet auf deine Genehmigung.
+        help: Beantworte zuerst die Frage und versuch es dann noch einmal.
+
+spending_limit_reached
+    all: Eines deiner Ausgabenlimits ist erreicht.
+        help: Erhöhe das Limit oder warte bis 09:00, dann beginnt es neu.
+    without resets_at: Eines deiner Ausgabenlimits ist erreicht.
+        help: Erhöhe das Limit oder warte auf den nächsten Zeitraum.
+
+spending_not_checked
+    all: Deine Ausgabenlimits konnten nicht geprüft werden.
+        help: Versuch es gleich noch einmal.
+
+spending_refused
+    all: „Ausgabenübersicht“ hat das nicht erlaubt.
+
+spending_total_unknown
+    all: Im Moment ist nicht bekannt, wie viel deine anderen Computer ausgegeben haben, deshalb kann dein Limit nicht geprüft werden.
+        help: Versuch es noch einmal, wenn deine anderen Computer verbunden sind.
+
+starting
+    all: „Sprache und Medien“ startet gerade.
+        help: Versuch es gleich noch einmal.
+
+stays_on_devices
+    all: Nach deinen Einstellungen zum Datenschutz bleiben Sprachnachrichten auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+    kind dictation: Nach deinen Einstellungen zum Datenschutz bleiben Diktate auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+    kind speech: Nach deinen Einstellungen zum Datenschutz bleiben Texte zum Vorlesen auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+    kind image: Nach deinen Einstellungen zum Datenschutz bleiben deine Anfragen für Bilder auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+    kind video: Nach deinen Einstellungen zum Datenschutz bleiben deine Anfragen für Videos auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+    without kind: Nach deinen Einstellungen zum Datenschutz bleibt das auf deinen eigenen Geräten.
+        help: Wenn du dafür einen Online-Dienst verwenden willst, ändere diese Einstellung.
+
+too_large_for_model
+    all: Das ist für dieses Modell zu groß oder zu lang.
+        help: Wähle ein anderes Modell oder teil es auf.
+
+too_many_waiting
+    all: Es warten zu viele Anfragen.
+        help: Versuch es in ein paar Minuten noch einmal.
+
+upload_incomplete
+    all: Die Aufnahme oder die Datei ist nicht vollständig angekommen.
+        help: Schick sie noch einmal.
+

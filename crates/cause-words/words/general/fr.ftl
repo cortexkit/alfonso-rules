@@ -1,4 +1,4 @@
-sign_in = « { $module } » a un problème avec la connexion à un compte ou avec une clé.
+sign_in = « { $module } » a un problème avec une session ou une clé.
 vault_locked = « { $module } » ne peut pas lire vos clés enregistrées tant que vous ne les avez pas déverrouillées.
 permission = Il manque une autorisation à « { $module } ».
 settings = « { $module } » a un problème avec un réglage.

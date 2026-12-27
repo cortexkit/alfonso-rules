@@ -6,6 +6,8 @@ address_not_allowed
         help: Korrigiere sie. Eine Adresse außerhalb dieses Computers muss mit https:// beginnen.
     on studio: Die Adresse für Z.AI in den Einstellungen kann nicht verwendet werden.
         help: Korrigiere sie. Eine Adresse außerhalb von studio muss mit https:// beginnen.
+    on one without a name: Die Adresse für Z.AI in den Einstellungen kann nicht verwendet werden.
+        help: Korrigiere sie. Eine Adresse außerhalb des Computers muss mit https:// beginnen.
     provider without a name: Die Adresse für Newer Than This in den Einstellungen kann nicht verwendet werden.
         help: Korrigiere sie. Eine Adresse außerhalb dieses Computers muss mit https:// beginnen.
 
@@ -45,6 +47,8 @@ local_file_unreadable
         help: Melde dich auf diesem Computer in Claude Code neu an.
     on studio: Die Anmeldedatei von Claude Code kann nicht gelesen werden.
         help: Melde dich auf studio in Claude Code neu an.
+    on one without a name: Die Anmeldedatei von Claude Code kann nicht gelesen werden.
+        help: Melde dich auf dem Computer in Claude Code neu an.
     program without a name: Die Anmeldedatei von newer-than-this kann nicht gelesen werden.
         help: Melde dich auf diesem Computer in newer-than-this neu an.
 
@@ -53,6 +57,8 @@ local_login_ended
         help: Melde dich auf diesem Computer in Claude Code neu an.
     on studio: Die Anmeldung für Z.AI in Claude Code gilt nicht mehr.
         help: Melde dich auf studio in Claude Code neu an.
+    on one without a name: Die Anmeldung für Z.AI in Claude Code gilt nicht mehr.
+        help: Melde dich auf dem Computer in Claude Code neu an.
     program without a name: Die Anmeldung für Z.AI in newer-than-this gilt nicht mehr.
         help: Melde dich auf diesem Computer in newer-than-this neu an.
     provider without a name: Die Anmeldung für Newer Than This in Claude Code gilt nicht mehr.
@@ -73,6 +79,8 @@ no_recent_reading
         help: Öffne Claude Code auf diesem Computer.
     on studio: Es gibt keine aktuellen Zahlen von Claude Code.
         help: Öffne Claude Code auf studio.
+    on one without a name: Es gibt keine aktuellen Zahlen von Claude Code.
+        help: Öffne Claude Code auf dem Computer.
     program without a name: Es gibt keine aktuellen Zahlen von newer-than-this.
         help: Öffne newer-than-this auf diesem Computer.
 
@@ -102,6 +110,8 @@ program_not_running
         help: Starte Claude Code auf diesem Computer.
     on studio: Claude Code läuft nicht, deshalb können die Limits nicht gelesen werden.
         help: Starte Claude Code auf studio.
+    on one without a name: Claude Code läuft nicht, deshalb können die Limits nicht gelesen werden.
+        help: Starte Claude Code auf dem Computer.
     program without a name: newer-than-this läuft nicht, deshalb können die Limits nicht gelesen werden.
         help: Starte newer-than-this auf diesem Computer.
 

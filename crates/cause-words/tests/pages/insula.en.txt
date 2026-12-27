@@ -6,6 +6,8 @@ address_not_allowed
         help: Correct it. An address outside this computer has to begin with https://
     on studio: The address for Z.AI in the settings can’t be used.
         help: Correct it. An address outside studio has to begin with https://
+    on one without a name: The address for Z.AI in the settings can’t be used.
+        help: Correct it. An address outside a computer has to begin with https://
     provider without a name: The address for Newer Than This in the settings can’t be used.
         help: Correct it. An address outside this computer has to begin with https://
 
@@ -45,6 +47,8 @@ local_file_unreadable
         help: Sign in again in Claude Code on this computer.
     on studio: The sign-in file of Claude Code can’t be read.
         help: Sign in again in Claude Code on studio.
+    on one without a name: The sign-in file of Claude Code can’t be read.
+        help: Sign in again in Claude Code on a computer.
     program without a name: The sign-in file of newer-than-this can’t be read.
         help: Sign in again in newer-than-this on this computer.
 
@@ -53,6 +57,8 @@ local_login_ended
         help: Sign in again in Claude Code on this computer.
     on studio: The sign-in of Claude Code for Z.AI has ended.
         help: Sign in again in Claude Code on studio.
+    on one without a name: The sign-in of Claude Code for Z.AI has ended.
+        help: Sign in again in Claude Code on a computer.
     program without a name: The sign-in of newer-than-this for Z.AI has ended.
         help: Sign in again in newer-than-this on this computer.
     provider without a name: The sign-in of Claude Code for Newer Than This has ended.
@@ -73,6 +79,8 @@ no_recent_reading
         help: Open Claude Code on this computer.
     on studio: There are no recent figures from Claude Code.
         help: Open Claude Code on studio.
+    on one without a name: There are no recent figures from Claude Code.
+        help: Open Claude Code on a computer.
     program without a name: There are no recent figures from newer-than-this.
         help: Open newer-than-this on this computer.
 
@@ -102,6 +110,8 @@ program_not_running
         help: Start Claude Code on this computer.
     on studio: Claude Code isn’t running, so its limits can’t be read.
         help: Start Claude Code on studio.
+    on one without a name: Claude Code isn’t running, so its limits can’t be read.
+        help: Start Claude Code on a computer.
     program without a name: newer-than-this isn’t running, so its limits can’t be read.
         help: Start newer-than-this on this computer.
 

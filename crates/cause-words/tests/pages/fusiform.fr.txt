@@ -6,6 +6,10 @@ catalog_installing
     all: « Catalogue de modèles » vérifie et charge son catalogue. En attendant, aucun modèle n’est disponible.
         help: Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles ».
 
+catalog_problem
+    all: « Catalogue de modèles » a trouvé un problème dans son catalogue. La vérification se poursuit automatiquement.
+        help: Si cela continue, redémarrez « Catalogue de modèles ».
+
 catalog_rechecking
     all: « Catalogue de modèles » vérifie à nouveau son catalogue. Vos modèles restent disponibles.
         help: Si cela dure plus de 15 minutes, redémarrez « Catalogue de modèles ».
@@ -13,6 +17,11 @@ catalog_rechecking
 catalog_reloaded
     all: « Catalogue de modèles » a trouvé une erreur dans ses données et a rechargé le catalogue.
         help: Vérifiez qu’il ne manque aucune de vos évaluations.
+        command: ck models grades
+
+catalog_trust_problem
+    all: « Catalogue de modèles » n’a pas pu vérifier si son catalogue est toujours fiable. Les essais se poursuivent automatiquement.
+        help: Si cela continue, redémarrez « Catalogue de modèles ».
 
 catalog_update_slow
     all: La mise à jour du catalogue prend plus de temps que d’habitude. Vos modèles restent disponibles.
@@ -38,16 +47,20 @@ clock_behind
         help: Mettez l’horloge à l’heure.
     on studio: L’horloge de studio retarde de 1:30, donc les nouveaux prix risquent de s’y appliquer trop tard.
         help: Mettez l’horloge à l’heure.
+    on one without a name: L’horloge d’un ordinateur retarde de 1:30, donc les nouveaux prix risquent de s’y appliquer trop tard.
+        help: Mettez l’horloge à l’heure.
 
 clock_or_certificate_date
     all: « Catalogue de modèles » n’arrive pas à se connecter. La date ou l’heure de cet ordinateur est peut-être fausse.
         help: Mettez l’horloge à l’heure. La connexion se fera ensuite automatiquement.
     on studio: « Catalogue de modèles » n’arrive pas à se connecter. La date ou l’heure de studio est peut-être fausse.
         help: Mettez l’horloge à l’heure. La connexion se fera ensuite automatiquement.
+    on one without a name: « Catalogue de modèles » n’arrive pas à se connecter. La date ou l’heure de l’ordinateur est peut-être fausse.
+        help: Mettez l’horloge à l’heure. La connexion se fera ensuite automatiquement.
 
 connection_not_secure
     all: « Catalogue de modèles » n’arrive pas à établir une connexion sécurisée.
-        help: Si ce réseau a une page d’identification, ouvrez-la dans votre navigateur. Sur un réseau d’entreprise, votre service informatique peut vous aider.
+        help: Si ce réseau a une page de connexion, ouvrez-la dans votre navigateur. Sur un réseau d’entreprise, votre service informatique peut vous aider.
 
 could_not_start
     all: « Catalogue de modèles » n’a pas pu démarrer, donc aucun modèle n’est disponible.
@@ -88,8 +101,8 @@ news_delayed
     all: En ce moment, les nouveautés sur les modèles et les prix peuvent arriver un peu plus tard dans les autres parties de CortexKit.
 
 own_entries_not_backed_up
-    all: Vos évaluations, vos marques et vos corrections ne sont pas sauvegardées en ce moment.
-        help: Vérifiez qu’il reste de la place sur le disque. Redémarrez ensuite « Catalogue de modèles ».
+    all: Vos évaluations, vos marques et vos corrections ne sont peut-être pas sauvegardées en ce moment.
+        help: Vérifiez qu’il reste de la place sur le disque et que votre compte utilisateur peut modifier les fichiers de « Catalogue de modèles ». Redémarrez ensuite « Catalogue de modèles ».
 
 proxy_unreachable
     all: « Catalogue de modèles » n’arrive pas à passer par le proxy de ce réseau.
@@ -97,7 +110,7 @@ proxy_unreachable
 
 server_answer_unusable
     all: « Catalogue de modèles » ne reçoit pas de réponse utilisable de son serveur. Les essais se poursuivent automatiquement.
-        help: Si ce réseau a une page d’identification, ouvrez-la dans votre navigateur. Sinon, il suffit d’attendre.
+        help: Si ce réseau a une page de connexion, ouvrez-la dans votre navigateur. Sinon, il suffit d’attendre.
 
 server_unreachable
     all: « Catalogue de modèles » n’arrive pas à joindre son serveur. Les essais se poursuivent automatiquement.

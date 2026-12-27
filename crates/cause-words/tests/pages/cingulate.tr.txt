@@ -1,0 +1,64 @@
+app_too_old
+    all: Bunun için daha yeni bir Alfonso sürümü gerekiyor.
+        help: Alfonso uygulamasını güncelleyip yeniden deneyin.
+
+approvals_unavailable
+    all: Şu anda hiçbir şey onaylanamıyor. İzinleriniz olduğu gibi kalıyor.
+    on studio: studio bilgisayarında şu anda hiçbir şey onaylanamıyor. İzinleriniz olduğu gibi kalıyor.
+    on one without a name: Bir bilgisayarda şu anda hiçbir şey onaylanamıyor. İzinleriniz olduğu gibi kalıyor.
+
+database_open_to_others
+    all: Bilgisayarda hesabı olan başka kişiler model.json klasöründeki Onaylar bölümünün verilerini okuyabiliyor.
+        help: Klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
+    without folder: Bilgisayarda hesabı olan başka kişiler Onaylar bölümünün verilerini okuyabiliyor.
+        help: Klasörün erişim izinlerini yalnızca siz açabilecek şekilde değiştirin.
+
+modules_unknown
+    all: Onaylar, CortexKit yazılımının hangi bölümlerinin bulunduğunu öğrenemedi.
+        help: Biraz sonra yeniden deneyin.
+
+never_started
+    all: Onaylar henüz hiç başlatılmadı, bu yüzden kontrol edilecek bir şey yok.
+
+not_verified
+    all: Siz olduğunuz doğrulanmadığı için hiçbir şey değiştirilmedi.
+        help: Yeniden deneyin.
+
+permission_too_large
+    all: Bu izin onaylanamıyor. Ya çok uzun ya da çok fazla eski iznin yerini almış.
+        help: İzni geri alıp yeniden verin. Mümkünse kapsamını daraltın.
+
+permissions_expired
+    all: Diğer bilgisayarlarınız için verdiğiniz 2 iznin süresi, izinler gönderilemeden doldu.
+        help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
+    count 0: Diğer bilgisayarlarınız için verdiğiniz 0 iznin süresi, izinler gönderilemeden doldu.
+        help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
+    count 1: Diğer bilgisayarlarınız için verdiğiniz bir iznin süresi, izin gönderilemeden doldu.
+        help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
+    count 5: Diğer bilgisayarlarınız için verdiğiniz 5 iznin süresi, izinler gönderilemeden doldu.
+        help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
+    count 1000000: Diğer bilgisayarlarınız için verdiğiniz 1000000 iznin süresi, izinler gönderilemeden doldu.
+        help: O bilgisayarların çevrim içi olduğundan emin olun ve size sorulduğunda yeniden izin verin.
+
+removals_waiting
+    all: Altı günden uzun süre önce 2 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 0: Altı günden uzun süre önce 0 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 1: Altı günden uzun süre önce bir izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzin, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 5: Altı günden uzun süre önce 5 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    count 1000000: Altı günden uzun süre önce 1000000 izni geri aldınız, ama Kimlik Bilgileri Kasası o zamandan beri çalışmadı. İzinler, Kimlik Bilgileri Kasası yeniden çalıştığında sona erer.
+        help: Kimlik Bilgileri Kasası bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+    module without a name: Altı günden uzun süre önce 2 izni geri aldınız, ama newer-than-this o zamandan beri çalışmadı. İzinler, newer-than-this yeniden çalıştığında sona erer.
+        help: newer-than-this bölümünü başlatın. Kaldırdıysanız bir şey yapmanız gerekmiyor.
+
+settings_unreadable
+    all: Onaylar kendi ayarlarını okuyamıyor. Bu düzelene kadar gündelik onaylarda da siz olduğunuzu doğrulamanız istenecek.
+        help: Onaylar bölümünün ayarlarını kontrol edin.
+
+too_many_permissions
+    all: Bir kerede onaylanamayacak kadar çok izin seçildi.
+        help: Daha az izin seçin.
+

@@ -1,0 +1,78 @@
+account_not_enabled
+    all: « Compilations à distance » n’est pas disponible pour ce compte.
+        help: Connectez-vous avec un compte qui y a accès.
+        command: ck account login
+
+account_unavailable
+    all: Le service des comptes n’a pas pu confirmer votre session pour « Compilations à distance ».
+        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.
+
+build_service_unavailable
+    all: Le service de compilation n’est pas disponible. Aucune nouvelle compilation ne peut démarrer.
+        help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.
+
+checking_sign_in
+    all: « Compilations à distance » vérifie votre session.
+
+clock_behind
+    all: Aucune nouvelle compilation ne peut démarrer, car l’horloge de cet ordinateur retarde.
+        help: Réglez la date et l’heure.
+    on studio: Aucune nouvelle compilation ne peut démarrer, car l’horloge de studio retarde.
+        help: Réglez la date et l’heure.
+    on one without a name: Aucune nouvelle compilation ne peut démarrer, car l’horloge d’un ordinateur retarde.
+        help: Réglez la date et l’heure.
+
+job_records_kept
+    all: « Compilations à distance » a commencé un nouvel historique des compilations, car le fichier principal manquait.
+        help: Les autres fichiers sont dans le dossier indiqué dans le rapport. Gardez-les si vous avez besoin des anciennes données.
+
+job_store_missing
+    all: Le fichier principal de l’historique des compilations est introuvable.
+        help: Au prochain démarrage, « Compilations à distance » mettra les autres fichiers dans un dossier à part et commencera un nouvel historique.
+
+job_store_newer
+    all: L’historique des compilations a été écrit par une version plus récente de « Compilations à distance ». Cette version ne peut pas l’ouvrir.
+        help: Mettez « Compilations à distance » à jour.
+        command: ck upgrade
+
+job_store_not_created
+    all: Il n’y a pas encore d’historique des compilations à vérifier sur cet ordinateur.
+    on studio: Il n’y a pas encore d’historique des compilations à vérifier sur studio.
+    on one without a name: Il n’y a pas encore d’historique des compilations à vérifier sur l’ordinateur.
+
+job_store_unreadable
+    all: « Compilations à distance » ne peut pas démarrer, car son historique des compilations est illisible.
+        help: Gardez les fichiers et envoyez un rapport de diagnostic à l’assistance.
+
+low_disk_space
+    all: Il ne reste que 5 MB pour les fichiers de compilation sur cet ordinateur. Les envois volumineux risquent d’échouer.
+        help: Libérez de la place jusqu’à avoir au moins 5 MB.
+    on studio: Il ne reste que 5 MB pour les fichiers de compilation sur studio. Les envois volumineux risquent d’échouer.
+        help: Libérez de la place jusqu’à avoir au moins 5 MB.
+    on one without a name: Il ne reste que 5 MB pour les fichiers de compilation sur un ordinateur. Les envois volumineux risquent d’échouer.
+        help: Libérez de la place jusqu’à avoir au moins 5 MB.
+
+module_not_ready
+    all: « Compilations à distance » n’est pas prêt à lancer des compilations.
+        help: Attendez un instant. Si cela continue, redémarrez « Compilations à distance ».
+        command: ck module restart motor
+
+sign_in_required
+    all: Vous devez vous connecter à CortexKit pour lancer des compilations.
+        help: Connectez-vous, puis réessayez.
+        command: ck account login
+
+sign_in_unconfirmed
+    all: « Compilations à distance » n’a pas pu confirmer votre session.
+        help: Vérifiez la connexion au réseau et assurez-vous que votre session CortexKit est ouverte.
+
+update_required
+    all: Les serveurs de compilation n’acceptent plus cette version de « Compilations à distance ».
+        help: Mettez « Compilations à distance » à jour.
+        command: ck upgrade
+
+vault_locked
+    all: Aucune nouvelle compilation ne peut démarrer tant que le coffre est verrouillé.
+        help: Déverrouillez le coffre.
+        command: ck auth unlock
+

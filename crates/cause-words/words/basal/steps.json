@@ -1,6 +1,5 @@
 {
   "key_not_granted": "open_sign_ins",
   "permission_lost": "open_permissions",
-  "restarting_after_error": "restart_module",
-  "start_failed": "restart_module"
+  "waiting_for_card": "open_approvals"
 }

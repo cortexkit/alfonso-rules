@@ -27,8 +27,7 @@ approval_unavailable
 
 bus_unreachable
     all: 你的电脑之间目前无法同步更改。
-        help: 如果一直这样，请让 CortexKit 自行检查。
-        command: ck doctor
+        help: 更改可能要更久才能传到你的其他电脑。
 
 claude_ended
     all: 有一个 Claude 登录已失效。
@@ -67,11 +66,16 @@ key_missing_recoverable
     on studio: studio 找不到能打开保险库的密钥。
         help: 请用你的恢复密钥打开保险库。
         command: ck auth recover
+    on one without a name: 那台电脑找不到能打开保险库的密钥。
+        help: 请用你的恢复密钥打开保险库。
+        command: ck auth recover
 
 key_missing_without_recovery
     all: 这台电脑打不开保险库，而且没有恢复密钥。
         help: 没有原来的密钥，就无法打开已保存的内容。
     on studio: studio 打不开保险库，而且没有恢复密钥。
+        help: 没有原来的密钥，就无法打开已保存的内容。
+    on one without a name: 那台电脑打不开保险库，而且没有恢复密钥。
         help: 没有原来的密钥，就无法打开已保存的内容。
 
 key_source_unreadable
@@ -80,9 +84,11 @@ key_source_unreadable
 
 key_store_unavailable
     all: 这台电脑的密码存储已锁定或没有响应。
-        help: 请将它解锁。保险库一读到密钥就会自动打开。
+        help: 请将它解锁，让保险库能够读取自己的密钥。
     on studio: studio 的密码存储已锁定或没有响应。
-        help: 请将它解锁。保险库一读到密钥就会自动打开。
+        help: 请将它解锁，让保险库能够读取自己的密钥。
+    on one without a name: 那台电脑的密码存储已锁定或没有响应。
+        help: 请将它解锁，让保险库能够读取自己的密钥。
 
 needs_sign_in
     all: 有一个已保存的密钥或登录需要处理。
@@ -110,13 +116,16 @@ recovery_input_invalid
 
 recovery_key_absent
     all: 这个保险库没有恢复密钥。
-        help: 请先设置一个，以备将来恢复保险库时使用。
+        help: 请先创建一个，以备将来恢复保险库时使用。
+        command: ck auth recovery-key create
 
 recovery_key_elsewhere
     all: 另一台电脑有一个恢复密钥，这个保险库还没有使用。
         help: 请在这里也使用同一个恢复密钥。
     on studio: 另一台电脑有一个恢复密钥，这个保险库还没有使用。
         help: 请在 studio 上也使用同一个恢复密钥。
+    on one without a name: 另一台电脑有一个恢复密钥，这个保险库还没有使用。
+        help: 请在这个保险库中也使用同一个恢复密钥。
 
 recovery_key_unreadable
     all: 保险库读不出它保存的恢复密钥。
@@ -163,6 +172,8 @@ shared_login_update_needed
         help: 请更新这台电脑上的 CortexKit。
     on studio: studio 上缺少一些共享的登录，或它们不是最新的。
         help: 请更新 studio 上的 CortexKit。
+    on one without a name: 那台电脑上缺少一些共享的登录，或它们不是最新的。
+        help: 请更新那台电脑上的 CortexKit。
 
 store_damaged
     all: 保险库的数据已损坏。
@@ -176,6 +187,8 @@ store_not_private
     all: 这台电脑上的其他账户可以访问保险库的某些文件。
         help: 请把访问权限限制为你自己的账户。
     on studio: studio 上的其他账户可以访问保险库的某些文件。
+        help: 请把访问权限限制为你自己的账户。
+    on one without a name: 那台电脑上的其他账户可以访问保险库的某些文件。
         help: 请把访问权限限制为你自己的账户。
 
 store_unreadable
@@ -194,6 +207,9 @@ sync_item_unreadable
     on studio: 有一个已保存的密钥在 studio 上打不开，因此那里没有发送更改。
         help: 请查看同步状态，找出问题。
         command: ck auth sync status
+    on one without a name: 有一个已保存的密钥在那台电脑上打不开，因此那里没有发送更改。
+        help: 请查看同步状态，找出问题。
+        command: ck auth sync status
 
 sync_key_unverified
     all: 保险库无法验证与另一台电脑同步所用的密钥。
@@ -204,12 +220,16 @@ sync_too_many_keys
         help: 请看看哪些密钥已经不需要了。
     on studio: studio 保存的密钥太多，无法同步。
         help: 请看看哪些密钥已经不需要了。
+    on one without a name: 那台电脑保存的密钥太多，无法同步。
+        help: 请看看哪些密钥已经不需要了。
 
 sync_update_needed
     all: 这个保险库读不了在另一台电脑上做的一项更改。
         help: 请更新这台电脑上的 CortexKit。
     on studio: 这个保险库读不了在另一台电脑上做的一项更改。
         help: 请更新 studio 上的 CortexKit。
+    on one without a name: 这个保险库读不了在另一台电脑上做的一项更改。
+        help: 请更新这个保险库所在电脑上的 CortexKit。
 
 vault_folder_moved
     all: 只有文件夹在原来的位置时，保险库的密钥才有效。
@@ -228,6 +248,8 @@ vault_locked
         help: 请在这台电脑上查看保险库的状态。
     on studio: 保险库已锁定。
         help: 请在 studio 上查看保险库的状态。
+    on one without a name: 保险库已锁定。
+        help: 请在那台电脑上查看保险库的状态。
 
 vault_stalled
     all: “凭据保险库”不再检查自己的状态。

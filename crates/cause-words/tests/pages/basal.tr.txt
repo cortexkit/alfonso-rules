@@ -8,10 +8,11 @@ agent_moved
 
 agent_moving
     all: Fonso başka bir bilgisayara taşınıyor.
-        help: Taşınma bitince yeniden deneyin.
+        help: Taşınma sırasında yeni çalıştırma başlamaz. Sonrasında bazı otomasyonlar için onayınız gerekebilir.
 
 agent_retired
     all: Bu otomasyona gereken Fonso emekli edilmiş.
+        help: Bir Fonso ile konuşup otomasyonu emekli Fonso olmadan kurmasını isteyin.
 
 approval_declined
     all: Bu otomasyonu çalıştırma isteğini reddettiniz.
@@ -23,10 +24,13 @@ approval_expired
 
 bus_unreachable
     all: Otomasyonlar olay alamıyor. Geçen süre: 1:30.
+        help: Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
     without duration: Otomasyonlar olay alamıyor.
+        help: Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
 
 event_reader_retrying
     all: Otomasyonlar yeniden olay almaya çalışıyor. Bazı otomasyonlar geç başlayabilir.
+        help: Bazı olaylar geldiğinde artık işe yaramayacak kadar eski olabilir.
 
 flow_change_unknown
     all: Otomasyonlar değişikliğin yapılıp yapılmadığını doğrulayamadı.
@@ -34,13 +38,15 @@ flow_change_unknown
 
 flow_needs_reconcile
     all: Bu otomasyonun bir adımının tamamlanıp tamamlanmadığı bilinmiyor.
-        help: Adımı tekrarlamadan önce isteğe bakın.
+        help: Adımı tekrarlamadan önce ne yaptığına bakın.
 
 flow_not_found
     all: Bu otomasyon bulunamadı.
+        help: Listeyi yenileyin.
 
 flow_read_failed
     all: Otomasyonlar istenen bilgileri okuyamadı.
+        help: Biraz sonra yeniden deneyin.
 
 flow_removed
     all: Bu otomasyon kaldırıldı.
@@ -51,12 +57,15 @@ key_not_granted
 
 managed_copy
     all: Bu otomasyonu otomasyon listesinden kaldıramazsınız.
+        help: Onu kurulduğu yerde değiştirin.
 
 module_not_running
     all: Kimlik Bilgileri Kasası bu bilgisayarda çalışmıyor.
         help: Burada yüklü olup olmadığına bakın.
     on studio: Kimlik Bilgileri Kasası, studio bilgisayarında çalışmıyor.
         help: studio bilgisayarında yüklü olup olmadığına bakın.
+    on one without a name: Kimlik Bilgileri Kasası o bilgisayarda çalışmıyor.
+        help: O bilgisayarda yüklü olup olmadığına bakın.
     module without a name: newer-than-this bu bilgisayarda çalışmıyor.
         help: Burada yüklü olup olmadığına bakın.
 
@@ -76,9 +85,12 @@ move_package_missing
         help: Paketi bu bilgisayara yükleyin.
     on studio: Bu otomasyona gereken paketin onaylanmış bir sürümü studio bilgisayarında yok.
         help: Paketi studio bilgisayarına yükleyin.
+    on one without a name: Bu otomasyona gereken paketin onaylanmış bir sürümü o bilgisayarda yok.
+        help: Paketi o bilgisayara yükleyin.
 
 move_reason_unknown
     all: Bu otomasyonun taşındıktan sonra neden hâlâ beklediği anlaşılamadı.
+        help: Biraz sonra yeniden deneyin.
 
 move_settings_invalid
     all: Bu otomasyonun ayarları yeni bilgisayarda çalışmıyor.
@@ -89,30 +101,47 @@ move_version_mismatch
         help: Paketi güncelleyin.
     on studio: Paketin aynı sürümü studio bilgisayarında farklı talimatlar içeriyor.
         help: Paketi güncelleyin.
+    on one without a name: Paketin aynı sürümü o bilgisayarda farklı talimatlar içeriyor.
+        help: Paketi güncelleyin.
 
 permission_lost
     all: Bu otomasyon, gereken izinlerden birini kaybetti.
+        help: İzinlerini kontrol edin. İzinleri geri verdiğiniz hâlde duraklatılmış kalırsa “Devam et” düğmesini seçin.
 
 permissions_refused
     all: Bu bilgisayar, otomasyon izinleriyle ilgili 2 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     on studio: studio bilgisayarı, otomasyon izinleriyle ilgili 2 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
+    on one without a name: Bir bilgisayar, otomasyon izinleriyle ilgili 2 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     count 0: Bu bilgisayar, otomasyon izinleriyle ilgili 0 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     count 1: Bu bilgisayar, otomasyon izinleriyle ilgili 1 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     count 5: Bu bilgisayar, otomasyon izinleriyle ilgili 5 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     count 1000000: Bu bilgisayar, otomasyon izinleriyle ilgili 1000000 isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
     without count: Bu bilgisayar, otomasyon izinleriyle ilgili bir isteği reddetti.
+        help: Bu izinlere ihtiyaç duyan otomasyonlar çalışmayabilir.
 
 persona_off
     all: Bu otomasyonun geldiği persona kapalı.
+        help: Personayı yeniden açın.
 
 persona_unknown
     all: Bu pakette o persona için otomasyon yok.
+        help: Listeyi yenileyin.
 
 rate_paused
     all: Bu otomasyon, sınırına tekrar tekrar ulaştığı için duraklatıldı.
+        help: Siz yeniden açana kadar duraklatılmış kalır.
 
 restarting_after_error
     all: Otomasyonlar bir hatadan sonra durdu, yeniden başlatılması gerekiyor.
+        help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 run_cancelled
     all: Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
@@ -125,9 +154,13 @@ run_failed
 
 run_log_damaged
     all: Yarım kalan çalıştırmaların kaydı bozulduğu için Otomasyonlar başlatılamıyor.
+        help: CortexKit kendini denetlesin. Kurtarmak için ne yapabileceğinizi size söyler.
+        command: ck doctor
 
 start_failed
     all: Otomasyonlar başlatılamadı.
+        help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 starting
     all: Otomasyonlar başlatılıyor.
@@ -141,6 +174,7 @@ waiting_for_card
 
 waiting_for_key
     all: Bu otomasyona gereken bir anahtar henüz onaylanmadı.
+        help: Anahtarı eklemeniz gerekip gerekmediğine bakın.
 
 worker_missing
     all: Otomasyonlarınızı çalıştıran program bulunamıyor.
@@ -149,4 +183,6 @@ worker_missing
 
 worker_start_failed
     all: Otomasyonlarınızı çalıştıran program başlatılamadı.
+        help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 

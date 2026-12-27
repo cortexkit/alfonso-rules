@@ -2,6 +2,7 @@ account_gone = Dieses Konto gibt es nicht mehr.
 address_not_allowed = Die Adresse für { $provider } in den Einstellungen kann nicht verwendet werden.
     .help = Korrigiere sie. { $computer ->
         [here] Eine Adresse außerhalb dieses Computers muss mit https:// beginnen.
+        [unnamed] Eine Adresse außerhalb des Computers muss mit https:// beginnen.
        *[other] Eine Adresse außerhalb von { $computer } muss mit https:// beginnen.
     }
 answer_not_understood = { $company } hat auf eine Weise geantwortet, die diese Version von „{ -usage-limits }“ nicht lesen kann.
@@ -18,11 +19,13 @@ kind_needed = Dieses Konto hat mehrere Arten gespeicherter Resets.
 local_file_unreadable = Die Anmeldedatei von { $program } kann nicht gelesen werden.
     .help = { $computer ->
         [here] Melde dich auf diesem Computer in { $program } neu an.
+        [unnamed] Melde dich auf dem Computer in { $program } neu an.
        *[other] Melde dich auf { $computer } in { $program } neu an.
     }
 local_login_ended = Die Anmeldung für { $provider } in { $program } gilt nicht mehr.
     .help = { $computer ->
         [here] Melde dich auf diesem Computer in { $program } neu an.
+        [unnamed] Melde dich auf dem Computer in { $program } neu an.
        *[other] Melde dich auf { $computer } in { $program } neu an.
     }
 needs_owner = Dieses Konto darf die Abrechnung von { $provider } nicht sehen.
@@ -31,6 +34,7 @@ no_limits = { $company } nennt für dieses Konto keine Limits.
 no_recent_reading = Es gibt keine aktuellen Zahlen von { $program }.
     .help = { $computer ->
         [here] Öffne { $program } auf diesem Computer.
+        [unnamed] Öffne { $program } auf dem Computer.
        *[other] Öffne { $program } auf { $computer }.
     }
 no_reset_left = Dieses Konto bei { $provider } hat keinen gespeicherten Reset mehr.
@@ -43,6 +47,7 @@ person_needed = Mehrere Personen teilen sich diesen Arbeitsbereich.
 program_not_running = { $program } läuft nicht, deshalb können die Limits nicht gelesen werden.
     .help = { $computer ->
         [here] Starte { $program } auf diesem Computer.
+        [unnamed] Starte { $program } auf dem Computer.
        *[other] Starte { $program } auf { $computer }.
     }
 provider_asks_to_wait = { $until ->

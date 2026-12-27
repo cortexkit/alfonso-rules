@@ -3,9 +3,10 @@ agent_archived = The Fonso that owns this automation is archived.
 agent_moved = The Fonso has moved to another computer.
     .help = Manage this automation on that computer.
 agent_moving = The Fonso is moving to another computer.
-    .help = Try again when the move is complete.
+    .help = No new runs start during the move. Some automations may need approval afterwards.
 # “Retired” is what the button says that ends a Fonso for good.
 agent_retired = This automation needs a Fonso that has been retired.
+    .help = Ask a Fonso to set it up without the retired Fonso.
 approval_declined = You declined the request to run this automation.
     .help = If you want it now, ask the Fonso to install a new version.
 approval_expired = The approval request ended without an answer.
@@ -15,18 +16,23 @@ bus_unreachable = { $duration ->
         [missing] { -automations } can’t receive events.
        *[other] { -automations } has been unable to receive events for { $duration }.
     }
+    .help = It keeps trying. Some events may arrive late or be too old to use.
 event_reader_retrying = { -automations } is trying to receive events again. Some automations may start late.
+    .help = Some events may be too old to use when they arrive.
 flow_change_unknown = { -automations } couldn’t confirm whether the change took effect.
     .help = Check the automation before you try again.
-# Nobody knows whether the step was done. The request asks the person how the automation goes on.
+# Nobody knows whether the step was done. There may be a request that asks the person how to go on, but not always.
 flow_needs_reconcile = { -automations } can’t tell whether a step of this automation finished.
-    .help = Review the request before repeating the step.
+    .help = Check what the step did before you repeat it.
 flow_not_found = { -automations } couldn’t find this automation.
+    .help = Refresh the list.
 flow_read_failed = { -automations } couldn’t read the requested information.
+    .help = Try again in a moment.
 flow_removed = This automation has been removed.
 key_not_granted = This automation didn’t get permission to use a key it needs.
     .help = Add the key and ask the Fonso to install a new version of the automation.
 managed_copy = You can’t remove this automation from the list of automations.
+    .help = Change it where it was set up.
 module_not_running = { $computer ->
         [here] { $module } isn’t running on this computer.
        *[other] { $module } isn’t running on { $computer }.
@@ -50,6 +56,7 @@ move_package_missing = { $computer ->
        *[other] Install the package on { $computer }.
     }
 move_reason_unknown = { -automations } couldn’t tell why this automation is still waiting after the move.
+    .help = Try again in a moment.
 move_settings_invalid = The settings of this automation don’t work on the new computer.
     .help = Ask the Fonso to start it with different settings.
 move_version_mismatch = { $computer ->
@@ -58,6 +65,7 @@ move_version_mismatch = { $computer ->
     }
     .help = Update the package.
 permission_lost = This automation lost a permission it needs.
+    .help = Check its permissions. If it stays paused after you restore them, choose Resume.
 permissions_refused = { $computer ->
         [here] { $count ->
             [missing] This computer refused a request for automation permissions.
@@ -70,23 +78,36 @@ permissions_refused = { $computer ->
            *[other] { $computer } refused { $count } requests for automation permissions.
         }
     }
+    .help = Automations that need those permissions may not run.
 persona_off = The persona that provides this automation is off.
+    .help = Turn the persona back on.
 persona_unknown = This package has no automation for that persona.
+    .help = Refresh the list.
 rate_paused = { -automations } paused this automation because it repeatedly reached its limit.
+    .help = It stays paused until you turn it back on.
 restarting_after_error = { -automations } stopped after an error and needs to restart.
+    .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+    .command = ck doctor
 # A run is one time that the automation does its work.
 run_cancelled = The run was cancelled. Some steps may have finished.
 run_engine_mismatch = This run can’t continue because the program that runs it has changed.
 run_failed = The run failed. Some steps may have finished.
 run_log_damaged = { -automations } can’t start because its record of unfinished runs is damaged.
+    .help = Let CortexKit check itself. It tells you what you can do to recover.
+    .command = ck doctor
 start_failed = { -automations } couldn’t start.
+    .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+    .command = ck doctor
 starting = { -automations } is starting.
 stopping = { -automations } is stopping.
 waiting_for_card = This automation needs your approval.
     .help = Review the approval request.
 waiting_for_key = A key this automation needs hasn’t been confirmed yet.
+    .help = Check whether you need to add the key.
 # A program of its own, beside { -automations }.
 worker_missing = The program that runs your automations is missing.
     .help = Install it again.
     .command = ck setup basal
 worker_start_failed = { -automations } couldn’t start the program that runs your automations.
+    .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
+    .command = ck doctor

@@ -1,5 +1,5 @@
 account_changed
-    all: La nouvelle identification concerne un autre compte, une autre organisation, un autre espace de travail ou une autre personne.
+    all: La nouvelle session concerne un autre compte, une autre organisation, un autre espace de travail ou une autre personne.
         help: Regardez laquelle vous voulez garder. Rien n’a été remplacé.
 
 account_deletion_requested
@@ -27,15 +27,14 @@ approval_unavailable
 
 bus_unreachable
     all: Vos ordinateurs ne peuvent pas échanger leurs modifications en ce moment.
-        help: Si cela continue, laissez CortexKit se vérifier lui-même.
-        command: ck doctor
+        help: Les modifications mettront peut-être plus de temps à arriver sur vos autres ordinateurs.
 
 claude_ended
-    all: Une identification Claude n’est plus valable.
+    all: Une session Claude n’est plus valable.
         help: Reconnectez-vous pour continuer à l’utiliser.
 
 claude_ending
-    all: Une identification Claude va bientôt expirer.
+    all: Une session Claude va bientôt expirer.
         help: Reconnectez-vous pour continuer à l’utiliser.
 
 earlier_recovery_key
@@ -67,11 +66,16 @@ key_missing_recoverable
     on studio: studio ne trouve aucune clé qui ouvre le coffre.
         help: Ouvrez le coffre avec votre clé de récupération.
         command: ck auth recover
+    on one without a name: Un ordinateur ne trouve aucune clé qui ouvre le coffre.
+        help: Ouvrez le coffre avec votre clé de récupération.
+        command: ck auth recover
 
 key_missing_without_recovery
     all: Cet ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
         help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
     on studio: studio ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
+        help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
+    on one without a name: Un ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
         help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
 
 key_source_unreadable
@@ -80,12 +84,14 @@ key_source_unreadable
 
 key_store_unavailable
     all: Le trousseau de mots de passe de cet ordinateur est verrouillé ou ne répond pas.
-        help: Déverrouillez-le. Le coffre s’ouvrira automatiquement dès qu’il pourra lire la clé.
+        help: Déverrouillez-le pour que le coffre puisse lire sa clé.
     on studio: Le trousseau de mots de passe de studio est verrouillé ou ne répond pas.
-        help: Déverrouillez-le. Le coffre s’ouvrira automatiquement dès qu’il pourra lire la clé.
+        help: Déverrouillez-le pour que le coffre puisse lire sa clé.
+    on one without a name: Le trousseau de mots de passe d’un ordinateur est verrouillé ou ne répond pas.
+        help: Déverrouillez-le pour que le coffre puisse lire sa clé.
 
 needs_sign_in
-    all: Il y a un problème avec une clé ou une identification enregistrée.
+    all: Il y a un problème avec une clé ou une session enregistrée.
         help: Regardez quelle clé remplacer ou à quel compte vous reconnecter.
 
 password_needed
@@ -111,12 +117,15 @@ recovery_input_invalid
 recovery_key_absent
     all: Ce coffre n’a pas de clé de récupération.
         help: Créez-en une avant d’avoir à restaurer le coffre.
+        command: ck auth recovery-key create
 
 recovery_key_elsewhere
     all: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération ici.
     on studio: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération sur studio.
+    on one without a name: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
+        help: Utilisez la même clé de récupération pour ce coffre.
 
 recovery_key_unreadable
     all: Le coffre ne peut pas lire sa clé de récupération enregistrée.
@@ -127,19 +136,19 @@ recovery_write_failed
         help: Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez le Coffre d’identifiants.
 
 renewal_delayed
-    all: Le renouvellement d’une identification prend trop de temps.
+    all: Le renouvellement d’une session prend trop de temps.
         help: Redémarrez le Coffre d’identifiants pour savoir si vous devez vous reconnecter.
 
 renewal_failing
-    all: Depuis plus d’un jour, le coffre n’arrive pas à renouveler une identification.
+    all: Depuis plus d’un jour, le coffre n’arrive pas à renouveler une session.
         help: Si elle ne fonctionne plus, reconnectez-vous.
 
 renewal_interrupted
-    all: Le Coffre d’identifiants s’est arrêté pendant le renouvellement d’une identification.
-        help: Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne identification.
+    all: Le Coffre d’identifiants s’est arrêté pendant le renouvellement d’une session.
+        help: Reconnectez-vous. Le service a peut-être déjà remplacé l’ancienne session.
 
 saved_account_unknown
-    all: Le coffre ne sait pas à quel compte appartient l’identification enregistrée.
+    all: Le coffre ne sait pas à quel compte appartient la session enregistrée.
         help: Vérifiez avant de la remplacer. Rien n’a été remplacé.
 
 saved_item_unreadable
@@ -159,10 +168,12 @@ secret_key_unsendable
         help: Copiez à nouveau la clé et vérifiez qu’il n’y a pas de caractères en trop.
 
 shared_login_update_needed
-    all: Des identifications partagées manquent ici ou ne sont pas à jour.
+    all: Des sessions partagées manquent ici ou ne sont pas à jour.
         help: Mettez CortexKit à jour sur cet ordinateur.
-    on studio: Des identifications partagées manquent sur studio ou ne sont pas à jour.
+    on studio: Des sessions partagées manquent sur studio ou ne sont pas à jour.
         help: Mettez CortexKit à jour sur studio.
+    on one without a name: Des sessions partagées manquent sur un ordinateur ou n’y sont pas à jour.
+        help: Mettez CortexKit à jour sur l’ordinateur.
 
 store_damaged
     all: Les données du coffre sont endommagées.
@@ -176,6 +187,8 @@ store_not_private
     all: D’autres comptes de cet ordinateur ont accès à certains fichiers du coffre.
         help: Limitez l’accès à votre compte.
     on studio: D’autres comptes de studio ont accès à certains fichiers du coffre.
+        help: Limitez l’accès à votre compte.
+    on one without a name: D’autres comptes de l’ordinateur ont accès à certains fichiers du coffre.
         help: Limitez l’accès à votre compte.
 
 store_unreadable
@@ -194,6 +207,9 @@ sync_item_unreadable
     on studio: Une clé enregistrée ne peut pas être ouverte sur studio, donc aucune modification n’en part.
         help: Regardez l’état de la synchronisation pour trouver le problème.
         command: ck auth sync status
+    on one without a name: Une clé enregistrée ne peut pas être ouverte sur un ordinateur, donc aucune modification n’en part.
+        help: Regardez l’état de la synchronisation pour trouver le problème.
+        command: ck auth sync status
 
 sync_key_unverified
     all: Le coffre ne peut pas vérifier la clé qui sert à la synchronisation avec un autre ordinateur.
@@ -204,12 +220,16 @@ sync_too_many_keys
         help: Regardez de quelles clés vous n’avez plus besoin.
     on studio: studio a trop de clés enregistrées pour les synchroniser.
         help: Regardez de quelles clés vous n’avez plus besoin.
+    on one without a name: Un ordinateur a trop de clés enregistrées pour les synchroniser.
+        help: Regardez de quelles clés vous n’avez plus besoin.
 
 sync_update_needed
     all: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
         help: Mettez CortexKit à jour sur cet ordinateur.
     on studio: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
         help: Mettez CortexKit à jour sur studio.
+    on one without a name: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+        help: Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
 
 vault_folder_moved
     all: La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
@@ -228,6 +248,8 @@ vault_locked
         help: Regardez l’état du coffre sur cet ordinateur.
     on studio: Le coffre est verrouillé.
         help: Regardez l’état du coffre sur studio.
+    on one without a name: Le coffre est verrouillé.
+        help: Regardez l’état du coffre sur l’ordinateur.
 
 vault_stalled
     all: Le Coffre d’identifiants ne vérifie plus son propre état.

@@ -14,8 +14,7 @@ approval_declined = You declined the confirmation.
 approval_unavailable = The vault couldn’t get confirmation.
     .help = Check whether the change went through before trying again.
 bus_unreachable = Your computers can’t share updates right now.
-    .help = If this continues, let CortexKit check itself.
-    .command = ck doctor
+    .help = Changes may take longer to reach your other computers.
 claude_ended = A Claude sign-in has ended.
     .help = Sign in again to keep using it.
 claude_ending = A Claude sign-in ends soon.
@@ -51,7 +50,7 @@ key_store_unavailable = { $computer ->
         [here] This computer’s password store is locked or isn’t responding.
        *[other] The password store of { $computer } is locked or isn’t responding.
     }
-    .help = Unlock the password store. The vault opens by itself when it can read the key.
+    .help = Unlock the password store so that the vault can read its key.
 needs_sign_in = A saved key or sign-in needs your attention.
     .help = Check which key to replace or which account to sign in to again.
 password_needed = The vault needs its password.
@@ -66,7 +65,8 @@ recovery_file_invalid = The vault can’t read this recovery file.
 recovery_input_invalid = The vault couldn’t open the recovery data.
     .help = Check your recovery words, file password or passkey. The file may also have changed.
 recovery_key_absent = This vault doesn’t have a recovery key.
-    .help = Set one up before you need to restore the vault.
+    .help = Create one before you need to restore the vault.
+    .command = ck auth recovery-key create
 recovery_key_elsewhere = Another computer has a recovery key this vault doesn’t use yet.
     .help = { $computer ->
         [here] Use the same recovery key here.
@@ -101,7 +101,7 @@ shared_login_update_needed = { $computer ->
         [here] Update CortexKit on this computer.
        *[other] Update CortexKit on { $computer }.
     }
-store_damaged = The vault’s data failed its integrity check.
+store_damaged = The vault’s data is damaged.
     .help = Send a diagnostic report before changing anything. A recovery key can’t repair damaged data.
 store_newer = A newer version of the { -credential-vault } saved this data.
     .help = Update CortexKit to open it.

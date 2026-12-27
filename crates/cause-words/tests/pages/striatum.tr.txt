@@ -122,6 +122,10 @@ loading_settings
     all: Yapay Zekâ Modeli Yönlendirme hâlâ başlatılıyor ve ayarlarını yüklüyor.
         help: Biraz sonra yeniden deneyin.
 
+login_check_failed
+    all: Yapay Zekâ Modeli Yönlendirme bölümünde bir hata oluştu, bu yüzden oturumlar ve anahtarlar okunamıyor.
+        help: Yapay Zekâ Modeli Yönlendirme bölümünü yeniden başlatın.
+
 login_needed
     all: Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
         help: Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
@@ -134,6 +138,10 @@ logins_missing
     all: Yapay Zekâ Modeli Yönlendirme kullanabileceği bir oturum veya anahtar bulamadı.
         help: Bir yapay zekâ sağlayıcısında oturum açın veya bir anahtar kaydedin.
 
+logins_refresh_delayed
+    all: Yapay Zekâ Modeli Yönlendirme, oturumlarınız ve anahtarlarınızla ilgili yeni bilgi bekliyor ve o zamana kadar daha eski bir liste kullanıyor.
+        help: Otomatik olarak yeniden denenecek.
+
 logins_stale
     all: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
         help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün bu bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
@@ -141,6 +149,10 @@ logins_stale
         help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün studio bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     on one without a name: Yapay Zekâ Modeli Yönlendirme elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
         help: Biraz sonra yeniden deneyin. Sorun sürerse Kimlik Bilgileri Kasası bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
+
+logins_unreadable
+    all: Yapay Zekâ Modeli Yönlendirme, Kimlik Bilgileri Kasası bölümündeki kayıtların hepsini okuyamadı.
+        help: Okunabilenler kullanılmaya devam edebilir.
 
 model_choice_disabled
     all: Ayarlarınızda, seçilebilecek hiçbir modele izin verilmiyor.
@@ -357,4 +369,16 @@ task_not_allowed
     all: Bir CortexKit bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
         help: Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
         command: ck doctor --issue
+
+usage_check_failed
+    all: Yapay Zekâ Modeli Yönlendirme bölümünde bir hata oluştu, bu yüzden kullanım sınırları okunamıyor.
+        help: Yapay Zekâ Modeli Yönlendirme bölümünü yeniden başlatın.
+
+usage_stale
+    all: Yapay Zekâ Modeli Yönlendirme, 15 dakikadan uzun süredir Kullanım Sınırları bölümünden yeni sayı almadı.
+        help: Model seçilmeye devam ediyor, ama bir sınırdan ne kadar kaldığı bilinmeyebilir.
+
+usage_unreachable
+    all: Yapay Zekâ Modeli Yönlendirme, Kullanım Sınırları bölümünden en son sayıları alamadı.
+        help: Otomatik olarak yeniden denenecek.
 

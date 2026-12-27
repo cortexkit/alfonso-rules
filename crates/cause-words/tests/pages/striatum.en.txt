@@ -122,6 +122,10 @@ loading_settings
     all: AI Model Routing is still starting and loading its settings.
         help: Try again in a moment.
 
+login_check_failed
+    all: Something in AI Model Routing failed, so it can’t read the sign-ins and keys.
+        help: Restart AI Model Routing.
+
 login_needed
     all: There’s no sign-in or key that can be used for the chosen model.
         help: Add one, or choose a model that you have a sign-in for.
@@ -134,6 +138,10 @@ logins_missing
     all: AI Model Routing found no sign-in and no key that it can use.
         help: Sign in to an AI provider, or save a key.
 
+logins_refresh_delayed
+    all: AI Model Routing is waiting for news about your sign-ins and keys, and uses an older list until then.
+        help: It’s tried again by itself.
+
 logins_stale
     all: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
         help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on this computer.
@@ -141,6 +149,10 @@ logins_stale
         help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on studio.
     on one without a name: AI Model Routing can’t use its list of sign-ins and keys, because it’s out of date.
         help: Try again in a moment. If this lasts, check that the Credential Vault is running and unlocked on that computer.
+
+logins_unreadable
+    all: AI Model Routing couldn’t read one or more entries in the Credential Vault.
+        help: Whatever it could read can still be used.
 
 model_choice_disabled
     all: Your settings leave no model to choose from.
@@ -357,4 +369,16 @@ task_not_allowed
     all: A part of CortexKit asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
         help: Send a diagnostic report, so that the cause can be found.
         command: ck doctor --issue
+
+usage_check_failed
+    all: Something in AI Model Routing failed, so it can’t read the usage limits.
+        help: Restart AI Model Routing.
+
+usage_stale
+    all: AI Model Routing has had no new figures from Usage Limits for more than 15 minutes.
+        help: Models are still chosen, but it may not know what’s left of a limit.
+
+usage_unreachable
+    all: AI Model Routing couldn’t get the latest figures from Usage Limits.
+        help: It’s tried again by itself.
 

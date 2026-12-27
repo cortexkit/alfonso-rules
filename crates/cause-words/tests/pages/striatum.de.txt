@@ -122,6 +122,10 @@ loading_settings
     all: „KI-Modell-Routing“ startet noch und lädt die eigenen Einstellungen.
         help: Versuch es gleich noch einmal.
 
+login_check_failed
+    all: In „KI-Modell-Routing“ ist ein Fehler aufgetreten, deshalb können die Anmeldungen und Schlüssel nicht gelesen werden.
+        help: Starte „KI-Modell-Routing“ neu.
+
 login_needed
     all: Für das gewählte Modell gibt es keine brauchbare Anmeldung und keinen brauchbaren Schlüssel.
         help: Füge eins davon hinzu oder wähle ein Modell, für das du schon angemeldet bist.
@@ -134,6 +138,10 @@ logins_missing
     all: „KI-Modell-Routing“ hat keine brauchbare Anmeldung und keinen brauchbaren Schlüssel gefunden.
         help: Melde dich bei einem KI-Anbieter an oder speichere einen Schlüssel.
 
+logins_refresh_delayed
+    all: „KI-Modell-Routing“ wartet auf neue Angaben zu deinen Anmeldungen und Schlüsseln und verwendet so lange eine ältere Liste.
+        help: Es wird automatisch noch einmal versucht.
+
 logins_stale
     all: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf diesem Computer läuft und entsperrt ist.
@@ -141,6 +149,10 @@ logins_stale
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf studio läuft und entsperrt ist.
     on one without a name: „KI-Modell-Routing“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der Zugangsdaten-Tresor auf dem Computer läuft und entsperrt ist.
+
+logins_unreadable
+    all: „KI-Modell-Routing“ konnte nicht alle Einträge im „Zugangsdaten-Tresor“ lesen.
+        help: Was gelesen werden konnte, lässt sich weiter verwenden.
 
 model_choice_disabled
     all: Deine Einstellungen lassen kein Modell zur Auswahl übrig.
@@ -357,4 +369,16 @@ task_not_allowed
     all: Ein Teil von CortexKit wollte ein Modell für etwas, das nicht zu ihm gehört, und hat deshalb keines bekommen. Der Fehler liegt bei uns, nicht bei dir.
         help: Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
         command: ck doctor --issue
+
+usage_check_failed
+    all: In „KI-Modell-Routing“ ist ein Fehler aufgetreten, deshalb können die Nutzungslimits nicht gelesen werden.
+        help: Starte „KI-Modell-Routing“ neu.
+
+usage_stale
+    all: „KI-Modell-Routing“ hat seit mehr als 15 Minuten keine neuen Zahlen von „Nutzungslimits“ bekommen.
+        help: Modelle werden weiter ausgewählt, aber vielleicht ist nicht bekannt, wie viel von einem Limit noch übrig ist.
+
+usage_unreachable
+    all: „KI-Modell-Routing“ konnte die neuesten Zahlen von „Nutzungslimits“ nicht abrufen.
+        help: Es wird automatisch noch einmal versucht.
 

@@ -122,6 +122,10 @@ loading_settings
     all: «Enrutamiento de modelos de IA» todavía se está iniciando y está cargando sus ajustes.
         help: Vuelve a intentarlo en un momento.
 
+login_check_failed
+    all: Se produjo un error en «Enrutamiento de modelos de IA», así que no puede leer las sesiones ni las claves de API.
+        help: Reinicia «Enrutamiento de modelos de IA».
+
 login_needed
     all: No hay ninguna sesión ni ninguna clave de API que se pueda usar para el modelo elegido.
         help: Añade una o elige un modelo para el que ya tengas una sesión.
@@ -134,6 +138,10 @@ logins_missing
     all: «Enrutamiento de modelos de IA» no encontró ninguna sesión ni ninguna clave de API que pueda usar.
         help: Inicia sesión en un proveedor de IA o guarda una clave de API.
 
+logins_refresh_delayed
+    all: «Enrutamiento de modelos de IA» está esperando novedades de tus sesiones y claves de API, y mientras tanto usa una lista anterior.
+        help: Se volverá a intentar automáticamente.
+
 logins_stale
     all: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en este equipo.
@@ -141,6 +149,10 @@ logins_stale
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en studio.
     on one without a name: «Enrutamiento de modelos de IA» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
         help: Vuelve a intentarlo en un momento. Si sigue así, comprueba que la Bóveda de credenciales esté en marcha y desbloqueada en ese equipo.
+
+logins_unreadable
+    all: «Enrutamiento de modelos de IA» no pudo leer todas las entradas de la «Bóveda de credenciales».
+        help: Lo que sí pudo leer se puede seguir usando.
 
 model_choice_disabled
     all: Tus ajustes no permiten ningún modelo de los que se podrían elegir.
@@ -357,4 +369,16 @@ task_not_allowed
     all: Una parte de CortexKit pidió un modelo para algo que no le corresponde, así que no recibió ninguno. El error es nuestro, no tuyo.
         help: Envía un informe de diagnóstico para que se pueda encontrar la causa.
         command: ck doctor --issue
+
+usage_check_failed
+    all: Se produjo un error en «Enrutamiento de modelos de IA», así que no puede leer los límites de uso.
+        help: Reinicia «Enrutamiento de modelos de IA».
+
+usage_stale
+    all: «Enrutamiento de modelos de IA» lleva más de 15 minutos sin recibir cifras nuevas de «Límites de uso».
+        help: Se siguen eligiendo modelos, pero quizá no se sepa cuánto queda de un límite.
+
+usage_unreachable
+    all: «Enrutamiento de modelos de IA» no pudo obtener las últimas cifras de «Límites de uso».
+        help: Se volverá a intentar automáticamente.
 

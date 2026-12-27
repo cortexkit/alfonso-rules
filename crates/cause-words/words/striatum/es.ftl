@@ -84,18 +84,24 @@ loading_data = «{ -ai-model-routing }» todavía se está iniciando y está car
     .help = Vuelve a intentarlo en un momento.
 loading_settings = «{ -ai-model-routing }» todavía se está iniciando y está cargando sus ajustes.
     .help = Vuelve a intentarlo en un momento.
+login_check_failed = Se produjo un error en «{ -ai-model-routing }», así que no puede leer las sesiones ni las claves de API.
+    .help = Reinicia «{ -ai-model-routing }».
 login_needed = No hay ninguna sesión ni ninguna clave de API que se pueda usar para el modelo elegido.
     .help = Añade una o elige un modelo para el que ya tengas una sesión.
 logins_loading = «{ -ai-model-routing }» todavía está cargando las sesiones y las claves de API.
     .help = Vuelve a intentarlo en un momento.
 logins_missing = «{ -ai-model-routing }» no encontró ninguna sesión ni ninguna clave de API que pueda usar.
     .help = Inicia sesión en un proveedor de IA o guarda una clave de API.
+logins_refresh_delayed = «{ -ai-model-routing }» está esperando novedades de tus sesiones y claves de API, y mientras tanto usa una lista anterior.
+    .help = Se volverá a intentar automáticamente.
 logins_stale = «{ -ai-model-routing }» no puede usar su lista de sesiones y claves de API, porque no está actualizada.
     .help = { $computer ->
         [here] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en este equipo.
         [unnamed] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en ese equipo.
        *[other] Vuelve a intentarlo en un momento. Si sigue así, comprueba que la { -credential-vault } esté en marcha y desbloqueada en { $computer }.
     }
+logins_unreadable = «{ -ai-model-routing }» no pudo leer todas las entradas de la «{ -credential-vault }».
+    .help = Lo que sí pudo leer se puede seguir usando.
 model_choice_disabled = Tus ajustes no permiten ningún modelo de los que se podrían elegir.
     .help = Mira en los ajustes de «{ -ai-model-routing }» qué modelos están permitidos.
 model_choice_invalid = { $field ->
@@ -243,3 +249,9 @@ task_missing = «{ -ai-model-routing }» no sabe para qué es esto, así que no 
     .help = Vuelve a intentarlo en un momento. Si sigue así, envía un informe de diagnóstico para que se pueda encontrar la causa.
 task_not_allowed = Una parte de { -cortexkit } pidió un modelo para algo que no le corresponde, así que no recibió ninguno. El error es nuestro, no tuyo.
     .help = Envía un informe de diagnóstico para que se pueda encontrar la causa.
+usage_check_failed = Se produjo un error en «{ -ai-model-routing }», así que no puede leer los límites de uso.
+    .help = Reinicia «{ -ai-model-routing }».
+usage_stale = «{ -ai-model-routing }» lleva más de 15 minutos sin recibir cifras nuevas de «{ -usage-limits }».
+    .help = Se siguen eligiendo modelos, pero quizá no se sepa cuánto queda de un límite.
+usage_unreachable = «{ -ai-model-routing }» no pudo obtener las últimas cifras de «{ -usage-limits }».
+    .help = Se volverá a intentar automáticamente.

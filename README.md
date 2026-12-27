@@ -58,6 +58,13 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.27.0
+
+**A spending check that can't answer is not a reached limit.** The reply waits without a limit card. Use `LastRun::spend_check_next_change(now)` to redraw its line when the wait reaches a minute or the deadline passes. A queued send waiting for its own check says when the runner gives up; one behind a paused reply waits for that reply instead.
+If the chat opens or returns to the foreground after a minute, draw the longer line at once; the next change is only a deadline that is still ahead.
+
+In `chat-outbox`, `PausedBy::SpendCheck` is a pause without an end, `ForNow::SpendCheck` is a direct refusal the outbox tries again, and `Why::SpendCheckUnavailable` means the words weren't delivered. Use `transcript::SPEND_CHECK_UNSENT` for that stop and offer “Send again” when the outbox permits it. If the computer recorded `not_delivered` under the message's id, the outbox uses a new id; the old id would only return that same refusal. If the words reached the chat and only the run ended, show the run's stopped line without offering to resend or edit the words.
+
 ### Moving to 0.26.0
 
 The list of AI Model Routing has 13 causes more: why no account could be used. Two of them, `caller_not_allowed` and `requested_speed_unavailable`, come without “Try again”, and so do `model_retired` and `effort_not_available` of Model Runner now.

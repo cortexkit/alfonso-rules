@@ -37,8 +37,8 @@ use crate::rows::steps::Thing;
 use crate::rows::tools::AskTo;
 use crate::transcript::{
     CHOOSE_MODEL, FOLDER_GONE, Key, Message, ModelFallback, ModelGone, NOT_CHECKED, Naming, Part,
-    QueuedSend, Restoring, StepReply, VAULT_UNAVAILABLE, Whose, computer_label, folder_gone,
-    step_reply, who_said,
+    QueuedSend, Restoring, SPEND_CHECK_UNAVAILABLE, SPEND_CHECK_UNSENT, StepReply,
+    VAULT_UNAVAILABLE, Whose, computer_label, folder_gone, step_reply, who_said,
 };
 
 /// What stands for an entry whose kind, state or reason is newer than this
@@ -591,14 +591,27 @@ impl One<'_> {
                 "May not have arrived".into(),
                 None,
             ),
-            State::Refused => (
-                SendingKind::Failed,
-                "Couldn\u{2019}t be sent".into(),
-                self.send("unsent").as_ref().and_then(|send| {
-                    let model_gone = send.model_gone();
-                    model_gone.map_or_else(|| refusal(send), |gone| Some(self.model_gone(&gone)))
-                }),
-            ),
+            State::Refused => {
+                let send = self.send("unsent");
+                let send = send.as_ref();
+                let spend_check = send.is_some_and(|send| {
+                    [send.reason.as_deref(), send.runner_code.as_deref()]
+                        .contains(&Some(SPEND_CHECK_UNAVAILABLE))
+                });
+                let (text, reason) = if spend_check {
+                    (SPEND_CHECK_UNSENT, None)
+                } else {
+                    (
+                        "Couldn\u{2019}t be sent",
+                        send.and_then(|send| {
+                            let model_gone = send.model_gone();
+                            model_gone
+                                .map_or_else(|| refusal(send), |gone| Some(self.model_gone(&gone)))
+                        }),
+                    )
+                };
+                (SendingKind::Failed, text.into(), reason)
+            }
             _ => return None,
         };
         let own = Sending {

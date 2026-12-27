@@ -267,6 +267,18 @@ program_missing
     on one without a name: Le programme prévu pour cela n’est pas installé sur l’ordinateur.
         help: Installez-le ou choisissez un autre programme.
 
+project_provider_not_allowed
+    all: Ce projet n’autorise pas cette tâche à utiliser Z.AI.
+        help: Regardez quels fournisseurs les réglages du projet autorisent.
+    provider without a name: Ce projet n’autorise pas cette tâche à utiliser Newer Than This.
+        help: Regardez quels fournisseurs les réglages du projet autorisent.
+    without provider: Les réglages de ce projet n’autorisent pas ce choix de modèle pour cette tâche.
+        help: Regardez quels fournisseurs les réglages du projet autorisent.
+
+project_provider_rule_unusable
+    all: « Routage des modèles d’IA » ne peut pas utiliser la liste des fournisseurs autorisés de ce projet.
+        help: Regardez la liste dans les réglages du projet, puis corrigez-la.
+
 prompt_too_large
     all: Les modèles utilisables en ce moment n’ont pas assez de place pour cette demande.
         help: Choisissez un modèle qui peut en lire plus. Si votre message est long, le raccourcir peut aussi aider.

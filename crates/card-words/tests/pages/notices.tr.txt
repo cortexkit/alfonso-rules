@@ -37,6 +37,17 @@ Mara, OpenCode 2 programında kalıyor
 Mesajınız Mara adlı Fonsoya ulaşmadı
 Mara için yazdığınız mesaj aslında ulaşmış
 CortexKit kayıtları daha eski bir zamana ait
+“Design review” odası artık yalnızca Studio bilgisayarında, tüm geçmişiyle birlikte
+“Design review” odası artık Studio bilgisayarında yok: kopyası yeniden oluşturulamadı
+“Design review” odası Studio bilgisayarında hâlâ bozuk
+“Design review” odası Studio bilgisayarında yalnızca kısmen yeniden oluşturuldu
+“Design review” odası Studio bilgisayarında yeniden oluşturuldu
+Ortak odalar Studio bilgisayarında duraklatıldı
+Studio bilgisayarının ortak odalara girme izni yok
+Ortak odalardaki mesajlar Studio bilgisayarından çıkamıyor
+“Design review” odasındaki mesajlar bekletiliyor
+“Design review” odası duraklatıldı
+“Design review” odasına artık mesaj gelmiyor: Studio diğer bilgisayarlarınızdan mesaj alamıyor
 Mara, Claude Code programında kalıyor
 Mara, OpenCode programına geçerken yarı yolda kaldı
 OpenCode, Mara için henüz hazır değil
@@ -382,6 +393,143 @@ Mara için yazdığınız mesaj aslında ulaşmış
 CortexKit kayıtları daha eski bir zamana ait
     Şu iki zaman arasında olanlar eksik: 27 Dec, 09:50 ve 27 Dec, 10:10. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
     Mara, Sable, Wren ve 4 tane daha yanıt veremiyor, çünkü o zamandan sonra katıldılar. Onları emekli edip yeniden işe alın.
+
+=== room-only-here
+--- on that computer
+“Design review” odası artık yalnızca bu bilgisayarda, tüm geçmişiyle birlikte
+    Odadaki yeni mesajlar artık diğer bilgisayarlarınıza ulaşmıyor.
+
+--- on a phone, from Studio
+“Design review” odası artık yalnızca Studio bilgisayarında, tüm geçmişiyle birlikte
+    Odadaki yeni mesajlar artık diğer bilgisayarlarınıza ulaşmıyor.
+
+--- on a phone, from a computer without a name
+“Design review” odası artık yalnızca tek bir bilgisayarda, tüm geçmişiyle birlikte
+    Odadaki yeni mesajlar artık diğer bilgisayarlarınıza ulaşmıyor.
+
+=== room-copy-removed
+--- on that computer
+“Design review” odası artık bu bilgisayarda yok: kopyası yeniden oluşturulamadı
+    Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
+
+--- on a phone, from Studio
+“Design review” odası artık Studio bilgisayarında yok: kopyası yeniden oluşturulamadı
+    Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
+
+--- on a phone, from a computer without a name
+“Design review” odası artık bir bilgisayarda yok: kopyası yeniden oluşturulamadı
+    Yeniden oluşturmak için gereken mesajların bir kısmı artık diğer bilgisayarlarda yok.
+
+=== room-still-damaged
+--- on that computer
+“Design review” odası bu bilgisayarda hâlâ bozuk
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Buradaki mesajlar değişmedi.
+
+--- on a phone, from Studio
+“Design review” odası Studio bilgisayarında hâlâ bozuk
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Studio bilgisayarındaki mesajlar değişmedi.
+
+--- on a phone, from a computer without a name
+“Design review” odası bir bilgisayarda hâlâ bozuk
+    Ortak geçmişte bir boşluk var veya aynı odanın iki bilgisayarda farklı sürümleri var. Oradaki mesajlar değişmedi.
+
+=== room-partly-rebuilt
+--- on that computer
+“Design review” odası bu bilgisayarda yalnızca kısmen yeniden oluşturuldu
+    Yalnızca bu bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var. Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi. Geri gelen mesaj sayısı: 2,345 mesajdan 1,234. Diğerleri bu bilgisayarda artık okunamıyor.
+
+--- on a phone, from Studio
+“Design review” odası Studio bilgisayarında yalnızca kısmen yeniden oluşturuldu
+    Yalnızca Studio bilgisayarında olan mesajlar artık diğer bilgisayarlarınızda da var. Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi. Geri gelen mesaj sayısı: 2,345 mesajdan 1,234. Diğerleri Studio bilgisayarında artık okunamıyor.
+
+--- on a phone, from a computer without a name
+“Design review” odası bir bilgisayarda yalnızca kısmen yeniden oluşturuldu
+    Yalnızca o bilgisayarda olan mesajlar artık diğer bilgisayarlarınızda da var. Ortak geçmişteki bir mesaj açılamadı veya kaydedilemedi. Geri gelen mesaj sayısı: 2,345 mesajdan 1,234. Diğerleri o bilgisayarda artık okunamıyor.
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+“Design review” odası bu bilgisayarda yalnızca kısmen yeniden oluşturuldu
+    Ortak geçmiş eksik veya okunamaz halde ulaştı. Geri gelen mesaj sayısı: 1. Diğerleri bu bilgisayarda artık okunamıyor.
+
+--- on a phone, from Studio
+“Design review” odası Studio bilgisayarında yalnızca kısmen yeniden oluşturuldu
+    Ortak geçmiş eksik veya okunamaz halde ulaştı. Geri gelen mesaj sayısı: 1. Diğerleri Studio bilgisayarında artık okunamıyor.
+
+--- on a phone, from a computer without a name
+“Design review” odası bir bilgisayarda yalnızca kısmen yeniden oluşturuldu
+    Ortak geçmiş eksik veya okunamaz halde ulaştı. Geri gelen mesaj sayısı: 1. Diğerleri o bilgisayarda artık okunamıyor.
+
+=== room-rebuilt
+--- on that computer
+“Design review” odası bu bilgisayarda yeniden oluşturuldu
+    Bilgisayarlarınızın paylaştığı tüm mesajlar içinde.
+
+--- on a phone, from Studio
+“Design review” odası Studio bilgisayarında yeniden oluşturuldu
+    Bilgisayarlarınızın paylaştığı tüm mesajlar içinde.
+
+--- on a phone, from a computer without a name
+“Design review” odası bir bilgisayarda yeniden oluşturuldu
+    Bilgisayarlarınızın paylaştığı tüm mesajlar içinde.
+
+=== room-identity
+--- on that computer
+Ortak odalar bu bilgisayarda duraklatıldı
+    Odalar bu bilgisayarı başka bir kimlikle tanıyor.
+
+--- on a phone, from Studio
+Ortak odalar Studio bilgisayarında duraklatıldı
+    Odalar Studio bilgisayarını başka bir kimlikle tanıyor.
+
+--- on a phone, from a computer without a name
+Ortak odalar bir bilgisayarda duraklatıldı
+    Odalar o bilgisayarı başka bir kimlikle tanıyor.
+
+=== room-not-allowed
+--- on that computer
+Bu bilgisayarın ortak odalara girme izni yok
+    Oradaki ortak odalara diğer bilgisayarlardan mesaj gelmiyor.
+
+--- on a phone, from Studio
+Studio bilgisayarının ortak odalara girme izni yok
+    Oradaki ortak odalara diğer bilgisayarlardan mesaj gelmiyor.
+
+--- on a phone, from a computer without a name
+Bir bilgisayarınızın ortak odalara girme izni yok
+    Oradaki ortak odalara diğer bilgisayarlardan mesaj gelmiyor.
+
+=== room-stuck
+--- on that computer
+Ortak odalardaki mesajlar bu bilgisayardan çıkamıyor
+    Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
+
+--- on a phone, from Studio
+Ortak odalardaki mesajlar Studio bilgisayarından çıkamıyor
+    Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
+
+--- on a phone, from a computer without a name
+Ortak odalardaki mesajlar bir bilgisayarınızdan çıkamıyor
+    Sırada bekleyen ilk mesajı başka bir bilgisayar yazmış.
+
+=== room-holds-posts
+--- on that computer
+“Design review” odasındaki mesajlar bekletiliyor
+    On dakikadır bazı üyelerin hangi bilgisayarda olduğu bilinmiyor. Bu belli olur olmaz mesajlar gönderilecek.
+
+=== room-damaged
+--- on that computer
+“Design review” odası duraklatıldı
+    Başka bir bilgisayardan gelen bir mesaj bozulmuş, ondan sonrakiler bekliyor.
+
+=== room-gets-nothing
+--- on that computer
+“Design review” odasına artık diğer bilgisayarlarınızdan mesaj gelmiyor
+
+--- on a phone, from Studio
+“Design review” odasına artık mesaj gelmiyor: Studio diğer bilgisayarlarınızdan mesaj alamıyor
+
+--- on a phone, from a computer without a name
+“Design review” odasına artık mesaj gelmiyor: bir bilgisayar diğerlerinden mesaj alamıyor
 
 === change-not-possible-unknown-chat
 --- on that computer

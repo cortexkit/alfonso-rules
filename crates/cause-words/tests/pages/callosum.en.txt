@@ -600,47 +600,107 @@ Phrases
 
 accept_new_account_key (sentence)
     all: Accept the new signing key of your CortexKit account on this computer? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+    all, on Laptop: Accept the new signing key of your CortexKit account on Laptop? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+    all, on one without a name: Accept the new signing key of your CortexKit account on one of your computers? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
 
 allow_alfonso_to_answer_approvals (sentence)
     all: Let Alfonso on this computer answer approvals from “studio”?
+    all, on Laptop: Let Alfonso on Laptop answer approvals from “studio”?
+    all, on one without a name: Let Alfonso on one of your computers answer approvals from “studio”?
 
 allow_device_actions (sentence)
     availability available, has_more no: Let “Pixel 9” do this again here: Read files, Send messages?
+    availability available, has_more no, on Laptop: Let “Pixel 9” do this again on Laptop: Read files, Send messages?
+    availability available, has_more no, on one without a name: Let “Pixel 9” do this again on one of your computers: Read files, Send messages?
     availability available, has_more yes, more 1: Let “Pixel 9” do this again here: Read files, Send messages and 1 more?
+    availability available, has_more yes, more 1, on Laptop: Let “Pixel 9” do this again on Laptop: Read files, Send messages and 1 more?
+    availability available, has_more yes, more 1, on one without a name: Let “Pixel 9” do this again on one of your computers: Read files, Send messages and 1 more?
     availability available, has_more yes, more 5: Let “Pixel 9” do this again here: Read files, Send messages and 5 more?
+    availability available, has_more yes, more 5, on Laptop: Let “Pixel 9” do this again on Laptop: Read files, Send messages and 5 more?
+    availability available, has_more yes, more 5, on one without a name: Let “Pixel 9” do this again on one of your computers: Read files, Send messages and 5 more?
     availability future_listed, has_more no: Let “Pixel 9” use these actions here when they become available: Read files, Send messages?
+    availability future_listed, has_more no, on Laptop: Let “Pixel 9” use these actions on Laptop when they become available: Read files, Send messages?
+    availability future_listed, has_more no, on one without a name: Let “Pixel 9” use these actions on one of your computers when they become available: Read files, Send messages?
     availability future_listed, has_more yes, more 1: Let “Pixel 9” use these actions here when they become available: Read files, Send messages and 1 more?
+    availability future_listed, has_more yes, more 1, on Laptop: Let “Pixel 9” use these actions on Laptop when they become available: Read files, Send messages and 1 more?
+    availability future_listed, has_more yes, more 1, on one without a name: Let “Pixel 9” use these actions on one of your computers when they become available: Read files, Send messages and 1 more?
     availability future_listed, has_more yes, more 5: Let “Pixel 9” use these actions here when they become available: Read files, Send messages and 5 more?
+    availability future_listed, has_more yes, more 5, on Laptop: Let “Pixel 9” use these actions on Laptop when they become available: Read files, Send messages and 5 more?
+    availability future_listed, has_more yes, more 5, on one without a name: Let “Pixel 9” use these actions on one of your computers when they become available: Read files, Send messages and 5 more?
     availability future_unlisted: Let “Pixel 9” use these actions here when they become available?
+    availability future_unlisted, on Laptop: Let “Pixel 9” use these actions on Laptop when they become available?
+    availability future_unlisted, on one without a name: Let “Pixel 9” use these actions on one of your computers when they become available?
     availability available, but no actions: Let “Pixel 9” do this again here?
+    availability available, but no actions, on Laptop: Let “Pixel 9” do this again on Laptop?
+    availability available, but no actions, on one without a name: Let “Pixel 9” do this again on one of your computers?
     availability available, has_more yes, but no more: Let “Pixel 9” do this again here: Read files, Send messages and more?
+    availability available, has_more yes, but no more, on Laptop: Let “Pixel 9” do this again on Laptop: Read files, Send messages and more?
+    availability available, has_more yes, but no more, on one without a name: Let “Pixel 9” do this again on one of your computers: Read files, Send messages and more?
 
 allow_device_sign_ins_and_keys (sentence)
     identity named: Allow “Pixel 9” (key 4f7k) to use sign-ins and keys here?
+    identity named, on Laptop: Allow “Pixel 9” (key 4f7k) to use sign-ins and keys on Laptop?
+    identity named, on one without a name: Allow “Pixel 9” (key 4f7k) to use sign-ins and keys on one of your computers?
     identity key_only: Allow the device with key 4f7k to use sign-ins and keys here?
+    identity key_only, on Laptop: Allow the device with key 4f7k to use sign-ins and keys on Laptop?
+    identity key_only, on one without a name: Allow the device with key 4f7k to use sign-ins and keys on one of your computers?
 
 allow_named_computer_to_add_devices (sentence)
     kinds all: May “studio” (key 4f7k) add new phones, desktop apps and computers to this computer? Phones and desktop apps can then confirm things here, and computers share like ones you pair by hand.
+    kinds all, on Laptop: May “studio” (key 4f7k) add new phones, desktop apps and computers to Laptop? Phones and desktop apps can then confirm things on Laptop, and computers share like ones you pair by hand.
+    kinds all, on one without a name: May “studio” (key 4f7k) add new phones, desktop apps and computers to one of your computers? Phones and desktop apps can then confirm things on that computer, and computers share like ones you pair by hand.
     kinds phones_and_desktops: May “studio” (key 4f7k) add new phones and desktop apps to this computer? They can then confirm things here.
+    kinds phones_and_desktops, on Laptop: May “studio” (key 4f7k) add new phones and desktop apps to Laptop? They can then confirm things on Laptop.
+    kinds phones_and_desktops, on one without a name: May “studio” (key 4f7k) add new phones and desktop apps to one of your computers? They can then confirm things on that computer.
     kinds phones_and_computers: May “studio” (key 4f7k) add new phones and computers to this computer? Phones can then confirm things here, and computers share like ones you pair by hand.
+    kinds phones_and_computers, on Laptop: May “studio” (key 4f7k) add new phones and computers to Laptop? Phones can then confirm things on Laptop, and computers share like ones you pair by hand.
+    kinds phones_and_computers, on one without a name: May “studio” (key 4f7k) add new phones and computers to one of your computers? Phones can then confirm things on that computer, and computers share like ones you pair by hand.
     kinds desktops_and_computers: May “studio” (key 4f7k) add new desktop apps and computers to this computer? Desktop apps can then confirm things here, and computers share like ones you pair by hand.
+    kinds desktops_and_computers, on Laptop: May “studio” (key 4f7k) add new desktop apps and computers to Laptop? Desktop apps can then confirm things on Laptop, and computers share like ones you pair by hand.
+    kinds desktops_and_computers, on one without a name: May “studio” (key 4f7k) add new desktop apps and computers to one of your computers? Desktop apps can then confirm things on that computer, and computers share like ones you pair by hand.
     kinds phones: May “studio” (key 4f7k) add new phones to this computer? They can then confirm things here.
+    kinds phones, on Laptop: May “studio” (key 4f7k) add new phones to Laptop? They can then confirm things on Laptop.
+    kinds phones, on one without a name: May “studio” (key 4f7k) add new phones to one of your computers? They can then confirm things on that computer.
     kinds desktops: May “studio” (key 4f7k) add new desktop apps to this computer? They can then confirm things here.
+    kinds desktops, on Laptop: May “studio” (key 4f7k) add new desktop apps to Laptop? They can then confirm things on Laptop.
+    kinds desktops, on one without a name: May “studio” (key 4f7k) add new desktop apps to one of your computers? They can then confirm things on that computer.
     kinds computers: May “studio” (key 4f7k) add new computers to this computer? Computers then share like ones you pair by hand.
+    kinds computers, on Laptop: May “studio” (key 4f7k) add new computers to Laptop? Computers then share like ones you pair by hand.
+    kinds computers, on one without a name: May “studio” (key 4f7k) add new computers to one of your computers? Computers then share like ones you pair by hand.
 
 allow_sharing_switch (sentence)
     count 1: Allow “studio” (key 4f7k) on this computer: Files (1 operation)?
+    count 1, on Laptop: Allow “studio” (key 4f7k) on Laptop: Files (1 operation)?
+    count 1, on one without a name: Allow “studio” (key 4f7k) on one of your computers: Files (1 operation)?
     count 5: Allow “studio” (key 4f7k) on this computer: Files (5 operations)?
+    count 5, on Laptop: Allow “studio” (key 4f7k) on Laptop: Files (5 operations)?
+    count 5, on one without a name: Allow “studio” (key 4f7k) on one of your computers: Files (5 operations)?
 
 allow_unnamed_computer_to_add_devices (sentence)
     computers no, devices phones: May the computer with key 4f7k confirm new phones for this computer? They can then confirm things here.
+    computers no, devices phones, on Laptop: May the computer with key 4f7k confirm new phones for Laptop? They can then confirm things on Laptop.
+    computers no, devices phones, on one without a name: May the computer with key 4f7k confirm new phones for one of your computers? They can then confirm things on that computer.
     computers no, devices desktops: May the computer with key 4f7k confirm new desktop apps for this computer? They can then confirm things here.
+    computers no, devices desktops, on Laptop: May the computer with key 4f7k confirm new desktop apps for Laptop? They can then confirm things on Laptop.
+    computers no, devices desktops, on one without a name: May the computer with key 4f7k confirm new desktop apps for one of your computers? They can then confirm things on that computer.
     computers no, devices phones_and_desktops: May the computer with key 4f7k confirm new phones and desktop apps for this computer? They can then confirm things here.
+    computers no, devices phones_and_desktops, on Laptop: May the computer with key 4f7k confirm new phones and desktop apps for Laptop? They can then confirm things on Laptop.
+    computers no, devices phones_and_desktops, on one without a name: May the computer with key 4f7k confirm new phones and desktop apps for one of your computers? They can then confirm things on that computer.
     computers no, devices none: May the computer with key 4f7k add other computers here?
+    computers no, devices none, on Laptop: May the computer with key 4f7k add other computers to Laptop?
+    computers no, devices none, on one without a name: May the computer with key 4f7k add other computers to one of your computers?
     computers yes, devices phones: May the computer with key 4f7k confirm new phones here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices phones, on Laptop: May the computer with key 4f7k confirm new phones on Laptop? They can then confirm on Laptop. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices phones, on one without a name: May the computer with key 4f7k confirm new phones on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
     computers yes, devices desktops: May the computer with key 4f7k confirm new desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices desktops, on Laptop: May the computer with key 4f7k confirm new desktop apps on Laptop? They can then confirm on Laptop. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices desktops, on one without a name: May the computer with key 4f7k confirm new desktop apps on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
     computers yes, devices phones_and_desktops: May the computer with key 4f7k confirm new phones and desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices phones_and_desktops, on Laptop: May the computer with key 4f7k confirm new phones and desktop apps on Laptop? They can then confirm on Laptop. May it also add other computers? They share like one you pair by hand. One yes allows both.
+    computers yes, devices phones_and_desktops, on one without a name: May the computer with key 4f7k confirm new phones and desktop apps on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
     computers yes, devices none: May the computer with key 4f7k add other computers here? They share like one you pair by hand.
+    computers yes, devices none, on Laptop: May the computer with key 4f7k add other computers to Laptop? They share like one you pair by hand.
+    computers yes, devices none, on one without a name: May the computer with key 4f7k add other computers to one of your computers? They share like one you pair by hand.
 
 ask_until_then (sentence)
     all: Fonsos on c1 ask you each time until then
@@ -707,6 +767,8 @@ go_on_asking (sentence)
 
 introduce_two_computers (sentence)
     all: Pair “studio” and “attic” with each other? This computer then vouches for each of them. They share like computers you pair by hand.
+    all, on Laptop: Pair “studio” and “attic” with each other? Laptop then vouches for each of them. They share like computers you pair by hand.
+    all, on one without a name: Pair “studio” and “attic” with each other? Another of your computers then vouches for each of them. They share like computers you pair by hand.
 
 join_computer_to_account (sentence)
     all: Let the computer “Pixel 9” (Android) join your account and connect to your other devices?
@@ -720,34 +782,88 @@ keep_account_device (sentence)
 
 keep_replaced_computer (sentence)
     identity named: Keep this computer as a new one? The Fonsos and sign-ins that studio took over stay there.
+    identity named, on Laptop: Keep Laptop as a new one? The Fonsos and sign-ins that studio took over stay there.
+    identity named, on one without a name: Keep one of your computers as a new one? The Fonsos and sign-ins that studio took over stay there.
     identity unnamed: Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+    identity unnamed, on Laptop: Keep Laptop as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+    identity unnamed, on one without a name: Keep one of your computers as a new one? The Fonsos and sign-ins that your other computer took over stay there.
 
 pair_computer (sentence)
     access pair_only, introduces none: Pair this computer with “studio” (key 4f7k)? Only if both computers show the code 482913.
+    access pair_only, introduces none, on Laptop: Pair Laptop with “studio” (key 4f7k)? Only if both computers show the code 482913.
+    access pair_only, introduces none, on one without a name: Pair one of your computers with “studio” (key 4f7k)? Only if both computers show the code 482913.
     access pair_only, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access pair_only, introduces some, others 1, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access pair_only, introduces some, others 1, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” is then also paired with your other computer. Only if both computers show the code 482913.
     access pair_only, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access pair_only, introduces some, others 5, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access pair_only, introduces some, others 5, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
     access add_devices, introduces none: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 482913.
+    access add_devices, introduces none, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on Laptop. Only if both show 482913.
+    access add_devices, introduces none, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on the computer asking for approval. Only if both show 482913.
     access add_devices, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_devices, introduces some, others 1, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on Laptop. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_devices, introduces some, others 1, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on the computer asking for approval. “studio” is then also paired with your other computer. Only if both show 482913.
     access add_devices, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_devices, introduces some, others 5, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on Laptop. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_devices, introduces some, others 5, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on the computer asking for approval. “studio” is then also paired with your 5 other computers. Only if both show 482913.
     access add_devices_and_computers, introduces none: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. Only if both show 482913.
+    access add_devices_and_computers, introduces none, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on Laptop. Only if both show 482913.
+    access add_devices_and_computers, introduces none, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on the computer asking for approval. Only if both show 482913.
     access add_devices_and_computers, introduces some, others 1: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 1, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on Laptop. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 1, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on the computer asking for approval. “studio” is then also paired with your other computer. Only if both show 482913.
     access add_devices_and_computers, introduces some, others 5: Pair with “studio” (key 4f7k)? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 5, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on Laptop. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_devices_and_computers, introduces some, others 5, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on the computer asking for approval. “studio” is then also paired with your 5 other computers. Only if both show 482913.
     access add_computers, introduces none: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. Only if both show 482913.
+    access add_computers, introduces none, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add other computers to Laptop. They share like one you pair by hand. Only if both show 482913.
+    access add_computers, introduces none, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add other computers to the computer asking for approval. They share like one you pair by hand. Only if both show 482913.
     access add_computers, introduces some, others 1: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_computers, introduces some, others 1, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add other computers to Laptop. They share like one you pair by hand. “studio” is then also paired with your other computer. Only if both show 482913.
+    access add_computers, introduces some, others 1, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add other computers to the computer asking for approval. They share like one you pair by hand. “studio” is then also paired with your other computer. Only if both show 482913.
     access add_computers, introduces some, others 5: Pair this computer with “studio” (key 4f7k)? It may then add other computers here. They share like one you pair by hand. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_computers, introduces some, others 5, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” may then add other computers to Laptop. They share like one you pair by hand. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access add_computers, introduces some, others 5, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” may then add other computers to the computer asking for approval. They share like one you pair by hand. “studio” is then also paired with your 5 other computers. Only if both show 482913.
     access alfonso, answers no, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces none, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces none, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. Only if both computers show the code 482913.
     access alfonso, answers no, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 1, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 1, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
     access alfonso, answers no, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 5, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso, answers no, introduces some, others 5, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio”. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
     access alfonso, answers yes, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces none, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces none, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. Only if both computers show the code 482913.
     access alfonso, answers yes, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 1, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 1, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. “studio” is then also paired with your other computer. Only if both computers show the code 482913.
     access alfonso, answers yes, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can then use it and answer its confirmations. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 5, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
+    access alfonso, answers yes, introduces some, others 5, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can then use “studio” and answer its confirmations. “studio” is then also paired with your 5 other computers. Only if both computers show the code 482913.
     access alfonso_and_add_computers, answers no, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. “studio” may add computers here sharing like it. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces none, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to Laptop. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces none, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to the computer asking for approval. Only if both show 482913.
     access alfonso_and_add_computers, answers no, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. “studio” may add computers here sharing like it. “studio” is then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to Laptop. “studio” is then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 1, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to the computer asking for approval. “studio” is then also paired with your other computer. Only if both show 482913.
     access alfonso_and_add_computers, answers no, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it. “studio” may add computers here sharing like it. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 5, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to Laptop. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso_and_add_computers, answers no, introduces some, others 5, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio”. “studio” may add computers that share like it to the computer asking for approval. “studio” is then also paired with your 5 other computers. Only if both show 482913.
     access alfonso_and_add_computers, answers yes, introduces none: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. “studio” may add computers here sharing like it. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces none, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to Laptop. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces none, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to the computer asking for approval. Only if both show 482913.
     access alfonso_and_add_computers, answers yes, introduces some, others 1: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. “studio” may add computers here sharing like it. “studio” is then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to Laptop. “studio” is then also paired with your other computer. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 1, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to the computer asking for approval. “studio” is then also paired with your other computer. Only if both show 482913.
     access alfonso_and_add_computers, answers yes, introduces some, others 5: Pair this computer and Alfonso with “studio” (key 4f7k)? Alfonso can use it and answer its confirmations. “studio” may add computers here sharing like it. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5, on Laptop: Pair Laptop and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to Laptop. “studio” is then also paired with your 5 other computers. Only if both show 482913.
+    access alfonso_and_add_computers, answers yes, introduces some, others 5, on one without a name: Pair one of your computers and Alfonso with “studio” (key 4f7k)? Alfonso can use “studio” and answer its confirmations. “studio” may add computers that share like it to the computer asking for approval. “studio” is then also paired with your 5 other computers. Only if both show 482913.
     access pair_only, introduces some, but no others: Pair this computer with “studio” (key 4f7k)? “studio” is then also paired with your other computers. Only if both computers show the code 482913.
+    access pair_only, introduces some, but no others, on Laptop: Pair Laptop with “studio” (key 4f7k)? “studio” is then also paired with your other computers. Only if both computers show the code 482913.
+    access pair_only, introduces some, but no others, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “studio” is then also paired with your other computers. Only if both computers show the code 482913.
 
 pair_device_with_computers (sentence)
     class phone, targets none: Give phone “Pixel 9” (key 4f7k) standard access? None of your computers is available right now.
@@ -772,9 +888,17 @@ pair_qr_device (sentence)
     access group, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with “Family” access?
     access group, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access?
     access group, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class phone, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access? It can then use sign-ins and keys and confirm things on Laptop.
+    access group, approves yes, class phone, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access? It can then use sign-ins and keys and confirm things on one of your computers.
     access group, approves yes, class phone, proof verified: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class phone, proof verified, on Laptop: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)? It can then use sign-ins and keys and confirm things on Laptop.
+    access group, approves yes, class phone, proof verified, on one without a name: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)? It can then use sign-ins and keys and confirm things on one of your computers.
     access group, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class app, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as an app with “Family” access? It can then use sign-ins and keys and confirm things on Laptop.
+    access group, approves yes, class app, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as an app with “Family” access? It can then use sign-ins and keys and confirm things on one of your computers.
     access group, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access? It can then use sign-ins and keys and confirm things here.
+    access group, approves yes, class sim, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access? It can then use sign-ins and keys and confirm things on Laptop.
+    access group, approves yes, class sim, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a simulated phone with “Family” access? It can then use sign-ins and keys and confirm things on one of your computers.
     access none, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared?
     access none, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with no operations shared?
     access none, approves no, class app, proof verified: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)?
@@ -786,9 +910,17 @@ pair_qr_device (sentence)
     access none, approves no, class app, proof not_proven: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (the app isn’t proven, so it can’t approve)?
     access none, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared?
     access none, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class phone, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared? It can then use sign-ins and keys and confirm things on Laptop.
+    access none, approves yes, class phone, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a phone with no operations shared? It can then use sign-ins and keys and confirm things on one of your computers.
     access none, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class app, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as an app with no operations shared? It can then use sign-ins and keys and confirm things on Laptop.
+    access none, approves yes, class app, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as an app with no operations shared? It can then use sign-ins and keys and confirm things on one of your computers.
     access none, approves yes, class app, proof verified: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class app, proof verified, on Laptop: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)? It can then use sign-ins and keys and confirm things on Laptop.
+    access none, approves yes, class app, proof verified, on one without a name: Pair “Pixel 9” (key 4f7k) as an app with no operations shared (release build verified)? It can then use sign-ins and keys and confirm things on one of your computers.
     access none, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared? It can then use sign-ins and keys and confirm things here.
+    access none, approves yes, class sim, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared? It can then use sign-ins and keys and confirm things on Laptop.
+    access none, approves yes, class sim, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a simulated phone with no operations shared? It can then use sign-ins and keys and confirm things on one of your computers.
     access declared, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with standard access?
     access declared, approves no, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with standard access?
     access declared, approves no, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access?
@@ -800,14 +932,26 @@ pair_qr_device (sentence)
     access declared, approves no, class sim, proof withdrawn: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access (its key was withdrawn, so it can’t approve)?
     access declared, approves no, class sim, proof not_proven: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access (the app isn’t proven, so it can’t approve)?
     access declared, approves yes, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with standard access? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class phone, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a phone with standard access? It can then use sign-ins and keys and confirm things on Laptop.
+    access declared, approves yes, class phone, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a phone with standard access? It can then use sign-ins and keys and confirm things on one of your computers.
     access declared, approves yes, class app, proof none: Pair “Pixel 9” (key 4f7k) as an app with standard access? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class app, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as an app with standard access? It can then use sign-ins and keys and confirm things on Laptop.
+    access declared, approves yes, class app, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as an app with standard access? It can then use sign-ins and keys and confirm things on one of your computers.
     access declared, approves yes, class sim, proof none: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class sim, proof none, on Laptop: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access? It can then use sign-ins and keys and confirm things on Laptop.
+    access declared, approves yes, class sim, proof none, on one without a name: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access? It can then use sign-ins and keys and confirm things on one of your computers.
     access declared, approves yes, class sim, proof verified: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access (release build verified)? It can then use sign-ins and keys and confirm things here.
+    access declared, approves yes, class sim, proof verified, on Laptop: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access (release build verified)? It can then use sign-ins and keys and confirm things on Laptop.
+    access declared, approves yes, class sim, proof verified, on one without a name: Pair “Pixel 9” (key 4f7k) as a simulated phone with standard access (release build verified)? It can then use sign-ins and keys and confirm things on one of your computers.
     access group, approves no, class phone, proof none, but no group: Pair “Pixel 9” (key 4f7k) as a phone with a group’s access?
 
 record_phone_release_build (sentence)
     verification waiting: Count “Pixel 9” (key 4f7k) as running a release of Alfonso? It can use sign-ins and keys and confirm things here once Google’s list of withdrawn keys is loaded.
+    verification waiting, on Laptop: Count “Pixel 9” (key 4f7k) as running a release of Alfonso? It can use sign-ins and keys and confirm things on Laptop once Google’s list of withdrawn keys is loaded.
+    verification waiting, on one without a name: Count “Pixel 9” (key 4f7k) as running a release of Alfonso? It can use sign-ins and keys and confirm things on one of your computers once Google’s list of withdrawn keys is loaded.
     verification verified: Count “Pixel 9” (key 4f7k) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things here.
+    verification verified, on Laptop: Count “Pixel 9” (key 4f7k) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things on Laptop.
+    verification verified, on one without a name: Count “Pixel 9” (key 4f7k) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things on one of your computers.
 
 remove_account_device (sentence)
     all: Remove “Pixel 9” (Android) from your account?
@@ -818,8 +962,14 @@ removed_allowed_again (value)
 
 restore_device_access (sentence)
     shows_count no: Give “Pixel 9” back everything that was switched off here?
+    shows_count no, on Laptop: Give “Pixel 9” back everything that was switched off on Laptop?
+    shows_count no, on one without a name: Give “Pixel 9” back everything that was switched off on one of your computers?
     count 1, shows_count yes: Give “Pixel 9” back everything that was switched off here (1 action)?
+    count 1, shows_count yes, on Laptop: Give “Pixel 9” back everything that was switched off on Laptop (1 action)?
+    count 1, shows_count yes, on one without a name: Give “Pixel 9” back everything that was switched off on one of your computers (1 action)?
     count 5, shows_count yes: Give “Pixel 9” back everything that was switched off here (5 actions)?
+    count 5, shows_count yes, on Laptop: Give “Pixel 9” back everything that was switched off on Laptop (5 actions)?
+    count 5, shows_count yes, on one without a name: Give “Pixel 9” back everything that was switched off on one of your computers (5 actions)?
 
 review_pair_device_with_computers (sentence)
     class phone, count 1: Give phone “Pixel 9” (key 4f7k) standard access to 1 computers? Each still has to confirm sign-ins and keys.
@@ -835,7 +985,11 @@ set_device_class (sentence)
 
 set_local_approval_key (sentence)
     change register: Let Alfonso use a new approval key to approve requests from this computer?
+    change register, on Laptop: Let Alfonso use a new approval key to approve requests from Laptop?
+    change register, on one without a name: Let Alfonso use a new approval key to approve requests from one of your computers?
     change replace: Replace the approval key Alfonso uses to approve requests from this computer?
+    change replace, on Laptop: Replace the approval key Alfonso uses to approve requests from Laptop?
+    change replace, on one without a name: Replace the approval key Alfonso uses to approve requests from one of your computers?
 
 stop_asking (sentence)
     all: Fonsos on c1 no longer ask about what you allowed for all your computers
@@ -861,6 +1015,8 @@ use_permissions_here (sentence)
 
 use_shared_permissions_before_sync (sentence)
     all: Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.
+    all, on Laptop: Use the permissions for all your computers on Laptop again? What you took away on another computer meanwhile would be allowed on Laptop again until the other computer is on.
+    all, on one without a name: Use the permissions for all your computers on one of your computers again? What you took away on another computer meanwhile would be allowed again on the computer asking for approval, until the other one is on.
 
 use_them_now (button)
     all: Use them now

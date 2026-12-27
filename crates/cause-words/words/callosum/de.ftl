@@ -503,69 +503,201 @@ what_can_happen = Was passieren kann
 
 ### Phrases: the questions of "Verify it's you"
 
-accept_new_account_key = Den neuen Signaturschlüssel deines CortexKit-Kontos auf diesem Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
-allow_alfonso_to_answer_approvals = Darf Alfonso auf diesem Computer Genehmigungsanfragen von „{ $target }“ beantworten?
+accept_new_account_key = { $computer ->
+        [here] Den neuen Signaturschlüssel deines CortexKit-Kontos auf diesem Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
+        [unnamed] Den neuen Signaturschlüssel deines CortexKit-Kontos auf einem deiner Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
+       *[other] Den neuen Signaturschlüssel deines CortexKit-Kontos auf { $computer } akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
+    }
+allow_alfonso_to_answer_approvals = { $computer ->
+        [here] Darf Alfonso auf diesem Computer Genehmigungsanfragen von „{ $target }“ beantworten?
+        [unnamed] Darf Alfonso auf einem deiner Computer Genehmigungsanfragen von „{ $target }“ beantworten?
+       *[other] Darf Alfonso auf { $computer } Genehmigungsanfragen von „{ $target }“ beantworten?
+    }
 allow_device_actions = { $availability ->
-        [future_unlisted] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind?
+        [future_unlisted] { $computer ->
+                [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind?
+                [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind?
+               *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind?
+            }
         [future_listed] { $actions ->
-                [missing] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind?
+                [missing] { $computer ->
+                        [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind?
+                        [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind?
+                       *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind?
+                    }
                *[other] { $has_more ->
-                        [missing] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions }?
-                        [yes] { $more ->
-                                [missing] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions } und weitere?
-                               *[other] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions } und { $more } weitere?
+                        [missing] { $computer ->
+                                [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions }?
+                                [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind: { $actions }?
+                               *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind: { $actions }?
                             }
-                       *[no] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions } und weitere?
+                                        [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind: { $actions } und weitere?
+                                       *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind: { $actions } und weitere?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions } und { $more } weitere?
+                                        [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind: { $actions } und { $more } weitere?
+                                       *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind: { $actions } und { $more } weitere?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Darf „{ $device }“ diese Aktionen auf diesem Computer ausführen, sobald sie verfügbar sind: { $actions }?
+                                [unnamed] Darf „{ $device }“ diese Aktionen auf einem deiner Computer ausführen, sobald sie verfügbar sind: { $actions }?
+                               *[other] Darf „{ $device }“ diese Aktionen auf { $computer } ausführen, sobald sie verfügbar sind: { $actions }?
+                            }
                     }
             }
        *[available] { $actions ->
-                [missing] Darf „{ $device }“ das auf diesem Computer wieder tun?
+                [missing] { $computer ->
+                        [here] Darf „{ $device }“ das auf diesem Computer wieder tun?
+                        [unnamed] Darf „{ $device }“ das auf einem deiner Computer wieder tun?
+                       *[other] Darf „{ $device }“ das auf { $computer } wieder tun?
+                    }
                *[other] { $has_more ->
-                        [missing] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions }?
-                        [yes] { $more ->
-                                [missing] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions } und weitere?
-                               *[other] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions } und { $more } weitere?
+                        [missing] { $computer ->
+                                [here] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions }?
+                                [unnamed] Darf „{ $device }“ das auf einem deiner Computer wieder tun: { $actions }?
+                               *[other] Darf „{ $device }“ das auf { $computer } wieder tun: { $actions }?
                             }
-                       *[no] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions } und weitere?
+                                        [unnamed] Darf „{ $device }“ das auf einem deiner Computer wieder tun: { $actions } und weitere?
+                                       *[other] Darf „{ $device }“ das auf { $computer } wieder tun: { $actions } und weitere?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions } und { $more } weitere?
+                                        [unnamed] Darf „{ $device }“ das auf einem deiner Computer wieder tun: { $actions } und { $more } weitere?
+                                       *[other] Darf „{ $device }“ das auf { $computer } wieder tun: { $actions } und { $more } weitere?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Darf „{ $device }“ das auf diesem Computer wieder tun: { $actions }?
+                                [unnamed] Darf „{ $device }“ das auf einem deiner Computer wieder tun: { $actions }?
+                               *[other] Darf „{ $device }“ das auf { $computer } wieder tun: { $actions }?
+                            }
                     }
             }
     }
 allow_device_sign_ins_and_keys = { $identity ->
         [named] { $device ->
-                [missing] Darf das Gerät mit dem Schlüssel { $key } auf diesem Computer Anmeldungen und Schlüssel verwenden?
-               *[other] Darf „{ $device }“ (Schlüssel { $key }) auf diesem Computer Anmeldungen und Schlüssel verwenden?
+                [missing] { $computer ->
+                        [here] Darf das Gerät mit dem Schlüssel { $key } auf diesem Computer Anmeldungen und Schlüssel verwenden?
+                        [unnamed] Darf das Gerät mit dem Schlüssel { $key } auf einem deiner Computer Anmeldungen und Schlüssel verwenden?
+                       *[other] Darf das Gerät mit dem Schlüssel { $key } auf { $computer } Anmeldungen und Schlüssel verwenden?
+                    }
+               *[other] { $computer ->
+                        [here] Darf „{ $device }“ (Schlüssel { $key }) auf diesem Computer Anmeldungen und Schlüssel verwenden?
+                        [unnamed] Darf „{ $device }“ (Schlüssel { $key }) auf einem deiner Computer Anmeldungen und Schlüssel verwenden?
+                       *[other] Darf „{ $device }“ (Schlüssel { $key }) auf { $computer } Anmeldungen und Schlüssel verwenden?
+                    }
             }
-       *[key_only] Darf das Gerät mit dem Schlüssel { $key } auf diesem Computer Anmeldungen und Schlüssel verwenden?
+       *[key_only] { $computer ->
+                [here] Darf das Gerät mit dem Schlüssel { $key } auf diesem Computer Anmeldungen und Schlüssel verwenden?
+                [unnamed] Darf das Gerät mit dem Schlüssel { $key } auf einem deiner Computer Anmeldungen und Schlüssel verwenden?
+               *[other] Darf das Gerät mit dem Schlüssel { $key } auf { $computer } Anmeldungen und Schlüssel verwenden?
+            }
     }
 allow_named_computer_to_add_devices = { $kinds ->
-        [all] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Telefone und Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-        [phones_and_desktops] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-        [phones_and_computers] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu diesem Computer hinzufügen? Die Telefone können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-        [desktops_and_computers] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-        [phones] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-        [desktops] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-       *[computers] Darf „{ $target }“ (Schlüssel { $key }) neue Computer zu diesem Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+        [all] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Telefone und Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Telefone und Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu { $computer } hinzufügen? Die Telefone und Desktop-Apps können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
+        [phones_and_desktops] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+            }
+        [phones_and_computers] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu diesem Computer hinzufügen? Die Telefone können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu einem deiner Computer hinzufügen? Die Telefone können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu { $computer } hinzufügen? Die Telefone können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
+        [desktops_and_computers] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu { $computer } hinzufügen? Die Desktop-Apps können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
+        [phones] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+            }
+        [desktops] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+            }
+       *[computers] { $computer ->
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Computer zu diesem Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Computer zu einem deiner Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Computer zu { $computer } hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
     }
 allow_sharing_switch = { $count ->
-        [one] Für „{ $target }“ (Schlüssel { $key }) auf diesem Computer erlauben: { $switch } ({ $count } Aktion)?
-       *[other] Für „{ $target }“ (Schlüssel { $key }) auf diesem Computer erlauben: { $switch } ({ $count } Aktionen)?
+        [one] { $computer ->
+                [here] Für „{ $target }“ (Schlüssel { $key }) auf diesem Computer erlauben: { $switch } ({ $count } Aktion)?
+                [unnamed] Für „{ $target }“ (Schlüssel { $key }) auf einem deiner Computer erlauben: { $switch } ({ $count } Aktion)?
+               *[other] Für „{ $target }“ (Schlüssel { $key }) auf { $computer } erlauben: { $switch } ({ $count } Aktion)?
+            }
+       *[other] { $computer ->
+                [here] Für „{ $target }“ (Schlüssel { $key }) auf diesem Computer erlauben: { $switch } ({ $count } Aktionen)?
+                [unnamed] Für „{ $target }“ (Schlüssel { $key }) auf einem deiner Computer erlauben: { $switch } ({ $count } Aktionen)?
+               *[other] Für „{ $target }“ (Schlüssel { $key }) auf { $computer } erlauben: { $switch } ({ $count } Aktionen)?
+            }
     }
 allow_unnamed_computer_to_add_devices = { $devices ->
         [none] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } hier andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-               *[no] Darf der Computer mit dem Schlüssel { $key } hier andere Computer hinzufügen?
+                [yes] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } hier andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } auf einem deiner Computer andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } auf { $computer } andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                    }
+               *[no] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } hier andere Computer hinzufügen?
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } auf einem deiner Computer andere Computer hinzufügen?
+                       *[other] Darf der Computer mit dem Schlüssel { $key } auf { $computer } andere Computer hinzufügen?
+                    }
             }
         [phones] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-               *[no] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                [yes] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                    }
+               *[no] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                    }
             }
         [desktops] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-               *[no] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                [yes] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                    }
+               *[no] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                    }
             }
        *[phones_and_desktops] { $computers ->
-                [yes] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-               *[no] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                [yes] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                    }
+               *[no] { $computer ->
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                    }
             }
     }
 choose_computer_hub = { $choice ->
@@ -630,7 +762,11 @@ give_group_operation = { $grant ->
                     }
             }
     }
-introduce_two_computers = „{ $left }“ und „{ $right }“ miteinander koppeln? Dieser Computer bürgt dann für beide. Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+introduce_two_computers = { $computer ->
+        [here] „{ $left }“ und „{ $right }“ miteinander koppeln? Dieser Computer bürgt dann für beide. Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+        [unnamed] „{ $left }“ und „{ $right }“ miteinander koppeln? Ein anderer deiner Computer bürgt dann für beide. Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+       *[other] „{ $left }“ und „{ $right }“ miteinander koppeln? { $computer } bürgt dann für beide. Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    }
 join_computer_to_account = Darf der Computer „{ $device }“ ({ $platform }) deinem Konto beitreten und sich mit deinen anderen Geräten verbinden?
 join_device_to_account = Darf „{ $device }“ ({ $platform }) deinem Konto beitreten?
 keep_account_device = { $request ->
@@ -639,26 +775,78 @@ keep_account_device = { $request ->
     }
 keep_replaced_computer = { $identity ->
         [named] { $target ->
-                [missing] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
-               *[other] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die { $target } übernommen hat, bleiben dort.
+                [missing] { $computer ->
+                        [here] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+                        [unnamed] Einen deiner Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+                       *[other] { $computer } als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+                    }
+               *[other] { $computer ->
+                        [here] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die { $target } übernommen hat, bleiben dort.
+                        [unnamed] Einen deiner Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die { $target } übernommen hat, bleiben dort.
+                       *[other] { $computer } als neuen Computer behalten? Die Fonsos und Anmeldungen, die { $target } übernommen hat, bleiben dort.
+                    }
             }
-       *[unnamed] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+       *[unnamed] { $computer ->
+                [here] Diesen Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+                [unnamed] Einen deiner Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+               *[other] { $computer } als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
+            }
     }
 pair_computer = { $access ->
-        [add_devices] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-        [add_devices_and_computers] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
-        [add_computers] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann hier andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+        [add_devices] { $computer ->
+                [here] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann auf dem anfragenden Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+            }
+        [add_devices_and_computers] { $computer ->
+                [here] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann auf dem anfragenden Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+            }
+        [add_computers] { $computer ->
+                [here] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann hier andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann auf dem anfragenden Computer andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf dann auf { $computer } andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
         [alfonso_and_add_computers] { $answers ->
-                [missing] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
-                [yes] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
-               *[no] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                [missing] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf dem anfragenden Computer andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf { $computer } andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                    }
+                [yes] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf auf dem anfragenden Computer andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf auf { $computer } andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                    }
+               *[no] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf hier andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf dem anfragenden Computer andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf { $computer } andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+                    }
             }
         [alfonso] { $answers ->
-                [missing] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
-                [yes] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
-               *[no] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                [missing] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                    }
+                [yes] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
+                    }
+               *[no] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                    }
             }
-       *[pair_only] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln?
+       *[pair_only] { $computer ->
+                [here] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln?
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln?
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln?
+            }
     } { $introduces ->
         [some] { $others ->
                 [missing] „{ $target }“ ist dann auch mit deinen anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
@@ -734,35 +922,75 @@ pair_qr_device = { $proof ->
     } { $access ->
         [group] { $group ->
                 [missing] { $approves ->
-                        [yes] Das Gerät bekommt den Zugriff einer Gruppe. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                        [yes] { $computer ->
+                                [here] Das Gerät bekommt den Zugriff einer Gruppe. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                                [unnamed] Das Gerät bekommt den Zugriff einer Gruppe. Es kann dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                               *[other] Das Gerät bekommt den Zugriff einer Gruppe. Es kann dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                            }
                        *[no] Das Gerät bekommt den Zugriff einer Gruppe.
                     }
                *[other] { $approves ->
-                        [yes] Das Gerät bekommt den Zugriff der Gruppe „{ $group }“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                        [yes] { $computer ->
+                                [here] Das Gerät bekommt den Zugriff der Gruppe „{ $group }“. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                                [unnamed] Das Gerät bekommt den Zugriff der Gruppe „{ $group }“. Es kann dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                               *[other] Das Gerät bekommt den Zugriff der Gruppe „{ $group }“. Es kann dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                            }
                        *[no] Das Gerät bekommt den Zugriff der Gruppe „{ $group }“.
                     }
             }
         [none] { $approves ->
-                [yes] Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                [yes] { $computer ->
+                        [here] Für das Gerät werden keine Aktionen freigegeben. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                        [unnamed] Für das Gerät werden keine Aktionen freigegeben. Es kann dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                       *[other] Für das Gerät werden keine Aktionen freigegeben. Es kann dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                    }
                *[no] Für das Gerät werden keine Aktionen freigegeben.
             }
        *[declared] { $approves ->
-                [yes] Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                [yes] { $computer ->
+                        [here] Das Gerät bekommt den Standardzugriff. Es kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                        [unnamed] Das Gerät bekommt den Standardzugriff. Es kann dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                       *[other] Das Gerät bekommt den Standardzugriff. Es kann dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                    }
                *[no] Das Gerät bekommt den Standardzugriff.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
-       *[verified] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+        [waiting] { $computer ->
+                [here] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+                [unnamed] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+               *[other] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer veröffentlichten Version von Alfonso gelten? Das Telefon kann erst dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben, wenn Googles Liste der widerrufenen Schlüssel geladen ist.
+            }
+       *[verified] { $computer ->
+                [here] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann hier Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+                [unnamed] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann auf einem deiner Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+               *[other] Soll „{ $phone }“ (Schlüssel { $key }) als Telefon mit einer überprüften veröffentlichten Version von Alfonso gelten? Das Telefon kann dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+            }
     }
 remove_account_device = „{ $device }“ ({ $platform }) aus deinem Konto entfernen?
 restore_device_access = { $shows_count ->
         [yes] { $count ->
-                [missing] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde?
-                [one] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde ({ $count } Aktion)?
-               *[other] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde ({ $count } Aktionen)?
+                [missing] { $computer ->
+                        [here] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde?
+                        [unnamed] „{ $device }“ alles zurückgeben, was auf einem deiner Computer ausgeschaltet wurde?
+                       *[other] „{ $device }“ alles zurückgeben, was auf { $computer } ausgeschaltet wurde?
+                    }
+                [one] { $computer ->
+                        [here] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde ({ $count } Aktion)?
+                        [unnamed] „{ $device }“ alles zurückgeben, was auf einem deiner Computer ausgeschaltet wurde ({ $count } Aktion)?
+                       *[other] „{ $device }“ alles zurückgeben, was auf { $computer } ausgeschaltet wurde ({ $count } Aktion)?
+                    }
+               *[other] { $computer ->
+                        [here] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde ({ $count } Aktionen)?
+                        [unnamed] „{ $device }“ alles zurückgeben, was auf einem deiner Computer ausgeschaltet wurde ({ $count } Aktionen)?
+                       *[other] „{ $device }“ alles zurückgeben, was auf { $computer } ausgeschaltet wurde ({ $count } Aktionen)?
+                    }
             }
-       *[no] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde?
+       *[no] { $computer ->
+                [here] „{ $device }“ alles zurückgeben, was hier ausgeschaltet wurde?
+                [unnamed] „{ $device }“ alles zurückgeben, was auf einem deiner Computer ausgeschaltet wurde?
+               *[other] „{ $device }“ alles zurückgeben, was auf { $computer } ausgeschaltet wurde?
+            }
     }
 review_pair_device_with_computers = { $class ->
         [phone] Dem Telefon „{ $device }“ (Schlüssel { $key }) den Standardzugriff auf { $count } Computer geben? Für Anmeldungen und Schlüssel ist auf jedem Computer noch eine Bestätigung nötig.
@@ -775,7 +1003,19 @@ set_device_class = { $class ->
        *[computer] „{ $device }“ als Computer festlegen?
     }
 set_local_approval_key = { $change ->
-        [replace] Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von diesem Computer genehmigt?
-       *[register] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von diesem Computer genehmigen?
+        [replace] { $computer ->
+                [here] Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von diesem Computer genehmigt?
+                [unnamed] Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von einem deiner Computer genehmigt?
+               *[other] Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von { $computer } genehmigt?
+            }
+       *[register] { $computer ->
+                [here] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von diesem Computer genehmigen?
+                [unnamed] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von einem deiner Computer genehmigen?
+               *[other] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von { $computer } genehmigen?
+            }
     }
-use_shared_permissions_before_sync = Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.
+use_shared_permissions_before_sync = { $computer ->
+        [here] Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.
+        [unnamed] Die Berechtigungen für alle deine Computer auf einem deiner Computer wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf dem anfragenden Computer wieder gelten, bis der Computer, auf dem du sie widerrufen hast, eingeschaltet ist.
+       *[other] Die Berechtigungen für alle deine Computer auf { $computer } wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf { $computer } wieder gelten, bis der Computer, auf dem du sie widerrufen hast, eingeschaltet ist.
+    }

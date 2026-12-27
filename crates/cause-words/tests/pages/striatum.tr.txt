@@ -267,6 +267,18 @@ program_missing
     on one without a name: Bunun için gereken program o bilgisayarda yüklü değil.
         help: Programı yükleyin veya başka bir program seçin.
 
+project_provider_not_allowed
+    all: Bu proje, bu görevde Z.AI kullanılmasına izin vermiyor.
+        help: Projenin ayarlarında hangi sağlayıcılara izin verildiğine bakın.
+    provider without a name: Bu proje, bu görevde Newer Than This kullanılmasına izin vermiyor.
+        help: Projenin ayarlarında hangi sağlayıcılara izin verildiğine bakın.
+    without provider: Bu projenin ayarları, bu görev için bu model seçimine izin vermiyor.
+        help: Projenin ayarlarında hangi sağlayıcılara izin verildiğine bakın.
+
+project_provider_rule_unusable
+    all: Yapay Zekâ Modeli Yönlendirme bu projenin izin verilen sağlayıcılar listesini kullanamıyor.
+        help: Projenin ayarlarındaki listeye bakın ve düzeltin.
+
 prompt_too_large
     all: Bu istek, şu anda kullanılabilen modellerin okuyabileceğinden daha uzun.
         help: Daha uzun metinleri okuyabilen bir model seçin. Mesajınız uzunsa kısaltmak da işe yarayabilir.

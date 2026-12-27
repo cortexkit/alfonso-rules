@@ -37,6 +37,17 @@ Mara 继续使用 OpenCode 2
 你的消息未能送达 Mara
 你发给 Mara 的消息其实已送达
 CortexKit 的记录停留在较早的时间
+聊天室“Design review”现在只在 Studio 上，历史记录完整保留
+聊天室“Design review”在 Studio 上的副本无法重建，已被移除
+聊天室“Design review”在 Studio 上的副本仍然损坏
+聊天室“Design review”在 Studio 上的副本只重建了一部分
+聊天室“Design review”在 Studio 上的副本已重建
+共享聊天室在 Studio 上已暂停
+Studio 没有进入共享聊天室的权限
+共享聊天室中的消息无法从 Studio 发出
+聊天室“Design review”有消息暂缓发送
+聊天室“Design review”已暂停
+Studio 上的聊天室“Design review”不再收到你其他电脑发来的消息
 Mara 继续使用 Claude Code
 Mara 更换到 OpenCode 时中途停止了
 OpenCode 还没有为 Mara 准备好
@@ -382,6 +393,143 @@ Mara 继续使用 OpenCode 2
 CortexKit 的记录停留在较早的时间
     27 Dec, 09:50 至 27 Dec, 10:10 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
     以下 Fonso 无法回复，因为它们是在那之后加入的：Mara、Sable、Wren以及另外 4 个。请让它们退休，然后重新聘用。
+
+=== room-only-here
+--- on that computer
+聊天室“Design review”现在只在这台电脑上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+--- on a phone, from Studio
+聊天室“Design review”现在只在 Studio 上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”现在只在一台电脑上，历史记录完整保留
+    聊天室中的新消息不再送达你的其他电脑。
+
+=== room-copy-removed
+--- on that computer
+聊天室“Design review”在这台电脑上的副本无法重建，已被移除
+    其他电脑上已没有重建所需的全部消息。
+
+--- on a phone, from Studio
+聊天室“Design review”在 Studio 上的副本无法重建，已被移除
+    其他电脑上已没有重建所需的全部消息。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”在那台电脑上的副本无法重建，已被移除
+    其他电脑上已没有重建所需的全部消息。
+
+=== room-still-damaged
+--- on that computer
+聊天室“Design review”在这台电脑上的副本仍然损坏
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。这里的消息没有变化。
+
+--- on a phone, from Studio
+聊天室“Design review”在 Studio 上的副本仍然损坏
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。Studio 上的消息没有变化。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”在一台电脑上的副本仍然损坏
+    共享的历史记录有缺口，或两台电脑上同一个聊天室的版本不同。那里的消息没有变化。
+
+=== room-partly-rebuilt
+--- on that computer
+聊天室“Design review”在这台电脑上的副本只重建了一部分
+    原本只在这台电脑上的消息，现在你的其他电脑上也有了。共享历史记录中的一条消息无法打开或保存。2,345 条消息中已恢复 1,234 条。其余消息在这台电脑上已无法读取。
+
+--- on a phone, from Studio
+聊天室“Design review”在 Studio 上的副本只重建了一部分
+    原本只在 Studio 上的消息，现在你的其他电脑上也有了。共享历史记录中的一条消息无法打开或保存。2,345 条消息中已恢复 1,234 条。其余消息在 Studio 上已无法读取。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”在一台电脑上的副本只重建了一部分
+    原本只在那台电脑上的消息，现在你的其他电脑上也有了。共享历史记录中的一条消息无法打开或保存。2,345 条消息中已恢复 1,234 条。其余消息在那台电脑上已无法读取。
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+聊天室“Design review”在这台电脑上的副本只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在这台电脑上已无法读取。
+
+--- on a phone, from Studio
+聊天室“Design review”在 Studio 上的副本只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在 Studio 上已无法读取。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”在一台电脑上的副本只重建了一部分
+    收到的共享历史记录不完整或无法读取。已恢复 1 条消息。其余消息在那台电脑上已无法读取。
+
+=== room-rebuilt
+--- on that computer
+聊天室“Design review”在这台电脑上的副本已重建
+    你的电脑之间共享的消息都在其中。
+
+--- on a phone, from Studio
+聊天室“Design review”在 Studio 上的副本已重建
+    你的电脑之间共享的消息都在其中。
+
+--- on a phone, from a computer without a name
+聊天室“Design review”在那台电脑上的副本已重建
+    你的电脑之间共享的消息都在其中。
+
+=== room-identity
+--- on that computer
+共享聊天室在这台电脑上已暂停
+    聊天室记录的这台电脑的身份与它现在的不同。
+
+--- on a phone, from Studio
+共享聊天室在 Studio 上已暂停
+    聊天室记录的 Studio 的身份与它现在的不同。
+
+--- on a phone, from a computer without a name
+共享聊天室在一台电脑上已暂停
+    聊天室记录的那台电脑的身份与它现在的不同。
+
+=== room-not-allowed
+--- on that computer
+这台电脑没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+--- on a phone, from Studio
+Studio 没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+--- on a phone, from a computer without a name
+你的一台电脑没有进入共享聊天室的权限
+    它的共享聊天室收不到其他电脑发来的消息。
+
+=== room-stuck
+--- on that computer
+共享聊天室中的消息无法从这台电脑发出
+    下一条要发出的消息是由另一台电脑写的。
+
+--- on a phone, from Studio
+共享聊天室中的消息无法从 Studio 发出
+    下一条要发出的消息是由另一台电脑写的。
+
+--- on a phone, from a computer without a name
+共享聊天室中的消息无法从你的一台电脑发出
+    下一条要发出的消息是由另一台电脑写的。
+
+=== room-holds-posts
+--- on that computer
+聊天室“Design review”有消息暂缓发送
+    十分钟以来，一直无法确定部分成员在哪台电脑上。一旦确定，消息就会送出。
+
+=== room-damaged
+--- on that computer
+聊天室“Design review”已暂停
+    来自另一台电脑的一条消息已损坏，它之后的消息正在等待。
+
+=== room-gets-nothing
+--- on that computer
+聊天室“Design review”不再收到你其他电脑发来的消息
+
+--- on a phone, from Studio
+Studio 上的聊天室“Design review”不再收到你其他电脑发来的消息
+
+--- on a phone, from a computer without a name
+一台电脑上的聊天室“Design review”不再收到其他电脑发来的消息
 
 === change-not-possible-unknown-chat
 --- on that computer

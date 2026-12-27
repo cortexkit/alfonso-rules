@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: Bu sohbetin bağlamı bu arada değişti.
         help: Güncel hâlini görmek için yeniden açın.
 
+kept_not_written
+    all: Bağlam ve Bellek Yöneticisi bu bilgisayarda oluşturduklarınızı yedeğe ekleyemedi, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+        help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
+
 memories_unreadable
     all: Bellek kayıtları şu anda okunamıyor.
         help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
@@ -49,6 +54,10 @@ search_unreadable
     all: Bu sohbetin mesajlarında şu anda arama yapılamıyor.
         help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
+
+store_unreadable
+    all: Bağlam ve Bellek Yöneticisi yedekteki kendi verilerini okuyamadı, bu yüzden bu bilgisayardaki önceki veriler olduğu gibi duruyor.
+        help: Başka bir yedeği deneyin.
 
 summary_gone
     all: Bu özet artık yok.

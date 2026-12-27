@@ -59,6 +59,20 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.35.0
+
+**A notice that is over says how it ended in the person's language, too.** Hand `read_notice` the notice's own `resolution` beside its title,
+body and words, and show `Words::resolution`. It's `None` when the service gave no words for it; then show it as it came. Before, such a
+notice stayed English as a whole.
+
+**Words for a member that this version doesn't know are left out** of a notice, a row of the permissions and an entry of the history, so that
+a newer service doesn't turn them back into English. A card with such words is still refused.
+
+**The questions of “Verify it’s you” name the computer on a phone.** “Pair Laptop with “Studio”?” stands there now in place of “this
+computer”. Go on handing the computer that asks to `read_beside`. On that computer itself every question stays letter for letter as it was.
+
+**Four new reasons:** two why a backup couldn’t be taken over, and two why a project’s list of providers stops a model.
+
 ### Moving to 0.34.0
 
 **“For an hour” on a Fonso's card for a saved key counts from the yes.** `phone-signed` builds the permission at that moment and signs it, as

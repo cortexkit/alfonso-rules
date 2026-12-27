@@ -68,8 +68,16 @@ card_optional = { $folder ->
 }
 card_quote = Dice «{ $quote }».
 card_set = { WORDS($permissions, -example-permission) }
-card_system = enviar un mensaje
-    .alone = ¿Enviar un mensaje?
+card_system = { $computer ->
+        [here] enviar un mensaje
+        [unnamed] enviar un mensaje en uno de tus equipos
+       *[other] enviar un mensaje en { $computer }
+    }
+    .alone = { $computer ->
+        [here] ¿Enviar un mensaje?
+        [unnamed] ¿Enviar un mensaje en uno de tus equipos?
+       *[other] ¿Enviar un mensaje en { $computer }?
+    }
 card_time = { $at }
 choose_calendars = Elige calendarios
 confirm_amount_over_limit = ¿Confirmas un gasto de { $amount } por encima del límite diario?

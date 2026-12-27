@@ -180,6 +180,13 @@ program_missing = { $computer ->
        *[other] El programa para esto no está instalado en { $computer }.
     }
     .help = Instálalo o elige otro programa.
+project_provider_not_allowed = { $provider ->
+        [missing] Los ajustes de este proyecto no permiten esta elección de modelo para esta tarea.
+       *[other] Este proyecto no permite que esta tarea use { $provider }.
+    }
+    .help = Mira qué proveedores permiten los ajustes del proyecto.
+project_provider_rule_unusable = «{ -ai-model-routing }» no puede usar la lista de proveedores permitidos de este proyecto.
+    .help = Mira la lista en los ajustes del proyecto y corrígela.
 prompt_too_large = Los modelos que se pueden usar en este momento no tienen espacio suficiente para esta solicitud.
     .help = Elige un modelo que pueda leer más. Si tu mensaje es largo, también puede servir acortarlo.
 provider_verification_required = { $company ->

@@ -66,8 +66,16 @@ card_optional = { $folder ->
 }
 card_quote = It says “{ $quote }”.
 card_set = { WORDS($permissions, -example-permission) }
-card_system = send a message
-    .alone = Send a message?
+card_system = { $computer ->
+        [here] send a message
+        [unnamed] send a message on one of your computers
+       *[other] send a message on { $computer }
+    }
+    .alone = { $computer ->
+        [here] Send a message?
+        [unnamed] Send a message on one of your computers?
+       *[other] Send a message on { $computer }?
+    }
 card_time = { $at }
 card_untranslated = Details
 choose_calendars = Choose calendars

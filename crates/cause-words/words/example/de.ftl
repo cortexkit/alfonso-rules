@@ -68,8 +68,16 @@ card_optional = { $folder ->
 }
 card_quote = Dort steht „{ $quote }“.
 card_set = { WORDS($permissions, -example-permission) }
-card_system = eine Nachricht senden
-    .alone = Eine Nachricht senden?
+card_system = { $computer ->
+        [here] eine Nachricht senden
+        [unnamed] auf einem deiner Computer eine Nachricht senden
+       *[other] auf { $computer } eine Nachricht senden
+    }
+    .alone = { $computer ->
+        [here] Eine Nachricht senden?
+        [unnamed] Auf einem deiner Computer eine Nachricht senden?
+       *[other] Auf { $computer } eine Nachricht senden?
+    }
 card_time = { $at }
 choose_calendars = Kalender auswählen
 confirm_amount_over_limit = { $amount } über dem Tageslimit bestätigen?

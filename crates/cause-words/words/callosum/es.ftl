@@ -504,70 +504,206 @@ what_can_happen = Qué puede pasar
 
 ### Phrases: the questions of "Verify it's you"
 
-accept_new_account_key = ¿Aceptar en este equipo la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
-allow_alfonso_to_answer_approvals = ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «{ $target }»?
+accept_new_account_key = { $computer ->
+        [here] ¿Aceptar en este equipo la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
+        [unnamed] ¿Aceptar en uno de tus equipos la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
+       *[other] ¿Aceptar en { $computer } la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
+    }
+allow_alfonso_to_answer_approvals = { $computer ->
+        [here] ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «{ $target }»?
+        [unnamed] ¿Permitir que Alfonso en uno de tus equipos responda a las solicitudes de aprobación de «{ $target }»?
+       *[other] ¿Permitir que Alfonso en { $computer } responda a las solicitudes de aprobación de «{ $target }»?
+    }
 allow_device_actions = { $availability ->
-        [future_unlisted] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+        [future_unlisted] { $computer ->
+                [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+                [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles?
+               *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles?
+            }
         [future_listed] { $actions ->
-                [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+                [missing] { $computer ->
+                        [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles?
+                        [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles?
+                       *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles?
+                    }
                *[other] { $has_more ->
-                        [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
-                        [yes] { $more ->
-                                [missing] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y más?
-                               *[other] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y { $more } más?
+                        [missing] { $computer ->
+                                [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
+                                [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles: { $actions }?
+                               *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles: { $actions }?
                             }
-                       *[no] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y más?
+                                        [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles: { $actions } y más?
+                                       *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles: { $actions } y más?
+                                    }
+                               *[other] { $computer ->
+                                        [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions } y { $more } más?
+                                        [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles: { $actions } y { $more } más?
+                                       *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles: { $actions } y { $more } más?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] ¿Permitir que «{ $device }» use estas acciones en este equipo cuando estén disponibles: { $actions }?
+                                [unnamed] ¿Permitir que «{ $device }» use estas acciones en uno de tus equipos cuando estén disponibles: { $actions }?
+                               *[other] ¿Permitir que «{ $device }» use estas acciones en { $computer } cuando estén disponibles: { $actions }?
+                            }
                     }
             }
        *[available] { $actions ->
-                [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo?
+                [missing] { $computer ->
+                        [here] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo?
+                        [unnamed] ¿Permitir que «{ $device }» vuelva a poder hacer esto en uno de tus equipos?
+                       *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en { $computer }?
+                    }
                *[other] { $has_more ->
-                        [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
-                        [yes] { $more ->
-                                [missing] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y más?
-                               *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y { $more } más?
+                        [missing] { $computer ->
+                                [here] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
+                                [unnamed] ¿Permitir que «{ $device }» vuelva a poder hacer esto en uno de tus equipos: { $actions }?
+                               *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en { $computer }: { $actions }?
                             }
-                       *[no] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y más?
+                                        [unnamed] ¿Permitir que «{ $device }» vuelva a poder hacer esto en uno de tus equipos: { $actions } y más?
+                                       *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en { $computer }: { $actions } y más?
+                                    }
+                               *[other] { $computer ->
+                                        [here] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions } y { $more } más?
+                                        [unnamed] ¿Permitir que «{ $device }» vuelva a poder hacer esto en uno de tus equipos: { $actions } y { $more } más?
+                                       *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en { $computer }: { $actions } y { $more } más?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] ¿Permitir que «{ $device }» vuelva a poder hacer esto en este equipo: { $actions }?
+                                [unnamed] ¿Permitir que «{ $device }» vuelva a poder hacer esto en uno de tus equipos: { $actions }?
+                               *[other] ¿Permitir que «{ $device }» vuelva a poder hacer esto en { $computer }: { $actions }?
+                            }
                     }
             }
     }
 allow_device_sign_ins_and_keys = { $identity ->
         [named] { $device ->
-                [missing] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
-               *[other] ¿Permitir que «{ $device }» (clave { $key }) use las sesiones y las claves de API en este equipo?
+                [missing] { $computer ->
+                        [here] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
+                        [unnamed] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en uno de tus equipos?
+                       *[other] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en { $computer }?
+                    }
+               *[other] { $computer ->
+                        [here] ¿Permitir que «{ $device }» (clave { $key }) use las sesiones y las claves de API en este equipo?
+                        [unnamed] ¿Permitir que «{ $device }» (clave { $key }) use las sesiones y las claves de API en uno de tus equipos?
+                       *[other] ¿Permitir que «{ $device }» (clave { $key }) use las sesiones y las claves de API en { $computer }?
+                    }
             }
-       *[key_only] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
+       *[key_only] { $computer ->
+                [here] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en este equipo?
+                [unnamed] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en uno de tus equipos?
+               *[other] ¿Permitir que el dispositivo con la clave { $key } use las sesiones y las claves de API en { $computer }?
+            }
     }
 allow_named_computer_to_add_devices = { $kinds ->
-        [all] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
-        [phones_and_desktops] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
-        [phones_and_computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
-        [desktops_and_computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
-        [phones] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas aquí.
-        [desktops] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
-       *[computers] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+        [all] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo. Los equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } teléfonos, aplicaciones de escritorio y equipos nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }. Los equipos compartirán igual que los equipos que vinculas a mano.
+            }
+        [phones_and_desktops] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } teléfonos y aplicaciones de escritorio nuevos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }.
+            }
+        [phones_and_computers] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas en ese equipo. Los equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } teléfonos y equipos nuevos? Los teléfonos podrán entonces confirmar cosas en { $computer }. Los equipos compartirán igual que los equipos que vinculas a mano.
+            }
+        [desktops_and_computers] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. Los equipos compartirán igual que los equipos que vinculas a mano.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo. Los equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } aplicaciones de escritorio y equipos nuevos? Las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }. Los equipos compartirán igual que los equipos que vinculas a mano.
+            }
+        [phones] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas aquí.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas en ese equipo.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } teléfonos nuevos? Los teléfonos podrán entonces confirmar cosas en { $computer }.
+            }
+        [desktops] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } aplicaciones de escritorio nuevas? Las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }.
+            }
+       *[computers] { $computer ->
+                [here] ¿Permitir que «{ $target }» (clave { $key }) añada a este equipo equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                [unnamed] ¿Permitir que «{ $target }» (clave { $key }) añada a uno de tus equipos equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Permitir que «{ $target }» (clave { $key }) añada a { $computer } equipos nuevos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+            }
     }
 allow_sharing_switch = { $count ->
-        [one] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acción)?
-        [many] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } de acciones)?
-       *[other] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acciones)?
+        [one] { $computer ->
+                [here] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acción)?
+                [unnamed] ¿Permitir esto a «{ $target }» (clave { $key }) en uno de tus equipos: { $switch } ({ $count } acción)?
+               *[other] ¿Permitir esto a «{ $target }» (clave { $key }) en { $computer }: { $switch } ({ $count } acción)?
+            }
+        [many] { $computer ->
+                [here] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } de acciones)?
+                [unnamed] ¿Permitir esto a «{ $target }» (clave { $key }) en uno de tus equipos: { $switch } ({ $count } de acciones)?
+               *[other] ¿Permitir esto a «{ $target }» (clave { $key }) en { $computer }: { $switch } ({ $count } de acciones)?
+            }
+       *[other] { $computer ->
+                [here] ¿Permitir esto a «{ $target }» (clave { $key }) en este equipo: { $switch } ({ $count } acciones)?
+                [unnamed] ¿Permitir esto a «{ $target }» (clave { $key }) en uno de tus equipos: { $switch } ({ $count } acciones)?
+               *[other] ¿Permitir esto a «{ $target }» (clave { $key }) en { $computer }: { $switch } ({ $count } acciones)?
+            }
     }
 allow_unnamed_computer_to_add_devices = { $devices ->
         [none] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
-               *[no] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos?
+                [yes] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } añada otros equipos a uno de tus equipos? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                       *[other] ¿Permitir que el equipo con la clave { $key } añada otros equipos a { $computer }? Esos equipos compartirán igual que los equipos que vinculas a mano.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } añada aquí otros equipos?
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } añada otros equipos a uno de tus equipos?
+                       *[other] ¿Permitir que el equipo con la clave { $key } añada otros equipos a { $computer }?
+                    }
             }
         [phones] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
-               *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí.
+                [yes] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para uno de tus equipos? Los teléfonos podrán entonces confirmar cosas en ese equipo. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para { $computer }? Los teléfonos podrán entonces confirmar cosas en { $computer }. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para este equipo? Los teléfonos podrán entonces confirmar cosas aquí.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para uno de tus equipos? Los teléfonos podrán entonces confirmar cosas en ese equipo.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme teléfonos nuevos para { $computer }? Los teléfonos podrán entonces confirmar cosas en { $computer }.
+                    }
             }
         [desktops] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
-               *[no] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                [yes] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para uno de tus equipos? Las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para { $computer }? Las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para este equipo? Las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para uno de tus equipos? Las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme aplicaciones de escritorio nuevas para { $computer }? Las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }.
+                    }
             }
        *[phones_and_desktops] { $computers ->
-                [yes] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
-               *[no] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                [yes] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para uno de tus equipos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para { $computer }? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }. ¿Y permitir que añada también otros equipos? Esos equipos compartirán igual que los equipos que vinculas a mano. Un solo sí permite ambas cosas.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para este equipo? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas aquí.
+                        [unnamed] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para uno de tus equipos? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en ese equipo.
+                       *[other] ¿Permitir que el equipo con la clave { $key } confirme teléfonos y aplicaciones de escritorio nuevos para { $computer }? Los teléfonos y las aplicaciones de escritorio podrán entonces confirmar cosas en { $computer }.
+                    }
             }
     }
 choose_computer_hub = { $choice ->
@@ -637,7 +773,11 @@ give_group_operation = { $grant ->
                     }
             }
     }
-introduce_two_computers = ¿Vincular «{ $left }» y «{ $right }» entre sí? Este equipo responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+introduce_two_computers = { $computer ->
+        [here] ¿Vincular «{ $left }» y «{ $right }» entre sí? Este equipo responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+        [unnamed] ¿Vincular «{ $left }» y «{ $right }» entre sí? Otro de tus equipos responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+       *[other] ¿Vincular «{ $left }» y «{ $right }» entre sí? { $computer } responderá entonces por cada uno de ellos. Los dos compartirán igual que los equipos que vinculas a mano.
+    }
 join_computer_to_account = ¿Permitir que el equipo «{ $device }» ({ $platform }) se una a tu cuenta y se conecte a tus otros dispositivos?
 join_device_to_account = ¿Permitir que «{ $device }» ({ $platform }) se una a tu cuenta?
 keep_account_device = { $request ->
@@ -646,26 +786,78 @@ keep_account_device = { $request ->
     }
 keep_replaced_computer = { $identity ->
         [named] { $target ->
-                [missing] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
-               *[other] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a { $target } se quedan allí.
+                [missing] { $computer ->
+                        [here] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+                        [unnamed] ¿Conservar uno de tus equipos como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+                       *[other] ¿Conservar { $computer } como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+                    }
+               *[other] { $computer ->
+                        [here] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a { $target } se quedan allí.
+                        [unnamed] ¿Conservar uno de tus equipos como un equipo nuevo? Los Fonsos y las sesiones que pasaron a { $target } se quedan allí.
+                       *[other] ¿Conservar { $computer } como un equipo nuevo? Los Fonsos y las sesiones que pasaron a { $target } se quedan allí.
+                    }
             }
-       *[unnamed] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+       *[unnamed] { $computer ->
+                [here] ¿Conservar este equipo como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+                [unnamed] ¿Conservar uno de tus equipos como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+               *[other] ¿Conservar { $computer } como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
+            }
     }
 pair_computer = { $access ->
-        [add_devices] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
-        [add_devices_and_computers] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
-        [add_computers] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano.
+        [add_devices] { $computer ->
+                [here] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en el equipo que solicita la vinculación las sesiones y las claves de API, y confirmar cosas.
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+            }
+        [add_devices_and_computers] { $computer ->
+                [here] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en el equipo que solicita la vinculación las sesiones y las claves de API, y confirmar cosas.
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+            }
+        [add_computers] { $computer ->
+                [here] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir aquí otros equipos. Esos equipos compartirán igual que los equipos que vinculas a mano.
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir otros equipos al equipo que solicita la vinculación. Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir otros equipos a { $computer }. Esos equipos compartirán igual que los equipos que vinculas a mano.
+            }
         [alfonso_and_add_computers] { $answers ->
-                [missing] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
-                [yes] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
-               *[no] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+                [missing] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir al equipo que solicita la vinculación otros equipos, que compartirán igual que «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir a { $computer } otros equipos, que compartirán igual que «{ $target }».
+                    }
+                [yes] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir al equipo que solicita la vinculación otros equipos, que compartirán igual que «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir a { $computer } otros equipos, que compartirán igual que «{ $target }».
+                    }
+               *[no] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir aquí otros equipos, que compartirán igual que «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir al equipo que solicita la vinculación otros equipos, que compartirán igual que «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir a { $computer } otros equipos, que compartirán igual que «{ $target }».
+                    }
             }
         [alfonso] { $answers ->
-                [missing] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
-                [yes] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
-               *[no] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                [missing] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                    }
+                [yes] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key })? Alfonso podrá entonces usar «{ $target }».
+                    }
             }
-       *[pair_only] ¿Vincular este equipo con «{ $target }» (clave { $key })?
+       *[pair_only] { $computer ->
+                [here] ¿Vincular este equipo con «{ $target }» (clave { $key })?
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key })?
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key })?
+            }
     } { $introduces ->
         [some] { $others ->
                 [missing] El equipo «{ $target }» también quedará vinculado con tus otros equipos. Confirma solo si los dos equipos muestran el código { $digits }.
@@ -742,36 +934,80 @@ pair_qr_device = { $proof ->
     } { $access ->
         [group] { $group ->
                 [missing] { $approves ->
-                        [yes] El dispositivo tendrá el acceso de un grupo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                        [yes] { $computer ->
+                                [here] El dispositivo tendrá el acceso de un grupo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                                [unnamed] El dispositivo tendrá el acceso de un grupo. El dispositivo podrá entonces usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+                               *[other] El dispositivo tendrá el acceso de un grupo. El dispositivo podrá entonces usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+                            }
                        *[no] El dispositivo tendrá el acceso de un grupo.
                     }
                *[other] { $approves ->
-                        [yes] El dispositivo tendrá el acceso del grupo «{ $group }». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                        [yes] { $computer ->
+                                [here] El dispositivo tendrá el acceso del grupo «{ $group }». El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                                [unnamed] El dispositivo tendrá el acceso del grupo «{ $group }». El dispositivo podrá entonces usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+                               *[other] El dispositivo tendrá el acceso del grupo «{ $group }». El dispositivo podrá entonces usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+                            }
                        *[no] El dispositivo tendrá el acceso del grupo «{ $group }».
                     }
             }
         [none] { $approves ->
-                [yes] No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [yes] { $computer ->
+                        [here] No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                        [unnamed] No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+                       *[other] No se compartirá ninguna acción con el dispositivo. El dispositivo podrá entonces usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+                    }
                *[no] No se compartirá ninguna acción con el dispositivo.
             }
        *[declared] { $approves ->
-                [yes] El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [yes] { $computer ->
+                        [here] El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                        [unnamed] El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+                       *[other] El dispositivo tendrá el acceso estándar. El dispositivo podrá entonces usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+                    }
                *[no] El dispositivo tendrá el acceso estándar.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
-       *[verified] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+        [waiting] { $computer ->
+                [here] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [unnamed] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+               *[other] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada de Alfonso? Cuando se haya cargado la lista de Google con las claves revocadas, y no antes, el teléfono podrá usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+            }
+       *[verified] { $computer ->
+                [here] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar aquí las sesiones y las claves de API, y confirmar cosas.
+                [unnamed] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar en uno de tus equipos las sesiones y las claves de API, y confirmar cosas.
+               *[other] ¿Considerar que «{ $phone }» (clave { $key }) usa una versión publicada y verificada de Alfonso? El teléfono podrá entonces usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+            }
     }
 remove_account_device = ¿Quitar «{ $device }» ({ $platform }) de tu cuenta?
 restore_device_access = { $shows_count ->
         [yes] { $count ->
-                [missing] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
-                [one] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acción)?
-                [many] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } de acciones)?
-               *[other] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acciones)?
+                [missing] { $computer ->
+                        [here] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
+                        [unnamed] ¿Devolver a «{ $device }» todo lo que se desactivó en uno de tus equipos?
+                       *[other] ¿Devolver a «{ $device }» todo lo que se desactivó en { $computer }?
+                    }
+                [one] { $computer ->
+                        [here] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acción)?
+                        [unnamed] ¿Devolver a «{ $device }» todo lo que se desactivó en uno de tus equipos ({ $count } acción)?
+                       *[other] ¿Devolver a «{ $device }» todo lo que se desactivó en { $computer } ({ $count } acción)?
+                    }
+                [many] { $computer ->
+                        [here] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } de acciones)?
+                        [unnamed] ¿Devolver a «{ $device }» todo lo que se desactivó en uno de tus equipos ({ $count } de acciones)?
+                       *[other] ¿Devolver a «{ $device }» todo lo que se desactivó en { $computer } ({ $count } de acciones)?
+                    }
+               *[other] { $computer ->
+                        [here] ¿Devolver a «{ $device }» todo lo que se desactivó aquí ({ $count } acciones)?
+                        [unnamed] ¿Devolver a «{ $device }» todo lo que se desactivó en uno de tus equipos ({ $count } acciones)?
+                       *[other] ¿Devolver a «{ $device }» todo lo que se desactivó en { $computer } ({ $count } acciones)?
+                    }
             }
-       *[no] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
+       *[no] { $computer ->
+                [here] ¿Devolver a «{ $device }» todo lo que se desactivó aquí?
+                [unnamed] ¿Devolver a «{ $device }» todo lo que se desactivó en uno de tus equipos?
+               *[other] ¿Devolver a «{ $device }» todo lo que se desactivó en { $computer }?
+            }
     }
 review_pair_device_with_computers = { $class ->
         [phone] { $count ->
@@ -792,7 +1028,19 @@ set_device_class = { $class ->
        *[computer] ¿Definir «{ $device }» como equipo?
     }
 set_local_approval_key = { $change ->
-        [replace] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
-       *[register] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de este equipo?
+        [replace] { $computer ->
+                [here] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de este equipo?
+                [unnamed] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de uno de tus equipos?
+               *[other] ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de { $computer }?
+            }
+       *[register] { $computer ->
+                [here] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de este equipo?
+                [unnamed] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de uno de tus equipos?
+               *[other] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de { $computer }?
+            }
     }
-use_shared_permissions_before_sync = ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.
+use_shared_permissions_before_sync = { $computer ->
+        [here] ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.
+        [unnamed] ¿Volver a usar en uno de tus equipos los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en el equipo que pide la confirmación hasta que el otro equipo esté encendido.
+       *[other] ¿Volver a usar en { $computer } los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en { $computer } hasta que el otro equipo esté encendido.
+    }

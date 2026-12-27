@@ -374,6 +374,24 @@
       ]
     },
     {
+      "code": "project_provider_not_allowed",
+      "group": "settings",
+      "about": "The project's delegated_providers in .cortexkit/striatum.jsonc does not allow this choice.",
+      "values": [
+        {
+          "name": "provider",
+          "type": "thing",
+          "of": "provider",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "project_provider_rule_unusable",
+      "group": "settings",
+      "about": "The project's delegated_providers in .cortexkit/striatum.jsonc could not be applied."
+    },
+    {
       "code": "prompt_too_large",
       "group": "limit",
       "about": "The available models do not have enough room for this request."

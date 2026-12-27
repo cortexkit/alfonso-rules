@@ -267,6 +267,18 @@ program_missing
     on one without a name: El programa para esto no está instalado en ese equipo.
         help: Instálalo o elige otro programa.
 
+project_provider_not_allowed
+    all: Este proyecto no permite que esta tarea use Z.AI.
+        help: Mira qué proveedores permiten los ajustes del proyecto.
+    provider without a name: Este proyecto no permite que esta tarea use Newer Than This.
+        help: Mira qué proveedores permiten los ajustes del proyecto.
+    without provider: Los ajustes de este proyecto no permiten esta elección de modelo para esta tarea.
+        help: Mira qué proveedores permiten los ajustes del proyecto.
+
+project_provider_rule_unusable
+    all: «Enrutamiento de modelos de IA» no puede usar la lista de proveedores permitidos de este proyecto.
+        help: Mira la lista en los ajustes del proyecto y corrígela.
+
 prompt_too_large
     all: Los modelos que se pueden usar en este momento no tienen espacio suficiente para esta solicitud.
         help: Elige un modelo que pueda leer más. Si tu mensaje es largo, también puede servir acortarlo.

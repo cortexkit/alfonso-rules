@@ -114,6 +114,15 @@ fn what_the_summary_says_too_can_lack_words_and_is_left_out_then() {
     assert!(said(words.get("subject/label")).contains("Mara"));
 }
 
+/// A service that is newer than this version may say more. An app of this version doesn't show that, so the rest stays in its language.
+#[test]
+fn a_text_that_this_version_does_not_know_is_left_out() {
+    let mut entry = good();
+    entry["place"] = json!("At home.");
+    entry["words"]["place"] = json!({"code": "from_next_year"});
+    assert_eq!(german(&entry).unwrap(), german(&good()).unwrap());
+}
+
 #[test]
 fn an_entry_with_a_gap_stays_english() {
     let none = |entry: &mut Value| drop(entry.as_object_mut().unwrap().remove("words"));

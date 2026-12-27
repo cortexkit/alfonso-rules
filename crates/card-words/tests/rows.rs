@@ -115,6 +115,15 @@ fn the_text_of_a_problem_counts_too_and_its_reason_is_for_the_app() {
     assert_eq!(words.first_difference(zone()), None);
 }
 
+/// A service that is newer than this version may say more. An app of this version doesn't show that, so the rest stays in its language.
+#[test]
+fn a_text_that_this_version_does_not_know_is_left_out() {
+    let mut row = good();
+    row["methods"] = json!("Only reading.");
+    row["words"]["methods"] = json!({"code": "from_next_year"});
+    assert_eq!(german(&row).unwrap(), german(&good()).unwrap());
+}
+
 #[test]
 fn a_row_with_a_gap_stays_english() {
     let changed = |change: fn(&mut Value)| {
@@ -135,11 +144,6 @@ fn a_row_with_a_gap_stays_english() {
     refused(
         &changed(|row| drop(row.as_object_mut().unwrap().remove("removal_note"))),
         "removal_note",
-        Why::ExtraText,
-    );
-    refused(
-        &changed(|row| row["words"]["methods"] = json!("as_written")),
-        "methods",
         Why::ExtraText,
     );
     refused(

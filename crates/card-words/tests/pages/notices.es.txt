@@ -37,6 +37,17 @@ Mara sigue en OpenCode 2
 Tu mensaje no llegó a Mara
 Tu mensaje a Mara al final sí llegó
 Los registros de CortexKit son de un momento anterior
+La sala «Design review» sigue activa solo en Studio, con todo su historial
+Se quitó de Studio la copia de la sala «Design review» porque no se pudo reconstruir
+La copia de la sala «Design review» sigue dañada en Studio
+La copia de la sala «Design review» solo se ha reconstruido en parte en Studio
+La copia de la sala «Design review» se ha reconstruido en Studio
+Las salas compartidas están en pausa en Studio
+Studio no tiene permiso para las salas compartidas
+Los mensajes de las salas compartidas no salen de Studio
+La sala «Design review» retiene mensajes
+La sala «Design review» está en pausa
+Sala «Design review»: a Studio ya no le llegan mensajes de tus otros equipos
 Mara sigue en Claude Code
 El cambio de Mara a OpenCode se quedó a medias
 OpenCode aún no puede recibir a Mara
@@ -382,6 +393,143 @@ Tu mensaje a Mara al final sí llegó
 Los registros de CortexKit son de un momento anterior
     Falta lo que pasó entre estos dos momentos: 27 Dec, 09:50 y 27 Dec, 10:10. Puede que se pierdan mensajes o lleguen dos veces y que trabajos terminados parezcan pendientes. Las preguntas que respondiste están abiertas de nuevo.
     Mara, Sable, Wren y 4 más no pueden responder porque se incorporaron después de ese momento. Jubílalos y vuelve a contratarlos.
+
+=== room-only-here
+--- on that computer
+La sala «Design review» sigue activa solo en este equipo, con todo su historial
+    Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
+
+--- on a phone, from Studio
+La sala «Design review» sigue activa solo en Studio, con todo su historial
+    Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
+
+--- on a phone, from a computer without a name
+La sala «Design review» sigue activa solo en un equipo, con todo su historial
+    Los mensajes nuevos de la sala ya no llegan a tus otros equipos.
+
+=== room-copy-removed
+--- on that computer
+Se quitó de este equipo la copia de la sala «Design review» porque no se pudo reconstruir
+    Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
+
+--- on a phone, from Studio
+Se quitó de Studio la copia de la sala «Design review» porque no se pudo reconstruir
+    Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
+
+--- on a phone, from a computer without a name
+Se quitó de un equipo la copia de la sala «Design review» porque no se pudo reconstruir
+    Los otros equipos ya no tienen todos los mensajes necesarios para reconstruirla.
+
+=== room-still-damaged
+--- on that computer
+La copia de la sala «Design review» sigue dañada en este equipo
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de aquí no han cambiado.
+
+--- on a phone, from Studio
+La copia de la sala «Design review» sigue dañada en Studio
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de Studio no han cambiado.
+
+--- on a phone, from a computer without a name
+La copia de la sala «Design review» sigue dañada en un equipo
+    En el historial compartido falta una parte, o dos equipos tienen versiones distintas de la misma sala. Los mensajes de allí no han cambiado.
+
+=== room-partly-rebuilt
+--- on that computer
+La copia de la sala «Design review» solo se ha reconstruido en parte en este equipo
+    Los mensajes que solo tenía este equipo ya están en tus otros equipos. Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 1,234 de 2,345. Los demás ya no se pueden leer en este equipo.
+
+--- on a phone, from Studio
+La copia de la sala «Design review» solo se ha reconstruido en parte en Studio
+    Los mensajes que solo tenía Studio ya están en tus otros equipos. Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 1,234 de 2,345. Los demás ya no se pueden leer en Studio.
+
+--- on a phone, from a computer without a name
+La copia de la sala «Design review» solo se ha reconstruido en parte en un equipo
+    Los mensajes que solo tenía ese equipo ya están en tus otros equipos. Un mensaje del historial compartido no se pudo abrir o guardar. Mensajes recuperados: 1,234 de 2,345. Los demás ya no se pueden leer en ese equipo.
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+La copia de la sala «Design review» solo se ha reconstruido en parte en este equipo
+    El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en este equipo.
+
+--- on a phone, from Studio
+La copia de la sala «Design review» solo se ha reconstruido en parte en Studio
+    El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en Studio.
+
+--- on a phone, from a computer without a name
+La copia de la sala «Design review» solo se ha reconstruido en parte en un equipo
+    El historial compartido llegó incompleto o ilegible. Mensajes recuperados: 1. Los demás ya no se pueden leer en ese equipo.
+
+=== room-rebuilt
+--- on that computer
+La copia de la sala «Design review» se ha reconstruido en este equipo
+    Contiene todos los mensajes que comparten tus equipos.
+
+--- on a phone, from Studio
+La copia de la sala «Design review» se ha reconstruido en Studio
+    Contiene todos los mensajes que comparten tus equipos.
+
+--- on a phone, from a computer without a name
+La copia de la sala «Design review» se ha reconstruido en un equipo
+    Contiene todos los mensajes que comparten tus equipos.
+
+=== room-identity
+--- on that computer
+Las salas compartidas están en pausa en este equipo
+    Las salas conocen este equipo con otra identidad.
+
+--- on a phone, from Studio
+Las salas compartidas están en pausa en Studio
+    Las salas conocen Studio con otra identidad.
+
+--- on a phone, from a computer without a name
+Las salas compartidas están en pausa en un equipo
+    Las salas conocen ese equipo con otra identidad.
+
+=== room-not-allowed
+--- on that computer
+Este equipo no tiene permiso para las salas compartidas
+    Sus salas compartidas no reciben mensajes de los otros equipos.
+
+--- on a phone, from Studio
+Studio no tiene permiso para las salas compartidas
+    Sus salas compartidas no reciben mensajes de los otros equipos.
+
+--- on a phone, from a computer without a name
+Uno de tus equipos no tiene permiso para las salas compartidas
+    Sus salas compartidas no reciben mensajes de los otros equipos.
+
+=== room-stuck
+--- on that computer
+Los mensajes de las salas compartidas no salen de este equipo
+    El próximo mensaje por enviar lo escribió otro equipo.
+
+--- on a phone, from Studio
+Los mensajes de las salas compartidas no salen de Studio
+    El próximo mensaje por enviar lo escribió otro equipo.
+
+--- on a phone, from a computer without a name
+Los mensajes de las salas compartidas no salen de uno de tus equipos
+    El próximo mensaje por enviar lo escribió otro equipo.
+
+=== room-holds-posts
+--- on that computer
+La sala «Design review» retiene mensajes
+    Desde hace diez minutos no se sabe en qué equipo están algunos de los miembros. Los mensajes se enviarán en cuanto se sepa.
+
+=== room-damaged
+--- on that computer
+La sala «Design review» está en pausa
+    Un mensaje de otro equipo está dañado, y los siguientes esperan.
+
+=== room-gets-nothing
+--- on that computer
+Sala «Design review»: ya no llegan mensajes de tus otros equipos
+
+--- on a phone, from Studio
+Sala «Design review»: a Studio ya no le llegan mensajes de tus otros equipos
+
+--- on a phone, from a computer without a name
+Sala «Design review»: a un equipo ya no le llegan mensajes de los otros
 
 === change-not-possible-unknown-chat
 --- on that computer

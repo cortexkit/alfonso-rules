@@ -17,6 +17,8 @@
   "no_suitable_model": "open_settings",
   "paid_use_not_allowed": "open_settings",
   "program_disabled": "open_settings",
+  "project_provider_not_allowed": "open_settings",
+  "project_provider_rule_unusable": "open_settings",
   "prompt_too_large": "choose_model",
   "provider_verification_required": "open_sign_ins",
   "quality_unavailable": "open_settings",

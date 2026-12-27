@@ -267,6 +267,18 @@ program_missing
     on one without a name: The program for this isn’t installed on that computer.
         help: Install it, or choose another program.
 
+project_provider_not_allowed
+    all: This project doesn’t allow this task to use Z.AI.
+        help: Look at which providers the project’s settings allow.
+    provider without a name: This project doesn’t allow this task to use Newer Than This.
+        help: Look at which providers the project’s settings allow.
+    without provider: This project’s settings don’t allow this model choice for this task.
+        help: Look at which providers the project’s settings allow.
+
+project_provider_rule_unusable
+    all: AI Model Routing can’t use this project’s list of allowed providers.
+        help: Look at the list in the project’s settings, and correct it.
+
 prompt_too_large
     all: The models that can be used right now don’t have enough room for this request.
         help: Choose a model that reads more. If your message is long, a shorter one can help, too.

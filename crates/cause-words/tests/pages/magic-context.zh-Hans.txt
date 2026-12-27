@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: 这个聊天的上下文在此期间发生了变化。
         help: 请重新打开它，查看最新的内容。
 
+kept_not_written
+    all: “上下文与记忆管理”无法把你在这台电脑上新增的内容加入备份，因此这台电脑上原有的数据保持不变。
+        help: 请再试一次。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
+
 memories_unreadable
     all: 目前无法读取记忆。
         help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
@@ -49,6 +54,10 @@ search_unreadable
     all: 目前无法搜索这个聊天中的消息。
         help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
+
+store_unreadable
+    all: “上下文与记忆管理”无法读取备份中属于它的数据，因此这台电脑上原有的数据保持不变。
+        help: 请换一个备份再试。
 
 summary_gone
     all: 这份摘要已经不存在了。

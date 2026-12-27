@@ -61,8 +61,16 @@ card_optional = { $folder ->
 }
 card_quote = Şunu diyor: “{ $quote }”.
 card_set = { WORDS($permissions, -example-permission) }
-card_system = bir mesaj göndermek
-    .alone = Bir mesaj gönderilsin mi?
+card_system = { $computer ->
+        [here] bir mesaj göndermek
+        [unnamed] bilgisayarlarınızdan birinde bir mesaj göndermek
+       *[other] { $computer } bilgisayarında bir mesaj göndermek
+    }
+    .alone = { $computer ->
+        [here] Bir mesaj gönderilsin mi?
+        [unnamed] Bilgisayarlarınızdan birinde bir mesaj gönderilsin mi?
+       *[other] { $computer } bilgisayarında bir mesaj gönderilsin mi?
+    }
 card_time = { $at }
 choose_calendars = Takvim seçin
 confirm_amount_over_limit = Günlük sınırın { $amount } üzerine çıkmayı onaylıyor musunuz?

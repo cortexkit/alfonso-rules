@@ -37,6 +37,17 @@ Mara reste sur OpenCode 2
 Votre message n’est pas arrivé à Mara
 Votre message à Mara est finalement arrivé
 Les données enregistrées de CortexKit datent d’un moment antérieur
+Le salon « Design review » n’existe plus que sur Studio, avec tout son historique
+Le salon « Design review » n’est plus sur Studio : sa copie n’a pas pu être reconstruite
+Le salon « Design review » est toujours endommagé sur Studio
+Le salon « Design review » n’est reconstruit qu’en partie sur Studio
+Le salon « Design review » est reconstruit sur Studio
+Les salons partagés sont en pause sur Studio
+Studio n’a pas l’autorisation d’accéder aux salons partagés
+Les messages des salons partagés ne quittent pas Studio
+Le salon « Design review » retient des messages
+Le salon « Design review » est en pause
+Salon « Design review » : sur Studio, plus aucun message n’arrive de vos autres ordinateurs
 Mara reste sur Claude Code
 Le passage de Mara à OpenCode s’est arrêté à mi-chemin
 OpenCode n’est pas encore prêt pour Mara
@@ -382,6 +393,143 @@ Votre message à Mara est finalement arrivé
 Les données enregistrées de CortexKit datent d’un moment antérieur
     Il manque ce qui s’est passé entre ces deux moments : 27 Dec, 09:50 et 27 Dec, 10:10. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
     Mara, Sable, Wren et 4 autres ne peuvent pas répondre, car ces Fonsos sont arrivés après ce moment. Mettez-les à la retraite, puis recrutez-les à nouveau.
+
+=== room-only-here
+--- on that computer
+Le salon « Design review » n’existe plus que sur cet ordinateur, avec tout son historique
+    Les nouveaux messages du salon n’arrivent plus sur vos autres ordinateurs.
+
+--- on a phone, from Studio
+Le salon « Design review » n’existe plus que sur Studio, avec tout son historique
+    Les nouveaux messages du salon n’arrivent plus sur vos autres ordinateurs.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » n’existe plus que sur un seul ordinateur, avec tout son historique
+    Les nouveaux messages du salon n’arrivent plus sur vos autres ordinateurs.
+
+=== room-copy-removed
+--- on that computer
+Le salon « Design review » n’est plus sur cet ordinateur : sa copie n’a pas pu être reconstruite
+    Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
+
+--- on a phone, from Studio
+Le salon « Design review » n’est plus sur Studio : sa copie n’a pas pu être reconstruite
+    Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » n’est plus sur un ordinateur : sa copie n’a pas pu être reconstruite
+    Les autres ordinateurs n’ont plus tous les messages nécessaires pour le reconstruire.
+
+=== room-still-damaged
+--- on that computer
+Le salon « Design review » est toujours endommagé sur cet ordinateur
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Ici, les messages n’ont pas changé.
+
+--- on a phone, from Studio
+Le salon « Design review » est toujours endommagé sur Studio
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Les messages de Studio n’ont pas changé.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » est toujours endommagé sur un ordinateur
+    Il manque une partie de l’historique partagé, ou deux ordinateurs ont des versions différentes du même salon. Là-bas, les messages n’ont pas changé.
+
+=== room-partly-rebuilt
+--- on that computer
+Le salon « Design review » n’est reconstruit qu’en partie sur cet ordinateur
+    Les messages que seul cet ordinateur avait sont maintenant sur vos autres ordinateurs. Un message de l’historique partagé n’a pas pu être ouvert ou enregistré. Messages récupérés : 1,234 sur 2,345. Les autres ne sont plus lisibles sur cet ordinateur.
+
+--- on a phone, from Studio
+Le salon « Design review » n’est reconstruit qu’en partie sur Studio
+    Les messages que seul Studio avait sont maintenant sur vos autres ordinateurs. Un message de l’historique partagé n’a pas pu être ouvert ou enregistré. Messages récupérés : 1,234 sur 2,345. Les autres ne sont plus lisibles sur Studio.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » n’est reconstruit qu’en partie sur un ordinateur
+    Les messages que seul l’ordinateur concerné avait sont maintenant sur vos autres ordinateurs. Un message de l’historique partagé n’a pas pu être ouvert ou enregistré. Messages récupérés : 1,234 sur 2,345. Les autres ne sont plus lisibles sur l’ordinateur.
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+Le salon « Design review » n’est reconstruit qu’en partie sur cet ordinateur
+    L’historique partagé est arrivé incomplet ou illisible. Messages récupérés : 1. Les autres ne sont plus lisibles sur cet ordinateur.
+
+--- on a phone, from Studio
+Le salon « Design review » n’est reconstruit qu’en partie sur Studio
+    L’historique partagé est arrivé incomplet ou illisible. Messages récupérés : 1. Les autres ne sont plus lisibles sur Studio.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » n’est reconstruit qu’en partie sur un ordinateur
+    L’historique partagé est arrivé incomplet ou illisible. Messages récupérés : 1. Les autres ne sont plus lisibles sur l’ordinateur.
+
+=== room-rebuilt
+--- on that computer
+Le salon « Design review » est reconstruit sur cet ordinateur
+    Tous les messages que vos ordinateurs partagent y sont.
+
+--- on a phone, from Studio
+Le salon « Design review » est reconstruit sur Studio
+    Tous les messages que vos ordinateurs partagent y sont.
+
+--- on a phone, from a computer without a name
+Le salon « Design review » est reconstruit sur un ordinateur
+    Tous les messages que vos ordinateurs partagent y sont.
+
+=== room-identity
+--- on that computer
+Les salons partagés sont en pause sur cet ordinateur
+    Les salons connaissent cet ordinateur sous une autre identité.
+
+--- on a phone, from Studio
+Les salons partagés sont en pause sur Studio
+    Les salons connaissent Studio sous une autre identité.
+
+--- on a phone, from a computer without a name
+Les salons partagés sont en pause sur un ordinateur
+    Les salons connaissent l’ordinateur sous une autre identité.
+
+=== room-not-allowed
+--- on that computer
+Cet ordinateur n’a pas l’autorisation d’accéder aux salons partagés
+    Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
+
+--- on a phone, from Studio
+Studio n’a pas l’autorisation d’accéder aux salons partagés
+    Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
+
+--- on a phone, from a computer without a name
+L’un de vos ordinateurs n’a pas l’autorisation d’accéder aux salons partagés
+    Ses salons partagés ne reçoivent aucun message des autres ordinateurs.
+
+=== room-stuck
+--- on that computer
+Les messages des salons partagés ne quittent pas cet ordinateur
+    Le prochain message à envoyer a été écrit par un autre ordinateur.
+
+--- on a phone, from Studio
+Les messages des salons partagés ne quittent pas Studio
+    Le prochain message à envoyer a été écrit par un autre ordinateur.
+
+--- on a phone, from a computer without a name
+Les messages des salons partagés ne quittent pas l’un de vos ordinateurs
+    Le prochain message à envoyer a été écrit par un autre ordinateur.
+
+=== room-holds-posts
+--- on that computer
+Le salon « Design review » retient des messages
+    Depuis dix minutes, on ne sait pas sur quel ordinateur sont certains membres. Les messages partiront dès que ce sera connu.
+
+=== room-damaged
+--- on that computer
+Le salon « Design review » est en pause
+    Un message venu d’un autre ordinateur est endommagé, et les suivants attendent.
+
+=== room-gets-nothing
+--- on that computer
+Salon « Design review » : plus aucun message n’arrive de vos autres ordinateurs
+
+--- on a phone, from Studio
+Salon « Design review » : sur Studio, plus aucun message n’arrive de vos autres ordinateurs
+
+--- on a phone, from a computer without a name
+Salon « Design review » : sur un ordinateur, plus aucun message n’arrive des autres
 
 === change-not-possible-unknown-chat
 --- on that computer

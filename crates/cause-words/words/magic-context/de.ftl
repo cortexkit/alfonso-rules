@@ -25,3 +25,7 @@ answer_too_large = Das ist zu groß, um es anzuzeigen.
 chat_being_deleted = Dieser Chat wird gerade gelöscht.
 function_unknown = Die laufende Version von „{ -context-and-memory-manager }“ kann das noch nicht.
     .help = Aktualisiere „{ -context-and-memory-manager }“.
+store_unreadable = „{ -context-and-memory-manager }“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt hier alles, wie es vorher war.
+    .help = Versuch es mit einer anderen Sicherung.
+kept_not_written = „{ -context-and-memory-manager }“ konnte nicht zur Sicherung hinzufügen, was du auf diesem Computer gemacht hast, deshalb bleibt hier alles, wie es vorher war.
+    .help = Versuch es noch einmal. Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.

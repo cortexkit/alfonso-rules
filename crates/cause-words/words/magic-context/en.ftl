@@ -44,3 +44,12 @@ chat_being_deleted = This chat is being deleted.
 # The app asked for something that only a newer version can do.
 function_unknown = This version of { -context-and-memory-manager } can’t do that yet.
     .help = Update { -context-and-memory-manager }.
+
+# Not a read: while a backup was put back, this part couldn't open its files from the backup. CortexKit then puts the files from before back.
+store_unreadable = { -context-and-memory-manager } couldn’t read its part of the backup, so what was here before stays.
+    .help = Try another backup.
+# Not a read: the backup itself was fine, but the memories, notes and chats made on this computer since couldn't be added to it.
+# CortexKit then puts the files from before back.
+kept_not_written = { -context-and-memory-manager } couldn’t add what you made on this computer to the backup, so what was here before stays.
+    .help = Try again. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor

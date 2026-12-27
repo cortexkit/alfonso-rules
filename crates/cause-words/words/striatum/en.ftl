@@ -217,6 +217,16 @@ program_missing = { $computer ->
        *[other] The program for this isn’t installed on { $computer }.
     }
     .help = Install it, or choose another program.
+# The project has a list of providers for tasks that are given to workers and for panels, and this choice doesn’t fit it. $provider is the one
+# that isn’t on it. Without it, the choice can also be one that would cost extra at an allowed provider. A person’s own chat isn’t affected.
+project_provider_not_allowed = { $provider ->
+        [missing] This project’s settings don’t allow this model choice for this task.
+       *[other] This project doesn’t allow this task to use { $provider }.
+    }
+    .help = Look at which providers the project’s settings allow.
+# The same list can’t be read or names something that there isn’t, so no such task starts in this project.
+project_provider_rule_unusable = { -ai-model-routing } can’t use this project’s list of allowed providers.
+    .help = Look at the list in the project’s settings, and correct it.
 # Everything that the model would have to read counts, so in a chat also its earlier messages and what the Fonso always gets. A short message can be too much, too.
 prompt_too_large = The models that can be used right now don’t have enough room for this request.
     .help = Choose a model that reads more. If your message is long, a shorter one can help, too.

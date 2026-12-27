@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: Le contexte de cette discussion a changé entre-temps.
         help: Rouvrez-le pour voir son état actuel.
 
+kept_not_written
+    all: « Gestionnaire de contexte et de mémoire » n’a pas pu ajouter à la sauvegarde ce que vous avez fait sur cet ordinateur, donc tout reste ici comme avant.
+        help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
+
 memories_unreadable
     all: Les souvenirs ne peuvent pas être lus en ce moment.
         help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
@@ -49,6 +54,10 @@ search_unreadable
     all: La recherche dans les messages de cette discussion n’est pas possible en ce moment.
         help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
+
+store_unreadable
+    all: « Gestionnaire de contexte et de mémoire » n’a pas pu lire ses données dans la sauvegarde, donc tout reste ici comme avant.
+        help: Essayez avec une autre sauvegarde.
 
 summary_gone
     all: Ce résumé n’est plus disponible.

@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: This chat’s context changed in the meantime.
         help: Open it again to see it as it is now.
 
+kept_not_written
+    all: Context and Memory Manager couldn’t add what you made on this computer to the backup, so what was here before stays.
+        help: Try again. If this continues, let CortexKit check itself.
+        command: ck doctor
+
 memories_unreadable
     all: The memories can’t be read at the moment.
         help: Try again in a moment. If this continues, let CortexKit check itself.
@@ -49,6 +54,10 @@ search_unreadable
     all: The chat’s messages can’t be searched at the moment.
         help: Try again in a moment. If this continues, let CortexKit check itself.
         command: ck doctor
+
+store_unreadable
+    all: Context and Memory Manager couldn’t read its part of the backup, so what was here before stays.
+        help: Try another backup.
 
 summary_gone
     all: This summary isn’t there any more.

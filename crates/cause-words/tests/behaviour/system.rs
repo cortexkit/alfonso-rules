@@ -54,6 +54,22 @@ fn one_form_fits_into_a_sentence_of_the_system_and_the_other_stands_alone() {
 }
 
 #[test]
+fn both_system_forms_use_the_here_wording() {
+    let message = Phrase::new("card_system");
+    assert_eq!(
+        [system_reason as Read, system_question].map(|form| read(
+            form,
+            &message,
+            Language::English
+        )),
+        [
+            Some("send a message".into()),
+            Some("Send a message?".into())
+        ],
+    );
+}
+
+#[test]
 fn neither_form_is_read_where_something_does_not_fit() {
     let mut missing = change(3, "Bike Rides");
     missing.values.remove("plugin");

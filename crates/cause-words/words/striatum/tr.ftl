@@ -180,6 +180,13 @@ program_missing = { $computer ->
        *[other] Bunun için gereken program { $computer } bilgisayarında yüklü değil.
     }
     .help = Programı yükleyin veya başka bir program seçin.
+project_provider_not_allowed = { $provider ->
+        [missing] Bu projenin ayarları, bu görev için bu model seçimine izin vermiyor.
+       *[other] Bu proje, bu görevde { $provider } kullanılmasına izin vermiyor.
+    }
+    .help = Projenin ayarlarında hangi sağlayıcılara izin verildiğine bakın.
+project_provider_rule_unusable = { -ai-model-routing } bu projenin izin verilen sağlayıcılar listesini kullanamıyor.
+    .help = Projenin ayarlarındaki listeye bakın ve düzeltin.
 prompt_too_large = Bu istek, şu anda kullanılabilen modellerin okuyabileceğinden daha uzun.
     .help = Daha uzun metinleri okuyabilen bir model seçin. Mesajınız uzunsa kısaltmak da işe yarayabilir.
 provider_verification_required = { $company ->

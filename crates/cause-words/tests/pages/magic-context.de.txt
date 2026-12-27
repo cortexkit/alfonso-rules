@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: Der Kontext dieses Chats hat sich inzwischen geändert.
         help: Öffne ihn noch einmal, um den aktuellen Stand zu sehen.
 
+kept_not_written
+    all: „Kontext- und Gedächtnisverwaltung“ konnte nicht zur Sicherung hinzufügen, was du auf diesem Computer gemacht hast, deshalb bleibt hier alles, wie es vorher war.
+        help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
+
 memories_unreadable
     all: Die Gedächtniseinträge lassen sich im Moment nicht lesen.
         help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
@@ -49,6 +54,10 @@ search_unreadable
     all: Die Nachrichten in diesem Chat lassen sich im Moment nicht durchsuchen.
         help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
+
+store_unreadable
+    all: „Kontext- und Gedächtnisverwaltung“ konnte seine Daten in der Sicherung nicht lesen, deshalb bleibt hier alles, wie es vorher war.
+        help: Versuch es mit einer anderen Sicherung.
 
 summary_gone
     all: Diese Zusammenfassung gibt es nicht mehr.

@@ -47,6 +47,15 @@ fn recorded() -> Vec<(String, Value)> {
             .into_iter()
             .map(|(name, notice)| (format!("alert-{name}"), notice)),
     );
+    let rooms = of(
+        include_str!("../fixtures/notice-words-v1/rooms.json"),
+        "notice",
+    );
+    all.extend(
+        rooms
+            .into_iter()
+            .map(|(name, notice)| (format!("room-{name}"), notice)),
+    );
     all
 }
 
@@ -83,7 +92,7 @@ fn the_english_of_every_recorded_notice_is_what_its_words_say() {
         // The crate's own comparison agrees.
         assert_eq!(words.first_difference(zone()), None, "{name}");
     }
-    assert_eq!(texts, 84);
+    assert_eq!(texts, 108);
 }
 
 /// A text as it's drawn, with an empty line between two paragraphs.
@@ -256,6 +265,34 @@ fn a_notice_without_a_body_is_whole() {
     assert_eq!(german(&notice).unwrap().body(), None);
 }
 
+/// A service that is newer than this version may say more. An app of this version doesn't show that, so the rest stays in its language.
+#[test]
+fn a_text_that_this_version_does_not_know_is_left_out() {
+    let mut notice = good();
+    notice["button"] = json!("Allow");
+    notice["words"]["button"] = json!({"code": "from_next_year"});
+    let words = german(&notice).unwrap();
+    assert_eq!(words, german(&good()).unwrap());
+    assert_eq!(words.get("button"), None);
+}
+
+#[test]
+fn a_notice_that_is_over_says_how_it_ended() {
+    let mut notice = good();
+    assert_eq!(german(&notice).unwrap().resolution(), None);
+    // An older service gives no words for it, and the app shows it as it came.
+    notice["resolution"] = json!("Messages are flowing again.");
+    assert_eq!(german(&notice).unwrap().resolution(), None);
+    notice["words"]["resolution"] = json!({"code": "room_flows_again"});
+    let words = german(&notice).unwrap();
+    assert_eq!(
+        said(words.resolution().unwrap(), ""),
+        "Die Nachrichten kommen wieder an."
+    );
+    notice["words"]["resolution"] = json!({"code": "from_next_year"});
+    refused(&notice, "resolution", Why::Phrase(PhraseProblem::Unknown));
+}
+
 #[test]
 fn a_notice_with_a_gap_stays_as_it_came() {
     let changed = |change: fn(&mut Value)| {
@@ -274,11 +311,6 @@ fn a_notice_with_a_gap_stays_as_it_came() {
         &changed(|one| drop(one["words"].as_object_mut().unwrap().remove("body"))),
         "body",
         Why::MissingText,
-    );
-    refused(
-        &changed(|one| one["words"]["button"] = json!({"code": "allow"})),
-        "button",
-        Why::ExtraText,
     );
     refused(
         &changed(|one| one["words"]["title"]["code"] = json!("from_next_year")),

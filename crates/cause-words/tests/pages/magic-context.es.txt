@@ -33,6 +33,11 @@ head_changed_meanwhile
     all: El contexto de este chat ha cambiado mientras tanto.
         help: Vuelve a abrirlo para verlo como está ahora.
 
+kept_not_written
+    all: «Gestor de contexto y memoria» no pudo añadir a la copia de seguridad lo que has hecho en este equipo, así que aquí todo sigue como estaba antes.
+        help: Vuelve a intentarlo. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
+
 memories_unreadable
     all: Los recuerdos no se pueden leer en este momento.
         help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
@@ -49,6 +54,10 @@ search_unreadable
     all: En este momento no se puede buscar en los mensajes de este chat.
         help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
+
+store_unreadable
+    all: «Gestor de contexto y memoria» no pudo leer sus datos de la copia de seguridad, así que aquí todo sigue como estaba antes.
+        help: Prueba con otra copia de seguridad.
 
 summary_gone
     all: Este resumen ya no está disponible.

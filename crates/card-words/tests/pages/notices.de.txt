@@ -37,6 +37,17 @@ Mara bleibt bei OpenCode 2
 Deine Nachricht hat Mara nicht erreicht
 Deine Nachricht an Mara ist doch angekommen
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
+Raum „Design review“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
+Die Kopie von Raum „Design review“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
+Raum „Design review“ ist auf Studio immer noch beschädigt
+Raum „Design review“ ist auf Studio nur teilweise wiederhergestellt
+Raum „Design review“ ist auf Studio wiederhergestellt
+Gemeinsame Räume sind auf Studio pausiert
+Studio darf nicht in die gemeinsamen Räume
+Nachrichten in gemeinsamen Räumen verlassen Studio nicht
+Raum „Design review“ hält Nachrichten zurück
+Raum „Design review“ ist pausiert
+Raum „Design review“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
 Mara bleibt bei Claude Code
 Mara steckt beim Wechsel zu OpenCode fest
 OpenCode ist noch nicht bereit für Mara
@@ -382,6 +393,143 @@ Deine Nachricht an Mara ist doch angekommen
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
     Was von 27 Dec, 09:50 bis 27 Dec, 10:10 passiert ist, fehlt: Nachrichten können verloren sein oder zweimal ankommen, fertige Arbeit kann offen aussehen, und Fragen, die du beantwortet hast, sind wieder offen.
     Mara, Sable, Wren und noch 4 können nicht antworten, weil sie erst danach dazugekommen sind. Schick sie in den Ruhestand und stell sie noch einmal ein.
+
+=== room-only-here
+--- on that computer
+Raum „Design review“ gibt es jetzt nur noch auf diesem Computer, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+--- on a phone, from Studio
+Raum „Design review“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+--- on a phone, from a computer without a name
+Raum „Design review“ gibt es jetzt nur noch auf einem einzigen Computer, mit dem ganzen Verlauf
+    Neue Nachrichten aus dem Raum kommen auf deinen anderen Computern nicht mehr an.
+
+=== room-copy-removed
+--- on that computer
+Die Kopie von Raum „Design review“ wurde auf diesem Computer entfernt: Sie ließ sich nicht wiederherstellen
+    Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+--- on a phone, from Studio
+Die Kopie von Raum „Design review“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
+    Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+--- on a phone, from a computer without a name
+Die Kopie von Raum „Design review“ wurde auf einem Computer entfernt: Sie ließ sich nicht wiederherstellen
+    Die anderen Computer haben nicht mehr alle Nachrichten, die für die Wiederherstellung nötig sind.
+
+=== room-still-damaged
+--- on that computer
+Raum „Design review“ ist auf diesem Computer immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten hier sind unverändert.
+
+--- on a phone, from Studio
+Raum „Design review“ ist auf Studio immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten auf Studio sind unverändert.
+
+--- on a phone, from a computer without a name
+Raum „Design review“ ist auf einem Computer immer noch beschädigt
+    Im gemeinsamen Verlauf ist eine Lücke, oder zwei Computer haben verschiedene Fassungen desselben Raums. Die Nachrichten dort sind unverändert.
+
+=== room-partly-rebuilt
+--- on that computer
+Raum „Design review“ ist auf diesem Computer nur teilweise wiederhergestellt
+    Die Nachrichten, die nur dieser Computer hatte, sind jetzt auch auf deinen anderen Computern. Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 1,234 von 2,345 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
+
+--- on a phone, from Studio
+Raum „Design review“ ist auf Studio nur teilweise wiederhergestellt
+    Die Nachrichten, die nur Studio hatte, sind jetzt auch auf deinen anderen Computern. Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 1,234 von 2,345 Nachrichten. Die übrigen sind auf Studio nicht mehr lesbar.
+
+--- on a phone, from a computer without a name
+Raum „Design review“ ist auf einem Computer nur teilweise wiederhergestellt
+    Die Nachrichten, die nur der eine Computer hatte, sind jetzt auch auf deinen anderen Computern. Eine Nachricht im gemeinsamen Verlauf ließ sich nicht öffnen oder speichern. Wieder da: 1,234 von 2,345 Nachrichten. Die übrigen sind auf dem Computer nicht mehr lesbar.
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+Raum „Design review“ ist auf diesem Computer nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf diesem Computer nicht mehr lesbar.
+
+--- on a phone, from Studio
+Raum „Design review“ ist auf Studio nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf Studio nicht mehr lesbar.
+
+--- on a phone, from a computer without a name
+Raum „Design review“ ist auf einem Computer nur teilweise wiederhergestellt
+    Der gemeinsame Verlauf kam unvollständig oder unlesbar an. Anzahl der Nachrichten, die wieder da sind: 1. Die übrigen sind auf dem Computer nicht mehr lesbar.
+
+=== room-rebuilt
+--- on that computer
+Raum „Design review“ ist auf diesem Computer wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+--- on a phone, from Studio
+Raum „Design review“ ist auf Studio wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+--- on a phone, from a computer without a name
+Raum „Design review“ ist auf einem Computer wiederhergestellt
+    Alle Nachrichten, die deine Computer teilen, sind da.
+
+=== room-identity
+--- on that computer
+Gemeinsame Räume sind auf diesem Computer pausiert
+    Die Räume kennen diesen Computer unter einer anderen Identität.
+
+--- on a phone, from Studio
+Gemeinsame Räume sind auf Studio pausiert
+    Die Räume kennen Studio unter einer anderen Identität.
+
+--- on a phone, from a computer without a name
+Gemeinsame Räume sind auf einem Computer pausiert
+    Die Räume kennen den Computer unter einer anderen Identität.
+
+=== room-not-allowed
+--- on that computer
+Dieser Computer darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+--- on a phone, from Studio
+Studio darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+--- on a phone, from a computer without a name
+Einer deiner Computer darf nicht in die gemeinsamen Räume
+    Die gemeinsamen Räume bekommen dort keine Nachrichten von den anderen Computern.
+
+=== room-stuck
+--- on that computer
+Nachrichten in gemeinsamen Räumen verlassen diesen Computer nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+--- on a phone, from Studio
+Nachrichten in gemeinsamen Räumen verlassen Studio nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+--- on a phone, from a computer without a name
+Nachrichten in gemeinsamen Räumen verlassen einen deiner Computer nicht
+    Die nächste Nachricht, die hinausgehen soll, stammt von einem anderen Computer.
+
+=== room-holds-posts
+--- on that computer
+Raum „Design review“ hält Nachrichten zurück
+    Seit zehn Minuten ist nicht bekannt, auf welchem Computer einige der Mitglieder sind. Sobald das klar ist, werden die Nachrichten gesendet.
+
+=== room-damaged
+--- on that computer
+Raum „Design review“ ist pausiert
+    Eine Nachricht von einem anderen Computer ist beschädigt. Die nachfolgenden Nachrichten warten.
+
+=== room-gets-nothing
+--- on that computer
+Raum „Design review“ bekommt keine Nachrichten mehr von deinen anderen Computern
+
+--- on a phone, from Studio
+Raum „Design review“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
+
+--- on a phone, from a computer without a name
+Raum „Design review“ bekommt auf einem Computer keine Nachrichten mehr von den anderen
 
 === change-not-possible-unknown-chat
 --- on that computer

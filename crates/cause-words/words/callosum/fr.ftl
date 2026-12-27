@@ -509,74 +509,226 @@ what_can_happen = Ce qui peut arriver
 
 ### Phrases: the questions of "Verify it's you"
 
-accept_new_account_key = Accepter la nouvelle clé de signature de votre compte CortexKit sur cet ordinateur ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
-allow_alfonso_to_answer_approvals = Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « { $target } » ?
+accept_new_account_key = { $computer ->
+        [here] Accepter la nouvelle clé de signature de votre compte CortexKit sur cet ordinateur ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
+        [unnamed] Accepter la nouvelle clé de signature de votre compte CortexKit sur l’un de vos ordinateurs ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
+       *[other] Accepter la nouvelle clé de signature de votre compte CortexKit sur { $computer } ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
+    }
+allow_alfonso_to_answer_approvals = { $computer ->
+        [here] Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « { $target } » ?
+        [unnamed] Autoriser Alfonso sur l’un de vos ordinateurs à répondre aux demandes d’approbation de « { $target } » ?
+       *[other] Autoriser Alfonso sur { $computer } à répondre aux demandes d’approbation de « { $target } » ?
+    }
 allow_device_actions = { $availability ->
-        [future_unlisted] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+        [future_unlisted] { $computer ->
+                [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+                [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles ?
+               *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles ?
+            }
         [future_listed] { $actions ->
-                [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+                [missing] { $computer ->
+                        [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles ?
+                        [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles ?
+                       *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles ?
+                    }
                *[other] { $has_more ->
-                        [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
-                        [yes] { $more ->
-                                [missing] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et d’autres ?
-                                [one] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autre ?
-                                [many] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } d’autres ?
-                               *[other] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autres ?
+                        [missing] { $computer ->
+                                [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
+                                [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } ?
+                               *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } ?
                             }
-                       *[no] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et d’autres ?
+                                        [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } et d’autres ?
+                                       *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } et d’autres ?
+                                    }
+                                [one] { $computer ->
+                                        [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autre ?
+                                        [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } et { $more } autre ?
+                                       *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } et { $more } autre ?
+                                    }
+                                [many] { $computer ->
+                                        [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } d’autres ?
+                                        [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } et { $more } d’autres ?
+                                       *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } et { $more } d’autres ?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } et { $more } autres ?
+                                        [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } et { $more } autres ?
+                                       *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } et { $more } autres ?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Autoriser « { $device } » à utiliser ces actions sur cet ordinateur dès qu’elles seront disponibles : { $actions } ?
+                                [unnamed] Autoriser « { $device } » à utiliser ces actions sur l’un de vos ordinateurs dès qu’elles seront disponibles : { $actions } ?
+                               *[other] Autoriser « { $device } » à utiliser ces actions sur { $computer } dès qu’elles seront disponibles : { $actions } ?
+                            }
                     }
             }
        *[available] { $actions ->
-                [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur ?
+                [missing] { $computer ->
+                        [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur ?
+                        [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs ?
+                       *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } ?
+                    }
                *[other] { $has_more ->
-                        [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
-                        [yes] { $more ->
-                                [missing] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et d’autres ?
-                                [one] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autre ?
-                                [many] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } d’autres ?
-                               *[other] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autres ?
+                        [missing] { $computer ->
+                                [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
+                                [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } ?
+                               *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } ?
                             }
-                       *[no] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et d’autres ?
+                                        [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } et d’autres ?
+                                       *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } et d’autres ?
+                                    }
+                                [one] { $computer ->
+                                        [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autre ?
+                                        [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } et { $more } autre ?
+                                       *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } et { $more } autre ?
+                                    }
+                                [many] { $computer ->
+                                        [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } d’autres ?
+                                        [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } et { $more } d’autres ?
+                                       *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } et { $more } d’autres ?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } et { $more } autres ?
+                                        [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } et { $more } autres ?
+                                       *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } et { $more } autres ?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Autoriser à nouveau « { $device } » à faire ceci sur cet ordinateur : { $actions } ?
+                                [unnamed] Autoriser à nouveau « { $device } » à faire ceci sur l’un de vos ordinateurs : { $actions } ?
+                               *[other] Autoriser à nouveau « { $device } » à faire ceci sur { $computer } : { $actions } ?
+                            }
                     }
             }
     }
 allow_device_sign_ins_and_keys = { $identity ->
         [named] { $device ->
-                [missing] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
-               *[other] Autoriser « { $device } » (clé { $key }) à utiliser les sessions et les clés sur cet ordinateur ?
+                [missing] { $computer ->
+                        [here] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
+                        [unnamed] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur l’un de vos ordinateurs ?
+                       *[other] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur { $computer } ?
+                    }
+               *[other] { $computer ->
+                        [here] Autoriser « { $device } » (clé { $key }) à utiliser les sessions et les clés sur cet ordinateur ?
+                        [unnamed] Autoriser « { $device } » (clé { $key }) à utiliser les sessions et les clés sur l’un de vos ordinateurs ?
+                       *[other] Autoriser « { $device } » (clé { $key }) à utiliser les sessions et les clés sur { $computer } ?
+                    }
             }
-       *[key_only] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
+       *[key_only] { $computer ->
+                [here] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur cet ordinateur ?
+                [unnamed] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur l’un de vos ordinateurs ?
+               *[other] Autoriser l’appareil avec la clé { $key } à utiliser les sessions et les clés sur { $computer } ?
+            }
     }
 allow_named_computer_to_add_devices = { $kinds ->
-        [all] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
-        [phones_and_desktops] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici.
-        [phones_and_computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à cet ordinateur ? Les téléphones pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
-        [desktops_and_computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
-        [phones] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones à cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
-        [desktops] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau à cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
-       *[computers] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux ordinateurs à cet ordinateur ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [all] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à l’un de vos ordinateurs ? Les téléphones et les applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones, de nouvelles applications de bureau et de nouveaux ordinateurs à { $computer } ? Les téléphones et les applications de bureau pourront alors donner des confirmations sur { $computer }. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
+        [phones_and_desktops] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à cet ordinateur ? Les téléphones et les applications de bureau pourront alors donner des confirmations ici.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à l’un de vos ordinateurs ? Les téléphones et les applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouvelles applications de bureau à { $computer } ? Les téléphones et les applications de bureau pourront alors donner des confirmations sur { $computer }.
+            }
+        [phones_and_computers] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à cet ordinateur ? Les téléphones pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à l’un de vos ordinateurs ? Les téléphones pourront alors donner des confirmations sur l’ordinateur qui fait la demande. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones et de nouveaux ordinateurs à { $computer } ? Les téléphones pourront alors donner des confirmations sur { $computer }. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
+        [desktops_and_computers] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à cet ordinateur ? Les applications de bureau pourront alors donner des confirmations ici. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à l’un de vos ordinateurs ? Les applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau et de nouveaux ordinateurs à { $computer } ? Les applications de bureau pourront alors donner des confirmations sur { $computer }. Les ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
+        [phones] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones à cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones à l’un de vos ordinateurs ? Ces téléphones pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux téléphones à { $computer } ? Ces téléphones pourront alors donner des confirmations sur { $computer }.
+            }
+        [desktops] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau à cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau à l’un de vos ordinateurs ? Ces applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouvelles applications de bureau à { $computer } ? Ces applications de bureau pourront alors donner des confirmations sur { $computer }.
+            }
+       *[computers] { $computer ->
+                [here] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux ordinateurs à cet ordinateur ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [unnamed] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux ordinateurs à l’un de vos ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Autoriser « { $target } » (clé { $key }) à ajouter de nouveaux ordinateurs à { $computer } ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
     }
 allow_sharing_switch = { $count ->
-        [one] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } action) ?
-        [many] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } d’actions) ?
-       *[other] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } actions) ?
+        [one] { $computer ->
+                [here] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } action) ?
+                [unnamed] Autoriser ceci pour « { $target } » (clé { $key }) sur l’un de vos ordinateurs : { $switch } ({ $count } action) ?
+               *[other] Autoriser ceci pour « { $target } » (clé { $key }) sur { $computer } : { $switch } ({ $count } action) ?
+            }
+        [many] { $computer ->
+                [here] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } d’actions) ?
+                [unnamed] Autoriser ceci pour « { $target } » (clé { $key }) sur l’un de vos ordinateurs : { $switch } ({ $count } d’actions) ?
+               *[other] Autoriser ceci pour « { $target } » (clé { $key }) sur { $computer } : { $switch } ({ $count } d’actions) ?
+            }
+       *[other] { $computer ->
+                [here] Autoriser ceci pour « { $target } » (clé { $key }) sur cet ordinateur : { $switch } ({ $count } actions) ?
+                [unnamed] Autoriser ceci pour « { $target } » (clé { $key }) sur l’un de vos ordinateurs : { $switch } ({ $count } actions) ?
+               *[other] Autoriser ceci pour « { $target } » (clé { $key }) sur { $computer } : { $switch } ({ $count } actions) ?
+            }
     }
 allow_unnamed_computer_to_add_devices = { $devices ->
         [none] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
-               *[no] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ?
+                [yes] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs à l’un de vos ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs à { $computer } ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                    }
+               *[no] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs ici ?
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs à l’un de vos ordinateurs ?
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à ajouter d’autres ordinateurs à { $computer } ?
+                    }
             }
         [phones] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
-               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+                [yes] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour l’un de vos ordinateurs ? Ces téléphones pourront alors donner des confirmations sur l’ordinateur qui fait la demande. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour { $computer } ? Ces téléphones pourront alors donner des confirmations sur { $computer }. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                    }
+               *[no] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour cet ordinateur ? Ces téléphones pourront alors donner des confirmations ici.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour l’un de vos ordinateurs ? Ces téléphones pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones pour { $computer } ? Ces téléphones pourront alors donner des confirmations sur { $computer }.
+                    }
             }
         [desktops] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
-               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+                [yes] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour l’un de vos ordinateurs ? Ces applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour { $computer } ? Ces applications de bureau pourront alors donner des confirmations sur { $computer }. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                    }
+               *[no] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour cet ordinateur ? Ces applications de bureau pourront alors donner des confirmations ici.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour l’un de vos ordinateurs ? Ces applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouvelles applications de bureau pour { $computer } ? Ces applications de bureau pourront alors donner des confirmations sur { $computer }.
+                    }
             }
        *[phones_and_desktops] { $computers ->
-                [yes] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
-               *[no] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
+                [yes] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour l’un de vos ordinateurs ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour { $computer } ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations sur { $computer }. L’autoriser aussi à ajouter d’autres ordinateurs ? Ces ordinateurs partageront comme les ordinateurs que vous associez à la main. Un seul oui autorise les deux.
+                    }
+               *[no] { $computer ->
+                        [here] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour cet ordinateur ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations ici.
+                        [unnamed] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour l’un de vos ordinateurs ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations sur l’ordinateur qui fait la demande.
+                       *[other] Autoriser l’ordinateur avec la clé { $key } à confirmer de nouveaux téléphones et de nouvelles applications de bureau pour { $computer } ? Ces téléphones et ces applications de bureau pourront alors donner des confirmations sur { $computer }.
+                    }
             }
     }
 choose_computer_hub = { $choice ->
@@ -646,7 +798,11 @@ give_group_operation = { $grant ->
                     }
             }
     }
-introduce_two_computers = Associer « { $left } » et « { $right } » entre eux ? Cet ordinateur se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+introduce_two_computers = { $computer ->
+        [here] Associer « { $left } » et « { $right } » entre eux ? Cet ordinateur se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+        [unnamed] Associer « { $left } » et « { $right } » entre eux ? Un autre de vos ordinateurs se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+       *[other] Associer « { $left } » et « { $right } » entre eux ? { $computer } se portera alors garant de chacun d’eux. Les deux partageront comme les ordinateurs que vous associez à la main.
+    }
 join_computer_to_account = Autoriser l’ordinateur « { $device } » ({ $platform }) à rejoindre votre compte et à se connecter à vos autres appareils ?
 join_device_to_account = Autoriser « { $device } » ({ $platform }) à rejoindre votre compte ?
 keep_account_device = { $request ->
@@ -655,26 +811,78 @@ keep_account_device = { $request ->
     }
 keep_replaced_computer = { $identity ->
         [named] { $target ->
-                [missing] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
-               *[other] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par { $target } restent là-bas.
+                [missing] { $computer ->
+                        [here] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+                        [unnamed] Garder l’un de vos ordinateurs comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+                       *[other] Garder { $computer } comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+                    }
+               *[other] { $computer ->
+                        [here] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par { $target } restent là-bas.
+                        [unnamed] Garder l’un de vos ordinateurs comme un nouvel ordinateur ? Les Fonsos et les sessions repris par { $target } restent là-bas.
+                       *[other] Garder { $computer } comme un nouvel ordinateur ? Les Fonsos et les sessions repris par { $target } restent là-bas.
+                    }
             }
-       *[unnamed] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+       *[unnamed] { $computer ->
+                [here] Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+                [unnamed] Garder l’un de vos ordinateurs comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+               *[other] Garder { $computer } comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+            }
     }
 pair_computer = { $access ->
-        [add_devices] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
-        [add_devices_and_computers] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
-        [add_computers] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+        [add_devices] { $computer ->
+                [here] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur l’ordinateur qui fait la demande, et donner des confirmations.
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+            }
+        [add_devices_and_computers] { $computer ->
+                [here] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur l’ordinateur qui fait la demande, et donner des confirmations.
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+            }
+        [add_computers] { $computer ->
+                [here] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter d’autres ordinateurs ici. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter d’autres ordinateurs à l’ordinateur qui fait la demande. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter d’autres ordinateurs à { $computer }. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
         [alfonso_and_add_computers] { $answers ->
-                [missing] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
-                [yes] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
-               *[no] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+                [missing] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à l’ordinateur qui fait la demande d’autres ordinateurs, qui partageront comme « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à { $computer } d’autres ordinateurs, qui partageront comme « { $target } ».
+                    }
+                [yes] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter à l’ordinateur qui fait la demande d’autres ordinateurs, qui partageront comme « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter à { $computer } d’autres ordinateurs, qui partageront comme « { $target } ».
+                    }
+               *[no] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter ici d’autres ordinateurs, qui partageront comme « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à l’ordinateur qui fait la demande d’autres ordinateurs, qui partageront comme « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à { $computer } d’autres ordinateurs, qui partageront comme « { $target } ».
+                    }
             }
         [alfonso] { $answers ->
-                [missing] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
-                [yes] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
-               *[no] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                [missing] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                    }
+                [yes] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+                    }
+               *[no] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) ? Alfonso pourra alors utiliser « { $target } ».
+                    }
             }
-       *[pair_only] Associer cet ordinateur à « { $target } » (clé { $key }) ?
+       *[pair_only] { $computer ->
+                [here] Associer cet ordinateur à « { $target } » (clé { $key }) ?
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) ?
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) ?
+            }
     } { $introduces ->
         [some] { $others ->
                 [missing] L’ordinateur « { $target } » sera alors aussi associé à vos autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
@@ -751,36 +959,80 @@ pair_qr_device = { $proof ->
     } { $access ->
         [group] { $group ->
                 [missing] { $approves ->
-                        [yes] L’appareil aura l’accès d’un groupe. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                        [yes] { $computer ->
+                                [here] L’appareil aura l’accès d’un groupe. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                                [unnamed] L’appareil aura l’accès d’un groupe. L’appareil pourra alors utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+                               *[other] L’appareil aura l’accès d’un groupe. L’appareil pourra alors utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+                            }
                        *[no] L’appareil aura l’accès d’un groupe.
                     }
                *[other] { $approves ->
-                        [yes] L’appareil aura l’accès du groupe « { $group } ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                        [yes] { $computer ->
+                                [here] L’appareil aura l’accès du groupe « { $group } ». L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                                [unnamed] L’appareil aura l’accès du groupe « { $group } ». L’appareil pourra alors utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+                               *[other] L’appareil aura l’accès du groupe « { $group } ». L’appareil pourra alors utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+                            }
                        *[no] L’appareil aura l’accès du groupe « { $group } ».
                     }
             }
         [none] { $approves ->
-                [yes] Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                [yes] { $computer ->
+                        [here] Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                        [unnamed] Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+                       *[other] Aucune action ne sera partagée avec l’appareil. L’appareil pourra alors utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+                    }
                *[no] Aucune action ne sera partagée avec l’appareil.
             }
        *[declared] { $approves ->
-                [yes] L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                [yes] { $computer ->
+                        [here] L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                        [unnamed] L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+                       *[other] L’appareil aura l’accès standard. L’appareil pourra alors utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+                    }
                *[no] L’appareil aura l’accès standard.
             }
     }
 record_phone_release_build = { $verification ->
-        [waiting] Considérer que « { $phone } » (clé { $key }) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
-       *[verified] Considérer que « { $phone } » (clé { $key }) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+        [waiting] { $computer ->
+                [here] Considérer que « { $phone } » (clé { $key }) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés ici, et donner des confirmations.
+                [unnamed] Considérer que « { $phone } » (clé { $key }) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+               *[other] Considérer que « { $phone } » (clé { $key }) utilise une version publiée d’Alfonso ? Dès que la liste de Google avec les clés révoquées sera chargée, et pas avant, le téléphone pourra utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+            }
+       *[verified] { $computer ->
+                [here] Considérer que « { $phone } » (clé { $key }) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés ici, et donner des confirmations.
+                [unnamed] Considérer que « { $phone } » (clé { $key }) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés sur l’un de vos ordinateurs, et donner des confirmations.
+               *[other] Considérer que « { $phone } » (clé { $key }) utilise une version publiée et vérifiée d’Alfonso ? Le téléphone pourra alors utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+            }
     }
 remove_account_device = Retirer « { $device } » ({ $platform }) de votre compte ?
 restore_device_access = { $shows_count ->
         [yes] { $count ->
-                [missing] Rendre à « { $device } » tout ce qui a été désactivé ici ?
-                [one] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } action) ?
-                [many] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } d’actions) ?
-               *[other] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } actions) ?
+                [missing] { $computer ->
+                        [here] Rendre à « { $device } » tout ce qui a été désactivé ici ?
+                        [unnamed] Rendre à « { $device } » tout ce qui a été désactivé sur l’un de vos ordinateurs ?
+                       *[other] Rendre à « { $device } » tout ce qui a été désactivé sur { $computer } ?
+                    }
+                [one] { $computer ->
+                        [here] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } action) ?
+                        [unnamed] Rendre à « { $device } » tout ce qui a été désactivé sur l’un de vos ordinateurs ({ $count } action) ?
+                       *[other] Rendre à « { $device } » tout ce qui a été désactivé sur { $computer } ({ $count } action) ?
+                    }
+                [many] { $computer ->
+                        [here] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } d’actions) ?
+                        [unnamed] Rendre à « { $device } » tout ce qui a été désactivé sur l’un de vos ordinateurs ({ $count } d’actions) ?
+                       *[other] Rendre à « { $device } » tout ce qui a été désactivé sur { $computer } ({ $count } d’actions) ?
+                    }
+               *[other] { $computer ->
+                        [here] Rendre à « { $device } » tout ce qui a été désactivé ici ({ $count } actions) ?
+                        [unnamed] Rendre à « { $device } » tout ce qui a été désactivé sur l’un de vos ordinateurs ({ $count } actions) ?
+                       *[other] Rendre à « { $device } » tout ce qui a été désactivé sur { $computer } ({ $count } actions) ?
+                    }
             }
-       *[no] Rendre à « { $device } » tout ce qui a été désactivé ici ?
+       *[no] { $computer ->
+                [here] Rendre à « { $device } » tout ce qui a été désactivé ici ?
+                [unnamed] Rendre à « { $device } » tout ce qui a été désactivé sur l’un de vos ordinateurs ?
+               *[other] Rendre à « { $device } » tout ce qui a été désactivé sur { $computer } ?
+            }
     }
 review_pair_device_with_computers = { $class ->
         [phone] { $count ->
@@ -801,7 +1053,19 @@ set_device_class = { $class ->
        *[computer] Définir « { $device } » comme ordinateur ?
     }
 set_local_approval_key = { $change ->
-        [replace] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
-       *[register] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de cet ordinateur ?
+        [replace] { $computer ->
+                [here] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de cet ordinateur ?
+                [unnamed] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de l’un de vos ordinateurs ?
+               *[other] Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de { $computer } ?
+            }
+       *[register] { $computer ->
+                [here] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de cet ordinateur ?
+                [unnamed] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de l’un de vos ordinateurs ?
+               *[other] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de { $computer } ?
+            }
     }
-use_shared_permissions_before_sync = Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.
+use_shared_permissions_before_sync = { $computer ->
+        [here] Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.
+        [unnamed] Utiliser à nouveau sur l’un de vos ordinateurs les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur l’ordinateur qui fait la demande, jusqu’à ce que l’autre ordinateur soit allumé.
+       *[other] Utiliser à nouveau sur { $computer } les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur { $computer }, jusqu’à ce que l’autre ordinateur soit allumé.
+    }

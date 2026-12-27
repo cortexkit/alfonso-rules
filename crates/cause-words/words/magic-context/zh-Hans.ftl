@@ -25,3 +25,7 @@ answer_too_large = 内容太大，无法显示。
 chat_being_deleted = 正在删除这个聊天。
 function_unknown = 当前运行的“{ -context-and-memory-manager }”版本还不支持这项功能。
     .help = 请更新“{ -context-and-memory-manager }”。
+store_unreadable = “{ -context-and-memory-manager }”无法读取备份中属于它的数据，因此这台电脑上原有的数据保持不变。
+    .help = 请换一个备份再试。
+kept_not_written = “{ -context-and-memory-manager }”无法把你在这台电脑上新增的内容加入备份，因此这台电脑上原有的数据保持不变。
+    .help = 请再试一次。如果一直这样，请让 { -cortexkit } 自行检查。

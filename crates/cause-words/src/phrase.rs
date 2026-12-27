@@ -41,21 +41,22 @@ pub fn phrase(
 ///
 /// The reader's language is the system's, not the app's. Only phrases listed as `system_reason` are accepted, and nothing is made to fit:
 /// if a value would change, a sent one isn't used, or the language lacks the phrase, it's `None`. Then show the English that came along.
+/// A window of the operating system is on the computer that asks, so it always uses the `[here]` wording.
 ///
 /// The filed English is the English of this form, on every system. So whoever compares reads this one in English and compares it letter
 /// for letter. If a system has room for only so many characters and this is longer, show that English and never cut a text.
 pub fn system_reason(phrase: &Phrase, filed_by: &str, system: &Reader<'_>) -> Option<Sentence> {
-    render(phrase, filed_by, None, system, Form::Reason).ok()
+    render(phrase, filed_by, Some(&Where::Here), system, Form::Reason).ok()
 }
 
 /// The same as [`system_reason`] where the text stands alone, as in Windows Hello and with polkit on Linux: "Allow the change of
 /// 3 settings?"
 ///
-/// It's as strict, and has the same values. **Don't compare this form with the English that came along,** also not in English: that one
-/// is the English of [`system_reason`]. If this form is `None`, or longer than the system has room for, show that English and never cut
-/// a text.
+/// It's as strict, has the same values and uses the same `[here]` wording. **Don't compare this form with the English that came along,**
+/// also not in English: that one is the English of [`system_reason`]. If this form is `None`, or longer than the system has room for,
+/// show that English and never cut a text.
 pub fn system_question(phrase: &Phrase, filed_by: &str, system: &Reader<'_>) -> Option<Sentence> {
-    render(phrase, filed_by, None, system, Form::Question).ok()
+    render(phrase, filed_by, Some(&Where::Here), system, Form::Question).ok()
 }
 
 /// Which form of which phrases is read.

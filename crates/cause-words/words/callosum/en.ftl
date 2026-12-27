@@ -667,34 +667,86 @@ what_can_happen = What can happen
 # such a value by mistake, this form doesn’t have the English that the program sent, and the app shows the program’s English instead.
 
 # Asked when the CortexKit account presents another signing key. Yes trusts that key on this computer; the warning tells the person when it is safe to do so.
-accept_new_account_key = Accept the new signing key of your CortexKit account on this computer? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+accept_new_account_key = { $computer ->
+        [here] Accept the new signing key of your CortexKit account on this computer? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+        [unnamed] Accept the new signing key of your CortexKit account on one of your computers? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+       *[other] Accept the new signing key of your CortexKit account on { $computer }? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
+    }
 
 # Asked before Alfonso can answer another computer's approval requests. Yes lets Alfonso on this computer answer them; target is the name of the computer that sends the requests.
-allow_alfonso_to_answer_approvals = Let Alfonso on this computer answer approvals from “{ $target }”?
+allow_alfonso_to_answer_approvals = { $computer ->
+        [here] Let Alfonso on this computer answer approvals from “{ $target }”?
+        [unnamed] Let Alfonso on one of your computers answer approvals from “{ $target }”?
+       *[other] Let Alfonso on { $computer } answer approvals from “{ $target }”?
+    }
 
 # Asked when turning actions back on for a paired device. Yes lets device use the actions here. Availability distinguishes actions available now, future actions with titles, and future actions without titles. Actions is the ready comma-separated list of titles; has_more says whether more counts omitted titles.
 allow_device_actions = { $availability ->
-        [future_unlisted] Let “{ $device }” use these actions here when they become available?
+        [future_unlisted] { $computer ->
+                [here] Let “{ $device }” use these actions here when they become available?
+                [unnamed] Let “{ $device }” use these actions on one of your computers when they become available?
+               *[other] Let “{ $device }” use these actions on { $computer } when they become available?
+            }
         [future_listed] { $actions ->
-                [missing] Let “{ $device }” use these actions here when they become available?
+                [missing] { $computer ->
+                        [here] Let “{ $device }” use these actions here when they become available?
+                        [unnamed] Let “{ $device }” use these actions on one of your computers when they become available?
+                       *[other] Let “{ $device }” use these actions on { $computer } when they become available?
+                    }
                *[other] { $has_more ->
-                        [missing] Let “{ $device }” use these actions here when they become available: { $actions }?
-                        [yes] { $more ->
-                                [missing] Let “{ $device }” use these actions here when they become available: { $actions } and more?
-                               *[other] Let “{ $device }” use these actions here when they become available: { $actions } and { $more } more?
+                        [missing] { $computer ->
+                                [here] Let “{ $device }” use these actions here when they become available: { $actions }?
+                                [unnamed] Let “{ $device }” use these actions on one of your computers when they become available: { $actions }?
+                               *[other] Let “{ $device }” use these actions on { $computer } when they become available: { $actions }?
                             }
-                       *[no] Let “{ $device }” use these actions here when they become available: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Let “{ $device }” use these actions here when they become available: { $actions } and more?
+                                        [unnamed] Let “{ $device }” use these actions on one of your computers when they become available: { $actions } and more?
+                                       *[other] Let “{ $device }” use these actions on { $computer } when they become available: { $actions } and more?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Let “{ $device }” use these actions here when they become available: { $actions } and { $more } more?
+                                        [unnamed] Let “{ $device }” use these actions on one of your computers when they become available: { $actions } and { $more } more?
+                                       *[other] Let “{ $device }” use these actions on { $computer } when they become available: { $actions } and { $more } more?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Let “{ $device }” use these actions here when they become available: { $actions }?
+                                [unnamed] Let “{ $device }” use these actions on one of your computers when they become available: { $actions }?
+                               *[other] Let “{ $device }” use these actions on { $computer } when they become available: { $actions }?
+                            }
                     }
             }
        *[available] { $actions ->
-                [missing] Let “{ $device }” do this again here?
+                [missing] { $computer ->
+                        [here] Let “{ $device }” do this again here?
+                        [unnamed] Let “{ $device }” do this again on one of your computers?
+                       *[other] Let “{ $device }” do this again on { $computer }?
+                    }
                *[other] { $has_more ->
-                        [missing] Let “{ $device }” do this again here: { $actions }?
-                        [yes] { $more ->
-                                [missing] Let “{ $device }” do this again here: { $actions } and more?
-                               *[other] Let “{ $device }” do this again here: { $actions } and { $more } more?
+                        [missing] { $computer ->
+                                [here] Let “{ $device }” do this again here: { $actions }?
+                                [unnamed] Let “{ $device }” do this again on one of your computers: { $actions }?
+                               *[other] Let “{ $device }” do this again on { $computer }: { $actions }?
                             }
-                       *[no] Let “{ $device }” do this again here: { $actions }?
+                        [yes] { $more ->
+                                [missing] { $computer ->
+                                        [here] Let “{ $device }” do this again here: { $actions } and more?
+                                        [unnamed] Let “{ $device }” do this again on one of your computers: { $actions } and more?
+                                       *[other] Let “{ $device }” do this again on { $computer }: { $actions } and more?
+                                    }
+                               *[other] { $computer ->
+                                        [here] Let “{ $device }” do this again here: { $actions } and { $more } more?
+                                        [unnamed] Let “{ $device }” do this again on one of your computers: { $actions } and { $more } more?
+                                       *[other] Let “{ $device }” do this again on { $computer }: { $actions } and { $more } more?
+                                    }
+                            }
+                       *[no] { $computer ->
+                                [here] Let “{ $device }” do this again here: { $actions }?
+                                [unnamed] Let “{ $device }” do this again on one of your computers: { $actions }?
+                               *[other] Let “{ $device }” do this again on { $computer }: { $actions }?
+                            }
                     }
             }
     }
@@ -702,46 +754,126 @@ allow_device_actions = { $availability ->
 # Asked before a paired device can use the computer's sign-ins and keys. Yes allows that use. Identity says whether device is supplied as a name or only key is shown; key is the displayed short key fingerprint.
 allow_device_sign_ins_and_keys = { $identity ->
         [named] { $device ->
-                [missing] Allow the device with key { $key } to use sign-ins and keys here?
-               *[other] Allow “{ $device }” (key { $key }) to use sign-ins and keys here?
+                [missing] { $computer ->
+                        [here] Allow the device with key { $key } to use sign-ins and keys here?
+                        [unnamed] Allow the device with key { $key } to use sign-ins and keys on one of your computers?
+                       *[other] Allow the device with key { $key } to use sign-ins and keys on { $computer }?
+                    }
+               *[other] { $computer ->
+                        [here] Allow “{ $device }” (key { $key }) to use sign-ins and keys here?
+                        [unnamed] Allow “{ $device }” (key { $key }) to use sign-ins and keys on one of your computers?
+                       *[other] Allow “{ $device }” (key { $key }) to use sign-ins and keys on { $computer }?
+                    }
             }
-       *[key_only] Allow the device with key { $key } to use sign-ins and keys here?
+       *[key_only] { $computer ->
+                [here] Allow the device with key { $key } to use sign-ins and keys here?
+                [unnamed] Allow the device with key { $key } to use sign-ins and keys on one of your computers?
+               *[other] Allow the device with key { $key } to use sign-ins and keys on { $computer }?
+            }
     }
 
 # Asked before a paired computer can add devices here. Yes lets the named target computer with the short fingerprint key add the kinds listed. New phones and desktops can confirm things here; new computers share as if paired by hand.
 allow_named_computer_to_add_devices = { $kinds ->
-        [all] May “{ $target }” (key { $key }) add new phones, desktop apps and computers to this computer? Phones and desktop apps can then confirm things here, and computers share like ones you pair by hand.
-        [phones_and_desktops] May “{ $target }” (key { $key }) add new phones and desktop apps to this computer? They can then confirm things here.
-        [phones_and_computers] May “{ $target }” (key { $key }) add new phones and computers to this computer? Phones can then confirm things here, and computers share like ones you pair by hand.
-        [desktops_and_computers] May “{ $target }” (key { $key }) add new desktop apps and computers to this computer? Desktop apps can then confirm things here, and computers share like ones you pair by hand.
-        [phones] May “{ $target }” (key { $key }) add new phones to this computer? They can then confirm things here.
-        [desktops] May “{ $target }” (key { $key }) add new desktop apps to this computer? They can then confirm things here.
-       *[computers] May “{ $target }” (key { $key }) add new computers to this computer? Computers then share like ones you pair by hand.
+        [all] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new phones, desktop apps and computers to this computer? Phones and desktop apps can then confirm things here, and computers share like ones you pair by hand.
+                [unnamed] May “{ $target }” (key { $key }) add new phones, desktop apps and computers to one of your computers? Phones and desktop apps can then confirm things on that computer, and computers share like ones you pair by hand.
+               *[other] May “{ $target }” (key { $key }) add new phones, desktop apps and computers to { $computer }? Phones and desktop apps can then confirm things on { $computer }, and computers share like ones you pair by hand.
+            }
+        [phones_and_desktops] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new phones and desktop apps to this computer? They can then confirm things here.
+                [unnamed] May “{ $target }” (key { $key }) add new phones and desktop apps to one of your computers? They can then confirm things on that computer.
+               *[other] May “{ $target }” (key { $key }) add new phones and desktop apps to { $computer }? They can then confirm things on { $computer }.
+            }
+        [phones_and_computers] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new phones and computers to this computer? Phones can then confirm things here, and computers share like ones you pair by hand.
+                [unnamed] May “{ $target }” (key { $key }) add new phones and computers to one of your computers? Phones can then confirm things on that computer, and computers share like ones you pair by hand.
+               *[other] May “{ $target }” (key { $key }) add new phones and computers to { $computer }? Phones can then confirm things on { $computer }, and computers share like ones you pair by hand.
+            }
+        [desktops_and_computers] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new desktop apps and computers to this computer? Desktop apps can then confirm things here, and computers share like ones you pair by hand.
+                [unnamed] May “{ $target }” (key { $key }) add new desktop apps and computers to one of your computers? Desktop apps can then confirm things on that computer, and computers share like ones you pair by hand.
+               *[other] May “{ $target }” (key { $key }) add new desktop apps and computers to { $computer }? Desktop apps can then confirm things on { $computer }, and computers share like ones you pair by hand.
+            }
+        [phones] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new phones to this computer? They can then confirm things here.
+                [unnamed] May “{ $target }” (key { $key }) add new phones to one of your computers? They can then confirm things on that computer.
+               *[other] May “{ $target }” (key { $key }) add new phones to { $computer }? They can then confirm things on { $computer }.
+            }
+        [desktops] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new desktop apps to this computer? They can then confirm things here.
+                [unnamed] May “{ $target }” (key { $key }) add new desktop apps to one of your computers? They can then confirm things on that computer.
+               *[other] May “{ $target }” (key { $key }) add new desktop apps to { $computer }? They can then confirm things on { $computer }.
+            }
+       *[computers] { $computer ->
+                [here] May “{ $target }” (key { $key }) add new computers to this computer? Computers then share like ones you pair by hand.
+                [unnamed] May “{ $target }” (key { $key }) add new computers to one of your computers? Computers then share like ones you pair by hand.
+               *[other] May “{ $target }” (key { $key }) add new computers to { $computer }? Computers then share like ones you pair by hand.
+            }
     }
 
 # Asked before turning on a sharing switch for a paired computer. Yes lets the target computer, identified by its name and key fingerprint, use the actions under switch (its title). Count is the number of operations being shared.
 allow_sharing_switch = { $count ->
-        [one] Allow “{ $target }” (key { $key }) on this computer: { $switch } ({ $count } operation)?
-       *[other] Allow “{ $target }” (key { $key }) on this computer: { $switch } ({ $count } operations)?
+        [one] { $computer ->
+                [here] Allow “{ $target }” (key { $key }) on this computer: { $switch } ({ $count } operation)?
+                [unnamed] Allow “{ $target }” (key { $key }) on one of your computers: { $switch } ({ $count } operation)?
+               *[other] Allow “{ $target }” (key { $key }) on { $computer }: { $switch } ({ $count } operation)?
+            }
+       *[other] { $computer ->
+                [here] Allow “{ $target }” (key { $key }) on this computer: { $switch } ({ $count } operations)?
+                [unnamed] Allow “{ $target }” (key { $key }) on one of your computers: { $switch } ({ $count } operations)?
+               *[other] Allow “{ $target }” (key { $key }) on { $computer }: { $switch } ({ $count } operations)?
+            }
     }
 
 # Asked before a paired computer without a name can add devices here. Yes lets the computer with the short fingerprint key add the selected devices (phones, desktops, both, or neither). Computers says whether it can also add other computers.
 allow_unnamed_computer_to_add_devices = { $devices ->
         [none] { $computers ->
-                [yes] May the computer with key { $key } add other computers here? They share like one you pair by hand.
-               *[no] May the computer with key { $key } add other computers here?
+                [yes] { $computer ->
+                        [here] May the computer with key { $key } add other computers here? They share like one you pair by hand.
+                        [unnamed] May the computer with key { $key } add other computers to one of your computers? They share like one you pair by hand.
+                       *[other] May the computer with key { $key } add other computers to { $computer }? They share like one you pair by hand.
+                    }
+               *[no] { $computer ->
+                        [here] May the computer with key { $key } add other computers here?
+                        [unnamed] May the computer with key { $key } add other computers to one of your computers?
+                       *[other] May the computer with key { $key } add other computers to { $computer }?
+                    }
             }
         [phones] { $computers ->
-                [yes] May the computer with key { $key } confirm new phones here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
-               *[no] May the computer with key { $key } confirm new phones for this computer? They can then confirm things here.
+                [yes] { $computer ->
+                        [here] May the computer with key { $key } confirm new phones here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                        [unnamed] May the computer with key { $key } confirm new phones on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                       *[other] May the computer with key { $key } confirm new phones on { $computer }? They can then confirm on { $computer }. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                    }
+               *[no] { $computer ->
+                        [here] May the computer with key { $key } confirm new phones for this computer? They can then confirm things here.
+                        [unnamed] May the computer with key { $key } confirm new phones for one of your computers? They can then confirm things on that computer.
+                       *[other] May the computer with key { $key } confirm new phones for { $computer }? They can then confirm things on { $computer }.
+                    }
             }
         [desktops] { $computers ->
-                [yes] May the computer with key { $key } confirm new desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
-               *[no] May the computer with key { $key } confirm new desktop apps for this computer? They can then confirm things here.
+                [yes] { $computer ->
+                        [here] May the computer with key { $key } confirm new desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                        [unnamed] May the computer with key { $key } confirm new desktop apps on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                       *[other] May the computer with key { $key } confirm new desktop apps on { $computer }? They can then confirm on { $computer }. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                    }
+               *[no] { $computer ->
+                        [here] May the computer with key { $key } confirm new desktop apps for this computer? They can then confirm things here.
+                        [unnamed] May the computer with key { $key } confirm new desktop apps for one of your computers? They can then confirm things on that computer.
+                       *[other] May the computer with key { $key } confirm new desktop apps for { $computer }? They can then confirm things on { $computer }.
+                    }
             }
        *[phones_and_desktops] { $computers ->
-                [yes] May the computer with key { $key } confirm new phones and desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
-               *[no] May the computer with key { $key } confirm new phones and desktop apps for this computer? They can then confirm things here.
+                [yes] { $computer ->
+                        [here] May the computer with key { $key } confirm new phones and desktop apps here? They can then confirm here. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                        [unnamed] May the computer with key { $key } confirm new phones and desktop apps on one of your computers? They can then confirm on that computer. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                       *[other] May the computer with key { $key } confirm new phones and desktop apps on { $computer }? They can then confirm on { $computer }. May it also add other computers? They share like one you pair by hand. One yes allows both.
+                    }
+               *[no] { $computer ->
+                        [here] May the computer with key { $key } confirm new phones and desktop apps for this computer? They can then confirm things here.
+                        [unnamed] May the computer with key { $key } confirm new phones and desktop apps for one of your computers? They can then confirm things on that computer.
+                       *[other] May the computer with key { $key } confirm new phones and desktop apps for { $computer }? They can then confirm things on { $computer }.
+                    }
             }
     }
 
@@ -816,7 +948,11 @@ give_group_operation = Give the “{ $group }” group { $grant ->
     }
 
 # Asked when the person wants two already paired computers to pair with each other. Yes has this computer vouch for them both; left and right are their names.
-introduce_two_computers = Pair “{ $left }” and “{ $right }” with each other? This computer then vouches for each of them. They share like computers you pair by hand.
+introduce_two_computers = { $computer ->
+        [here] Pair “{ $left }” and “{ $right }” with each other? This computer then vouches for each of them. They share like computers you pair by hand.
+        [unnamed] Pair “{ $left }” and “{ $right }” with each other? Another of your computers then vouches for each of them. They share like computers you pair by hand.
+       *[other] Pair “{ $left }” and “{ $right }” with each other? { $computer } then vouches for each of them. They share like computers you pair by hand.
+    }
 
 # Asked when approving a computer's request to join and connect to other devices. Yes gives it both kinds of access. Device is its name and platform is its displayed operating system.
 join_computer_to_account = Let the computer “{ $device }” ({ $platform }) join your account and connect to your other devices?
@@ -833,28 +969,80 @@ keep_account_device = { $request ->
 # Asked on a computer that another computer took over. Yes keeps this one as a new computer, without bringing its Fonsos or sign-ins back. Identity says whether target, the name of the other computer, is available.
 keep_replaced_computer = { $identity ->
         [named] { $target ->
-                [missing] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
-               *[other] Keep this computer as a new one? The Fonsos and sign-ins that { $target } took over stay there.
+                [missing] { $computer ->
+                        [here] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+                        [unnamed] Keep one of your computers as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+                       *[other] Keep { $computer } as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+                    }
+               *[other] { $computer ->
+                        [here] Keep this computer as a new one? The Fonsos and sign-ins that { $target } took over stay there.
+                        [unnamed] Keep one of your computers as a new one? The Fonsos and sign-ins that { $target } took over stay there.
+                       *[other] Keep { $computer } as a new one? The Fonsos and sign-ins that { $target } took over stay there.
+                    }
             }
-       *[unnamed] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+       *[unnamed] { $computer ->
+                [here] Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+                [unnamed] Keep one of your computers as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+               *[other] Keep { $computer } as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+            }
     }
 
 # Asked before two computers pair. Yes pairs with the named target computer and short fingerprint key, only if the digits shown match. Access says what else the pairing allows; answers says whether Alfonso can answer confirmations there. Introduces says whether others, the number of the person's other computers paired along with this one, is shown.
 pair_computer = { $access ->
-        [add_devices] Pair this computer with “{ $target }” (key { $key })? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here.
-        [add_devices_and_computers] Pair with “{ $target }” (key { $key })? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here.
-        [add_computers] Pair this computer with “{ $target }” (key { $key })? It may then add other computers here. They share like one you pair by hand.
+        [add_devices] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key })? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $target }” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on the computer asking for approval.
+               *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $target }” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on { $computer }.
+            }
+        [add_devices_and_computers] { $computer ->
+                [here] Pair with “{ $target }” (key { $key })? It may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things here.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $target }” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on the computer asking for approval.
+               *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $target }” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on { $computer }.
+            }
+        [add_computers] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key })? It may then add other computers here. They share like one you pair by hand.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $target }” may then add other computers to the computer asking for approval. They share like one you pair by hand.
+               *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $target }” may then add other computers to { $computer }. They share like one you pair by hand.
+            }
         [alfonso_and_add_computers] { $answers ->
-                [missing] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. “{ $target }” may add computers here sharing like it.
-                [yes] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it and answer its confirmations. “{ $target }” may add computers here sharing like it.
-               *[no] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. “{ $target }” may add computers here sharing like it.
+                [missing] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. “{ $target }” may add computers here sharing like it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to the computer asking for approval.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to { $computer }.
+                    }
+                [yes] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it and answer its confirmations. “{ $target }” may add computers here sharing like it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }” and answer its confirmations. “{ $target }” may add computers that share like it to the computer asking for approval.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }” and answer its confirmations. “{ $target }” may add computers that share like it to { $computer }.
+                    }
+               *[no] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can use it. “{ $target }” may add computers here sharing like it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to the computer asking for approval.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to { $computer }.
+                    }
             }
         [alfonso] { $answers ->
-                [missing] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
-                [yes] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it and answer its confirmations.
-               *[no] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
+                [missing] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }”.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }”.
+                    }
+                [yes] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it and answer its confirmations.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }” and answer its confirmations.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }” and answer its confirmations.
+                    }
+               *[no] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key })? Alfonso can then use it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }”.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key })? Alfonso can then use “{ $target }”.
+                    }
             }
-       *[pair_only] Pair this computer with “{ $target }” (key { $key })?
+       *[pair_only] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key })?
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })?
+               *[other] Pair { $computer } with “{ $target }” (key { $key })?
+            }
     } { $introduces ->
         [some] { $others ->
                 [missing] “{ $target }” is then also paired with your other computers.
@@ -954,14 +1142,26 @@ pair_qr_device = Pair “{ $device }” (key { $key }) as { $class ->
                *[none] access
             }
     }{ $approves ->
-        [yes] ? It can then use sign-ins and keys and confirm things here.
+        [yes] { $computer ->
+                [here] ? It can then use sign-ins and keys and confirm things here.
+                [unnamed] ? It can then use sign-ins and keys and confirm things on one of your computers.
+               *[other] ? It can then use sign-ins and keys and confirm things on { $computer }.
+            }
        *[no] ?
     }
 
 # Asked when checking the release build on an already paired phone. Yes records that proof and lets the phone use sign-ins and keys and confirm things here once verified. Phone is its name, key is its short fingerprint, and verification says whether Google's list is still needed.
 record_phone_release_build = { $verification ->
-        [waiting] Count “{ $phone }” (key { $key }) as running a release of Alfonso? It can use sign-ins and keys and confirm things here once Google’s list of withdrawn keys is loaded.
-       *[verified] Count “{ $phone }” (key { $key }) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things here.
+        [waiting] { $computer ->
+                [here] Count “{ $phone }” (key { $key }) as running a release of Alfonso? It can use sign-ins and keys and confirm things here once Google’s list of withdrawn keys is loaded.
+                [unnamed] Count “{ $phone }” (key { $key }) as running a release of Alfonso? It can use sign-ins and keys and confirm things on one of your computers once Google’s list of withdrawn keys is loaded.
+               *[other] Count “{ $phone }” (key { $key }) as running a release of Alfonso? It can use sign-ins and keys and confirm things on { $computer } once Google’s list of withdrawn keys is loaded.
+            }
+       *[verified] { $computer ->
+                [here] Count “{ $phone }” (key { $key }) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things here.
+                [unnamed] Count “{ $phone }” (key { $key }) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things on one of your computers.
+               *[other] Count “{ $phone }” (key { $key }) as running a verified release of Alfonso? It can then use sign-ins and keys and confirm things on { $computer }.
+            }
     }
 
 # Asked when approving an account device removal. Yes removes it. Device is its name and platform is its displayed operating system.
@@ -970,11 +1170,27 @@ remove_account_device = Remove “{ $device }” ({ $platform }) from your accou
 # Asked before resetting a paired device's access on this computer. Yes gives the named device back everything switched off here. Shows_count says whether count, the number of actions restored now, is shown.
 restore_device_access = { $shows_count ->
         [yes] { $count ->
-                [missing] Give “{ $device }” back everything that was switched off here?
-                [one] Give “{ $device }” back everything that was switched off here ({ $count } action)?
-               *[other] Give “{ $device }” back everything that was switched off here ({ $count } actions)?
+                [missing] { $computer ->
+                        [here] Give “{ $device }” back everything that was switched off here?
+                        [unnamed] Give “{ $device }” back everything that was switched off on one of your computers?
+                       *[other] Give “{ $device }” back everything that was switched off on { $computer }?
+                    }
+                [one] { $computer ->
+                        [here] Give “{ $device }” back everything that was switched off here ({ $count } action)?
+                        [unnamed] Give “{ $device }” back everything that was switched off on one of your computers ({ $count } action)?
+                       *[other] Give “{ $device }” back everything that was switched off on { $computer } ({ $count } action)?
+                    }
+               *[other] { $computer ->
+                        [here] Give “{ $device }” back everything that was switched off here ({ $count } actions)?
+                        [unnamed] Give “{ $device }” back everything that was switched off on one of your computers ({ $count } actions)?
+                       *[other] Give “{ $device }” back everything that was switched off on { $computer } ({ $count } actions)?
+                    }
             }
-       *[no] Give “{ $device }” back everything that was switched off here?
+       *[no] { $computer ->
+                [here] Give “{ $device }” back everything that was switched off here?
+                [unnamed] Give “{ $device }” back everything that was switched off on one of your computers?
+               *[other] Give “{ $device }” back everything that was switched off on { $computer }?
+            }
     }
 
 # The question above the full list of computers when pairing to more than a short prompt can show. Yes gives the named device standard access to count computers. Key is its short fingerprint; class says phone or desktop app and how it can gain access to sign-ins and keys.
@@ -993,9 +1209,21 @@ set_device_class = { $class ->
 
 # Asked before Alfonso gains a key for answering approval requests from this computer. Yes authorizes that key. Change says whether this is the first key or a replacement for the existing key.
 set_local_approval_key = { $change ->
-        [replace] Replace the approval key Alfonso uses to approve requests from this computer?
-       *[register] Let Alfonso use a new approval key to approve requests from this computer?
+        [replace] { $computer ->
+                [here] Replace the approval key Alfonso uses to approve requests from this computer?
+                [unnamed] Replace the approval key Alfonso uses to approve requests from one of your computers?
+               *[other] Replace the approval key Alfonso uses to approve requests from { $computer }?
+            }
+       *[register] { $computer ->
+                [here] Let Alfonso use a new approval key to approve requests from this computer?
+                [unnamed] Let Alfonso use a new approval key to approve requests from one of your computers?
+               *[other] Let Alfonso use a new approval key to approve requests from { $computer }?
+            }
     }
 
 # Asked before a returned computer uses shared permissions without hearing from the other computers. Yes starts using them here again; the warning says that permissions taken away meanwhile can count here temporarily.
-use_shared_permissions_before_sync = Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.
+use_shared_permissions_before_sync = { $computer ->
+        [here] Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.
+        [unnamed] Use the permissions for all your computers on one of your computers again? What you took away on another computer meanwhile would be allowed again on the computer asking for approval, until the other one is on.
+       *[other] Use the permissions for all your computers on { $computer } again? What you took away on another computer meanwhile would be allowed on { $computer } again until the other computer is on.
+    }

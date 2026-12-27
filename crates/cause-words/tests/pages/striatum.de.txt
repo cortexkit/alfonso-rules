@@ -267,6 +267,18 @@ program_missing
     on one without a name: Das Programm dafür ist auf dem Computer nicht installiert.
         help: Installiere es oder wähle ein anderes Programm.
 
+project_provider_not_allowed
+    all: Dieses Projekt erlaubt nicht, dass diese Aufgabe Z.AI verwendet.
+        help: Sieh nach, welche Anbieter die Einstellungen des Projekts erlauben.
+    provider without a name: Dieses Projekt erlaubt nicht, dass diese Aufgabe Newer Than This verwendet.
+        help: Sieh nach, welche Anbieter die Einstellungen des Projekts erlauben.
+    without provider: Die Einstellungen dieses Projekts erlauben diese Modellauswahl für diese Aufgabe nicht.
+        help: Sieh nach, welche Anbieter die Einstellungen des Projekts erlauben.
+
+project_provider_rule_unusable
+    all: „KI-Modell-Routing“ kann die Liste der erlaubten Anbieter dieses Projekts nicht verwenden.
+        help: Sieh dir die Liste in den Einstellungen des Projekts an und korrigiere sie.
+
 prompt_too_large
     all: Die Modelle, die gerade verwendet werden können, haben nicht genug Platz für diese Anfrage.
         help: Wähle ein Modell, das mehr lesen kann. Wenn deine Nachricht lang ist, kann es auch helfen, sie zu kürzen.

@@ -37,6 +37,17 @@ Mara stays on OpenCode 2.
 Your message didn’t reach Mara.
 Your message to Mara did arrive after all.
 CortexKit’s records are from an earlier time.
+Room “Design review” lives only on Studio now, with all its history.
+Studio’s copy of room “Design review” was removed, because it couldn’t be rebuilt.
+Studio’s copy of room “Design review” is still damaged.
+Studio’s copy of room “Design review” was only partly rebuilt.
+Studio’s copy of room “Design review” was rebuilt.
+Rooms that your computers share are paused on Studio.
+Studio isn’t allowed into the rooms that your computers share.
+Messages in shared rooms don’t leave Studio.
+Room “Design review” holds messages back.
+Room “Design review” is paused.
+Room “Design review” on Studio gets no messages from your other computers any more.
 Mara stays on Claude Code.
 Mara’s change to OpenCode stopped halfway.
 OpenCode isn’t ready for Mara yet.
@@ -382,6 +393,143 @@ Your message to Mara did arrive after all.
 CortexKit’s records are from an earlier time.
     What happened between 27 Dec, 09:50 and 27 Dec, 10:10 is missing: messages may be lost or arrive twice, finished work may look open, and questions that you answered are open again.
     Mara, Sable, Wren and 4 more can’t answer, because they joined after that time. Retire them and hire them again.
+
+=== room-only-here
+--- on that computer
+Room “Design review” lives only on this computer now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+--- on a phone, from Studio
+Room “Design review” lives only on Studio now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+--- on a phone, from a computer without a name
+Room “Design review” lives only on one computer now, with all its history.
+    Your other computers don’t get its new posts any more.
+
+=== room-copy-removed
+--- on that computer
+This computer’s copy of room “Design review” was removed, because it couldn’t be rebuilt.
+    The other computers no longer have all the messages that are needed for it.
+
+--- on a phone, from Studio
+Studio’s copy of room “Design review” was removed, because it couldn’t be rebuilt.
+    The other computers no longer have all the messages that are needed for it.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Design review” was removed, because it couldn’t be rebuilt.
+    The other computers no longer have all the messages that are needed for it.
+
+=== room-still-damaged
+--- on that computer
+This computer’s copy of room “Design review” is still damaged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages here are unchanged.
+
+--- on a phone, from Studio
+Studio’s copy of room “Design review” is still damaged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages on Studio are unchanged.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Design review” is still damaged.
+    The shared history has a gap, or two computers have different versions of the same room. Its messages there are unchanged.
+
+=== room-partly-rebuilt
+--- on that computer
+This computer’s copy of room “Design review” was only partly rebuilt.
+    The posts that only this computer had are with your other computers now. A message in the shared history couldn’t be opened or saved. Posts back here: 1,234 of 2,345. The others can’t be read on this computer any more.
+
+--- on a phone, from Studio
+Studio’s copy of room “Design review” was only partly rebuilt.
+    The posts that only Studio had are with your other computers now. A message in the shared history couldn’t be opened or saved. Posts back on Studio: 1,234 of 2,345. The others can’t be read on Studio any more.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Design review” was only partly rebuilt.
+    The posts that only that computer had are with your other computers now. A message in the shared history couldn’t be opened or saved. Posts back there: 1,234 of 2,345. The others can’t be read on that computer any more.
+
+=== room-partly-rebuilt-before-unknown
+--- on that computer
+This computer’s copy of room “Design review” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. Posts back here: 1. The others can’t be read on this computer any more.
+
+--- on a phone, from Studio
+Studio’s copy of room “Design review” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. Posts back on Studio: 1. The others can’t be read on Studio any more.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Design review” was only partly rebuilt.
+    The shared history arrived incomplete or unreadable. Posts back there: 1. The others can’t be read on that computer any more.
+
+=== room-rebuilt
+--- on that computer
+This computer’s copy of room “Design review” was rebuilt.
+    It has all the posts that your computers share.
+
+--- on a phone, from Studio
+Studio’s copy of room “Design review” was rebuilt.
+    It has all the posts that your computers share.
+
+--- on a phone, from a computer without a name
+A computer’s copy of room “Design review” was rebuilt.
+    It has all the posts that your computers share.
+
+=== room-identity
+--- on that computer
+Rooms that your computers share are paused on this computer.
+    This computer’s identity isn’t the one that the rooms know.
+
+--- on a phone, from Studio
+Rooms that your computers share are paused on Studio.
+    Studio’s identity isn’t the one that the rooms know.
+
+--- on a phone, from a computer without a name
+Rooms that your computers share are paused on one computer.
+    That computer’s identity isn’t the one that the rooms know.
+
+=== room-not-allowed
+--- on that computer
+This computer isn’t allowed into the rooms that your computers share.
+    Its shared rooms get no messages from the others.
+
+--- on a phone, from Studio
+Studio isn’t allowed into the rooms that your computers share.
+    Its shared rooms get no messages from the others.
+
+--- on a phone, from a computer without a name
+One of your computers isn’t allowed into the rooms that they share.
+    Its shared rooms get no messages from the others.
+
+=== room-stuck
+--- on that computer
+Messages in shared rooms don’t leave this computer.
+    The next one to send was written by another computer.
+
+--- on a phone, from Studio
+Messages in shared rooms don’t leave Studio.
+    The next one to send was written by another computer.
+
+--- on a phone, from a computer without a name
+Messages in shared rooms don’t leave one of your computers.
+    The next one to send was written by another computer.
+
+=== room-holds-posts
+--- on that computer
+Room “Design review” holds messages back.
+    For ten minutes it couldn’t tell on which computer some of its members are. The messages go out as soon as it knows.
+
+=== room-damaged
+--- on that computer
+Room “Design review” is paused.
+    A message from another computer is damaged, and the ones after it wait.
+
+=== room-gets-nothing
+--- on that computer
+Room “Design review” gets no messages from your other computers any more.
+
+--- on a phone, from Studio
+Room “Design review” on Studio gets no messages from your other computers any more.
+
+--- on a phone, from a computer without a name
+Room “Design review” on one computer gets no messages from your other computers any more.
 
 === change-not-possible-unknown-chat
 --- on that computer

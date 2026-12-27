@@ -180,6 +180,13 @@ program_missing = { $computer ->
        *[other] { $computer } 上没有安装所需的程序。
     }
     .help = 请安装它，或选择另一个程序。
+project_provider_not_allowed = { $provider ->
+        [missing] 这个项目的设置不允许这个任务选用这个模型。
+       *[other] 这个项目不允许这个任务使用 { $provider }。
+    }
+    .help = 请查看项目设置允许使用哪些提供商。
+project_provider_rule_unusable = “{ -ai-model-routing }”无法使用这个项目的“允许的提供商”列表。
+    .help = 请查看项目设置中的这个列表，并更正。
 prompt_too_large = 目前可用的模型没有足够的空间处理这个请求。
     .help = 请选择能阅读更多内容的模型。如果你的消息很长，缩短它也可能有用。
 provider_verification_required = { $company ->

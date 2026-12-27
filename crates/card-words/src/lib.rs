@@ -112,6 +112,10 @@ impl Words {
     pub fn body(&self) -> Option<&Text> {
         self.get("body")
     }
+    /// How what a notice was about has ended, once that's over. `None` also when the service gave no words for it: the app shows it as it came.
+    pub fn resolution(&self) -> Option<&Text> {
+        self.get("resolution")
+    }
     /// What a permission is about, such as the name of a saved key: the heading of its row.
     pub fn subject(&self) -> Option<&Text> {
         self.get("subject_label")
@@ -480,6 +484,9 @@ pub fn read(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Option<Words> 
 ///
 /// `on` is the computer that sent the notice, not the device that shows it. A phone names it with [`on_computer`], because
 /// "this computer" would be wrong there; [`Where::Here`] is only for an app on that very computer.
+///
+/// Words for a member that this version doesn't know are left out, here, in a row and in an entry of the history: an app of this version
+/// doesn't show that member anyway. A card with such words is refused.
 ///
 /// `None` means: show title and body as they came, as English. In English that's so for `Where::Here`, where the filed text already says it
 /// all. For another computer English is read, too, because the filed text says "this computer".

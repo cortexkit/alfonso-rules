@@ -110,6 +110,23 @@ fn module(module: &str, language: Language) -> String {
             .flatten();
         let is_permission = permissions.is_some();
         let mut samples = match questions.or(permissions) {
+            Some(all) if is_question => {
+                let named = cause_words::on_computer("Laptop", Some("c2"), language);
+                let unnamed = cause_words::on_computer("", None, language);
+                all.into_iter()
+                    .flat_map(|(label, values)| {
+                        [
+                            (label.clone(), values.clone(), Where::Here),
+                            (format!("{label}, on Laptop"), values.clone(), named.clone()),
+                            (
+                                format!("{label}, on one without a name"),
+                                values,
+                                unnamed.clone(),
+                            ),
+                        ]
+                    })
+                    .collect()
+            }
             Some(all) => (all.into_iter())
                 .map(|(label, values)| (label, values, Where::Here))
                 .collect(),
@@ -132,6 +149,9 @@ fn module(module: &str, language: Language) -> String {
             samples.extend(monthly_scopes(definition));
         }
         for (label, mut values, on) in samples {
+            if definition.r#as.as_str() == "system_reason" && !matches!(on, Where::Here) {
+                continue;
+            }
             if module == "cingulate" && !is_permission {
                 for (name, value) in &mut values {
                     if let Some(better) = history::value(&definition.code, name) {

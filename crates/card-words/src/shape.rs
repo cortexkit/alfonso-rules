@@ -120,8 +120,13 @@ const CARD: &[Field] = &[
     field("preview_notes", "", Shape::Notes),
 ];
 
-// The row of a list and an opened alert are the same here. Who sent it and when is for the app.
-const NOTICE: &[Field] = &[leaf("title"), leaf("body")];
+// The row of a list and an opened alert are the same here. Who sent it and when is for the app. How it ended comes later than the rest, and
+// can lack words.
+const NOTICE: &[Field] = &[
+    leaf("title"),
+    leaf("body"),
+    field("resolution", "resolution", Shape::TextOrNone),
+];
 
 // What else stands on the row of a permission is for the app: who has it, since when, on which computers, and what a press does.
 const ROW: &[Field] = &[
@@ -177,7 +182,15 @@ pub(crate) fn card(card: &Value, from: Source<'_>, keep_filed: bool) -> Result<W
                 | SANDBOX_ESCAPE
         )
     );
-    read(card, CARD, "title", is_known, from, keep_filed)
+    read(
+        card,
+        CARD,
+        "title",
+        is_known,
+        New::Refused,
+        from,
+        keep_filed,
+    )
 }
 
 pub(crate) fn notice(
@@ -185,11 +198,27 @@ pub(crate) fn notice(
     from: Source<'_>,
     keep_filed: bool,
 ) -> Result<Words, Unreadable> {
-    read(notice, NOTICE, "title", true, from, keep_filed)
+    read(
+        notice,
+        NOTICE,
+        "title",
+        true,
+        New::LeftOut,
+        from,
+        keep_filed,
+    )
 }
 
 pub(crate) fn row(row: &Value, from: Source<'_>, keep_filed: bool) -> Result<Words, Unreadable> {
-    read(row, ROW, "subject_label", true, from, keep_filed)
+    read(
+        row,
+        ROW,
+        "subject_label",
+        true,
+        New::LeftOut,
+        from,
+        keep_filed,
+    )
 }
 
 pub(crate) fn entry(
@@ -197,7 +226,15 @@ pub(crate) fn entry(
     from: Source<'_>,
     keep_filed: bool,
 ) -> Result<Words, Unreadable> {
-    let words = read(entry, ENTRY, "summary", true, from, keep_filed)?;
+    let words = read(
+        entry,
+        ENTRY,
+        "summary",
+        true,
+        New::LeftOut,
+        from,
+        keep_filed,
+    )?;
     // Without it nobody could say in the person's language how the entry ended.
     match words.answer() {
         Some(_) => Ok(words),
@@ -205,11 +242,22 @@ pub(crate) fn entry(
     }
 }
 
+/// What becomes of words for a member that this version doesn't know.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum New {
+    /// A card: somebody decides by all of it, so a text that nobody shows them must not pass in silence.
+    Refused,
+    /// A notice, a permission in a list and an answered card. An app of this version shows that member in no language, and the rest is as
+    /// right as before. Without this, one more text from a newer service would turn all of them back into English.
+    LeftOut,
+}
+
 fn read(
     filed: &Value,
     fields: &[Field],
     always_there: &str,
     is_known: bool,
+    new: New,
     from: Source<'_>,
     keep_filed: bool,
 ) -> Result<Words, Unreadable> {
@@ -233,6 +281,7 @@ fn read(
         from,
         texts: Vec::new(),
         keep_filed,
+        new,
     };
     walk.fields(filed, Some(words), fields, "")?;
     Ok(Words {
@@ -296,6 +345,7 @@ struct Walk<'a> {
     from: Source<'a>,
     texts: Vec<At>,
     keep_filed: bool,
+    new: New,
 }
 
 type Object = Map<String, Value>;
@@ -375,8 +425,9 @@ impl Walk<'_> {
                 return Err(failure(&path, Why::ExtraText));
             }
         }
-        if let Some(extra) = words
-            .into_iter()
+        // Inside of a member that it knows, everything has to fit.
+        let is_strict = self.new == New::Refused || !path.is_empty();
+        if let Some(extra) = (words.into_iter().filter(|_| is_strict))
             .flat_map(Object::keys)
             .find(|name| !fields.iter().any(|field| field.word == *name))
         {

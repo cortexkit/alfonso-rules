@@ -481,9 +481,9 @@ data_newer = { $computer ->
     }
     .help = { -browser-and-computer-use } bölümünü güncelleyin.
 data_unreadable = { $computer ->
-        [here] { -browser-and-computer-use }, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
-        [unnamed] { -browser-and-computer-use }, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
-       *[other] { -browser-and-computer-use }, { $computer } bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+        [here] { -browser-and-computer-use }, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
+        [unnamed] { -browser-and-computer-use }, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
+       *[other] { -browser-and-computer-use }, { $computer } bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
     }
     .help = { -browser-and-computer-use } bölümünü bir yedekten geri yükleyin.
 data_folder_open = { $computer ->
@@ -497,7 +497,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] Kayıtlı izinleriniz şu anda geçerli değil, çünkü o bilgisayardaki başka hesaplar onları değiştirebilir.
        *[other] Kayıtlı izinleriniz şu anda geçerli değil, çünkü { $computer } bilgisayarındaki başka hesaplar onları değiştirebilir.
     }
-    .help = Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından { -browser-and-computer-use } bölümünü yeniden başlatın.
+    .help = { $folder ->
+        [missing] Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından { -browser-and-computer-use } bölümünü yeniden başlatın.
+       *[other] Bu klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun: { $folder }. Ardından { -browser-and-computer-use } bölümünü yeniden başlatın.
+    }
 fonso_browser_moved = { $computer ->
         [here] Fonsolarınız bu bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
         [unnamed] Fonsolarınız o bilgisayarda kendi tarayıcılarını açamıyor, çünkü tarayıcının klasörü taşınmış veya yedekten geri yüklenmiş.
@@ -548,9 +551,10 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] Bir Fonso için açılan bir Chrome penceresi o bilgisayarda hâlâ açık olabilir.
        *[other] Bir Fonso için açılan bir Chrome penceresi { $computer } bilgisayarında hâlâ açık olabilir.
     }
-    .help = Pencereyi kapatın veya { -browser-and-computer-use } bölümünü yeniden başlatın.
+    .help = Bu pencerede yer imleriniz ve oturumlarınız bulunmaz. Pencereyi kapatın veya { -browser-and-computer-use } bölümünü yeniden başlatın.
 fonso_chrome_not_checked = { $computer ->
         [here] Bir Fonso için bu bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
         [unnamed] Bir Fonso için o bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
        *[other] Bir Fonso için { $computer } bilgisayarında açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
     }
+    .help = Sorun sürerse { -browser-and-computer-use } bölümünü yeniden başlatın.

@@ -481,9 +481,9 @@ data_newer = { $computer ->
     }
     .help = Actualiza «{ -browser-and-computer-use }».
 data_unreadable = { $computer ->
-        [here] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en este equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
-        [unnamed] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en ese equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
-       *[other] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en { $computer }, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
+        [here] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en este equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
+        [unnamed] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en ese equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
+       *[other] «{ -browser-and-computer-use }» no puede leer una parte de sus datos en { $computer }, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
     }
     .help = Restaura «{ -browser-and-computer-use }» desde una copia de seguridad.
 data_folder_open = { $computer ->
@@ -497,7 +497,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] Tus permisos guardados no valen en este momento, porque otras cuentas de ese equipo podrían modificarlos.
        *[other] Tus permisos guardados no valen en este momento, porque otras cuentas de { $computer } podrían modificarlos.
     }
-    .help = Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «{ -browser-and-computer-use }».
+    .help = { $folder ->
+        [missing] Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «{ -browser-and-computer-use }».
+       *[other] Asegúrate de que solo tu cuenta pueda modificar { $folder }. Después, reinicia «{ -browser-and-computer-use }».
+    }
 fonso_browser_moved = { $computer ->
         [here] Tus Fonsos no pueden abrir su navegador en este equipo, porque la carpeta del navegador se movió o se recuperó de una copia de seguridad.
         [unnamed] Tus Fonsos no pueden abrir su navegador en ese equipo, porque la carpeta del navegador se movió o se recuperó de una copia de seguridad.
@@ -548,9 +551,10 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] Es posible que una ventana de Chrome que se abrió para un Fonso siga abierta en ese equipo.
        *[other] Es posible que una ventana de Chrome que se abrió para un Fonso siga abierta en { $computer }.
     }
-    .help = Ciérrala o reinicia «{ -browser-and-computer-use }».
+    .help = No tiene tus marcadores ni tus sesiones iniciadas. Ciérrala o reinicia «{ -browser-and-computer-use }».
 fonso_chrome_not_checked = { $computer ->
         [here] No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en este equipo sigue en uso. Eso no significa que haya un problema.
         [unnamed] No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en ese equipo sigue en uso. Eso no significa que haya un problema.
        *[other] No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en { $computer } sigue en uso. Eso no significa que haya un problema.
     }
+    .help = Si sigue así, reinicia «{ -browser-and-computer-use }».

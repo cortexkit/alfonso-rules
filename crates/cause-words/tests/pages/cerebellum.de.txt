@@ -204,11 +204,11 @@ data_newer
         help: Aktualisiere „Browser- und Computernutzung“.
 
 data_unreadable
-    all: „Browser- und Computernutzung“ kann auf diesem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+    all: „Browser- und Computernutzung“ kann auf diesem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
         help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
-    on studio: „Browser- und Computernutzung“ kann auf studio einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+    on studio: „Browser- und Computernutzung“ kann auf studio einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
         help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
-    on one without a name: „Browser- und Computernutzung“ kann auf dem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+    on one without a name: „Browser- und Computernutzung“ kann auf dem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
         help: Stell „Browser- und Computernutzung“ aus einer Sicherung wieder her.
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf diesem Computer vielleicht noch offen.
-        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+        help: Du erkennst es daran, dass deine Lesezeichen und Anmeldungen darin fehlen. Schließ es oder starte „Browser- und Computernutzung“ neu.
     on studio: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf studio vielleicht noch offen.
-        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+        help: Du erkennst es daran, dass deine Lesezeichen und Anmeldungen darin fehlen. Schließ es oder starte „Browser- und Computernutzung“ neu.
     on one without a name: Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf dem Computer vielleicht noch offen.
-        help: Schließ es oder starte „Browser- und Computernutzung“ neu.
+        help: Du erkennst es daran, dass deine Lesezeichen und Anmeldungen darin fehlen. Schließ es oder starte „Browser- und Computernutzung“ neu.
 
 fonso_chrome_not_checked
     all: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf diesem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+        help: Falls das so bleibt, starte „Browser- und Computernutzung“ neu.
     on studio: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf studio für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+        help: Falls das so bleibt, starte „Browser- und Computernutzung“ neu.
     on one without a name: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf dem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
+        help: Falls das so bleibt, starte „Browser- und Computernutzung“ neu.
 
 mail_may_still_finish
     all: Der Zugriff ist ausgeschaltet. Apple Mail bringt höchstens noch eine E-Mail oder einen Entwurf zu Ende, die es schon vorher bekommen hat.
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf diesem Computer sie ändern könnten.
-        help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto model.json ändern kann. Starte dann „Browser- und Computernutzung“ neu.
     on studio: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf studio sie ändern könnten.
-        help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto model.json ändern kann. Starte dann „Browser- und Computernutzung“ neu.
     on one without a name: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf dem Computer sie ändern könnten.
+        help: Sorge dafür, dass nur dein eigenes Benutzerkonto model.json ändern kann. Starte dann „Browser- und Computernutzung“ neu.
+    without folder: Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf diesem Computer sie ändern könnten.
         help: Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „Browser- und Computernutzung“ neu.
 
 permission_gone

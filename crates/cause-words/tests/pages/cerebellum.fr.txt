@@ -204,11 +204,11 @@ data_newer
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
 
 data_unreadable
-    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur cet ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur cet ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
         help: Restaurez « Utilisation du navigateur et de l’ordinateur » depuis une sauvegarde.
-    on studio: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur studio, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+    on studio: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur studio, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
         help: Restaurez « Utilisation du navigateur et de l’ordinateur » depuis une sauvegarde.
-    on one without a name: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur l’ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+    on one without a name: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire une partie de ses données sur l’ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
         help: Restaurez « Utilisation du navigateur et de l’ordinateur » depuis une sauvegarde.
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur cet ordinateur.
-        help: Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on studio: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur studio.
-        help: Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on one without a name: Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur l’ordinateur.
-        help: Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
+        help: Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
 fonso_chrome_not_checked
     all: Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur cet ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
+        help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on studio: Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur studio est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
+        help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
     on one without a name: Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur l’ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
+        help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
 mail_may_still_finish
     all: L’accès est désactivé. Tout au plus, Apple Mail terminera un e-mail ou un brouillon qu’il avait déjà.
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de cet ordinateur pourraient les modifier.
-        help: Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
+        help: Faites en sorte que seul votre compte puisse modifier model.json. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
     on studio: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de studio pourraient les modifier.
-        help: Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
+        help: Faites en sorte que seul votre compte puisse modifier model.json. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
     on one without a name: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de l’ordinateur pourraient les modifier.
+        help: Faites en sorte que seul votre compte puisse modifier model.json. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
+    without folder: Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de cet ordinateur pourraient les modifier.
         help: Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « Utilisation du navigateur et de l’ordinateur ».
 
 permission_gone

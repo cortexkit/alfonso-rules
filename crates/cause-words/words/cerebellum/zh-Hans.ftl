@@ -481,9 +481,9 @@ data_newer = { $computer ->
     }
     .help = 请更新“{ -browser-and-computer-use }”。
 data_unreadable = { $computer ->
-        [here] “{ -browser-and-computer-use }”无法读取它在这台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
-        [unnamed] “{ -browser-and-computer-use }”无法读取它在那台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
-       *[other] “{ -browser-and-computer-use }”无法读取它在 { $computer } 上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
+        [here] “{ -browser-and-computer-use }”无法读取它在这台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
+        [unnamed] “{ -browser-and-computer-use }”无法读取它在那台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
+       *[other] “{ -browser-and-computer-use }”无法读取它在 { $computer } 上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
     }
     .help = 请从备份中恢复“{ -browser-and-computer-use }”。
 data_folder_open = { $computer ->
@@ -497,7 +497,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] 你已保存的权限目前不生效，因为那台电脑上的其他账户可以更改它们。
        *[other] 你已保存的权限目前不生效，因为 { $computer } 上的其他账户可以更改它们。
     }
-    .help = 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“{ -browser-and-computer-use }”。
+    .help = { $folder ->
+        [missing] 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“{ -browser-and-computer-use }”。
+       *[other] 请确保只有你自己的账户可以更改 { $folder }，然后重新启动“{ -browser-and-computer-use }”。
+    }
 fonso_browser_moved = { $computer ->
         [here] 你的 Fonso 无法在这台电脑上打开自己的浏览器，因为浏览器的文件夹被移动过，或是从备份中恢复的。
         [unnamed] 你的 Fonso 无法在那台电脑上打开自己的浏览器，因为浏览器的文件夹被移动过，或是从备份中恢复的。
@@ -548,9 +551,10 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] 为某个 Fonso 打开的 Chrome 窗口可能仍在那台电脑上开着。
        *[other] 为某个 Fonso 打开的 Chrome 窗口可能仍在 { $computer } 上开着。
     }
-    .help = 请关闭它，或重新启动“{ -browser-and-computer-use }”。
+    .help = 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“{ -browser-and-computer-use }”。
 fonso_chrome_not_checked = { $computer ->
         [here] 无法得知在这台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
         [unnamed] 无法得知在那台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
        *[other] 无法得知在 { $computer } 上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
     }
+    .help = 如果一直这样，请重新启动“{ -browser-and-computer-use }”。

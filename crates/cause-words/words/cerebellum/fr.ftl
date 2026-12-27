@@ -481,9 +481,9 @@ data_newer = { $computer ->
     }
     .help = Mettez « { -browser-and-computer-use } » à jour.
 data_unreadable = { $computer ->
-        [here] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur cet ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
-        [unnamed] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur l’ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
-       *[other] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur { $computer }, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos.
+        [here] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur cet ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
+        [unnamed] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur l’ordinateur, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
+       *[other] « { -browser-and-computer-use } » ne peut pas lire une partie de ses données sur { $computer }, par exemple des autorisations. Il refuse donc certaines choses que demandent vos Fonsos. Ce que vous avez interdit reste interdit.
     }
     .help = Restaurez « { -browser-and-computer-use } » depuis une sauvegarde.
 data_folder_open = { $computer ->
@@ -497,7 +497,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de l’ordinateur pourraient les modifier.
        *[other] Vos autorisations enregistrées ne s’appliquent pas en ce moment, car d’autres comptes de { $computer } pourraient les modifier.
     }
-    .help = Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « { -browser-and-computer-use } ».
+    .help = { $folder ->
+        [missing] Faites en sorte que seul votre compte puisse modifier le dossier où elles sont enregistrées. Redémarrez ensuite « { -browser-and-computer-use } ».
+       *[other] Faites en sorte que seul votre compte puisse modifier { $folder }. Redémarrez ensuite « { -browser-and-computer-use } ».
+    }
 fonso_browser_moved = { $computer ->
         [here] Vos Fonsos ne peuvent pas ouvrir leur navigateur sur cet ordinateur, car le dossier du navigateur a été déplacé ou restauré depuis une sauvegarde.
         [unnamed] Vos Fonsos ne peuvent pas ouvrir leur navigateur sur l’ordinateur, car le dossier du navigateur a été déplacé ou restauré depuis une sauvegarde.
@@ -548,9 +551,10 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur l’ordinateur.
        *[other] Une fenêtre Chrome ouverte pour un Fonso est peut-être restée ouverte sur { $computer }.
     }
-    .help = Fermez-la ou redémarrez « { -browser-and-computer-use } ».
+    .help = Elle ne contient ni vos favoris ni vos connexions. Fermez-la ou redémarrez « { -browser-and-computer-use } ».
 fonso_chrome_not_checked = { $computer ->
         [here] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur cet ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
         [unnamed] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur l’ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
        *[other] Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur { $computer } est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
     }
+    .help = Si cela continue, redémarrez « { -browser-and-computer-use } ».

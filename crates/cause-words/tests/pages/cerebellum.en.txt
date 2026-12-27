@@ -204,11 +204,11 @@ data_newer
         help: Update Browser and Computer Use.
 
 data_unreadable
-    all: Browser and Computer Use can’t read a part of its data on this computer, for example permissions. So it turns down some of what your Fonsos ask for.
+    all: Browser and Computer Use can’t read a part of its data on this computer, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
         help: Bring Browser and Computer Use back from a backup.
-    on studio: Browser and Computer Use can’t read a part of its data on studio, for example permissions. So it turns down some of what your Fonsos ask for.
+    on studio: Browser and Computer Use can’t read a part of its data on studio, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
         help: Bring Browser and Computer Use back from a backup.
-    on one without a name: Browser and Computer Use can’t read a part of its data on that computer, for example permissions. So it turns down some of what your Fonsos ask for.
+    on one without a name: Browser and Computer Use can’t read a part of its data on that computer, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
         help: Bring Browser and Computer Use back from a backup.
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: A Chrome window that was opened for a Fonso may still be open on this computer.
-        help: Close it, or restart Browser and Computer Use.
+        help: It has none of your bookmarks and sign-ins. Close it, or restart Browser and Computer Use.
     on studio: A Chrome window that was opened for a Fonso may still be open on studio.
-        help: Close it, or restart Browser and Computer Use.
+        help: It has none of your bookmarks and sign-ins. Close it, or restart Browser and Computer Use.
     on one without a name: A Chrome window that was opened for a Fonso may still be open on that computer.
-        help: Close it, or restart Browser and Computer Use.
+        help: It has none of your bookmarks and sign-ins. Close it, or restart Browser and Computer Use.
 
 fonso_chrome_not_checked
     all: It couldn’t be found out whether a Chrome window that was opened for a Fonso on this computer is still in use. That doesn’t mean that something is wrong.
+        help: If this continues, restart Browser and Computer Use.
     on studio: It couldn’t be found out whether a Chrome window that was opened for a Fonso on studio is still in use. That doesn’t mean that something is wrong.
+        help: If this continues, restart Browser and Computer Use.
     on one without a name: It couldn’t be found out whether a Chrome window that was opened for a Fonso on that computer is still in use. That doesn’t mean that something is wrong.
+        help: If this continues, restart Browser and Computer Use.
 
 mail_may_still_finish
     all: Access is off. At most, Apple Mail still finishes an email or a draft that it already had.
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: Your saved permissions don’t count at the moment, because other accounts on this computer could change them.
-        help: Make sure that only your own account can change the folder that they’re saved in. Then restart Browser and Computer Use.
+        help: Make sure that only your own account can change model.json. Then restart Browser and Computer Use.
     on studio: Your saved permissions don’t count at the moment, because other accounts on studio could change them.
-        help: Make sure that only your own account can change the folder that they’re saved in. Then restart Browser and Computer Use.
+        help: Make sure that only your own account can change model.json. Then restart Browser and Computer Use.
     on one without a name: Your saved permissions don’t count at the moment, because other accounts on that computer could change them.
+        help: Make sure that only your own account can change model.json. Then restart Browser and Computer Use.
+    without folder: Your saved permissions don’t count at the moment, because other accounts on this computer could change them.
         help: Make sure that only your own account can change the folder that they’re saved in. Then restart Browser and Computer Use.
 
 permission_gone

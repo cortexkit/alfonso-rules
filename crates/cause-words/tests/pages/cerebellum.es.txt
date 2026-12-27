@@ -204,11 +204,11 @@ data_newer
         help: Actualiza «Uso del navegador y del equipo».
 
 data_unreadable
-    all: «Uso del navegador y del equipo» no puede leer una parte de sus datos en este equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
+    all: «Uso del navegador y del equipo» no puede leer una parte de sus datos en este equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
         help: Restaura «Uso del navegador y del equipo» desde una copia de seguridad.
-    on studio: «Uso del navegador y del equipo» no puede leer una parte de sus datos en studio, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
+    on studio: «Uso del navegador y del equipo» no puede leer una parte de sus datos en studio, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
         help: Restaura «Uso del navegador y del equipo» desde una copia de seguridad.
-    on one without a name: «Uso del navegador y del equipo» no puede leer una parte de sus datos en ese equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos.
+    on one without a name: «Uso del navegador y del equipo» no puede leer una parte de sus datos en ese equipo, por ejemplo permisos. Por eso rechaza algunas de las cosas que piden tus Fonsos. Lo que has prohibido sigue prohibido.
         help: Restaura «Uso del navegador y del equipo» desde una copia de seguridad.
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: Es posible que una ventana de Chrome que se abrió para un Fonso siga abierta en este equipo.
-        help: Ciérrala o reinicia «Uso del navegador y del equipo».
+        help: No tiene tus marcadores ni tus sesiones iniciadas. Ciérrala o reinicia «Uso del navegador y del equipo».
     on studio: Es posible que una ventana de Chrome que se abrió para un Fonso siga abierta en studio.
-        help: Ciérrala o reinicia «Uso del navegador y del equipo».
+        help: No tiene tus marcadores ni tus sesiones iniciadas. Ciérrala o reinicia «Uso del navegador y del equipo».
     on one without a name: Es posible que una ventana de Chrome que se abrió para un Fonso siga abierta en ese equipo.
-        help: Ciérrala o reinicia «Uso del navegador y del equipo».
+        help: No tiene tus marcadores ni tus sesiones iniciadas. Ciérrala o reinicia «Uso del navegador y del equipo».
 
 fonso_chrome_not_checked
     all: No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en este equipo sigue en uso. Eso no significa que haya un problema.
+        help: Si sigue así, reinicia «Uso del navegador y del equipo».
     on studio: No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en studio sigue en uso. Eso no significa que haya un problema.
+        help: Si sigue así, reinicia «Uso del navegador y del equipo».
     on one without a name: No se pudo averiguar si una ventana de Chrome que se abrió para un Fonso en ese equipo sigue en uso. Eso no significa que haya un problema.
+        help: Si sigue así, reinicia «Uso del navegador y del equipo».
 
 mail_may_still_finish
     all: El acceso está desactivado. Como mucho, Apple Mail terminará un correo o un borrador que ya tenía.
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: Tus permisos guardados no valen en este momento, porque otras cuentas de este equipo podrían modificarlos.
-        help: Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «Uso del navegador y del equipo».
+        help: Asegúrate de que solo tu cuenta pueda modificar model.json. Después, reinicia «Uso del navegador y del equipo».
     on studio: Tus permisos guardados no valen en este momento, porque otras cuentas de studio podrían modificarlos.
-        help: Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «Uso del navegador y del equipo».
+        help: Asegúrate de que solo tu cuenta pueda modificar model.json. Después, reinicia «Uso del navegador y del equipo».
     on one without a name: Tus permisos guardados no valen en este momento, porque otras cuentas de ese equipo podrían modificarlos.
+        help: Asegúrate de que solo tu cuenta pueda modificar model.json. Después, reinicia «Uso del navegador y del equipo».
+    without folder: Tus permisos guardados no valen en este momento, porque otras cuentas de este equipo podrían modificarlos.
         help: Asegúrate de que solo tu cuenta pueda modificar la carpeta donde están guardados. Después, reinicia «Uso del navegador y del equipo».
 
 permission_gone

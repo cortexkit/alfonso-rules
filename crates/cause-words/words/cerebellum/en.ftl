@@ -561,9 +561,9 @@ data_newer = { $computer ->
 # One of the files with permissions, open approval cards or records of what is private is damaged. “For example”, because it needn’t be the
 # permissions.
 data_unreadable = { $computer ->
-        [here] { -browser-and-computer-use } can’t read a part of its data on this computer, for example permissions. So it turns down some of what your Fonsos ask for.
-        [unnamed] { -browser-and-computer-use } can’t read a part of its data on that computer, for example permissions. So it turns down some of what your Fonsos ask for.
-       *[other] { -browser-and-computer-use } can’t read a part of its data on { $computer }, for example permissions. So it turns down some of what your Fonsos ask for.
+        [here] { -browser-and-computer-use } can’t read a part of its data on this computer, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
+        [unnamed] { -browser-and-computer-use } can’t read a part of its data on that computer, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
+       *[other] { -browser-and-computer-use } can’t read a part of its data on { $computer }, for example permissions. So it turns down some of what your Fonsos ask for. What you have forbidden stays forbidden.
     }
     .help = Bring { -browser-and-computer-use } back from a backup.
 # Reading, not changing: other people with an account on the same computer could look at what is saved.
@@ -580,7 +580,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] Your saved permissions don’t count at the moment, because other accounts on that computer could change them.
        *[other] Your saved permissions don’t count at the moment, because other accounts on { $computer } could change them.
     }
-    .help = Make sure that only your own account can change the folder that they’re saved in. Then restart { -browser-and-computer-use }.
+    .help = { $folder ->
+        [missing] Make sure that only your own account can change the folder that they’re saved in. Then restart { -browser-and-computer-use }.
+       *[other] Make sure that only your own account can change { $folder }. Then restart { -browser-and-computer-use }.
+    }
 # The browser that Fonsos have for themselves, not the person’s own Chrome.
 fonso_browser_moved = { $computer ->
         [here] Your Fonsos can’t open their browser on this computer, because its folder was moved or brought back from a backup.
@@ -642,10 +645,11 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] A Chrome window that was opened for a Fonso may still be open on that computer.
        *[other] A Chrome window that was opened for a Fonso may still be open on { $computer }.
     }
-    .help = Close it, or restart { -browser-and-computer-use }.
-# Windows only. Only information.
+    .help = It has none of your bookmarks and sign-ins. Close it, or restart { -browser-and-computer-use }.
+# Windows only. Only information, and a way out if it lasts.
 fonso_chrome_not_checked = { $computer ->
         [here] It couldn’t be found out whether a Chrome window that was opened for a Fonso on this computer is still in use. That doesn’t mean that something is wrong.
         [unnamed] It couldn’t be found out whether a Chrome window that was opened for a Fonso on that computer is still in use. That doesn’t mean that something is wrong.
        *[other] It couldn’t be found out whether a Chrome window that was opened for a Fonso on { $computer } is still in use. That doesn’t mean that something is wrong.
     }
+    .help = If this continues, restart { -browser-and-computer-use }.

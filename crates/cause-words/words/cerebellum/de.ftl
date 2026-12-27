@@ -481,9 +481,9 @@ data_newer = { $computer ->
     }
     .help = Aktualisiere „{ -browser-and-computer-use }“.
 data_unreadable = { $computer ->
-        [here] „{ -browser-and-computer-use }“ kann auf diesem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
-        [unnamed] „{ -browser-and-computer-use }“ kann auf dem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
-       *[other] „{ -browser-and-computer-use }“ kann auf { $computer } einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten.
+        [here] „{ -browser-and-computer-use }“ kann auf diesem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
+        [unnamed] „{ -browser-and-computer-use }“ kann auf dem Computer einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
+       *[other] „{ -browser-and-computer-use }“ kann auf { $computer } einen Teil der eigenen Daten nicht lesen, zum Beispiel Berechtigungen. Deshalb wird manches abgelehnt, worum deine Fonsos bitten. Was du verboten hast, bleibt verboten.
     }
     .help = Stell „{ -browser-and-computer-use }“ aus einer Sicherung wieder her.
 data_folder_open = { $computer ->
@@ -497,7 +497,10 @@ permission_folder_unsafe = { $computer ->
         [unnamed] Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf dem Computer sie ändern könnten.
        *[other] Deine gespeicherten Berechtigungen gelten im Moment nicht, weil andere Benutzerkonten auf { $computer } sie ändern könnten.
     }
-    .help = Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „{ -browser-and-computer-use }“ neu.
+    .help = { $folder ->
+        [missing] Sorge dafür, dass nur dein eigenes Benutzerkonto den Ordner ändern kann, in dem sie gespeichert sind. Starte dann „{ -browser-and-computer-use }“ neu.
+       *[other] Sorge dafür, dass nur dein eigenes Benutzerkonto { $folder } ändern kann. Starte dann „{ -browser-and-computer-use }“ neu.
+    }
 fonso_browser_moved = { $computer ->
         [here] Deine Fonsos können ihren Browser auf diesem Computer nicht öffnen, weil sein Ordner verschoben oder aus einer Sicherung zurückgeholt wurde.
         [unnamed] Deine Fonsos können ihren Browser auf dem Computer nicht öffnen, weil sein Ordner verschoben oder aus einer Sicherung zurückgeholt wurde.
@@ -548,9 +551,10 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf dem Computer vielleicht noch offen.
        *[other] Ein Chrome-Fenster, das für einen Fonso geöffnet wurde, ist auf { $computer } vielleicht noch offen.
     }
-    .help = Schließ es oder starte „{ -browser-and-computer-use }“ neu.
+    .help = Du erkennst es daran, dass deine Lesezeichen und Anmeldungen darin fehlen. Schließ es oder starte „{ -browser-and-computer-use }“ neu.
 fonso_chrome_not_checked = { $computer ->
         [here] Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf diesem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
         [unnamed] Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf dem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
        *[other] Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf { $computer } für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
     }
+    .help = Falls das so bleibt, starte „{ -browser-and-computer-use }“ neu.

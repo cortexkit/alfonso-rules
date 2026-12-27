@@ -204,11 +204,11 @@ data_newer
         help: 请更新“浏览器与电脑使用”。
 
 data_unreadable
-    all: “浏览器与电脑使用”无法读取它在这台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
+    all: “浏览器与电脑使用”无法读取它在这台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
         help: 请从备份中恢复“浏览器与电脑使用”。
-    on studio: “浏览器与电脑使用”无法读取它在 studio 上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
+    on studio: “浏览器与电脑使用”无法读取它在 studio 上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
         help: 请从备份中恢复“浏览器与电脑使用”。
-    on one without a name: “浏览器与电脑使用”无法读取它在那台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。
+    on one without a name: “浏览器与电脑使用”无法读取它在那台电脑上的部分数据，例如权限。因此，它会拒绝你的 Fonso 的一些请求。你设置的禁止仍然有效。
         help: 请从备份中恢复“浏览器与电脑使用”。
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: 为某个 Fonso 打开的 Chrome 窗口可能仍在这台电脑上开着。
-        help: 请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
     on studio: 为某个 Fonso 打开的 Chrome 窗口可能仍在 studio 上开着。
-        help: 请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
     on one without a name: 为某个 Fonso 打开的 Chrome 窗口可能仍在那台电脑上开着。
-        help: 请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
 
 fonso_chrome_not_checked
     all: 无法得知在这台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
+        help: 如果一直这样，请重新启动“浏览器与电脑使用”。
     on studio: 无法得知在 studio 上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
+        help: 如果一直这样，请重新启动“浏览器与电脑使用”。
     on one without a name: 无法得知在那台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
+        help: 如果一直这样，请重新启动“浏览器与电脑使用”。
 
 mail_may_still_finish
     all: 访问权限已关闭。Apple Mail 最多只会处理完之前已收到的一封邮件或一份草稿。
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: 你已保存的权限目前不生效，因为这台电脑上的其他账户可以更改它们。
-        help: 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“浏览器与电脑使用”。
+        help: 请确保只有你自己的账户可以更改 model.json，然后重新启动“浏览器与电脑使用”。
     on studio: 你已保存的权限目前不生效，因为 studio 上的其他账户可以更改它们。
-        help: 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“浏览器与电脑使用”。
+        help: 请确保只有你自己的账户可以更改 model.json，然后重新启动“浏览器与电脑使用”。
     on one without a name: 你已保存的权限目前不生效，因为那台电脑上的其他账户可以更改它们。
+        help: 请确保只有你自己的账户可以更改 model.json，然后重新启动“浏览器与电脑使用”。
+    without folder: 你已保存的权限目前不生效，因为这台电脑上的其他账户可以更改它们。
         help: 请确保只有你自己的账户可以更改保存这些权限的文件夹，然后重新启动“浏览器与电脑使用”。
 
 permission_gone

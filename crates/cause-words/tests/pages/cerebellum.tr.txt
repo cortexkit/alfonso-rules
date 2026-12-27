@@ -204,11 +204,11 @@ data_newer
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
 
 data_unreadable
-    all: Tarayıcı ve Bilgisayar Kullanımı, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+    all: Tarayıcı ve Bilgisayar Kullanımı, bu bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
-    on studio: Tarayıcı ve Bilgisayar Kullanımı, studio bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+    on studio: Tarayıcı ve Bilgisayar Kullanımı, studio bilgisayarındaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
-    on one without a name: Tarayıcı ve Bilgisayar Kullanımı, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor.
+    on one without a name: Tarayıcı ve Bilgisayar Kullanımı, o bilgisayardaki verilerinin bir kısmını, örneğin izinleri okuyamıyor. Bu yüzden Fonsolarınızın bazı isteklerini reddediyor. Yasakladığınız şeyler yasak kalır.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü bir yedekten geri yükleyin.
 
 deleted_fonso_browser_left
@@ -273,16 +273,19 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: Bir Fonso için açılan bir Chrome penceresi bu bilgisayarda hâlâ açık olabilir.
-        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Bu pencerede yer imleriniz ve oturumlarınız bulunmaz. Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on studio: Bir Fonso için açılan bir Chrome penceresi studio bilgisayarında hâlâ açık olabilir.
-        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Bu pencerede yer imleriniz ve oturumlarınız bulunmaz. Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on one without a name: Bir Fonso için açılan bir Chrome penceresi o bilgisayarda hâlâ açık olabilir.
-        help: Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Bu pencerede yer imleriniz ve oturumlarınız bulunmaz. Pencereyi kapatın veya Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
 
 fonso_chrome_not_checked
     all: Bir Fonso için bu bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+        help: Sorun sürerse Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on studio: Bir Fonso için studio bilgisayarında açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+        help: Sorun sürerse Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on one without a name: Bir Fonso için o bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
+        help: Sorun sürerse Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
 
 mail_may_still_finish
     all: Erişim kapatıldı. Apple Mail yalnızca daha önce aldığı bir e-postayı veya taslağı tamamlayabilir.
@@ -385,10 +388,12 @@ permission_files_unsafe
 
 permission_folder_unsafe
     all: Kayıtlı izinleriniz şu anda geçerli değil, çünkü bu bilgisayardaki başka hesaplar onları değiştirebilir.
-        help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Bu klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun: model.json. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on studio: Kayıtlı izinleriniz şu anda geçerli değil, çünkü studio bilgisayarındaki başka hesaplar onları değiştirebilir.
-        help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+        help: Bu klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun: model.json. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
     on one without a name: Kayıtlı izinleriniz şu anda geçerli değil, çünkü o bilgisayardaki başka hesaplar onları değiştirebilir.
+        help: Bu klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun: model.json. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
+    without folder: Kayıtlı izinleriniz şu anda geçerli değil, çünkü bu bilgisayardaki başka hesaplar onları değiştirebilir.
         help: Kayıtlı oldukları klasörü yalnızca sizin hesabınızın değiştirebildiğinden emin olun. Ardından Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
 
 permission_gone

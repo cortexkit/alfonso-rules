@@ -2,7 +2,7 @@ not_checked_elsewhere = { $module ->
         [missing] La base de datos de una parte de { -cortexkit } está en otra carpeta, así que no se ha revisado.
        *[other] La base de datos de «{ $module }» está en otra carpeta, así que no se ha revisado.
     }
-    .help = Vuelve a ponerla en la carpeta de esa parte. Hasta entonces, { -cortexkit } no puede revisarla, y una actualización que antes tenga que guardar una copia se detendrá.
+    .help = Detén { -cortexkit }, vuelve a poner la base de datos en la carpeta de esa parte e inicia { -cortexkit } de nuevo. Hasta entonces, { -cortexkit } no puede revisarla, y una actualización que antes tenga que guardar una copia se detendrá.
 not_checked_in_use = { $module ->
         [missing] La base de datos de una parte de { -cortexkit } estaba en uso, así que no se ha revisado.
        *[other] La base de datos de «{ $module }» estaba en uso, así que no se ha revisado.

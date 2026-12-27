@@ -8,7 +8,7 @@ not_checked_elsewhere = { $module ->
         [missing] The database of a part of { -cortexkit } is in a different folder, so it wasn’t checked.
        *[other] The database of { $module } is in a different folder, so it wasn’t checked.
     }
-    .help = Move it back into the part’s own folder. Until then { -cortexkit } can’t check it, and an update that has to save a copy of it first will stop.
+    .help = Stop { -cortexkit }, move it back into the part’s own folder, and start { -cortexkit } again. Until then { -cortexkit } can’t check it, and an update that has to save a copy of it first will stop.
 not_checked_in_use = { $module ->
         [missing] The database of a part of { -cortexkit } was in use, so it wasn’t checked.
        *[other] The database of { $module } was in use, so it wasn’t checked.

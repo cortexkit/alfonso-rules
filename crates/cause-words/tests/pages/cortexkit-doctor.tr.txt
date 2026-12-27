@@ -1,10 +1,10 @@
 not_checked_elsewhere
     all: Kimlik Bilgileri Kasası veritabanı başka bir klasörde olduğu için denetlenmedi.
-        help: Veritabanını bölümün kendi klasörüne geri taşıyın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
+        help: CortexKit hizmetini durdurun, veritabanını bölümün kendi klasörüne geri taşıyın ve CortexKit hizmetini yeniden başlatın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
     module without a name: newer-than-this veritabanı başka bir klasörde olduğu için denetlenmedi.
-        help: Veritabanını bölümün kendi klasörüne geri taşıyın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
+        help: CortexKit hizmetini durdurun, veritabanını bölümün kendi klasörüne geri taşıyın ve CortexKit hizmetini yeniden başlatın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
     without module: Bir CortexKit bölümünün veritabanı başka bir klasörde olduğu için denetlenmedi.
-        help: Veritabanını bölümün kendi klasörüne geri taşıyın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
+        help: CortexKit hizmetini durdurun, veritabanını bölümün kendi klasörüne geri taşıyın ve CortexKit hizmetini yeniden başlatın. O zamana kadar CortexKit onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
 
 not_checked_in_use
     all: Kimlik Bilgileri Kasası veritabanı o sırada kullanıldığı için denetlenmedi.

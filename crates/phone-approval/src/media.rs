@@ -9,7 +9,7 @@ use serde_json::{Value, value::RawValue};
 use service_answers::ApprovalState;
 
 use crate::hidden::{is_blank, is_faithful};
-use crate::page::{CardText, Kind};
+use crate::page::{CardText, Kind, SpendingFor};
 use crate::raw::{Object, whole};
 
 /// Who files Spending Tracker cards.
@@ -255,6 +255,28 @@ pub(crate) fn is_marked(card: &Object<'_>) -> bool {
                 .glance::<String>(name)
                 .is_some_and(|value| value.to_lowercase() == "media")
     })
+}
+
+/// For whom an ordinary card of the Spending Tracker would cross a limit. `None` on another card, and when it names nobody.
+///
+/// Whatever is missing here or can't be read costs only a name, so it never makes the card unfit.
+pub(crate) fn spending_for(card: &Object<'_>) -> Option<SpendingFor> {
+    if card.glance::<String>("requesterLabel").as_deref() != Some(REQUESTER)
+        || card.object("target")?.glance::<String>("kind").as_deref() != Some("spend")
+    {
+        return None;
+    }
+    let scope = card.object("scope")?;
+    let id = |name| scope.glance::<String>(name).filter(|id| !is_blank(id));
+    // The other ids can be there, too, and then say where it runs, not whose limit it is.
+    let limit: Option<String> = scope.glance("limit");
+    let of = |kind| limit.as_deref() == Some(kind);
+    let found = SpendingFor {
+        agent_id: id("agent_id"),
+        project_id: id("project_id").filter(|_| of("project")),
+        credential_id: id("credential_id").filter(|_| of("sign_in")),
+    };
+    (found != SpendingFor::default()).then_some(found)
 }
 
 /// The typed facts of a marked card, or `None` when it isn't a media card this version can show exactly.

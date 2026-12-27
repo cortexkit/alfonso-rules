@@ -462,6 +462,9 @@ pub struct What {
     /// The typed facts of a media spending card, or `None` on every other card and on a media card that can't be read exactly.
     /// When `Some`, the app draws its own sentences from these facts and its display names, not the card's words.
     pub media: Option<Arc<Media>>,
+    /// For whom an ordinary spending limit would be crossed. The card's own words say only "This Alfonso", so the page has to name
+    /// it. `None` on every other card, also on a media card.
+    pub spending: Option<SpendingFor>,
     /// A short title.
     pub title: Option<CardText>,
     /// The question in full.
@@ -499,12 +502,25 @@ pub struct What {
     pub has_sign_in: bool,
 }
 
+/// Whose limit an ordinary card of the Spending Tracker is about. Each id only finds a name and is never shown, and what a yes
+/// allows doesn't depend on any of them.
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct SpendingFor {
+    /// The Fonso that wants to spend.
+    pub agent_id: Option<String>,
+    /// The project, if it's the limit of a project.
+    pub project_id: Option<String>,
+    /// The saved key or sign-in, if it's the limit of one, such as `apikey:openrouter:work`.
+    pub credential_id: Option<String>,
+}
+
 impl What {
     /// Nothing but the sort of the request.
     pub(crate) fn only(kind: Kind) -> Self {
         Self {
             kind,
             media: None,
+            spending: None,
             title: None,
             prompt: None,
             target: None,

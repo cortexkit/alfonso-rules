@@ -8,7 +8,7 @@ use approval_words::{
 };
 use phone_approval::{
     CardText, Check, CheckAbout, CheckId, Fonso, Kind, Media, MediaKind, MediaLimit, MediaReason,
-    MediaRule, Offer, Page, Place, What, Who,
+    MediaRule, Offer, Page, Place, SpendingFor, What, Who,
 };
 
 use super::{APP, blank, no_naked_quotes, what};
@@ -21,6 +21,7 @@ const NOBODY: App<'_> = App {
     project: &|_| None,
     workspace: &|_| None,
     provider: &|_| None,
+    saved: &|_| None,
     ..APP
 };
 
@@ -526,5 +527,59 @@ fn the_system_prompt_says_what_is_made_and_what_it_costs() {
     assert_eq!(
         text(&said.line),
         "Estimate: $1.12 · To reserve: $1.68 · on home-pc"
+    );
+}
+
+/// An ordinary spending card says only "This Alfonso", so the page names whose limit it is, and leaves out what this app can't name.
+#[test]
+fn a_spending_limit_says_for_whom_it_is() {
+    let said = |app: &App<'_>, agent: &str, project: Option<&str>, credential: Option<&str>| {
+        let mut about = what(Kind::Consent);
+        about.spending = Some(SpendingFor {
+            agent_id: Some(agent.into()),
+            project_id: project.map(str::to_owned),
+            credential_id: credential.map(str::to_owned),
+        });
+        let mut one = blank();
+        one.what = Some(Arc::new(about));
+        (page(&one, app).spends_for.into_iter())
+            .map(|line| (line.covers, text(&line.title)))
+            .collect::<Vec<_>>()
+    };
+    let juniper = (
+        Covers::Fonso(Some("example-agent".into())),
+        "For Juniper".to_owned(),
+    );
+    assert_eq!(
+        said(&APP, "example-agent", None, None),
+        std::slice::from_ref(&juniper)
+    );
+    assert_eq!(
+        said(&APP, "example-agent", Some("example-project"), None),
+        [
+            juniper.clone(),
+            (
+                Covers::Project(Some("example-project".into())),
+                "Orchard".into()
+            )
+        ]
+    );
+    let key = Some("apikey:example-provider:k3y-1");
+    // What stands in the id isn't always a word for people, so it's shown only when the vault's list calls it that.
+    assert_eq!(
+        said(&APP, "example-agent", None, key),
+        [juniper.clone(), (Covers::SignIn, "Example Films".into())]
+    );
+    let knows = App {
+        saved: &|id| (id == "apikey:example-provider:k3y-1").then(|| "work".to_owned()),
+        ..APP
+    };
+    assert_eq!(
+        said(&knows, "example-agent", None, key),
+        [juniper, (Covers::SignIn, "Example Films · work".into())]
+    );
+    assert_eq!(
+        said(&NOBODY, "raw-agent", Some("raw-project"), Some("raw-key")),
+        []
     );
 }

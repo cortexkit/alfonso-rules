@@ -202,7 +202,7 @@
 //! Without such a decline `Page::options` is empty and `State::Open` has `without: Some(Without::Elsewhere)`: the app says the
 //! request can't be answered here. In a list such a card has [`GlanceLine::Unreadable`].
 //!
-//! An unmarked spending card is an ordinary card on the page. In the list it gives [`GlanceLine::Spending`] when `spend_kind` is
+//! An unmarked spending card is an ordinary card on the page, and [`What::spending`] says for whom it is. In the list it gives [`GlanceLine::Spending`] when `spend_kind` is
 //! `"limit"` or absent and its own question ([`GlanceLine::Question`]) for another `spend_kind` word.
 //!
 //! # Choices that count on several computers
@@ -351,8 +351,8 @@ pub use media::{Media, MediaKind, MediaLimit, MediaReason, MediaRule};
 pub use page::{
     AtVault, By, CardText, Change, ChoicesVersion, Choosing, Command, CommandParts, Comparison,
     Difference, DryRun, End, Ending, Fact, Field, FieldState, Fonso, Gone, Kind, Labeled, Line,
-    NoCheck, Offer, OnlyDecline, Outcome, Page, Place, Settled, Silence, Source, State, Target,
-    Tool, Version, What, Who, Without,
+    NoCheck, Offer, OnlyDecline, Outcome, Page, Place, Settled, Silence, Source, SpendingFor,
+    State, Target, Tool, Version, What, Who, Without,
 };
 pub use path::{PathStep, is_plain_to_see, one_line, path_steps};
 /// The facts of a signed card, the lengths and the keys are its types.

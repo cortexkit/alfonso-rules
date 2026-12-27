@@ -45,7 +45,7 @@ pub use approval::{
 };
 pub use en::Key;
 pub use glance::{GlanceWords, Headline, glance};
-pub use media::{Covers, CrossedRow, LabelledWords, MediaWords};
+pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
 pub use parts::{Moment, Part, Sentence, Whose, text};
 pub use phone_approval::SignWords;
 pub use settings::{
@@ -75,6 +75,9 @@ pub struct App<'a> {
     pub workspace: &'a dyn Fn(&str) -> Option<String>,
     /// How the provider of a model is called, by its id.
     pub provider: &'a dyn Fn(&str) -> Option<String>,
+    /// What the person calls a saved key or sign-in, by its id, such as “work” for `apikey:openrouter:work`. Only the vault's own
+    /// list can say it: what stands in the id isn't always a word for people.
+    pub saved: &'a dyn Fn(&str) -> Option<String>,
 }
 
 /// The kind of device the app runs on.

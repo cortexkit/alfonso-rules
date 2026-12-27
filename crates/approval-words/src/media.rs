@@ -2,7 +2,7 @@
 //!
 //! An id is only good for looking up a name. When the app has none, a neutral word stands in its place, never the id.
 
-use phone_approval::{Fonso, Media, MediaKind, MediaReason, MediaRule, Offer, Who};
+use phone_approval::{Fonso, Media, MediaKind, MediaReason, MediaRule, Offer, SpendingFor, Who};
 
 use crate::{
     App, Device, Key, Sentence, Whose,
@@ -52,6 +52,15 @@ pub struct CrossedRow {
     pub title: Sentence,
     /// How much it allows in which time, and what was left when the request came.
     pub amounts: Sentence,
+}
+
+/// One line about for whom an ordinary spending limit would be crossed.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct SpendsFor {
+    /// Whom it covers, for the face or the symbol of the line.
+    pub covers: Covers,
+    /// “For Ada”, the project, or “OpenRouter · work”.
+    pub title: Sentence,
 }
 
 /// Whom an allowance or a limit covers. The ids only find a picture and are never shown.
@@ -125,6 +134,44 @@ pub(crate) fn show(
     }
 }
 
+/// The Fonso, the project and the saved key of an ordinary spending card, as far as this app has a name for them. Without one there's
+/// no line: the card's own words say already that it's some Fonso.
+pub(crate) fn spends_for(of: &SpendingFor, who: Option<&Who>, app: &App<'_>) -> Vec<SpendsFor> {
+    let fonso = of.agent_id.as_deref().and_then(|id| {
+        Some(SpendsFor {
+            covers: Covers::Fonso(Some(id.to_owned())),
+            title: say(Key::SpendingFor, [known_fonso(id, who, app)?]),
+        })
+    });
+    let project = of.project_id.as_deref().and_then(|id| {
+        let title = name(
+            (app.project)(id).as_deref(),
+            Whose::Project(Some(id.to_owned())),
+        )?;
+        Some(SpendsFor {
+            covers: Covers::Project(Some(id.to_owned())),
+            title: say(Key::NameAlone, [title]),
+        })
+    });
+    let saved = of.credential_id.as_deref().and_then(|id| {
+        // `apikey:openrouter:work`: how it signs in, where, and what it's called.
+        let service = id.split(':').nth(1)?;
+        let service = name(
+            (app.provider)(service).as_deref(),
+            Whose::Service(service.to_owned()),
+        )?;
+        let title = match name((app.saved)(id).as_deref(), Whose::Thing) {
+            Some(its) => say(Key::Parts, [service, its]),
+            None => say(Key::NameAlone, [service]),
+        };
+        Some(SpendsFor {
+            covers: Covers::SignIn,
+            title,
+        })
+    });
+    [fonso, project, saved].into_iter().flatten().collect()
+}
+
 /// "Ada wants to make “one 10-second video”". The output is the Spending Tracker's word, so it stands between marks.
 pub(crate) fn question(media: &Media, who: Option<&Who>, app: &App<'_>) -> Sentence {
     let asks = fonso(Some(&media.agent_id), who, app);
@@ -156,29 +203,31 @@ pub(crate) fn asker(who: &Who, app: &App<'_>) -> Filling {
 
 /// The name of the Fonso with this id: this app's own, or else the one that the page has for it.
 fn fonso(id: Option<&str>, who: Option<&Who>, app: &App<'_>) -> Filling {
-    let known = id.and_then(|id| {
-        (app.fonso)(id).or_else(|| match who {
-            Some(
-                Who::Fonso(Fonso {
-                    id: its,
-                    name: Some(name),
-                    ..
-                })
-                | Who::Worker {
-                    of:
-                        Fonso {
-                            id: its,
-                            name: Some(name),
-                            ..
-                        },
-                    ..
-                },
-            ) if its == id => Some(name.clone()),
-            _ => None,
-        })
-    });
-    name(known.as_deref(), Whose::Fonso(id.map(str::to_owned)))
+    id.and_then(|id| known_fonso(id, who, app))
         .unwrap_or_else(|| words(Key::AFonsoFirst).parts)
+}
+
+fn known_fonso(id: &str, who: Option<&Who>, app: &App<'_>) -> Option<Filling> {
+    let known = (app.fonso)(id).or_else(|| match who {
+        Some(
+            Who::Fonso(Fonso {
+                id: its,
+                name: Some(name),
+                ..
+            })
+            | Who::Worker {
+                of:
+                    Fonso {
+                        id: its,
+                        name: Some(name),
+                        ..
+                    },
+                ..
+            },
+        ) if its == id => Some(name.clone()),
+        _ => None,
+    });
+    name(known.as_deref(), Whose::Fonso(Some(id.to_owned())))
 }
 
 fn project(id: Option<&str>, app: &App<'_>) -> Filling {

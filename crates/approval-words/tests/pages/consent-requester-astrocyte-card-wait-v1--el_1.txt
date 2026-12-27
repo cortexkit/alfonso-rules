@@ -6,6 +6,7 @@ Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Spending limit reached
 Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+For whom: For Juniper
 Target: Spending Tracker
 Daily limit: $1.00
 Spent today: $0.00
@@ -16,6 +17,7 @@ Who: Spending Tracker asks
 Place: On studio
 Card title: Spending limit reached
 Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+For whom: For Juniper
 Target: Spending Tracker
 Daily limit: $1.00
 Spent today: $0.00
@@ -33,6 +35,7 @@ State: Withdrawn before you answered
 Ended: <at 10000>
 Card title: Spending limit reached
 Card question: Your $1.00 daily limit is reached. This needs about $2.00 more. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+For whom: For Juniper
 Target: Spending Tracker
 Daily limit: $1.00
 Spent today: $0.00

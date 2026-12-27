@@ -42,6 +42,8 @@ pub struct Shown {
     pub details: Details,
     /// Everything about a request to spend on generated media, but its question and its buttons.
     pub media: Option<media::MediaWords>,
+    /// For whom an ordinary spending limit would be crossed, right below the question. Empty when the app knows none of the names.
+    pub spends_for: Vec<media::SpendsFor>,
     /// What the underlined characters of a command are. It stands below the command and names the buttons that are there.
     pub lookalikes: Option<Sentence>,
     /// The words around the field for a text to type.
@@ -311,6 +313,10 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
         },
         details: details(page),
         media: media_of(page).map(|one| media::show(one, page.who.as_ref(), &page.options, app)),
+        spends_for: (page.what.as_ref())
+            .and_then(|what| what.spending.as_ref())
+            .map(|one| media::spends_for(one, page.who.as_ref(), app))
+            .unwrap_or_default(),
         lookalikes: lookalikes(page),
         field: field(page, app.device),
         sections: page.sections.iter().map(section).collect(),

@@ -572,6 +572,7 @@ table! {
     SourceUnknown ("source_unknown") "Set by something this app doesn’t know" [];
     SourceWorkspace ("source_workspace") "Workspace setting" [];
     SourceYours ("source_yours") "Your setting" [];
+    SpendingFor ("spending_for") "For {fonso}" [fonso];
     StartsChangedActive ("starts_changed_active") "It is running an older program. It restarts on this plan’s program." [];
     StartsChangedTarget ("starts_changed_target") "Its program changed since that version. It restarts on the program now on disk." [];
     SubjectAbility ("subject_ability") "Ability" [];

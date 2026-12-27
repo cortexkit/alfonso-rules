@@ -496,6 +496,8 @@ impl Card {
             what.prompt = None;
             what.facts = Vec::new();
             what.media = Some(facts.clone());
+        } else if !media_marked && signed.is_none() && what.kind == Kind::Consent {
+            what.spending = media::spending_for(&Object::read(raw)?);
         }
 
         // The first reason that fits is the one that's told, so the most general stand first.
@@ -853,6 +855,7 @@ fn what(card: &mut Object<'_>, kind: Kind) -> What {
     });
     What {
         media: None,
+        spending: None,
         title: text(card, "title"),
         prompt: text(card, "prompt"),
         target: card.inner("target", |target| {

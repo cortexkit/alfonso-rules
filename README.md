@@ -53,6 +53,14 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.12.0
+
+An ordinary card of the Spending Tracker says only "This Alfonso reached its $1.00 daily limit". `phone_approval::What::spending` now has the
+ids of the Fonso, the project or the saved key whose limit it is, and `approval_words::Shown::spends_for` one line for each that the app can
+name: “For Ada”, the project, “OpenRouter · work”. **Draw these lines right below the card's question.** `approval_words::App` needs `saved` for
+that: what the person calls a saved key, by its id. An app that hasn't read the vault's list gives `None`, and the line names only the
+service. To have the names, an app can read its projects and the vault's list as soon as `spending` has an id that it doesn't know.
+
 ### Moving to 0.11.0
 
 - `phone_signed::DeleteStatement` also reads the vault's third form: a password that is saved for a program on **another** computer. Then

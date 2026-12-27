@@ -1,8 +1,8 @@
 //! An extra amount for one step, or for all steps of one run.
 
-use phone_approval::{Checked, Ending, GlanceLine, Kind, Silence, State, glance};
+use phone_approval::{Checked, Ending, GlanceLine, Kind, Silence, SpendingFor, State, glance};
 use phone_approval_fakes::sample;
-use serde_json::Value;
+use serde_json::{Value, json};
 
 use crate::support::{Phone, answer_of, bytes, check_of, names};
 
@@ -89,4 +89,55 @@ fn a_list_says_that_a_limit_is_reached() {
         let raw = serde_json::value::to_raw_value(record).unwrap().into();
         assert_eq!(glance(&raw, &names()).line, GlanceLine::Spending);
     }
+}
+
+/// The words of the card say only "This Alfonso". Whose limit it is stands beside them, and the page needs it to name somebody.
+#[test]
+fn a_spending_limit_says_whose_it_is() {
+    let recorded =
+        sample("consent-requester-astrocyte-v1/alfonso-limit-paired-get-reply.json")["result"]
+            .clone();
+    let spending = |card: &Value| Phone::with(card).page().what.unwrap().spending.clone();
+    let of = |agent: Option<&str>, project: Option<&str>, credential: Option<&str>| {
+        Some(SpendingFor {
+            agent_id: agent.map(str::to_owned),
+            project_id: project.map(str::to_owned),
+            credential_id: credential.map(str::to_owned),
+        })
+    };
+    assert_eq!(spending(&recorded), of(Some("alfa"), None, None));
+    let scoped = |scope: Value| {
+        let mut card = recorded.clone();
+        card["scope"] = scope;
+        card
+    };
+    let all = |limit: &str| {
+        scoped(
+            json!({"spend_kind": "limit", "limit": limit, "agent_id": "ada", "project_id": "orchard",
+            "credential_id": "apikey:openrouter:work"}),
+        )
+    };
+    let key = Some("apikey:openrouter:work");
+    assert_eq!(
+        spending(&all("project")),
+        of(Some("ada"), Some("orchard"), None)
+    );
+    assert_eq!(spending(&all("sign_in")), of(Some("ada"), None, key));
+    assert_eq!(spending(&all("overall")), of(Some("ada"), None, None));
+
+    // Whatever can't be read costs a name, and never the yes.
+    for scope in [
+        json!({}),
+        json!({"agent_id": 7, "limit": ["project"]}),
+        json!({"agent_id": " "}),
+        json!("ada"),
+    ] {
+        let phone = Phone::with(&scoped(scope.clone()));
+        assert_eq!(phone.page().what.unwrap().spending, None, "{scope}");
+        assert!(phone.offer("allow_once").allows, "{scope}");
+    }
+    // The same scope on a request of somebody else is nothing about money.
+    let mut other = recorded.clone();
+    other["requesterLabel"] = json!("reserved:other");
+    assert_eq!(spending(&other), None);
 }

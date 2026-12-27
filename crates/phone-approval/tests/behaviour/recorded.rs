@@ -76,6 +76,7 @@ fn what(kind: Kind, title: &str, prompt: &str) -> What {
     What {
         kind,
         media: None,
+        spending: None,
         title: Some(text(title)),
         prompt: Some(text(prompt)),
         target: None,

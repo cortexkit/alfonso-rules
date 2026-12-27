@@ -25,6 +25,7 @@ const APP: App<'_> = App {
     project: &|id| (id == "example-project").then(|| "Orchard".to_owned()),
     workspace: &|id| (id == "example-workspace").then(|| "Garden".to_owned()),
     provider: &|id| (id == "example-provider").then(|| "Example Films".to_owned()),
+    saved: &|_| None,
 };
 
 fn blank() -> Page {
@@ -56,6 +57,7 @@ fn what(kind: phone_approval::Kind) -> What {
     What {
         kind,
         media: None,
+        spending: None,
         title: None,
         prompt: None,
         target: None,

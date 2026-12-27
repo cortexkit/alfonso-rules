@@ -45,6 +45,9 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
                 out.raw("Card question", &prompt.0);
             }
         }
+        for line in &shown.spends_for {
+            out.say("For whom", &line.title);
+        }
         if let Some(target) = &what.target {
             out.raw("Target", &target.label.0);
         }

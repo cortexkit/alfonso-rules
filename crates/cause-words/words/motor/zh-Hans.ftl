@@ -26,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] { $computer } 上还没有可检查的构建历史记录。
     }
 job_store_unreadable = “{ -remote-builds }”读不出构建历史记录，因此无法启动。
-    .help = 请保留这些文件。请生成一份去除敏感信息的诊断报告，分享之前先看一遍。
+    .help = 请保留这些文件。请生成一份诊断报告，分享之前先看一遍。
 low_disk_space = { $computer ->
         [here] 这台电脑上只剩 { $free } 可用于构建文件。较大的上传可能会失败。
         [unnamed] 那台电脑上只剩 { $free } 可用于构建文件。较大的上传可能会失败。

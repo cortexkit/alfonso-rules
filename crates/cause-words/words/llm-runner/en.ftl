@@ -248,7 +248,7 @@ chat_deleted = This chat isn’t kept any more.
 message_expired = This message waited longer than it was allowed to, so it wasn’t sent.
 # For example while a Fonso sleeps.
 chat_on_hold = This chat is on hold. Your message waits until the chat goes on.
-chat_at_work = This chat is working, and this is only possible when it rests.
+chat_at_work = This chat is working. What you want to do is only possible when it rests.
     .help = Wait for the answer, or stop it.
 # After a chat came back from the backup.
 chat_without_fonso = { $computer ->

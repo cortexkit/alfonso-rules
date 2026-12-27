@@ -26,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] Il n’y a pas encore d’historique des compilations à vérifier sur { $computer }.
     }
 job_store_unreadable = « { -remote-builds } » ne peut pas démarrer, car son historique des compilations est illisible.
-    .help = Gardez les fichiers. Préparez un rapport de diagnostic sans données sensibles et relisez-le avant de le partager.
+    .help = Gardez les fichiers. Préparez un rapport de diagnostic et relisez-le avant de le partager.
 low_disk_space = { $computer ->
         [here] Il ne reste que { $free } pour les fichiers de compilation sur cet ordinateur. Les envois volumineux risquent d’échouer.
         [unnamed] Il ne reste que { $free } pour les fichiers de compilation sur un ordinateur. Les envois volumineux risquent d’échouer.

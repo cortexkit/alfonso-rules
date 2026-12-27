@@ -480,7 +480,7 @@ removed_by_computer = { $target ->
     }
     .help = Pair them again.
 # The router ended the port mapping. Devices still connect in the local network and through the account.
-router_port_lost = The router no longer lets your devices in directly from outside, so from there they connect through your account.
+router_port_lost = The router no longer lets your devices in directly from outside. Outside your network, they connect through your account.
     .help = Check the UPnP setting of your router.
 # The other computer has the same id as another one of the person's, usually because it's a copy of it.
 same_computer_id = { $target ->

@@ -26,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] Auf { $computer } gibt es noch keinen Build-Verlauf, der sich prüfen lässt.
     }
 job_store_unreadable = „{ -remote-builds }“ kann nicht starten, weil sich der Build-Verlauf nicht lesen lässt.
-    .help = Behalte die Dateien. Erstell einen bereinigten Diagnosebericht und sieh ihn durch, bevor du ihn weitergibst.
+    .help = Behalte die Dateien. Erstell einen Diagnosebericht und sieh ihn durch, bevor du ihn weitergibst.
 low_disk_space = { $computer ->
         [here] Auf diesem Computer sind für Build-Dateien nur noch { $free } frei. Große Uploads schlagen vielleicht fehl.
         [unnamed] Auf dem betroffenen Computer sind für Build-Dateien nur noch { $free } frei. Große Uploads schlagen vielleicht fehl.

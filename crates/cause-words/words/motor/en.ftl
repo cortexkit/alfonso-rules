@@ -26,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] There’s no build history to check on { $computer } yet.
     }
 job_store_unreadable = { -remote-builds } can’t start because it can’t read the build history.
-    .help = Keep the files. Prepare a cleaned-up report and review it before sharing it.
+    .help = Keep the files. Prepare a diagnostic report, and read it before you share it.
     .command = ck doctor --issue
 low_disk_space = { $computer ->
         [here] Only { $free } is available for build files on this computer. Large uploads may fail.

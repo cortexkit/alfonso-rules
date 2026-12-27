@@ -26,7 +26,7 @@ job_store_not_created = { $computer ->
        *[other] { $computer } bilgisayarında henüz kontrol edilecek bir derleme geçmişi yok.
     }
 job_store_unreadable = { -remote-builds }, derleme geçmişini okuyamadığı için başlayamıyor.
-    .help = Dosyaları saklayın. Hassas bilgilerden arındırılmış bir tanılama raporu hazırlayın ve paylaşmadan önce gözden geçirin.
+    .help = Dosyaları saklayın. Bir tanılama raporu hazırlayın ve paylaşmadan önce gözden geçirin.
 low_disk_space = { $computer ->
         [here] Bu bilgisayarda derleme dosyaları için yalnızca { $free } boş yer var. Büyük dosyalar gönderilemeyebilir.
         [unnamed] Bir bilgisayarda derleme dosyaları için yalnızca { $free } boş yer var. Büyük dosyalar gönderilemeyebilir.

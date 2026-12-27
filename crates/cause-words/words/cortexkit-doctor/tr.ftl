@@ -2,7 +2,7 @@ not_checked_elsewhere = { $module ->
         [missing] Bir { -cortexkit } bölümünün veritabanı başka bir klasörde olduğu için denetlenmedi.
        *[other] { $module } veritabanı başka bir klasörde olduğu için denetlenmedi.
     }
-    .help = Veritabanını bölümün kendi klasörüne geri taşıyın. O zamana kadar { -cortexkit } onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
+    .help = { -cortexkit } hizmetini durdurun, veritabanını bölümün kendi klasörüne geri taşıyın ve { -cortexkit } hizmetini yeniden başlatın. O zamana kadar { -cortexkit } onu denetleyemez ve önce bir kopyasını kaydetmesi gereken bir güncelleme durur.
 not_checked_in_use = { $module ->
         [missing] Bir { -cortexkit } bölümünün veritabanı o sırada kullanıldığı için denetlenmedi.
        *[other] { $module } veritabanı o sırada kullanıldığı için denetlenmedi.

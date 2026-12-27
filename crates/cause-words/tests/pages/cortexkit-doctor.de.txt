@@ -1,10 +1,10 @@
 not_checked_elsewhere
     all: Die Datenbank von „Zugangsdaten-Tresor“ liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
-        help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
+        help: Beende CortexKit, verschieb sie zurück in den eigenen Ordner dieses Teils und starte CortexKit wieder. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
     module without a name: Die Datenbank von „newer-than-this“ liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
-        help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
+        help: Beende CortexKit, verschieb sie zurück in den eigenen Ordner dieses Teils und starte CortexKit wieder. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
     without module: Die Datenbank eines Teils von CortexKit liegt in einem anderen Ordner, deshalb wurde sie nicht geprüft.
-        help: Verschieb sie zurück in den eigenen Ordner dieses Teils. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
+        help: Beende CortexKit, verschieb sie zurück in den eigenen Ordner dieses Teils und starte CortexKit wieder. Bis dahin kann CortexKit sie nicht prüfen, und ein Update, das zuerst eine Kopie davon sichern muss, bricht ab.
 
 not_checked_in_use
     all: Die Datenbank von „Zugangsdaten-Tresor“ war gerade in Gebrauch, deshalb wurde sie nicht geprüft.

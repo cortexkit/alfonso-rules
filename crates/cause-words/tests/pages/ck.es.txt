@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: Las partes de CortexKit no se pudieron revisar, porque su servicio no responde.
-        help: Reinicia el servicio. Después, deja que CortexKit se revise a sí mismo otra vez.
+        help: Reinicia el servicio; mientras tanto, tus Fonsos se detienen durante un minuto. Después, deja que CortexKit se revise a sí mismo otra vez.
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: El servicio de CortexKit no puede iniciarse, porque no se ha terminado de deshacer una actualización.
         help: Primero, termina de deshacer la actualización.
+        command: ck upgrade --undo
 
 service_state_unknown
     all: La revisión no pudo averiguar si el servicio de CortexKit está en marcha.
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: La Bóveda de credenciales se detuvo y no volvió a iniciarse.
-        help: Reinicia el servicio de CortexKit. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
-        command: ck stack restart
+        help: Vuelve a iniciar el servicio de CortexKit. Si eso no ayuda, deja que CortexKit se revise a sí mismo.
+        command: ck stack start
 
 vault_key_missing
     all: Este equipo no encuentra ninguna clave que abra la bóveda.

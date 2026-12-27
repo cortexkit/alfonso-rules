@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: 未能检查 CortexKit 的各个部分，因为它的服务没有回应。
-        help: 请重新启动这项服务，然后让 CortexKit 再次自行检查。
+        help: 请重新启动这项服务，其间你的 Fonso 会暂停一分钟。然后让 CortexKit 再次自行检查。
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: CortexKit 服务无法启动，因为还没有完成对一次更新的撤销。
         help: 请先完成这次撤销。
+        command: ck upgrade --undo
 
 service_state_unknown
     all: 检查未能查明 CortexKit 服务是否正在运行。
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: “凭据保险库”停止后没有重新启动。
-        help: 请重新启动 CortexKit 服务。如果不起作用，请让 CortexKit 自行检查。
-        command: ck stack restart
+        help: 请再次启动 CortexKit 服务。如果不起作用，请让 CortexKit 自行检查。
+        command: ck stack start
 
 vault_key_missing
     all: 这台电脑找不到能打开保险库的密钥。

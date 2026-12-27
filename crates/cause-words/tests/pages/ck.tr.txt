@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: CortexKit hizmeti yanıt vermediği için bölümleri denetlenemedi.
-        help: Hizmeti yeniden başlatın. Ardından CortexKit kendini bir kez daha denetlesin.
+        help: Hizmeti yeniden başlatın; bu sırada Fonsolarınız bir dakika kadar duraklar. Ardından CortexKit kendini bir kez daha denetlesin.
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: Bir güncellemenin geri alınması tamamlanmadığı için CortexKit hizmeti başlatılamıyor.
         help: Önce güncellemeyi geri alma işlemini tamamlayın.
+        command: ck upgrade --undo
 
 service_state_unknown
     all: Denetim, CortexKit hizmetinin çalışıp çalışmadığını anlayamadı.
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: Kimlik Bilgileri Kasası durduruldu ve yeniden başlamadı.
-        help: CortexKit hizmetini yeniden başlatın. Bu işe yaramazsa CortexKit kendini denetlesin.
-        command: ck stack restart
+        help: CortexKit hizmetini yeniden başlatmayı deneyin. Bu işe yaramazsa CortexKit kendini denetlesin.
+        command: ck stack start
 
 vault_key_missing
     all: Bu bilgisayar kasayı açan bir anahtar bulamıyor.

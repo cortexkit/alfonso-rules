@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: Les parties de CortexKit n’ont pas pu être vérifiées, car son service ne répond pas.
-        help: Redémarrez le service. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
+        help: Redémarrez le service ; vos Fonsos s’interrompent pendant une minute. Laissez ensuite CortexKit se vérifier lui-même encore une fois.
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: Le service CortexKit ne peut pas démarrer, car l’annulation d’une mise à jour n’est pas terminée.
         help: Terminez d’abord cette annulation.
+        command: ck upgrade --undo
 
 service_state_unknown
     all: La vérification n’a pas pu savoir si le service CortexKit est en marche.
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: Le Coffre d’identifiants s’est arrêté et n’a pas redémarré.
-        help: Redémarrez le service CortexKit. Si cela n’aide pas, laissez CortexKit se vérifier lui-même.
-        command: ck stack restart
+        help: Démarrez de nouveau le service CortexKit. Si cela n’aide pas, laissez CortexKit se vérifier lui-même.
+        command: ck stack start
 
 vault_key_missing
     all: Cet ordinateur ne trouve aucune clé qui ouvre le coffre.

@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: Die Teile von CortexKit konnten nicht geprüft werden, weil der Dienst nicht antwortet.
-        help: Starte den Dienst neu. Lass CortexKit sich dann noch einmal selbst prüfen.
+        help: Starte den Dienst neu; deine Fonsos pausieren dabei eine Minute lang. Lass CortexKit sich dann noch einmal selbst prüfen.
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: Der CortexKit-Dienst kann nicht starten, weil ein Update noch nicht fertig rückgängig gemacht ist.
         help: Bring das zuerst zu Ende.
+        command: ck upgrade --undo
 
 service_state_unknown
     all: Die Prüfung konnte nicht herausfinden, ob der CortexKit-Dienst läuft.
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: Der Zugangsdaten-Tresor wurde beendet und ist nicht wieder gestartet.
-        help: Starte den CortexKit-Dienst neu. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
-        command: ck stack restart
+        help: Starte den CortexKit-Dienst noch einmal. Falls das nicht hilft, lass CortexKit sich selbst prüfen.
+        command: ck stack start
 
 vault_key_missing
     all: Dieser Computer findet keinen Schlüssel, der den Tresor öffnet.

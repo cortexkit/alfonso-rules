@@ -818,7 +818,7 @@ module_waits_for_approval
 
 modules_unavailable
     all: The parts of CortexKit couldn’t be checked, because its service isn’t answering.
-        help: Restart the service. Then let CortexKit check itself again.
+        help: Restart the service; your Fonsos pause for a minute meanwhile. Then let CortexKit check itself again.
         command: ck stack restart
 
 move_wait_expired
@@ -1295,6 +1295,7 @@ service_port_in_use
 service_start_blocked
     all: The CortexKit service can’t start, because undoing an update isn’t finished.
         help: Finish undoing the update first.
+        command: ck upgrade --undo
 
 service_state_unknown
     all: The check couldn’t find out whether the CortexKit service is running.
@@ -1700,8 +1701,8 @@ update_undo_unconfirmed
 
 vault_did_not_restart
     all: The Credential Vault was stopped and didn’t start again.
-        help: Restart the CortexKit service. If that doesn’t help, let CortexKit check itself.
-        command: ck stack restart
+        help: Start the CortexKit service again. If that doesn’t help, let CortexKit check itself.
+        command: ck stack start
 
 vault_key_missing
     all: This computer can’t find a key that opens the vault.

@@ -122,6 +122,10 @@ loading_settings
     all: “AI 模型路由”还在启动，正在加载自己的设置。
         help: 请稍后重试。
 
+login_check_failed
+    all: “AI 模型路由”出现错误，因此无法读取登录和密钥。
+        help: 请重新启动“AI 模型路由”。
+
 login_needed
     all: 没有可用于所选模型的登录或密钥。
         help: 请添加一个，或选择已有登录的模型。
@@ -134,6 +138,10 @@ logins_missing
     all: “AI 模型路由”没有找到可以使用的登录或密钥。
         help: 请登录一个 AI 提供商，或保存一个密钥。
 
+logins_refresh_delayed
+    all: “AI 模型路由”正在等待登录和密钥的最新信息，在此之前会使用较早的列表。
+        help: 它会自动重试。
+
 logins_stale
     all: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在这台电脑上运行，并且已解锁。
@@ -141,6 +149,10 @@ logins_stale
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在 studio 上运行，并且已解锁。
     on one without a name: “AI 模型路由”无法使用自己的登录和密钥列表，因为这份列表已经过期。
         help: 请稍后重试。如果一直这样，请检查“凭据保险库”是否在那台电脑上运行，并且已解锁。
+
+logins_unreadable
+    all: “AI 模型路由”没能读取“凭据保险库”中的所有条目。
+        help: 已读取到的内容仍可使用。
 
 model_choice_disabled
     all: 你的设置不允许使用任何可选的模型。
@@ -357,4 +369,16 @@ task_not_allowed
     all: CortexKit 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。
         help: 请发送一份诊断报告，以便找出原因。
         command: ck doctor --issue
+
+usage_check_failed
+    all: “AI 模型路由”出现错误，因此无法读取用量限额。
+        help: 请重新启动“AI 模型路由”。
+
+usage_stale
+    all: “AI 模型路由”已超过 15 分钟没有从“用量限额”收到新的数字。
+        help: 仍会选择模型，但可能不知道限额还剩多少。
+
+usage_unreachable
+    all: “AI 模型路由”没能从“用量限额”获取最新的数字。
+        help: 它会自动重试。
 

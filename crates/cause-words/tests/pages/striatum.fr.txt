@@ -122,6 +122,10 @@ loading_settings
     all: « Routage des modèles d’IA » est encore en train de démarrer et charge ses réglages.
         help: Réessayez dans un instant.
 
+login_check_failed
+    all: Une erreur s’est produite dans « Routage des modèles d’IA », les sessions et les clés ne peuvent donc pas être lues.
+        help: Redémarrez « Routage des modèles d’IA ».
+
 login_needed
     all: Aucune session ni aucune clé n’est utilisable pour le modèle choisi.
         help: Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
@@ -134,6 +138,10 @@ logins_missing
     all: « Routage des modèles d’IA » n’a trouvé aucune session ni aucune clé utilisable.
         help: Connectez-vous chez un fournisseur d’IA ou enregistrez une clé.
 
+logins_refresh_delayed
+    all: « Routage des modèles d’IA » attend des nouvelles de vos sessions et de vos clés, et utilise une liste plus ancienne en attendant.
+        help: Un nouvel essai se fera automatiquement.
+
 logins_stale
     all: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
         help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur cet ordinateur.
@@ -141,6 +149,10 @@ logins_stale
         help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur studio.
     on one without a name: « Routage des modèles d’IA » ne peut pas utiliser sa liste de sessions et de clés, car elle n’est plus à jour.
         help: Réessayez dans un instant. Si cela continue, vérifiez que le Coffre d’identifiants est en marche et déverrouillé sur l’ordinateur.
+
+logins_unreadable
+    all: « Routage des modèles d’IA » n’a pas pu lire toutes les entrées du « Coffre d’identifiants ».
+        help: Ce qui a pu être lu reste utilisable.
 
 model_choice_disabled
     all: Vos réglages n’autorisent aucun des modèles que vous pourriez choisir.
@@ -357,4 +369,16 @@ task_not_allowed
     all: Une partie de CortexKit a demandé un modèle pour quelque chose qui ne la concerne pas, donc elle n’en a pas reçu. L’erreur vient de nous, pas de vous.
         help: Envoyez un rapport de diagnostic pour que la cause puisse être trouvée.
         command: ck doctor --issue
+
+usage_check_failed
+    all: Une erreur s’est produite dans « Routage des modèles d’IA », les limites d’utilisation ne peuvent donc pas être lues.
+        help: Redémarrez « Routage des modèles d’IA ».
+
+usage_stale
+    all: « Routage des modèles d’IA » n’a pas reçu de nouveaux chiffres de « Limites d’utilisation » depuis plus de 15 minutes.
+        help: Des modèles sont toujours choisis, mais ce qu’il reste d’une limite n’est peut-être pas connu.
+
+usage_unreachable
+    all: « Routage des modèles d’IA » n’a pas pu obtenir les derniers chiffres de « Limites d’utilisation ».
+        help: Un nouvel essai se fera automatiquement.
 

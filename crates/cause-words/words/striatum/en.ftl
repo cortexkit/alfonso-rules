@@ -106,12 +106,16 @@ loading_data = { -ai-model-routing } is still starting and loading its data.
     .help = Try again in a moment.
 loading_settings = { -ai-model-routing } is still starting and loading its settings.
     .help = Try again in a moment.
+login_check_failed = Something in { -ai-model-routing } failed, so it can’t read the sign-ins and keys.
+    .help = Restart { -ai-model-routing }.
 login_needed = There’s no sign-in or key that can be used for the chosen model.
     .help = Add one, or choose a model that you have a sign-in for.
 logins_loading = { -ai-model-routing } is still loading its sign-ins and keys.
     .help = Try again in a moment.
 logins_missing = { -ai-model-routing } found no sign-in and no key that it can use.
     .help = Sign in to an AI provider, or save a key.
+logins_refresh_delayed = { -ai-model-routing } is waiting for news about your sign-ins and keys, and uses an older list until then.
+    .help = It’s tried again by itself.
 # Often the computer has slept for a long time, and the list is there again a moment later.
 logins_stale = { -ai-model-routing } can’t use its list of sign-ins and keys, because it’s out of date.
     .help = { $computer ->
@@ -119,6 +123,9 @@ logins_stale = { -ai-model-routing } can’t use its list of sign-ins and keys, 
         [unnamed] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on that computer.
        *[other] Try again in a moment. If this lasts, check that the { -credential-vault } is running and unlocked on { $computer }.
     }
+# It can be that not a single one could be read.
+logins_unreadable = { -ai-model-routing } couldn’t read one or more entries in the { -credential-vault }.
+    .help = Whatever it could read can still be used.
 model_choice_disabled = Your settings leave no model to choose from.
     .help = Look in the settings of { -ai-model-routing } which models are allowed.
 # The model’s name can come from the person, from an automation or from a Fonso, so no form says who chose it. [pin] is a name that can’t be
@@ -295,3 +302,9 @@ task_missing = { -ai-model-routing } doesn’t know what this is for, so it chos
 task_not_allowed = A part of { -cortexkit } asked for a model for something that isn’t its own, so it got none. That’s our mistake, not yours.
     .help = Send a diagnostic report, so that the cause can be found.
     .command = ck doctor --issue
+usage_check_failed = Something in { -ai-model-routing } failed, so it can’t read the usage limits.
+    .help = Restart { -ai-model-routing }.
+usage_stale = { -ai-model-routing } has had no new figures from { -usage-limits } for more than 15 minutes.
+    .help = Models are still chosen, but it may not know what’s left of a limit.
+usage_unreachable = { -ai-model-routing } couldn’t get the latest figures from { -usage-limits }.
+    .help = It’s tried again by itself.

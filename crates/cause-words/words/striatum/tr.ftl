@@ -84,18 +84,24 @@ loading_data = { -ai-model-routing } hâlâ başlatılıyor ve verilerini yükl�
     .help = Biraz sonra yeniden deneyin.
 loading_settings = { -ai-model-routing } hâlâ başlatılıyor ve ayarlarını yüklüyor.
     .help = Biraz sonra yeniden deneyin.
+login_check_failed = { -ai-model-routing } bölümünde bir hata oluştu, bu yüzden oturumlar ve anahtarlar okunamıyor.
+    .help = { -ai-model-routing } bölümünü yeniden başlatın.
 login_needed = Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
     .help = Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
 logins_loading = { -ai-model-routing } oturumları ve anahtarları hâlâ yüklüyor.
     .help = Biraz sonra yeniden deneyin.
 logins_missing = { -ai-model-routing } kullanabileceği bir oturum veya anahtar bulamadı.
     .help = Bir yapay zekâ sağlayıcısında oturum açın veya bir anahtar kaydedin.
+logins_refresh_delayed = { -ai-model-routing }, oturumlarınız ve anahtarlarınızla ilgili yeni bilgi bekliyor ve o zamana kadar daha eski bir liste kullanıyor.
+    .help = Otomatik olarak yeniden denenecek.
 logins_stale = { -ai-model-routing } elindeki oturum ve anahtar listesini kullanamıyor, çünkü bu liste güncel değil.
     .help = { $computer ->
         [here] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün bu bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
         [unnamed] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün o bilgisayarda çalıştığından ve kilidinin açık olduğundan emin olun.
        *[other] Biraz sonra yeniden deneyin. Sorun sürerse { -credential-vault } bölümünün { $computer } bilgisayarında çalıştığından ve kilidinin açık olduğundan emin olun.
     }
+logins_unreadable = { -ai-model-routing }, { -credential-vault } bölümündeki kayıtların hepsini okuyamadı.
+    .help = Okunabilenler kullanılmaya devam edebilir.
 model_choice_disabled = Ayarlarınızda, seçilebilecek hiçbir modele izin verilmiyor.
     .help = Hangi modellere izin verildiğine { -ai-model-routing } ayarlarından bakın.
 model_choice_invalid = { $field ->
@@ -243,3 +249,9 @@ task_missing = { -ai-model-routing } bunun ne için olduğunu bilmiyor, bu yüzd
     .help = Biraz sonra yeniden deneyin. Sorun sürerse nedeninin bulunabilmesi için bir tanılama raporu gönderin.
 task_not_allowed = Bir { -cortexkit } bölümü, kendisine ait olmayan bir iş için model istedi, bu yüzden ona model verilmedi. Bu bizim hatamız, sizin değil.
     .help = Nedeninin bulunabilmesi için bir tanılama raporu gönderin.
+usage_check_failed = { -ai-model-routing } bölümünde bir hata oluştu, bu yüzden kullanım sınırları okunamıyor.
+    .help = { -ai-model-routing } bölümünü yeniden başlatın.
+usage_stale = { -ai-model-routing }, 15 dakikadan uzun süredir { -usage-limits } bölümünden yeni sayı almadı.
+    .help = Model seçilmeye devam ediyor, ama bir sınırdan ne kadar kaldığı bilinmeyebilir.
+usage_unreachable = { -ai-model-routing }, { -usage-limits } bölümünden en son sayıları alamadı.
+    .help = Otomatik olarak yeniden denenecek.

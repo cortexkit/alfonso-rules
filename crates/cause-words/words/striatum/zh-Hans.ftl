@@ -84,18 +84,24 @@ loading_data = “{ -ai-model-routing }”还在启动，正在加载自己的�
     .help = 请稍后重试。
 loading_settings = “{ -ai-model-routing }”还在启动，正在加载自己的设置。
     .help = 请稍后重试。
+login_check_failed = “{ -ai-model-routing }”出现错误，因此无法读取登录和密钥。
+    .help = 请重新启动“{ -ai-model-routing }”。
 login_needed = 没有可用于所选模型的登录或密钥。
     .help = 请添加一个，或选择已有登录的模型。
 logins_loading = “{ -ai-model-routing }”还在加载登录和密钥。
     .help = 请稍后重试。
 logins_missing = “{ -ai-model-routing }”没有找到可以使用的登录或密钥。
     .help = 请登录一个 AI 提供商，或保存一个密钥。
+logins_refresh_delayed = “{ -ai-model-routing }”正在等待登录和密钥的最新信息，在此之前会使用较早的列表。
+    .help = 它会自动重试。
 logins_stale = “{ -ai-model-routing }”无法使用自己的登录和密钥列表，因为这份列表已经过期。
     .help = { $computer ->
         [here] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在这台电脑上运行，并且已解锁。
         [unnamed] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在那台电脑上运行，并且已解锁。
        *[other] 请稍后重试。如果一直这样，请检查“{ -credential-vault }”是否在 { $computer } 上运行，并且已解锁。
     }
+logins_unreadable = “{ -ai-model-routing }”没能读取“{ -credential-vault }”中的所有条目。
+    .help = 已读取到的内容仍可使用。
 model_choice_disabled = 你的设置不允许使用任何可选的模型。
     .help = 请在“{ -ai-model-routing }”的设置中查看允许使用哪些模型。
 model_choice_invalid = { $field ->
@@ -243,3 +249,9 @@ task_missing = “{ -ai-model-routing }”不知道这是用来做什么的，�
     .help = 请稍后重试。如果一直这样，请发送一份诊断报告，以便找出原因。
 task_not_allowed = { -cortexkit } 的一个部分为不属于它的工作请求模型，因此没有得到。这是我们的问题，不是你的问题。
     .help = 请发送一份诊断报告，以便找出原因。
+usage_check_failed = “{ -ai-model-routing }”出现错误，因此无法读取用量限额。
+    .help = 请重新启动“{ -ai-model-routing }”。
+usage_stale = “{ -ai-model-routing }”已超过 15 分钟没有从“{ -usage-limits }”收到新的数字。
+    .help = 仍会选择模型，但可能不知道限额还剩多少。
+usage_unreachable = “{ -ai-model-routing }”没能从“{ -usage-limits }”获取最新的数字。
+    .help = 它会自动重试。

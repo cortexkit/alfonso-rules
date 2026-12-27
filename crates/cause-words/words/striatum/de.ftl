@@ -84,18 +84,24 @@ loading_data = „{ -ai-model-routing }“ startet noch und lädt die eigenen Da
     .help = Versuch es gleich noch einmal.
 loading_settings = „{ -ai-model-routing }“ startet noch und lädt die eigenen Einstellungen.
     .help = Versuch es gleich noch einmal.
+login_check_failed = In „{ -ai-model-routing }“ ist ein Fehler aufgetreten, deshalb können die Anmeldungen und Schlüssel nicht gelesen werden.
+    .help = Starte „{ -ai-model-routing }“ neu.
 login_needed = Für das gewählte Modell gibt es keine brauchbare Anmeldung und keinen brauchbaren Schlüssel.
     .help = Füge eins davon hinzu oder wähle ein Modell, für das du schon angemeldet bist.
 logins_loading = „{ -ai-model-routing }“ lädt noch die Anmeldungen und Schlüssel.
     .help = Versuch es gleich noch einmal.
 logins_missing = „{ -ai-model-routing }“ hat keine brauchbare Anmeldung und keinen brauchbaren Schlüssel gefunden.
     .help = Melde dich bei einem KI-Anbieter an oder speichere einen Schlüssel.
+logins_refresh_delayed = „{ -ai-model-routing }“ wartet auf neue Angaben zu deinen Anmeldungen und Schlüsseln und verwendet so lange eine ältere Liste.
+    .help = Es wird automatisch noch einmal versucht.
 logins_stale = „{ -ai-model-routing }“ kann die eigene Liste der Anmeldungen und Schlüssel nicht verwenden, weil sie veraltet ist.
     .help = { $computer ->
         [here] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf diesem Computer läuft und entsperrt ist.
         [unnamed] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf dem Computer läuft und entsperrt ist.
        *[other] Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob der { -credential-vault } auf { $computer } läuft und entsperrt ist.
     }
+logins_unreadable = „{ -ai-model-routing }“ konnte nicht alle Einträge im „{ -credential-vault }“ lesen.
+    .help = Was gelesen werden konnte, lässt sich weiter verwenden.
 model_choice_disabled = Deine Einstellungen lassen kein Modell zur Auswahl übrig.
     .help = Sieh in den Einstellungen von „{ -ai-model-routing }“ nach, welche Modelle erlaubt sind.
 model_choice_invalid = { $field ->
@@ -243,3 +249,9 @@ task_missing = „{ -ai-model-routing }“ weiß nicht, wofür das ist, und hat 
     .help = Versuch es gleich noch einmal. Falls das so bleibt, schick einen Diagnosebericht, damit sich die Ursache finden lässt.
 task_not_allowed = Ein Teil von { -cortexkit } wollte ein Modell für etwas, das nicht zu ihm gehört, und hat deshalb keines bekommen. Der Fehler liegt bei uns, nicht bei dir.
     .help = Schick einen Diagnosebericht, damit sich die Ursache finden lässt.
+usage_check_failed = In „{ -ai-model-routing }“ ist ein Fehler aufgetreten, deshalb können die Nutzungslimits nicht gelesen werden.
+    .help = Starte „{ -ai-model-routing }“ neu.
+usage_stale = „{ -ai-model-routing }“ hat seit mehr als 15 Minuten keine neuen Zahlen von „{ -usage-limits }“ bekommen.
+    .help = Modelle werden weiter ausgewählt, aber vielleicht ist nicht bekannt, wie viel von einem Limit noch übrig ist.
+usage_unreachable = „{ -ai-model-routing }“ konnte die neuesten Zahlen von „{ -usage-limits }“ nicht abrufen.
+    .help = Es wird automatisch noch einmal versucht.

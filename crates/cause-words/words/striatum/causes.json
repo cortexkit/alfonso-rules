@@ -166,6 +166,11 @@
       "about": "Routing is waiting for its initial settings."
     },
     {
+      "code": "login_check_failed",
+      "group": "defect",
+      "about": "An internal error prevents reading logins. Restart AI Model Routing."
+    },
+    {
       "code": "login_needed",
       "group": "sign_in",
       "about": "No usable sign-in or key is available. Add one for this service."
@@ -181,9 +186,19 @@
       "about": "No login that routing can use was found. Sign in to a service."
     },
     {
+      "code": "logins_refresh_delayed",
+      "group": "connection",
+      "about": "Routing can still choose models from an older list of sign-ins and keys while it waits for an update."
+    },
+    {
       "code": "logins_stale",
       "group": "connection",
       "about": "The last list of sign-ins and keys is too old to use. Routing keeps trying to get a new one."
+    },
+    {
+      "code": "logins_unreadable",
+      "group": "defect",
+      "about": "Routing could not read one or more entries in the Credential Vault."
     },
     {
       "code": "model_choice_disabled",
@@ -506,6 +521,21 @@
       "code": "task_not_allowed",
       "group": "permission",
       "about": "This program cannot act for the task it named."
+    },
+    {
+      "code": "usage_check_failed",
+      "group": "defect",
+      "about": "An internal error prevents reading limits. Restart AI Model Routing."
+    },
+    {
+      "code": "usage_stale",
+      "group": "connection",
+      "about": "Usage Limits has supplied no new readings for over 15 minutes. Routing still runs."
+    },
+    {
+      "code": "usage_unreachable",
+      "group": "connection",
+      "about": "The latest attempt to read Usage Limits failed. Routing retries."
     }
   ]
 }

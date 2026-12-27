@@ -8,8 +8,6 @@ Card question: Cedar wants to use “Execute”. The sign-in at Cloudflare doesn
 Target: Cloudflare
 Missing: workers:write
 Counts for: Every Fonso that may use Cloudflare
-Sign in: Sign in on studio
-Explanation: This card has the button there, in Alfonso.
 
 === answered-not-now.json/answer/reply/result/elicitation ===
 Who: Service Connections asks
@@ -21,8 +19,6 @@ Card question: Cedar wants to use “Execute”. The sign-in at Cloudflare doesn
 Target: Cloudflare
 Missing: workers:write
 Counts for: Every Fonso that may use Cloudflare
-Sign in: Sign in on studio
-Explanation: This card has the button there, in Alfonso.
 
 === change-in-place.json/apps_after/local_desktop/get/reply/result ===
 Who: Service Connections asks
@@ -64,8 +60,6 @@ Card question: Cedar wants to use “Execute”. The sign-in at Cloudflare doesn
 Target: Cloudflare
 Missing: workers:write
 Counts for: Every Fonso that may use Cloudflare
-Sign in: Sign in on studio
-Explanation: This card has the button there, in Alfonso.
 
 === closed-without-reason.json/apps_get/local_desktop/reply/result ===
 Who: Service Connections asks
@@ -77,5 +71,3 @@ Card question: Cedar wants to use “Execute”. The sign-in at Cloudflare doesn
 Target: Cloudflare
 Missing: workers:write
 Counts for: Every Fonso that may use Cloudflare
-Sign in: Sign in on studio
-Explanation: This card has the button there, in Alfonso.

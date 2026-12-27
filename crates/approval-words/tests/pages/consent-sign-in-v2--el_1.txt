@@ -38,8 +38,6 @@ Card question: Cedar wants to use “Send email”. The Google sign-in doesn't a
 Target: Gmail
 Missing: gmail.modify
 Counts for: Every Fonso that may use this service
-Sign in: Sign in on studio
-Explanation: This card has the button there, in Alfonso.
 
 === slack-labelled.json/apps/local_desktop/get/reply/result ===
 Who: Service Connections asks

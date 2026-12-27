@@ -294,6 +294,47 @@ fn changed_sentences_for_every_device_apply_on_android_too() {
 }
 
 #[test]
+fn an_ended_request_no_longer_sends_anybody_to_the_button_on_the_computer() {
+    let shown = |state| {
+        page(
+            &Page {
+                state,
+                what: Some(what(phone_approval::Kind::Consent, true)),
+                ..blank()
+            },
+            &APP,
+        )
+    };
+    let settled = |how| {
+        State::Settled(Settled {
+            how,
+            by: By::Somebody,
+            at: None,
+            lasting: Vec::new(),
+            outcome: None,
+            replaced_by: None,
+        })
+    };
+    for state in [
+        settled(Ending::Allowed(None)),
+        settled(Ending::Declined(None)),
+        settled(Ending::AccessAdded),
+        State::Over,
+        State::Gone(phone_approval::Gone::NotThere),
+    ] {
+        assert!(shown(state.clone()).details.sign_in.is_none(), "{state:?}");
+    }
+    for state in [
+        State::Open { without: None },
+        State::Sending {
+            option: "not_now".into(),
+        },
+    ] {
+        assert!(shown(state.clone()).details.sign_in.is_some(), "{state:?}");
+    }
+}
+
+#[test]
 fn then_verify_check_says_action_then_verify_it_is_you() {
     let signed_card = phone_approval::Signed {
         yes: Some(phone_approval::Yes {

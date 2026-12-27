@@ -135,7 +135,8 @@ pub struct Details {
     pub source: Option<Sentence>,
     /// The heading above the results of a trial.
     pub trial: Option<Sentence>,
-    /// The button to sign in on the computer, and the line that says where that button is.
+    /// The button to sign in on the computer, and the line that says where that button is. The computer takes the button away when the
+    /// request ends, so an ended one has no such words.
     pub sign_in: Option<Heading>,
     /// The words around what an automation could do until now and what is different.
     pub comparison: Option<ComparisonWords>,
@@ -923,6 +924,7 @@ fn details(page: &Page) -> Details {
         .note
         .as_ref()
         .is_some_and(|note| what.facts.iter().all(|fact| fact.value != *note));
+    let has_ended = matches!(page.state, State::Over | State::Settled(_) | State::Gone(_));
     let fonso = match page.who.as_ref() {
         Some(Who::Fonso(fonso) | Who::Worker { of: fonso, .. }) => Some(fonso),
         Some(Who::QuickSession { .. } | Who::Program(_) | Who::NotNamed) | None => None,
@@ -943,7 +945,7 @@ fn details(page: &Page) -> Details {
             .map(|_| words(Key::EscapeKeepsRunning)),
         source: what.source.as_ref().map(source),
         trial: what.dry_run.as_ref().map(|_| words(Key::ApprovalTrial)),
-        sign_in: what.has_sign_in.then(|| {
+        sign_in: (what.has_sign_in && !has_ended).then(|| {
             Heading::new(
                 say(
                     Key::ApprovalSignInOn,

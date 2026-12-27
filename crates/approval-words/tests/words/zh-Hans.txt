@@ -1,0 +1,2556 @@
+Approval words — zh-Hans
+Values are examples; bracketed times stand for the app’s clock display.
+
+approval/act_decline
+  拒绝
+
+approval/approval_access_added
+  已添加访问权限
+
+approval/approval_allowed
+  已允许
+
+approval/approval_already
+  $choice=Allow once → 已回答：“Allow once”
+
+approval/approval_always_allowed
+  已设为始终允许
+
+approval/approval_asked_on
+  $home=[unnamed] → 请求来自电脑
+  $home=studio → 请求来自 studio
+
+approval/approval_away
+  $home=[unnamed] → 电脑恢复响应后，这个批准请求就会打开。
+  $home=studio → studio 恢复响应后，这个批准请求就会打开。
+
+approval/approval_by_fonso
+  $choice=Allow once → 一个 Fonso 已回答：“Allow once”
+
+approval/approval_continue
+  $until=30 s → 请在 ⟨30 s⟩ 内回答，以便现在继续
+
+approval/approval_declined
+  已拒绝
+
+approval/approval_elsewhere
+  请在另一台设备上回答。
+
+approval/approval_end_unknown
+  $device=android_phone → 这个请求仍可回答。这部手机无法确定它何时过期。
+  $device=computer → 这个请求仍可回答。这台电脑无法确定它何时过期。
+  $device=ipad → 这个请求仍可回答。这台 iPad 无法确定它何时过期。
+  $device=iphone → 这个请求仍可回答。这部 iPhone 无法确定它何时过期。
+
+approval/approval_everywhere
+  在所有电脑上
+
+approval/approval_expired
+  已过期
+
+approval/approval_expired_unanswered
+  已过期，没有得到回答
+
+approval/approval_expires_in
+  $until=30 s → ⟨30 s⟩ 后过期
+
+approval/approval_filed_by
+  $part=Browser and Computer Use → 来自“Browser and Computer Use”
+
+approval/approval_fonso_allowed
+  一个 Fonso 已允许
+
+approval/approval_fonso_decides
+  这个请求由一个 Fonso 决定。你不需要做任何事。
+
+approval/approval_fonso_declined
+  一个 Fonso 已拒绝
+
+approval/approval_gone
+  这个批准请求不可用
+
+approval/approval_gone_from
+  $home=[unnamed] → 电脑上已经没有这个请求。它可能已得到回答、已撤回或已过期。
+  $home=studio → studio 上已经没有这个请求。它可能已得到回答、已撤回或已过期。
+
+approval/approval_informs
+  这里不需要回答。请看下面的详细信息，了解该怎么做。
+
+approval/approval_needed
+  需要批准
+
+approval/approval_not_built
+  这个版本的 Alfonso 无法允许这类请求。你仍可以拒绝。
+
+approval/approval_not_known
+  $home=[unnamed] → 不清楚这个请求是否已允许。请在电脑上查看。
+  $home=studio → 不清楚这个请求是否已允许。请在 studio 上查看。
+
+approval/approval_on
+  $home=[unnamed] → 在电脑上
+  $home=studio → 在 studio 上
+
+approval/approval_open_newer
+  打开较新的请求
+
+approval/approval_open_permissions
+  打开“权限”
+
+approval/approval_opening
+  正在打开批准请求
+
+approval/approval_other_device
+  $choice=Allow once → 已在另一台设备上回答：“Allow once”
+
+approval/approval_other_device_allowed
+  已在另一台设备上允许
+
+approval/approval_other_device_declined
+  已在另一台设备上拒绝
+
+approval/approval_replaced
+  这个请求已被较新的请求取代
+
+approval/approval_sending
+  正在发送你的回答…
+
+approval/approval_sign_in_on
+  $home=[unnamed] → 请在电脑上登录
+  $home=studio → 请在 studio 上登录
+
+approval/approval_silence
+  $choice=Allow once → 如果你不回答：“Allow once”
+
+approval/approval_trial
+  试运行的结果
+
+approval/approval_unclear
+  已回答，但这个应用无法说明选择了什么
+
+approval/approval_unsure
+  正在检查你的回答是否送达…
+
+approval/approval_verifying
+  正在等待你验证身份…
+
+approval/approval_withdrawn
+  在你回答之前已撤回
+
+approval/approval_worker_title
+  $text=Sort my photos → 辅助智能体的任务标题：“Sort my photos”
+
+approval/approval_you_allowed
+  你已允许
+
+approval/approval_you_chose
+  $choice=Allow once → 你选择了：“Allow once”
+
+approval/approval_you_declined
+  你已拒绝
+
+approval/cant_reach
+  $home=[unnamed] → 无法连接电脑
+  $home=studio → 无法连接 studio
+
+approval/capabilities_title
+  它能做什么
+
+approval/check_line
+  $choice=Allow once, $place=on studio, $who=Juniper → Juniper · “Allow once” · on studio
+
+approval/check_line_nobody
+  $choice=Allow once, $place=on studio → “Allow once” · on studio
+
+approval/check_on
+  $home=[unnamed] → 在电脑上
+  $home=studio → 在 studio 上
+
+approval/check_title
+  请验证身份
+
+approval/choice_always
+  始终允许
+
+approval/choice_for_now
+  允许
+
+approval/choice_then_a_tap
+  从此以后，像这样的日常权限只需轻点一下就能允许。
+
+approval/choice_unreadable
+  这个版本的 Alfonso 无法读取这个选项。
+
+approval/comparison_rest
+  $version=2.1.0 → 其他内容都与 2.1.0 相同。
+
+approval/comparison_rest_quoted
+  $version=2.1 Beta → 其他内容都与“2.1 Beta”相同。
+
+approval/comparison_title
+  有哪些变化
+
+approval/details
+  详细信息
+
+approval/entry_added
+  新增
+
+approval/entry_changed
+  更改
+
+approval/entry_removed
+  移除
+
+approval/escape_keeps_running
+  你回答后，这条命令会继续运行。
+
+approval/escape_lookalikes
+  带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”。
+
+approval/escape_lookalikes_always
+  带下划线的字符可能与其他字符很像。请先仔细检查，再轻点“运行一次”或“始终允许”。
+
+approval/escape_lookalikes_only
+  带下划线的字符可能与其他字符很像。
+
+approval/escape_title
+  要在沙盒之外运行一条命令吗？
+
+approval/escape_warning
+  在沙盒之外运行，可以完全访问你的凭据和文件。
+
+approval/field_cleared
+  你输入的内容已从这个屏幕上清除，请重新输入。
+
+approval/field_sealed
+  $device=android_phone, $home=[unnamed], $requester=Backup Helper → 已在这部手机上加密。只有那台电脑上的 Backup Helper 能打开。
+  $device=android_phone, $home=studio, $requester=Backup Helper → 已在这部手机上加密。只有 studio 上的 Backup Helper 能打开。
+  $device=computer, $home=[unnamed], $requester=Backup Helper → 已在这台电脑上加密。只有那台电脑上的 Backup Helper 能打开。
+  $device=computer, $home=studio, $requester=Backup Helper → 已在这台电脑上加密。只有 studio 上的 Backup Helper 能打开。
+  $device=ipad, $home=[unnamed], $requester=Backup Helper → 已在这台 iPad 上加密。只有那台电脑上的 Backup Helper 能打开。
+  $device=ipad, $home=studio, $requester=Backup Helper → 已在这台 iPad 上加密。只有 studio 上的 Backup Helper 能打开。
+  $device=iphone, $home=[unnamed], $requester=Backup Helper → 已在这部 iPhone 上加密。只有那台电脑上的 Backup Helper 能打开。
+  $device=iphone, $home=studio, $requester=Backup Helper → 已在这部 iPhone 上加密。只有 studio 上的 Backup Helper 能打开。
+
+approval/field_sealed_nobody
+  $device=android_phone, $home=[unnamed] → 已在这部手机上加密。只有那台电脑能打开。
+  $device=android_phone, $home=studio → 已在这部手机上加密。只有 studio 能打开。
+  $device=computer, $home=[unnamed] → 已在这台电脑上加密。只有那台电脑能打开。
+  $device=computer, $home=studio → 已在这台电脑上加密。只有 studio 能打开。
+  $device=ipad, $home=[unnamed] → 已在这台 iPad 上加密。只有那台电脑能打开。
+  $device=ipad, $home=studio → 已在这台 iPad 上加密。只有 studio 能打开。
+  $device=iphone, $home=[unnamed] → 已在这部 iPhone 上加密。只有那台电脑能打开。
+  $device=iphone, $home=studio → 已在这部 iPhone 上加密。只有 studio 能打开。
+
+approval/field_too_long
+  内容太长，这个请求无法接受。
+
+approval/field_type_first
+  请先输入内容。
+
+approval/field_type_here
+  在这里输入
+
+approval/install_you_allow
+  你将允许的内容
+
+approval/line_changed
+  请求已更改。请重新查看。
+
+approval/line_choice_gone
+  $choice=Allow once → 在你选择时，这个请求有了变化。“Allow once”已不在其中，你选择的其他项仍保留。
+
+approval/line_choices_gone
+  $choices=Inbox + Work + 3 more → 在你选择时，这个请求有了变化。“Inbox”、“Work”以及另外 3 个已不在其中，你选择的其他项仍保留。
+
+approval/line_choices_gone_unnamed
+  $count=0 → 在你选择时，这个请求有了变化。你选择的 0 项已不在其中，其他项仍保留。
+  $count=1 → 在你选择时，这个请求有了变化。你选择的 1 项已不在其中，其他项仍保留。
+  $count=2 → 在你选择时，这个请求有了变化。你选择的 2 项已不在其中，其他项仍保留。
+  $count=5 → 在你选择时，这个请求有了变化。你选择的 5 项已不在其中，其他项仍保留。
+
+approval/line_confirmation_now_needed
+  没有批准任何内容。这个请求现在需要你确认。
+
+approval/line_key_gone
+  $device=android_phone → Android 已删除这部手机的批准密钥，原因可能是锁屏密码有了更改。请重新设置批准功能。
+  $device=computer → 这台电脑无法再使用自己的批准密钥。请重新设置批准功能。
+  $device=ipad → 这台 iPad 无法再使用自己的批准密钥。请重新设置批准功能。
+  $device=iphone → 这部 iPhone 无法再使用自己的批准密钥。请重新设置批准功能。
+
+approval/line_no_check
+  $device=android_phone → 这部手机无法验证你的身份。请再试一次。
+  $device=computer → 这台电脑无法验证你的身份。请再试一次。
+  $device=ipad → 这台 iPad 无法验证你的身份。请再试一次。
+  $device=iphone → 这部 iPhone 无法验证你的身份。请再试一次。
+
+approval/line_no_finger
+  $device=android_phone → 在这部手机上验证身份需要指纹或面容，只有锁屏密码还不够。请在手机设置中添加。
+  $device=computer → 在这台电脑上验证身份需要指纹或面容，只有密码还不够。请在电脑设置中添加。
+  $device=ipad → 在这台 iPad 上验证身份需要指纹或面容，只有锁屏密码还不够。请在“设置”中添加。
+  $device=iphone → 在这部 iPhone 上验证身份需要指纹或面容，只有锁屏密码还不够。请在“设置”中添加。
+
+approval/line_no_screen_lock
+  $device=android_phone → 这部手机上没有设定锁屏密码，因此无法验证你的身份。请在手机设置中设定一个。
+  $device=computer → 这台电脑上没有设定密码，因此无法验证你的身份。请在电脑设置中设定一个。
+  $device=ipad → 这台 iPad 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
+  $device=iphone → 这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
+
+approval/line_no_sensor
+  $device=android_phone → 这部手机无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=computer → 这台电脑无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=ipad → 这台 iPad 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=iphone → 这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+
+approval/line_not_answered
+  这个请求没有得到回答。请再试一次。
+
+approval/line_not_offered
+  这个选项已不再提供。请重新打开卡片。
+
+approval/line_not_sent
+  $home=[unnamed] → 没有发送任何内容。无法连接电脑。
+  $home=studio → 没有发送任何内容。无法连接 studio。
+
+approval/line_nothing_approved
+  没有批准任何内容。身份验证没有完成。
+
+approval/line_phone_not_accepted
+  $device=android_phone, $home=[unnamed] → 这部手机无法回答那台电脑上的批准请求。
+  $device=android_phone, $home=studio → 这部手机无法回答 studio 上的批准请求。
+  $device=computer, $home=[unnamed] → 这台电脑无法回答那台电脑上的批准请求。
+  $device=computer, $home=studio → 这台电脑无法回答 studio 上的批准请求。
+  $device=ipad, $home=[unnamed] → 这台 iPad 无法回答那台电脑上的批准请求。
+  $device=ipad, $home=studio → 这台 iPad 无法回答 studio 上的批准请求。
+  $device=iphone, $home=[unnamed] → 这部 iPhone 无法回答那台电脑上的批准请求。
+  $device=iphone, $home=studio → 这部 iPhone 无法回答 studio 上的批准请求。
+
+approval/line_replaced
+  在你打开期间，这个请求有了变化。请重新查看。
+
+approval/line_wrong_choices
+  无法发送这个选择。请查看卡片，然后重新选择。
+
+approval/media_allow_once
+  批准一次
+
+approval/media_deny
+  拒绝
+
+approval/name_alone
+  $text=Harbour Studio → Harbour Studio
+
+approval/no_not_read_yet
+  $home=[unnamed] → 正在电脑上检查这个请求…
+  $home=studio → 正在 studio 上检查这个请求…
+
+approval/no_too_old
+  $home=[unnamed] → 要在这里批准，请先更新电脑上的 CortexKit。
+  $home=studio → 要在这里批准，请先更新 studio 上的 CortexKit。
+
+approval/offer_armed
+  再次轻点即可允许
+
+approval/offer_armed_danger
+  再次轻点，将允许范围大得多的访问
+
+approval/offer_armed_decline
+  再次轻点即可选择此项
+
+approval/offer_checks
+  需要验证身份才能批准
+
+approval/offer_danger
+  危险区域
+
+approval/offer_danger_explained
+  这些选项允许的内容远远超出这个请求的需要。
+
+approval/only_app_not_proven
+  $device=android_phone → 这部手机无法证明自己运行的是官方 Alfonso 应用，因此不能批准运行这条命令。你仍可以拒绝。
+  $device=computer → 这台电脑无法证明自己运行的是官方 Alfonso 应用，因此不能批准运行这条命令。你仍可以拒绝。
+  $device=ipad → 这台 iPad 无法证明自己运行的是官方 Alfonso 应用，因此不能批准运行这条命令。你仍可以拒绝。
+  $device=iphone → 这部 iPhone 无法证明自己运行的是官方 Alfonso 应用，因此不能批准运行这条命令。你仍可以拒绝。
+
+approval/only_hidden
+  $device=android_phone → 这个请求含有这部手机无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+  $device=computer → 这个请求含有这台电脑无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+  $device=ipad → 这个请求含有这台 iPad 无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+  $device=iphone → 这个请求含有这部 iPhone 无法显示的字符，因此不能在这里允许。你仍可以拒绝。
+
+approval/only_input
+  这个请求需要输入内容，但这个版本的 Alfonso 还不支持。你仍可以拒绝。
+
+approval/only_no_computer
+  $device=android_phone → 这部手机无法确定这个请求涉及哪台电脑，因此不能在这里允许。你仍可以拒绝。
+  $device=computer → 这台电脑无法确定这个请求涉及哪台电脑，因此不能在这里允许。你仍可以拒绝。
+  $device=ipad → 这台 iPad 无法确定这个请求涉及哪台电脑，因此不能在这里允许。你仍可以拒绝。
+  $device=iphone → 这部 iPhone 无法确定这个请求涉及哪台电脑，因此不能在这里允许。你仍可以拒绝。
+
+approval/only_unanswerable
+  这个版本的 Alfonso 无法读取这个请求，因此不能在这里回答。
+
+approval/only_unreadable
+  $asker=fonso, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=fonso, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=nobody → 这个版本的 Alfonso 无法读取这个请求，因此不能在这里允许。你仍可以拒绝。
+  $asker=program, $program=Backup Helper → 这个版本的 Alfonso 无法读取 Backup Helper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=program_on_home, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=program_on_home, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=quick → 这个版本的 Alfonso 无法读取一个快速聊天请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=something_on_home, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=something_on_home, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=unknown_fonso, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=unknown_fonso, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=unknown_worker, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=unknown_worker, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=worker, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 的辅助智能体请求的内容，因此不能在这里允许。你仍可以拒绝。
+  $asker=worker, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 的一个辅助智能体请求的内容，因此不能在这里允许。你仍可以拒绝。
+
+approval/outcome_chat_ended
+  已批准，但没有运行：在此之前，Fonso 的聊天已经结束。
+
+approval/outcome_done
+  已完成
+
+approval/outcome_newer
+  已批准。请更新应用，查看之后的结果。
+
+approval/outcome_not_done
+  已批准，但没有运行。
+
+approval/outcome_not_recorded
+  已批准，但没有运行：电脑未能记录这项权限。
+
+approval/outcome_refused
+  已批准，但没有运行：在即将运行时被拒绝。
+
+approval/outcome_settings_allowed
+  电脑会先检查这次批准，然后才会更改设置。
+
+approval/outcome_target_gone
+  已批准，但没有运行：操作的对象已不存在。
+
+approval/outcome_unknown
+  已批准，结果未知
+
+approval/outcome_vault_access_allowed
+  它现在可以使用这项访问权限。
+
+approval/outcome_vault_access_new_plugin
+  这个插件现在可以登录。
+
+approval/outcome_waiting
+  正在等待 Fonso 采取行动。
+
+approval/parts
+  $first=Allow, $second=For a day → Allow · For a day
+
+approval/pick_at_least
+  $minimum=0 → 至少选择 0 项
+  $minimum=1 → 至少选择 1 项
+  $minimum=2 → 至少选择 2 项
+  $minimum=5 → 至少选择 5 项
+
+approval/pick_between
+  $maximum=0, $minimum=0 → 选择 0 至 0 项
+  $maximum=0, $minimum=1 → 选择 1 至 0 项
+  $maximum=0, $minimum=2 → 选择 2 至 0 项
+  $maximum=0, $minimum=5 → 选择 5 至 0 项
+  $maximum=1, $minimum=0 → 选择 0 至 1 项
+  $maximum=1, $minimum=1 → 选择 1 至 1 项
+  $maximum=1, $minimum=2 → 选择 2 至 1 项
+  $maximum=1, $minimum=5 → 选择 5 至 1 项
+  $maximum=2, $minimum=0 → 选择 0 至 2 项
+  $maximum=2, $minimum=1 → 选择 1 至 2 项
+  $maximum=2, $minimum=2 → 选择 2 至 2 项
+  $maximum=2, $minimum=5 → 选择 5 至 2 项
+  $maximum=5, $minimum=0 → 选择 0 至 5 项
+  $maximum=5, $minimum=1 → 选择 1 至 5 项
+  $maximum=5, $minimum=2 → 选择 2 至 5 项
+  $maximum=5, $minimum=5 → 选择 5 至 5 项
+
+approval/pick_exactly
+  $count=0 → 选择 0 项
+  $count=1 → 选择 1 项
+  $count=2 → 选择 2 项
+  $count=5 → 选择 5 项
+
+approval/pick_first_in
+  $section=Accounts → 请先在“Accounts”中选择。
+
+approval/pick_first_one
+  $noun=mailbox → 请先选择 1 项：mailbox。
+
+approval/pick_first_some
+  $noun=mailbox → 请先至少选择 1 项：mailbox。
+
+approval/pick_more
+  $count=0 → 另有 0 项，只有选择全部时才包含。
+  $count=1 → 另有 1 项，只有选择全部时才包含。
+  $count=2 → 另有 2 项，只有选择全部时才包含。
+  $count=5 → 另有 5 项，只有选择全部时才包含。
+
+approval/pick_more_mailboxes
+  $count=0 → 另有 0 个邮箱，只有选择整个账户时才包含。
+  $count=1 → 另有 1 个邮箱，只有选择整个账户时才包含。
+  $count=2 → 另有 2 个邮箱，只有选择整个账户时才包含。
+  $count=5 → 另有 5 个邮箱，只有选择整个账户时才包含。
+
+approval/pick_no_new
+  $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内。
+
+approval/pick_no_new_mailboxes
+  $account=Work Mail → Work Mail 中以后新增的邮箱不再包含在内。
+
+approval/pick_no_new_mailboxes_nor_more
+  $account=Work Mail, $count=0 → Work Mail 中以后新增的邮箱不再包含在内，未列出的 0 个邮箱也不包含。
+  $account=Work Mail, $count=1 → Work Mail 中以后新增的邮箱不再包含在内，未列出的 1 个邮箱也不包含。
+  $account=Work Mail, $count=2 → Work Mail 中以后新增的邮箱不再包含在内，未列出的 2 个邮箱也不包含。
+  $account=Work Mail, $count=5 → Work Mail 中以后新增的邮箱不再包含在内，未列出的 5 个邮箱也不包含。
+
+approval/pick_no_new_nor_more
+  $count=0, $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内，未列出的 0 项也不包含。
+  $count=1, $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内，未列出的 1 项也不包含。
+  $count=2, $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内，未列出的 2 项也不包含。
+  $count=5, $thing=Photo Library → Photo Library 中以后新增的内容不再包含在内，未列出的 5 项也不包含。
+
+approval/pick_none
+  不能选择任何项
+
+approval/pick_one_or_two
+  选择 1 或 2 项
+
+approval/pick_stays_out
+  不包含，除非你勾选
+
+approval/pick_too_many
+  $maximum=0 → 逐项勾选时，最多可选 0 项。
+  $maximum=1 → 逐项勾选时，最多可选 1 项。
+  $maximum=2 → 逐项勾选时，最多可选 2 项。
+  $maximum=5 → 逐项勾选时，最多可选 5 项。
+
+approval/pick_up_to
+  $maximum=0 → 最多选择 0 项
+  $maximum=1 → 最多选择 1 项
+  $maximum=2 → 最多选择 2 项
+  $maximum=5 → 最多选择 5 项
+
+approval/programs_ask
+  始终允许这些程序用于此项目吗？
+
+approval/programs_ask_worktrees
+  始终允许这些程序用于此项目及它的其他工作树吗？
+
+approval/programs_from_now_on
+  从现在起
+
+approval/programs_hidden
+  $device=android_phone → 这些程序或文件夹含有这部手机无法显示的字符，因此不能在这里允许。
+  $device=computer → 这些程序或文件夹含有这台电脑无法显示的字符，因此不能在这里允许。
+  $device=ipad → 这些程序或文件夹含有这台 iPad 无法显示的字符，因此不能在这里允许。
+  $device=iphone → 这些程序或文件夹含有这部 iPhone 无法显示的字符，因此不能在这里允许。
+
+approval/programs_not_plain
+  这些程序或文件夹没有写成普通的路径，因此不能在这里允许。
+
+approval/programs_programs
+  程序
+
+approval/programs_project
+  项目
+
+approval/programs_warning
+  Fonso 可以利用这些程序的选项或项目的构建文件，让程序运行任何代码，并拥有与你相同的全部访问权限。
+
+approval/programs_worktrees
+  也适用于此项目的其他工作树
+
+approval/quick_project
+  $project=Orchard Photos → 在项目“Orchard Photos”中
+
+approval/quoted
+  $text=Harbour Studio → “Harbour Studio”
+
+approval/request_calls_itself
+  $name=Harbour → 这个请求自称“Harbour”。
+
+approval/send_answer_again
+  再次发送回答
+
+approval/settings_expired
+  这个请求已结束，没有得到回答
+
+approval/settings_keep
+  保留已批准的设置
+
+approval/settings_still_wait
+  这些更改仍待批准，之后会有新的请求。
+
+approval/settings_undo
+  还原更改
+
+approval/sign_in_button_there
+  登录按钮在那台电脑上，就在 Alfonso 的这张卡片中。
+
+approval/source_in
+  $programming_language=TypeScript → 源代码（TypeScript）
+
+approval/text_changed
+  文本已更改。请重新阅读。
+
+approval/text_not_opened
+  无法打开文本。
+
+approval/text_opening
+  正在打开…
+
+approval/text_scroll
+  向下滚动到底部才能允许
+
+approval/text_shown_here
+  $label=Details → Details · 仅在这里显示
+
+approval/ticks_not_read
+  无法读取这会允许什么。请再试一次。
+
+approval/ticks_reading
+  正在读取这会允许什么…
+
+approval/ticks_to_the_end
+  请滚动到底部，查看你将允许的内容。
+
+approval/try_again
+  再试一次
+
+approval/vault_asking
+  $home=[unnamed] → 正在询问电脑上的保险库…
+  $home=studio → 正在询问 studio 上的保险库…
+
+approval/vault_can_close
+  你可以关闭这个页面。
+
+approval/vault_maybe
+  这个请求可能已得到允许。如果仍然需要，会再次询问你。请查看“权限”。
+
+approval/vault_not_heard
+  $asker=fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
+  $asker=fonso, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
+  $asker=nobody → 已允许，但 Fonso 还没有收到通知。请查看“权限”。
+  $asker=program, $program=Backup Helper → 已允许，但 Backup Helper 还没有收到通知。请查看“权限”。
+  $asker=program_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
+  $asker=program_on_home, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
+  $asker=quick → 已允许，但一个快速聊天还没有收到通知。请查看“权限”。
+  $asker=something_on_home, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
+  $asker=something_on_home, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
+  $asker=unknown_fonso, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
+  $asker=unknown_fonso, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
+  $asker=unknown_worker, $fonso=[unnamed] → 已允许，但一个 Fonso 还没有收到通知。请查看“权限”。
+  $asker=unknown_worker, $fonso=Juniper → 已允许，但 Juniper 还没有收到通知。请查看“权限”。
+  $asker=worker, $fonso=[unnamed] → 已允许，但一个 Fonso 的辅助智能体还没有收到通知。请查看“权限”。
+  $asker=worker, $fonso=Juniper → 已允许，但 Juniper 的一个辅助智能体还没有收到通知。请查看“权限”。
+
+approval/vault_telling
+  $asker=fonso, $fonso=[unnamed] → 正在通知一个 Fonso…
+  $asker=fonso, $fonso=Juniper → 正在通知 Juniper…
+  $asker=nobody → 正在通知 Fonso…
+  $asker=program, $program=Backup Helper → 正在通知 Backup Helper…
+  $asker=program_on_home, $fonso=[unnamed] → 正在通知一个 Fonso…
+  $asker=program_on_home, $fonso=Juniper → 正在通知 Juniper…
+  $asker=quick → 正在通知一个快速聊天…
+  $asker=something_on_home, $fonso=[unnamed] → 正在通知一个 Fonso…
+  $asker=something_on_home, $fonso=Juniper → 正在通知 Juniper…
+  $asker=unknown_fonso, $fonso=[unnamed] → 正在通知一个 Fonso…
+  $asker=unknown_fonso, $fonso=Juniper → 正在通知 Juniper…
+  $asker=unknown_worker, $fonso=[unnamed] → 正在通知一个 Fonso…
+  $asker=unknown_worker, $fonso=Juniper → 正在通知 Juniper…
+  $asker=worker, $fonso=[unnamed] → 正在通知一个 Fonso 的辅助智能体…
+  $asker=worker, $fonso=Juniper → 正在通知 Juniper 的一个辅助智能体…
+
+approval/vault_unsure
+  $home=[unnamed] → 电脑可能已经允许了。同一个回答会再次发送，但只计算一次。
+  $home=studio → studio 可能已经允许了。同一个回答会再次发送，但只计算一次。
+
+approval/who_asks
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso 有事询问
+  $asker=fonso, $fonso=Juniper → Juniper 有事询问
+  $asker=nobody → 需要批准
+  $asker=program, $program=Backup Helper → Backup Helper 有事询问
+  $asker=program_on_home, $fonso=[unnamed] → 一个 Fonso 有事询问
+  $asker=program_on_home, $fonso=Juniper → Juniper 有事询问
+  $asker=quick → 一个快速聊天有事询问
+  $asker=something_on_home, $fonso=[unnamed] → 一个 Fonso 有事询问
+  $asker=something_on_home, $fonso=Juniper → Juniper 有事询问
+  $asker=unknown_fonso, $fonso=[unnamed] → 一个 Fonso 有事询问
+  $asker=unknown_fonso, $fonso=Juniper → Juniper 有事询问
+  $asker=unknown_worker, $fonso=[unnamed] → 一个 Fonso 有事询问
+  $asker=unknown_worker, $fonso=Juniper → Juniper 有事询问
+  $asker=worker, $fonso=[unnamed] → 一个辅助智能体有事询问
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体有事询问
+
+approval/why_in_words
+  $fonso=[unnamed] → 原因（Fonso 的原话）
+  $fonso=Juniper → 原因（Juniper 的原话）
+
+approval/check_requester
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → 一个 Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $program=Backup Helper → Backup Helper
+  $asker=program_on_home, $fonso=[unnamed] → 一个 Fonso
+  $asker=program_on_home, $fonso=Juniper → Juniper
+  $asker=quick → 快速聊天
+  $asker=something_on_home, $fonso=[unnamed] → 一个 Fonso
+  $asker=something_on_home, $fonso=Juniper → Juniper
+  $asker=unknown_fonso, $fonso=[unnamed] → 一个 Fonso
+  $asker=unknown_fonso, $fonso=Juniper → Juniper
+  $asker=unknown_worker, $fonso=[unnamed] → 一个 Fonso
+  $asker=unknown_worker, $fonso=Juniper → Juniper
+  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体
+
+glance/glance_from
+  $home=[unnamed] → 来自电脑
+  $home=studio → 来自 studio
+
+glance/glance_media
+  $cost=Cost: USD 0.04, $fonso=[unnamed], $output=one 10-second video → Cost: USD 0.04 · 一个 Fonso：“one 10-second video”
+  $cost=Cost: USD 0.04, $fonso=Juniper, $output=one 10-second video → Cost: USD 0.04 · Juniper：“one 10-second video”
+
+glance/glance_media_no_output
+  $cost=Cost: USD 0.04, $fonso=[unnamed] → Cost: USD 0.04 · 一个 Fonso
+  $cost=Cost: USD 0.04, $fonso=Juniper → Cost: USD 0.04 · Juniper
+
+glance/glance_recovery_file
+  创建用于恢复的通行密钥文件
+
+glance/glance_spending
+  已达到支出限额。
+
+glance/glance_unreadable
+  这个版本的 Alfonso 无法读取这个请求。
+
+glance/module_asks
+  $module=aft → “智能体基础工具”有事询问
+  $module=astrocyte → “支出跟踪”有事询问
+  $module=basal → “自动化”有事询问
+  $module=broca → “模型运行器”有事询问
+  $module=callosum → “已连接的设备”有事询问
+  $module=cerebellum → “浏览器与电脑使用”有事询问
+  $module=cingulate → “批准”有事询问
+  $module=ckbus → “消息总线”有事询问
+  $module=claustrum → “凭据保险库”有事询问
+  $module=colliculus → “语音与媒体”有事询问
+  $module=core → CortexKit 有事询问
+  $module=engram → “备份与恢复”有事询问
+  $module=entorhinal → “Fonso 与项目”有事询问
+  $module=fusiform → “模型目录”有事询问
+  $module=inspect → “进程检查器”有事询问
+  $module=insula → “用量限额”有事询问
+  $module=magic_context → “上下文与记忆管理”有事询问
+  $module=mcp → “MCP 网关”有事询问
+  $module=motor → “远程构建”有事询问
+  $module=nats_hub → “消息总线中心”有事询问
+  $module=nats_server → “消息总线服务器”有事询问
+  $module=occipital → “聊天视图”有事询问
+  $module=other_service → “未命名的服务”有事询问
+  $module=plexus → “服务连接”有事询问
+  $module=prefrontal → “智能体协调”有事询问
+  $module=striatum → “AI 模型路由”有事询问
+  $module=synapse → “本地 AI 引擎”有事询问
+  $module=thalamus → “第三方智能体程序”有事询问
+  $module=wernicke → “聊天机器人”有事询问
+
+media/media_a_day
+  $amount=USD 0.04 → 每天 USD 0.04
+
+media/media_a_month
+  $amount=USD 0.04 → 每月 USD 0.04
+
+media/media_a_project
+  一个项目
+
+media/media_a_provider
+  $device=android_phone → 这部手机无法识别的提供商
+  $device=computer → 这台电脑无法识别的提供商
+  $device=ipad → 这台 iPad 无法识别的提供商
+  $device=iphone → 这部 iPhone 无法识别的提供商
+
+media/media_a_sign_in
+  一个登录
+
+media/media_a_workspace
+  一个工作区
+
+media/media_all
+  所有生成的媒体
+
+media/media_ask_every_time
+  每次都询问
+
+media/media_asked_by
+  询问你的原因
+
+media/media_cost
+  费用
+
+media/media_cost_short
+  $amount=USD 0.04 → 费用：USD 0.04
+
+media/media_default_ask
+  没有设定媒体预算 · 每次都询问（默认）
+
+media/media_estimate_short
+  $amount=USD 0.04, $reserved=USD 0.05 → 预计费用：USD 0.04 · 将预留：USD 0.05
+
+media/media_estimated_cost
+  预计费用
+
+media/media_everyone
+  所有 Fonso
+
+media/media_exceeds
+  $allowances=0, $limits=0 → 这个请求会超出 0 项支出限额。
+  $allowances=0, $limits=1 → 这个请求会超出 1 项支出限额。
+  $allowances=0, $limits=2 → 这个请求会超出 2 项支出限额。
+  $allowances=0, $limits=5 → 这个请求会超出 5 项支出限额。
+  $allowances=1, $limits=0 → 这个请求会超出 1 项媒体预算。
+  $allowances=1, $limits=1 → 这个请求会超出 1 项媒体预算和 1 项支出限额。
+  $allowances=1, $limits=2 → 这个请求会超出 1 项媒体预算和 2 项支出限额。
+  $allowances=1, $limits=5 → 这个请求会超出 1 项媒体预算和 5 项支出限额。
+  $allowances=2, $limits=0 → 这个请求会超出 2 项媒体预算。
+  $allowances=2, $limits=1 → 这个请求会超出 2 项媒体预算和 1 项支出限额。
+  $allowances=2, $limits=2 → 这个请求会超出 2 项媒体预算和 2 项支出限额。
+  $allowances=2, $limits=5 → 这个请求会超出 2 项媒体预算和 5 项支出限额。
+  $allowances=5, $limits=0 → 这个请求会超出 5 项媒体预算。
+  $allowances=5, $limits=1 → 这个请求会超出 5 项媒体预算和 1 项支出限额。
+  $allowances=5, $limits=2 → 这个请求会超出 5 项媒体预算和 2 项支出限额。
+  $allowances=5, $limits=5 → 这个请求会超出 5 项媒体预算和 5 项支出限额。
+
+media/media_images
+  图片
+
+media/media_left
+  $amount=USD 0.04 → 剩余 USD 0.04
+
+media/media_may_cost_more
+  提供商实际收取的费用可能高于预留金额。
+
+media/media_model
+  模型
+
+media/media_fonso_label
+  $fonso=[unnamed] → 一个 Fonso
+  $fonso=Juniper → Juniper
+
+media/media_music
+  音乐
+
+media/media_one_off
+  $amount=USD 0.04 → 一次性 USD 0.04
+
+media/media_only_this_one
+  “批准一次”仅适用于这个请求。
+
+media/media_other
+  其他媒体
+
+media/media_speech
+  语音
+
+media/media_spending_limit
+  支出限额
+
+media/media_to_reserve
+  $amount=USD 0.04, $reserved=USD 0.05 → USD 0.04 · 将预留 USD 0.05
+
+media/media_transcription
+  转写
+
+media/media_unshown
+  $device=android_phone → 无法在这部手机上显示
+  $device=computer → 无法在这台电脑上显示
+  $device=ipad → 无法在这台 iPad 上显示
+  $device=iphone → 无法在这部 iPhone 上显示
+
+media/media_video
+  视频
+
+media/media_wants
+  $fonso=[unnamed], $output=one 10-second video → 一个 Fonso 想生成“one 10-second video”
+  $fonso=Juniper, $output=one 10-second video → Juniper 想生成“one 10-second video”
+
+media/media_wants_unnamed
+  $fonso=[unnamed] → 一个 Fonso 想生成媒体内容
+  $fonso=Juniper → Juniper 想生成媒体内容
+
+media/spending_for
+  $fonso=Juniper → 计入 Juniper 的支出
+
+settings/applies_core
+  $home=[unnamed] → 电脑上的 CortexKit 重新启动后生效
+  $home=studio → studio 上的 CortexKit 重新启动后生效
+
+settings/applies_new_chats
+  对新聊天生效
+
+settings/applies_next
+  $module=aft → “智能体基础工具”下次启动时生效
+  $module=astrocyte → “支出跟踪”下次启动时生效
+  $module=basal → “自动化”下次启动时生效
+  $module=broca → “模型运行器”下次启动时生效
+  $module=callosum → “已连接的设备”下次启动时生效
+  $module=cerebellum → “浏览器与电脑使用”下次启动时生效
+  $module=cingulate → “批准”下次启动时生效
+  $module=ckbus → “消息总线”下次启动时生效
+  $module=claustrum → “凭据保险库”下次启动时生效
+  $module=colliculus → “语音与媒体”下次启动时生效
+  $module=core → CortexKit 下次启动时生效
+  $module=engram → “备份与恢复”下次启动时生效
+  $module=entorhinal → “Fonso 与项目”下次启动时生效
+  $module=fusiform → “模型目录”下次启动时生效
+  $module=inspect → “进程检查器”下次启动时生效
+  $module=insula → “用量限额”下次启动时生效
+  $module=magic_context → “上下文与记忆管理”下次启动时生效
+  $module=mcp → “MCP 网关”下次启动时生效
+  $module=motor → “远程构建”下次启动时生效
+  $module=nats_hub → “消息总线中心”下次启动时生效
+  $module=nats_server → “消息总线服务器”下次启动时生效
+  $module=occipital → “聊天视图”下次启动时生效
+  $module=other_service → “未命名的服务”下次启动时生效
+  $module=plexus → “服务连接”下次启动时生效
+  $module=prefrontal → “智能体协调”下次启动时生效
+  $module=striatum → “AI 模型路由”下次启动时生效
+  $module=synapse → “本地 AI 引擎”下次启动时生效
+  $module=thalamus → “第三方智能体程序”下次启动时生效
+  $module=wernicke → “聊天机器人”下次启动时生效
+
+settings/applies_now
+  批准后立即生效
+
+settings/applies_reconnect
+  $module=aft → “智能体基础工具”重新连接后生效
+  $module=astrocyte → “支出跟踪”重新连接后生效
+  $module=basal → “自动化”重新连接后生效
+  $module=broca → “模型运行器”重新连接后生效
+  $module=callosum → “已连接的设备”重新连接后生效
+  $module=cerebellum → “浏览器与电脑使用”重新连接后生效
+  $module=cingulate → “批准”重新连接后生效
+  $module=ckbus → “消息总线”重新连接后生效
+  $module=claustrum → “凭据保险库”重新连接后生效
+  $module=colliculus → “语音与媒体”重新连接后生效
+  $module=core → CortexKit 重新连接后生效
+  $module=engram → “备份与恢复”重新连接后生效
+  $module=entorhinal → “Fonso 与项目”重新连接后生效
+  $module=fusiform → “模型目录”重新连接后生效
+  $module=inspect → “进程检查器”重新连接后生效
+  $module=insula → “用量限额”重新连接后生效
+  $module=magic_context → “上下文与记忆管理”重新连接后生效
+  $module=mcp → “MCP 网关”重新连接后生效
+  $module=motor → “远程构建”重新连接后生效
+  $module=nats_hub → “消息总线中心”重新连接后生效
+  $module=nats_server → “消息总线服务器”重新连接后生效
+  $module=occipital → “聊天视图”重新连接后生效
+  $module=other_service → “未命名的服务”重新连接后生效
+  $module=plexus → “服务连接”重新连接后生效
+  $module=prefrontal → “智能体协调”重新连接后生效
+  $module=striatum → “AI 模型路由”重新连接后生效
+  $module=synapse → “本地 AI 引擎”重新连接后生效
+  $module=thalamus → “第三方智能体程序”重新连接后生效
+  $module=wernicke → “聊天机器人”重新连接后生效
+
+settings/applies_restart
+  $module=aft → “智能体基础工具”重新启动后生效
+  $module=astrocyte → “支出跟踪”重新启动后生效
+  $module=basal → “自动化”重新启动后生效
+  $module=broca → “模型运行器”重新启动后生效
+  $module=callosum → “已连接的设备”重新启动后生效
+  $module=cerebellum → “浏览器与电脑使用”重新启动后生效
+  $module=cingulate → “批准”重新启动后生效
+  $module=ckbus → “消息总线”重新启动后生效
+  $module=claustrum → “凭据保险库”重新启动后生效
+  $module=colliculus → “语音与媒体”重新启动后生效
+  $module=core → CortexKit 重新启动后生效
+  $module=engram → “备份与恢复”重新启动后生效
+  $module=entorhinal → “Fonso 与项目”重新启动后生效
+  $module=fusiform → “模型目录”重新启动后生效
+  $module=inspect → “进程检查器”重新启动后生效
+  $module=insula → “用量限额”重新启动后生效
+  $module=magic_context → “上下文与记忆管理”重新启动后生效
+  $module=mcp → “MCP 网关”重新启动后生效
+  $module=motor → “远程构建”重新启动后生效
+  $module=nats_hub → “消息总线中心”重新启动后生效
+  $module=nats_server → “消息总线服务器”重新启动后生效
+  $module=occipital → “聊天视图”重新启动后生效
+  $module=other_service → “未命名的服务”重新启动后生效
+  $module=plexus → “服务连接”重新启动后生效
+  $module=prefrontal → “智能体协调”重新启动后生效
+  $module=striatum → “AI 模型路由”重新启动后生效
+  $module=synapse → “本地 AI 引擎”重新启动后生效
+  $module=thalamus → “第三方智能体程序”重新启动后生效
+  $module=wernicke → “聊天机器人”重新启动后生效
+
+settings/applies_unknown
+  不清楚何时生效
+
+settings/changed_by
+  $asker=fonso, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=fonso, $fonso=Juniper → 由 Juniper 更改
+  $asker=nobody, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=nobody, $fonso=Juniper → 由 Juniper 更改
+  $asker=program, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=program, $fonso=Juniper → 由 Juniper 更改
+  $asker=program_on_home, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=program_on_home, $fonso=Juniper → 由 Juniper 更改
+  $asker=quick → 在一个快速聊天中更改
+  $asker=something_on_home, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=something_on_home, $fonso=Juniper → 由 Juniper 更改
+  $asker=unknown_fonso, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=unknown_fonso, $fonso=Juniper → 由 Juniper 更改
+  $asker=unknown_worker, $fonso=[unnamed] → 由一个 Fonso 更改
+  $asker=unknown_worker, $fonso=Juniper → 由 Juniper 更改
+  $asker=worker, $fonso=[unnamed] → 由一个 Fonso 的辅助智能体更改
+  $asker=worker, $fonso=Juniper → 由 Juniper 的一个辅助智能体更改
+
+settings/changed_others
+  另有其他人或程序也更改过它。
+
+settings/changed_unknown
+  不清楚是谁更改的。
+
+settings/changed_while
+  $asker=fonso, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=fonso, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=nobody, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=nobody, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=program, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=program, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=program_on_home, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=program_on_home, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=quick → 更改发生时，一个快速聊天正在运行一条命令。
+  $asker=something_on_home, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=something_on_home, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=unknown_fonso, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=unknown_fonso, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=unknown_worker, $fonso=[unnamed] → 更改发生时，一个 Fonso 正在运行一条命令。
+  $asker=unknown_worker, $fonso=Juniper → 更改发生时，Juniper 正在运行一条命令。
+  $asker=worker, $fonso=[unnamed] → 更改发生时，一个 Fonso 的辅助智能体正在运行一条命令。
+  $asker=worker, $fonso=Juniper → 更改发生时，Juniper 的一个辅助智能体正在运行一条命令。
+
+settings/changed_wrote
+  $asker=fonso, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=nobody, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=nobody, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=program, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=program, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=program_on_home, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=program_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=quick, $text=Set the limit to 5 → 快速聊天写道：“Set the limit to 5”
+  $asker=something_on_home, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=something_on_home, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=unknown_fonso, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=unknown_fonso, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=unknown_worker, $fonso=[unnamed], $text=Set the limit to 5 → 一个 Fonso 写道：“Set the limit to 5”
+  $asker=unknown_worker, $fonso=Juniper, $text=Set the limit to 5 → Juniper 写道：“Set the limit to 5”
+  $asker=worker, $text=Set the limit to 5 → 辅助智能体写道：“Set the limit to 5”
+
+settings/effect_core
+  $home=[unnamed] → 重新启动电脑上的 CortexKit
+  $home=studio → 重新启动 studio 上的 CortexKit
+
+settings/effect_goes_back
+  设置会恢复到以前的版本。
+
+settings/effect_matches
+  之后，电脑会应用新的设置。CortexKit 的某些部分可能会随之启动、停止或重新启动。
+
+settings/effect_reconnect
+  $module=aft → “智能体基础工具”现有的连接会断开，然后重新建立。
+  $module=astrocyte → “支出跟踪”现有的连接会断开，然后重新建立。
+  $module=basal → “自动化”现有的连接会断开，然后重新建立。
+  $module=broca → “模型运行器”现有的连接会断开，然后重新建立。
+  $module=callosum → “已连接的设备”现有的连接会断开，然后重新建立。
+  $module=cerebellum → “浏览器与电脑使用”现有的连接会断开，然后重新建立。
+  $module=cingulate → “批准”现有的连接会断开，然后重新建立。
+  $module=ckbus → “消息总线”现有的连接会断开，然后重新建立。
+  $module=claustrum → “凭据保险库”现有的连接会断开，然后重新建立。
+  $module=colliculus → “语音与媒体”现有的连接会断开，然后重新建立。
+  $module=core → CortexKit 现有的连接会断开，然后重新建立。
+  $module=engram → “备份与恢复”现有的连接会断开，然后重新建立。
+  $module=entorhinal → “Fonso 与项目”现有的连接会断开，然后重新建立。
+  $module=fusiform → “模型目录”现有的连接会断开，然后重新建立。
+  $module=inspect → “进程检查器”现有的连接会断开，然后重新建立。
+  $module=insula → “用量限额”现有的连接会断开，然后重新建立。
+  $module=magic_context → “上下文与记忆管理”现有的连接会断开，然后重新建立。
+  $module=mcp → “MCP 网关”现有的连接会断开，然后重新建立。
+  $module=motor → “远程构建”现有的连接会断开，然后重新建立。
+  $module=nats_hub → “消息总线中心”现有的连接会断开，然后重新建立。
+  $module=nats_server → “消息总线服务器”现有的连接会断开，然后重新建立。
+  $module=occipital → “聊天视图”现有的连接会断开，然后重新建立。
+  $module=other_service → “未命名的服务”现有的连接会断开，然后重新建立。
+  $module=plexus → “服务连接”现有的连接会断开，然后重新建立。
+  $module=prefrontal → “智能体协调”现有的连接会断开，然后重新建立。
+  $module=striatum → “AI 模型路由”现有的连接会断开，然后重新建立。
+  $module=synapse → “本地 AI 引擎”现有的连接会断开，然后重新建立。
+  $module=thalamus → “第三方智能体程序”现有的连接会断开，然后重新建立。
+  $module=wernicke → “聊天机器人”现有的连接会断开，然后重新建立。
+
+settings/effect_restart
+  $module=aft → 重新启动“智能体基础工具”
+  $module=astrocyte → 重新启动“支出跟踪”
+  $module=basal → 重新启动“自动化”
+  $module=broca → 重新启动“模型运行器”
+  $module=callosum → 重新启动“已连接的设备”
+  $module=cerebellum → 重新启动“浏览器与电脑使用”
+  $module=cingulate → 重新启动“批准”
+  $module=ckbus → 重新启动“消息总线”
+  $module=claustrum → 重新启动“凭据保险库”
+  $module=colliculus → 重新启动“语音与媒体”
+  $module=core → 重新启动 CortexKit
+  $module=engram → 重新启动“备份与恢复”
+  $module=entorhinal → 重新启动“Fonso 与项目”
+  $module=fusiform → 重新启动“模型目录”
+  $module=inspect → 重新启动“进程检查器”
+  $module=insula → 重新启动“用量限额”
+  $module=magic_context → 重新启动“上下文与记忆管理”
+  $module=mcp → 重新启动“MCP 网关”
+  $module=motor → 重新启动“远程构建”
+  $module=nats_hub → 重新启动“消息总线中心”
+  $module=nats_server → 重新启动“消息总线服务器”
+  $module=occipital → 重新启动“聊天视图”
+  $module=other_service → 重新启动“未命名的服务”
+  $module=plexus → 重新启动“服务连接”
+  $module=prefrontal → 重新启动“智能体协调”
+  $module=striatum → 重新启动“AI 模型路由”
+  $module=synapse → 重新启动“本地 AI 引擎”
+  $module=thalamus → 重新启动“第三方智能体程序”
+  $module=wernicke → 重新启动“聊天机器人”
+
+settings/effect_together
+  $module=aft → “智能体基础工具”的所有新设置会同时生效。
+  $module=astrocyte → “支出跟踪”的所有新设置会同时生效。
+  $module=basal → “自动化”的所有新设置会同时生效。
+  $module=broca → “模型运行器”的所有新设置会同时生效。
+  $module=callosum → “已连接的设备”的所有新设置会同时生效。
+  $module=cerebellum → “浏览器与电脑使用”的所有新设置会同时生效。
+  $module=cingulate → “批准”的所有新设置会同时生效。
+  $module=ckbus → “消息总线”的所有新设置会同时生效。
+  $module=claustrum → “凭据保险库”的所有新设置会同时生效。
+  $module=colliculus → “语音与媒体”的所有新设置会同时生效。
+  $module=core → CortexKit 的所有新设置会同时生效。
+  $module=engram → “备份与恢复”的所有新设置会同时生效。
+  $module=entorhinal → “Fonso 与项目”的所有新设置会同时生效。
+  $module=fusiform → “模型目录”的所有新设置会同时生效。
+  $module=inspect → “进程检查器”的所有新设置会同时生效。
+  $module=insula → “用量限额”的所有新设置会同时生效。
+  $module=magic_context → “上下文与记忆管理”的所有新设置会同时生效。
+  $module=mcp → “MCP 网关”的所有新设置会同时生效。
+  $module=motor → “远程构建”的所有新设置会同时生效。
+  $module=nats_hub → “消息总线中心”的所有新设置会同时生效。
+  $module=nats_server → “消息总线服务器”的所有新设置会同时生效。
+  $module=occipital → “聊天视图”的所有新设置会同时生效。
+  $module=other_service → “未命名的服务”的所有新设置会同时生效。
+  $module=plexus → “服务连接”的所有新设置会同时生效。
+  $module=prefrontal → “智能体协调”的所有新设置会同时生效。
+  $module=striatum → “AI 模型路由”的所有新设置会同时生效。
+  $module=synapse → “本地 AI 引擎”的所有新设置会同时生效。
+  $module=thalamus → “第三方智能体程序”的所有新设置会同时生效。
+  $module=wernicke → “聊天机器人”的所有新设置会同时生效。
+
+settings/effect_waits_core
+  $home=[unnamed] → 要等电脑上的 CortexKit 重新启动后才会生效。
+  $home=studio → 要等 studio 上的 CortexKit 重新启动后才会生效。
+
+settings/effect_waits_start
+  $module=aft → “智能体基础工具”没有运行，要等它启动后才会生效。
+  $module=astrocyte → “支出跟踪”没有运行，要等它启动后才会生效。
+  $module=basal → “自动化”没有运行，要等它启动后才会生效。
+  $module=broca → “模型运行器”没有运行，要等它启动后才会生效。
+  $module=callosum → “已连接的设备”没有运行，要等它启动后才会生效。
+  $module=cerebellum → “浏览器与电脑使用”没有运行，要等它启动后才会生效。
+  $module=cingulate → “批准”没有运行，要等它启动后才会生效。
+  $module=ckbus → “消息总线”没有运行，要等它启动后才会生效。
+  $module=claustrum → “凭据保险库”没有运行，要等它启动后才会生效。
+  $module=colliculus → “语音与媒体”没有运行，要等它启动后才会生效。
+  $module=core → CortexKit 没有运行，要等它启动后才会生效。
+  $module=engram → “备份与恢复”没有运行，要等它启动后才会生效。
+  $module=entorhinal → “Fonso 与项目”没有运行，要等它启动后才会生效。
+  $module=fusiform → “模型目录”没有运行，要等它启动后才会生效。
+  $module=inspect → “进程检查器”没有运行，要等它启动后才会生效。
+  $module=insula → “用量限额”没有运行，要等它启动后才会生效。
+  $module=magic_context → “上下文与记忆管理”没有运行，要等它启动后才会生效。
+  $module=mcp → “MCP 网关”没有运行，要等它启动后才会生效。
+  $module=motor → “远程构建”没有运行，要等它启动后才会生效。
+  $module=nats_hub → “消息总线中心”没有运行，要等它启动后才会生效。
+  $module=nats_server → “消息总线服务器”没有运行，要等它启动后才会生效。
+  $module=occipital → “聊天视图”没有运行，要等它启动后才会生效。
+  $module=other_service → “未命名的服务”没有运行，要等它启动后才会生效。
+  $module=plexus → “服务连接”没有运行，要等它启动后才会生效。
+  $module=prefrontal → “智能体协调”没有运行，要等它启动后才会生效。
+  $module=striatum → “AI 模型路由”没有运行，要等它启动后才会生效。
+  $module=synapse → “本地 AI 引擎”没有运行，要等它启动后才会生效。
+  $module=thalamus → “第三方智能体程序”没有运行，要等它启动后才会生效。
+  $module=wernicke → “聊天机器人”没有运行，要等它启动后才会生效。
+
+settings/file_adopts
+  接受这个文件中手动做出的更改
+
+settings/file_gone
+  接受这个文件已不存在
+
+settings/file_writes
+  更改这个文件
+
+settings/folders_projects
+  项目
+
+settings/policy_file
+  $module=aft → “智能体基础工具”的设置文件
+  $module=astrocyte → “支出跟踪”的设置文件
+  $module=basal → “自动化”的设置文件
+  $module=broca → “模型运行器”的设置文件
+  $module=callosum → “已连接的设备”的设置文件
+  $module=cerebellum → “浏览器与电脑使用”的设置文件
+  $module=cingulate → “批准”的设置文件
+  $module=ckbus → “消息总线”的设置文件
+  $module=claustrum → “凭据保险库”的设置文件
+  $module=colliculus → “语音与媒体”的设置文件
+  $module=core → CortexKit 的设置文件
+  $module=engram → “备份与恢复”的设置文件
+  $module=entorhinal → “Fonso 与项目”的设置文件
+  $module=fusiform → “模型目录”的设置文件
+  $module=inspect → “进程检查器”的设置文件
+  $module=insula → “用量限额”的设置文件
+  $module=magic_context → “上下文与记忆管理”的设置文件
+  $module=mcp → “MCP 网关”的设置文件
+  $module=motor → “远程构建”的设置文件
+  $module=nats_hub → “消息总线中心”的设置文件
+  $module=nats_server → “消息总线服务器”的设置文件
+  $module=occipital → “聊天视图”的设置文件
+  $module=other_service → “未命名的服务”的设置文件
+  $module=plexus → “服务连接”的设置文件
+  $module=prefrontal → “智能体协调”的设置文件
+  $module=striatum → “AI 模型路由”的设置文件
+  $module=synapse → “本地 AI 引擎”的设置文件
+  $module=thalamus → “第三方智能体程序”的设置文件
+  $module=wernicke → “聊天机器人”的设置文件
+
+settings/policy_hidden
+  有更改。内容已隐藏，因此无法在这里显示。
+
+settings/policy_own
+  CortexKit 自己的设置
+
+settings/policy_permissions
+  $module=aft → “智能体基础工具”声明的需求
+  $module=astrocyte → “支出跟踪”声明的需求
+  $module=basal → “自动化”声明的需求
+  $module=broca → “模型运行器”声明的需求
+  $module=callosum → “已连接的设备”声明的需求
+  $module=cerebellum → “浏览器与电脑使用”声明的需求
+  $module=cingulate → “批准”声明的需求
+  $module=ckbus → “消息总线”声明的需求
+  $module=claustrum → “凭据保险库”声明的需求
+  $module=colliculus → “语音与媒体”声明的需求
+  $module=core → CortexKit 声明的需求
+  $module=engram → “备份与恢复”声明的需求
+  $module=entorhinal → “Fonso 与项目”声明的需求
+  $module=fusiform → “模型目录”声明的需求
+  $module=inspect → “进程检查器”声明的需求
+  $module=insula → “用量限额”声明的需求
+  $module=magic_context → “上下文与记忆管理”声明的需求
+  $module=mcp → “MCP 网关”声明的需求
+  $module=motor → “远程构建”声明的需求
+  $module=nats_hub → “消息总线中心”声明的需求
+  $module=nats_server → “消息总线服务器”声明的需求
+  $module=occipital → “聊天视图”声明的需求
+  $module=other_service → “未命名的服务”声明的需求
+  $module=plexus → “服务连接”声明的需求
+  $module=prefrontal → “智能体协调”声明的需求
+  $module=striatum → “AI 模型路由”声明的需求
+  $module=synapse → “本地 AI 引擎”声明的需求
+  $module=thalamus → “第三方智能体程序”声明的需求
+  $module=wernicke → “聊天机器人”声明的需求
+
+settings/policy_program
+  $module=aft → 为“智能体基础工具”批准的程序
+  $module=astrocyte → 为“支出跟踪”批准的程序
+  $module=basal → 为“自动化”批准的程序
+  $module=broca → 为“模型运行器”批准的程序
+  $module=callosum → 为“已连接的设备”批准的程序
+  $module=cerebellum → 为“浏览器与电脑使用”批准的程序
+  $module=cingulate → 为“批准”批准的程序
+  $module=ckbus → 为“消息总线”批准的程序
+  $module=claustrum → 为“凭据保险库”批准的程序
+  $module=colliculus → 为“语音与媒体”批准的程序
+  $module=core → 为 CortexKit 批准的程序
+  $module=engram → 为“备份与恢复”批准的程序
+  $module=entorhinal → 为“Fonso 与项目”批准的程序
+  $module=fusiform → 为“模型目录”批准的程序
+  $module=inspect → 为“进程检查器”批准的程序
+  $module=insula → 为“用量限额”批准的程序
+  $module=magic_context → 为“上下文与记忆管理”批准的程序
+  $module=mcp → 为“MCP 网关”批准的程序
+  $module=motor → 为“远程构建”批准的程序
+  $module=nats_hub → 为“消息总线中心”批准的程序
+  $module=nats_server → 为“消息总线服务器”批准的程序
+  $module=occipital → 为“聊天视图”批准的程序
+  $module=other_service → 为“未命名的服务”批准的程序
+  $module=plexus → 为“服务连接”批准的程序
+  $module=prefrontal → 为“智能体协调”批准的程序
+  $module=striatum → 为“AI 模型路由”批准的程序
+  $module=synapse → 为“本地 AI 引擎”批准的程序
+  $module=thalamus → 为“第三方智能体程序”批准的程序
+  $module=wernicke → 为“聊天机器人”批准的程序
+
+settings/policy_same
+  设置没有更改。
+
+settings/program_none
+  没有程序
+
+settings/program_unreadable
+  这个应用无法显示的内容
+
+settings/replaces_unreadable
+  $home=[unnamed], $module=aft → 无法读取电脑上“智能体基础工具”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=astrocyte → 无法读取电脑上“支出跟踪”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=basal → 无法读取电脑上“自动化”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=broca → 无法读取电脑上“模型运行器”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=callosum → 无法读取电脑上“已连接的设备”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=cerebellum → 无法读取电脑上“浏览器与电脑使用”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=cingulate → 无法读取电脑上“批准”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=ckbus → 无法读取电脑上“消息总线”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=claustrum → 无法读取电脑上“凭据保险库”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=colliculus → 无法读取电脑上“语音与媒体”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=core → 无法读取电脑上 CortexKit 的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=engram → 无法读取电脑上“备份与恢复”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=entorhinal → 无法读取电脑上“Fonso 与项目”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=fusiform → 无法读取电脑上“模型目录”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=inspect → 无法读取电脑上“进程检查器”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=insula → 无法读取电脑上“用量限额”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=magic_context → 无法读取电脑上“上下文与记忆管理”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=mcp → 无法读取电脑上“MCP 网关”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=motor → 无法读取电脑上“远程构建”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=nats_hub → 无法读取电脑上“消息总线中心”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=nats_server → 无法读取电脑上“消息总线服务器”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=occipital → 无法读取电脑上“聊天视图”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=other_service → 无法读取电脑上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=plexus → 无法读取电脑上“服务连接”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=prefrontal → 无法读取电脑上“智能体协调”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=striatum → 无法读取电脑上“AI 模型路由”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=synapse → 无法读取电脑上“本地 AI 引擎”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=thalamus → 无法读取电脑上“第三方智能体程序”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=wernicke → 无法读取电脑上“聊天机器人”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=aft → 无法读取 studio 上“智能体基础工具”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=astrocyte → 无法读取 studio 上“支出跟踪”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=basal → 无法读取 studio 上“自动化”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=broca → 无法读取 studio 上“模型运行器”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=callosum → 无法读取 studio 上“已连接的设备”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=cerebellum → 无法读取 studio 上“浏览器与电脑使用”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=cingulate → 无法读取 studio 上“批准”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=ckbus → 无法读取 studio 上“消息总线”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=claustrum → 无法读取 studio 上“凭据保险库”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=colliculus → 无法读取 studio 上“语音与媒体”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=core → 无法读取 studio 上 CortexKit 的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=engram → 无法读取 studio 上“备份与恢复”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=entorhinal → 无法读取 studio 上“Fonso 与项目”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=fusiform → 无法读取 studio 上“模型目录”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=inspect → 无法读取 studio 上“进程检查器”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=insula → 无法读取 studio 上“用量限额”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=magic_context → 无法读取 studio 上“上下文与记忆管理”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=mcp → 无法读取 studio 上“MCP 网关”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=motor → 无法读取 studio 上“远程构建”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=nats_hub → 无法读取 studio 上“消息总线中心”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=nats_server → 无法读取 studio 上“消息总线服务器”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=occipital → 无法读取 studio 上“聊天视图”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=other_service → 无法读取 studio 上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=plexus → 无法读取 studio 上“服务连接”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=prefrontal → 无法读取 studio 上“智能体协调”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=striatum → 无法读取 studio 上“AI 模型路由”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=synapse → 无法读取 studio 上“本地 AI 引擎”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=thalamus → 无法读取 studio 上“第三方智能体程序”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=wernicke → 无法读取 studio 上“聊天机器人”的设置。如果批准，这些设置会被全部取代。
+
+settings/safety_from_to
+  $after=balanced, $before=balanced → 均衡 → 均衡
+  $after=balanced, $before=careful → 谨慎 → 均衡
+  $after=balanced, $before=custom → 自定义 → 均衡
+  $after=balanced, $before=locked → 锁定 → 均衡
+  $after=balanced, $before=open → 开放 → 均衡
+  $after=careful, $before=balanced → 均衡 → 谨慎
+  $after=careful, $before=careful → 谨慎 → 谨慎
+  $after=careful, $before=custom → 自定义 → 谨慎
+  $after=careful, $before=locked → 锁定 → 谨慎
+  $after=careful, $before=open → 开放 → 谨慎
+  $after=custom, $before=balanced → 均衡 → 自定义
+  $after=custom, $before=careful → 谨慎 → 自定义
+  $after=custom, $before=custom → 自定义 → 自定义
+  $after=custom, $before=locked → 锁定 → 自定义
+  $after=custom, $before=open → 开放 → 自定义
+  $after=locked, $before=balanced → 均衡 → 锁定
+  $after=locked, $before=careful → 谨慎 → 锁定
+  $after=locked, $before=custom → 自定义 → 锁定
+  $after=locked, $before=locked → 锁定 → 锁定
+  $after=locked, $before=open → 开放 → 锁定
+  $after=open, $before=balanced → 均衡 → 开放
+  $after=open, $before=careful → 谨慎 → 开放
+  $after=open, $before=custom → 自定义 → 开放
+  $after=open, $before=locked → 锁定 → 开放
+  $after=open, $before=open → 开放 → 开放
+
+settings/safety_value
+  $after=balanced → 均衡
+  $after=careful → 谨慎
+  $after=custom → 自定义
+  $after=locked → 锁定
+  $after=open → 开放
+
+settings/scope_project
+  项目
+
+settings/scope_workspace
+  工作区
+
+settings/settings_empty
+  空
+
+settings/settings_exact
+  具体的值
+
+settings/settings_files
+  设置文件
+
+settings/settings_hidden
+  隐藏的值
+
+settings/settings_hidden_other
+  另一个隐藏的值
+
+settings/settings_hidden_same
+  同一个隐藏的值
+
+settings/settings_hidden_unknown
+  已隐藏，无法判断是否有变化
+
+settings/settings_keep_note
+  如果保留已批准的设置，文件会保持原样，其中的新值不会生效。
+
+settings/settings_loosens
+  会削弱一项保护
+
+settings/settings_no
+  关闭
+
+settings/settings_not_set
+  未设置
+
+settings/settings_not_shown
+  这个应用无法显示的部分
+
+settings/settings_programs
+  批准后将运行的程序
+
+settings/settings_safety
+  安全级别
+
+settings/settings_when
+  何时生效
+
+settings/settings_yes
+  开启
+
+settings/source
+  源代码
+
+settings/source_default
+  默认值
+
+settings/source_project
+  项目设置
+
+settings/source_unknown
+  由这个应用无法识别的来源设定
+
+settings/source_workspace
+  工作区设置
+
+settings/source_yours
+  你的设置
+
+settings/starts_changed_active
+  它正在运行较旧的程序。它会重新启动，并改用这次计划中的程序。
+
+settings/starts_changed_target
+  自那个版本以来，它的程序已有变化。它会重新启动，并使用磁盘上现有的程序。
+
+settings/module_title
+  $module=aft → “智能体基础工具”
+  $module=astrocyte → “支出跟踪”
+  $module=basal → “自动化”
+  $module=broca → “模型运行器”
+  $module=callosum → “已连接的设备”
+  $module=cerebellum → “浏览器与电脑使用”
+  $module=cingulate → “批准”
+  $module=ckbus → “消息总线”
+  $module=claustrum → “凭据保险库”
+  $module=colliculus → “语音与媒体”
+  $module=core → CortexKit
+  $module=engram → “备份与恢复”
+  $module=entorhinal → “Fonso 与项目”
+  $module=fusiform → “模型目录”
+  $module=inspect → “进程检查器”
+  $module=insula → “用量限额”
+  $module=magic_context → “上下文与记忆管理”
+  $module=mcp → “MCP 网关”
+  $module=motor → “远程构建”
+  $module=nats_hub → “消息总线中心”
+  $module=nats_server → “消息总线服务器”
+  $module=occipital → “聊天视图”
+  $module=other_service → “未命名的服务”
+  $module=plexus → “服务连接”
+  $module=prefrontal → “智能体协调”
+  $module=striatum → “AI 模型路由”
+  $module=synapse → “本地 AI 引擎”
+  $module=thalamus → “第三方智能体程序”
+  $module=wernicke → “聊天机器人”
+
+signed/access_add
+  $name=Harbour → 添加插件“Harbour”吗？
+
+signed/access_asked_name
+  $name=Harbour → 它请求使用的名称是“Harbour”。
+
+signed/access_can
+  它将能够：
+
+signed/access_give
+  $name=Harbour → 给插件“Harbour”更多访问权限吗？
+
+signed/access_give_part
+  $module=aft → 给“智能体基础工具”更多访问权限吗？
+  $module=astrocyte → 给“支出跟踪”更多访问权限吗？
+  $module=basal → 给“自动化”更多访问权限吗？
+  $module=broca → 给“模型运行器”更多访问权限吗？
+  $module=callosum → 给“已连接的设备”更多访问权限吗？
+  $module=cerebellum → 给“浏览器与电脑使用”更多访问权限吗？
+  $module=cingulate → 给“批准”更多访问权限吗？
+  $module=ckbus → 给“消息总线”更多访问权限吗？
+  $module=claustrum → 给“凭据保险库”更多访问权限吗？
+  $module=colliculus → 给“语音与媒体”更多访问权限吗？
+  $module=core → 给 CortexKit 更多访问权限吗？
+  $module=engram → 给“备份与恢复”更多访问权限吗？
+  $module=entorhinal → 给“Fonso 与项目”更多访问权限吗？
+  $module=fusiform → 给“模型目录”更多访问权限吗？
+  $module=inspect → 给“进程检查器”更多访问权限吗？
+  $module=insula → 给“用量限额”更多访问权限吗？
+  $module=magic_context → 给“上下文与记忆管理”更多访问权限吗？
+  $module=mcp → 给“MCP 网关”更多访问权限吗？
+  $module=motor → 给“远程构建”更多访问权限吗？
+  $module=nats_hub → 给“消息总线中心”更多访问权限吗？
+  $module=nats_server → 给“消息总线服务器”更多访问权限吗？
+  $module=occipital → 给“聊天视图”更多访问权限吗？
+  $module=other_service → 给“未命名的服务”更多访问权限吗？
+  $module=plexus → 给“服务连接”更多访问权限吗？
+  $module=prefrontal → 给“智能体协调”更多访问权限吗？
+  $module=striatum → 给“AI 模型路由”更多访问权限吗？
+  $module=synapse → 给“本地 AI 引擎”更多访问权限吗？
+  $module=thalamus → 给“第三方智能体程序”更多访问权限吗？
+  $module=wernicke → 给“聊天机器人”更多访问权限吗？
+
+signed/access_give_unknown
+  $name=Harbour → 给“Harbour”更多访问权限吗？
+
+signed/access_list_all
+  $name=Work Logins → 查看“Work Logins”中有哪些机密信息，但不能读取内容
+
+signed/access_list_one
+  $name=Harbour token → 查看“Harbour token”是否存在，但不能读取内容
+
+signed/access_nothing
+  它没有请求访问权限。你以后可以再给它。
+
+signed/access_read_all
+  $name=Work Logins → 读取“Work Logins”中所有机密信息的内容
+
+signed/access_read_one
+  $name=Harbour token → 读取“Harbour token”的内容
+
+signed/act_allow_revoked
+  一直允许，直到你撤销
+
+signed/another_computer
+  另一台电脑
+
+signed/asked_from
+  $home=[unnamed] → 请求来自另一台电脑
+  $home=studio → 请求来自 studio
+
+signed/asker_not_yours
+  请求者不是你的 Fonso。
+
+signed/check_everywhere
+  在所有电脑上
+
+signed/code_changed
+  这张卡片创建后，电脑上有了变化。请回到发起操作的地方，重新开始。
+
+signed/code_decided
+  这个请求已经有了回答。
+
+signed/code_expired
+  这个请求已过期。Fonso 必须重新请求。
+
+signed/code_grant_conflict
+  有另一项权限与这项权限冲突。请在“权限”中查看。
+
+signed/code_home_elsewhere
+  这些机密信息保存在另一台电脑上。
+
+signed/code_invalid
+  电脑没有接受这次批准。它可能已过期，或者请求已经有了回答。
+
+signed/code_key_unproven
+  $device=android_phone → 那台电脑还没有确认这部手机的批准密钥。请稍后再试一次。
+  $device=computer → 那台电脑还没有确认这台电脑的批准密钥。请稍后再试一次。
+  $device=ipad → 那台电脑还没有确认这台 iPad 的批准密钥。请稍后再试一次。
+  $device=iphone → 那台电脑还没有确认这部 iPhone 的批准密钥。请稍后再试一次。
+
+signed/code_name_used
+  另一个插件已经在使用这个名称。请换一个名称，重新开始。
+
+signed/code_no_keys
+  $device=android_phone → 那台电脑还没有这部手机的密钥。请再试一次。
+  $device=computer → 那台电脑还没有这台电脑的密钥。请再试一次。
+  $device=ipad → 那台电脑还没有这台 iPad 的密钥。请再试一次。
+  $device=iphone → 那台电脑还没有这部 iPhone 的密钥。请再试一次。
+
+signed/code_no_pairing
+  $device=android_phone → 那台电脑刚才未能检查这部手机的配对状态。请再试一次。
+  $device=computer → 那台电脑刚才未能检查这台电脑的配对状态。请再试一次。
+  $device=ipad → 那台电脑刚才未能检查这台 iPad 的配对状态。请再试一次。
+  $device=iphone → 那台电脑刚才未能检查这部 iPhone 的配对状态。请再试一次。
+
+signed/code_no_programs
+  $home=[unnamed] → 电脑还不接受 sudo 密码。
+  $home=studio → studio 还不接受 sudo 密码。
+
+signed/code_not_found
+  $device=android_phone → 那台电脑上没有这个机密信息，或者不允许在这部手机上使用机密信息。
+  $device=computer → 那台电脑上没有这个机密信息，或者不允许在这台电脑上使用机密信息。
+  $device=ipad → 那台电脑上没有这个机密信息，或者不允许在这台 iPad 上使用机密信息。
+  $device=iphone → 那台电脑上没有这个机密信息，或者不允许在这部 iPhone 上使用机密信息。
+
+signed/code_not_genuine
+  只有 Alfonso 的正式发布版本才能批准这个请求。
+
+signed/code_not_understood
+  电脑没有接受这个请求。这个版本的 Alfonso 可能与电脑上的版本不匹配。
+
+signed/code_other
+  电脑拒绝了这个请求。
+
+signed/code_other_keys
+  $device=android_phone → 那台电脑上保存的不是这部手机的当前密钥。重新配对之前，这部手机无法保存或批准机密信息。
+  $device=computer → 那台电脑上保存的不是这台电脑的当前密钥。重新配对之前，这台电脑无法保存或批准机密信息。
+  $device=ipad → 那台电脑上保存的不是这台 iPad 的当前密钥。重新配对之前，这台 iPad 无法保存或批准机密信息。
+  $device=iphone → 那台电脑上保存的不是这部 iPhone 的当前密钥。重新配对之前，这部 iPhone 无法保存或批准机密信息。
+
+signed/code_remote_setup
+  电脑无法判断机密信息保存在哪台电脑上。
+
+signed/code_replaced
+  已保存的密钥已更改或移除。
+
+signed/code_revoking
+  电脑仍在撤销其他权限。请稍后再试一次。
+
+signed/code_setup
+  电脑还没有设置好，无法保存机密信息。
+
+signed/code_store
+  电脑未能保存。没有任何更改。请再试一次。
+
+signed/code_sync_not_ready
+  $home=[unnamed] → 电脑还没有开始与你的其他电脑共享密钥。
+  $home=studio → studio 还没有开始与你的其他电脑共享密钥。
+
+signed/code_too_large
+  内容太大，超出了电脑能接受的上限。
+
+signed/covers_fonso
+  仅适用于这个 Fonso，不包括它的辅助智能体。
+
+signed/covers_what_asked
+  仅适用于提出请求的一方。
+
+signed/covers_worker
+  仅适用于这个辅助智能体。
+
+signed/covers_workers
+  适用于这个 Fonso 和它的所有辅助智能体。
+
+signed/effect_change
+  更改
+
+signed/effect_read
+  读取
+
+signed/effect_send
+  发送
+
+signed/expects_in_words
+  $fonso=[unnamed] → Fonso 预期的结果
+  $fonso=Juniper → Juniper 预期的结果
+
+signed/far_text
+  $asker=fonso, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=fonso, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=nobody, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=nobody, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program_on_home, $home=[unnamed], $secret=Harbour token → 在你撤销之前，电脑上的一个程序可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program_on_home, $home=studio, $secret=Harbour token → 在你撤销之前，studio 上的一个程序可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=quick, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=quick, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=something_on_home, $home=[unnamed], $secret=Harbour token → 在你撤销之前，电脑上的未知来源可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=something_on_home, $home=studio, $secret=Harbour token → 在你撤销之前，studio 上的未知来源可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=android_phone, $secret=Harbour token → 在你撤销之前，这部手机无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=computer, $secret=Harbour token → 在你撤销之前，这台电脑无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=ipad, $secret=Harbour token → 在你撤销之前，这台 iPad 无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=iphone, $secret=Harbour token → 在你撤销之前，这部 iPhone 无法识别的一个 Fonso 可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_worker, $secret=Harbour token → 在你撤销之前，一个辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=worker, $fonso=[unnamed], $secret=Harbour token → 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=worker, $fonso=Juniper, $secret=Harbour token → 在你撤销之前，Juniper 的一个辅助智能体可以一直使用“Harbour token”。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+
+signed/far_text_many
+  $asker=fonso, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=fonso, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=nobody, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=nobody, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program_on_home, $home=[unnamed] → 在你撤销之前，电脑上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=program_on_home, $home=studio → 在你撤销之前，studio 上的一个程序可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=quick, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=quick, $fonso=Juniper → 在你撤销之前，Juniper 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=something_on_home, $home=[unnamed] → 在你撤销之前，电脑上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=something_on_home, $home=studio → 在你撤销之前，studio 上的未知来源可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=android_phone → 在你撤销之前，这部手机无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=computer → 在你撤销之前，这台电脑无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=ipad → 在你撤销之前，这台 iPad 无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_fonso, $device=iphone → 在你撤销之前，这部 iPhone 无法识别的一个 Fonso 可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=unknown_worker → 在你撤销之前，一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=worker, $fonso=[unnamed] → 在你撤销之前，一个 Fonso 的辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+  $asker=worker, $fonso=Juniper → 在你撤销之前，Juniper 的一个辅助智能体可以一直使用这些机密信息。这超出了这个请求目前的需要。你可以在“权限”中撤销。
+
+signed/far_title
+  一直有效，直到你撤销
+
+signed/here_away
+  $home=[unnamed] → 无法连接电脑。
+  $home=studio → 无法连接 studio。
+
+signed/here_confirm
+  $device=android_phone, $home=[unnamed] → 请先在保险库所在的电脑上确认这部手机。在此之前，这部手机无法使用那台电脑上的机密信息。请在那台电脑上打开“电脑”页面，允许在这部手机上使用保险库，或运行下面的命令。
+  $device=android_phone, $home=studio → 请先在 studio 上确认这部手机。在此之前，这部手机无法使用 studio 上的机密信息。请在 studio 上打开“电脑”页面，允许在这部手机上使用保险库，或运行下面的命令。
+  $device=computer, $home=[unnamed] → 请先在保险库所在的电脑上确认这台电脑。在此之前，这台电脑无法使用那台电脑上的机密信息。请在那台电脑上打开“电脑”页面，允许在这台电脑上使用保险库，或运行下面的命令。
+  $device=computer, $home=studio → 请先在 studio 上确认这台电脑。在此之前，这台电脑无法使用 studio 上的机密信息。请在 studio 上打开“电脑”页面，允许在这台电脑上使用保险库，或运行下面的命令。
+  $device=ipad, $home=[unnamed] → 请先在保险库所在的电脑上确认这台 iPad。在此之前，这台 iPad 无法使用那台电脑上的机密信息。请在那台电脑上打开“电脑”页面，允许在这台 iPad 上使用保险库，或运行下面的命令。
+  $device=ipad, $home=studio → 请先在 studio 上确认这台 iPad。在此之前，这台 iPad 无法使用 studio 上的机密信息。请在 studio 上打开“电脑”页面，允许在这台 iPad 上使用保险库，或运行下面的命令。
+  $device=iphone, $home=[unnamed] → 请先在保险库所在的电脑上确认这部 iPhone。在此之前，这部 iPhone 无法使用那台电脑上的机密信息。请在那台电脑上打开“电脑”页面，允许在这部 iPhone 上使用保险库，或运行下面的命令。
+  $device=iphone, $home=studio → 请先在 studio 上确认这部 iPhone。在此之前，这部 iPhone 无法使用 studio 上的机密信息。请在 studio 上打开“电脑”页面，允许在这部 iPhone 上使用保险库，或运行下面的命令。
+
+signed/here_elsewhere
+  $device=android_phone → 这个请求涉及的电脑没有与这部手机配对。请在电脑上回答。
+  $device=computer → 这个请求涉及的电脑没有与这台电脑配对。请在电脑上回答。
+  $device=ipad → 这个请求涉及的电脑没有与这台 iPad 配对。请在电脑上回答。
+  $device=iphone → 这个请求涉及的电脑没有与这部 iPhone 配对。请在电脑上回答。
+
+signed/here_no_finger
+  $device=android_phone → 要批准这个请求，请在手机设置中添加指纹或面容。在这部手机上，只有锁屏密码还不够。
+  $device=computer → 要批准这个请求，请在电脑设置中添加指纹或面容。在这台电脑上，只有密码还不够。
+  $device=ipad → 要批准这个请求，请在“设置”中添加指纹或面容。在这台 iPad 上，只有锁屏密码还不够。
+  $device=iphone → 要批准这个请求，请在“设置”中添加指纹或面容。在这部 iPhone 上，只有锁屏密码还不够。
+
+signed/here_no_lock
+  $device=android_phone → 要批准这个请求，请先在这部手机上设定锁屏密码。
+  $device=computer → 要批准这个请求，请先在这台电脑上设定密码。
+  $device=ipad → 要批准这个请求，请先在这台 iPad 上设定锁屏密码。
+  $device=iphone → 要批准这个请求，请先在这部 iPhone 上设定锁屏密码。
+
+signed/here_no_phones
+  $home=[unnamed] → 电脑上的保险库已关闭手机访问。
+  $home=studio → studio 上的保险库已关闭手机访问。
+
+signed/here_no_sensor
+  $device=android_phone → 这部手机无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=computer → 这台电脑无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=ipad → 这台 iPad 无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  $device=iphone → 这部 iPhone 无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+
+signed/here_not_accepted
+  $device=android_phone, $home=[unnamed] → 这部手机无法批准那台电脑上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=android_phone, $home=studio → 这部手机无法批准 studio 上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=computer, $home=[unnamed] → 这台电脑无法批准那台电脑上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=computer, $home=studio → 这台电脑无法批准 studio 上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=ipad, $home=[unnamed] → 这台 iPad 无法批准那台电脑上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=ipad, $home=studio → 这台 iPad 无法批准 studio 上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=iphone, $home=[unnamed] → 这部 iPhone 无法批准那台电脑上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  $device=iphone, $home=studio → 这部 iPhone 无法批准 studio 上的请求，因为还没有为此完成设置。你仍可以拒绝。
+
+signed/here_preparing
+  $device=android_phone, $home=[unnamed] → 正在进行设置，以便在这部手机上批准来自那台电脑的请求…
+  $device=android_phone, $home=studio → 正在进行设置，以便在这部手机上批准来自 studio 的请求…
+  $device=computer, $home=[unnamed] → 正在进行设置，以便在这台电脑上批准来自那台电脑的请求…
+  $device=computer, $home=studio → 正在进行设置，以便在这台电脑上批准来自 studio 的请求…
+  $device=ipad, $home=[unnamed] → 正在进行设置，以便在这台 iPad 上批准来自那台电脑的请求…
+  $device=ipad, $home=studio → 正在进行设置，以便在这台 iPad 上批准来自 studio 的请求…
+  $device=iphone, $home=[unnamed] → 正在进行设置，以便在这部 iPhone 上批准来自那台电脑的请求…
+  $device=iphone, $home=studio → 正在进行设置，以便在这部 iPhone 上批准来自 studio 的请求…
+
+signed/here_refused
+  $device=android_phone → 这部手机无法为这个保险库批准请求。请使用电脑。
+  $device=computer → 这台电脑无法为这个保险库批准请求。请使用电脑。
+  $device=ipad → 这台 iPad 无法为这个保险库批准请求。请使用电脑。
+  $device=iphone → 这部 iPhone 无法为这个保险库批准请求。请使用电脑。
+
+signed/holder_automation
+  $flow=Daily Briefing, $version=4 → 自动化“Daily Briefing”，版本 4
+
+signed/holder_computer
+  每台电脑
+
+signed/holder_package
+  $package=Harbour Reporter → 软件包“Harbour Reporter”
+
+signed/holder_project
+  $project=Orchard Photos → 项目“Orchard Photos”中的所有成员
+
+signed/holder_fonso
+  $device=android_phone, $fonso=[unnamed], $workers=with_workers → 这部手机无法识别的一个 Fonso 及其辅助智能体
+  $device=android_phone, $fonso=[unnamed], $workers=only → 仅限这部手机无法识别的一个 Fonso，不包括其辅助智能体
+  $device=android_phone, $fonso=[unnamed], $workers=other → 这部手机无法识别的一个 Fonso
+  $fonso=Juniper, $workers=with_workers → Juniper 及其辅助智能体
+  $fonso=Juniper, $workers=only → 仅限 Juniper 本身
+  $fonso=Juniper, $workers=other → Juniper
+  $device=computer, $fonso=[unnamed], $workers=with_workers → 这台电脑无法识别的一个 Fonso 及其辅助智能体
+  $device=computer, $fonso=[unnamed], $workers=only → 仅限这台电脑无法识别的一个 Fonso，不包括其辅助智能体
+  $device=computer, $fonso=[unnamed], $workers=other → 这台电脑无法识别的一个 Fonso
+  $device=ipad, $fonso=[unnamed], $workers=with_workers → 这台 iPad 无法识别的一个 Fonso 及其辅助智能体
+  $device=ipad, $fonso=[unnamed], $workers=only → 仅限这台 iPad 无法识别的一个 Fonso，不包括其辅助智能体
+  $device=ipad, $fonso=[unnamed], $workers=other → 这台 iPad 无法识别的一个 Fonso
+  $device=iphone, $fonso=[unnamed], $workers=with_workers → 这部 iPhone 无法识别的一个 Fonso 及其辅助智能体
+  $device=iphone, $fonso=[unnamed], $workers=only → 仅限这部 iPhone 无法识别的一个 Fonso，不包括其辅助智能体
+  $device=iphone, $fonso=[unnamed], $workers=other → 这部 iPhone 无法识别的一个 Fonso
+
+signed/how_long
+  有效时长
+
+signed/install_runs_elsewhere
+  在另一台电脑上运行
+
+signed/install_runs_on
+  $home=[unnamed] → 在电脑上运行
+  $home=studio → 在 studio 上运行
+
+signed/install_says_itself
+  它的自我说明
+
+signed/install_text
+  如果允许，就会安装这个版本的自动化，并让它使用列出的所有内容，直到它被卸载或更换版本。
+
+signed/install_title
+  $flow=Daily Briefing → 安装自动化“Daily Briefing”吗？
+
+signed/install_version
+  $version=4 → 版本 4
+
+signed/key_basic
+  $name=build → 使用这个 token 以“build”的身份登录
+
+signed/key_bearer
+  密钥放在 Authorization 标头中，作为 bearer token
+
+signed/key_header
+  $name=X-API-Key → 密钥放在“X-API-Key”标头中
+
+signed/key_json
+  $name=/auth/key → 密钥放在 JSON 正文的“/auth/key”处
+
+signed/key_place_unknown
+  密钥放在这个应用无法识别的位置。
+
+signed/key_query
+  $name=api_key → 密钥放在查询参数“api_key”中
+
+signed/lasts_day
+  一天内
+
+signed/lasts_hour
+  一小时内
+
+signed/lasts_hour_from_now
+  你允许后一小时内
+
+signed/lasts_installed
+  直到这个版本被卸载或更换
+
+signed/lasts_once
+  一次
+
+signed/lasts_revoked
+  直到你撤销
+
+signed/lasts_until
+  $time=14:05 → 直到 ⟨14:05⟩
+
+signed/login_never_seen
+  Fonso 始终看不到密码。电脑会将密码填入登录表单。
+
+signed/login_pressed
+  Fonso 始终看不到密码。电脑会将密码填入登录表单，并按下登录按钮。
+
+signed/login_presses
+  电脑还会按下登录按钮
+
+signed/neither_never_seen
+  Fonso 始终看不到这些机密信息。
+
+signed/no_contradicts
+  这个请求自相矛盾，因此不能允许。请拒绝。
+
+signed/no_fonso
+  这个请求没有说明是哪个 Fonso 在询问，因此不能允许。
+
+signed/no_hidden_value
+  $device=android_phone → 这个请求中有一个隐藏的值，这部手机无法判断它是否会更改，因此不能在这里允许。
+  $device=computer → 这个请求中有一个隐藏的值，这台电脑无法判断它是否会更改，因此不能在这里允许。
+  $device=ipad → 这个请求中有一个隐藏的值，这台 iPad 无法判断它是否会更改，因此不能在这里允许。
+  $device=iphone → 这个请求中有一个隐藏的值，这部 iPhone 无法判断它是否会更改，因此不能在这里允许。
+
+signed/no_more_than_shown
+  这个请求中有这个版本的 Alfonso 无法显示的内容，因此不能在这里允许。
+
+signed/no_needs_more
+  除了你的批准，这个请求还需要其他内容，而这个版本的 Alfonso 无法向你询问。
+
+signed/no_newer
+  这个请求需要较新版本的 Alfonso。请更新应用，或在另一台设备上回答。
+
+signed/no_other_computer
+  这项自动化在另一台电脑上运行，因此不能在这里允许。
+
+signed/no_other_vault
+  这个请求指定的是另一台电脑的保险库，因此你只能拒绝。
+
+signed/no_request_over
+  这个请求已过期。Fonso 必须重新请求。
+
+signed/no_too_many
+  $count=0 → 这需要 0 个签名。请在电脑上回答。
+  $count=1 → 这需要 1 个签名。请在电脑上回答。
+  $count=2 → 这需要 2 个签名。请在电脑上回答。
+  $count=5 → 这需要 5 个签名。请在电脑上回答。
+
+signed/no_unreadable
+  无法在这里读取这个请求，因此不能允许。
+
+signed/no_words_unreadable
+  无法读取这项自动化的自我说明，因此不能在这里允许。
+
+signed/nothing_allowed
+  $reason=The request has expired. → 没有允许任何内容。The request has expired.
+
+signed/on_no_length
+  已开启的请求没有共同的有效时长。请关闭其中一个，才能允许其他请求。
+
+signed/on_none
+  请至少开启一个请求，才能允许。
+
+signed/on_not_usable
+  这个请求已更改。请重新打开。
+
+signed/only_methods
+  $methods=GET + POST → 仅限 GET和POST 请求
+
+signed/open_settings
+  打开设置
+
+signed/perm_sheet_on
+  $computers=studio + laptop → 适用的电脑：studio和laptop
+
+signed/permission_install
+  安装这项自动化吗？
+
+signed/permission_install_use
+  安装并允许这项访问权限吗？
+
+signed/permission_keep
+  继续保留这些权限吗？
+
+signed/permission_many
+  $count=0 → 允许这 0 项权限吗？
+  $count=1 → 允许这 1 项权限吗？
+  $count=2 → 允许这 2 项权限吗？
+  $count=5 → 允许这 5 项权限吗？
+
+signed/permission_many_install
+  $count=0 → 安装这项自动化并允许 0 项权限吗？
+  $count=1 → 安装这项自动化并允许 1 项权限吗？
+  $count=2 → 安装这项自动化并允许 2 项权限吗？
+  $count=5 → 安装这项自动化并允许 5 项权限吗？
+
+signed/permission_many_keep
+  $count=0 → 继续保留这 0 项权限吗？
+  $count=1 → 继续保留这 1 项权限吗？
+  $count=2 → 继续保留这 2 项权限吗？
+  $count=5 → 继续保留这 5 项权限吗？
+
+signed/permission_replaces
+  $count=0 → 取代以前的 0 项权限
+  $count=1 → 取代以前的 1 项权限
+  $count=2 → 取代以前的 2 项权限
+  $count=5 → 取代以前的 5 项权限
+
+signed/permission_use
+  允许这项访问权限吗？
+
+signed/reach_only
+  $home=[unnamed] → 仅在请求所在的电脑上
+  $home=studio → 仅在 studio 上
+
+signed/resource_account
+  账户
+
+signed/resource_email
+  邮件
+
+signed/resource_folder
+  文件夹
+
+signed/resource_host
+  主机
+
+signed/resource_mail_domain
+  邮件域名
+
+signed/resource_repository
+  代码仓库
+
+signed/resource_target
+  目标
+
+signed/resource_website
+  网站
+
+signed/secret_never_seen
+  Fonso 始终看不到这个机密信息。电脑会将它加入 Fonso 发出的请求中。
+
+signed/secret_sent_only
+  仅发送给
+
+signed/secret_signs_in
+  登录以下网站
+
+signed/secret_sudo_on
+  $home=[unnamed] → 供电脑上的 sudo 使用
+  $home=studio → 供 studio 上的 sudo 使用
+
+signed/secrets_never_seen
+  Fonso 始终看不到这些机密信息。电脑会将它们加入 Fonso 发出的请求中。
+
+signed/settings_changed_in_files
+  $count=0 → CortexKit 的文件中有 0 项设置被更改
+  $count=1 → CortexKit 的文件中有 1 项设置被更改
+  $count=2 → CortexKit 的文件中有 2 项设置被更改
+  $count=5 → CortexKit 的文件中有 5 项设置被更改
+
+signed/settings_not_yet
+  在你批准之前，这些更改不会生效。
+
+signed/settings_on
+  $home=[unnamed] → 电脑上的设置
+  $home=studio → studio 上的设置
+
+signed/sign_settings_title
+  批准这次设置更改
+
+signed/signed_cannot
+  $device=android_phone → 无法在这部手机上批准这个请求。
+  $device=computer → 无法在这台电脑上批准这个请求。
+  $device=ipad → 无法在这台 iPad 上批准这个请求。
+  $device=iphone → 无法在这部 iPhone 上批准这个请求。
+
+signed/signed_changed
+  请求已更改。没有发送任何内容。
+
+signed/signed_check_clock
+  $device=android_phone → 请检查这部手机的日期和时间。
+  $device=computer → 请检查这台电脑的日期和时间。
+  $device=ipad → 请检查这台 iPad 的日期和时间。
+  $device=iphone → 请检查这部 iPhone 的日期和时间。
+
+signed/signed_delivery_over
+  发送期限已过。
+
+signed/signed_not_verified
+  无法验证这次批准。没有更改任何内容。
+
+signed/signed_permission_over
+  这项权限已过期。
+
+signed/signed_tap_not_set_up
+  $home=[unnamed] → 无法在电脑上完成这项设置。请再试一次。
+  $home=studio → 无法在 studio 上完成这项设置。请再试一次。
+
+signed/signed_vault_away
+  未能及时连接保险库。没有允许任何内容。
+
+signed/signed_vault_not_all
+  保险库没有允许这项自动化所需的全部内容，因此没有安装它。
+
+signed/signed_vault_refused
+  保险库没有允许这个请求。没有任何更改。
+
+signed/signed_wrong
+  签名没有成功。没有发送任何内容。
+
+signed/subject_ability
+  能力
+
+signed/subject_bot
+  机器人
+
+signed/subject_connection
+  连接
+
+signed/subject_credential
+  已保存的密钥
+
+signed/subject_package
+  软件包
+
+signed/subject_secret
+  机密信息
+
+signed/thing_left_out
+  不包含在内。电脑不会允许这个请求。
+
+signed/thing_over
+  这个请求的期限已过。
+
+signed/undo_no
+  $fonso=[unnamed] → Fonso 说此操作无法撤销
+  $fonso=Juniper → Juniper 说此操作无法撤销
+
+signed/undo_unknown
+  $fonso=[unnamed] → Fonso 不知道此操作能否撤销
+  $fonso=Juniper → Juniper 不知道此操作能否撤销
+
+signed/undo_yes
+  $fonso=[unnamed] → Fonso 说此操作可以撤销
+  $fonso=Juniper → Juniper 说此操作可以撤销
+
+signed/unnamed_thing
+  $device=android_phone → 没有可以在这部手机上核对的名称。
+  $device=computer → 没有可以在这台电脑上核对的名称。
+  $device=ipad → 没有可以在这台 iPad 上核对的名称。
+  $device=iphone → 没有可以在这部 iPhone 上核对的名称。
+
+signed/wants_login
+  $login=Harbour, $site=harbour.example → 使用已保存的登录信息“Harbour”登录 harbour.example 吗？
+
+signed/wants_login_quoted_site
+  $login=Harbour, $site=Local Site → 使用已保存的登录信息“Harbour”登录“Local Site”吗？
+
+signed/wants_login_several
+  $login=Harbour → 使用已保存的登录信息“Harbour”登录吗？
+
+signed/wants_secret
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
+  $asker=fonso, $fonso=Juniper → Juniper 想使用一个机密信息
+  $asker=nobody, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
+  $asker=nobody, $fonso=Juniper → Juniper 想使用一个机密信息
+  $asker=program, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
+  $asker=program, $fonso=Juniper → Juniper 想使用一个机密信息
+  $asker=program_on_home, $home=[unnamed] → 电脑上的一个程序想使用一个机密信息
+  $asker=program_on_home, $home=studio → studio 上的一个程序想使用一个机密信息
+  $asker=quick, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
+  $asker=quick, $fonso=Juniper → Juniper 想使用一个机密信息
+  $asker=something_on_home, $home=[unnamed] → 电脑上的未知来源想使用一个机密信息
+  $asker=something_on_home, $home=studio → studio 上的未知来源想使用一个机密信息
+  $asker=unknown_fonso, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用一个机密信息
+  $asker=unknown_fonso, $device=computer → 这台电脑无法识别的一个 Fonso 想使用一个机密信息
+  $asker=unknown_fonso, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用一个机密信息
+  $asker=unknown_fonso, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用一个机密信息
+  $asker=unknown_worker → 一个辅助智能体想使用一个机密信息
+  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用一个机密信息
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体想使用一个机密信息
+
+signed/wants_secrets
+  $asker=fonso, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
+  $asker=fonso, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
+  $asker=fonso, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
+  $asker=fonso, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
+  $asker=fonso, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
+  $asker=fonso, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
+  $asker=fonso, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
+  $asker=nobody, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
+  $asker=nobody, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
+  $asker=nobody, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
+  $asker=nobody, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
+  $asker=nobody, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
+  $asker=nobody, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
+  $asker=nobody, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
+  $asker=program, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
+  $asker=program, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
+  $asker=program, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
+  $asker=program, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
+  $asker=program, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
+  $asker=program, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
+  $asker=program, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
+  $asker=program, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
+  $asker=program_on_home, $count=0, $home=[unnamed] → 电脑上的一个程序想使用 0 个机密信息
+  $asker=program_on_home, $count=0, $home=studio → studio 上的一个程序想使用 0 个机密信息
+  $asker=program_on_home, $count=1, $home=[unnamed] → 电脑上的一个程序想使用 1 个机密信息
+  $asker=program_on_home, $count=1, $home=studio → studio 上的一个程序想使用 1 个机密信息
+  $asker=program_on_home, $count=2, $home=[unnamed] → 电脑上的一个程序想使用 2 个机密信息
+  $asker=program_on_home, $count=2, $home=studio → studio 上的一个程序想使用 2 个机密信息
+  $asker=program_on_home, $count=5, $home=[unnamed] → 电脑上的一个程序想使用 5 个机密信息
+  $asker=program_on_home, $count=5, $home=studio → studio 上的一个程序想使用 5 个机密信息
+  $asker=quick, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
+  $asker=quick, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
+  $asker=quick, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
+  $asker=quick, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
+  $asker=quick, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
+  $asker=quick, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
+  $asker=quick, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
+  $asker=quick, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
+  $asker=something_on_home, $count=0, $home=[unnamed] → 电脑上的未知来源想使用 0 个机密信息
+  $asker=something_on_home, $count=0, $home=studio → studio 上的未知来源想使用 0 个机密信息
+  $asker=something_on_home, $count=1, $home=[unnamed] → 电脑上的未知来源想使用 1 个机密信息
+  $asker=something_on_home, $count=1, $home=studio → studio 上的未知来源想使用 1 个机密信息
+  $asker=something_on_home, $count=2, $home=[unnamed] → 电脑上的未知来源想使用 2 个机密信息
+  $asker=something_on_home, $count=2, $home=studio → studio 上的未知来源想使用 2 个机密信息
+  $asker=something_on_home, $count=5, $home=[unnamed] → 电脑上的未知来源想使用 5 个机密信息
+  $asker=something_on_home, $count=5, $home=studio → studio 上的未知来源想使用 5 个机密信息
+  $asker=unknown_fonso, $count=0, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 0 个机密信息
+  $asker=unknown_fonso, $count=0, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 0 个机密信息
+  $asker=unknown_fonso, $count=0, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 0 个机密信息
+  $asker=unknown_fonso, $count=0, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 0 个机密信息
+  $asker=unknown_fonso, $count=1, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 1 个机密信息
+  $asker=unknown_fonso, $count=1, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 1 个机密信息
+  $asker=unknown_fonso, $count=1, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 1 个机密信息
+  $asker=unknown_fonso, $count=1, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 1 个机密信息
+  $asker=unknown_fonso, $count=2, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 2 个机密信息
+  $asker=unknown_fonso, $count=2, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 2 个机密信息
+  $asker=unknown_fonso, $count=2, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 2 个机密信息
+  $asker=unknown_fonso, $count=2, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 2 个机密信息
+  $asker=unknown_fonso, $count=5, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 5 个机密信息
+  $asker=unknown_fonso, $count=5, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 5 个机密信息
+  $asker=unknown_fonso, $count=5, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 5 个机密信息
+  $asker=unknown_fonso, $count=5, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 5 个机密信息
+  $asker=unknown_worker, $count=0 → 一个辅助智能体想使用 0 个机密信息
+  $asker=unknown_worker, $count=1 → 一个辅助智能体想使用 1 个机密信息
+  $asker=unknown_worker, $count=2 → 一个辅助智能体想使用 2 个机密信息
+  $asker=unknown_worker, $count=5 → 一个辅助智能体想使用 5 个机密信息
+  $asker=worker, $count=0, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 0 个机密信息
+  $asker=worker, $count=0, $fonso=Juniper → Juniper 的一个辅助智能体想使用 0 个机密信息
+  $asker=worker, $count=1, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 1 个机密信息
+  $asker=worker, $count=1, $fonso=Juniper → Juniper 的一个辅助智能体想使用 1 个机密信息
+  $asker=worker, $count=2, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 2 个机密信息
+  $asker=worker, $count=2, $fonso=Juniper → Juniper 的一个辅助智能体想使用 2 个机密信息
+  $asker=worker, $count=5, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 5 个机密信息
+  $asker=worker, $count=5, $fonso=Juniper → Juniper 的一个辅助智能体想使用 5 个机密信息
+
+signed/wants_ssh
+  $asker=fonso, $fonso=[unnamed], $host=build.example → 一个 Fonso 想登录“build.example”
+  $asker=fonso, $fonso=Juniper, $host=build.example → Juniper 想登录“build.example”
+  $asker=nobody, $fonso=[unnamed], $host=build.example → 一个 Fonso 想登录“build.example”
+  $asker=nobody, $fonso=Juniper, $host=build.example → Juniper 想登录“build.example”
+  $asker=program, $fonso=[unnamed], $host=build.example → 一个 Fonso 想登录“build.example”
+  $asker=program, $fonso=Juniper, $host=build.example → Juniper 想登录“build.example”
+  $asker=program_on_home, $home=[unnamed], $host=build.example → 电脑上的一个程序想登录“build.example”
+  $asker=program_on_home, $home=studio, $host=build.example → studio 上的一个程序想登录“build.example”
+  $asker=quick, $fonso=[unnamed], $host=build.example → 一个 Fonso 想登录“build.example”
+  $asker=quick, $fonso=Juniper, $host=build.example → Juniper 想登录“build.example”
+  $asker=something_on_home, $home=[unnamed], $host=build.example → 电脑上的未知来源想登录“build.example”
+  $asker=something_on_home, $home=studio, $host=build.example → studio 上的未知来源想登录“build.example”
+  $asker=unknown_fonso, $device=android_phone, $host=build.example → 这部手机无法识别的一个 Fonso 想登录“build.example”
+  $asker=unknown_fonso, $device=computer, $host=build.example → 这台电脑无法识别的一个 Fonso 想登录“build.example”
+  $asker=unknown_fonso, $device=ipad, $host=build.example → 这台 iPad 无法识别的一个 Fonso 想登录“build.example”
+  $asker=unknown_fonso, $device=iphone, $host=build.example → 这部 iPhone 无法识别的一个 Fonso 想登录“build.example”
+  $asker=unknown_worker, $host=build.example → 一个辅助智能体想登录“build.example”
+  $asker=worker, $fonso=[unnamed], $host=build.example → 一个 Fonso 的辅助智能体想登录“build.example”
+  $asker=worker, $fonso=Juniper, $host=build.example → Juniper 的一个辅助智能体想登录“build.example”
+
+signed/wants_sudo
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso 想以管理员身份运行一条命令
+  $asker=fonso, $fonso=Juniper → Juniper 想以管理员身份运行一条命令
+  $asker=nobody, $fonso=[unnamed] → 一个 Fonso 想以管理员身份运行一条命令
+  $asker=nobody, $fonso=Juniper → Juniper 想以管理员身份运行一条命令
+  $asker=program, $fonso=[unnamed] → 一个 Fonso 想以管理员身份运行一条命令
+  $asker=program, $fonso=Juniper → Juniper 想以管理员身份运行一条命令
+  $asker=program_on_home, $home=[unnamed] → 电脑上的一个程序想以管理员身份运行一条命令
+  $asker=program_on_home, $home=studio → studio 上的一个程序想以管理员身份运行一条命令
+  $asker=quick, $fonso=[unnamed] → 一个 Fonso 想以管理员身份运行一条命令
+  $asker=quick, $fonso=Juniper → Juniper 想以管理员身份运行一条命令
+  $asker=something_on_home, $home=[unnamed] → 电脑上的未知来源想以管理员身份运行一条命令
+  $asker=something_on_home, $home=studio → studio 上的未知来源想以管理员身份运行一条命令
+  $asker=unknown_fonso, $device=android_phone → 这部手机无法识别的一个 Fonso 想以管理员身份运行一条命令
+  $asker=unknown_fonso, $device=computer → 这台电脑无法识别的一个 Fonso 想以管理员身份运行一条命令
+  $asker=unknown_fonso, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想以管理员身份运行一条命令
+  $asker=unknown_fonso, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想以管理员身份运行一条命令
+  $asker=unknown_worker → 一个辅助智能体想以管理员身份运行一条命令
+  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想以管理员身份运行一条命令
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体想以管理员身份运行一条命令
+
+signed/wants_sudo_as
+  $asker=fonso, $fonso=[unnamed], $user=build → 一个 Fonso 想以“build”的身份运行一条命令
+  $asker=fonso, $fonso=Juniper, $user=build → Juniper 想以“build”的身份运行一条命令
+  $asker=nobody, $fonso=[unnamed], $user=build → 一个 Fonso 想以“build”的身份运行一条命令
+  $asker=nobody, $fonso=Juniper, $user=build → Juniper 想以“build”的身份运行一条命令
+  $asker=program, $fonso=[unnamed], $user=build → 一个 Fonso 想以“build”的身份运行一条命令
+  $asker=program, $fonso=Juniper, $user=build → Juniper 想以“build”的身份运行一条命令
+  $asker=program_on_home, $home=[unnamed], $user=build → 电脑上的一个程序想以“build”的身份运行一条命令
+  $asker=program_on_home, $home=studio, $user=build → studio 上的一个程序想以“build”的身份运行一条命令
+  $asker=quick, $fonso=[unnamed], $user=build → 一个 Fonso 想以“build”的身份运行一条命令
+  $asker=quick, $fonso=Juniper, $user=build → Juniper 想以“build”的身份运行一条命令
+  $asker=something_on_home, $home=[unnamed], $user=build → 电脑上的未知来源想以“build”的身份运行一条命令
+  $asker=something_on_home, $home=studio, $user=build → studio 上的未知来源想以“build”的身份运行一条命令
+  $asker=unknown_fonso, $device=android_phone, $user=build → 这部手机无法识别的一个 Fonso 想以“build”的身份运行一条命令
+  $asker=unknown_fonso, $device=computer, $user=build → 这台电脑无法识别的一个 Fonso 想以“build”的身份运行一条命令
+  $asker=unknown_fonso, $device=ipad, $user=build → 这台 iPad 无法识别的一个 Fonso 想以“build”的身份运行一条命令
+  $asker=unknown_fonso, $device=iphone, $user=build → 这部 iPhone 无法识别的一个 Fonso 想以“build”的身份运行一条命令
+  $asker=unknown_worker, $user=build → 一个辅助智能体想以“build”的身份运行一条命令
+  $asker=worker, $fonso=[unnamed], $user=build → 一个 Fonso 的辅助智能体想以“build”的身份运行一条命令
+  $asker=worker, $fonso=Juniper, $user=build → Juniper 的一个辅助智能体想以“build”的身份运行一条命令
+
+signed/confirm_action
+  $action=allow, $check_by=face → 允许，用面容验证
+  $action=allow, $check_by=face_id → 允许，用 Face ID 验证
+  $action=allow, $check_by=fingerprint → 允许，用指纹验证
+  $action=allow, $check_by=password → 允许，用密码验证
+  $action=allow, $check_by=screen_lock → 允许，用锁屏密码验证
+  $action=allow, $check_by=then_verify → 允许，然后验证身份
+  $action=allow, $check_by=touch_id → 允许，用 Touch ID 验证
+  $action=allow, $check_by=windows_hello → 允许，用 Windows Hello 验证
+  $action=allow_all, $check_by=face, $total=0 → 允许全部 0 项，用面容验证
+  $action=allow_all, $check_by=face, $total=1 → 允许全部 1 项，用面容验证
+  $action=allow_all, $check_by=face, $total=2 → 允许全部 2 项，用面容验证
+  $action=allow_all, $check_by=face, $total=5 → 允许全部 5 项，用面容验证
+  $action=allow_all, $check_by=face_id, $total=0 → 允许全部 0 项，用 Face ID 验证
+  $action=allow_all, $check_by=face_id, $total=1 → 允许全部 1 项，用 Face ID 验证
+  $action=allow_all, $check_by=face_id, $total=2 → 允许全部 2 项，用 Face ID 验证
+  $action=allow_all, $check_by=face_id, $total=5 → 允许全部 5 项，用 Face ID 验证
+  $action=allow_all, $check_by=fingerprint, $total=0 → 允许全部 0 项，用指纹验证
+  $action=allow_all, $check_by=fingerprint, $total=1 → 允许全部 1 项，用指纹验证
+  $action=allow_all, $check_by=fingerprint, $total=2 → 允许全部 2 项，用指纹验证
+  $action=allow_all, $check_by=fingerprint, $total=5 → 允许全部 5 项，用指纹验证
+  $action=allow_all, $check_by=password, $total=0 → 允许全部 0 项，用密码验证
+  $action=allow_all, $check_by=password, $total=1 → 允许全部 1 项，用密码验证
+  $action=allow_all, $check_by=password, $total=2 → 允许全部 2 项，用密码验证
+  $action=allow_all, $check_by=password, $total=5 → 允许全部 5 项，用密码验证
+  $action=allow_all, $check_by=screen_lock, $total=0 → 允许全部 0 项，用锁屏密码验证
+  $action=allow_all, $check_by=screen_lock, $total=1 → 允许全部 1 项，用锁屏密码验证
+  $action=allow_all, $check_by=screen_lock, $total=2 → 允许全部 2 项，用锁屏密码验证
+  $action=allow_all, $check_by=screen_lock, $total=5 → 允许全部 5 项，用锁屏密码验证
+  $action=allow_all, $check_by=then_verify, $total=0 → 允许全部 0 项，然后验证身份
+  $action=allow_all, $check_by=then_verify, $total=1 → 允许全部 1 项，然后验证身份
+  $action=allow_all, $check_by=then_verify, $total=2 → 允许全部 2 项，然后验证身份
+  $action=allow_all, $check_by=then_verify, $total=5 → 允许全部 5 项，然后验证身份
+  $action=allow_all, $check_by=touch_id, $total=0 → 允许全部 0 项，用 Touch ID 验证
+  $action=allow_all, $check_by=touch_id, $total=1 → 允许全部 1 项，用 Touch ID 验证
+  $action=allow_all, $check_by=touch_id, $total=2 → 允许全部 2 项，用 Touch ID 验证
+  $action=allow_all, $check_by=touch_id, $total=5 → 允许全部 5 项，用 Touch ID 验证
+  $action=allow_all, $check_by=windows_hello, $total=0 → 允许全部 0 项，用 Windows Hello 验证
+  $action=allow_all, $check_by=windows_hello, $total=1 → 允许全部 1 项，用 Windows Hello 验证
+  $action=allow_all, $check_by=windows_hello, $total=2 → 允许全部 2 项，用 Windows Hello 验证
+  $action=allow_all, $check_by=windows_hello, $total=5 → 允许全部 5 项，用 Windows Hello 验证
+  $action=allow_both, $check_by=face → 允许这两项，用面容验证
+  $action=allow_both, $check_by=face_id → 允许这两项，用 Face ID 验证
+  $action=allow_both, $check_by=fingerprint → 允许这两项，用指纹验证
+  $action=allow_both, $check_by=password → 允许这两项，用密码验证
+  $action=allow_both, $check_by=screen_lock → 允许这两项，用锁屏密码验证
+  $action=allow_both, $check_by=then_verify → 允许这两项，然后验证身份
+  $action=allow_both, $check_by=touch_id → 允许这两项，用 Touch ID 验证
+  $action=allow_both, $check_by=windows_hello → 允许这两项，用 Windows Hello 验证
+  $action=allow_once, $check_by=face → 允许一次，用面容验证
+  $action=allow_once, $check_by=face_id → 允许一次，用 Face ID 验证
+  $action=allow_once, $check_by=fingerprint → 允许一次，用指纹验证
+  $action=allow_once, $check_by=password → 允许一次，用密码验证
+  $action=allow_once, $check_by=screen_lock → 允许一次，用锁屏密码验证
+  $action=allow_once, $check_by=then_verify → 允许一次，然后验证身份
+  $action=allow_once, $check_by=touch_id → 允许一次，用 Touch ID 验证
+  $action=allow_once, $check_by=windows_hello → 允许一次，用 Windows Hello 验证
+  $action=allow_some, $check_by=face, $selected=0, $total=0 → 允许 0 项（共 0 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=0, $total=1 → 允许 0 项（共 1 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=0, $total=2 → 允许 0 项（共 2 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=0, $total=5 → 允许 0 项（共 5 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=1, $total=0 → 允许 1 项（共 0 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=1, $total=1 → 允许 1 项（共 1 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=1, $total=2 → 允许 1 项（共 2 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=1, $total=5 → 允许 1 项（共 5 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=2, $total=0 → 允许 2 项（共 0 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=2, $total=1 → 允许 2 项（共 1 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=2, $total=2 → 允许 2 项（共 2 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=2, $total=5 → 允许 2 项（共 5 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=5, $total=0 → 允许 5 项（共 0 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=5, $total=1 → 允许 5 项（共 1 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=5, $total=2 → 允许 5 项（共 2 项），用面容验证
+  $action=allow_some, $check_by=face, $selected=5, $total=5 → 允许 5 项（共 5 项），用面容验证
+  $action=allow_some, $check_by=face_id, $selected=0, $total=0 → 允许 0 项（共 0 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=0, $total=1 → 允许 0 项（共 1 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=0, $total=2 → 允许 0 项（共 2 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=0, $total=5 → 允许 0 项（共 5 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=1, $total=0 → 允许 1 项（共 0 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=1, $total=1 → 允许 1 项（共 1 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=1, $total=2 → 允许 1 项（共 2 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=1, $total=5 → 允许 1 项（共 5 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=2, $total=0 → 允许 2 项（共 0 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=2, $total=1 → 允许 2 项（共 1 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=2, $total=2 → 允许 2 项（共 2 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=2, $total=5 → 允许 2 项（共 5 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=5, $total=0 → 允许 5 项（共 0 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=5, $total=1 → 允许 5 项（共 1 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=5, $total=2 → 允许 5 项（共 2 项），用 Face ID 验证
+  $action=allow_some, $check_by=face_id, $selected=5, $total=5 → 允许 5 项（共 5 项），用 Face ID 验证
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=0 → 允许 0 项（共 0 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=1 → 允许 0 项（共 1 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=2 → 允许 0 项（共 2 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=5 → 允许 0 项（共 5 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=0 → 允许 1 项（共 0 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=1 → 允许 1 项（共 1 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=2 → 允许 1 项（共 2 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=5 → 允许 1 项（共 5 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=0 → 允许 2 项（共 0 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=1 → 允许 2 项（共 1 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=2 → 允许 2 项（共 2 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=5 → 允许 2 项（共 5 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=0 → 允许 5 项（共 0 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 允许 5 项（共 1 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 允许 5 项（共 2 项），用指纹验证
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 允许 5 项（共 5 项），用指纹验证
+  $action=allow_some, $check_by=password, $selected=0, $total=0 → 允许 0 项（共 0 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=0, $total=1 → 允许 0 项（共 1 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=0, $total=2 → 允许 0 项（共 2 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=0, $total=5 → 允许 0 项（共 5 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=1, $total=0 → 允许 1 项（共 0 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=1, $total=1 → 允许 1 项（共 1 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=1, $total=2 → 允许 1 项（共 2 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=1, $total=5 → 允许 1 项（共 5 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=2, $total=0 → 允许 2 项（共 0 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=2, $total=1 → 允许 2 项（共 1 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=2, $total=2 → 允许 2 项（共 2 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=2, $total=5 → 允许 2 项（共 5 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=5, $total=0 → 允许 5 项（共 0 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=5, $total=1 → 允许 5 项（共 1 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=5, $total=2 → 允许 5 项（共 2 项），用密码验证
+  $action=allow_some, $check_by=password, $selected=5, $total=5 → 允许 5 项（共 5 项），用密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=0 → 允许 0 项（共 0 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=1 → 允许 0 项（共 1 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=2 → 允许 0 项（共 2 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=5 → 允许 0 项（共 5 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=0 → 允许 1 项（共 0 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=1 → 允许 1 项（共 1 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=2 → 允许 1 项（共 2 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=5 → 允许 1 项（共 5 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=0 → 允许 2 项（共 0 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=1 → 允许 2 项（共 1 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=2 → 允许 2 项（共 2 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=5 → 允许 2 项（共 5 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=0 → 允许 5 项（共 0 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=1 → 允许 5 项（共 1 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=2 → 允许 5 项（共 2 项），用锁屏密码验证
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=5 → 允许 5 项（共 5 项），用锁屏密码验证
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=0 → 允许 0 项（共 0 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=1 → 允许 0 项（共 1 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=2 → 允许 0 项（共 2 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=0, $total=5 → 允许 0 项（共 5 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=0 → 允许 1 项（共 0 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=1 → 允许 1 项（共 1 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=2 → 允许 1 项（共 2 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=1, $total=5 → 允许 1 项（共 5 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=0 → 允许 2 项（共 0 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=1 → 允许 2 项（共 1 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=2 → 允许 2 项（共 2 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=2, $total=5 → 允许 2 项（共 5 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=0 → 允许 5 项（共 0 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=1 → 允许 5 项（共 1 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=2 → 允许 5 项（共 2 项），然后验证身份
+  $action=allow_some, $check_by=then_verify, $selected=5, $total=5 → 允许 5 项（共 5 项），然后验证身份
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=0 → 允许 0 项（共 0 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=1 → 允许 0 项（共 1 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=2 → 允许 0 项（共 2 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=0, $total=5 → 允许 0 项（共 5 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=0 → 允许 1 项（共 0 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=1 → 允许 1 项（共 1 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=2 → 允许 1 项（共 2 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=1, $total=5 → 允许 1 项（共 5 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=0 → 允许 2 项（共 0 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=1 → 允许 2 项（共 1 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=2 → 允许 2 项（共 2 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=2, $total=5 → 允许 2 项（共 5 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=0 → 允许 5 项（共 0 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=1 → 允许 5 项（共 1 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=2 → 允许 5 项（共 2 项），用 Touch ID 验证
+  $action=allow_some, $check_by=touch_id, $selected=5, $total=5 → 允许 5 项（共 5 项），用 Touch ID 验证
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=0 → 允许 0 项（共 0 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=1 → 允许 0 项（共 1 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=2 → 允许 0 项（共 2 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=0, $total=5 → 允许 0 项（共 5 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=0 → 允许 1 项（共 0 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=1 → 允许 1 项（共 1 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=2 → 允许 1 项（共 2 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=1, $total=5 → 允许 1 项（共 5 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=0 → 允许 2 项（共 0 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=1 → 允许 2 项（共 1 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=2 → 允许 2 项（共 2 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=2, $total=5 → 允许 2 项（共 5 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=0 → 允许 5 项（共 0 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=1 → 允许 5 项（共 1 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=2 → 允许 5 项（共 2 项），用 Windows Hello 验证
+  $action=allow_some, $check_by=windows_hello, $selected=5, $total=5 → 允许 5 项（共 5 项），用 Windows Hello 验证
+  $action=approve, $check_by=face → 批准，用面容验证
+  $action=approve, $check_by=face_id → 批准，用 Face ID 验证
+  $action=approve, $check_by=fingerprint → 批准，用指纹验证
+  $action=approve, $check_by=password → 批准，用密码验证
+  $action=approve, $check_by=screen_lock → 批准，用锁屏密码验证
+  $action=approve, $check_by=then_verify → 批准，然后验证身份
+  $action=approve, $check_by=touch_id → 批准，用 Touch ID 验证
+  $action=approve, $check_by=windows_hello → 批准，用 Windows Hello 验证
+  $action=use_new, $check_by=face → 采用新设置，用面容验证
+  $action=use_new, $check_by=face_id → 采用新设置，用 Face ID 验证
+  $action=use_new, $check_by=fingerprint → 采用新设置，用指纹验证
+  $action=use_new, $check_by=password → 采用新设置，用密码验证
+  $action=use_new, $check_by=screen_lock → 采用新设置，用锁屏密码验证
+  $action=use_new, $check_by=then_verify → 采用新设置，然后验证身份
+  $action=use_new, $check_by=touch_id → 采用新设置，用 Touch ID 验证
+  $action=use_new, $check_by=windows_hello → 采用新设置，用 Windows Hello 验证
+
+signed/requester_label
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso
+  $asker=fonso, $fonso=Juniper → Juniper
+  $asker=nobody, $fonso=[unnamed] → 一个 Fonso
+  $asker=nobody, $fonso=Juniper → Juniper
+  $asker=program, $fonso=[unnamed] → 一个 Fonso
+  $asker=program, $fonso=Juniper → Juniper
+  $asker=program_on_home, $home=[unnamed] → 电脑上的一个程序
+  $asker=program_on_home, $home=studio → studio 上的一个程序
+  $asker=quick, $fonso=[unnamed] → 一个 Fonso
+  $asker=quick, $fonso=Juniper → Juniper
+  $asker=something_on_home, $home=[unnamed] → 电脑上的未知来源
+  $asker=something_on_home, $home=studio → studio 上的未知来源
+  $asker=unknown_fonso, $device=android_phone → 这部手机无法识别的一个 Fonso
+  $asker=unknown_fonso, $device=computer → 这台电脑无法识别的一个 Fonso
+  $asker=unknown_fonso, $device=ipad → 这台 iPad 无法识别的一个 Fonso
+  $asker=unknown_fonso, $device=iphone → 这部 iPhone 无法识别的一个 Fonso
+  $asker=unknown_worker → 一个辅助智能体
+  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体

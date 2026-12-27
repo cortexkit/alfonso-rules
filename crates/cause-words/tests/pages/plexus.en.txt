@@ -723,7 +723,7 @@ every_fonso_with (value)
     all: Every Fonso that may use Bike Rides
 
 keep_their_access (sentence)
-    all: Fonsos that already have access to it keep it.
+    all: Fonsos that already use it keep their access.
 
 missing (label)
     all: Missing

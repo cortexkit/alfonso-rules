@@ -82,6 +82,10 @@ If the chat opens or returns to the foreground after a minute, draw the longer l
 
 In `chat-outbox`, `PausedBy::SpendCheck` is a pause without an end, `ForNow::SpendCheck` is a direct refusal the outbox tries again, and `Why::SpendCheckUnavailable` means the words weren't delivered. Use `transcript::SPEND_CHECK_UNSENT` for that stop and offer “Send again” when the outbox permits it. If the computer recorded `not_delivered` under the message's id, the outbox uses a new id; the old id would only return that same refusal. If the words reached the chat and only the run ended, show the run's stopped line without offering to resend or edit the words.
 
+**The German, Spanish, French and Chinese sentences were read a second time,** by somebody who hadn't written them. Many are clearer now, above all those about what a permission allows and for how long. Some English ones could be read in two ways and say now which one, whose and how far. No code, value or step of a cause has changed or gone.
+
+New causes: AI Model Routing says why it can't see the sign-ins or the limits, and what `ck doctor` finds in its files. Service Connections has `bot_home_unknown` and `damaged_backup`.
+
 ### Moving to 0.26.0
 
 The list of AI Model Routing has 13 causes more: why no account could be used. Two of them, `caller_not_allowed` and `requested_speed_unavailable`, come without “Try again”, and so do `model_retired` and `effort_not_available` of Model Runner now.

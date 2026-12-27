@@ -465,7 +465,7 @@ Install five plugins
 
 Cedar
 Cedar: already installed, unchanged.
-Fonsos that already have access to it keep it.
+Fonsos that already use it keep their access.
 
 Fir
 Adds no service connection.

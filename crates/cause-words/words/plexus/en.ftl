@@ -509,4 +509,4 @@ skills_have_scripts = These skills include script files: { $skills }. Nothing ru
 which_fonsos_may_use = Which Fonsos may use { $plugins }?
 which_fonsos_after_update = Which Fonsos may use { $plugins } after this update? Access ends for anyone not picked.
 more_fonsos_may_use = Give more Fonsos access to { $plugin }?
-keep_their_access = Fonsos that already have access to it keep it.
+keep_their_access = Fonsos that already use it keep their access.

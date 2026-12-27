@@ -119,6 +119,20 @@ fn ended(mut call: Value) -> Value {
     call
 }
 
+/// A reply has a number on all of its parts or on none. A sample that numbers
+/// only its call still shows the words before the call in front of it.
+#[test]
+fn numbers_on_some_parts_only_change_no_order() {
+    let mut call = runs("c1");
+    call["order"] = json!(1);
+    let parts = json!([says("I look."), call, says("Done.")]);
+    let page = json!({"messages": [asks("q", 1), at(reply("a", parts), 2)]});
+    let app = App::of(page);
+    let kinds: Vec<Kind> = app.entries().iter().map(|entry| entry.kind).collect();
+    let told = [Kind::Person, Kind::Passage, Kind::Call, Kind::Passage];
+    assert_eq!(kinds, told);
+}
+
 #[test]
 fn a_message_without_an_id_is_noted_and_its_neighbors_survive() {
     let sample = Sample::of_page(&json!({"messages": [

@@ -79,6 +79,20 @@ fn without(value: &Value, members: &[&str]) -> Map<String, Value> {
     map
 }
 
+/// What a part of a reply is told as, or `None` if the list doesn't tell it.
+fn kind_of(part: &Value, is_stored: bool) -> Option<Kind> {
+    Some(match word(part, "type")? {
+        "reasoning" => Kind::Thinking,
+        "message" => Kind::Say,
+        "tool" => Kind::Call,
+        // These two are told once their message is stored.
+        "unreadable" if is_stored => Kind::Unreadable,
+        "file" if is_stored => Kind::File,
+        "text" => Kind::Passage,
+        _ => return None,
+    })
+}
+
 fn is_blank(text: &str) -> bool {
     text.trim().is_empty()
 }
@@ -207,18 +221,17 @@ impl Row {
             None => self.closes,
         };
         let parts = parts(row);
+        // A stored reply numbers all of its parts or none. A sample that numbers
+        // only some would put two of them on one place.
+        let is_numbered = parts
+            .iter()
+            .filter(|part| kind_of(part, self.is_stored).is_some())
+            .all(|part| part["order"].is_u64());
         let mut entries = Vec::new();
         let (mut closed, mut next) = (false, 0);
         for (at, part) in parts.iter().enumerate() {
-            let kind = match word(part, "type") {
-                Some("reasoning") => Kind::Thinking,
-                Some("message") => Kind::Say,
-                Some("tool") => Kind::Call,
-                // These two are told once their message is stored.
-                Some("unreadable") if self.is_stored => Kind::Unreadable,
-                Some("file") if self.is_stored => Kind::File,
-                Some("text") => Kind::Passage,
-                _ => continue,
+            let Some(kind) = kind_of(part, self.is_stored) else {
+                continue;
             };
             let text = word(part, "text").unwrap_or_default();
             let has_words = matches!(kind, Kind::Thinking | Kind::Say | Kind::Passage);
@@ -234,7 +247,7 @@ impl Row {
                 let index = part["partIndex"].as_u64().unwrap_or(at as u64);
                 index.to_string()
             });
-            let order = part["order"].as_u64();
+            let order = part["order"].as_u64().filter(|_| is_numbered);
             let id = match (order, word(part, "callId")) {
                 (Some(order), _) => format!("{}#{order}", self.name),
                 (None, Some(call)) => format!("{}#c{call}", self.name),

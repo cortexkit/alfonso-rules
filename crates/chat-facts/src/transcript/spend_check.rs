@@ -38,7 +38,9 @@ impl LastRun {
             .filter(|wait| wait.party == "runner" && wait.reason.as_deref() == Some(SPEND_CHECK))
     }
 
-    pub(super) fn at_spend_check(&self) -> bool {
+    /// Whether the reply waits because spending can't be checked, for as long as that lasts. Its line then goes by the clock of the
+    /// moment at which it's drawn, also after the last change that [`Self::spend_check_next_change`] names.
+    pub fn at_spend_check(&self) -> bool {
         self.is_open()
             && (self.reason.as_deref() == Some(SPEND_CHECK) || self.spend_check_wait().is_some())
     }

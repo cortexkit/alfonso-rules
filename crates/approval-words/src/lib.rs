@@ -7,16 +7,16 @@
 //!
 //! # What the caller does
 //!
-//! Take the [`Part`]s of each sentence in order. Don't add spaces or marks: the language table already includes them.
-//! Use a name's [`Whose`] to draw the appropriate face or icon, if there is one. Render [`Moment`]s against the appropriate
-//! clock and numbers in the app's locale. Draw [`Part::Money`] exactly as it is, because a request can cost less than a cent. [`text`] is for tests, not for rendering the page in an app.
+//! Draw each [`sentences::Sentence`] in order without adding spaces or marks. Use the name's [`sentences::Of`] and id for
+//! its face or icon. A [`sentences::Piece::Countdown`] uses the app's steady clock, not the clock that shows the time of day.
+//! Keep every significant decimal digit of an amount because a request can cost less than a cent.
 //!
 //! # The way through the crate
 //!
 //! `approval`, `media`, `signed` and `settings` follow the respective parts of the page, and `glance` has the line in a list. `parts` keeps outside words from reshaping a
-//! sentence, and `en` lays out the app's words and their places.
+//! sentence, and the Fluent files under `words` lay out the app's words and their places.
 
-// A panic in this crate would end the host app on a phone. Missing or extra fillings leave gaps or are dropped instead.
+// A panic in this crate would end the host app on a phone. The build checks the words and their values before the app uses them.
 #![cfg_attr(
     not(test),
     deny(
@@ -31,22 +31,26 @@
 )]
 
 mod approval;
-mod en;
 mod glance;
 mod media;
 mod parts;
 mod settings;
 mod signed;
+#[cfg(test)]
+mod words_tests;
+mod w {
+    include!(concat!(env!("OUT_DIR"), "/words.rs"));
+}
+
+use sentences::Language;
 
 pub use approval::{
     CheckTitle, CheckWords, ComparisonWords, Details, FieldWords, Head, Heading, OptionWords,
     PermissionWords, ProgramWords, RowWords, SectionWords, SettledWords, Shown, TextWords,
     TicksWords, check, page,
 };
-pub use en::Key;
 pub use glance::{GlanceWords, Headline, glance};
 pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
-pub use parts::{Moment, Part, Sentence, Whose, text};
 pub use phone_approval::SignWords;
 pub use settings::{
     AuthorWords, ChangeWords, ChangedByWords, EntryWords, PolicyWords, RollbackWords, SettingValue,
@@ -94,12 +98,24 @@ pub enum Device {
     Computer,
 }
 
-/// Languages for the app's words.
-#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
-pub enum Language {
-    /// English.
-    #[default]
-    English,
+impl From<Device> for w::Device {
+    fn from(device: Device) -> Self {
+        match device {
+            Device::AndroidPhone => Self::AndroidPhone,
+            Device::IPhone => Self::Iphone,
+            Device::IPad => Self::Ipad,
+            Device::Computer => Self::Computer,
+        }
+    }
+}
+
+fn language(wanted: Language) -> Language {
+    // The build requires every folder to have a language once any folder has it. Use the same language to clean quotes and join lists.
+    if w::TABLE.entry(0).is_some_and(|entry| entry.has(wanted)) {
+        wanted
+    } else {
+        Language::English
+    }
 }
 
 /// What the system uses to check the person.

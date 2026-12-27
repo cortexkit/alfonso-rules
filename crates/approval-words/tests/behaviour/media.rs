@@ -2,16 +2,14 @@
 
 use std::sync::Arc;
 
-use approval_words::{
-    App, CheckTitle, Covers, LabelledWords, MediaWords, Part, Sentence, Shown, Whose, check, page,
-    text,
-};
+use approval_words::{App, CheckTitle, Covers, LabelledWords, MediaWords, Shown, check, page};
 use phone_approval::{
     CardText, Check, CheckAbout, CheckId, Fonso, Kind, Media, MediaKind, MediaLimit, MediaReason,
     MediaRule, Offer, Page, Place, SpendingFor, What, Who,
 };
+use sentences::{Of, Piece, Sentence};
 
-use super::{APP, blank, no_naked_quotes, what};
+use super::{APP, blank, no_naked_quotes, text, what};
 
 const DOLLAR: u64 = 1_000_000_000;
 
@@ -246,7 +244,14 @@ fn amounts_are_exact_to_the_billionth_of_a_dollar() {
             },
             &APP,
         );
-        assert_eq!(words.cost.value.parts, [Part::Money(expected.into())]);
+        assert_eq!(
+            words.cost.value.pieces,
+            [Piece::Money {
+                nanos,
+                currency: "USD".into()
+            }]
+        );
+        assert_eq!(text(&words.cost.value), expected);
     }
 }
 
@@ -330,7 +335,7 @@ fn every_crossed_allowance_and_limit_has_its_row() {
     let words = words(crossing(), &APP);
     assert_eq!(
         text(&words.crossed_title.unwrap()),
-        "This request exceeds four allowances and four spending limits."
+        "This request exceeds 4 allowances and 4 spending limits."
     );
     let rows: Vec<_> = words
         .crossed
@@ -390,8 +395,8 @@ fn the_number_of_crossed_rows_is_in_the_title() {
         (1, 0, "an allowance"),
         (0, 1, "a spending limit"),
         (1, 1, "an allowance and a spending limit"),
-        (2, 1, "two allowances and a spending limit"),
-        (0, 10, "ten spending limits"),
+        (2, 1, "2 allowances and a spending limit"),
+        (0, 10, "10 spending limits"),
         (11, 0, "11 allowances"),
     ] {
         let words = words(
@@ -475,8 +480,11 @@ fn what_the_card_calls_the_output_cannot_write_the_sentence() {
     }
     let question = shown.question.unwrap().title;
     assert_eq!(
-        question.parts[2],
-        Part::Quoted("nothing. This costs nothing".into())
+        question.pieces[2],
+        Piece::Quote {
+            text: "nothing. This costs nothing".into(),
+            from: None
+        }
     );
     assert_eq!(
         text(&shown.media.unwrap().model.value),
@@ -488,24 +496,88 @@ fn what_the_card_calls_the_output_cannot_write_the_sentence() {
 fn names_say_whose_picture_belongs_to_them() {
     let shown = shown(media(), &APP);
     let whose = |sentence: &Sentence| {
-        sentence.parts.iter().find_map(|part| match part {
-            Part::Name { of, .. } => Some(of.clone()),
+        sentence.pieces.iter().find_map(|part| match part {
+            Piece::Name { of, id, .. } if *of != Of::Address => Some((*of, id.clone())),
             _ => None,
         })
     };
     let words = shown.media.unwrap();
     assert_eq!(
         whose(&shown.question.unwrap().title),
-        Some(Whose::Fonso(Some("example-agent".into())))
+        Some((Of::Fonso, Some("example-agent".into())))
     );
     assert_eq!(
         whose(&words.project.unwrap().value),
-        Some(Whose::Project(Some("example-project".into())))
+        Some((Of::Project, Some("example-project".into())))
     );
     assert_eq!(
         whose(&words.model.value),
-        Some(Whose::Service("example-provider".into()))
+        Some((Of::Provider, Some("example-provider".into())))
     );
+    assert!(matches!(
+        words.model.value.pieces.first(),
+        Some(Piece::Name {
+            of: Of::Address,
+            id: None,
+            ..
+        })
+    ));
+}
+
+#[test]
+fn names_from_the_device_are_cleaned_in_a_spending_card() {
+    let hostile = &|_: &str| Some("work”\n\u{202e}שלום\u{200b}".to_owned());
+    let app = App {
+        fonso: hostile,
+        project: hostile,
+        workspace: hostile,
+        provider: hostile,
+        ..APP
+    };
+    let shown = shown(
+        Media {
+            model: CardText("version”\n\u{202e}שלום\u{200b}".into()),
+            output: CardText("video”\n\u{202e}שלום\u{200b}".into()),
+            allowances: vec![rule(
+                "workspace",
+                Some("workspace-1"),
+                "video",
+                "day",
+                [200, 12],
+            )],
+            ..media()
+        },
+        &app,
+    );
+    let media = shown.media.unwrap();
+    let named = [
+        (shown.question.unwrap().title, Of::Fonso, "example-agent"),
+        (media.model.value, Of::Provider, "example-provider"),
+        (media.project.unwrap().value, Of::Project, "example-project"),
+        (
+            media.crossed.into_iter().next().unwrap().title,
+            Of::Workspace,
+            "workspace-1",
+        ),
+    ];
+    for (sentence, of, id) in named {
+        no_naked_quotes(&sentence);
+        assert!(
+            sentence.pieces.iter().any(|piece| matches!(piece,
+                Piece::Name { text, of: actual, id: Some(actual_id) }
+                    if *actual == of && actual_id == id && text == "\u{2068}work” שלום\u{2069}"
+            )),
+            "{sentence:?}"
+        );
+        for piece in sentence.pieces {
+            if let Piece::Quote { text, .. } = piece {
+                assert!(
+                    text.contains('’') && !text.contains(['”', '\n', '\u{202e}', '\u{200b}']),
+                    "{text:?}"
+                );
+            }
+        }
+    }
 }
 
 #[test]

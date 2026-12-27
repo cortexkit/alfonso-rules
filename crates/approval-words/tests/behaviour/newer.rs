@@ -2,12 +2,14 @@
 
 use std::sync::Arc;
 
-use approval_words::{App, Device, Key, Sentence, page, text};
+use super::text;
+use approval_words::{App, Device, page};
 use phone_approval::{
     AtVault, By, CardText, Change, Comparison, Difference, Ending, Fact, Field, FieldState, Kind,
     Line, Offer, OnlyDecline, Page, Settled, State, TextId, TextIs, ToRead, Version, What, Without,
 };
 use phone_signed::Request;
+use sentences::Sentence;
 
 use super::{APP, blank, no_naked_quotes, what};
 
@@ -46,21 +48,22 @@ fn with(what: What) -> Page {
 #[test]
 fn a_warning_about_letters_that_look_alike_names_only_buttons_that_are_there() {
     let shown = |options: &[(&str, bool)], state| {
-        page(
-            &Page {
-                has_lookalikes: true,
-                options: options
-                    .iter()
-                    .map(|&(id, allows)| offer(id, allows))
-                    .collect(),
-                state,
-                ..with(what(Kind::SandboxEscape))
-            },
-            &APP,
+        text(
+            &page(
+                &Page {
+                    has_lookalikes: true,
+                    options: options
+                        .iter()
+                        .map(|&(id, allows)| offer(id, allows))
+                        .collect(),
+                    state,
+                    ..with(what(Kind::SandboxEscape))
+                },
+                &APP,
+            )
+            .lookalikes
+            .unwrap(),
         )
-        .lookalikes
-        .unwrap()
-        .key
     };
     let open = || State::Open { without: None };
     let (once, always, no) = (
@@ -68,16 +71,25 @@ fn a_warning_about_letters_that_look_alike_names_only_buttons_that_are_there() {
         ("always_programs", true),
         ("decline", false),
     );
-    assert_eq!(shown(&[once, no], open()), Key::EscapeLookalikes);
+    assert_eq!(
+        shown(&[once, no], open()),
+        "Underlined characters can look like other characters. Check them before you tap Run once."
+    );
     assert_eq!(
         shown(&[once, always, no], open()),
-        Key::EscapeLookalikesAlways
+        "Underlined characters can look like other characters. Check them before you tap Run once or Always allow."
     );
-    assert_eq!(shown(&[no], open()), Key::EscapeLookalikesOnly);
+    assert_eq!(
+        shown(&[no], open()),
+        "Underlined characters can look like other characters."
+    );
     let sending = State::Sending {
         option: "run_once".into(),
     };
-    assert_eq!(shown(&[once, no], sending), Key::EscapeLookalikesOnly);
+    assert_eq!(
+        shown(&[once, no], sending),
+        "Underlined characters can look like other characters."
+    );
     assert_eq!(
         page(&with(what(Kind::SandboxEscape)), &APP).lookalikes,
         None
@@ -260,7 +272,10 @@ fn a_new_version_says_what_changed_and_what_did_not() {
 #[test]
 fn a_card_that_cannot_even_be_declined_offers_no_no() {
     for (why, expected) in [
-        (OnlyDecline::NotReadable, Some(Key::OnlyUnanswerable)),
+        (
+            OnlyDecline::NotReadable,
+            Some("This version of Alfonso can’t read this request, so it can’t be answered here."),
+        ),
         (OnlyDecline::NoDecline, None),
         (OnlyDecline::HiddenCharacters, None),
     ] {
@@ -274,8 +289,14 @@ fn a_card_that_cannot_even_be_declined_offers_no_no() {
             },
             &APP,
         );
-        assert_eq!(shown.state.unwrap().title.key, Key::ApprovalElsewhere);
-        assert_eq!(shown.only_decline.map(|one| one.key), expected);
+        assert_eq!(
+            text(&shown.state.unwrap().title),
+            "Answer this on another device."
+        );
+        assert_eq!(
+            shown.only_decline.map(|one| text(&one)).as_deref(),
+            expected
+        );
     }
 }
 

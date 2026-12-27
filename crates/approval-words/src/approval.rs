@@ -9,15 +9,14 @@ use phone_approval::{
 use phone_signed::{Facts, Lasts, VaultChange};
 
 use crate::{
-    App, Device, Key, Language, Moment, Part, Sentence, Whose,
-    en::{count, line_key_gone_key, say, say_many, words},
-    media,
+    App, Device, media,
     parts::{
-        Filling, computer, device_words, listed, lock_words, moment, name, number,
-        plain_address_or_marked, quoted, settings_words,
+        FillSentence, Filling, Requester, address, home_name, marked, name, quoted, render,
+        render1, unnamed,
     },
-    signed,
+    signed, w,
 };
+use sentences::{Language, Of, Sentence};
 
 /// The words that go beside the facts and card text in an approval page.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -274,15 +273,13 @@ pub enum CheckTitle {
 
 /// Translate the approval page without changing what the page offers or says has happened.
 pub fn page(page: &Page, app: &App<'_>) -> Shown {
-    match app.language {
-        Language::English => {}
-    }
-    let head = head(page);
-    let state = state(page, app.device);
+    let lang = crate::language(app.language);
+    let head = head(lang, page);
+    let state = state(lang, page, app.device);
     let line = page
         .line
         .as_ref()
-        .map(|one| line(one, page, app.device))
+        .map(|one| line(lang, one, page, app.device))
         .filter(|one| state.as_ref().is_none_or(|heading| heading.title != *one));
     let danger = page
         .options
@@ -290,8 +287,8 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
         .any(|option| option.is_dangerous)
         .then(|| {
             Heading::new(
-                words(Key::OfferDanger),
-                Some(words(Key::OfferDangerExplained)),
+                w::approval::offer_danger(lang),
+                Some(w::approval::offer_danger_explained(lang)),
             )
         });
     Shown {
@@ -299,41 +296,50 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
         state,
         line,
         settled: if let State::Settled(settled) = &page.state {
-            Some(settled_words(settled))
+            Some(settled_words(lang, settled))
         } else {
             None
         },
         question: question(page, app),
-        end: end(page.end, app.device),
+        end: end(lang, page.end, app.device),
         continue_until: page
             .continue_until
-            .map(|until| say(Key::ApprovalContinue, [moment(Moment::Left { until })])),
+            .map(|until| w::approval::approval_continue(lang, until)),
         silence: match &page.silence {
-            Silence::Option(choice) => {
-                quoted(Some(&choice.0)).map(|choice| say(Key::ApprovalSilence, [choice]))
-            }
+            Silence::Option(choice) => quoted(lang, Some(&choice.0))
+                .map(|choice| w::approval::approval_silence(lang, choice)),
             Silence::NotSaid | Silence::Words(_) => None,
         },
-        details: details(page),
+        details: details(lang, page),
         media: media_of(page).map(|one| media::show(one, page.who.as_ref(), &page.options, app)),
         spends_for: (page.what.as_ref())
             .and_then(|what| what.spending.as_ref())
             .map(|one| media::spends_for(one, page.who.as_ref(), app))
             .unwrap_or_default(),
-        lookalikes: lookalikes(page),
-        field: field(page, app.device),
-        sections: page.sections.iter().map(section).collect(),
-        ticks: page.ticks_allow.as_ref().map(|one| ticks(one, app.device)),
-        to_read: page.text.as_ref().map(to_read),
-        programs: page.programs.as_ref().map(|one| programs(one, app.device)),
+        lookalikes: lookalikes(lang, page),
+        field: field(lang, page, app.device),
+        sections: page
+            .sections
+            .iter()
+            .map(|value| section(lang, value))
+            .collect(),
+        ticks: page
+            .ticks_allow
+            .as_ref()
+            .map(|one| ticks(lang, one, app.device)),
+        to_read: page.text.as_ref().map(|value| to_read(lang, value)),
+        programs: page
+            .programs
+            .as_ref()
+            .map(|one| programs(lang, one, app.device)),
         options: page
             .options
             .iter()
-            .map(|one| option(one, page, app.device))
+            .map(|one| option(lang, one, page, app.device))
             .collect(),
         only_decline: page
             .only_decline
-            .and_then(|one| only_decline(one, page, app.device)),
+            .and_then(|one| only_decline(lang, one, page, app.device)),
         danger,
         signed: page.signed.as_ref().map(|one| signed::show(one, page, app)),
         try_again: (matches!(page.state, State::Away | State::NotKnown)
@@ -342,15 +348,15 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
                 .as_ref()
                 .is_some_and(|text| text.is == TextIs::Failed)
             || page.ticks_allow == Some(TicksAllow::NotRead))
-        .then(|| words(Key::TryAgain)),
+        .then(|| w::approval::try_again(lang)),
         send_again: (app.device == Device::Computer
             && page.state == State::AtTheVault(AtVault::NotHeard))
-        .then(|| words(Key::SendAnswerAgain)),
+        .then(|| w::approval::send_answer_again(lang)),
         open_permissions: (matches!(
             page.state,
             State::AtTheVault(AtVault::NotHeard | AtVault::MayBeAllowed)
         ) || matches!(&page.state, State::Settled(settled) if !settled.lasting.is_empty()))
-        .then(|| words(Key::ApprovalOpenPermissions)),
+        .then(|| w::approval::approval_open_permissions(lang)),
     }
 }
 
@@ -359,46 +365,43 @@ pub fn page(page: &Page, app: &App<'_>) -> Shown {
 /// `about` is what the page says when the check is asked for: [`Page::what`](phone_approval::Page::what). A media spending card has no
 /// words of its own in the [`Check`], so its prompt is made from [`What::media`](phone_approval::What::media).
 pub fn check(check: &Check, about: Option<&What>, app: &App<'_>) -> CheckWords {
-    match app.language {
-        Language::English => {}
-    }
+    let lang = crate::language(app.language);
     let place = match &check.place {
-        Place::On(name) => say(Key::CheckOn, [computer(Some(name), None, false)]),
-        Place::EveryComputer { .. } => words(Key::CheckEverywhere),
+        Place::On(name) => w::approval::check_on(lang, home_name(Some(name), None)),
+        Place::EveryComputer { .. } => w::signed::check_everywhere(lang),
     }
-    .parts;
+    .fill();
     let media = about.and_then(|what| what.media.as_deref());
     if let Some(media) = media.filter(|_| check.about == CheckAbout::TheCard) {
         // A prompt that is cut loses its end, so the cost stands before the place.
-        let cost = media::cost_line(media.estimate_nanos, media.reservation_nanos());
+        let cost = media::cost_line(lang, media.estimate_nanos, media.reservation_nanos());
         return CheckWords {
             title: CheckTitle::App(media::question(media, Some(&check.who), app)),
-            line: say(Key::Parts, [cost.parts, place]),
+            line: w::approval::parts(lang, cost.fill(), place),
         };
     }
-    let who = match &check.who {
-        Who::Fonso(fonso) => Some(a_fonso(fonso)),
-        Who::Worker { of, .. } => Some(say(Key::BellWorker, [a_fonso(of)]).parts),
-        Who::Program(program) => name(Some(&program.0), Whose::Program),
-        Who::QuickSession { .. } => Some(words(Key::WhoQuickName).parts),
-        Who::NotNamed => None,
-    };
-    let line = match (who, quoted(Some(&check.option.0))) {
-        (Some(who), Some(choice)) => say(Key::CheckLine, [who, choice, place]),
-        (None, Some(choice)) => say(Key::CheckLineNobody, [choice, place]),
-        (Some(who), None) => say(Key::Parts, [who, place]),
-        (None, None) => say(Key::NameAlone, [place]),
+    let who = requester(Some(&check.who));
+    let who = (who.kind != w::Asker::Nobody)
+        .then(|| w::approval::check_requester(lang, who.kind, who.fonso, who.program).fill());
+    let line = match (who, quoted(lang, Some(&check.option.0))) {
+        (Some(who), Some(choice)) => w::approval::check_line(lang, choice, place, who),
+        (None, Some(choice)) => w::approval::check_line_nobody(lang, choice, place),
+        (Some(who), None) => w::approval::parts(lang, who, place),
+        (None, None) => w::approval::name_alone(lang, place),
     };
     let title = match check.about {
         CheckAbout::TheCard if !check.question.0.trim().is_empty() => {
             CheckTitle::Card(check.question.clone())
         }
-        CheckAbout::TheCard => CheckTitle::App(words(Key::CheckTitle)),
-        CheckAbout::Programs { with_worktrees } => CheckTitle::App(words(if with_worktrees {
-            Key::ProgramsAskWorktrees
-        } else {
-            Key::ProgramsAsk
-        })),
+        CheckAbout::TheCard => CheckTitle::App(w::approval::check_title(lang)),
+        CheckAbout::Programs { with_worktrees } => CheckTitle::App(render(
+            lang,
+            if with_worktrees {
+                w::approval::programs_ask_worktrees
+            } else {
+                w::approval::programs_ask
+            },
+        )),
     };
     CheckWords { title, line }
 }
@@ -411,112 +414,109 @@ pub(crate) fn computer_of(place: &Place) -> &str {
 }
 
 pub(crate) fn fonso_name(fonso: &Fonso) -> Option<Filling> {
-    name(fonso.name.as_deref(), Whose::Fonso(Some(fonso.id.clone())))
+    name(fonso.name.as_deref(), Of::Fonso, Some(&fonso.id))
 }
 
-pub(crate) fn a_fonso(fonso: &Fonso) -> Filling {
-    fonso_name(fonso).unwrap_or_else(|| words(Key::AFonso).parts)
-}
-
-fn name_in(who: Option<&Who>) -> Option<Filling> {
+fn requester(who: Option<&Who>) -> Requester {
     match who {
-        Some(Who::Fonso(fonso)) => Some(a_fonso(fonso)),
-        Some(Who::Worker { of, .. }) => Some(say(Key::WorkerInside, [a_fonso(of)]).parts),
-        Some(Who::Program(program)) => name(Some(&program.0), Whose::Program),
-        Some(Who::QuickSession { .. }) => Some(words(Key::WhoQuickInside).parts),
-        Some(Who::NotNamed) | None => None,
+        Some(Who::Fonso(fonso)) => Requester::new(w::Asker::Fonso, fonso_name(fonso)),
+        Some(Who::Worker { of, .. }) => Requester::new(w::Asker::Worker, fonso_name(of)),
+        Some(Who::Program(program)) => match name(Some(&program.0), Of::Program, None) {
+            Some(program) => Requester {
+                program,
+                ..Requester::new(w::Asker::Program, None)
+            },
+            None => Requester::new(w::Asker::Nobody, None),
+        },
+        Some(Who::QuickSession { .. }) => Requester::new(w::Asker::Quick, None),
+        Some(Who::NotNamed) | None => Requester::new(w::Asker::Nobody, None),
     }
 }
 
 /// Who asks, as the title of the page and above a line in a list.
-pub(crate) fn who_asks(who: Option<&Who>) -> Sentence {
-    match who {
-        Some(Who::Fonso(fonso)) => fonso_name(fonso)
-            .map_or_else(|| words(Key::WhoAFonsoAsks), |who| say(Key::WhoAsks, [who])),
-        Some(Who::Worker { of, .. }) => fonso_name(of).map_or_else(
-            || words(Key::WhoAWorkerAsks),
-            |who| say(Key::WhoWorkerAsks, [who]),
-        ),
-        Some(Who::Program(program)) => name(Some(&program.0), Whose::Program).map_or_else(
-            || words(Key::ApprovalNeeded),
-            |who| say(Key::WhoAsks, [who]),
-        ),
-        Some(Who::QuickSession { .. }) => words(Key::WhoQuick),
-        Some(Who::NotNamed) | None => words(Key::ApprovalNeeded),
-    }
+pub(crate) fn who_asks(lang: Language, who: Option<&Who>) -> Sentence {
+    let who = requester(who);
+    w::approval::who_asks(lang, who.kind, who.fonso, who.program)
 }
 
 /// Where a yes counts, and the computer that asks if that isn't the same.
-pub(crate) fn place_words(place: &Place) -> (Sentence, Option<Sentence>) {
+pub(crate) fn place_words(lang: Language, place: &Place) -> (Sentence, Option<Sentence>) {
     match place {
         Place::On(name) => (
-            say(Key::ApprovalOn, [computer(Some(name), None, false)]),
+            w::approval::approval_on(lang, home_name(Some(name), None)),
             None,
         ),
         Place::EveryComputer { asked_on } => (
-            words(Key::ApprovalEverywhere),
-            Some(say(
-                Key::ApprovalAskedOn,
-                [computer(Some(asked_on), None, false)],
+            w::approval::approval_everywhere(lang),
+            Some(w::approval::approval_asked_on(
+                lang,
+                home_name(Some(asked_on), None),
             )),
         ),
     }
 }
 
-fn head(page: &Page) -> Head {
+fn head(lang: Language, page: &Page) -> Head {
     let work = match page.who.as_ref() {
-        Some(Who::Worker { title, .. }) => quoted(title.as_ref().map(|text| text.0.as_str()))
-            .map(|what| say(Key::ApprovalWorkerTitle, [what])),
-        Some(Who::QuickSession { project }) => quoted(project.as_ref().map(|text| text.0.as_str()))
-            .map(|what| say(Key::QuickProject, [what])),
+        Some(Who::Worker { title, .. }) => quoted(lang, title.as_ref().map(|text| text.0.as_str()))
+            .map(|what| w::approval::approval_worker_title(lang, what)),
+        Some(Who::QuickSession { project }) => {
+            quoted(lang, project.as_ref().map(|text| text.0.as_str()))
+                .map(|what| w::approval::quick_project(lang, what))
+        }
         Some(Who::Fonso(_) | Who::Program(_) | Who::NotNamed) | None => None,
     };
-    let (place, asked_on) = place_words(&page.place);
+    let (place, asked_on) = place_words(lang, &page.place);
     Head {
-        title: who_asks(page.who.as_ref()),
+        title: who_asks(lang, page.who.as_ref()),
         work,
         place,
         asked_on,
         calls_itself: quoted(
+            lang,
             page.request_calls_itself
                 .as_ref()
                 .map(|text| text.0.as_str()),
         )
-        .map(|name| say(Key::RequestCallsItself, [name])),
+        .map(|name| w::approval::request_calls_itself(lang, name)),
         filed_by: name(
             page.filed_by.as_ref().map(|text| text.0.as_str()),
-            Whose::Program,
+            Of::Program,
+            None,
         )
-        .map(|part| say(Key::ApprovalFiledBy, [part])),
+        .map(|part| w::approval::approval_filed_by(lang, part)),
     }
 }
 
-fn state(page: &Page, device: Device) -> Option<Heading> {
+fn state(lang: Language, page: &Page, device: Device) -> Option<Heading> {
     let computer_name = Some(computer_of(&page.place));
-    let inside = || computer(computer_name, None, false);
-    let single = |key| Some(Heading::new(words(key), None));
+    let inside = || home_name(computer_name, None);
+    let single = |key| Some(Heading::new(render(lang, key), None));
     match &page.state {
-        State::Looking => single(Key::ApprovalOpening),
+        State::Looking => single(w::approval::approval_opening),
         // A refusal is an answer from the computer; it doesn't mean the computer is unreachable.
         State::Away if page.line == Some(Line::PhoneNotAccepted) => Some(Heading::new(
-            line(&Line::PhoneNotAccepted, page, device),
+            line(lang, &Line::PhoneNotAccepted, page, device),
             None,
         )),
         State::Away => Some(Heading::new(
-            say(Key::CantReach, [inside()]),
-            Some(say(Key::ApprovalAway, [inside()])),
+            w::approval::cant_reach(lang, inside()),
+            Some(w::approval::approval_away(lang, inside())),
         )),
         State::Open { without } => match without {
             None => None,
-            Some(Without::OnlyInforms) => single(Key::ApprovalInforms),
-            Some(Without::Elsewhere) => single(Key::ApprovalElsewhere),
+            Some(Without::OnlyInforms) => single(w::approval::approval_informs),
+            Some(Without::Elsewhere) => single(w::approval::approval_elsewhere),
         },
-        State::Checking { .. } | State::Signing { .. } => single(Key::ApprovalVerifying),
-        State::Sending { .. } => single(Key::ApprovalSending),
-        State::AtTheVault(step) => Some(at_the_vault(*step, page)),
-        State::Unsure => single(Key::ApprovalUnsure),
-        State::NotKnown => Some(Heading::new(say(Key::ApprovalNotKnown, [inside()]), None)),
-        State::Over => single(Key::ApprovalExpired),
+        State::Checking { .. } | State::Signing { .. } => single(w::approval::approval_verifying),
+        State::Sending { .. } => single(w::approval::approval_sending),
+        State::AtTheVault(step) => Some(at_the_vault(lang, *step, page)),
+        State::Unsure => single(w::approval::approval_unsure),
+        State::NotKnown => Some(Heading::new(
+            w::approval::approval_not_known(lang, inside()),
+            None,
+        )),
+        State::Over => single(w::approval::approval_expired),
         State::Settled(settled) => {
             // Pending changes can arrive on another card until somebody undoes them.
             if settled.how == Ending::Expired
@@ -526,28 +526,28 @@ fn state(page: &Page, device: Device) -> Option<Heading> {
                     .is_some_and(|what| what.kind == Kind::Settings)
             {
                 Some(Heading::new(
-                    words(Key::SettingsExpired),
-                    Some(words(Key::SettingsStillWait)),
+                    w::approval::settings_expired(lang),
+                    Some(w::approval::settings_still_wait(lang)),
                 ))
             } else {
                 let kind = page.what.as_deref().map(|what| &what.kind);
                 let facts = page.signed.as_ref().and_then(|one| one.facts.as_deref());
                 Some(Heading::new(
-                    ending(settled, kind),
-                    outcome(settled, kind, facts),
+                    ending(lang, settled, kind),
+                    outcome(lang, settled, kind, facts),
                 ))
             }
         }
-        State::Unreadable => single(Key::ApprovalElsewhere),
+        State::Unreadable => single(w::approval::approval_elsewhere),
         State::Gone(gone) => match gone {
             Gone::NotThere => Some(Heading::new(
-                words(Key::ApprovalGone),
-                Some(say(
-                    Key::ApprovalGoneFrom,
-                    [computer(computer_name, None, true)],
+                w::approval::approval_gone(lang),
+                Some(w::approval::approval_gone_from(
+                    lang,
+                    home_name(computer_name, None),
                 )),
             )),
-            Gone::FonsoDecides => single(Key::ApprovalFonsoDecides),
+            Gone::FonsoDecides => single(w::approval::approval_fonso_decides),
         },
         State::GivesWay | State::HasItsOwnPage => None,
     }
@@ -569,89 +569,125 @@ fn vault_of(page: &Page) -> (Option<&str>, Option<&str>) {
     }
 }
 
-fn at_the_vault(step: AtVault, page: &Page) -> Heading {
+fn at_the_vault(lang: Language, step: AtVault, page: &Page) -> Heading {
     let (vault, id) = vault_of(page);
-    let asks = || name_in(page.who.as_ref()).unwrap_or_else(|| words(Key::TheFonso).parts);
+    let who = requester(page.who.as_ref());
     match step {
         AtVault::Asking => Heading::new(
-            say(Key::VaultAsking, [computer(vault, id, false)]),
-            Some(words(Key::VaultCanClose)),
+            w::approval::vault_asking(lang, home_name(vault, id)),
+            Some(w::approval::vault_can_close(lang)),
         ),
         AtVault::Unsure => Heading::new(
-            words(Key::ApprovalUnsure),
-            Some(say(Key::VaultUnsure, [computer(vault, id, true)])),
+            w::approval::approval_unsure(lang),
+            Some(w::approval::vault_unsure(lang, home_name(vault, id))),
         ),
-        AtVault::Telling => Heading::new(say(Key::VaultTelling, [asks()]), None),
-        AtVault::NotHeard => Heading::new(say(Key::VaultNotHeard, [asks()]), None),
-        AtVault::MayBeAllowed => Heading::new(say(Key::VaultMaybe, [asks()]), None),
+        AtVault::Telling => Heading::new(
+            w::approval::vault_telling(lang, who.kind, who.fonso, who.program),
+            None,
+        ),
+        AtVault::NotHeard => Heading::new(
+            w::approval::vault_not_heard(lang, who.kind, who.fonso, who.program),
+            None,
+        ),
+        AtVault::MayBeAllowed => Heading::new(
+            w::approval::vault_maybe(lang, who.kind, who.fonso, who.program),
+            None,
+        ),
     }
 }
 
-fn settled_words(settled: &Settled) -> SettledWords {
+fn settled_words(lang: Language, settled: &Settled) -> SettledWords {
     SettledWords {
         at: settled
             .at
-            .map(|at| say(Key::NameAlone, [moment(Moment::At { at })])),
-        always_allowed: (!settled.lasting.is_empty()).then(|| words(Key::ApprovalAlwaysAllowed)),
+            .map(|at| w::approval::name_alone(lang, Filling::time(at))),
+        always_allowed: (!settled.lasting.is_empty())
+            .then(|| w::approval::approval_always_allowed(lang)),
         replaced: settled
             .replaced_by
             .as_ref()
-            .map(|_| words(Key::ApprovalReplaced)),
+            .map(|_| w::approval::approval_replaced(lang)),
         open_newer: settled
             .replaced_by
             .as_ref()
-            .map(|_| words(Key::ApprovalOpenNewer)),
+            .map(|_| w::approval::approval_open_newer(lang)),
     }
 }
 
-fn ending(settled: &Settled, kind: Option<&Kind>) -> Sentence {
-    let who = |you, device, fonso, other| match settled.by {
-        By::ThisPhone => you,
-        By::AnotherDevice => device,
-        By::Fonso => fonso,
-        By::Somebody | By::Nobody => other,
-    };
+fn ending(lang: Language, settled: &Settled, kind: Option<&Kind>) -> Sentence {
     let answered = |choice: &Option<CardText>| {
         // The word of a choice about settings could sound as if something had changed. Whether anything has, the card doesn't say.
         if kind == Some(&Kind::Settings) {
             return None;
         }
-        let choice = quoted(choice.as_ref().map(|choice| choice.0.as_str()))?;
-        Some(say(
-            who(
-                Key::ApprovalYouChose,
-                Key::ApprovalOtherDevice,
-                Key::ApprovalByFonso,
-                Key::ApprovalAlready,
+        let choice = quoted(lang, choice.as_ref().map(|choice| choice.0.as_str()))?;
+        Some(render1(
+            lang,
+            by(
+                settled.by,
+                [
+                    w::approval::approval_you_chose,
+                    w::approval::approval_other_device,
+                    w::approval::approval_by_fonso,
+                    w::approval::approval_already,
+                ],
             ),
-            [choice],
+            choice,
         ))
     };
     match &settled.how {
         Ending::Allowed(choice) => answered(choice).unwrap_or_else(|| {
-            words(who(
-                Key::ApprovalYouAllowed,
-                Key::ApprovalOtherDeviceAllowed,
-                Key::ApprovalFonsoAllowed,
-                Key::ApprovalAllowed,
-            ))
+            render(
+                lang,
+                by(
+                    settled.by,
+                    [
+                        w::approval::approval_you_allowed,
+                        w::approval::approval_other_device_allowed,
+                        w::approval::approval_fonso_allowed,
+                        w::approval::approval_allowed,
+                    ],
+                ),
+            )
         }),
         Ending::Declined(choice) => answered(choice).unwrap_or_else(|| {
-            words(who(
-                Key::ApprovalYouDeclined,
-                Key::ApprovalOtherDeviceDeclined,
-                Key::ApprovalFonsoDeclined,
-                Key::ApprovalDeclined,
-            ))
+            render(
+                lang,
+                by(
+                    settled.by,
+                    [
+                        w::approval::approval_you_declined,
+                        w::approval::approval_other_device_declined,
+                        w::approval::approval_fonso_declined,
+                        w::approval::approval_declined,
+                    ],
+                ),
+            )
         }),
-        Ending::Unclear(choice) => answered(choice).unwrap_or_else(|| words(Key::ApprovalUnclear)),
-        Ending::Expired => words(Key::ApprovalExpiredUnanswered),
-        Ending::Withdrawn => words(Key::ApprovalWithdrawn),
-        Ending::AccessAdded => words(Key::ApprovalAccessAdded),
+        Ending::Unclear(choice) => {
+            answered(choice).unwrap_or_else(|| w::approval::approval_unclear(lang))
+        }
+        Ending::Expired => w::approval::approval_expired_unanswered(lang),
+        Ending::Withdrawn => w::approval::approval_withdrawn(lang),
+        Ending::AccessAdded => w::approval::approval_access_added(lang),
     }
 }
 
-fn outcome(settled: &Settled, kind: Option<&Kind>, facts: Option<&Facts>) -> Option<Sentence> {
+fn by<T>(by: By, [you, device, fonso, other]: [T; 4]) -> T {
+    match by {
+        By::ThisPhone => you,
+        By::AnotherDevice => device,
+        By::Fonso => fonso,
+        By::Somebody | By::Nobody => other,
+    }
+}
+
+fn outcome(
+    lang: Language,
+    settled: &Settled,
+    kind: Option<&Kind>,
+    facts: Option<&Facts>,
+) -> Option<Sentence> {
     match settled.how {
         Ending::Allowed(_) => {}
         Ending::Declined(_)
@@ -664,7 +700,7 @@ fn outcome(settled: &Settled, kind: Option<&Kind>, facts: Option<&Facts>) -> Opt
     // sentence there; when the computer reports a concrete outcome, its sentence still stands.
     if settled.outcome.is_none() {
         if kind == Some(&Kind::Settings) {
-            return Some(words(Key::OutcomeSettingsAllowed));
+            return Some(w::approval::outcome_settings_allowed(lang));
         }
         if kind == Some(&Kind::VaultAccess) {
             let new_plugin = matches!(
@@ -672,40 +708,43 @@ fn outcome(settled: &Settled, kind: Option<&Kind>, facts: Option<&Facts>) -> Opt
                 Some(Facts::VaultAccess(access))
                     if matches!(&access.change, VaultChange::TakesIn { .. })
             );
-            return Some(words(if new_plugin {
-                Key::OutcomeVaultAccessNewPlugin
-            } else {
-                Key::OutcomeVaultAccessAllowed
-            }));
+            return Some(render(
+                lang,
+                if new_plugin {
+                    w::approval::outcome_vault_access_new_plugin
+                } else {
+                    w::approval::outcome_vault_access_allowed
+                },
+            ));
         }
     }
-    Some(words(match &settled.outcome {
-        None => Key::OutcomeWaiting,
-        Some(Outcome::Done) => Key::OutcomeDone,
-        Some(Outcome::NotDone(reason)) => match reason.as_deref() {
-            Some("session_ended") => Key::OutcomeChatEnded,
-            Some("target_gone") => Key::OutcomeTargetGone,
-            Some("grant_store_unavailable") => Key::OutcomeNotRecorded,
-            Some("refused_at_dispatch") => Key::OutcomeRefused,
-            Some(_) | None => Key::OutcomeNotDone,
+    Some(render(
+        lang,
+        match &settled.outcome {
+            None => w::approval::outcome_waiting,
+            Some(Outcome::Done) => w::approval::outcome_done,
+            Some(Outcome::NotDone(reason)) => match reason.as_deref() {
+                Some("session_ended") => w::approval::outcome_chat_ended,
+                Some("target_gone") => w::approval::outcome_target_gone,
+                Some("grant_store_unavailable") => w::approval::outcome_not_recorded,
+                Some("refused_at_dispatch") => w::approval::outcome_refused,
+                Some(_) | None => w::approval::outcome_not_done,
+            },
+            Some(Outcome::NotKnown) => w::approval::outcome_unknown,
+            Some(Outcome::Other(_)) => w::approval::outcome_newer,
         },
-        Some(Outcome::NotKnown) => Key::OutcomeUnknown,
-        Some(Outcome::Other(_)) => Key::OutcomeNewer,
-    }))
+    ))
 }
 
-fn end(end: End, device: Device) -> Option<Sentence> {
+fn end(lang: Language, end: End, device: Device) -> Option<Sentence> {
     match end {
         End::Never => None,
-        End::At(until) => Some(say(
-            Key::ApprovalExpiresIn,
-            [moment(Moment::Left { until })],
-        )),
-        End::NotKnown => Some(say(Key::ApprovalEndUnknown, [device_words(device, true)])),
+        End::At(until) => Some(w::approval::approval_expires_in(lang, until)),
+        End::NotKnown => Some(w::approval::approval_end_unknown(lang, device.into())),
     }
 }
 
-fn only_decline(why: OnlyDecline, page: &Page, device: Device) -> Option<Sentence> {
+fn only_decline(lang: Language, why: OnlyDecline, page: &Page, device: Device) -> Option<Sentence> {
     let who = page.who.as_ref();
     if page.state
         == (State::Open {
@@ -715,7 +754,7 @@ fn only_decline(why: OnlyDecline, page: &Page, device: Device) -> Option<Sentenc
         // Not even a no can be given here, so no sentence may offer one. The state says where to answer.
         return match why {
             OnlyDecline::UnknownKind | OnlyDecline::UnknownChoice | OnlyDecline::NotReadable => {
-                Some(words(Key::OnlyUnanswerable))
+                Some(w::approval::only_unanswerable(lang))
             }
             OnlyDecline::NotBuilt
             | OnlyDecline::HiddenCharacters
@@ -726,94 +765,74 @@ fn only_decline(why: OnlyDecline, page: &Page, device: Device) -> Option<Sentenc
         };
     }
     Some(match why {
-        OnlyDecline::NotBuilt => words(Key::ApprovalNotBuilt),
+        OnlyDecline::NotBuilt => w::approval::approval_not_built(lang),
         OnlyDecline::UnknownKind | OnlyDecline::UnknownChoice | OnlyDecline::NotReadable => {
-            name_in(who).map_or_else(
-                || words(Key::OnlyUnreadableNobody),
-                |who| say(Key::OnlyUnreadable, [who]),
-            )
+            let who = requester(who);
+            w::approval::only_unreadable(lang, who.kind, who.fonso, who.program)
         }
-        OnlyDecline::HiddenCharacters => say(Key::OnlyHidden, [device_words(device, false)]),
-        OnlyDecline::Input => words(Key::OnlyInput),
-        OnlyDecline::NoDecline => words(Key::ApprovalElsewhere),
-        OnlyDecline::NoComputerName => say(Key::OnlyNoComputer, [device_words(device, true)]),
-        OnlyDecline::AppNotProven => say(Key::OnlyAppNotProven, [device_words(device, true)]),
+        OnlyDecline::HiddenCharacters => w::approval::only_hidden(lang, device.into()),
+        OnlyDecline::Input => w::approval::only_input(lang),
+        OnlyDecline::NoDecline => w::approval::approval_elsewhere(lang),
+        OnlyDecline::NoComputerName => w::approval::only_no_computer(lang, device.into()),
+        OnlyDecline::AppNotProven => w::approval::only_app_not_proven(lang, device.into()),
     })
 }
 
-fn line(line: &Line, page: &Page, device: Device) -> Sentence {
+fn line(lang: Language, line: &Line, page: &Page, device: Device) -> Sentence {
     let name = Some(computer_of(&page.place));
     match line {
-        Line::Changed => words(Key::LineChanged),
-        Line::ChoicesGone { names, more } => choices_gone(names, *more),
-        Line::Replaced => words(Key::LineReplaced),
-        Line::TextChanged => words(Key::TextChanged),
-        Line::WrongChoices { .. } => words(Key::LineWrongChoices),
-        Line::NothingApproved => words(Key::LineNothingApproved),
-        Line::ConfirmationNowNeeded => words(Key::LineConfirmationNowNeeded),
-        Line::NoCheck(NoCheck::NoScreenLock) => say(
-            Key::LineNoScreenLock,
-            [
-                device_words(device, true),
-                lock_words(device),
-                settings_words(device),
-            ],
-        ),
-        Line::NoCheck(NoCheck::NoFinger) => say(
-            Key::LineNoFinger,
-            [
-                device_words(device, true),
-                lock_words(device),
-                settings_words(device),
-            ],
-        ),
-        Line::NoCheck(NoCheck::NoSensor) => say(Key::LineNoSensor, [device_words(device, true)]),
-        Line::NoCheck(NoCheck::KeyGone) => {
-            let key = line_key_gone_key(device);
-            if key == Key::LineKeyGone {
-                say(key, [device_words(device, false)])
-            } else {
-                say(key, [device_words(device, true)])
-            }
+        Line::Changed => w::approval::line_changed(lang),
+        Line::ChoicesGone { names, more } => choices_gone(lang, names, *more),
+        Line::Replaced => w::approval::line_replaced(lang),
+        Line::TextChanged => w::approval::text_changed(lang),
+        Line::WrongChoices { .. } => w::approval::line_wrong_choices(lang),
+        Line::NothingApproved => w::approval::line_nothing_approved(lang),
+        Line::ConfirmationNowNeeded => w::approval::line_confirmation_now_needed(lang),
+        Line::NoCheck(NoCheck::NoScreenLock) => {
+            w::approval::line_no_screen_lock(lang, device.into())
         }
-        Line::NoCheck(NoCheck::Other) => say(Key::LineNoCheck, [device_words(device, true)]),
-        Line::NotOffered => words(Key::LineNotOffered),
-        Line::PhoneNotAccepted => say(
-            Key::LinePhoneNotAccepted,
-            [device_words(device, true), computer(name, None, false)],
-        ),
-        Line::NotAnswered => words(Key::LineNotAnswered),
-        Line::NotSent => say(Key::LineNotSent, [computer(name, None, true)]),
-        Line::Signed(one) => signed::line(one, name, vault_of(page), device),
+        Line::NoCheck(NoCheck::NoFinger) => w::approval::line_no_finger(lang, device.into()),
+        Line::NoCheck(NoCheck::NoSensor) => w::approval::line_no_sensor(lang, device.into()),
+        Line::NoCheck(NoCheck::KeyGone) => w::approval::line_key_gone(lang, device.into()),
+        Line::NoCheck(NoCheck::Other) => w::approval::line_no_check(lang, device.into()),
+        Line::NotOffered => w::approval::line_not_offered(lang),
+        Line::PhoneNotAccepted => {
+            w::approval::line_phone_not_accepted(lang, device.into(), home_name(name, None))
+        }
+        Line::NotAnswered => w::approval::line_not_answered(lang),
+        Line::NotSent => w::approval::line_not_sent(lang, home_name(name, None)),
+        Line::Signed(one) => signed::line(lang, one, name, vault_of(page), device),
     }
 }
 
 /// Which choices fell away while the person was choosing. A choice without a name that can be shown is only counted.
-fn choices_gone(names: &[CardText], more: usize) -> Sentence {
-    let mut quotes: Vec<Filling> = names
+fn choices_gone(lang: Language, names: &[CardText], more: usize) -> Sentence {
+    let readable: Vec<_> = names
         .iter()
-        .filter_map(|one| quoted(Some(&one.0)))
+        .filter(|one| quoted(lang, Some(&one.0)).is_some())
         .collect();
-    let unnamed = names.len() - quotes.len() + more;
-    if quotes.is_empty() {
-        return count(Key::LineChoicesGoneUnnamed, unnamed);
+    let unnamed = (names.len() - readable.len()).saturating_add(more);
+    match (readable.as_slice(), unnamed) {
+        ([], _) => w::approval::line_choices_gone_unnamed(lang, unnamed as u64),
+        ([only], 0) => quoted(lang, Some(&only.0)).map_or_else(
+            || w::approval::line_choices_gone_unnamed(lang, 1),
+            |one| w::approval::line_choice_gone(lang, one),
+        ),
+        (_, _) => Filling::first_quotes(
+            lang,
+            readable.into_iter().map(|one| one.0.as_str()),
+            unnamed as u64,
+        )
+        .map_or_else(
+            || {
+                w::approval::line_choices_gone_unnamed(
+                    lang,
+                    names.len().saturating_add(more) as u64,
+                )
+            },
+            |choices| w::approval::line_choices_gone(lang, choices),
+        ),
     }
-    if unnamed == 0
-        && quotes.len() == 1
-        && let Some(only) = quotes.pop()
-    {
-        return say(Key::LineChoiceGone, [only]);
-    }
-    let marked = quotes.into_iter().map(|one| say(Key::Quoted, [one]).parts);
-    let choices = if unnamed == 0 {
-        listed(marked.collect()).unwrap_or_default()
-    } else {
-        let named = marked
-            .reduce(|left, right| say(Key::ListComma, [left, right]).parts)
-            .unwrap_or_default();
-        say(Key::ListAndMore, [named, number(unnamed)]).parts
-    };
-    say(Key::LineChoicesGone, [choices])
 }
 
 fn media_of(page: &Page) -> Option<&Media> {
@@ -821,17 +840,20 @@ fn media_of(page: &Page) -> Option<&Media> {
 }
 
 /// What the underlined characters are, and before which buttons somebody should look at them. It names only buttons that stand there.
-fn lookalikes(page: &Page) -> Option<Sentence> {
+fn lookalikes(lang: Language, page: &Page) -> Option<Sentence> {
     let offers = |id: &str| {
         matches!(page.state, State::Open { .. } | State::GivesWay)
             && page.options.iter().any(|one| one.allows && one.id == id)
     };
     page.has_lookalikes.then(|| {
-        words(match (offers("run_once"), offers("always_programs")) {
-            (true, true) => Key::EscapeLookalikesAlways,
-            (true, false) => Key::EscapeLookalikes,
-            (false, _) => Key::EscapeLookalikesOnly,
-        })
+        render(
+            lang,
+            match (offers("run_once"), offers("always_programs")) {
+                (true, true) => w::approval::escape_lookalikes_always,
+                (true, false) => w::approval::escape_lookalikes,
+                (false, _) => w::approval::escape_lookalikes_only,
+            },
+        )
     })
 }
 
@@ -839,53 +861,49 @@ fn field_of(page: &Page) -> Option<&Field> {
     page.what.as_ref()?.field.as_ref()
 }
 
-fn field(page: &Page, device: Device) -> Option<FieldWords> {
+fn field(lang: Language, page: &Page, device: Device) -> Option<FieldWords> {
     let field = field_of(page)?;
-    let here = || computer(Some(computer_of(&page.place)), None, false);
+    let here = || home_name(Some(computer_of(&page.place)), None);
     let requester = field.requester.as_ref().map(|name| name.0.as_str());
     Some(FieldWords {
-        hint: words(Key::FieldTypeHere),
-        sealed: name(requester, Whose::Program).map_or_else(
-            || {
-                say(
-                    Key::FieldSealedNobody,
-                    [device_words(device, false), here()],
-                )
-            },
-            |who| say(Key::FieldSealed, [device_words(device, false), who, here()]),
+        hint: w::approval::field_type_here(lang),
+        sealed: name(requester, Of::Program, None).map_or_else(
+            || w::approval::field_sealed_nobody(lang, device.into(), here()),
+            |who| w::approval::field_sealed(lang, device.into(), here(), who),
         ),
         note: match field.state {
-            FieldState::TooLong => Some(words(Key::FieldTooLong)),
+            FieldState::TooLong => Some(w::approval::field_too_long(lang)),
             // While an answer is on its way the field is empty, too, and nobody has to type anything.
             FieldState::Empty if field.cleared && matches!(page.state, State::Open { .. }) => {
-                Some(words(Key::FieldCleared))
+                Some(w::approval::field_cleared(lang))
             }
             FieldState::Empty | FieldState::Ready => None,
         },
     })
 }
 
-pub(crate) fn compared(comparison: &Comparison) -> ComparisonWords {
+pub(crate) fn compared(lang: Language, comparison: &Comparison) -> ComparisonWords {
     ComparisonWords {
-        title: words(Key::ComparisonTitle),
+        title: w::approval::comparison_title(lang),
         rows: comparison
             .rows
             .iter()
             .map(|row| match &row.change {
-                Change::Changed { .. } => Some(words(Key::EntryChanged)),
-                Change::Added(_) => Some(words(Key::EntryAdded)),
-                Change::Removed(_) => Some(words(Key::EntryRemoved)),
+                Change::Changed { .. } => Some(w::approval::entry_changed(lang)),
+                Change::Added(_) => Some(w::approval::entry_added(lang)),
+                Change::Removed(_) => Some(w::approval::entry_removed(lang)),
                 Change::Other(_) => None,
             })
             .collect(),
-        rest: say(
-            Key::ComparisonRest,
-            [plain_address_or_marked(&comparison.against.0)],
+        rest: address(&comparison.against.0).map_or_else(
+            || w::approval::comparison_rest_quoted(lang, marked(lang, Some(&comparison.against.0))),
+            |version| w::approval::comparison_rest(lang, version),
         ),
     }
 }
 
 fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
+    let lang = crate::language(app.language);
     let what = page.what.as_ref()?;
     if let Some(media) = &what.media {
         return Some(Heading::new(
@@ -895,8 +913,8 @@ fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
     }
     match &what.kind {
         Kind::SandboxEscape => Some(Heading::new(
-            words(Key::EscapeTitle),
-            Some(words(Key::EscapeWarning)),
+            w::approval::escape_title(lang),
+            Some(w::approval::escape_warning(lang)),
         )),
         Kind::Consent
         | Kind::ToolPermission
@@ -912,14 +930,14 @@ fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
     }
 }
 
-fn details(page: &Page) -> Details {
+fn details(lang: Language, page: &Page) -> Details {
     let Some(what) = &page.what else {
         return Details::default();
     };
     let reason = what
         .command
         .as_ref()
-        .is_some_and(|cmd| quoted(Some(&cmd.reason.0)).is_some());
+        .is_some_and(|cmd| quoted(lang, Some(&cmd.reason.0)).is_some());
     let note = what
         .note
         .as_ref()
@@ -931,35 +949,34 @@ fn details(page: &Page) -> Details {
     };
     Details {
         in_their_words: (reason || note).then(|| {
-            say(
-                Key::WhyInWords,
-                [fonso
-                    .and_then(fonso_name)
-                    .unwrap_or_else(|| words(Key::TheFonso).parts)],
-            )
+            w::approval::why_in_words(lang, fonso.and_then(fonso_name).unwrap_or_else(unnamed))
         }),
         keeps_running: what
             .command
             .as_ref()
             .filter(|cmd| cmd.keeps_running)
-            .map(|_| words(Key::EscapeKeepsRunning)),
-        source: what.source.as_ref().map(source),
-        trial: what.dry_run.as_ref().map(|_| words(Key::ApprovalTrial)),
+            .map(|_| w::approval::escape_keeps_running(lang)),
+        source: what.source.as_ref().map(|value| source(lang, value)),
+        trial: what
+            .dry_run
+            .as_ref()
+            .map(|_| w::approval::approval_trial(lang)),
         sign_in: (what.has_sign_in && !has_ended).then(|| {
             Heading::new(
-                say(
-                    Key::ApprovalSignInOn,
-                    [computer(Some(computer_of(&page.place)), None, false)],
+                w::approval::approval_sign_in_on(
+                    lang,
+                    home_name(Some(computer_of(&page.place)), None),
                 ),
-                Some(words(Key::SignInButtonThere)),
+                Some(w::approval::sign_in_button_there(lang)),
             )
         }),
-        comparison: what.comparison.as_ref().map(compared),
-        capabilities: (!what.capabilities.is_empty()).then(|| words(Key::CapabilitiesTitle)),
+        comparison: what.comparison.as_ref().map(|value| compared(lang, value)),
+        capabilities: (!what.capabilities.is_empty())
+            .then(|| w::approval::capabilities_title(lang)),
     }
 }
 
-pub(crate) fn source(source: &phone_approval::Source) -> Sentence {
+pub(crate) fn source(lang: Language, source: &phone_approval::Source) -> Sentence {
     let known = match source.language.to_ascii_lowercase().as_str() {
         "typescript" => "TypeScript",
         "javascript" => "JavaScript",
@@ -967,44 +984,44 @@ pub(crate) fn source(source: &phone_approval::Source) -> Sentence {
         "rust" => "Rust",
         "swift" => "Swift",
         "shell" => "Shell",
-        _ => return words(Key::Source),
+        _ => return w::settings::source(lang),
     };
-    say(
-        Key::SourceIn,
-        [vec![Part::Name {
-            text: known.to_owned(),
-            of: Whose::Thing,
-        }]],
+    Filling::name(known, Of::Other, None).map_or_else(
+        || w::settings::source(lang),
+        |known| w::approval::source_in(lang, known),
     )
 }
 
-fn limit(section: &Section) -> Sentence {
-    let number = |n| vec![Part::Number(n)];
+fn limit(lang: Language, section: &Section) -> Sentence {
+    let number = Filling::count;
     match (section.min, section.max) {
-        (0, 0) => words(Key::PickNone),
-        (0, max) => say(Key::PickUpTo, [number(max)]),
-        (min, max) if min == max => say(Key::PickExactly, [number(min)]),
-        (1, 2) => words(Key::PickOneOrTwo),
-        (min, max) if max == section.options.len() as u64 => say(Key::PickAtLeast, [number(min)]),
-        (min, max) => say(Key::PickBetween, [number(min), number(max)]),
+        (0, 0) => w::approval::pick_none(lang),
+        (0, max) => w::approval::pick_up_to(lang, number(max)),
+        (min, max) if min == max => w::approval::pick_exactly(lang, number(min)),
+        (1, 2) => w::approval::pick_one_or_two(lang),
+        (min, max) if max == section.options.len() as u64 => {
+            w::approval::pick_at_least(lang, number(min))
+        }
+        (min, max) => w::approval::pick_between(lang, number(max), number(min)),
     }
 }
 
-fn section(choosing: &Choosing) -> SectionWords {
+fn section(lang: Language, choosing: &Choosing) -> SectionWords {
     let section = &choosing.section;
-    let limit = limit(section);
+    let limit = limit(lang, section);
     let missing = (!choosing.fits).then(|| {
-        if let Some(noun) = name(section.item_noun.as_deref(), Whose::Thing) {
-            say(
+        if let Some(noun) = name(section.item_noun.as_deref(), Of::Other, None) {
+            render1(
+                lang,
                 if section.max == 1 {
-                    Key::PickFirstOne
+                    w::approval::pick_first_one
                 } else {
-                    Key::PickFirstSome
+                    w::approval::pick_first_some
                 },
-                [noun],
+                noun,
             )
-        } else if let Some(label) = quoted(Some(&section.label.0)) {
-            say(Key::PickFirstIn, [label])
+        } else if let Some(label) = quoted(lang, Some(&section.label.0)) {
+            w::approval::pick_first_in(lang, label)
         } else {
             limit.clone()
         }
@@ -1013,112 +1030,112 @@ fn section(choosing: &Choosing) -> SectionWords {
     SectionWords {
         limit,
         missing,
-        full: is_full.then(|| say(Key::PickTooMany, [vec![Part::Number(section.max)]])),
+        full: is_full.then(|| w::approval::pick_too_many(lang, Filling::count(section.max))),
         rows: (section.options.iter().zip(&choosing.rows))
-            .map(|(thing, row)| row_words(section, thing, *row))
+            .map(|(thing, row)| row_words(lang, section, thing, *row))
             .collect(),
     }
 }
 
-fn row_words(section: &Section, thing: &Thing, row: Ticked) -> RowWords {
+fn row_words(lang: Language, section: &Section, thing: &Thing, row: Ticked) -> RowWords {
     // A card has only the word for one thing. Where several of it are to be named, the sentence has to know them by heart.
     let is_mail = section.item_noun.as_deref() == Some("mailbox");
-    let number = |count| vec![Part::Number(count)];
     RowWords {
-        stays_out: thing.stays_out.then(|| words(Key::PickStaysOut)),
+        stays_out: thing.stays_out.then(|| w::approval::pick_stays_out(lang)),
         more: thing.more.map(|more| {
-            let key = if is_mail {
-                Key::PickMoreMailboxes
+            if is_mail {
+                w::approval::pick_more_mailboxes(lang, more)
             } else {
-                Key::PickMore
-            };
-            say_many(key, more, [number(more)])
+                w::approval::pick_more(lang, Filling::count(more))
+            }
         }),
         no_longer_follows: row.no_longer_follows.then(|| {
-            let what = name(Some(&thing.title.0), Whose::Thing).unwrap_or_default();
+            let what = name(Some(&thing.title.0), Of::Other, None).unwrap_or_else(unnamed);
             match (is_mail, thing.more) {
-                (true, None) => say(Key::PickNoNewMailboxes, [what]),
-                (false, None) => say(Key::PickNoNew, [what]),
-                (true, Some(more)) => {
-                    say_many(Key::PickNoNewMailboxesNorMore, more, [what, number(more)])
-                }
-                (false, Some(more)) => say_many(Key::PickNoNewNorMore, more, [what, number(more)]),
+                (true, None) => w::approval::pick_no_new_mailboxes(lang, what),
+                (false, None) => w::approval::pick_no_new(lang, what),
+                (true, Some(more)) => w::approval::pick_no_new_mailboxes_nor_more(lang, what, more),
+                (false, Some(more)) => w::approval::pick_no_new_nor_more(lang, more, what),
             }
         }),
     }
 }
 
-fn ticks(ticks: &TicksAllow, device: Device) -> TicksWords {
+fn ticks(lang: Language, ticks: &TicksAllow, device: Device) -> TicksWords {
     let reason = |reason| TicksWords {
         title: None,
         reason: Some(reason),
         permissions: Vec::new(),
     };
     match ticks {
-        TicksAllow::Reading => reason(words(Key::TicksReading)),
+        TicksAllow::Reading => reason(w::approval::ticks_reading(lang)),
         TicksAllow::These(permissions) => TicksWords {
-            title: Some(words(Key::InstallYouAllow)),
+            title: Some(w::approval::install_you_allow(lang)),
             reason: None,
-            permissions: permissions.iter().map(permission).collect(),
+            permissions: permissions
+                .iter()
+                .map(|value| permission(lang, value))
+                .collect(),
         },
-        TicksAllow::NotRead => reason(words(Key::TicksNotRead)),
-        TicksAllow::CannotBeSigned(why) => reason(signed::only_no(*why, device)),
+        TicksAllow::NotRead => reason(w::approval::ticks_not_read(lang)),
+        TicksAllow::CannotBeSigned(why) => reason(signed::only_no(lang, *why, device)),
     }
 }
 
-fn permission(permission: &ForGood) -> PermissionWords {
+fn permission(lang: Language, permission: &ForGood) -> PermissionWords {
     PermissionWords {
-        computers: signed::on(&permission.permission.computers, true),
-        replaces: signed::replaces(&permission.permission),
+        computers: signed::on(lang, &permission.permission.computers, true),
+        replaces: signed::replaces(lang, &permission.permission),
     }
 }
 
-fn to_read(text: &ToRead) -> TextWords {
+fn to_read(lang: Language, text: &ToRead) -> TextWords {
     TextWords {
-        label: name(Some(&text.label.0), Whose::Thing).map_or_else(
-            || words(Key::Details),
-            |label| say(Key::TextShownHere, [label]),
+        label: name(Some(&text.label.0), Of::Other, None).map_or_else(
+            || w::approval::details(lang),
+            |label| w::approval::text_shown_here(lang, label),
         ),
         status: match text.is {
-            TextIs::Opening => Some(words(Key::TextOpening)),
-            TextIs::Here { was_read, .. } => (!was_read).then(|| words(Key::TextScroll)),
-            TextIs::Failed | TextIs::NotOnThisPhone => Some(words(Key::TextNotOpened)),
+            TextIs::Opening => Some(w::approval::text_opening(lang)),
+            TextIs::Here { was_read, .. } => (!was_read).then(|| w::approval::text_scroll(lang)),
+            TextIs::Failed | TextIs::NotOnThisPhone => Some(w::approval::text_not_opened(lang)),
         },
     }
 }
 
-fn programs(programs: &Programs, device: Device) -> ProgramWords {
+fn programs(lang: Language, programs: &Programs, device: Device) -> ProgramWords {
     ProgramWords {
-        title: words(Key::ProgramsFromNowOn),
-        project: words(Key::ProgramsProject),
-        programs: words(Key::ProgramsPrograms),
+        title: w::approval::programs_from_now_on(lang),
+        project: w::approval::programs_project(lang),
+        programs: w::approval::programs_programs(lang),
         worktrees: programs
             .worktrees
             .as_ref()
             .filter(|trees| trees.is_ticked || programs.are != ProgramsAre::Allowed)
-            .map(|_| words(Key::ProgramsWorktrees)),
+            .map(|_| w::approval::programs_worktrees(lang)),
         note: match programs.are {
-            ProgramsAre::Offered => Some(words(Key::ProgramsWarning)),
-            ProgramsAre::NotVisible => {
-                Some(say(Key::ProgramsHidden, [device_words(device, false)]))
-            }
-            ProgramsAre::NotPlain => Some(words(Key::ProgramsNotPlain)),
+            ProgramsAre::Offered => Some(w::approval::programs_warning(lang)),
+            ProgramsAre::NotVisible => Some(w::approval::programs_hidden(lang, device.into())),
+            ProgramsAre::NotPlain => Some(w::approval::programs_not_plain(lang)),
             ProgramsAre::Allowed => None,
         },
     }
 }
 
-fn option(offer: &Offer, page: &Page, device: Device) -> OptionWords {
+fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionWords {
     let lasting = offer
         .signs
         .as_ref()
         .and_then(|signs| signs.choice.as_deref());
     let title = if media_of(page).is_some() {
-        Some(words(if offer.allows {
-            Key::MediaAllowOnce
-        } else {
-            Key::MediaDeny
-        }))
+        Some(render(
+            lang,
+            if offer.allows {
+                w::approval::media_allow_once
+            } else {
+                w::approval::media_deny
+            },
+        ))
     } else if !offer.allows && offer.label.0.trim().is_empty() {
         let changes = match page
             .signed
@@ -1137,61 +1154,61 @@ fn option(offer: &Offer, page: &Page, device: Device) -> OptionWords {
         };
         let no_does = page.signed.as_ref().map(|signed| signed.no_does);
         Some(match no_does {
-            Some(NoDoes::LeavesTheFile) => words(Key::SettingsKeep),
-            Some(NoDoes::PutsBack) if changes > 0 => count(Key::SettingsUndo, changes),
-            Some(NoDoes::PutsBack | NoDoes::NotKnown) | None => words(Key::ActDecline),
+            Some(NoDoes::LeavesTheFile) => w::approval::settings_keep(lang),
+            Some(NoDoes::PutsBack) if changes > 0 => {
+                w::approval::settings_undo(lang, (changes) as u64)
+            }
+            Some(NoDoes::PutsBack | NoDoes::NotKnown) | None => w::approval::act_decline(lang),
         })
     } else {
         lasting.map(|lasting| {
             if lasting.lasts == Lasts::UntilRevoked {
-                words(Key::ChoiceAlways)
+                w::approval::choice_always(lang)
             } else {
-                say(
-                    Key::Parts,
-                    [
-                        words(Key::ChoiceForNow).parts,
-                        signed::lasts(lasting.lasts).parts,
-                    ],
+                w::approval::parts(
+                    lang,
+                    w::approval::choice_for_now(lang).fill(),
+                    signed::lasts(lang, lasting.lasts).fill(),
                 )
             }
         })
     };
-    let hint = if offer.is_armed && !offer.allows {
-        Some(Key::OfferArmedDecline)
+    let hint: Option<fn(Language) -> Sentence> = if offer.is_armed && !offer.allows {
+        Some(w::approval::offer_armed_decline)
     } else if offer.is_armed {
         Some(if offer.is_dangerous {
-            Key::OfferArmedDanger
+            w::approval::offer_armed_danger
         } else {
-            Key::OfferArmed
+            w::approval::offer_armed
         })
     } else if offer.allows && offer.needs_check {
-        Some(Key::OfferChecks)
+        Some(w::approval::offer_checks)
     } else {
         None
     };
     let name = Some(computer_of(&page.place));
     let pale = offer.pale.as_ref().map(|pale| match pale {
-        Pale::CannotBeSigned(_) => words(Key::ChoiceUnreadable),
-        Pale::ComputerTooOld => say(Key::NoTooOld, [computer(name, None, false)]),
-        Pale::NotReadYet => say(Key::NoNotReadYet, [computer(name, None, false)]),
-        Pale::NotHere(why) => signed::not_here(why, name, vault_of(page), device),
+        Pale::CannotBeSigned(_) => w::approval::choice_unreadable(lang),
+        Pale::ComputerTooOld => w::approval::no_too_old(lang, home_name(name, None)),
+        Pale::NotReadYet => w::approval::no_not_read_yet(lang, home_name(name, None)),
+        Pale::NotHere(why) => signed::not_here(lang, why, name, vault_of(page), device),
     });
     OptionWords {
         title,
-        hint: hint.map(words),
+        hint: hint.map(|make| make(lang)),
         pale,
         then_a_tap: offer
             .then_a_tap_is_enough
-            .then(|| words(Key::ChoiceThenATap)),
-        waits: waits(offer, page),
-        permission: lasting.map(permission),
+            .then(|| w::approval::choice_then_a_tap(lang)),
+        waits: waits(lang, offer, page),
+        permission: lasting.map(|value| permission(lang, value)),
     }
 }
 
 /// What the person has to do before this yes can be tapped. A no never waits, and a pale choice can't be given at all.
-fn waits(offer: &Offer, page: &Page) -> Option<Sentence> {
+fn waits(lang: Language, offer: &Offer, page: &Page) -> Option<Sentence> {
     if offer.waits_for_the_end {
-        return Some(words(Key::TicksToTheEnd));
+        return Some(w::approval::ticks_to_the_end(lang));
     }
     if !offer.allows || offer.is_ready || offer.pale.is_some() {
         return None;
@@ -1205,9 +1222,9 @@ fn waits(offer: &Offer, page: &Page) -> Option<Sentence> {
             }
         )
     }) {
-        return Some(words(Key::TextScroll));
+        return Some(w::approval::text_scroll(lang));
     }
     field_of(page)
         .filter(|field| field.state == FieldState::Empty)
-        .map(|_| words(Key::FieldTypeFirst))
+        .map(|_| w::approval::field_type_first(lang))
 }

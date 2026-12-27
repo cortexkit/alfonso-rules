@@ -1,14 +1,14 @@
 use std::sync::Arc;
 
-use approval_words::{
-    CheckTitle, Device, Key, Language, Moment, Part, SignWords, Whose, sign, text,
-};
+use super::text;
+use approval_words::{CheckTitle, Device, SignWords, sign};
 use phone_approval::{Fonso, Place, VaultPlace, Who as PageWho};
 use phone_signed::{
     Automation, Decision, Destination, Facts, Install, InstallPermission, Lasts, Reach, RunsOn,
     SecretUse, Settings, VaultAccess, VaultChange, VaultEntries, VaultGrant, VaultRight, Wants,
     Who as VaultWho,
 };
+use sentences::{Language, Of, Piece, Sentence, TimeForm};
 
 use super::devices::{permission, secret_request};
 use super::no_naked_quotes;
@@ -59,14 +59,14 @@ fn prompt_for(facts: Option<Facts>, chosen: phone_signed::Choice) -> approval_wo
     )
 }
 
-fn app_title(words: &approval_words::CheckWords) -> (&Key, String) {
+fn app_title(words: &approval_words::CheckWords) -> String {
     match &words.title {
-        CheckTitle::App(sentence) => (&sentence.key, text(sentence)),
+        CheckTitle::App(sentence) => text(sentence),
         CheckTitle::Card(_) => panic!("signature prompt used an unsigned card title"),
     }
 }
 
-fn assert_clean_line(line: &approval_words::Sentence) {
+fn assert_clean_line(line: &Sentence) {
     no_naked_quotes(line);
     let rendered = text(line);
     assert!(
@@ -105,8 +105,7 @@ fn sign_permission_facts() {
         Some(Facts::Permission(permission(Decision::Use, 1))),
         choice(Some(Lasts::HourFromNow), Reach::ThisComputer),
     );
-    let (key, title) = app_title(&words);
-    assert_eq!(*key, Key::PermissionUse);
+    let title = app_title(&words);
     assert_eq!(title, "Allow this access?");
     assert_eq!(
         text(&words.line),
@@ -114,27 +113,27 @@ fn sign_permission_facts() {
     );
     assert_clean_line(&words.line);
     assert_eq!(
-        words.line.parts.first(),
-        Some(&Part::Name {
+        words.line.pieces.first(),
+        Some(&Piece::Name {
             text: "Tally".into(),
-            of: Whose::Fonso(Some("agent_tally".into())),
+            of: Of::Fonso,
+            id: Some("agent_tally".into()),
         })
     );
     // Parts are laid out flat in the order who, how long, where: cut from the end loses where first.
     assert_eq!(
-        words.line.parts,
+        words.line.pieces,
         vec![
-            Part::Name {
+            Piece::Name {
                 text: "Tally".into(),
-                of: Whose::Fonso(Some("agent_tally".into())),
+                of: Of::Fonso,
+                id: Some("agent_tally".into()),
             },
-            Part::Words(" · ".into()),
-            Part::Words("For an hour after you allow it".into()),
-            Part::Words(" · ".into()),
-            Part::Words("on ".into()),
-            Part::Name {
+            Piece::Words(" · For an hour after you allow it · on ".into()),
+            Piece::Name {
                 text: "studio".into(),
-                of: Whose::Computer(None),
+                of: Of::Computer,
+                id: None,
             },
         ]
     );
@@ -146,13 +145,12 @@ fn sign_permission_facts() {
             Reach::ThisComputer,
         ),
     );
-    assert_eq!(app_title(&kept).1, "Keep these permissions?");
+    assert_eq!(app_title(&kept), "Keep these permissions?");
     assert_eq!(text(&kept.line), "Tally · Until <at 42000> · on studio");
-    assert!(
-        kept.line
-            .parts
-            .contains(&Part::Moment(Moment::At { at: 42_000 }))
-    );
+    assert!(kept.line.pieces.contains(&Piece::Time {
+        at: 42_000,
+        form: TimeForm::Moment
+    }));
 }
 
 #[test]
@@ -164,7 +162,7 @@ fn sign_permissions_facts() {
         ])),
         choice(None, Reach::ListedComputers),
     );
-    assert_eq!(app_title(&every).1, "Allow these 2 permissions?");
+    assert_eq!(app_title(&every), "Allow these 2 permissions?");
     assert_eq!(text(&every.line), "Tally · on studio");
     assert_clean_line(&every.line);
 
@@ -180,7 +178,7 @@ fn sign_permissions_facts() {
         },
         &app(),
     );
-    assert_eq!(app_title(&everywhere).1, "Keep these 2 permissions?");
+    assert_eq!(app_title(&everywhere), "Keep these 2 permissions?");
     assert_eq!(text(&everywhere.line), "Tally · on every computer");
     assert_clean_line(&everywhere.line);
 }
@@ -188,7 +186,7 @@ fn sign_permissions_facts() {
 #[test]
 fn sign_settings_facts() {
     let words = prompt_for(Some(settings_facts()), choice(None, Reach::ThisComputer));
-    assert_eq!(app_title(&words).1, "Approve this settings change");
+    assert_eq!(app_title(&words), "Approve this settings change");
     assert_eq!(text(&words.line), "on studio");
     assert_clean_line(&words.line);
 }
@@ -216,7 +214,7 @@ fn sign_install_facts() {
         Some(Facts::Install(install)),
         choice(Some(Lasts::WhileInstalled), Reach::EachPart),
     );
-    assert_eq!(app_title(&words).1, "Install the flow “daily-briefing”?");
+    assert_eq!(app_title(&words), "Install the flow “daily-briefing”?");
     assert_eq!(
         text(&words.line),
         "As long as this version is installed · on studio"
@@ -243,7 +241,7 @@ fn sign_secret_use_facts() {
         })),
         choice(Some(Lasts::Once), Reach::ThisComputer),
     );
-    assert_eq!(app_title(&key_words).1, "Tally wants to use a secret");
+    assert_eq!(app_title(&key_words), "Tally wants to use a secret");
     assert_eq!(text(&key_words.line), "Tally · Once · on studio");
     assert_clean_line(&key_words.line);
 
@@ -276,7 +274,7 @@ fn sign_secret_use_facts() {
         &app(),
     );
     assert_eq!(
-        app_title(&login_words).1,
+        app_title(&login_words),
         "Sign in to example.com with the saved login “harbour”?"
     );
     assert_eq!(text(&login_words.line), "Tally · Once · on vault-pc");
@@ -301,9 +299,25 @@ fn sign_vault_access_facts() {
         Some(Facts::VaultAccess(access.clone())),
         choice(None, Reach::ListedComputers),
     );
-    assert_eq!(app_title(&words).1, "Give the plugin “mailer” more access?");
+    assert_eq!(app_title(&words), "Give the plugin “mailer” more access?");
     assert_eq!(text(&words.line), "Until you revoke it · on studio");
     assert_clean_line(&words.line);
+
+    let hostile = prompt_for(
+        Some(Facts::VaultAccess(VaultAccess {
+            who: VaultWho::Plugin("mailer”\n\u{202e}שלום\u{200b}".into()),
+            ..access.clone()
+        })),
+        choice(None, Reach::ListedComputers),
+    );
+    assert_eq!(
+        app_title(&hostile),
+        "Give the plugin “\u{2068}mailer’ שלום\u{2069}” more access?"
+    );
+    let CheckTitle::App(title) = hostile.title else {
+        panic!("a vault check has an app title");
+    };
+    no_naked_quotes(&title);
 
     let takes_in = VaultAccess {
         change: VaultChange::TakesIn {
@@ -317,14 +331,13 @@ fn sign_vault_access_facts() {
         Some(Facts::VaultAccess(takes_in)),
         choice(None, Reach::ListedComputers),
     );
-    assert_eq!(app_title(&enrolled).1, "Add the plugin “mailer”?");
+    assert_eq!(app_title(&enrolled), "Add the plugin “mailer”?");
 }
 
 #[test]
 fn sign_without_facts_still_never_uses_a_card_title() {
     let words = prompt_for(None, choice(Some(Lasts::HourFromNow), Reach::ThisComputer));
-    assert_eq!(app_title(&words).0, &Key::CheckTitle);
-    assert_eq!(app_title(&words).1, "Verify it’s you");
+    assert_eq!(app_title(&words), "Verify it’s you");
     assert_eq!(
         text(&words.line),
         "For an hour after you allow it · on studio"

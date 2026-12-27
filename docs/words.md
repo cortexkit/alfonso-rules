@@ -48,7 +48,7 @@ two_keys_stored = Two keys are saved for one provider.
     .help = Remove the one that you don’t use.
 ```
 
-A translation has the same parts as the English. If one of them is missing, all of them come in English, because nobody wants to read half and half.
+A translation has the same parts as the English. If a form of a cause is missing, all forms of that cause come in English. A missing form of an app sentence stops the build.
 
 **A command for a terminal** stands by itself in `.command`, so that an app can show it as something to copy. `.help` says what the command does and doesn't name it. The app writes "In a terminal on this computer:" above it, or the name of the other computer.
 
@@ -257,7 +257,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`
 - a link in another file than `en.ftl`, one without `https://` or without a `.help`, and one with a value, a space, or a character that isn't ASCII or that nobody sees
-- a choice without `*[other]`, or with the plural word of another language
+- a choice without `*[other]`, unless it’s a shared or listed choice with a form for each word, or with the plural word of another language
 - a sentence inside of a sentence, or anything else of Fluent that isn't on this page
 - quotation marks of another language, words from outside without them, or a mark without its partner
 - a space at an end, two spaces, a line break or a character that nobody sees
@@ -294,6 +294,8 @@ The words of a choice that several sentences share are in `choices.json` next to
 `WORDS($device, -this-device)` can show just one word of a shared choice. The term has a form for each listed word, chosen by `$word`, just as for a set of words. A language can have its own terms: “this phone” may need another form at the start of a sentence or after “on”. The term only has to be there in the language that uses it.
 
 For an approval, `$home` means the computer the page is about, not the device that shows the page. It can have a name, such as “studio”, or a form for `[unnamed]`, such as “the computer”. It has no `[here]` form.
+
+A finished text can go after a colon, between quotation marks, or beside another label with a middle dot. One whole sentence can go after another whole sentence, too. Write the join in the file, because a space after a full stop isn't right in every language. Don't fit a finished text into the grammar of another sentence: write a form for the value instead.
 
 ## Where names come from
 

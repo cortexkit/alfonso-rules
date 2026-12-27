@@ -3,14 +3,15 @@
 use phone_approval::{CardText, Glance, GlanceAsker, GlanceLine, Place, SecretGlance, Who};
 
 use crate::{
-    App, Key, Sentence,
+    App, Device,
     approval::{place_words, who_asks},
-    en::{count, say, words},
     media,
-    parts::{Filling, computer, device_words, quoted},
-    settings::part,
-    signed::{access_title, permission_title, sign_in_title, ssh_title, sudo_title},
+    parts::{FillSentence, Requester, home_name, quoted, unnamed},
+    settings::module,
+    signed::{access_title, permission_title, secrets_title, sign_in_title, ssh_title, sudo_title},
+    w,
 };
+use sentences::{Language, Sentence};
 
 /// The words of one row in a list.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -37,19 +38,17 @@ pub enum Headline {
 /// Puts words to one row of a list. The end of the card stays in [`Glance::expires_at_ms`], because only the app's clock can say how
 /// long that is.
 pub fn glance(glance: &Glance, app: &App<'_>) -> GlanceWords {
-    match app.language {
-        crate::Language::English => {}
-    }
-    let (place, asked_on) = place_words(&glance.place);
+    let lang = crate::language(app.language);
+    let (place, asked_on) = place_words(lang, &glance.place);
     let here = match &glance.place {
         Place::On(name) | Place::EveryComputer { asked_on: name } => name.as_str(),
     };
     GlanceWords {
         above: match &glance.asker {
-            GlanceAsker::Person { person } => who_asks(Some(person)),
-            GlanceAsker::Issuer { module } => say(Key::WhoAsks, [part(module)]),
-            GlanceAsker::Computer => say(Key::GlanceFrom, [computer(Some(here), None, false)]),
-            GlanceAsker::ApprovalNeeded => words(Key::ApprovalNeeded),
+            GlanceAsker::Person { person } => who_asks(lang, Some(person)),
+            GlanceAsker::Issuer { module: id } => w::glance::module_asks(lang, module(id)),
+            GlanceAsker::Computer => w::glance::glance_from(lang, home_name(Some(here), None)),
+            GlanceAsker::ApprovalNeeded => w::approval::approval_needed(lang),
         },
         line: line(glance, here, app),
         place,
@@ -58,10 +57,11 @@ pub fn glance(glance: &Glance, app: &App<'_>) -> GlanceWords {
 }
 
 fn line(glance: &Glance, here: &str, app: &App<'_>) -> Headline {
+    let lang = crate::language(app.language);
     Headline::App(match &glance.line {
         GlanceLine::Question(question) => return Headline::Card(question.clone()),
-        GlanceLine::Sandbox => words(Key::EscapeTitle),
-        GlanceLine::Spending => words(Key::GlanceSpending),
+        GlanceLine::Sandbox => w::approval::escape_title(lang),
+        GlanceLine::Spending => w::glance::glance_spending(lang),
         GlanceLine::Media {
             kind: _,
             output,
@@ -69,6 +69,7 @@ fn line(glance: &Glance, here: &str, app: &App<'_>) -> Headline {
             reservation_nanos,
         } => {
             let cost = media::cost_line(
+                lang,
                 *estimate_nanos,
                 reservation_nanos.unwrap_or(*estimate_nanos),
             );
@@ -76,53 +77,60 @@ fn line(glance: &Glance, here: &str, app: &App<'_>) -> Headline {
                 GlanceAsker::Person { person } => media::asker(person, app),
                 GlanceAsker::Issuer { .. }
                 | GlanceAsker::Computer
-                | GlanceAsker::ApprovalNeeded => words(Key::AFonsoFirst).parts,
+                | GlanceAsker::ApprovalNeeded => unnamed(),
             };
-            match quoted(Some(&output.0)) {
-                Some(output) => say(Key::GlanceMedia, [cost.parts, who, output]),
-                None => say(Key::Parts, [cost.parts, who]),
+            match quoted(lang, Some(&output.0)) {
+                Some(output) => w::glance::glance_media(lang, cost.fill(), who, output),
+                None => w::glance::glance_media_no_output(lang, cost.fill(), who),
             }
         }
-        GlanceLine::Permission { decision, count } => permission_title(*decision, *count),
-        GlanceLine::Secret(secret) => secret_title(secret, asker(&glance.asker, here, app)),
+        GlanceLine::Permission { decision, count } => permission_title(lang, *decision, *count),
+        GlanceLine::Secret(secret) => {
+            secret_title(lang, secret, asker(&glance.asker, here), app.device)
+        }
         // The list doesn't know how many settings it's about, because only the plan as a whole is signed.
-        GlanceLine::Settings => count(Key::SettingsChangedInFiles, 1),
-        GlanceLine::Install { flow } => quoted(Some(flow)).map_or_else(
-            || words(Key::PermissionInstall),
-            |flow| say(Key::InstallTitle, [flow]),
+        GlanceLine::Settings => w::signed::settings_changed_in_files(lang, 1),
+        GlanceLine::Install { flow } => quoted(lang, Some(flow)).map_or_else(
+            || w::signed::permission_install(lang),
+            |flow| w::signed::install_title(lang, flow),
         ),
-        GlanceLine::VaultAccess { who, new_plugin } => access_title(who, *new_plugin),
-        GlanceLine::RecoveryFile => words(Key::GlanceRecoveryFile),
-        GlanceLine::Unreadable => words(Key::GlanceUnreadable),
+        GlanceLine::VaultAccess { who, new_plugin } => access_title(lang, who, *new_plugin),
+        GlanceLine::RecoveryFile => w::glance::glance_recovery_file(lang),
+        GlanceLine::Unreadable => w::glance::glance_unreadable(lang),
     })
 }
 
-fn secret_title(secret: &SecretGlance, who: Filling) -> Sentence {
+fn secret_title(lang: Language, secret: &SecretGlance, who: Requester, device: Device) -> Sentence {
     match secret {
-        SecretGlance::Use { count: 0 | 1 } => say(Key::WantsSecret, [who]),
-        SecretGlance::Use { count } => say(Key::WantsSecrets, [who, crate::parts::number(*count)]),
-        SecretGlance::Login { name, origins } => {
-            sign_in_title(name, origins).unwrap_or_else(|| say(Key::WantsSecret, [who]))
-        }
-        SecretGlance::Sudo { user } => sudo_title(who, user),
-        SecretGlance::Ssh { host } => ssh_title(who, host),
+        SecretGlance::Use { count } => secrets_title(lang, who, device, *count),
+        SecretGlance::Login { name, origins } => sign_in_title(lang, name, origins)
+            .unwrap_or_else(|| secrets_title(lang, who, device, 1)),
+        SecretGlance::Sudo { user } => sudo_title(lang, who, device, user),
+        SecretGlance::Ssh { host } => ssh_title(lang, who, device, host),
     }
 }
 
 /// Who wants to use a secret, in the words of the page. When the list can't say whether it's a Fonso, neither does the sentence.
-fn asker(asker: &GlanceAsker, here: &str, app: &App<'_>) -> Filling {
-    let on_the_computer = |key| say(key, [computer(Some(here), None, false)]).parts;
+fn asker(asker: &GlanceAsker, here: &str) -> Requester {
+    let on_the_computer = |kind| Requester {
+        home: home_name(Some(here), None),
+        ..Requester::new(kind, None)
+    };
     match asker {
         GlanceAsker::Person { person } => match person {
-            Who::Fonso(fonso) => crate::approval::fonso_name(fonso)
-                .unwrap_or_else(|| say(Key::AskerUnknown, [device_words(app.device, false)]).parts),
-            Who::Worker { of, .. } => say(Key::BellWorker, [crate::approval::a_fonso(of)]).parts,
+            Who::Fonso(fonso) => crate::approval::fonso_name(fonso).map_or_else(
+                || Requester::new(w::Asker::UnknownFonso, None),
+                |name| Requester::new(w::Asker::Fonso, Some(name)),
+            ),
+            Who::Worker { of, .. } => {
+                Requester::new(w::Asker::Worker, crate::approval::fonso_name(of))
+            }
             Who::Program(_) | Who::QuickSession { .. } | Who::NotNamed => {
-                on_the_computer(Key::AskerOther)
+                on_the_computer(w::Asker::ProgramOnHome)
             }
         },
         GlanceAsker::Issuer { .. } | GlanceAsker::Computer | GlanceAsker::ApprovalNeeded => {
-            on_the_computer(Key::SomethingOn)
+            on_the_computer(w::Asker::SomethingOnHome)
         }
     }
 }

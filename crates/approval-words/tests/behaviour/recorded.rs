@@ -8,7 +8,8 @@ use std::{
     path::{Path, PathBuf},
 };
 
-use approval_words::{CheckTitle, Headline, check, glance, page, text};
+use super::text;
+use approval_words::{CheckTitle, Headline, check, glance, page};
 use phone_approval::{
     Action, Age, Answered, Approval, Came, Checked, Event, Names, Now, Opening, Reading, Signer,
     Signing, SigningHere, State, Tap, TextEnd, TextId, VaultName,

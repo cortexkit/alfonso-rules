@@ -1,6 +1,7 @@
 //! The sentences in the rows of a list in which things lie inside another.
 
-use approval_words::{RowWords, SectionWords, page, text};
+use super::text;
+use approval_words::{RowWords, SectionWords, page};
 use phone_approval::{CardText, Choosing, Mark, Section, Thing, Ticked};
 
 use super::{APP, blank};

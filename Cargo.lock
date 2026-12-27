@@ -76,6 +76,8 @@ dependencies = [
  "phone-approval",
  "phone-signed",
  "phone-signed-fakes",
+ "sentences",
+ "sentences-build",
  "serde_json",
  "service-answers",
 ]

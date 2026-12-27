@@ -51,14 +51,31 @@ Name one commit for all crates from here.
 
 ### Draw a sentence
 
-`approval-words` gives each sentence as a list of parts: the app's own words, a name, something quoted, a number, an amount of money or
-a moment. Draw them one behind the other and add nothing between them, because spaces and quotation marks are in the app's words already.
-A name says whose it is, so a face or a symbol can stand beside it. Numbers and moments are written the way the device is set, and an amount
-of money exactly as it comes. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
+`approval-words` gives a `sentences::Sentence`: the app's own words, names, quotes, and values such as numbers, money and times. Draw its
+pieces in order and add nothing between them, because spaces and quotation marks are in the app's words already. A name keeps its kind and
+id, so a face or symbol can stand beside it. Use the sentence's language to draw numbers and times. Keep all the digits of money that matter,
+even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It stays in the
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
 ### Moving to 0.27.0
+
+Approval pages use the same drawing types as errors, cards and notices. The page's fields are unchanged; switch its drawing code to `sentences`:
+
+| Before | Now |
+|---|---|
+| `approval_words::Language` | `sentences::Language`, including for `App::language` |
+| `approval_words::Sentence::parts` | `sentences::Sentence::pieces`, with the language the app actually got in `Sentence::language` |
+| `approval_words::Part` | `sentences::Piece`: `Quoted` is `Quote`, and `Number` is `Count` |
+| `approval_words::Whose` | `sentences::Of` and the separate `id` on `Piece::Name`; a former `Plain` address is a name of `Of::Address` |
+| `approval_words::Moment::At` | `sentences::Piece::Time` with `TimeForm::Moment`, on the ordinary clock |
+| `approval_words::Moment::Left` | `sentences::Piece::Countdown { until }`, on the app's steady clock |
+| `approval_words::Part::Money` | `sentences::Piece::Money { nanos, currency }`; write at least two decimal digits and through the last nonzero digit |
+| `approval_words::Key` | No drawing key; use the original approval page for decisions, not the words |
+
+Pass the app's language to `approval_words::changed_by(by, language)` when showing who changed a setting outside an approval. Don't pass
+translated app text off as a card's own label. The page's English lives in [its Fluent files](crates/approval-words/words). Until all of a
+language's approval sentences are there, the whole page is in English.
 
 **A spending check that can't answer is not a reached limit.** The reply waits without a limit card. Use `LastRun::spend_check_next_change(now)` to redraw its line when the wait reaches a minute or the deadline passes. A queued send waiting for its own check says when the runner gives up; one behind a paused reply waits for that reply instead.
 If the chat opens or returns to the foreground after a minute, draw the longer line at once; the next change is only a deadline that is still ahead.

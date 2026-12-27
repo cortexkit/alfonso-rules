@@ -11,10 +11,9 @@ mod sign;
 mod snapshot;
 mod two_layers;
 
-use std::collections::BTreeSet;
-
-use approval_words::{App, CheckBy, Device, Language, Part, Sentence, text};
+use approval_words::{App, CheckBy, Device};
 use phone_approval::{ChoicesVersion, End, Page, Place, Signed, Silence, State, Version, What};
+use sentences::{Language, Piece, Sentence};
 
 const APP: App<'_> = App {
     language: Language::English,
@@ -96,12 +95,12 @@ fn signed() -> Signed {
 }
 
 fn no_naked_quotes(sentence: &Sentence) {
-    for (at, part) in sentence.parts.iter().enumerate() {
-        if matches!(part, Part::Quoted(_)) {
-            let before = at.checked_sub(1).and_then(|at| sentence.parts.get(at));
-            let after = sentence.parts.get(at + 1);
+    for (at, part) in sentence.pieces.iter().enumerate() {
+        if matches!(part, Piece::Quote { .. }) {
+            let before = at.checked_sub(1).and_then(|at| sentence.pieces.get(at));
+            let after = sentence.pieces.get(at + 1);
             assert!(
-                matches!((before, after), (Some(Part::Words(left)), Some(Part::Words(right))) if
+                matches!((before, after), (Some(Piece::Words(left)), Some(Piece::Words(right))) if
                 (left.ends_with('“') && right.starts_with('”')) || (left.ends_with('‹') && right.starts_with('›'))),
                 "{sentence:?}"
             );
@@ -109,44 +108,34 @@ fn no_naked_quotes(sentence: &Sentence) {
     }
 }
 
-#[test]
-fn every_pattern_has_exactly_the_places_that_its_fillings_name() {
-    let table = include_str!("../../src/en.rs")
-        .split_once("\ntable! {\n")
-        .unwrap()
-        .1;
-    let mut keys = BTreeSet::new();
-    let mut resources = BTreeSet::new();
-    for line in table.lines().take_while(|line| *line != "}") {
-        let (key, rest) = line.trim().split_once(" (\"").unwrap();
-        let (resource, rest) = rest.split_once("\") ").unwrap();
-        let (patterns, places) = rest.rsplit_once(" [").unwrap();
-        assert!(keys.insert(key), "duplicate key {key}");
-        assert!(resources.insert(resource), "duplicate resource {resource}");
-        let places = places.strip_suffix("];").unwrap();
-        let ordered: Vec<_> = places
-            .split(", ")
-            .filter(|place| !place.is_empty())
-            .collect();
-        let places: BTreeSet<_> = ordered.iter().copied().collect();
-        assert_eq!(ordered.len(), places.len(), "duplicate filling in {key}");
-        let patterns: Vec<String> = serde_json::from_str(&format!("[{patterns}]")).unwrap();
-        assert!(patterns.len() == 1 || patterns.len() == 2, "{key}");
-        assert!(patterns.iter().all(|pattern| !pattern.is_empty()), "{key}");
-        let mut used = BTreeSet::new();
-        for mut pattern in patterns.iter().map(String::as_str) {
-            while let Some((before, tail)) = pattern.split_once('{') {
-                assert!(!before.contains('}'), "unbalanced brace in {key}");
-                let (name, after) = tail.split_once('}').unwrap();
-                assert!(places.contains(name), "no filling for {name} in {key}");
-                used.insert(name);
-                pattern = after;
+/// Keep the recorded approvals' USD spelling and raw clock markers in the snapshots.
+fn text(sentence: &Sentence) -> String {
+    let mut out = String::new();
+    for piece in &sentence.pieces {
+        if let Piece::Money { nanos, currency } = piece {
+            assert_eq!(currency, "USD");
+            let dollars = (nanos / 1_000_000_000).to_string();
+            let mut fraction = format!("{:09}", nanos % 1_000_000_000);
+            while fraction.len() > 2 && fraction.ends_with('0') {
+                fraction.pop();
             }
-            assert!(!pattern.contains('}'), "unbalanced brace in {key}");
+            out.push('$');
+            for (at, digit) in dollars.chars().enumerate() {
+                if at > 0 && (dollars.len() - at).is_multiple_of(3) {
+                    out.push(',');
+                }
+                out.push(digit);
+            }
+            out.push('.');
+            out.push_str(&fraction);
+        } else {
+            out.push_str(&sentences::text(&Sentence {
+                language: sentence.language,
+                pieces: vec![piece.clone()],
+            }));
         }
-        assert_eq!(places, used, "unused filling in {key}");
     }
-    assert!(keys.len() > 300, "parsed only {} keys", keys.len());
+    out
 }
 
 /// The English of who changed a setting. Another program that lists changed settings asks for it without a card.
@@ -159,14 +148,17 @@ fn who_changed_a_setting_is_said_for_each_kind_of_author() {
         needs_id: name.is_none(),
     };
     let said = |who: Who, by_command: bool, others: bool| {
-        let all = approval_words::changed_by(&ChangedBy {
-            authors: vec![Author {
-                who,
-                by_command,
-                wrote: by_command.then(|| CardText("Tidy up".to_owned())),
-            }],
-            others,
-        });
+        let all = approval_words::changed_by(
+            &ChangedBy {
+                authors: vec![Author {
+                    who,
+                    by_command,
+                    wrote: by_command.then(|| CardText("Tidy up".to_owned())),
+                }],
+                others,
+            },
+            Language::English,
+        );
         let author = &all.authors[0];
         [
             Some(&author.line),
@@ -221,10 +213,13 @@ fn who_changed_a_setting_is_said_for_each_kind_of_author() {
     ] {
         assert_eq!(said(who, by_command, others), expected);
     }
-    let nobody = approval_words::changed_by(&ChangedBy {
-        authors: Vec::new(),
-        others: true,
-    });
+    let nobody = approval_words::changed_by(
+        &ChangedBy {
+            authors: Vec::new(),
+            others: true,
+        },
+        Language::English,
+    );
     assert!(nobody.authors.is_empty());
     assert_eq!(
         text(&nobody.others.unwrap()),

@@ -13,15 +13,15 @@ use phone_signed::{
 use service_answers::VaultCode;
 
 use crate::{
-    App, CheckBy, Device, Key, Moment, Part, Sentence, Whose,
+    App, CheckBy, Device,
     approval::{CheckTitle, CheckWords, ComparisonWords, Heading, compared, computer_of, source},
-    en::{count, say, words},
     parts::{
-        Filling, computer, device_words, listed, lock_words, marked, moment, name, number,
-        plain_address_or_marked, quoted, settings_words,
+        FillSentence, Filling, Requester, address, home_name, marked, name, number, quoted, render,
+        render1, unnamed,
     },
-    settings,
+    settings, w,
 };
+use sentences::{Language, Of, Piece, Sentence};
 
 /// The app's words for a signed approval. Names, ids, commands and other data remain in the corresponding facts.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -172,6 +172,7 @@ pub struct VaultWords {
 type VaultName<'a> = (Option<&'a str>, Option<&'a str>);
 
 pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
+    let lang = crate::language(app.language);
     let computer_name = Some(computer_of(&page.place));
     let facts = signed.facts.as_deref();
     let chosen = signed
@@ -184,7 +185,7 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
     } else if signed.no_yes == Some(NoYes::OnlyNo) && !signed.only_no.is_empty() {
         let mut reasons = Vec::new();
         for why in &signed.only_no {
-            let said = only_no(*why, app.device);
+            let said = only_no(lang, *why, app.device);
             if !reasons.contains(&said) {
                 reasons.push(said);
             }
@@ -194,37 +195,43 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
         signed
             .no_yes
             .as_ref()
-            .map(|why| no_yes(why, signed, computer_name, app.device))
+            .map(|why| no_yes(lang, why, signed, computer_name, app.device))
             .into_iter()
             .collect()
     };
     let mut result = SignedWords {
-        question: Heading::new(words(Key::ApprovalElsewhere), None),
+        question: Heading::new(w::approval::approval_elsewhere(lang), None),
         asker_note: None,
         requests: Vec::new(),
         lengths: signed
             .lengths
             .iter()
-            .map(|one| length(one, signed))
+            .map(|one| length(lang, one, signed))
             .collect(),
-        lengths_title: (signed.lengths.len() > 1).then(|| words(Key::HowLong)),
+        lengths_title: (signed.lengths.len() > 1).then(|| w::signed::how_long(lang)),
         reach,
-        covers: chosen.and_then(workers).into_iter().collect(),
+        covers: chosen
+            .and_then(|choice| workers(lang, choice))
+            .into_iter()
+            .collect(),
         lasts_long: None,
-        yes: signed.yes.as_ref().map(|one| yes(one, signed, app.check)),
+        yes: signed
+            .yes
+            .as_ref()
+            .map(|one| yes(lang, one, signed, app.check)),
         no_yes,
         open_settings: matches!(
             signed.no_yes,
             Some(NoYes::NotHere(NotHere::NoScreenLock | NotHere::NoFinger))
         )
-        .then(|| words(Key::OpenSettings)),
+        .then(|| w::signed::open_settings(lang)),
         permissions: Vec::new(),
         settings: None,
         install: None,
         vault: None,
     };
     let Some(facts) = facts else { return result };
-    result.question = question(facts, computer_name, app.device);
+    result.question = question(lang, facts, computer_name, app.device);
     if matches!(facts, Facts::Settings(_)) && matches!(page.state, State::Settled(_)) {
         // "It doesn't count until you approve it" is over with the answer.
         result.question.line = None;
@@ -232,15 +239,21 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
     match facts {
         Facts::Permission(permission) => result
             .permissions
-            .push(permission_words(permission, signed, true, app.device)),
+            .push(permission_words(lang, permission, signed, true, app.device)),
         Facts::Permissions(permissions) => {
             result.permissions = permissions
                 .iter()
-                .map(|p| permission_words(p, signed, false, app.device))
+                .map(|p| permission_words(lang, p, signed, false, app.device))
                 .collect()
         }
         Facts::Settings(settings) => {
-            let mut its = settings::show(settings, &signed.changes, signed.no_does, computer_name);
+            let mut its = settings::show(
+                lang,
+                settings,
+                &signed.changes,
+                signed.no_does,
+                computer_name,
+            );
             if matches!(page.state, State::Settled(_)) {
                 // There's no button any more that it could explain.
                 its.no_note = None;
@@ -251,7 +264,7 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
             result.permissions = install
                 .permissions
                 .iter()
-                .map(|one| permission_words(&one.permission, signed, false, app.device))
+                .map(|one| permission_words(lang, &one.permission, signed, false, app.device))
                 .collect();
             result.install = Some(install_words(install, computer_name, signed, app));
         }
@@ -280,18 +293,18 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
                         .as_ref()
                         .is_some_and(|who| named_fonso(who).is_none())
                 })
-                .then(|| words(Key::AskerNotYours));
+                .then(|| w::signed::asker_not_yours(lang));
             result.lasts_long = signed
                 .yes
                 .as_ref()
-                .and_then(|yes| lasts_long(yes, use_, app.device));
+                .and_then(|yes| lasts_long(lang, yes, use_, app.device));
             result.covers.clear();
             if chosen.is_some() {
                 for one in use_
                     .requests
                     .iter()
                     .filter_map(|one| one.says.as_ref())
-                    .map(covers)
+                    .map(|value| covers(lang, value))
                 {
                     if !result.covers.contains(&one) {
                         result.covers.push(one);
@@ -299,12 +312,12 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
                 }
             }
         }
-        Facts::VaultAccess(access) => result.vault = Some(vault_words(access)),
+        Facts::VaultAccess(access) => result.vault = Some(vault_words(lang, access)),
     }
     result
 }
 
-fn question(facts: &Facts, computer_name: Option<&str>, device: Device) -> Heading {
+fn question(lang: Language, facts: &Facts, computer_name: Option<&str>, device: Device) -> Heading {
     let (title, line) = match facts {
         Facts::Permission(permission) => {
             let login = match permission.rows.as_slice() {
@@ -315,6 +328,7 @@ fn question(facts: &Facts, computer_name: Option<&str>, device: Device) -> Headi
                     // Mostly nobody gives a secret another name than its id, which is the word that it's kept under.
                     let name = &row.subject.name;
                     signs_in(
+                        lang,
                         name.name.as_deref().or(Some(&name.id)),
                         row.subject.destination.as_ref(),
                     )
@@ -322,7 +336,7 @@ fn question(facts: &Facts, computer_name: Option<&str>, device: Device) -> Headi
                 _ => None,
             };
             (
-                login.unwrap_or_else(|| permission_title(permission.decision, 1)),
+                login.unwrap_or_else(|| permission_title(lang, permission.decision, 1)),
                 None,
             )
         }
@@ -330,7 +344,7 @@ fn question(facts: &Facts, computer_name: Option<&str>, device: Device) -> Headi
             let first = permissions
                 .first()
                 .map_or(Decision::Use, |one| one.decision);
-            (permission_title(first, permissions.len()), None)
+            (permission_title(lang, first, permissions.len()), None)
         }
         Facts::Settings(settings) => {
             let n = settings.changes.len();
@@ -341,145 +355,202 @@ fn question(facts: &Facts, computer_name: Option<&str>, device: Device) -> Headi
                     .is_none_or(|effect| effect.rolls_back_to.is_none())
             {
                 (
-                    count(Key::SettingsChangedInFiles, n),
-                    Some(count(Key::SettingsNotYet, n)),
+                    w::signed::settings_changed_in_files(lang, n as u64),
+                    Some(w::signed::settings_not_yet(lang, n as u64)),
                 )
             } else {
                 (
-                    say(Key::SettingsOn, [computer(computer_name, None, false)]),
+                    w::signed::settings_on(lang, home_name(computer_name, None)),
                     None,
                 )
             }
         }
         Facts::Install(install) => (
-            quoted(Some(&install.automation.flow_id)).map_or_else(
-                || words(Key::PermissionInstall),
-                |flow| say(Key::InstallTitle, [flow]),
+            quoted(lang, Some(&install.automation.flow_id)).map_or_else(
+                || w::signed::permission_install(lang),
+                |flow| w::signed::install_title(lang, flow),
             ),
-            Some(words(Key::InstallText)),
+            Some(w::signed::install_text(lang)),
         ),
-        Facts::SecretUse(use_) => (wants(use_, computer_name, device), never_seen(use_)),
+        Facts::SecretUse(use_) => (
+            wants(lang, use_, computer_name, device),
+            never_seen(lang, use_),
+        ),
         Facts::VaultAccess(access) => (
             access_title(
+                lang,
                 &access.who,
                 matches!(access.change, VaultChange::TakesIn { .. }),
             ),
-            Some(words(match &access.change {
-                VaultChange::TakesIn { gets, .. } if gets.is_empty() => Key::AccessNothing,
-                VaultChange::TakesIn { .. } | VaultChange::Gives(_) => Key::AccessCan,
-            })),
+            Some(render(
+                lang,
+                match &access.change {
+                    VaultChange::TakesIn { gets, .. } if gets.is_empty() => {
+                        w::signed::access_nothing
+                    }
+                    VaultChange::TakesIn { .. } | VaultChange::Gives(_) => w::signed::access_can,
+                },
+            )),
         ),
     };
     Heading::new(title, line)
 }
 
 /// The question for one permission or for several.
-pub(crate) fn permission_title(decision: Decision, count: usize) -> Sentence {
+pub(crate) fn permission_title(lang: Language, decision: Decision, count: usize) -> Sentence {
     if count == 1 {
-        return words(match decision {
-            Decision::Install => Key::PermissionInstall,
-            Decision::Use => Key::PermissionUse,
-            Decision::InstallAndUse => Key::PermissionInstallUse,
-            Decision::KeepExisting => Key::PermissionKeep,
-        });
+        return render(
+            lang,
+            match decision {
+                Decision::Install => w::signed::permission_install,
+                Decision::Use => w::signed::permission_use,
+                Decision::InstallAndUse => w::signed::permission_install_use,
+                Decision::KeepExisting => w::signed::permission_keep,
+            },
+        );
     }
     let key = match decision {
-        Decision::Use => Key::PermissionMany,
-        Decision::KeepExisting => Key::PermissionManyKeep,
-        Decision::Install | Decision::InstallAndUse => Key::PermissionManyInstall,
+        Decision::Use => w::signed::permission_many,
+        Decision::KeepExisting => w::signed::permission_many_keep,
+        Decision::Install | Decision::InstallAndUse => w::signed::permission_many_install,
     };
-    say(key, [number(count)])
+    key(lang, number(count))
 }
 
 fn named_fonso(fonso: &Named) -> Option<Filling> {
-    name(fonso.name.as_deref(), Whose::Fonso(Some(fonso.id.clone())))
+    name(fonso.name.as_deref(), Of::Fonso, Some(&fonso.id))
 }
 
-fn asker(asker: &Asker, computer_name: Option<&str>, device: Device) -> Filling {
+fn asker(asker: &Asker, computer_name: Option<&str>) -> Requester {
     match asker.part {
         AskerPart::Itself | AskerPart::Other(_) => asker.fonso.as_ref().map_or_else(
-            || say(Key::AskerOther, [computer(computer_name, None, false)]).parts,
+            || Requester {
+                home: home_name(computer_name, None),
+                ..Requester::new(w::Asker::ProgramOnHome, None)
+            },
             |fonso| {
-                named_fonso(fonso)
-                    .unwrap_or_else(|| say(Key::AskerUnknown, [device_words(device, false)]).parts)
+                named_fonso(fonso).map_or_else(
+                    || Requester::new(w::Asker::UnknownFonso, None),
+                    |name| Requester::new(w::Asker::Fonso, Some(name)),
+                )
             },
         ),
         AskerPart::Worker => asker.fonso.as_ref().map_or_else(
-            || words(Key::AskerWorker).parts,
-            |fonso| {
-                say(
-                    Key::BellWorker,
-                    [named_fonso(fonso).unwrap_or_else(|| words(Key::AFonso).parts)],
-                )
-                .parts
-            },
+            || Requester::new(w::Asker::UnknownWorker, None),
+            |fonso| Requester::new(w::Asker::Worker, named_fonso(fonso)),
         ),
     }
 }
 
-fn wants(use_: &SecretUse, computer_name: Option<&str>, device: Device) -> Sentence {
+fn wants(
+    lang: Language,
+    use_: &SecretUse,
+    computer_name: Option<&str>,
+    device: Device,
+) -> Sentence {
     let mut readable = use_.requests.iter().filter_map(|one| one.says.as_ref());
     let first = readable.next();
     let who = first
-        .map(|one| asker(&one.asks, computer_name, device))
+        .map(|one| asker(&one.asks, computer_name))
         .filter(|who| {
-            readable.all(|one| same_filling(who, &asker(&one.asks, computer_name, device)))
+            readable.all(|one| {
+                let other = asker(&one.asks, computer_name);
+                who.kind == other.kind
+                    && same_filling(&who.fonso, &other.fonso)
+                    && same_filling(&who.home, &other.home)
+            })
         })
-        .unwrap_or_else(|| words(Key::AFonsoFirst).parts);
+        .unwrap_or_else(|| Requester::new(w::Asker::Fonso, None));
     if use_.requests.len() > 1 {
-        return say(Key::WantsSecrets, [who, number(use_.requests.len())]);
+        return secrets_title(lang, who, device, use_.requests.len());
     }
     match first.map(|one| &one.wants) {
-        Some(Wants::Secret { name, goes_to, .. }) => {
-            signs_in(Some(name), Some(goes_to)).unwrap_or_else(|| say(Key::WantsSecret, [who]))
+        Some(Wants::Secret { name, goes_to, .. }) => signs_in(lang, Some(name), Some(goes_to))
+            .unwrap_or_else(|| secrets_title(lang, who, device, 1)),
+        Some(Wants::Sudo { user, .. }) => sudo_title(lang, who, device, user),
+        Some(Wants::Ssh { host, .. }) => ssh_title(lang, who, device, host),
+        None => secrets_title(lang, who, device, 1),
+    }
+}
+
+pub(crate) fn secrets_title(
+    lang: Language,
+    who: Requester,
+    device: Device,
+    count: usize,
+) -> Sentence {
+    if count > 1 {
+        w::signed::wants_secrets(
+            lang,
+            who.kind,
+            number(count),
+            device.into(),
+            who.fonso,
+            who.home,
+        )
+    } else {
+        w::signed::wants_secret(lang, who.kind, device.into(), who.fonso, who.home)
+    }
+}
+
+pub(crate) fn sudo_title(lang: Language, who: Requester, device: Device, user: &str) -> Sentence {
+    match (user != "root").then(|| quoted(lang, Some(user))).flatten() {
+        Some(user) => {
+            w::signed::wants_sudo_as(lang, who.kind, device.into(), who.fonso, who.home, user)
         }
-        Some(Wants::Sudo { user, .. }) => sudo_title(who, user),
-        Some(Wants::Ssh { host, .. }) => ssh_title(who, host),
-        None => say(Key::WantsSecret, [who]),
+        None => w::signed::wants_sudo(lang, who.kind, device.into(), who.fonso, who.home),
     }
 }
 
-pub(crate) fn sudo_title(who: Filling, user: &str) -> Sentence {
-    match (user != "root").then(|| quoted(Some(user))).flatten() {
-        Some(user) => say(Key::WantsSudoAs, [who, user]),
-        None => say(Key::WantsSudo, [who]),
-    }
-}
-
-pub(crate) fn ssh_title(who: Filling, host: &str) -> Sentence {
-    say(Key::WantsSsh, [who, marked(Some(host))])
+pub(crate) fn ssh_title(lang: Language, who: Requester, device: Device, host: &str) -> Sentence {
+    w::signed::wants_ssh(
+        lang,
+        who.kind,
+        device.into(),
+        who.fonso,
+        who.home,
+        marked(lang, Some(host)),
+    )
 }
 
 fn same_filling(left: &Filling, right: &Filling) -> bool {
     // The title can say one name when the displayed names agree, even if the rows have separate ids beside them.
-    left.len() == right.len()
+    left.pieces().len() == right.pieces().len()
         && left
+            .pieces()
             .iter()
-            .zip(right)
+            .zip(right.pieces())
             .all(|(left, right)| match (left, right) {
-                (Part::Name { text: left, .. }, Part::Name { text: right, .. }) => left == right,
+                (Piece::Name { text: left, .. }, Piece::Name { text: right, .. }) => left == right,
                 _ => left == right,
             })
 }
 
-fn signs_in(name: Option<&str>, destination: Option<&Destination>) -> Option<Sentence> {
+fn signs_in(
+    lang: Language,
+    name: Option<&str>,
+    destination: Option<&Destination>,
+) -> Option<Sentence> {
     let Some(Destination::Login { origins }) = destination else {
         return None;
     };
-    sign_in_title(name?, origins)
+    sign_in_title(lang, name?, origins)
 }
 
 /// "Sign in to example.com with the saved login “work”?" `None` if the login has no name that can be shown.
-pub(crate) fn sign_in_title(login: &str, origins: &[String]) -> Option<Sentence> {
-    let login = quoted(Some(login))?;
+pub(crate) fn sign_in_title(lang: Language, login: &str, origins: &[String]) -> Option<Sentence> {
+    let login = quoted(lang, Some(login))?;
     let [site] = origins else {
-        return Some(say(Key::WantsLoginSeveral, [login]));
+        return Some(w::signed::wants_login_several(lang, login));
     };
     // A non-HTTPS origin must show its scheme; a port other than the HTTPS default is part of the address.
     let site = site.strip_prefix("https://").map_or(site.as_str(), |rest| {
         rest.strip_suffix(":443").unwrap_or(rest)
     });
-    Some(say(Key::WantsLogin, [plain_address_or_marked(site), login]))
+    Some(match address(site) {
+        Some(site) => w::signed::wants_login(lang, login, site),
+        None => w::signed::wants_login_quoted_site(lang, login, marked(lang, Some(site))),
+    })
 }
 
 /// The computer presses the sign-in button for every request on the card. Then one sentence above them is enough.
@@ -489,7 +560,7 @@ fn all_sign_in(use_: &SecretUse) -> bool {
         .all(|request| request.says.as_ref().is_some_and(|one| one.signs_in))
 }
 
-fn never_seen(use_: &SecretUse) -> Option<Sentence> {
+fn never_seen(lang: Language, use_: &SecretUse) -> Option<Sentence> {
     let places = use_
         .requests
         .iter()
@@ -502,25 +573,26 @@ fn never_seen(use_: &SecretUse) -> Option<Sentence> {
         )
         .collect::<Result<Vec<_>, _>>()
         .ok()?;
-    Some(words(
+    Some(render(
+        lang,
         if places
             .iter()
             .all(|one| matches!(one, Some(Destination::Login { .. })))
         {
             if all_sign_in(use_) {
-                Key::LoginPressed
+                w::signed::login_pressed
             } else {
-                Key::LoginNeverSeen
+                w::signed::login_never_seen
             }
         } else if !places
             .iter()
             .all(|one| matches!(one, Some(Destination::Key { .. })))
         {
-            Key::NeitherNeverSeen
+            w::signed::neither_never_seen
         } else if places.len() > 1 {
-            Key::SecretsNeverSeen
+            w::signed::secrets_never_seen
         } else {
-            Key::SecretNeverSeen
+            w::signed::secret_never_seen
         },
     ))
 }
@@ -532,17 +604,18 @@ fn request_words(
     signed: &Signed,
     app: &App<'_>,
 ) -> RequestWords {
+    let lang = crate::language(app.language);
     let mut result = RequestWords {
-        switch: switch.and_then(|one| switch_words(one, app.device)),
+        switch: switch.and_then(|one| switch_words(lang, one, app.device)),
         ..RequestWords::default()
     };
     let Some(use_) = &request.says else {
-        result.unreadable = Some(words(Key::NoUnreadable));
+        result.unreadable = Some(w::signed::no_unreadable(lang));
         return result;
     };
-    result.signs_in = (use_.signs_in && !all_sign_in).then(|| words(Key::LoginPresses));
+    result.signs_in = (use_.signs_in && !all_sign_in).then(|| w::signed::login_presses(lang));
     match &use_.wants {
-        Wants::Secret { goes_to, .. } => result.destination = Some(destination(goes_to)),
+        Wants::Secret { goes_to, .. } => result.destination = Some(destination(lang, goes_to)),
         Wants::Sudo {
             undoable,
             purpose,
@@ -550,25 +623,25 @@ fn request_words(
             ..
         } => {
             let who = use_.asks.fonso.as_ref().and_then(named_fonso);
-            result.undoable = Some(say(
+            result.undoable = Some(render1(
+                lang,
                 match undoable {
-                    Undoable::Yes => Key::UndoYes,
-                    Undoable::No => Key::UndoNo,
-                    Undoable::Unknown => Key::UndoUnknown,
+                    Undoable::Yes => w::signed::undo_yes,
+                    Undoable::No => w::signed::undo_no,
+                    Undoable::Unknown => w::signed::undo_unknown,
                 },
-                [who.clone()
-                    .unwrap_or_else(|| words(Key::TheFonsoFirst).parts)],
+                who.clone().unwrap_or_else(unnamed),
             ));
             if !purpose.trim().is_empty() {
-                result.why = Some(say(
-                    Key::WhyInWords,
-                    [who.clone().unwrap_or_else(|| words(Key::TheFonso).parts)],
+                result.why = Some(w::approval::why_in_words(
+                    lang,
+                    who.clone().unwrap_or_else(unnamed),
                 ));
             }
             if !expects.trim().is_empty() {
-                result.expects = Some(say(
-                    Key::ExpectsInWords,
-                    [who.unwrap_or_else(|| words(Key::TheFonso).parts)],
+                result.expects = Some(w::signed::expects_in_words(
+                    lang,
+                    who.unwrap_or_else(unnamed),
                 ));
             }
         }
@@ -576,36 +649,36 @@ fn request_words(
     }
     result.asked_from = use_.asked_from.as_deref().map(|id| {
         let name_ = resolve_vault(id, signed, app);
-        let computer = name(name_.as_deref(), Whose::Computer(Some(id.to_owned())))
-            .unwrap_or_else(|| words(Key::AnotherComputer).parts);
-        say(Key::AskedFrom, [computer])
+        let computer = home_name(name_.as_deref(), Some(id));
+        w::signed::asked_from(lang, computer)
     });
     result
 }
 
-fn switch_words(switch: &Switch, device: Device) -> Option<Sentence> {
+fn switch_words(lang: Language, switch: &Switch, device: Device) -> Option<Sentence> {
     if switch.left_out.is_some() {
-        return Some(words(Key::ThingLeftOut));
+        return Some(w::signed::thing_left_out(lang));
     }
     match switch.stays_off {
         None => None,
-        Some(StaysOff::CannotBeAllowed(why)) => Some(only_no(why, device)),
-        Some(StaysOff::Over) => Some(words(Key::ThingOver)),
+        Some(StaysOff::CannotBeAllowed(why)) => Some(only_no(lang, why, device)),
+        Some(StaysOff::Over) => Some(w::signed::thing_over(lang)),
     }
 }
 
-fn destination(destination: &Destination) -> DestinationWords {
+fn destination(lang: Language, destination: &Destination) -> DestinationWords {
     let (title, key_place) = match destination {
-        Destination::Key { location, .. } => {
-            (words(Key::SecretSentOnly), Some(key_place(location)))
-        }
-        Destination::Login { .. } => (words(Key::SecretSignsIn), None),
+        Destination::Key { location, .. } => (
+            w::signed::secret_sent_only(lang),
+            Some(key_place(lang, location)),
+        ),
+        Destination::Login { .. } => (w::signed::secret_signs_in(lang), None),
         Destination::Sudo {
             computer: target, ..
         } => (
-            say(
-                Key::SecretSudoOn,
-                [called(target).unwrap_or_else(|| computer(None, None, false))],
+            w::signed::secret_sudo_on(
+                lang,
+                called(target).unwrap_or_else(|| home_name(None, None)),
             ),
             None,
         ),
@@ -613,56 +686,54 @@ fn destination(destination: &Destination) -> DestinationWords {
     DestinationWords { title, key_place }
 }
 
-fn key_place(location: &str) -> Sentence {
+fn key_place(lang: Language, location: &str) -> Sentence {
     let (place, arg) = location
         .split_once(':')
         .map_or((location, None), |(left, right)| {
-            (left, quoted(Some(right)))
+            (left, quoted(lang, Some(right)))
         });
-    let arg = arg.map(|name| say(Key::Quoted, [name]).parts);
     match (place, arg) {
-        ("authorization_bearer", _) => words(Key::KeyBearer),
-        ("header", Some(arg)) => say(Key::KeyHeader, [arg]),
-        ("query", Some(arg)) => say(Key::KeyQuery, [arg]),
-        ("authorization_basic", Some(arg)) => say(Key::KeyBasic, [arg]),
-        ("json_pointer", Some(arg)) => say(Key::KeyJson, [arg]),
-        _ => words(Key::KeyPlaceUnknown),
+        ("authorization_bearer", _) => w::signed::key_bearer(lang),
+        ("header", Some(arg)) => w::signed::key_header(lang, arg),
+        ("query", Some(arg)) => w::signed::key_query(lang, arg),
+        ("authorization_basic", Some(arg)) => w::signed::key_basic(lang, arg),
+        ("json_pointer", Some(arg)) => w::signed::key_json(lang, arg),
+        _ => w::signed::key_place_unknown(lang),
     }
 }
 
 fn called(one: &Computer) -> Option<Filling> {
-    let who = Whose::Computer(Some(one.machine_id.clone()));
-    let mark = one
-        .needs_id
-        .then(|| name(Some(&one.short_id), Whose::Thing))
-        .flatten();
-    match (name(one.name.as_deref(), who.clone()), mark) {
-        (Some(name), Some(mark)) => Some(say(Key::ComputerMarked, [name, mark]).parts),
-        (Some(name), None) => Some(name),
-        (None, Some(_)) => name(Some(&one.short_id), who),
-        (None, None) => None,
+    let id = Some(one.machine_id.as_str());
+    let named = name(one.name.as_deref(), Of::Computer, id);
+    if one.needs_id {
+        marked_computer(one.name.as_deref(), &one.short_id, id)
+            .or_else(|| name(Some(&one.short_id), Of::Computer, id))
+    } else {
+        named
     }
 }
 
-pub(crate) fn lasts(lasts: Lasts) -> Sentence {
+fn marked_computer(name: Option<&str>, mark: &str, id: Option<&str>) -> Option<Filling> {
+    Filling::name_with_mark(name?, mark, Of::Computer, id)
+}
+
+pub(crate) fn lasts(lang: Language, lasts: Lasts) -> Sentence {
     match lasts {
-        Lasts::Once => words(Key::LastsOnce),
-        Lasts::Day => words(Key::LastsDay),
-        Lasts::Hour { .. } => words(Key::LastsHour),
-        Lasts::HourFromNow => words(Key::LastsHourFromNow),
-        Lasts::Until { ends_at_ms } => {
-            say(Key::LastsUntil, [moment(Moment::At { at: ends_at_ms })])
-        }
-        Lasts::UntilRevoked => words(Key::LastsRevoked),
-        Lasts::WhileInstalled => words(Key::LastsInstalled),
+        Lasts::Once => w::signed::lasts_once(lang),
+        Lasts::Day => w::signed::lasts_day(lang),
+        Lasts::Hour { .. } => w::signed::lasts_hour(lang),
+        Lasts::HourFromNow => w::signed::lasts_hour_from_now(lang),
+        Lasts::Until { ends_at_ms } => w::signed::lasts_until(lang, Filling::time(ends_at_ms)),
+        Lasts::UntilRevoked => w::signed::lasts_revoked(lang),
+        Lasts::WhileInstalled => w::signed::lasts_installed(lang),
     }
 }
 
-fn length(one: &Choice, signed: &Signed) -> Option<Sentence> {
+fn length(lang: Language, one: &Choice, signed: &Signed) -> Option<Sentence> {
     let Some(duration) = one.lasts else {
-        return (signed.lengths.len() > 1).then(|| words(Key::HowLong));
+        return (signed.lengths.len() > 1).then(|| w::signed::how_long(lang));
     };
-    let said = lasts(duration);
+    let said = lasts(lang, duration);
     // Choices of equal length can only be told apart by whom they cover.
     if signed
         .lengths
@@ -671,33 +742,39 @@ fn length(one: &Choice, signed: &Signed) -> Option<Sentence> {
         .take(2)
         .count()
         > 1
-        && let Some(workers) = workers(one)
+        && let Some(workers) = workers(lang, one)
     {
-        return Some(say(Key::Parts, [said.parts, workers.parts]));
+        return Some(w::approval::parts(lang, said.fill(), workers.fill()));
     }
     Some(said)
 }
 
-fn workers(choice: &Choice) -> Option<Sentence> {
+fn workers(lang: Language, choice: &Choice) -> Option<Sentence> {
     choice.workers.map(|workers| {
-        words(if workers {
-            Key::CoversWorkers
-        } else {
-            Key::CoversFonso
-        })
+        render(
+            lang,
+            if workers {
+                w::signed::covers_workers
+            } else {
+                w::signed::covers_fonso
+            },
+        )
     })
 }
 
-fn covers(use_: &Use) -> Sentence {
-    words(if use_.workers {
-        Key::CoversWorkers
-    } else {
-        match use_.asks.part {
-            AskerPart::Itself if use_.asks.fonso.is_some() => Key::CoversFonso,
-            AskerPart::Itself | AskerPart::Other(_) => Key::CoversWhatAsked,
-            AskerPart::Worker => Key::CoversWorker,
-        }
-    })
+fn covers(lang: Language, use_: &Use) -> Sentence {
+    render(
+        lang,
+        if use_.workers {
+            w::signed::covers_workers
+        } else {
+            match use_.asks.part {
+                AskerPart::Itself if use_.asks.fonso.is_some() => w::signed::covers_fonso,
+                AskerPart::Itself | AskerPart::Other(_) => w::signed::covers_what_asked,
+                AskerPart::Worker => w::signed::covers_worker,
+            }
+        },
+    )
 }
 
 fn reach(
@@ -707,17 +784,18 @@ fn reach(
     signed: &Signed,
     app: &App<'_>,
 ) -> Option<Sentence> {
+    let lang = crate::language(app.language);
     if matches!(facts, Some(Facts::Settings(_))) {
         return None;
     }
     let who = match &choice.reach {
         Reach::ListedComputers | Reach::EachPart => return None,
-        Reach::ThisComputer => computer(home, None, false),
+        Reach::ThisComputer => home_name(home, None),
         Reach::OnlyVault { vault } => {
             if signed.vault.as_ref().is_none_or(|place| place.id.is_none()) {
-                computer(home, None, false)
+                home_name(home, None)
             } else if let Some(known) = resolve_vault(vault, signed, app) {
-                computer(Some(&known), Some(vault), false)
+                home_name(Some(&known), Some(vault))
             } else {
                 let called = match facts {
                     Some(Facts::SecretUse(use_)) => use_
@@ -744,21 +822,12 @@ fn reach(
                     .chars()
                     .take(8)
                     .collect();
-                let mark = computer(Some(&short), Some(vault), false);
-                called.map_or_else(
-                    || mark.clone(),
-                    |called| {
-                        say(
-                            Key::ComputerMarked,
-                            [computer(Some(called), Some(vault), false), mark.clone()],
-                        )
-                        .parts
-                    },
-                )
+                marked_computer(called, &short, Some(vault))
+                    .unwrap_or_else(|| home_name(Some(&short), Some(vault)))
             }
         }
     };
-    Some(say(Key::ReachOnly, [who]))
+    Some(w::signed::reach_only(lang, who))
 }
 
 fn resolve_vault(id: &str, signed: &Signed, app: &App<'_>) -> Option<String> {
@@ -770,7 +839,7 @@ fn resolve_vault(id: &str, signed: &Signed, app: &App<'_>) -> Option<String> {
         .or_else(|| (app.computer)(id))
 }
 
-fn lasts_long(yes: &Yes, use_: &SecretUse, device: Device) -> Option<Heading> {
+fn lasts_long(lang: Language, yes: &Yes, use_: &SecretUse, device: Device) -> Option<Heading> {
     if yes.choice.lasts != Some(Lasts::UntilRevoked) {
         return None;
     }
@@ -780,58 +849,59 @@ fn lasts_long(yes: &Yes, use_: &SecretUse, device: Device) -> Option<Heading> {
         .filter(|one| one.id.as_ref().is_some_and(|id| yes.things.contains(id)))
         .filter_map(|one| one.says.as_ref());
     let first = chosen.next()?;
-    let who = asker(&first.asks, None, device);
+    let who = asker(&first.asks, None);
     let secret = match (&first.wants, chosen.next()) {
-        (Wants::Secret { name, .. }, None) => quoted(Some(name)),
+        (Wants::Secret { name, .. }, None) => quoted(lang, Some(name)),
         _ => None,
     };
     let line = if let Some(secret) = secret {
-        say(Key::FarText, [who, secret])
+        w::signed::far_text(lang, who.kind, device.into(), who.fonso, who.home, secret)
     } else {
-        say(Key::FarTextMany, [who])
+        w::signed::far_text_many(lang, who.kind, device.into(), who.fonso, who.home)
     };
-    Some(Heading::new(words(Key::FarTitle), Some(line)))
+    Some(Heading::new(w::signed::far_title(lang), Some(line)))
 }
 
-fn yes(yes: &Yes, signed: &Signed, check: CheckBy) -> Sentence {
+fn yes(lang: Language, yes: &Yes, signed: &Signed, check: CheckBy) -> Sentence {
     if yes.is_armed {
-        return words(Key::OfferArmed);
+        return w::approval::offer_armed(lang);
     }
     if yes.choice.lasts == Some(Lasts::UntilRevoked) {
-        return words(Key::ActAllowRevoked);
+        return w::signed::act_allow_revoked(lang);
     }
     let (on, all) = (yes.things.len(), signed.things.len());
     let action = if matches!(signed.facts.as_deref(), Some(Facts::Settings(_))) {
-        words(if signed.no_does == NoDoes::LeavesTheFile {
-            Key::SettingsUseNew
+        if signed.no_does == NoDoes::LeavesTheFile {
+            w::Action::UseNew
         } else {
-            Key::ActApprove
-        })
+            w::Action::Approve
+        }
     } else if all > 1 && on < all {
-        say(Key::ActAllowSome, [number(on), number(all)])
+        w::Action::AllowSome
     } else if all == 2 {
-        words(Key::ActAllowBoth)
+        w::Action::AllowBoth
     } else if all > 2 {
-        say(Key::ActAllowAll, [number(all)])
+        w::Action::AllowAll
     } else if yes.choice.lasts == Some(Lasts::Once) {
-        words(Key::ActAllowOnce)
+        w::Action::AllowOnce
     } else {
-        words(Key::ActAllow)
+        w::Action::Allow
     };
-    let with = match check {
-        CheckBy::Fingerprint => Key::WithFingerprint,
-        CheckBy::Face => Key::WithFace,
-        CheckBy::ScreenLock => Key::WithScreenLock,
-        CheckBy::FaceId => Key::WithFaceId,
-        CheckBy::TouchId => Key::WithTouchId,
-        CheckBy::WindowsHello => Key::WithWindowsHello,
-        CheckBy::Password => Key::WithPassword,
-        CheckBy::ThenVerify => Key::WithThenVerify,
+    let check_by = match check {
+        CheckBy::Fingerprint => w::CheckBy::Fingerprint,
+        CheckBy::Face => w::CheckBy::Face,
+        CheckBy::ScreenLock => w::CheckBy::ScreenLock,
+        CheckBy::FaceId => w::CheckBy::FaceId,
+        CheckBy::TouchId => w::CheckBy::TouchId,
+        CheckBy::WindowsHello => w::CheckBy::WindowsHello,
+        CheckBy::Password => w::CheckBy::Password,
+        CheckBy::ThenVerify => w::CheckBy::ThenVerify,
     };
-    say(with, [action.parts])
+    w::signed::confirm_action(lang, action, check_by, on as u64, all as u64)
 }
 
 fn permission_words(
+    lang: Language,
     permission: &Permission,
     signed: &Signed,
     alone: bool,
@@ -844,14 +914,19 @@ fn permission_words(
             .any(|one| matches!(one.reach, Reach::ListedComputers | Reach::EachPart));
     let has_length = alone && signed.lengths.iter().any(|one| one.lasts.is_some());
     SignedPermission {
-        rows: permission.rows.iter().map(|one| row(one, device)).collect(),
+        rows: permission
+            .rows
+            .iter()
+            .map(|one| row(lang, one, device))
+            .collect(),
         computers: if counts {
-            on(&permission.computers, true)
+            on(lang, &permission.computers, true)
         } else {
             None
         },
         lasts: match permission.records.as_slice() {
             [record] if !has_length => Some(lasts(
+                lang,
                 record
                     .ends_at_ms
                     .map_or(Lasts::UntilRevoked, |ends_at_ms| Lasts::Until {
@@ -860,61 +935,59 @@ fn permission_words(
             )),
             _ => None,
         },
-        replaces: replaces(permission),
+        replaces: replaces(lang, permission),
     }
 }
 
-pub(crate) fn replaces(permission: &Permission) -> Option<Sentence> {
+pub(crate) fn replaces(lang: Language, permission: &Permission) -> Option<Sentence> {
     (!permission.replaces.is_empty())
-        .then(|| count(Key::PermissionReplaces, permission.replaces.len()))
+        .then(|| w::signed::permission_replaces(lang, permission.replaces.len() as u64))
 }
 
-pub(crate) fn on(computers: &[Computer], are_all: bool) -> Option<Sentence> {
-    let names: Vec<_> = computers
+pub(crate) fn on(lang: Language, computers: &[Computer], are_all: bool) -> Option<Sentence> {
+    let mut names: Vec<_> = computers
         .iter()
         .map(|one| {
-            let name_ = name(
-                one.name.as_deref(),
-                Whose::Computer(Some(one.machine_id.clone())),
-            )
-            .unwrap_or_else(|| words(Key::AnotherComputer).parts);
-            if one.needs_id
-                && let Some(mark) = name(Some(&one.short_id), Whose::Thing)
-            {
-                say(Key::ComputerMarked, [name_, mark]).parts
+            let another = || w::signed::another_computer(lang);
+            let id = Some(one.machine_id.as_str());
+            if one.needs_id {
+                marked_computer(one.name.as_deref(), &one.short_id, id)
+                    .or_else(|| {
+                        marked_computer(Some(&sentences::text(&another())), &one.short_id, id)
+                    })
+                    .unwrap_or_else(|| another().fill())
             } else {
-                name_
+                name(one.name.as_deref(), Of::Computer, id).unwrap_or_else(|| another().fill())
             }
         })
         .collect();
-    let names = if are_all || names.len() <= 3 {
-        listed(names)?
+    let more = if are_all || names.len() <= 3 {
+        0
     } else {
-        let more = number(names.len() - 2);
-        let mut first_two = names.into_iter();
-        let first = match (first_two.next(), first_two.next()) {
-            (Some(one), Some(two)) => say(Key::ListComma, [one, two]).parts,
-            (Some(one), None) => one,
-            (None, _) => Vec::new(),
-        };
-        say(Key::PermSheetAndMore, [first, more]).parts
+        let more = names.len() - 2;
+        names.truncate(2);
+        more as u64
     };
-    Some(say(Key::PermSheetOn, [names]))
+    let names = Filling::named_list(lang, names, more)?;
+    Some(w::signed::perm_sheet_on(lang, names))
 }
 
-fn row(row: &Row, device: Device) -> PermissionRow {
+fn row(lang: Language, row: &Row, device: Device) -> PermissionRow {
     let secret_id_is_name =
         row.subject.kind == SubjectKind::Secret && row.subject.name.name.is_none();
     PermissionRow {
-        holder: holder(&row.holder, device),
-        subject: words(match row.subject.kind {
-            SubjectKind::Bot => Key::SubjectBot,
-            SubjectKind::Connection => Key::SubjectConnection,
-            SubjectKind::Package => Key::SubjectPackage,
-            SubjectKind::Ability => Key::SubjectAbility,
-            SubjectKind::Credential => Key::SubjectCredential,
-            SubjectKind::Secret => Key::SubjectSecret,
-        }),
+        holder: holder(lang, &row.holder, device),
+        subject: render(
+            lang,
+            match row.subject.kind {
+                SubjectKind::Bot => w::signed::subject_bot,
+                SubjectKind::Connection => w::signed::subject_connection,
+                SubjectKind::Package => w::signed::subject_package,
+                SubjectKind::Ability => w::signed::subject_ability,
+                SubjectKind::Credential => w::signed::subject_credential,
+                SubjectKind::Secret => w::signed::subject_secret,
+            },
+        ),
         unnamed: (!secret_id_is_name
             && row
                 .subject
@@ -922,80 +995,86 @@ fn row(row: &Row, device: Device) -> PermissionRow {
                 .name
                 .as_deref()
                 .is_none_or(|name| name.trim().is_empty()))
-        .then(|| say(Key::UnnamedThing, [device_words(device, false)])),
+        .then(|| w::signed::unnamed_thing(lang, device.into())),
         resource: row.resource.as_ref().map(|one| {
-            words(match one.kind {
-                ResourceKind::Repository => Key::ResourceRepository,
-                ResourceKind::Account => Key::ResourceAccount,
-                ResourceKind::MailDomain => Key::ResourceMailDomain,
-                ResourceKind::Host => Key::ResourceHost,
-                ResourceKind::Folder => Key::ResourceFolder,
-                ResourceKind::Target => Key::ResourceTarget,
-                ResourceKind::Email => Key::ResourceEmail,
-                ResourceKind::Website => Key::ResourceWebsite,
-            })
+            render(
+                lang,
+                match one.kind {
+                    ResourceKind::Repository => w::signed::resource_repository,
+                    ResourceKind::Account => w::signed::resource_account,
+                    ResourceKind::MailDomain => w::signed::resource_mail_domain,
+                    ResourceKind::Host => w::signed::resource_host,
+                    ResourceKind::Folder => w::signed::resource_folder,
+                    ResourceKind::Target => w::signed::resource_target,
+                    ResourceKind::Email => w::signed::resource_email,
+                    ResourceKind::Website => w::signed::resource_website,
+                },
+            )
         }),
         effects: row
             .abilities
             .iter()
             .map(|ability| {
-                words(match ability.effect {
-                    Effect::Read => Key::EffectRead,
-                    Effect::Change => Key::EffectChange,
-                    Effect::Send => Key::EffectSend,
-                })
+                render(
+                    lang,
+                    match ability.effect {
+                        Effect::Read => w::signed::effect_read,
+                        Effect::Change => w::signed::effect_change,
+                        Effect::Send => w::signed::effect_send,
+                    },
+                )
             })
             .collect(),
-        methods: methods(&row.methods),
-        destination: row.subject.destination.as_ref().map(destination),
-        signs_in: row.signs_in.then(|| words(Key::LoginPressed)),
+        methods: methods(lang, &row.methods),
+        destination: row
+            .subject
+            .destination
+            .as_ref()
+            .map(|value| destination(lang, value)),
+        signs_in: row.signs_in.then(|| w::signed::login_pressed(lang)),
     }
 }
 
-fn holder(holder: &Holder, device: Device) -> Sentence {
-    let named = |key, one: &Named| {
-        quoted(one.name.as_deref()).map_or_else(
-            || say(Key::UnnamedThing, [device_words(device, false)]),
-            |name| say(key, [name]),
+fn holder(lang: Language, holder: &Holder, device: Device) -> Sentence {
+    let named = |key: fn(Language, Filling) -> Sentence, one: &Named| {
+        quoted(lang, one.name.as_deref()).map_or_else(
+            || w::signed::unnamed_thing(lang, device.into()),
+            |name| key(lang, name),
         )
     };
     match holder {
         Holder::Fonso { name, workers } => {
-            let name = named_fonso(name)
-                .unwrap_or_else(|| say(Key::AskerUnknown, [device_words(device, false)]).parts);
-            say(
-                match workers {
-                    Some(true) => Key::HolderWithWorkers,
-                    Some(false) => Key::HolderOnly,
-                    None => Key::NameAlone,
-                },
-                [name],
+            let workers = match workers {
+                Some(true) => w::signed::HolderFonsoWorkers::WithWorkers,
+                Some(false) => w::signed::HolderFonsoWorkers::Only,
+                None => w::signed::HolderFonsoWorkers::Other,
+            };
+            w::signed::holder_fonso(
+                lang,
+                device.into(),
+                named_fonso(name).unwrap_or_else(unnamed),
+                workers,
             )
         }
-        Holder::Project(project) => named(Key::HolderProject, project),
-        Holder::Package(package) => named(Key::HolderPackage, package),
-        Holder::Computer => words(Key::HolderComputer),
-        Holder::Automation(flow) => quoted(Some(&flow.flow_id)).map_or_else(
-            || say(Key::UnnamedThing, [device_words(device, false)]),
-            |name| say(Key::HolderAutomation, [name, version(flow.version)]),
+        Holder::Project(project) => named(w::signed::holder_project, project),
+        Holder::Package(package) => named(w::signed::holder_package, package),
+        Holder::Computer => w::signed::holder_computer(lang),
+        Holder::Automation(flow) => quoted(lang, Some(&flow.flow_id)).map_or_else(
+            || w::signed::unnamed_thing(lang, device.into()),
+            |name| w::signed::holder_automation(lang, name, version(flow.version)),
         ),
     }
 }
 
-fn methods(methods: &[String]) -> Option<Sentence> {
-    listed(
-        methods
-            .iter()
-            .filter_map(|method| name(Some(method), Whose::Thing))
-            .collect(),
-    )
-    .map(|methods| say(Key::OnlyMethods, [methods]))
+fn methods(lang: Language, methods: &[String]) -> Option<Sentence> {
+    Filling::names(lang, methods.iter().map(String::as_str), Of::Other)
+        .map(|methods| w::signed::only_methods(lang, methods))
 }
 
 fn version(version: i64) -> Filling {
     match u64::try_from(version) {
-        Ok(number) => vec![Part::Number(number)],
-        Err(_) => vec![Part::Plain(version.to_string())],
+        Ok(number) => Filling::count(number),
+        Err(_) => name(Some(&version.to_string()), Of::Address, None).unwrap_or_else(unnamed),
     }
 }
 
@@ -1005,47 +1084,60 @@ fn install_words(
     signed: &Signed,
     app: &App<'_>,
 ) -> InstallWords {
+    let lang = crate::language(app.language);
     let runs_on = match &install.runs_on {
-        RunsOn::ThisComputer => Some(computer(home, None, false)),
+        RunsOn::ThisComputer => Some(home_name(home, None)),
         RunsOn::OtherComputer => None,
         RunsOn::NotKnown => install.automation.computer.as_ref().and_then(called),
         RunsOn::Member(id) => name(
             resolve_vault(id, signed, app).as_deref(),
-            Whose::Computer(Some(id.clone())),
+            Of::Computer,
+            Some(id),
         ),
     };
     let says = signed.says_itself.as_ref();
     InstallWords {
         runs_on: runs_on.map_or_else(
-            || words(Key::InstallRunsElsewhere),
-            |name| say(Key::InstallRunsOn, [name]),
+            || w::signed::install_runs_elsewhere(lang),
+            |name| w::signed::install_runs_on(lang, name),
         ),
-        version: say(Key::InstallVersion, [version(install.automation.version)]),
+        version: w::signed::install_version(lang, version(install.automation.version)),
         allows: (!install.permissions.is_empty() || !install.requests.is_empty())
-            .then(|| words(Key::InstallYouAllow)),
-        requests: install.requests.iter().map(install_request).collect(),
-        says_itself: says.map(|_| words(Key::InstallSaysItself)),
-        source: says.and_then(|said| said.source.as_ref()).map(source),
+            .then(|| w::approval::install_you_allow(lang)),
+        requests: install
+            .requests
+            .iter()
+            .map(|value| install_request(lang, value))
+            .collect(),
+        says_itself: says.map(|_| w::signed::install_says_itself(lang)),
+        source: says
+            .and_then(|said| said.source.as_ref())
+            .map(|one| source(lang, one)),
         trial: says
             .filter(|said| said.dry_run.is_some())
-            .map(|_| words(Key::ApprovalTrial)),
-        comparison: says.and_then(|said| said.comparison.as_ref()).map(compared),
+            .map(|_| w::approval::approval_trial(lang)),
+        comparison: says
+            .and_then(|said| said.comparison.as_ref())
+            .map(|one| compared(lang, one)),
         capabilities: says
             .filter(|said| !said.capabilities.is_empty())
-            .map(|_| words(Key::CapabilitiesTitle)),
+            .map(|_| w::approval::capabilities_title(lang)),
     }
 }
 
-fn install_request(request: &InstallRequest) -> InstallRequestWords {
+fn install_request(lang: Language, request: &InstallRequest) -> InstallRequestWords {
     InstallRequestWords {
-        subject: words(match request.wants {
-            InstallWants::Secret { .. } => Key::SubjectSecret,
-            InstallWants::SavedKey { .. } => Key::SubjectCredential,
-            InstallWants::Connection { .. } => Key::SubjectConnection,
-        }),
-        destination: destination(&request.goes_to),
-        methods: methods(&request.methods),
-        lasts: lasts(request.lasts),
+        subject: render(
+            lang,
+            match request.wants {
+                InstallWants::Secret { .. } => w::signed::subject_secret,
+                InstallWants::SavedKey { .. } => w::signed::subject_credential,
+                InstallWants::Connection { .. } => w::signed::subject_connection,
+            },
+        ),
+        destination: destination(lang, &request.goes_to),
+        methods: methods(lang, &request.methods),
+        lasts: lasts(lang, request.lasts),
     }
 }
 
@@ -1055,20 +1147,22 @@ fn access_name(who: &Who) -> &str {
     }
 }
 
-pub(crate) fn access_title(who: &Who, new_plugin: bool) -> Sentence {
+pub(crate) fn access_title(lang: Language, who: &Who, new_plugin: bool) -> Sentence {
     if new_plugin {
-        return say(Key::AccessAdd, [marked(Some(access_name(who)))]);
+        return w::signed::access_add(lang, marked(lang, Some(access_name(who))));
     }
     match who {
-        Who::Plugin(name) => say(Key::AccessGive, [marked(Some(name))]),
-        Who::Module(name) => settings::known_part(name).map_or_else(
-            || say(Key::AccessGiveUnknown, [marked(Some(name))]),
-            |module| say(Key::AccessGivePart, [words(module).parts]),
-        ),
+        Who::Plugin(name) => w::signed::access_give(lang, marked(lang, Some(name))),
+        Who::Module(name) => match settings::module(name) {
+            w::Module::OtherService => {
+                w::signed::access_give_unknown(lang, marked(lang, Some(name)))
+            }
+            module => w::signed::access_give_part(lang, module),
+        },
     }
 }
 
-fn vault_words(access: &VaultAccess) -> VaultWords {
+fn vault_words(lang: Language, access: &VaultAccess) -> VaultWords {
     let (grants, asked_name) = match &access.change {
         VaultChange::TakesIn {
             gets, asked_name, ..
@@ -1079,48 +1173,61 @@ fn vault_words(access: &VaultAccess) -> VaultWords {
         VaultChange::Gives(grant) => (std::slice::from_ref(grant), None),
     };
     VaultWords {
-        grants: grants.iter().map(grant).collect(),
-        asked_name: quoted(asked_name).map(|name| say(Key::AccessAskedName, [name])),
-        lasts: words(Key::LastsRevoked),
+        grants: grants.iter().map(|value| grant(lang, value)).collect(),
+        asked_name: quoted(lang, asked_name).map(|name| w::signed::access_asked_name(lang, name)),
+        lasts: w::signed::lasts_revoked(lang),
     }
 }
 
-fn grant(grant: &VaultGrant) -> Sentence {
-    let (key, name) = match (&grant.entries, grant.right) {
-        (VaultEntries::One(name), VaultRight::Read) => (Key::AccessReadOne, name),
-        (VaultEntries::One(name), VaultRight::List) => (Key::AccessListOne, name),
-        (VaultEntries::Category(name), VaultRight::Read) => (Key::AccessReadAll, name),
-        (VaultEntries::Category(name), VaultRight::List) => (Key::AccessListAll, name),
+fn grant(lang: Language, grant: &VaultGrant) -> Sentence {
+    let (key, name): (fn(Language, Filling) -> Sentence, &str) = match (&grant.entries, grant.right)
+    {
+        (VaultEntries::One(name), VaultRight::Read) => (w::signed::access_read_one, name),
+        (VaultEntries::One(name), VaultRight::List) => (w::signed::access_list_one, name),
+        (VaultEntries::Category(name), VaultRight::Read) => (w::signed::access_read_all, name),
+        (VaultEntries::Category(name), VaultRight::List) => (w::signed::access_list_all, name),
     };
-    say(key, [marked(Some(name))])
+    key(lang, marked(lang, Some(name)))
 }
 
-fn no_yes(no: &NoYes, signed: &Signed, home: Option<&str>, device: Device) -> Sentence {
+fn no_yes(
+    lang: Language,
+    no: &NoYes,
+    signed: &Signed,
+    home: Option<&str>,
+    device: Device,
+) -> Sentence {
     let vault = signed
         .vault
         .as_ref()
         .map_or((None, None), |one| (one.name.as_deref(), one.id.as_deref()));
     match no {
-        NoYes::OnlyNo => signed
-            .only_no
-            .first()
-            .map_or_else(|| words(Key::NoUnreadable), |why| only_no(*why, device)),
-        NoYes::WordsNotReadable => words(Key::NoWordsUnreadable),
-        NoYes::NoComputerName => say(Key::OnlyNoComputer, [device_words(device, true)]),
-        NoYes::VaultRefused(code_) => say(Key::NothingAllowed, [code(code_, vault, device).parts]),
-        NoYes::RequestOver => words(Key::NoRequestOver),
-        NoYes::ComputerTooOld => say(Key::NoTooOld, [computer(home, None, false)]),
-        NoYes::NotReadYet => say(Key::NoNotReadYet, [computer(home, None, false)]),
-        NoYes::NotHere(why) => not_here(why, home, vault, device),
-        NoYes::NothingOn(why) => words(match why {
-            NothingOn::NoneOn => Key::OnNone,
-            NothingOn::NoLengthInCommon => Key::OnNoLength,
-            NothingOn::NotUsable => Key::OnNotUsable,
-        }),
+        NoYes::OnlyNo => signed.only_no.first().map_or_else(
+            || w::signed::no_unreadable(lang),
+            |why| only_no(lang, *why, device),
+        ),
+        NoYes::WordsNotReadable => w::signed::no_words_unreadable(lang),
+        NoYes::NoComputerName => w::approval::only_no_computer(lang, device.into()),
+        NoYes::VaultRefused(code_) => {
+            w::signed::nothing_allowed(lang, code(lang, code_, vault, device).fill())
+        }
+        NoYes::RequestOver => w::signed::no_request_over(lang),
+        NoYes::ComputerTooOld => w::approval::no_too_old(lang, home_name(home, None)),
+        NoYes::NotReadYet => w::approval::no_not_read_yet(lang, home_name(home, None)),
+        NoYes::NotHere(why) => not_here(lang, why, home, vault, device),
+        NoYes::NothingOn(why) => render(
+            lang,
+            match why {
+                NothingOn::NoneOn => w::signed::on_none,
+                NothingOn::NoLengthInCommon => w::signed::on_no_length,
+                NothingOn::NotUsable => w::signed::on_not_usable,
+            },
+        ),
     }
 }
 
 pub(crate) fn not_here(
+    lang: Language,
     why: &NotHere,
     home: Option<&str>,
     vault: VaultName<'_>,
@@ -1128,125 +1235,113 @@ pub(crate) fn not_here(
 ) -> Sentence {
     let (name, id) = vault;
     match why {
-        NotHere::Preparing => say(
-            Key::HerePreparing,
-            [device_words(device, false), computer(home, None, false)],
-        ),
-        NotHere::NoScreenLock => say(
-            Key::HereNoLock,
-            [device_words(device, false), lock_words(device)],
-        ),
-        NotHere::NoFinger => say(
-            Key::HereNoFinger,
-            [
-                settings_words(device),
-                device_words(device, false),
-                lock_words(device),
-            ],
-        ),
-        NotHere::NoSensor => say(Key::HereNoSensor, [device_words(device, true)]),
-        NotHere::NotAccepted => say(
-            Key::HereNotAccepted,
-            [device_words(device, true), computer(home, None, false)],
-        ),
-        NotHere::NotAcceptedAtTheVault => say(
-            Key::HereNotAccepted,
-            [device_words(device, true), computer(name, id, false)],
-        ),
-        NotHere::VaultTakesNoPhones => say(Key::HereNoPhones, [computer(name.or(home), id, false)]),
-        NotHere::VaultRefusesThisPhone => say(Key::HereRefused, [device_words(device, true)]),
-        NotHere::VaultWantsAWord { .. } => say(
-            Key::HereConfirm,
-            [
-                device_words(device, false),
-                computer(name.or(home), id, false),
-            ],
-        ),
-        NotHere::VaultIsElsewhere => say(Key::HereElsewhere, [device_words(device, false)]),
-        NotHere::VaultIsAway => say(Key::HereAway, [computer(name, id, true)]),
+        NotHere::Preparing => w::signed::here_preparing(lang, device.into(), home_name(home, None)),
+        NotHere::NoScreenLock => w::signed::here_no_lock(lang, device.into()),
+        NotHere::NoFinger => w::signed::here_no_finger(lang, device.into()),
+        NotHere::NoSensor => w::signed::here_no_sensor(lang, device.into()),
+        NotHere::NotAccepted => {
+            w::signed::here_not_accepted(lang, device.into(), home_name(home, None))
+        }
+        NotHere::NotAcceptedAtTheVault => {
+            w::signed::here_not_accepted(lang, device.into(), home_name(name, id))
+        }
+        NotHere::VaultTakesNoPhones => {
+            w::signed::here_no_phones(lang, home_name(name.or(home), id))
+        }
+        NotHere::VaultRefusesThisPhone => w::signed::here_refused(lang, device.into()),
+        NotHere::VaultWantsAWord { .. } => {
+            w::signed::here_confirm(lang, device.into(), home_name(name.or(home), id))
+        }
+        NotHere::VaultIsElsewhere => w::signed::here_elsewhere(lang, device.into()),
+        NotHere::VaultIsAway => w::signed::here_away(lang, home_name(name, id)),
     }
 }
 
-pub(crate) fn only_no(why: OnlyNo, device: Device) -> Sentence {
+pub(crate) fn only_no(lang: Language, why: OnlyNo, device: Device) -> Sentence {
     match why {
-        OnlyNo::Unreadable(_) | OnlyNo::Choices => words(Key::NoUnreadable),
-        OnlyNo::Contradiction(_) => words(Key::NoContradicts),
-        OnlyNo::HiddenCharacters => say(Key::OnlyHidden, [device_words(device, false)]),
-        OnlyNo::HiddenValue => say(Key::NoHiddenValue, [device_words(device, false)]),
-        OnlyNo::UnknownWord(_) | OnlyNo::NewerVersion => words(Key::NoNewer),
-        OnlyNo::MoreThanShown => words(Key::NoMoreThanShown),
-        OnlyNo::NeedsMore => words(Key::NoNeedsMore),
-        OnlyNo::TooManyThings(number_) => say(Key::NoTooMany, [number(number_)]),
-        OnlyNo::OtherComputer => words(Key::NoOtherComputer),
-        OnlyNo::OtherVault => words(Key::NoOtherVault),
-        OnlyNo::NoFonso => words(Key::NoFonso),
+        OnlyNo::Unreadable(_) | OnlyNo::Choices => w::signed::no_unreadable(lang),
+        OnlyNo::Contradiction(_) => w::signed::no_contradicts(lang),
+        OnlyNo::HiddenCharacters => w::approval::only_hidden(lang, device.into()),
+        OnlyNo::HiddenValue => w::signed::no_hidden_value(lang, device.into()),
+        OnlyNo::UnknownWord(_) | OnlyNo::NewerVersion => w::signed::no_newer(lang),
+        OnlyNo::MoreThanShown => w::signed::no_more_than_shown(lang),
+        OnlyNo::NeedsMore => w::signed::no_needs_more(lang),
+        OnlyNo::TooManyThings(number_) => w::signed::no_too_many(lang, number(number_)),
+        OnlyNo::OtherComputer => w::signed::no_other_computer(lang),
+        OnlyNo::OtherVault => w::signed::no_other_vault(lang),
+        OnlyNo::NoFonso => w::signed::no_fonso(lang),
     }
 }
 
 pub(crate) fn line(
+    lang: Language,
     line: &SignedLine,
     home: Option<&str>,
     vault: VaultName<'_>,
     device: Device,
 ) -> Sentence {
     match line {
-        SignedLine::ChangedMeanwhile => words(Key::SignedChanged),
-        SignedLine::WrongSignature => words(Key::SignedWrong),
-        SignedLine::CannotBeWritten => say(Key::SignedCannot, [device_words(device, false)]),
+        SignedLine::ChangedMeanwhile => w::signed::signed_changed(lang),
+        SignedLine::WrongSignature => w::signed::signed_wrong(lang),
+        SignedLine::CannotBeWritten => w::signed::signed_cannot(lang, device.into()),
         SignedLine::Time(timing) => match timing.state {
-            TimeState::CheckClock => say(Key::SignedCheckClock, [device_words(device, false)]),
-            TimeState::PermissionOver => words(Key::SignedPermissionOver),
-            TimeState::DeliveryOver => words(Key::SignedDeliveryOver),
-            TimeState::Open => words(Key::LineNotAnswered),
-            TimeState::RequestOver => words(Key::CodeExpired),
+            TimeState::CheckClock => w::signed::signed_check_clock(lang, device.into()),
+            TimeState::PermissionOver => w::signed::signed_permission_over(lang),
+            TimeState::DeliveryOver => w::signed::signed_delivery_over(lang),
+            TimeState::Open => w::approval::line_not_answered(lang),
+            TimeState::RequestOver => w::signed::code_expired(lang),
         },
-        SignedLine::NotVerified => words(Key::SignedNotVerified),
-        SignedLine::TapNotSetUp => say(Key::SignedTapNotSetUp, [computer(home, None, false)]),
-        SignedLine::VaultNotAllowed { granted, .. } => words(if granted.is_empty() {
-            Key::SignedVaultRefused
-        } else {
-            Key::SignedVaultNotAll
-        }),
+        SignedLine::NotVerified => w::signed::signed_not_verified(lang),
+        SignedLine::TapNotSetUp => w::signed::signed_tap_not_set_up(lang, home_name(home, None)),
+        SignedLine::VaultNotAllowed { granted, .. } => render(
+            lang,
+            if granted.is_empty() {
+                w::signed::signed_vault_refused
+            } else {
+                w::signed::signed_vault_not_all
+            },
+        ),
         SignedLine::VaultRefused(code_) => {
-            say(Key::NothingAllowed, [code(code_, vault, device).parts])
+            w::signed::nothing_allowed(lang, code(lang, code_, vault, device).fill())
         }
-        SignedLine::VaultNotReached => words(Key::SignedVaultAway),
+        SignedLine::VaultNotReached => w::signed::signed_vault_away(lang),
     }
 }
 
-fn code(code: &VaultCode, vault: VaultName<'_>, device: Device) -> Sentence {
+fn code(lang: Language, code: &VaultCode, vault: VaultName<'_>, device: Device) -> Sentence {
     match code {
-        VaultCode::ApprovalInvalid => words(Key::CodeInvalid),
-        VaultCode::PhoneNotRegistered => say(Key::CodeNoKeys, [device_words(device, false)]),
-        VaultCode::PhoneNotAttested => words(Key::CodeNotGenuine),
-        VaultCode::PhoneKeyConflict => say(
-            Key::CodeOtherKeys,
-            [device_words(device, false), device_words(device, true)],
-        ),
-        VaultCode::ApprovalKeyUnproven => say(Key::CodeKeyUnproven, [device_words(device, false)]),
-        VaultCode::PairingUnavailable => say(Key::CodeNoPairing, [device_words(device, false)]),
-        VaultCode::StoreError => words(Key::CodeStore),
-        VaultCode::NotFound => say(Key::CodeNotFound, [device_words(device, false)]),
-        VaultCode::PhoneAccessOff => say(Key::HereNoPhones, [computer(vault.0, vault.1, false)]),
-        VaultCode::SyncNotReady => say(Key::CodeSyncNotReady, [computer(vault.0, vault.1, true)]),
+        VaultCode::ApprovalInvalid => w::signed::code_invalid(lang),
+        VaultCode::PhoneNotRegistered => w::signed::code_no_keys(lang, device.into()),
+        VaultCode::PhoneNotAttested => w::signed::code_not_genuine(lang),
+        VaultCode::PhoneKeyConflict => w::signed::code_other_keys(lang, device.into()),
+        VaultCode::ApprovalKeyUnproven => w::signed::code_key_unproven(lang, device.into()),
+        VaultCode::PairingUnavailable => w::signed::code_no_pairing(lang, device.into()),
+        VaultCode::StoreError => w::signed::code_store(lang),
+        VaultCode::NotFound => w::signed::code_not_found(lang, device.into()),
+        VaultCode::PhoneAccessOff => w::signed::here_no_phones(lang, home_name(vault.0, vault.1)),
+        VaultCode::SyncNotReady => {
+            w::signed::code_sync_not_ready(lang, home_name(vault.0, vault.1))
+        }
         VaultCode::LocalProgramsDisabled => {
-            say(Key::CodeNoPrograms, [computer(vault.0, vault.1, true)])
+            w::signed::code_no_programs(lang, home_name(vault.0, vault.1))
         }
-        VaultCode::HomeElsewhere => words(Key::CodeHomeElsewhere),
-        VaultCode::SetupIncomplete => words(Key::CodeSetup),
-        VaultCode::RemoteSetupIncomplete => words(Key::CodeRemoteSetup),
-        VaultCode::AlreadyDecided => words(Key::CodeDecided),
-        VaultCode::Expired => words(Key::CodeExpired),
-        VaultCode::StatementChanged | VaultCode::PrincipalNotEnrolled => words(Key::CodeChanged),
+        VaultCode::HomeElsewhere => w::signed::code_home_elsewhere(lang),
+        VaultCode::SetupIncomplete => w::signed::code_setup(lang),
+        VaultCode::RemoteSetupIncomplete => w::signed::code_remote_setup(lang),
+        VaultCode::AlreadyDecided => w::signed::code_decided(lang),
+        VaultCode::Expired => w::signed::code_expired(lang),
+        VaultCode::StatementChanged | VaultCode::PrincipalNotEnrolled => {
+            w::signed::code_changed(lang)
+        }
         VaultCode::EnrollmentNameInUse | VaultCode::EnrollmentNameHasGrants => {
-            words(Key::CodeNameUsed)
+            w::signed::code_name_used(lang)
         }
-        VaultCode::GrantConflict => words(Key::CodeGrantConflict),
-        VaultCode::CredentialReplaced => words(Key::CodeReplaced),
-        VaultCode::GrantRevocationsPending => words(Key::CodeRevoking),
-        VaultCode::LimitExceeded => words(Key::CodeTooLarge),
-        VaultCode::InvalidParams | VaultCode::UnknownMethod => words(Key::CodeNotUnderstood),
-        VaultCode::Other(_) => words(Key::CodeOther),
+        VaultCode::GrantConflict => w::signed::code_grant_conflict(lang),
+        VaultCode::CredentialReplaced => w::signed::code_replaced(lang),
+        VaultCode::GrantRevocationsPending => w::signed::code_revoking(lang),
+        VaultCode::LimitExceeded => w::signed::code_too_large(lang),
+        VaultCode::InvalidParams | VaultCode::UnknownMethod => w::signed::code_not_understood(lang),
+        VaultCode::Other(_) => w::signed::code_other(lang),
     }
 }
 
@@ -1255,30 +1350,32 @@ fn code(code: &VaultCode, vault: VaultName<'_>, device: Device) -> Sentence {
 /// Everything comes from what is signed, except the names of computers that the app itself knows.
 /// The title is never `CheckTitle::Card`.
 pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
-    match app.language {
-        crate::Language::English => {}
-    }
+    let lang = crate::language(app.language);
     let computer_name = Some(computer_of(&words.place));
     let facts = words.facts.as_deref();
     let title = match facts {
-        Some(Facts::Settings(_)) => crate::en::words(Key::SignSettingsTitle),
+        Some(Facts::Settings(_)) => w::signed::sign_settings_title(lang),
         Some(
             facts @ (Facts::Permission(_)
             | Facts::Permissions(_)
             | Facts::Install(_)
             | Facts::SecretUse(_)
             | Facts::VaultAccess(_)),
-        ) => question(facts, computer_name, app.device).title,
-        None => crate::en::words(Key::CheckTitle),
+        ) => question(lang, facts, computer_name, app.device).title,
+        None => w::approval::check_title(lang),
     };
-    let duration = words.choice.lasts.map(lasts).or_else(|| {
-        facts
-            .is_some_and(|facts| matches!(facts, Facts::VaultAccess(_)))
-            .then(|| lasts(Lasts::UntilRevoked))
-    });
+    let duration = words
+        .choice
+        .lasts
+        .map(|value| lasts(lang, value))
+        .or_else(|| {
+            facts
+                .is_some_and(|facts| matches!(facts, Facts::VaultAccess(_)))
+                .then(|| lasts(lang, Lasts::UntilRevoked))
+        });
     let segments: Vec<Filling> = [
-        facts.and_then(|facts| who_gets_it(facts, computer_name, app.device)),
-        duration.map(|sentence| sentence.parts),
+        facts.and_then(|facts| who_gets_it(lang, facts, computer_name, app.device)),
+        duration.map(|sentence| sentence.fill()),
         Some(sign_where(words, app)),
     ]
     .into_iter()
@@ -1286,14 +1383,10 @@ pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
     .collect();
     let mut segments = segments.into_iter();
     let line = match segments.next() {
-        Some(first) => segments.fold(
-            Sentence {
-                key: Key::Parts,
-                parts: first,
-            },
-            |left, right| say(Key::Parts, [left.parts, right]),
-        ),
-        None => crate::en::words(Key::CheckEverywhere),
+        Some(first) => segments.fold(w::approval::name_alone(lang, first), |left, right| {
+            w::approval::parts(lang, left.fill(), right)
+        }),
+        None => w::signed::check_everywhere(lang),
     };
     CheckWords {
         title: CheckTitle::App(title),
@@ -1303,7 +1396,12 @@ pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
 
 /// Who gets what is signed, when the title doesn't say it. [`SignWords::who`] is not used: it's who
 /// asks, and a Fonso can ask for a permission that another one gets.
-fn who_gets_it(facts: &Facts, computer_name: Option<&str>, device: Device) -> Option<Filling> {
+fn who_gets_it(
+    lang: Language,
+    facts: &Facts,
+    computer_name: Option<&str>,
+    device: Device,
+) -> Option<Filling> {
     let same = |all: Vec<Filling>| {
         let mut all = all.into_iter();
         let first = all.next()?;
@@ -1314,7 +1412,7 @@ fn who_gets_it(facts: &Facts, computer_name: Option<&str>, device: Device) -> Op
             permissions
                 .iter()
                 .flat_map(|one| &one.rows)
-                .map(|one| holder(&one.holder, device).parts)
+                .map(|one| holder(lang, &one.holder, device).fill())
                 .collect(),
         )
     };
@@ -1325,7 +1423,11 @@ fn who_gets_it(facts: &Facts, computer_name: Option<&str>, device: Device) -> Op
             use_.requests
                 .iter()
                 .filter_map(|one| one.says.as_ref())
-                .map(|one| asker(&one.asks, computer_name, device))
+                .map(|one| {
+                    let who = asker(&one.asks, computer_name);
+                    w::signed::requester_label(lang, who.kind, device.into(), who.fonso, who.home)
+                        .fill()
+                })
                 .collect(),
         ),
         // These titles name the automation or the plugin that gets it, and a settings change has nobody.
@@ -1334,9 +1436,10 @@ fn who_gets_it(facts: &Facts, computer_name: Option<&str>, device: Device) -> Op
 }
 
 fn sign_where(words: &SignWords, app: &App<'_>) -> Filling {
-    let on = |who| say(Key::CheckOn, [who]).parts;
+    let lang = crate::language(app.language);
+    let on = |who| w::approval::check_on(lang, who).fill();
     match &words.choice.reach {
-        Reach::ThisComputer => on(computer(Some(computer_of(&words.place)), None, false)),
+        Reach::ThisComputer => on(home_name(Some(computer_of(&words.place)), None)),
         Reach::OnlyVault { vault } => {
             let known = words
                 .vault
@@ -1346,7 +1449,7 @@ fn sign_where(words: &SignWords, app: &App<'_>) -> Filling {
                 .map(str::to_owned)
                 .or_else(|| (app.computer)(vault));
             match known {
-                Some(known) => on(computer(Some(&known), Some(vault), false)),
+                Some(known) => on(home_name(Some(&known), Some(vault))),
                 None => {
                     let short: String = vault
                         .split_once(':')
@@ -1354,13 +1457,13 @@ fn sign_where(words: &SignWords, app: &App<'_>) -> Filling {
                         .chars()
                         .take(8)
                         .collect();
-                    on(computer(Some(&short), Some(vault), false))
+                    on(home_name(Some(&short), Some(vault)))
                 }
             }
         }
         Reach::ListedComputers | Reach::EachPart => match &words.place {
-            Place::On(name_) => on(computer(Some(name_), None, false)),
-            Place::EveryComputer { .. } => crate::en::words(Key::CheckEverywhere).parts,
+            Place::On(name_) => on(home_name(Some(name_), None)),
+            Place::EveryComputer { .. } => w::signed::check_everywhere(lang).fill(),
         },
     }
 }
@@ -1368,13 +1471,17 @@ fn sign_where(words: &SignWords, app: &App<'_>) -> Filling {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::text;
 
     #[test]
     fn negative_version_is_plain_and_nonnegative_is_number() {
-        assert_eq!(version(4), vec![Part::Number(4)]);
+        assert_eq!(version(4).pieces(), [Piece::Count(4)]);
         let negative = version(-12);
-        assert_eq!(negative, vec![Part::Plain("-12".to_owned())]);
-        assert_eq!(text(&say(Key::InstallVersion, [negative])), "Version -12");
+        assert!(
+            matches!(negative.pieces(), [Piece::Name { text, of: Of::Address, .. }] if text == "-12")
+        );
+        assert_eq!(
+            sentences::text(&w::signed::install_version(Language::English, negative)),
+            "Version -12"
+        );
     }
 }

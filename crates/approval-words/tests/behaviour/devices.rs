@@ -1,6 +1,7 @@
 use std::sync::Arc;
 
-use approval_words::{App, CheckBy, Device, Key, Language, Sentence, page, text};
+use super::text;
+use approval_words::{App, CheckBy, Device, page};
 use phone_approval::{
     By, CardText, End, Ending, Line, NoCheck, NoYes, NotHere, OnlyDecline, Outcome, Page,
     Paragraph, Programs, ProgramsAre, Settled, SignedLine, State, TicksAllow, What,
@@ -10,6 +11,7 @@ use phone_signed::{
     Request, Row, SecretUse, Subject, SubjectKind, TimeState, Timing, Use, Vault, VaultAccess,
     VaultChange, VaultEntries, VaultGrant, VaultRight, Wants, Who as VaultWho,
 };
+use sentences::{Language, Sentence};
 use service_answers::VaultCode;
 
 use super::{APP, blank, no_naked_quotes, signed};
@@ -368,26 +370,22 @@ fn then_verify_check_says_action_then_verify_it_is_you() {
 
 #[test]
 fn key_gone_line_keeps_android_text_and_uses_device_words_elsewhere() {
-    for (device, expected, expected_key) in [
+    for (device, expected) in [
         (
             Device::AndroidPhone,
             "Android has deleted this phone’s approval key, for example because the screen lock was changed. Set up approvals again.",
-            Key::LineKeyGone,
         ),
         (
             Device::IPhone,
             "This iPhone can’t use its approval key any more. Set up approvals again.",
-            Key::LineKeyGoneElsewhere,
         ),
         (
             Device::IPad,
             "This iPad can’t use its approval key any more. Set up approvals again.",
-            Key::LineKeyGoneElsewhere,
         ),
         (
             Device::Computer,
             "This computer can’t use its approval key any more. Set up approvals again.",
-            Key::LineKeyGoneElsewhere,
         ),
     ] {
         let shown = page(
@@ -398,7 +396,6 @@ fn key_gone_line_keeps_android_text_and_uses_device_words_elsewhere() {
             &app_for(device),
         );
         let line = shown.line.expect("key-gone line");
-        assert_eq!(line.key, expected_key, "{device:?}");
         assert_eq!(text(&line), expected, "{device:?}");
     }
 }

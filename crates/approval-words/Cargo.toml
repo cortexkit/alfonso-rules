@@ -10,7 +10,11 @@ publish.workspace = true
 [dependencies]
 phone-approval.workspace = true
 phone-signed.workspace = true
+sentences.workspace = true
 service-answers.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
 
 [dev-dependencies]
 phone-signed-fakes.workspace = true

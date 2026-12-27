@@ -1,6 +1,7 @@
 //! The one line about a card in a list.
 
-use approval_words::{App, Device, Headline, Key, glance, text};
+use super::text;
+use approval_words::{App, Device, Headline, glance};
 use phone_approval::{
     CardText, Fonso, Glance, GlanceAsker, GlanceLine, MediaKind, Place, SecretGlance, Who,
 };
@@ -193,7 +194,6 @@ fn a_list_that_does_not_know_who_asks_does_not_say_that_a_fonso_does() {
     let Headline::App(said) = glance(&from(secret(), nobody), &iphone).line else {
         panic!("the app's own sentence");
     };
-    assert_eq!(said.key, Key::WantsSecret);
     assert_eq!(
         text(&said),
         "A Fonso this iPhone doesn’t know wants to use a secret"

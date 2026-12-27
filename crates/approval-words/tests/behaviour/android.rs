@@ -1,14 +1,16 @@
 use std::sync::Arc;
 
-use approval_words::{CheckTitle, Heading, Part, Whose, check, page, text};
+use super::text;
+use approval_words::{CheckTitle, Heading, check, page};
 use phone_approval::{
     By, CardText, Check, CheckAbout, CheckId, Choosing, Ending, Fonso, Kind, Outcome, Place,
     Section, Settled, State, Thing, Who,
 };
 use phone_signed::{
-    Asker, Decision, Destination, Facts, Holder, Named, Part as AskerPart, Permission, Request,
-    Row, SecretUse, Subject, SubjectKind, Use, Vault, Wants,
+    Asker, Computer, Decision, Destination, Facts, Holder, Named, Part as AskerPart, Permission,
+    Request, Row, SecretUse, Subject, SubjectKind, Use, Vault, Wants,
 };
+use sentences::{Of, Piece};
 
 use super::{APP, blank, no_naked_quotes, signed};
 
@@ -168,13 +170,62 @@ fn foreign_names_are_on_one_line_and_rtl_names_stay_apart() {
         assert_eq!(text(&title), expected);
         if input == "שלום" {
             assert_eq!(
-                title.parts[0],
-                Part::Name {
+                title.pieces[0],
+                Piece::Name {
                     text: "\u{2068}שלום\u{2069}".into(),
-                    of: Whose::Fonso(Some("f".into()))
+                    of: Of::Fonso,
+                    id: Some("f".into())
                 }
             );
         }
+    }
+}
+
+#[test]
+fn a_whole_card_keeps_hostile_names_and_quotes_separate_from_app_words() {
+    let raw = "north”›\n\u{202e}שלום\u{200b}";
+    let page = page(
+        &phone_approval::Page {
+            who: Some(Who::Worker {
+                of: Fonso {
+                    id: "fon-1".into(),
+                    name: Some(raw.into()),
+                    needs_id: false,
+                },
+                title: Some(CardText(raw.into())),
+            }),
+            place: Place::On(raw.into()),
+            request_calls_itself: Some(CardText(raw.into())),
+            filed_by: Some(CardText(raw.into())),
+            line: Some(phone_approval::Line::ChoicesGone {
+                names: vec![CardText(raw.into()), CardText("work”".into())],
+                more: 3,
+            }),
+            ..blank()
+        },
+        &APP,
+    );
+    let shown = [
+        (&page.head.title, Of::Fonso),
+        (&page.head.place, Of::Computer),
+        (page.head.filed_by.as_ref().unwrap(), Of::Program),
+    ];
+    for (sentence, of) in shown {
+        assert!(sentence.pieces.iter().any(|piece| matches!(piece,
+            Piece::Name { text, of: actual, .. } if *actual == of && text == "\u{2068}north”› שלום\u{2069}"
+        )), "{sentence:?}");
+    }
+    for sentence in [page.head.work, page.head.calls_itself, page.line]
+        .into_iter()
+        .flatten()
+    {
+        no_naked_quotes(&sentence);
+        assert!(
+            sentence.pieces.iter().any(|piece| matches!(piece,
+                Piece::Quote { text, .. } if text == "\u{2068}north’’ שלום\u{2069}"
+            )),
+            "{sentence:?}"
+        );
     }
 }
 
@@ -272,6 +323,28 @@ fn permission(to: Destination, decision: Decision, count: usize) -> Facts {
         records: Vec::new(),
         request: None,
     })
+}
+
+#[test]
+fn a_computers_mark_stays_inside_its_name_on_a_permission_card() {
+    let Facts::Permission(mut permission) =
+        permission(login(&["https://example.com"]), Decision::Use, 1)
+    else {
+        panic!("expected a permission card");
+    };
+    permission.computers.push(Computer {
+        machine_id: "abcdef".into(),
+        short_id: "ab12\n\u{202e}\u{200b}".into(),
+        name: Some("studio”\nשלום\u{200b}".into()),
+        named_by: "this phone".into(),
+        needs_id: true,
+    });
+    let signed = signed_words(Facts::Permission(permission));
+    let on = signed.permissions[0].computers.as_ref().unwrap();
+    assert_eq!(text(on), "On \u{2068}studio” שלום\u{2069} · ab12");
+    assert!(
+        matches!(on.pieces.as_slice(), [Piece::Words(_), Piece::Name { of: Of::Computer, id: Some(id), .. }] if id == "abcdef")
+    );
 }
 
 fn login(sites: &[&str]) -> Destination {

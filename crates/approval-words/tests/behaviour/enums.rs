@@ -1,6 +1,7 @@
 use std::sync::Arc;
 
-use approval_words::{App, CheckBy, Key, Moment, Part, page, text};
+use super::text;
+use approval_words::{App, CheckBy, page};
 use phone_approval::{
     AtVault, By, CardText, End, Ending, Gone, Line, NoCheck, NoYes, NotHere, Offer, OnlyDecline,
     Outcome, Pale, Settled, SignedLine, State, StaysOff, Switch, Without, Yes,
@@ -8,6 +9,7 @@ use phone_approval::{
 use phone_signed::{
     Choice, Clock, Facts, Lasts, NothingOn, OnlyNo, Reach, Request, SecretUse, TimeState, Timing,
 };
+use sentences::{Piece, TimeForm};
 use service_answers::VaultCode;
 
 use super::{APP, blank, no_naked_quotes, signed};
@@ -15,66 +17,80 @@ use super::{APP, blank, no_naked_quotes, signed};
 #[test]
 fn each_state_has_its_heading_or_deliberate_silence() {
     let cases = [
-        (State::Looking, Some(Key::ApprovalOpening)),
-        (State::Away, Some(Key::CantReach)),
+        (State::Looking, Some("Opening approval")),
+        (State::Away, Some("Can’t reach home-pc")),
         (State::Open { without: None }, None),
         (
             State::Open {
                 without: Some(Without::OnlyInforms),
             },
-            Some(Key::ApprovalInforms),
+            Some("Nothing to answer here. The details below say what to do."),
         ),
         (
             State::Open {
                 without: Some(Without::Elsewhere),
             },
-            Some(Key::ApprovalElsewhere),
+            Some("Answer this on another device."),
         ),
         (
             State::Checking {
                 option: "yes".into(),
             },
-            Some(Key::ApprovalVerifying),
+            Some("Waiting for you to verify it’s you…"),
         ),
         (
             State::Signing {
                 length: "once".into(),
             },
-            Some(Key::ApprovalVerifying),
+            Some("Waiting for you to verify it’s you…"),
         ),
         (
             State::Sending {
                 option: "yes".into(),
             },
-            Some(Key::ApprovalSending),
+            Some("Sending your answer…"),
         ),
         (State::GivesWay, None),
-        (State::AtTheVault(AtVault::Asking), Some(Key::VaultAsking)),
+        (
+            State::AtTheVault(AtVault::Asking),
+            Some("Asking the vault on home-pc…"),
+        ),
         (
             State::AtTheVault(AtVault::Unsure),
-            Some(Key::ApprovalUnsure),
+            Some("Checking your answer…"),
         ),
-        (State::AtTheVault(AtVault::Telling), Some(Key::VaultTelling)),
+        (
+            State::AtTheVault(AtVault::Telling),
+            Some("Telling the Fonso…"),
+        ),
         (
             State::AtTheVault(AtVault::NotHeard),
-            Some(Key::VaultNotHeard),
+            Some("This is allowed, but the Fonso hasn’t been told. See Permissions."),
         ),
         (
             State::AtTheVault(AtVault::MayBeAllowed),
-            Some(Key::VaultMaybe),
+            Some(
+                "This may already be allowed. If the Fonso still needs it, it asks again. See Permissions.",
+            ),
         ),
-        (State::Unsure, Some(Key::ApprovalUnsure)),
-        (State::NotKnown, Some(Key::ApprovalNotKnown)),
-        (State::Over, Some(Key::ApprovalExpired)),
+        (State::Unsure, Some("Checking your answer…")),
+        (
+            State::NotKnown,
+            Some("It isn’t known whether this was allowed. Look on home-pc."),
+        ),
+        (State::Over, Some("Expired")),
         (
             State::Settled(settled(Ending::Expired, None)),
-            Some(Key::ApprovalExpiredUnanswered),
+            Some("Expired without an answer"),
         ),
-        (State::Unreadable, Some(Key::ApprovalElsewhere)),
-        (State::Gone(Gone::NotThere), Some(Key::ApprovalGone)),
+        (State::Unreadable, Some("Answer this on another device.")),
+        (
+            State::Gone(Gone::NotThere),
+            Some("This approval isn’t available"),
+        ),
         (
             State::Gone(Gone::FonsoDecides),
-            Some(Key::ApprovalFonsoDecides),
+            Some("A Fonso decides this one. There’s nothing for you to do."),
         ),
         (State::HasItsOwnPage, None),
     ];
@@ -86,7 +102,11 @@ fn each_state_has_its_heading_or_deliberate_silence() {
             },
             &APP,
         );
-        assert_eq!(shown.state.map(|one| one.title.key), expected, "{state:?}");
+        assert_eq!(
+            shown.state.map(|one| text(&one.title)).as_deref(),
+            expected,
+            "{state:?}"
+        );
     }
     let shown = page(
         &phone_approval::Page {
@@ -96,7 +116,10 @@ fn each_state_has_its_heading_or_deliberate_silence() {
         },
         &APP,
     );
-    assert_eq!(shown.state.unwrap().title.key, Key::LinePhoneNotAccepted);
+    assert_eq!(
+        text(&shown.state.unwrap().title),
+        "This phone can’t answer approvals on home-pc."
+    );
     assert_eq!(shown.line, None, "don't repeat the title below itself");
 }
 
@@ -173,57 +196,61 @@ fn settled(how: Ending, outcome: Option<Outcome>) -> Settled {
 #[test]
 fn endings_and_outcomes_do_not_confuse_allowed_and_done() {
     for (ending, expected) in [
-        (Ending::Allowed(None), Key::ApprovalYouAllowed),
-        (Ending::Declined(None), Key::ApprovalYouDeclined),
-        (Ending::Unclear(None), Key::ApprovalUnclear),
-        (Ending::Expired, Key::ApprovalExpiredUnanswered),
-        (Ending::Withdrawn, Key::ApprovalWithdrawn),
-        (Ending::AccessAdded, Key::ApprovalAccessAdded),
+        (Ending::Allowed(None), "You allowed it"),
+        (Ending::Declined(None), "You declined it"),
+        (
+            Ending::Unclear(None),
+            "Already answered: a choice this app cannot name",
+        ),
+        (Ending::Expired, "Expired without an answer"),
+        (Ending::Withdrawn, "Withdrawn before you answered"),
+        (Ending::AccessAdded, "Access added"),
     ] {
         let state = State::Settled(settled(ending, Some(Outcome::Done)));
         let heading = page(&phone_approval::Page { state, ..blank() }, &APP)
             .state
             .unwrap();
-        assert_eq!(heading.title.key, expected);
+        assert_eq!(text(&heading.title), expected);
         assert_eq!(
-            heading.line.map(|line| line.key),
-            (expected == Key::ApprovalYouAllowed).then_some(Key::OutcomeDone)
+            heading.line.map(|line| text(&line)).as_deref(),
+            (expected == "You allowed it").then_some("Done")
         );
     }
     for (outcome, key) in [
-        (None, Key::OutcomeWaiting),
-        (Some(Outcome::Done), Key::OutcomeDone),
-        (Some(Outcome::NotDone(None)), Key::OutcomeNotDone),
+        (None, "Waiting for the Fonso to act on it."),
+        (Some(Outcome::Done), "Done"),
+        (Some(Outcome::NotDone(None)), "Approved, but it didn’t run."),
         (
             Some(Outcome::NotDone(Some("session_ended".into()))),
-            Key::OutcomeChatEnded,
+            "Approved, but it didn’t run: the Fonso’s chat ended first.",
         ),
         (
             Some(Outcome::NotDone(Some("target_gone".into()))),
-            Key::OutcomeTargetGone,
+            "Approved, but it didn’t run: what it was for is no longer there.",
         ),
         (
             Some(Outcome::NotDone(Some("grant_store_unavailable".into()))),
-            Key::OutcomeNotRecorded,
+            "Approved, but it didn’t run: the computer couldn’t record the permission.",
         ),
         (
             Some(Outcome::NotDone(Some("refused_at_dispatch".into()))),
-            Key::OutcomeRefused,
+            "Approved, but it didn’t run: it was refused when it was about to run.",
         ),
-        (Some(Outcome::NotKnown), Key::OutcomeUnknown),
+        (Some(Outcome::NotKnown), "Approved; the result is unknown"),
         (
             Some(Outcome::Other("not_app_copy".into())),
-            Key::OutcomeNewer,
+            "Approved. Update the app to see what happened next.",
         ),
     ] {
         let state = State::Settled(settled(Ending::Allowed(None), outcome));
         assert_eq!(
-            page(&phone_approval::Page { state, ..blank() }, &APP)
-                .state
-                .unwrap()
-                .line
-                .unwrap()
-                .key,
+            text(
+                &page(&phone_approval::Page { state, ..blank() }, &APP)
+                    .state
+                    .unwrap()
+                    .line
+                    .unwrap()
+            ),
             key
         );
     }
@@ -253,26 +280,59 @@ fn the_way_to_the_settings_is_there_only_when_it_helps() {
 #[test]
 fn each_ordinary_and_signed_line_has_words() {
     let ordinary = [
-        (Line::Changed, Key::LineChanged),
-        (Line::Replaced, Key::LineReplaced),
-        (Line::TextChanged, Key::TextChanged),
+        (Line::Changed, "The request changed. Review it again."),
+        (
+            Line::Replaced,
+            "This request changed while you had it open. Please look again.",
+        ),
+        (Line::TextChanged, "The text has changed. Read it again."),
         (
             Line::WrongChoices {
                 section: "any".into(),
             },
-            Key::LineWrongChoices,
+            "This choice couldn’t be sent. Check the card and choose again.",
         ),
-        (Line::NothingApproved, Key::LineNothingApproved),
-        (Line::ConfirmationNowNeeded, Key::LineConfirmationNowNeeded),
-        (Line::NoCheck(NoCheck::NoScreenLock), Key::LineNoScreenLock),
-        (Line::NoCheck(NoCheck::NoFinger), Key::LineNoFinger),
-        (Line::NoCheck(NoCheck::NoSensor), Key::LineNoSensor),
-        (Line::NoCheck(NoCheck::KeyGone), Key::LineKeyGone),
-        (Line::NoCheck(NoCheck::Other), Key::LineNoCheck),
-        (Line::NotOffered, Key::LineNotOffered),
-        (Line::PhoneNotAccepted, Key::LinePhoneNotAccepted),
-        (Line::NotAnswered, Key::LineNotAnswered),
-        (Line::NotSent, Key::LineNotSent),
+        (
+            Line::NothingApproved,
+            "Nothing was approved. Verifying it’s you didn’t complete.",
+        ),
+        (
+            Line::ConfirmationNowNeeded,
+            "Nothing was approved. This request now needs your confirmation.",
+        ),
+        (
+            Line::NoCheck(NoCheck::NoScreenLock),
+            "This phone doesn’t have a screen lock, so it can’t verify it’s you. Set one up in Android’s settings.",
+        ),
+        (
+            Line::NoCheck(NoCheck::NoFinger),
+            "This phone needs a fingerprint or your face to verify it’s you; a screen lock alone isn’t enough. Add one in Android’s settings.",
+        ),
+        (
+            Line::NoCheck(NoCheck::NoSensor),
+            "This phone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.",
+        ),
+        (
+            Line::NoCheck(NoCheck::KeyGone),
+            "Android has deleted this phone’s approval key, for example because the screen lock was changed. Set up approvals again.",
+        ),
+        (
+            Line::NoCheck(NoCheck::Other),
+            "This phone couldn’t verify it’s you. Try again.",
+        ),
+        (
+            Line::NotOffered,
+            "This choice is no longer offered. Open the card again.",
+        ),
+        (
+            Line::PhoneNotAccepted,
+            "This phone can’t answer approvals on home-pc.",
+        ),
+        (Line::NotAnswered, "The request wasn’t answered. Try again."),
+        (
+            Line::NotSent,
+            "Nothing was sent. home-pc couldn’t be reached.",
+        ),
     ];
     let time = |state| {
         SignedLine::Time(Timing {
@@ -281,35 +341,68 @@ fn each_ordinary_and_signed_line_has_words() {
         })
     };
     let signed = [
-        (SignedLine::ChangedMeanwhile, Key::SignedChanged),
-        (SignedLine::WrongSignature, Key::SignedWrong),
-        (SignedLine::CannotBeWritten, Key::SignedCannot),
-        (time(TimeState::Open), Key::LineNotAnswered),
-        (time(TimeState::CheckClock), Key::SignedCheckClock),
-        (time(TimeState::PermissionOver), Key::SignedPermissionOver),
-        (time(TimeState::DeliveryOver), Key::SignedDeliveryOver),
-        (time(TimeState::RequestOver), Key::CodeExpired),
-        (SignedLine::NotVerified, Key::SignedNotVerified),
-        (SignedLine::TapNotSetUp, Key::SignedTapNotSetUp),
+        (
+            SignedLine::ChangedMeanwhile,
+            "The request changed. Nothing was sent.",
+        ),
+        (
+            SignedLine::WrongSignature,
+            "The signature didn’t work. Nothing was sent.",
+        ),
+        (
+            SignedLine::CannotBeWritten,
+            "This can’t be approved on this phone.",
+        ),
+        (
+            time(TimeState::Open),
+            "The request wasn’t answered. Try again.",
+        ),
+        (
+            time(TimeState::CheckClock),
+            "Check the date and time on this phone.",
+        ),
+        (
+            time(TimeState::PermissionOver),
+            "This permission has expired.",
+        ),
+        (
+            time(TimeState::DeliveryOver),
+            "The delivery deadline has passed.",
+        ),
+        (
+            time(TimeState::RequestOver),
+            "This request has expired. The Fonso has to ask again.",
+        ),
+        (
+            SignedLine::NotVerified,
+            "The approval couldn’t be verified. Nothing was changed.",
+        ),
+        (
+            SignedLine::TapNotSetUp,
+            "Couldn’t set this up on home-pc. Try again.",
+        ),
         (
             SignedLine::VaultNotAllowed {
                 granted: Vec::new(),
                 refused: Vec::new(),
             },
-            Key::SignedVaultRefused,
+            "The vault didn’t allow this. Nothing changed.",
         ),
         (
             SignedLine::VaultNotAllowed {
                 granted: vec!["one".into()],
                 refused: Vec::new(),
             },
-            Key::SignedVaultNotAll,
+            "The vault didn’t allow everything that this flow needs, so it wasn’t installed.",
         ),
         (
             SignedLine::VaultRefused(VaultCode::Expired),
-            Key::NothingAllowed,
+            "Nothing was allowed. This request has expired. The Fonso has to ask again.",
         ),
-        (SignedLine::VaultNotReached, Key::SignedVaultAway),
+        (
+            SignedLine::VaultNotReached,
+            "The vault couldn’t be reached in time. Nothing was allowed.",
+        ),
     ];
     for (line, key) in ordinary
         .into_iter()
@@ -322,51 +415,115 @@ fn each_ordinary_and_signed_line_has_words() {
             },
             &APP,
         );
-        assert_eq!(shown.line.unwrap().key, key, "{line:?}");
+        assert_eq!(text(&shown.line.unwrap()), key, "{line:?}");
     }
 }
 
 #[test]
 fn each_reason_for_having_only_a_no_has_words() {
     for (reason, key) in [
-        (OnlyDecline::NotBuilt, Key::ApprovalNotBuilt),
-        (OnlyDecline::UnknownKind, Key::OnlyUnreadableNobody),
-        (OnlyDecline::UnknownChoice, Key::OnlyUnreadableNobody),
-        (OnlyDecline::NotReadable, Key::OnlyUnreadableNobody),
-        (OnlyDecline::HiddenCharacters, Key::OnlyHidden),
-        (OnlyDecline::Input, Key::OnlyInput),
-        (OnlyDecline::NoDecline, Key::ApprovalElsewhere),
-        (OnlyDecline::NoComputerName, Key::OnlyNoComputer),
-        (OnlyDecline::AppNotProven, Key::OnlyAppNotProven),
+        (
+            OnlyDecline::NotBuilt,
+            "This version of Alfonso can’t allow this kind of request. You can still decline it.",
+        ),
+        (
+            OnlyDecline::UnknownKind,
+            "This version of Alfonso can’t read this request, so it can’t be allowed here. You can still decline it.",
+        ),
+        (
+            OnlyDecline::UnknownChoice,
+            "This version of Alfonso can’t read this request, so it can’t be allowed here. You can still decline it.",
+        ),
+        (
+            OnlyDecline::NotReadable,
+            "This version of Alfonso can’t read this request, so it can’t be allowed here. You can still decline it.",
+        ),
+        (
+            OnlyDecline::HiddenCharacters,
+            "This request has characters this phone can’t show, so it can’t be allowed from here. You can still decline it.",
+        ),
+        (
+            OnlyDecline::Input,
+            "Something has to be typed in for this, and this version of Alfonso can’t do that yet. You can still decline it.",
+        ),
+        (OnlyDecline::NoDecline, "Answer this on another device."),
+        (
+            OnlyDecline::NoComputerName,
+            "This phone doesn’t know which computer this is about, so it can’t be allowed from here. You can still decline it.",
+        ),
+        (
+            OnlyDecline::AppNotProven,
+            "This phone can’t prove that it runs the official Alfonso app, so it can’t approve running this command. You can still decline.",
+        ),
     ] {
         assert_eq!(
-            page(
-                &phone_approval::Page {
-                    only_decline: Some(reason),
-                    ..blank()
-                },
-                &APP
-            )
-            .only_decline
-            .unwrap()
-            .key,
+            text(
+                &page(
+                    &phone_approval::Page {
+                        only_decline: Some(reason),
+                        ..blank()
+                    },
+                    &APP
+                )
+                .only_decline
+                .unwrap()
+            ),
             key
         );
     }
     for (reason, key) in [
-        (OnlyNo::Unreadable("example"), Key::NoUnreadable),
-        (OnlyNo::Choices, Key::NoUnreadable),
-        (OnlyNo::Contradiction("example"), Key::NoContradicts),
-        (OnlyNo::HiddenCharacters, Key::OnlyHidden),
-        (OnlyNo::HiddenValue, Key::NoHiddenValue),
-        (OnlyNo::UnknownWord("example"), Key::NoNewer),
-        (OnlyNo::NewerVersion, Key::NoNewer),
-        (OnlyNo::MoreThanShown, Key::NoMoreThanShown),
-        (OnlyNo::NeedsMore, Key::NoNeedsMore),
-        (OnlyNo::TooManyThings(5), Key::NoTooMany),
-        (OnlyNo::OtherComputer, Key::NoOtherComputer),
-        (OnlyNo::OtherVault, Key::NoOtherVault),
-        (OnlyNo::NoFonso, Key::NoFonso),
+        (
+            OnlyNo::Unreadable("example"),
+            "This request can’t be read here, so it can’t be allowed.",
+        ),
+        (
+            OnlyNo::Choices,
+            "This request can’t be read here, so it can’t be allowed.",
+        ),
+        (
+            OnlyNo::Contradiction("example"),
+            "This request contradicts itself, so it can’t be allowed. Decline it.",
+        ),
+        (
+            OnlyNo::HiddenCharacters,
+            "This request has characters this phone can’t show, so it can’t be allowed from here. You can still decline it.",
+        ),
+        (
+            OnlyNo::HiddenValue,
+            "A value in this request is hidden, and this phone can’t tell whether it changes. So it can’t be allowed here.",
+        ),
+        (
+            OnlyNo::UnknownWord("example"),
+            "This request needs a newer version of Alfonso. Update the app, or answer it on another device.",
+        ),
+        (
+            OnlyNo::NewerVersion,
+            "This request needs a newer version of Alfonso. Update the app, or answer it on another device.",
+        ),
+        (
+            OnlyNo::MoreThanShown,
+            "There’s more in this request than this version of Alfonso can show, so it can’t be allowed here.",
+        ),
+        (
+            OnlyNo::NeedsMore,
+            "This request needs something besides your approval, and this version of Alfonso can’t ask for it.",
+        ),
+        (
+            OnlyNo::TooManyThings(5),
+            "This needs 5 signatures. Answer it on a computer.",
+        ),
+        (
+            OnlyNo::OtherComputer,
+            "This flow runs on another computer, so it can’t be allowed here.",
+        ),
+        (
+            OnlyNo::OtherVault,
+            "This request names the vault of another computer, so you can only decline it.",
+        ),
+        (
+            OnlyNo::NoFonso,
+            "This request doesn’t say which Fonso asks, so it can’t be allowed.",
+        ),
     ] {
         let signed = phone_approval::Signed {
             no_yes: Some(NoYes::OnlyNo),
@@ -374,17 +531,18 @@ fn each_reason_for_having_only_a_no_has_words() {
             ..signed()
         };
         assert_eq!(
-            page(
-                &phone_approval::Page {
-                    signed: Some(signed),
-                    ..blank()
-                },
-                &APP
-            )
-            .signed
-            .unwrap()
-            .no_yes[0]
-                .key,
+            text(
+                &page(
+                    &phone_approval::Page {
+                        signed: Some(signed),
+                        ..blank()
+                    },
+                    &APP
+                )
+                .signed
+                .unwrap()
+                .no_yes[0]
+            ),
             key
         );
     }
@@ -393,38 +551,86 @@ fn each_reason_for_having_only_a_no_has_words() {
 #[test]
 fn each_reason_a_yes_is_unavailable_has_words() {
     let base = [
-        (NoYes::OnlyNo, Key::NoUnreadable),
-        (NoYes::WordsNotReadable, Key::NoWordsUnreadable),
-        (NoYes::NoComputerName, Key::OnlyNoComputer),
+        (
+            NoYes::OnlyNo,
+            "This request can’t be read here, so it can’t be allowed.",
+        ),
+        (
+            NoYes::WordsNotReadable,
+            "What this flow says about itself can’t be read, so it can’t be allowed here.",
+        ),
+        (
+            NoYes::NoComputerName,
+            "This phone doesn’t know which computer this is about, so it can’t be allowed from here. You can still decline it.",
+        ),
         (
             NoYes::VaultRefused(VaultCode::NotFound),
-            Key::NothingAllowed,
+            "Nothing was allowed. The computer has no such secret, or doesn’t let this phone use secrets.",
         ),
-        (NoYes::RequestOver, Key::NoRequestOver),
-        (NoYes::ComputerTooOld, Key::NoTooOld),
-        (NoYes::NotReadYet, Key::NoNotReadYet),
-        (NoYes::NothingOn(NothingOn::NoneOn), Key::OnNone),
+        (
+            NoYes::RequestOver,
+            "This request has expired. The Fonso has to ask again.",
+        ),
+        (
+            NoYes::ComputerTooOld,
+            "Update CortexKit on home-pc to approve this here.",
+        ),
+        (NoYes::NotReadYet, "Checking the request on home-pc…"),
+        (
+            NoYes::NothingOn(NothingOn::NoneOn),
+            "Switch on at least one request to allow it.",
+        ),
         (
             NoYes::NothingOn(NothingOn::NoLengthInCommon),
-            Key::OnNoLength,
+            "The requests switched on don’t share a duration. Switch one off to allow the rest.",
         ),
-        (NoYes::NothingOn(NothingOn::NotUsable), Key::OnNotUsable),
+        (
+            NoYes::NothingOn(NothingOn::NotUsable),
+            "This request has changed. Open it again.",
+        ),
     ];
     let here = [
-        (NotHere::Preparing, Key::HerePreparing),
-        (NotHere::NoScreenLock, Key::HereNoLock),
-        (NotHere::NoFinger, Key::HereNoFinger),
-        (NotHere::NoSensor, Key::HereNoSensor),
-        (NotHere::NotAccepted, Key::HereNotAccepted),
-        (NotHere::NotAcceptedAtTheVault, Key::HereNotAccepted),
-        (NotHere::VaultTakesNoPhones, Key::HereNoPhones),
-        (NotHere::VaultRefusesThisPhone, Key::HereRefused),
+        (
+            NotHere::Preparing,
+            "Setting this phone up to approve on home-pc…",
+        ),
+        (
+            NotHere::NoScreenLock,
+            "To approve this, set up a screen lock on this phone.",
+        ),
+        (
+            NotHere::NoFinger,
+            "To approve this, add a fingerprint or your face in Android’s settings. On this phone, a screen lock alone isn’t enough.",
+        ),
+        (
+            NotHere::NoSensor,
+            "This phone can’t approve this. It needs a fingerprint or your face to verify it’s you, and it has no sensor for either. Approve on another device.",
+        ),
+        (
+            NotHere::NotAccepted,
+            "This phone isn’t set up to approve on home-pc yet. You can still decline.",
+        ),
+        (
+            NotHere::NotAcceptedAtTheVault,
+            "This phone isn’t set up to approve on the computer yet. You can still decline.",
+        ),
+        (
+            NotHere::VaultTakesNoPhones,
+            "Phone access is off for the vault on home-pc.",
+        ),
+        (
+            NotHere::VaultRefusesThisPhone,
+            "This phone can’t approve for this vault. Use a computer.",
+        ),
         (
             NotHere::VaultWantsAWord { phone: "id".into() },
-            Key::HereConfirm,
+            "Confirm this phone on home-pc first. Until then, its secrets can’t be used from this phone. On home-pc, open Computers and allow vault use for this phone, or run the command below.",
         ),
-        (NotHere::VaultIsElsewhere, Key::HereElsewhere),
-        (NotHere::VaultIsAway, Key::HereAway),
+        (
+            NotHere::VaultIsElsewhere,
+            "This is on a computer that this phone isn’t paired with. Answer on a computer.",
+        ),
+        (NotHere::VaultIsAway, "The computer can’t be reached."),
     ];
     for (reason, key) in base
         .into_iter()
@@ -435,26 +641,36 @@ fn each_reason_a_yes_is_unavailable_has_words() {
             ..signed()
         };
         assert_eq!(
-            page(
-                &phone_approval::Page {
-                    signed: Some(signed),
-                    ..blank()
-                },
-                &APP
-            )
-            .signed
-            .unwrap()
-            .no_yes[0]
-                .key,
+            text(
+                &page(
+                    &phone_approval::Page {
+                        signed: Some(signed),
+                        ..blank()
+                    },
+                    &APP
+                )
+                .signed
+                .unwrap()
+                .no_yes[0]
+            ),
             key,
             "{reason:?}"
         );
     }
     for (reason, key) in [
-        (Pale::CannotBeSigned(OnlyNo::Choices), Key::ChoiceUnreadable),
-        (Pale::ComputerTooOld, Key::NoTooOld),
-        (Pale::NotReadYet, Key::NoNotReadYet),
-        (Pale::NotHere(NotHere::NoScreenLock), Key::HereNoLock),
+        (
+            Pale::CannotBeSigned(OnlyNo::Choices),
+            "This version of Alfonso can’t read this choice.",
+        ),
+        (
+            Pale::ComputerTooOld,
+            "Update CortexKit on home-pc to approve this here.",
+        ),
+        (Pale::NotReadYet, "Checking the request on home-pc…"),
+        (
+            Pale::NotHere(NotHere::NoScreenLock),
+            "To approve this, set up a screen lock on this phone.",
+        ),
     ] {
         let offer = Offer {
             id: "yes".into(),
@@ -472,27 +688,28 @@ fn each_reason_a_yes_is_unavailable_has_words() {
             waits_for_the_end: false,
         };
         assert_eq!(
-            page(
-                &phone_approval::Page {
-                    options: vec![offer],
-                    ..blank()
-                },
-                &APP
-            )
-            .options[0]
-                .pale
-                .as_ref()
-                .unwrap()
-                .key,
+            text(
+                page(
+                    &phone_approval::Page {
+                        options: vec![offer],
+                        ..blank()
+                    },
+                    &APP
+                )
+                .options[0]
+                    .pale
+                    .as_ref()
+                    .unwrap()
+            ),
             key
         );
     }
     for (stays_off, key) in [
         (
             StaysOff::CannotBeAllowed(OnlyNo::NewerVersion),
-            Key::NoNewer,
+            "This request needs a newer version of Alfonso. Update the app, or answer it on another device.",
         ),
-        (StaysOff::Over, Key::ThingOver),
+        (StaysOff::Over, "The time for this one is over."),
     ] {
         let one = Request {
             id: None,
@@ -512,20 +729,21 @@ fn each_reason_a_yes_is_unavailable_has_words() {
             ..signed()
         };
         assert_eq!(
-            page(
-                &phone_approval::Page {
-                    signed: Some(signed),
-                    ..blank()
-                },
-                &APP
-            )
-            .signed
-            .unwrap()
-            .requests[0]
-                .switch
-                .as_ref()
+            text(
+                page(
+                    &phone_approval::Page {
+                        signed: Some(signed),
+                        ..blank()
+                    },
+                    &APP
+                )
+                .signed
                 .unwrap()
-                .key,
+                .requests[0]
+                    .switch
+                    .as_ref()
+                    .unwrap()
+            ),
             key
         );
     }
@@ -545,18 +763,21 @@ fn choice(lasts: Lasts) -> Choice {
 #[test]
 fn all_lengths_keep_their_words_and_their_exact_clock() {
     let lengths = [
-        (Lasts::Once, Key::LastsOnce),
-        (Lasts::Day, Key::LastsDay),
-        (Lasts::Hour { ends_at_ms: 42 }, Key::LastsHour),
-        (Lasts::HourFromNow, Key::LastsHourFromNow),
+        (Lasts::Once, "Once"),
+        (Lasts::Day, "For a day"),
+        (Lasts::Hour { ends_at_ms: 42 }, "For an hour"),
+        (Lasts::HourFromNow, "For an hour after you allow it"),
         (
             Lasts::Until {
                 ends_at_ms: 1_800_000_000_000,
             },
-            Key::LastsUntil,
+            "Until <at 1800000000000>",
         ),
-        (Lasts::UntilRevoked, Key::LastsRevoked),
-        (Lasts::WhileInstalled, Key::LastsInstalled),
+        (Lasts::UntilRevoked, "Until you revoke it"),
+        (
+            Lasts::WhileInstalled,
+            "As long as this version is installed",
+        ),
     ];
     let signed = phone_approval::Signed {
         lengths: lengths.map(|(lasts, _)| choice(lasts)).into(),
@@ -568,10 +789,12 @@ fn all_lengths_keep_their_words_and_their_exact_clock() {
         ..blank()
     };
     let shown = page(&source, &APP);
-    assert_eq!(text(&shown.end.unwrap()), "Expires in <left until 180000>");
+    let end = shown.end.unwrap();
+    assert_eq!(text(&end), "Expires in <left until 180000>");
+    assert!(end.pieces.contains(&Piece::Countdown { until: 180_000 }));
     let said = shown.signed.unwrap().lengths;
     for (sentence, (_, key)) in said.iter().zip(lengths) {
-        assert_eq!(sentence.as_ref().unwrap().key, key);
+        assert_eq!(text(sentence.as_ref().unwrap()), key);
     }
     assert_eq!(text(said[2].as_ref().unwrap()), "For an hour");
     assert_eq!(
@@ -580,13 +803,14 @@ fn all_lengths_keep_their_words_and_their_exact_clock() {
     );
     let until = said[4].as_ref().unwrap();
     assert_eq!(text(until), "Until <at 1800000000000>");
-    assert!(until.parts.contains(&Part::Moment(Moment::At {
-        at: 1_800_000_000_000
-    })));
+    assert!(until.pieces.contains(&Piece::Time {
+        at: 1_800_000_000_000,
+        form: TimeForm::Moment
+    }));
 }
 
 #[test]
-fn verification_method_is_the_outer_sentence() {
+fn verification_method_matches_the_action_on_the_button() {
     let signed = phone_approval::Signed {
         yes: Some(Yes {
             choice: choice(Lasts::Once),
@@ -599,39 +823,15 @@ fn verification_method_is_the_outer_sentence() {
         signed: Some(signed),
         ..blank()
     };
-    for (method, key, wording) in [
-        (
-            CheckBy::Fingerprint,
-            Key::WithFingerprint,
-            "Allow once with your fingerprint",
-        ),
-        (CheckBy::Face, Key::WithFace, "Allow once with your face"),
-        (
-            CheckBy::ScreenLock,
-            Key::WithScreenLock,
-            "Allow once with your screen lock",
-        ),
-        (CheckBy::FaceId, Key::WithFaceId, "Allow once with Face ID"),
-        (
-            CheckBy::TouchId,
-            Key::WithTouchId,
-            "Allow once with Touch ID",
-        ),
-        (
-            CheckBy::WindowsHello,
-            Key::WithWindowsHello,
-            "Allow once with Windows Hello",
-        ),
-        (
-            CheckBy::Password,
-            Key::WithPassword,
-            "Allow once with your password",
-        ),
-        (
-            CheckBy::ThenVerify,
-            Key::WithThenVerify,
-            "Allow once, then verify it’s you",
-        ),
+    for (method, wording) in [
+        (CheckBy::Fingerprint, "Allow once with your fingerprint"),
+        (CheckBy::Face, "Allow once with your face"),
+        (CheckBy::ScreenLock, "Allow once with your screen lock"),
+        (CheckBy::FaceId, "Allow once with Face ID"),
+        (CheckBy::TouchId, "Allow once with Touch ID"),
+        (CheckBy::WindowsHello, "Allow once with Windows Hello"),
+        (CheckBy::Password, "Allow once with your password"),
+        (CheckBy::ThenVerify, "Allow once, then verify it’s you"),
     ] {
         let said = page(
             &source,
@@ -644,7 +844,6 @@ fn verification_method_is_the_outer_sentence() {
         .unwrap()
         .yes
         .unwrap();
-        assert_eq!(said.key, key);
         assert_eq!(text(&said), wording);
         no_naked_quotes(&said);
     }

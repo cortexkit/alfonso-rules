@@ -26,7 +26,7 @@ Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
 Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
-Crossed: This request exceeds two allowances and a spending limit.
+Crossed: This request exceeds 2 allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media
@@ -45,7 +45,7 @@ Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
 Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
-Crossed: This request exceeds two allowances and a spending limit.
+Crossed: This request exceeds 2 allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media
@@ -166,7 +166,7 @@ Model: example-model · Example Films
 Estimated cost: $1.12 · $1.68 to reserve
 Project: Orchard
 Why you’re asked: Juniper · Video · One-off $2.00 · $0.12 left
-Crossed: This request exceeds two allowances and a spending limit.
+Crossed: This request exceeds 2 allowances and a spending limit.
 Row: Juniper · Video
 Amounts: One-off $2.00 · $0.12 left
 Row: Orchard · All generated media

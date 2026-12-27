@@ -1,13 +1,13 @@
 use std::fmt::Write as _;
 
 use approval_words::{
-    ComparisonWords, DestinationWords, Heading, MediaWords, Sentence, SettingValue, Shown,
-    SignedWords, text,
+    ComparisonWords, DestinationWords, Heading, MediaWords, SettingValue, Shown, SignedWords,
 };
 use phone_approval::{Change, Comparison, Fact, Mark, Page, Silence};
 use phone_signed::{Destination, Facts, Permission, Wants};
+use sentences::Sentence;
 
-use super::no_naked_quotes;
+use super::{no_naked_quotes, text};
 
 pub(super) fn write(source: &Page, shown: &Shown) -> String {
     let mut out = View(String::new());
@@ -239,7 +239,7 @@ impl View {
         assert!(
             !said.trim().is_empty(),
             "empty sentence {field}: {:?}",
-            sentence.key
+            sentence.pieces
         );
         self.raw(field, &said);
     }

@@ -78,6 +78,8 @@ pub enum WaitsFor {
     Computer(ComputerId),
     /// The service on this computer. The computer itself is there.
     Service(ComputerId),
+    /// This computer is being brought back from a backup, which can take hours, and takes messages when that's done.
+    Restore(ComputerId),
     /// The answer of this computer was lost, and it's asked again.
     Answer(ComputerId),
     /// The app has to find out where the Fonso is.

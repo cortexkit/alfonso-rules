@@ -409,6 +409,54 @@ fn a_short_wait_never_shows() {
 }
 
 #[test]
+fn it_says_that_a_computer_is_being_brought_back_only_when_that_computer_says_so() {
+    let says = |code: &str, detail: &str| {
+        let mut app = App::at_studio();
+        let request = app.sends("m1");
+        app.refuses(&request, code, detail);
+        let request = sent(&app.waits(5 * SECOND));
+        app.refuses(&request, code, detail);
+        // In the first six seconds, a message is just on its way.
+        app.waits(SECOND);
+        app.waits_for("m1")
+    };
+    let restore = WaitsFor::Restore(ComputerId::new("studio"));
+    let service = WaitsFor::Service(ComputerId::new("studio"));
+    // As the computer says it itself, and as it comes over the connection between two devices.
+    let own = r#"{"reason":"restoring","expected_back":true}"#;
+    let passed_on = r#"{"host_reason":"restoring","host_refusal":"target_unavailable"}"#;
+    assert_eq!(says("target_unavailable", own), restore);
+    assert_eq!(says("fed_target_unavailable", passed_on), restore);
+    for other in [
+        "{}",
+        r#"{"host_refusal":"target_unavailable"}"#,
+        r#"{"host_refusal":"module_reloading"}"#,
+        r#"{"host_reason":"a_later_one"}"#,
+    ] {
+        assert_eq!(says("fed_target_unavailable", other), service, "{other}");
+    }
+
+    // It keeps trying for much longer than ten minutes, and the line changes with what the computer says last.
+    let mut app = App::at_studio();
+    let mut request = app.sends("m1");
+    let begun = app.now.steady;
+    while app.now.steady - begun < 6 * HOUR {
+        app.did_not_run(&request, NotRun::Restoring);
+        if app.now.steady - begun > 6 * SECOND {
+            assert_eq!(app.waits_for("m1"), restore);
+        }
+        let mut actions = Vec::new();
+        while !actions.iter().any(|one| matches!(one, Action::Send(_))) {
+            actions = app.waits(5 * SECOND);
+        }
+        request = sent(&actions);
+        assert_eq!(id_in(&request), "m1".as_id());
+    }
+    app.did_not_run(&request, NotRun::NotReady);
+    assert_eq!(app.waits_for("m1"), service);
+}
+
+#[test]
 fn behind_another_message_it_shows_what_that_one_waits_for() {
     let mut app = App::at_studio();
     let request = app.sends("m1");

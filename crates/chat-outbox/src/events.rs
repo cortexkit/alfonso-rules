@@ -203,6 +203,9 @@ pub enum NotRun {
     NoConnection,
     /// The computer or the service on it is starting, busy, or being updated.
     NotReady,
+    /// The computer is being brought back from a backup, and the service on it is held until that's done. Only when the computer
+    /// says so itself: a service that isn't there for any other reason is [`NotReady`](NotRun::NotReady).
+    Restoring,
     /// The request is larger than the library or the computer takes. The next one would be, too.
     TooLarge,
     /// The computer doesn't offer this to this device.

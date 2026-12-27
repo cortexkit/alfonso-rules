@@ -223,13 +223,9 @@ impl Outbox {
                 refuse(live, passing, door, in_doubt, model, &self.turn);
                 dirt = Dirt::Now;
             }
-            Verdict::DidNotRun { is_there } => {
+            Verdict::DidNotRun(last) => {
                 live.pauses(&self.turn);
-                live.last = Some(if is_there {
-                    Last::NotReady
-                } else {
-                    Last::NoConnection
-                });
+                live.last = Some(last);
             }
             Verdict::Unknown => {
                 live.pauses(&self.turn);

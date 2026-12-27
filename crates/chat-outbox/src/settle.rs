@@ -525,6 +525,7 @@ fn obstacle(
             Some(Last::Moving) => WaitsFor::Move,
             Some(Last::Lost) => WaitsFor::Answer(computer()),
             Some(Last::NotReady) => WaitsFor::Service(computer()),
+            Some(Last::Restoring) => WaitsFor::Restore(computer()),
             Some(Last::NoConnection) | None => WaitsFor::Computer(computer()),
         });
     }

@@ -232,6 +232,7 @@ pub(crate) enum Trying {
 pub(crate) enum Last {
     NoConnection,
     NotReady,
+    Restoring,
     Lost,
     Moving,
 }

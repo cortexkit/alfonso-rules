@@ -6,6 +6,7 @@ use crate::events::{Millis, NotRun, Outcome};
 use crate::files::is_for_the_project;
 use crate::limits::AFTER_REFUSAL;
 use crate::lists::{Unsent, model, number, object, text};
+use crate::message::Last;
 use crate::names::{Door, MessageId};
 use crate::refused::Passing;
 use crate::shown::{FileTrouble, ForNow, ModelEnd, ModelList, NotBack, PausedBy, Why};
@@ -17,8 +18,8 @@ pub(crate) enum Verdict {
     Taken { event: Option<String> },
     /// Not now. Nothing was written.
     Refused(Passing),
-    /// This try surely didn't run. `is_there` when something on the computer has answered.
-    DidNotRun { is_there: bool },
+    /// This try surely didn't run, and this is what the message waits for now.
+    DidNotRun(Last),
     /// The Fonso is moving, and nothing was written.
     Moving,
     /// The chat isn't at this address any more.
@@ -90,8 +91,9 @@ pub(crate) fn read(outcome: &Outcome, door: &Door) -> Verdict {
             let detail = detail.as_deref().and_then(object).unwrap_or_default();
             refusal(code, &detail, door)
         }
-        Outcome::DidNotRun(NotRun::NoConnection) => Verdict::DidNotRun { is_there: false },
-        Outcome::DidNotRun(NotRun::NotReady) => Verdict::DidNotRun { is_there: true },
+        Outcome::DidNotRun(NotRun::NoConnection) => Verdict::DidNotRun(Last::NoConnection),
+        Outcome::DidNotRun(NotRun::NotReady) => Verdict::DidNotRun(Last::NotReady),
+        Outcome::DidNotRun(NotRun::Restoring) => Verdict::DidNotRun(Last::Restoring),
         Outcome::DidNotRun(NotRun::TooLarge) => stop(Why::TooLarge, None, Again::No),
         Outcome::DidNotRun(NotRun::NotOffered) => stop(Why::NotAllowed, None, Again::No),
         Outcome::Unknown => Verdict::Unknown,
@@ -120,7 +122,7 @@ fn chat_receipt(receipt: &Map<String, Value>) -> Verdict {
     };
     let is_terminal = receipt.get("terminal") == Some(&Value::Bool(true));
     if code == "not_sent" && !is_terminal {
-        return Verdict::DidNotRun { is_there: true };
+        return Verdict::DidNotRun(Last::NotReady);
     }
     if code == "taken_back" {
         return Verdict::TakenBack;
@@ -243,6 +245,9 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
     if !is_room && let Some(verdict) = chat_is_closed(code, detail, named) {
         return verdict;
     }
+    if is_held_for_a_restore(code, detail) {
+        return Verdict::DidNotRun(Last::Restoring);
+    }
     match code {
         "invalid_request" if !is_room => {
             if let Some(size) = crate::RequestTooLong::from_refusal(code, detail) {
@@ -250,7 +255,7 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
             }
         }
         "fed_target_unavailable" | "provider_unavailable" | "not_sent" => {
-            return Verdict::DidNotRun { is_there: true };
+            return Verdict::DidNotRun(Last::NotReady);
         }
         "session_moving" if !is_room => return Verdict::Moving,
         // The first is what the operations for files call it.
@@ -333,6 +338,17 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
         chat_refusal(code, detail)
     };
     stop(why, Some(code), again)
+}
+
+/// Whether the computer holds this service until it's brought back from a backup. A computer says it in its own words, and passes it
+/// on from another one in the words of the connection between the two. A bare "isn't there" never means it.
+fn is_held_for_a_restore(code: &str, detail: &Map<String, Value>) -> bool {
+    let says = |member| detail.get(member).and_then(Value::as_str) == Some("restoring");
+    match code {
+        "target_unavailable" => says("reason"),
+        "fed_target_unavailable" => says("host_reason"),
+        _ => false,
+    }
 }
 
 /// What is said when a chat can't be opened, whoever says it: its key, its messages or its folder isn't there. `None` when this

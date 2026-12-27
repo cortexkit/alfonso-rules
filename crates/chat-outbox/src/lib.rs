@@ -88,6 +88,8 @@
 //!   them as a part of the message, they go into the project, the text names them, and it's a message with a new id. The new id
 //!   is on the storage before anything leaves under it, and a message that may have arrived never gets one. So an app that is
 //!   ended at any moment knows every id under which its words can be in a chat.
+//! - **A computer that is being brought back from a backup** takes nothing for hours, and says so. A message waits for that as
+//!   for any service that isn't there, only the reason that it shows is another one: [`WaitsFor::Restore`].
 //! - **Refused is not over.** A refusal that passes is tried again for ten minutes. One that lasts until somebody does
 //!   something is tried for as long as the message has: see [`ForNow`].
 //! - **Nothing waits without a moment at which it ends.** `limits` has every span.

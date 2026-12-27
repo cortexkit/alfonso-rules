@@ -312,7 +312,7 @@ fn a_stretchs_time_and_cost_come_from_its_calls() {
     assert_eq!(count.tokens, 12_500);
     assert!(count.estimated);
     assert_eq!(sum.failed, 1);
-    assert_eq!(thousands(count.tokens), "12,500");
+    assert_eq!(thousands(count.tokens, Language::English), "12,500");
 }
 
 #[test]

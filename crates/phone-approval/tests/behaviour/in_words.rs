@@ -343,7 +343,7 @@ fn a_code_says_what_the_no_does() {
     }
 }
 
-/// Three cards that a real service filed and Approvals 0.90.0 serves. The yes is the answer that was recorded, but for the computer, the phone
+/// Cards that a real service filed, as two versions of Approvals serve them. The yes is the answer that was recorded, but for the computer, the phone
 /// and the moment that are the test's own.
 #[test]
 fn the_cards_that_a_real_service_files_are_shown_whole_and_answered_as_recorded() {
@@ -356,6 +356,12 @@ fn the_cards_that_a_real_service_files_are_shown_whole_and_answered_as_recorded(
             NoDoes::PutsBack,
         ),
         ("project-file", "Lines", "200", NoDoes::LeavesTheFile),
+        (
+            "project-file-with-decline-does",
+            "Lines",
+            "200",
+            NoDoes::LeavesTheFile,
+        ),
     ] {
         let sample = sample(&format!("config-plan-filed-v1/{file}.json"));
         let cards = cards_of(&sample);

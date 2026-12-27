@@ -64,6 +64,10 @@ too_many_permissions
 
 Phrases
 
+a_permission_in (value)
+    all: un permiso en «Bóveda de credenciales»
+    module without a name: un permiso en «newer-than-this»
+
 a_worker_wants_to_change (sentence)
     all: Un agente auxiliar de model.json quiere modificar model.json
 
@@ -117,8 +121,14 @@ a_worker_wants_to_read_unnamed_file (sentence)
 a_worker_wants_to_run (sentence)
     all: Un agente auxiliar de model.json quiere ejecutar: model.json
 
+about (label)
+    all: Se refiere a
+
 action (label)
     all: Acción
+
+all_computers (value)
+    all: Todos los equipos
 
 all_settings (value)
     all: «Bóveda de credenciales»: todos los ajustes
@@ -157,8 +167,18 @@ always_let_programs_run_outside (button)
 always_programs (label)
     all: Programas permitidos siempre
 
+and_more (value)
+    all: y 2 más
+    count 0: y 0 más
+    count 1: y 1 más
+    count 5: y 5 más
+    count 1000000: y 1000000 más
+
 answer_allowed (value)
     all: Permitido
+
+answer_allowed_again (value)
+    all: Permitido de nuevo
 
 answer_always (value)
     all: Permitido siempre
@@ -190,16 +210,36 @@ answer_not_allowed (value)
 answer_once (value)
     all: Permitido una vez
 
+answer_removed (value)
+    all: Quitado
+
+answer_revoked (value)
+    all: Revocado
+
 automation_version (value)
-    all: Versión 2 en studio
-    computer without a name: Versión 2 en c2
-    version 0: Versión 0 en studio
-    version 1: Versión 1 en studio
-    version 5: Versión 5 en studio
-    version 1000000: Versión 1000000 en studio
+    all: Versión model.json en studio
+    computer without a name: Versión model.json en c2
 
 back_to_version (label)
     all: Volver a la versión
+
+by_ability_off (value)
+    all: Desactivación de la capacidad
+
+by_ability_reduced (value)
+    all: Reducción de las opciones de la capacidad
+
+by_command_line (value)
+    all: Uso de la línea de comandos
+
+by_plugin_off (value)
+    all: Desactivación del complemento
+
+by_server (value)
+    all: Eliminación del servidor de herramientas
+
+by_server_change (value)
+    all: Aceptación de un cambio en el servidor de herramientas
 
 can_change (value)
     all: Puede modificar: Read issues, Close issues
@@ -243,8 +283,17 @@ covers_workers (value)
 do_not_allow (button)
     all: No permitir
 
+do_not_allow_rule (label)
+    all: No permitir
+
 do_not_run (button)
     all: No ejecutar
+
+every_fonso (value)
+    all: Todos los Fonsos
+
+everyone_in (value)
+    all: Todos en «garden»
 
 everything (value)
     all: Todo
@@ -271,18 +320,18 @@ for_an_hour (value)
     all: Durante una hora
 
 history_change_files (title)
-    all: Modificar 2 archivos
-    count 0: Modificar 0 archivos
-    count 1: Modificar 1 archivo
-    count 5: Modificar 5 archivos
-    count 1000000: Modificar 1000000 de archivos
+    all: Modificar 2 archivos o carpetas
+    count 0: Modificar 0 archivos o carpetas
+    count 1: Modificar 1 archivo o carpeta
+    count 5: Modificar 5 archivos o carpetas
+    count 1000000: Modificar 1000000 de archivos o carpetas
 
 history_change_files_in (title)
-    all: Modificar 2 archivos dentro de /Users/zoe/garden
-    count 0: Modificar 0 archivos dentro de /Users/zoe/garden
-    count 1: Modificar 1 archivo dentro de /Users/zoe/garden
-    count 5: Modificar 5 archivos dentro de /Users/zoe/garden
-    count 1000000: Modificar 1000000 de archivos dentro de /Users/zoe/garden
+    all: Modificar 2 archivos o carpetas dentro de /Users/zoe/garden
+    count 0: Modificar 0 archivos o carpetas dentro de /Users/zoe/garden
+    count 1: Modificar 1 archivo o carpeta dentro de /Users/zoe/garden
+    count 5: Modificar 5 archivos o carpetas dentro de /Users/zoe/garden
+    count 1000000: Modificar 1000000 de archivos o carpetas dentro de /Users/zoe/garden
 
 history_change_path (title)
     all: Modificar /Users/zoe/garden/plan.md
@@ -291,6 +340,10 @@ history_change_service_settings (title)
     all: Modificar ajustes del servicio de CortexKit
 
 history_change_settings (title)
+    all: Modificar ajustes de «Bóveda de credenciales»
+    module without a name: Modificar ajustes de «newer-than-this»
+
+history_change_settings_of_several (title)
     all: Modificar ajustes de Approvals, Usage Limits
 
 history_change_unnamed_file (title)
@@ -298,6 +351,16 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: Historial eliminado
+
+history_denial_removed (title)
+    all: Se quitó un «No permitir»
+
+history_denials_lifted (title)
+    all: Se retiraron 2 reglas «No permitir» en todos los equipos
+    count 0: Se retiraron 0 reglas «No permitir» en todos los equipos
+    count 1: Se retiró un «No permitir» en todos los equipos
+    count 5: Se retiraron 5 reglas «No permitir» en todos los equipos
+    count 1000000: Se retiraron 1000000 de reglas «No permitir» en todos los equipos
 
 history_give_program_more_access (title)
     all: Dar al programa «harbour-cli» más acceso a la bóveda
@@ -326,7 +389,6 @@ history_permission (title)
     named, none, nothing, computer, computers 1: Calendar. Para todo el equipo Studio.
     secret, none, sign_in_to, fonso, computers 1: Secreto «shop-login»: para iniciar sesión en example.com, shop.example.com. Para Cedar, en Studio.
     secret, none, sudo_on, fonso, computers 1: Secreto «admin-password»: para sudo en Studio. Para Cedar, en Studio.
-    secret, none, ssh_for, fonso_and_workers, computers 1: Secreto «server-key»: para conexiones SSH a anna@server.example.com:22. Para Cedar y todos sus agentes auxiliares, en Studio.
     named, none, nothing, fonso, computers 1: Gmail. Para Juniper, en studio.
     named, none, named, fonso, computers 1: Gmail: Read issues, Close issues. Para Juniper, en studio.
     named, none, read, fonso, computers 1: Gmail: leer. Para Juniper, en studio.
@@ -339,7 +401,6 @@ history_permission (title)
     named, none, sent_only_to, fonso, computers 1: Gmail: solo se envía a api.example.com, files.example.com. Para Juniper, en studio.
     named, none, sign_in_to, fonso, computers 1: Gmail: para iniciar sesión en example.com, shop.example.com. Para Juniper, en studio.
     named, none, sudo_on, fonso, computers 1: Gmail: para sudo en studio. Para Juniper, en studio.
-    named, none, ssh_for, fonso, computers 1: Gmail: para conexiones SSH a anna@server.example.com:22. Para Juniper, en studio.
     secret, none, read, fonso, computers 1: Secreto «weather-key»: leer. Para Juniper, en studio.
     named, in, read, fonso, computers 1: GitHub (example/shop): leer. Para Juniper, en studio.
     secret, in, read, fonso, computers 1: Secreto «weather-key» (example/shop): leer. Para Juniper, en studio.
@@ -367,7 +428,6 @@ history_permission (title)
     named, in, read_change, computer, computers 1000000: GitHub (example/shop): leer y modificar. Para 1000000 de equipos enteros.
     named, none, read, fonso, computers 1, but no computer: Gmail: leer. Para Juniper, en un equipo.
     named, none, read, computer, computers 1, but no computer: Gmail: leer. Para un equipo entero.
-    secret, none, ssh_for, fonso, computers 1, but no host: Secreto «weather-key»: para conexiones SSH a otro equipo. Para Juniper, en studio.
     secret, none, sent_only_to, fonso, computers 1, but no places: Secreto «weather-key»: solo se envía a ciertos destinos. Para Juniper, en studio.
     secret, none, sign_in_to, fonso, computers 1, but no places: Secreto «weather-key»: para iniciar sesión en ciertos sitios web. Para Juniper, en studio.
     named, in, read, fonso, computers 1, but no resource: GitHub (en un solo lugar): leer. Para Juniper, en studio.
@@ -401,18 +461,18 @@ history_permissions (title)
     count 5, computers 1, but no computer: 5 permisos, en un equipo
 
 history_read_files (title)
-    all: Leer 2 archivos
-    count 0: Leer 0 archivos
-    count 1: Leer 1 archivo
-    count 5: Leer 5 archivos
-    count 1000000: Leer 1000000 de archivos
+    all: Leer 2 archivos o carpetas
+    count 0: Leer 0 archivos o carpetas
+    count 1: Leer 1 archivo o carpeta
+    count 5: Leer 5 archivos o carpetas
+    count 1000000: Leer 1000000 de archivos o carpetas
 
 history_read_files_in (title)
-    all: Leer 2 archivos dentro de /Users/zoe/garden
-    count 0: Leer 0 archivos dentro de /Users/zoe/garden
-    count 1: Leer 1 archivo dentro de /Users/zoe/garden
-    count 5: Leer 5 archivos dentro de /Users/zoe/garden
-    count 1000000: Leer 1000000 de archivos dentro de /Users/zoe/garden
+    all: Leer 2 archivos o carpetas dentro de /Users/zoe/garden
+    count 0: Leer 0 archivos o carpetas dentro de /Users/zoe/garden
+    count 1: Leer 1 archivo o carpeta dentro de /Users/zoe/garden
+    count 5: Leer 5 archivos o carpetas dentro de /Users/zoe/garden
+    count 1000000: Leer 1000000 de archivos o carpetas dentro de /Users/zoe/garden
 
 history_read_path (title)
     all: Leer /Users/zoe/garden/plan.md
@@ -423,6 +483,9 @@ history_read_unnamed_file (title)
 history_recovery_file (title)
     all: Crear un archivo de recuperación con llave de acceso para studio
     computer without a name: Crear un archivo de recuperación con llave de acceso para c2
+
+history_revoked (title)
+    all: Revocado
 
 history_run_command (title)
     all: Ejecutar: npm test
@@ -453,10 +516,15 @@ history_use_secrets (title)
     count 1000000: Usar 1000000 de secretos guardados
 
 holder_computer (label)
-    all: Este equipo
+    all: studio
+    computer without a name: c2
+    without computer: Este equipo
 
 how_long (label)
     all: Duración
+
+kept_by (label)
+    all: Guardado por
 
 macos_permission (title)
     all: Permiso de macOS
@@ -478,6 +546,10 @@ module_declares (value)
     module without a name: «newer-than-this»: lo que el módulo dice que necesita
     without module: Lo que el módulo dice que necesita
 
+module_name (value)
+    all: Bóveda de credenciales
+    module without a name: newer-than-this
+
 named_in (value)
     all: GitHub (example/shop)
 
@@ -493,8 +565,14 @@ named_to (value)
 new_program (label)
     all: Programa nuevo
 
+no_longer_counts (label)
+    all: Ya no se aplica
+
 once (value)
     all: Una vez
+
+permission (label)
+    all: Permiso
 
 program (value)
     all: «Bóveda de credenciales»: programa /usr/local/bin/harbour
@@ -516,10 +594,27 @@ reads_files (value)
 reason (label)
     all: Motivo
 
+removed_on (label)
+    all: Quitado en
+
+removed_with (label)
+    all: Quitado por
+
 reviewed_program (value)
-    all: «Bóveda de credenciales»: el programa revisado
-    module without a name: «newer-than-this»: el programa revisado
-    without module: El programa revisado
+    all: «Bóveda de credenciales»: el programa aprobado
+    module without a name: «newer-than-this»: el programa aprobado
+    without module: El programa aprobado
+
+revoke_only_here (sentence)
+    all: Puede que esto también se aplique en tus otros equipos. Esta versión de CortexKit solo puede revocarlo en este equipo.
+    on studio: Puede que esto también se aplique en tus otros equipos. La versión de CortexKit de studio solo puede revocarlo allí.
+    on one without a name: Puede que esto también se aplique en tus otros equipos. La versión de CortexKit de ese equipo solo puede revocarlo allí.
+
+revoked_on (label)
+    all: Revocado en
+
+revoked_with (label)
+    all: Revocado por
 
 run_once (button)
     all: Ejecutar una vez
@@ -561,7 +656,7 @@ settings_file (label)
     all: Archivo de ajustes
 
 settings_file_accepted (value)
-    all: Aceptar settings.json en /Users/zoe/garden tal como está
+    all: Aceptar settings.json en /Users/zoe/garden tal como estaba entonces
 
 settings_file_changes (value)
     all: Modificar settings.json en /Users/zoe/garden
@@ -579,6 +674,14 @@ shell_command (label)
 
 sign_in_with_this_login (value)
     all: Iniciar sesión con este acceso
+
+stopped_by_a_denial (sentence)
+    all: Ahora no tiene efecto: lo impide un «No permitir».
+
+this_computer (value)
+    all: Este equipo
+    on studio: studio
+    on one without a name: Ese equipo
 
 until_revoked (value)
     all: Hasta que lo revoques
@@ -602,11 +705,7 @@ until_worker_ends_reading_everything_in (button)
     all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
 
 used_by_ssh_for (value)
-    all: Lo usa SSH para anna@server.example.com:2
-    port 0: Lo usa SSH para anna@server.example.com:0
-    port 1: Lo usa SSH para anna@server.example.com:1
-    port 5: Lo usa SSH para anna@server.example.com:5
-    port 1000000: Lo usa SSH para anna@server.example.com:1000000
+    all: Lo usa SSH para anna@server.example.com:model.json
 
 used_by_sudo_on (value)
     all: Lo usa sudo en studio
@@ -688,4 +787,7 @@ what_for (label)
 
 worker_permission (title)
     all: Permiso para un agente auxiliar
+
+you (value)
+    all: Tú
 

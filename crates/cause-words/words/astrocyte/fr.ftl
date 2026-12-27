@@ -92,10 +92,20 @@ unknown_time_zone = « { -spending-tracker } » ne reconnaît pas ce fuseau 
 ### Phrases: the texts of the cards that ask whether money may be spent
 
 add_with_reservation = Avec la réservation précédente, cela ajouterait { $amount } au total.
+allow_from_total = Autoriser jusqu’à { $extra } au-dessus des { $total } actuels
 allow_once = Autoriser une fois
+allow_over_limit = Autoriser jusqu’à { $extra } au-dessus de la limite
 allow_run = Autoriser jusqu’à { $extra } de plus
 allow_search = « Autoriser une fois » lance cette recherche.
+already_counted = { $period ->
+        [day] Le total d’aujourd’hui est déjà de { $total }, réservations comprises.
+       *[month] Le total de ce mois-ci est déjà de { $total }, réservations comprises.
+    }
 amount = { $amount }
+approval_ceiling = { $period ->
+        [day] Total maximal aujourd’hui avec cette approbation
+       *[month] Total maximal ce mois-ci avec cette approbation
+    }
 ask_once = L’autoriser une fois ?
 blocked_at = La dépense reste bloquée tant que la limite est atteinte.
 blocked_media = Sans approbation, la demande de médias reste bloquée.
@@ -111,6 +121,20 @@ exceeds_allowance = Cela dépasserait un budget médias.
 exceeds_limit = Cela dépasserait une limite de dépenses.
 extra_run = En plus, pour cette exécution seulement
 extra_step = En plus, pour cette étape seulement
+limit_amount = { $period ->
+        [day] { $scope ->
+            [overall] Votre limite quotidienne est de { $limit }.
+            [sign_in] La limite quotidienne de cette session est de { $limit }.
+            [project] La limite quotidienne de ce projet est de { $limit }.
+           *[alfonso] La limite quotidienne de ce Fonso est de { $limit }.
+        }
+       *[month] { $scope ->
+            [overall] Votre limite mensuelle est de { $limit }.
+            [sign_in] La limite mensuelle de cette session est de { $limit }.
+            [project] La limite mensuelle de ce projet est de { $limit }.
+           *[alfonso] La limite mensuelle de ce Fonso est de { $limit }.
+        }
+    }
 limit_balance = Limite { $limit } ; comptabilisé { $counted } ; restant { $left }
 limit_remaining = { $period ->
         [day] { $scope ->
@@ -197,7 +221,7 @@ media_limit = { $period ->
         }
     }
 media_reservation = Coût estimé : { $estimate }. Montant à réserver pour cette demande : { $reserve }.
-media_title = Approuver une dépense pour des médias
+media_title = Autoriser une dépense pour des médias ?
 model = Modèle
 monthly_limit = Limite mensuelle
 need_approval = Pourquoi une approbation est nécessaire
@@ -225,7 +249,9 @@ price = Prix
 price_unknown = Le prix de cette demande n’est pas connu.
 provider = Fournisseur
 request_cost = Cette demande pourrait coûter { $amount }.
+request_title = Autoriser cette demande à dépasser une limite de dépenses ?
 reserved = Réservé
+restored_reservation = En comptant la réservation précédente pour ce travail, le total augmenterait de { $amount }.
 resume_search = Si l’agent n’attend plus le résultat, la recherche sera lancée quand il la reprendra.
 rule_asks = Une règle sur les médias exige une approbation.
 run_above_limit = { $period ->
@@ -236,7 +262,11 @@ run_above_total = { $period ->
         [day] Autoriser une hausse du total actuel ({ $total }) d’au plus { $extra } aujourd’hui pour cette exécution ?
        *[month] Autoriser une hausse du total actuel ({ $total }) d’au plus { $extra } ce mois-ci pour cette exécution ?
     }
+run_from_total = Autoriser cette exécution jusqu’à { $extra } au-dessus des { $total } actuels ?
+run_over_limit = Autoriser cette exécution jusqu’à { $extra } au-dessus de la limite ?
 run_title = Autoriser jusqu’à { $extra } de plus pour cette exécution ?
+search_resume = Sinon, ce programme devra reprendre la même recherche.
+search_waiting = « Autoriser une fois » lance cette recherche si le programme qui l’a demandée attend encore.
 spending_limit = Limite de dépenses
 step_above_limit = { $period ->
         [day] Autoriser seulement cette étape, qui dépasserait la limite de { $extra } aujourd’hui ?
@@ -247,5 +277,7 @@ step_above_total = { $period ->
        *[month] Autoriser seulement cette étape, qui ajouterait { $extra } au total actuel ({ $total }) ce mois-ci ?
     }
 step_cost = La prochaine étape pourrait coûter { $amount }.
+step_from_total = Autoriser cette étape jusqu’à { $extra } au-dessus des { $total } actuels ?
+step_over_limit = Autoriser cette étape jusqu’à { $extra } au-dessus de la limite ?
 step_title = Autoriser { $extra } de plus pour cette étape ?
 tracker = « { -spending-tracker } »

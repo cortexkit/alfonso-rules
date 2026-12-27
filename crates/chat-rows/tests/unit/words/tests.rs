@@ -33,20 +33,12 @@ fn time_hints_keep_the_delivery_distinct_from_the_item() {
         (Mark::Notice, "", Some(&arrived), true, "Arrived 21:08"),
     ] {
         assert_eq!(
-            time_hint(
-                mark,
-                time,
-                delivery,
-                single,
-                delivery.is_some_and(|how| how.time() == time),
-                Language::English
-            )
-            .as_deref(),
+            time_hint(mark, time, delivery, single, Language::English).as_deref(),
             Some(expected)
         );
     }
     assert_eq!(
-        time_hint(Mark::Message, "", None, true, false, Language::English),
+        time_hint(Mark::Message, "", None, true, Language::English),
         None
     );
 }

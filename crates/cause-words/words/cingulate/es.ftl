@@ -305,18 +305,19 @@ covers_workers = Se aplica al Fonso y a todos sus agentes auxiliares
 for_a_day = Durante un día
 for_an_hour = Durante una hora
 history_change_files = { $count ->
-        [one] Modificar { $count } archivo
-        [many] Modificar { $count } de archivos
-       *[other] Modificar { $count } archivos
-    }
+    [one] Modificar { $count } archivo o carpeta
+    [many] Modificar { $count } de archivos o carpetas
+   *[other] Modificar { $count } archivos o carpetas
+}
 history_change_files_in = { $count ->
-        [one] Modificar { $count } archivo dentro de { $folder }
-        [many] Modificar { $count } de archivos dentro de { $folder }
-       *[other] Modificar { $count } archivos dentro de { $folder }
-    }
+    [one] Modificar { $count } archivo o carpeta dentro de { $folder }
+    [many] Modificar { $count } de archivos o carpetas dentro de { $folder }
+   *[other] Modificar { $count } archivos o carpetas dentro de { $folder }
+}
 history_change_path = Modificar { $path }
 history_change_service_settings = Modificar ajustes del servicio de CortexKit
-history_change_settings = Modificar ajustes de { $modules }
+history_change_settings = Modificar ajustes de «{ $module }»
+history_change_settings_of_several = Modificar ajustes de { $modules }
 history_change_unnamed_file = Modificar un archivo
 history_deleted = Historial eliminado
 history_give_program_more_access = Dar al programa «{ $program }» más acceso a la bóveda
@@ -367,20 +368,10 @@ history_permission = { $place ->
                 [missing] : para iniciar sesión en ciertos sitios web.
                *[other] : para iniciar sesión en { $places }.
             }
-        [sudo_on] { $sudo_computer ->
+       *[sudo_on] { $sudo_computer ->
                 [missing] : para sudo en un equipo.
                 [unnamed] : para sudo en un equipo.
                *[other] : para sudo en { $sudo_computer }.
-            }
-       *[ssh_for] { $user ->
-                [missing] : para conexiones SSH a otro equipo.
-               *[other] { $host ->
-                    [missing] : para conexiones SSH a otro equipo.
-                   *[other] { $port ->
-                        [missing] : para conexiones SSH a otro equipo.
-                       *[other] : para conexiones SSH a { $user }@{ $host }:{ $port }.
-                    }
-                }
             }
     } { $holder ->
         [fonso] { $who ->
@@ -528,15 +519,15 @@ history_permissions = { $fonsos ->
         }
     }
 history_read_files = { $count ->
-        [one] Leer { $count } archivo
-        [many] Leer { $count } de archivos
-       *[other] Leer { $count } archivos
-    }
+    [one] Leer { $count } archivo o carpeta
+    [many] Leer { $count } de archivos o carpetas
+   *[other] Leer { $count } archivos o carpetas
+}
 history_read_files_in = { $count ->
-        [one] Leer { $count } archivo dentro de { $folder }
-        [many] Leer { $count } de archivos dentro de { $folder }
-       *[other] Leer { $count } archivos dentro de { $folder }
-    }
+    [one] Leer { $count } archivo o carpeta dentro de { $folder }
+    [many] Leer { $count } de archivos o carpetas dentro de { $folder }
+   *[other] Leer { $count } archivos o carpetas dentro de { $folder }
+}
 history_read_path = Leer { $path }
 history_read_unnamed_file = Leer un archivo
 history_recovery_file = Crear un archivo de recuperación con llave de acceso para { $computer }
@@ -552,7 +543,11 @@ history_use_secrets = { $count ->
         [many] Usar { $count } de secretos guardados
        *[other] Usar { $count } secretos guardados
     }
-holder_computer = Este equipo
+holder_computer = { $computer ->
+    [missing] Este equipo
+    [unnamed] Ese equipo
+   *[other] { $computer }
+}
 how_long = Duración
 may_read_category = Leer todos los secretos de «{ $category }»
 may_read_entry = Leer «{ $entry }»
@@ -572,9 +567,9 @@ program = «{ $module }»: programa { $program }
 program_changed = «{ $module }»: su programa ha cambiado
 project = Proyecto
 reviewed_program = { $module ->
-        [missing] El programa revisado
-       *[other] «{ $module }»: el programa revisado
-    }
+    [missing] El programa aprobado
+   *[other] «{ $module }»: el programa aprobado
+}
 safety_level = Nivel de seguridad
 sent_to = Solo se envía a { $places }
 service_settings = { $module ->
@@ -587,7 +582,7 @@ setting_name = { $project ->
        *[other] «{ $module }»: { $setting } (proyecto «{ $project }»)
     }
 settings_file = Archivo de ajustes
-settings_file_accepted = Aceptar { $file } en { $folder } tal como está
+settings_file_accepted = Aceptar { $file } en { $folder } tal como estaba entonces
 settings_file_changes = Modificar { $file } en { $folder }
 settings_file_deletion_accepted = Aceptar que { $file } se eliminó de { $folder }
 settings_file_only = { $module ->
@@ -599,3 +594,46 @@ until_revoked = Hasta que lo revoques
 used_by_ssh_for = Lo usa SSH para { $user }@{ $host }:{ $port }
 used_by_sudo_on = Lo usa sudo en { $computer }
 what_for = Para qué
+a_permission_in = un permiso en «{ $module }»
+about = Se refiere a
+all_computers = Todos los equipos
+and_more = y { $count } más
+answer_allowed_again = Permitido de nuevo
+answer_removed = Quitado
+answer_revoked = Revocado
+by_ability_off = Desactivación de la capacidad
+by_ability_reduced = Reducción de las opciones de la capacidad
+by_command_line = Uso de la línea de comandos
+by_plugin_off = Desactivación del complemento
+by_server = Eliminación del servidor de herramientas
+by_server_change = Aceptación de un cambio en el servidor de herramientas
+do_not_allow_rule = No permitir
+every_fonso = Todos los Fonsos
+everyone_in = Todos en «{ $project }»
+history_denial_removed = Se quitó un «No permitir»
+history_denials_lifted = { $count ->
+    [1] Se retiró un «No permitir» en todos los equipos
+    [many] Se retiraron { $count } de reglas «No permitir» en todos los equipos
+   *[other] Se retiraron { $count } reglas «No permitir» en todos los equipos
+}
+history_revoked = Revocado
+kept_by = Guardado por
+module_name = { $module }
+no_longer_counts = Ya no se aplica
+permission = Permiso
+removed_on = Quitado en
+removed_with = Quitado por
+revoke_only_here = { $computer ->
+    [here] Puede que esto también se aplique en tus otros equipos. Esta versión de CortexKit solo puede revocarlo en este equipo.
+    [unnamed] Puede que esto también se aplique en tus otros equipos. La versión de CortexKit de ese equipo solo puede revocarlo allí.
+   *[other] Puede que esto también se aplique en tus otros equipos. La versión de CortexKit de { $computer } solo puede revocarlo allí.
+}
+revoked_on = Revocado en
+revoked_with = Revocado por
+stopped_by_a_denial = Ahora no tiene efecto: lo impide un «No permitir».
+this_computer = { $computer ->
+    [here] Este equipo
+    [unnamed] Ese equipo
+   *[other] { $computer }
+}
+you = Tú

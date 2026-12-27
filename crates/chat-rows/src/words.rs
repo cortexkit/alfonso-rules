@@ -95,14 +95,14 @@ impl Delivery {
 }
 
 /// A group already names its delivery. A single card has no heading, so
-/// its time hint also says how it arrived. `same_minute` is calculated from the
-/// two times in the display's zone, not by comparing their rendered words.
+/// its time hint also says how it arrived. Both times come from the same clock
+/// in the same language, so equal words are the same minute, and it stands there
+/// only once.
 pub fn time_hint(
     mark: Mark,
     item: &str,
     delivery: Option<&Delivery>,
     single: bool,
-    same_minute: bool,
     language: Language,
 ) -> Option<String> {
     let event = || {
@@ -121,6 +121,7 @@ pub fn time_hint(
     let Some(how) = delivery.filter(|how| !how.time().is_empty()) else {
         return (!item.is_empty()).then(event);
     };
+    let same_minute = item == how.time();
     let placed = || how.placed(Some(name(how.time(), Of::Other)), single, language);
     Some(if item.is_empty() || (single && same_minute) {
         placed()

@@ -339,13 +339,11 @@ fn cards(out: &mut String) {
         ] {
             for item in ["", "12:03", "12:00"] {
                 for single in [false, true] {
-                    let same_minute = delivery.is_some() && item == "12:03";
                     if let Some(text) = words::time_hint(
                         mark,
                         item,
                         delivery.as_ref(),
                         single,
-                        same_minute,
                         alfonso_chat_facts::Language::English,
                     ) {
                         line(

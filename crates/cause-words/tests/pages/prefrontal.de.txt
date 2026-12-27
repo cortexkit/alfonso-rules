@@ -991,6 +991,10 @@ spending_not_checked
     all: CortexKit kann deine Ausgabenlimits gerade nicht prüfen, deshalb wurde nichts gestartet.
         help: Versuch es in ein paar Minuten noch einmal.
 
+spending_unsettled
+    all: „Ausgabenübersicht“ rechnet deine bisherigen Ausgaben noch zusammen, deshalb wurde nichts gestartet.
+        help: Versuch es in einer Minute noch einmal.
+
 starts_failed
     all: „Agentenkoordination“ konnte mehrmals nicht richtig starten, deshalb wird nur noch gelesen und nichts geändert.
         help: Installiere eine neuere Version oder lass CortexKit sich selbst prüfen.
@@ -1322,6 +1326,13 @@ chat_module_gone_needed_more (sentence)
 
 do_not_allow (button)
     all: Nicht erlauben
+
+fonso_chat_missing (title)
+    all: Der Chat von f1 ist nicht in der Sicherung.
+    fonso without a name: Der Chat von f2 ist nicht in der Sicherung.
+
+fonso_chat_missing_more (sentence)
+    all: Board, Aufgaben und Nachrichten sind da, aber ohne den Chat ist keine Antwort möglich. Stelle eine andere Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
 
 fonso_chat_not_started (title)
     all: Der Chat von f1 ist nicht gestartet

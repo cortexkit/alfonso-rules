@@ -991,6 +991,10 @@ spending_not_checked
     all: CortexKit no puede comprobar tus límites de gasto en este momento, así que no se inició nada.
         help: Vuelve a intentarlo en unos minutos.
 
+spending_unsettled
+    all: «Control de gastos» todavía está sumando lo que has gastado hasta ahora, así que no se inició nada.
+        help: Vuelve a intentarlo en un minuto.
+
 starts_failed
     all: «Coordinación de agentes» no pudo iniciarse bien varias veces, así que solo lee y no cambia nada.
         help: Instala una versión más reciente o deja que CortexKit se revise a sí mismo.
@@ -1322,6 +1326,13 @@ chat_module_gone_needed_more (sentence)
 
 do_not_allow (button)
     all: No permitir
+
+fonso_chat_missing (title)
+    all: El chat de f1 no está en la copia de seguridad.
+    fonso without a name: El chat de f2 no está en la copia de seguridad.
+
+fonso_chat_missing_more (sentence)
+    all: El tablero, las tareas y los mensajes están aquí, pero sin el chat no puede responder. Restaura otra copia de seguridad que tenga el chat o contrata a un nuevo Fonso para su trabajo.
 
 fonso_chat_not_started (title)
     all: El chat de f1 no se inició

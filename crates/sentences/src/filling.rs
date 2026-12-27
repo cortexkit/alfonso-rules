@@ -294,6 +294,14 @@ impl Filling {
         Self::of(Piece::Count(count)).counting(count)
     }
 
+    /// The digits of a whole number, grouped as the language does it. For a number that is larger than any type here, or that's only
+    /// a part of what is shown, such as the whole dollars of an amount. `None` if anything else than digits is in it.
+    pub fn grouped(digits: &str, language: Language) -> Option<Self> {
+        let is_number = !digits.is_empty() && digits.bytes().all(|one| one.is_ascii_digit());
+        // The app's own words: the door for text from outside would make an ordinary space of the narrow one in "1 234" in French.
+        is_number.then(|| Self::of(Piece::Words(language.grouped(digits))))
+    }
+
     /// Bytes.
     pub fn size(bytes: u64) -> Self {
         Self::of(Piece::Size(bytes))

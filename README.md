@@ -59,9 +59,30 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.33.0
+
+**The clearer card for more money can be read in all six languages.** The Spending Tracker says from where the extra counts now: “Allow this run up to $1.00 above $7.00?” or “… over the limit?”, and names the highest total that the yes allows. An app that calls `card_words::read` gets it without any change of its own, and cards with the earlier phrases read as before.
+
+**A chat speaks German, Spanish, French, Turkish and Chinese, too.** `chat_words::has(language)` is true for all six now. Pass the app's own
+language. An app that isn't translated yet goes on passing English, or its chat would speak another language than the rest of it. Each
+translation was read a second time by somebody who hadn't written it, and [`crates/chat-words/tests/pages`](crates/chat-words/tests/pages) has
+every sentence beside its English.
+
+**Numbers follow the language:** "4,1 MB" and "1.234,05 $" in German. For that, `money::group_digits` and `rows::fold::thousands` take the
+language as their last argument. `words::time_hint` compares the two times itself again, as before 0.32.0. `Language::grouped`, `Language::decimal_mark` and `chat_words::decimal` are new, for numbers that an app writes
+itself. A computer whose name is Chinese has no space beside it in a Chinese sentence.
+
+**A few English sentences of the chat are clearer:** a message that wasn't sent because the list of models changed says that it wasn't sent, a
+failure without a known reason says so, and rooms and reminders are called that everywhere.
+
+**The history of answers has the phrases that Approvals writes after 0.90.0,** also for what somebody revoked and for a “Don’t allow” that was
+taken back. On a row of the permissions, `read_row` can say Approvals' own two sentences as well: that a “Don’t allow” stops it, and that a
+computer can revoke it only on itself. An app that calls `read_entry` and `read_row` gets them without a change. Two sentences of Agent
+Coordination 0.1.3 are new: a restored Fonso whose chat wasn't in the backup.
+
 ### Moving to 0.32.0
 
-**A chat has a language.** Pass `sentences::Language::English` when you make a chat's `Setting`, start a row view, or call a helper that gives chat text on its own. Only English is ready for the chat now. The chat still gives finished text; draw it without translating it again.
+**A chat has a language.** Pass `sentences::Language::English` when you make a chat's `Setting`, start a row view, or call a helper that gives chat text on its own. The language is always the last argument. The constants with the names of CortexKit's parts in `module_names` are gone, because they were English words inside sentences: `module_names::plain` and `label` give the names in each language. Only English is ready for the chat now. The chat still gives finished text; draw it without translating it again.
 
 When a language becomes available, make the parts with the new `Setting` before you pass `ViewChange::Language` and those parts to the view. Keep the public row and stretch IDs for navigation. Use the language and stable name from `Held::drawing_key()` in drawing and measurement caches, and keep checking when the row’s contents change.
 

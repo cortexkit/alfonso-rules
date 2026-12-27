@@ -1,5 +1,5 @@
 //! The Spending Tracker's recorded requests about generated media. They came without words, so this test gives them the ones that their
-//! facts call for.
+//! facts call for, and the English that two of these phrases have today.
 
 mod whole_cards;
 
@@ -81,6 +81,21 @@ fn words(card: &Value) -> Value {
     })
 }
 
+/// The recording is older than the English of the title and of the labels of the limits, so both get the sentences of today. Only the
+/// exact earlier texts are replaced: everything else still has to match as it was recorded.
+fn with_todays_english(card: &mut Value) {
+    assert_eq!(card["title"], "Approve media spending");
+    card["title"] = json!("Allow spending for media?");
+    for fact in card["facts"].as_array_mut().unwrap() {
+        let today = match fact["label"].as_str().unwrap() {
+            "Overall day limit" => "Overall daily limit",
+            "Project day limit" => "Project daily limit",
+            _ => continue,
+        };
+        fact["label"] = json!(today);
+    }
+}
+
 #[test]
 fn a_card_about_media_says_exactly_what_its_facts_say() {
     let cards: Vec<_> = [
@@ -108,6 +123,7 @@ fn a_card_about_media_says_exactly_what_its_facts_say() {
     .into_iter()
     .map(|(name, text)| {
         let mut card: Value = serde_json::from_str(text).unwrap();
+        with_todays_english(&mut card);
         card["words"] = words(&card);
         (name.to_owned(), card)
     })

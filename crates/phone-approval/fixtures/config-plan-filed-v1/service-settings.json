@@ -144,7 +144,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -415,7 +452,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -688,7 +762,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -959,7 +1070,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -1232,7 +1380,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},
@@ -1503,7 +1688,44 @@
                   "kind": "config_plan",
                   "label": "This computer's settings"
                 },
-                "title": "Settings change approval"
+                "title": "Settings change approval",
+                "words": {
+                  "choice": {
+                    "answer": {
+                      "code": "answer_not_allowed",
+                      "module": "cingulate"
+                    }
+                  },
+                  "details": [
+                    {
+                      "label": {
+                        "code": "setting",
+                        "module": "cingulate"
+                      },
+                      "value": {
+                        "code": "setting_name",
+                        "module": "cingulate",
+                        "values": {
+                          "module": {
+                            "id": "daemon",
+                            "name": "CortexKit service"
+                          },
+                          "setting": "Ask before restarting or stopping modules"
+                        }
+                      }
+                    }
+                  ],
+                  "summary": {
+                    "code": "history_change_settings",
+                    "module": "cingulate",
+                    "values": {
+                      "module": {
+                        "id": "daemon",
+                        "name": "CortexKit service"
+                      }
+                    }
+                  }
+                }
               }
             ],
             "names": {},

@@ -92,10 +92,20 @@ unknown_time_zone = “{ -spending-tracker }”不认识这个时区。
 ### Phrases: the texts of the cards that ask whether money may be spent
 
 add_with_reservation = 算上之前预留的金额，总额会增加 { $amount }。
+allow_from_total = 允许在目前总额 { $total } 的基础上最多再增加 { $extra }
 allow_once = 允许一次
+allow_over_limit = 允许最多比限额多花 { $extra }
 allow_run = 允许最多额外支出 { $extra }
 allow_search = 选择“允许一次”就会运行这次搜索。
+already_counted = { $period ->
+        [day] 算上预留金额，今天的总额已经达到 { $total }。
+       *[month] 算上预留金额，本月的总额已经达到 { $total }。
+    }
 amount = { $amount }
+approval_ceiling = { $period ->
+        [day] 批准后今天允许的最高总额
+       *[month] 批准后本月允许的最高总额
+    }
 ask_once = 要允许一次吗？
 blocked_at = 只要限额已用完，这笔支出就会一直被阻止。
 blocked_media = 没有获得批准，这个媒体请求就会一直被阻止。
@@ -111,6 +121,20 @@ exceeds_allowance = 这会超出一项媒体预算。
 exceeds_limit = 这会超出一项支出限额。
 extra_run = 仅限这次运行的额外支出
 extra_step = 仅限这个步骤的额外支出
+limit_amount = { $period ->
+        [day] { $scope ->
+            [overall] 你的每日限额为 { $limit }。
+            [sign_in] 这个登录的每日限额为 { $limit }。
+            [project] 这个项目的每日限额为 { $limit }。
+           *[alfonso] 这个 Fonso 的每日限额为 { $limit }。
+        }
+       *[month] { $scope ->
+            [overall] 你的每月限额为 { $limit }。
+            [sign_in] 这个登录的每月限额为 { $limit }。
+            [project] 这个项目的每月限额为 { $limit }。
+           *[alfonso] 这个 Fonso 的每月限额为 { $limit }。
+        }
+    }
 limit_balance = 限额 { $limit }，已计入 { $counted }，剩余 { $left }
 limit_remaining = { $period ->
         [day] { $scope ->
@@ -197,7 +221,7 @@ media_limit = { $period ->
         }
     }
 media_reservation = 预计费用为 { $estimate }，为此将预留 { $reserve }。
-media_title = 批准媒体支出
+media_title = 要允许媒体支出吗？
 model = 模型
 monthly_limit = 每月限额
 need_approval = 需要批准的原因
@@ -225,7 +249,9 @@ price = 价格
 price_unknown = 这个请求的价格未知。
 provider = 提供商
 request_cost = 这个请求可能要花费 { $amount }。
+request_title = 要允许这个请求超出一项支出限额吗？
 reserved = 已预留
+restored_reservation = 算上之前为这项工作预留的金额，总额会增加 { $amount }。
 resume_search = 如果 Fonso 已不再等待，等它继续这次搜索时，搜索才会运行。
 rule_asks = 一项媒体规则要求批准。
 run_above_limit = { $period ->
@@ -236,7 +262,11 @@ run_above_total = { $period ->
         [day] 要允许这次运行今天在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
        *[month] 要允许这次运行本月在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
     }
+run_from_total = 要允许这次运行在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
+run_over_limit = 要允许这次运行最多比限额多花 { $extra } 吗？
 run_title = 要允许这次运行最多额外支出 { $extra } 吗？
+search_resume = 否则，需要由该程序继续同一次搜索。
+search_waiting = 如果请求这次搜索的程序仍在等待，选择“允许一次”就会运行这次搜索。
 spending_limit = 支出限额
 step_above_limit = { $period ->
         [day] 要只允许这个步骤今天比限额多花 { $extra } 吗？
@@ -247,5 +277,7 @@ step_above_total = { $period ->
        *[month] 要只允许这个步骤本月在目前总额 { $total } 的基础上再增加 { $extra } 吗？
     }
 step_cost = 下一个步骤可能要花费 { $amount }。
+step_from_total = 要允许这个步骤在目前总额 { $total } 的基础上最多再增加 { $extra } 吗？
+step_over_limit = 要允许这个步骤最多比限额多花 { $extra } 吗？
 step_title = 要允许这个步骤额外支出 { $extra } 吗？
 tracker = “{ -spending-tracker }”

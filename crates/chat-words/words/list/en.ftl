@@ -10,7 +10,7 @@ unsupported_part = This version of Alfonso can’t show this.
 failed_no_reply = Failed, no reply
 
 # An interrupted reply stopped before the model received this part.
-stopped_without_part = Stopped. The model doesn’t have this part.
+stopped_without_part = Stopped. The model didn’t get this part of the reply.
 
 # A banner above a chat whose saved messages remain visible during a connection failure.
 stands_still = New messages aren’t coming in right now. The app tries again.
@@ -22,7 +22,7 @@ cannot_reach_views = { -chat-views } can’t be reached right now.
 views_not_running = { -chat-views } isn’t running right now.
 
 # The computer that serves this chat is restoring its data. $computer: its display name, e.g. Studio.
-computer_restoring = { $computer } is being brought back. You can go on writing when it’s done.
+computer_restoring = Bringing { $computer } back. You can go on writing when it’s done.
 
 # This computer is running an older version of CortexKit. $computer: its display name, e.g. Studio.
 update_computer = Update { -cortexkit } on { $computer } to read this chat.

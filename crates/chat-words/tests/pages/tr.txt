@@ -1,0 +1,4792 @@
+facts/account_limit
+    No answer: the Fonso’s account is at its 5-hour limit.
+    Yanıt gelmedi: Fonsonun kullandığı hesap 5 saatlik sınırına ulaştı.
+
+    No answer: the Fonso’s account is at its weekly limit.
+    Yanıt gelmedi: Fonsonun kullandığı hesap haftalık sınırına ulaştı.
+
+    No answer: the Fonso’s account is at its monthly limit.
+    Yanıt gelmedi: Fonsonun kullandığı hesap aylık sınırına ulaştı.
+
+    No answer: the Fonso’s account has used up its credits.
+    Yanıt gelmedi: Fonsonun kullandığı hesapta kredi kalmadı.
+
+    No answer: the Fonso’s account is at its usage limit.
+    Yanıt gelmedi: Fonsonun kullandığı hesap kullanım sınırına ulaştı.
+
+
+facts/account_reset_days
+    It resets in 3 days, on ‹reset_day› at ‹clock›.
+    Sınır 3 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    It resets in 1 day, on ‹reset_day› at ‹clock›.
+    Sınır 1 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    It resets in 2 days, on ‹reset_day› at ‹clock›.
+    Sınır 2 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    It resets in 5 days, on ‹reset_day› at ‹clock›.
+    Sınır 5 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+
+facts/account_reset_hours
+    It resets in 3 h 3 min, at ‹clock›.
+    Sınır 3 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 3 h 1 min, at ‹clock›.
+    Sınır 3 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 3 h 2 min, at ‹clock›.
+    Sınır 3 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 3 h 5 min, at ‹clock›.
+    Sınır 3 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 1 h 3 min, at ‹clock›.
+    Sınır 1 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 1 h 1 min, at ‹clock›.
+    Sınır 1 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 1 h 2 min, at ‹clock›.
+    Sınır 1 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 1 h 5 min, at ‹clock›.
+    Sınır 1 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 2 h 3 min, at ‹clock›.
+    Sınır 2 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 2 h 1 min, at ‹clock›.
+    Sınır 2 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 2 h 2 min, at ‹clock›.
+    Sınır 2 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 2 h 5 min, at ‹clock›.
+    Sınır 2 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 5 h 3 min, at ‹clock›.
+    Sınır 5 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 5 h 1 min, at ‹clock›.
+    Sınır 5 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 5 h 2 min, at ‹clock›.
+    Sınır 5 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    It resets in 5 h 5 min, at ‹clock›.
+    Sınır 5 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+
+facts/account_reset_minutes
+    It resets in 3 min.
+    Sınır 3 dk sonra sıfırlanacak.
+
+    It resets in 1 min.
+    Sınır 1 dk sonra sıfırlanacak.
+
+    It resets in 2 min.
+    Sınır 2 dk sonra sıfırlanacak.
+
+    It resets in 5 min.
+    Sınır 5 dk sonra sıfırlanacak.
+
+
+facts/account_reset_past
+    It reset on ‹reset_day› at ‹clock›.
+    Sınır sıfırlandı: ‹reset_day› ‹clock›.
+
+
+facts/account_reset_soon
+    It resets in under a minute.
+    Sınır bir dakika içinde sıfırlanacak.
+
+
+facts/account_reset_today
+    It reset at ‹clock›.
+    Sınır sıfırlandı: ‹clock›.
+
+
+facts/ask_cancelled
+    Cancelled
+    İptal edildi
+
+
+facts/ask_checking
+    Checking…
+    Kontrol ediliyor…
+
+
+facts/ask_dismissed
+    Dismissed
+    Cevapsız kapatıldı
+
+
+facts/ask_form_default
+    No answer · went ahead with the recommended answers
+    Cevap yok · önerilen cevaplarla devam etti
+
+
+facts/ask_not_filed
+    This ask wasn’t filed.
+    Bu soru kaydedilmedi.
+
+
+facts/ask_not_yours
+    ‹asker› asked ‹recipient›, not you. ‹recipient› answers it.
+    ‹asker› bunu size değil, ‹recipient› adlı Fonsoya sordu. Cevabı ‹recipient› verecek.
+
+    ‹asker› asked another Fonso, not you. That Fonso answers it.
+    ‹asker› bunu size değil, başka bir Fonsoya sordu. Cevabı o Fonso verecek.
+
+
+facts/ask_open
+    Waiting for your answer
+    Cevabınız bekleniyor
+
+
+facts/ask_person_answered
+    You answered · ‹option›
+    Cevapladınız · ‹option›
+
+    You answered
+    Cevapladınız
+
+
+facts/ask_pruned
+    Closed
+    Kapandı
+
+
+facts/ask_question_default
+    No answer · went ahead with ‹option›
+    Cevap yok · şununla devam etti: ‹option›
+
+    No answer · went ahead
+    Cevap yok · devam etti
+
+
+facts/ask_recipient_answered
+    ‹recipient› answered · ‹option›
+    ‹recipient› cevapladı · ‹option›
+
+    It answered · ‹option›
+    Diğer Fonso cevapladı · ‹option›
+
+    ‹recipient› answered
+    ‹recipient› cevapladı
+
+    It answered
+    Diğer Fonso cevapladı
+
+
+facts/ask_recipient_asked
+    Asked ‹recipient›
+    ‹recipient› adlı Fonsoya sordu
+
+    Asked another Fonso
+    Başka bir Fonsoya sordu
+
+
+facts/ask_recipient_waits
+    Waits for ‹recipient›
+    ‹recipient› adlı Fonsonun cevabı bekleniyor
+
+    Waits for its answer
+    Diğer Fonsonun cevabı bekleniyor
+
+
+facts/chat_archived
+    ‹agent› is archived.
+    ‹agent› arşivlenmiş.
+
+
+facts/chat_kind
+    What arrives from others
+    Başkalarından gelenler
+
+    Commentary
+    Ara açıklamalar
+
+    Edits
+    Düzenlemeler
+
+    Housekeeping
+    Düzen işleri
+
+    Other tools
+    Diğer araçlar
+
+    Reading and searching
+    Okuma ve arama
+
+    What comes with a result
+    Sonuçla birlikte gelenler
+
+    Messages to other Fonsos
+    Diğer Fonsolara giden mesajlar
+
+    Commands
+    Komutlar
+
+    Thinking
+    Düşünceler
+
+    Workers
+    Yardımcı ajanlar
+
+
+facts/chat_level
+    Activity
+    Etkinlik
+
+    Conversation
+    Konuşma
+
+    Everything
+    Her şey
+
+    Work
+    Çalışma
+
+
+facts/chat_level_activity
+    Messages, and between them one line for each stretch of work. A press opens it.
+    Mesajlar, aralarında da yapılan işler için birer satır. Satıra basınca açılır.
+
+
+facts/chat_level_conversation
+    Messages only. While ‹agent› works, one line says what it is doing.
+    Yalnızca mesajlar. ‹agent› çalışırken tek bir satır ne yaptığını söyler.
+
+
+facts/chat_level_everything
+    Every call, housekeeping too, with all thinking, times, token costs and what arrived, in full.
+    Düzen işleri dahil bütün araç çağrıları, bütün düşünceler, süreler, token maliyetleri ve gelen her şeyin tamamı.
+
+
+facts/chat_level_work
+    The newest stretch open, call by call, with thinking and the mark of what is to be dropped. Older stretches are one line.
+    En son iş açık görünür. Araç çağrıları tek tek gösterilir; düşünceler ve bağlamdan çıkarılacakları belirten işaret de görünür. Eski işler birer satırdır.
+
+
+facts/chat_level_work_no_drops
+    The newest stretch open, call by call, with thinking. Older stretches are one line.
+    En son iş açık görünür. Araç çağrıları tek tek gösterilir, düşünceler de görünür. Eski işler birer satırdır.
+
+
+facts/chat_looking
+    Looking for this chat…
+    Bu sohbet aranıyor…
+
+
+facts/chat_not_backed_up
+    This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+    Bu sohbetin mesajları bu bilgisayarda yok, yedekte de bulunmuyor.
+
+
+facts/chat_not_kept
+    This chat is no longer kept.
+    Bu sohbet artık saklanmıyor.
+
+
+facts/chat_not_readable
+    This chat can’t be shown in the app.
+    Bu sohbet uygulamada gösterilemiyor.
+
+
+facts/chat_restore_folder
+    This chat comes back once its folder is chosen on this computer. It was ‹path›.
+    Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek. Önceki klasör: ‹path›.
+
+    This chat comes back once its folder is chosen on this computer.
+    Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek.
+
+
+facts/chat_restore_in_use
+    The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
+    Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada CortexKit durduktan birkaç dakika sonra sohbet buraya geri gelecek.
+
+
+facts/chat_restore_needs_owner
+    This chat can be read here, but nobody on this computer answers for its account yet.
+    Bu sohbet burada okunabiliyor, ama kullandığı hesabı bu bilgisayarda henüz kimse üstlenmedi.
+
+
+facts/chat_restore_retrying
+    This chat couldn’t be brought back from the backup yet. CortexKit keeps trying.
+    Bu sohbet henüz yedekten geri yüklenemedi. CortexKit denemeye devam ediyor.
+
+
+facts/chat_restoring
+    This chat is being brought back from the backup.
+    Bu sohbet yedekten geri yükleniyor.
+
+
+facts/chat_short_commentary
+    One line
+    Tek satır
+
+
+facts/chat_short_messages
+    One line each
+    Her biri tek satır
+
+
+facts/chat_short_rides
+    A sign on the call
+    Araç çağrısında bir işaret
+
+
+facts/chat_short_shell
+    Without their output
+    Çıktıları olmadan
+
+
+facts/chat_short_thinking
+    Three lines of each piece
+    Her düşünceden üç satır
+
+
+facts/chat_stretches
+    One line each
+    Her biri tek satır
+
+    Not shown
+    Gizli
+
+    Newest open, older one line
+    En yenisi açık, eskiler tek satır
+
+    All open
+    Hepsi açık
+
+
+facts/chat_unlocking
+    This chat is still unlocking after a restart. It tries again by itself.
+    Yeniden başlatıldıktan sonra bu sohbetin kilidi henüz açılmadı. Otomatik olarak yeniden denenecek.
+
+
+facts/chat_unsupported
+    This chat runs on a server this app can’t read.
+    Uygulama bu sohbeti bulunduğu sunucudan okuyamıyor.
+
+
+facts/chat_width
+    Comfortable
+    Rahat
+
+    Focused
+    Odaklı
+
+    Wide
+    Geniş
+
+
+facts/choose_model
+    Choose a model…
+    Model seç…
+
+
+facts/computer_other_start
+    The other computer
+    Diğer bilgisayar
+
+
+facts/computer_other_within
+    the other computer
+    diğer bilgisayar
+
+
+facts/computer_this_start
+    This computer
+    Bu bilgisayar
+
+
+facts/computer_this_within
+    this computer
+    bu bilgisayar
+
+
+facts/context_unreadable
+    a Context and Memory Manager reply this app cannot read: ‹error›
+    bu uygulamanın okuyamadığı bir Bağlam ve Bellek Yöneticisi yanıtı: ‹error›
+
+
+facts/decimal_with_point
+    Write it with a point: ‹number›
+    Virgül yerine nokta kullanın: ‹number›
+
+
+facts/explanation_host
+    its host program
+    Fonsoyu çalıştıran program
+
+
+facts/explanation_other
+    its ‹source›
+    ‹source›
+
+
+facts/explanation_plugin
+    its sign-in plugin
+    oturum açma eklentisi
+
+
+facts/explanation_provider
+    the model’s provider
+    modelin sağlayıcısı
+
+
+facts/explanation_runner
+    its runner
+    Fonsonun modelini çalıştıran program
+
+
+facts/file_image
+    Image
+    Resim
+
+
+facts/file_markdown
+    Markdown file
+    Markdown dosyası
+
+
+facts/file_pdf
+    PDF
+    PDF
+
+
+facts/file_text
+    Text file
+    Metin dosyası
+
+
+facts/file_unknown
+    File
+    Dosya
+
+
+facts/full_call_missing
+    The host did not return the full call.
+    Fonsoyu çalıştıran programdan gelen yanıtta araç çağrısının tamamı yoktu.
+
+
+facts/full_call_unreadable
+    The full call could not be read.
+    Araç çağrısının tamamı okunamadı.
+
+
+facts/full_message_missing
+    The host did not return this message.
+    Fonsoyu çalıştıran programdan gelen yanıtta bu mesaj yoktu.
+
+
+facts/host_note_continued_after_interruption
+    The reply was cut off, so the Fonso was asked to go on.
+    Yanıt yarıda kesildi, bu yüzden Fonsodan devam etmesi istendi.
+
+
+facts/host_note_continued_after_output_limit
+    The reply reached its length limit, so the Fonso was asked to go on.
+    Yanıt uzunluk sınırına ulaştı, bu yüzden Fonsodan devam etmesi istendi.
+
+
+facts/host_note_continued_after_restart
+    The Fonso’s host restarted, so the Fonso was asked to go on.
+    Fonsoyu çalıştıran program yeniden başladı, bu yüzden Fonsodan devam etmesi istendi.
+
+
+facts/host_note_interrupted
+    You stopped the previous reply.
+    Önceki yanıtı durdurdunuz.
+
+
+facts/host_note_tool_interrupted
+    You stopped the reply during a tool call.
+    Yanıtı bir araç çağrısı sırasında durdurdunuz.
+
+
+facts/message_error_auth
+    The model’s provider needs signing in again.
+    Modelin sağlayıcısı yeniden oturum açılmasını istiyor.
+
+
+facts/message_error_length
+    The reply stopped at the model’s output limit.
+    Yanıt, modelin yanıt uzunluğu sınırına ulaştı ve durdu.
+
+
+facts/message_error_refused
+    The model’s provider refused this request (3).
+    Modelin sağlayıcısı bu isteği reddetti (3).
+
+    The model’s provider refused this request (1).
+    Modelin sağlayıcısı bu isteği reddetti (1).
+
+    The model’s provider refused this request (2).
+    Modelin sağlayıcısı bu isteği reddetti (2).
+
+    The model’s provider refused this request (5).
+    Modelin sağlayıcısı bu isteği reddetti (5).
+
+    The model’s provider refused this request.
+    Modelin sağlayıcısı bu isteği reddetti.
+
+
+facts/message_error_retry
+    The model’s provider couldn’t answer just now (3). Sending again may work.
+    Modelin sağlayıcısı şu anda yanıt veremedi (3). Mesajı yeniden göndermek işe yarayabilir.
+
+    The model’s provider couldn’t answer just now (1). Sending again may work.
+    Modelin sağlayıcısı şu anda yanıt veremedi (1). Mesajı yeniden göndermek işe yarayabilir.
+
+    The model’s provider couldn’t answer just now (2). Sending again may work.
+    Modelin sağlayıcısı şu anda yanıt veremedi (2). Mesajı yeniden göndermek işe yarayabilir.
+
+    The model’s provider couldn’t answer just now (5). Sending again may work.
+    Modelin sağlayıcısı şu anda yanıt veremedi (5). Mesajı yeniden göndermek işe yarayabilir.
+
+
+facts/message_error_unknown
+    The reply failed.
+    Yanıt başarısız oldu.
+
+
+facts/model_fallback_earlier
+    ‹answering› answered after ‹requested› refused an earlier request on cybersecurity grounds.
+    ‹requested› önceki bir isteği siber güvenlik gerekçesiyle reddettikten sonra ‹answering› yanıtladı.
+
+    ‹answering› answered after ‹requested› refused an earlier request.
+    ‹requested› önceki bir isteği reddettikten sonra ‹answering› yanıtladı.
+
+
+facts/model_fallback_label
+    Answered by ‹answering› instead of ‹requested›
+    ‹requested› yerine ‹answering› yanıtladı
+
+
+facts/model_fallback_this
+    ‹answering› answered after ‹requested› refused this request on cybersecurity grounds.
+    ‹requested› bu isteği siber güvenlik gerekçesiyle reddettikten sonra ‹answering› yanıtladı.
+
+    ‹answering› answered after ‹requested› refused this request.
+    ‹requested› bu isteği reddettikten sonra ‹answering› yanıtladı.
+
+
+facts/model_fallback_unspecified
+    Answered by ‹answering› instead of ‹requested›.
+    ‹requested› yerine ‹answering› yanıtladı.
+
+
+facts/model_gone_sign_in_fonso
+    No answer: no key or sign-in is left for this Fonso’s model.
+    Yanıt gelmedi: bu Fonsonun modeli için artık bir anahtar veya oturum yok.
+
+    no key or sign-in is left for this Fonso’s model
+    bu Fonsonun modeli için artık bir anahtar veya oturum yok
+
+    No key or sign-in is left for this Fonso’s model.
+    Bu Fonsonun modeli için artık bir anahtar veya oturum yok.
+
+
+facts/model_gone_sign_in_provider
+    No answer: no key or sign-in for ‹provider› is left on ‹computer›.
+    Yanıt gelmedi: ‹provider› için ‹computer› üzerinde artık bir anahtar veya oturum yok.
+
+    no key or sign-in for ‹provider› is left on ‹computer›
+    ‹provider› için ‹computer› üzerinde artık bir anahtar veya oturum yok
+
+    No key or sign-in for ‹provider› is left on ‹computer›.
+    ‹provider› için ‹computer› üzerinde artık bir anahtar veya oturum yok.
+
+    No answer: no key or sign-in for ‹provider› is left.
+    Yanıt gelmedi: ‹provider› için artık bir anahtar veya oturum yok.
+
+    no key or sign-in for ‹provider› is left
+    ‹provider› için artık bir anahtar veya oturum yok
+
+    No key or sign-in for ‹provider› is left.
+    ‹provider› için artık bir anahtar veya oturum yok.
+
+
+facts/model_gone_sign_in_session
+    No answer: no key or sign-in is left for this session’s model.
+    Yanıt gelmedi: bu sohbetin modeli için artık bir anahtar veya oturum yok.
+
+    no key or sign-in is left for this session’s model
+    bu sohbetin modeli için artık bir anahtar veya oturum yok
+
+    No key or sign-in is left for this session’s model.
+    Bu sohbetin modeli için artık bir anahtar veya oturum yok.
+
+
+facts/model_gone_unknown_fonso
+    No answer: this Fonso’s model isn’t available any more.
+    Yanıt gelmedi: bu Fonsonun modeli artık kullanılamıyor.
+
+    this Fonso’s model isn’t available any more
+    bu Fonsonun modeli artık kullanılamıyor
+
+    This Fonso’s model isn’t available any more.
+    Bu Fonsonun modeli artık kullanılamıyor.
+
+
+facts/model_gone_unknown_model
+    No answer: ‹model› isn’t available on ‹computer› any more.
+    Yanıt gelmedi: ‹model› artık ‹computer› üzerinde kullanılamıyor.
+
+    ‹model› isn’t available on ‹computer› any more
+    ‹model› artık ‹computer› üzerinde kullanılamıyor
+
+    ‹model› isn’t available on ‹computer› any more.
+    ‹model› artık ‹computer› üzerinde kullanılamıyor.
+
+    No answer: ‹model› isn’t available any more.
+    Yanıt gelmedi: ‹model› artık kullanılamıyor.
+
+    ‹model› isn’t available any more
+    ‹model› artık kullanılamıyor
+
+    ‹model› isn’t available any more.
+    ‹model› artık kullanılamıyor.
+
+
+facts/model_gone_unknown_session
+    No answer: this session’s model isn’t available any more.
+    Yanıt gelmedi: bu sohbetin modeli artık kullanılamıyor.
+
+    this session’s model isn’t available any more
+    bu sohbetin modeli artık kullanılamıyor
+
+    This session’s model isn’t available any more.
+    Bu sohbetin modeli artık kullanılamıyor.
+
+
+facts/model_list_changed_before_send
+    The list of AI models changed, so this message wasn’t sent.
+    Model listesi değişti, bu yüzden bu mesaj gönderilmedi.
+
+
+facts/model_list_not_sent
+    ‹computer› couldn’t check the list of AI models.
+    ‹computer› model listesini kontrol edemedi.
+
+
+facts/model_list_run_replaced
+    The reply stopped because the list of AI models changed. Send a message to continue.
+    Model listesi değiştiği için yanıt durdu. Devam etmek için bir mesaj gönderin.
+
+
+facts/model_list_run_stopped
+    The reply stopped: CortexKit no longer trusts its list of AI models.
+    Yanıt durdu: CortexKit, elindeki model listesine artık güvenmiyor.
+
+
+facts/model_list_run_unchecked
+    The reply stopped. ‹computer› couldn’t check the list of AI models.
+    Yanıt durdu. ‹computer› model listesini kontrol edemedi.
+
+
+facts/model_list_waiting
+    ‹computer› can’t check the list of AI models right now.
+    ‹computer› şu anda model listesini kontrol edemiyor.
+
+
+facts/model_list_withdrawn
+    CortexKit no longer trusts its list of AI models.
+    CortexKit, elindeki model listesine artık güvenmiyor.
+
+
+facts/module_name
+    Agent Foundational Toolkit
+    Temel Ajan Araçları
+
+    Spending Tracker
+    Harcama Takibi
+
+    Automations
+    Otomasyonlar
+
+    Model Runner
+    Model Çalıştırıcı
+
+    Connected Devices
+    Bağlı Cihazlar
+
+    Browser and Computer Use
+    Tarayıcı ve Bilgisayar Kullanımı
+
+    Approvals
+    Onaylar
+
+    Credential Vault
+    Kimlik Bilgileri Kasası
+
+    Voice and Media
+    Ses ve Medya
+
+    CortexKit
+    CortexKit
+
+    Backup and Restore
+    Yedekleme ve Geri Yükleme
+
+    Fonsos and Projects
+    Fonsolar ve Projeler
+
+    Model Catalog
+    Model Kataloğu
+
+    Usage Limits
+    Kullanım Sınırları
+
+    Context and Memory Manager
+    Bağlam ve Bellek Yöneticisi
+
+    Chat Views
+    Sohbet Görünümleri
+
+    Service Connections
+    Hizmet Bağlantıları
+
+    Agent Coordination
+    Ajan Koordinasyonu
+
+    AI Model Routing
+    Yapay Zekâ Modeli Yönlendirme
+
+    Local AI Engine
+    Yerel Yapay Zekâ Motoru
+
+    Third-Party Harnesses
+    Üçüncü Taraf Ajan Programları
+
+
+facts/open_approval
+    Open the approval
+    Onay isteğini aç
+
+
+facts/open_ask
+    Open the ask
+    Soruyu aç
+
+
+facts/open_command_report
+    Read the command report
+    Komut raporunu oku
+
+
+facts/open_conversation
+    Open the conversation with ‹peer›
+    ‹peer› ile yazışmayı aç
+
+    Open the conversation
+    Yazışmayı aç
+
+
+facts/open_notice
+    Read the notice
+    Duyuruyu oku
+
+
+facts/open_room
+    Open #‹room› at post 3
+    #‹room› odasını 3 numaralı mesajda aç
+
+    Open #‹room› at post 1
+    #‹room› odasını 1 numaralı mesajda aç
+
+    Open #‹room› at post 2
+    #‹room› odasını 2 numaralı mesajda aç
+
+    Open #‹room› at post 5
+    #‹room› odasını 5 numaralı mesajda aç
+
+    Open the room at post 3
+    Odayı 3 numaralı mesajda aç
+
+    Open the room at post 1
+    Odayı 1 numaralı mesajda aç
+
+    Open the room at post 2
+    Odayı 2 numaralı mesajda aç
+
+    Open the room at post 5
+    Odayı 5 numaralı mesajda aç
+
+
+facts/open_worker
+    Open the worker’s window
+    Yardımcı ajanın penceresini aç
+
+
+facts/read_refused_busy
+    ‹service› is busy right now. The app tries again.
+    ‹service› şu anda meşgul. Uygulama yeniden deneyecek.
+
+
+facts/read_refused_gone
+    ‹service› doesn’t have ‹item› anymore.
+    Artık ‹service› içinde yok: ‹item›.
+
+    ‹service› doesn’t have this chat anymore.
+    Bu sohbet artık ‹service› içinde yok.
+
+
+facts/read_refused_other
+    ‹service› couldn’t give ‹item›.
+    ‹service› şunu getiremedi: ‹item›.
+
+    ‹service› couldn’t give this chat.
+    ‹service› bu sohbeti getiremedi.
+
+
+facts/read_refused_permission
+    This computer didn’t let this app read ‹item›.
+    Bu bilgisayar, uygulamanın şunu okumasına izin vermedi: ‹item›.
+
+    This computer didn’t let this app read this chat.
+    Bu bilgisayar, uygulamanın bu sohbeti okumasına izin vermedi.
+
+
+facts/read_refused_unsupported
+    ‹service› on this computer doesn’t give ‹item› yet.
+    Bu bilgisayardaki ‹service› şunu henüz sunamıyor: ‹item›.
+
+    ‹service› on this computer doesn’t give this chat yet.
+    Bu bilgisayardaki ‹service› bu sohbeti henüz sunamıyor.
+
+
+facts/reply_was_stopped
+    The reply was stopped before it finished.
+    Yanıt tamamlanmadan durduruldu.
+
+
+facts/retry_after
+    Retrying in ‹span›. Attempt 3.
+    ‹span› sonra yeniden denenecek. 3. deneme.
+
+    Retrying in ‹span›. Attempt 1.
+    ‹span› sonra yeniden denenecek. 1. deneme.
+
+    Retrying in ‹span›. Attempt 2.
+    ‹span› sonra yeniden denenecek. 2. deneme.
+
+    Retrying in ‹span›. Attempt 5.
+    ‹span› sonra yeniden denenecek. 5. deneme.
+
+    Retrying in ‹span›.
+    ‹span› sonra yeniden denenecek.
+
+
+facts/retry_now
+    Retrying now…
+    Şimdi yeniden deneniyor…
+
+
+facts/run_attachment_limit
+    The reply stopped: an attachment is more than this model can take.
+    Yanıt durdu: eklerden biri bu modelin kabul edebileceği sınırı aşıyor.
+
+
+facts/run_compaction_failed
+    The Fonso couldn’t make room in its context, so the reply never started.
+    Fonso bağlamında yer açamadı, bu yüzden yanıt hiç başlamadı.
+
+
+facts/run_concurrency_full
+    No answer yet: this Fonso’s model account is busy with other replies. It’s checked again at ‹time›.
+    Henüz yanıt yok: bu Fonsonun kullandığı model hesabı başka yanıtlarla meşgul. Hesap şu zamanda yeniden kontrol edilecek: ‹time›.
+
+    No answer yet: this Fonso’s model account is busy with other replies.
+    Henüz yanıt yok: bu Fonsonun kullandığı model hesabı başka yanıtlarla meşgul.
+
+
+facts/run_context_full
+    The Fonso’s context is full, so the reply ended here.
+    Fonsonun bağlamı doldu, bu yüzden yanıt burada sona erdi.
+
+
+facts/run_context_overflow
+    The reply didn’t fit in the Fonso’s context.
+    Yanıt, Fonsonun bağlamına sığmadı.
+
+
+facts/run_gives_up
+    It gives up at ‹time›.
+    Denemelerin biteceği zaman: ‹time›.
+
+
+facts/run_interrupted
+    The reply was interrupted before it finished.
+    Yanıt tamamlanmadan yarıda kesildi.
+
+
+facts/run_no_account
+    No answer: none of the Fonso’s accounts can take this turn.
+    Yanıt gelmedi: Fonsonun hesaplarından hiçbiri bu yanıt için kullanılamıyor.
+
+
+facts/run_no_account_yet
+    No answer yet: no account could take this turn.
+    Henüz yanıt yok: bu yanıt için hiçbir hesap kullanılamadı.
+
+
+facts/run_no_vault
+    No answer: the Credential Vault on the Fonso’s computer couldn’t be reached.
+    Yanıt gelmedi: Fonsonun bilgisayarındaki Kimlik Bilgileri Kasası bölümüne ulaşılamadı.
+
+
+facts/run_not_checked
+    No answer: a part of CortexKit couldn’t check your message.
+    Yanıt gelmedi: CortexKit bölümlerinden biri mesajınızı kontrol edemedi.
+
+
+facts/run_out_of_credit
+    No answer: the Fonso’s account is out of credit.
+    Yanıt gelmedi: Fonsonun kullandığı hesapta kredi kalmadı.
+
+
+facts/run_output_limit
+    The reply stopped: the model hit its output limit three times in a row.
+    Yanıt durdu: model üst üste üç kez yanıt uzunluğu sınırına ulaştı.
+
+
+facts/run_plain_failure
+    The reply stopped because of an error.
+    Yanıt bir hata yüzünden durdu.
+
+
+facts/run_provider_auth
+    The model’s provider needs you to sign in again.
+    Modelin sağlayıcısı yeniden oturum açmanızı istiyor.
+
+
+facts/run_provider_refused
+    The model’s provider refused the request.
+    Modelin sağlayıcısı isteği reddetti.
+
+
+facts/run_provider_unavailable
+    The model’s provider isn’t available until ‹time›.
+    Modelin sağlayıcısı şu zamana kadar kullanılamıyor: ‹time›.
+
+    The model’s provider isn’t available right now.
+    Modelin sağlayıcısı şu anda kullanılamıyor.
+
+
+facts/run_proxy_refused
+    No answer: the proxy of the Fonso’s computer doesn’t let it reach the model’s provider. Whoever runs that network can allow it.
+    Yanıt gelmedi: Fonsonun bilgisayarının kullandığı proxy sunucusu, modelin sağlayıcısına ulaşılmasına izin vermiyor. O ağı yöneten kişi izin verebilir.
+
+
+facts/run_proxy_sign_in
+    No answer: the proxy of the Fonso’s computer wants a sign-in. Add it to the proxy settings of that computer.
+    Yanıt gelmedi: Fonsonun bilgisayarının kullandığı proxy sunucusu oturum açılmasını istiyor. Giriş bilgilerini o bilgisayarın proxy ayarlarına ekleyin.
+
+
+facts/run_proxy_unreachable
+    No answer: the proxy of the Fonso’s computer doesn’t answer. Check the network of that computer, or its proxy settings.
+    Yanıt gelmedi: Fonsonun bilgisayarının kullandığı proxy sunucusu yanıt vermiyor. O bilgisayarın ağını veya proxy ayarlarını kontrol edin.
+
+
+facts/run_reasoning_deadline
+    The reply stopped: the model reached its time limit.
+    Yanıt durdu: model süre sınırına ulaştı.
+
+
+facts/run_runner_crash
+    The Fonso’s runner restarted during this reply, so it didn’t finish.
+    Fonsonun modelini çalıştıran program bu yanıt sırasında yeniden başladı, bu yüzden yanıt tamamlanmadı.
+
+
+facts/run_scope_ended
+    The reply stopped because this chat’s connection to CortexKit ended. Send a message to go on.
+    Bu sohbetin CortexKit ile bağlantısı sona erdiği için yanıt durdu. Devam etmek için bir mesaj gönderin.
+
+
+facts/run_sending_again
+    Sending again may work.
+    Mesajı yeniden göndermek işe yarayabilir.
+
+
+facts/run_sending_again_after
+    No answer yet. You can send again from ‹time›.
+    Henüz yanıt yok. Yeniden gönderebileceğiniz en erken zaman: ‹time›.
+
+
+facts/run_spending_paused
+    Paused: a spending limit was reached.
+    Duraklatıldı: bir harcama sınırına ulaşıldı.
+
+
+facts/run_spending_unchecked
+    Stopped: your spending couldn’t be checked.
+    Durdu: harcamalarınız kontrol edilemedi.
+
+
+facts/run_step_limit
+    The Fonso reached its step limit, so the reply ended here.
+    Fonso adım sınırına ulaştı, bu yüzden yanıt burada sona erdi.
+
+
+facts/run_temporary_failure
+    A temporary error stopped the reply.
+    Geçici bir hata yanıtı durdurdu.
+
+
+facts/run_tls_expired
+    No answer: the certificate on the connection to the model’s provider has expired. Check the date and time of the Fonso’s computer.
+    Yanıt gelmedi: modelin sağlayıcısına bağlanmak için kullanılan sertifikanın süresi dolmuş. Fonsonun bilgisayarındaki tarihi ve saati kontrol edin.
+
+
+facts/run_tls_untrusted
+    No answer: the connection to the model’s provider isn’t trusted. A company network or an antivirus program may be inspecting it.
+    Yanıt gelmedi: modelin sağlayıcısıyla kurulan bağlantıya güvenilmiyor. Bağlantıyı bir şirket ağı veya antivirüs programı inceliyor olabilir.
+
+
+facts/run_tls_wrong_host
+    No answer: something else answered in place of the model’s provider. Check the network of the Fonso’s computer, for example for a sign-in page.
+    Yanıt gelmedi: modelin sağlayıcısı yerine başka bir sistem karşılık verdi. Fonsonun bilgisayarındaki ağı kontrol edin. Örneğin ağ, oturum açmanızı istiyor olabilir.
+
+
+facts/run_tool_loop
+    The reply stopped: the Fonso kept repeating the same action with the same result.
+    Yanıt durdu: Fonso aynı işlemi aynı sonuçla tekrarlayıp duruyordu.
+
+
+facts/run_wait_answer
+    Waiting for your answer.
+    Cevabınız bekleniyor.
+
+
+facts/run_wait_approval
+    Waiting for your approval.
+    Onayınız bekleniyor.
+
+
+facts/run_wait_context_room
+    Waiting for room in its context.
+    Bağlamında yer açılmasını bekliyor.
+
+
+facts/run_wait_person
+    Waiting for you.
+    Sizi bekliyor.
+
+
+facts/run_wait_summary
+    Waiting while its context is summarized.
+    Bağlamı özetlenirken bekliyor.
+
+
+facts/run_wait_unknown
+    Waiting.
+    Bekliyor.
+
+
+facts/run_wait_until
+    Waiting until ‹time›.
+    Şu zamana kadar bekliyor: ‹time›.
+
+
+facts/send_folder_gone
+    This chat works in ‹path›, and that folder isn’t there any more. Put it back, then send again.
+    Bu sohbetin çalıştığı klasör artık yerinde değil: ‹path›. Klasörü yerine koyun, sonra mesajı yeniden gönderin.
+
+    This chat’s folder isn’t there any more. Put it back, then send again.
+    Bu sohbetin klasörü artık yerinde değil. Klasörü yerine koyun, sonra mesajı yeniden gönderin.
+
+
+facts/send_hold_account
+    this Fonso’s last reply is paused until a model account has room
+    bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı
+
+    This Fonso’s last reply is paused until a model account has room.
+    Bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
+
+
+facts/send_hold_auth
+    this Fonso’s last reply is paused until its sign-in or key works again
+    bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı
+
+    This Fonso’s last reply is paused until its sign-in or key works again.
+    Bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
+
+
+facts/send_hold_line
+    Waiting for the Credential Vault
+    Kimlik Bilgileri Kasası bekleniyor
+
+    Waiting for this chat to come back
+    Bu sohbetin geri gelmesi bekleniyor
+
+    Waiting for the reply before it
+    Önceki yanıt bekleniyor
+
+
+facts/send_hold_restart
+    this Fonso’s last reply goes on after a restart
+    bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek
+
+    This Fonso’s last reply goes on after a restart.
+    Bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
+
+
+facts/send_hold_spend_check
+    this Fonso’s last reply waits until your spending can be checked
+    bu Fonsonun son yanıtı, harcamalarınız kontrol edilebilene kadar bekliyor
+
+    This Fonso’s last reply waits until your spending can be checked.
+    Bu Fonsonun son yanıtı, harcamalarınız kontrol edilebilene kadar bekliyor.
+
+
+facts/send_hold_spending
+    a spending limit pauses this Fonso’s last reply
+    bir harcama sınırı bu Fonsonun son yanıtını duraklattı
+
+    A spending limit pauses this Fonso’s last reply.
+    Bir harcama sınırı bu Fonsonun son yanıtını duraklattı.
+
+
+facts/send_hold_spending_unsettled
+    this Fonso’s last reply waits until earlier spending is added up
+    bu Fonsonun son yanıtı, önceki harcamaların toplamı hesaplanana kadar bekliyor
+
+    This Fonso’s last reply waits until earlier spending is added up.
+    Bu Fonsonun son yanıtı, önceki harcamaların toplamı hesaplanana kadar bekliyor.
+
+
+facts/send_hold_tool
+    this Fonso’s last reply waits for an approval
+    bu Fonsonun son yanıtı bir onay bekliyor
+
+    This Fonso’s last reply waits for an approval.
+    Bu Fonsonun son yanıtı bir onay bekliyor.
+
+
+facts/send_hold_unknown
+    this Fonso’s last reply is paused
+    bu Fonsonun son yanıtı duraklatıldı
+
+    This Fonso’s last reply is paused.
+    Bu Fonsonun son yanıtı duraklatıldı.
+
+
+facts/send_hold_vault
+    It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+    Kasa, Fonsonun bilgisayarında kilitli veya hâlâ başlatılıyor. Kasa açılınca mesajınız kendiliğinden gönderilecek.
+
+
+facts/send_waits_for_runner
+    The runner is restarting. Your message will start when it’s ready.
+    Fonsonun modelini çalıştıran program yeniden başlıyor. Program hazır olunca Fonso mesajınızı ele alacak.
+
+
+facts/send_waits_for_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. Your message will start when it’s back.
+    Fonsonun bilgisayarındaki Kimlik Bilgileri Kasası bölümüne şu anda ulaşılamıyor. Kasaya yeniden ulaşılınca Fonso mesajınızı ele alacak.
+
+
+facts/send_waits_for_wake
+    This waits until ‹agent› wakes up.
+    Bu mesaj, ‹agent› uyanana kadar bekleyecek.
+
+
+facts/spend_agent_daily_reached
+    Paused: the Fonso reached its ‹limit› daily spending limit.
+    Duraklatıldı: Fonso, ‹limit› tutarındaki günlük harcama sınırına ulaştı.
+
+
+facts/spend_agent_daily_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› daily spending limit has left.
+    Duraklatıldı: Fonsonun sonraki adımının maliyeti, ‹limit› tutarındaki günlük harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_agent_monthly_reached
+    Paused: the Fonso reached its ‹limit› monthly spending limit.
+    Duraklatıldı: Fonso, ‹limit› tutarındaki aylık harcama sınırına ulaştı.
+
+
+facts/spend_agent_monthly_short
+    Paused: the Fonso’s next step could cost more than its ‹limit› monthly spending limit has left.
+    Duraklatıldı: Fonsonun sonraki adımının maliyeti, ‹limit› tutarındaki aylık harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_check_attention
+    The Spending Tracker may need attention. If it’s switched off, work goes on without spending limits.
+    Harcama Takibi bölümünü kontrol etmeniz gerekebilir. Bu bölüm kapatılırsa işler harcama sınırı olmadan devam eder.
+
+
+facts/spend_check_unsent
+    Your spending couldn’t be checked, so this wasn’t sent.
+    Harcamalarınız kontrol edilemediği için bu mesaj gönderilmedi.
+
+
+facts/spend_check_wait
+    Waiting: your spending can’t be checked right now. It gives up at ‹time›.
+    Bekliyor: harcamalarınız şu anda kontrol edilemiyor. Denemelerin biteceği zaman: ‹time›.
+
+    Waiting: your spending can’t be checked right now.
+    Bekliyor: harcamalarınız şu anda kontrol edilemiyor.
+
+
+facts/spend_counted_month
+    ‹total› counted this month.
+    Bu ay hesaba katılan tutar: ‹total›.
+
+    ‹total› counted this month, including less than $0.01 set aside.
+    Bu ay hesaba katılan tutar: ‹total›. Bunun 1 sentten azı süren işler için ayrıldı.
+
+    ‹total› is spent or held back this month.
+    Bu ay harcanan veya ayrılan tutarların toplamı: ‹total›.
+
+
+facts/spend_counted_month_reserved
+    ‹total› counted this month, including ‹reserved› set aside.
+    Bu ay hesaba katılan tutar: ‹total›. Bunun ‹reserved› kadarı süren işler için ayrıldı.
+
+
+facts/spend_counted_today
+    ‹total› counted today.
+    Bugün hesaba katılan tutar: ‹total›.
+
+    ‹total› counted today, including less than $0.01 set aside.
+    Bugün hesaba katılan tutar: ‹total›. Bunun 1 sentten azı süren işler için ayrıldı.
+
+    ‹total› is spent or held back today.
+    Bugün harcanan veya ayrılan tutarların toplamı: ‹total›.
+
+
+facts/spend_counted_today_reserved
+    ‹total› counted today, including ‹reserved› set aside.
+    Bugün hesaba katılan tutar: ‹total›. Bunun ‹reserved› kadarı süren işler için ayrıldı.
+
+
+facts/spend_dictation_limit
+    Dictation stopped: a spending limit was reached.
+    Dikte durdu: bir harcama sınırına ulaşıldı.
+
+
+facts/spend_dictation_offline
+    Dictation stopped: what your other computers have spent can’t be checked right now.
+    Dikte durdu: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
+
+
+facts/spend_dictation_unknown
+    Dictation stopped: a spending limit holds it back for now.
+    Dikte durdu: bir harcama sınırı şimdilik buna izin vermiyor.
+
+
+facts/spend_overall_daily_reached
+    Paused: your ‹limit› daily spending limit is reached.
+    Duraklatıldı: ‹limit› tutarındaki günlük harcama sınırınıza ulaşıldı.
+
+
+facts/spend_overall_daily_short
+    Paused: the next step could cost more than your ‹limit› daily spending limit has left.
+    Duraklatıldı: sonraki adımın maliyeti, ‹limit› tutarındaki günlük harcama sınırınızdan kalan tutarı aşabilir.
+
+
+facts/spend_overall_monthly_reached
+    Paused: your ‹limit› monthly spending limit is reached.
+    Duraklatıldı: ‹limit› tutarındaki aylık harcama sınırınıza ulaşıldı.
+
+
+facts/spend_overall_monthly_short
+    Paused: the next step could cost more than your ‹limit› monthly spending limit has left.
+    Duraklatıldı: sonraki adımın maliyeti, ‹limit› tutarındaki aylık harcama sınırınızdan kalan tutarı aşabilir.
+
+
+facts/spend_pause_offline
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then, or when you approve the card.
+    Duraklatıldı: CortexKit, diğer bilgisayarlarınızın ne kadar harcadığını göremiyor. Bu bilgisayarlar yeniden bağlanana kadar ücret gerektiren işlerin durmasını seçtiniz. İş, bilgisayarlar yeniden bağlandığında kendiliğinden ya da siz kartı onayladığınızda devam edecek.
+
+    Paused: CortexKit can’t see what your other computers have spent. You chose to stop paid work until they’re connected again. It goes on by itself then.
+    Duraklatıldı: CortexKit, diğer bilgisayarlarınızın ne kadar harcadığını göremiyor. Bu bilgisayarlar yeniden bağlanana kadar ücret gerektiren işlerin durmasını seçtiniz. Bilgisayarlar yeniden bağlandığında iş kendiliğinden devam edecek.
+
+
+facts/spend_pause_unknown
+    Paused: a spending limit holds this work for now. It goes on by itself, or when you approve the card.
+    Duraklatıldı: bir harcama sınırı bu işi şimdilik bekletiyor. İş kendiliğinden veya siz kartı onaylayınca devam edecek.
+
+    Paused: a spending limit holds this work for now. It goes on by itself.
+    Duraklatıldı: bir harcama sınırı bu işi şimdilik bekletiyor. İş kendiliğinden devam edecek.
+
+
+facts/spend_project_daily_reached
+    Paused: the project reached its ‹limit› daily spending limit.
+    Duraklatıldı: proje, ‹limit› tutarındaki günlük harcama sınırına ulaştı.
+
+
+facts/spend_project_daily_short
+    Paused: the next step could cost more than the project’s ‹limit› daily spending limit has left.
+    Duraklatıldı: sonraki adımın maliyeti, projenin ‹limit› tutarındaki günlük harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_project_monthly_reached
+    Paused: the project reached its ‹limit› monthly spending limit.
+    Duraklatıldı: proje, ‹limit› tutarındaki aylık harcama sınırına ulaştı.
+
+
+facts/spend_project_monthly_short
+    Paused: the next step could cost more than the project’s ‹limit› monthly spending limit has left.
+    Duraklatıldı: sonraki adımın maliyeti, projenin ‹limit› tutarındaki aylık harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_reset_days
+    The limit resets in 3 days, on ‹reset_day› at ‹clock›.
+    Sınır 3 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    The limit resets in 1 day, on ‹reset_day› at ‹clock›.
+    Sınır 1 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    The limit resets in 2 days, on ‹reset_day› at ‹clock›.
+    Sınır 2 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+    The limit resets in 5 days, on ‹reset_day› at ‹clock›.
+    Sınır 5 gün sonra sıfırlanacak: ‹reset_day› ‹clock›.
+
+
+facts/spend_reset_hours
+    The limit resets in 3 h 3 min, at ‹clock›.
+    Sınır 3 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 3 h 1 min, at ‹clock›.
+    Sınır 3 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 3 h 2 min, at ‹clock›.
+    Sınır 3 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 3 h 5 min, at ‹clock›.
+    Sınır 3 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 1 h 3 min, at ‹clock›.
+    Sınır 1 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 1 h 1 min, at ‹clock›.
+    Sınır 1 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 1 h 2 min, at ‹clock›.
+    Sınır 1 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 1 h 5 min, at ‹clock›.
+    Sınır 1 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 2 h 3 min, at ‹clock›.
+    Sınır 2 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 2 h 1 min, at ‹clock›.
+    Sınır 2 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 2 h 2 min, at ‹clock›.
+    Sınır 2 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 2 h 5 min, at ‹clock›.
+    Sınır 2 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 5 h 3 min, at ‹clock›.
+    Sınır 5 sa 3 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 5 h 1 min, at ‹clock›.
+    Sınır 5 sa 1 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 5 h 2 min, at ‹clock›.
+    Sınır 5 sa 2 dk sonra sıfırlanacak: ‹clock›.
+
+    The limit resets in 5 h 5 min, at ‹clock›.
+    Sınır 5 sa 5 dk sonra sıfırlanacak: ‹clock›.
+
+
+facts/spend_reset_minutes
+    The limit resets in 3 min.
+    Sınır 3 dk sonra sıfırlanacak.
+
+    The limit resets in 1 min.
+    Sınır 1 dk sonra sıfırlanacak.
+
+    The limit resets in 2 min.
+    Sınır 2 dk sonra sıfırlanacak.
+
+    The limit resets in 5 min.
+    Sınır 5 dk sonra sıfırlanacak.
+
+
+facts/spend_reset_past
+    The limit reset on ‹reset_day› at ‹clock›.
+    Sınır sıfırlandı: ‹reset_day› ‹clock›.
+
+
+facts/spend_reset_soon
+    The limit resets in under a minute.
+    Sınır bir dakika içinde sıfırlanacak.
+
+
+facts/spend_reset_today
+    The limit reset at ‹clock›.
+    Sınır sıfırlandı: ‹clock›.
+
+
+facts/spend_resume_card
+    It resumes when you approve the card or there’s room under the limit.
+    İş, siz kartı onaylayınca veya harcama sınırında yer açılınca devam edecek.
+
+
+facts/spend_resume_room
+    It resumes when there’s room under the limit.
+    İş, harcama sınırında yer açılınca devam edecek.
+
+
+facts/spend_run_changed
+    No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
+    Yanıt gelmedi: harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için yeni bir mesaj gönderin.
+
+
+facts/spend_send_changed
+    The spending check was for a different key or cost. Send it again to check the current cost.
+    Harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için mesajı yeniden gönderin.
+
+
+facts/spend_sign_in_daily_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› daily spending limit.
+    Duraklatıldı: Fonsonun kullandığı oturum, ‹limit› tutarındaki günlük harcama sınırına ulaştı.
+
+
+facts/spend_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the Fonso’s sign-in has left.
+    Duraklatıldı: sonraki adımın maliyeti, Fonsonun kullandığı oturumun ‹limit› tutarındaki günlük harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_sign_in_monthly_reached
+    Paused: the Fonso’s sign-in reached its ‹limit› monthly spending limit.
+    Duraklatıldı: Fonsonun kullandığı oturum, ‹limit› tutarındaki aylık harcama sınırına ulaştı.
+
+
+facts/spend_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the Fonso’s sign-in has left.
+    Duraklatıldı: sonraki adımın maliyeti, Fonsonun kullandığı oturumun ‹limit› tutarındaki aylık harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_voice_card
+    Not turned into text: a spending limit was reached. Approve the card, then try again.
+    Kayıt metne dönüştürülemedi: bir harcama sınırına ulaşıldı. Kartı onaylayın, sonra yeniden deneyin.
+
+
+facts/spend_voice_key
+    Not turned into text: the key that would pay for it has reached its spending limit.
+    Kayıt metne dönüştürülemedi: bunun ücretini karşılayacak anahtar harcama sınırına ulaştı.
+
+
+facts/spend_voice_limit
+    Not turned into text: a spending limit was reached.
+    Kayıt metne dönüştürülemedi: bir harcama sınırına ulaşıldı.
+
+
+facts/spend_voice_offline
+    Not turned into text: what your other computers have spent can’t be checked right now.
+    Kayıt metne dönüştürülemedi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
+
+
+facts/spend_voice_unknown
+    Not turned into text: a spending limit holds it back for now.
+    Kayıt metne dönüştürülemedi: bir harcama sınırı şimdilik buna izin vermiyor.
+
+
+facts/spend_worker
+    Paused: spending limit
+    Duraklatıldı: harcama sınırı
+
+
+facts/spending_unsettled_wait
+    Waiting: earlier spending is still being added up.
+    Bekliyor: önceki harcamaların toplamı hâlâ hesaplanıyor.
+
+
+facts/spoken_about
+    ‹action›: ‹target›
+    ‹action›: ‹target›
+
+
+facts/spoken_on
+    ‹action› ‹target›
+    ‹action›: ‹target›
+
+
+facts/step_error_auth
+    Failed: The model’s provider needs signing in again.
+    Başarısız oldu: modelin sağlayıcısı yeniden oturum açılmasını istiyor.
+
+
+facts/step_error_length
+    Failed: The reply stopped at the model’s output limit.
+    Başarısız oldu: yanıt, modelin yanıt uzunluğu sınırına ulaştı ve durdu.
+
+
+facts/step_error_refused
+    Failed: The model’s provider refused this request (3).
+    Başarısız oldu: modelin sağlayıcısı bu isteği reddetti (3).
+
+    Failed: The model’s provider refused this request (1).
+    Başarısız oldu: modelin sağlayıcısı bu isteği reddetti (1).
+
+    Failed: The model’s provider refused this request (2).
+    Başarısız oldu: modelin sağlayıcısı bu isteği reddetti (2).
+
+    Failed: The model’s provider refused this request (5).
+    Başarısız oldu: modelin sağlayıcısı bu isteği reddetti (5).
+
+    Failed: The model’s provider refused this request.
+    Başarısız oldu: modelin sağlayıcısı bu isteği reddetti.
+
+
+facts/step_error_retry
+    Failed: The model’s provider couldn’t answer just now (3). Sending again may work.
+    Başarısız oldu: modelin sağlayıcısı şu anda yanıt veremedi (3). Mesajı yeniden göndermek işe yarayabilir.
+
+    Failed: The model’s provider couldn’t answer just now (1). Sending again may work.
+    Başarısız oldu: modelin sağlayıcısı şu anda yanıt veremedi (1). Mesajı yeniden göndermek işe yarayabilir.
+
+    Failed: The model’s provider couldn’t answer just now (2). Sending again may work.
+    Başarısız oldu: modelin sağlayıcısı şu anda yanıt veremedi (2). Mesajı yeniden göndermek işe yarayabilir.
+
+    Failed: The model’s provider couldn’t answer just now (5). Sending again may work.
+    Başarısız oldu: modelin sağlayıcısı şu anda yanıt veremedi (5). Mesajı yeniden göndermek işe yarayabilir.
+
+
+facts/step_error_stopped
+    Failed: The reply was stopped before it finished.
+    Başarısız oldu: yanıt tamamlanmadan durduruldu.
+
+
+facts/step_error_unknown
+    Failed. The reason isn’t known.
+    Başarısız oldu. Nedeni bilinmiyor.
+
+
+facts/step_failed_no_reply
+    Failed, no reply
+    Başarısız oldu, yanıt yok
+
+
+facts/step_no_reply_saved
+    No reply saved
+    Kaydedilmiş yanıt yok
+
+
+facts/step_no_reply_saved_detail
+    The host saved no reply for this step, so the runner wrote this empty entry.
+    Fonsoyu çalıştıran program bu adım için bir yanıt kaydetmedi. Bu yüzden modeli çalıştıran program bu boş kaydı yazdı.
+
+
+facts/step_written_by_runner
+    Written by the runner
+    Modeli çalıştıran program yazdı
+
+
+facts/step_written_by_runner_detail
+    The runner wrote this empty entry. Its reason: ‹code›.
+    Bu boş kaydı modeli çalıştıran program yazdı. Nedeni: ‹code›.
+
+
+facts/voice_call_heading
+    ‹began› · ‹duration› · Camera on
+    ‹began› · ‹duration› · Kamera açık
+
+    ‹began› · ‹duration›
+    ‹began› · ‹duration›
+
+    ‹duration› · Camera on
+    ‹duration› · Kamera açık
+
+    ‹duration›
+    ‹duration›
+
+
+facts/voice_call_not_kept
+    ‹began› · What was said on this call wasn’t kept.
+    ‹began› · Bu aramada söylenenler saklanmadı.
+
+    What was said on this call wasn’t kept.
+    Bu aramada söylenenler saklanmadı.
+
+
+facts/voice_call_opens
+    ‹began› · Read the whole conversation
+    ‹began› · Konuşmanın tamamını oku
+
+    Read the whole conversation
+    Konuşmanın tamamını oku
+
+
+facts/voice_call_start_missing
+    The start of this call isn’t here. Only the last part of a long call is kept.
+    Bu aramanın başı burada yok. Uzun aramaların yalnızca son bölümü saklanır.
+
+
+facts/voice_call_title
+    Call · ‹duration›
+    Arama · ‹duration›
+
+
+facts/wait_account
+    Waiting for the Fonso’s account. Trying again at ‹time›.
+    Fonsonun kullandığı hesap bekleniyor. Şu zamanda yeniden denenecek: ‹time›.
+
+    Waiting for the Fonso’s account.
+    Fonsonun kullandığı hesap bekleniyor.
+
+
+facts/wait_account_search
+    Waiting for one of the Fonso’s accounts…
+    Fonsonun hesaplarından biri bekleniyor…
+
+
+facts/wait_automatic
+    The Fonso is waiting and continues by itself at ‹time›.
+    Fonso bekliyor ve şu zamanda kendiliğinden devam edecek: ‹time›.
+
+    The Fonso is waiting and continues by itself.
+    Fonso bekliyor ve kendiliğinden devam edecek.
+
+
+facts/wait_compaction
+    Making room in the Fonso’s context…
+    Fonsonun bağlamında yer açılıyor…
+
+
+facts/wait_concurrency
+    Waiting for the Fonso’s account, which is busy with other replies. Trying again at ‹time›.
+    Fonsonun kullandığı hesap bekleniyor. Hesap başka yanıtlarla meşgul. Şu zamanda yeniden denenecek: ‹time›.
+
+    Waiting for the Fonso’s account, which is busy with other replies.
+    Fonsonun kullandığı hesap bekleniyor. Hesap başka yanıtlarla meşgul.
+
+
+facts/wait_context_room
+    Waiting for room in the Fonso’s context…
+    Fonsonun bağlamında yer açılması bekleniyor…
+
+
+facts/wait_key_refused
+    The provider refused the key. Check it in Sign-ins & keys.
+    Sağlayıcı anahtarı reddetti. Anahtarı “Oturumlar ve anahtarlar” sayfasında kontrol edin.
+
+
+facts/wait_network
+    The Fonso’s computer has no internet right now. It continues by itself.
+    Fonsonun bilgisayarında şu anda internet yok. Yanıt kendiliğinden devam edecek.
+
+
+facts/wait_restart
+    Waiting for the Fonso’s runner to restart.
+    Fonsonun modelini çalıştıran programın yeniden başlaması bekleniyor.
+
+
+facts/wait_retry
+    Waiting to try again at ‹time›.
+    Yeniden denemek için şu zamana kadar bekliyor: ‹time›.
+
+    Waiting to try again.
+    Yeniden denemek için bekliyor.
+
+
+facts/wait_sign_in
+    Waiting for you to sign in to “‹account›”.
+    “‹account›” hesabıyla oturum açmanız bekleniyor.
+
+    Waiting for you to sign in to the model’s provider.
+    Modelin sağlayıcısında oturum açmanız bekleniyor.
+
+
+facts/wait_vault
+    The Credential Vault on the Fonso’s computer can’t be reached right now. It continues by itself.
+    Fonsonun bilgisayarındaki Kimlik Bilgileri Kasası bölümüne şu anda ulaşılamıyor. Yanıt kendiliğinden devam edecek.
+
+
+list/account_busy
+    This Fonso’s model account was busy with other replies when its turn came.
+    Sıra bu Fonsoya geldiğinde, kullandığı model hesabı başka yanıtlarla meşguldü.
+
+
+list/account_limited
+    This Fonso’s model accounts were at their limit when its turn came.
+    Sıra bu Fonsoya geldiğinde, kullandığı model hesapları sınırlarına ulaşmıştı.
+
+
+list/another_session
+    Another session
+    Başka bir sohbet
+
+
+list/ask_default_applied
+    The default applied.
+    Varsayılan cevap kullanıldı.
+
+
+list/ask_filed
+    Asked
+    Soruldu
+
+
+list/ask_name_missing
+    A question
+    Bir soru
+
+
+list/ask_no_answer
+    No answer
+    Cevap yok
+
+
+list/ask_not_filed
+    Not filed
+    Kaydedilmedi
+
+
+list/ask_part_count
+    3 questions
+    3 soru
+
+    1 question
+    1 soru
+
+    2 questions
+    2 soru
+
+    5 questions
+    5 soru
+
+
+list/attachment_unreadable
+    The Fonso’s host can’t read a file in this message.
+    Fonsoyu çalıştıran program, bu mesajdaki bir dosyayı okuyamıyor.
+
+
+list/backup_restoring
+    This chat is being brought back from the backup.
+    Bu sohbet yedekten geri yükleniyor.
+
+
+list/cannot_reach_views
+    Chat Views can’t be reached right now.
+    Sohbet Görünümleri bölümüne şu anda ulaşılamıyor.
+
+
+list/command_ended
+    Ended
+    Sona erdi
+
+
+list/command_exit
+    Exit ‹code›
+    Çıkış kodu: ‹code›
+
+
+list/command_printed
+    Printed “‹output›”
+    Şunu yazdı: “‹output›”
+
+
+list/computer_restoring
+    Bringing ‹computer› back. You can go on writing when it’s done.
+    Şu anda ‹computer› yedekten geri yükleniyor. Bitince yazmaya devam edebilirsiniz.
+
+
+list/delete_message
+    Delete
+    Sil
+
+
+list/edit_message
+    Edit
+    Düzenle
+
+
+list/elapsed_so_far
+    ‹duration› so far
+    şu ana kadar ‹duration›
+
+
+list/failed_no_reply
+    Failed, no reply
+    Başarısız oldu, yanıt yok
+
+
+list/file_gone
+    A file it carried is gone.
+    Mesajdaki bir dosya artık yok.
+
+
+list/file_size_bytes
+    ‹number› B
+    ‹number› B
+
+
+list/file_size_kilobytes
+    ‹number› KB
+    ‹number› KB
+
+
+list/file_size_megabytes
+    ‹number› MB
+    ‹number› MB
+
+
+list/form_answered
+    Answered 3 of 3 questions
+    3 sorudan 3 tanesi cevaplandı
+
+    Answered 3 of 1 question
+    1 sorudan 3 tanesi cevaplandı
+
+    Answered 3 of 2 questions
+    2 sorudan 3 tanesi cevaplandı
+
+    Answered 3 of 5 questions
+    5 sorudan 3 tanesi cevaplandı
+
+    Answered 1 of 3 questions
+    3 sorudan 1 tanesi cevaplandı
+
+    Answered 1 of 1 question
+    1 sorudan 1 tanesi cevaplandı
+
+    Answered 1 of 2 questions
+    2 sorudan 1 tanesi cevaplandı
+
+    Answered 1 of 5 questions
+    5 sorudan 1 tanesi cevaplandı
+
+    Answered 2 of 3 questions
+    3 sorudan 2 tanesi cevaplandı
+
+    Answered 2 of 1 question
+    1 sorudan 2 tanesi cevaplandı
+
+    Answered 2 of 2 questions
+    2 sorudan 2 tanesi cevaplandı
+
+    Answered 2 of 5 questions
+    5 sorudan 2 tanesi cevaplandı
+
+    Answered 5 of 3 questions
+    3 sorudan 5 tanesi cevaplandı
+
+    Answered 5 of 1 question
+    1 sorudan 5 tanesi cevaplandı
+
+    Answered 5 of 2 questions
+    2 sorudan 5 tanesi cevaplandı
+
+    Answered 5 of 5 questions
+    5 sorudan 5 tanesi cevaplandı
+
+
+list/from_your_call
+    From your call
+    Aramanızdan
+
+
+list/host_handover
+    This Fonso’s host didn’t come back in time.
+    Bu Fonsoyu çalıştıran program zamanında geri gelmedi.
+
+
+list/host_policy
+    A policy on the Fonso’s host doesn’t allow this message.
+    Fonsoyu çalıştıran programdaki bir kural bu mesaja izin vermiyor.
+
+
+list/host_setup
+    The Fonso’s host isn’t set up correctly.
+    Fonsoyu çalıştıran program doğru ayarlanmamış.
+
+
+list/host_version
+    The Fonso’s host runs a version that isn’t supported.
+    Fonsoyu çalıştıran programın bu sürümü desteklenmiyor.
+
+
+list/message_expired
+    It waited too long to be delivered.
+    Mesaj çok uzun süre bekledi ve iletilemedi.
+
+
+list/message_superseded
+    Another message took its place.
+    Bu mesajın yerini başka bir mesaj aldı.
+
+
+list/message_withdrawn
+    It was withdrawn before it reached this Fonso.
+    Mesaj bu Fonsoya ulaşmadan geri alındı.
+
+
+list/moved
+    This Fonso now lives on another computer, and this app can’t read its chat there yet.
+    Bu Fonso artık başka bir bilgisayarda. Bu uygulama, Fonsonun sohbetini orada henüz okuyamıyor.
+
+
+list/no_allowed_account
+    There is no model account this Fonso may use.
+    Bu Fonsonun kullanmasına izin verilen bir model hesabı yok.
+
+
+list/no_chosen_account
+    No model account could be chosen for this Fonso when its turn came.
+    Sıra bu Fonsoya geldiğinde, onun için bir model hesabı seçilemedi.
+
+
+list/not_checked
+    A part of CortexKit couldn’t check your message.
+    CortexKit bölümlerinden biri mesajınızı kontrol edemedi.
+
+
+list/not_deleted
+    Not deleted: ‹reason›
+    Silinmedi: ‹reason›
+
+
+list/on_ask
+    On an ask
+    Bir soruya yazıldı
+
+
+list/program_not_running
+    ‹program› isn’t running right now. The chat goes on when it’s back.
+    ‹program› şu anda çalışmıyor. Yeniden çalışınca sohbet devam edecek.
+
+
+list/program_switched_off
+    The program for this chat was switched off.
+    Bu sohbetin programı kapatılmıştı.
+
+
+list/resend_message
+    Send again
+    Yeniden gönder
+
+
+list/room_posts
+    3 posts
+    3 mesaj
+
+    1 post
+    1 mesaj
+
+    2 posts
+    2 mesaj
+
+    5 posts
+    5 mesaj
+
+
+list/runner_restarting
+    This Fonso was restarting and didn’t come back in time.
+    Bu Fonso yeniden başlıyordu ve zamanında geri gelmedi.
+
+
+list/said_on_call
+    Said on a call
+    Aramada söylendi
+
+
+list/send_failed
+    Couldn’t be sent
+    Gönderilemedi
+
+
+list/send_queued
+    Queued: sends when ‹recipient› finishes this turn
+    Sırada: ‹recipient› bu yanıtı bitirince gönderilecek
+
+
+list/send_sending
+    Sending…
+    Gönderiliyor…
+
+
+list/send_unconfirmed
+    May not have arrived
+    Ulaşmamış olabilir
+
+
+list/sender_unknown
+    Unknown
+    Bilinmiyor
+
+
+list/session_ended
+    The chat ended before it was delivered.
+    Mesaj iletilmeden sohbet sona erdi.
+
+
+list/session_moving
+    This Fonso was still moving or changing its program.
+    Bu Fonso hâlâ taşınıyordu veya programı değiştiriliyordu.
+
+
+list/stands_still
+    New messages aren’t coming in right now. The app tries again.
+    Şu anda yeni mesaj gelmiyor. Uygulama yeniden deneyecek.
+
+
+list/steering_expired
+    The turn it was meant for ended first.
+    İlgili yanıt, mesaj ulaşmadan sona erdi.
+
+
+list/still_running
+    Still running
+    Hâlâ çalışıyor
+
+
+list/stopped_without_part
+    Stopped. The model didn’t get this part of the reply.
+    Durduruldu. Yanıtın bu bölümü modele ulaşmadı.
+
+
+list/unreadable_part
+    This part of the chat can’t be read.
+    Sohbetin bu bölümü okunamıyor.
+
+
+list/unsupported_part
+    This version of Alfonso can’t show this.
+    Alfonso uygulamasının bu sürümü bunu gösteremiyor.
+
+
+list/update_computer
+    Update CortexKit on ‹computer› to read this chat.
+    Bu sohbeti okumak için ‹computer› üzerinde CortexKit yazılımını güncelleyin.
+
+
+list/vault_unreachable
+    The Credential Vault on the Fonso’s computer couldn’t be reached.
+    Fonsonun bilgisayarındaki Kimlik Bilgileri Kasası bölümüne ulaşılamadı.
+
+
+list/views_not_running
+    Chat Views isn’t running right now.
+    Sohbet Görünümleri bölümü şu anda çalışmıyor.
+
+
+list/watch_matched
+    Watch matched
+    Beklenen metin geldi
+
+
+list/withdraw_asking
+    Taking back…
+    Geri alınıyor…
+
+
+list/withdraw_checking
+    Checking whether the message was taken back…
+    Mesajın geri alınıp alınmadığı kontrol ediliyor…
+
+
+list/withdraw_delivered
+    Too late: the message was already delivered.
+    Artık çok geç: mesaj ulaştı bile.
+
+
+list/withdraw_not_saved
+    Couldn’t save the change. The message is still waiting.
+    Değişiklik kaydedilemedi. Mesaj hâlâ bekliyor.
+
+
+list/withdraw_removed
+    Taken back
+    Geri alındı
+
+
+list/withdraw_unavailable
+    The message is still waiting. Try again.
+    Mesaj hâlâ bekliyor. Yeniden deneyin.
+
+
+list/withdraw_unsupported
+    This chat can’t take the message back.
+    Bu sohbette mesaj geri alınamıyor.
+
+
+list/worker_failed
+    Failed
+    Başarısız oldu
+
+
+list/worker_pending
+    Pending
+    Bekliyor
+
+
+list/worker_running
+    Running
+    Sürüyor
+
+
+list/worker_stopped
+    Stopped
+    Durduruldu
+
+
+rows/approval_closed
+    This approval is no longer waiting.
+    Bu onay isteği artık beklemiyor.
+
+
+rows/ask_past_person
+    Asked you
+    Size sordu
+
+
+rows/ask_present_person
+    Asks you
+    Size soruyor
+
+
+rows/ask_stub_fonso
+    Asked ‹recipient›: ‹question›
+    ‹recipient› adlı Fonsoya sordu: ‹question›
+
+    Asked another Fonso: ‹question›
+    Başka bir Fonsoya sordu: ‹question›
+
+
+rows/ask_stub_person
+    Asked you: ‹question›
+    Size sordu: ‹question›
+
+
+rows/ask_unavailable
+    The ask can’t be opened.
+    Soru açılamıyor.
+
+
+rows/call_failed
+    Failed
+    Başarısız oldu
+
+
+rows/call_no_answer
+    No answer
+    Yanıt yok
+
+
+rows/call_not_run
+    Not run
+    Çalıştırılmadı
+
+
+rows/call_refused
+    Refused
+    Reddedildi
+
+
+rows/call_stopped
+    Stopped
+    Durduruldu
+
+
+rows/command_ended
+    Ended · took ‹time›
+    Sona erdi · ‹time› sürdü
+
+    Ended
+    Sona erdi
+
+
+rows/command_exit
+    Exit ‹code› · took ‹time›
+    Çıkış kodu: ‹code› · ‹time› sürdü
+
+    Exit ‹code›
+    Çıkış kodu: ‹code›
+
+
+rows/command_failed
+    Failed · took ‹time›
+    Başarısız oldu · ‹time› sürdü
+
+    Failed
+    Başarısız oldu
+
+
+rows/command_killed
+    Killed after ‹time›
+    ‹time› sonra zorla durduruldu
+
+    Killed
+    Zorla durduruldu
+
+
+rows/command_output_cut
+    The record holds only the end of the output.
+    Kayıtta çıktının yalnızca son bölümü var.
+
+
+rows/command_running
+    Still running, ‹time› so far
+    Hâlâ çalışıyor · ‹time› geçti
+
+    Still running
+    Hâlâ çalışıyor
+
+
+rows/command_timed_out
+    Timed out after ‹time›
+    Süresi dolunca durduruldu · ‹time› sürdü
+
+    Timed out
+    Süresi dolunca durduruldu
+
+
+rows/command_watch_matched
+    Watch matched · Still running, ‹time› so far
+    Beklenen metin geldi · Hâlâ çalışıyor · ‹time› geçti
+
+    Watch matched · Still running
+    Beklenen metin geldi · Hâlâ çalışıyor
+
+
+rows/copy_card
+    Copy
+    Kopyala
+
+
+rows/delivery_arrived
+    Arrived ‹clock›
+    Geldi: ‹clock›
+
+    Arrived
+    Geldi
+
+
+rows/delivery_with_result
+    Arrived with a result ‹clock›
+    Bir sonuçla birlikte geldi: ‹clock›
+
+    Arrived with a result
+    Bir sonuçla birlikte geldi
+
+
+rows/delivery_woken
+    Woken ‹clock›
+    Uyandırıldı: ‹clock›
+
+    Woken
+    Uyandırıldı
+
+
+rows/event_answered
+    Answered ‹clock›
+    Cevaplandı: ‹clock›
+
+
+rows/event_asked
+    Asked ‹clock›
+    Soruldu: ‹clock›
+
+
+rows/event_delivered
+    Delivered ‹clock›
+    Teslim edildi: ‹clock›
+
+
+rows/event_posted
+    Posted ‹clock›
+    Yazıldı: ‹clock›
+
+
+rows/event_requested
+    Requested ‹clock›
+    İstendi: ‹clock›
+
+
+rows/event_sent
+    Sent ‹clock›
+    Gönderildi: ‹clock›
+
+
+rows/mark_approval
+    Approval
+    Onay
+
+
+rows/mark_ask
+    Your ask
+    Size sorulan soru
+
+
+rows/mark_automation
+    Automation
+    Otomasyon
+
+
+rows/mark_command
+    Command
+    Komut
+
+
+rows/mark_message
+    Message
+    Mesaj
+
+
+rows/mark_notice
+    Notice
+    Duyuru
+
+
+rows/mark_rooms
+    Rooms
+    Odalar
+
+
+rows/mark_sidekick
+    Sidekick
+    Sidekick
+
+
+rows/mark_worker
+    Work delivered
+    İş teslim edildi
+
+
+rows/mark_worker_asks
+    Worker asks
+    Yardımcı ajan soruyor
+
+
+rows/message_changed_by
+    Changed by ‹modules›
+    Değiştiren: ‹modules›
+
+
+rows/notice_excerpt
+    This is the start of the notice; the chat holds no more of it.
+    Sohbette duyurunun yalnızca başı var.
+
+
+rows/notice_others
+    This arrived together with 3 other things; all of it is shown.
+    Bununla birlikte 3 öğe daha geldi; hepsi gösteriliyor.
+
+    This arrived together with 1 other thing; both are shown.
+    Bununla birlikte 1 öğe daha geldi; ikisi de gösteriliyor.
+
+    This arrived together with 2 other things; all of it is shown.
+    Bununla birlikte 2 öğe daha geldi; hepsi gösteriliyor.
+
+    This arrived together with 5 other things; all of it is shown.
+    Bununla birlikte 5 öğe daha geldi; hepsi gösteriliyor.
+
+
+rows/stretch_arrived
+    3 arrived
+    3 öğe geldi
+
+    1 arrived
+    1 öğe geldi
+
+    2 arrived
+    2 öğe geldi
+
+    5 arrived
+    5 öğe geldi
+
+
+rows/stretch_more
+    and 3 more
+    ve 3 tür iş daha
+
+    and 1 more
+    ve 1 tür iş daha
+
+    and 2 more
+    ve 2 tür iş daha
+
+    and 5 more
+    ve 5 tür iş daha
+
+
+rows/stretch_thought
+    Thought
+    Düşündü
+
+
+rows/thinking
+    Thinking
+    Düşünüyor
+
+
+rows/woke_line
+    Woke ‹agent› at ‹clock›
+    ‹agent› uyandırıldı: ‹clock›
+
+
+rows/working
+    Working
+    Çalışıyor
+
+
+rows/writing
+    Writing
+    Yazıyor
+
+
+served/change_automation_did
+    Changed 3 automations
+    3 otomasyonu değiştirdi
+
+    Changed 3 flows
+    3 otomasyonu değiştirdi
+
+    Changed 1 automation
+    1 otomasyonu değiştirdi
+
+    Changed 1 flow
+    1 otomasyonu değiştirdi
+
+    Changed 2 automations
+    2 otomasyonu değiştirdi
+
+    Changed 2 flows
+    2 otomasyonu değiştirdi
+
+    Changed 5 automations
+    5 otomasyonu değiştirdi
+
+    Changed 5 flows
+    5 otomasyonu değiştirdi
+
+
+served/change_automation_now
+    Changing ‹thing›
+    Değiştiriyor: ‹thing›
+
+    Changing
+    Bir otomasyonu değiştiriyor
+
+
+served/check_automation_did
+    Checked automations 3 times
+    Otomasyonlara 3 kez baktı
+
+    Checked flows 3 times
+    Otomasyonlara 3 kez baktı
+
+    Checked automations
+    Otomasyonlara baktı
+
+    Checked flows
+    Otomasyonlara baktı
+
+    Checked automations 2 times
+    Otomasyonlara 2 kez baktı
+
+    Checked flows 2 times
+    Otomasyonlara 2 kez baktı
+
+    Checked automations 5 times
+    Otomasyonlara 5 kez baktı
+
+    Checked flows 5 times
+    Otomasyonlara 5 kez baktı
+
+
+served/check_automation_now
+    Checking automations ‹thing›
+    Otomasyonlara bakıyor: ‹thing›
+
+    Checking automations
+    Otomasyonlara bakıyor
+
+    Checking flows ‹thing›
+    Otomasyonlara bakıyor: ‹thing›
+
+    Checking flows
+    Otomasyonlara bakıyor
+
+
+served/check_command_did
+    Checked on 3 commands
+    3 komutu kontrol etti
+
+    Checked on 1 command
+    1 komutu kontrol etti
+
+    Checked on 2 commands
+    2 komutu kontrol etti
+
+    Checked on 5 commands
+    5 komutu kontrol etti
+
+
+served/check_command_now
+    Checking on ‹thing›
+    Kontrol ediyor: ‹thing›
+
+    Checking on a command
+    Bir komutu kontrol ediyor
+
+
+served/list_folder_did
+    Listed 3 folders
+    3 klasörü listeledi
+
+    Listed 1 folder
+    1 klasörü listeledi
+
+    Listed 2 folders
+    2 klasörü listeledi
+
+    Listed 5 folders
+    5 klasörü listeledi
+
+
+served/list_folder_now
+    Reading ‹thing›
+    Okuyor: ‹thing›
+
+    Reading
+    Klasör içeriğini okuyor
+
+
+served/preview_automation_did
+    Previewed 3 automations
+    3 otomasyonun ön izlemesini yaptı
+
+    Previewed 3 flows
+    3 otomasyonun ön izlemesini yaptı
+
+    Previewed 1 automation
+    1 otomasyonun ön izlemesini yaptı
+
+    Previewed 1 flow
+    1 otomasyonun ön izlemesini yaptı
+
+    Previewed 2 automations
+    2 otomasyonun ön izlemesini yaptı
+
+    Previewed 2 flows
+    2 otomasyonun ön izlemesini yaptı
+
+    Previewed 5 automations
+    5 otomasyonun ön izlemesini yaptı
+
+    Previewed 5 flows
+    5 otomasyonun ön izlemesini yaptı
+
+
+served/preview_automation_now
+    Previewing ‹thing›
+    Ön izlemesini yapıyor: ‹thing›
+
+    Previewing
+    Bir otomasyonun ön izlemesini yapıyor
+
+
+served/read_file_did
+    Read 3 files
+    3 dosya okudu
+
+    Read 1 file
+    1 dosya okudu
+
+    Read 2 files
+    2 dosya okudu
+
+    Read 5 files
+    5 dosya okudu
+
+
+served/read_file_now
+    Reading ‹thing›
+    Okuyor: ‹thing›
+
+    Reading
+    Dosya okuyor
+
+
+served/read_issue_did
+    Read 3 issues
+    3 “issue” kaydı okudu
+
+    Read 1 issue
+    1 “issue” kaydı okudu
+
+    Read 2 issues
+    2 “issue” kaydı okudu
+
+    Read 5 issues
+    5 “issue” kaydı okudu
+
+
+served/read_issue_now
+    Reading ‹thing›
+    Okuyor: ‹thing›
+
+    Reading
+    “Issue” kaydı okuyor
+
+
+served/read_pull_request_did
+    Read 3 pull requests
+    3 “pull request” kaydı okudu
+
+    Read 1 pull request
+    1 “pull request” kaydı okudu
+
+    Read 2 pull requests
+    2 “pull request” kaydı okudu
+
+    Read 5 pull requests
+    5 “pull request” kaydı okudu
+
+
+served/read_pull_request_now
+    Reading ‹thing›
+    Okuyor: ‹thing›
+
+    Reading
+    “Pull request” kaydı okuyor
+
+
+served/read_result_did
+    Read 3 result parts
+    3 sonuç parçası okudu
+
+    Read 1 result part
+    1 sonuç parçası okudu
+
+    Read 2 result parts
+    2 sonuç parçası okudu
+
+    Read 5 result parts
+    5 sonuç parçası okudu
+
+
+served/read_result_now
+    Reading ‹thing›
+    Okuyor: ‹thing›
+
+    Reading
+    Program sonucunu okuyor
+
+
+served/run_program_did
+    Ran 3 programs
+    3 program çalıştırdı
+
+    Ran 1 program
+    1 program çalıştırdı
+
+    Ran 2 programs
+    2 program çalıştırdı
+
+    Ran 5 programs
+    5 program çalıştırdı
+
+
+served/run_program_now
+    Running ‹thing›
+    Çalıştırıyor: ‹thing›
+
+    Running
+    Program çalıştırıyor
+
+
+served/search_code_did
+    Searched code 3 times
+    Kodda 3 kez arama yaptı
+
+    Searched code
+    Kodda arama yaptı
+
+    Searched code 2 times
+    Kodda 2 kez arama yaptı
+
+    Searched code 5 times
+    Kodda 5 kez arama yaptı
+
+
+served/search_code_now
+    Searching code ‹thing›
+    Kodda arıyor: ‹thing›
+
+    Searching code
+    Kodda arama yapıyor
+
+
+served/search_did
+    Searched 3 times
+    3 kez arama yaptı
+
+    Searched
+    Arama yaptı
+
+    Searched 2 times
+    2 kez arama yaptı
+
+    Searched 5 times
+    5 kez arama yaptı
+
+
+served/search_now
+    Searching ‹thing›
+    Arıyor: ‹thing›
+
+    Searching
+    Arama yapıyor
+
+
+served/search_web_did
+    Searched the web 3 times
+    İnternette 3 kez arama yaptı
+
+    Searched the web
+    İnternette arama yaptı
+
+    Searched the web 2 times
+    İnternette 2 kez arama yaptı
+
+    Searched the web 5 times
+    İnternette 5 kez arama yaptı
+
+
+served/search_web_now
+    Searching the web ‹thing›
+    İnternette arıyor: ‹thing›
+
+    Searching the web
+    İnternette arama yapıyor
+
+
+served/stop_command_did
+    Stopped 3 commands
+    3 komutu durdurdu
+
+    Stopped 1 command
+    1 komutu durdurdu
+
+    Stopped 2 commands
+    2 komutu durdurdu
+
+    Stopped 5 commands
+    5 komutu durdurdu
+
+
+served/stop_command_now
+    Stopping ‹thing›
+    Durduruyor: ‹thing›
+
+    Stopping
+    Bir komutu durduruyor
+
+
+served/try_read_file_did
+    Tried to read 3 files
+    3 dosyayı okumayı denedi
+
+    Tried to read 1 file
+    1 dosyayı okumayı denedi
+
+    Tried to read 2 files
+    2 dosyayı okumayı denedi
+
+    Tried to read 5 files
+    5 dosyayı okumayı denedi
+
+
+served/try_read_file_now
+    Reading ‹thing›
+    Okumayı deniyor: ‹thing›
+
+    Reading
+    Dosya okumayı deniyor
+
+
+served/try_stop_command_did
+    Tried to stop 3 commands
+    3 komutu durdurmayı denedi
+
+    Tried to stop 1 command
+    1 komutu durdurmayı denedi
+
+    Tried to stop 2 commands
+    2 komutu durdurmayı denedi
+
+    Tried to stop 5 commands
+    5 komutu durdurmayı denedi
+
+
+served/try_stop_command_now
+    Stopping ‹thing›
+    Durdurmayı deniyor: ‹thing›
+
+    Stopping
+    Bir komutu durdurmayı deniyor
+
+
+served/wait_command_did
+    Waited for 3 commands
+    3 komutu bekledi
+
+    Waited for 1 command
+    1 komutu bekledi
+
+    Waited for 2 commands
+    2 komutu bekledi
+
+    Waited for 5 commands
+    5 komutu bekledi
+
+
+served/wait_command_now
+    Waiting for ‹thing›
+    Şunu bekliyor: ‹thing›
+
+    Waiting for a command
+    Bir komutu bekliyor
+
+
+steps/answer_review_now
+    Answering a note
+    Bir notu yanıtlıyor
+
+
+steps/ask_closed_now
+    Closing the ask
+    Soruyu kapatıyor
+
+
+steps/ask_closed_title
+    Closed the ask
+    Soruyu kapatma
+
+
+steps/ask_fonso_now
+    Asking ‹recipient›
+    ‹recipient› adlı Fonsoya soru soruyor
+
+    Asking its Fonso
+    Fonsosuna soru soruyor
+
+
+steps/ask_fonso_replied_now
+    Answering ‹recipient›’s note
+    ‹recipient› adlı Fonsonun notunu yanıtlıyor
+
+    Answering its Fonso’s note
+    Fonsosunun notunu yanıtlıyor
+
+
+steps/ask_fonso_replied_title
+    Answered ‹recipient›’s note
+    ‹recipient› adlı Fonsonun notunu yanıtlama
+
+    Answered its Fonso’s note
+    Fonsosunun notunu yanıtlama
+
+
+steps/ask_fonso_title
+    Asked ‹recipient›
+    ‹recipient› adlı Fonsoya soru sorma
+
+    Asked its Fonso
+    Fonsosuna soru sorma
+
+
+steps/ask_listed_now
+    Listing asks
+    Soruları listeliyor
+
+
+steps/ask_listed_title
+    Listed asks
+    Soruları listeleme
+
+
+steps/ask_made_did
+    Asked 3 questions
+    3 soru sordu
+
+    Asked 1 question
+    1 soru sordu
+
+    Asked 2 questions
+    2 soru sordu
+
+    Asked 5 questions
+    5 soru sordu
+
+
+steps/ask_person_now
+    Asking you
+    Size soru soruyor
+
+
+steps/ask_person_replied_now
+    Answering your note on the ask
+    Sorudaki notunuzu yanıtlıyor
+
+
+steps/ask_person_replied_title
+    Answered your note on the ask
+    Sorudaki notunuzu yanıtlama
+
+
+steps/ask_person_title
+    Asked you
+    Size soru sorma
+
+
+steps/ask_read_now
+    Reading an ask
+    Soruyu okuyor
+
+
+steps/ask_read_title
+    Read an ask
+    Soruyu okuma
+
+
+steps/ask_updated_did
+    Updated 3 asks
+    3 soruyu güncelledi
+
+    Updated 1 ask
+    1 soruyu güncelledi
+
+    Updated 2 asks
+    2 soruyu güncelledi
+
+    Updated 5 asks
+    5 soruyu güncelledi
+
+
+steps/ask_updated_now
+    Updating the ask
+    Soruyu güncelliyor
+
+
+steps/ask_updated_title
+    Updated the ask
+    Soruyu güncelleme
+
+
+steps/automation_now
+    Managing automations
+    Otomasyonları yönetiyor
+
+
+steps/automation_title
+    Automation: ‹action›
+    Otomasyon: ‹action›
+
+
+steps/board_changes
+    3 changes
+    3 değişiklik
+
+    1 change
+    1 değişiklik
+
+    2 changes
+    2 değişiklik
+
+    5 changes
+    5 değişiklik
+
+
+steps/board_read_did
+    Read the board 3 times
+    Panoyu 3 kez okudu
+
+    Read the board
+    Panoyu okudu
+
+    Read the board 2 times
+    Panoyu 2 kez okudu
+
+    Read the board 5 times
+    Panoyu 5 kez okudu
+
+
+steps/board_read_now
+    Reading the board
+    Panoyu okuyor
+
+
+steps/board_read_title
+    Read the board
+    Panoyu okuma
+
+
+steps/board_update_did
+    Updated the board 3 times
+    Panoyu 3 kez güncelledi
+
+    Updated the board
+    Panoyu güncelledi
+
+    Updated the board 2 times
+    Panoyu 2 kez güncelledi
+
+    Updated the board 5 times
+    Panoyu 5 kez güncelledi
+
+
+steps/board_update_now
+    Updating the board
+    Panoyu güncelliyor
+
+
+steps/board_update_title
+    Update the board
+    Panoyu güncelleme
+
+
+steps/browser_now
+    Using the browser
+    Tarayıcıyı kullanıyor
+
+
+steps/command_check_now
+    Checking a background command
+    Arka plan komutunu kontrol ediyor
+
+
+steps/command_check_title
+    Check a background command
+    Arka plan komutunu kontrol etme
+
+
+steps/command_stop_did
+    Stopped 3 commands
+    3 komutu durdurdu
+
+    Stopped 1 command
+    1 komutu durdurdu
+
+    Stopped 2 commands
+    2 komutu durdurdu
+
+    Stopped 5 commands
+    5 komutu durdurdu
+
+
+steps/command_stop_now
+    Stopping a background command
+    Arka plan komutunu durduruyor
+
+
+steps/command_stop_title
+    Stop a background command
+    Arka plan komutunu durdurma
+
+
+steps/command_wait_did
+    Waited on 3 commands
+    3 komutu bekledi
+
+    Waited on 1 command
+    1 komutu bekledi
+
+    Waited on 2 commands
+    2 komutu bekledi
+
+    Waited on 5 commands
+    5 komutu bekledi
+
+
+steps/command_wait_now
+    Waiting for a background command
+    Arka plan komutunu bekliyor
+
+
+steps/command_wait_title
+    Wait for a background command
+    Arka plan komutunu bekleme
+
+
+steps/computer_drag_title
+    Drag
+    Sürükleme
+
+
+steps/computer_keys_title
+    Press keys
+    Tuşlara basma
+
+
+steps/computer_list_title
+    List apps
+    Uygulamaları listeleme
+
+
+steps/computer_move_title
+    Move pointer
+    İmleci taşıma
+
+
+steps/computer_now
+    Using the computer
+    Bilgisayarı kullanıyor
+
+
+steps/computer_open_title
+    Open app
+    Uygulama açma
+
+
+steps/computer_press_title
+    Press
+    Tıklama
+
+
+steps/computer_read_now
+    Reading app
+    Uygulamaya bakıyor
+
+
+steps/computer_read_title
+    Read app
+    Uygulamaya bakma
+
+
+steps/computer_scroll_title
+    Scroll
+    Kaydırma
+
+
+steps/computer_type_title
+    Type
+    Metin yazma
+
+
+steps/computer_wait_title
+    Wait
+    Bekleme
+
+
+steps/edit_file_now
+    Editing ‹file›
+    ‹file› dosyasını düzenliyor
+
+
+steps/edit_file_title
+    ‹file›
+    ‹file›
+
+
+steps/edit_files_did
+    Edited 3 files
+    3 dosyayı düzenledi
+
+    Edited 1 file
+    1 dosyayı düzenledi
+
+    Edited 2 files
+    2 dosyayı düzenledi
+
+    Edited 5 files
+    5 dosyayı düzenledi
+
+
+steps/fonsos_list_now
+    Listing Fonsos
+    Fonsoları listeliyor
+
+
+steps/fonsos_list_title
+    List Fonsos
+    Fonsoları listeleme
+
+
+steps/generic_calls_did
+    Made 3 calls
+    3 araç çağrısı yaptı
+
+    Made 1 call
+    1 araç çağrısı yaptı
+
+    Made 2 calls
+    2 araç çağrısı yaptı
+
+    Made 5 calls
+    5 araç çağrısı yaptı
+
+
+steps/how_to_now
+    Looking up a how-to
+    Kılavuza bakıyor
+
+
+steps/how_to_title
+    Look up a how-to
+    Kılavuza bakma
+
+
+steps/memory_accept_did
+    Accepted 3 memory changes
+    3 bellek değişikliğini kabul etti
+
+    Accepted 1 memory change
+    1 bellek değişikliğini kabul etti
+
+    Accepted 2 memory changes
+    2 bellek değişikliğini kabul etti
+
+    Accepted 5 memory changes
+    5 bellek değişikliğini kabul etti
+
+
+steps/memory_accept_now
+    Accepting a proposed memory change
+    Önerilen bellek değişikliğini kabul ediyor
+
+
+steps/memory_accept_title
+    Accept a proposed memory change
+    Önerilen bellek değişikliğini kabul etme
+
+
+steps/memory_archive_did
+    Archived 3 memories
+    3 bellek kaydını arşivledi
+
+    Archived 1 memory
+    1 bellek kaydını arşivledi
+
+    Archived 2 memories
+    2 bellek kaydını arşivledi
+
+    Archived 5 memories
+    5 bellek kaydını arşivledi
+
+
+steps/memory_archive_now
+    Archiving a memory
+    Bellek kaydı arşivliyor
+
+
+steps/memory_archive_title
+    Archive a memory
+    Bellek kaydı arşivleme
+
+
+steps/memory_keep_did
+    Kept 3 memories unchanged
+    3 bellek kaydını aynen bıraktı
+
+    Kept 1 memory unchanged
+    1 bellek kaydını aynen bıraktı
+
+    Kept 2 memories unchanged
+    2 bellek kaydını aynen bıraktı
+
+    Kept 5 memories unchanged
+    5 bellek kaydını aynen bıraktı
+
+
+steps/memory_keep_now
+    Keeping a memory unchanged
+    Bellek kaydını aynen bırakıyor
+
+
+steps/memory_keep_title
+    Keep a memory unchanged
+    Bellek kaydını aynen bırakma
+
+
+steps/memory_merge_did
+    Merged memories
+    Bellek kayıtlarını birleştirdi
+
+
+steps/memory_merge_now
+    Merging memories
+    Bellek kayıtlarını birleştiriyor
+
+
+steps/memory_merge_title
+    Merge memories
+    Bellek kayıtlarını birleştirme
+
+
+steps/memory_other_did
+    Managed memories
+    Belleği yönetti
+
+
+steps/memory_other_now
+    Managing memories
+    Belleği yönetiyor
+
+
+steps/memory_other_title
+    Manage memories
+    Belleği yönetme
+
+
+steps/memory_read_did
+    Looked up memories
+    Belleğe baktı
+
+
+steps/memory_read_now
+    Looking up memories
+    Belleğe bakıyor
+
+
+steps/memory_read_title
+    Look up memories
+    Belleğe bakma
+
+
+steps/memory_update_did
+    Updated 3 memories
+    3 bellek kaydını güncelledi
+
+    Updated 1 memory
+    1 bellek kaydını güncelledi
+
+    Updated 2 memories
+    2 bellek kaydını güncelledi
+
+    Updated 5 memories
+    5 bellek kaydını güncelledi
+
+
+steps/memory_update_now
+    Updating a memory
+    Bellek kaydı güncelliyor
+
+
+steps/memory_update_title
+    Update a memory
+    Bellek kaydı güncelleme
+
+
+steps/memory_write_did
+    Saved 3 memories
+    3 bellek kaydı ekledi
+
+    Saved 1 memory
+    1 bellek kaydı ekledi
+
+    Saved 2 memories
+    2 bellek kaydı ekledi
+
+    Saved 5 memories
+    5 bellek kaydı ekledi
+
+
+steps/memory_write_now
+    Saving a memory
+    Bellek kaydı ekliyor
+
+
+steps/memory_write_title
+    Save a memory
+    Bellek kaydı ekleme
+
+
+steps/message_discard_now
+    Discarding a message
+    Gelen mesajı siliyor
+
+
+steps/message_discard_title
+    Discard a message
+    Gelen mesajı silme
+
+
+steps/messages_read_now
+    Reading messages
+    Gelen mesajları okuyor
+
+
+steps/messages_read_title
+    Read messages
+    Gelen mesajları okuma
+
+
+steps/name_missing
+    a Fonso
+    bir Fonso
+
+
+steps/note_dismiss_now
+    Dismissing notes
+    Notları kaldırıyor
+
+
+steps/note_dismiss_title
+    Dismiss notes
+    Notları kaldırma
+
+
+steps/note_read_now
+    Reading notes
+    Notları okuyor
+
+
+steps/note_read_title
+    Read notes
+    Notları okuma
+
+
+steps/note_update_now
+    Updating a note
+    Not güncelliyor
+
+
+steps/note_update_title
+    Update a note
+    Not güncelleme
+
+
+steps/note_write_now
+    Writing a note
+    Not yazıyor
+
+
+steps/note_write_title
+    Note
+    Not yazma
+
+
+steps/notice_send_did
+    Sent 3 notices
+    3 duyuru gönderdi
+
+    Sent 1 notice
+    1 duyuru gönderdi
+
+    Sent 2 notices
+    2 duyuru gönderdi
+
+    Sent 5 notices
+    5 duyuru gönderdi
+
+
+steps/notice_send_now
+    Sending a notice
+    Duyuru gönderiyor
+
+
+steps/notice_send_title
+    Notify
+    Duyuru gönderme
+
+
+steps/outputs_stamp_count
+    3 outputs
+    3 sonuç
+
+    1 output
+    1 sonuç
+
+    2 outputs
+    2 sonuç
+
+    5 outputs
+    5 sonuç
+
+
+steps/outputs_stamp_did
+    Stamped old outputs
+    Eski sonuçları işaretledi
+
+
+steps/outputs_stamp_now
+    Stamping old outputs
+    Eski sonuçları işaretliyor
+
+
+steps/outputs_stamp_title
+    Stamp old outputs
+    Eski sonuçları işaretleme
+
+
+steps/panel_ask_now
+    Asking the panel
+    Danışma kuruluna soruyor
+
+
+steps/panel_ask_title
+    Ask the panel
+    Danışma kuruluna sorma
+
+
+steps/panel_list_now
+    Listing consults
+    Danışmaları listeliyor
+
+
+steps/panel_list_title
+    List consults
+    Danışmaları listeleme
+
+
+steps/panel_pause_now
+    Pausing a consult
+    Danışmayı duraklatıyor
+
+
+steps/panel_pause_title
+    Pause a consult
+    Danışmayı duraklatma
+
+
+steps/panel_read_now
+    Reading a consult
+    Danışmayı okuyor
+
+
+steps/panel_read_title
+    Read a consult
+    Danışmayı okuma
+
+
+steps/panel_resume_now
+    Resuming a consult
+    Danışmayı kaldığı yerden sürdürüyor
+
+
+steps/panel_resume_title
+    Resume a consult
+    Danışmayı kaldığı yerden sürdürme
+
+
+steps/panel_stop_now
+    Stopping a consult
+    Danışmayı durduruyor
+
+
+steps/panel_stop_title
+    Stop a consult
+    Danışmayı durdurma
+
+
+steps/patch_many_now
+    Editing 3 files
+    3 dosyayı düzenliyor
+
+    Editing 1 file
+    1 dosyayı düzenliyor
+
+    Editing 2 files
+    2 dosyayı düzenliyor
+
+    Editing 5 files
+    5 dosyayı düzenliyor
+
+
+steps/patch_many_title
+    3 files
+    3 dosya
+
+    1 file
+    1 dosya
+
+    2 files
+    2 dosya
+
+    5 files
+    5 dosya
+
+
+steps/patch_now
+    Applying a patch
+    Dosya düzenliyor
+
+
+steps/patch_title
+    Patch
+    Dosya düzenleme
+
+
+steps/pm_send_did
+    Sent 3 PMs
+    3 özel mesaj gönderdi
+
+    Sent 1 PM
+    1 özel mesaj gönderdi
+
+    Sent 2 PMs
+    2 özel mesaj gönderdi
+
+    Sent 5 PMs
+    5 özel mesaj gönderdi
+
+
+steps/program_more_did
+    Read 3 result parts
+    3 sonuç parçası okudu
+
+    Read 1 result part
+    1 sonuç parçası okudu
+
+    Read 2 result parts
+    2 sonuç parçası okudu
+
+    Read 5 result parts
+    5 sonuç parçası okudu
+
+
+steps/program_more_now
+    Reading more of a program’s result
+    Program sonucunun devamını okuyor
+
+
+steps/program_more_title
+    Read more of a program’s result
+    Program sonucunun devamını okuma
+
+
+steps/program_run_did
+    Ran 3 programs
+    3 program çalıştırdı
+
+    Ran 1 program
+    1 program çalıştırdı
+
+    Ran 2 programs
+    2 program çalıştırdı
+
+    Ran 5 programs
+    5 program çalıştırdı
+
+
+steps/program_run_now
+    Running a program
+    Program çalıştırıyor
+
+
+steps/program_run_title
+    Run a program
+    Program çalıştırma
+
+
+steps/read_file_now
+    Reading ‹file›
+    ‹file› dosyasını okuyor
+
+
+steps/read_file_title
+    ‹file›
+    ‹file›
+
+
+steps/read_files_did
+    Read 3 files
+    3 dosya okudu
+
+    Read 1 file
+    1 dosya okudu
+
+    Read 2 files
+    2 dosya okudu
+
+    Read 5 files
+    5 dosya okudu
+
+
+steps/read_history_now
+    Reading older history
+    Sohbetin eski bölümlerini okuyor
+
+
+steps/read_history_title
+    Read older history
+    Sohbetin eski bölümlerini okuma
+
+
+steps/read_lines
+    lines 3–3
+    satır 3–3
+
+    lines 3–1
+    satır 3–1
+
+    lines 3–2
+    satır 3–2
+
+    lines 3–5
+    satır 3–5
+
+    lines 3–
+    satır 3–
+
+    lines 1–3
+    satır 1–3
+
+    lines 1–1
+    satır 1–1
+
+    lines 1–2
+    satır 1–2
+
+    lines 1–5
+    satır 1–5
+
+    lines 1–
+    satır 1–
+
+    lines 2–3
+    satır 2–3
+
+    lines 2–1
+    satır 2–1
+
+    lines 2–2
+    satır 2–2
+
+    lines 2–5
+    satır 2–5
+
+    lines 2–
+    satır 2–
+
+    lines 5–3
+    satır 5–3
+
+    lines 5–1
+    satır 5–1
+
+    lines 5–2
+    satır 5–2
+
+    lines 5–5
+    satır 5–5
+
+    lines 5–
+    satır 5–
+
+
+steps/read_symbol_now
+    Reading a symbol
+    Kod sembolü okuyor
+
+
+steps/read_symbol_title
+    Read a symbol
+    Kod sembolü okuma
+
+
+steps/reminder_did
+    Set 3 reminders
+    3 hatırlatma kurdu
+
+    Set 1 reminder
+    1 hatırlatma kurdu
+
+    Set 2 reminders
+    2 hatırlatma kurdu
+
+    Set 5 reminders
+    5 hatırlatma kurdu
+
+
+steps/reminder_now
+    Setting a reminder
+    Hatırlatma kuruyor
+
+
+steps/reminder_title
+    Set a reminder
+    Hatırlatma kurma
+
+
+steps/research_now
+    Asking sidekick
+    Sidekick ajanına soruyor
+
+
+steps/research_tasks
+    3 tasks
+    3 görev
+
+    1 task
+    1 görev
+
+    2 tasks
+    2 görev
+
+    5 tasks
+    5 görev
+
+
+steps/research_title
+    Research
+    Araştırma
+
+
+steps/room_close_now
+    Closing a room
+    Odayı kapatıyor
+
+
+steps/room_close_title
+    Closed a room
+    Odayı kapatma
+
+
+steps/room_create_now
+    Opening a room
+    Yeni oda açıyor
+
+
+steps/room_create_title
+    Opened a room
+    Yeni oda açma
+
+
+steps/room_invite_now
+    Inviting to a room
+    Odaya davet ediyor
+
+
+steps/room_invite_title
+    Invited to a room
+    Odaya davet etme
+
+
+steps/room_join_now
+    Joining a room
+    Odaya katılıyor
+
+
+steps/room_join_title
+    Joined a room
+    Odaya katılma
+
+
+steps/room_leave_now
+    Managing rooms
+    Odaları yönetiyor
+
+
+steps/room_leave_title
+    Left a room
+    Odadan ayrılma
+
+
+steps/room_list_now
+    Listing rooms
+    Odaları listeliyor
+
+
+steps/room_list_title
+    Listed rooms
+    Odaları listeleme
+
+
+steps/room_mute_now
+    Muting a room
+    Odayı sessize alıyor
+
+
+steps/room_mute_title
+    Muted a room
+    Odayı sessize alma
+
+
+steps/room_post_did
+    Wrote to 3 rooms
+    3 odaya yazdı
+
+    Wrote to 1 room
+    1 odaya yazdı
+
+    Wrote to 2 rooms
+    2 odaya yazdı
+
+    Wrote to 5 rooms
+    5 odaya yazdı
+
+
+steps/room_post_now
+    Posting in a room
+    Odaya yazıyor
+
+
+steps/room_post_title
+    Room post
+    Odaya yazma
+
+
+steps/room_read_did
+    Read 3 rooms
+    3 odanın mesajlarını okudu
+
+    Read 1 room
+    1 odanın mesajlarını okudu
+
+    Read 2 rooms
+    2 odanın mesajlarını okudu
+
+    Read 5 rooms
+    5 odanın mesajlarını okudu
+
+
+steps/room_read_now
+    Reading a room
+    Oda mesajlarını okuyor
+
+
+steps/room_read_title
+    Read a room
+    Oda mesajlarını okuma
+
+
+steps/room_unmute_now
+    Unmuting a room
+    Odayı sessizden çıkarıyor
+
+
+steps/room_unmute_title
+    Unmuted a room
+    Odayı sessizden çıkarma
+
+
+steps/room_urgent_now
+    Posting in a room
+    Odaya yazıyor
+
+
+steps/room_urgent_title
+    Room post · urgent
+    Odaya yazma · acil
+
+
+steps/rooms_manage_did
+    Managed rooms
+    Odaları yönetti
+
+
+steps/run_commands_did
+    Ran 3 commands
+    3 komut çalıştırdı
+
+    Ran 1 command
+    1 komut çalıştırdı
+
+    Ran 2 commands
+    2 komut çalıştırdı
+
+    Ran 5 commands
+    5 komut çalıştırdı
+
+
+steps/search_did
+    Searched 3 times
+    3 kez arama yaptı
+
+    Searched 1 time
+    1 kez arama yaptı
+
+    Searched 2 times
+    2 kez arama yaptı
+
+    Searched 5 times
+    5 kez arama yaptı
+
+
+steps/search_now
+    Searching ‹query›
+    Arıyor: ‹query›
+
+
+steps/search_pattern_now
+    Searching ‹pattern›
+    Kodda arıyor: ‹pattern›
+
+
+steps/search_web_did
+    Searched the web 3 times
+    İnternette 3 kez arama yaptı
+
+    Searched the web
+    İnternette arama yaptı
+
+    Searched the web 2 times
+    İnternette 2 kez arama yaptı
+
+    Searched the web 5 times
+    İnternette 5 kez arama yaptı
+
+
+steps/sidekick_did
+    Asked sidekick 3 times
+    Sidekick ajanına 3 kez sordu
+
+    Asked sidekick
+    Sidekick ajanına sordu
+
+    Asked sidekick 2 times
+    Sidekick ajanına 2 kez sordu
+
+    Asked sidekick 5 times
+    Sidekick ajanına 5 kez sordu
+
+
+steps/trace_symbol_now
+    Tracing ‹symbol›
+    Kod bağlantılarını izliyor: ‹symbol›
+
+
+steps/unknown_tool_did
+    Called ‹tool› 3 times
+    ‹tool› aracını 3 kez çağırdı
+
+    Called ‹tool›
+    ‹tool› aracını çağırdı
+
+    Called ‹tool› 2 times
+    ‹tool› aracını 2 kez çağırdı
+
+    Called ‹tool› 5 times
+    ‹tool› aracını 5 kez çağırdı
+
+
+steps/unknown_tool_now
+    Calling ‹tool›
+    ‹tool› aracını çağırıyor
+
+
+steps/unseen_tool_now
+    Using ‹tool›
+    ‹tool› aracını kullanıyor
+
+
+steps/use_browser_did
+    Used the browser 3 times
+    Tarayıcıyı 3 kez kullandı
+
+    Used the browser
+    Tarayıcıyı kullandı
+
+    Used the browser 2 times
+    Tarayıcıyı 2 kez kullandı
+
+    Used the browser 5 times
+    Tarayıcıyı 5 kez kullandı
+
+
+steps/use_computer_did
+    Used the computer 3 times
+    Bilgisayarı 3 kez kullandı
+
+    Used the computer
+    Bilgisayarı kullandı
+
+    Used the computer 2 times
+    Bilgisayarı 2 kez kullandı
+
+    Used the computer 5 times
+    Bilgisayarı 5 kez kullandı
+
+
+steps/web_search_now
+    Searching the web
+    İnternette arama yapıyor
+
+
+steps/web_search_title
+    Web search
+    İnternette arama
+
+
+steps/work_accept_now
+    Accepting a worker’s delivery
+    Teslim edilen işi kabul ediyor
+
+
+steps/work_accept_title
+    Accept a worker’s delivery
+    Teslim edilen işi kabul etme
+
+
+steps/work_answer_now
+    Answering a worker
+    Yardımcı ajana cevap veriyor
+
+
+steps/work_answer_title
+    Answer a worker
+    Yardımcı ajana cevap verme
+
+
+steps/work_list_now
+    Listing delegated work
+    Devredilen işleri listeliyor
+
+
+steps/work_list_title
+    List delegated work
+    Devredilen işleri listeleme
+
+
+steps/work_other_did
+    Managed workers
+    Yardımcı ajanları yönetti
+
+
+steps/work_other_now
+    Managing workers
+    Yardımcı ajanları yönetiyor
+
+
+steps/work_other_title
+    Work: ‹action›
+    Verilen iş: ‹action›
+
+
+steps/work_read_now
+    Reading a worker’s delivery
+    Teslim edilen işi okuyor
+
+
+steps/work_read_title
+    Read a worker’s delivery
+    Teslim edilen işi okuma
+
+
+steps/work_reject_now
+    Rejecting a worker’s delivery
+    Teslim edilen işi reddediyor
+
+
+steps/work_reject_title
+    Reject a worker’s delivery
+    Teslim edilen işi reddetme
+
+
+steps/work_run_did
+    Started 3 workers
+    3 yardımcı ajan başlattı
+
+    Started 1 worker
+    1 yardımcı ajan başlattı
+
+    Started 2 workers
+    2 yardımcı ajan başlattı
+
+    Started 5 workers
+    5 yardımcı ajan başlattı
+
+
+steps/work_run_now
+    Starting a worker
+    Yardımcı ajan başlatıyor
+
+
+steps/work_run_title
+    Start a worker
+    Yardımcı ajan başlatma
+
+
+steps/work_stop_now
+    Stopping a worker
+    Yardımcı ajanı durduruyor
+
+
+steps/work_stop_title
+    Stop a worker
+    Yardımcı ajanı durdurma
+
+
+steps/work_wait_now
+    Waiting for a worker
+    Yardımcı ajanı bekliyor
+
+
+steps/work_wait_title
+    Wait for a worker
+    Yardımcı ajanı bekleme
+
+
+steps/write_file_now
+    Writing ‹file›
+    ‹file› dosyasını yazıyor
+
+
+steps/write_file_title
+    ‹file›
+    ‹file›
+
+
+steps/write_files_did
+    Wrote 3 files
+    3 dosya yazdı
+
+    Wrote 1 file
+    1 dosya yazdı
+
+    Wrote 2 files
+    2 dosya yazdı
+
+    Wrote 5 files
+    5 dosya yazdı
+
+
+times/call_dated_clock
+    ‹date›, ‹clock›
+    ‹date› ‹clock›
+
+
+times/clock_minute
+    ‹hour_digits›:‹minute_digits›
+    ‹hour_digits›:‹minute_digits›
+
+
+times/clock_second
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+    ‹hour_digits›:‹minute_digits›:‹second_digits›
+
+
+times/date
+    3 Apr
+    3 Nis
+
+    3 Aug
+    3 Ağu
+
+    3 Dec
+    3 Ara
+
+    3 Feb
+    3 Şub
+
+    3 Jan
+    3 Oca
+
+    3 Jul
+    3 Tem
+
+    3 Jun
+    3 Haz
+
+    3 Mar
+    3 Mar
+
+    3 May
+    3 May
+
+    3 Nov
+    3 Kas
+
+    3 Oct
+    3 Eki
+
+    3 Sep
+    3 Eyl
+
+    1 Apr
+    1 Nis
+
+    1 Aug
+    1 Ağu
+
+    1 Dec
+    1 Ara
+
+    1 Feb
+    1 Şub
+
+    1 Jan
+    1 Oca
+
+    1 Jul
+    1 Tem
+
+    1 Jun
+    1 Haz
+
+    1 Mar
+    1 Mar
+
+    1 May
+    1 May
+
+    1 Nov
+    1 Kas
+
+    1 Oct
+    1 Eki
+
+    1 Sep
+    1 Eyl
+
+    2 Apr
+    2 Nis
+
+    2 Aug
+    2 Ağu
+
+    2 Dec
+    2 Ara
+
+    2 Feb
+    2 Şub
+
+    2 Jan
+    2 Oca
+
+    2 Jul
+    2 Tem
+
+    2 Jun
+    2 Haz
+
+    2 Mar
+    2 Mar
+
+    2 May
+    2 May
+
+    2 Nov
+    2 Kas
+
+    2 Oct
+    2 Eki
+
+    2 Sep
+    2 Eyl
+
+    5 Apr
+    5 Nis
+
+    5 Aug
+    5 Ağu
+
+    5 Dec
+    5 Ara
+
+    5 Feb
+    5 Şub
+
+    5 Jan
+    5 Oca
+
+    5 Jul
+    5 Tem
+
+    5 Jun
+    5 Haz
+
+    5 Mar
+    5 Mar
+
+    5 May
+    5 May
+
+    5 Nov
+    5 Kas
+
+    5 Oct
+    5 Eki
+
+    5 Sep
+    5 Eyl
+
+
+times/date_with_year
+    3 Apr ‹year›
+    3 Nis ‹year›
+
+    3 Aug ‹year›
+    3 Ağu ‹year›
+
+    3 Dec ‹year›
+    3 Ara ‹year›
+
+    3 Feb ‹year›
+    3 Şub ‹year›
+
+    3 Jan ‹year›
+    3 Oca ‹year›
+
+    3 Jul ‹year›
+    3 Tem ‹year›
+
+    3 Jun ‹year›
+    3 Haz ‹year›
+
+    3 Mar ‹year›
+    3 Mar ‹year›
+
+    3 May ‹year›
+    3 May ‹year›
+
+    3 Nov ‹year›
+    3 Kas ‹year›
+
+    3 Oct ‹year›
+    3 Eki ‹year›
+
+    3 Sep ‹year›
+    3 Eyl ‹year›
+
+    1 Apr ‹year›
+    1 Nis ‹year›
+
+    1 Aug ‹year›
+    1 Ağu ‹year›
+
+    1 Dec ‹year›
+    1 Ara ‹year›
+
+    1 Feb ‹year›
+    1 Şub ‹year›
+
+    1 Jan ‹year›
+    1 Oca ‹year›
+
+    1 Jul ‹year›
+    1 Tem ‹year›
+
+    1 Jun ‹year›
+    1 Haz ‹year›
+
+    1 Mar ‹year›
+    1 Mar ‹year›
+
+    1 May ‹year›
+    1 May ‹year›
+
+    1 Nov ‹year›
+    1 Kas ‹year›
+
+    1 Oct ‹year›
+    1 Eki ‹year›
+
+    1 Sep ‹year›
+    1 Eyl ‹year›
+
+    2 Apr ‹year›
+    2 Nis ‹year›
+
+    2 Aug ‹year›
+    2 Ağu ‹year›
+
+    2 Dec ‹year›
+    2 Ara ‹year›
+
+    2 Feb ‹year›
+    2 Şub ‹year›
+
+    2 Jan ‹year›
+    2 Oca ‹year›
+
+    2 Jul ‹year›
+    2 Tem ‹year›
+
+    2 Jun ‹year›
+    2 Haz ‹year›
+
+    2 Mar ‹year›
+    2 Mar ‹year›
+
+    2 May ‹year›
+    2 May ‹year›
+
+    2 Nov ‹year›
+    2 Kas ‹year›
+
+    2 Oct ‹year›
+    2 Eki ‹year›
+
+    2 Sep ‹year›
+    2 Eyl ‹year›
+
+    5 Apr ‹year›
+    5 Nis ‹year›
+
+    5 Aug ‹year›
+    5 Ağu ‹year›
+
+    5 Dec ‹year›
+    5 Ara ‹year›
+
+    5 Feb ‹year›
+    5 Şub ‹year›
+
+    5 Jan ‹year›
+    5 Oca ‹year›
+
+    5 Jul ‹year›
+    5 Tem ‹year›
+
+    5 Jun ‹year›
+    5 Haz ‹year›
+
+    5 Mar ‹year›
+    5 Mar ‹year›
+
+    5 May ‹year›
+    5 May ‹year›
+
+    5 Nov ‹year›
+    5 Kas ‹year›
+
+    5 Oct ‹year›
+    5 Eki ‹year›
+
+    5 Sep ‹year›
+    5 Eyl ‹year›
+
+
+times/dated_clock
+    ‹date› ‹clock›
+    ‹date› ‹clock›
+
+
+times/dollar_amount
+    $‹dollars›.‹cents›
+    $‹dollars›,‹cents›
+
+
+times/retry_minutes_seconds
+    3 min 3 s
+    3 dk 3 sn
+
+    3 min 1 s
+    3 dk 1 sn
+
+    3 min 2 s
+    3 dk 2 sn
+
+    3 min 5 s
+    3 dk 5 sn
+
+    1 min 3 s
+    1 dk 3 sn
+
+    1 min 1 s
+    1 dk 1 sn
+
+    1 min 2 s
+    1 dk 2 sn
+
+    1 min 5 s
+    1 dk 5 sn
+
+    2 min 3 s
+    2 dk 3 sn
+
+    2 min 1 s
+    2 dk 1 sn
+
+    2 min 2 s
+    2 dk 2 sn
+
+    2 min 5 s
+    2 dk 5 sn
+
+    5 min 3 s
+    5 dk 3 sn
+
+    5 min 1 s
+    5 dk 1 sn
+
+    5 min 2 s
+    5 dk 2 sn
+
+    5 min 5 s
+    5 dk 5 sn
+
+
+times/size
+    ‹amount› B
+    ‹amount› B
+
+    ‹amount› GB
+    ‹amount› GB
+
+    ‹amount› KB
+    ‹amount› KB
+
+    ‹amount› MB
+    ‹amount› MB
+
+    ‹amount› TB
+    ‹amount› TB
+
+
+times/size_suffix
+    B
+    B
+
+    GB
+    GB
+
+    KB
+    KB
+
+    MB
+    MB
+
+    TB
+    TB
+
+
+times/span_hours_minutes
+    3 h ‹minute_digits› m
+    3 sa ‹minute_digits› dk
+
+    1 h ‹minute_digits› m
+    1 sa ‹minute_digits› dk
+
+    2 h ‹minute_digits› m
+    2 sa ‹minute_digits› dk
+
+    5 h ‹minute_digits› m
+    5 sa ‹minute_digits› dk
+
+
+times/span_milliseconds
+    ‹milliseconds› ms
+    ‹milliseconds› ms
+
+
+times/span_minutes_seconds
+    3 m ‹second_digits› s
+    3 dk ‹second_digits› sn
+
+    1 m ‹second_digits› s
+    1 dk ‹second_digits› sn
+
+    2 m ‹second_digits› s
+    2 dk ‹second_digits› sn
+
+    5 m ‹second_digits› s
+    5 dk ‹second_digits› sn
+
+
+times/span_seconds
+    ‹seconds› s
+    ‹seconds› sn
+
+
+times/today
+    Today
+    Bugün
+
+
+times/voice_hours
+    3 h
+    3 sa
+
+    1 h
+    1 sa
+
+    2 h
+    2 sa
+
+    5 h
+    5 sa
+
+
+times/voice_hours_minutes
+    3 h 3 min
+    3 sa 3 dk
+
+    3 h 1 min
+    3 sa 1 dk
+
+    3 h 2 min
+    3 sa 2 dk
+
+    3 h 5 min
+    3 sa 5 dk
+
+    1 h 3 min
+    1 sa 3 dk
+
+    1 h 1 min
+    1 sa 1 dk
+
+    1 h 2 min
+    1 sa 2 dk
+
+    1 h 5 min
+    1 sa 5 dk
+
+    2 h 3 min
+    2 sa 3 dk
+
+    2 h 1 min
+    2 sa 1 dk
+
+    2 h 2 min
+    2 sa 2 dk
+
+    2 h 5 min
+    2 sa 5 dk
+
+    5 h 3 min
+    5 sa 3 dk
+
+    5 h 1 min
+    5 sa 1 dk
+
+    5 h 2 min
+    5 sa 2 dk
+
+    5 h 5 min
+    5 sa 5 dk
+
+
+times/voice_minutes
+    3 min
+    3 dk
+
+    1 min
+    1 dk
+
+    2 min
+    2 dk
+
+    5 min
+    5 dk
+
+
+times/weekday_name
+    Fri
+    Cum
+
+    Mon
+    Pzt
+
+    Sat
+    Cmt
+
+    Sun
+    Paz
+
+    Thu
+    Per
+
+    Tue
+    Sal
+
+    Wed
+    Çar
+
+
+times/yesterday
+    Yesterday
+    Dün
+
+

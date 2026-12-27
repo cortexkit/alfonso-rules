@@ -1,0 +1,3 @@
+fr.ftl:1: beside `:` French has the space U+00A0
+fr.ftl:2: beside `:` French has the space U+00A0
+fr.ftl:3: beside `:` French has the space U+00A0

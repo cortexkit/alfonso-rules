@@ -72,7 +72,7 @@ Effect: Applies right away
 Effect: All new settings of Unnamed service take effect together.
 Yes: Approve with your fingerprint
 
-=== project-file.json/answers/0/answer/reply/result/elicitation ===
+=== project-file-with-decline-does.json/answers/0/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Allowed on another device
@@ -95,7 +95,7 @@ File: Accepts this file as it is now
 Scope: Project
 Projects: Projects
 
-=== project-file.json/answers/1/answer/reply/result/elicitation ===
+=== project-file-with-decline-does.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Declined on another device
@@ -117,7 +117,7 @@ File: Accepts this file as it is now
 Scope: Project
 Projects: Projects
 
-=== project-file.json/app_without_config_plan_files/reply/result ===
+=== project-file-with-decline-does.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
 Place: On studio
 Option: Keep the approved ones
@@ -139,7 +139,7 @@ If not: If you keep the approved ones, the file stays as it is and its new value
 Not shown: Parts this app can’t show
 No yes: There’s more in this request than this version of Alfonso can show, so it can’t be allowed here.
 
-=== project-file.json/operator_reads/0/reply/result/records/0 ===
+=== project-file-with-decline-does.json/operator_reads/0/reply/result/records/0 ===
 Who: Approval needed
 Place: On studio
 Option: Keep the approved ones

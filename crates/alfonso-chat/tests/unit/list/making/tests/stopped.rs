@@ -3,7 +3,7 @@
 
 use super::*;
 
-const SAYS: &str = "Stopped. The model doesn\u{2019}t have this part.";
+const SAYS: &str = "Stopped. The model didn’t get this part of the reply.";
 
 /// What shows, by its key, with a mark before the words that no model gets.
 fn keys(bench: &Bench) -> Vec<String> {

@@ -4,6 +4,7 @@ Key Guard was turned off on Studio.
 Key Guard was removed from Studio.
 Mara’s chat didn’t start.
 Mara’s chat refuses its messages.
+Mara’s own files are still on Studio.
 Mara’s own files stayed on Studio.
 Mara waits until you approve its folder.
 Mara isn’t receiving messages.
@@ -17,6 +18,8 @@ Mara waits for Key Guard, which you haven’t allowed in its chats.
 Mara can’t run, because no account for its model is free.
 Several Fonsos of Studio were reported on another computer at once.
 None of the 3 chats came over.
+All 3 chats are on Studio now.
+The memories and notes of your projects are on Studio now.
 1 of 3 chats came over.
 The memories and notes of 1 of 3 projects came over.
 The chat is on Studio now, but not everything came along.
@@ -28,6 +31,11 @@ Your spending limit of $5.00 a month is used up.
 A worker of Mara is stuck.
 Work waits for room on a model.
 Work waits for room on Example Model.
+Mara’s change to Claude Code stopped halfway.
+Claude Code isn’t ready for Mara yet.
+Mara stays on OpenCode 2.
+Your message didn’t reach Mara.
+Your message to Mara did arrive after all.
 CortexKit’s records are from an earlier time.
 Mara stays on Claude Code.
 Mara’s change to OpenCode stopped halfway.
@@ -47,6 +55,7 @@ Your message to Mara did arrive after all.
 Your message didn’t reach Mara.
 Mara’s move to Laptop hasn’t finished.
 Messages aren’t reaching Third-Party Harnesses.
+Mara’s chat isn’t in the backup.
 Studio’s copy of room “Garden plans” was removed, because it couldn’t be rebuilt.
 Room “Garden plans” on Studio gets no messages from your other computers any more.
 Room “Garden plans” holds messages back.
@@ -101,6 +110,19 @@ Mara’s chat didn’t start.
 Mara’s chat refuses its messages.
     All 2 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change Mara’s setup.
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Mara’s own files are still on this computer.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+--- on a phone, from Studio
+Mara’s own files are still on Studio.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+--- on a phone, from a computer without a name
+Mara’s own files are still on a computer.
+    Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Several Fonsos of one computer were reported on another one at once.
 None of the 3 chats came over.
     The memories and notes of one project couldn’t be brought over. See in the import what stopped it, and try again.
 
+=== import-finished
+--- on that computer
+All 3 chats are here.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from Studio
+All 3 chats are on Studio now.
+    A long chat can take a few minutes to show all its messages.
+
+--- on a phone, from a computer without a name
+All 3 chats were brought over.
+    A long chat can take a few minutes to show all its messages.
+
+=== import-finished-projects-alone
+--- on that computer
+The memories and notes of your projects are here.
+    Every Fonso of these projects can use these memories and notes.
+
+--- on a phone, from Studio
+The memories and notes of your projects are on Studio now.
+    Every Fonso of these projects can use these memories and notes.
+
+--- on a phone, from a computer without a name
+The memories and notes of your projects were brought over.
+    Every Fonso of these projects can use these memories and notes.
+
 === import-finished-in-part
 --- on that computer
 1 of 3 chats came over.
@@ -264,6 +312,70 @@ Work waits for room on a model.
 --- on that computer
 Work waits for room on Example Model.
     2 tasks have waited since 27 Dec, 09:50. The next try is at 27 Dec, 10:10, and the work goes on by itself.
+
+=== change-stuck
+--- on that computer
+Mara’s change to Claude Code stopped halfway.
+    Its messages wait until the change is finished. Open Mara’s page to see why it stopped, and try again there.
+
+=== change-waits
+--- on that computer
+Claude Code isn’t ready for Mara yet.
+    The chat is saved, and the change goes on by itself as soon as Claude Code answers. You don’t have to do anything.
+
+=== change-stalled
+--- on that computer
+Mara stays on OpenCode 2.
+    Saving its older messages made no progress for an hour, so the change to Claude Code was given up. Try again later.
+
+=== change-turn-paused
+--- on that computer
+Mara stays on OpenCode 2.
+    Its answer waits for your decision about a spending limit, and a change can only begin after an answer. Decide or stop the answer, then try again.
+
+=== change-turn-too-long
+--- on that computer
+Mara stays on OpenCode 2.
+    It was still answering after 15 minutes, so the change to Claude Code was given up. Try again when it has answered.
+
+=== change-part-failed
+--- on that computer
+Mara stays on OpenCode 2.
+    Key Guard gave no answer for ten minutes, so the change to Claude Code was given up and nothing moved.
+
+=== change-not-possible
+--- on that computer
+Mara stays on OpenCode 2.
+    The change from OpenCode 2 to Claude Code was given up. The list of the Fonso’s older messages doesn’t match the one from its last change. Trying again won’t help before an update.
+
+=== message-not-delivered-offline
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on Laptop, and that computer hasn’t been reachable for 7 days. Send your message again once Laptop is on.
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on another computer, and a message with a file can’t be passed on there yet. Send it in Mara’s chat in Alfonso instead.
+
+=== message-not-delivered-long
+--- on that computer
+Your message didn’t reach Mara.
+    Mara lives on Laptop, and your message is too long to be passed on there. Split it, or send it in Mara’s chat in Alfonso instead.
+
+=== message-delivered-late
+--- on that computer
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and this computer only heard of it now. Don’t send it again.
+
+--- on a phone, from Studio
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and Studio only heard of it now. Don’t send it again.
+
+--- on a phone, from a computer without a name
+Your message to Mara did arrive after all.
+    The other computer accepted it in time, and the computer that passed it on only heard of it now. Don’t send it again.
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ Mara’s move to Laptop hasn’t finished.
 --- on that computer
 Messages aren’t reaching Third-Party Harnesses.
     Mara got none for 10 minutes. They wait and arrive once it works again.
+
+=== restored-without-its-chat
+--- on that computer
+Mara’s chat isn’t in the backup.
+    Its board, tasks and messages are here, but it can’t answer without its chat. Bring back another backup that has the chat, or hire a new Fonso for its work.
 
 === room-copy-removed
 --- on that computer

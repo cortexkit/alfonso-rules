@@ -4,6 +4,7 @@ La fonction « Key Guard » a été désactivée sur Studio
 La fonction « Key Guard » a été retirée de Studio
 La discussion de Mara n’a pas démarré
 La discussion de Mara refuse les messages
+Les fichiers propres à Mara sont encore sur Studio
 Les fichiers propres à Mara sont restés sur Studio
 Mara attend que vous approuviez son dossier
 Mara ne reçoit pas les messages
@@ -17,6 +18,8 @@ Mara attend « Key Guard », que vous n’avez pas autorisé dans ses discus
 Mara ne peut pas fonctionner, car aucun compte n’est libre pour son modèle
 Plusieurs Fonsos de Studio ont été signalés en même temps sur un autre ordinateur
 Aucune des 3 discussions n’a été reprise
+Les 3 discussions sont toutes sur Studio
+Maintenant sur Studio : souvenirs et notes de vos projets
 Discussions reprises : 1 sur 3
 Souvenirs et notes repris, par projet : 1 sur 3
 La discussion est maintenant sur Studio, mais tout n’a pas suivi
@@ -28,6 +31,11 @@ Limite de dépenses épuisée : $5.00 par mois
 Un agent auxiliaire de Mara n’avance plus
 Du travail attend qu’un modèle se libère
 Du travail attend, car Example Model n’est pas libre
+Le passage de Mara à Claude Code s’est arrêté à mi-chemin
+Claude Code n’est pas encore prêt pour Mara
+Mara reste sur OpenCode 2
+Votre message n’est pas arrivé à Mara
+Votre message à Mara est finalement arrivé
 Les données enregistrées de CortexKit datent d’un moment antérieur
 Mara reste sur Claude Code
 Le passage de Mara à OpenCode s’est arrêté à mi-chemin
@@ -47,6 +55,7 @@ Votre message à Mara est finalement arrivé
 Votre message n’est pas arrivé à Mara
 Le déplacement de Mara vers Laptop n’est pas terminé
 Les messages n’arrivent pas à « Programmes d’agents tiers »
+La discussion de Mara n’est pas dans la sauvegarde.
 Le salon « Garden plans » n’est plus sur Studio : sa copie n’a pas pu être reconstruite
 Salon « Garden plans » : sur Studio, plus aucun message n’arrive de vos autres ordinateurs
 Le salon « Garden plans » retient des messages
@@ -101,6 +110,19 @@ La discussion de Mara n’a pas démarré
 La discussion de Mara refuse les messages
     Les 2 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de Mara.
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Les fichiers propres à Mara sont encore sur cet ordinateur
+    Mara a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans /workspace/example. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
+
+--- on a phone, from Studio
+Les fichiers propres à Mara sont encore sur Studio
+    Mara a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans /workspace/example. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
+
+--- on a phone, from a computer without a name
+Les fichiers propres à Mara sont encore sur un ordinateur
+    Mara a pris sa retraite, mais ses fichiers n’ont pas été supprimés. Ils sont dans /workspace/example. Copiez ce que vous voulez garder. Vous pourrez ensuite supprimer le dossier.
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Plusieurs Fonsos d’un ordinateur ont été signalés en même temps sur un aut
 Aucune des 3 discussions n’a été reprise
     Les souvenirs et les notes d’un projet n’ont pas pu être repris. Regardez dans l’importation ce qui l’a arrêtée, puis réessayez.
 
+=== import-finished
+--- on that computer
+Les 3 discussions sont toutes ici
+    Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
+
+--- on a phone, from Studio
+Les 3 discussions sont toutes sur Studio
+    Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
+
+--- on a phone, from a computer without a name
+Les 3 discussions ont toutes été reprises
+    Une longue discussion peut mettre quelques minutes à afficher tous ses messages.
+
+=== import-finished-projects-alone
+--- on that computer
+Maintenant ici : souvenirs et notes de vos projets
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
+
+--- on a phone, from Studio
+Maintenant sur Studio : souvenirs et notes de vos projets
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
+
+--- on a phone, from a computer without a name
+Repris : souvenirs et notes de vos projets
+    Tous les Fonsos de ces projets peuvent utiliser ces souvenirs et ces notes.
+
 === import-finished-in-part
 --- on that computer
 Discussions reprises : 1 sur 3
@@ -264,6 +312,70 @@ Du travail attend qu’un modèle se libère
 --- on that computer
 Du travail attend, car Example Model n’est pas libre
     2 tâches attendent. Début de l’attente : 27 Dec, 09:50. Prochain essai : 27 Dec, 10:10. Le travail continuera tout seul.
+
+=== change-stuck
+--- on that computer
+Le passage de Mara à Claude Code s’est arrêté à mi-chemin
+    Les messages attendent la fin du changement. Ouvrez la page de Mara pour voir pourquoi il s’est arrêté, et réessayez depuis cette page.
+
+=== change-waits
+--- on that computer
+Claude Code n’est pas encore prêt pour Mara
+    La discussion est enregistrée, et le changement continuera tout seul quand Claude Code répondra. Vous n’avez rien à faire.
+
+=== change-stalled
+--- on that computer
+Mara reste sur OpenCode 2
+    L’enregistrement des anciens messages n’a pas avancé pendant une heure, donc le passage à Claude Code a été abandonné. Réessayez plus tard.
+
+=== change-turn-paused
+--- on that computer
+Mara reste sur OpenCode 2
+    Une réponse inachevée attend votre décision sur une limite de dépenses, et un changement ne peut commencer qu’après une réponse. Décidez ou arrêtez cette réponse, puis réessayez.
+
+=== change-turn-too-long
+--- on that computer
+Mara reste sur OpenCode 2
+    Une réponse était encore en cours après 15 minutes, donc le passage à Claude Code a été abandonné. Réessayez quand la réponse sera terminée.
+
+=== change-part-failed
+--- on that computer
+Mara reste sur OpenCode 2
+    « Key Guard » n’a pas répondu pendant dix minutes, donc le passage à Claude Code a été abandonné et rien n’a été transféré.
+
+=== change-not-possible
+--- on that computer
+Mara reste sur OpenCode 2
+    OpenCode 2 reste en place, car le passage à Claude Code a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+
+=== message-not-delivered-offline
+--- on that computer
+Votre message n’est pas arrivé à Mara
+    Mara vit sur Laptop, et cet autre ordinateur est injoignable depuis 7 days. Renvoyez votre message quand Laptop sera allumé.
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+Votre message n’est pas arrivé à Mara
+    Mara vit sur un autre ordinateur, et un message avec un fichier ne peut pas encore y être transmis. Envoyez-le plutôt dans la discussion de Mara dans Alfonso.
+
+=== message-not-delivered-long
+--- on that computer
+Votre message n’est pas arrivé à Mara
+    Mara vit sur Laptop, et votre message est trop long pour y être transmis. Divisez-le, ou envoyez-le dans la discussion de Mara dans Alfonso.
+
+=== message-delivered-late
+--- on that computer
+Votre message à Mara est finalement arrivé
+    L’autre ordinateur l’a accepté à temps, mais cet ordinateur vient seulement de l’apprendre. Ne le renvoyez pas.
+
+--- on a phone, from Studio
+Votre message à Mara est finalement arrivé
+    L’autre ordinateur l’a accepté à temps, mais Studio vient seulement de l’apprendre. Ne le renvoyez pas.
+
+--- on a phone, from a computer without a name
+Votre message à Mara est finalement arrivé
+    L’autre ordinateur l’a accepté à temps, mais l’ordinateur qui l’a transmis vient seulement de l’apprendre. Ne le renvoyez pas.
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ Le déplacement de Mara vers Laptop n’est pas terminé
 --- on that computer
 Les messages n’arrivent pas à « Programmes d’agents tiers »
     Mara n’en a pas reçu depuis 10 minutes. Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+
+=== restored-without-its-chat
+--- on that computer
+La discussion de Mara n’est pas dans la sauvegarde.
+    Le tableau, les tâches et les messages sont là, mais aucune réponse n’est possible sans la discussion. Restaurez une autre sauvegarde qui la contient, ou recrutez un nouveau Fonso pour ce travail.
 
 === room-copy-removed
 --- on that computer

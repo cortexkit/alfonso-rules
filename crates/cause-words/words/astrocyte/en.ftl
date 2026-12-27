@@ -99,8 +99,14 @@ unknown_time_zone = { -spending-tracker } doesn’t recognize this time zone.
 # Sentence in the question.
 add_with_reservation = Including the earlier reservation, this would add { $amount } to the total.
 
+# Decision button. Spending already exceeds the limit, so extra is measured from the current total.
+allow_from_total = Allow up to { $extra } above { $total }
+
 # Decision button. Only this request, not the rest of the run.
 allow_once = Allow once
+
+# Decision button.
+allow_over_limit = Allow up to { $extra } over the limit
 
 # Decision button. The cap on extra spending for one run, not the price of its next step.
 allow_run = Allow up to { $extra } extra
@@ -108,8 +114,20 @@ allow_run = Allow up to { $extra } extra
 # Sentence in the question. Allow once is the name of the button.
 allow_search = Allow once runs this search.
 
+# Sentence in the question.
+already_counted = { $period ->
+        [day] Today’s total is already { $total }, including reservations.
+       *[month] This month’s total is already { $total }, including reservations.
+    }
+
 # Fact value. Exact money value. Do not round.
 amount = { $amount }
+
+# Fact label. Maximum total allowed at each check, not an invoice amount.
+approval_ceiling = { $period ->
+        [day] Approval ceiling today
+       *[month] Approval ceiling this month
+    }
 
 # Sentence in the question.
 ask_once = Allow it once?
@@ -156,22 +174,38 @@ extra_run = Extra for this run only
 # Fact label. The extra money covers this one model reply only.
 extra_step = Extra for this step only
 
+# Sentence in the question. The scope says whose limit or allowance this is.
+limit_amount = { $period ->
+        [day] { $scope ->
+            [overall] Your daily limit is { $limit }.
+            [sign_in] This sign-in’s daily limit is { $limit }.
+            [project] This project’s daily limit is { $limit }.
+           *[alfonso] This Fonso’s daily limit is { $limit }.
+        }
+       *[month] { $scope ->
+            [overall] Your monthly limit is { $limit }.
+            [sign_in] This sign-in’s monthly limit is { $limit }.
+            [project] This project’s monthly limit is { $limit }.
+           *[alfonso] This Fonso’s monthly limit is { $limit }.
+        }
+    }
+
 # Fact value.
 limit_balance = { $limit } limit, { $counted } counted, { $left } left
 
 # Sentence in the question. The scope says whose limit or allowance this is.
 limit_remaining = { $period ->
         [day] { $scope ->
-            [overall] Your { $limit } daily limit has { $left } left after reservations.
-            [sign_in] This sign-in’s { $limit } daily limit has { $left } left after reservations.
-            [project] This project’s { $limit } daily limit has { $left } left after reservations.
-           *[alfonso] This Fonso’s { $limit } daily limit has { $left } left after reservations.
+            [overall] Your { $limit } daily limit has { $left } left, counting reservations.
+            [sign_in] This sign-in’s { $limit } daily limit has { $left } left, counting reservations.
+            [project] This project’s { $limit } daily limit has { $left } left, counting reservations.
+           *[alfonso] This Fonso’s { $limit } daily limit has { $left } left, counting reservations.
         }
        *[month] { $scope ->
-            [overall] Your { $limit } monthly limit has { $left } left after reservations.
-            [sign_in] This sign-in’s { $limit } monthly limit has { $left } left after reservations.
-            [project] This project’s { $limit } monthly limit has { $left } left after reservations.
-           *[alfonso] This Fonso’s { $limit } monthly limit has { $left } left after reservations.
+            [overall] Your { $limit } monthly limit has { $left } left, counting reservations.
+            [sign_in] This sign-in’s { $limit } monthly limit has { $left } left, counting reservations.
+            [project] This project’s { $limit } monthly limit has { $left } left, counting reservations.
+           *[alfonso] This Fonso’s { $limit } monthly limit has { $left } left, counting reservations.
         }
     }
 
@@ -246,16 +280,16 @@ media_cost = Estimated { $estimate }, { $reserve } to reserve
 # Fact label. The scope says whose limit or allowance this is.
 media_limit = { $period ->
         [day] { $scope ->
-            [overall] Overall day limit
-            [sign_in] Sign-in day limit
-            [project] Project day limit
-           *[alfonso] Fonso day limit
+            [overall] Overall daily limit
+            [sign_in] Sign-in daily limit
+            [project] Project daily limit
+           *[alfonso] Fonso daily limit
         }
        *[month] { $scope ->
-            [overall] Overall month limit
-            [sign_in] Sign-in month limit
-            [project] Project month limit
-           *[alfonso] Fonso month limit
+            [overall] Overall monthly limit
+            [sign_in] Sign-in monthly limit
+            [project] Project monthly limit
+           *[alfonso] Fonso monthly limit
         }
     }
 
@@ -263,7 +297,7 @@ media_limit = { $period ->
 media_reservation = Estimated cost { $estimate }, { $reserve } to reserve.
 
 # Card title.
-media_title = Approve media spending
+media_title = Allow spending for media?
 
 # Fact label. The AI model used to make the output.
 model = Model
@@ -320,8 +354,14 @@ provider = Provider
 # Sentence in the question.
 request_cost = This request could cost { $amount }.
 
+# Card title.
+request_title = Allow this request to exceed a spending limit?
+
 # Fact label. Money held for open requests, not yet spent.
 reserved = Reserved
+
+# Sentence in the question. The rise includes a previous reservation, not just this request.
+restored_reservation = Counting the earlier reservation for this work, the total would rise by { $amount }.
 
 # Sentence in the question. The agent is the one waiting for the result of the search.
 resume_search = If the agent has stopped waiting, it runs when the agent resumes it.
@@ -341,8 +381,20 @@ run_above_total = { $period ->
        *[month] Allow this run to go up to { $extra } above the current total of { $total } this month?
     }
 
+# Card title. Spending already exceeds the limit, so extra is measured from the current total.
+run_from_total = Allow this run up to { $extra } above { $total }?
+
+# Card title.
+run_over_limit = Allow this run up to { $extra } over the limit?
+
 # Card title.
 run_title = Allow up to { $extra } extra for this run?
+
+# Sentence in the question.
+search_resume = Otherwise, that program must resume the same search.
+
+# Sentence in the question. The quoted phrase is the label of the allow_once button.
+search_waiting = “Allow once” runs this search if the program that requested it is still waiting.
 
 # Card title.
 spending_limit = Spending limit
@@ -361,6 +413,12 @@ step_above_total = { $period ->
 
 # Sentence in the question.
 step_cost = The next step could cost { $amount }.
+
+# Card title. Spending already exceeds the limit, so extra is measured from the current total.
+step_from_total = Allow this step up to { $extra } above { $total }?
+
+# Card title.
+step_over_limit = Allow this step up to { $extra } over the limit?
 
 # Card title.
 step_title = Allow { $extra } extra for this step?

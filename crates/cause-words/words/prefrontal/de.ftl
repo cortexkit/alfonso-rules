@@ -658,6 +658,8 @@ skill_unreadable = Dieser Skill kann gerade nicht gelesen werden.
     .help = Versuch es noch einmal.
 spending_not_checked = { -cortexkit } kann deine Ausgabenlimits gerade nicht prüfen, deshalb wurde nichts gestartet.
     .help = Versuch es in ein paar Minuten noch einmal.
+spending_unsettled = „{ -spending-tracker }“ rechnet deine bisherigen Ausgaben noch zusammen, deshalb wurde nichts gestartet.
+    .help = Versuch es in einer Minute noch einmal.
 starts_failed = „{ -agent-coordination }“ konnte mehrmals nicht richtig starten, deshalb wird nur noch gelesen und nichts geändert.
     .help = Installiere eine neuere Version oder lass { -cortexkit } sich selbst prüfen.
 switch_check_stalled = Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
@@ -846,6 +848,8 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] { $fonsos } brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist.
     } Deine anderen Chats laufen ohne diesen Teil weiter.
 do_not_allow = Nicht erlauben
+fonso_chat_missing = Der Chat von { $fonso } ist nicht in der Sicherung.
+fonso_chat_missing_more = Board, Aufgaben und Nachrichten sind da, aber ohne den Chat ist keine Antwort möglich. Stelle eine andere Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
 fonso_chat_not_started = Der Chat von { $fonso } ist nicht gestartet
 fonso_chat_not_started_more = Die wartenden Nachrichten bleiben gespeichert. Der nächste Versuch kommt innerhalb einer Stunde, oder sofort, wenn du das Modell oder den Projektordner änderst.
 fonso_chat_refuses_messages = Der Chat von { $fonso } lehnt Nachrichten ab

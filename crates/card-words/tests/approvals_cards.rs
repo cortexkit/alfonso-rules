@@ -218,7 +218,13 @@ fn history_replies() -> Vec<String> {
         let path = |name| format!("fixtures/{folder}/{name}.json");
         names.iter().map(path).collect()
     };
-    let words = ["deleted", "lifted", "permission-requests", "saved-answers"];
+    let words = [
+        "deleted",
+        "lifted",
+        "permission-requests",
+        "reported",
+        "saved-answers",
+    ];
     let newer = ["deleted", "given", "members", "pages"];
     [
         of("answer-history-words-v1", &words),
@@ -227,13 +233,15 @@ fn history_replies() -> Vec<String> {
     .concat()
 }
 
-fn words_in(value: &Value, found: &mut Vec<Value>) {
+/// The words of everything that has this member: entries of the history have `answeredAtMs`, rows of permissions have `scope_label`.
+/// What a service had reported before stands in a recording, too, and isn't read by an app.
+fn words_in(value: &Value, of: &str, found: &mut Vec<Value>) {
     match value {
-        Value::Object(fields) => match fields.get("words") {
-            Some(words) => found.push(words.clone()),
-            None => (fields.values()).for_each(|one| words_in(one, found)),
-        },
-        Value::Array(all) => (all.iter()).for_each(|one| words_in(one, found)),
+        Value::Object(fields) if fields.contains_key(of) => {
+            found.extend(fields.get("words").cloned());
+        }
+        Value::Object(fields) => (fields.values()).for_each(|one| words_in(one, of, found)),
+        Value::Array(all) => (all.iter()).for_each(|one| words_in(one, of, found)),
         _ => {}
     }
 }
@@ -243,8 +251,12 @@ fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
     fn walk(value: &Value, codes: &mut BTreeSet<String>, levels: &mut BTreeSet<String>) {
         match value {
             Value::Object(fields) => {
-                for (name, found) in [("code", &mut *codes), ("level", &mut *levels)] {
-                    found.extend(fields.get(name).and_then(Value::as_str).map(str::to_owned));
+                // In an entry of the history, a phrase can belong to the service that kept the permission.
+                let somebody_else = |module: &Value| module != "cingulate";
+                if !fields.get("module").is_some_and(somebody_else) {
+                    for (name, found) in [("code", &mut *codes), ("level", &mut *levels)] {
+                        found.extend(fields.get(name).and_then(Value::as_str).map(str::to_owned));
+                    }
                 }
                 (fields.values()).for_each(|one| walk(one, codes, levels));
             }
@@ -267,13 +279,20 @@ fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
     assert_eq!(codes.len(), 77);
     let mut history = Vec::new();
     for reply in history_replies() {
-        words_in(&json_at(&reply), &mut history);
+        words_in(&json_at(&reply), "answeredAtMs", &mut history);
     }
-    assert_eq!(history.len(), 43);
+    assert_eq!(history.len(), 57);
     for words in &history {
         walk(words, &mut codes, &mut levels);
     }
-    assert_eq!(listed.len(), 162);
+    // Two sentences stand on the rows of other services, whose own phrases were invented for the recording.
+    let mut rows = Vec::new();
+    let of_rows = json_at("fixtures/permissions-last-read-v1.3/row-words.json");
+    words_in(&of_rows["live"], "scope_label", &mut rows);
+    for text in ["problem", "removal_note"] {
+        (rows.iter()).for_each(|words| walk(&words[text], &mut codes, &mut levels));
+    }
+    assert_eq!(listed.len(), 194);
     assert_eq!(codes, listed);
     assert_eq!(levels.len(), 3);
 }

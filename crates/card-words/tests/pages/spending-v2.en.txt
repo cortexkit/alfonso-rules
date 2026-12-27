@@ -1,0 +1,309 @@
+=== fleet
+
+Allow this request to exceed a spending limit?
+
+Your $10.00 daily limit has $4.10 left, counting reservations. This request could cost $5.00. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $10.00
+    Paid today | $1.50
+    Reserved | $3.25
+    Estimated, price pending | $1.15
+    Estimated request cost | $5.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== fonso
+
+Allow this request to exceed a spending limit?
+
+This Fonso’s $5.00 monthly limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Fonso monthly limit | $5.00
+    Paid this month | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== project
+
+Allow this request to exceed a spending limit?
+
+This project’s $5.00 monthly limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Project monthly limit | $5.00
+    Paid this month | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== remaining
+
+Allow this request to exceed a spending limit?
+
+Your $5.00 daily limit has $2.20 left, counting reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== restored-run
+
+Allow this request to exceed a spending limit?
+
+Your $10.00 daily limit has $5.00 left, counting reservations. This request could cost $1.00. Counting the earlier reservation for this work, the total would rise by $8.00. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $10.00
+    Paid today | $0.00
+    Reserved | $5.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $1.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== run-once
+
+Allow this step up to $5.80 over the limit?
+
+Your $5.00 daily limit has $2.20 left, counting reservations. The next step could cost $8.00. Allow this step up to $5.80 over the limit?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated step cost | $8.00
+    Extra for this step only | $5.80
+    Approval ceiling today | $10.80
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== run-over
+
+Allow this run up to $1.00 above $7.00?
+
+Your daily limit is $5.00. Today’s total is already $7.00, including reservations. The next step could cost $0.08. Allow this run up to $1.00 above $7.00?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $6.00
+    Estimated, price pending | $0.00
+    Estimated step cost | $0.08
+    Extra for this run only | $1.00
+    Approval ceiling today | $8.00
+
+[ Allow up to $1.00 above $7.00 ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== run-remaining
+
+Allow this run up to $5.00 over the limit?
+
+Your $5.00 daily limit has $2.20 left, counting reservations. The next step could cost $4.00. Allow this run up to $5.00 over the limit?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated step cost | $4.00
+    Extra for this run only | $5.00
+    Approval ceiling today | $10.00
+
+[ Allow up to $5.00 over the limit ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== run-step-over-total
+
+Allow this step up to $9.00 above $7.00?
+
+Your monthly limit is $5.00. This month’s total is already $7.00, including reservations. The next step could cost $8.00. Counting the earlier reservation for this work, the total would rise by $9.00. Allow this step up to $9.00 above $7.00?
+
+Spending Tracker
+
+    Overall monthly limit | $5.00
+    Paid this month | $1.00
+    Reserved | $6.00
+    Estimated, price pending | $0.00
+    Estimated step cost | $8.00
+    Extra for this step only | $9.00
+    Approval ceiling this month | $16.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== search
+
+Allow this request to exceed a spending limit?
+
+Your $5.00 daily limit has $2.20 left, counting reservations. This request could cost $4.00. “Allow once” runs this search if the program that requested it is still waiting. Otherwise, that program must resume the same search.
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== several-limits
+
+Allow this request to exceed a spending limit?
+
+This sign-in’s $5.00 daily limit has $3.00 left, counting reservations. This request could cost $4.00. This Fonso’s $2.00 monthly limit is used up. This project’s $4.00 daily limit has $2.00 left, counting reservations. Your $5.00 monthly limit has $1.50 left, counting reservations. Allow it once?
+
+Spending Tracker
+
+    Sign-in daily limit | $5.00
+    Paid today | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+    Fonso monthly limit | $2.00 limit, $2.00 counted, $0.00 left
+    Project daily limit | $4.00 limit, $2.00 counted, $2.00 left
+    Overall monthly limit | $5.00 limit, $3.50 counted, $1.50 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== sign-in
+
+Allow this request to exceed a spending limit?
+
+This sign-in’s $5.00 daily limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Sign-in daily limit | $5.00
+    Paid today | $0.00
+    Reserved | $2.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== unpriced
+
+Allow this request to exceed a spending limit?
+
+Your $5.00 daily limit is used up. The price of this request isn’t known. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $5.00
+    Reserved | $0.00
+    Estimated, price pending | $0.00
+    Price | Not known
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== unpriced-increase
+
+Allow this request to exceed a spending limit?
+
+Your $5.000000001 daily limit has $2.200000001 left, counting reservations. The price of this request isn’t known. Counting the earlier reservation for this work, the total would rise by $3.000000002. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $5.000000001
+    Paid today | $1.00
+    Reserved | $1.80
+    Estimated, price pending | $0.00
+    Price | Not known
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== used-up
+
+Allow this request to exceed a spending limit?
+
+Your $5.00 daily limit is used up. This request could cost $4.00. Allow it once?
+
+Spending Tracker
+
+    Overall daily limit | $5.00
+    Paid today | $5.00
+    Reserved | $0.00
+    Estimated, price pending | $0.00
+    Estimated request cost | $4.00
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+

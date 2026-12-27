@@ -1770,7 +1770,7 @@ fn a_run_is_worded_from_what_it_waits_on() {
     assert_eq!(
         ending("06-details-terminal-account-wait", 1),
         waits(format!(
-            "No answer yet. Sending again works from {}.",
+            "No answer yet. You can send again from {}.",
             moment(
                 at(30),
                 now,

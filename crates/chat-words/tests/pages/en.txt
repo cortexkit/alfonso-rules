@@ -336,7 +336,7 @@ facts/model_gone_unknown_session
     This session’s model isn’t available any more.
 
 facts/model_list_changed_before_send
-    The list of AI models changed before this message was sent.
+    The list of AI models changed, so this message wasn’t sent.
 
 facts/model_list_not_sent
     ‹computer› couldn’t check the list of AI models.
@@ -348,7 +348,7 @@ facts/model_list_run_stopped
     The reply stopped: CortexKit no longer trusts its list of AI models.
 
 facts/model_list_run_unchecked
-    The reply stopped: ‹computer› couldn’t check the list of AI models.
+    The reply stopped. ‹computer› couldn’t check the list of AI models.
 
 facts/model_list_waiting
     ‹computer› can’t check the list of AI models right now.
@@ -515,7 +515,7 @@ facts/run_sending_again
     Sending again may work.
 
 facts/run_sending_again_after
-    No answer yet. Sending again works from ‹time›.
+    No answer yet. You can send again from ‹time›.
 
 facts/run_spending_paused
     Paused: a spending limit was reached.
@@ -628,7 +628,7 @@ facts/spend_agent_monthly_short
     Paused: the Fonso’s next step could cost more than its ‹limit› monthly spending limit has left.
 
 facts/spend_check_attention
-    The Spending Tracker may need attention. While it’s switched off, work goes on without limits.
+    The Spending Tracker may need attention. If it’s switched off, work goes on without spending limits.
 
 facts/spend_check_unsent
     Your spending couldn’t be checked, so this wasn’t sent.
@@ -807,7 +807,7 @@ facts/step_error_stopped
     Failed: The reply was stopped before it finished.
 
 facts/step_error_unknown
-    Failed: The reply failed.
+    Failed. The reason isn’t known.
 
 facts/step_failed_no_reply
     Failed, no reply
@@ -934,7 +934,7 @@ list/command_printed
     Printed “‹output›”
 
 list/computer_restoring
-    ‹computer› is being brought back. You can go on writing when it’s done.
+    Bringing ‹computer› back. You can go on writing when it’s done.
 
 list/delete_message
     Delete
@@ -1072,7 +1072,7 @@ list/still_running
     Still running
 
 list/stopped_without_part
-    Stopped. The model doesn’t have this part.
+    Stopped. The model didn’t get this part of the reply.
 
 list/unreadable_part
     This part of the chat can’t be read.
@@ -1880,7 +1880,7 @@ steps/patch_many_title
     5 files
 
 steps/patch_now
-    Editing Patch
+    Applying a patch
 
 steps/patch_title
     Patch
@@ -1962,10 +1962,10 @@ steps/read_symbol_title
     Read a symbol
 
 steps/reminder_did
-    Set 3 timers
-    Set 1 timer
-    Set 2 timers
-    Set 5 timers
+    Set 3 reminders
+    Set 1 reminder
+    Set 2 reminders
+    Set 5 reminders
 
 steps/reminder_now
     Setting a reminder
@@ -2028,10 +2028,10 @@ steps/room_mute_title
     Muted a room
 
 steps/room_post_did
-    Wrote to 3 channels
-    Wrote to 1 channel
-    Wrote to 2 channels
-    Wrote to 5 channels
+    Wrote to 3 rooms
+    Wrote to 1 room
+    Wrote to 2 rooms
+    Wrote to 5 rooms
 
 steps/room_post_now
     Posting in a room
@@ -2040,10 +2040,10 @@ steps/room_post_title
     Room post
 
 steps/room_read_did
-    Read 3 channels
-    Read 1 channel
-    Read 2 channels
-    Read 5 channels
+    Read 3 rooms
+    Read 1 room
+    Read 2 rooms
+    Read 5 rooms
 
 steps/room_read_now
     Reading a room

@@ -2,7 +2,7 @@
 
 Spending limit
 
-Your $10.00 daily limit has $4.10 left after reservations. This request could cost $5.00. Allow it once?
+Your $10.00 daily limit has $4.10 left, counting reservations. This request could cost $5.00. Allow it once?
 
 Spending Tracker
 
@@ -22,7 +22,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-This Fonso’s $5.00 monthly limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+This Fonso’s $5.00 monthly limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
 
 Spending Tracker
 
@@ -42,7 +42,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-This project’s $5.00 monthly limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+This project’s $5.00 monthly limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
 
 Spending Tracker
 
@@ -62,7 +62,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-Your $5.00 daily limit has $2.20 left after reservations. This request could cost $4.00. Allow it once?
+Your $5.00 daily limit has $2.20 left, counting reservations. This request could cost $4.00. Allow it once?
 
 Spending Tracker
 
@@ -82,7 +82,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-Your $10.00 daily limit has $5.00 left after reservations. This request could cost $1.00. Including the earlier reservation, this would add $8.00 to the total. Allow it once?
+Your $10.00 daily limit has $5.00 left, counting reservations. This request could cost $1.00. Including the earlier reservation, this would add $8.00 to the total. Allow it once?
 
 Spending Tracker
 
@@ -102,7 +102,7 @@ The spend stays blocked while it exceeds the limit.
 
 Allow $5.80 extra for this step?
 
-Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?
+Your $5.00 daily limit has $2.20 left, counting reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?
 
 Spending Tracker
 
@@ -144,7 +144,7 @@ The step stays blocked without approval.
 
 Allow up to $5.00 extra for this run?
 
-Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $4.00. Allow this run to go up to $5.00 over the limit today?
+Your $5.00 daily limit has $2.20 left, counting reservations. The next step could cost $4.00. Allow this run to go up to $5.00 over the limit today?
 
 Spending Tracker
 
@@ -184,7 +184,7 @@ Spending Tracker
 
 Spending limit
 
-Your $5.00 daily limit has $2.20 left after reservations. This request could cost $4.00. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
+Your $5.00 daily limit has $2.20 left, counting reservations. This request could cost $4.00. Allow once runs this search. If the agent has stopped waiting, it runs when the agent resumes it.
 
 Spending Tracker
 
@@ -204,7 +204,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-This sign-in’s $5.00 daily limit has $3.00 left after reservations. This request could cost $4.00. This Fonso’s $2.00 monthly limit is used up. This project’s $4.00 daily limit has $2.00 left after reservations. Your $5.00 monthly limit has $1.50 left after reservations. Allow it once?
+This sign-in’s $5.00 daily limit has $3.00 left, counting reservations. This request could cost $4.00. This Fonso’s $2.00 monthly limit is used up. This project’s $4.00 daily limit has $2.00 left, counting reservations. Your $5.00 monthly limit has $1.50 left, counting reservations. Allow it once?
 
 Spending Tracker
 
@@ -227,7 +227,7 @@ The spend stays blocked while it exceeds the limit.
 
 Spending limit
 
-This sign-in’s $5.00 daily limit has $3.00 left after reservations. This request could cost $4.00. Allow it once?
+This sign-in’s $5.00 daily limit has $3.00 left, counting reservations. This request could cost $4.00. Allow it once?
 
 Spending Tracker
 
@@ -267,7 +267,7 @@ The spend stays blocked while the limit is reached.
 
 Spending limit
 
-Your $5.000000001 daily limit has $2.200000001 left after reservations. The price of this request isn’t known. Including the earlier reservation, this would add $3.000000002 to the total. Allow it once?
+Your $5.000000001 daily limit has $2.200000001 left, counting reservations. The price of this request isn’t known. Including the earlier reservation, this would add $3.000000002 to the total. Allow it once?
 
 Spending Tracker
 

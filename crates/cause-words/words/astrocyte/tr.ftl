@@ -92,10 +92,20 @@ unknown_time_zone = { -spending-tracker } bu saat dilimini tanımıyor.
 ### Phrases: the texts of the cards that ask whether money may be spent
 
 add_with_reservation = Önceden ayrılan tutarla birlikte bu, güncel toplamı { $amount } artırır.
+allow_from_total = { $total } olan toplamı en fazla { $extra } aşmasına izin ver
 allow_once = Bir kez izin ver
+allow_over_limit = Sınırı en fazla { $extra } aşmasına izin ver
 allow_run = En fazla { $extra } ek harcamaya izin ver
 allow_search = “Bir kez izin ver” bu aramayı başlatır.
+already_counted = { $period ->
+        [day] Bugünkü toplam, ayrılan tutarlar dahil, şimdiden { $total } oldu.
+       *[month] Bu ayki toplam, ayrılan tutarlar dahil, şimdiden { $total } oldu.
+    }
 amount = { $amount }
+approval_ceiling = { $period ->
+        [day] Bu onayla bugün izin verilen en yüksek toplam
+       *[month] Bu onayla bu ay izin verilen en yüksek toplam
+    }
 ask_once = Bir kez izin verilsin mi?
 blocked_at = Sınır dolu olduğu sürece harcama engellenmiş olarak kalır.
 blocked_media = Onay verilmezse medya isteği engellenmiş olarak kalır.
@@ -111,6 +121,20 @@ exceeds_allowance = Bu, bir medya bütçesini aşar.
 exceeds_limit = Bu, bir harcama sınırını aşar.
 extra_run = Yalnızca bu çalıştırma için ek harcama
 extra_step = Yalnızca bu adım için ek harcama
+limit_amount = { $period ->
+        [day] { $scope ->
+            [overall] Günlük sınırınız { $limit }.
+            [sign_in] Bu bağlı hesabın günlük sınırı { $limit }.
+            [project] Bu projenin günlük sınırı { $limit }.
+           *[alfonso] Bu Fonsonun günlük sınırı { $limit }.
+        }
+       *[month] { $scope ->
+            [overall] Aylık sınırınız { $limit }.
+            [sign_in] Bu bağlı hesabın aylık sınırı { $limit }.
+            [project] Bu projenin aylık sınırı { $limit }.
+           *[alfonso] Bu Fonsonun aylık sınırı { $limit }.
+        }
+    }
 limit_balance = Sınır { $limit }; hesaba katılan { $counted }; kalan { $left }
 limit_remaining = { $period ->
         [day] { $scope ->
@@ -197,7 +221,7 @@ media_limit = { $period ->
         }
     }
 media_reservation = Tahmini maliyet: { $estimate }. Bunun için { $reserve } ayrılacak.
-media_title = Medya harcaması için onay
+media_title = Medya harcamasına izin verilsin mi?
 model = Model
 monthly_limit = Aylık sınır
 need_approval = Onay neden gerekiyor
@@ -225,7 +249,9 @@ price = Fiyat
 price_unknown = Bu isteğin fiyatı bilinmiyor.
 provider = Sağlayıcı
 request_cost = Bu isteğin maliyeti { $amount } olabilir.
+request_title = Bu istek bir harcama sınırını aşabilsin mi?
 reserved = Ayrılan tutar
+restored_reservation = Bu iş için önceden ayrılan tutar da hesaba katıldığında güncel toplam { $amount } artar.
 resume_search = Fonso artık beklemiyorsa arama, Fonso ona geri döndüğünde yapılır.
 rule_asks = Bir medya kuralı onay gerektiriyor.
 run_above_limit = { $period ->
@@ -236,7 +262,11 @@ run_above_total = { $period ->
         [day] Bu çalıştırma bugün { $total } olan güncel toplamı en fazla { $extra } aşabilsin mi?
        *[month] Bu çalıştırma bu ay { $total } olan güncel toplamı en fazla { $extra } aşabilsin mi?
     }
+run_from_total = Bu çalıştırma, { $total } olan toplamı en fazla { $extra } aşabilsin mi?
+run_over_limit = Bu çalıştırma, sınırı en fazla { $extra } aşabilsin mi?
 run_title = Bu çalıştırma için en fazla { $extra } ek harcamaya izin verilsin mi?
+search_resume = Aksi hâlde o programın aynı aramaya geri dönmesi gerekir.
+search_waiting = Aramayı isteyen program hâlâ bekliyorsa “Bir kez izin ver” bu aramayı başlatır.
 spending_limit = Harcama sınırı
 step_above_limit = { $period ->
         [day] Bugün sınırı { $extra } aşacak olsa da yalnızca bu adıma izin verilsin mi?
@@ -247,5 +277,7 @@ step_above_total = { $period ->
        *[month] Bu ay { $total } olan güncel toplamı { $extra } aşacak olsa da yalnızca bu adıma izin verilsin mi?
     }
 step_cost = Sonraki adımın maliyeti { $amount } olabilir.
+step_from_total = Bu adım, { $total } olan toplamı en fazla { $extra } aşabilsin mi?
+step_over_limit = Bu adım, sınırı en fazla { $extra } aşabilsin mi?
 step_title = Bu adım için { $extra } ek harcamaya izin verilsin mi?
 tracker = { -spending-tracker }

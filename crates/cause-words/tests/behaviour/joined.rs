@@ -1,7 +1,7 @@
 //! The list of Agent Coordination comes in four files, and here it's one. Its phrases for the rows of the permissions have joined it later.
 //!
 //! The rule: the causes stay as they came, and behind them stand the phrases of the others, sorted by their codes. Taken apart again,
-//! each of the four files has to be the owner's, byte for byte.
+//! each of the four files has to be the owner's, byte for byte. The public version 0.1.3 has two phrases more among its notices.
 
 use serde_json::{Value, json};
 use sha2::{Digest as _, Sha256};
@@ -73,13 +73,13 @@ fn the_list_is_the_owner_s_files_put_together() {
     assert!(phrases.is_sorted_by_key(|one| one["code"].as_str().unwrap()));
     assert_eq!(
         hash(&list),
-        "3fc452b2fabdbe1a0b578b0bdb91e63684c76093653bfe4c3faf96e050e52e83"
+        "81481885e3da94efb49e5f678c6ced3c1a8934c6bb2cea831634233a621ea1ba"
     );
     for (which, count, theirs) in [
         (
             Part::Notices,
-            78,
-            "76bae740d7bd779209fda0884e67e1163df64d64c72992edbfb124ee915a07c4",
+            80,
+            "178d6b7be487facf94adfe716192f95c305bbe362c72ea71d8917ae41a19f655",
         ),
         (
             Part::Cards,

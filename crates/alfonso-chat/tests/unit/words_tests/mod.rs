@@ -335,7 +335,7 @@ fn a_stretch_mixing_summarised_and_unsummarised_calls_keeps_each_calls_own_words
 fn a_view_or_record_arriving_after_its_call_rewords_the_line_in_place() {
     let items = chat(calls());
     let (keys, lines) = stretch_lines(&items, &HeldFacts::default());
-    assert_eq!(lines, [["Set 2 timers", "Ran 3 programs"]]);
+    assert_eq!(lines, [["Set 2 reminders", "Ran 3 programs"]]);
     // The views arrive: every call of a view that serves a summary is the
     // library's, a flow whose record hasn't come yet as "Used flow".
     let mut facts = HeldFacts {
@@ -362,7 +362,7 @@ fn a_view_or_record_arriving_after_its_call_rewords_the_line_in_place() {
 fn a_call_whose_view_serves_no_summary_keeps_todays_words_exactly() {
     let calls = calls();
     let today = summary_of(&calls, &NoFacts, alfonso_chat_facts::Language::English);
-    assert_eq!(today.phrases, ["Set 2 timers", "Ran 3 programs"]);
+    assert_eq!(today.phrases, ["Set 2 reminders", "Ran 3 programs"]);
     // Records held, but no view's summary: nothing is the library's.
     let mut records_only = finished();
     records_only.summaries.clear();

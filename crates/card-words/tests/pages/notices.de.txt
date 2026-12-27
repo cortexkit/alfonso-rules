@@ -4,6 +4,7 @@ Only the titles, on a phone, from Studio
 „Key Guard“ wurde von Studio entfernt
 Der Chat von Mara ist nicht gestartet
 Der Chat von Mara lehnt Nachrichten ab
+Eigene Dateien von Mara sind noch auf Studio
 Eigene Dateien von Mara sind auf Studio geblieben
 Mara wartet, bis du den Ordner genehmigst
 Mara bekommt keine Nachrichten
@@ -17,6 +18,8 @@ Mara wartet auf „Key Guard“: Du hast diesen Teil in den Chats des Fonsos noc
 Mara kann nicht laufen: Kein Konto für das Modell ist frei
 Mehrere Fonsos von Studio wurden gleichzeitig auf einem anderen Computer gemeldet
 Keiner der 3 Chats wurde übernommen
+Alle 3 Chats sind jetzt auf Studio
+Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
 1 von 3 Chats übernommen
 Gedächtnis und Notizen übernommen: 1 von 3 Projekten
 Der Chat ist jetzt auf Studio, aber nicht alles kam mit
@@ -28,6 +31,11 @@ Ausgabenlimit aufgebraucht: $5.00 pro Monat
 Ein Hilfsagent von Mara kommt nicht weiter
 Arbeit wartet auf ein freies Modell
 Arbeit wartet, bis Example Model wieder frei ist
+Mara steckt beim Wechsel zu Claude Code fest
+Claude Code ist noch nicht bereit für Mara
+Mara bleibt bei OpenCode 2
+Deine Nachricht hat Mara nicht erreicht
+Deine Nachricht an Mara ist doch angekommen
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 Mara bleibt bei Claude Code
 Mara steckt beim Wechsel zu OpenCode fest
@@ -47,6 +55,7 @@ Deine Nachricht an Mara ist doch angekommen
 Deine Nachricht hat Mara nicht erreicht
 Der Umzug von Mara auf Laptop ist noch nicht bestätigt
 Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
+Der Chat von Mara ist nicht in der Sicherung.
 Die Kopie von Raum „Garden plans“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
 Raum „Garden plans“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
 Raum „Garden plans“ hält Nachrichten zurück
@@ -101,6 +110,19 @@ Der Chat von Mara ist nicht gestartet
 Der Chat von Mara lehnt Nachrichten ab
     Alle 2 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von Mara änderst.
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Eigene Dateien von Mara sind noch auf diesem Computer
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+--- on a phone, from Studio
+Eigene Dateien von Mara sind noch auf Studio
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+--- on a phone, from a computer without a name
+Eigene Dateien von Mara sind noch auf einem Computer
+    Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Mehrere Fonsos eines Computers wurden gleichzeitig auf einem anderen gemeldet
 Keiner der 3 Chats wurde übernommen
     Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden. Sieh im Import nach, woran es lag, und versuch es noch einmal.
 
+=== import-finished
+--- on that computer
+Alle 3 Chats sind jetzt hier
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from Studio
+Alle 3 Chats sind jetzt auf Studio
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+--- on a phone, from a computer without a name
+Alle 3 Chats wurden übernommen
+    Bei einem langen Chat kann es ein paar Minuten dauern, bis alle Nachrichten zu sehen sind.
+
+=== import-finished-projects-alone
+--- on that computer
+Jetzt hier: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
+
+--- on a phone, from Studio
+Jetzt auf Studio: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
+
+--- on a phone, from a computer without a name
+Übernommen: Gedächtnis und Notizen deiner Projekte
+    Alle Fonsos dieser Projekte können das Gedächtnis und die Notizen nutzen.
+
 === import-finished-in-part
 --- on that computer
 1 von 3 Chats übernommen
@@ -264,6 +312,70 @@ Arbeit wartet auf ein freies Modell
 --- on that computer
 Arbeit wartet, bis Example Model wieder frei ist
     2 Aufgaben warten seit 27 Dec, 09:50. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
+
+=== change-stuck
+--- on that computer
+Mara steckt beim Wechsel zu Claude Code fest
+    Nachrichten warten, bis der Wechsel abgeschlossen ist. Öffne die Seite von Mara, um zu sehen, woran es liegt, und versuch es dort noch einmal.
+
+=== change-waits
+--- on that computer
+Claude Code ist noch nicht bereit für Mara
+    Der Chat ist gespeichert, und der Wechsel geht von selbst weiter, sobald Claude Code antwortet. Du musst nichts tun.
+
+=== change-stalled
+--- on that computer
+Mara bleibt bei OpenCode 2
+    Beim Speichern der älteren Nachrichten ging es eine Stunde lang nicht voran, deshalb wurde der Wechsel zu Claude Code abgebrochen. Versuch es später noch einmal.
+
+=== change-turn-paused
+--- on that computer
+Mara bleibt bei OpenCode 2
+    Eine angefangene Antwort wartet auf deine Entscheidung zu einem Ausgabenlimit, und ein Wechsel ist erst möglich, wenn diese Antwort beendet ist. Entscheide über das Limit oder stoppe diese Antwort. Versuch dann den Wechsel noch einmal.
+
+=== change-turn-too-long
+--- on that computer
+Mara bleibt bei OpenCode 2
+    Nach 15 Minuten lief noch eine Antwort, deshalb wurde der Wechsel zu Claude Code abgebrochen. Versuch es noch einmal, wenn die Antwort fertig ist.
+
+=== change-part-failed
+--- on that computer
+Mara bleibt bei OpenCode 2
+    „Key Guard“ hat zehn Minuten lang nicht geantwortet. Deshalb wurde der Wechsel zu Claude Code abgebrochen und nichts übertragen.
+
+=== change-not-possible
+--- on that computer
+Mara bleibt bei OpenCode 2
+    Der Wechsel von OpenCode 2 zu Claude Code wurde abgebrochen. Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
+
+=== message-not-delivered-offline
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf Laptop, und der andere Computer war 7 days lang nicht erreichbar. Sende deine Nachricht noch einmal, sobald Laptop eingeschaltet ist.
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf einem anderen Computer, und eine Nachricht mit einer Datei lässt sich dorthin noch nicht weitergeben. Sende sie stattdessen in Alfonso im Chat von Mara.
+
+=== message-not-delivered-long
+--- on that computer
+Deine Nachricht hat Mara nicht erreicht
+    Mara läuft auf Laptop, und deine Nachricht ist zu lang, um dorthin weitergegeben zu werden. Teile sie auf oder sende sie in Alfonso im Chat von Mara.
+
+=== message-delivered-late
+--- on that computer
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber dieser Computer hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from Studio
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber Studio hat das erst jetzt erfahren. Sende sie nicht noch einmal.
+
+--- on a phone, from a computer without a name
+Deine Nachricht an Mara ist doch angekommen
+    Der andere Computer hat sie rechtzeitig angenommen, aber der Computer, der sie weitergegeben hat, hat es erst jetzt erfahren. Sende sie nicht noch einmal.
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ Der Umzug von Mara auf Laptop ist noch nicht bestätigt
 --- on that computer
 Bei „Agentenprogramme von Drittanbietern“ kommen keine Nachrichten an
     Mara hat 10 minutes lang keine bekommen. Die Nachrichten warten und kommen an, sobald es wieder geht.
+
+=== restored-without-its-chat
+--- on that computer
+Der Chat von Mara ist nicht in der Sicherung.
+    Board, Aufgaben und Nachrichten sind da, aber ohne den Chat ist keine Antwort möglich. Stelle eine andere Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
 
 === room-copy-removed
 --- on that computer

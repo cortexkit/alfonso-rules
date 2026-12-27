@@ -4,6 +4,7 @@ Only the titles, on a phone, from Studio
 “Key Guard”已从 Studio 上移除
 Mara 的聊天没有开始
 Mara 的聊天拒收消息
+Mara 自己的文件仍在 Studio 上
 Mara 自己的文件留在了 Studio 上
 Mara 正在等你批准它的文件夹
 Mara 收不到消息
@@ -17,6 +18,8 @@ Mara 正在等待“Key Guard”，而你没有允许它用于这些聊天
 Mara 无法运行，因为没有空闲的账户可用于它的模型
 Studio 上的多个 Fonso 同时被记录为在另一台电脑上运行
 3 个聊天都没有导入
+3 个聊天已全部在 Studio 上
+你的项目的记忆和笔记已在 Studio 上
 3 个聊天中，已导入 1 个
 3 个项目中，已导入 1 个项目的记忆和笔记
 聊天已在 Studio 上，但有些内容没有导入
@@ -28,6 +31,11 @@ CortexKit 的记录停留在较早的时间
 Mara 的一个辅助智能体卡住了
 工作正在等待空闲的模型
 工作正在等待 Example Model 空出来
+Mara 更换到 Claude Code 时中途停止了
+Claude Code 还没有为 Mara 准备好
+Mara 继续使用 OpenCode 2
+你的消息未能送达 Mara
+你发给 Mara 的消息其实已送达
 CortexKit 的记录停留在较早的时间
 Mara 继续使用 Claude Code
 Mara 更换到 OpenCode 时中途停止了
@@ -47,6 +55,7 @@ Mara 无法回复：最近 4 次回复都因出错而结束
 你的消息未能送达 Mara
 Mara 迁移到 Laptop 的过程尚未完成
 消息无法送达“第三方智能体程序”
+备份中没有 Mara 的聊天。
 聊天室“Garden plans”在 Studio 上的副本无法重建，已被移除
 Studio 上的聊天室“Garden plans”不再收到你其他电脑发来的消息
 聊天室“Garden plans”有消息暂缓发送
@@ -101,6 +110,19 @@ Mara 的聊天没有开始
 Mara 的聊天拒收消息
     等待中的 2 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 Mara 的设置后，会再次尝试发送。
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Mara 自己的文件仍在这台电脑上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+--- on a phone, from Studio
+Mara 自己的文件仍在 Studio 上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+--- on a phone, from a computer without a name
+Mara 自己的文件仍在一台电脑上
+    Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Studio 上的多个 Fonso 同时被记录为在另一台电脑上运行
 3 个聊天都没有导入
     有一个项目的记忆和笔记未能导入。请在导入页面查看停止的原因，然后重试。
 
+=== import-finished
+--- on that computer
+3 个聊天已全部在这里
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from Studio
+3 个聊天已全部在 Studio 上
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+--- on a phone, from a computer without a name
+3 个聊天已全部导入
+    较长的聊天可能需要几分钟才能显示全部消息。
+
+=== import-finished-projects-alone
+--- on that computer
+你的项目的记忆和笔记已在这里
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
+
+--- on a phone, from Studio
+你的项目的记忆和笔记已在 Studio 上
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
+
+--- on a phone, from a computer without a name
+你的项目的记忆和笔记已导入
+    这些项目中的每个 Fonso 都可以使用这些记忆和笔记。
+
 === import-finished-in-part
 --- on that computer
 3 个聊天中，已导入 1 个
@@ -264,6 +312,70 @@ Mara 的一个辅助智能体卡住了
 --- on that computer
 工作正在等待 Example Model 空出来
     有 2 个任务正在等待。开始等待的时间：27 Dec, 09:50。下次尝试：27 Dec, 10:10。工作会自动继续。
+
+=== change-stuck
+--- on that computer
+Mara 更换到 Claude Code 时中途停止了
+    在更换完成之前，消息会一直等待。请打开 Mara 的页面查看停止的原因，并在那里重试。
+
+=== change-waits
+--- on that computer
+Claude Code 还没有为 Mara 准备好
+    聊天已保存。Claude Code 一有回应，更换就会自动继续。你不需要做任何事。
+
+=== change-stalled
+--- on that computer
+Mara 继续使用 OpenCode 2
+    保存旧消息时，一小时没有进展，因此放弃了更换到 Claude Code。请过一段时间再试。
+
+=== change-turn-paused
+--- on that computer
+Mara 继续使用 OpenCode 2
+    有一条没写完的回复正在等待你对支出限额作出决定，而更换程序只能在回复结束后开始。请作出决定，或停止那条回复，然后重试。
+
+=== change-turn-too-long
+--- on that computer
+Mara 继续使用 OpenCode 2
+    15 分钟后仍在回复，因此放弃了更换到 Claude Code。请等回复结束后重试。
+
+=== change-part-failed
+--- on that computer
+Mara 继续使用 OpenCode 2
+    “Key Guard”十分钟没有回应，因此放弃了更换到 Claude Code，没有迁移任何内容。
+
+=== change-not-possible
+--- on that computer
+Mara 继续使用 OpenCode 2
+    已放弃从 OpenCode 2 更换到 Claude Code。这个 Fonso 的旧消息列表与上次更换时的不一致。在更新之前，重试没有用。
+
+=== message-not-delivered-offline
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在 Laptop 上运行，而已有 7 days 无法连接到那台电脑。等 Laptop 开机后，请重新发送你的消息。
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在另一台电脑上运行，而带文件的消息还无法转发到那里。请改为在 Alfonso 中打开与 Mara 的聊天，再发送。
+
+=== message-not-delivered-long
+--- on that computer
+你的消息未能送达 Mara
+    Mara 在 Laptop 上运行，而你的消息太长，无法转发到那里。请把它拆开，或在 Alfonso 中打开与 Mara 的聊天，再发送。
+
+=== message-delivered-late
+--- on that computer
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但这台电脑现在才得知。请不要再次发送。
+
+--- on a phone, from Studio
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但 Studio 现在才得知。请不要再次发送。
+
+--- on a phone, from a computer without a name
+你发给 Mara 的消息其实已送达
+    另一台电脑及时收到了消息，但转发消息的电脑现在才得知。请不要再次发送。
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ Mara 迁移到 Laptop 的过程尚未完成
 --- on that computer
 消息无法送达“第三方智能体程序”
     以下 Fonso 已有 10 minutes 没有收到消息：Mara。这些消息正在等待，恢复正常后就会送达。
+
+=== restored-without-its-chat
+--- on that computer
+备份中没有 Mara 的聊天。
+    看板、任务和消息都在这里，但没有聊天就无法回复。请恢复另一个包含该聊天的备份，或者招募一个新的 Fonso 来接手工作。
 
 === room-copy-removed
 --- on that computer

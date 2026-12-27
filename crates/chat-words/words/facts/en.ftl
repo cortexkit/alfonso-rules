@@ -117,7 +117,7 @@ chat_not_backed_up = This chat’s messages are missing on this computer, and th
 # A chat is moving back from a backup. This is a wait, not a failure.
 chat_restoring = This chat is being brought back from the backup.
 
-# The original working folder has to be chosen again. The old path is known only in the second form.
+# The chat works in a folder, and that has to be chosen on this computer. It can be another one than before. The old path is known only in the second form.
 # $path: a folder, e.g. /home/sam/work.
 chat_restore_folder = { $path ->
     [missing] This chat comes back once its folder is chosen on this computer.
@@ -216,7 +216,7 @@ run_spending_unchecked = Stopped: your spending couldn’t be checked.
 run_spending_paused = Paused: a spending limit was reached.
 
 # The reply stopped without answering. The person can send again, but not before the displayed time.
-run_sending_again_after = No answer yet. Sending again works from { $time }.
+run_sending_again_after = No answer yet. You can send again from { $time }.
 
 # A person needs to approve something before the turn continues.
 run_wait_approval = Waiting for your approval.
@@ -408,13 +408,13 @@ model_list_waiting = { $computer } can’t check the list of AI models right now
 model_list_not_sent = { $computer } couldn’t check the list of AI models.
 
 # The list changed before the waiting message could set off and this message was given back.
-model_list_changed_before_send = The list of AI models changed before this message was sent.
+model_list_changed_before_send = The list of AI models changed, so this message wasn’t sent.
 
 # A reply stopped mid-turn because CortexKit withdrew its list of models.
 model_list_run_stopped = The reply stopped: { -cortexkit } no longer trusts its list of AI models.
 
 # A reply stopped mid-turn because its computer couldn't check the list. $computer: e.g. Workshop.
-model_list_run_unchecked = The reply stopped: { $computer } couldn’t check the list of AI models.
+model_list_run_unchecked = The reply stopped. { $computer } couldn’t check the list of AI models.
 
 # A reply stopped mid-turn when the list changed. The person can send a new message.
 model_list_run_replaced = The reply stopped because the list of AI models changed. Send a message to continue.
@@ -696,7 +696,7 @@ spend_check_wait = { $time ->
 spending_unsettled_wait = Waiting: earlier spending is still being added up.
 
 # Shown if the spending check has waited for a minute. Turning off the Spending Tracker removes spending limits.
-spend_check_attention = The { -spending-tracker } may need attention. While it’s switched off, work goes on without limits.
+spend_check_attention = The { -spending-tracker } may need attention. If it’s switched off, work goes on without spending limits.
 
 # A send couldn't be accepted because the chat's working folder was removed.
 # $path: the folder the chat works in, e.g. /home/sam/work, if the runner reported it.
@@ -905,7 +905,7 @@ step_error_stopped = Failed: The reply was stopped before it finished.
 step_error_length = Failed: The reply stopped at the model’s output limit.
 
 # The host marked a failed step but there is no more specific reason to display.
-step_error_unknown = Failed: The reply failed.
+step_error_unknown = Failed. The reason isn’t known.
 
 # The app couldn't decode the reply that should hold the whole tool call.
 full_call_unreadable = The full call could not be read.

@@ -290,8 +290,8 @@ board_update_did = { $count ->
 
 # Counts the different rooms posted to, not the posts in each room.
 room_post_did = { $count ->
-    [one] Wrote to { $count } channel
-   *[other] Wrote to { $count } channels
+    [one] Wrote to { $count } room
+   *[other] Wrote to { $count } rooms
 }
 
 # The Fonso managed rooms. The number of actions is not shown.
@@ -299,8 +299,8 @@ rooms_manage_did = Managed rooms
 
 # Counts the different rooms read.
 room_read_did = { $count ->
-    [one] Read { $count } channel
-   *[other] Read { $count } channels
+    [one] Read { $count } room
+   *[other] Read { $count } rooms
 }
 
 # Counts questions filed with the person or another Fonso.
@@ -396,10 +396,10 @@ program_run_did = { $count ->
    *[other] Ran { $count } programs
 }
 
-# Counts timers set.
+# Counts reminders set.
 reminder_did = { $count ->
-    [one] Set { $count } timer
-   *[other] Set { $count } timers
+    [one] Set { $count } reminder
+   *[other] Set { $count } reminders
 }
 
 # Counts notices sent.
@@ -434,7 +434,7 @@ write_file_now = Writing { $file }
 
 # The step applied an edit but didn't name a file in its arguments.
 patch_title = Patch
-patch_now = Editing Patch
+patch_now = Applying a patch
 
 # A single patch edits several files in the folder named underneath it. $count: how many files.
 patch_many_title = { $count ->

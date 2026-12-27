@@ -10,7 +10,7 @@ use serde_json::{Map, Value, json};
 
 type Sample = (String, Map<String, Value>);
 
-const WHAT: [&str; 13] = [
+const WHAT: [&str; 12] = [
     "nothing",
     "named",
     "read",
@@ -23,7 +23,6 @@ const WHAT: [&str; 13] = [
     "sent_only_to",
     "sign_in_to",
     "sudo_on",
-    "ssh_for",
 ];
 const PLACES: [&str; 4] = ["none", "in", "to", "on"];
 const HOLDERS: [&str; 6] = [
@@ -74,15 +73,12 @@ pub(crate) fn samples(code: &str, language: Language) -> Option<Vec<Sample>> {
             for (forgotten, is, place, what, holder) in [
                 ("computer", "named", "none", "read", "fonso"),
                 ("computer", "named", "none", "read", "computer"),
-                ("host", "secret", "none", "ssh_for", "fonso"),
                 ("places", "secret", "none", "sent_only_to", "fonso"),
                 ("places", "secret", "none", "sign_in_to", "fonso"),
-                ("port", "secret", "none", "ssh_for", "fonso"),
                 ("resource", "named", "in", "read", "fonso"),
                 ("resource", "named", "on", "read", "fonso"),
                 ("resource", "named", "to", "send", "fonso"),
                 ("sudo_computer", "secret", "none", "sudo_on", "fonso"),
-                ("user", "secret", "none", "ssh_for", "fonso"),
                 ("who", "named", "none", "read", "automation"),
                 ("who", "named", "none", "read", "fonso"),
                 ("who", "named", "none", "read", "fonso_and_workers"),
@@ -92,12 +88,6 @@ pub(crate) fn samples(code: &str, language: Language) -> Option<Vec<Sample>> {
                 let mut values = permission(is, place, what, holder, 1);
                 let object = values.as_object_mut().unwrap();
                 object.remove(forgotten).unwrap();
-                // Without all three of them there is no address, so nobody sends the others alone.
-                if what == "ssh_for" {
-                    for part in ["host", "port", "user"] {
-                        object.remove(part);
-                    }
-                }
                 let label = format!("{}, but no {forgotten}", label(object));
                 all.push((label, object.clone()));
             }
@@ -167,11 +157,6 @@ fn permission(is: &str, place: &str, what: &str, holder: &str, computers: u32) -
         "sent_only_to" => values["places"] = json!("api.example.com, files.example.com"),
         "sign_in_to" => values["places"] = json!("example.com, shop.example.com"),
         "sudo_on" => values["sudo_computer"] = json!({"id": "c1", "name": "studio"}),
-        "ssh_for" => {
-            values["user"] = json!("anna");
-            values["host"] = json!("server.example.com");
-            values["port"] = json!(22);
-        }
         _ => {}
     }
     let who = match holder {
@@ -248,7 +233,7 @@ pub(crate) fn value(code: &str, name: &str) -> Option<Value> {
 }
 
 /// Phrase, values, and the English that Approvals writes with them. The first eight stand in its recorded histories.
-const COMBINATIONS: [(&str, &str, &str); 20] = [
+const COMBINATIONS: [(&str, &str, &str); 19] = [
     (
         "history_permission",
         r#"{"is": "named", "subject": {"id": "mail-1", "name": "Gmail"}, "place": "none", "what": "read", "holder": "fonso", "who": "Cedar", "computers": 1, "computer": {"id": "c1", "name": "Studio"}}"#,
@@ -307,7 +292,7 @@ const COMBINATIONS: [(&str, &str, &str); 20] = [
     (
         "history_permission",
         r#"{"is": "named", "subject": {"id": "browser", "name": "Browser"}, "place": "on", "resource": {"id": "example.com", "name": "example.com"}, "what": "all_three", "holder": "project", "who": "garden", "computers": 1, "computer": {"id": "c1", "name": "Studio"}}"#,
-        "Browser on example.com: read, change and send. For garden, on Studio.",
+        "Browser on example.com: read, change and send. For the project garden, on Studio.",
     ),
     (
         "history_permission",
@@ -317,7 +302,7 @@ const COMBINATIONS: [(&str, &str, &str); 20] = [
     (
         "history_permission",
         r#"{"is": "named", "subject": {"id": "files", "name": "Files"}, "place": "in", "resource": {"id": "garden", "name": "/Users/zoe/garden"}, "what": "change", "holder": "package", "who": "toolbox", "computers": 1, "computer": {"id": "c1", "name": "Studio"}}"#,
-        "Files in /Users/zoe/garden: change. For toolbox, on Studio.",
+        "Files in /Users/zoe/garden: change. For the package toolbox, on Studio.",
     ),
     (
         "history_permission",
@@ -333,11 +318,6 @@ const COMBINATIONS: [(&str, &str, &str); 20] = [
         "history_permission",
         r#"{"is": "secret", "subject": {"id": "admin", "name": "admin-password"}, "place": "none", "what": "sudo_on", "sudo_computer": {"id": "c1", "name": "Studio"}, "holder": "fonso", "who": "Cedar", "computers": 1, "computer": {"id": "c1", "name": "Studio"}}"#,
         "Secret admin-password, used by sudo on Studio. For Cedar, on Studio.",
-    ),
-    (
-        "history_permission",
-        r#"{"is": "secret", "subject": {"id": "server", "name": "server-key"}, "place": "none", "what": "ssh_for", "user": "anna", "host": "server.example.com", "port": 22, "holder": "fonso_and_workers", "who": "Cedar", "computers": 1, "computer": {"id": "c1", "name": "Studio"}}"#,
-        "Secret server-key, used by SSH for anna@server.example.com:22. For Cedar and its workers, on Studio.",
     ),
     (
         "history_permissions",
@@ -381,7 +361,7 @@ fn the_english_of_a_permission_is_what_approvals_writes() {
     }
 }
 
-/// Approvals has the English of a permission as one text for each `what`, with the same beginning and end in all thirteen. Here each of these
+/// Approvals has the English of a permission as one text for each `what`, with the same beginning and end in all twelve. Here each of these
 /// parts stands once, so this puts together every sentence that Approvals can write and compares it.
 #[test]
 fn every_combination_has_the_english_of_approvals() {
@@ -416,14 +396,13 @@ fn every_combination_has_the_english_of_approvals() {
                             "all_three" => ": read, change and send",
                             "sent_only_to" => ", sent only to api.example.com, files.example.com",
                             "sign_in_to" => ", to sign in to example.com, shop.example.com",
-                            "sudo_on" => ", used by sudo on studio",
-                            _ => ", used by SSH for anna@server.example.com:22",
+                            _ => ", used by sudo on studio",
                         };
                         let holder = match holder {
                             "fonso" => "Juniper",
                             "fonso_and_workers" => "Juniper and its workers",
-                            "project" => "garden",
-                            "package" => "toolbox",
+                            "project" => "the project garden",
+                            "package" => "the package toolbox",
                             "automation" => "the automation Morning report",
                             _ => "the whole computer",
                         };
@@ -442,5 +421,5 @@ fn every_combination_has_the_english_of_approvals() {
             }
         }
     }
-    assert_eq!(compared, 13 * 4 * 2 * 6 * 2);
+    assert_eq!(compared, 12 * 4 * 2 * 6 * 2);
 }

@@ -1,6 +1,6 @@
 === allowance-exhausted
 
-Aprobar el gasto en contenido multimedia
+¿Permitir el gasto en contenido multimedia?
 
 ¿Crear «one 10-second video»? Coste estimado: $1.12. Importe que se reservaría: $1.68. Esto superaría un presupuesto de contenido multimedia. ¿Permitirlo una vez?
 
@@ -21,7 +21,7 @@ Control de gastos
 
 === default-ask
 
-Aprobar el gasto en contenido multimedia
+¿Permitir el gasto en contenido multimedia?
 
 ¿Crear «one 10-second video»? Coste estimado: $1.12. Importe que se reservaría: $1.68. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
 
@@ -39,7 +39,7 @@ Control de gastos
 
 === ordinary-limit-only
 
-Aprobar el gasto en contenido multimedia
+¿Permitir el gasto en contenido multimedia?
 
 ¿Crear «one 10-second video» por $1.12? Esto superaría un límite de gasto. ¿Permitirlo una vez?
 
@@ -58,7 +58,7 @@ Control de gastos
 
 === rule-ask
 
-Aprobar el gasto en contenido multimedia
+¿Permitir el gasto en contenido multimedia?
 
 ¿Crear «one 10-second video»? Coste estimado: $1.12. Importe que se reservaría: $1.68. Una regla sobre contenido multimedia exige aprobación. ¿Permitirlo una vez?
 
@@ -76,7 +76,7 @@ Control de gastos
 
 === scoped-limit
 
-Aprobar el gasto en contenido multimedia
+¿Permitir el gasto en contenido multimedia?
 
 ¿Crear «one 10-second video» por $1.12? Esto superaría un límite de gasto. ¿Permitirlo una vez?
 

@@ -991,6 +991,10 @@ spending_not_checked
     all: CortexKit 目前无法检查你的支出限额，因此没有启动任何内容。
         help: 请过几分钟再试。
 
+spending_unsettled
+    all: “支出跟踪”还在统计你到目前为止的支出，因此没有启动任何内容。
+        help: 请过一分钟再试。
+
 starts_failed
     all: “智能体协调”多次未能正常启动，因此它只读取，不做任何更改。
         help: 请安装更新的版本，或让 CortexKit 自行检查。
@@ -1322,6 +1326,13 @@ chat_module_gone_needed_more (sentence)
 
 do_not_allow (button)
     all: 不允许
+
+fonso_chat_missing (title)
+    all: 备份中没有 f1 的聊天。
+    fonso without a name: 备份中没有 f2 的聊天。
+
+fonso_chat_missing_more (sentence)
+    all: 看板、任务和消息都在这里，但没有聊天就无法回复。请恢复另一个包含该聊天的备份，或者招募一个新的 Fonso 来接手工作。
 
 fonso_chat_not_started (title)
     all: f1 的聊天没有开始

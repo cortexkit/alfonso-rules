@@ -411,9 +411,11 @@ impl Message<'_> {
             exact_shows,
         };
         laid.lay(pattern, 0)?;
+        let mut pieces = laid.pieces;
+        self.language.close_up(&mut pieces);
         Some(Sentence {
             language: self.language,
-            pieces: laid.pieces,
+            pieces,
         })
     }
 

@@ -307,18 +307,19 @@ covers_workers = S’applique au Fonso et à tous ses agents auxiliaires
 for_a_day = Pendant un jour
 for_an_hour = Pendant une heure
 history_change_files = { $count ->
-        [one] Modifier { $count } fichier
-        [many] Modifier { $count } de fichiers
-       *[other] Modifier { $count } fichiers
-    }
+    [one] Modifier { $count } fichier ou dossier
+    [many] Modifier { $count } de fichiers ou dossiers
+   *[other] Modifier { $count } fichiers ou dossiers
+}
 history_change_files_in = { $count ->
-        [one] Modifier { $count } fichier dans { $folder }
-        [many] Modifier { $count } de fichiers dans { $folder }
-       *[other] Modifier { $count } fichiers dans { $folder }
-    }
+    [one] Modifier { $count } fichier ou dossier dans { $folder }
+    [many] Modifier { $count } de fichiers ou dossiers dans { $folder }
+   *[other] Modifier { $count } fichiers ou dossiers dans { $folder }
+}
 history_change_path = Modifier { $path }
 history_change_service_settings = Modifier des réglages du service CortexKit
-history_change_settings = Modifier des réglages : { $modules }
+history_change_settings = Modifier des réglages de « { $module } »
+history_change_settings_of_several = Modifier des réglages : { $modules }
 history_change_unnamed_file = Modifier un fichier
 history_deleted = Historique supprimé
 history_give_program_more_access = Donner au programme « { $program } » plus d’accès au coffre
@@ -369,20 +370,10 @@ history_permission = { $place ->
                 [missing] : pour se connecter à certains sites web.
                *[other] : pour se connecter à { $places }.
             }
-        [sudo_on] { $sudo_computer ->
+       *[sudo_on] { $sudo_computer ->
                 [missing] : pour sudo sur un ordinateur.
                 [unnamed] : pour sudo sur un ordinateur.
                *[other] : pour sudo sur { $sudo_computer }.
-            }
-       *[ssh_for] { $user ->
-                [missing] : pour les connexions SSH à un autre ordinateur.
-               *[other] { $host ->
-                    [missing] : pour les connexions SSH à un autre ordinateur.
-                   *[other] { $port ->
-                        [missing] : pour les connexions SSH à un autre ordinateur.
-                       *[other] : pour les connexions SSH à { $user }@{ $host } (port { $port }).
-                    }
-                }
             }
     } { $holder ->
         [fonso] { $who ->
@@ -540,15 +531,15 @@ history_permissions = { $fonsos ->
         }
     }
 history_read_files = { $count ->
-        [one] Lire { $count } fichier
-        [many] Lire { $count } de fichiers
-       *[other] Lire { $count } fichiers
-    }
+    [one] Lire { $count } fichier ou dossier
+    [many] Lire { $count } de fichiers ou dossiers
+   *[other] Lire { $count } fichiers ou dossiers
+}
 history_read_files_in = { $count ->
-        [one] Lire { $count } fichier dans { $folder }
-        [many] Lire { $count } de fichiers dans { $folder }
-       *[other] Lire { $count } fichiers dans { $folder }
-    }
+    [one] Lire { $count } fichier ou dossier dans { $folder }
+    [many] Lire { $count } de fichiers ou dossiers dans { $folder }
+   *[other] Lire { $count } fichiers ou dossiers dans { $folder }
+}
 history_read_path = Lire { $path }
 history_read_unnamed_file = Lire un fichier
 history_recovery_file = Créer un fichier de récupération avec clé d’accès pour { $computer }
@@ -564,7 +555,11 @@ history_use_secrets = { $count ->
         [many] Utiliser { $count } de secrets enregistrés
        *[other] Utiliser { $count } secrets enregistrés
     }
-holder_computer = Cet ordinateur
+holder_computer = { $computer ->
+    [missing] Cet ordinateur
+    [unnamed] L’autre ordinateur
+   *[other] { $computer }
+}
 how_long = Durée
 may_read_category = Lire tous les secrets dans « { $category } »
 may_read_entry = Lire « { $entry } »
@@ -584,9 +579,9 @@ program = « { $module } » : programme { $program }
 program_changed = « { $module } » : son programme a changé
 project = Projet
 reviewed_program = { $module ->
-        [missing] Le programme vérifié
-       *[other] « { $module } » : le programme vérifié
-    }
+    [missing] Le programme approuvé
+   *[other] « { $module } » : le programme approuvé
+}
 safety_level = Niveau de sécurité
 sent_to = Envoi uniquement à { $places }
 service_settings = { $module ->
@@ -599,7 +594,7 @@ setting_name = { $project ->
        *[other] « { $module } » : { $setting } (projet « { $project } »)
     }
 settings_file = Fichier de réglages
-settings_file_accepted = Accepter { $file } dans { $folder } en l’état
+settings_file_accepted = Accepter { $file } dans { $folder } tel qu’il était alors
 settings_file_changes = Modifier { $file } dans { $folder }
 settings_file_deletion_accepted = Accepter que le fichier { $file } dans { $folder } ait été supprimé
 settings_file_only = { $module ->
@@ -611,3 +606,50 @@ until_revoked = Jusqu’à ce que vous la révoquiez
 used_by_ssh_for = Utilisé par SSH pour { $user }@{ $host } (port { $port })
 used_by_sudo_on = Utilisé par sudo sur { $computer }
 what_for = Pour quoi faire
+a_permission_in = une autorisation dans « { $module } »
+about = Concerne
+all_computers = Tous les ordinateurs
+and_more = { $count ->
+    [one] et { $count } autre
+    [many] et { $count } d’autres
+   *[other] et { $count } autres
+}
+answer_allowed_again = De nouveau autorisé
+answer_removed = Retiré
+answer_revoked = Révoqué
+by_ability_off = Désactivation de la capacité
+by_ability_reduced = Réduction des choix de la capacité
+by_command_line = Utilisation de la ligne de commande
+by_plugin_off = Désactivation de l’extension
+by_server = Retrait du serveur d’outils
+by_server_change = Acceptation d’une modification du serveur d’outils
+do_not_allow_rule = Ne pas autoriser
+every_fonso = Tous les Fonsos
+everyone_in = Tout le monde dans « { $project } »
+history_denial_removed = Un « Ne pas autoriser » retiré
+history_denials_lifted = { $count ->
+    [1] Un « Ne pas autoriser » annulé sur tous les ordinateurs
+    [many] { $count } de règles « Ne pas autoriser » annulées sur tous les ordinateurs
+   *[other] { $count } règles « Ne pas autoriser » annulées sur tous les ordinateurs
+}
+history_revoked = Révoqué
+kept_by = Conservé par
+module_name = { $module }
+no_longer_counts = Ne s’applique plus
+permission = Autorisation
+removed_on = Retiré sur
+removed_with = Retiré par
+revoke_only_here = { $computer ->
+    [here] Cela s’applique peut-être aussi sur vos autres ordinateurs. Cette version de CortexKit ne peut le révoquer que sur cet ordinateur.
+    [unnamed] Cela s’applique peut-être aussi sur vos autres ordinateurs. La version de CortexKit de cet autre ordinateur ne peut le révoquer que là-bas.
+   *[other] Cela s’applique peut-être aussi sur vos autres ordinateurs. La version de CortexKit sur { $computer } ne peut le révoquer que là-bas.
+}
+revoked_on = Révoqué sur
+revoked_with = Révoqué par
+stopped_by_a_denial = Sans effet pour le moment : un « Ne pas autoriser » l’empêche.
+this_computer = { $computer ->
+    [here] Cet ordinateur
+    [unnamed] L’autre ordinateur
+   *[other] { $computer }
+}
+you = Vous

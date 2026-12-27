@@ -1,0 +1,21 @@
+=== made-up-run-from-total
+
+Bu çalıştırma, $7.00 olan toplamı en fazla $1.00 aşabilsin mi?
+
+Günlük sınırınız $5.00. Bugünkü toplam, ayrılan tutarlar dahil, şimdiden $7.00 oldu. Sonraki adımın maliyeti $0.08 olabilir.
+
+Harcama Takibi
+
+    Bu onayla bugün izin verilen en yüksek toplam | $8.00
+    Bugün ödenen | $1.00
+    Ayrılan tutar | $6.00
+    Tahmini, kesin fiyatı bekleniyor | $0.00
+    Adımın tahmini maliyeti | $0.08
+    Yalnızca bu çalıştırma için ek harcama | $1.00
+
+[ $7.00 olan toplamı en fazla $1.00 aşmasına izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+

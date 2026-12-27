@@ -4,6 +4,7 @@ Key Guard, Studio bilgisayarında kapatıldı
 Key Guard, Studio bilgisayarından kaldırıldı
 Mara için sohbet başlamadı
 Mara için sohbet mesajları reddediyor
+Mara adlı Fonsonun kendi dosyaları hâlâ Studio bilgisayarında
 Mara taşındı, kendi dosyaları Studio bilgisayarında kaldı
 Mara, klasörünü onaylamanızı bekliyor
 Mara mesajları alamıyor
@@ -17,6 +18,8 @@ Mara, sohbetlerinde izin vermediğiniz Key Guard modülünü bekliyor
 Mara çalışamıyor, çünkü modeli için boş hesap yok
 Studio bilgisayarındaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
 3 sohbetin hiçbiri aktarılamadı
+3 sohbetin hepsi artık Studio bilgisayarında
+Artık Studio bilgisayarında: projelerinizin bellek kayıtları ve notları
 3 sohbetten 1 tanesi aktarıldı
 Bellek kayıtları ve notları aktarılan projeler: 1 / 3
 Sohbet artık Studio bilgisayarında, ama eksik kalanlar var
@@ -28,6 +31,11 @@ Harcama sınırınız doldu: ayda $5.00
 Mara için çalışan bir yardımcı ajan takıldı
 İşler boş bir model bekliyor
 İşler Example Model modelinin boşalmasını bekliyor
+Mara, Claude Code programına geçerken yarı yolda kaldı
+Claude Code, Mara için henüz hazır değil
+Mara, OpenCode 2 programında kalıyor
+Mesajınız Mara adlı Fonsoya ulaşmadı
+Mara için yazdığınız mesaj aslında ulaşmış
 CortexKit kayıtları daha eski bir zamana ait
 Mara, Claude Code programında kalıyor
 Mara, OpenCode programına geçerken yarı yolda kaldı
@@ -47,6 +55,7 @@ Mara için yazdığınız mesaj aslında ulaşmış
 Mesajınız Mara adlı Fonsoya ulaşmadı
 Mara için Laptop bilgisayarına taşınma tamamlanmadı
 Üçüncü Taraf Ajan Programları mesajları almıyor
+Mara için sohbet yedekte yok.
 “Garden plans” odası artık Studio bilgisayarında yok: kopyası yeniden oluşturulamadı
 “Garden plans” odasına artık mesaj gelmiyor: Studio diğer bilgisayarlarınızdan mesaj alamıyor
 “Garden plans” odasındaki mesajlar bekletiliyor
@@ -101,6 +110,19 @@ Mara için sohbet başlamadı
 Mara için sohbet mesajları reddediyor
     Bekleyen 2 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya Mara için ayarları değiştirdiğinizde yeniden denenecek.
     | The runner is shutting down.
+
+=== fonso-files-kept
+--- on that computer
+Mara adlı Fonsonun kendi dosyaları hâlâ bu bilgisayarda
+    Mara emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: /workspace/example. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+
+--- on a phone, from Studio
+Mara adlı Fonsonun kendi dosyaları hâlâ Studio bilgisayarında
+    Mara emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: /workspace/example. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+
+--- on a phone, from a computer without a name
+Mara adlı Fonsonun kendi dosyaları hâlâ bir bilgisayarda
+    Mara emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: /workspace/example. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
 
 === fonso-files-stayed
 --- on that computer
@@ -193,6 +215,32 @@ Bir bilgisayardaki birkaç Fonso aynı anda başka bir bilgisayarda göründü
 3 sohbetin hiçbiri aktarılamadı
     Bir projenin bellek kayıtları ve notları aktarılamadı. Nedenini içe aktarma sayfasında görüp yeniden deneyin.
 
+=== import-finished
+--- on that computer
+3 sohbetin hepsi artık burada
+    Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
+
+--- on a phone, from Studio
+3 sohbetin hepsi artık Studio bilgisayarında
+    Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
+
+--- on a phone, from a computer without a name
+3 sohbetin hepsi aktarıldı
+    Uzun bir sohbetin tüm mesajlarının görünmesi birkaç dakika sürebilir.
+
+=== import-finished-projects-alone
+--- on that computer
+Artık burada: projelerinizin bellek kayıtları ve notları
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
+
+--- on a phone, from Studio
+Artık Studio bilgisayarında: projelerinizin bellek kayıtları ve notları
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
+
+--- on a phone, from a computer without a name
+Aktarıldı: projelerinizin bellek kayıtları ve notları
+    Bu projelerdeki her Fonso bu bellek kayıtlarını ve notları kullanabilir.
+
 === import-finished-in-part
 --- on that computer
 3 sohbetten 1 tanesi aktarıldı
@@ -264,6 +312,70 @@ Mara için çalışan bir yardımcı ajan takıldı
 --- on that computer
 İşler Example Model modelinin boşalmasını bekliyor
     2 görev bekliyor. Beklemenin başlangıcı: 27 Dec, 09:50. Sonraki deneme: 27 Dec, 10:10. İş kendiliğinden devam edecek.
+
+=== change-stuck
+--- on that computer
+Mara, Claude Code programına geçerken yarı yolda kaldı
+    Mesajlar, geçiş tamamlanana kadar bekliyor. Neden durduğunu görmek için Mara sayfasını açın ve orada yeniden deneyin.
+
+=== change-waits
+--- on that computer
+Claude Code, Mara için henüz hazır değil
+    Sohbet kaydedildi. Claude Code yanıt verir vermez geçiş kendiliğinden devam edecek. Bir şey yapmanız gerekmiyor.
+
+=== change-stalled
+--- on that computer
+Mara, OpenCode 2 programında kalıyor
+    Eski mesajların kaydedilmesi bir saat boyunca ilerlemedi, bu yüzden Claude Code programına geçişten vazgeçildi. Daha sonra yeniden deneyin.
+
+=== change-turn-paused
+--- on that computer
+Mara, OpenCode 2 programında kalıyor
+    Yarım kalan bir yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor. Geçiş ancak bir yanıt bitince başlayabilir. Kararınızı verin veya o yanıtı durdurun, sonra yeniden deneyin.
+
+=== change-turn-too-long
+--- on that computer
+Mara, OpenCode 2 programında kalıyor
+    15 dakika sonra hâlâ yanıt yazılıyordu, bu yüzden Claude Code programına geçişten vazgeçildi. Yanıt bitince yeniden deneyin.
+
+=== change-part-failed
+--- on that computer
+Mara, OpenCode 2 programında kalıyor
+    Key Guard on dakika boyunca yanıt vermedi. Bu yüzden Claude Code programına geçişten vazgeçildi ve hiçbir şey aktarılmadı.
+
+=== change-not-possible
+--- on that computer
+Mara, OpenCode 2 programında kalıyor
+    OpenCode 2 programından Claude Code programına geçişten vazgeçildi. Eski mesajların listesi, son geçişteki listeyle uyuşmuyor. Bir güncelleme gelmeden yeniden denemek işe yaramaz.
+
+=== message-not-delivered-offline
+--- on that computer
+Mesajınız Mara adlı Fonsoya ulaşmadı
+    Mara, Laptop bilgisayarında çalışıyor ve o bilgisayara 7 days boyunca ulaşılamadı. Laptop bilgisayarı açılınca mesajınızı yeniden gönderin.
+    | Please look at the new plan.
+
+=== message-not-delivered-file
+--- on that computer
+Mesajınız Mara adlı Fonsoya ulaşmadı
+    Mara başka bir bilgisayarda çalışıyor ve dosyalı bir mesaj oraya henüz iletilemiyor. Mesajı bunun yerine Alfonso uygulamasında, Mara ile olan sohbetinizde gönderin.
+
+=== message-not-delivered-long
+--- on that computer
+Mesajınız Mara adlı Fonsoya ulaşmadı
+    Mara, Laptop bilgisayarında çalışıyor ve mesajınız oraya iletilemeyecek kadar uzun. Mesajı bölün veya Alfonso uygulamasında, Mara ile olan sohbetinizde gönderin.
+
+=== message-delivered-late
+--- on that computer
+Mara için yazdığınız mesaj aslında ulaşmış
+    Diğer bilgisayar mesajı zamanında almış, bu bilgisayar bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+
+--- on a phone, from Studio
+Mara için yazdığınız mesaj aslında ulaşmış
+    Diğer bilgisayar mesajı zamanında almış, Studio ise bunu ancak şimdi öğrendi. Yeniden göndermeyin.
+
+--- on a phone, from a computer without a name
+Mara için yazdığınız mesaj aslında ulaşmış
+    Diğer bilgisayar mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi. Yeniden göndermeyin.
 
 === alert-with-words
 --- on that computer
@@ -593,6 +705,11 @@ Mara için Laptop bilgisayarına taşınma tamamlanmadı
 --- on that computer
 Üçüncü Taraf Ajan Programları mesajları almıyor
     Mara için gelen mesajlar 10 minutes boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+
+=== restored-without-its-chat
+--- on that computer
+Mara için sohbet yedekte yok.
+    Panosu, işleri ve mesajları burada, ama sohbeti olmadan yanıt veremez. Sohbetin içinde olduğu başka bir yedeği geri yükleyin veya işi için yeni bir Fonso işe alın.
 
 === room-copy-removed
 --- on that computer

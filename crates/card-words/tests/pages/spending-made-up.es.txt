@@ -1,0 +1,21 @@
+=== made-up-run-from-total
+
+¿Permitir a esta ejecución hasta $1.00 por encima de los $7.00 actuales?
+
+Tu límite diario es de $5.00. El total de hoy ya es de $7.00, contando las reservas. El siguiente paso podría costar $0.08.
+
+Control de gastos
+
+    Total máximo hoy con esta aprobación | $8.00
+    Pagado hoy | $1.00
+    Reservado | $6.00
+    Estimación, a la espera del precio definitivo | $0.00
+    Coste estimado del paso | $0.08
+    Extra solo para esta ejecución | $1.00
+
+[ Permitir hasta $1.00 por encima de los $7.00 actuales ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+

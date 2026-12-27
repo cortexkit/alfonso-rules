@@ -1071,6 +1071,10 @@ skill_unreadable = This skill can’t be read right now.
 # CortexKit can't check the person's spending limits right now, so nothing was started.
 spending_not_checked = { -cortexkit } can’t check your spending limits right now, so nothing was started.
     .help = Try again in a few minutes.
+
+# Earlier spending is still being added up, so nothing was started. It isn't a limit, and it's over in half a minute.
+spending_unsettled = { -spending-tracker } is still adding up what you’ve spent so far, so nothing was started.
+    .help = Try again in a minute.
 # Several starts in a row failed, so it only reads. A newer version is needed; a restart alone doesn't help.
 starts_failed = { -agent-coordination } failed to start several times, so it only reads and changes nothing.
     .help = Install a newer version, or let { -cortexkit } check itself.
@@ -1392,6 +1396,12 @@ chat_module_gone_needed_more = { $fonsos ->
 
 # No to the module.
 do_not_allow = Don’t allow
+
+# Title of a notice. A Fonso came back from a backup, but its chat wasn't in it.
+fonso_chat_missing = { $fonso }’s chat isn’t in the backup.
+
+# The text below that title.
+fonso_chat_missing_more = Its board, tasks and messages are here, but it can’t answer without its chat. Bring back another backup that has the chat, or hire a new Fonso for its work.
 
 # The first message that starts a Fonso's chat was refused. It's tried again in an hour, or when the model or the folder changes.
 fonso_chat_not_started = { $fonso }’s chat didn’t start.

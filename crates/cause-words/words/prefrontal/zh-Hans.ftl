@@ -650,6 +650,8 @@ skill_unreadable = 目前无法读取这项技能。
     .help = 请重试。
 spending_not_checked = { -cortexkit } 目前无法检查你的支出限额，因此没有启动任何内容。
     .help = 请过几分钟再试。
+spending_unsettled = “{ -spending-tracker }”还在统计你到目前为止的支出，因此没有启动任何内容。
+    .help = 请过一分钟再试。
 starts_failed = “{ -agent-coordination }”多次未能正常启动，因此它只读取，不做任何更改。
     .help = 请安装更新的版本，或让 { -cortexkit } 自行检查。
 switch_check_stalled = 对这个 Fonso 的记忆的检查一小时内没有完成，因此没有任何变化。
@@ -829,6 +831,8 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：{ $fonsos }。
     }你的其他聊天会在没有这个程序的情况下继续。
 do_not_allow = 不允许
+fonso_chat_missing = 备份中没有 { $fonso } 的聊天。
+fonso_chat_missing_more = 看板、任务和消息都在这里，但没有聊天就无法回复。请恢复另一个包含该聊天的备份，或者招募一个新的 Fonso 来接手工作。
 fonso_chat_not_started = { $fonso } 的聊天没有开始
 fonso_chat_not_started_more = 等待中的消息会保留。一小时内会再试一次；如果你更改模型或项目文件夹，会立即重试。
 fonso_chat_refuses_messages = { $fonso } 的聊天拒收消息

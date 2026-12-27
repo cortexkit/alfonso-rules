@@ -31,7 +31,9 @@
 //! - **An error:** show the first entry. If the next one is known, it can stand below as the reason. **The health of a part:** each
 //!   entry is a line of its own. Two entries are never joined into one sentence.
 //! - Draw the pieces of a sentence as [`sentences`] says, and [`Told::quotes`] below the sentence, each as a quote.
-//! - Where a [`Told::command`] is there, show it with a button that copies it, below [`command_title`]. The app never runs it.
+//! - Where a [`Told::command`] is there, show it with a button that copies it, below [`command_title`] for [`Told::command_on`]. The app
+//!   never runs it.
+//! - Where a [`Told::link`] is there, show [`link_title`] below the sentence as a button that opens the page in the person's browser.
 //! - Offer [`Told::can_try_again`] as a harmless button, and only then. Where a [`Told::doubt`] is there, show it.
 //! - Where [`Told::is_known`] is false, show the code small, with a button that copies [`details`].
 
@@ -122,6 +124,12 @@ pub struct Told {
     pub help: Option<Sentence>,
     /// A command for a terminal that does what [`Told::help`] says. It's the same in every language.
     pub command: Option<&'static str>,
+    /// Where the command has to be typed, for [`command_title`]. That's [`Asked::on`], and for a few codes a computer that only the
+    /// person can choose.
+    pub command_on: Where,
+    /// The address of a web page that helps with it, with `https://`. It stands in this crate for the code, is the same in every
+    /// language, and never comes from the cause. The app shows it below [`link_title`].
+    pub link: Option<&'static str>,
     /// What somebody else said about it and none of the sentences has.
     pub quotes: Vec<Quote>,
     /// What a button can do about it.
@@ -140,6 +148,10 @@ pub struct Quote {
     /// Who said them, if that is known.
     pub from: Option<String>,
 }
+
+/// The codes whose command belongs on a computer that only the person can choose. Their help says so, and with the name of the computer that
+/// the cause is from above it, the command would say something else.
+const COMMAND_ON_A_CHOSEN_ONE: [(&str, &str); 1] = [("plexus", "not_watching")];
 
 /// Puts words to causes, each by itself and in their order.
 ///
@@ -171,6 +183,7 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         note,
         said,
         command,
+        link,
         quotes,
     } = known.unwrap_or_else(|| {
         let note = Note {
@@ -183,6 +196,7 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
             note,
             said,
             command: None,
+            link: None,
             quotes: Vec::new(),
         }
     });
@@ -195,6 +209,12 @@ fn tell_one(cause: &Cause, asked: &Asked<'_>, reader: &Reader<'_>) -> Told {
         short: said.short,
         help: said.help,
         command,
+        command_on: if COMMAND_ON_A_CHOSEN_ONE.contains(&(module, &cause.code)) {
+            on_computer("", None, reader.language)
+        } else {
+            asked.on.clone()
+        },
+        link,
         quotes,
         step: note.step,
         // `started` stands only on work that costs money or changes something. So a program that says it knows more than the app,
@@ -225,6 +245,7 @@ fn general(group: &str, module: &str, reader: &Reader<'_>) -> Said {
         short: None,
         help: None,
         command: None,
+        link: None,
         shows: Vec::new(),
     })
 }
@@ -272,13 +293,29 @@ pub fn details(told: &Told, cause: &Cause, message: Option<&str>) -> String {
 /// assert_eq!(text(&command_title(Language::English, &studio)), "In a terminal on studio:");
 /// ```
 pub fn command_title(language: Language, on: &Where) -> Sentence {
-    known::general(
+    // It's empty only for a filling that shows nothing, and no computer from [`on_computer`] is one.
+    title(
         "command_title",
         language,
         &[Some(Filling::place(on.clone()))],
     )
-    // Only a filling that shows nothing comes here, and no computer from [`on_computer`] is one.
-    .map_or(
+}
+
+/// What stands on the button that opens a [`Told::link`]: "Open the page".
+///
+/// ```
+/// use cause_words::link_title;
+/// use sentences::{Language, text};
+///
+/// assert_eq!(text(&link_title(Language::English)), "Open the page");
+/// ```
+pub fn link_title(language: Language) -> Sentence {
+    title("link_title", language, &[])
+}
+
+/// One of the general sentences by itself. The build has checked that it's there.
+fn title(id: &str, language: Language, values: &[Option<Filling>]) -> Sentence {
+    known::general(id, language, values).map_or(
         Sentence {
             language,
             pieces: Vec::new(),

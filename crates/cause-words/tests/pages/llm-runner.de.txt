@@ -19,7 +19,7 @@ chat_at_work
         help: Warte auf die Antwort oder stoppe sie.
 
 chat_deleted
-    all: Dieser Chat wurde gelöscht.
+    all: Dieser Chat wird nicht mehr aufbewahrt.
 
 chat_elsewhere
     all: Dieser Chat läuft jetzt auf studio.
@@ -97,9 +97,11 @@ file_kind_not_read
         help: Wähle ein anderes Modell oder sende die Nachricht ohne die Datei.
 
 file_too_large
-    all: Diese Datei ist zu groß. Höchstens 5 MB können gesendet werden.
+    all: Diese Datei ist zu groß. Sie hat 5 MB, und höchstens 5 MB können gesendet werden.
         help: Sende eine kleinere.
-    without limit: Diese Datei ist zu groß.
+    without size: Diese Datei ist zu groß. Höchstens 5 MB können gesendet werden.
+        help: Sende eine kleinere.
+    without limit: Diese Datei ist zu groß. Sie hat 5 MB.
         help: Sende eine kleinere.
 
 file_unreadable
@@ -120,18 +122,22 @@ key_refused
 
 memory_unavailable
     all: Die früheren Nachrichten dieses Chats konnten nicht für die Antwort vorbereitet werden, deshalb wurde sie beendet.
-        help: Versuch es gleich noch einmal.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 message_already_started
-    all: Diese Nachricht lässt sich nicht mehr ändern. Sie wird gerade beantwortet oder ist schon unterwegs.
+    all: Diese Nachricht lässt sich nicht mehr ändern. Sie wurde schon beantwortet oder ist unterwegs.
 
 message_expired
     all: Diese Nachricht hat länger gewartet als erlaubt, deshalb wurde sie nicht gesendet.
 
 message_not_delivered
     all: Diese Nachricht hat Claude Code nicht erreicht.
+        help: Sende sie noch einmal.
     program without a name: Diese Nachricht hat newer-than-this nicht erreicht.
+        help: Sende sie noch einmal.
     without program: Diese Nachricht hat das Modell nicht erreicht.
+        help: Sende sie noch einmal.
 
 message_too_long
     all: Diese Nachricht ist zu lang. Höchstens 5 MB können gesendet werden.
@@ -202,29 +208,39 @@ no_sign_in
 
 part_not_answering
     all: „Zugangsdaten-Tresor“ antwortet nicht, wird für diesen Chat aber gebraucht.
-        help: Versuch es gleich noch einmal.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
     part without a name: „newer-than-this“ antwortet nicht, wird für diesen Chat aber gebraucht.
-        help: Versuch es gleich noch einmal.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 part_refused
     all: „Zugangsdaten-Tresor“ hat etwas abgelehnt, das dieser Chat braucht.
-        help: Versuch es gleich noch einmal.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
     part without a name: „newer-than-this“ hat etwas abgelehnt, das dieser Chat braucht.
-        help: Versuch es gleich noch einmal.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 places_taken
     all: Von diesem Modell laufen gerade zu viele Antworten gleichzeitig, deshalb konnte diese nicht starten.
         help: Versuch es noch einmal, wenn eine davon fertig ist.
 
 plan_used_up
-    all: Dein Abo für Z.AI ist vorerst aufgebraucht.
+    all: Dein Fünf-Stunden-Limit für Z.AI ist aufgebraucht.
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    provider without a name: Dein Abo für Newer Than This ist vorerst aufgebraucht.
+    provider without a name: Dein Fünf-Stunden-Limit für Newer Than This ist aufgebraucht.
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    without provider: Das Limit deines Abos ist aufgebraucht.
+    without provider: Dein Fünf-Stunden-Limit ist aufgebraucht.
         help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
-    without until: Dein Abo für Z.AI ist vorerst aufgebraucht.
+    without until: Dein Fünf-Stunden-Limit für Z.AI ist aufgebraucht.
         help: Warte, bis das Limit zurückgesetzt wird, oder wähle ein Modell aus einem anderen Abo.
+    window seven_day: Dein Wochenlimit für Z.AI ist aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
+    window monthly: Dein Monatslimit für Z.AI ist aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
+    window other: Dein Abo für Z.AI ist vorerst aufgebraucht.
+        help: Ab 09:00 kannst du es wieder nutzen. Bis dahin kannst du ein Modell aus einem anderen Abo wählen.
 
 program_broken
     all: Dieser Chat läuft in Claude Code, aber das startet nicht.
@@ -394,17 +410,17 @@ time_used_up
         help: Bitte um die Fortsetzung.
 
 too_much_attached
-    all: Das Modell nimmt höchstens 2 Bilder oder Dateien auf einmal an.
+    all: Für eine einzige Anfrage sind das zu viele Bilder oder Dateien. Das Modell nimmt höchstens 2 auf einmal an.
         help: Sende weniger oder beginne einen neuen Chat.
-    limit 0: Das Modell nimmt höchstens 0 Bilder oder Dateien auf einmal an.
+    limit 0: Für eine einzige Anfrage sind das zu viele Bilder oder Dateien. Das Modell nimmt höchstens 0 auf einmal an.
         help: Sende weniger oder beginne einen neuen Chat.
     limit 1: Das Modell nimmt nur ein Bild oder eine Datei auf einmal an.
         help: Sende weniger oder beginne einen neuen Chat.
-    limit 5: Das Modell nimmt höchstens 5 Bilder oder Dateien auf einmal an.
+    limit 5: Für eine einzige Anfrage sind das zu viele Bilder oder Dateien. Das Modell nimmt höchstens 5 auf einmal an.
         help: Sende weniger oder beginne einen neuen Chat.
-    limit 1000000: Das Modell nimmt höchstens 1000000 Bilder oder Dateien auf einmal an.
+    limit 1000000: Für eine einzige Anfrage sind das zu viele Bilder oder Dateien. Das Modell nimmt höchstens 1000000 auf einmal an.
         help: Sende weniger oder beginne einen neuen Chat.
-    without limit: In diesem Chat sind mehr Bilder oder Dateien, als das Modell auf einmal annimmt.
+    without limit: Für eine einzige Anfrage sind das zu viele Bilder oder Dateien.
         help: Sende weniger oder beginne einen neuen Chat.
 
 tool_not_run

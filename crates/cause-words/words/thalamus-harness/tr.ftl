@@ -24,7 +24,7 @@ vault_not_answering = { -third-party-harnesses }, { -credential-vault } bölüm�
 data_from_much_older = Bu sohbetler, bu sürüm için çok eski bir sürümden geliyor.
     .help = Önce ikisinin arasındaki bir sürümü, sonra bu sürümü yükleyin. Sohbetleriniz korunur.
 older_programs_running = Önceki bir sürümün başlattığı ajan programları hâlâ çalışıyor. İşleri bitince yeni sohbetler otomatik olarak başlayacak.
-folder_closed = Kullanıcı hesabınızla { $folder } açılamıyor.
+folder_closed = Sohbetlerinizin bulunduğu klasör kullanıcı hesabınızla açılamıyor: { $folder }.
     .help = Kullanıcı hesabınıza bu klasörü okuma ve değiştirme izni verin.
 restore_unfinished = Sohbetlerin yedekten geri yüklenmesi yarıda kaldı. Hiçbir sohbet kaybolmadı.
     .help = Aynı geri yüklemeyi yeniden başlatın.
@@ -73,10 +73,17 @@ moved_chats_differ = { $chats ->
        *[other] Taşınan { $chats } sohbet, gönderildiklerinden farklı ulaştı, bu yüzden kapalı kalıyor.
     }
     .help = Geldikleri yerde hâlâ eksiksiz duruyorlar. Yeniden taşıyın.
-backup_waits = { $chats ->
-        [missing] Bazı sohbetler bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-        [one] Bir sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-       *[other] { $chats } sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] Bazı sohbetler bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+                [one] Bir sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+               *[other] { $chats } sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+            }
+       *[other] { $chats ->
+                [missing] Bazı sohbetler şu zamandan beri yedeklenmedi: { $since }. Otomatik olarak yeniden denenecek.
+                [one] Bir sohbet şu zamandan beri yedeklenmedi: { $since }. Otomatik olarak yeniden denenecek.
+               *[other] { $chats } sohbet şu zamandan beri yedeklenmedi: { $since }. Otomatik olarak yeniden denenecek.
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } oturum açamadı.
@@ -105,7 +112,7 @@ program_missing_for_plan = { $provider ->
 program_missing_for_chats = { $program } programında sohbetleriniz var, ama program yüklü olmadığı için onları sürdüremezsiniz.
     .help = { $program } programını yükleyin.
 pi_from_npm_needed = Pi programını sizin yüklemeniz gerekiyor. { -cortexkit } bunu yapamıyor.
-    .help = Şu komutla yükleyip yeniden deneyin: { $command }
+    .help = Programı yükleyip yeniden deneyin.
 program_too_old = { $needed ->
         [missing] { $program }, { -cortexkit } için çok eski.
        *[other] { $program }, { -cortexkit } için çok eski. Gereken sürüm: { $needed } veya daha yenisi.
@@ -144,7 +151,7 @@ install_records_damaged = Yüklü ajan programlarının kayıtları bozulmuş.
     .help = Programları yeniden yükleyin. Sohbetleriniz korunur.
 program_in_use = Sohbetler { $program } programını kullandığı için program henüz kaldırılamıyor.
     .help = Sohbetlerin bitmesini bekleyin veya onları durdurun.
-version_list_old = Test edilmiş ajan programları listesinin süresi doldu. Şu zamandan beri daha yenisi alınamıyor: { $since }.
+version_list_old = Test edilmiş ajan programları listesinin süresi doldu ve daha yenisi alınamadı. Sürenin dolduğu gün: { DAY($since) }.
     .help = İnternet bağlantısını kontrol edip yeniden deneyin.
 version_list_missing = Test edilmiş ajan programlarının listesi henüz alınamadı.
     .help = İnternet bağlantısını kontrol edip yeniden deneyin.

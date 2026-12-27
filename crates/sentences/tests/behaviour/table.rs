@@ -11,8 +11,10 @@ fn a_broken_table_says_nothing_and_never_ends_the_app() {
         7,
         0,
         3,
-        5, // the entry "key" with a note and the command "words"
-        12,
+        5, // the entry "key" with a note, the command "words"
+        0,
+        3, // the link "key"
+        14,
         0,
         0,
         0,
@@ -28,6 +30,7 @@ fn a_broken_table_says_nothing_and_never_ends_the_app() {
     let entry = table.find("key").unwrap();
     assert_eq!((entry.key(), entry.note()), ("key", 7));
     assert_eq!(entry.command(), Some("words"));
+    assert_eq!(entry.link(), Some("key"));
     let said = entry.message(Language::French).unwrap().say(&[]).unwrap();
     assert_eq!(said.says.language, Language::English);
     assert_eq!(sentences::text(&said.says), "words");
@@ -51,6 +54,7 @@ fn read_all(table: Table<'_>) {
     for entry in table.entries() {
         entry.wants();
         entry.command();
+        entry.link();
         for language in Language::ALL {
             if let Some(message) = entry.message(language) {
                 message.say(&[]);

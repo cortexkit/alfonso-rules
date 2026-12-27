@@ -30,6 +30,7 @@ pub(crate) struct Words {
     pub(crate) note: Note,
     pub(crate) said: Said,
     pub(crate) command: Option<&'static str>,
+    pub(crate) link: Option<&'static str>,
     /// What came with the cause from outside and stands in none of the sentences.
     pub(crate) quotes: Vec<Quote>,
 }
@@ -71,6 +72,7 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
         note: Note::from_number(entry.note()),
         said,
         command: entry.command(),
+        link: entry.link(),
         quotes,
     })
 }

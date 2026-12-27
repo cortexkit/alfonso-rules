@@ -1,6 +1,24 @@
-plan_used_up = { $provider ->
-        [missing] 你的订阅限额已用完。
-       *[other] 你的 { $provider } 订阅限额暂时用完了。
+plan_used_up = { $window ->
+        [missing] { $provider ->
+                [missing] 你的订阅限额已用完。
+               *[other] 你的 { $provider } 订阅限额暂时用完了。
+            }
+        [five_hour] { $provider ->
+                [missing] 你的订阅五小时限额已用完。
+               *[other] 你的 { $provider } 订阅五小时限额已用完。
+            }
+        [seven_day] { $provider ->
+                [missing] 你的订阅每周限额已用完。
+               *[other] 你的 { $provider } 订阅每周限额已用完。
+            }
+        [monthly] { $provider ->
+                [missing] 你的订阅每月限额已用完。
+               *[other] 你的 { $provider } 订阅每月限额已用完。
+            }
+       *[other] { $provider ->
+                [missing] 你的订阅限额已用完。
+               *[other] 你的 { $provider } 订阅限额暂时用完了。
+            }
     }
     .help = { $until ->
         [missing] 请等待限额重置，或选择其他订阅中的模型。
@@ -155,8 +173,8 @@ chat_at_its_ceiling = 这个聊天已达到为它设定的长度。
 answer_too_long = 回复达到了长度上限，因此中断了。
     .help = 请让它接着写。
 too_much_attached = { $limit ->
-        [missing] 这个聊天中的图片或文件超出了模型一次能接受的数量。
-       *[other] 模型一次最多接受图片或文件共 { $limit } 个。
+        [missing] 一次请求中的图片或文件太多。
+       *[other] 一次请求中的图片或文件太多。模型一次最多接受 { $limit } 个。
     }
     .help = 请少发送一些，或开始新的聊天。
 file_kind_not_read = { $kind ->
@@ -169,8 +187,14 @@ file_kind_not_read = { $kind ->
     }
     .help = 请选择另一个模型，或不带这个文件发送消息。
 file_too_large = { $limit ->
-        [missing] 这个文件太大。
-       *[other] 这个文件太大。最多可发送 { $limit }。
+        [missing] { $size ->
+                [missing] 这个文件太大。
+               *[other] 这个文件太大。它的大小是 { $size }。
+            }
+       *[other] { $size ->
+                [missing] 这个文件太大。最多可发送 { $limit }。
+               *[other] 这个文件太大。它的大小是 { $size }，最多可发送 { $limit }。
+            }
     }
     .help = 请发送小一些的文件。
 file_unreadable = 这个聊天中的一个文件已无法读取。
@@ -193,7 +217,7 @@ chat_switched = { $program ->
        *[other] 这个聊天现在在 { $program } 中。
     }
     .help = 请重新打开它，查看最新消息。
-chat_deleted = 这个聊天已被删除。
+chat_deleted = 这个聊天已不再保留。
 message_expired = 这条消息等待的时间超过了允许的时间，因此没有发送。
 chat_on_hold = 这个聊天已暂停。你的消息会等到暂停结束。
 chat_at_work = 这个聊天正在写回复。你要做的事只能在它空闲时进行。
@@ -207,11 +231,12 @@ chat_without_fonso = { $computer ->
 folder_missing = 找不到项目的文件夹：{ $folder }。
     .help = 请把它放回原处，连接它所在的磁盘，或选择另一个文件夹。
 message_withdrawn = 这条消息在被读取之前已撤回。
-message_already_started = 现在更改这条消息已经太晚了。它已在途中，或正在得到回复。
+message_already_started = 现在更改这条消息已经太晚了。它已得到回复，或正在途中。
 message_not_delivered = { $program ->
         [missing] 这条消息没有送达模型。
        *[other] 这条消息没有送达 { $program }。
     }
+    .help = 请重新发送。
 message_uncertain = 无法确定这条消息是否已送达。它不会自动重新发送。
     .help = 重新发送之前，请先查看聊天。
 
@@ -237,11 +262,11 @@ program_ended = { $program ->
     }
     .help = 请先查看已有的内容，再让它接着写。
 part_not_answering = “{ $part }”没有回应，而这个聊天需要它。
-    .help = 请稍后重试。
+    .help = 请稍后重试。如果一直这样，请让 { -cortexkit } 自行检查。
 part_refused = “{ $part }”拒绝了这个聊天需要的某项请求。
-    .help = 请稍后重试。
+    .help = 请稍后重试。如果一直这样，请让 { -cortexkit } 自行检查。
 memory_unavailable = 未能为回复准备好这个聊天之前的消息，因此回复中断了。
-    .help = 请稍后重试。
+    .help = 请稍后重试。如果一直这样，请让 { -cortexkit } 自行检查。
 restarting = { -cortexkit } 正在重新启动。启动后会自动继续。
 cut_by_restart = 重新启动打断了这条回复，它没能接着写下去。
     .help = 请先查看已有的内容，再让它接着写。

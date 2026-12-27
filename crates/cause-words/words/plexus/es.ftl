@@ -158,6 +158,7 @@ plugin_unreadable = No se pudieron leer los archivos de este complemento.
     .help = Vuelve a intentarlo en un momento.
 sign_in_only_cortexkit = Por ahora, solo los complementos de { -cortexkit } pueden usar este tipo de sesión.
 too_many_fonsos = Tienes más Fonsos de los que caben en una sola pregunta.
+    .help = Jubila los Fonsos que ya no necesites.
 too_many_plugins = Son demasiados complementos a la vez.
     .help = Elige menos.
 
@@ -168,18 +169,20 @@ answer_not_passed_on = { $computer ->
     }
     .help = Comprueba que «{ -connected-devices }» esté en marcha.
 bot_app_inactive = El bot de GitHub { $bot } aún no se puede usar, porque su sesión no está activa.
+    .help = Si se eliminó su aplicación en GitHub, dale un bot nuevo al Fonso.
 bot_has_several_apps = { $fonso ->
         [unnamed] El bot de GitHub { $bot } aún no se puede usar: su Fonso tiene varios bots nuevos, pero un Fonso solo puede tener uno.
        *[other] El bot de GitHub { $bot } aún no se puede usar: { $fonso } tiene varios bots nuevos, pero un Fonso solo puede tener uno.
     }
     .help = Elimina los que no quieras.
 bot_has_several_owners = El bot de GitHub de { $fonso } tiene permisos para repositorios de varios propietarios ({ $owners }), así que no cambia nada en él.
-    .help = Revoca los que ya no sean correctos.
+    .help = Revoca los que ya no sean correctos. Hasta entonces, el bot conserva los permisos que tiene.
 bot_identity_taken = { $computer ->
         [here] El bot de GitHub { $bot } no se puede usar, porque en este equipo ya hay un bot con la misma identidad.
         [unnamed] El bot de GitHub { $bot } no se puede usar, porque en ese equipo ya hay un bot con la misma identidad.
        *[other] El bot de GitHub { $bot } no se puede usar, porque en { $computer } ya hay un bot con la misma identidad.
     }
+    .help = Elimina el que no quieras.
 bot_is_second = { $fonso ->
         [unnamed] El bot de GitHub { $bot } no se puede usar: su Fonso ya tiene { $other }, y un Fonso solo puede tener uno.
        *[other] El bot de GitHub { $bot } no se puede usar: { $fonso } ya tiene { $other }, y un Fonso solo puede tener uno.
@@ -190,9 +193,11 @@ bot_permissions_waiting = { $computer ->
         [unnamed] Los permisos nuevos para los bots de GitHub aún no valen en ese equipo.
        *[other] Los permisos nuevos para los bots de GitHub aún no valen en { $computer }.
     }
+    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo. Lo que permitiste antes sigue valiendo.
 bus_unreachable = «{ -service-connections }» lleva { $for } sin poder conectar con el { -message-bus }. Los avisos llegarán más tarde a tus Fonsos.
+    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 denial_not_passed_on = Es posible que algo que has prohibido aún no esté prohibido en tus otros equipos, porque «{ -connected-devices }» no lo ha transmitido.
-    .help = Comprueba que «{ -connected-devices }» esté en marcha.
+    .help = Comprueba que «{ -connected-devices }» esté en marcha. Mientras no lo haya transmitido, prohíbelo directamente en los otros equipos.
 fault_recovered = «{ -service-connections }» tuvo un error y ya lo ha corregido.
 github_app_sign_in = No llegan avisos de GitHub, porque la aplicación de GitHub de { -cortexkit } ya no está conectada.
     .help = Vuelve a conectar GitHub.
@@ -206,6 +211,7 @@ hub_unreachable = { $computer ->
         [unnamed] Los avisos de GitHub llevan { $for } sin poder llegar a ese equipo. Llegarán más tarde.
        *[other] Los avisos de GitHub llevan { $for } sin poder llegar a { $computer }. Llegarán más tarde.
     }
+    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 newer_version_for_denial = { $computer ->
         [here] Algo que has prohibido en otro equipo no se puede leer en este, así que aquí no está prohibido.
         [unnamed] Algo que has prohibido no se puede leer en un equipo, así que allí no está prohibido.
@@ -217,8 +223,13 @@ newer_version_for_device = { $computer ->
         [unnamed] Uno de tus dispositivos o equipos no se puede comprobar en ese equipo.
        *[other] Uno de tus dispositivos o equipos no se puede comprobar en { $computer }.
     }
-    .help = Actualiza «{ -service-connections }».
+    .help = { $computer ->
+        [here] Actualiza «{ -service-connections }». Hasta entonces, los permisos nuevos que confirmes con el dispositivo afectado no valen aquí. Los anteriores siguen valiendo.
+        [unnamed] Actualiza «{ -service-connections }». Hasta entonces, los permisos nuevos que confirmes con el dispositivo afectado no valen allí. Los anteriores siguen valiendo.
+       *[other] Actualiza «{ -service-connections }». Hasta entonces, los permisos nuevos que confirmes con el dispositivo afectado no valen allí. Los anteriores siguen valiendo.
+    }
 not_watching = Ninguno de tus equipos vigila GitHub, así que no llegan avisos de allí.
+    .help = Si sigue así más de un minuto, elige el equipo que debe vigilar GitHub y ejecuta el comando en ese mismo equipo.
 notices_failing = En este momento no se pueden pasar los avisos a tus Fonsos. Se volverá a intentar automáticamente.
 notices_skipped = { $count ->
         [one] No se pudo pasar un aviso y se omitió.
@@ -236,13 +247,15 @@ reading_fails = { $subject ->
     }
     .help = Se vuelve a intentar cada hora. Si sigue así, es posible que a la clave de API guardada le falte un permiso en GitHub.
 relay_not_for_account = Tu cuenta no recibe avisos de GitHub a través de { -cortexkit }.
+    .help = Vuelve a conectar GitHub.
 relay_replaced = Otro de tus equipos se encarga ahora de los avisos de GitHub.
 relay_sign_in = { -cortexkit } ya no acepta la sesión para los avisos de GitHub.
     .help = Vuelve a conectar GitHub.
 relay_silent = En este momento, los avisos de GitHub no llegan enseguida. En lugar de eso, se consultan cada pocos minutos.
 relay_unreachable = En este momento no pueden llegar avisos de GitHub.
+    .help = Se volverá a intentar automáticamente. Los avisos esperan hasta 7 días. Después se pierden.
 removal_not_passed_on = Es posible que un permiso que revocaste aún valga en tus otros equipos, porque «{ -connected-devices }» lleva más de una hora sin transmitirlo.
-    .help = Comprueba que «{ -connected-devices }» esté en marcha.
+    .help = Comprueba que «{ -connected-devices }» esté en marcha. Mientras no lo haya transmitido, revoca el permiso directamente en los otros equipos.
 repositories_unknown = { $repositories ->
         [one] No se puede vigilar { $repositories }, porque se quitó la conexión «GitHub Actions».
        *[other] No se pueden vigilar { $repositories }, porque se quitó la conexión «GitHub Actions».
@@ -267,7 +280,9 @@ watched_elsewhere = { $watcher ->
        *[other] { $watcher } vigila GitHub para todos tus equipos.
     }
 watching_not_allowed = Aún no se vigila GitHub, porque «{ -fonsos-and-projects }» no lo ha permitido.
+    .help = Suele tardar menos de un minuto.
 watching_stalled = Hace { $for } que no se consultan GitHub ni otros servicios.
+    .help = Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 watching_stopped = Ya no se vigilan GitHub ni otros servicios.
     .help = Reinicia «{ -service-connections }».
 watching_through_app = { $watched ->
@@ -299,6 +314,6 @@ catalog_unreadable = «{ -service-connections }» no puede iniciarse porque no s
     .help = Deja que { -cortexkit } vuelva a poner esos archivos en su sitio.
 list_damaged = «{ -service-connections }» no puede iniciarse porque su lista de permisos revocados está dañada ({ $files }).
     .help = { $files ->
-        [one] Si no has restaurado una base de datos más antigua, saca el archivo dañado de { $folder } y vuelve a iniciar «{ -service-connections }». Si la has restaurado, déjalo donde está.
-       *[other] Si no has restaurado una base de datos más antigua, saca los archivos dañados de { $folder } y vuelve a iniciar «{ -service-connections }». Si la has restaurado, déjalos donde están.
+        [one] Saca el archivo dañado de { $folder } y vuelve a iniciar «{ -service-connections }». Si restauraste una base de datos más antigua, revisa tus permisos justo después: es posible que algunos que revocaste vuelvan a valer.
+       *[other] Saca los archivos dañados de { $folder } y vuelve a iniciar «{ -service-connections }». Si restauraste una base de datos más antigua, revisa tus permisos justo después: es posible que algunos que revocaste vuelvan a valer.
     }

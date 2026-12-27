@@ -20,6 +20,7 @@ command_title = { $computer ->
         [unnamed] 在电脑的终端中：
        *[other] 在 { $computer } 的终端中：
     }
+link_title = 打开页面
 a_fonso = 一个 Fonso
 a_fonso_first = 一个 Fonso
 a_computer = 一台电脑

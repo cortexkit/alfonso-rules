@@ -1,10 +1,11 @@
 backup_waits
-    all: 2 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-    chats 0: 0 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-    chats 1: Bir sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-    chats 5: 5 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-    chats 1000000: 1000000 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
-    without chats: Bazı sohbetler bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
+    all: 2 sohbet şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    chats 0: 0 sohbet şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    chats 1: Bir sohbet şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    chats 5: 5 sohbet şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    chats 1000000: 1000000 sohbet şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    without chats: Bazı sohbetler şu zamandan beri yedeklenmedi: 09:00. Otomatik olarak yeniden denenecek.
+    without since: 2 sohbet bir saatten uzun süredir yedeklenmedi. Otomatik olarak yeniden denenecek.
 
 bus_not_reachable
     all: Mesaj Yolu bölümüne ulaşılamıyor. Sohbetler sürüyor, ama onlarla ilgili haberler geç gelebilir.
@@ -67,7 +68,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: Kullanıcı hesabınızla model.json açılamıyor.
+    all: Sohbetlerinizin bulunduğu klasör kullanıcı hesabınızla açılamıyor: model.json.
         help: Kullanıcı hesabınıza bu klasörü okuma ve değiştirme izni verin.
 
 install_already_running
@@ -145,7 +146,8 @@ others_can_read
 
 pi_from_npm_needed
     all: Pi programını sizin yüklemeniz gerekiyor. CortexKit bunu yapamıyor.
-        help: Şu komutla yükleyip yeniden deneyin: model.json
+        help: Programı yükleyip yeniden deneyin.
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code yüklü, ama başlamıyor.
@@ -321,6 +323,6 @@ version_list_missing
         help: İnternet bağlantısını kontrol edip yeniden deneyin.
 
 version_list_old
-    all: Test edilmiş ajan programları listesinin süresi doldu. Şu zamandan beri daha yenisi alınamıyor: 09:00.
+    all: Test edilmiş ajan programları listesinin süresi doldu ve daha yenisi alınamadı. Sürenin dolduğu gün: 15/01/2027.
         help: İnternet bağlantısını kontrol edip yeniden deneyin.
 

@@ -12,7 +12,7 @@ data_in_use = { -local-ai-engine } can’t start because another program is usin
     .help = It’s tried again by itself. If it stays like this, restart the computer.
 # The database was set aside and a new one started. Unfinished work is gone.
 data_replaced = The database of { -local-ai-engine } was damaged and has been replaced.
-    .help = You don’t need to do anything: your downloaded models were found again. If this happens a second time, have the disk checked.
+    .help = Your downloaded models were found again. Anything that was still running, such as a download, has to be started again. If this happens a second time, have the disk checked.
 data_unusable = { -local-ai-engine } can’t start because its database can’t be used.
     .help = Check that your account may change the files of { -cortexkit } and that the disk works. It’s tried again by itself.
 disk_full = { -local-ai-engine } can’t start because the disk is full.
@@ -47,6 +47,7 @@ gpu_check_failed = The graphics driver didn’t answer, so { -local-ai-engine } 
     .help = Restart the computer. If it happens again, update the graphics driver.
 gpu_driver_old = The NVIDIA driver is too old for { -local-ai-engine }.
     .help = Update it to version { $needed } or newer.
+    .link = https://www.nvidia.com/drivers
 gpu_restart_needed = The NVIDIA driver was updated, but the computer hasn’t been restarted since.
     .help = Restart the computer.
 # Other programs use the memory: the graphics card’s own, or the computer’s, where both share it, as on a Mac.
@@ -97,11 +98,8 @@ model_not_downloaded = { $computer ->
        *[other] { $model } isn’t on { $computer } yet.
     }
     .help = Download it first.
-# The Neural Engine is a part of a Mac. The person or a test has paused its models. They can be used again at { $until }, or when the person ends the pause.
-model_paused = { $until ->
-        [missing] The models on the Neural Engine are paused.
-       *[other] The models on the Neural Engine are paused until { $until }.
-    }
+# The Neural Engine is a part of a Mac. The person or a test has paused its models. They can be used again at { $until }, or earlier if the person ends the pause.
+model_paused = The models on the Neural Engine are paused until { $until }.
     .help = The pause ends by itself.
 # Only the model comes back after ten minutes. What the person asked for doesn’t, so nothing here may sound as if it goes on.
 model_resting = { $model ->
@@ -160,7 +158,7 @@ no_usable_gpu = { $computer ->
         [unnamed] That computer has no graphics card that { -local-ai-engine } can use.
        *[other] { $computer } has no graphics card that { -local-ai-engine } can use.
     }
-    .help = If it has one from NVIDIA, AMD or Intel, install its newest driver.
+    .help = If it has one from NVIDIA, AMD or Intel, install its newest driver. Otherwise, choose an online model.
 # Recordings are kept only for a short time.
 recordings_folder_unusable = { -local-ai-engine } can’t start because its folder for recordings can’t be used.
     .help = Check that your account may change the files of { -cortexkit } and that the disk works. It’s tried again by itself.

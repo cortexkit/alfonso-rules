@@ -24,7 +24,7 @@ vault_not_answering = „{ -third-party-harnesses }“ wartet auf den { -credent
 data_from_much_older = Diese Chats kommen aus einer Version, die für diese hier zu alt ist.
     .help = Installiere zuerst eine Version dazwischen, dann diese. Deine Chats bleiben erhalten.
 older_programs_running = Agentenprogramme, die eine frühere Version gestartet hat, arbeiten noch. Neue Chats starten automatisch, wenn diese Programme fertig sind.
-folder_closed = { $folder } lässt sich mit deinem Benutzerkonto nicht öffnen.
+folder_closed = Der Ordner mit deinen Chats lässt sich mit deinem Benutzerkonto nicht öffnen: { $folder }.
     .help = Gib deinem Benutzerkonto das Recht, dort zu lesen und zu schreiben.
 restore_unfinished = Das Wiederherstellen der Chats aus der Sicherung ist auf halbem Weg stehen geblieben. Kein Chat ist verloren.
     .help = Starte dieselbe Wiederherstellung noch einmal.
@@ -73,10 +73,17 @@ moved_chats_differ = { $chats ->
        *[other] { $chats } verschobene Chats sind anders angekommen, als sie gesendet wurden. Deshalb bleiben sie geschlossen.
     }
     .help = Am alten Ort ist noch alles vollständig da. Verschiebe es noch einmal.
-backup_waits = { $chats ->
-        [missing] Einige Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-        [one] Ein Chat wurde seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-       *[other] { $chats } Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] Einige Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+                [one] Ein Chat wurde seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+               *[other] { $chats } Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+            }
+       *[other] { $chats ->
+                [missing] Einige Chats wurden seit { $since } nicht gesichert. Es wird automatisch noch einmal versucht.
+                [one] Ein Chat wurde seit { $since } nicht gesichert. Es wird automatisch noch einmal versucht.
+               *[other] { $chats } Chats wurden seit { $since } nicht gesichert. Es wird automatisch noch einmal versucht.
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } konnte sich nicht anmelden.
@@ -105,7 +112,7 @@ program_missing_for_plan = { $provider ->
 program_missing_for_chats = Du hast Chats in { $program }, aber es ist nicht installiert, deshalb können sie nicht fortgesetzt werden.
     .help = Installiere { $program }.
 pi_from_npm_needed = Pi musst du selbst installieren. { -cortexkit } kann das nicht für dich tun.
-    .help = Installiere es mit diesem Befehl und versuch es dann noch einmal: { $command }
+    .help = Installiere Pi und versuch es dann noch einmal.
 program_too_old = { $needed ->
         [missing] { $program } ist zu alt für { -cortexkit }.
        *[other] { $program } ist zu alt für { -cortexkit }. Nötig ist { $needed } oder neuer.
@@ -144,7 +151,7 @@ install_records_damaged = Die Aufzeichnungen über die installierten Agentenprog
     .help = Installiere die Programme noch einmal. Deine Chats bleiben erhalten.
 program_in_use = { $program } kann noch nicht entfernt werden, weil Chats es verwenden.
     .help = Warte, bis sie fertig sind, oder stoppe sie.
-version_list_old = Die Liste der geprüften Agentenprogramme ist abgelaufen, und seit { $since } konnte keine neuere geladen werden.
+version_list_old = Die Liste der geprüften Agentenprogramme ist am { DAY($since) } abgelaufen, und es konnte keine neuere geladen werden.
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
 version_list_missing = Die Liste der geprüften Agentenprogramme konnte noch nicht geladen werden.
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.

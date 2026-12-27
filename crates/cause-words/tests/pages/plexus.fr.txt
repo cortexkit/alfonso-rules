@@ -30,6 +30,7 @@ asks_each_time
 
 bot_app_inactive
     all: Le bot GitHub model.json ne peut pas encore être utilisé, car sa session n’est pas active.
+        help: Si son application a été supprimée sur GitHub, donnez un nouveau bot au Fonso.
 
 bot_has_several_apps
     all: Le bot GitHub model.json ne peut pas encore être utilisé : Lark a plusieurs nouveaux bots, mais un Fonso ne peut en avoir qu’un.
@@ -39,24 +40,27 @@ bot_has_several_apps
 
 bot_has_several_owners
     all: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et c.txt), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     fonso without a name: Le bot GitHub d’un Fonso a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et c.txt), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     owners 1 of 1: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     owners 2 of 2: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt et b.txt), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     owners 2 of 3: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 1 autre), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     owners 2 of 7: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 5 autres), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
     owners 2 of 1000002: Le bot GitHub de Lark a des autorisations pour les dépôts de plusieurs propriétaires (a.txt, b.txt et 1000000 d’autres), donc rien ne change pour lui.
-        help: Révoquez celles qui ne sont plus justes.
+        help: Révoquez celles qui ne sont plus justes. D’ici là, le bot garde les autorisations qu’il a.
 
 bot_identity_taken
     all: Le bot GitHub model.json ne peut pas être utilisé, car cet ordinateur a déjà un bot avec la même identité.
+        help: Supprimez celui dont vous ne voulez pas.
     on studio: Le bot GitHub model.json ne peut pas être utilisé, car studio a déjà un bot avec la même identité.
+        help: Supprimez celui dont vous ne voulez pas.
     on one without a name: Le bot GitHub model.json ne peut pas être utilisé, car l’ordinateur a déjà un bot avec la même identité.
+        help: Supprimez celui dont vous ne voulez pas.
 
 bot_is_second
     all: Le bot GitHub model.json ne peut pas être utilisé : Lark a déjà model.json, et un Fonso ne peut en avoir qu’un.
@@ -66,11 +70,19 @@ bot_is_second
 
 bot_permissions_waiting
     all: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur cet ordinateur.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même. Ce que vous avez autorisé auparavant s’applique toujours.
+        command: ck doctor
     on studio: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur studio.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même. Ce que vous avez autorisé auparavant s’applique toujours.
+        command: ck doctor
     on one without a name: Les nouvelles autorisations pour les bots GitHub ne s’appliquent pas encore sur l’ordinateur.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même. Ce que vous avez autorisé auparavant s’applique toujours.
+        command: ck doctor
 
 bus_unreachable
     all: « Connexions aux services » n’arrive plus à joindre le Bus de messages depuis 1:30. Vos Fonsos recevront leurs notifications plus tard.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 busy
     all: « Connexions aux services » a trop à faire en ce moment.
@@ -157,7 +169,7 @@ connection_gone
 
 denial_not_passed_on
     all: Quelque chose que vous avez interdit ne l’est peut-être pas encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis.
-        help: Vérifiez que « Appareils connectés » est bien lancé.
+        help: Vérifiez que « Appareils connectés » est bien lancé. Tant que ce n’est pas transmis, interdisez-le directement sur les autres ordinateurs.
 
 destination_unusable
     all: Ce n’est pas une adresse e-mail ou un domaine utilisable ici.
@@ -201,6 +213,7 @@ forbidden_here
 github_app_sign_in
     all: Les notifications de GitHub n’arrivent pas, car l’application GitHub de CortexKit n’est plus connectée.
         help: Connectez GitHub à nouveau.
+        command: ck account relay connect github
 
 github_key_sign_in
     all: GitHub n’accepte plus la clé enregistrée, donc rien n’arrive plus de a.txt, b.txt et c.txt.
@@ -220,8 +233,14 @@ github_key_sign_in
 
 hub_unreachable
     all: Les notifications de GitHub n’arrivent plus jusqu’à cet ordinateur depuis 1:30. Elles arriveront plus tard.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
     on studio: Les notifications de GitHub n’arrivent plus jusqu’à studio depuis 1:30. Elles arriveront plus tard.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
     on one without a name: Les notifications de GitHub n’arrivent plus jusqu’à l’ordinateur depuis 1:30. Elles arriveront plus tard.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 key_gone
     all: La clé que vous avez choisie n’existe plus.
@@ -237,17 +256,17 @@ keys_unavailable
 
 list_damaged
     all: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et c.txt).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+        help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     files 1 of 1: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez le fichier endommagé de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-le où il est.
+        help: Sortez le fichier endommagé de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     files 2 of 2: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt et b.txt).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+        help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     files 2 of 3: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 1 autre).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+        help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     files 2 of 7: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 5 autres).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+        help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
     files 2 of 1000002: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et 1000000 d’autres).
-        help: Si vous n’avez pas restauré une base de données plus ancienne, sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Sinon, laissez-les où ils sont.
+        help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
 
 local_program_changed
     all: Les réglages de ce programme ont changé depuis que vous les avez regardés.
@@ -282,14 +301,16 @@ newer_version_for_denial
 
 newer_version_for_device
     all: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur cet ordinateur.
-        help: Mettez « Connexions aux services » à jour.
+        help: Mettez « Connexions aux services » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’appliquent pas ici. Les précédentes s’appliquent toujours.
     on studio: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur studio.
-        help: Mettez « Connexions aux services » à jour.
+        help: Mettez « Connexions aux services » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’y appliquent pas. Les précédentes s’appliquent toujours.
     on one without a name: L’un de vos appareils ou ordinateurs ne peut pas être vérifié sur l’ordinateur.
-        help: Mettez « Connexions aux services » à jour.
+        help: Mettez « Connexions aux services » à jour. D’ici là, les nouvelles autorisations que vous confirmez avec l’appareil concerné ne s’y appliquent pas. Les précédentes s’appliquent toujours.
 
 not_watching
     all: Aucun de vos ordinateurs ne surveille GitHub, donc aucune notification n’en arrive.
+        help: Si cela dure plus d’une minute, choisissez l’ordinateur qui doit surveiller GitHub et exécutez la commande sur cet ordinateur-là.
+        command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
     all: Les notifications ne peuvent pas être transmises à vos Fonsos en ce moment. Un nouvel essai se fera automatiquement.
@@ -419,6 +440,8 @@ reading_fails
 
 relay_not_for_account
     all: Votre compte ne reçoit pas de notifications de GitHub via CortexKit.
+        help: Connectez GitHub à nouveau.
+        command: ck account relay connect github
 
 relay_replaced
     all: Un autre de vos ordinateurs s’occupe maintenant des notifications de GitHub.
@@ -426,16 +449,18 @@ relay_replaced
 relay_sign_in
     all: CortexKit n’accepte plus la session pour les notifications de GitHub.
         help: Connectez GitHub à nouveau.
+        command: ck account relay connect github
 
 relay_silent
     all: En ce moment, les notifications de GitHub n’arrivent pas tout de suite. À la place, elles sont consultées à quelques minutes d’intervalle.
 
 relay_unreachable
     all: Aucune notification de GitHub ne peut arriver en ce moment.
+        help: Un nouvel essai se fera automatiquement. Les notifications attendent jusqu’à 7 jours. Ensuite, elles sont perdues.
 
 removal_not_passed_on
     all: Une autorisation que vous avez révoquée s’applique peut-être encore sur vos autres ordinateurs, car « Appareils connectés » ne l’a pas transmis depuis plus d’une heure.
-        help: Vérifiez que « Appareils connectés » est bien lancé.
+        help: Vérifiez que « Appareils connectés » est bien lancé. Tant que ce n’est pas transmis, révoquez l’autorisation directement sur les autres ordinateurs.
 
 repositories_unknown
     all: a.txt, b.txt et c.txt ne peuvent pas être surveillés, car la connexion « GitHub Actions » a été retirée.
@@ -521,6 +546,7 @@ starting
 
 too_many_fonsos
     all: Vous avez trop de Fonsos pour qu’une seule question les affiche tous.
+        help: Mettez à la retraite les Fonsos dont vous n’avez plus besoin.
 
 too_many_plugins
     all: Il y a trop d’extensions à la fois.
@@ -556,9 +582,12 @@ watched_elsewhere
 
 watching_not_allowed
     all: GitHub n’est pas encore surveillé, car « Fonsos et projets » ne l’a pas autorisé.
+        help: Cela prend en général moins d’une minute.
 
 watching_stalled
     all: GitHub et d’autres services n’ont pas été consultés depuis 1:30.
+        help: Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 watching_stopped
     all: GitHub et d’autres services ne sont plus surveillés.

@@ -19,7 +19,7 @@ chat_at_work
         help: Espera la respuesta o detenla.
 
 chat_deleted
-    all: Este chat se eliminó.
+    all: Este chat ya no se conserva.
 
 chat_elsewhere
     all: Este chat está ahora en studio.
@@ -97,9 +97,11 @@ file_kind_not_read
         help: Elige otro modelo o envía el mensaje sin el archivo.
 
 file_too_large
-    all: Este archivo es demasiado grande. Se pueden enviar como máximo 5 MB.
+    all: Este archivo es demasiado grande. Ocupa 5 MB y se pueden enviar como máximo 5 MB.
         help: Envía uno más pequeño.
-    without limit: Este archivo es demasiado grande.
+    without size: Este archivo es demasiado grande. Se pueden enviar como máximo 5 MB.
+        help: Envía uno más pequeño.
+    without limit: Este archivo es demasiado grande. Ocupa 5 MB.
         help: Envía uno más pequeño.
 
 file_unreadable
@@ -120,18 +122,22 @@ key_refused
 
 memory_unavailable
     all: No se pudieron preparar los mensajes anteriores de este chat para la respuesta, así que la respuesta se interrumpió.
-        help: Vuelve a intentarlo en un momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 message_already_started
-    all: Ya es tarde para cambiar este mensaje. Está en camino o ya se está respondiendo.
+    all: Ya es tarde para cambiar este mensaje. Ya tiene respuesta o está en camino.
 
 message_expired
     all: Este mensaje esperó más de lo permitido, así que no se envió.
 
 message_not_delivered
     all: Este mensaje no llegó a Claude Code.
+        help: Envíalo otra vez.
     program without a name: Este mensaje no llegó a newer-than-this.
+        help: Envíalo otra vez.
     without program: Este mensaje no llegó al modelo.
+        help: Envíalo otra vez.
 
 message_too_long
     all: Este mensaje es demasiado largo. Se pueden enviar como máximo 5 MB.
@@ -202,29 +208,39 @@ no_sign_in
 
 part_not_answering
     all: «Bóveda de credenciales» no responde, y este chat lo necesita.
-        help: Vuelve a intentarlo en un momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
     part without a name: «newer-than-this» no responde, y este chat lo necesita.
-        help: Vuelve a intentarlo en un momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 part_refused
     all: «Bóveda de credenciales» rechazó algo que este chat necesita.
-        help: Vuelve a intentarlo en un momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
     part without a name: «newer-than-this» rechazó algo que este chat necesita.
-        help: Vuelve a intentarlo en un momento.
+        help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
+        command: ck doctor
 
 places_taken
     all: Este modelo está escribiendo demasiadas respuestas a la vez, así que esta no pudo empezar.
         help: Vuelve a intentarlo cuando termine alguna.
 
 plan_used_up
-    all: Tu suscripción de Z.AI se ha agotado por ahora.
+    all: Se ha agotado tu límite de cinco horas de Z.AI.
         help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    provider without a name: Tu suscripción de Newer Than This se ha agotado por ahora.
+    provider without a name: Se ha agotado tu límite de cinco horas de Newer Than This.
         help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    without provider: Se ha agotado el límite de tu suscripción.
+    without provider: Se ha agotado tu límite de cinco horas.
         help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
-    without until: Tu suscripción de Z.AI se ha agotado por ahora.
+    without until: Se ha agotado tu límite de cinco horas de Z.AI.
         help: Espera a que el límite se renueve o elige un modelo de otra suscripción.
+    window seven_day: Se ha agotado tu límite semanal de Z.AI.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    window monthly: Se ha agotado tu límite mensual de Z.AI.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
+    window other: Tu suscripción de Z.AI se ha agotado por ahora.
+        help: Volverá a estar disponible en este momento: 09:00. Hasta entonces puedes elegir un modelo de otra suscripción.
 
 program_broken
     all: Este chat funciona con Claude Code, que no se inicia.
@@ -394,17 +410,17 @@ time_used_up
         help: Pídele que siga.
 
 too_much_attached
-    all: El modelo admite como máximo 2 imágenes o archivos a la vez.
+    all: Hay demasiadas imágenes o archivos para una sola solicitud. El modelo admite como máximo 2 a la vez.
         help: Envía menos o empieza un chat nuevo.
-    limit 0: El modelo admite como máximo 0 imágenes o archivos a la vez.
+    limit 0: Hay demasiadas imágenes o archivos para una sola solicitud. El modelo admite como máximo 0 a la vez.
         help: Envía menos o empieza un chat nuevo.
     limit 1: El modelo solo admite una imagen o un archivo a la vez.
         help: Envía menos o empieza un chat nuevo.
-    limit 5: El modelo admite como máximo 5 imágenes o archivos a la vez.
+    limit 5: Hay demasiadas imágenes o archivos para una sola solicitud. El modelo admite como máximo 5 a la vez.
         help: Envía menos o empieza un chat nuevo.
-    limit 1000000: El modelo admite como máximo 1000000 de imágenes o archivos a la vez.
+    limit 1000000: Hay demasiadas imágenes o archivos para una sola solicitud. El modelo admite como máximo 1000000 a la vez.
         help: Envía menos o empieza un chat nuevo.
-    without limit: Este chat tiene más imágenes o archivos de los que el modelo admite a la vez.
+    without limit: Hay demasiadas imágenes o archivos para una sola solicitud.
         help: Envía menos o empieza un chat nuevo.
 
 tool_not_run

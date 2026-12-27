@@ -19,6 +19,7 @@ pub struct Table<'a> {
 ///
 /// ```text
 /// key: start, length · note · how many values · command: start, length (0 if there is none)
+/// link: start, length (0 if there is none)
 /// for each language: the place of its message, or 0
 /// then for each value: start of its name · length | kind << 16 | of << 24 | optional << 31
 ///      and for a choice: how many words, and for each word: start, length
@@ -27,8 +28,8 @@ pub struct Table<'a> {
 /// A message is three patterns: the sentence, its short form and what to do. Each begins with its length, and 0 means that it
 /// isn't there. A pattern is a row of the steps below; the highest four bits say which one.
 pub mod layout {
-    /// The numbers of an entry before its languages: key, note, how many values, and command.
-    pub const LANGUAGES: usize = 6;
+    /// The numbers of an entry before its languages: key, note, how many values, command, and link.
+    pub const LANGUAGES: usize = 8;
     /// The numbers of an entry before its values: those, and six languages.
     pub const HEAD: usize = LANGUAGES + 6;
     /// Set in a value's numbers when it can be missing.
@@ -84,6 +85,7 @@ pub struct Message<'a> {
     /// The language of these words.
     pub language: Language,
     command: Option<&'a str>,
+    link: Option<&'a str>,
     table: Table<'a>,
     at: usize,
 }
@@ -99,6 +101,8 @@ pub struct Said {
     pub help: Option<Sentence>,
     /// A command for a terminal that does what `help` says. It's the same in every language.
     pub command: Option<String>,
+    /// The address of a web page that helps with it. It's the same in every language and never comes from outside.
+    pub link: Option<String>,
     /// For each value, in the order of [`Entry::wants`], whether one of the three shows it.
     pub shows: Vec<bool>,
 }
@@ -208,6 +212,7 @@ impl<'a> Table<'a> {
                 short: None,
                 help: None,
                 command: None,
+                link: None,
                 shows: Vec::new(),
             })
     }
@@ -269,9 +274,21 @@ impl<'a> Entry<'a> {
 
     /// A command for a terminal that belongs to these words. It's the same in every language.
     pub fn command(&self) -> Option<&'a str> {
-        let start = self.table.number(self.at + 4)?;
-        let command = self.table.words(start, self.table.number(self.at + 5)?)?;
-        (!command.is_empty()).then_some(command)
+        self.text_at(4)
+    }
+
+    /// The address of a web page that belongs to these words, with `https://`. It's the same in every language.
+    pub fn link(&self) -> Option<&'a str> {
+        self.text_at(6)
+    }
+
+    /// The text whose start and length are these two numbers of the entry.
+    fn text_at(&self, place: usize) -> Option<&'a str> {
+        let start = self.table.number(self.at + place)?;
+        let text = self
+            .table
+            .words(start, self.table.number(self.at + place + 1)?)?;
+        (!text.is_empty()).then_some(text)
     }
 
     /// The values, in the order in which [`Message::say`] takes them.
@@ -295,6 +312,7 @@ impl<'a> Entry<'a> {
         (at != 0).then_some(Message {
             language,
             command: self.command(),
+            link: self.link(),
             table: self.table,
             at: usize::try_from(at).ok()?,
         })
@@ -377,6 +395,7 @@ impl Message<'_> {
             short,
             help,
             command: self.command.map(str::to_owned),
+            link: self.link.map(str::to_owned),
             shows,
         })
     }

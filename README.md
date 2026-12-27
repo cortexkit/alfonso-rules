@@ -57,6 +57,18 @@ of money exactly as it comes. What a card says itself, such as its title or the 
 page of `phone-approval`, and an app draws it in a look of its own. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.17.0
+
+`cause_words::Told` and `sentences::Said` have `link`: the address of a web page that helps, or `None`. It's one fixed address for a code,
+the same in every language, and never one that came with a cause. **Show it below the sentence as a button with the words of
+`cause_words::link_title` ("Open the page"), and open it in the person's browser.** An app that doesn't do that yet loses nothing but the
+way there, because the sentence is complete without it. The first one is `gpu_driver_old` of the Local AI Engine, with NVIDIA's page for drivers.
+
+`Told::command_on` says where a command has to be typed. Hand it to `cause_words::command_title` in place of the computer that the cause is from:
+the two differ where only the person can choose the computer.
+
+`sentences-build` takes `.link` beside `.command` ([how to write it](docs/words.md)), also in an app's own files.
+
 ### Moving to 0.16.1
 
 Three crates are new: `alfonso-chat`, `alfonso-chat-rows` and `alfonso-chat-facts`. Nothing else changed.

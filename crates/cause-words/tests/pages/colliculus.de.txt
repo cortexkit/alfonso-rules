@@ -140,6 +140,10 @@ not_allowed_here
 out_of_time
     all: Das hat länger gedauert als erlaubt.
 
+part_unavailable
+    all: Ein anderer Teil von CortexKit antwortet im Moment nicht.
+        help: Versuch es gleich noch einmal.
+
 provider_answer_unusable
     all: Z.AI hat kein brauchbares Ergebnis geschickt.
         help: Vielleicht hat das etwas gekostet. Du kannst ein anderes Modell wählen.

@@ -1,6 +1,7 @@
 {
   "could_not_start": "restart_module",
   "data_from_newer_version": "open_updates",
+  "model_check_failed": "choose_model",
   "model_not_downloaded": "download_model",
   "model_unknown": "open_settings",
   "no_model_for_task": "download_model"

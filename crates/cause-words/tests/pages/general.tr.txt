@@ -89,3 +89,6 @@ command_title
     Bu bilgisayardaki bir terminalde:
     studio bilgisayarındaki bir terminalde:
     Bilgisayardaki bir terminalde:
+
+link_title
+    Sayfayı aç

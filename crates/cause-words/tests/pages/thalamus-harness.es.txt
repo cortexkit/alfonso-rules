@@ -1,10 +1,11 @@
 backup_waits
-    all: Hace más de una hora que no se hace copia de seguridad de 2 chats. Se volverá a intentar automáticamente.
-    chats 0: Hace más de una hora que no se hace copia de seguridad de 0 chats. Se volverá a intentar automáticamente.
-    chats 1: Hace más de una hora que no se hace copia de seguridad de un chat. Se volverá a intentar automáticamente.
-    chats 5: Hace más de una hora que no se hace copia de seguridad de 5 chats. Se volverá a intentar automáticamente.
-    chats 1000000: Hace más de una hora que no se hace copia de seguridad de 1000000 de chats. Se volverá a intentar automáticamente.
-    without chats: Hace más de una hora que no se hace copia de seguridad de algunos chats. Se volverá a intentar automáticamente.
+    all: No se hace copia de seguridad de 2 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    chats 0: No se hace copia de seguridad de 0 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    chats 1: No se hace copia de seguridad de un chat desde este momento: 09:00. Se volverá a intentar automáticamente.
+    chats 5: No se hace copia de seguridad de 5 chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    chats 1000000: No se hace copia de seguridad de 1000000 de chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    without chats: No se hace copia de seguridad de algunos chats desde este momento: 09:00. Se volverá a intentar automáticamente.
+    without since: Hace más de una hora que no se hace copia de seguridad de 2 chats. Se volverá a intentar automáticamente.
 
 bus_not_reachable
     all: No se puede conectar con el Bus de mensajes. Los chats siguen en marcha, pero es posible que sus novedades lleguen tarde.
@@ -67,7 +68,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: No se puede abrir model.json con tu cuenta de usuario.
+    all: La carpeta con tus chats no se puede abrir con tu cuenta de usuario: model.json.
         help: Da permiso a tu cuenta de usuario para leer y escribir ahí.
 
 install_already_running
@@ -145,7 +146,8 @@ others_can_read
 
 pi_from_npm_needed
     all: Pi lo tienes que instalar tú. CortexKit no puede hacerlo.
-        help: Instálalo con este comando y vuelve a intentarlo: model.json
+        help: Instálalo y vuelve a intentarlo.
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code está instalado, pero no se inicia.
@@ -321,6 +323,6 @@ version_list_missing
         help: Comprueba la conexión a internet y vuelve a intentarlo.
 
 version_list_old
-    all: La lista de programas de agentes probados ha caducado. Desde este momento no se ha podido obtener una más reciente: 09:00.
+    all: La lista de programas de agentes probados ha caducado y no se ha podido obtener una más reciente. Fecha de caducidad: 15/01/2027.
         help: Comprueba la conexión a internet y vuelve a intentarlo.
 

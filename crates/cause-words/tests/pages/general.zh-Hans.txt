@@ -89,3 +89,6 @@ command_title
     在这台电脑的终端中：
     在 studio 的终端中：
     在电脑的终端中：
+
+link_title
+    打开页面

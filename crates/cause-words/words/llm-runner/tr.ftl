@@ -1,6 +1,24 @@
-plan_used_up = { $provider ->
-        [missing] Aboneliğinizin sınırı doldu.
-       *[other] { $provider } aboneliğinizin sınırı şimdilik doldu.
+plan_used_up = { $window ->
+        [missing] { $provider ->
+                [missing] Aboneliğinizin sınırı doldu.
+               *[other] { $provider } aboneliğinizin sınırı şimdilik doldu.
+            }
+        [five_hour] { $provider ->
+                [missing] Aboneliğinizin beş saatlik sınırı doldu.
+               *[other] { $provider } aboneliğinizin beş saatlik sınırı doldu.
+            }
+        [seven_day] { $provider ->
+                [missing] Aboneliğinizin haftalık sınırı doldu.
+               *[other] { $provider } aboneliğinizin haftalık sınırı doldu.
+            }
+        [monthly] { $provider ->
+                [missing] Aboneliğinizin aylık sınırı doldu.
+               *[other] { $provider } aboneliğinizin aylık sınırı doldu.
+            }
+       *[other] { $provider ->
+                [missing] Aboneliğinizin sınırı doldu.
+               *[other] { $provider } aboneliğinizin sınırı şimdilik doldu.
+            }
     }
     .help = { $until ->
         [missing] Sınırın sıfırlanmasını bekleyin veya başka bir aboneliğin modelini seçin.
@@ -155,9 +173,9 @@ chat_at_its_ceiling = Bu sohbet, kendisi için belirlenen uzunluğa ulaştı.
 answer_too_long = Yanıt, uzunluk sınırına ulaştığı için yarıda kesildi.
     .help = Devam etmesini isteyin.
 too_much_attached = { $limit ->
-        [missing] Bu sohbette, modelin bir seferde alabileceğinden fazla resim veya dosya var.
+        [missing] Tek bir istek için çok fazla resim veya dosya var.
         [one] Model bir seferde yalnızca bir resim veya dosya alabiliyor.
-       *[other] Model bir seferde en fazla { $limit } resim veya dosya alabiliyor.
+       *[other] Tek bir istek için çok fazla resim veya dosya var. Model bir seferde en fazla { $limit } tane alabiliyor.
     }
     .help = Daha az gönderin veya yeni bir sohbet başlatın.
 file_kind_not_read = { $kind ->
@@ -170,8 +188,14 @@ file_kind_not_read = { $kind ->
     }
     .help = Başka bir model seçin veya mesajı dosya olmadan gönderin.
 file_too_large = { $limit ->
-        [missing] Bu dosya çok büyük.
-       *[other] Bu dosya çok büyük. En fazla { $limit } gönderilebilir.
+        [missing] { $size ->
+                [missing] Bu dosya çok büyük.
+               *[other] Bu dosya çok büyük. Boyutu: { $size }.
+            }
+       *[other] { $size ->
+                [missing] Bu dosya çok büyük. En fazla { $limit } gönderilebilir.
+               *[other] Bu dosya çok büyük. Boyutu: { $size }. En fazla { $limit } gönderilebilir.
+            }
     }
     .help = Daha küçük bir dosya gönderin.
 file_unreadable = Bu sohbetteki bir dosya artık okunamıyor.
@@ -194,7 +218,7 @@ chat_switched = { $program ->
        *[other] Bu sohbet artık { $program } programında sürüyor.
     }
     .help = En yeni mesajları görmek için sohbeti yeniden açın.
-chat_deleted = Bu sohbet silindi.
+chat_deleted = Bu sohbet artık saklanmıyor.
 message_expired = Bu mesaj izin verilenden uzun süre bekledi, bu yüzden gönderilmedi.
 chat_on_hold = Bu sohbet beklemede. Sohbet yeniden başlayana kadar mesajınız da bekleyecek.
 chat_at_work = Bu sohbette şu anda bir yanıt hazırlanıyor. İstediğiniz şey ancak sohbet boştayken yapılabilir.
@@ -208,11 +232,12 @@ chat_without_fonso = { $computer ->
 folder_missing = Projenin klasörü yerinde yok: { $folder }.
     .help = Klasörü yerine koyun, bulunduğu sürücüyü bağlayın veya başka bir klasör seçin.
 message_withdrawn = Bu mesaj okunmadan geri alındı.
-message_already_started = Bu mesajı değiştirmek için artık çok geç. Mesaj yolda veya yanıtlanıyor.
+message_already_started = Bu mesajı değiştirmek için artık çok geç. Mesaj yanıtlandı veya yolda.
 message_not_delivered = { $program ->
         [missing] Bu mesaj modele ulaşmadı.
        *[other] Bu mesaj { $program } programına ulaşmadı.
     }
+    .help = Mesajı yeniden gönderin.
 message_uncertain = Bu mesajın ulaşıp ulaşmadığı kesin değil. Otomatik olarak yeniden gönderilmeyecek.
     .help = Yeniden göndermeden önce sohbete bakın.
 
@@ -238,11 +263,11 @@ program_ended = { $program ->
     }
     .help = Yazılanlara bakın, sonra devam etmesini isteyin.
 part_not_answering = { $part } yanıt vermiyor, ama bu sohbet için gerekli.
-    .help = Biraz sonra yeniden deneyin.
+    .help = Biraz sonra yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
 part_refused = { $part }, bu sohbet için gereken bir şeyi reddetti.
-    .help = Biraz sonra yeniden deneyin.
+    .help = Biraz sonra yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
 memory_unavailable = Bu sohbetin önceki mesajları yanıt için hazırlanamadı, bu yüzden yanıt yarıda kesildi.
-    .help = Biraz sonra yeniden deneyin.
+    .help = Biraz sonra yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
 restarting = { -cortexkit } yeniden başlatılıyor. Başlatma bitince bu kendiliğinden devam edecek.
 cut_by_restart = Yeniden başlatma yüzünden bu yanıt yarıda kesildi ve sürdürülemedi.
     .help = Yazılanlara bakın, sonra devam etmesini isteyin.

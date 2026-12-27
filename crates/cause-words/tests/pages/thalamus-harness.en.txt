@@ -1,10 +1,11 @@
 backup_waits
-    all: 2 chats haven’t been backed up for more than an hour. It’s tried again by itself.
-    chats 0: 0 chats haven’t been backed up for more than an hour. It’s tried again by itself.
-    chats 1: A chat hasn’t been backed up for more than an hour. It’s tried again by itself.
-    chats 5: 5 chats haven’t been backed up for more than an hour. It’s tried again by itself.
-    chats 1000000: 1000000 chats haven’t been backed up for more than an hour. It’s tried again by itself.
-    without chats: Some chats haven’t been backed up for more than an hour. It’s tried again by itself.
+    all: 2 chats haven’t been backed up since 09:00. It’s tried again by itself.
+    chats 0: 0 chats haven’t been backed up since 09:00. It’s tried again by itself.
+    chats 1: A chat hasn’t been backed up since 09:00. It’s tried again by itself.
+    chats 5: 5 chats haven’t been backed up since 09:00. It’s tried again by itself.
+    chats 1000000: 1000000 chats haven’t been backed up since 09:00. It’s tried again by itself.
+    without chats: Some chats haven’t been backed up since 09:00. It’s tried again by itself.
+    without since: 2 chats haven’t been backed up for more than an hour. It’s tried again by itself.
 
 bus_not_reachable
     all: The Message Bus can’t be reached. Chats go on, but news about them may arrive late.
@@ -67,7 +68,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: model.json can’t be opened with your account.
+    all: The folder with your chats can’t be opened with your account: model.json.
         help: Give your account the right to read and write it.
 
 install_already_running
@@ -145,7 +146,8 @@ others_can_read
 
 pi_from_npm_needed
     all: Pi has to be installed by you. CortexKit can’t do it.
-        help: Install it with this command, then try again: model.json
+        help: Install it, then try again.
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code is installed, but it doesn’t start.
@@ -321,6 +323,6 @@ version_list_missing
         help: Check the internet connection, then try again.
 
 version_list_old
-    all: The list of tested agent programs has run out, and no newer one could be fetched since 09:00.
+    all: The list of tested agent programs ran out on 15/01/2027, and no newer one could be fetched.
         help: Check the internet connection, then try again.
 

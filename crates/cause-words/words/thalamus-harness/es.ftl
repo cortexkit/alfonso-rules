@@ -24,7 +24,7 @@ vault_not_answering = «{ -third-party-harnesses }» espera a la { -credential-v
 data_from_much_older = Estos chats vienen de una versión demasiado antigua para esta.
     .help = Instala primero una versión intermedia y después esta. Tus chats se conservan.
 older_programs_running = Algunos programas de agentes que inició una versión anterior siguen trabajando. Cuando terminen, los chats nuevos empezarán automáticamente.
-folder_closed = No se puede abrir { $folder } con tu cuenta de usuario.
+folder_closed = La carpeta con tus chats no se puede abrir con tu cuenta de usuario: { $folder }.
     .help = Da permiso a tu cuenta de usuario para leer y escribir ahí.
 restore_unfinished = La recuperación de los chats desde la copia de seguridad se quedó a medias. No se ha perdido ningún chat.
     .help = Vuelve a iniciar la misma restauración.
@@ -77,11 +77,19 @@ moved_chats_differ = { $chats ->
        *[other] { $chats } chats trasladados llegaron distintos de como se enviaron, así que permanecen cerrados.
     }
     .help = Siguen completos en el lugar de donde vinieron. Vuelve a trasladarlos.
-backup_waits = { $chats ->
-        [missing] Hace más de una hora que no se hace copia de seguridad de algunos chats. Se volverá a intentar automáticamente.
-        [one] Hace más de una hora que no se hace copia de seguridad de un chat. Se volverá a intentar automáticamente.
-        [many] Hace más de una hora que no se hace copia de seguridad de { $chats } de chats. Se volverá a intentar automáticamente.
-       *[other] Hace más de una hora que no se hace copia de seguridad de { $chats } chats. Se volverá a intentar automáticamente.
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] Hace más de una hora que no se hace copia de seguridad de algunos chats. Se volverá a intentar automáticamente.
+                [one] Hace más de una hora que no se hace copia de seguridad de un chat. Se volverá a intentar automáticamente.
+                [many] Hace más de una hora que no se hace copia de seguridad de { $chats } de chats. Se volverá a intentar automáticamente.
+               *[other] Hace más de una hora que no se hace copia de seguridad de { $chats } chats. Se volverá a intentar automáticamente.
+            }
+       *[other] { $chats ->
+                [missing] No se hace copia de seguridad de algunos chats desde este momento: { $since }. Se volverá a intentar automáticamente.
+                [one] No se hace copia de seguridad de un chat desde este momento: { $since }. Se volverá a intentar automáticamente.
+                [many] No se hace copia de seguridad de { $chats } de chats desde este momento: { $since }. Se volverá a intentar automáticamente.
+               *[other] No se hace copia de seguridad de { $chats } chats desde este momento: { $since }. Se volverá a intentar automáticamente.
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } no pudo iniciar sesión.
@@ -111,7 +119,7 @@ program_missing_for_plan = { $provider ->
 program_missing_for_chats = Tienes chats en { $program }, pero no está instalado, así que no pueden continuar.
     .help = Instala { $program }.
 pi_from_npm_needed = Pi lo tienes que instalar tú. { -cortexkit } no puede hacerlo.
-    .help = Instálalo con este comando y vuelve a intentarlo: { $command }
+    .help = Instálalo y vuelve a intentarlo.
 program_too_old = { $needed ->
         [missing] { $program } es demasiado antiguo para { -cortexkit }.
        *[other] { $program } es demasiado antiguo para { -cortexkit }. Hace falta la versión { $needed } o una más reciente.
@@ -150,7 +158,7 @@ install_records_damaged = Los registros de los programas de agentes instalados e
     .help = Vuelve a instalar los programas. Tus chats se conservan.
 program_in_use = Aún no se puede quitar { $program }, porque hay chats que lo usan.
     .help = Espera a que terminen o detenlos.
-version_list_old = La lista de programas de agentes probados ha caducado. Desde este momento no se ha podido obtener una más reciente: { $since }.
+version_list_old = La lista de programas de agentes probados ha caducado y no se ha podido obtener una más reciente. Fecha de caducidad: { DAY($since) }.
     .help = Comprueba la conexión a internet y vuelve a intentarlo.
 version_list_missing = Aún no se ha podido obtener la lista de programas de agentes probados.
     .help = Comprueba la conexión a internet y vuelve a intentarlo.

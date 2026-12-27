@@ -202,6 +202,7 @@ pub fn build(sources: &Sources) -> Result<Built, Vec<Problem>> {
             note: 0,
             values: Vec::new(),
             command: None,
+            link: None,
             messages,
         };
         entries.insert(name.key.clone(), entry);
@@ -231,6 +232,7 @@ struct Entry {
     note: u32,
     values: Vec<Wanted<String>>,
     command: Option<String>,
+    link: Option<String>,
     /// Only whole ones: a language that lacks one part of a message isn't here.
     messages: BTreeMap<Language, Compiled>,
 }
@@ -316,6 +318,7 @@ fn read_folder(
     }
     for (id, (one, mut english)) in known {
         let command = english.command.take();
+        let link = english.link.take();
         let mut messages: BTreeMap<Language, Compiled> = translated
             .remove(&id)
             .unwrap_or_default()
@@ -326,6 +329,7 @@ fn read_folder(
             note: one.note,
             values: one.values,
             command,
+            link,
             messages,
         };
         entries.insert(format!("{}/{id}", folder.name), entry);

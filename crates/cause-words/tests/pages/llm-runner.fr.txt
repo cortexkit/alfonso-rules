@@ -19,7 +19,7 @@ chat_at_work
         help: Attendez la réponse ou arrêtez-la.
 
 chat_deleted
-    all: Cette discussion a été supprimée.
+    all: Cette discussion n’est plus conservée.
 
 chat_elsewhere
     all: Cette discussion se trouve maintenant sur studio.
@@ -97,9 +97,11 @@ file_kind_not_read
         help: Choisissez un autre modèle ou envoyez le message sans le fichier.
 
 file_too_large
-    all: Ce fichier est trop volumineux. Taille maximale : 5 MB.
+    all: Ce fichier est trop volumineux. Taille : 5 MB. Taille maximale : 5 MB.
         help: Envoyez-en un plus petit.
-    without limit: Ce fichier est trop volumineux.
+    without size: Ce fichier est trop volumineux. Taille maximale : 5 MB.
+        help: Envoyez-en un plus petit.
+    without limit: Ce fichier est trop volumineux. Taille : 5 MB.
         help: Envoyez-en un plus petit.
 
 file_unreadable
@@ -120,18 +122,22 @@ key_refused
 
 memory_unavailable
     all: Les messages précédents de cette discussion n’ont pas pu être préparés, donc la réponse a été interrompue.
-        help: Réessayez dans un instant.
+        help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 message_already_started
-    all: Il est trop tard pour modifier ce message. Il est en route ou une réponse est déjà en cours.
+    all: Il est trop tard pour modifier ce message. Il a déjà reçu une réponse ou il est en route.
 
 message_expired
     all: Ce message a attendu plus longtemps que permis, donc il n’a pas été envoyé.
 
 message_not_delivered
     all: Ce message n’est pas arrivé à Claude Code.
+        help: Envoyez-le à nouveau.
     program without a name: Ce message n’est pas arrivé à newer-than-this.
+        help: Envoyez-le à nouveau.
     without program: Ce message n’est pas arrivé au modèle.
+        help: Envoyez-le à nouveau.
 
 message_too_long
     all: Ce message est trop long. Taille maximale : 5 MB.
@@ -202,29 +208,39 @@ no_sign_in
 
 part_not_answering
     all: « Coffre d’identifiants » ne répond pas, et cette discussion en a besoin.
-        help: Réessayez dans un instant.
+        help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
     part without a name: « newer-than-this » ne répond pas, et cette discussion en a besoin.
-        help: Réessayez dans un instant.
+        help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 part_refused
     all: « Coffre d’identifiants » a refusé quelque chose dont cette discussion a besoin.
-        help: Réessayez dans un instant.
+        help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
     part without a name: « newer-than-this » a refusé quelque chose dont cette discussion a besoin.
-        help: Réessayez dans un instant.
+        help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
+        command: ck doctor
 
 places_taken
     all: Ce modèle écrit trop de réponses en même temps, donc celle-ci n’a pas pu commencer.
         help: Réessayez quand l’une d’elles sera terminée.
 
 plan_used_up
-    all: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+    all: La limite de cinq heures de votre abonnement Z.AI est atteinte.
         help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    provider without a name: La limite de votre abonnement Newer Than This est atteinte pour l’instant.
+    provider without a name: La limite de cinq heures de votre abonnement Newer Than This est atteinte.
         help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    without provider: La limite de votre abonnement est atteinte.
+    without provider: La limite de cinq heures de votre abonnement est atteinte.
         help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
-    without until: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+    without until: La limite de cinq heures de votre abonnement Z.AI est atteinte.
         help: Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
+    window seven_day: La limite hebdomadaire de votre abonnement Z.AI est atteinte.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    window monthly: La limite mensuelle de votre abonnement Z.AI est atteinte.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
+    window other: La limite de votre abonnement Z.AI est atteinte pour l’instant.
+        help: Il sera à nouveau utilisable à ce moment : 09:00. D’ici là, vous pouvez choisir un modèle d’un autre abonnement.
 
 program_broken
     all: Cette discussion utilise Claude Code, qui ne démarre pas.
@@ -390,15 +406,15 @@ time_used_up
         help: Demandez la suite.
 
 too_much_attached
-    all: Le modèle accepte au maximum 2 images ou fichiers à la fois.
+    all: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 2 au maximum à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
     limit 0: Le modèle n’accepte qu’une image ou un fichier à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
-    limit 5: Le modèle accepte au maximum 5 images ou fichiers à la fois.
+    limit 5: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 5 au maximum à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
-    limit 1000000: Le modèle accepte au maximum 1000000 d’images ou de fichiers à la fois.
+    limit 1000000: Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte 1000000 au maximum à la fois.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
-    without limit: Cette discussion contient plus d’images ou de fichiers que le modèle n’en accepte à la fois.
+    without limit: Il y a trop d’images ou de fichiers pour une seule demande.
         help: Envoyez-en moins ou commencez une nouvelle discussion.
 
 tool_not_run

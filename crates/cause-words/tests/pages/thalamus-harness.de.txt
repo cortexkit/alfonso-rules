@@ -1,10 +1,11 @@
 backup_waits
-    all: 2 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-    chats 0: 0 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-    chats 1: Ein Chat wurde seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-    chats 5: 5 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-    chats 1000000: 1000000 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
-    without chats: Einige Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
+    all: 2 Chats wurden seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 0: 0 Chats wurden seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 1: Ein Chat wurde seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 5: 5 Chats wurden seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    chats 1000000: 1000000 Chats wurden seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    without chats: Einige Chats wurden seit 09:00 nicht gesichert. Es wird automatisch noch einmal versucht.
+    without since: 2 Chats wurden seit mehr als einer Stunde nicht gesichert. Es wird automatisch noch einmal versucht.
 
 bus_not_reachable
     all: Der Nachrichtenbus ist nicht erreichbar. Die Chats laufen weiter, aber Neuigkeiten über sie kommen vielleicht verspätet an.
@@ -67,7 +68,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: model.json lässt sich mit deinem Benutzerkonto nicht öffnen.
+    all: Der Ordner mit deinen Chats lässt sich mit deinem Benutzerkonto nicht öffnen: model.json.
         help: Gib deinem Benutzerkonto das Recht, dort zu lesen und zu schreiben.
 
 install_already_running
@@ -145,7 +146,8 @@ others_can_read
 
 pi_from_npm_needed
     all: Pi musst du selbst installieren. CortexKit kann das nicht für dich tun.
-        help: Installiere es mit diesem Befehl und versuch es dann noch einmal: model.json
+        help: Installiere Pi und versuch es dann noch einmal.
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code ist installiert, startet aber nicht.
@@ -321,6 +323,6 @@ version_list_missing
         help: Prüfe die Internetverbindung und versuch es dann noch einmal.
 
 version_list_old
-    all: Die Liste der geprüften Agentenprogramme ist abgelaufen, und seit 09:00 konnte keine neuere geladen werden.
+    all: Die Liste der geprüften Agentenprogramme ist am 15/01/2027 abgelaufen, und es konnte keine neuere geladen werden.
         help: Prüfe die Internetverbindung und versuch es dann noch einmal.
 

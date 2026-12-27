@@ -7,7 +7,7 @@ data_from_newer_version = Daha yeni bir sürüm { -local-ai-engine } verilerini 
 data_in_use = Verilerini başka bir program kullandığı için { -local-ai-engine } başlayamıyor.
     .help = Otomatik olarak yeniden denenecek. Sorun sürerse bilgisayarı yeniden başlatın.
 data_replaced = { -local-ai-engine } veritabanı bozulmuştu, yerine yenisi konuldu.
-    .help = Bir şey yapmanız gerekmiyor, indirdiğiniz modeller yeniden bulundu. Bu bir kez daha olursa diski kontrol ettirin.
+    .help = İndirdiğiniz modeller yeniden bulundu. İndirme gibi o sırada süren işleri yeniden başlatmanız gerekiyor. Bu bir kez daha olursa diski kontrol ettirin.
 data_unusable = Veritabanı kullanılamadığı için { -local-ai-engine } başlayamıyor.
     .help = Kullanıcı hesabınızın { -cortexkit } dosyalarını değiştirebildiğini ve diskin çalıştığını kontrol edin. Otomatik olarak yeniden denenecek.
 disk_full = Disk dolu olduğu için { -local-ai-engine } başlayamıyor.
@@ -87,10 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $model }, { $computer } bilgisayarında henüz yok.
     }
     .help = Önce modeli indirin.
-model_paused = { $until ->
-        [missing] Neural Engine üzerindeki modeller duraklatıldı.
-       *[other] Neural Engine üzerindeki modeller şu zamana kadar duraklatıldı: { $until }.
-    }
+model_paused = Neural Engine üzerindeki modeller şu zamana kadar duraklatıldı: { $until }.
     .help = Bu duraklama otomatik olarak sona erer.
 model_resting = { $model ->
         [missing] Model art arda iki kez çöktü, bu yüzden kısa bir süre kullanılamıyor.
@@ -146,7 +143,7 @@ no_usable_gpu = { $computer ->
         [unnamed] O bilgisayarda { -local-ai-engine } için uygun bir ekran kartı yok.
        *[other] { $computer } bilgisayarında { -local-ai-engine } için uygun bir ekran kartı yok.
     }
-    .help = NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+    .help = NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin. Yoksa çevrim içi bir model seçin.
 recordings_folder_unusable = Kayıtların klasörü kullanılamadığı için { -local-ai-engine } başlayamıyor.
     .help = Kullanıcı hesabınızın { -cortexkit } dosyalarını değiştirebildiğini ve diskin çalıştığını kontrol edin. Otomatik olarak yeniden denenecek.
 text_too_long = Bu metin, model için çok uzun.

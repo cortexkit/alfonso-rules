@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: Yerel Yapay Zekâ Motoru veritabanı bozulmuştu, yerine yenisi konuldu.
-        help: Bir şey yapmanız gerekmiyor, indirdiğiniz modeller yeniden bulundu. Bu bir kez daha olursa diski kontrol ettirin.
+        help: İndirdiğiniz modeller yeniden bulundu. İndirme gibi o sırada süren işleri yeniden başlatmanız gerekiyor. Bu bir kez daha olursa diski kontrol ettirin.
 
 data_unusable
     all: Veritabanı kullanılamadığı için Yerel Yapay Zekâ Motoru başlayamıyor.
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: NVIDIA sürücüsü Yerel Yapay Zekâ Motoru için çok eski.
         help: Sürücüyü güncelleyin. Gereken sürüm: model.json veya daha yenisi.
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: NVIDIA sürücüsü güncellendi, ama bilgisayar o zamandan beri yeniden başlatılmadı.
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: Neural Engine üzerindeki modeller şu zamana kadar duraklatıldı: 09:00.
         help: Bu duraklama otomatik olarak sona erer.
-    without until: Neural Engine üzerindeki modeller duraklatıldı.
-        help: Bu duraklama otomatik olarak sona erer.
 
 model_resting
     all: Claude Opus 5 art arda iki kez çöktü, bu yüzden kısa bir süre kullanılamıyor.
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: Bu bilgisayarda Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
-        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin. Yoksa çevrim içi bir model seçin.
     on studio: studio bilgisayarında Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
-        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin. Yoksa çevrim içi bir model seçin.
     on one without a name: O bilgisayarda Yerel Yapay Zekâ Motoru için uygun bir ekran kartı yok.
-        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin.
+        help: NVIDIA, AMD veya Intel ekran kartı varsa en yeni sürücüsünü yükleyin. Yoksa çevrim içi bir model seçin.
 
 recordings_folder_unusable
     all: Kayıtların klasörü kullanılamadığı için Yerel Yapay Zekâ Motoru başlayamıyor.

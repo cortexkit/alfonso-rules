@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: Die Datenbank von „Lokale KI-Engine“ war beschädigt und wurde ersetzt.
-        help: Du musst nichts tun: Deine heruntergeladenen Modelle wurden wiedergefunden. Falls das noch einmal passiert, lass das Laufwerk prüfen.
+        help: Deine heruntergeladenen Modelle wurden wiedergefunden. Was gerade noch lief, zum Beispiel ein Download, musst du neu starten. Falls das noch einmal passiert, lass das Laufwerk prüfen.
 
 data_unusable
     all: „Lokale KI-Engine“ kann nicht starten, weil die Datenbank nicht verwendet werden kann.
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: Der NVIDIA-Treiber ist zu alt für „Lokale KI-Engine“.
         help: Aktualisiere ihn auf Version model.json oder neuer.
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: Der NVIDIA-Treiber wurde aktualisiert, aber der Computer seitdem nicht neu gestartet.
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: Die Modelle auf der Neural Engine pausieren bis 09:00.
         help: Die Pause endet automatisch.
-    without until: Die Modelle auf der Neural Engine pausieren.
-        help: Die Pause endet automatisch.
 
 model_resting
     all: Claude Opus 5 ist zweimal hintereinander abgestürzt und macht jetzt eine Pause.
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: Dieser Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
     on studio: studio hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
     on one without a name: Der Computer hat keine Grafikkarte, die „Lokale KI-Engine“ verwenden kann.
-        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber.
+        help: Falls es eine von NVIDIA, AMD oder Intel gibt, installiere ihren neuesten Treiber. Sonst wähle ein Online-Modell.
 
 recordings_folder_unusable
     all: „Lokale KI-Engine“ kann nicht starten, weil der Ordner für Aufnahmen nicht verwendet werden kann.

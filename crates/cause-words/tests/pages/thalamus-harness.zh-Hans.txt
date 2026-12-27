@@ -1,10 +1,11 @@
 backup_waits
-    all: 有 2 个聊天已有一个多小时没有备份。它会自动重试。
-    chats 0: 有 0 个聊天已有一个多小时没有备份。它会自动重试。
-    chats 1: 有 1 个聊天已有一个多小时没有备份。它会自动重试。
-    chats 5: 有 5 个聊天已有一个多小时没有备份。它会自动重试。
-    chats 1000000: 有 1000000 个聊天已有一个多小时没有备份。它会自动重试。
-    without chats: 一些聊天已有一个多小时没有备份。它会自动重试。
+    all: 有 2 个聊天自 09:00 起没有备份。它会自动重试。
+    chats 0: 有 0 个聊天自 09:00 起没有备份。它会自动重试。
+    chats 1: 有 1 个聊天自 09:00 起没有备份。它会自动重试。
+    chats 5: 有 5 个聊天自 09:00 起没有备份。它会自动重试。
+    chats 1000000: 有 1000000 个聊天自 09:00 起没有备份。它会自动重试。
+    without chats: 一些聊天自 09:00 起没有备份。它会自动重试。
+    without since: 有 2 个聊天已有一个多小时没有备份。它会自动重试。
 
 bus_not_reachable
     all: 连接不上“消息总线”。聊天仍在进行，但有关它们的消息可能会晚到。
@@ -67,7 +68,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: 你的用户账户无法打开 model.json。
+    all: 你的用户账户无法打开存放聊天的文件夹：model.json。
         help: 请给你的用户账户授予读取和写入它的权限。
 
 install_already_running
@@ -145,7 +146,8 @@ others_can_read
 
 pi_from_npm_needed
     all: Pi 需要你自己安装。CortexKit 无法代劳。
-        help: 请用这个命令安装，然后重试：model.json
+        help: 请安装它，然后重试。
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code 已安装，但无法启动。
@@ -321,6 +323,6 @@ version_list_missing
         help: 请检查网络连接，然后重试。
 
 version_list_old
-    all: 经过测试的智能体程序列表已过期，自 09:00 起一直未能获取更新的列表。
+    all: 经过测试的智能体程序列表已在 15/01/2027 过期，未能获取更新的列表。
         help: 请检查网络连接，然后重试。
 

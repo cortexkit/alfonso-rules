@@ -76,6 +76,16 @@ fn a_command_comes_along_and_only_where_there_is_one() {
 }
 
 #[test]
+fn a_link_comes_along_and_only_where_there_is_one() {
+    let said = page::driver_old(Language::Turkish);
+    assert_eq!(
+        said.link.as_deref(),
+        Some("https://example.com/drivers?for=cards")
+    );
+    assert_eq!(page::unreachable(Language::Turkish).link, None);
+}
+
+#[test]
 fn the_arguments_keep_their_order_when_a_translation_turns_the_sentence_around() {
     let (who, whom) = (name("Ada"), name("Bob"));
     assert_eq!(

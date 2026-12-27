@@ -17,6 +17,8 @@ pub(crate) struct Compiled {
     pub(crate) help: Option<Vec<Node>>,
     /// Only English has it, because a command is the same in every language.
     pub(crate) command: Option<String>,
+    /// The address of a web page, which only English has, too.
+    pub(crate) link: Option<String>,
     /// Which values it uses, each with the place where it's first written.
     pub(crate) uses: BTreeMap<usize, &'static str>,
 }
@@ -89,13 +91,19 @@ pub(crate) fn compile(
             compiled.command = writer.command(&attribute.value, name);
             continue;
         }
+        if name == "link" {
+            compiled.link = writer.link(&attribute.value, name);
+            continue;
+        }
         let nodes = writer.pattern(&attribute.value, name, &States::new(), 0);
         match name {
             "short" => compiled.short = Some(nodes),
             "help" => compiled.help = Some(nodes),
             _ => writer.report(
                 name,
-                format!("a sentence has `.short`, `.help` and `.command`, and no `.{name}`"),
+                format!(
+                    "a sentence has `.short`, `.help`, `.command` and `.link`, and no `.{name}`"
+                ),
             ),
         }
     }
@@ -103,6 +111,12 @@ pub(crate) fn compile(
         writer.report(
             message.id.name,
             "a command needs a `.help` that says what it does",
+        );
+    }
+    if compiled.link.is_some() && compiled.help.is_none() {
+        writer.report(
+            message.id.name,
+            "a link needs a `.help` that says what the page is good for",
         );
     }
     compiled.uses = writer.uses;
@@ -138,24 +152,44 @@ impl Writer<'_> {
 
     /// A command is copied as it stands here, so it has only characters that a terminal takes as they are.
     fn command(&mut self, pattern: &Pattern<&'static str>, at: &'static str) -> Option<String> {
+        let is_command = |text: &str| text.bytes().all(|byte| matches!(byte, b' '..=b'~'));
+        self.only_in_english(
+            pattern,
+            at,
+            is_command,
+            "a command is the same in every language, so it stands only in en.ftl",
+            "a command is one line without values, in the plain characters of a terminal",
+        )
+    }
+
+    /// An app opens the page as it's written here, so nothing in the address may look like something else.
+    fn link(&mut self, pattern: &Pattern<&'static str>, at: &'static str) -> Option<String> {
+        self.only_in_english(
+            pattern,
+            at,
+            is_link,
+            "a link is the same in every language, so it stands only in en.ftl",
+            "a link is a whole address without values, in plain characters, such as `https://cortexkit.io/support`",
+        )
+    }
+
+    /// Something that isn't translated and has no values.
+    fn only_in_english(
+        &mut self,
+        pattern: &Pattern<&'static str>,
+        at: &'static str,
+        is_right: impl Fn(&str) -> bool,
+        in_a_translation: &str,
+        otherwise: &str,
+    ) -> Option<String> {
         if self.file.language != Language::English {
-            self.report(
-                at,
-                "a command is the same in every language, so it stands only in en.ftl",
-            );
+            self.report(at, in_a_translation);
             return None;
         }
         match pattern.elements.as_slice() {
-            [PatternElement::TextElement { value }]
-                if value.bytes().all(|byte| matches!(byte, b' '..=b'~')) =>
-            {
-                Some((*value).to_owned())
-            }
+            [PatternElement::TextElement { value }] if is_right(value) => Some((*value).to_owned()),
             _ => {
-                self.report(
-                    at,
-                    "a command is one line without values, in the plain characters of a terminal",
-                );
+                self.report(at, otherwise);
                 None
             }
         }
@@ -469,4 +503,22 @@ impl Writer<'_> {
             _ => Err(format!("`${}` has no `[{name}]`", value.name)),
         }
     }
+}
+
+/// Whether it's an address with `https://`, a site and perhaps a page. In front of the site or right behind it nothing else can stand,
+/// because `https://nvidia.com@example.com` leads to example.com.
+fn is_link(text: &str) -> bool {
+    let Some(rest) = text.strip_prefix("https://") else {
+        return false;
+    };
+    let (site, page) = rest.split_at(rest.find('/').unwrap_or(rest.len()));
+    let is_label = |label: &str| {
+        !label.is_empty()
+            && label
+                .bytes()
+                .all(|byte| matches!(byte, b'a'..=b'z' | b'0'..=b'9' | b'-'))
+    };
+    site.contains('.')
+        && site.split('.').all(is_label)
+        && page.bytes().all(|byte| byte.is_ascii_graphic())
 }

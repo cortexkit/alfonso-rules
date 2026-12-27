@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: La base de données de « Moteur d’IA local » était endommagée et a été remplacée.
-        help: Vous n’avez rien à faire : vos modèles téléchargés ont été retrouvés. Si cela se reproduit, faites vérifier le disque.
+        help: Vos modèles téléchargés ont été retrouvés. Relancez ce qui était encore en cours, comme un téléchargement. Si cela se reproduit, faites vérifier le disque.
 
 data_unusable
     all: « Moteur d’IA local » ne peut pas démarrer, car sa base de données ne peut pas être utilisée.
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: Le pilote NVIDIA est trop ancien pour « Moteur d’IA local ».
         help: Installez la version model.json ou une plus récente.
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: Le pilote NVIDIA a été mis à jour, mais l’ordinateur n’a pas été redémarré depuis.
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: Les modèles du Neural Engine sont en pause jusqu’à ce moment : 09:00.
         help: La pause se terminera automatiquement.
-    without until: Les modèles du Neural Engine sont en pause.
-        help: La pause se terminera automatiquement.
 
 model_resting
     all: Claude Opus 5 a planté deux fois de suite et fait maintenant une pause.
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: Cet ordinateur n’a pas de carte graphique que « Moteur d’IA local » puisse utiliser.
-        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent.
+        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent. Sinon, choisissez un modèle en ligne.
     on studio: studio n’a pas de carte graphique que « Moteur d’IA local » puisse utiliser.
-        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent.
+        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent. Sinon, choisissez un modèle en ligne.
     on one without a name: L’ordinateur n’a pas de carte graphique que « Moteur d’IA local » puisse utiliser.
-        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent.
+        help: S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent. Sinon, choisissez un modèle en ligne.
 
 recordings_folder_unusable
     all: « Moteur d’IA local » ne peut pas démarrer, car son dossier d’enregistrements ne peut pas être utilisé.

@@ -1,9 +1,10 @@
 backup_waits
-    all: 2 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-    chats 0: Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-    chats 5: 5 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-    chats 1000000: 1000000 de discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-    without chats: Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+    all: 2 discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    chats 0: Une discussion n’a pas été sauvegardée depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    chats 5: 5 discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    chats 1000000: 1000000 de discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    without chats: Certaines discussions n’ont pas été sauvegardées depuis ce moment : 09:00. Un nouvel essai se fera automatiquement.
+    without since: 2 discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
 
 bus_not_reachable
     all: Le Bus de messages n’est pas joignable. Les discussions se poursuivent, mais leurs nouvelles arriveront peut-être en retard.
@@ -66,7 +67,7 @@ extension_not_loaded
         command: ck doctor
 
 folder_closed
-    all: model.json ne peut pas être ouvert avec votre compte utilisateur.
+    all: Le dossier contenant vos discussions ne peut pas être ouvert avec votre compte utilisateur : model.json.
         help: Donnez à votre compte utilisateur le droit d’y lire et d’y écrire.
 
 install_already_running
@@ -142,7 +143,8 @@ others_can_read
 
 pi_from_npm_needed
     all: C’est à vous d’installer Pi. CortexKit ne peut pas le faire.
-        help: Installez-le avec cette commande, puis réessayez : model.json
+        help: Installez-le, puis réessayez.
+        command: npm install -g @earendil-works/pi-coding-agent
 
 program_does_not_start
     all: Claude Code est installé, mais ne démarre pas.
@@ -312,6 +314,6 @@ version_list_missing
         help: Vérifiez la connexion à internet, puis réessayez.
 
 version_list_old
-    all: La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue depuis ce moment : 09:00.
+    all: La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue. Date d’expiration : 15/01/2027.
         help: Vérifiez la connexion à internet, puis réessayez.
 

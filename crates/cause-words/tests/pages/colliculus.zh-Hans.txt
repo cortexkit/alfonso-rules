@@ -140,6 +140,10 @@ not_allowed_here
 out_of_time
     all: 用时超过了允许的时间。
 
+part_unavailable
+    all: CortexKit 的另一个部分目前没有回应。
+        help: 请稍后重试。
+
 provider_answer_unusable
     all: Z.AI 没有发来可用的结果。
         help: 这可能已经产生费用。你可以选择另一个模型。

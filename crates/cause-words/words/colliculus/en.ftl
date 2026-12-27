@@ -90,6 +90,8 @@ no_words_found = No words were found in the recording.
     .help = Speak closer to the microphone, then try again.
 not_allowed_here = This app isn’t allowed to do this.
 out_of_time = This took longer than it was allowed to.
+part_unavailable = Another part of { -cortexkit } doesn’t answer at the moment.
+    .help = Try again in a moment.
 provider_answer_unusable = { $company ->
         [missing] The provider didn’t send a usable result.
        *[other] { $company } didn’t send a usable result.

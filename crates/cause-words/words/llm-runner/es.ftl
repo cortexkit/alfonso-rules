@@ -1,6 +1,24 @@
-plan_used_up = { $provider ->
-        [missing] Se ha agotado el límite de tu suscripción.
-       *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+plan_used_up = { $window ->
+        [missing] { $provider ->
+                [missing] Se ha agotado el límite de tu suscripción.
+               *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+            }
+        [five_hour] { $provider ->
+                [missing] Se ha agotado tu límite de cinco horas.
+               *[other] Se ha agotado tu límite de cinco horas de { $provider }.
+            }
+        [seven_day] { $provider ->
+                [missing] Se ha agotado tu límite semanal.
+               *[other] Se ha agotado tu límite semanal de { $provider }.
+            }
+        [monthly] { $provider ->
+                [missing] Se ha agotado tu límite mensual.
+               *[other] Se ha agotado tu límite mensual de { $provider }.
+            }
+       *[other] { $provider ->
+                [missing] Se ha agotado el límite de tu suscripción.
+               *[other] Tu suscripción de { $provider } se ha agotado por ahora.
+            }
     }
     .help = { $until ->
         [missing] Espera a que el límite se renueve o elige un modelo de otra suscripción.
@@ -155,10 +173,9 @@ chat_at_its_ceiling = Este chat ha llegado a la longitud máxima que tiene fijad
 answer_too_long = La respuesta llegó a su longitud máxima y por eso se corta.
     .help = Pídele que siga.
 too_much_attached = { $limit ->
-        [missing] Este chat tiene más imágenes o archivos de los que el modelo admite a la vez.
+        [missing] Hay demasiadas imágenes o archivos para una sola solicitud.
         [one] El modelo solo admite una imagen o un archivo a la vez.
-        [many] El modelo admite como máximo { $limit } de imágenes o archivos a la vez.
-       *[other] El modelo admite como máximo { $limit } imágenes o archivos a la vez.
+       *[other] Hay demasiadas imágenes o archivos para una sola solicitud. El modelo admite como máximo { $limit } a la vez.
     }
     .help = Envía menos o empieza un chat nuevo.
 file_kind_not_read = { $kind ->
@@ -171,8 +188,14 @@ file_kind_not_read = { $kind ->
     }
     .help = Elige otro modelo o envía el mensaje sin el archivo.
 file_too_large = { $limit ->
-        [missing] Este archivo es demasiado grande.
-       *[other] Este archivo es demasiado grande. Se pueden enviar como máximo { $limit }.
+        [missing] { $size ->
+                [missing] Este archivo es demasiado grande.
+               *[other] Este archivo es demasiado grande. Ocupa { $size }.
+            }
+       *[other] { $size ->
+                [missing] Este archivo es demasiado grande. Se pueden enviar como máximo { $limit }.
+               *[other] Este archivo es demasiado grande. Ocupa { $size } y se pueden enviar como máximo { $limit }.
+            }
     }
     .help = Envía uno más pequeño.
 file_unreadable = Un archivo de este chat ya no se puede leer.
@@ -195,7 +218,7 @@ chat_switched = { $program ->
        *[other] Este chat está ahora en { $program }.
     }
     .help = Vuelve a abrirlo para ver los mensajes más recientes.
-chat_deleted = Este chat se eliminó.
+chat_deleted = Este chat ya no se conserva.
 message_expired = Este mensaje esperó más de lo permitido, así que no se envió.
 chat_on_hold = Este chat está en pausa. Tu mensaje espera hasta que se reanude.
 chat_at_work = En este chat se está preparando una respuesta. Lo que quieres hacer solo es posible cuando está en reposo.
@@ -209,11 +232,12 @@ chat_without_fonso = { $computer ->
 folder_missing = La carpeta del proyecto no está: { $folder }.
     .help = Devuélvela a su sitio, conecta la unidad en la que está o elige otra carpeta.
 message_withdrawn = Este mensaje se retiró antes de que se leyera.
-message_already_started = Ya es tarde para cambiar este mensaje. Está en camino o ya se está respondiendo.
+message_already_started = Ya es tarde para cambiar este mensaje. Ya tiene respuesta o está en camino.
 message_not_delivered = { $program ->
         [missing] Este mensaje no llegó al modelo.
        *[other] Este mensaje no llegó a { $program }.
     }
+    .help = Envíalo otra vez.
 message_uncertain = No se sabe si este mensaje llegó. No se volverá a enviar automáticamente.
     .help = Mira el chat antes de volver a enviarlo.
 
@@ -239,11 +263,11 @@ program_ended = { $program ->
     }
     .help = Mira lo que hay y pídele que siga.
 part_not_answering = «{ $part }» no responde, y este chat lo necesita.
-    .help = Vuelve a intentarlo en un momento.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 part_refused = «{ $part }» rechazó algo que este chat necesita.
-    .help = Vuelve a intentarlo en un momento.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 memory_unavailable = No se pudieron preparar los mensajes anteriores de este chat para la respuesta, así que la respuesta se interrumpió.
-    .help = Vuelve a intentarlo en un momento.
+    .help = Vuelve a intentarlo en un momento. Si sigue así, deja que { -cortexkit } se revise a sí mismo.
 restarting = { -cortexkit } se está reiniciando. Esto continuará por sí solo cuando termine.
 cut_by_restart = Un reinicio cortó esta respuesta y no se pudo retomar.
     .help = Mira lo que hay y pídele que siga.

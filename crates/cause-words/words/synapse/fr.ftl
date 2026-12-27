@@ -7,7 +7,7 @@ data_from_newer_version = Une version plus récente de « { -local-ai-engine }
 data_in_use = « { -local-ai-engine } » ne peut pas démarrer, car un autre programme utilise ses données.
     .help = Un nouvel essai se fera automatiquement. Si cela continue, redémarrez l’ordinateur.
 data_replaced = La base de données de « { -local-ai-engine } » était endommagée et a été remplacée.
-    .help = Vous n’avez rien à faire : vos modèles téléchargés ont été retrouvés. Si cela se reproduit, faites vérifier le disque.
+    .help = Vos modèles téléchargés ont été retrouvés. Relancez ce qui était encore en cours, comme un téléchargement. Si cela se reproduit, faites vérifier le disque.
 data_unusable = « { -local-ai-engine } » ne peut pas démarrer, car sa base de données ne peut pas être utilisée.
     .help = Vérifiez que votre compte utilisateur peut modifier les fichiers de { -cortexkit } et que le disque fonctionne. Un nouvel essai se fera automatiquement.
 disk_full = « { -local-ai-engine } » ne peut pas démarrer, car le disque est plein.
@@ -87,10 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $model } n’est pas encore sur { $computer }.
     }
     .help = Téléchargez d’abord ce modèle.
-model_paused = { $until ->
-        [missing] Les modèles du Neural Engine sont en pause.
-       *[other] Les modèles du Neural Engine sont en pause jusqu’à ce moment : { $until }.
-    }
+model_paused = Les modèles du Neural Engine sont en pause jusqu’à ce moment : { $until }.
     .help = La pause se terminera automatiquement.
 model_resting = { $model ->
         [missing] Le modèle a planté deux fois de suite et fait maintenant une pause.
@@ -146,7 +143,7 @@ no_usable_gpu = { $computer ->
         [unnamed] L’ordinateur n’a pas de carte graphique que « { -local-ai-engine } » puisse utiliser.
        *[other] { $computer } n’a pas de carte graphique que « { -local-ai-engine } » puisse utiliser.
     }
-    .help = S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent.
+    .help = S’il en a une de NVIDIA, d’AMD ou d’Intel, installez son pilote le plus récent. Sinon, choisissez un modèle en ligne.
 recordings_folder_unusable = « { -local-ai-engine } » ne peut pas démarrer, car son dossier d’enregistrements ne peut pas être utilisé.
     .help = Vérifiez que votre compte utilisateur peut modifier les fichiers de { -cortexkit } et que le disque fonctionne. Un nouvel essai se fera automatiquement.
 text_too_long = Ce texte est trop long pour le modèle.

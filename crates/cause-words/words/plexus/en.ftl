@@ -180,6 +180,7 @@ plugin_unreadable = The files of this plugin couldn’t be read.
 # A plugin of another publisher that wants to use a sign-in stored in CortexKit.
 sign_in_only_cortexkit = For now, only plugins from { -cortexkit } can use this kind of sign-in.
 too_many_fonsos = You have more Fonsos than one question can list.
+    .help = Retire Fonsos that you don’t need any more.
 too_many_plugins = These are too many plugins at once.
     .help = Choose fewer.
 
@@ -193,18 +194,20 @@ answer_not_passed_on = { $computer ->
     .help = Check that { -connected-devices } is running.
 # GitHub calls an account of a program an App. A Fonso’s bot is one.
 bot_app_inactive = The GitHub bot { $bot } can’t be used yet, because its sign-in isn’t active.
+    .help = If its app was deleted at GitHub, give the Fonso a new bot.
 bot_has_several_apps = { $fonso ->
         [unnamed] The GitHub bot { $bot } can’t be used yet: its Fonso has several new bots, and a Fonso can have only one.
        *[other] The GitHub bot { $bot } can’t be used yet: { $fonso } has several new bots, and a Fonso can have only one.
     }
     .help = Delete the ones that you don’t want.
 bot_has_several_owners = The GitHub bot of { $fonso } has permissions for repositories of several owners ({ $owners }), so nothing changes for it.
-    .help = Revoke the ones that aren’t right any more.
+    .help = Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
 bot_identity_taken = { $computer ->
         [here] The GitHub bot { $bot } can’t be used, because this computer already has a bot with the same identity.
         [unnamed] The GitHub bot { $bot } can’t be used, because that computer already has a bot with the same identity.
        *[other] The GitHub bot { $bot } can’t be used, because { $computer } already has a bot with the same identity.
     }
+    .help = Delete the one that you don’t want.
 bot_is_second = { $fonso ->
         [unnamed] The GitHub bot { $bot } can’t be used: its Fonso already has { $other }, and a Fonso can have only one.
        *[other] The GitHub bot { $bot } can’t be used: { $fonso } already has { $other }, and a Fonso can have only one.
@@ -215,13 +218,18 @@ bot_permissions_waiting = { $computer ->
         [unnamed] New permissions for GitHub bots don’t count on that computer yet.
        *[other] New permissions for GitHub bots don’t count on { $computer } yet.
     }
+    .help = If this continues, let { -cortexkit } check itself. What you allowed before still counts.
+    .command = ck doctor
 # A notice tells a Fonso that something has happened at GitHub, for example that a build has failed.
 bus_unreachable = { -service-connections } hasn’t reached the { -message-bus } for { $for }. Your Fonsos get their notices later.
+    .help = If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 denial_not_passed_on = Something that you have forbidden may not be forbidden on your other computers yet, because { -connected-devices } hasn’t passed it on.
-    .help = Check that { -connected-devices } is running.
+    .help = Check that { -connected-devices } is running. Until it has passed this on, forbid it on the other computers themselves.
 fault_recovered = { -service-connections } had a fault and has repaired it by itself.
 github_app_sign_in = Notices from GitHub don’t come, because the GitHub app of { -cortexkit } isn’t connected any more.
     .help = Connect GitHub again.
+    .command = ck account relay connect github
 # Fonsos then can’t read the log of a failed build. Other notices still come through the app.
 github_key_sign_in = { $repositories ->
         [missing] GitHub doesn’t accept the saved key any more, so Fonsos can’t read the log of a failed build.
@@ -234,6 +242,8 @@ hub_unreachable = { $computer ->
         [unnamed] Notices from GitHub haven’t been able to reach that computer for { $for }. They come later.
        *[other] Notices from GitHub haven’t been able to reach { $computer } for { $for }. They come later.
     }
+    .help = If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 newer_version_for_denial = { $computer ->
         [here] Something that you have forbidden on another computer can’t be read on this one, so it isn’t forbidden here.
         [unnamed] Something that you have forbidden can’t be read on a computer, so it isn’t forbidden there.
@@ -245,12 +255,19 @@ newer_version_for_device = { $computer ->
         [unnamed] One of your devices or computers can’t be checked on that computer.
        *[other] One of your devices or computers can’t be checked on { $computer }.
     }
-    .help = Update { -service-connections }.
+    .help = { $computer ->
+        [here] Update { -service-connections }. Until then, new permissions that you confirm with that device don’t count here. Earlier ones still count.
+        [unnamed] Update { -service-connections }. Until then, new permissions that you confirm with that device don’t count there. Earlier ones still count.
+       *[other] Update { -service-connections }. Until then, new permissions that you confirm with that device don’t count there. Earlier ones still count.
+    }
+# The computer on which the command runs becomes the one that watches. The person may be reading this on another one or on a phone.
 not_watching = None of your computers watches GitHub, so no notices come from there.
+    .help = If it stays like this for more than a minute, choose the computer that should watch, and run the command on that computer itself.
+    .command = ck roles take watch.github --reason "this computer should watch"
 notices_failing = Notices can’t be passed on to your Fonsos at the moment. It’s tried again by itself.
 notices_skipped = { $count ->
-        [one] One notice can’t be passed on and was left out.
-       *[other] { $count } notices can’t be passed on and were left out.
+        [one] One notice couldn’t be passed on and was left out.
+       *[other] { $count } notices couldn’t be passed on and were left out.
     }
 notices_stopped = Notices aren’t passed on to your Fonsos any more.
     .help = Restart { -service-connections }.
@@ -263,13 +280,17 @@ reading_fails = { $subject ->
     }
     .help = It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
 relay_not_for_account = Your account doesn’t get notices from GitHub through { -cortexkit }.
+    .help = Connect GitHub again.
+    .command = ck account relay connect github
 relay_replaced = Another of your computers has taken over the notices from GitHub.
 relay_sign_in = { -cortexkit } doesn’t accept the sign-in for notices from GitHub any more.
     .help = Connect GitHub again.
+    .command = ck account relay connect github
 relay_silent = Notices from GitHub don’t arrive at once at the moment. They’re looked up every few minutes instead.
 relay_unreachable = Notices from GitHub can’t come in at the moment.
+    .help = It’s tried again by itself. Notices wait for up to 7 days. After that, they’re lost.
 removal_not_passed_on = A permission that you revoked may still count on your other computers, because { -connected-devices } hasn’t passed that on for over an hour.
-    .help = Check that { -connected-devices } is running.
+    .help = Check that { -connected-devices } is running. Until it has passed this on, revoke the permission on the other computers themselves.
 # The number that GitHub gives each repository. Only one of our connections can read it, and somebody removed that one.
 repositories_unknown = { $repositories } can’t be watched, because the connection “GitHub Actions” was removed.
     .help = Remove the saved GitHub key and save it again.
@@ -295,7 +316,10 @@ watched_elsewhere = { $watcher ->
        *[other] { $watcher } watches GitHub for all of your computers.
     }
 watching_not_allowed = GitHub isn’t watched yet, because { -fonsos-and-projects } hasn’t allowed it.
+    .help = This usually takes less than a minute.
 watching_stalled = GitHub and other services haven’t been looked at for { $for }.
+    .help = If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 watching_stopped = GitHub and other services aren’t watched any more.
     .help = Restart { -service-connections }.
 # Information, no trouble. { $watched } is a part of { $repositories }, or all of them.
@@ -329,9 +353,10 @@ add_local_servers = { $computer ->
 catalog_unreadable = { -service-connections } can’t start, because the files with its services can’t be read.
     .help = Let { -cortexkit } put these files back.
     .command = ck setup plexus
-# The list keeps an older backup from bringing back what the person has taken away. So the damaged file may go only if no older database was brought back.
+# The list keeps an older backup from bringing back permissions that the person has revoked. Without it nobody knows which ones those are, so after an older
+# database was restored the person has to look.
 list_damaged = { -service-connections } can’t start, because its list of revoked permissions is damaged ({ $files }).
     .help = { $files ->
-        [one] If you haven’t restored an older database, move the damaged file out of { $folder }, then start { -service-connections } again. Otherwise, leave it there.
-       *[other] If you haven’t restored an older database, move the damaged files out of { $folder }, then start { -service-connections } again. Otherwise, leave them there.
+        [one] Move the damaged file out of { $folder }, then start { -service-connections } again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
+       *[other] Move the damaged files out of { $folder }, then start { -service-connections } again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     }

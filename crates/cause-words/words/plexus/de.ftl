@@ -163,6 +163,7 @@ plugin_unreadable = Die Dateien dieses Plugins konnten nicht gelesen werden.
     .help = Versuch es gleich noch einmal.
 sign_in_only_cortexkit = Vorerst können nur Plugins von { -cortexkit } diese Art von Anmeldung verwenden.
 too_many_fonsos = Du hast mehr Fonsos, als in eine einzige Frage passen.
+    .help = Schick Fonsos in den Ruhestand, die du nicht mehr brauchst.
 too_many_plugins = Das sind zu viele Plugins auf einmal.
     .help = Wähle weniger aus.
 
@@ -173,6 +174,7 @@ answer_not_passed_on = { $computer ->
     }
     .help = Prüfe, ob „{ -connected-devices }“ läuft.
 bot_app_inactive = Der GitHub-Bot { $bot } kann noch nicht verwendet werden, weil seine Anmeldung nicht aktiv ist.
+    .help = Falls seine App bei GitHub gelöscht wurde, gib dem Fonso einen neuen Bot.
 bot_has_several_apps = { $fonso ->
         [unnamed] Der GitHub-Bot { $bot } kann noch nicht verwendet werden: Sein Fonso hat mehrere neue Bots, aber ein Fonso kann nur einen haben.
        *[other] Der GitHub-Bot { $bot } kann noch nicht verwendet werden: { $fonso } hat mehrere neue Bots, aber ein Fonso kann nur einen haben.
@@ -182,12 +184,13 @@ bot_has_several_owners = { $fonso ->
         [unnamed] Der GitHub-Bot eines Fonso hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
        *[other] Der GitHub-Bot von { $fonso } hat Berechtigungen für Repositorys mehrerer Inhaber ({ $owners }), deshalb ändert sich bei ihm nichts.
     }
-    .help = Widerrufe die, die nicht mehr stimmen.
+    .help = Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
 bot_identity_taken = { $computer ->
         [here] Der GitHub-Bot { $bot } kann nicht verwendet werden, weil es auf diesem Computer schon einen Bot mit derselben Identität gibt.
         [unnamed] Der GitHub-Bot { $bot } kann nicht verwendet werden, weil es auf dem Computer schon einen Bot mit derselben Identität gibt.
        *[other] Der GitHub-Bot { $bot } kann nicht verwendet werden, weil es auf { $computer } schon einen Bot mit derselben Identität gibt.
     }
+    .help = Lösche den, den du nicht willst.
 bot_is_second = { $fonso ->
         [unnamed] Der GitHub-Bot { $bot } kann nicht verwendet werden: Sein Fonso hat schon { $other }, und ein Fonso kann nur einen haben.
        *[other] Der GitHub-Bot { $bot } kann nicht verwendet werden: { $fonso } hat schon { $other }, und ein Fonso kann nur einen haben.
@@ -198,9 +201,11 @@ bot_permissions_waiting = { $computer ->
         [unnamed] Neue Berechtigungen für GitHub-Bots gelten auf dem Computer noch nicht.
        *[other] Neue Berechtigungen für GitHub-Bots gelten auf { $computer } noch nicht.
     }
+    .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen. Was du vorher erlaubt hast, gilt weiterhin.
 bus_unreachable = „{ -service-connections }“ erreicht den { -message-bus } nicht. Das dauert schon { $for }. Bei deinen Fonsos kommen Meldungen später an.
+    .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 denial_not_passed_on = Etwas, das du verboten hast, ist auf deinen anderen Computern vielleicht noch nicht verboten, weil „{ -connected-devices }“ es nicht weitergegeben hat.
-    .help = Prüfe, ob „{ -connected-devices }“ läuft.
+    .help = Prüfe, ob „{ -connected-devices }“ läuft. Solange das nicht weitergegeben ist, verbiete es direkt auf den anderen Computern.
 fault_recovered = „{ -service-connections }“ hatte einen Fehler und hat ihn selbst behoben.
 github_app_sign_in = Von GitHub kommen keine Meldungen, weil die GitHub-App von { -cortexkit } nicht mehr verbunden ist.
     .help = Verbinde GitHub noch einmal.
@@ -214,6 +219,7 @@ hub_unreachable = { $computer ->
         [unnamed] Meldungen von GitHub erreichen den Computer nicht. Das dauert schon { $for }. Sie kommen später an.
        *[other] Meldungen von GitHub erreichen { $computer } nicht. Das dauert schon { $for }. Sie kommen später an.
     }
+    .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 newer_version_for_denial = { $computer ->
         [here] Etwas, das du auf einem anderen Computer verboten hast, lässt sich auf diesem nicht lesen und ist deshalb hier nicht verboten.
         [unnamed] Etwas, das du verboten hast, lässt sich auf einem Computer nicht lesen und ist deshalb dort nicht verboten.
@@ -225,8 +231,13 @@ newer_version_for_device = { $computer ->
         [unnamed] Eines deiner Geräte oder einer deiner Computer lässt sich auf dem Computer nicht überprüfen.
        *[other] Eines deiner Geräte oder einer deiner Computer lässt sich auf { $computer } nicht überprüfen.
     }
-    .help = Aktualisiere „{ -service-connections }“.
+    .help = { $computer ->
+        [here] Aktualisiere „{ -service-connections }“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin hier nicht. Frühere gelten weiterhin.
+        [unnamed] Aktualisiere „{ -service-connections }“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
+       *[other] Aktualisiere „{ -service-connections }“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
+    }
 not_watching = Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Meldungen.
+    .help = Falls das länger als eine Minute so bleibt, wähle den Computer, der GitHub beobachten soll, und führe den Befehl auf genau diesem Computer aus.
 notices_failing = Im Moment können keine Meldungen an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
 notices_skipped = { $count ->
         [one] Eine Meldung konnte nicht weitergegeben werden und wurde ausgelassen.
@@ -243,13 +254,15 @@ reading_fails = { $subject ->
     }
     .help = Es wird jede Stunde noch einmal versucht. Falls das so bleibt, fehlt dem gespeicherten Schlüssel vielleicht eine Berechtigung bei GitHub.
 relay_not_for_account = Dein Konto bekommt über { -cortexkit } keine Meldungen von GitHub.
+    .help = Verbinde GitHub noch einmal.
 relay_replaced = Ein anderer deiner Computer hat die Meldungen von GitHub übernommen.
 relay_sign_in = { -cortexkit } akzeptiert die Anmeldung für Meldungen von GitHub nicht mehr.
     .help = Verbinde GitHub noch einmal.
 relay_silent = Meldungen von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
 relay_unreachable = Im Moment kommen keine Meldungen von GitHub an.
+    .help = Es wird automatisch noch einmal versucht. Meldungen warten bis zu 7 Tage. Danach gehen sie verloren.
 removal_not_passed_on = Eine Berechtigung, die du widerrufen hast, gilt auf deinen anderen Computern vielleicht noch, weil „{ -connected-devices }“ das seit mehr als einer Stunde nicht weitergegeben hat.
-    .help = Prüfe, ob „{ -connected-devices }“ läuft.
+    .help = Prüfe, ob „{ -connected-devices }“ läuft. Solange das nicht weitergegeben ist, widerrufe die Berechtigung direkt auf den anderen Computern.
 repositories_unknown = { $repositories ->
         [one] { $repositories } kann nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
        *[other] { $repositories } können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
@@ -274,7 +287,9 @@ watched_elsewhere = { $watcher ->
        *[other] { $watcher } beobachtet GitHub für alle deine Computer.
     }
 watching_not_allowed = GitHub wird noch nicht beobachtet, weil „{ -fonsos-and-projects }“ es nicht erlaubt hat.
+    .help = Das dauert meist weniger als eine Minute.
 watching_stalled = Bei GitHub und anderen Diensten wird gerade nicht nachgesehen. Das dauert schon { $for }.
+    .help = Falls das so bleibt, lass { -cortexkit } sich selbst prüfen.
 watching_stopped = GitHub und andere Dienste werden nicht mehr beobachtet.
     .help = Starte „{ -service-connections }“ neu.
 watching_through_app = { $watched ->
@@ -310,6 +325,6 @@ catalog_unreadable = „{ -service-connections }“ kann nicht starten, weil die
     .help = Lass { -cortexkit } diese Dateien neu anlegen.
 list_damaged = „{ -service-connections }“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist ({ $files }).
     .help = { $files ->
-        [one] Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigte Datei aus { $folder } heraus und starte „{ -service-connections }“ neu. Sonst lass sie dort liegen.
-       *[other] Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus { $folder } heraus und starte „{ -service-connections }“ neu. Sonst lass sie dort liegen.
+        [one] Nimm die beschädigte Datei aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
+       *[other] Nimm die beschädigten Dateien aus { $folder } heraus und starte „{ -service-connections }“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     }

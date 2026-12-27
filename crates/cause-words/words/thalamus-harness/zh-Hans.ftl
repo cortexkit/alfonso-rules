@@ -24,7 +24,7 @@ vault_not_answering = “{ -third-party-harnesses }”正在等待“{ -credenti
 data_from_much_older = 这些聊天来自很旧的版本，当前版本无法使用。
     .help = 请先安装一个介于两者之间的版本，再安装当前版本。你的聊天会保留。
 older_programs_running = 由旧版本启动的智能体程序仍在工作。它们完成后，新聊天会自动开始。
-folder_closed = 你的用户账户无法打开 { $folder }。
+folder_closed = 你的用户账户无法打开存放聊天的文件夹：{ $folder }。
     .help = 请给你的用户账户授予读取和写入它的权限。
 restore_unfinished = 从备份恢复聊天的过程中途停止了。没有聊天丢失。
     .help = 请重新开始同一次恢复。
@@ -65,9 +65,15 @@ moved_chats_differ = { $chats ->
        *[other] 有 { $chats } 个迁移的聊天到达后与发送时不同，因此保持关闭。
     }
     .help = 它们在原来的地方仍然完整。请重新迁移。
-backup_waits = { $chats ->
-        [missing] 一些聊天已有一个多小时没有备份。它会自动重试。
-       *[other] 有 { $chats } 个聊天已有一个多小时没有备份。它会自动重试。
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] 一些聊天已有一个多小时没有备份。它会自动重试。
+               *[other] 有 { $chats } 个聊天已有一个多小时没有备份。它会自动重试。
+            }
+       *[other] { $chats ->
+                [missing] 一些聊天自 { $since } 起没有备份。它会自动重试。
+               *[other] 有 { $chats } 个聊天自 { $since } 起没有备份。它会自动重试。
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } 未能登录。
@@ -95,7 +101,7 @@ program_missing_for_plan = { $provider ->
 program_missing_for_chats = 你有使用 { $program } 的聊天，但它没有安装，因此这些聊天无法继续。
     .help = 请安装 { $program }。
 pi_from_npm_needed = Pi 需要你自己安装。{ -cortexkit } 无法代劳。
-    .help = 请用这个命令安装，然后重试：{ $command }
+    .help = 请安装它，然后重试。
 program_too_old = { $needed ->
         [missing] { $program } 太旧，无法配合 { -cortexkit } 使用。
        *[other] { $program } 太旧，无法配合 { -cortexkit } 使用。需要 { $needed } 或更新的版本。
@@ -134,7 +140,7 @@ install_records_damaged = 已安装智能体程序的记录已损坏。
     .help = 请重新安装这些程序。你的聊天会保留。
 program_in_use = 还不能移除 { $program }，因为有聊天正在使用它。
     .help = 请等这些聊天完成，或将它们停止。
-version_list_old = 经过测试的智能体程序列表已过期，自 { $since } 起一直未能获取更新的列表。
+version_list_old = 经过测试的智能体程序列表已在 { DAY($since) } 过期，未能获取更新的列表。
     .help = 请检查网络连接，然后重试。
 version_list_missing = 还未能获取经过测试的智能体程序列表。
     .help = 请检查网络连接，然后重试。

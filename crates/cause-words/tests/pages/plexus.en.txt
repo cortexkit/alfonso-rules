@@ -30,6 +30,7 @@ asks_each_time
 
 bot_app_inactive
     all: The GitHub bot model.json can’t be used yet, because its sign-in isn’t active.
+        help: If its app was deleted at GitHub, give the Fonso a new bot.
 
 bot_has_several_apps
     all: The GitHub bot model.json can’t be used yet: Lark has several new bots, and a Fonso can have only one.
@@ -39,24 +40,27 @@ bot_has_several_apps
 
 bot_has_several_owners
     all: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and c.txt), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     fonso without a name: The GitHub bot of a Fonso has permissions for repositories of several owners (a.txt, b.txt and c.txt), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     owners 1 of 1: The GitHub bot of Lark has permissions for repositories of several owners (a.txt), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     owners 2 of 2: The GitHub bot of Lark has permissions for repositories of several owners (a.txt and b.txt), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     owners 2 of 3: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 1 more), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     owners 2 of 7: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 5 more), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
     owners 2 of 1000002: The GitHub bot of Lark has permissions for repositories of several owners (a.txt, b.txt and 1000000 more), so nothing changes for it.
-        help: Revoke the ones that aren’t right any more.
+        help: Revoke the ones that aren’t right any more. Until then, the bot keeps the permissions that it has.
 
 bot_identity_taken
     all: The GitHub bot model.json can’t be used, because this computer already has a bot with the same identity.
+        help: Delete the one that you don’t want.
     on studio: The GitHub bot model.json can’t be used, because studio already has a bot with the same identity.
+        help: Delete the one that you don’t want.
     on one without a name: The GitHub bot model.json can’t be used, because that computer already has a bot with the same identity.
+        help: Delete the one that you don’t want.
 
 bot_is_second
     all: The GitHub bot model.json can’t be used: Lark already has model.json, and a Fonso can have only one.
@@ -66,11 +70,19 @@ bot_is_second
 
 bot_permissions_waiting
     all: New permissions for GitHub bots don’t count on this computer yet.
+        help: If this continues, let CortexKit check itself. What you allowed before still counts.
+        command: ck doctor
     on studio: New permissions for GitHub bots don’t count on studio yet.
+        help: If this continues, let CortexKit check itself. What you allowed before still counts.
+        command: ck doctor
     on one without a name: New permissions for GitHub bots don’t count on that computer yet.
+        help: If this continues, let CortexKit check itself. What you allowed before still counts.
+        command: ck doctor
 
 bus_unreachable
     all: Service Connections hasn’t reached the Message Bus for 1:30. Your Fonsos get their notices later.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
 
 busy
     all: Service Connections has too much to do at the moment.
@@ -157,7 +169,7 @@ connection_gone
 
 denial_not_passed_on
     all: Something that you have forbidden may not be forbidden on your other computers yet, because Connected Devices hasn’t passed it on.
-        help: Check that Connected Devices is running.
+        help: Check that Connected Devices is running. Until it has passed this on, forbid it on the other computers themselves.
 
 destination_unusable
     all: This isn’t an email address or a domain that can be used here.
@@ -201,6 +213,7 @@ forbidden_here
 github_app_sign_in
     all: Notices from GitHub don’t come, because the GitHub app of CortexKit isn’t connected any more.
         help: Connect GitHub again.
+        command: ck account relay connect github
 
 github_key_sign_in
     all: GitHub doesn’t accept the saved key any more, so nothing is heard from a.txt, b.txt and c.txt.
@@ -220,8 +233,14 @@ github_key_sign_in
 
 hub_unreachable
     all: Notices from GitHub haven’t been able to reach this computer for 1:30. They come later.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
     on studio: Notices from GitHub haven’t been able to reach studio for 1:30. They come later.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
     on one without a name: Notices from GitHub haven’t been able to reach that computer for 1:30. They come later.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
 
 key_gone
     all: The key that you chose isn’t there any more.
@@ -237,17 +256,17 @@ keys_unavailable
 
 list_damaged
     all: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and c.txt).
-        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+        help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     files 1 of 1: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt).
-        help: If you haven’t restored an older database, move the damaged file out of model.json, then start Service Connections again. Otherwise, leave it there.
+        help: Move the damaged file out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     files 2 of 2: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt and b.txt).
-        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+        help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     files 2 of 3: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 1 more).
-        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+        help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     files 2 of 7: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 5 more).
-        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+        help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
     files 2 of 1000002: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and 1000000 more).
-        help: If you haven’t restored an older database, move the damaged files out of model.json, then start Service Connections again. Otherwise, leave them there.
+        help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
 
 local_program_changed
     all: The settings of this program have changed since you looked at it.
@@ -282,24 +301,26 @@ newer_version_for_denial
 
 newer_version_for_device
     all: One of your devices or computers can’t be checked on this computer.
-        help: Update Service Connections.
+        help: Update Service Connections. Until then, new permissions that you confirm with that device don’t count here. Earlier ones still count.
     on studio: One of your devices or computers can’t be checked on studio.
-        help: Update Service Connections.
+        help: Update Service Connections. Until then, new permissions that you confirm with that device don’t count there. Earlier ones still count.
     on one without a name: One of your devices or computers can’t be checked on that computer.
-        help: Update Service Connections.
+        help: Update Service Connections. Until then, new permissions that you confirm with that device don’t count there. Earlier ones still count.
 
 not_watching
     all: None of your computers watches GitHub, so no notices come from there.
+        help: If it stays like this for more than a minute, choose the computer that should watch, and run the command on that computer itself.
+        command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
     all: Notices can’t be passed on to your Fonsos at the moment. It’s tried again by itself.
 
 notices_skipped
-    all: 2 notices can’t be passed on and were left out.
-    count 0: 0 notices can’t be passed on and were left out.
-    count 1: One notice can’t be passed on and was left out.
-    count 5: 5 notices can’t be passed on and were left out.
-    count 1000000: 1000000 notices can’t be passed on and were left out.
+    all: 2 notices couldn’t be passed on and were left out.
+    count 0: 0 notices couldn’t be passed on and were left out.
+    count 1: One notice couldn’t be passed on and was left out.
+    count 5: 5 notices couldn’t be passed on and were left out.
+    count 1000000: 1000000 notices couldn’t be passed on and were left out.
 
 notices_stopped
     all: Notices aren’t passed on to your Fonsos any more.
@@ -419,6 +440,8 @@ reading_fails
 
 relay_not_for_account
     all: Your account doesn’t get notices from GitHub through CortexKit.
+        help: Connect GitHub again.
+        command: ck account relay connect github
 
 relay_replaced
     all: Another of your computers has taken over the notices from GitHub.
@@ -426,16 +449,18 @@ relay_replaced
 relay_sign_in
     all: CortexKit doesn’t accept the sign-in for notices from GitHub any more.
         help: Connect GitHub again.
+        command: ck account relay connect github
 
 relay_silent
     all: Notices from GitHub don’t arrive at once at the moment. They’re looked up every few minutes instead.
 
 relay_unreachable
     all: Notices from GitHub can’t come in at the moment.
+        help: It’s tried again by itself. Notices wait for up to 7 days. After that, they’re lost.
 
 removal_not_passed_on
     all: A permission that you revoked may still count on your other computers, because Connected Devices hasn’t passed that on for over an hour.
-        help: Check that Connected Devices is running.
+        help: Check that Connected Devices is running. Until it has passed this on, revoke the permission on the other computers themselves.
 
 repositories_unknown
     all: a.txt, b.txt and c.txt can’t be watched, because the connection “GitHub Actions” was removed.
@@ -521,6 +546,7 @@ starting
 
 too_many_fonsos
     all: You have more Fonsos than one question can list.
+        help: Retire Fonsos that you don’t need any more.
 
 too_many_plugins
     all: These are too many plugins at once.
@@ -556,9 +582,12 @@ watched_elsewhere
 
 watching_not_allowed
     all: GitHub isn’t watched yet, because Fonsos and Projects hasn’t allowed it.
+        help: This usually takes less than a minute.
 
 watching_stalled
     all: GitHub and other services haven’t been looked at for 1:30.
+        help: If this continues, let CortexKit check itself.
+        command: ck doctor
 
 watching_stopped
     all: GitHub and other services aren’t watched any more.

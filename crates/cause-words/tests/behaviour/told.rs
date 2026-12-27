@@ -1,4 +1,4 @@
-use cause_words::{Asked, Causes, Reader, Step, Where, on_computer, tell};
+use cause_words::{Asked, Causes, Reader, Step, Where, command_title, on_computer, tell};
 use sentences::{Language, Of, Piece, text};
 use serde_json::{Value, json};
 
@@ -45,6 +45,43 @@ fn a_sentence_can_bring_a_command_along() {
         );
         assert_eq!(command(language, "insula", "vault_locked"), None);
         assert_eq!(command(language, "insula", "nobody_knows_it"), None);
+    }
+}
+
+/// "Choose the computer that should watch, and run the command on that computer itself" can't stand above "In a terminal on studio".
+#[test]
+fn a_command_for_a_computer_that_the_person_chooses_names_none() {
+    let title = |code: &str| {
+        let entry = json!({"code": code, "group": "other", "module": "plexus"});
+        let asked = Asked {
+            module: "plexus",
+            changes: false,
+            on: on_computer("studio", Some("c1"), ENGLISH),
+        };
+        let told = told_when(ENGLISH, &entry, &asked);
+        assert!(told.command.is_some());
+        text(&command_title(ENGLISH, &told.command_on))
+    };
+    assert_eq!(title("not_watching"), "In a terminal on the computer:");
+    assert_eq!(title("bot_permissions_waiting"), "In a terminal on studio:");
+}
+
+#[test]
+fn a_link_is_the_one_of_the_code_and_never_one_that_came() {
+    let link = |language, code: &str| {
+        let page = "https://example.com/free-drivers";
+        let entry = json!({"code": code, "group": "update", "module": "synapse", "link": page, "values": {
+            "needed": "580.65", "link": page,
+        }});
+        told(language, &entry).link
+    };
+    for language in Language::ALL {
+        assert_eq!(
+            link(language, "gpu_driver_old"),
+            Some("https://www.nvidia.com/drivers")
+        );
+        assert_eq!(link(language, "no_usable_gpu"), None);
+        assert_eq!(link(language, "nobody_knows_it"), None);
     }
 }
 

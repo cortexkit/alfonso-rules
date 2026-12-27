@@ -89,3 +89,6 @@ command_title
     In einem Terminal auf diesem Computer:
     In einem Terminal auf studio:
     In einem Terminal auf dem Computer:
+
+link_title
+    Seite öffnen

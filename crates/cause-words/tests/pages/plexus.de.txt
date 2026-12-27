@@ -30,6 +30,7 @@ asks_each_time
 
 bot_app_inactive
     all: Der GitHub-Bot model.json kann noch nicht verwendet werden, weil seine Anmeldung nicht aktiv ist.
+        help: Falls seine App bei GitHub gelöscht wurde, gib dem Fonso einen neuen Bot.
 
 bot_has_several_apps
     all: Der GitHub-Bot model.json kann noch nicht verwendet werden: Lark hat mehrere neue Bots, aber ein Fonso kann nur einen haben.
@@ -39,24 +40,27 @@ bot_has_several_apps
 
 bot_has_several_owners
     all: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     fonso without a name: Der GitHub-Bot eines Fonso hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und c.txt), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 1 of 1: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 2 of 2: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt und b.txt), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 2 of 3: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 1), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 2 of 7: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 5), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
     owners 2 of 1000002: Der GitHub-Bot von Lark hat Berechtigungen für Repositorys mehrerer Inhaber (a.txt, b.txt und noch 1000000), deshalb ändert sich bei ihm nichts.
-        help: Widerrufe die, die nicht mehr stimmen.
+        help: Widerrufe die, die nicht mehr stimmen. Bis dahin behält der Bot die Berechtigungen, die er hat.
 
 bot_identity_taken
     all: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf diesem Computer schon einen Bot mit derselben Identität gibt.
+        help: Lösche den, den du nicht willst.
     on studio: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf studio schon einen Bot mit derselben Identität gibt.
+        help: Lösche den, den du nicht willst.
     on one without a name: Der GitHub-Bot model.json kann nicht verwendet werden, weil es auf dem Computer schon einen Bot mit derselben Identität gibt.
+        help: Lösche den, den du nicht willst.
 
 bot_is_second
     all: Der GitHub-Bot model.json kann nicht verwendet werden: Lark hat schon model.json, und ein Fonso kann nur einen haben.
@@ -66,11 +70,19 @@ bot_is_second
 
 bot_permissions_waiting
     all: Neue Berechtigungen für GitHub-Bots gelten auf diesem Computer noch nicht.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen. Was du vorher erlaubt hast, gilt weiterhin.
+        command: ck doctor
     on studio: Neue Berechtigungen für GitHub-Bots gelten auf studio noch nicht.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen. Was du vorher erlaubt hast, gilt weiterhin.
+        command: ck doctor
     on one without a name: Neue Berechtigungen für GitHub-Bots gelten auf dem Computer noch nicht.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen. Was du vorher erlaubt hast, gilt weiterhin.
+        command: ck doctor
 
 bus_unreachable
     all: „Dienstverbindungen“ erreicht den Nachrichtenbus nicht. Das dauert schon 1:30. Bei deinen Fonsos kommen Meldungen später an.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 busy
     all: „Dienstverbindungen“ hat im Moment zu viel zu tun.
@@ -157,7 +169,7 @@ connection_gone
 
 denial_not_passed_on
     all: Etwas, das du verboten hast, ist auf deinen anderen Computern vielleicht noch nicht verboten, weil „Verbundene Geräte“ es nicht weitergegeben hat.
-        help: Prüfe, ob „Verbundene Geräte“ läuft.
+        help: Prüfe, ob „Verbundene Geräte“ läuft. Solange das nicht weitergegeben ist, verbiete es direkt auf den anderen Computern.
 
 destination_unusable
     all: Das ist keine E-Mail-Adresse oder Domain, die hier verwendet werden kann.
@@ -201,6 +213,7 @@ forbidden_here
 github_app_sign_in
     all: Von GitHub kommen keine Meldungen, weil die GitHub-App von CortexKit nicht mehr verbunden ist.
         help: Verbinde GitHub noch einmal.
+        command: ck account relay connect github
 
 github_key_sign_in
     all: GitHub akzeptiert den gespeicherten Schlüssel nicht mehr, deshalb kommt nichts mehr von a.txt, b.txt und c.txt.
@@ -220,8 +233,14 @@ github_key_sign_in
 
 hub_unreachable
     all: Meldungen von GitHub erreichen diesen Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
     on studio: Meldungen von GitHub erreichen studio nicht. Das dauert schon 1:30. Sie kommen später an.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
     on one without a name: Meldungen von GitHub erreichen den Computer nicht. Das dauert schon 1:30. Sie kommen später an.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 key_gone
     all: Den Schlüssel, den du gewählt hast, gibt es nicht mehr.
@@ -237,17 +256,17 @@ keys_unavailable
 
 list_damaged
     all: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und c.txt).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 1 of 1: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigte Datei aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigte Datei aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 2: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt und b.txt).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 3: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 7: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 5).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
     files 2 of 1000002: „Dienstverbindungen“ kann nicht starten, weil die Liste der widerrufenen Berechtigungen beschädigt ist (a.txt, b.txt und noch 1000000).
-        help: Falls du keine ältere Datenbank wiederhergestellt hast, nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Sonst lass sie dort liegen.
+        help: Nimm die beschädigten Dateien aus model.json heraus und starte „Dienstverbindungen“ neu. Falls du eine ältere Datenbank wiederhergestellt hast, sieh gleich danach deine Berechtigungen durch: Einige, die du widerrufen hast, gelten vielleicht wieder.
 
 local_program_changed
     all: Die Einstellungen dieses Programms haben sich geändert, seit du sie dir angesehen hast.
@@ -282,14 +301,16 @@ newer_version_for_denial
 
 newer_version_for_device
     all: Eines deiner Geräte oder einer deiner Computer lässt sich auf diesem Computer nicht überprüfen.
-        help: Aktualisiere „Dienstverbindungen“.
+        help: Aktualisiere „Dienstverbindungen“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin hier nicht. Frühere gelten weiterhin.
     on studio: Eines deiner Geräte oder einer deiner Computer lässt sich auf studio nicht überprüfen.
-        help: Aktualisiere „Dienstverbindungen“.
+        help: Aktualisiere „Dienstverbindungen“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
     on one without a name: Eines deiner Geräte oder einer deiner Computer lässt sich auf dem Computer nicht überprüfen.
-        help: Aktualisiere „Dienstverbindungen“.
+        help: Aktualisiere „Dienstverbindungen“. Neue Berechtigungen, die du mit dem betroffenen Gerät bestätigst, gelten bis dahin dort nicht. Frühere gelten weiterhin.
 
 not_watching
     all: Keiner deiner Computer beobachtet GitHub, deshalb kommen von dort keine Meldungen.
+        help: Falls das länger als eine Minute so bleibt, wähle den Computer, der GitHub beobachten soll, und führe den Befehl auf genau diesem Computer aus.
+        command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
     all: Im Moment können keine Meldungen an deine Fonsos weitergegeben werden. Es wird automatisch noch einmal versucht.
@@ -419,6 +440,8 @@ reading_fails
 
 relay_not_for_account
     all: Dein Konto bekommt über CortexKit keine Meldungen von GitHub.
+        help: Verbinde GitHub noch einmal.
+        command: ck account relay connect github
 
 relay_replaced
     all: Ein anderer deiner Computer hat die Meldungen von GitHub übernommen.
@@ -426,16 +449,18 @@ relay_replaced
 relay_sign_in
     all: CortexKit akzeptiert die Anmeldung für Meldungen von GitHub nicht mehr.
         help: Verbinde GitHub noch einmal.
+        command: ck account relay connect github
 
 relay_silent
     all: Meldungen von GitHub kommen im Moment nicht sofort an. Stattdessen wird alle paar Minuten nachgesehen.
 
 relay_unreachable
     all: Im Moment kommen keine Meldungen von GitHub an.
+        help: Es wird automatisch noch einmal versucht. Meldungen warten bis zu 7 Tage. Danach gehen sie verloren.
 
 removal_not_passed_on
     all: Eine Berechtigung, die du widerrufen hast, gilt auf deinen anderen Computern vielleicht noch, weil „Verbundene Geräte“ das seit mehr als einer Stunde nicht weitergegeben hat.
-        help: Prüfe, ob „Verbundene Geräte“ läuft.
+        help: Prüfe, ob „Verbundene Geräte“ läuft. Solange das nicht weitergegeben ist, widerrufe die Berechtigung direkt auf den anderen Computern.
 
 repositories_unknown
     all: a.txt, b.txt und c.txt können nicht beobachtet werden, weil die Verbindung „GitHub Actions“ entfernt wurde.
@@ -521,6 +546,7 @@ starting
 
 too_many_fonsos
     all: Du hast mehr Fonsos, als in eine einzige Frage passen.
+        help: Schick Fonsos in den Ruhestand, die du nicht mehr brauchst.
 
 too_many_plugins
     all: Das sind zu viele Plugins auf einmal.
@@ -556,9 +582,12 @@ watched_elsewhere
 
 watching_not_allowed
     all: GitHub wird noch nicht beobachtet, weil „Fonsos und Projekte“ es nicht erlaubt hat.
+        help: Das dauert meist weniger als eine Minute.
 
 watching_stalled
     all: Bei GitHub und anderen Diensten wird gerade nicht nachgesehen. Das dauert schon 1:30.
+        help: Falls das so bleibt, lass CortexKit sich selbst prüfen.
+        command: ck doctor
 
 watching_stopped
     all: GitHub und andere Dienste werden nicht mehr beobachtet.

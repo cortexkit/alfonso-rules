@@ -24,7 +24,7 @@ vault_not_answering = « { -third-party-harnesses } » attend le { -credenti
 data_from_much_older = Ces discussions viennent d’une version trop ancienne pour celle-ci.
     .help = Installez d’abord une version intermédiaire, puis celle-ci. Vos discussions sont conservées.
 older_programs_running = Des programmes d’agents lancés par une version précédente travaillent encore. Quand ils auront fini, les nouvelles discussions démarreront automatiquement.
-folder_closed = { $folder } ne peut pas être ouvert avec votre compte utilisateur.
+folder_closed = Le dossier contenant vos discussions ne peut pas être ouvert avec votre compte utilisateur : { $folder }.
     .help = Donnez à votre compte utilisateur le droit d’y lire et d’y écrire.
 restore_unfinished = La restauration des discussions depuis la sauvegarde s’est arrêtée en cours de route. Aucune discussion n’est perdue.
     .help = Relancez la même restauration.
@@ -77,11 +77,19 @@ moved_chats_differ = { $chats ->
        *[other] { $chats } discussions déplacées sont arrivées différentes de ce qui a été envoyé, donc elles restent fermées.
     }
     .help = Tout est encore complet là d’où elles viennent. Refaites le déplacement.
-backup_waits = { $chats ->
-        [missing] Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-        [one] Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-        [many] { $chats } de discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
-       *[other] { $chats } discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] Certaines discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+                [one] Une discussion n’a pas été sauvegardée depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+                [many] { $chats } de discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+               *[other] { $chats } discussions n’ont pas été sauvegardées depuis plus d’une heure. Un nouvel essai se fera automatiquement.
+            }
+       *[other] { $chats ->
+                [missing] Certaines discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+                [one] Une discussion n’a pas été sauvegardée depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+                [many] { $chats } de discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+               *[other] { $chats } discussions n’ont pas été sauvegardées depuis ce moment : { $since }. Un nouvel essai se fera automatiquement.
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } n’a pas pu se connecter à un compte.
@@ -111,7 +119,7 @@ program_missing_for_plan = { $provider ->
 program_missing_for_chats = Vous avez des discussions dans { $program }, mais il n’est pas installé, donc elles ne peuvent pas continuer.
     .help = Installez { $program }.
 pi_from_npm_needed = C’est à vous d’installer Pi. { -cortexkit } ne peut pas le faire.
-    .help = Installez-le avec cette commande, puis réessayez : { $command }
+    .help = Installez-le, puis réessayez.
 program_too_old = { $needed ->
         [missing] { $program } est trop ancien pour { -cortexkit }.
        *[other] { $program } est trop ancien pour { -cortexkit }. Il faut la version { $needed } ou une plus récente.
@@ -150,7 +158,7 @@ install_records_damaged = Les données sur les programmes d’agents installés 
     .help = Réinstallez les programmes. Vos discussions sont conservées.
 program_in_use = { $program } ne peut pas encore être retiré, car des discussions l’utilisent.
     .help = Attendez qu’elles soient terminées ou arrêtez-les.
-version_list_old = La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue depuis ce moment : { $since }.
+version_list_old = La liste des programmes d’agents testés a expiré, et aucune liste plus récente n’a pu être obtenue. Date d’expiration : { DAY($since) }.
     .help = Vérifiez la connexion à internet, puis réessayez.
 version_list_missing = La liste des programmes d’agents testés n’a pas encore pu être obtenue.
     .help = Vérifiez la connexion à internet, puis réessayez.

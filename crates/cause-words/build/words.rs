@@ -179,6 +179,7 @@ fn general(path: &Path) -> Folder {
     all.push(listed("command_title", vec![value(COMPUTER, Kind::Place)]));
     for id in [
         "doubt",
+        "link_title",
         "a_fonso",
         "a_fonso_first",
         "a_computer",

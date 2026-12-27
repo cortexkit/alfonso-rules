@@ -4,7 +4,7 @@
 
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
-use cause_words::{Asked, Group, Told, Where, command_title};
+use cause_words::{Asked, Group, Told, Where, command_title, link_title};
 use cortexkit_causes::{CauseList, ThingOf, ValueSpec, ValueType};
 use sentences::{Language, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
@@ -114,6 +114,7 @@ fn general(language: Language) -> String {
     ] {
         let _ = writeln!(page, "    {}", shown(&command_title(language, &on)));
     }
+    let _ = writeln!(page, "\nlink_title\n    {}", shown(&link_title(language)));
     page
 }
 
@@ -134,6 +135,9 @@ fn write(
     }
     if let Some(command) = told.command {
         let _ = writeln!(lines, "        command: {command}");
+    }
+    if let Some(link) = told.link {
+        let _ = writeln!(lines, "        link: {link}");
     }
     for quote in &told.quotes {
         let _ = writeln!(lines, "        quote: {} ({:?})", quote.text, quote.from);

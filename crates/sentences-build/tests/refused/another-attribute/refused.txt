@@ -1,1 +1,1 @@
-en.ftl:2: a sentence has `.short`, `.help` and `.command`, and no `.title`
+en.ftl:2: a sentence has `.short`, `.help`, `.command` and `.link`, and no `.title`

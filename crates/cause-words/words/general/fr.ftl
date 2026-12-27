@@ -24,6 +24,7 @@ command_title = { $computer ->
         [unnamed] Dans un terminal sur l’ordinateur :
        *[other] Dans un terminal sur { $computer } :
     }
+link_title = Ouvrir la page
 a_fonso = un Fonso
 a_fonso_first = Un Fonso
 a_computer = un ordinateur

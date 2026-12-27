@@ -1,6 +1,24 @@
-plan_used_up = { $provider ->
-        [missing] La limite de votre abonnement est atteinte.
-       *[other] La limite de votre abonnement { $provider } est atteinte pour l’instant.
+plan_used_up = { $window ->
+        [missing] { $provider ->
+                [missing] La limite de votre abonnement est atteinte.
+               *[other] La limite de votre abonnement { $provider } est atteinte pour l’instant.
+            }
+        [five_hour] { $provider ->
+                [missing] La limite de cinq heures de votre abonnement est atteinte.
+               *[other] La limite de cinq heures de votre abonnement { $provider } est atteinte.
+            }
+        [seven_day] { $provider ->
+                [missing] La limite hebdomadaire de votre abonnement est atteinte.
+               *[other] La limite hebdomadaire de votre abonnement { $provider } est atteinte.
+            }
+        [monthly] { $provider ->
+                [missing] La limite mensuelle de votre abonnement est atteinte.
+               *[other] La limite mensuelle de votre abonnement { $provider } est atteinte.
+            }
+       *[other] { $provider ->
+                [missing] La limite de votre abonnement est atteinte.
+               *[other] La limite de votre abonnement { $provider } est atteinte pour l’instant.
+            }
     }
     .help = { $until ->
         [missing] Attendez la réinitialisation ou choisissez un modèle d’un autre abonnement.
@@ -155,10 +173,9 @@ chat_at_its_ceiling = Cette discussion a atteint la longueur qui lui est fixée.
 answer_too_long = La réponse a atteint sa longueur maximale, donc elle s’interrompt.
     .help = Demandez la suite.
 too_much_attached = { $limit ->
-        [missing] Cette discussion contient plus d’images ou de fichiers que le modèle n’en accepte à la fois.
+        [missing] Il y a trop d’images ou de fichiers pour une seule demande.
         [one] Le modèle n’accepte qu’une image ou un fichier à la fois.
-        [many] Le modèle accepte au maximum { $limit } d’images ou de fichiers à la fois.
-       *[other] Le modèle accepte au maximum { $limit } images ou fichiers à la fois.
+       *[other] Il y a trop d’images ou de fichiers pour une seule demande. Le modèle en accepte { $limit } au maximum à la fois.
     }
     .help = Envoyez-en moins ou commencez une nouvelle discussion.
 file_kind_not_read = { $kind ->
@@ -171,8 +188,14 @@ file_kind_not_read = { $kind ->
     }
     .help = Choisissez un autre modèle ou envoyez le message sans le fichier.
 file_too_large = { $limit ->
-        [missing] Ce fichier est trop volumineux.
-       *[other] Ce fichier est trop volumineux. Taille maximale : { $limit }.
+        [missing] { $size ->
+                [missing] Ce fichier est trop volumineux.
+               *[other] Ce fichier est trop volumineux. Taille : { $size }.
+            }
+       *[other] { $size ->
+                [missing] Ce fichier est trop volumineux. Taille maximale : { $limit }.
+               *[other] Ce fichier est trop volumineux. Taille : { $size }. Taille maximale : { $limit }.
+            }
     }
     .help = Envoyez-en un plus petit.
 file_unreadable = Un fichier de cette discussion ne peut plus être lu.
@@ -195,7 +218,7 @@ chat_switched = { $program ->
        *[other] Cette discussion se trouve maintenant dans { $program }.
     }
     .help = Rouvrez-la pour voir les messages les plus récents.
-chat_deleted = Cette discussion a été supprimée.
+chat_deleted = Cette discussion n’est plus conservée.
 message_expired = Ce message a attendu plus longtemps que permis, donc il n’a pas été envoyé.
 chat_on_hold = Cette discussion est en pause. Votre message attend la fin de la pause.
 chat_at_work = Une réponse est en préparation dans cette discussion. Ce que vous voulez faire n’est possible que quand elle est au repos.
@@ -209,11 +232,12 @@ chat_without_fonso = { $computer ->
 folder_missing = Le dossier du projet est introuvable : { $folder }.
     .help = Remettez-le en place, branchez le disque sur lequel il se trouve ou choisissez un autre dossier.
 message_withdrawn = Ce message a été retiré avant d’être lu.
-message_already_started = Il est trop tard pour modifier ce message. Il est en route ou une réponse est déjà en cours.
+message_already_started = Il est trop tard pour modifier ce message. Il a déjà reçu une réponse ou il est en route.
 message_not_delivered = { $program ->
         [missing] Ce message n’est pas arrivé au modèle.
        *[other] Ce message n’est pas arrivé à { $program }.
     }
+    .help = Envoyez-le à nouveau.
 message_uncertain = On ne sait pas si ce message est arrivé. Il ne sera pas renvoyé automatiquement.
     .help = Regardez la discussion avant de l’envoyer à nouveau.
 
@@ -239,11 +263,11 @@ program_ended = { $program ->
     }
     .help = Regardez ce qui est déjà là, puis demandez la suite.
 part_not_answering = « { $part } » ne répond pas, et cette discussion en a besoin.
-    .help = Réessayez dans un instant.
+    .help = Réessayez dans un instant. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 part_refused = « { $part } » a refusé quelque chose dont cette discussion a besoin.
-    .help = Réessayez dans un instant.
+    .help = Réessayez dans un instant. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 memory_unavailable = Les messages précédents de cette discussion n’ont pas pu être préparés, donc la réponse a été interrompue.
-    .help = Réessayez dans un instant.
+    .help = Réessayez dans un instant. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 restarting = { -cortexkit } redémarre. Cela continuera tout seul après le redémarrage.
 cut_by_restart = Un redémarrage a coupé cette réponse, et elle n’a pas pu être reprise.
     .help = Regardez ce qui est déjà là, puis demandez la suite.

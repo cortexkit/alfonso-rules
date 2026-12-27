@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: La base de datos de «Motor de IA local» estaba dañada y se ha reemplazado.
-        help: No tienes que hacer nada: tus modelos descargados se han vuelto a encontrar. Si vuelve a pasar, haz que revisen el disco.
+        help: Tus modelos descargados se han vuelto a encontrar. Tienes que volver a iniciar lo que aún estaba en marcha, como una descarga. Si vuelve a pasar, haz que revisen el disco.
 
 data_unusable
     all: «Motor de IA local» no puede iniciarse porque no se puede usar su base de datos.
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: El controlador de NVIDIA es demasiado antiguo para «Motor de IA local».
         help: Actualízalo a la versión model.json o a una más reciente.
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: El controlador de NVIDIA se actualizó, pero el equipo no se ha reiniciado desde entonces.
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: Los modelos del Neural Engine están en pausa hasta este momento: 09:00.
         help: La pausa terminará automáticamente.
-    without until: Los modelos del Neural Engine están en pausa.
-        help: La pausa terminará automáticamente.
 
 model_resting
     all: Claude Opus 5 falló dos veces seguidas y ahora está en pausa.
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: Este equipo no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
-        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente. Si no, elige un modelo en línea.
     on studio: studio no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
-        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente. Si no, elige un modelo en línea.
     on one without a name: Ese equipo no tiene ninguna tarjeta gráfica que «Motor de IA local» pueda usar.
-        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+        help: Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente. Si no, elige un modelo en línea.
 
 recordings_folder_unusable
     all: «Motor de IA local» no puede iniciarse porque no se puede usar su carpeta de grabaciones.

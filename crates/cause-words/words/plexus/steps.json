@@ -1,7 +1,9 @@
 {
   "add_local_servers": "open_settings",
+  "bot_app_inactive": "open_sign_ins",
   "bot_has_several_apps": "open_sign_ins",
   "bot_has_several_owners": "open_permissions",
+  "bot_identity_taken": "open_sign_ins",
   "bot_is_second": "open_sign_ins",
   "forbidden_everywhere": "open_permissions",
   "github_key_sign_in": "replace_key",

@@ -37,3 +37,6 @@ over = { $at ->
 unreachable = The other computer can’t be reached.
     .help = Let CortexKit check itself.
     .command = ck doctor
+driver-old = The driver is too old.
+    .help = Install a newer one.
+    .link = https://example.com/drivers?for=cards

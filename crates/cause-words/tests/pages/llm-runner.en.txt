@@ -19,7 +19,7 @@ chat_at_work
         help: Wait for the answer, or stop it.
 
 chat_deleted
-    all: This chat was deleted.
+    all: This chat isn’t kept any more.
 
 chat_elsewhere
     all: This chat goes on at studio.
@@ -97,9 +97,11 @@ file_kind_not_read
         help: Choose another model, or send it without the file.
 
 file_too_large
-    all: This file is too large. At most 5 MB can be sent.
+    all: This file is too large. It has 5 MB, and at most 5 MB can be sent.
         help: Send a smaller one.
-    without limit: This file is too large.
+    without size: This file is too large. At most 5 MB can be sent.
+        help: Send a smaller one.
+    without limit: This file is too large. It has 5 MB.
         help: Send a smaller one.
 
 file_unreadable
@@ -120,18 +122,22 @@ key_refused
 
 memory_unavailable
     all: The earlier messages of this chat couldn’t be prepared for the answer, so it ended.
-        help: Try again in a moment.
+        help: Try again in a moment. If this continues, let CortexKit check itself.
+        command: ck doctor
 
 message_already_started
-    all: It’s too late to change this message. It’s being answered or on its way.
+    all: It’s too late to change this message. It has been answered, or it’s on its way.
 
 message_expired
     all: This message waited longer than it was allowed to, so it wasn’t sent.
 
 message_not_delivered
     all: This message didn’t reach Claude Code.
+        help: Send it again.
     program without a name: This message didn’t reach newer-than-this.
+        help: Send it again.
     without program: This message didn’t reach the model.
+        help: Send it again.
 
 message_too_long
     all: This message is too long. At most 5 MB can be sent.
@@ -202,29 +208,39 @@ no_sign_in
 
 part_not_answering
     all: Credential Vault doesn’t answer, and this chat needs it.
-        help: Try again in a moment.
+        help: Try again in a moment. If this continues, let CortexKit check itself.
+        command: ck doctor
     part without a name: newer-than-this doesn’t answer, and this chat needs it.
-        help: Try again in a moment.
+        help: Try again in a moment. If this continues, let CortexKit check itself.
+        command: ck doctor
 
 part_refused
     all: Credential Vault refused something that this chat needs.
-        help: Try again in a moment.
+        help: Try again in a moment. If this continues, let CortexKit check itself.
+        command: ck doctor
     part without a name: newer-than-this refused something that this chat needs.
-        help: Try again in a moment.
+        help: Try again in a moment. If this continues, let CortexKit check itself.
+        command: ck doctor
 
 places_taken
     all: Too many answers of this model are running at once, so this one couldn’t start.
         help: Try again when one of them has finished.
 
 plan_used_up
-    all: Your plan for Z.AI is used up for now.
+    all: Your five-hour limit for Z.AI is used up.
         help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    provider without a name: Your plan for Newer Than This is used up for now.
+    provider without a name: Your five-hour limit for Newer Than This is used up.
         help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    without provider: Your plan’s limit is used up.
+    without provider: Your five-hour limit is used up.
         help: It’s there again at 09:00. Until then, you can choose a model of another plan.
-    without until: Your plan for Z.AI is used up for now.
+    without until: Your five-hour limit for Z.AI is used up.
         help: Wait for the reset, or choose a model of another plan.
+    window seven_day: Your weekly limit for Z.AI is used up.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    window monthly: Your monthly limit for Z.AI is used up.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
+    window other: Your plan for Z.AI is used up for now.
+        help: It’s there again at 09:00. Until then, you can choose a model of another plan.
 
 program_broken
     all: Claude Code, which runs this chat, doesn’t start.
@@ -394,17 +410,17 @@ time_used_up
         help: Ask it to go on.
 
 too_much_attached
-    all: The model takes at most 2 pictures or files at once.
+    all: There are too many pictures or files for one request. The model takes at most 2 at once.
         help: Send fewer, or start a new chat.
-    limit 0: The model takes at most 0 pictures or files at once.
+    limit 0: There are too many pictures or files for one request. The model takes at most 0 at once.
         help: Send fewer, or start a new chat.
     limit 1: The model takes only one picture or file at once.
         help: Send fewer, or start a new chat.
-    limit 5: The model takes at most 5 pictures or files at once.
+    limit 5: There are too many pictures or files for one request. The model takes at most 5 at once.
         help: Send fewer, or start a new chat.
-    limit 1000000: The model takes at most 1000000 pictures or files at once.
+    limit 1000000: There are too many pictures or files for one request. The model takes at most 1000000 at once.
         help: Send fewer, or start a new chat.
-    without limit: This chat has more pictures or files than the model takes at once.
+    without limit: There are too many pictures or files for one request.
         help: Send fewer, or start a new chat.
 
 tool_not_run

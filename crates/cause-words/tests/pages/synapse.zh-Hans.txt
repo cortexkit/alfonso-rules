@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: “本地 AI 引擎”的数据库曾经损坏，已换成新的。
-        help: 你什么都不用做，已下载的模型都找回来了。如果再次出现，请找人检查磁盘。
+        help: 已下载的模型都找回来了。当时还在进行的任务（例如下载）需要重新开始。如果再次出现，请找人检查磁盘。
 
 data_unusable
     all: “本地 AI 引擎”的数据库无法使用，因此它无法启动。
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: NVIDIA 驱动程序太旧，不适用于“本地 AI 引擎”。
         help: 请更新到 model.json 或更新的版本。
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: NVIDIA 驱动程序已更新，但此后还没有重新启动电脑。
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: Neural Engine 上的模型已暂停，直到 09:00。
         help: 暂停会自动结束。
-    without until: Neural Engine 上的模型已暂停。
-        help: 暂停会自动结束。
 
 model_resting
     all: Claude Opus 5 连续崩溃了两次，现在暂停使用。
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: 这台电脑没有“本地 AI 引擎”可以使用的显卡。
-        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。如果没有，请选择在线模型。
     on studio: studio 没有“本地 AI 引擎”可以使用的显卡。
-        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。如果没有，请选择在线模型。
     on one without a name: 那台电脑没有“本地 AI 引擎”可以使用的显卡。
-        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+        help: 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。如果没有，请选择在线模型。
 
 recordings_folder_unusable
     all: 存放录音的文件夹无法使用，因此“本地 AI 引擎”无法启动。

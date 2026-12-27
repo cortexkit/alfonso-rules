@@ -56,6 +56,16 @@ bus_unreachable = Your computers can’t reach each other.
 
 A command is one line in plain characters and has no values. It's the same in every language, so it stands only in `en.ftl`. Use one only if there's no other way, because nobody can run it on a phone.
 
+**The address of a web page** that helps stands in `.link`. `.help` says what the person does there and doesn't show the address. The app puts a button with "Open the page" below the sentence.
+
+```
+driver_old = The driver of this graphics card is too old.
+    .help = Install a newer one.
+    .link = https://www.nvidia.com/drivers
+```
+
+A link is a whole address with `https://`, in plain characters and without values. Like a command it stands only in `en.ftl` and is the same in every language. Take an address that lasts, best the first page about the thing, because a sentence stays in an app for months.
+
 **A value** is what differs each time. The list says which ones there are.
 
 ```
@@ -181,6 +191,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a choice over a computer without `[unnamed]`
 - a translation that uses a value or has a part that the English doesn't have
 - a command in another file than `en.ftl`, one with a value, a second line or a typographic mark, or one without a `.help`
+- a link in another file than `en.ftl`, one without `https://` or without a `.help`, and one with a value, a space, or a character that isn't ASCII or that nobody sees
 - a choice without `*[other]`, or with the plural word of another language
 - a sentence inside of a sentence, or anything else of Fluent that isn't on this page
 - quotation marks of another language, words from outside without them, or a mark without its partner

@@ -157,6 +157,7 @@ plugin_unreadable = 未能读取这个插件的文件。
     .help = 请稍后重试。
 sign_in_only_cortexkit = 目前只有来自 { -cortexkit } 的插件才能使用这类登录。
 too_many_fonsos = 你的 Fonso 太多，一个问题里列不下。
+    .help = 请让不再需要的 Fonso 退休。
 too_many_plugins = 一次选择的插件太多。
     .help = 请少选一些。
 
@@ -167,6 +168,7 @@ answer_not_passed_on = { $computer ->
     }
     .help = 请检查“{ -connected-devices }”是否在运行。
 bot_app_inactive = GitHub 机器人 { $bot } 还不能使用，因为它的登录没有生效。
+    .help = 如果它在 GitHub 上的应用已被删除，请给这个 Fonso 一个新的机器人。
 bot_has_several_apps = { $fonso ->
         [unnamed] GitHub 机器人 { $bot } 还不能使用：它的 Fonso 有多个新机器人，而一个 Fonso 只能有一个。
        *[other] GitHub 机器人 { $bot } 还不能使用：{ $fonso } 有多个新机器人，而一个 Fonso 只能有一个。
@@ -176,12 +178,13 @@ bot_has_several_owners = { $fonso ->
         [unnamed] 某个 Fonso 的 GitHub 机器人拥有多个所有者（{ $owners }）的代码仓库权限，因此它不会有任何变化。
        *[other] { $fonso } 的 GitHub 机器人拥有多个所有者（{ $owners }）的代码仓库权限，因此它不会有任何变化。
     }
-    .help = 请撤销已经不正确的权限。
+    .help = 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
 bot_identity_taken = { $computer ->
         [here] GitHub 机器人 { $bot } 不能使用，因为这台电脑上已有一个身份相同的机器人。
         [unnamed] GitHub 机器人 { $bot } 不能使用，因为那台电脑上已有一个身份相同的机器人。
        *[other] GitHub 机器人 { $bot } 不能使用，因为 { $computer } 上已有一个身份相同的机器人。
     }
+    .help = 请删除你不需要的那个。
 bot_is_second = { $fonso ->
         [unnamed] GitHub 机器人 { $bot } 不能使用：它的 Fonso 已经有 { $other }，而一个 Fonso 只能有一个。
        *[other] GitHub 机器人 { $bot } 不能使用：{ $fonso } 已经有 { $other }，而一个 Fonso 只能有一个。
@@ -192,9 +195,11 @@ bot_permissions_waiting = { $computer ->
         [unnamed] GitHub 机器人的新权限在那台电脑上还没有生效。
        *[other] GitHub 机器人的新权限在 { $computer } 上还没有生效。
     }
+    .help = 如果一直这样，请让 { -cortexkit } 自行检查。你以前允许的内容仍然有效。
 bus_unreachable = “{ -service-connections }”已有 { $for } 连接不上“{ -message-bus }”。你的 Fonso 会晚一些收到通知。
+    .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 denial_not_passed_on = 你的一项禁止在其他电脑上可能还没有生效，因为“{ -connected-devices }”还没有把它传过去。
-    .help = 请检查“{ -connected-devices }”是否在运行。
+    .help = 请检查“{ -connected-devices }”是否在运行。在它传过去之前，请直接在其他电脑上禁止。
 fault_recovered = “{ -service-connections }”出过错，已自行修复。
 github_app_sign_in = 收不到 GitHub 的通知，因为 { -cortexkit } 的 GitHub 应用已断开连接。
     .help = 请重新连接 GitHub。
@@ -208,6 +213,7 @@ hub_unreachable = { $computer ->
         [unnamed] GitHub 的通知已有 { $for } 无法送达那台电脑。它们会晚一些到。
        *[other] GitHub 的通知已有 { $for } 无法送达 { $computer }。它们会晚一些到。
     }
+    .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 newer_version_for_denial = { $computer ->
         [here] 你在另一台电脑上的一项禁止无法在这台电脑上读取，因此在这里没有生效。
         [unnamed] 你的一项禁止无法在那台电脑上读取，因此在那里没有生效。
@@ -219,10 +225,15 @@ newer_version_for_device = { $computer ->
         [unnamed] 你的一台设备或电脑无法在那台电脑上得到验证。
        *[other] 你的一台设备或电脑无法在 { $computer } 上得到验证。
     }
-    .help = 请更新“{ -service-connections }”。
+    .help = { $computer ->
+        [here] 请更新“{ -service-connections }”。在此之前，用那台设备确认的新权限在这里不生效。以前的权限仍然有效。
+        [unnamed] 请更新“{ -service-connections }”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
+       *[other] 请更新“{ -service-connections }”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
+    }
 not_watching = 你的电脑都没有关注 GitHub 的动态，因此收不到那里的通知。
+    .help = 如果超过一分钟还是这样，请选定由哪台电脑关注 GitHub 的动态，并在那台电脑上运行命令。
 notices_failing = 目前无法把通知传给你的 Fonso。它会自动重试。
-notices_skipped = 有 { $count } 条通知无法传递，已跳过。
+notices_skipped = 有 { $count } 条通知未能传递，已跳过。
 notices_stopped = 通知不再传给你的 Fonso。
     .help = 请重新启动“{ -service-connections }”。
 reading_fails = { $subject ->
@@ -234,13 +245,15 @@ reading_fails = { $subject ->
     }
     .help = 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
 relay_not_for_account = 你的账户不能通过 { -cortexkit } 接收 GitHub 的通知。
+    .help = 请重新连接 GitHub。
 relay_replaced = GitHub 的通知现在由你的另一台电脑接收。
 relay_sign_in = { -cortexkit } 不再接受用于 GitHub 通知的登录。
     .help = 请重新连接 GitHub。
 relay_silent = 目前 GitHub 的通知不会立即送达，而是每隔几分钟查看一次。
 relay_unreachable = 目前收不到 GitHub 的通知。
+    .help = 它会自动重试。通知最多保留 7 天，之后就会丢失。
 removal_not_passed_on = 你撤销的一项权限在其他电脑上可能仍然有效，因为“{ -connected-devices }”已有一个多小时没有把这次撤销传过去。
-    .help = 请检查“{ -connected-devices }”是否在运行。
+    .help = 请检查“{ -connected-devices }”是否在运行。在它传过去之前，请直接在其他电脑上撤销这项权限。
 repositories_unknown = 无法关注 { $repositories } 的动态，因为“GitHub Actions”连接已被移除。
     .help = 请移除已保存的 GitHub 密钥，然后重新保存。
 repositories_unreadable = 已保存的 GitHub 密钥无法读取 { $repositories }，因此收不到那里的通知。
@@ -259,7 +272,9 @@ watched_elsewhere = { $watcher ->
        *[other] { $watcher } 正在为你的所有电脑关注 GitHub 的动态。
     }
 watching_not_allowed = 还没有开始关注 GitHub 的动态，因为“{ -fonsos-and-projects }”没有允许。
+    .help = 通常用不了一分钟。
 watching_stalled = 已有 { $for } 没有查看 GitHub 和其他服务的动态。
+    .help = 如果一直这样，请让 { -cortexkit } 自行检查。
 watching_stopped = 不再关注 GitHub 和其他服务的动态。
     .help = 请重新启动“{ -service-connections }”。
 watching_through_app = { $watched ->
@@ -280,4 +295,4 @@ add_local_servers = { $computer ->
 catalog_unreadable = “{ -service-connections }”无法启动，因为读不出存放各项服务的文件。
     .help = 请让 { -cortexkit } 重新放好这些文件。
 list_damaged = “{ -service-connections }”无法启动，因为已撤销权限的列表已损坏（{ $files }）。
-    .help = 如果你没有恢复过较旧的数据库，请把损坏的文件移出 { $folder }，然后重新启动“{ -service-connections }”。否则，请不要移动它。
+    .help = 请把损坏的文件移出 { $folder }，然后重新启动“{ -service-connections }”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。

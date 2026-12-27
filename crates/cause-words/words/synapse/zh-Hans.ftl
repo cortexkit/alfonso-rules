@@ -7,7 +7,7 @@ data_from_newer_version = 更新版本的“{ -local-ai-engine }”已经更改�
 data_in_use = 另一个程序正在使用“{ -local-ai-engine }”的数据，因此它无法启动。
     .help = 它会自动重试。如果一直这样，请重新启动电脑。
 data_replaced = “{ -local-ai-engine }”的数据库曾经损坏，已换成新的。
-    .help = 你什么都不用做，已下载的模型都找回来了。如果再次出现，请找人检查磁盘。
+    .help = 已下载的模型都找回来了。当时还在进行的任务（例如下载）需要重新开始。如果再次出现，请找人检查磁盘。
 data_unusable = “{ -local-ai-engine }”的数据库无法使用，因此它无法启动。
     .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。它会自动重试。
 disk_full = 磁盘已满，因此“{ -local-ai-engine }”无法启动。
@@ -87,10 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $computer } 上还没有 { $model }。
     }
     .help = 请先下载它。
-model_paused = { $until ->
-        [missing] Neural Engine 上的模型已暂停。
-       *[other] Neural Engine 上的模型已暂停，直到 { $until }。
-    }
+model_paused = Neural Engine 上的模型已暂停，直到 { $until }。
     .help = 暂停会自动结束。
 model_resting = { $model ->
         [missing] 模型连续崩溃了两次，现在暂停使用。
@@ -146,7 +143,7 @@ no_usable_gpu = { $computer ->
         [unnamed] 那台电脑没有“{ -local-ai-engine }”可以使用的显卡。
        *[other] { $computer } 没有“{ -local-ai-engine }”可以使用的显卡。
     }
-    .help = 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。
+    .help = 如果它有 NVIDIA、AMD 或 Intel 的显卡，请安装最新的驱动程序。如果没有，请选择在线模型。
 recordings_folder_unusable = 存放录音的文件夹无法使用，因此“{ -local-ai-engine }”无法启动。
     .help = 请检查你的用户账户能否修改 { -cortexkit } 的文件，以及磁盘是否正常。它会自动重试。
 text_too_long = 这段文字对模型来说太长。

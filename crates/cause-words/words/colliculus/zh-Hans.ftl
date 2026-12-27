@@ -86,6 +86,8 @@ no_words_found = 录音中没有找到说话内容。
     .help = 请离麦克风近一些说话，然后重试。
 not_allowed_here = 这个应用没有权限这样做。
 out_of_time = 用时超过了允许的时间。
+part_unavailable = { -cortexkit } 的另一个部分目前没有回应。
+    .help = 请稍后重试。
 provider_answer_unusable = { $company ->
         [missing] 提供商没有发来可用的结果。
        *[other] { $company } 没有发来可用的结果。

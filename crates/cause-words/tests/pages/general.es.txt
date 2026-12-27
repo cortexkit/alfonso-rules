@@ -89,3 +89,6 @@ command_title
     En un terminal de este equipo:
     En un terminal de studio:
     En un terminal del equipo:
+
+link_title
+    Abrir la página

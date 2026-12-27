@@ -19,7 +19,7 @@ chat_at_work
         help: 请等待回复，或将它停止。
 
 chat_deleted
-    all: 这个聊天已被删除。
+    all: 这个聊天已不再保留。
 
 chat_elsewhere
     all: 这个聊天现在在 studio 上。
@@ -97,9 +97,11 @@ file_kind_not_read
         help: 请选择另一个模型，或不带这个文件发送消息。
 
 file_too_large
-    all: 这个文件太大。最多可发送 5 MB。
+    all: 这个文件太大。它的大小是 5 MB，最多可发送 5 MB。
         help: 请发送小一些的文件。
-    without limit: 这个文件太大。
+    without size: 这个文件太大。最多可发送 5 MB。
+        help: 请发送小一些的文件。
+    without limit: 这个文件太大。它的大小是 5 MB。
         help: 请发送小一些的文件。
 
 file_unreadable
@@ -120,18 +122,22 @@ key_refused
 
 memory_unavailable
     all: 未能为回复准备好这个聊天之前的消息，因此回复中断了。
-        help: 请稍后重试。
+        help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 message_already_started
-    all: 现在更改这条消息已经太晚了。它已在途中，或正在得到回复。
+    all: 现在更改这条消息已经太晚了。它已得到回复，或正在途中。
 
 message_expired
     all: 这条消息等待的时间超过了允许的时间，因此没有发送。
 
 message_not_delivered
     all: 这条消息没有送达 Claude Code。
+        help: 请重新发送。
     program without a name: 这条消息没有送达 newer-than-this。
+        help: 请重新发送。
     without program: 这条消息没有送达模型。
+        help: 请重新发送。
 
 message_too_long
     all: 这条消息太长。最多可发送 5 MB。
@@ -202,29 +208,39 @@ no_sign_in
 
 part_not_answering
     all: “凭据保险库”没有回应，而这个聊天需要它。
-        help: 请稍后重试。
+        help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
     part without a name: “newer-than-this”没有回应，而这个聊天需要它。
-        help: 请稍后重试。
+        help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 part_refused
     all: “凭据保险库”拒绝了这个聊天需要的某项请求。
-        help: 请稍后重试。
+        help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
     part without a name: “newer-than-this”拒绝了这个聊天需要的某项请求。
-        help: 请稍后重试。
+        help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 places_taken
     all: 这个模型同时在写的回复太多，因此这条回复未能开始。
         help: 请等其中一条完成后重试。
 
 plan_used_up
-    all: 你的 Z.AI 订阅限额暂时用完了。
+    all: 你的 Z.AI 订阅五小时限额已用完。
         help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    provider without a name: 你的 Newer Than This 订阅限额暂时用完了。
+    provider without a name: 你的 Newer Than This 订阅五小时限额已用完。
         help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    without provider: 你的订阅限额已用完。
+    without provider: 你的订阅五小时限额已用完。
         help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
-    without until: 你的 Z.AI 订阅限额暂时用完了。
+    without until: 你的 Z.AI 订阅五小时限额已用完。
         help: 请等待限额重置，或选择其他订阅中的模型。
+    window seven_day: 你的 Z.AI 订阅每周限额已用完。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
+    window monthly: 你的 Z.AI 订阅每月限额已用完。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
+    window other: 你的 Z.AI 订阅限额暂时用完了。
+        help: 限额将在 09:00 恢复。在此之前，你可以选择其他订阅中的模型。
 
 program_broken
     all: 这个聊天使用 Claude Code，但它无法启动。
@@ -394,17 +410,17 @@ time_used_up
         help: 请让它接着写。
 
 too_much_attached
-    all: 模型一次最多接受图片或文件共 2 个。
+    all: 一次请求中的图片或文件太多。模型一次最多接受 2 个。
         help: 请少发送一些，或开始新的聊天。
-    limit 0: 模型一次最多接受图片或文件共 0 个。
+    limit 0: 一次请求中的图片或文件太多。模型一次最多接受 0 个。
         help: 请少发送一些，或开始新的聊天。
-    limit 1: 模型一次最多接受图片或文件共 1 个。
+    limit 1: 一次请求中的图片或文件太多。模型一次最多接受 1 个。
         help: 请少发送一些，或开始新的聊天。
-    limit 5: 模型一次最多接受图片或文件共 5 个。
+    limit 5: 一次请求中的图片或文件太多。模型一次最多接受 5 个。
         help: 请少发送一些，或开始新的聊天。
-    limit 1000000: 模型一次最多接受图片或文件共 1000000 个。
+    limit 1000000: 一次请求中的图片或文件太多。模型一次最多接受 1000000 个。
         help: 请少发送一些，或开始新的聊天。
-    without limit: 这个聊天中的图片或文件超出了模型一次能接受的数量。
+    without limit: 一次请求中的图片或文件太多。
         help: 请少发送一些，或开始新的聊天。
 
 tool_not_run

@@ -30,6 +30,7 @@ asks_each_time
 
 bot_app_inactive
     all: GitHub 机器人 model.json 还不能使用，因为它的登录没有生效。
+        help: 如果它在 GitHub 上的应用已被删除，请给这个 Fonso 一个新的机器人。
 
 bot_has_several_apps
     all: GitHub 机器人 model.json 还不能使用：Lark 有多个新机器人，而一个 Fonso 只能有一个。
@@ -39,24 +40,27 @@ bot_has_several_apps
 
 bot_has_several_owners
     all: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     fonso without a name: 某个 Fonso 的 GitHub 机器人拥有多个所有者（a.txt、b.txt和c.txt）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 1 of 1: Lark 的 GitHub 机器人拥有多个所有者（a.txt）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 2 of 2: Lark 的 GitHub 机器人拥有多个所有者（a.txt和b.txt）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 2 of 3: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1 个）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 2 of 7: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 5 个）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
     owners 2 of 1000002: Lark 的 GitHub 机器人拥有多个所有者（a.txt、b.txt以及另外 1000000 个）的代码仓库权限，因此它不会有任何变化。
-        help: 请撤销已经不正确的权限。
+        help: 请撤销已经不正确的权限。在此之前，机器人会保留现有的权限。
 
 bot_identity_taken
     all: GitHub 机器人 model.json 不能使用，因为这台电脑上已有一个身份相同的机器人。
+        help: 请删除你不需要的那个。
     on studio: GitHub 机器人 model.json 不能使用，因为 studio 上已有一个身份相同的机器人。
+        help: 请删除你不需要的那个。
     on one without a name: GitHub 机器人 model.json 不能使用，因为那台电脑上已有一个身份相同的机器人。
+        help: 请删除你不需要的那个。
 
 bot_is_second
     all: GitHub 机器人 model.json 不能使用：Lark 已经有 model.json，而一个 Fonso 只能有一个。
@@ -66,11 +70,19 @@ bot_is_second
 
 bot_permissions_waiting
     all: GitHub 机器人的新权限在这台电脑上还没有生效。
+        help: 如果一直这样，请让 CortexKit 自行检查。你以前允许的内容仍然有效。
+        command: ck doctor
     on studio: GitHub 机器人的新权限在 studio 上还没有生效。
+        help: 如果一直这样，请让 CortexKit 自行检查。你以前允许的内容仍然有效。
+        command: ck doctor
     on one without a name: GitHub 机器人的新权限在那台电脑上还没有生效。
+        help: 如果一直这样，请让 CortexKit 自行检查。你以前允许的内容仍然有效。
+        command: ck doctor
 
 bus_unreachable
     all: “服务连接”已有 1:30 连接不上“消息总线”。你的 Fonso 会晚一些收到通知。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 busy
     all: “服务连接”目前太忙。
@@ -157,7 +169,7 @@ connection_gone
 
 denial_not_passed_on
     all: 你的一项禁止在其他电脑上可能还没有生效，因为“已连接的设备”还没有把它传过去。
-        help: 请检查“已连接的设备”是否在运行。
+        help: 请检查“已连接的设备”是否在运行。在它传过去之前，请直接在其他电脑上禁止。
 
 destination_unusable
     all: 这不是可以在这里使用的邮箱地址或域名。
@@ -201,6 +213,7 @@ forbidden_here
 github_app_sign_in
     all: 收不到 GitHub 的通知，因为 CortexKit 的 GitHub 应用已断开连接。
         help: 请重新连接 GitHub。
+        command: ck account relay connect github
 
 github_key_sign_in
     all: GitHub 不再接受已保存的密钥，因此收不到来自 a.txt、b.txt和c.txt 的消息。
@@ -220,8 +233,14 @@ github_key_sign_in
 
 hub_unreachable
     all: GitHub 的通知已有 1:30 无法送达这台电脑。它们会晚一些到。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
     on studio: GitHub 的通知已有 1:30 无法送达 studio。它们会晚一些到。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
     on one without a name: GitHub 的通知已有 1:30 无法送达那台电脑。它们会晚一些到。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 key_gone
     all: 你选择的密钥已经不存在。
@@ -237,17 +256,17 @@ keys_unavailable
 
 list_damaged
     all: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt和c.txt）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 1 of 1: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 2 of 2: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt和b.txt）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 2 of 3: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 1 个）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 2 of 7: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 5 个）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
     files 2 of 1000002: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt以及另外 1000000 个）。
-        help: 如果你没有恢复过较旧的数据库，请把损坏的文件移出 model.json，然后重新启动“服务连接”。否则，请不要移动它。
+        help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
 
 local_program_changed
     all: 你查看之后，这个程序的设置有了变化。
@@ -282,24 +301,26 @@ newer_version_for_denial
 
 newer_version_for_device
     all: 你的一台设备或电脑无法在这台电脑上得到验证。
-        help: 请更新“服务连接”。
+        help: 请更新“服务连接”。在此之前，用那台设备确认的新权限在这里不生效。以前的权限仍然有效。
     on studio: 你的一台设备或电脑无法在 studio 上得到验证。
-        help: 请更新“服务连接”。
+        help: 请更新“服务连接”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
     on one without a name: 你的一台设备或电脑无法在那台电脑上得到验证。
-        help: 请更新“服务连接”。
+        help: 请更新“服务连接”。在此之前，用那台设备确认的新权限在那里不生效。以前的权限仍然有效。
 
 not_watching
     all: 你的电脑都没有关注 GitHub 的动态，因此收不到那里的通知。
+        help: 如果超过一分钟还是这样，请选定由哪台电脑关注 GitHub 的动态，并在那台电脑上运行命令。
+        command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
     all: 目前无法把通知传给你的 Fonso。它会自动重试。
 
 notices_skipped
-    all: 有 2 条通知无法传递，已跳过。
-    count 0: 有 0 条通知无法传递，已跳过。
-    count 1: 有 1 条通知无法传递，已跳过。
-    count 5: 有 5 条通知无法传递，已跳过。
-    count 1000000: 有 1000000 条通知无法传递，已跳过。
+    all: 有 2 条通知未能传递，已跳过。
+    count 0: 有 0 条通知未能传递，已跳过。
+    count 1: 有 1 条通知未能传递，已跳过。
+    count 5: 有 5 条通知未能传递，已跳过。
+    count 1000000: 有 1000000 条通知未能传递，已跳过。
 
 notices_stopped
     all: 通知不再传给你的 Fonso。
@@ -419,6 +440,8 @@ reading_fails
 
 relay_not_for_account
     all: 你的账户不能通过 CortexKit 接收 GitHub 的通知。
+        help: 请重新连接 GitHub。
+        command: ck account relay connect github
 
 relay_replaced
     all: GitHub 的通知现在由你的另一台电脑接收。
@@ -426,16 +449,18 @@ relay_replaced
 relay_sign_in
     all: CortexKit 不再接受用于 GitHub 通知的登录。
         help: 请重新连接 GitHub。
+        command: ck account relay connect github
 
 relay_silent
     all: 目前 GitHub 的通知不会立即送达，而是每隔几分钟查看一次。
 
 relay_unreachable
     all: 目前收不到 GitHub 的通知。
+        help: 它会自动重试。通知最多保留 7 天，之后就会丢失。
 
 removal_not_passed_on
     all: 你撤销的一项权限在其他电脑上可能仍然有效，因为“已连接的设备”已有一个多小时没有把这次撤销传过去。
-        help: 请检查“已连接的设备”是否在运行。
+        help: 请检查“已连接的设备”是否在运行。在它传过去之前，请直接在其他电脑上撤销这项权限。
 
 repositories_unknown
     all: 无法关注 a.txt、b.txt和c.txt 的动态，因为“GitHub Actions”连接已被移除。
@@ -521,6 +546,7 @@ starting
 
 too_many_fonsos
     all: 你的 Fonso 太多，一个问题里列不下。
+        help: 请让不再需要的 Fonso 退休。
 
 too_many_plugins
     all: 一次选择的插件太多。
@@ -556,9 +582,12 @@ watched_elsewhere
 
 watching_not_allowed
     all: 还没有开始关注 GitHub 的动态，因为“Fonso 与项目”没有允许。
+        help: 通常用不了一分钟。
 
 watching_stalled
     all: 已有 1:30 没有查看 GitHub 和其他服务的动态。
+        help: 如果一直这样，请让 CortexKit 自行检查。
+        command: ck doctor
 
 watching_stopped
     all: 不再关注 GitHub 和其他服务的动态。

@@ -30,6 +30,7 @@ asks_each_time
 
 bot_app_inactive
     all: GitHub botu model.json henüz kullanılamıyor, çünkü oturumu etkin değil.
+        help: Botun GitHub uygulaması silindiyse Fonso için yeni bir bot ekleyin.
 
 bot_has_several_apps
     all: GitHub botu model.json henüz kullanılamıyor. Lark için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
@@ -39,24 +40,27 @@ bot_has_several_apps
 
 bot_has_several_owners
     all: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve c.txt), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     fonso without a name: Bir Fonso için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve c.txt), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     owners 1 of 1: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     owners 2 of 2: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt ve b.txt), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     owners 2 of 3: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 1 tane daha), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     owners 2 of 7: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 5 tane daha), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
     owners 2 of 1000002: Lark için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var (a.txt, b.txt ve 1000000 tane daha), bu yüzden botta hiçbir şey değişmiyor.
-        help: Artık doğru olmayan izinleri geri alın.
+        help: Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
 
 bot_identity_taken
     all: GitHub botu model.json kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
+        help: İstemediğiniz botu silin.
     on studio: GitHub botu model.json kullanılamıyor, çünkü studio bilgisayarında aynı kimliğe sahip bir bot zaten var.
+        help: İstemediğiniz botu silin.
     on one without a name: GitHub botu model.json kullanılamıyor, çünkü o bilgisayarda aynı kimliğe sahip bir bot zaten var.
+        help: İstemediğiniz botu silin.
 
 bot_is_second
     all: GitHub botu model.json kullanılamıyor. Lark için zaten model.json var ve her Fonso yalnızca bir bot kullanabilir.
@@ -66,11 +70,19 @@ bot_is_second
 
 bot_permissions_waiting
     all: GitHub botlarına verilen yeni izinler bu bilgisayarda henüz geçerli değil.
+        help: Sorun sürerse CortexKit kendini denetlesin. Daha önce verdiğiniz izinler geçerliliğini korur.
+        command: ck doctor
     on studio: GitHub botlarına verilen yeni izinler studio bilgisayarında henüz geçerli değil.
+        help: Sorun sürerse CortexKit kendini denetlesin. Daha önce verdiğiniz izinler geçerliliğini korur.
+        command: ck doctor
     on one without a name: GitHub botlarına verilen yeni izinler o bilgisayarda henüz geçerli değil.
+        help: Sorun sürerse CortexKit kendini denetlesin. Daha önce verdiğiniz izinler geçerliliğini korur.
+        command: ck doctor
 
 bus_unreachable
     all: Hizmet Bağlantıları, Mesaj Yolu bölümüne ulaşamıyor. Geçen süre: 1:30. Fonso bildirimleri gecikecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 busy
     all: Hizmet Bağlantıları şu anda çok meşgul.
@@ -157,7 +169,7 @@ connection_gone
 
 denial_not_passed_on
     all: Koyduğunuz bir yasak diğer bilgisayarlarınızda henüz geçerli olmayabilir, çünkü Bağlı Cihazlar bunu iletmedi.
-        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın. Yasak iletilene kadar bunu doğrudan diğer bilgisayarlarda yasaklayın.
 
 destination_unusable
     all: Bu, burada kullanılabilecek bir e-posta adresi veya alan adı değil.
@@ -201,6 +213,7 @@ forbidden_here
 github_app_sign_in
     all: CortexKit için kullanılan GitHub uygulaması artık bağlı değil, bu yüzden GitHub bildirimleri gelmiyor.
         help: GitHub bağlantısını yeniden kurun.
+        command: ck account relay connect github
 
 github_key_sign_in
     all: GitHub, kayıtlı anahtarı artık kabul etmiyor, bu yüzden şu depolardan haber alınamıyor: a.txt, b.txt ve c.txt.
@@ -220,8 +233,14 @@ github_key_sign_in
 
 hub_unreachable
     all: GitHub bildirimleri bu bilgisayara ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
     on studio: GitHub bildirimleri studio bilgisayarına ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
     on one without a name: GitHub bildirimleri o bilgisayara ulaşamıyor. Geçen süre: 1:30. Bildirimler daha sonra gelecek.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 key_gone
     all: Seçtiğiniz anahtar artık yok.
@@ -237,17 +256,17 @@ keys_unavailable
 
 list_damaged
     all: Geri alınan izinlerin listesi (a.txt, b.txt ve c.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     files 1 of 1: Geri alınan izinlerin listesi (a.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyayı model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyayı yerinde bırakın.
+        help: Bozuk dosyayı model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     files 2 of 2: Geri alınan izinlerin listesi (a.txt ve b.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     files 2 of 3: Geri alınan izinlerin listesi (a.txt, b.txt ve 1 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     files 2 of 7: Geri alınan izinlerin listesi (a.txt, b.txt ve 5 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     files 2 of 1000002: Geri alınan izinlerin listesi (a.txt, b.txt ve 1000000 tane daha) bozulduğu için Hizmet Bağlantıları başlayamıyor.
-        help: Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
 
 local_program_changed
     all: Siz baktıktan sonra bu programın ayarları değişti.
@@ -282,14 +301,16 @@ newer_version_for_denial
 
 newer_version_for_device
     all: Cihazlarınızdan veya bilgisayarlarınızdan biri bu bilgisayarda doğrulanamıyor.
-        help: Hizmet Bağlantıları bölümünü güncelleyin.
+        help: Hizmet Bağlantıları bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler burada geçerli olmaz. Önceki izinler geçerliliğini korur.
     on studio: Cihazlarınızdan veya bilgisayarlarınızdan biri studio bilgisayarında doğrulanamıyor.
-        help: Hizmet Bağlantıları bölümünü güncelleyin.
+        help: Hizmet Bağlantıları bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler orada geçerli olmaz. Önceki izinler geçerliliğini korur.
     on one without a name: Cihazlarınızdan veya bilgisayarlarınızdan biri o bilgisayarda doğrulanamıyor.
-        help: Hizmet Bağlantıları bölümünü güncelleyin.
+        help: Hizmet Bağlantıları bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler orada geçerli olmaz. Önceki izinler geçerliliğini korur.
 
 not_watching
     all: Hiçbir bilgisayarınız GitHub üzerindeki değişiklikleri izlemiyor, bu yüzden oradan bildirim gelmiyor.
+        help: Bu durum bir dakikadan uzun sürerse GitHub üzerindeki değişiklikleri izleyecek bilgisayarı seçin ve komutu o bilgisayarın kendisinde çalıştırın.
+        command: ck roles take watch.github --reason "this computer should watch"
 
 notices_failing
     all: Fonso bildirimleri şu anda iletilemiyor. Otomatik olarak yeniden denenecek.
@@ -419,6 +440,8 @@ reading_fails
 
 relay_not_for_account
     all: Hesabınız GitHub bildirimlerini CortexKit üzerinden almıyor.
+        help: GitHub bağlantısını yeniden kurun.
+        command: ck account relay connect github
 
 relay_replaced
     all: GitHub bildirimlerini artık başka bir bilgisayarınız alıyor.
@@ -426,16 +449,18 @@ relay_replaced
 relay_sign_in
     all: CortexKit, GitHub bildirimleri için açılan oturumu artık kabul etmiyor.
         help: GitHub bağlantısını yeniden kurun.
+        command: ck account relay connect github
 
 relay_silent
     all: GitHub bildirimleri şu anda hemen gelmiyor. Bunun yerine birkaç dakikada bir kontrol ediliyor.
 
 relay_unreachable
     all: GitHub bildirimleri şu anda alınamıyor.
+        help: Otomatik olarak yeniden denenecek. Bildirimler en fazla 7 gün bekler. Daha sonra kaybolur.
 
 removal_not_passed_on
     all: Geri aldığınız bir izin diğer bilgisayarlarınızda hâlâ geçerli olabilir, çünkü Bağlı Cihazlar bunu bir saatten uzun süredir iletmedi.
-        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın.
+        help: Bağlı Cihazlar bölümünün çalışıp çalışmadığına bakın. Bu iletilene kadar izni doğrudan diğer bilgisayarlarda geri alın.
 
 repositories_unknown
     all: “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: a.txt, b.txt ve c.txt.
@@ -521,6 +546,7 @@ starting
 
 too_many_fonsos
     all: Fonso sayınız, tek bir soruda listelenebilecek olandan fazla.
+        help: Artık ihtiyaç duymadığınız Fonsoları emekli edin.
 
 too_many_plugins
     all: Bir kerede yüklenemeyecek kadar çok eklenti seçildi.
@@ -556,9 +582,12 @@ watched_elsewhere
 
 watching_not_allowed
     all: GitHub henüz izlenmiyor, çünkü Fonsolar ve Projeler buna izin vermedi.
+        help: Bu genellikle bir dakikadan kısa sürer.
 
 watching_stalled
     all: GitHub ve diğer hizmetler bir süredir kontrol edilmiyor. Geçen süre: 1:30.
+        help: Sorun sürerse CortexKit kendini denetlesin.
+        command: ck doctor
 
 watching_stopped
     all: GitHub ve diğer hizmetler artık izlenmiyor.

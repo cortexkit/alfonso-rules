@@ -17,7 +17,7 @@ data_in_use
 
 data_replaced
     all: The database of Local AI Engine was damaged and has been replaced.
-        help: You don’t need to do anything: your downloaded models were found again. If this happens a second time, have the disk checked.
+        help: Your downloaded models were found again. Anything that was still running, such as a download, has to be started again. If this happens a second time, have the disk checked.
 
 data_unusable
     all: Local AI Engine can’t start because its database can’t be used.
@@ -71,6 +71,7 @@ gpu_check_failed
 gpu_driver_old
     all: The NVIDIA driver is too old for Local AI Engine.
         help: Update it to version model.json or newer.
+        link: https://www.nvidia.com/drivers
 
 gpu_restart_needed
     all: The NVIDIA driver was updated, but the computer hasn’t been restarted since.
@@ -124,8 +125,6 @@ model_not_downloaded
 model_paused
     all: The models on the Neural Engine are paused until 09:00.
         help: The pause ends by itself.
-    without until: The models on the Neural Engine are paused.
-        help: The pause ends by itself.
 
 model_resting
     all: Claude Opus 5 crashed twice in a row and rests now.
@@ -175,11 +174,11 @@ no_room_for_model
 
 no_usable_gpu
     all: This computer has no graphics card that Local AI Engine can use.
-        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver. Otherwise, choose an online model.
     on studio: studio has no graphics card that Local AI Engine can use.
-        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver. Otherwise, choose an online model.
     on one without a name: That computer has no graphics card that Local AI Engine can use.
-        help: If it has one from NVIDIA, AMD or Intel, install its newest driver.
+        help: If it has one from NVIDIA, AMD or Intel, install its newest driver. Otherwise, choose an online model.
 
 recordings_folder_unusable
     all: Local AI Engine can’t start because its folder for recordings can’t be used.

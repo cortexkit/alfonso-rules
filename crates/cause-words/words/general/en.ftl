@@ -40,6 +40,8 @@ command_title = { $computer ->
         [unnamed] In a terminal on the computer:
        *[other] In a terminal on { $computer }:
     }
+# On a button below a sentence. It opens a web page that helps with it.
+link_title = Open the page
 # For somebody or something whose name the app doesn’t know, inside of a sentence and at its beginning.
 a_fonso = a Fonso
 a_fonso_first = A Fonso

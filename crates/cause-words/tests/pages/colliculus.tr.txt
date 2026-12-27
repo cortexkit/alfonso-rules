@@ -140,6 +140,10 @@ not_allowed_here
 out_of_time
     all: Bu iş, izin verilen süreden uzun sürdü.
 
+part_unavailable
+    all: CortexKit içindeki başka bir bölüm şu anda yanıt vermiyor.
+        help: Biraz sonra yeniden deneyin.
+
 provider_answer_unusable
     all: Z.AI işe yarar bir sonuç göndermedi.
         help: Bunun için ücret alınmış olabilir. Başka bir model seçebilirsiniz.

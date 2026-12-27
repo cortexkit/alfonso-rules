@@ -7,7 +7,7 @@ data_from_newer_version = Una versión más reciente de «{ -local-ai-engine }»
 data_in_use = «{ -local-ai-engine }» no puede iniciarse porque otro programa está usando sus datos.
     .help = Se volverá a intentar automáticamente. Si sigue así, reinicia el equipo.
 data_replaced = La base de datos de «{ -local-ai-engine }» estaba dañada y se ha reemplazado.
-    .help = No tienes que hacer nada: tus modelos descargados se han vuelto a encontrar. Si vuelve a pasar, haz que revisen el disco.
+    .help = Tus modelos descargados se han vuelto a encontrar. Tienes que volver a iniciar lo que aún estaba en marcha, como una descarga. Si vuelve a pasar, haz que revisen el disco.
 data_unusable = «{ -local-ai-engine }» no puede iniciarse porque no se puede usar su base de datos.
     .help = Comprueba que tu cuenta de usuario pueda modificar los archivos de { -cortexkit } y que el disco funcione. Se volverá a intentar automáticamente.
 disk_full = «{ -local-ai-engine }» no puede iniciarse porque el disco está lleno.
@@ -87,10 +87,7 @@ model_not_downloaded = { $computer ->
        *[other] { $model } aún no está en { $computer }.
     }
     .help = Descarga primero el modelo.
-model_paused = { $until ->
-        [missing] Los modelos del Neural Engine están en pausa.
-       *[other] Los modelos del Neural Engine están en pausa hasta este momento: { $until }.
-    }
+model_paused = Los modelos del Neural Engine están en pausa hasta este momento: { $until }.
     .help = La pausa terminará automáticamente.
 model_resting = { $model ->
         [missing] El modelo falló dos veces seguidas y ahora está en pausa.
@@ -146,7 +143,7 @@ no_usable_gpu = { $computer ->
         [unnamed] Ese equipo no tiene ninguna tarjeta gráfica que «{ -local-ai-engine }» pueda usar.
        *[other] { $computer } no tiene ninguna tarjeta gráfica que «{ -local-ai-engine }» pueda usar.
     }
-    .help = Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente.
+    .help = Si tiene una de NVIDIA, AMD o Intel, instala su controlador más reciente. Si no, elige un modelo en línea.
 recordings_folder_unusable = «{ -local-ai-engine }» no puede iniciarse porque no se puede usar su carpeta de grabaciones.
     .help = Comprueba que tu cuenta de usuario pueda modificar los archivos de { -cortexkit } y que el disco funcione. Se volverá a intentar automáticamente.
 text_too_long = Este texto es demasiado largo para el modelo.

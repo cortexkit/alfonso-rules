@@ -86,6 +86,8 @@ no_words_found = Kayıtta konuşma bulunamadı.
     .help = Mikrofona daha yakından konuşup yeniden deneyin.
 not_allowed_here = Bu uygulamanın bunu yapma izni yok.
 out_of_time = Bu iş, izin verilen süreden uzun sürdü.
+part_unavailable = { -cortexkit } içindeki başka bir bölüm şu anda yanıt vermiyor.
+    .help = Biraz sonra yeniden deneyin.
 provider_answer_unusable = { $company ->
         [missing] Sağlayıcı işe yarar bir sonuç göndermedi.
        *[other] { $company } işe yarar bir sonuç göndermedi.

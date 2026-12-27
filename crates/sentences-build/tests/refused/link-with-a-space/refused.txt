@@ -1,0 +1,1 @@
+en.ftl:3: a link is a whole address without values, in plain characters, such as `https://cortexkit.io/support`

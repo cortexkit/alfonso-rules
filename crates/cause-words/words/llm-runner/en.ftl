@@ -5,9 +5,27 @@
 
 # --- Plans, sign-ins and money
 
-plan_used_up = { $provider ->
-        [missing] Your plan’s limit is used up.
-       *[other] Your plan for { $provider } is used up for now.
+plan_used_up = { $window ->
+        [missing] { $provider ->
+                [missing] Your plan’s limit is used up.
+               *[other] Your plan for { $provider } is used up for now.
+            }
+        [five_hour] { $provider ->
+                [missing] Your five-hour limit is used up.
+               *[other] Your five-hour limit for { $provider } is used up.
+            }
+        [seven_day] { $provider ->
+                [missing] Your weekly limit is used up.
+               *[other] Your weekly limit for { $provider } is used up.
+            }
+        [monthly] { $provider ->
+                [missing] Your monthly limit is used up.
+               *[other] Your monthly limit for { $provider } is used up.
+            }
+       *[other] { $provider ->
+                [missing] Your plan’s limit is used up.
+               *[other] Your plan for { $provider } is used up for now.
+            }
     }
     .help = { $until ->
         [missing] Wait for the reset, or choose a model of another plan.
@@ -175,9 +193,9 @@ chat_at_its_ceiling = This chat has reached the length that’s set for it.
 answer_too_long = The answer reached its length limit, so it breaks off.
     .help = Ask it to go on.
 too_much_attached = { $limit ->
-        [missing] This chat has more pictures or files than the model takes at once.
+        [missing] There are too many pictures or files for one request.
         [one] The model takes only one picture or file at once.
-       *[other] The model takes at most { $limit } pictures or files at once.
+       *[other] There are too many pictures or files for one request. The model takes at most { $limit } at once.
     }
     .help = Send fewer, or start a new chat.
 file_kind_not_read = { $kind ->
@@ -190,8 +208,14 @@ file_kind_not_read = { $kind ->
     }
     .help = Choose another model, or send it without the file.
 file_too_large = { $limit ->
-        [missing] This file is too large.
-       *[other] This file is too large. At most { $limit } can be sent.
+        [missing] { $size ->
+                [missing] This file is too large.
+               *[other] This file is too large. It has { $size }.
+            }
+       *[other] { $size ->
+                [missing] This file is too large. At most { $limit } can be sent.
+               *[other] This file is too large. It has { $size }, and at most { $limit } can be sent.
+            }
     }
     .help = Send a smaller one.
 # A file that was sent earlier in the chat.
@@ -219,7 +243,7 @@ chat_switched = { $program ->
        *[other] This chat goes on in { $program } now.
     }
     .help = Open it again to see the newest messages.
-chat_deleted = This chat was deleted.
+chat_deleted = This chat isn’t kept any more.
 # Automatic messages can have a time after which they are of no use.
 message_expired = This message waited longer than it was allowed to, so it wasn’t sent.
 # For example while a Fonso sleeps.
@@ -236,11 +260,12 @@ chat_without_fonso = { $computer ->
 folder_missing = The project’s folder isn’t there: { $folder }.
     .help = Put it back, connect the drive that it’s on, or choose another folder.
 message_withdrawn = This message was taken back before it was read.
-message_already_started = It’s too late to change this message. It’s being answered or on its way.
+message_already_started = It’s too late to change this message. It has been answered, or it’s on its way.
 message_not_delivered = { $program ->
         [missing] This message didn’t reach the model.
        *[other] This message didn’t reach { $program }.
     }
+    .help = Send it again.
 # Nobody knows whether the model has read it, so it isn’t sent again by itself.
 message_uncertain = It isn’t certain whether this message has arrived. It isn’t sent again by itself.
     .help = Look at the chat before you send it again.
@@ -272,12 +297,15 @@ program_ended = { $program ->
     .help = Look at what’s there, then ask it to go on.
 # $part is another part of CortexKit.
 part_not_answering = { $part } doesn’t answer, and this chat needs it.
-    .help = Try again in a moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 part_refused = { $part } refused something that this chat needs.
-    .help = Try again in a moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 # The chat’s earlier messages have to be prepared before each answer.
 memory_unavailable = The earlier messages of this chat couldn’t be prepared for the answer, so it ended.
-    .help = Try again in a moment.
+    .help = Try again in a moment. If this continues, let { -cortexkit } check itself.
+    .command = ck doctor
 restarting = { -cortexkit } is restarting. This goes on by itself afterwards.
 cut_by_restart = A restart cut this answer off, and it couldn’t be continued.
     .help = Look at what’s there, then ask it to go on.

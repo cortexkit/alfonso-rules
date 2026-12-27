@@ -31,7 +31,7 @@ data_from_much_older = These chats come from a version that’s too old for this
     .help = Install a version in between first, then this one. Your chats are kept.
 # After an update. The old programs finish their work first.
 older_programs_running = Agent programs that an earlier version started are still at work. New chats start by themselves when they’re done.
-folder_closed = { $folder } can’t be opened with your account.
+folder_closed = The folder with your chats can’t be opened with your account: { $folder }.
     .help = Give your account the right to read and write it.
 restore_unfinished = Bringing the chats back from the backup stopped halfway. No chat is lost.
     .help = Start the same restore again.
@@ -85,10 +85,17 @@ moved_chats_differ = { $chats ->
        *[other] { $chats } moved chats arrived differently from how they were sent, so they stay closed.
     }
     .help = They’re still whole where they came from. Move them again.
-backup_waits = { $chats ->
-        [missing] Some chats haven’t been backed up for more than an hour. It’s tried again by itself.
-        [one] A chat hasn’t been backed up for more than an hour. It’s tried again by itself.
-       *[other] { $chats } chats haven’t been backed up for more than an hour. It’s tried again by itself.
+backup_waits = { $since ->
+        [missing] { $chats ->
+                [missing] Some chats haven’t been backed up for more than an hour. It’s tried again by itself.
+                [one] A chat hasn’t been backed up for more than an hour. It’s tried again by itself.
+               *[other] { $chats } chats haven’t been backed up for more than an hour. It’s tried again by itself.
+            }
+       *[other] { $chats ->
+                [missing] Some chats haven’t been backed up since { $since }. It’s tried again by itself.
+                [one] A chat hasn’t been backed up since { $since }. It’s tried again by itself.
+               *[other] { $chats } chats haven’t been backed up since { $since }. It’s tried again by itself.
+            }
     }
 login_part_failed = { $company ->
         [missing] { $program } couldn’t sign in.
@@ -122,7 +129,8 @@ program_missing_for_chats = You have chats in { $program }, but it isn’t insta
     .help = Install { $program }.
 # Pi is an agent program that the person installs themselves.
 pi_from_npm_needed = Pi has to be installed by you. { -cortexkit } can’t do it.
-    .help = Install it with this command, then try again: { $command }
+    .help = Install it, then try again.
+    .command = npm install -g @earendil-works/pi-coding-agent
 program_too_old = { $needed ->
         [missing] { $program } is too old for { -cortexkit }.
        *[other] { $program } is too old for { -cortexkit }. It has to be { $needed } or newer.
@@ -162,7 +170,7 @@ install_records_damaged = The records of installed agent programs are damaged.
     .help = Install the programs again. Your chats are kept.
 program_in_use = { $program } can’t be removed yet, because chats are using it.
     .help = Wait until they’re done, or stop them.
-version_list_old = The list of tested agent programs has run out, and no newer one could be fetched since { $since }.
+version_list_old = The list of tested agent programs ran out on { DAY($since) }, and no newer one could be fetched.
     .help = Check the internet connection, then try again.
 version_list_missing = The list of tested agent programs couldn’t be fetched yet.
     .help = Check the internet connection, then try again.

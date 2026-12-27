@@ -164,6 +164,7 @@ plugin_unreadable = Bu eklentinin dosyaları okunamadı.
     .help = Biraz sonra yeniden deneyin.
 sign_in_only_cortexkit = Bu tür bir oturumu şimdilik yalnızca { -cortexkit } eklentileri kullanabilir.
 too_many_fonsos = Fonso sayınız, tek bir soruda listelenebilecek olandan fazla.
+    .help = Artık ihtiyaç duymadığınız Fonsoları emekli edin.
 too_many_plugins = Bir kerede yüklenemeyecek kadar çok eklenti seçildi.
     .help = Daha az eklenti seçin.
 
@@ -174,6 +175,7 @@ answer_not_passed_on = { $computer ->
     }
     .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
 bot_app_inactive = GitHub botu { $bot } henüz kullanılamıyor, çünkü oturumu etkin değil.
+    .help = Botun GitHub uygulaması silindiyse Fonso için yeni bir bot ekleyin.
 bot_has_several_apps = { $fonso ->
         [unnamed] GitHub botu { $bot } henüz kullanılamıyor. Aynı Fonso için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
        *[other] GitHub botu { $bot } henüz kullanılamıyor. { $fonso } için birden fazla yeni bot var, oysa her Fonso yalnızca bir bot kullanabilir.
@@ -183,12 +185,13 @@ bot_has_several_owners = { $fonso ->
         [unnamed] Bir Fonso için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var ({ $owners }), bu yüzden botta hiçbir şey değişmiyor.
        *[other] { $fonso } için kullanılan GitHub botunun birden fazla sahibin depolarında izinleri var ({ $owners }), bu yüzden botta hiçbir şey değişmiyor.
     }
-    .help = Artık doğru olmayan izinleri geri alın.
+    .help = Artık doğru olmayan izinleri geri alın. O zamana kadar bot şu anki izinlerini korur.
 bot_identity_taken = { $computer ->
         [here] GitHub botu { $bot } kullanılamıyor, çünkü bu bilgisayarda aynı kimliğe sahip bir bot zaten var.
         [unnamed] GitHub botu { $bot } kullanılamıyor, çünkü o bilgisayarda aynı kimliğe sahip bir bot zaten var.
        *[other] GitHub botu { $bot } kullanılamıyor, çünkü { $computer } bilgisayarında aynı kimliğe sahip bir bot zaten var.
     }
+    .help = İstemediğiniz botu silin.
 bot_is_second = { $fonso ->
         [unnamed] GitHub botu { $bot } kullanılamıyor. Aynı Fonso için zaten { $other } var ve her Fonso yalnızca bir bot kullanabilir.
        *[other] GitHub botu { $bot } kullanılamıyor. { $fonso } için zaten { $other } var ve her Fonso yalnızca bir bot kullanabilir.
@@ -199,9 +202,11 @@ bot_permissions_waiting = { $computer ->
         [unnamed] GitHub botlarına verilen yeni izinler o bilgisayarda henüz geçerli değil.
        *[other] GitHub botlarına verilen yeni izinler { $computer } bilgisayarında henüz geçerli değil.
     }
+    .help = Sorun sürerse { -cortexkit } kendini denetlesin. Daha önce verdiğiniz izinler geçerliliğini korur.
 bus_unreachable = { -service-connections }, { -message-bus } bölümüne ulaşamıyor. Geçen süre: { $for }. Fonso bildirimleri gecikecek.
+    .help = Sorun sürerse { -cortexkit } kendini denetlesin.
 denial_not_passed_on = Koyduğunuz bir yasak diğer bilgisayarlarınızda henüz geçerli olmayabilir, çünkü { -connected-devices } bunu iletmedi.
-    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
+    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın. Yasak iletilene kadar bunu doğrudan diğer bilgisayarlarda yasaklayın.
 fault_recovered = { -service-connections } bir hatayla karşılaştı ve bunu kendisi düzeltti.
 github_app_sign_in = { -cortexkit } için kullanılan GitHub uygulaması artık bağlı değil, bu yüzden GitHub bildirimleri gelmiyor.
     .help = GitHub bağlantısını yeniden kurun.
@@ -216,6 +221,7 @@ hub_unreachable = { $computer ->
         [unnamed] GitHub bildirimleri o bilgisayara ulaşamıyor. Geçen süre: { $for }. Bildirimler daha sonra gelecek.
        *[other] GitHub bildirimleri { $computer } bilgisayarına ulaşamıyor. Geçen süre: { $for }. Bildirimler daha sonra gelecek.
     }
+    .help = Sorun sürerse { -cortexkit } kendini denetlesin.
 newer_version_for_denial = { $computer ->
         [here] Başka bir bilgisayarda koyduğunuz bir yasak bu bilgisayarda okunamıyor, bu yüzden burada geçerli değil.
         [unnamed] Koyduğunuz bir yasak bir bilgisayarda okunamıyor, bu yüzden orada geçerli değil.
@@ -227,8 +233,13 @@ newer_version_for_device = { $computer ->
         [unnamed] Cihazlarınızdan veya bilgisayarlarınızdan biri o bilgisayarda doğrulanamıyor.
        *[other] Cihazlarınızdan veya bilgisayarlarınızdan biri { $computer } bilgisayarında doğrulanamıyor.
     }
-    .help = { -service-connections } bölümünü güncelleyin.
+    .help = { $computer ->
+        [here] { -service-connections } bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler burada geçerli olmaz. Önceki izinler geçerliliğini korur.
+        [unnamed] { -service-connections } bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler orada geçerli olmaz. Önceki izinler geçerliliğini korur.
+       *[other] { -service-connections } bölümünü güncelleyin. O zamana kadar, söz konusu cihazla onayladığınız yeni izinler orada geçerli olmaz. Önceki izinler geçerliliğini korur.
+    }
 not_watching = Hiçbir bilgisayarınız GitHub üzerindeki değişiklikleri izlemiyor, bu yüzden oradan bildirim gelmiyor.
+    .help = Bu durum bir dakikadan uzun sürerse GitHub üzerindeki değişiklikleri izleyecek bilgisayarı seçin ve komutu o bilgisayarın kendisinde çalıştırın.
 notices_failing = Fonso bildirimleri şu anda iletilemiyor. Otomatik olarak yeniden denenecek.
 notices_skipped = { $count ->
         [one] Bir bildirim iletilemediği için atlandı.
@@ -260,13 +271,15 @@ reading_fails = { $subject ->
     }
     .help = Her saat yeniden denenir. Sorun sürerse kayıtlı anahtarın GitHub üzerinde bir izni eksik olabilir.
 relay_not_for_account = Hesabınız GitHub bildirimlerini { -cortexkit } üzerinden almıyor.
+    .help = GitHub bağlantısını yeniden kurun.
 relay_replaced = GitHub bildirimlerini artık başka bir bilgisayarınız alıyor.
 relay_sign_in = { -cortexkit }, GitHub bildirimleri için açılan oturumu artık kabul etmiyor.
     .help = GitHub bağlantısını yeniden kurun.
 relay_silent = GitHub bildirimleri şu anda hemen gelmiyor. Bunun yerine birkaç dakikada bir kontrol ediliyor.
 relay_unreachable = GitHub bildirimleri şu anda alınamıyor.
+    .help = Otomatik olarak yeniden denenecek. Bildirimler en fazla 7 gün bekler. Daha sonra kaybolur.
 removal_not_passed_on = Geri aldığınız bir izin diğer bilgisayarlarınızda hâlâ geçerli olabilir, çünkü { -connected-devices } bunu bir saatten uzun süredir iletmedi.
-    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın.
+    .help = { -connected-devices } bölümünün çalışıp çalışmadığına bakın. Bu iletilene kadar izni doğrudan diğer bilgisayarlarda geri alın.
 repositories_unknown = { $repositories ->
         [one] “GitHub Actions” bağlantısı kaldırıldığı için { $repositories } deposu izlenemiyor.
        *[other] “GitHub Actions” bağlantısı kaldırıldığı için şu depolar izlenemiyor: { $repositories }.
@@ -294,7 +307,9 @@ watched_elsewhere = { $watcher ->
        *[other] GitHub üzerindeki değişiklikleri tüm bilgisayarlarınız için { $watcher } izliyor.
     }
 watching_not_allowed = GitHub henüz izlenmiyor, çünkü { -fonsos-and-projects } buna izin vermedi.
+    .help = Bu genellikle bir dakikadan kısa sürer.
 watching_stalled = GitHub ve diğer hizmetler bir süredir kontrol edilmiyor. Geçen süre: { $for }.
+    .help = Sorun sürerse { -cortexkit } kendini denetlesin.
 watching_stopped = GitHub ve diğer hizmetler artık izlenmiyor.
     .help = { -service-connections } bölümünü yeniden başlatın.
 watching_through_app = { $watched ->
@@ -326,6 +341,6 @@ catalog_unreadable = Hizmetlerin kayıtlı olduğu dosyalar okunamadığı için
     .help = { -cortexkit } bu dosyaları yeniden yerine koysun.
 list_damaged = Geri alınan izinlerin listesi ({ $files }) bozulduğu için { -service-connections } başlayamıyor.
     .help = { $files ->
-        [one] Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyayı { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Yüklediyseniz dosyayı yerinde bırakın.
-       *[other] Daha eski bir veritabanını geri yüklemediyseniz bozuk dosyaları { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Yüklediyseniz dosyaları yerinde bırakın.
+        [one] Bozuk dosyayı { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
+       *[other] Bozuk dosyaları { $folder } klasöründen çıkarıp { -service-connections } bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
     }

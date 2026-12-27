@@ -1,6 +1,7 @@
 === access-answer-lasting-reply.json/result/elicitation ===
 Who: A quick session asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 Card title: Session permission
 Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt
 Action: Reads files
@@ -13,6 +14,7 @@ Option: Don't allow
 === access-answer-once-reply.json/result/elicitation ===
 Who: A quick session asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -26,6 +28,7 @@ Reason: Read the garden inventory.
 --- after refusal ---
 Who: A quick session asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 News: This choice is no longer offered. Open the card again.
 Card title: Session permission
 Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt

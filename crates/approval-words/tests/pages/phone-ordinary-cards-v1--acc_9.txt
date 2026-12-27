@@ -1,6 +1,7 @@
 === tool-permission.json/steps/32/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: Cedar wants to write 1 path: /example/orchard/irrigation.conf
 Action: Changes files
@@ -16,6 +17,7 @@ Option: Don't allow
 === tool-permission.json/steps/34/reply/result/elicitation ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>

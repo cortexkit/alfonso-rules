@@ -49,6 +49,7 @@ Option: Don't run
 === phone.json/website/tap/answer/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 State: You chose: “Allow”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -59,6 +60,7 @@ Target: garden.example
 === phone.json/website/tap/get/reply/result ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Use garden.example
 Card question: Let ALF browse garden.example?
 Target: garden.example
@@ -70,6 +72,7 @@ Option: Don't allow
 === phone.json/website/tap_and_check/answer_without_check_refused/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Use garden.example
 Card question: Let ALF browse garden.example?
 Target: garden.example

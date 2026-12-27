@@ -1,6 +1,7 @@
 === approve-refusals.json/replaced_cards_challenge_on_new_card/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
 Target: Mail

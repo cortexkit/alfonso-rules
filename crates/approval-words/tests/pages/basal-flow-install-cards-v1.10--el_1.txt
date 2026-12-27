@@ -1,6 +1,7 @@
 === agent.json ===
 Who: Wren asks
 Place: On studio
+Filed by: From Agent Coordination
 Card title: Install morning summary
 Card question: Allow this scheduled summary flow?
 Target: TextEdit

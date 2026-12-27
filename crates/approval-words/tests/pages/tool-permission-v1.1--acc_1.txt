@@ -1,6 +1,7 @@
 === phone-get-escalated-reply.json/result ===
 Who: A worker asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 Card title: Worker permission
 Card question: A Fonso wants to read 1 path: /tmp/file
 Action: Reads files
@@ -16,6 +17,7 @@ Option: Don't allow
 === phone-settled-reply.json/result/elicitation ===
 Who: A worker asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow for this task”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
@@ -31,6 +33,7 @@ Note: Please decide
 --- after refusal ---
 Who: A quick session asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 State: A Fonso decides this one. There’s nothing for you to do.
 Card title: Session permission
 Card question: A quick session wants to read 1 path: /example/orchard/inventory.txt

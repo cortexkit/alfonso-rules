@@ -49,6 +49,7 @@ impl OpenCard {
             state: self.state(),
             place: self.place(),
             request_calls_itself: card.and_then(|card| self.claimed_name(card, who.as_ref())),
+            filed_by: card.and_then(|card| filed_by(card, who.as_ref())),
             who,
             what: terms.map(|terms| match self.field_shown() {
                 None => terms.what.clone(),
@@ -280,6 +281,19 @@ impl OpenCard {
             replaced_by: self.replaced_by(card),
         }
     }
+}
+
+/// A program or nobody as [`Who`] says it already.
+fn filed_by(card: &Card, who: Option<&Who>) -> Option<CardText> {
+    let is_for_another = matches!(
+        who,
+        Some(Who::Fonso(_) | Who::Worker { .. } | Who::QuickSession { .. })
+    );
+    (is_for_another && card.signed.is_none() && card.terms.what.kind != Kind::SandboxEscape)
+        .then(|| card.requester_name.clone())
+        .flatten()
+        .filter(|name| !crate::hidden::is_blank(name))
+        .map(CardText)
 }
 
 pub(crate) fn who(

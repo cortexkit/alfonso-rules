@@ -1,6 +1,7 @@
 === consent.json/steps/1/reply/result/records/0 ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
 Target: Cedar Browser
@@ -13,6 +14,7 @@ Option: Don't allow
 === consent.json/steps/3/reply/result/elicitation ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
@@ -24,6 +26,7 @@ Site: orchard.example
 === refusals.json/steps/7/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Open the orchard ledger?
 Card question: Allow Cedar to open the orchard ledger?
 Target: Cedar Browser
@@ -67,6 +70,7 @@ Reason: List the orchard folder outside the sandbox
 === target-id.json/steps/1/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Send an email
 Card question: Cedar wants to send the harvest list to the orchard club.
 Target: Mail

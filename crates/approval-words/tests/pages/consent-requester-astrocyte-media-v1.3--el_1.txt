@@ -16,6 +16,7 @@ Option: Don't allow
 === allowance-exhausted-phone-answer-reply.json/result/elicitation ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 State: You allowed it
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -37,6 +38,7 @@ Target: Spending Tracker
 === allowance-exhausted-phone-get-reply.json/result ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
 Model: example-model · Example Films
@@ -61,6 +63,7 @@ Option: Deny
 === default-ask-phone-get-reply.json/result ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
 Model: example-model · Example Films
@@ -77,6 +80,7 @@ Option: Deny
 === ordinary-limit-only-phone-get-reply.json/result ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
 Model: example-model · Example Films
@@ -96,6 +100,7 @@ Option: Deny
 === rule-ask-phone-answer-reply.json/result/elicitation ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 State: You allowed it
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -110,6 +115,7 @@ Target: Spending Tracker
 === rule-ask-phone-get-reply.json/result ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
 Model: example-model · Example Films
@@ -126,6 +132,7 @@ Option: Deny
 === scoped-limit-phone-get-reply.json/result ===
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
 Model: example-model · Example Films
@@ -149,6 +156,7 @@ Estimate: $1.12 · To reserve: $1.68 · on studio
 --- after answer ---
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 State: You allowed it
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -171,6 +179,7 @@ Target: Spending Tracker
 --- after answer ---
 Who: Juniper asks
 Place: On studio
+Filed by: From Spending Tracker
 State: You allowed it
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>

@@ -157,6 +157,7 @@ table! {
     ApprovalFonsoAllowed ("approval_fonso_allowed") "A Fonso allowed it" [];
     ApprovalFonsoDecides ("approval_fonso_decides") "A Fonso decides this one. There’s nothing for you to do." [];
     ApprovalFonsoDeclined ("approval_fonso_declined") "A Fonso declined it" [];
+    ApprovalFiledBy ("approval_filed_by") "From {part}" [part];
     ApprovalGone ("approval_gone") "This approval isn’t available" [];
     ApprovalGoneFrom ("approval_gone_from") "{computer} no longer has it. It may have been answered, withdrawn or expired." [computer];
     ApprovalInforms ("approval_informs") "Nothing to answer here. The details below say what to do." [];

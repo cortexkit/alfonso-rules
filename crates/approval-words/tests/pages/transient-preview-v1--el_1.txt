@@ -1,6 +1,7 @@
 === approve-refusals.json/another_cards_challenge/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
 Target: Mail
@@ -15,6 +16,7 @@ Option: Don't allow
 === approve-refusals.json/approve_after_expiry/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: Expired without an answer
 Ended: <at 70000>
 Card title: Create a Mail draft
@@ -25,6 +27,7 @@ Sync: Mail may sync the draft to the mail account
 === cut-notice.json/approve/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: You chose: “Create draft once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -36,6 +39,7 @@ Sync: Mail may sync the draft to the mail account
 === restart.json/approve_after_restart/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: Withdrawn before you answered
 Ended: <at 10000>
 Card title: Create a Mail draft
@@ -46,6 +50,7 @@ Sync: Mail may sync the draft to the mail account
 === two-devices.json/paired_desktop_approve/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: Answered on another device: “Create draft once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -58,6 +63,7 @@ Sync: Mail may sync the draft to the mail account
 --- open text ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
 Target: Mail
@@ -72,6 +78,7 @@ Option: Don't allow
 --- read text ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
 Target: Mail
@@ -84,6 +91,7 @@ Option: Don't allow
 --- after answer ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: You chose: “Create draft once”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>

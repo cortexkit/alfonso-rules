@@ -1,6 +1,7 @@
 === phone-macos-reply.json/result ===
 Who: A Fonso asks
 Place: On studio
+Filed by: From Agent Foundational Toolkit
 State: Nothing to answer here. The details below say what to do.
 Card title: macOS permission
 Card question: Terminal needs macOS permission to access /protected

@@ -1,6 +1,7 @@
 === consent.json/steps/39/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Keep the orchard dashboard open?
 Card question: Allow Cedar to keep the orchard dashboard open?
 Target: Cedar Browser

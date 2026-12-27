@@ -107,6 +107,8 @@ pub struct Head {
     pub asked_on: Option<Sentence>,
     /// A warning that the request gives itself another name than the one in the [`title`](Self::title).
     pub calls_itself: Option<Sentence>,
+    /// The part of CortexKit that has filed a Fonso's request.
+    pub filed_by: Option<Sentence>,
 }
 
 /// Words around a settled request. The permissions themselves stay in `State::Settled`.
@@ -480,6 +482,11 @@ fn head(page: &Page) -> Head {
                 .map(|text| text.0.as_str()),
         )
         .map(|name| say(Key::RequestCallsItself, [name])),
+        filed_by: name(
+            page.filed_by.as_ref().map(|text| text.0.as_str()),
+            Whose::Program,
+        )
+        .map(|part| say(Key::ApprovalFiledBy, [part])),
     }
 }
 

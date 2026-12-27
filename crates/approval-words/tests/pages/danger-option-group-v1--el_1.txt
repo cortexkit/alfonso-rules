@@ -1,6 +1,7 @@
 === answer-danger-declared.json/reply/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 State: Already answered: “Use the whole computer for 30 minutes”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1005000>
@@ -11,6 +12,7 @@ Target: TextEdit
 === get-declared.json/reply ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Allow TextEdit
 Card question: ALF wants to use TextEdit.
 Target: TextEdit
@@ -29,6 +31,7 @@ Detail: Includes taking over your mouse and keyboard.
 === get-undeclared.json/reply ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Allow TextEdit
 Card question: ALF wants to use TextEdit.
 Target: TextEdit
@@ -42,6 +45,7 @@ Option: Don't allow
 --- armed ---
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Allow TextEdit
 Card question: ALF wants to use TextEdit.
 Target: TextEdit
@@ -60,6 +64,7 @@ Detail: Includes taking over your mouse and keyboard.
 --- after answer ---
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 State: You chose: “Use the whole computer for 30 minutes”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1005000>

@@ -44,6 +44,9 @@ pub struct Page {
     /// “The request calls itself ‹name›.” The card's own label, when it differs from the device's name for the same Fonso.
     /// Nobody signed this label. Show it as a separate warning, never instead of the known name.
     pub request_calls_itself: Option<CardText>,
+    /// “From Browser and Computer Use.” The part of CortexKit that has filed the request, when [`who`](Self::who) is a Fonso, a worker or a
+    /// quick session and so doesn't say it. `None` on a command, which only one part files, and on a card whose yes is a signature, because nobody signed it.
+    pub filed_by: Option<CardText>,
     /// What a yes would allow. `None` until the card is there.
     pub what: Option<Arc<What>>,
     /// When the request is over.

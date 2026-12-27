@@ -37,6 +37,7 @@ fn blank() -> Page {
         place: Place::On("home-pc".into()),
         who: None,
         request_calls_itself: None,
+        filed_by: None,
         what: None,
         end: End::Never,
         continue_until: None,

@@ -1,6 +1,7 @@
 === filed.json/apps/local_desktop/get/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Gmail needs more access
 Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
 Target: Gmail
@@ -16,6 +17,7 @@ Detail: Fonsos then see only the tools that this sign-in allows.
 === no-name.json/apps/local_desktop/get/reply/result ===
 Who: A Fonso asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Gmail needs more access
 Card question: Cedar wants to use “Send email”. The Google sign-in doesn't allow it yet.
 Target: Gmail
@@ -31,6 +33,7 @@ Detail: Fonsos then see only the tools that this sign-in allows.
 === passed-on.json/steps/0/phone_get/reply/result ===
 Who: Birch asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Gmail needs more access
 Card question: Birch wants to use “Send email”. The Google sign-in doesn't allow it yet.
 Target: Gmail

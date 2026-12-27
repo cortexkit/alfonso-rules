@@ -2,6 +2,7 @@
 Who: Cedar asks
 Place: On every computer
 Asked on: Asked on studio
+Filed by: From Browser and Computer Use
 Card title: Sync orchard settings on every computer?
 Card question: Allow Cedar to sync orchard settings on all paired computers?
 Target: Cedar Browser

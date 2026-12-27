@@ -16,6 +16,7 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     out.say("Place", &shown.head.place);
     out.maybe("Asked on", &shown.head.asked_on);
     out.maybe("Other name", &shown.head.calls_itself);
+    out.maybe("Filed by", &shown.head.filed_by);
     out.heading("State", &shown.state);
     out.maybe("News", &shown.line);
     if let Some(settled) = &shown.settled {

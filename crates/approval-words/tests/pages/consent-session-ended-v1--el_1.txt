@@ -1,6 +1,7 @@
 === phone-get-reply.json/result ===
 Who: ALF asks
 Place: On studio
+Filed by: From Browser and Computer Use
 State: Already answered: “Allow once”
 Explanation: Approved, but it didn’t run: the Fonso’s chat ended first.
 Ended: <at 11000>

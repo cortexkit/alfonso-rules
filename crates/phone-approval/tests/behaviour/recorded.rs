@@ -56,6 +56,7 @@ fn bare(page: &Page, who: Who, what: What, options: Vec<Offer>) -> Page {
         place: Place::On("studio".to_owned()),
         who: Some(who),
         request_calls_itself: None,
+        filed_by: None,
         what: Some(what.into()),
         end: End::Never,
         continue_until: None,
@@ -138,6 +139,7 @@ fn a_permission_that_a_fonso_has_passed_on() {
     ];
     let expected = Page {
         silence: Silence::Option(text("Don't allow")),
+        filed_by: Some(text("Agent Foundational Toolkit")),
         ..bare(&page, who, what, options)
     };
     assert_eq!(page, expected);
@@ -428,6 +430,7 @@ fn an_ordinary_request_with_a_preview() {
     ];
     let expected = Page {
         silence: Silence::Option(text("Not now")),
+        filed_by: Some(text("Browser and Computer Use")),
         ..bare(&page, who, what, options)
     };
     assert_eq!(page, expected);
@@ -462,6 +465,7 @@ fn a_card_that_only_informs() {
         state: State::Open {
             without: Some(Without::OnlyInforms),
         },
+        filed_by: Some(text("Agent Foundational Toolkit")),
         ..bare(&page, who, what, Vec::new())
     };
     assert_eq!(page, expected);
@@ -525,6 +529,30 @@ fn who_asks() {
     ];
     for (path, pointer, who) in rows {
         assert_eq!(opened(path, pointer).page().who, Some(who), "{path}");
+    }
+}
+
+/// A page that names a Fonso would otherwise not say which part of CortexKit has filed the request for it.
+#[test]
+fn the_part_that_filed_a_request_is_named_beside_a_fonso() {
+    let filed_by = |path: &str, pointer: &str| opened(path, pointer).page().filed_by;
+    assert_eq!(
+        filed_by("tool-permission-v1.1/named-head-phone-get-reply.json", ""),
+        Some(text("Agent Foundational Toolkit"))
+    );
+    // The page says it already, or only one part files such a card.
+    for (path, pointer) in [
+        (
+            "consent-requester-astrocyte-v1/alfonso-limit-paired-get-reply.json",
+            "",
+        ),
+        ("answer-any-device-v1/phone-get-reply.json", ""),
+        (
+            "sandbox-escape-worker-title-v1/operator-get.json",
+            "/reply/result",
+        ),
+    ] {
+        assert_eq!(filed_by(path, pointer), None, "{path}");
     }
 }
 

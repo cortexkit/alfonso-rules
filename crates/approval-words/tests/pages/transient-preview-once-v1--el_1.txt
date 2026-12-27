@@ -1,6 +1,7 @@
 === decline.json/decline/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: You chose: “Don't send”
 Ended: <at 10000>
 Card title: Send an email
@@ -10,6 +11,7 @@ Target: Mail
 === phone.json/new_reader/approve/reply/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: You chose: “Send”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
@@ -20,6 +22,7 @@ Target: Mail
 === phone.json/new_reader/get/reply/result ===
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Send an email
 Card question: Send this email?
 Target: Mail
@@ -34,6 +37,7 @@ Option: Don't send
 --- open text ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Send an email
 Card question: Send this email?
 Target: Mail
@@ -47,6 +51,7 @@ Option: Don't send
 --- read text ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 Card title: Send an email
 Card question: Send this email?
 Target: Mail
@@ -58,6 +63,7 @@ Option: Don't send
 --- after answer ---
 Who: ALF asks
 Place: On studio
+Filed by: From Service Connections
 State: You chose: “Send”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>

@@ -1,6 +1,7 @@
 === cases.json/answer_refusals/decline-with-picks/reply/body/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
 Target: Garden Planner
@@ -20,6 +21,7 @@ Option: Decline
 === cases.json/desktop_pending/reply/body/result ===
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
 Target: Garden Planner
@@ -39,6 +41,7 @@ Option: Decline
 === cases.json/phone_approved/reply/body/result/elicitation ===
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 State: Answered on another device: “Approve”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
@@ -53,6 +56,7 @@ ALF · “Approve” · on studio
 --- after refusal ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 News: This choice is no longer offered. Open the card again.
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
@@ -76,6 +80,7 @@ ALF · “Approve” · on studio
 --- after refusal ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 News: This phone can’t answer approvals on studio.
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
@@ -99,6 +104,7 @@ ALF · “Approve” · on studio
 --- after refusal ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 News: This choice couldn’t be sent. Check the card and choose again.
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
@@ -122,6 +128,7 @@ ALF · “Approve” · on studio
 --- after refusal ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 News: The request wasn’t answered. Try again.
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
@@ -145,6 +152,7 @@ ALF · “Approve” · on studio
 --- after refusal ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 News: The request changed. Review it again.
 Card title: Install Garden Planner
 Card question: Let Garden Planner use these calendars and chats?
@@ -168,6 +176,7 @@ ALF · “Approve” · on studio
 --- after answer ---
 Who: ALF asks
 Place: On studio
+Filed by: From Fonsos and Projects
 State: Answered on another device: “Approve”
 Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>

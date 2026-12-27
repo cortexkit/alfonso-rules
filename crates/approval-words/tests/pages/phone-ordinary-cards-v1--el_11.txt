@@ -1,6 +1,7 @@
 === consent.json/steps/35/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Export the autumn orchard list
 Card question: Let Cedar export the autumn orchard list?
 Target: Cedar Browser
@@ -13,6 +14,7 @@ Option: Don't allow
 === consent.json/steps/37/reply/result ===
 Who: Cedar asks
 Place: On studio
+Filed by: From Browser and Computer Use
 Card title: Export the autumn orchard list
 Card question: Let Cedar export the autumn orchard list?
 Target: Cedar Browser

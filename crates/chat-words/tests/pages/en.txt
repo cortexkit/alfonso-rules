@@ -1002,6 +1002,9 @@ list/message_superseded
 list/message_withdrawn
     It was withdrawn before it reached this Fonso.
 
+list/model_changed
+    Now ‹model›
+
 list/moved
     This Fonso now lives on another computer, and this app can’t read its chat there yet.
 

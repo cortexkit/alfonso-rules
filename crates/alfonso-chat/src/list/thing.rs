@@ -234,6 +234,15 @@ pub(super) struct Ties {
     pub began: Option<Command>,
     /// It is a call about such a command, by the id of that command's task.
     pub about: Option<String>,
+    /// The reply step this visible block belongs to, whether its model is known or not.
+    pub reply: Option<Reply>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub(super) struct Reply {
+    pub step: Arc<str>,
+    /// The catalog id of the recorded model, or of the requested model on a fallback.
+    pub model: Option<Arc<str>>,
 }
 
 /// What an entry has to do with an ask.
@@ -357,6 +366,9 @@ pub(super) fn thing_with_clock(
     };
     made.whole = length_if_cut(entry);
     made.ties.stopped = entry.state == State::Stopped && !made.things.is_empty();
+    if !made.things.is_empty() {
+        made.ties.reply = one.reply();
+    }
     made
 }
 
@@ -478,6 +490,42 @@ impl One<'_> {
     fn step(&self, members: &[&str]) -> Option<Message> {
         let step = self.content().get("step").and_then(Value::as_object)?;
         self.stored(step, members)
+    }
+
+    fn reply(&self) -> Option<Reply> {
+        let step = self.content().get("step");
+        match self.entry.kind {
+            // A refused attempt can name the model but produce no blocks. Its
+            // placeholder is not a reply and must not change the comparison.
+            Kind::Thinking | Kind::Passage | Kind::Call | Kind::Say | Kind::File => {}
+            Kind::Unreadable
+                if step.is_some_and(Value::is_object) || self.word("role") == "assistant" => {}
+            _ => return None,
+        }
+        let message = self
+            .entry
+            .message
+            .as_deref()
+            .filter(|name| !name.is_empty());
+        let model = || {
+            message?;
+            let step = step?;
+            let model = step.get("model")?;
+            let word = |member| model.get(member)?.as_str().filter(|word| !word.is_empty());
+            let id = crate::model_names::id(word("model")?, Some(word("provider")?));
+            // Older Chat Views could record that a fallback happened without
+            // recording a model on every step. Don't compare those steps.
+            let requested = step.get("modelFallback").and_then(|_| {
+                self.step(&["modelFallback"])?
+                    .model_fallback
+                    .map(|fallback| fallback.requested)
+            });
+            Some(requested.filter(|id| !id.is_empty()).unwrap_or(id).into())
+        };
+        Some(Reply {
+            step: message.unwrap_or(&self.entry.id).into(),
+            model: model(),
+        })
     }
 
     /// The parts of the message, as it is stored.

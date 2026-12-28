@@ -636,8 +636,8 @@ pub enum PromptFrom {
     Module(String),
 }
 
-/// How a run stands or ended, in the app's own words, under the reply it
-/// is about.
+/// A notice in the app's own words, including how a run stands or where its
+/// model changed.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Line {
     pub id: String,
@@ -678,7 +678,7 @@ pub enum LineTone {
     Waiting,
     Stopped,
     Quiet,
-    /// Another model answered.
+    /// A model changed or another model answered instead.
     Model,
 }
 

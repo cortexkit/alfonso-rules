@@ -1,4 +1,4 @@
-//! The six rules that look at more than one entry.
+//! The seven rules that look at more than one entry.
 //!
 //! 1. **An ask's card stands in full once,** where the newest thing about the
 //!    ask happened: where the Fonso asked, or where the person's answer
@@ -14,6 +14,8 @@
 //! 6. **A call about a command in the background is named after it,** by the
 //!    description on the call that began the command, as far as the list holds
 //!    that one.
+//! 7. **A new model is named above the first block of its step,** when both
+//!    steps show in this stretch and the preceding step names another model.
 //!
 //! Each rule has an index that is kept as entries come and go, so that none
 //! has to walk the chat.
@@ -25,6 +27,7 @@ use std::sync::Arc;
 use super::super::commands::Command;
 use super::super::thing::{Ask, Does, Ties};
 use super::Spot;
+use super::models;
 use crate::rows::items::{AskCard, AskReplyCard, PassedOn};
 
 #[derive(Default)]
@@ -50,6 +53,7 @@ pub(super) struct Index {
     /// The task each call is about, and the same by the task.
     about: BTreeMap<Spot, String>,
     calls_about: HashMap<String, BTreeSet<Spot>>,
+    pub models: models::Index,
 }
 
 /// What has to be looked at again after entries came or went.
@@ -63,6 +67,7 @@ pub(super) struct Stale {
     pub stopped: bool,
     /// Calls about a command whose name may be another one.
     pub commands: BTreeSet<Spot>,
+    pub models: BTreeSet<Spot>,
 }
 
 impl Index {

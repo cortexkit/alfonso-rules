@@ -4,7 +4,7 @@
 //! [`thing`](super::thing::thing) makes each of them from one entry. Here
 //! stands which of them have to be made again: the entries a [`Cut`] names,
 //! and those that asked the app something it now answers otherwise
-//! ([`Making::heard`]). Six rules then look at more than one entry
+//! ([`Making::heard`]). Seven rules then look at more than one entry
 //! ([`ties`]). What comes out are [`Parts`], which the rows of each level of
 //! detail are made from.
 //!
@@ -20,6 +20,7 @@
 
 mod asked;
 mod facts;
+mod models;
 mod ties;
 
 #[cfg(test)]
@@ -169,6 +170,8 @@ struct Stands {
     ends_stopped: bool,
     /// What the command is called that the call is about.
     command: Option<String>,
+    /// The divider above the first block of a changed step.
+    model: Option<Arc<Item>>,
 }
 
 /// What one update still has to do.
@@ -328,6 +331,14 @@ impl Row {
             );
             self.shown.push(Thing::Item(Arc::new(Item::Line(line))));
         }
+        if let Some(model) = &self.stands.model {
+            self.shown.insert(0, Thing::Item(model.clone()));
+        }
+    }
+
+    /// The entry's first part, skipping any model divider above it.
+    fn first_key(&self) -> Option<&Arc<str>> {
+        self.keys.get(usize::from(self.stands.model.is_some()))
     }
 }
 
@@ -373,20 +384,26 @@ impl Making {
     /// The app has other answers about each of these. Naming one that nothing
     /// asked for costs nothing.
     pub fn heard(&mut self, seen: Seen, about: About, of: &[&str]) -> Touched {
-        let work = Work {
+        let mut work = Work {
             make: self.asked.heard(about, of, seen.outside),
             ..Work::default()
         };
+        if about == About::Model {
+            work.rules.models = self.index.models.heard(seen.outside, of);
+        }
         self.step(seen, work)
     }
 
     /// For an app that knows only that some answers changed: asks everything
     /// about these once more. What has the same answer isn't made again.
     pub fn ask_again(&mut self, seen: Seen, about: &[About]) -> Touched {
-        let work = Work {
+        let mut work = Work {
             make: self.asked.again(about, seen.outside),
             ..Work::default()
         };
+        if about.contains(&About::Model) {
+            work.rules.models = self.index.models.ask_again(seen.outside);
+        }
         self.step(seen, work)
     }
 
@@ -428,8 +445,8 @@ impl Making {
             Target::Message(name) => row.message.as_deref() == Some(name),
             Target::Call(key) => row.with_call.as_deref() == Some(key),
         };
-        let mut shows = self.rows.iter().filter(|row| !row.keys.is_empty());
-        shows.find(is_it)?.keys.first().map(|key| &**key)
+        let mut shows = self.rows.iter().filter(|row| row.first_key().is_some());
+        shows.find(is_it)?.first_key().map(|key| &**key)
     }
 
     /// The entries of the list from this one on, by their names and those of
@@ -534,6 +551,11 @@ impl Making {
         }
         self.asked.forget(&row.spot, &row.asked);
         self.index.untie(&row.spot, &row.made.ties, &mut work.rules);
+        if row.made.ties.reply.is_some() {
+            self.index
+                .models
+                .set(&row.spot, None, &mut work.rules.models);
+        }
     }
 
     /// The list shows up to `front`. The entries that it passed since are
@@ -631,6 +653,7 @@ impl Making {
 
     fn step(&mut self, seen: Seen, mut work: Work) -> Touched {
         self.make_all(seen, &mut work);
+        self.settle_models(seen, &mut work);
         self.settle(&mut work);
         self.lay(seen, work)
     }
@@ -692,10 +715,21 @@ impl Making {
             .note(spot, noting.asked.into_inner(), &mut work.make);
         self.index.untie(spot, &row.made.ties, &mut work.rules);
         self.index.tie(spot, &made.ties, &mut work.rules);
+        if made.ties.reply != row.made.ties.reply {
+            self.index
+                .models
+                .set(spot, made.ties.reply.as_ref(), &mut work.rules.models);
+        }
+        if row.stands.model.is_some() && row.made_in != Some(seen.setting.language) {
+            work.rules.models.insert(spot.clone());
+        }
         row.made = made;
         row.made_in = Some(seen.setting.language);
         row.at_ms = entry.at_ms;
-        row.stands = Stands::default();
+        row.stands = Stands {
+            model: row.stands.model.take(),
+            ..Stands::default()
+        };
         row.open = words.is_some()
             || matches!(
                 entry.state,
@@ -799,6 +833,22 @@ impl Making {
         }
     }
 
+    fn settle_models(&mut self, seen: Seen, work: &mut Work) {
+        while let Some(spot) = work.rules.models.pop_first() {
+            let model = self
+                .index
+                .models
+                .line_at(&spot, seen, &mut work.rules.models);
+            if let Some(at) = self.at(&spot)
+                && let Some(row) = self.rows.get_mut(at)
+                && row.stands.model != model
+            {
+                row.stands.model = model;
+                work.lay.insert(at);
+            }
+        }
+    }
+
     /// Puts the parts of the rows that changed in the place of those they
     /// had.
     fn lay(&mut self, seen: Seen, mut work: Work) -> Touched {
@@ -883,8 +933,10 @@ impl Making {
                         }
                         self.unplaced.insert(row.spot.clone());
                     }
+                    // A divider can be added or removed without changing the
+                    // entry's own part or which key holds its text length.
                     row.keys = placed;
-                    if let Some(first) = row.keys.first()
+                    if let Some(first) = row.first_key()
                         && self.cut_short.get(first).copied() != row.made.whole
                     {
                         redraw.push(first.clone());
@@ -909,19 +961,22 @@ impl Making {
 impl Row {
     fn laid(&self) -> impl Iterator<Item = Laid<'_>> {
         let own = self.made.things.len();
-        self.shown.iter().enumerate().map(move |(at, thing)| Laid {
-            what: LaidThing::Kept(thing),
-            // Work goes on in the block of the work above it.
-            begins_work: match thing {
-                Thing::Item(_) => Some(false),
-                Thing::Entry(_) => None,
-            },
-            open: self.open,
-            // Not the lines under it that the rules add.
-            stopped: self.made.ties.stopped && at < own,
-            hand_off: None,
-            origin: self.message.clone(),
-            entry: Some(self.spot.id.clone()).filter(|id| !id.is_empty()),
+        self.shown.iter().enumerate().map(move |(at, thing)| {
+            let at = at.checked_sub(usize::from(self.stands.model.is_some()));
+            Laid {
+                what: LaidThing::Kept(thing),
+                // Work goes on in the block of the work above it.
+                begins_work: match thing {
+                    Thing::Item(_) => Some(false),
+                    Thing::Entry(_) => None,
+                },
+                open: at.is_some() && self.open,
+                // Not the lines under it that the rules add.
+                stopped: self.made.ties.stopped && at.is_some_and(|at| at < own),
+                hand_off: None,
+                origin: at.and_then(|_| self.message.clone()),
+                entry: at.map(|_| self.spot.id.clone()).filter(|id| !id.is_empty()),
+            }
         })
     }
 }

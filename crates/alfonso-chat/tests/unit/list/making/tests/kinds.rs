@@ -240,6 +240,16 @@ fn a_message_says_which_modules_changed_it() {
         fixture!("chat-list-changed-by-v1/simple.json"),
     ] {
         let told: Answer = serde_json::from_str(told).unwrap();
+        let mut bench = Bench::new();
+        bench.view = told.view;
+        assert_eq!(bench.held.opened(&told), Taken::Done);
+        bench.draw();
+        assert!(
+            bench
+                .making
+                .things()
+                .all(|thing| super::model_lines::divider(thing).is_none())
+        );
         let mut changed = Vec::new();
         for entry in told.entries {
             if entry.kind == Kind::Person {

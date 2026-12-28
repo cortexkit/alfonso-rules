@@ -1926,6 +1926,11 @@ list/message_withdrawn
     Mesaj bu Fonsoya ulaşmadan geri alındı.
 
 
+list/model_changed
+    Now ‹model›
+    Şimdi ‹model›
+
+
 list/moved
     This Fonso now lives on another computer, and this app can’t read its chat there yet.
     Bu Fonso artık başka bir bilgisayarda. Bu uygulama, Fonsonun sohbetini orada henüz okuyamıyor.

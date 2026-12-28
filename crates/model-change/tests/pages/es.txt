@@ -1,0 +1,250 @@
+[Reading]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Reading) Comprobando cuánto cuesta el cambio…
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Changing the effort of the same model]
+¿Cambiar el modelo de Fern a GPT-5.6 · xhigh?
+  (Cost) GPT-5.6 no tiene el nivel de razonamiento «xhigh». En su lugar, usa «high».
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    GPT-5.6 · high termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Reading again after a new turn]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Reading) Ha empezado un nuevo turno. Comprobando cuánto cuesta el cambio…
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Reading failed]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Problem) No se sabe cuánto cuesta el cambio.
+  [try_again] Volver a comprobar el coste
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[The answer has only an unknown cost]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Problem) No se sabe cuánto cuesta el cambio.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Changing a chat without a named Fonso]
+¿Cambiar el modelo de este chat a GPT-5.6?
+  (Cost) Se pierde lo que el modelo ha razonado hasta ahora, porque GPT-5.6 no puede leerlo. Lo que ha dicho y hecho se conserva.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Common and moment-specific costs]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) Se pierde lo que Fern ha razonado hasta ahora, porque GPT-5.6 no puede leerlo. Lo que ha dicho y hecho se conserva.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+    También se pierden los razonamientos sobre el trabajo en curso.
+    El chat se vuelve a leer una vez: hasta 654.000 tokens.
+    Primero se acorta el chat porque GPT-5.6 no puede leerlo entero de una vez.
+    GPT-5.6 no puede leer 3 imágenes y 2 archivos de este chat.
+    GPT-5.6 no tiene el nivel de razonamiento «xhigh». En su lugar, usa «high».
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+    El chat se vuelve a leer una vez: hasta 26.000 tokens.
+    GPT-5.6 no puede leer 1 imagen de este chat.
+  [cancel] Cancelar
+
+[Turn ended while the sheet was open]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) Se pierde lo que Fern ha razonado hasta ahora, porque GPT-5.6 no puede leerlo. Lo que ha dicho y hecho se conserva.
+  (Cost) El chat se vuelve a leer una vez: hasta 26.000 tokens.
+  (Cost) GPT-5.6 no puede leer 1 imagen de este chat.
+  [change] (filled) Cambiar a GPT-5.6
+  [cancel] Cancelar
+
+[Cost with a named plan]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez: hasta 654.000 tokens de tu suscripción de ChatGPT.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost with a named plan, of unknown size]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez, a cargo de tu suscripción de ChatGPT.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost with an unnamed plan]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez: hasta 654.000 tokens de tu suscripción.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost with an unnamed plan, of unknown size]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez, a cargo de tu suscripción.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost with a price]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez: hasta 654.000 tokens, alrededor de $3,20.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost with a price, of unknown size]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez, y lo pagas tú.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost paid by use with no price]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez: hasta 654.000 tokens, que pagas tú.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Cost paid by use with no price, of unknown size]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) El chat se vuelve a leer una vez, y lo pagas tú.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Unreadable files without pictures]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Cost) GPT-5.6 no puede leer 2 archivos de este chat.
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [cancel] Cancelar
+
+[Held by a limit with a reset time]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Holds) Este turno está en espera hasta que se restablezca el límite de Claude Opus 5.6. Restablecimiento: 18:00.
+  [now] (filled) Aplicar ahora
+    En vez de esperar, este turno se intenta ahora con GPT-5.6.
+    También se pierden los razonamientos sobre el trabajo en curso.
+  [after_turn] Aplicar cuando termine el turno
+    El turno queda en espera hasta esta hora: 18:00.
+  [cancel] Cancelar
+
+[Held by a limit without a reset time]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Holds) Este turno está en espera hasta que se restablezca el límite de Claude Opus 5.6.
+  [now] (filled) Aplicar ahora
+    En vez de esperar, este turno se intenta ahora con GPT-5.6.
+    También se pierden los razonamientos sobre el trabajo en curso.
+  [after_turn] Aplicar cuando termine el turno
+    El turno queda en espera hasta que se restablezca el límite.
+  [cancel] Cancelar
+
+[Unavailable at both moments]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Problem) GPT-5.6 no puede trabajar por ahora. La sesión de OpenAI ya no es válida.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    En el siguiente turno se probará con GPT-5.6.
+  [cancel] Cancelar
+
+[Unavailable at the next step only]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Problem) GPT-5.6 no puede trabajar por ahora. La sesión de OpenAI ya no es válida.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    En el siguiente turno se probará con GPT-5.6.
+  [cancel] Cancelar
+
+[Unavailable without a readable reason or a basis]
+¿Cambiar el modelo de Fern a GPT-5.6?
+  (Problem) GPT-5.6 no puede trabajar por ahora.
+  [after_turn] (filled) Aplicar cuando termine el turno
+    En el siguiente turno se probará con GPT-5.6.
+  [cancel] Cancelar
+
+[Failed row]
+No se cambió a GPT-5.6 · xhigh. La sesión de OpenAI ya no es válida. Se volverá a intentar en el siguiente turno.
+  [keep] Conservar Claude Opus 5.6
+
+[Failed change with a fresh reading]
+No se cambió a GPT-5.6
+  (Problem) La sesión de OpenAI ya no es válida.
+  (Cost) Se pierde lo que Fern ha razonado hasta ahora, porque GPT-5.6 no puede leerlo. Lo que ha dicho y hecho se conserva.
+  [now] Reintentar ahora
+    Primero termina el paso en curso.
+    También se pierden los razonamientos sobre el trabajo en curso.
+    El chat se vuelve a leer una vez: hasta 654.000 tokens.
+    Primero se acorta el chat porque GPT-5.6 no puede leerlo entero de una vez.
+    GPT-5.6 no puede leer 3 imágenes y 2 archivos de este chat.
+    GPT-5.6 no tiene el nivel de razonamiento «xhigh». En su lugar, usa «high».
+  [keep] Conservar Claude Opus 5.6
+  [close] Cerrar
+    Se volverá a intentar en el siguiente turno.
+
+[Failed change without a reason or a reading]
+No se cambió a GPT-5.6
+  (Problem) No se sabe por qué no se realizó el cambio.
+  (Problem) No se sabe cuánto cuesta el cambio.
+  [try_again] Volver a comprobar el coste
+  [keep] Conservar Claude Opus 5.6
+  [close] Cerrar
+    Se volverá a intentar en el siguiente turno.
+
+[Waiting for the end of the turn row]
+GPT-5.6 · xhigh cuando termine el turno
+  [keep] Conservar Claude Opus 5.6
+
+[Waiting for the end of the turn and reading the costs]
+GPT-5.6 cuando termine el turno
+  (Reading) Comprobando cuánto cuesta el cambio…
+  [keep] Conservar Claude Opus 5.6
+  [close] Cerrar
+
+[Waiting for the end of the turn, can apply at the next step]
+GPT-5.6 cuando termine el turno
+  [now] Aplicar ahora
+    Primero termina el paso en curso.
+  [keep] Conservar Claude Opus 5.6
+  [close] Cerrar
+
+[Waiting for the next step row]
+GPT-5.6 · xhigh a partir del siguiente paso
+  [keep] Conservar Claude Opus 5.6
+
+[Waiting for the next step]
+GPT-5.6 a partir del siguiente paso
+  [after_turn] Aplicar cuando termine el turno
+    Claude Opus 5.6 termina lo que está haciendo.
+  [keep] Conservar Claude Opus 5.6
+  [close] Cerrar

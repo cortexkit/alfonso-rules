@@ -42,11 +42,34 @@ pub(in crate::list) fn any(at: u32, dice: &mut Dice) -> Entry {
         _ => call(&id, at, "read", json!({"filePath": "/a.rs"})),
     };
     made.simple = dice.once_in(2);
+    model_at_random(&mut made, dice);
     if dice.once_in(6) && made.kind == Kind::Person {
         made.place = format!("~{id}");
         made.state = State::Waiting;
     }
     made
+}
+
+pub(in crate::list) fn model_at_random(entry: &mut Entry, dice: &mut Dice) {
+    if !matches!(
+        entry.kind,
+        Kind::Say | Kind::Passage | Kind::Thinking | Kind::Call
+    ) || entry.state == State::Writing
+    {
+        return;
+    }
+    let model = [None, Some("alpha"), Some("beta"), Some("gamma")][dice.below(4)];
+    if let Some(model) = model {
+        let step = entry.content.entry("step").or_insert_with(|| json!({}));
+        step["model"] = json!({"provider": "test", "model": model});
+        if step.get("modelFallback").is_some() {
+            // These fallback entries can be interleaved with other replies.
+            // Give each stamped one a step of its own.
+            entry.message = Some(entry.id.clone());
+            step["modelFallback"] =
+                json!({"requested": "test/beta", "answered": format!("test/{model}")});
+        }
+    }
 }
 
 #[test]

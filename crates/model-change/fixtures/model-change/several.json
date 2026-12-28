@@ -1,0 +1,73 @@
+{
+  "run_id": "run_example",
+  "basis": "  opaque/Ω:example  ",
+  "current": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "variant": "medium",
+    "service_tier": "standard"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-5-6",
+    "variant": "high",
+    "service_tier": "fast"
+  },
+  "ask": true,
+  "next_step": [
+    {
+      "code": "reasoning_lost",
+      "values": {}
+    },
+    {
+      "code": "cache_lost",
+      "values": {
+        "tokens_at_most": 653201
+      }
+    },
+    {
+      "code": "too_long",
+      "values": {
+        "tokens": 653201,
+        "limit_tokens": 400000
+      }
+    },
+    {
+      "code": "turn_reasoning_lost",
+      "values": {}
+    },
+    {
+      "code": "effort_replaced",
+      "values": {
+        "from": "xhigh",
+        "to": "high"
+      }
+    },
+    {
+      "code": "attachments_unreadable",
+      "values": {
+        "pictures": 3,
+        "documents": 2
+      }
+    }
+  ],
+  "next_run": [
+    {
+      "code": "reasoning_lost",
+      "values": {}
+    },
+    {
+      "code": "cache_lost",
+      "values": {
+        "tokens_at_most": 25101
+      }
+    },
+    {
+      "code": "attachments_unreadable",
+      "values": {
+        "pictures": 1,
+        "documents": 0
+      }
+    }
+  ]
+}

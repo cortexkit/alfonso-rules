@@ -43,9 +43,10 @@ const ROW_ONLY: [&str; 11] = [
 const PART_ONLY: [&str; 3] = ["type", "partKey", "order"];
 
 /// What says something of a whole reply.
-const STEP: [&str; 6] = [
+const STEP: [&str; 7] = [
     "completedAtMs",
     "completion",
+    "model",
     "modelFallback",
     "runnerEntry",
     "replyMethod",

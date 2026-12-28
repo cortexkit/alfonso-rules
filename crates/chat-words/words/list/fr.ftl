@@ -1,6 +1,8 @@
 unreadable_part = Cette partie de la discussion ne peut pas être lue.
 unsupported_part = Cette version d’Alfonso ne peut pas afficher ce contenu.
 failed_no_reply = Échec, pas de réponse
+# A divider where another AI model starts replying, not an instruction. $model is its unchanged name.
+model_changed = Désormais : { $model }
 stopped_without_part = Réponse arrêtée. Le modèle n’a pas reçu cette partie de la réponse.
 stands_still = Aucun nouveau message n’arrive pour le moment. L’application réessaie.
 cannot_reach_views = « { -chat-views } » est injoignable pour le moment.

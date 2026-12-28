@@ -163,9 +163,19 @@ fn how_calls_ended(recorded: &str, unanswered: &[&str]) -> Vec<(bool, Option<Str
     let mut bench = Bench::new();
     assert_eq!(bench.held.opened(&told.opened), Taken::Done);
     bench.draw();
+    let no_dividers = |bench: &Bench| {
+        assert!(
+            bench
+                .making
+                .things()
+                .all(|thing| super::model_lines::divider(thing).is_none())
+        );
+    };
+    no_dividers(&bench);
     for notice in &told.notices {
         assert_eq!(bench.held.noticed(notice), Taken::Done);
         bench.draw();
+        no_dividers(&bench);
         for (key, failed, _) in calls(&bench) {
             let answered = !unanswered.iter().any(|call| key.contains(call));
             assert!(answered || !failed, "{key} failed at {:?}", notice.as_of);

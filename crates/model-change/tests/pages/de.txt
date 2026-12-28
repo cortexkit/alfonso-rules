@@ -1,0 +1,250 @@
+[Reading]
+Bei Fern zu GPT-5.6 wechseln?
+  (Reading) Die Kosten des Wechsels werden geprüft…
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Changing the effort of the same model]
+Bei Fern zu GPT-5.6 · xhigh wechseln?
+  (Cost) GPT-5.6 gibt es nicht mit dem Denkaufwand „xhigh“. Stattdessen wird „high“ verwendet.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    GPT-5.6 · high schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Reading again after a new turn]
+Bei Fern zu GPT-5.6 wechseln?
+  (Reading) Eine neue Antwort hat begonnen. Die Kosten des Wechsels werden geprüft…
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Reading failed]
+Bei Fern zu GPT-5.6 wechseln?
+  (Problem) Was der Wechsel kostet, ist nicht bekannt.
+  [try_again] Kosten erneut prüfen
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[The answer has only an unknown cost]
+Bei Fern zu GPT-5.6 wechseln?
+  (Problem) Was der Wechsel kostet, ist nicht bekannt.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Changing a chat without a named Fonso]
+In diesem Chat zu GPT-5.6 wechseln?
+  (Cost) Die bisherigen Gedanken des Modells gehen verloren, weil GPT-5.6 sie nicht lesen kann. Was gesagt und getan wurde, bleibt erhalten.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Common and moment-specific costs]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Die bisherigen Gedanken von Fern gehen verloren, weil GPT-5.6 sie nicht lesen kann. Was gesagt und getan wurde, bleibt erhalten.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+    Auch die Gedanken zur laufenden Arbeit gehen verloren.
+    Der Chat wird einmal neu gelesen: bis zu 654.000 Token.
+    Der Chat wird zuerst gekürzt, weil GPT-5.6 nicht alles auf einmal lesen kann.
+    GPT-5.6 kann 3 Bilder und 2 Dateien in diesem Chat nicht lesen.
+    GPT-5.6 gibt es nicht mit dem Denkaufwand „xhigh“. Stattdessen wird „high“ verwendet.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+    Der Chat wird einmal neu gelesen: bis zu 26.000 Token.
+    GPT-5.6 kann 1 Bild in diesem Chat nicht lesen.
+  [cancel] Abbrechen
+
+[Turn ended while the sheet was open]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Die bisherigen Gedanken von Fern gehen verloren, weil GPT-5.6 sie nicht lesen kann. Was gesagt und getan wurde, bleibt erhalten.
+  (Cost) Der Chat wird einmal neu gelesen: bis zu 26.000 Token.
+  (Cost) GPT-5.6 kann 1 Bild in diesem Chat nicht lesen.
+  [change] (filled) Zu GPT-5.6 wechseln
+  [cancel] Abbrechen
+
+[Cost with a named plan]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen: bis zu 654.000 Token aus deinem Abo für ChatGPT.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost with a named plan, of unknown size]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen. Das geht von deinem Abo für ChatGPT ab.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost with an unnamed plan]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen: bis zu 654.000 Token aus deinem Abo.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost with an unnamed plan, of unknown size]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen. Das geht von deinem Abo ab.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost with a price]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen: bis zu 654.000 Token, etwa $3,20.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost with a price, of unknown size]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen. Dafür bezahlst du.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost paid by use with no price]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen: bis zu 654.000 Token, für die du bezahlst.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Cost paid by use with no price, of unknown size]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) Der Chat wird einmal neu gelesen. Dafür bezahlst du.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Unreadable files without pictures]
+Bei Fern zu GPT-5.6 wechseln?
+  (Cost) GPT-5.6 kann 2 Dateien in diesem Chat nicht lesen.
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [cancel] Abbrechen
+
+[Held by a limit with a reset time]
+Bei Fern zu GPT-5.6 wechseln?
+  (Holds) Diese Antwort wartet darauf, dass das Limit für Claude Opus 5.6 zurückgesetzt wird. Zeitpunkt: 18:00.
+  [now] (filled) Jetzt anwenden
+    Die Antwort wartet nicht länger, sondern wird jetzt mit GPT-5.6 versucht.
+    Auch die Gedanken zur laufenden Arbeit gehen verloren.
+  [after_turn] Nach dieser Antwort anwenden
+    Die Antwort wartet bis 18:00.
+  [cancel] Abbrechen
+
+[Held by a limit without a reset time]
+Bei Fern zu GPT-5.6 wechseln?
+  (Holds) Diese Antwort wartet darauf, dass das Limit für Claude Opus 5.6 zurückgesetzt wird.
+  [now] (filled) Jetzt anwenden
+    Die Antwort wartet nicht länger, sondern wird jetzt mit GPT-5.6 versucht.
+    Auch die Gedanken zur laufenden Arbeit gehen verloren.
+  [after_turn] Nach dieser Antwort anwenden
+    Die Antwort wartet, bis das Limit zurückgesetzt wird.
+  [cancel] Abbrechen
+
+[Unavailable at both moments]
+Bei Fern zu GPT-5.6 wechseln?
+  (Problem) GPT-5.6 kann gerade nicht arbeiten: Die Anmeldung für OpenAI gilt nicht mehr.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Bei der nächsten Antwort wird es mit GPT-5.6 versucht.
+  [cancel] Abbrechen
+
+[Unavailable at the next step only]
+Bei Fern zu GPT-5.6 wechseln?
+  (Problem) GPT-5.6 kann gerade nicht arbeiten: Die Anmeldung für OpenAI gilt nicht mehr.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Bei der nächsten Antwort wird es mit GPT-5.6 versucht.
+  [cancel] Abbrechen
+
+[Unavailable without a readable reason or a basis]
+Bei Fern zu GPT-5.6 wechseln?
+  (Problem) GPT-5.6 kann gerade nicht arbeiten.
+  [after_turn] (filled) Nach dieser Antwort anwenden
+    Bei der nächsten Antwort wird es mit GPT-5.6 versucht.
+  [cancel] Abbrechen
+
+[Failed row]
+Nicht zu GPT-5.6 · xhigh gewechselt: Die Anmeldung für OpenAI gilt nicht mehr. Bei der nächsten Antwort wird es erneut versucht.
+  [keep] Claude Opus 5.6 beibehalten
+
+[Failed change with a fresh reading]
+Nicht zu GPT-5.6 gewechselt
+  (Problem) Die Anmeldung für OpenAI gilt nicht mehr.
+  (Cost) Die bisherigen Gedanken von Fern gehen verloren, weil GPT-5.6 sie nicht lesen kann. Was gesagt und getan wurde, bleibt erhalten.
+  [now] Jetzt erneut versuchen
+    Zuerst wird der laufende Schritt abgeschlossen.
+    Auch die Gedanken zur laufenden Arbeit gehen verloren.
+    Der Chat wird einmal neu gelesen: bis zu 654.000 Token.
+    Der Chat wird zuerst gekürzt, weil GPT-5.6 nicht alles auf einmal lesen kann.
+    GPT-5.6 kann 3 Bilder und 2 Dateien in diesem Chat nicht lesen.
+    GPT-5.6 gibt es nicht mit dem Denkaufwand „xhigh“. Stattdessen wird „high“ verwendet.
+  [keep] Claude Opus 5.6 beibehalten
+  [close] Schließen
+    Bei der nächsten Antwort wird es erneut versucht.
+
+[Failed change without a reason or a reading]
+Nicht zu GPT-5.6 gewechselt
+  (Problem) Warum der Wechsel nicht geklappt hat, ist nicht bekannt.
+  (Problem) Was der Wechsel kostet, ist nicht bekannt.
+  [try_again] Kosten erneut prüfen
+  [keep] Claude Opus 5.6 beibehalten
+  [close] Schließen
+    Bei der nächsten Antwort wird es erneut versucht.
+
+[Waiting for the end of the turn row]
+GPT-5.6 · xhigh nach dieser Antwort
+  [keep] Claude Opus 5.6 beibehalten
+
+[Waiting for the end of the turn and reading the costs]
+GPT-5.6 nach dieser Antwort
+  (Reading) Die Kosten des Wechsels werden geprüft…
+  [keep] Claude Opus 5.6 beibehalten
+  [close] Schließen
+
+[Waiting for the end of the turn, can apply at the next step]
+GPT-5.6 nach dieser Antwort
+  [now] Jetzt anwenden
+    Zuerst wird der laufende Schritt abgeschlossen.
+  [keep] Claude Opus 5.6 beibehalten
+  [close] Schließen
+
+[Waiting for the next step row]
+GPT-5.6 · xhigh ab dem nächsten Schritt
+  [keep] Claude Opus 5.6 beibehalten
+
+[Waiting for the next step]
+GPT-5.6 ab dem nächsten Schritt
+  [after_turn] Nach dieser Antwort anwenden
+    Claude Opus 5.6 schließt die laufende Arbeit ab.
+  [keep] Claude Opus 5.6 beibehalten
+  [close] Schließen

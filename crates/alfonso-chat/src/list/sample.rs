@@ -59,10 +59,11 @@ use rows::{Row, first_place, is_given, parts, riders, word};
 
 /// What a page says of the chat as a whole, by the names that the entry `chat`
 /// has for it, too.
-const OF_THE_CHAT: [&str; 14] = [
+const OF_THE_CHAT: [&str; 15] = [
     "lastRun",
     "sender",
     "model",
+    "modelChange",
     "serviceTier",
     "fallback",
     "acceptsAttachments",

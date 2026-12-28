@@ -3,7 +3,8 @@
 
 use super::*;
 use crate::list::making::About;
-use crate::list::making::tests::made_up::any;
+use crate::list::making::tests::made_up::{any, model_at_random};
+use crate::list::sample::Sample;
 
 const PIECES: [&str; 10] = [
     "word ",
@@ -96,6 +97,7 @@ impl World {
             new.message = Some(format!("m{}", at / 4));
         }
         new.simple = self.dice.once_in(2);
+        model_at_random(&mut new, &mut self.dice);
         new
     }
 
@@ -269,7 +271,14 @@ impl World {
             22 => self.pane.thinking = self.dice.once_in(2),
             23 => {
                 let ends = self.dice.once_in(2);
-                self.pane.ending = ends.then(|| ended("You stopped it."));
+                self.pane.ending = ends.then(|| {
+                    // The view's bottom spacer already has the key `end`.
+                    Arc::new(Item::Line(line(
+                        "run-ending:sample".into(),
+                        LineTone::Stopped,
+                        "You stopped it.".into(),
+                    )))
+                });
             }
             24 => self.goes_over(),
             _ => self.pane.now += Duration::from_millis(600),
@@ -294,6 +303,7 @@ impl Pane {
 #[test]
 fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
     let (mut waited, mut behind, mut apart, mut lonely) = (0, 0, 0, 0);
+    let mut model_changes = 0;
     for case in 0..100 {
         let mut world = World::new(case);
         for _ in 0..80 {
@@ -302,12 +312,14 @@ fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
                 world.pane.around = None;
             }
             waited += usize::from(world.pane.looks().due.is_some());
+            model_changes += world.pane.check_model_lines();
             let stretch = world.pane.stretch();
             let held: usize = stretch.iter().map(|run| run.entries.len()).sum();
             behind += usize::from(world.pane.shows().len() < held);
             apart += usize::from(world.pane.shown.below() == Edge::More);
             let frames = [0, 0, 1, 3, 10][world.dice.below(5)];
             world.pane.plays(frames);
+            model_changes += world.pane.check_model_lines();
         }
         // Everything ends, and the pane stands at the end of a whole chat.
         let open = world
@@ -326,9 +338,172 @@ fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
     }
     let often = waited > 500 && behind > 500 && apart > 100 && lonely > 100;
     assert!(often, "{waited} {behind} {apart} {lonely}");
+    assert!(model_changes > 100, "only {model_changes} model changes");
+}
+
+#[test]
+fn skipped_ordinals_in_one_stretch_keep_the_models_comparable() {
+    let noted = |mut entry: Entry, ordinal, model| {
+        entry.ordinal = Some(ordinal);
+        entry.content.insert(
+            "step".into(),
+            json!({"model": {"provider": "test", "model": model}}),
+        );
+        entry
+    };
+    let pane = Pane::of(vec![
+        noted(call("first#0", 2, "read", json!({})), 2, "alpha"),
+        noted(call("second#0", 4, "read", json!({})), 4, "beta"),
+        noted(reply("last#0", 6, "Done."), 6, "beta"),
+    ]);
+    let (_, _, rows) = pane
+        .levels
+        .iter()
+        .find(|(level, _, _)| *level == Level::Everything)
+        .unwrap();
+    let changes: Vec<_> = rows
+        .iter()
+        .enumerate()
+        .filter_map(|(i, row)| {
+            let steps::What::Item(item) = &row.what else {
+                return None;
+            };
+            match &**item {
+                Item::Line(line) if line.tone == LineTone::Model && line.models.is_none() => {
+                    Some((
+                        line.id.as_str(),
+                        line.text.as_str(),
+                        rows[i + 1].key.as_ref(),
+                    ))
+                }
+                _ => None,
+            }
+        })
+        .collect();
+    assert_eq!(
+        changes,
+        [("model-change:second", "Now Beta", "second#0:call")]
+    );
+}
+
+#[test]
+fn a_page_gap_prevents_comparison_until_the_stretches_meet() {
+    let reply = |id, model| {
+        json!({"messageId": id, "role": "assistant", "replyMethod": "text",
+        "model": {"provider": "test", "model": model}, "parts": [{"type": "text", "text": "A reply."}]})
+    };
+    let page = Sample::checked(&json!({"messages": [
+        reply("first", "alpha"),
+        {"messageId": "question", "role": "user", "parts": [{"type": "text", "text": "Go on."}]},
+        reply("last", "beta"),
+    ]}));
+    let entries = page.opening().entries;
+    let older = entries
+        .iter()
+        .find(|entry| entry.message.as_deref() == Some("first"))
+        .unwrap();
+    let middle = entries
+        .iter()
+        .find(|entry| entry.message.as_deref() == Some("question"))
+        .unwrap();
+    let newest = entries
+        .iter()
+        .find(|entry| entry.message.as_deref() == Some("last"))
+        .unwrap();
+    let mut pane = Pane::new();
+    pane.opens(Some("0000000003"), vec![newest.clone()]);
+    pane.looks();
+    pane.reads(None, Some("0000000002"), vec![older.clone()]);
+    pane.looks();
+    assert_eq!(pane.check_model_lines(), 0);
+
+    pane.reads(Some("0000000002"), Some("0000000003"), vec![middle.clone()]);
+    pane.looks();
+    assert_eq!(
+        pane.keys(),
+        [
+            "first#k0:passage",
+            "question:person",
+            "model-change:last",
+            "last#k0:passage"
+        ]
+    );
+    pane.opens(Some("0000000003"), vec![newest.clone()]);
+    pane.looks();
+    assert_eq!(pane.check_model_lines(), 1);
+    assert_eq!(pane.keys()[2], "model-change:last");
 }
 
 impl Pane {
+    /// Walk the visible stretch from the top, resetting at an unknown reply.
+    /// The generated catalog ids have three known display names.
+    fn check_model_lines(&self) -> usize {
+        let shown = self.shows();
+        let mut expected = Vec::new();
+        let mut last = None;
+        let mut last_step = None;
+        for entry in &shown {
+            if !matches!(
+                entry.kind,
+                Kind::Say | Kind::Passage | Kind::Thinking | Kind::Call
+            ) {
+                continue;
+            }
+            if matches!(entry.kind, Kind::Passage | Kind::Thinking)
+                && entry.text().unwrap_or_default().trim().is_empty()
+            {
+                continue;
+            }
+            let step = entry.message.as_deref().unwrap();
+            if last_step == Some(step) {
+                continue;
+            }
+            last_step = Some(step);
+            let meta = entry.content.get("step");
+            let recorded = meta.and_then(|meta| meta["model"]["model"].as_str());
+            let name = match recorded {
+                None => None,
+                Some(_)
+                    if meta
+                        .is_some_and(|meta| meta["modelFallback"]["requested"] == "test/beta") =>
+                {
+                    Some("Now Beta")
+                }
+                Some("alpha") => Some("Now Alpha"),
+                Some("beta") => Some("Now Beta"),
+                Some("gamma") => Some("Now Gamma"),
+                Some(other) => panic!("unexpected model in the generated chat: {other}"),
+            };
+            if let Some(name) = name
+                && last.is_some_and(|before| before != name)
+            {
+                expected.push((
+                    format!("model-change:{step}"),
+                    name,
+                    Some(entry.id.as_str()),
+                ));
+            }
+            last = name;
+        }
+        let mut parts = self.shown.making().parts().iter().peekable();
+        let mut actual = Vec::new();
+        while let Some(part) = parts.next() {
+            if let Thing::Item(item) = &part.what
+                && let Item::Line(line) = &**item
+                && line.tone == LineTone::Model
+                && line.models.is_none()
+            {
+                actual.push((
+                    line.id.clone(),
+                    line.text.as_str(),
+                    parts.peek().and_then(|next| next.entry.as_deref()),
+                ));
+            }
+        }
+        same("model changes in the visible stretch", &actual, &expected);
+        expected.len()
+    }
+
     /// The rules in the test know a pane's place only by its entry.
     fn around_is_gone(&self) -> bool {
         let around = self.around.as_ref();

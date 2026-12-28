@@ -121,6 +121,116 @@ fn each_recorded_state_says_what_it_is_named_after() {
 }
 
 #[test]
+fn a_picked_model_that_waits_stands_beside_the_one_that_runs() {
+    let change = json!({
+        "running": {"provider": "one", "model": "small", "variant": "high", "serviceTier": "fast"},
+        "from": "next_run",
+        "sinceMs": 5,
+    });
+    let desk = Desk::of(&with(state("working"), "modelChange", change));
+    let change = desk.now.model_change.as_ref().unwrap();
+    assert_eq!(change.running.model, "small");
+    assert_eq!(change.running.service_tier.as_deref(), Some("fast"));
+    assert_eq!(change.from, model_change::ModelFrom::NextRun);
+    assert_eq!(change.failed, None);
+    assert!(Desk::of(&state("working")).now.model_change.is_none());
+
+    // One that can't be read costs nothing else, and is logged.
+    let mut desk = Desk::new();
+    let logged = capture(|| {
+        let broken = with(state("working"), "modelChange", json!({"from": "next_run"}));
+        desk.tell(&broken, &[], Some(RECEIVED));
+    });
+    assert_eq!(logged.len(), 1);
+    assert!(desk.now.model_change.is_none() && desk.now.in_turn());
+}
+
+#[test]
+fn the_recorded_changes_name_the_running_model_the_moment_and_what_went_wrong() {
+    use model_change::ModelFrom;
+    let recorded = |answer: &str| {
+        let answer: Value = serde_json::from_str(answer).unwrap();
+        let entries = answer["entries"].as_array().unwrap();
+        let chat = entries.iter().find(|entry| entry["kind"] == "chat");
+        Desk::of(&chat.unwrap()["content"]).now
+    };
+    for (answer, running, tier, effort, from) in [
+        (
+            fixture!("chat-list-model-change-v1/waiting.json"),
+            "blue",
+            Some("fast"),
+            None,
+            ModelFrom::NextStep,
+        ),
+        (
+            fixture!("chat-list-model-change-v1/failed.json"),
+            "blue",
+            Some("fast"),
+            None,
+            ModelFrom::NextRun,
+        ),
+        // Only its effort changes.
+        (
+            fixture!("chat-list-model-change-v1/effort.json"),
+            "green",
+            None,
+            Some("low"),
+            ModelFrom::NextRun,
+        ),
+    ] {
+        let now = recorded(answer);
+        assert_eq!(now.model.as_ref().unwrap().model, "green");
+        let change = now.model_change.as_ref().unwrap();
+        assert_eq!(change.running.model, running);
+        assert_eq!(change.running.service_tier.as_deref(), tier);
+        assert_eq!(change.running.variant.as_deref(), effort);
+        assert_eq!(change.from, from);
+        let has_failed = answer == fixture!("chat-list-model-change-v1/failed.json");
+        assert_eq!(change.failed.is_some(), has_failed);
+        let causes = change.failed.iter().flat_map(|failed| &failed.causes);
+        assert_eq!(causes.count(), usize::from(has_failed));
+    }
+    let none = recorded(fixture!("chat-list-model-change-v1/none.json"));
+    assert!(none.model_change.is_none() && none.model.is_some());
+}
+
+#[test]
+fn the_turn_that_a_new_model_would_change_is_the_one_that_runs() {
+    use model_change::Turn;
+    let turn = |content: &Value| Desk::of(content).now.turn_to_change();
+    let running = Some("r1".to_owned());
+    assert_eq!(turn(&state("done")), Turn::None);
+    let runs = Turn::Running {
+        run_id: running.clone(),
+    };
+    assert_eq!(turn(&state("working")), runs);
+    // The chat works already, and its newest run isn't told yet.
+    let mut early = state("done");
+    early["activity"] = state("working")["activity"].clone();
+    assert_eq!(turn(&early), Turn::Running { run_id: None });
+
+    let paused = |run: Value| with(state("working"), "lastRun", run);
+    let limit = paused(json!({
+        "runId": "r1", "state": "paused", "reason": "account_limit", "resumeNotBeforeMs": 90,
+    }));
+    let waits = |resets_at_ms| Turn::WaitingForLimit {
+        run_id: running.clone(),
+        resets_at_ms,
+    };
+    assert_eq!(turn(&limit), waits(Some(90)));
+    let named = paused(json!({
+        "runId": "r1", "state": "active",
+        "awaits": {"party": "runner", "reason": "account_limit", "sinceMs": 1, "nextMs": 80},
+    }));
+    assert_eq!(turn(&named), waits(Some(80)));
+    let unnamed = paused(json!({"runId": "r1", "state": "paused", "reason": "account_limit"}));
+    assert_eq!(turn(&unnamed), waits(None));
+    // Another model doesn't help against a limit of the person's own.
+    let spending = paused(json!({"runId": "r1", "state": "paused", "reason": "spend_limit"}));
+    assert_eq!(turn(&spending), runs);
+}
+
+#[test]
 fn stop_everything_is_a_separate_choice_from_stopping_the_turn() {
     for (recording, interrupt, all) in [
         (

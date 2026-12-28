@@ -1926,6 +1926,11 @@ list/message_withdrawn
     Le message n’est pas parvenu à ce Fonso : son envoi a été annulé.
 
 
+list/model_changed
+    Now ‹model›
+    Désormais : ‹model›
+
+
 list/moved
     This Fonso now lives on another computer, and this app can’t read its chat there yet.
     Ce Fonso se trouve maintenant sur un autre ordinateur, et cette application ne peut pas encore y lire sa discussion.

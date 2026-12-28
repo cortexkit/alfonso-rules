@@ -1926,6 +1926,11 @@ list/message_withdrawn
     Die Nachricht wurde zurückgeholt, bevor sie bei diesem Fonso ankam.
 
 
+list/model_changed
+    Now ‹model›
+    Jetzt ‹model›
+
+
 list/moved
     This Fonso now lives on another computer, and this app can’t read its chat there yet.
     Dieser Fonso ist jetzt auf einem anderen Computer, und diese App kann seinen Chat dort noch nicht lesen.

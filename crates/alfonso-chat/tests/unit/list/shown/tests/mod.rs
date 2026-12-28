@@ -399,7 +399,11 @@ impl Pane {
         for part in making.parts().iter() {
             // The turn's end is no entry. It goes when a new turn begins.
             let Some(entry) = part.entry.as_deref() else {
-                assert_eq!(&*part.key, "end");
+                let ending = self
+                    .ending
+                    .as_ref()
+                    .is_some_and(|item| item.id() == &*part.key);
+                assert!(ending || part.key.starts_with("model-change:"));
                 continue;
             };
             now.keys.push(part.key.clone());

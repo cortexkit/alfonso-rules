@@ -22,6 +22,7 @@
 | [`alfonso-chat-facts`](crates/chat-facts) | What a chat's records say: messages, calls, activity, limits and time | `alfonso-chat`, `alfonso-chat-rows` |
 | [`chat-words`](crates/chat-words) | The app’s own words in a chat: dates and times, waits, steps, folded work and the list | `alfonso-chat` and the chat rule crates |
 | [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
+| [`model-change`](crates/model-change) | What a model change costs, when the person can apply it, and the words for the sheet and the waiting row | iPhone, Android, computers |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
@@ -58,6 +59,12 @@ id, so a face or symbol can stand beside it. Use the sentence's language to draw
 even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It is drawn
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Moving to 0.37.0
+
+**Changing models during a turn can show the costs before you choose.** For example, the new model may need to read the conversation again without the old model’s thoughts. Apply the change from the next model request or after the turn ends; all three apps use the same rules and words.
+
+**“Now GPT-5.6” marks where a different model starts replying.** An empty attempt, such as a refusal with no reply, does not change the model shown. A tool call counts even without text. Draw the standalone row with `LineTone::Model`; it has no fallback details. Keep passing catalog names through `Outside::model` and notifying the chat when those answers change.
 
 ### Moving to 0.36.0
 

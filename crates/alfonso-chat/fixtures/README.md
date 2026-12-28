@@ -12,6 +12,8 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-changed-by-v1` | Chat Views | `chat-list-changed-by-v1` (recording version) |
 | `chat-list-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-kept-ends-v2` | Chat Views | the same |
+| `chat-list-model-change-v1` | Chat Views | Preview from an invented chat, before the tagged recording |
+| `chat-list-model-preview` | Chat Views | Preview from an invented chat, before the tagged recording |
 | `chat-list-played-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-queued-refusals-v1-pretag` | Chat Views | `chat-list-queued-refusals-v1` (before tagging) |
 | `chat-list-stop-all-v1-pretag` | Chat Views | `chat-list-stop-all-v1` (before tagging) |

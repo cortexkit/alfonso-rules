@@ -1,0 +1,275 @@
+{
+  "asOf": 11,
+  "atMs": 1797940800000,
+  "entries": [
+    {
+      "atMs": 1700000000001,
+      "content": {
+        "network": "unknown",
+        "parts": [
+          {
+            "partIndex": 0,
+            "partKey": "0",
+            "text": "A made-up question.",
+            "type": "text"
+          }
+        ],
+        "text": "A made-up question."
+      },
+      "id": "source-1",
+      "kind": "person",
+      "message": "source-1",
+      "ordinal": 1,
+      "place": "0000000001.00000",
+      "rev": 1,
+      "simple": true
+    },
+    {
+      "atMs": 1700000000002,
+      "content": {
+        "final": true,
+        "network": "unknown",
+        "partIndex": 0,
+        "step": {
+          "completedAtMs": 1700000000002,
+          "model": {
+            "model": "claude-sonnet-5",
+            "provider": "anthropic"
+          }
+        },
+        "text": "A made-up answer."
+      },
+      "id": "source-2#k0",
+      "kind": "passage",
+      "message": "source-2",
+      "ordinal": 2,
+      "part": "0",
+      "place": "0000000002.00001",
+      "rev": 2,
+      "simple": true
+    },
+    {
+      "atMs": 1700000000003,
+      "content": {
+        "network": "unknown",
+        "parts": [
+          {
+            "partIndex": 0,
+            "partKey": "0",
+            "text": "Another one.",
+            "type": "text"
+          }
+        ],
+        "text": "Another one."
+      },
+      "id": "source-3",
+      "kind": "person",
+      "message": "source-3",
+      "ordinal": 3,
+      "place": "0000000003.00000",
+      "rev": 3,
+      "simple": true
+    },
+    {
+      "atMs": 1700000000004,
+      "content": {
+        "final": true,
+        "network": "unknown",
+        "partIndex": 0,
+        "step": {
+          "completedAtMs": 1700000000004
+        },
+        "text": "An answer from long ago."
+      },
+      "id": "source-4#k0",
+      "kind": "passage",
+      "message": "source-4",
+      "ordinal": 4,
+      "part": "0",
+      "place": "0000000004.00001",
+      "rev": 4,
+      "simple": true
+    },
+    {
+      "atMs": 1798054541177,
+      "content": {
+        "network": "unknown",
+        "parts": [
+          {
+            "partIndex": 0,
+            "partKey": "0",
+            "text": "Question one.",
+            "type": "text"
+          }
+        ],
+        "sentBy": {
+          "module": "prefrontal-core"
+        },
+        "text": "Question one."
+      },
+      "id": "gde0396ea725a786b.16",
+      "kind": "arrival",
+      "message": "gde0396ea725a786b.16",
+      "ordinal": 5,
+      "place": "0000000005.00000",
+      "rev": 5,
+      "turn": "one"
+    },
+    {
+      "atMs": 1,
+      "content": {
+        "final": true,
+        "network": "unknown",
+        "partIndex": 0,
+        "step": {
+          "completedAtMs": 1,
+          "model": {
+            "model": "claude-opus-5",
+            "provider": "anthropic"
+          }
+        },
+        "text": "Claude's answer."
+      },
+      "id": "gde0396ea725a786b.17#k0",
+      "kind": "passage",
+      "message": "gde0396ea725a786b.17",
+      "ordinal": 6,
+      "part": "0",
+      "place": "0000000006.00001",
+      "rev": 6,
+      "simple": true,
+      "turn": "one"
+    },
+    {
+      "atMs": 1798054541207,
+      "content": {
+        "network": "unknown",
+        "parts": [
+          {
+            "partIndex": 0,
+            "partKey": "0",
+            "text": "Question two.",
+            "type": "text"
+          }
+        ],
+        "sentBy": {
+          "module": "prefrontal-core"
+        },
+        "text": "Question two."
+      },
+      "id": "gde0396ea725a786b.25",
+      "kind": "arrival",
+      "message": "gde0396ea725a786b.25",
+      "ordinal": 7,
+      "place": "0000000007.00000",
+      "rev": 7,
+      "turn": "two"
+    },
+    {
+      "atMs": 1,
+      "content": {
+        "final": true,
+        "network": "unknown",
+        "partIndex": 0,
+        "step": {
+          "completedAtMs": 1,
+          "model": {
+            "model": "gpt-5.6",
+            "provider": "openai"
+          }
+        },
+        "text": "An answer after the change."
+      },
+      "id": "gde0396ea725a786b.26#k0",
+      "kind": "passage",
+      "message": "gde0396ea725a786b.26",
+      "ordinal": 8,
+      "part": "0",
+      "place": "0000000008.00001",
+      "rev": 8,
+      "simple": true,
+      "turn": "two"
+    },
+    {
+      "atMs": 1798054541216,
+      "content": {
+        "network": "unknown",
+        "parts": [
+          {
+            "partIndex": 0,
+            "partKey": "0",
+            "text": "Question three.",
+            "type": "text"
+          }
+        ],
+        "sentBy": {
+          "module": "prefrontal-core"
+        },
+        "text": "Question three."
+      },
+      "id": "gde0396ea725a786b.34",
+      "kind": "arrival",
+      "message": "gde0396ea725a786b.34",
+      "ordinal": 9,
+      "place": "0000000009.00000",
+      "rev": 9,
+      "turn": "three"
+    },
+    {
+      "atMs": 1,
+      "content": {
+        "final": true,
+        "network": "unknown",
+        "partIndex": 0,
+        "step": {
+          "completedAtMs": 1,
+          "model": {
+            "model": "claude-opus-4-8",
+            "provider": "anthropic"
+          },
+          "modelFallback": {
+            "answered": "anthropic/claude-opus-4-8",
+            "by": "client",
+            "cause": "refused_here",
+            "requested": "anthropic/claude-fable-5-1"
+          }
+        },
+        "text": "The fallback's answer."
+      },
+      "id": "gde0396ea725a786b.35#k0",
+      "kind": "passage",
+      "message": "gde0396ea725a786b.35",
+      "ordinal": 10,
+      "part": "0",
+      "place": "0000000010.00001",
+      "rev": 10,
+      "simple": true,
+      "turn": "three"
+    },
+    {
+      "content": {
+        "acceptedModalities": [
+          "image",
+          "pdf"
+        ],
+        "acceptsAttachments": true,
+        "attachments": {
+          "maxFiles": 4,
+          "maxImages": 4
+        },
+        "harness": "broca",
+        "incarnation": "inc-a"
+      },
+      "id": "chat",
+      "kind": "chat",
+      "place": "~~",
+      "rev": 11,
+      "simple": true
+    }
+  ],
+  "log": "inc-a:7",
+  "stretches": [
+    {}
+  ],
+  "view": "full"
+}

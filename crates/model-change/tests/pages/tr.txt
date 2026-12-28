@@ -1,0 +1,250 @@
+[Reading]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Reading) Değişikliğin neye mal olacağı kontrol ediliyor…
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Changing the effort of the same model]
+Fern için GPT-5.6 · xhigh modeline geçilsin mi?
+  (Cost) GPT-5.6 modelinde “xhigh” düşünme düzeyi yok. Onun yerine “high” kullanılır.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    GPT-5.6 · high yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Reading again after a new turn]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Reading) Yeni bir yanıt başladı. Değişikliğin neye mal olacağı kontrol ediliyor…
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Reading failed]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Problem) Değişikliğin neye mal olacağı bilinmiyor.
+  [try_again] Maliyeti yeniden kontrol et
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[The answer has only an unknown cost]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Problem) Değişikliğin neye mal olacağı bilinmiyor.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Changing a chat without a named Fonso]
+Bu sohbet için GPT-5.6 modeline geçilsin mi?
+  (Cost) Modelin şimdiye kadarki düşünceleri, GPT-5.6 bunları okuyamadığı için kaybolur. Söyledikleri ve yaptıkları kalır.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Common and moment-specific costs]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Fern adlı Fonsonun şimdiye kadarki düşünceleri, GPT-5.6 bunları okuyamadığı için kaybolur. Söyledikleri ve yaptıkları kalır.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+    Devam eden işle ilgili düşünceler de kaybolur.
+    Sohbet bir kez daha okunur: en fazla 654.000 token.
+    GPT-5.6 sohbetin tamamını bir kerede okuyamadığı için önce sohbet kısaltılır.
+    GPT-5.6 bu sohbetteki 3 resmi ve 2 dosyayı okuyamaz.
+    GPT-5.6 modelinde “xhigh” düşünme düzeyi yok. Onun yerine “high” kullanılır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+    Sohbet bir kez daha okunur: en fazla 26.000 token.
+    GPT-5.6 bu sohbetteki 1 resmi okuyamaz.
+  [cancel] Vazgeç
+
+[Turn ended while the sheet was open]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Fern adlı Fonsonun şimdiye kadarki düşünceleri, GPT-5.6 bunları okuyamadığı için kaybolur. Söyledikleri ve yaptıkları kalır.
+  (Cost) Sohbet bir kez daha okunur: en fazla 26.000 token.
+  (Cost) GPT-5.6 bu sohbetteki 1 resmi okuyamaz.
+  [change] (filled) GPT-5.6 modeline geç
+  [cancel] Vazgeç
+
+[Cost with a named plan]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur: ChatGPT aboneliğinizden en fazla 654.000 token.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost with a named plan, of unknown size]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet, ChatGPT aboneliğinizle bir kez daha okunur.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost with an unnamed plan]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur: aboneliğinizden en fazla 654.000 token.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost with an unnamed plan, of unknown size]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet, aboneliğinizle bir kez daha okunur.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost with a price]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur: en fazla 654.000 token, yaklaşık $3,20.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost with a price, of unknown size]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur. Bunun için ödeme yaparsınız.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost paid by use with no price]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur: en fazla 654.000 token için ödeme yaparsınız.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Cost paid by use with no price, of unknown size]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) Sohbet bir kez daha okunur. Bunun için ödeme yaparsınız.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Unreadable files without pictures]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Cost) GPT-5.6 bu sohbetteki 2 dosyayı okuyamaz.
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [cancel] Vazgeç
+
+[Held by a limit with a reset time]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Holds) Bu yanıt, Claude Opus 5.6 için kullanım sınırının sıfırlanmasını bekliyor. Sıfırlanma zamanı: 18:00.
+  [now] (filled) Şimdi uygula
+    Beklemek yerine bu yanıtta şimdi GPT-5.6 denenir.
+    Devam eden işle ilgili düşünceler de kaybolur.
+  [after_turn] Bu yanıt bitince uygula
+    Yanıt şu zamana kadar bekler: 18:00.
+  [cancel] Vazgeç
+
+[Held by a limit without a reset time]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Holds) Bu yanıt, Claude Opus 5.6 için kullanım sınırının sıfırlanmasını bekliyor.
+  [now] (filled) Şimdi uygula
+    Beklemek yerine bu yanıtta şimdi GPT-5.6 denenir.
+    Devam eden işle ilgili düşünceler de kaybolur.
+  [after_turn] Bu yanıt bitince uygula
+    Yanıt, sınırın sıfırlanmasını bekler.
+  [cancel] Vazgeç
+
+[Unavailable at both moments]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Problem) GPT-5.6 şu anda çalışamıyor: OpenAI oturumu sona erdi.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Bir sonraki yanıtta GPT-5.6 denenir.
+  [cancel] Vazgeç
+
+[Unavailable at the next step only]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Problem) GPT-5.6 şu anda çalışamıyor: OpenAI oturumu sona erdi.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Bir sonraki yanıtta GPT-5.6 denenir.
+  [cancel] Vazgeç
+
+[Unavailable without a readable reason or a basis]
+Fern için GPT-5.6 modeline geçilsin mi?
+  (Problem) GPT-5.6 şu anda çalışamıyor.
+  [after_turn] (filled) Bu yanıt bitince uygula
+    Bir sonraki yanıtta GPT-5.6 denenir.
+  [cancel] Vazgeç
+
+[Failed row]
+GPT-5.6 · xhigh modeline geçilemedi: OpenAI oturumu sona erdi. Bir sonraki yanıtta yeniden denenir.
+  [keep] Claude Opus 5.6 ile devam et
+
+[Failed change with a fresh reading]
+GPT-5.6 modeline geçilemedi
+  (Problem) OpenAI oturumu sona erdi.
+  (Cost) Fern adlı Fonsonun şimdiye kadarki düşünceleri, GPT-5.6 bunları okuyamadığı için kaybolur. Söyledikleri ve yaptıkları kalır.
+  [now] Şimdi yeniden dene
+    Önce şu anda devam eden adım tamamlanır.
+    Devam eden işle ilgili düşünceler de kaybolur.
+    Sohbet bir kez daha okunur: en fazla 654.000 token.
+    GPT-5.6 sohbetin tamamını bir kerede okuyamadığı için önce sohbet kısaltılır.
+    GPT-5.6 bu sohbetteki 3 resmi ve 2 dosyayı okuyamaz.
+    GPT-5.6 modelinde “xhigh” düşünme düzeyi yok. Onun yerine “high” kullanılır.
+  [keep] Claude Opus 5.6 ile devam et
+  [close] Kapat
+    Bir sonraki yanıtta yeniden denenir.
+
+[Failed change without a reason or a reading]
+GPT-5.6 modeline geçilemedi
+  (Problem) Neden geçilemediği bilinmiyor.
+  (Problem) Değişikliğin neye mal olacağı bilinmiyor.
+  [try_again] Maliyeti yeniden kontrol et
+  [keep] Claude Opus 5.6 ile devam et
+  [close] Kapat
+    Bir sonraki yanıtta yeniden denenir.
+
+[Waiting for the end of the turn row]
+Bu yanıt bitince GPT-5.6 · xhigh
+  [keep] Claude Opus 5.6 ile devam et
+
+[Waiting for the end of the turn and reading the costs]
+Bu yanıt bitince GPT-5.6
+  (Reading) Değişikliğin neye mal olacağı kontrol ediliyor…
+  [keep] Claude Opus 5.6 ile devam et
+  [close] Kapat
+
+[Waiting for the end of the turn, can apply at the next step]
+Bu yanıt bitince GPT-5.6
+  [now] Şimdi uygula
+    Önce şu anda devam eden adım tamamlanır.
+  [keep] Claude Opus 5.6 ile devam et
+  [close] Kapat
+
+[Waiting for the next step row]
+Bir sonraki adımdan itibaren GPT-5.6 · xhigh
+  [keep] Claude Opus 5.6 ile devam et
+
+[Waiting for the next step]
+Bir sonraki adımdan itibaren GPT-5.6
+  [after_turn] Bu yanıt bitince uygula
+    Claude Opus 5.6 yaptığı işi bitirir.
+  [keep] Claude Opus 5.6 ile devam et
+  [close] Kapat

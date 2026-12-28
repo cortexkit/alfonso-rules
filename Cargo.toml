@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.36.0"
+version = "0.37.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/cortexkit/alfonso-rules"
@@ -23,6 +23,7 @@ phone-signed = { path = "crates/phone-signed" }
 phone-signed-fakes = { path = "crates/phone-signed-fakes" }
 service-answers = { path = "crates/service-answers" }
 tick-list = { path = "crates/tick-list" }
+model-change = { path = "crates/model-change" }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 cortexkit-occipital-call-view = "=0.1.0"
 cortexkit-occipital-chat-list = "=0.1.0"

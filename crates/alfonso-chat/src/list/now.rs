@@ -28,6 +28,7 @@
 use std::collections::BTreeSet;
 use std::ops::Deref;
 
+use model_change::{ModelChange, Turn};
 use occipital_chat_list::{Entry, Held, Kind, Run, State};
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
@@ -55,6 +56,9 @@ pub struct Facts {
     pub sender: Option<Sender>,
     /// The model the next message would use.
     pub model: Option<NextModel>,
+    /// The running turn uses another model than [`Self::model`]: from when the
+    /// new one counts, or why it couldn't take over.
+    pub model_change: Option<ModelChange>,
     /// Another model that answers for now in place of the chat's own.
     pub fallback: Option<FallbackRound>,
     /// The types of file a message may carry. Empty when it may carry none.
@@ -202,6 +206,10 @@ impl Now {
             last_run: read.member("lastRun"),
             sender: read.member("sender"),
             model: transcript::with_tier(read.member("model"), tier),
+            model_change: read.by("modelChange", |value| {
+                let bytes = value.to_string();
+                ModelChange::read(bytes.as_bytes()).ok_or_else(|| "not a change".to_owned())
+            }),
             fallback: read.by("fallback", |value| {
                 fallback::read(value).map_err(str::to_owned)
             }),
@@ -233,6 +241,30 @@ impl Now {
     /// Whether the chat is in a turn that goes on or is paused.
     pub fn busy(&self) -> bool {
         turn::busy(self.activity.as_ref(), self.last_run.as_ref())
+    }
+
+    /// The running turn, for a person who picks another model: whether there is
+    /// one, and whether it waits until its model's limit is over.
+    pub fn turn_to_change(&self) -> Turn {
+        if !self.busy() {
+            return Turn::None;
+        }
+        // The chat can be busy before its new run is told. The last one's id
+        // would then name a turn that is over.
+        let run = self.last_run.as_ref().filter(|run| run.is_open());
+        let run_id = run.map(|run| run.run_id.clone());
+        let awaits = run.and_then(|run| run.awaits.as_ref());
+        let is_limit = |reason: Option<&str>| reason == Some("account_limit");
+        if is_limit(run.and_then(|run| run.reason.as_deref()))
+            || is_limit(awaits.and_then(|awaits| awaits.reason.as_deref()))
+        {
+            let resumes = run.and_then(|run| run.resume_not_before_ms);
+            return Turn::WaitingForLimit {
+                run_id,
+                resets_at_ms: resumes.or_else(|| awaits.and_then(|awaits| awaits.next_ms)),
+            };
+        }
+        Turn::Running { run_id }
     }
 
     /// Whether a message sent now can go into the running turn.

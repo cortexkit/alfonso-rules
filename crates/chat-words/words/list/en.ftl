@@ -9,6 +9,9 @@ unsupported_part = This version of Alfonso can’t show this.
 # A failed turn produced no reply.
 failed_no_reply = Failed, no reply
 
+# A divider where another AI model starts replying, not an instruction. $model is its unchanged name.
+model_changed = Now { $model }
+
 # An interrupted reply stopped before the model received this part.
 stopped_without_part = Stopped. The model didn’t get this part of the reply.
 

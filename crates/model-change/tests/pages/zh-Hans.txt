@@ -1,0 +1,250 @@
+[Reading]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Reading) 正在查看更换模型的代价…
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Changing the effort of the same model]
+要把 Fern 的模型换成 GPT-5.6 · xhigh 吗？
+  (Cost) GPT-5.6 不支持“xhigh”思考强度，将改用“high”。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    GPT-5.6 · high 会完成正在做的工作。
+  [cancel] 取消
+
+[Reading again after a new turn]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Reading) 新一轮已经开始。正在查看更换模型的代价…
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Reading failed]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Problem) 不知道更换模型的代价。
+  [try_again] 重新查看代价
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[The answer has only an unknown cost]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Problem) 不知道更换模型的代价。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Changing a chat without a named Fonso]
+要把这个聊天的模型换成 GPT-5.6 吗？
+  (Cost) GPT-5.6 无法读取原模型到目前为止的思考内容，所以这些内容会丢失。原模型说过的话和做过的事都会保留。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Common and moment-specific costs]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) GPT-5.6 无法读取 Fern 到目前为止的思考内容，所以这些内容会丢失。Fern 说过的话和做过的事都会保留。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+    有关手头工作的思考内容也会丢失。
+    这个聊天会重新读取一次，最多 654,000 个 token。
+    GPT-5.6 无法一次读完这个聊天，因此会先缩短聊天内容。
+    GPT-5.6 无法读取这个聊天中的 3 张图片和 2 个文件。
+    GPT-5.6 不支持“xhigh”思考强度，将改用“high”。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+    这个聊天会重新读取一次，最多 26,000 个 token。
+    GPT-5.6 无法读取这个聊天中的 1 张图片。
+  [cancel] 取消
+
+[Turn ended while the sheet was open]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) GPT-5.6 无法读取 Fern 到目前为止的思考内容，所以这些内容会丢失。Fern 说过的话和做过的事都会保留。
+  (Cost) 这个聊天会重新读取一次，最多 26,000 个 token。
+  (Cost) GPT-5.6 无法读取这个聊天中的 1 张图片。
+  [change] (filled) 换成 GPT-5.6
+  [cancel] 取消
+
+[Cost with a named plan]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，最多用掉你的 ChatGPT 订阅中的 654,000 个 token。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost with a named plan, of unknown size]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，并消耗你的 ChatGPT 订阅额度。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost with an unnamed plan]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，最多用掉你的订阅中的 654,000 个 token。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost with an unnamed plan, of unknown size]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，并消耗你的订阅额度。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost with a price]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，最多 654,000 个 token，费用约为 $3.20。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost with a price, of unknown size]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，你需要为此付费。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost paid by use with no price]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，你需要为最多 654,000 个 token 付费。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Cost paid by use with no price, of unknown size]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) 这个聊天会重新读取一次，你需要为此付费。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Unreadable files without pictures]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Cost) GPT-5.6 无法读取这个聊天中的 2 个文件。
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [after_turn] (filled) 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [cancel] 取消
+
+[Held by a limit with a reset time]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Holds) 这一轮正在等待 Claude Opus 5.6 的限额重置。重置时间：18:00。
+  [now] (filled) 立即应用
+    这一轮不再等待，现在就尝试使用 GPT-5.6。
+    有关手头工作的思考内容也会丢失。
+  [after_turn] 这一轮结束时应用
+    这一轮会等到 18:00。
+  [cancel] 取消
+
+[Held by a limit without a reset time]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Holds) 这一轮正在等待 Claude Opus 5.6 的限额重置。
+  [now] (filled) 立即应用
+    这一轮不再等待，现在就尝试使用 GPT-5.6。
+    有关手头工作的思考内容也会丢失。
+  [after_turn] 这一轮结束时应用
+    这一轮会等到限额重置。
+  [cancel] 取消
+
+[Unavailable at both moments]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Problem) GPT-5.6 目前无法工作：OpenAI 的登录已失效。
+  [after_turn] (filled) 这一轮结束时应用
+    下一轮会尝试使用 GPT-5.6。
+  [cancel] 取消
+
+[Unavailable at the next step only]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Problem) GPT-5.6 目前无法工作：OpenAI 的登录已失效。
+  [after_turn] (filled) 这一轮结束时应用
+    下一轮会尝试使用 GPT-5.6。
+  [cancel] 取消
+
+[Unavailable without a readable reason or a basis]
+要把 Fern 的模型换成 GPT-5.6 吗？
+  (Problem) GPT-5.6 目前无法工作。
+  [after_turn] (filled) 这一轮结束时应用
+    下一轮会尝试使用 GPT-5.6。
+  [cancel] 取消
+
+[Failed row]
+未换成 GPT-5.6 · xhigh：OpenAI 的登录已失效。下一轮会再试一次。
+  [keep] 保留 Claude Opus 5.6
+
+[Failed change with a fresh reading]
+未换成 GPT-5.6
+  (Problem) OpenAI 的登录已失效。
+  (Cost) GPT-5.6 无法读取 Fern 到目前为止的思考内容，所以这些内容会丢失。Fern 说过的话和做过的事都会保留。
+  [now] 立即重试
+    会先完成正在执行的步骤。
+    有关手头工作的思考内容也会丢失。
+    这个聊天会重新读取一次，最多 654,000 个 token。
+    GPT-5.6 无法一次读完这个聊天，因此会先缩短聊天内容。
+    GPT-5.6 无法读取这个聊天中的 3 张图片和 2 个文件。
+    GPT-5.6 不支持“xhigh”思考强度，将改用“high”。
+  [keep] 保留 Claude Opus 5.6
+  [close] 关闭
+    下一轮会再试一次。
+
+[Failed change without a reason or a reading]
+未换成 GPT-5.6
+  (Problem) 不知道为什么没有换成新模型。
+  (Problem) 不知道更换模型的代价。
+  [try_again] 重新查看代价
+  [keep] 保留 Claude Opus 5.6
+  [close] 关闭
+    下一轮会再试一次。
+
+[Waiting for the end of the turn row]
+这一轮结束时换成 GPT-5.6 · xhigh
+  [keep] 保留 Claude Opus 5.6
+
+[Waiting for the end of the turn and reading the costs]
+这一轮结束时换成 GPT-5.6
+  (Reading) 正在查看更换模型的代价…
+  [keep] 保留 Claude Opus 5.6
+  [close] 关闭
+
+[Waiting for the end of the turn, can apply at the next step]
+这一轮结束时换成 GPT-5.6
+  [now] 立即应用
+    会先完成正在执行的步骤。
+  [keep] 保留 Claude Opus 5.6
+  [close] 关闭
+
+[Waiting for the next step row]
+从下一步开始使用 GPT-5.6 · xhigh
+  [keep] 保留 Claude Opus 5.6
+
+[Waiting for the next step]
+从下一步开始使用 GPT-5.6
+  [after_turn] 这一轮结束时应用
+    Claude Opus 5.6 会完成正在做的工作。
+  [keep] 保留 Claude Opus 5.6
+  [close] 关闭

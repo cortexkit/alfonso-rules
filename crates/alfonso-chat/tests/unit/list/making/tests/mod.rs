@@ -12,6 +12,7 @@ mod english;
 mod kinds;
 mod locale;
 pub(in crate::list) mod made_up;
+mod model_lines;
 pub(in crate::list) mod recorded;
 mod rules;
 mod stopped;

@@ -41,6 +41,11 @@ c81671b687f6537c3049a6d614a85c5dfd77bd8bf031b9ed22da11a30a2247af  chat-list-draf
 87564ac0e16fb77424d2315f09e113bd888530373fe0664a5be018ca9f45cf5a  chat-list-kept-ends-v2/folder-gone.json
 df8c75da8fc965ff24ee213039c9b227bcd27a48497bab2e3b056e42da093a8c  chat-list-kept-ends-v2/moving.json
 84b1476724178ea8a337f95988cae04f822ff80cff156d9b49977506f1160996  chat-list-kept-ends-v2/nobody-there.json
+6fb5a2712932eae3fdef5ac04f57f5b811e512d72f98a8f669f39f1d8920d83d  chat-list-model-change-v1/effort.json
+5f1f7a26a3700b06789b629382f8aa4d35bee1b9c40ca45503d64da955e833b6  chat-list-model-change-v1/failed.json
+b83faf9b4a0c036645d657b7fedf06bb1f97aaac61a43dc51f052c2a87f69e1e  chat-list-model-change-v1/none.json
+6ff7c520e820db8e5c6592d139a8ea5cbb9dbe04a9dc7b0485d4960ca42f7ed1  chat-list-model-change-v1/waiting.json
+5fac8862dafe9684ccbdd97e9d1ad2317885c925be232af106835b15e99aa283  chat-list-model-preview/open.json
 0e53643eebf79129a6f4953e51b943354d28a28435840cc1117fda0fec5c3f3a  chat-list-played-draft-6/anthropic.json
 18192e89752c20f07be919a6c10c66ffada7e4bbf5f5da4e967c9e85a968a251  chat-list-played-draft-6/antigravity.json
 c596067f66935085910dadbc36c2e59d05613859782e5ed84457afabe8eb8893  chat-list-played-draft-6/claude-code.json

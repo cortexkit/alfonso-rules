@@ -1,6 +1,8 @@
 unreadable_part = 无法读取聊天的这一部分。
 unsupported_part = 这个版本的 Alfonso 无法显示这项内容。
 failed_no_reply = 失败，没有回复
+# A divider where another AI model starts replying, not an instruction. $model is its unchanged name.
+model_changed = 现在由 { $model } 回复
 stopped_without_part = 已停止。模型没有收到这部分回复。
 stands_still = 目前收不到新消息。应用会自动重试。
 cannot_reach_views = 目前无法连接“{ -chat-views }”。

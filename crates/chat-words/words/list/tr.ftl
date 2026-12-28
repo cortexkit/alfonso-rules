@@ -1,6 +1,8 @@
 unreadable_part = Sohbetin bu bölümü okunamıyor.
 unsupported_part = Alfonso uygulamasının bu sürümü bunu gösteremiyor.
 failed_no_reply = Başarısız oldu, yanıt yok
+# A divider where another AI model starts replying, not an instruction. $model is its unchanged name.
+model_changed = Şimdi { $model }
 stopped_without_part = Durduruldu. Yanıtın bu bölümü modele ulaşmadı.
 stands_still = Şu anda yeni mesaj gelmiyor. Uygulama yeniden deneyecek.
 cannot_reach_views = { -chat-views } bölümüne şu anda ulaşılamıyor.

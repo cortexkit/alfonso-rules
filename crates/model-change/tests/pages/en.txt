@@ -1,0 +1,250 @@
+[Reading]
+Change Fern to GPT-5.6?
+  (Reading) Checking what the change costs…
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Changing the effort of the same model]
+Change Fern to GPT-5.6 · xhigh?
+  (Cost) GPT-5.6 has no “xhigh”. It works with “high” instead.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    GPT-5.6 · high finishes what it’s doing.
+  [cancel] Cancel
+
+[Reading again after a new turn]
+Change Fern to GPT-5.6?
+  (Reading) A new turn has begun. Checking what the change costs…
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Reading failed]
+Change Fern to GPT-5.6?
+  (Problem) What the change costs isn’t known.
+  [try_again] Check the costs again
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[The answer has only an unknown cost]
+Change Fern to GPT-5.6?
+  (Problem) What the change costs isn’t known.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Changing a chat without a named Fonso]
+Change this chat to GPT-5.6?
+  (Cost) The model’s thoughts so far are lost, because GPT-5.6 can’t read them. What it said and did stays.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Common and moment-specific costs]
+Change Fern to GPT-5.6?
+  (Cost) Fern’s thoughts so far are lost, because GPT-5.6 can’t read them. What it said and did stays.
+  [now] Apply now
+    The step that’s running now finishes first.
+    The thoughts about the work in hand are lost, too.
+    The conversation is read again once: up to 654,000 tokens.
+    The chat is shortened first, because GPT-5.6 can’t read all of it at once.
+    GPT-5.6 can’t read 3 pictures and 2 files in this chat.
+    GPT-5.6 has no “xhigh”. It works with “high” instead.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+    The conversation is read again once: up to 26,000 tokens.
+    GPT-5.6 can’t read 1 picture in this chat.
+  [cancel] Cancel
+
+[Turn ended while the sheet was open]
+Change Fern to GPT-5.6?
+  (Cost) Fern’s thoughts so far are lost, because GPT-5.6 can’t read them. What it said and did stays.
+  (Cost) The conversation is read again once: up to 26,000 tokens.
+  (Cost) GPT-5.6 can’t read 1 picture in this chat.
+  [change] (filled) Change to GPT-5.6
+  [cancel] Cancel
+
+[Cost with a named plan]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once: up to 654,000 tokens of your ChatGPT plan.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost with a named plan, of unknown size]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once, using your ChatGPT plan.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost with an unnamed plan]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once: up to 654,000 tokens of your plan.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost with an unnamed plan, of unknown size]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once, using your plan.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost with a price]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once: up to 654,000 tokens, about $3.20.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost with a price, of unknown size]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once, which you pay for.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost paid by use with no price]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once: up to 654,000 tokens, which you pay for.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Cost paid by use with no price, of unknown size]
+Change Fern to GPT-5.6?
+  (Cost) The conversation is read again once, which you pay for.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Unreadable files without pictures]
+Change Fern to GPT-5.6?
+  (Cost) GPT-5.6 can’t read 2 files in this chat.
+  [now] Apply now
+    The step that’s running now finishes first.
+  [after_turn] (filled) Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [cancel] Cancel
+
+[Held by a limit with a reset time]
+Change Fern to GPT-5.6?
+  (Holds) This turn is waiting for Claude Opus 5.6’s limit to reset at 18:00.
+  [now] (filled) Apply now
+    The turn tries GPT-5.6 now instead of waiting.
+    The thoughts about the work in hand are lost, too.
+  [after_turn] Apply at the end of the turn
+    The turn waits until 18:00.
+  [cancel] Cancel
+
+[Held by a limit without a reset time]
+Change Fern to GPT-5.6?
+  (Holds) This turn is waiting for Claude Opus 5.6’s limit to reset.
+  [now] (filled) Apply now
+    The turn tries GPT-5.6 now instead of waiting.
+    The thoughts about the work in hand are lost, too.
+  [after_turn] Apply at the end of the turn
+    The turn waits for the limit to reset.
+  [cancel] Cancel
+
+[Unavailable at both moments]
+Change Fern to GPT-5.6?
+  (Problem) GPT-5.6 can’t work at the moment: The sign-in for OpenAI has ended.
+  [after_turn] (filled) Apply at the end of the turn
+    The next turn tries GPT-5.6.
+  [cancel] Cancel
+
+[Unavailable at the next step only]
+Change Fern to GPT-5.6?
+  (Problem) GPT-5.6 can’t work at the moment: The sign-in for OpenAI has ended.
+  [after_turn] (filled) Apply at the end of the turn
+    The next turn tries GPT-5.6.
+  [cancel] Cancel
+
+[Unavailable without a readable reason or a basis]
+Change Fern to GPT-5.6?
+  (Problem) GPT-5.6 can’t work at the moment.
+  [after_turn] (filled) Apply at the end of the turn
+    The next turn tries GPT-5.6.
+  [cancel] Cancel
+
+[Failed row]
+Not changed to GPT-5.6 · xhigh: The sign-in for OpenAI has ended. The next turn tries it again.
+  [keep] Keep Claude Opus 5.6
+
+[Failed change with a fresh reading]
+Not changed to GPT-5.6
+  (Problem) The sign-in for OpenAI has ended.
+  (Cost) Fern’s thoughts so far are lost, because GPT-5.6 can’t read them. What it said and did stays.
+  [now] Try again now
+    The step that’s running now finishes first.
+    The thoughts about the work in hand are lost, too.
+    The conversation is read again once: up to 654,000 tokens.
+    The chat is shortened first, because GPT-5.6 can’t read all of it at once.
+    GPT-5.6 can’t read 3 pictures and 2 files in this chat.
+    GPT-5.6 has no “xhigh”. It works with “high” instead.
+  [keep] Keep Claude Opus 5.6
+  [close] Close
+    The next turn tries it again.
+
+[Failed change without a reason or a reading]
+Not changed to GPT-5.6
+  (Problem) Why it didn’t change isn’t known.
+  (Problem) What the change costs isn’t known.
+  [try_again] Check the costs again
+  [keep] Keep Claude Opus 5.6
+  [close] Close
+    The next turn tries it again.
+
+[Waiting for the end of the turn row]
+GPT-5.6 · xhigh at the end of the turn
+  [keep] Keep Claude Opus 5.6
+
+[Waiting for the end of the turn and reading the costs]
+GPT-5.6 at the end of the turn
+  (Reading) Checking what the change costs…
+  [keep] Keep Claude Opus 5.6
+  [close] Close
+
+[Waiting for the end of the turn, can apply at the next step]
+GPT-5.6 at the end of the turn
+  [now] Apply now
+    The step that’s running now finishes first.
+  [keep] Keep Claude Opus 5.6
+  [close] Close
+
+[Waiting for the next step row]
+GPT-5.6 · xhigh from the next step
+  [keep] Keep Claude Opus 5.6
+
+[Waiting for the next step]
+GPT-5.6 from the next step
+  [after_turn] Apply at the end of the turn
+    Claude Opus 5.6 finishes what it’s doing.
+  [keep] Keep Claude Opus 5.6
+  [close] Close

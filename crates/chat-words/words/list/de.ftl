@@ -1,6 +1,8 @@
 unreadable_part = Dieser Teil des Chats kann nicht gelesen werden.
 unsupported_part = Diese Version von Alfonso kann das nicht anzeigen.
 failed_no_reply = Fehlgeschlagen, keine Antwort
+# A divider where another AI model starts replying, not an instruction. $model is its unchanged name.
+model_changed = Jetzt { $model }
 stopped_without_part = Gestoppt. Das Modell hat diesen Teil der Antwort nicht bekommen.
 stands_still = Neue Nachrichten kommen gerade nicht an. Die App versucht es weiter.
 cannot_reach_views = „{ -chat-views }“ ist gerade nicht erreichbar.

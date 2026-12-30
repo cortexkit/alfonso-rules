@@ -60,6 +60,19 @@ even for a fraction of a cent. What a card says itself, such as its title or the
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
 
+### Moving to 0.37.1
+
+**Work notes stay where they were written.** The setting keeps its `commentary` id. If your app saves whole chat levels, call
+`Levels::notes_stay_in_place` once after loading the old settings. Save the levels if it returns `true`. Record the migration outside
+the settings file even if nothing changed, so a later choice to group notes survives a restart.
+
+Command previews and build progress reserve `0%` and `100%` for exact values. The reply renderer keeps single line breaks, including
+on tool pages that use it. If your app pins `cortexkit-occipital-lang`, use `0.2.3`.
+
+**Nobody is told to go back to a computer that another one replaced.** That could delete the Fonsos and chats on it. The reason
+`replaced_computer` now says so and shows no command. The library also has CortexKit 0.25.63’s new reasons and questions in six
+languages, among them the question whether a device may approve on a computer.
+
 ### Moving to 0.37.0
 
 **Changing models during a turn can show the costs before you choose.** For example, the new model may need to read the conversation again without the old model’s thoughts. Apply the change from the next model request or after the turn ends; all three apps use the same rules and words.

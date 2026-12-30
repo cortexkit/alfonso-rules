@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: Die Frage wurde woanders beantwortet oder war schon geschlossen. Deine Antwort hat nicht gezählt.
+
+approval_key_unknown
+    all: Dieses Gerät kann auf dem Computer noch keine Anfragen genehmigen.
+        help: Antworte direkt am Computer oder auf einem anderen Gerät, das dort Anfragen genehmigen darf.
+
+approval_key_waits
+    all: Dieses Gerät wartet auf die Erlaubnis, Anfragen auf dem Computer zu genehmigen.
+        help: Beantworte am Computer die Frage zu diesem Gerät. Versuch es dann noch einmal.
+
+approval_proof_invalid
+    all: Der Computer konnte deine Genehmigung nicht überprüfen. Es wurde nichts genehmigt.
+        help: Antworte direkt am Computer oder auf einem anderen Gerät, das dort Anfragen genehmigen darf.
+
+computer_needs_sign_in
+    all: Melde dich bei deinem Konto an, um CortexKit auf diesem Computer zu starten.
+        help: Melde dich auf diesem Computer an.
+        command: ck account login --pair
+
 continue_no_progress
     all: Die Wiederherstellung wurde dreimal neu gestartet und kam nicht weiter.
         help: Setze sie fort oder mach sie rückgängig.
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: Ein anderer Computer hat diesen ersetzt, deshalb läuft CortexKit hier nicht.
-        help: Du kannst diesen Computer wieder verwenden. Dann läuft CortexKit auf dem anderen nicht mehr.
-        command: ck machine
+        help: Mach mit dem anderen Computer weiter. Wenn du diesen wieder verwendest, können seine Fonsos und ihre Chats endgültig gelöscht werden.
     on studio: Ein anderer Computer hat studio ersetzt, deshalb läuft CortexKit dort nicht.
-        help: Du kannst studio wieder verwenden. Dann läuft CortexKit auf dem anderen Computer nicht mehr.
-        command: ck machine
+        help: Mach mit dem anderen Computer weiter. Wenn du studio wieder verwendest, können die Fonsos dort und ihre Chats endgültig gelöscht werden.
     on one without a name: Ein anderer Computer hat den Computer ersetzt, deshalb läuft CortexKit dort nicht.
-        help: Du kannst den Computer wieder verwenden. Dann läuft CortexKit auf dem anderen nicht mehr.
-        command: ck machine
+        help: Mach mit dem anderen Computer weiter. Wenn du den alten wieder verwendest, können seine Fonsos und ihre Chats endgültig gelöscht werden.
 
 update_cut_off
     all: Das letzte Update ist zu Ende gegangen, ohne ein Ergebnis zu melden.
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: Die Anfrage von studio genehmigen? Prüfe zuerst, ob auf studio derselbe Code steht: 4F7K-92QD
     computer without a name: die Anfrage von c2 genehmigen. Prüfe zuerst, ob auf c2 derselbe Code steht: 4F7K-92QD
         alone: Die Anfrage von c2 genehmigen? Prüfe zuerst, ob auf c2 derselbe Code steht: 4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: „Juniper“ (Telefon, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (Telefon, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+    kind paired_computer: „Juniper“ (gekoppelter Computer, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (gekoppelter Computer, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+    kind this_computer: „Juniper“ (dieser Computer, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (dieser Computer, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+
+ask_approver_key (system_reason)
+    kind phone: „Juniper“ (phone, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (phone, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+    kind paired computer: „Juniper“ (paired computer, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (paired computer, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+    kind this computer: „Juniper“ (this computer, A1B2-C3D4) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+        alone: Darf „Juniper“ (this computer, A1B2-C3D4) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
 
 ask_change_level (system_reason)
     all: die Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern. 2 Einstellungen ändern sich. Angefordert von Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist? Angefordert vom Programm „~/bin/alfonso-helper“.
     who unknown: die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist. Achtung: unbekanntes Programm
         alone: Die Einstellungsdatei des CortexKit-Dienstes so anwenden, wie sie beim Bestätigen ist? Achtung: unbekanntes Programm.
+
+ask_reset_approvers (system_reason)
+    all: die Liste der Geräte mit Genehmigungsrecht neu beginnen, weil dieser Computer in deinem Konto eine neue Identität hat
+        alone: Dieser Computer hat in deinem Konto eine neue Identität. Die Liste der Geräte mit Genehmigungsrecht neu beginnen?
 
 ask_restart (system_reason)
     all: „Zugangsdaten-Tresor“ neu starten. Angefordert von Alfonso

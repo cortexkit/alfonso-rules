@@ -1,3 +1,28 @@
+answered_elsewhere = Soru başka bir yerde yanıtlandı veya zaten kapanmıştı. Yanıtınız geçerli sayılmadı.
+approval_key_unknown = Bu cihaz henüz o bilgisayardaki istekleri onaylayamıyor.
+    .help = Bilgisayarın kendisinden veya orada onay verebilen başka bir cihazdan yanıtlayın.
+approval_key_waits = Bu cihaz, o bilgisayardaki istekleri onaylamak için izin bekliyor.
+    .help = Bilgisayarda bu cihazla ilgili soruyu yanıtlayın. Sonra yeniden deneyin.
+approval_proof_invalid = Bilgisayar onayınızı doğrulayamadı. Hiçbir şey onaylanmadı.
+    .help = Bilgisayarın kendisinden veya orada onay verebilen başka bir cihazdan yanıtlayın.
+computer_needs_sign_in = Bu bilgisayarda { -cortexkit } yazılımını başlatmak için hesabınızda oturum açın.
+    .help = Bu bilgisayarda oturum açın.
+
+ask_approver_device = “{ $device }” cihazına ({ $kind ->
+        [phone] telefon
+        [paired_computer] eşleştirilmiş bilgisayar
+       *[this_computer] bu bilgisayar
+    }, { $fingerprint }) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+    .alone = “{ $device }” cihazı ({ $kind ->
+        [phone] telefon
+        [paired_computer] eşleştirilmiş bilgisayar
+       *[this_computer] bu bilgisayar
+    }, { $fingerprint }) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+ask_approver_key = “{ $device }” cihazına ({ $kind }, { $fingerprint }) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+    .alone = “{ $device }” cihazı ({ $kind }, { $fingerprint }) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+ask_reset_approvers = bu bilgisayarın hesabınızdaki kimliği değiştiği için onay verebilen cihazların listesini sıfırdan oluşturmak
+    .alone = Bu bilgisayarın hesabınızdaki kimliği değişti. Onay verebilen cihazların listesi sıfırdan oluşturulsun mu?
+
 part_busy = { $module } şu anda başka bir işle meşgul.
     .help = Biraz sonra yeniden deneyin.
 part_coming_back = { $module } verileri bir yedekten geri yükleniyor. Bu, saatler sürebilir.
@@ -445,7 +470,7 @@ replaced_computer = { $computer ->
        *[other] Başka bir bilgisayar { $computer } bilgisayarının yerini aldı, bu yüzden { -cortexkit } orada çalışmıyor.
     }
     .help = { $computer ->
-            [here] Bu bilgisayarı yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
-            [unnamed] O bilgisayarı yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
-           *[other] { $computer } bilgisayarını yeniden kullanabilirsiniz. O zaman { -cortexkit } diğer bilgisayarda durur.
+            [here] Diğer bilgisayarla devam edin. Bu bilgisayarı yeniden kullanırsanız buradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
+            [unnamed] Diğer bilgisayarla devam edin. Eski bilgisayarı yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
+           *[other] Diğer bilgisayarla devam edin. { $computer } bilgisayarını yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
         }

@@ -28,7 +28,7 @@ module_name = { $module ->
 # The names of things a person can show or hide in the chat's display settings.
 chat_kind = { $chat_kind ->
     [thinking] Thinking
-    [commentary] Commentary
+    [commentary] Work notes
     [shell] Commands
     [edits] Edits
     [reads] Reading and searching

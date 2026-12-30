@@ -435,9 +435,29 @@ fn activity_shows_one_line_for_each_stretch_and_a_press_opens_it() {
 }
 
 #[test]
-fn work_opens_the_newest_stretch_and_leaves_housekeeping_out() {
+fn work_notes_stay_between_calls_even_after_a_later_stretch_begins() {
     let items = turn();
-    let shown = shown(&items, &Level::Work.view(), &HashMap::new(), false);
+    for level in Level::ALL {
+        let mut view = level.view();
+        view.kind_mut(Kind::Commentary).show = true;
+        let notes = shown(&items, &view, &HashMap::new(), false);
+        let ids = ids(&notes);
+        let at = ids.iter().position(|id| id == "c1").expect("work note");
+        if level == Level::Conversation {
+            assert_eq!(ids, ["u1", "s1", "u2", "c1", "s2"]);
+        } else {
+            assert!(ids[at - 1].starts_with("run:b1:"));
+            assert!(ids[at + 1].starts_with("run:b2:"));
+        }
+    }
+}
+
+#[test]
+fn work_can_still_group_notes_and_leave_housekeeping_out() {
+    let items = turn();
+    let mut view = Level::Work.view();
+    view.kind_mut(Kind::Commentary).group = true;
+    let shown = shown(&items, &view, &HashMap::new(), false);
     assert_eq!(
         ids(&shown),
         ["u1", "run:t1:Line", "s1", "u2", "run:b1:Open", "s2"]
@@ -472,7 +492,16 @@ fn a_stretch_stands_as_the_person_last_left_it() {
     let work = shown(&items, &Level::Work.view(), &chosen, false);
     assert_eq!(
         ids(&work),
-        ["u1", "run:t1:Open", "s1", "u2", "run:b1:Line", "s2"]
+        [
+            "u1",
+            "run:t1:Open",
+            "s1",
+            "u2",
+            "run:b1:Line",
+            "c1",
+            "run:b2:Open",
+            "s2"
+        ]
     );
     let everything = shown(&items, &Level::Everything.view(), &chosen, false);
     assert!(
@@ -488,7 +517,16 @@ fn everything_shows_every_stretch_in_full_with_what_came_with_results() {
     let shown = shown(&items, &Level::Everything.view(), &HashMap::new(), false);
     assert_eq!(
         ids(&shown),
-        ["u1", "run:t1:Full", "s1", "u2", "run:b1:Full", "s2"]
+        [
+            "u1",
+            "run:t1:Full",
+            "s1",
+            "u2",
+            "run:b1:Full",
+            "c1",
+            "run:b2:Full",
+            "s2"
+        ]
     );
     let Shown::Stretch(first) = &shown[1] else {
         panic!("the second thing is a stretch")

@@ -1,3 +1,29 @@
+answered_elsewhere = The question was answered elsewhere or had already closed. Your answer didn’t count.
+approval_key_unknown = This device can’t approve requests on that computer yet.
+    .help = Answer on the computer itself or on another device that can approve there.
+approval_key_waits = This device is waiting for permission to approve requests on that computer.
+    .help = Answer the question about this device on the computer. Then try again.
+approval_proof_invalid = The computer couldn’t verify your approval. Nothing was approved.
+    .help = Answer on the computer itself or on another device that can approve there.
+computer_needs_sign_in = Sign in to your account to start { -cortexkit } on this computer.
+    .help = Sign in on this computer.
+    .command = ck account login --pair
+
+ask_approver_device = allow “{ $device }” ({ $kind ->
+        [phone] phone
+        [paired_computer] paired computer
+       *[this_computer] this computer
+    }, { $fingerprint }) to approve on this computer. If you did not expect this, don’t approve it
+    .alone = Allow “{ $device }” ({ $kind ->
+        [phone] phone
+        [paired_computer] paired computer
+       *[this_computer] this computer
+    }, { $fingerprint }) to approve on this computer? If you did not expect this, don’t approve it.
+ask_approver_key = allow “{ $device }” ({ $kind }, { $fingerprint }) to approve on this computer. If you did not expect this, don’t approve it
+    .alone = Allow “{ $device }” ({ $kind }, { $fingerprint }) to approve on this computer? If you did not expect this, don’t approve it.
+ask_reset_approvers = start a new list of approving devices because this computer has a new identity in your account
+    .alone = This computer has a new identity in your account. Start its list of approving devices anew?
+
 # "Verify it's you" is the name of the question that a computer asks before something important: fingerprint, face or password. Each
 # language has one form for it, the same as in the apps. Whoever reads this may hold a phone, and the question was on the computer.
 
@@ -484,14 +510,14 @@ copied_computer = { $computer ->
     .help = Choose which of the two computers you go on with.
     .command = ck machine
 # The person has said on another computer that it replaces this one, for example after moving to a new computer.
+# The advice protects somebody’s data. It names no command: the one for going back can delete the Fonsos and chats.
 replaced_computer = { $computer ->
         [here] Another computer took the place of this one, so { -cortexkit } doesn’t run here.
         [unnamed] Another computer took the place of that one, so { -cortexkit } doesn’t run there.
        *[other] Another computer took the place of { $computer }, so { -cortexkit } doesn’t run there.
     }
     .help = { $computer ->
-            [here] You can use this computer again. { -cortexkit } then stops on the other one.
-            [unnamed] You can use that computer again. { -cortexkit } then stops on the other one.
-           *[other] You can use { $computer } again. { -cortexkit } then stops on the other computer.
+            [here] Go on with the other computer. If you use this one again, its Fonsos and their chats can be deleted for good.
+            [unnamed] Go on with the other computer. If you use the old one again, its Fonsos and their chats can be deleted for good.
+           *[other] Go on with the other computer. If you use { $computer } again, its Fonsos and their chats can be deleted for good.
         }
-    .command = ck machine

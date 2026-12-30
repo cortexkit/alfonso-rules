@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: Soru başka bir yerde yanıtlandı veya zaten kapanmıştı. Yanıtınız geçerli sayılmadı.
+
+approval_key_unknown
+    all: Bu cihaz henüz o bilgisayardaki istekleri onaylayamıyor.
+        help: Bilgisayarın kendisinden veya orada onay verebilen başka bir cihazdan yanıtlayın.
+
+approval_key_waits
+    all: Bu cihaz, o bilgisayardaki istekleri onaylamak için izin bekliyor.
+        help: Bilgisayarda bu cihazla ilgili soruyu yanıtlayın. Sonra yeniden deneyin.
+
+approval_proof_invalid
+    all: Bilgisayar onayınızı doğrulayamadı. Hiçbir şey onaylanmadı.
+        help: Bilgisayarın kendisinden veya orada onay verebilen başka bir cihazdan yanıtlayın.
+
+computer_needs_sign_in
+    all: Bu bilgisayarda CortexKit yazılımını başlatmak için hesabınızda oturum açın.
+        help: Bu bilgisayarda oturum açın.
+        command: ck account login --pair
+
 continue_no_progress
     all: Geri yükleme üç kez yeniden başlatıldı, ama ilerlemedi.
         help: Geri yüklemeye devam edin veya geri yüklemeyi geri alın.
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: Başka bir bilgisayar bu bilgisayarın yerini aldı, bu yüzden CortexKit burada çalışmıyor.
-        help: Bu bilgisayarı yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
-        command: ck machine
+        help: Diğer bilgisayarla devam edin. Bu bilgisayarı yeniden kullanırsanız buradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
     on studio: Başka bir bilgisayar studio bilgisayarının yerini aldı, bu yüzden CortexKit orada çalışmıyor.
-        help: studio bilgisayarını yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
-        command: ck machine
+        help: Diğer bilgisayarla devam edin. studio bilgisayarını yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
     on one without a name: Başka bir bilgisayar o bilgisayarın yerini aldı, bu yüzden CortexKit orada çalışmıyor.
-        help: O bilgisayarı yeniden kullanabilirsiniz. O zaman CortexKit diğer bilgisayarda durur.
-        command: ck machine
+        help: Diğer bilgisayarla devam edin. Eski bilgisayarı yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
 
 update_cut_off
     all: Son güncelleme, nasıl sonuçlandığını bildirmeden sona erdi.
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: studio bilgisayarından gelen istek onaylansın mı? Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
     computer without a name: c2 bilgisayarından gelen isteği onaylamak. Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
         alone: c2 bilgisayarından gelen istek onaylansın mı? Önce orada da aynı kodun göründüğünü kontrol edin: 4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: “Juniper” cihazına (telefon, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (telefon, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+    kind paired_computer: “Juniper” cihazına (eşleştirilmiş bilgisayar, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (eşleştirilmiş bilgisayar, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+    kind this_computer: “Juniper” cihazına (bu bilgisayar, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (bu bilgisayar, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+
+ask_approver_key (system_reason)
+    kind phone: “Juniper” cihazına (phone, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (phone, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+    kind paired computer: “Juniper” cihazına (paired computer, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (paired computer, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
+    kind this computer: “Juniper” cihazına (this computer, A1B2-C3D4) bu bilgisayardaki istekleri onaylama izni vermek. Bunu beklemiyorsanız reddedin
+        alone: “Juniper” cihazı (this computer, A1B2-C3D4) bu bilgisayardaki istekleri onaylayabilsin mi? Bunu beklemiyorsanız reddedin.
 
 ask_change_level (system_reason)
     all: güvenlik düzeyini “Dikkatli” yerine “Açık” yapmak. 2 ayar değişecek. İsteyen: Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: CortexKit hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? İsteyen program: “~/bin/alfonso-helper”.
     who unknown: CortexKit hizmetinin ayar dosyasını onayladığınız andaki hâliyle geçerli kılmak. Dikkat: bilinmeyen program
         alone: CortexKit hizmetinin ayar dosyası, onayladığınız andaki hâliyle geçerli olsun mu? Dikkat: bilinmeyen program.
+
+ask_reset_approvers (system_reason)
+    all: bu bilgisayarın hesabınızdaki kimliği değiştiği için onay verebilen cihazların listesini sıfırdan oluşturmak
+        alone: Bu bilgisayarın hesabınızdaki kimliği değişti. Onay verebilen cihazların listesi sıfırdan oluşturulsun mu?
 
 ask_restart (system_reason)
     all: Kimlik Bilgileri Kasası bölümünü yeniden başlatmak. İsteyen: Alfonso

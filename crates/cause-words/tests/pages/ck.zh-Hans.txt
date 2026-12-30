@@ -739,6 +739,10 @@ machine_state_changed
         help: 请重新打开问题。
         command: ck machine
 
+machine_use_again_not_yet
+    all: 一台电脑被另一台取代后，这个版本无法重新使用它，因为其中的 Fonso 及其聊天会被删除。没有更改任何内容。
+        help: 请继续使用另一台电脑，并检查更新。
+
 machine_vault_closed
     all: 无法在这台电脑上打开已保存的密钥。
         help: 请使用恢复密钥或密码打开保险库。
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: 恢复备份前，需要先登录你的 CortexKit 账户。
         short: 需要登录
         help: 请先登录，再继续恢复。
+
+network_clock_wrong
+    all: 这台电脑的时间可能不对。当前显示的时间是 09:00。
+        help: 请校准时间后重试。
+    without at: 这台电脑的时间可能不对。
+        help: 请校准时间后重试。
 
 network_inspected
     all: 你的网络中有程序或设备会查看加密连接的内容。CortexKit 仍然可以连接。

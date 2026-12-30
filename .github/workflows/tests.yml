@@ -43,6 +43,7 @@ jobs:
         include:
           - { target: aarch64-apple-ios, on: macos-latest }
           - { target: aarch64-apple-ios-sim, on: macos-latest }
+          - { target: x86_64-apple-darwin, on: macos-15-intel }
           - { target: aarch64-linux-android, on: ubuntu-latest, clang: aarch64-linux-android29-clang }
           - { target: armv7-linux-androideabi, on: ubuntu-latest, clang: armv7a-linux-androideabi29-clang }
           - { target: x86_64-pc-windows-msvc, on: windows-latest }
@@ -67,3 +68,8 @@ jobs:
           echo "CC_${TARGET//-/_}=$tools/$CLANG" >> "$GITHUB_ENV"
           echo "AR_${TARGET//-/_}=$tools/llvm-ar" >> "$GITHUB_ENV"
       - run: cargo check --locked --workspace --target ${{ matrix.target }}
+      - name: Run the library tests on an Intel Mac
+        if: matrix.target == 'x86_64-apple-darwin'
+        run: |
+          test "$(uname -m)" = x86_64
+          cargo test --locked --workspace --no-fail-fast --target x86_64-apple-darwin

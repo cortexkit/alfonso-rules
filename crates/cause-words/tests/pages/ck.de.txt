@@ -739,6 +739,10 @@ machine_state_changed
         help: Öffne die Frage noch einmal.
         command: ck machine
 
+machine_use_again_not_yet
+    all: Diese Version kann einen Computer nicht wieder verwenden, nachdem ein anderer ihn ersetzt hat, weil seine Fonsos und ihre Chats gelöscht würden. Es wurde nichts geändert.
+        help: Mach mit dem anderen Computer weiter und such nach Updates.
+
 machine_vault_closed
     all: Die gespeicherten Schlüssel lassen sich auf diesem Computer nicht öffnen.
         help: Öffne den Tresor mit dem Wiederherstellungsschlüssel oder dem Passwort.
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: Um eine Sicherung wiederherzustellen, musst du bei deinem CortexKit-Konto angemeldet sein.
         short: Anmeldung nötig
         help: Melde dich an und setz dann die Wiederherstellung fort.
+
+network_clock_wrong
+    all: Die Uhr dieses Computers geht möglicherweise falsch. Sie zeigt 09:00 an.
+        help: Stell die Uhr richtig und versuch es dann noch einmal.
+    without at: Die Uhr dieses Computers geht möglicherweise falsch.
+        help: Stell die Uhr richtig und versuch es dann noch einmal.
 
 network_inspected
     all: Etwas in deinem Netzwerk prüft den Inhalt verschlüsselter Verbindungen. CortexKit kann sich trotzdem verbinden.

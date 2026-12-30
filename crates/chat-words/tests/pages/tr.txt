@@ -206,8 +206,8 @@ facts/chat_kind
     What arrives from others
     Başkalarından gelenler
 
-    Commentary
-    Ara açıklamalar
+    Work notes
+    Çalışma notları
 
     Edits
     Düzenlemeler

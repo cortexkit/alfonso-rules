@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: 这个问题已在别处得到回答，或已经关闭。你的回答未生效。
+
+approval_key_unknown
+    all: 此设备还不能批准那台电脑上的请求。
+        help: 请在那台电脑上回答，或在另一台有权批准其请求的设备上回答。
+
+approval_key_waits
+    all: 此设备正在等待授权，以便批准那台电脑上的请求。
+        help: 请在那台电脑上回答有关此设备的问题，然后重试。
+
+approval_proof_invalid
+    all: 电脑无法验证你的批准操作。未批准任何请求。
+        help: 请在那台电脑上回答，或在另一台有权批准其请求的设备上回答。
+
+computer_needs_sign_in
+    all: 请登录你的账户，以便在这台电脑上启动 CortexKit。
+        help: 请在这台电脑上登录。
+        command: ck account login --pair
+
 continue_no_progress
     all: 恢复任务已重新启动三次，但没有进展。
         help: 请继续恢复，或撤销恢复。
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: 另一台电脑已取代这台电脑，因此 CortexKit 没有在这里运行。
-        help: 你可以重新使用这台电脑，届时 CortexKit 会在另一台电脑上停止运行。
-        command: ck machine
+        help: 请继续使用另一台电脑。如果重新使用这台电脑，其中的 Fonso 及其聊天可能会被永久删除。
     on studio: 另一台电脑已取代 studio，因此 CortexKit 没有在那里运行。
-        help: 你可以重新使用 studio，届时 CortexKit 会在另一台电脑上停止运行。
-        command: ck machine
+        help: 请继续使用另一台电脑。如果重新使用 studio，其中的 Fonso 及其聊天可能会被永久删除。
     on one without a name: 另一台电脑已取代那台电脑，因此 CortexKit 没有在那里运行。
-        help: 你可以重新使用那台电脑，届时 CortexKit 会在另一台电脑上停止运行。
-        command: ck machine
+        help: 请继续使用另一台电脑。如果重新使用旧电脑，其中的 Fonso 及其聊天可能会被永久删除。
 
 update_cut_off
     all: 上一次更新结束时没有报告结果。
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: 批准来自 studio 的请求吗？请先核对 studio 上显示的确认码是否相同：4F7K-92QD
     computer without a name: 批准来自 c2 的请求。请先核对 c2 上显示的确认码是否相同：4F7K-92QD
         alone: 批准来自 c2 的请求吗？请先核对 c2 上显示的确认码是否相同：4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: 允许“Juniper”（手机，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（手机，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+    kind paired_computer: 允许“Juniper”（已配对的电脑，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（已配对的电脑，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+    kind this_computer: 允许“Juniper”（这台电脑，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（这台电脑，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+
+ask_approver_key (system_reason)
+    kind phone: 允许“Juniper”（phone，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（phone，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+    kind paired computer: 允许“Juniper”（paired computer，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（paired computer，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+    kind this computer: 允许“Juniper”（this computer，A1B2-C3D4）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+        alone: 允许“Juniper”（this computer，A1B2-C3D4）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
 
 ask_change_level (system_reason)
     all: 将安全级别从“谨慎”改为“开放”。将更改 2 项设置。请求来自 Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: 按你确认时的内容应用 CortexKit 服务的设置文件吗？请求来自程序“~/bin/alfonso-helper”。
     who unknown: 按你确认时的内容应用 CortexKit 服务的设置文件。警告：请求来自未知程序
         alone: 按你确认时的内容应用 CortexKit 服务的设置文件吗？警告：请求来自未知程序。
+
+ask_reset_approvers (system_reason)
+    all: 重新建立可批准请求的设备列表，因为这台电脑在你的账户中有了新身份
+        alone: 这台电脑在你的账户中有了新身份。要重新建立可批准请求的设备列表吗？
 
 ask_restart (system_reason)
     all: 重新启动“凭据保险库”。请求来自 Alfonso

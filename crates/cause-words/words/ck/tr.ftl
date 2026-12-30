@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] Bu bilgisayarın saati yanlış olabilir.
+       *[other] Bu bilgisayarın saati yanlış olabilir. Gösterdiği zaman: { $at }.
+    }
+    .help = Saati ayarlayıp yeniden deneyin.
+
 account_deletion_pending = { $at ->
         [missing] { -cortexkit } hesabınız silinmeyi bekliyor.
        *[other] { -cortexkit } hesabınız silinmeyi bekliyor. Hesabın silineceği en erken tarih: { DAY($at) }.
@@ -1266,6 +1272,8 @@ machine_state_changed = { $computer ->
     .short = Bilgisayarın durumu değişti
     .help = Soruyu yeniden açın.
 
+machine_use_again_not_yet = Bu sürüm, yerini başka bir bilgisayarın aldığı bir bilgisayarı yeniden kullanamaz, çünkü oradaki Fonsolar ve sohbetleri silinirdi. Hiçbir şey değiştirilmedi.
+    .help = Diğer bilgisayarla devam edin ve güncellemeleri denetleyin.
 machine_vault_closed = { $computer ->
         [here] Kayıtlı anahtarlar bu bilgisayarda açılamıyor.
         [unnamed] Kayıtlı anahtarlar o bilgisayarda açılamıyor.

@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] Die Uhr dieses Computers geht möglicherweise falsch.
+       *[other] Die Uhr dieses Computers geht möglicherweise falsch. Sie zeigt { $at } an.
+    }
+    .help = Stell die Uhr richtig und versuch es dann noch einmal.
+
 account_deletion_pending = { $at ->
         [missing] Dein { -cortexkit }-Konto ist zum Löschen vorgemerkt.
        *[other] Dein { -cortexkit }-Konto ist zum Löschen vorgemerkt. Es wird frühestens am { DAY($at) } gelöscht.
@@ -1266,6 +1272,8 @@ machine_state_changed = { $computer ->
     .short = Der Zustand des Computers hat sich geändert
     .help = Öffne die Frage noch einmal.
 
+machine_use_again_not_yet = Diese Version kann einen Computer nicht wieder verwenden, nachdem ein anderer ihn ersetzt hat, weil seine Fonsos und ihre Chats gelöscht würden. Es wurde nichts geändert.
+    .help = Mach mit dem anderen Computer weiter und such nach Updates.
 machine_vault_closed = { $computer ->
         [here] Die gespeicherten Schlüssel lassen sich auf diesem Computer nicht öffnen.
         [unnamed] Die gespeicherten Schlüssel lassen sich auf dem betreffenden Computer nicht öffnen.

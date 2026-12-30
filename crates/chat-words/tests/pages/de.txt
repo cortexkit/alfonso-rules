@@ -206,8 +206,8 @@ facts/chat_kind
     What arrives from others
     Was von anderen ankommt
 
-    Commentary
-    Zwischentexte
+    Work notes
+    Arbeitsnotizen
 
     Edits
     Änderungen an Dateien

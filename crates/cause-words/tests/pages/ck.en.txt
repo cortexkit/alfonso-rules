@@ -739,6 +739,10 @@ machine_state_changed
         help: Open the question again.
         command: ck machine
 
+machine_use_again_not_yet
+    all: This version can’t use a computer again after another one took its place, because its Fonsos and their chats would be deleted. Nothing was changed.
+        help: Go on with the other computer, and check for updates.
+
 machine_vault_closed
     all: The saved keys can’t be opened on this computer.
         help: Use the recovery key or the password to open the vault.
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: You need to be signed in to your CortexKit account to restore a backup.
         short: Sign in to restore the backup
         help: Sign in, then continue the restore.
+
+network_clock_wrong
+    all: This computer’s clock may be wrong. It says 09:00.
+        help: Set the clock, then try again.
+    without at: This computer’s clock may be wrong.
+        help: Set the clock, then try again.
 
 network_inspected
     all: Something in your network looks into encrypted connections. CortexKit can still connect.

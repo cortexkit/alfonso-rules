@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] L’horloge de cet ordinateur est peut-être mal réglée.
+       *[other] L’horloge de cet ordinateur est peut-être mal réglée. Elle indique ceci : { $at }.
+    }
+    .help = Réglez l’horloge, puis réessayez.
+
 account_deletion_pending = { $at ->
         [missing] Votre compte { -cortexkit } est en attente de suppression.
        *[other] Votre compte { -cortexkit } est en attente de suppression. Il ne sera pas supprimé avant le { DAY($at) }.
@@ -1275,6 +1281,8 @@ machine_state_changed = { $computer ->
     .short = L’état de l’ordinateur a changé
     .help = Affichez à nouveau la question.
 
+machine_use_again_not_yet = Cette version ne peut pas réutiliser un ordinateur qu’un autre a remplacé, car ses Fonsos et leurs discussions seraient supprimés. Rien n’a été modifié.
+    .help = Continuez avec l’autre ordinateur et recherchez les mises à jour.
 machine_vault_closed = { $computer ->
         [here] Les clés enregistrées ne peuvent pas être ouvertes sur cet ordinateur.
         [unnamed] Les clés enregistrées ne peuvent pas être ouvertes sur l’ordinateur concerné.

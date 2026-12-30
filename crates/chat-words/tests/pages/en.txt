@@ -96,7 +96,7 @@ facts/chat_archived
 
 facts/chat_kind
     What arrives from others
-    Commentary
+    Work notes
     Edits
     Housekeeping
     Other tools

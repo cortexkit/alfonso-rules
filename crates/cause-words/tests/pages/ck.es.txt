@@ -739,6 +739,10 @@ machine_state_changed
         help: Vuelve a abrir la pregunta.
         command: ck machine
 
+machine_use_again_not_yet
+    all: Esta versión no puede volver a usar un equipo después de que otro lo haya sustituido, porque se eliminarían sus Fonsos y los chats de estos. No se ha cambiado nada.
+        help: Sigue con el otro equipo y busca actualizaciones.
+
 machine_vault_closed
     all: Las claves guardadas no se pueden abrir en este equipo.
         help: Usa la clave de recuperación o la contraseña para abrir la bóveda.
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: Para restaurar una copia de seguridad, tienes que haber iniciado sesión en tu cuenta de CortexKit.
         short: Hace falta iniciar sesión
         help: Inicia sesión y continúa la restauración.
+
+network_clock_wrong
+    all: Puede que el reloj de este equipo esté mal. Marca esto: 09:00.
+        help: Ajusta el reloj y vuelve a intentarlo.
+    without at: Puede que el reloj de este equipo esté mal.
+        help: Ajusta el reloj y vuelve a intentarlo.
 
 network_inspected
     all: Algo en tu red inspecciona las conexiones cifradas. Aun así, CortexKit puede conectarse.

@@ -23,7 +23,7 @@ module_name = { $module ->
 }
 chat_kind = { $chat_kind ->
     [thinking] Razonamiento
-    [commentary] Comentarios
+    [commentary] Notas de trabajo
     [shell] Comandos
     [edits] Edición de archivos
     [reads] Lectura y búsqueda

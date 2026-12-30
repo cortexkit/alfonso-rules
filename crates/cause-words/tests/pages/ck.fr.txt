@@ -739,6 +739,10 @@ machine_state_changed
         help: Affichez à nouveau la question.
         command: ck machine
 
+machine_use_again_not_yet
+    all: Cette version ne peut pas réutiliser un ordinateur qu’un autre a remplacé, car ses Fonsos et leurs discussions seraient supprimés. Rien n’a été modifié.
+        help: Continuez avec l’autre ordinateur et recherchez les mises à jour.
+
 machine_vault_closed
     all: Les clés enregistrées ne peuvent pas être ouvertes sur cet ordinateur.
         help: Ouvrez le coffre avec la clé de récupération ou le mot de passe.
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: Pour restaurer une sauvegarde, vous devez être connecté à votre compte CortexKit.
         short: Connexion au compte nécessaire
         help: Connectez-vous à votre compte, puis continuez la restauration.
+
+network_clock_wrong
+    all: L’horloge de cet ordinateur est peut-être mal réglée. Elle indique ceci : 09:00.
+        help: Réglez l’horloge, puis réessayez.
+    without at: L’horloge de cet ordinateur est peut-être mal réglée.
+        help: Réglez l’horloge, puis réessayez.
 
 network_inspected
     all: Quelque chose sur votre réseau inspecte les connexions chiffrées. CortexKit peut quand même se connecter.

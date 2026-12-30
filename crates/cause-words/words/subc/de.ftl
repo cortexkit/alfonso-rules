@@ -1,3 +1,28 @@
+answered_elsewhere = Die Frage wurde woanders beantwortet oder war schon geschlossen. Deine Antwort hat nicht gezählt.
+approval_key_unknown = Dieses Gerät kann auf dem Computer noch keine Anfragen genehmigen.
+    .help = Antworte direkt am Computer oder auf einem anderen Gerät, das dort Anfragen genehmigen darf.
+approval_key_waits = Dieses Gerät wartet auf die Erlaubnis, Anfragen auf dem Computer zu genehmigen.
+    .help = Beantworte am Computer die Frage zu diesem Gerät. Versuch es dann noch einmal.
+approval_proof_invalid = Der Computer konnte deine Genehmigung nicht überprüfen. Es wurde nichts genehmigt.
+    .help = Antworte direkt am Computer oder auf einem anderen Gerät, das dort Anfragen genehmigen darf.
+computer_needs_sign_in = Melde dich bei deinem Konto an, um { -cortexkit } auf diesem Computer zu starten.
+    .help = Melde dich auf diesem Computer an.
+
+ask_approver_device = „{ $device }“ ({ $kind ->
+        [phone] Telefon
+        [paired_computer] gekoppelter Computer
+       *[this_computer] dieser Computer
+    }, { $fingerprint }) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+    .alone = Darf „{ $device }“ ({ $kind ->
+        [phone] Telefon
+        [paired_computer] gekoppelter Computer
+       *[this_computer] dieser Computer
+    }, { $fingerprint }) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+ask_approver_key = „{ $device }“ ({ $kind }, { $fingerprint }) erlauben, Anfragen auf diesem Computer zu genehmigen. Hast du das nicht erwartet, lehne ab
+    .alone = Darf „{ $device }“ ({ $kind }, { $fingerprint }) Anfragen auf diesem Computer genehmigen? Hast du das nicht erwartet, lehne ab.
+ask_reset_approvers = die Liste der Geräte mit Genehmigungsrecht neu beginnen, weil dieser Computer in deinem Konto eine neue Identität hat
+    .alone = Dieser Computer hat in deinem Konto eine neue Identität. Die Liste der Geräte mit Genehmigungsrecht neu beginnen?
+
 part_busy = „{ $module }“ ist gerade mit etwas anderem beschäftigt.
     .help = Versuch es gleich noch einmal.
 part_coming_back = Die Daten von „{ $module }“ werden gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.
@@ -429,7 +454,7 @@ replaced_computer = { $computer ->
        *[other] Ein anderer Computer hat { $computer } ersetzt, deshalb läuft { -cortexkit } dort nicht.
     }
     .help = { $computer ->
-            [here] Du kannst diesen Computer wieder verwenden. Dann läuft { -cortexkit } auf dem anderen nicht mehr.
-            [unnamed] Du kannst den Computer wieder verwenden. Dann läuft { -cortexkit } auf dem anderen nicht mehr.
-           *[other] Du kannst { $computer } wieder verwenden. Dann läuft { -cortexkit } auf dem anderen Computer nicht mehr.
+            [here] Mach mit dem anderen Computer weiter. Wenn du diesen wieder verwendest, können seine Fonsos und ihre Chats endgültig gelöscht werden.
+            [unnamed] Mach mit dem anderen Computer weiter. Wenn du den alten wieder verwendest, können seine Fonsos und ihre Chats endgültig gelöscht werden.
+           *[other] Mach mit dem anderen Computer weiter. Wenn du { $computer } wieder verwendest, können die Fonsos dort und ihre Chats endgültig gelöscht werden.
         }

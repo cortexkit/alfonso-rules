@@ -140,7 +140,9 @@ fn a_line_goes_on_in_a_stretch_that_had_none() {
         id: "note".into(),
         text: "Now the tests.".into(),
     };
-    let mut bench = Bench::new([Level::Work.view()]);
+    let mut view = Level::Work.view();
+    view.kind_mut(Kind::Commentary).group = true;
+    let mut bench = Bench::new([view]);
     change(
         &mut bench,
         vec![note.clone(), user("u"), calls(&["a", "b"])],
@@ -160,7 +162,9 @@ fn a_line_goes_on_with_the_calls_when_the_note_before_them_stands_alone() {
         id: "note".into(),
         text: "Now the tests.".into(),
     };
-    let mut bench = Bench::new([Level::Work.view()]);
+    let mut view = Level::Work.view();
+    view.kind_mut(Kind::Commentary).group = true;
+    let mut bench = Bench::new([view]);
     change(&mut bench, vec![note.clone(), calls(&["a", "b"])]);
     choose(&mut bench, "run:note", false);
     assert_eq!(

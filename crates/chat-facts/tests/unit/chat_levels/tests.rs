@@ -288,10 +288,38 @@ fn each_level_shows_its_own_kinds() {
         let view = everything.kind(*kind);
         view.show && !view.collapse
     }));
-    // Only messages to and from others stand outside their stretch.
+    // Work notes and messages to and from others stand outside their stretch.
     let apart: Vec<Kind> = Kind::ALL
         .into_iter()
         .filter(|kind| !everything.kind(*kind).group)
         .collect();
-    assert_eq!(apart, [Kind::Sent, Kind::Arrivals]);
+    assert_eq!(apart, [Kind::Commentary, Kind::Sent, Kind::Arrivals]);
+}
+
+#[test]
+fn moving_saved_notes_once_preserves_other_choices_and_later_grouping() {
+    let mut levels = Levels::default();
+    assert!(!levels.notes_stay_in_place());
+    for level in Level::ALL {
+        let mut view = level.view();
+        assert!(!view.kind(Kind::Commentary).group);
+        view.kind_mut(Kind::Commentary).group = true;
+        view.time = !view.time;
+        levels.set(level, view);
+    }
+    let mut levels = Levels::from_text(&levels.to_text().unwrap());
+    assert!(levels.notes_stay_in_place());
+    assert!(!levels.notes_stay_in_place());
+    for level in Level::ALL {
+        let mut expected = level.view();
+        expected.time = !expected.time;
+        assert_eq!(levels.view(level), expected);
+    }
+    let mut chosen = Level::Work.view();
+    chosen.kind_mut(Kind::Commentary).group = true;
+    levels.set(Level::Work, chosen.clone());
+    let mut reopened = Levels::from_text(&levels.to_text().unwrap());
+    assert_eq!(reopened.view(Level::Work), chosen);
+    assert!(reopened.notes_stay_in_place());
+    assert!(!reopened.changed(Level::Work));
 }

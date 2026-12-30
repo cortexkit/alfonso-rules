@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: The question was answered elsewhere or had already closed. Your answer didn’t count.
+
+approval_key_unknown
+    all: This device can’t approve requests on that computer yet.
+        help: Answer on the computer itself or on another device that can approve there.
+
+approval_key_waits
+    all: This device is waiting for permission to approve requests on that computer.
+        help: Answer the question about this device on the computer. Then try again.
+
+approval_proof_invalid
+    all: The computer couldn’t verify your approval. Nothing was approved.
+        help: Answer on the computer itself or on another device that can approve there.
+
+computer_needs_sign_in
+    all: Sign in to your account to start CortexKit on this computer.
+        help: Sign in on this computer.
+        command: ck account login --pair
+
 continue_no_progress
     all: The restore was started again three times and got no further.
         help: Continue it, or undo it.
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: Another computer took the place of this one, so CortexKit doesn’t run here.
-        help: You can use this computer again. CortexKit then stops on the other one.
-        command: ck machine
+        help: Go on with the other computer. If you use this one again, its Fonsos and their chats can be deleted for good.
     on studio: Another computer took the place of studio, so CortexKit doesn’t run there.
-        help: You can use studio again. CortexKit then stops on the other computer.
-        command: ck machine
+        help: Go on with the other computer. If you use studio again, its Fonsos and their chats can be deleted for good.
     on one without a name: Another computer took the place of that one, so CortexKit doesn’t run there.
-        help: You can use that computer again. CortexKit then stops on the other one.
-        command: ck machine
+        help: Go on with the other computer. If you use the old one again, its Fonsos and their chats can be deleted for good.
 
 update_cut_off
     all: The last update ended without saying how it went.
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: Approve the request from studio? First check that studio shows the same code: 4F7K-92QD
     computer without a name: approve the request from c2. First check that c2 shows the same code: 4F7K-92QD
         alone: Approve the request from c2? First check that c2 shows the same code: 4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: allow “Juniper” (phone, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (phone, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
+    kind paired_computer: allow “Juniper” (paired computer, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (paired computer, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
+    kind this_computer: allow “Juniper” (this computer, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (this computer, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
+
+ask_approver_key (system_reason)
+    kind phone: allow “Juniper” (phone, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (phone, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
+    kind paired computer: allow “Juniper” (paired computer, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (paired computer, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
+    kind this computer: allow “Juniper” (this computer, A1B2-C3D4) to approve on this computer. If you did not expect this, don’t approve it
+        alone: Allow “Juniper” (this computer, A1B2-C3D4) to approve on this computer? If you did not expect this, don’t approve it.
 
 ask_change_level (system_reason)
     all: change the safety level from “Careful” to “Open”. 2 settings change. Requested by Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: Apply what the CortexKit service’s settings file says at the moment you confirm? Requested by the program “~/bin/alfonso-helper”.
     who unknown: apply what the CortexKit service’s settings file says at the moment you confirm. Warning: an unknown program wants this
         alone: Apply what the CortexKit service’s settings file says at the moment you confirm? Warning: an unknown program wants this.
+
+ask_reset_approvers (system_reason)
+    all: start a new list of approving devices because this computer has a new identity in your account
+        alone: This computer has a new identity in your account. Start its list of approving devices anew?
 
 ask_restart (system_reason)
     all: restart Credential Vault. Requested by Alfonso

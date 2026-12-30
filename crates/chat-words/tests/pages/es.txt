@@ -206,8 +206,8 @@ facts/chat_kind
     What arrives from others
     Lo que llega de otros
 
-    Commentary
-    Comentarios
+    Work notes
+    Notas de trabajo
 
     Edits
     Edición de archivos

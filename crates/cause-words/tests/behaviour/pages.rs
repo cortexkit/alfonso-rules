@@ -15,6 +15,42 @@ use serde_json::{Map, Value, json};
 use crate::{history, questions, told_when};
 
 #[test]
+fn an_unknown_device_is_never_described_as_this_computer() {
+    for kind in [
+        "phone",
+        "paired_computer",
+        "this_computer",
+        "paired computer",
+        "tablet",
+    ] {
+        let input = json!({"code": "ask_approver_device", "values": {
+            "device": {"text":"Juniper"}, "kind": kind, "fingerprint":"A1B2-C3D4"
+        }});
+        let Text::Phrase(source) = Text::from_json(&input).unwrap() else {
+            unreachable!()
+        };
+        let known = matches!(kind, "phone" | "paired_computer" | "this_computer");
+        for language in Language::ALL {
+            let reader = Reader {
+                language,
+                names: &(),
+            };
+            for render in [cause_words::system_reason, system_question] {
+                let answer = render(&source, "subc", &reader);
+                assert_eq!(answer.is_some(), known, "{language:?}: {kind}");
+                if let Some(answer) = answer {
+                    let text = shown(&answer);
+                    assert!(
+                        text.contains("Juniper") && text.contains("A1B2-C3D4"),
+                        "{text}"
+                    );
+                }
+            }
+        }
+    }
+}
+
+#[test]
 fn all_sentences_read_as_they_did() {
     let mut changed = Vec::new();
     for language in Language::ALL {
@@ -130,7 +166,12 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 350);
+        assert_eq!(list.causes.len(), 352);
+        assert!(
+            list.causes
+                .iter()
+                .any(|cause| cause.code == "network_clock_wrong")
+        );
     }
     let backup_and_restore = module == "engram";
     if backup_and_restore {
@@ -247,6 +288,30 @@ fn module(module: &str, language: Language) -> String {
             pathless.insert("who".to_owned(), json!("program"));
             pathless.remove("program");
             samples.push(("who program without its path".to_owned(), pathless, on));
+        }
+        if module == "subc"
+            && matches!(
+                definition.code.as_str(),
+                "ask_approver_key" | "ask_approver_device"
+            )
+        {
+            // Earlier services sent the type in English. New ones send a choice that each language names.
+            let kinds = if definition.code == "ask_approver_key" {
+                ["phone", "paired computer", "this computer"]
+            } else {
+                ["phone", "paired_computer", "this_computer"]
+            };
+            samples = kinds
+                .into_iter()
+                .map(|kind| {
+                    let values = Map::from_iter([
+                        ("device".into(), json!({"text": "Juniper"})),
+                        ("kind".into(), json!(kind)),
+                        ("fingerprint".into(), json!("A1B2-C3D4")),
+                    ]);
+                    (format!("kind {kind}"), values, Where::Here)
+                })
+                .collect();
         }
         if module == "plexus" {
             samples.extend(rows(definition));

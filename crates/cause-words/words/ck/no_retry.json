@@ -28,6 +28,7 @@
   "machine_not_waiting",
   "machine_service_too_old",
   "machine_state_changed",
+  "machine_use_again_not_yet",
   "machine_vault_closed",
   "machine_vault_not_opened",
   "machine_vault_too_old",

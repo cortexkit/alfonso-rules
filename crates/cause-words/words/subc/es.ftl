@@ -1,3 +1,28 @@
+answered_elsewhere = La pregunta se respondió en otro lugar o ya se había cerrado. Tu respuesta no se tuvo en cuenta.
+approval_key_unknown = Este dispositivo aún no puede aprobar solicitudes en ese equipo.
+    .help = Responde en el propio equipo o en otro dispositivo que pueda aprobar solicitudes allí.
+approval_key_waits = Este dispositivo espera permiso para aprobar solicitudes en ese equipo.
+    .help = Responde en el equipo a la pregunta sobre este dispositivo. Luego vuelve a intentarlo.
+approval_proof_invalid = El equipo no pudo verificar tu aprobación. No se aprobó nada.
+    .help = Responde en el propio equipo o en otro dispositivo que pueda aprobar solicitudes allí.
+computer_needs_sign_in = Inicia sesión en tu cuenta para que { -cortexkit } se ejecute en este equipo.
+    .help = Inicia sesión en este equipo.
+
+ask_approver_device = permitir que «{ $device }» ({ $kind ->
+        [phone] teléfono
+        [paired_computer] equipo vinculado
+       *[this_computer] este equipo
+    }, { $fingerprint }) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+    .alone = ¿Permitir que «{ $device }» ({ $kind ->
+        [phone] teléfono
+        [paired_computer] equipo vinculado
+       *[this_computer] este equipo
+    }, { $fingerprint }) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+ask_approver_key = permitir que «{ $device }» ({ $kind }, { $fingerprint }) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+    .alone = ¿Permitir que «{ $device }» ({ $kind }, { $fingerprint }) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+ask_reset_approvers = crear una lista nueva de dispositivos que pueden aprobar, porque este equipo tiene una identidad nueva en tu cuenta
+    .alone = Este equipo tiene una identidad nueva en tu cuenta. ¿Crear una lista nueva de dispositivos que pueden aprobar?
+
 part_busy = La parte «{ $module }» está ocupada con otra cosa en este momento.
     .help = Vuelve a intentarlo en un momento.
 part_coming_back = Los datos de «{ $module }» se están restaurando desde una copia de seguridad. Puede tardar horas.
@@ -431,7 +456,7 @@ replaced_computer = { $computer ->
        *[other] Otro equipo ha sustituido a { $computer }, así que { -cortexkit } no funciona allí.
     }
     .help = { $computer ->
-            [here] Puedes volver a usar este equipo. Entonces { -cortexkit } se detiene en el otro.
-            [unnamed] Puedes volver a usar ese equipo. Entonces { -cortexkit } se detiene en el otro.
-           *[other] Puedes volver a usar { $computer }. Entonces { -cortexkit } se detiene en el otro equipo.
+            [here] Sigue con el otro equipo. Si vuelves a usar este, sus Fonsos y los chats de estos pueden eliminarse para siempre.
+            [unnamed] Sigue con el otro equipo. Si vuelves a usar el antiguo, sus Fonsos y los chats de estos pueden eliminarse para siempre.
+           *[other] Sigue con el otro equipo. Si vuelves a usar { $computer }, sus Fonsos y los chats de estos pueden eliminarse para siempre.
         }

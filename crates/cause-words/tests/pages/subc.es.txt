@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: La pregunta se respondió en otro lugar o ya se había cerrado. Tu respuesta no se tuvo en cuenta.
+
+approval_key_unknown
+    all: Este dispositivo aún no puede aprobar solicitudes en ese equipo.
+        help: Responde en el propio equipo o en otro dispositivo que pueda aprobar solicitudes allí.
+
+approval_key_waits
+    all: Este dispositivo espera permiso para aprobar solicitudes en ese equipo.
+        help: Responde en el equipo a la pregunta sobre este dispositivo. Luego vuelve a intentarlo.
+
+approval_proof_invalid
+    all: El equipo no pudo verificar tu aprobación. No se aprobó nada.
+        help: Responde en el propio equipo o en otro dispositivo que pueda aprobar solicitudes allí.
+
+computer_needs_sign_in
+    all: Inicia sesión en tu cuenta para que CortexKit se ejecute en este equipo.
+        help: Inicia sesión en este equipo.
+        command: ck account login --pair
+
 continue_no_progress
     all: La restauración se volvió a iniciar tres veces y no avanzó.
         help: Continúala o deshazla.
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: Otro equipo ha sustituido a este, así que CortexKit no funciona aquí.
-        help: Puedes volver a usar este equipo. Entonces CortexKit se detiene en el otro.
-        command: ck machine
+        help: Sigue con el otro equipo. Si vuelves a usar este, sus Fonsos y los chats de estos pueden eliminarse para siempre.
     on studio: Otro equipo ha sustituido a studio, así que CortexKit no funciona allí.
-        help: Puedes volver a usar studio. Entonces CortexKit se detiene en el otro equipo.
-        command: ck machine
+        help: Sigue con el otro equipo. Si vuelves a usar studio, sus Fonsos y los chats de estos pueden eliminarse para siempre.
     on one without a name: Otro equipo ha sustituido a ese, así que CortexKit no funciona allí.
-        help: Puedes volver a usar ese equipo. Entonces CortexKit se detiene en el otro.
-        command: ck machine
+        help: Sigue con el otro equipo. Si vuelves a usar el antiguo, sus Fonsos y los chats de estos pueden eliminarse para siempre.
 
 update_cut_off
     all: La última actualización terminó sin comunicar el resultado.
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: ¿Aprobar la solicitud de studio? Comprueba antes que el código de la pantalla de studio coincide con este: 4F7K-92QD
     computer without a name: aprobar la solicitud de c2. Comprueba antes que el código de la pantalla de c2 coincide con este: 4F7K-92QD
         alone: ¿Aprobar la solicitud de c2? Comprueba antes que el código de la pantalla de c2 coincide con este: 4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: permitir que «Juniper» (teléfono, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (teléfono, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+    kind paired_computer: permitir que «Juniper» (equipo vinculado, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (equipo vinculado, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+    kind this_computer: permitir que «Juniper» (este equipo, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (este equipo, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+
+ask_approver_key (system_reason)
+    kind phone: permitir que «Juniper» (phone, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (phone, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+    kind paired computer: permitir que «Juniper» (paired computer, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (paired computer, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
+    kind this computer: permitir que «Juniper» (this computer, A1B2-C3D4) apruebe solicitudes en este equipo. Si no esperabas esto, recházalo
+        alone: ¿Permitir que «Juniper» (this computer, A1B2-C3D4) apruebe solicitudes en este equipo? Si no esperabas esto, recházalo.
 
 ask_change_level (system_reason)
     all: cambiar el nivel de seguridad de «Prudente» a «Abierto». Cambian 2 ajustes. Lo pide Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar? Lo pide el programa «~/bin/alfonso-helper».
     who unknown: aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar. Atención: programa desconocido
         alone: ¿Aplicar el archivo de ajustes del servicio de CortexKit tal como esté al confirmar? Atención: programa desconocido.
+
+ask_reset_approvers (system_reason)
+    all: crear una lista nueva de dispositivos que pueden aprobar, porque este equipo tiene una identidad nueva en tu cuenta
+        alone: Este equipo tiene una identidad nueva en tu cuenta. ¿Crear una lista nueva de dispositivos que pueden aprobar?
 
 ask_restart (system_reason)
     all: reiniciar «Bóveda de credenciales». Lo pide Alfonso

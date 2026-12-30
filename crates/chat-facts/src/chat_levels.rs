@@ -279,7 +279,7 @@ impl Level {
         let each = |show: fn(Kind) -> bool, group: fn(Kind) -> bool, collapse: bool| {
             Kinds::new(|kind| KindView {
                 show: show(kind),
-                group: group(kind),
+                group: kind != Kind::Commentary && group(kind),
                 collapse,
             })
         };
@@ -412,6 +412,20 @@ pub struct Levels {
 }
 
 impl Levels {
+    /// Apply the new default to whole levels saved before work notes stood alone.
+    /// The caller records this once outside the settings file so an older reader
+    /// can still open it and a later choice to group notes survives a restart.
+    pub fn notes_stay_in_place(&mut self) -> bool {
+        let mut changed = false;
+        for level in Level::ALL {
+            if let Some(mut view) = self.saved(level).clone() {
+                view.kind_mut(Kind::Commentary).group = false;
+                changed |= self.set(level, view);
+            }
+        }
+        changed
+    }
+
     /// A damaged file or one from a build with unknown settings has no
     /// effect. Keep the file intact and log why it could not be used.
     pub fn from_text(text: &str) -> Self {

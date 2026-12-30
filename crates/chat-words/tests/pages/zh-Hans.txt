@@ -206,8 +206,8 @@ facts/chat_kind
     What arrives from others
     从别处收到的内容
 
-    Commentary
-    过程说明
+    Work notes
+    工作笔记
 
     Edits
     编辑

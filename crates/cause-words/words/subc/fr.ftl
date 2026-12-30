@@ -1,3 +1,28 @@
+answered_elsewhere = La question a déjà reçu une réponse ailleurs ou était déjà fermée. Votre réponse n’a pas été prise en compte.
+approval_key_unknown = Cet appareil ne peut pas encore approuver de demandes sur l’ordinateur.
+    .help = Répondez sur l’ordinateur lui-même ou sur un autre appareil autorisé à y approuver des demandes.
+approval_key_waits = Cet appareil attend l’autorisation d’approuver des demandes sur l’ordinateur.
+    .help = Sur l’ordinateur, répondez à la question concernant cet appareil, puis réessayez.
+approval_proof_invalid = L’ordinateur n’a pas pu vérifier votre approbation. Rien n’a été approuvé.
+    .help = Répondez sur l’ordinateur lui-même ou sur un autre appareil autorisé à y approuver des demandes.
+computer_needs_sign_in = Connectez-vous à votre compte pour démarrer { -cortexkit } sur cet ordinateur.
+    .help = Connectez-vous sur cet ordinateur.
+
+ask_approver_device = autoriser « { $device } » ({ $kind ->
+        [phone] téléphone
+        [paired_computer] ordinateur associé
+       *[this_computer] cet ordinateur
+    }, { $fingerprint }) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+    .alone = Autoriser « { $device } » ({ $kind ->
+        [phone] téléphone
+        [paired_computer] ordinateur associé
+       *[this_computer] cet ordinateur
+    }, { $fingerprint }) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+ask_approver_key = autoriser « { $device } » ({ $kind }, { $fingerprint }) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+    .alone = Autoriser « { $device } » ({ $kind }, { $fingerprint }) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+ask_reset_approvers = créer une nouvelle liste d’appareils autorisés à approuver, car cet ordinateur a une nouvelle identité dans votre compte
+    .alone = Cet ordinateur a une nouvelle identité dans votre compte. Créer une nouvelle liste d’appareils autorisés à approuver ?
+
 part_busy = La fonction « { $module } » est occupée à autre chose en ce moment.
     .help = Réessayez dans un instant.
 part_coming_back = Les données de « { $module } » sont en cours de restauration depuis une sauvegarde. Cela peut prendre des heures.
@@ -431,7 +456,7 @@ replaced_computer = { $computer ->
        *[other] Un autre ordinateur a remplacé { $computer }, donc { -cortexkit } n’y fonctionne pas.
     }
     .help = { $computer ->
-            [here] Vous pouvez utiliser à nouveau cet ordinateur. { -cortexkit } s’arrête alors sur l’autre.
-            [unnamed] Vous pouvez utiliser à nouveau l’ordinateur concerné. { -cortexkit } s’arrête alors sur l’autre.
-           *[other] Vous pouvez utiliser à nouveau { $computer }. { -cortexkit } s’arrête alors sur l’autre ordinateur.
+            [here] Continuez avec l’autre ordinateur. Si vous réutilisez celui-ci, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
+            [unnamed] Continuez avec l’autre ordinateur. Si vous réutilisez l’ancien, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
+           *[other] Continuez avec l’autre ordinateur. Si vous réutilisez { $computer }, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
         }

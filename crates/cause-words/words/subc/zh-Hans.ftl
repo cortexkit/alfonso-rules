@@ -1,3 +1,28 @@
+answered_elsewhere = 这个问题已在别处得到回答，或已经关闭。你的回答未生效。
+approval_key_unknown = 此设备还不能批准那台电脑上的请求。
+    .help = 请在那台电脑上回答，或在另一台有权批准其请求的设备上回答。
+approval_key_waits = 此设备正在等待授权，以便批准那台电脑上的请求。
+    .help = 请在那台电脑上回答有关此设备的问题，然后重试。
+approval_proof_invalid = 电脑无法验证你的批准操作。未批准任何请求。
+    .help = 请在那台电脑上回答，或在另一台有权批准其请求的设备上回答。
+computer_needs_sign_in = 请登录你的账户，以便在这台电脑上启动 { -cortexkit }。
+    .help = 请在这台电脑上登录。
+
+ask_approver_device = 允许“{ $device }”（{ $kind ->
+        [phone] 手机
+        [paired_computer] 已配对的电脑
+       *[this_computer] 这台电脑
+    }，{ $fingerprint }）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+    .alone = 允许“{ $device }”（{ $kind ->
+        [phone] 手机
+        [paired_computer] 已配对的电脑
+       *[this_computer] 这台电脑
+    }，{ $fingerprint }）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+ask_approver_key = 允许“{ $device }”（{ $kind }，{ $fingerprint }）批准这台电脑上的请求。如果这不是你预期的操作，请拒绝
+    .alone = 允许“{ $device }”（{ $kind }，{ $fingerprint }）批准这台电脑上的请求吗？如果这不是你预期的操作，请拒绝。
+ask_reset_approvers = 重新建立可批准请求的设备列表，因为这台电脑在你的账户中有了新身份
+    .alone = 这台电脑在你的账户中有了新身份。要重新建立可批准请求的设备列表吗？
+
 part_busy = “{ $module }”正忙于其他任务。
     .help = 请稍后重试。
 part_coming_back = 正在从备份中恢复“{ $module }”的数据。这可能需要几个小时。
@@ -427,7 +452,7 @@ replaced_computer = { $computer ->
        *[other] 另一台电脑已取代 { $computer }，因此 { -cortexkit } 没有在那里运行。
     }
     .help = { $computer ->
-            [here] 你可以重新使用这台电脑，届时 { -cortexkit } 会在另一台电脑上停止运行。
-            [unnamed] 你可以重新使用那台电脑，届时 { -cortexkit } 会在另一台电脑上停止运行。
-           *[other] 你可以重新使用 { $computer }，届时 { -cortexkit } 会在另一台电脑上停止运行。
+            [here] 请继续使用另一台电脑。如果重新使用这台电脑，其中的 Fonso 及其聊天可能会被永久删除。
+            [unnamed] 请继续使用另一台电脑。如果重新使用旧电脑，其中的 Fonso 及其聊天可能会被永久删除。
+           *[other] 请继续使用另一台电脑。如果重新使用 { $computer }，其中的 Fonso 及其聊天可能会被永久删除。
         }

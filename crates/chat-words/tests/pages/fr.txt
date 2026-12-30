@@ -206,8 +206,8 @@ facts/chat_kind
     What arrives from others
     Ce qui arrive des autres
 
-    Commentary
-    Commentaires
+    Work notes
+    Notes de travail
 
     Edits
     Modifications

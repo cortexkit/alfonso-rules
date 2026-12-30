@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] This computer’s clock may be wrong.
+       *[other] This computer’s clock may be wrong. It says { $at }.
+    }
+    .help = Set the clock, then try again.
+
 # The causes of the program `ck`: setup, updates, joining computers, the check of an installation, and what is seen while CortexKit checks
 # itself. People read them in the computer app, on a phone about a computer somewhere else, and in a terminal.
 # "Verify it's you" is the question that a computer asks before something important: fingerprint, face or password.
@@ -1423,6 +1429,9 @@ machine_state_changed = { $computer ->
     .help = Open the question again.
     .command = ck machine
 
+# Somebody wants to go back to a computer that another one replaced. It protects their data: nobody may read it as "not possible at all".
+machine_use_again_not_yet = This version can’t use a computer again after another one took its place, because its Fonsos and their chats would be deleted. Nothing was changed.
+    .help = Go on with the other computer, and check for updates.
 # The vault’s saved keys can’t be opened on the computer the message is about.
 machine_vault_closed = { $computer ->
         [here] The saved keys can’t be opened on this computer.

@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] Puede que el reloj de este equipo esté mal.
+       *[other] Puede que el reloj de este equipo esté mal. Marca esto: { $at }.
+    }
+    .help = Ajusta el reloj y vuelve a intentarlo.
+
 account_deletion_pending = { $at ->
         [missing] La eliminación de tu cuenta de { -cortexkit } está pendiente.
        *[other] La eliminación de tu cuenta de { -cortexkit } está pendiente. No se eliminará antes del { DAY($at) }.
@@ -1273,6 +1279,8 @@ machine_state_changed = { $computer ->
     .short = Ha cambiado el estado del equipo
     .help = Vuelve a abrir la pregunta.
 
+machine_use_again_not_yet = Esta versión no puede volver a usar un equipo después de que otro lo haya sustituido, porque se eliminarían sus Fonsos y los chats de estos. No se ha cambiado nada.
+    .help = Sigue con el otro equipo y busca actualizaciones.
 machine_vault_closed = { $computer ->
         [here] Las claves guardadas no se pueden abrir en este equipo.
         [unnamed] Las claves guardadas no se pueden abrir en ese equipo.

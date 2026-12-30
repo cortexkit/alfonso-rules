@@ -739,6 +739,10 @@ machine_state_changed
         help: Soruyu yeniden açın.
         command: ck machine
 
+machine_use_again_not_yet
+    all: Bu sürüm, yerini başka bir bilgisayarın aldığı bir bilgisayarı yeniden kullanamaz, çünkü oradaki Fonsolar ve sohbetleri silinirdi. Hiçbir şey değiştirilmedi.
+        help: Diğer bilgisayarla devam edin ve güncellemeleri denetleyin.
+
 machine_vault_closed
     all: Kayıtlı anahtarlar bu bilgisayarda açılamıyor.
         help: Kasayı açmak için kurtarma anahtarını veya parolayı kullanın.
@@ -1062,6 +1066,12 @@ needs_sign_in
     all: Bir yedeği geri yüklemek için CortexKit hesabınızda oturum açmış olmanız gerekir.
         short: Geri yüklemek için oturum açılmalı
         help: Oturum açın, sonra geri yüklemeye devam edin.
+
+network_clock_wrong
+    all: Bu bilgisayarın saati yanlış olabilir. Gösterdiği zaman: 09:00.
+        help: Saati ayarlayıp yeniden deneyin.
+    without at: Bu bilgisayarın saati yanlış olabilir.
+        help: Saati ayarlayıp yeniden deneyin.
 
 network_inspected
     all: Ağınızdaki bir şey, şifreli bağlantıların içine bakıyor. CortexKit yine de bağlanabiliyor.

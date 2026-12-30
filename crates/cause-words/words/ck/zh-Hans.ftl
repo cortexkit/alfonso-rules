@@ -1,3 +1,9 @@
+network_clock_wrong = { $at ->
+        [missing] 这台电脑的时间可能不对。
+       *[other] 这台电脑的时间可能不对。当前显示的时间是 { $at }。
+    }
+    .help = 请校准时间后重试。
+
 account_deletion_pending = { $at ->
         [missing] 你的 { -cortexkit } 账户正在等待删除。
        *[other] 你的 { -cortexkit } 账户正在等待删除，最早会在 { DAY($at) } 删除。
@@ -1259,6 +1265,8 @@ machine_state_changed = { $computer ->
     .short = 电脑的状态已改变
     .help = 请重新打开问题。
 
+machine_use_again_not_yet = 一台电脑被另一台取代后，这个版本无法重新使用它，因为其中的 Fonso 及其聊天会被删除。没有更改任何内容。
+    .help = 请继续使用另一台电脑，并检查更新。
 machine_vault_closed = { $computer ->
         [here] 无法在这台电脑上打开已保存的密钥。
         [unnamed] 无法在那台电脑上打开已保存的密钥。

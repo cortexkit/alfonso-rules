@@ -1,3 +1,23 @@
+answered_elsewhere
+    all: La question a déjà reçu une réponse ailleurs ou était déjà fermée. Votre réponse n’a pas été prise en compte.
+
+approval_key_unknown
+    all: Cet appareil ne peut pas encore approuver de demandes sur l’ordinateur.
+        help: Répondez sur l’ordinateur lui-même ou sur un autre appareil autorisé à y approuver des demandes.
+
+approval_key_waits
+    all: Cet appareil attend l’autorisation d’approuver des demandes sur l’ordinateur.
+        help: Sur l’ordinateur, répondez à la question concernant cet appareil, puis réessayez.
+
+approval_proof_invalid
+    all: L’ordinateur n’a pas pu vérifier votre approbation. Rien n’a été approuvé.
+        help: Répondez sur l’ordinateur lui-même ou sur un autre appareil autorisé à y approuver des demandes.
+
+computer_needs_sign_in
+    all: Connectez-vous à votre compte pour démarrer CortexKit sur cet ordinateur.
+        help: Connectez-vous sur cet ordinateur.
+        command: ck account login --pair
+
 continue_no_progress
     all: La restauration a été relancée trois fois sans avancer.
         help: Continuez-la ou annulez-la.
@@ -81,14 +101,11 @@ part_waits_for_settings
 
 replaced_computer
     all: Un autre ordinateur a remplacé celui-ci, donc CortexKit ne fonctionne pas ici.
-        help: Vous pouvez utiliser à nouveau cet ordinateur. CortexKit s’arrête alors sur l’autre.
-        command: ck machine
+        help: Continuez avec l’autre ordinateur. Si vous réutilisez celui-ci, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
     on studio: Un autre ordinateur a remplacé studio, donc CortexKit n’y fonctionne pas.
-        help: Vous pouvez utiliser à nouveau studio. CortexKit s’arrête alors sur l’autre ordinateur.
-        command: ck machine
+        help: Continuez avec l’autre ordinateur. Si vous réutilisez studio, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
     on one without a name: Un autre ordinateur a remplacé l’ordinateur concerné, donc CortexKit n’y fonctionne pas.
-        help: Vous pouvez utiliser à nouveau l’ordinateur concerné. CortexKit s’arrête alors sur l’autre.
-        command: ck machine
+        help: Continuez avec l’autre ordinateur. Si vous réutilisez l’ancien, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
 
 update_cut_off
     all: La dernière mise à jour s’est terminée sans indiquer son résultat.
@@ -188,6 +205,22 @@ ask_approve_review (system_reason)
         alone: Approuver la demande de studio ? Vérifiez d’abord que studio affiche le même code : 4F7K-92QD
     computer without a name: approuver la demande de c2. Vérifiez d’abord que c2 affiche le même code : 4F7K-92QD
         alone: Approuver la demande de c2 ? Vérifiez d’abord que c2 affiche le même code : 4F7K-92QD
+
+ask_approver_device (system_reason)
+    kind phone: autoriser « Juniper » (téléphone, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (téléphone, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+    kind paired_computer: autoriser « Juniper » (ordinateur associé, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (ordinateur associé, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+    kind this_computer: autoriser « Juniper » (cet ordinateur, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (cet ordinateur, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+
+ask_approver_key (system_reason)
+    kind phone: autoriser « Juniper » (phone, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (phone, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+    kind paired computer: autoriser « Juniper » (paired computer, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (paired computer, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
+    kind this computer: autoriser « Juniper » (this computer, A1B2-C3D4) à approuver des demandes sur cet ordinateur. Si c’est inattendu, refusez
+        alone: Autoriser « Juniper » (this computer, A1B2-C3D4) à approuver des demandes sur cet ordinateur ? Si c’est inattendu, refusez.
 
 ask_change_level (system_reason)
     all: passer le niveau de sécurité de « Prudent » à « Ouvert ». 2 réglages changent. Demandé par Alfonso
@@ -318,6 +351,10 @@ ask_rescan (system_reason)
         alone: Appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation ? Demandé par le programme « ~/bin/alfonso-helper ».
     who unknown: appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation. Programme inconnu !
         alone: Appliquer le fichier de réglages du service CortexKit tel qu’il sera à la confirmation ? Programme inconnu !
+
+ask_reset_approvers (system_reason)
+    all: créer une nouvelle liste d’appareils autorisés à approuver, car cet ordinateur a une nouvelle identité dans votre compte
+        alone: Cet ordinateur a une nouvelle identité dans votre compte. Créer une nouvelle liste d’appareils autorisés à approuver ?
 
 ask_restart (system_reason)
     all: redémarrer « Coffre d’identifiants ». Demandé par Alfonso

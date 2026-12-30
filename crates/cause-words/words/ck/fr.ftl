@@ -498,10 +498,17 @@ join_unconfirmed = On ne sait pas si le regroupement de vos ordinateurs a commen
 list_not_usable = La liste des nouvelles versions n’a pas pu être utilisée.
     .help = Réessayez plus tard.
 lists_parted = { $computer ->
-        [missing] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu, mais cette version de { -cortexkit } ne peut pas réunir à nouveau les listes.
-        [unnamed] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu, mais cette version de { -cortexkit } ne peut pas réunir à nouveau les listes.
-       *[other] { $computer } et vos autres ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu, mais cette version de { -cortexkit } ne peut pas réunir à nouveau les listes.
+        [missing] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
+        [unnamed] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
+       *[other] { $computer } et vos autres ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
     }
+    .help = Mettez à jour « { -fonsos-and-projects } », puis réessayez.
+permission_recovery_unavailable = Pour récupérer les autorisations, il faut une version plus récente d’« { -connected-devices } ».
+    .help = Mettez à jour « { -connected-devices } », puis réessayez.
+split_blocked = Les listes partagées de Fonsos et de projets n’ont pas été réunies.
+    .help = Réessayez. Si cela ne fonctionne toujours pas, envoyez un rapport de diagnostic.
+split_report_changed = Les listes partagées de Fonsos et de projets ont encore changé pendant que vous les consultiez.
+    .help = Consultez les nouvelles listes avant de les réunir.
 message_hub_missing = Les salons, les dossiers et les souvenirs ne peuvent pas encore être partagés, car aucun de vos ordinateurs n’est l’ordinateur principal.
     .help = Choisissez votre ordinateur principal.
 message_hub_not_chosen = Aucun de vos ordinateurs associés n’est encore l’ordinateur principal.
@@ -1484,7 +1491,7 @@ programs_changed = { $computer ->
     .short = Les programmes ont changé pendant la restauration
     .help = Revenez à l’état d’avant la restauration, puis préparez un nouveau plan.
 
-remove_lost_computer = Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
+remove_lost_computer = Retirez l’ancien ordinateur de votre compte : utilisez Alfonso sur un autre ordinateur ou sur votre téléphone, ou rendez-vous sur account.cortexkit.io.
 remove_lost_unavailable = Cette version de { -cortexkit } ne peut pas retirer un ordinateur perdu de votre compte pendant une restauration.
     .short = La restauration ne peut pas retirer l’ordinateur perdu
     .help = Retirez d’abord l’ordinateur perdu de votre compte, puis recommencez.

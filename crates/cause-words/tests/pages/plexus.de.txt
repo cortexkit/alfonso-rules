@@ -895,6 +895,9 @@ effect_deletes (value)
 effect_reads (value)
     all: Liest nur
 
+effect_unknown (value)
+    all: Nicht bekannt
+
 email (label)
     all: E-Mail
 
@@ -903,6 +906,9 @@ every_fonso_with (value)
 
 keep_their_access (sentence)
     all: Fonsos, die schon Zugriff darauf haben, behalten ihn.
+
+may_change_data (sentence)
+    all: Bike Rides gibt nicht an, ob das Werkzeug Daten ändert.
 
 missing (label)
     all: Was fehlt

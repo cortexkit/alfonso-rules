@@ -206,8 +206,26 @@ impl World {
         self.pane.reads(from.as_deref(), before.as_deref(), there);
     }
 
+    /// Older messages can't be read from now on, or can be again.
+    fn has_older(&mut self) {
+        let mut chat = entry("chat", Kind::Chat, 0, json!({}));
+        chat.place = "~~".into();
+        chat.message = None;
+        chat.simple = true;
+        let says = match self.dice.below(5) {
+            0 => None,
+            1 | 2 => Some(json!({"cause": "sealed_history_not_requested", "sealedThrough": 20})),
+            3 => Some(json!({"cause": "unknown", "sealedThrough": 20})),
+            _ => Some(json!("later")),
+        };
+        if let Some(says) = says {
+            chat.content.insert("olderUnavailable".into(), says);
+        }
+        self.tells(vec![chat]);
+    }
+
     fn turns(&mut self) {
-        match self.dice.below(26) {
+        match self.dice.below(27) {
             0..=4 => {
                 let count = 1 + self.dice.below(3);
                 let new = (0..count).map(|_| self.begins()).collect();
@@ -281,6 +299,7 @@ impl World {
                 });
             }
             24 => self.goes_over(),
+            25 => self.has_older(),
             _ => self.pane.now += Duration::from_millis(600),
         }
     }
@@ -303,7 +322,7 @@ impl Pane {
 #[test]
 fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
     let (mut waited, mut behind, mut apart, mut lonely) = (0, 0, 0, 0);
-    let mut model_changes = 0;
+    let (mut model_changes, mut older) = (0, 0);
     for case in 0..100 {
         let mut world = World::new(case);
         for _ in 0..80 {
@@ -316,6 +335,7 @@ fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
             let stretch = world.pane.stretch();
             let held: usize = stretch.iter().map(|run| run.entries.len()).sum();
             behind += usize::from(world.pane.shows().len() < held);
+            older += usize::from(world.pane.older().is_some());
             apart += usize::from(world.pane.shown.below() == Edge::More);
             let frames = [0, 0, 1, 3, 10][world.dice.below(5)];
             world.pane.plays(frames);
@@ -338,6 +358,7 @@ fn whatever_happens_in_a_chat_a_pane_draws_what_the_rules_say() {
     }
     let often = waited > 500 && behind > 500 && apart > 100 && lonely > 100;
     assert!(often, "{waited} {behind} {apart} {lonely}");
+    assert!(older > 500, "only {older} looks had a line above the list");
     assert!(model_changes > 100, "only {model_changes} model changes");
 }
 

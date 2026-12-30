@@ -244,6 +244,22 @@ Read events aracının Cedar üzerinde bir kez çalışmasına izin verilsin mi?
 [ İzin verme ]
 
 
+=== tool-its-service-does-not-mark
+
+Cedar üzerinde Read events
+
+Read events aracının Cedar üzerinde, gösterilen bilgilerle bir kez çalışmasına izin verilsin mi? Cedar, bu aracın verileri değiştirip değiştirmediğini belirtmiyor.
+
+    İşlem | Read events için “Cedar” kullanma
+    Etkisi | Bilinmiyor
+
+    Gönderdiği bilgiler
+        (hiçbir şey gönderilmez)
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
 === tool-read
 
 Cedar üzerinde Read events

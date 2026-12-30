@@ -828,8 +828,10 @@ list_not_usable
         help: 请稍后重试。
 
 lists_parted
-    all: studio 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 CortexKit 版本无法把这些列表重新合在一起。
-    computer without a name: 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 CortexKit 版本无法把这些列表重新合在一起。
+    all: studio 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+        help: 请更新“Fonso 与项目”，然后重试。
+    computer without a name: 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+        help: 请更新“Fonso 与项目”，然后重试。
 
 look_at_permissions
     all: 查看这台电脑上的权限
@@ -1468,6 +1470,10 @@ pending_writes
     without count: 有一些更改还没有送达你之前的主电脑。
         help: 请重新选择 studio 作为主电脑，并稍等片刻。然后再次尝试让你的电脑加入同一组。
 
+permission_recovery_unavailable
+    all: 需要更高版本的“已连接的设备”才能恢复权限。
+        help: 请更新“已连接的设备”，然后重试。
+
 permissions_not_checked
     all: 在 Windows 上，CortexKit 还不检查谁可以访问它的文件夹。
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: 在 CortexKit 的构建服务器上构建程序并运行测试。你的账户需要有这些服务器的访问权限。
 
 remove_lost_computer
-    all: 请检查丢失的电脑是否仍列在“电脑”中。如果还在，请将其从你的账户中移除。
+    all: 请将旧电脑从你的账户中移除：可以在另一台电脑或你的手机上使用 Alfonso，也可以前往 account.cortexkit.io。
 
 remove_lost_unavailable
     all: 此版本的 CortexKit 无法在恢复期间从你的账户中移除丢失的电脑。
@@ -1927,6 +1933,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit 无法确认这份备份需要多少空间。没有任何更改。
         short: 所需空间不明。没有任何更改。
+
+split_blocked
+    all: 共享的 Fonso 和项目列表没有合并。
+        help: 请重试。如果仍然不行，请发送诊断报告。
+
+split_report_changed
+    all: 你查看期间，共享的 Fonso 和项目列表又发生了变化。
+        help: 请先查看新的列表，再合并。
 
 stack_container_unproven
     all: 没有停止 Claude Code，因为无法确定它是否属于此次安装的 CortexKit。

@@ -828,8 +828,10 @@ list_not_usable
         help: Réessayez plus tard.
 
 lists_parted
-    all: studio et vos autres ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu, mais cette version de CortexKit ne peut pas réunir à nouveau les listes.
-    computer without a name: Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu, mais cette version de CortexKit ne peut pas réunir à nouveau les listes.
+    all: studio et vos autres ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
+        help: Mettez à jour « Fonsos et projets », puis réessayez.
+    computer without a name: Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
+        help: Mettez à jour « Fonsos et projets », puis réessayez.
 
 look_at_permissions
     all: Passer en revue les autorisations sur cet ordinateur
@@ -1468,6 +1470,10 @@ pending_writes
     without count: Certaines modifications ne sont pas encore arrivées sur votre ordinateur principal précédent.
         help: Choisissez à nouveau studio comme ordinateur principal et attendez un instant. Regroupez ensuite vos ordinateurs encore une fois.
 
+permission_recovery_unavailable
+    all: Pour récupérer les autorisations, il faut une version plus récente d’« Appareils connectés ».
+        help: Mettez à jour « Appareils connectés », puis réessayez.
+
 permissions_not_checked
     all: Sous Windows, CortexKit ne vérifie pas encore qui a accès à ses dossiers.
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: Exécute des compilations et des tests sur les serveurs de compilation de CortexKit. Votre compte doit y avoir accès.
 
 remove_lost_computer
-    all: Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
+    all: Retirez l’ancien ordinateur de votre compte : utilisez Alfonso sur un autre ordinateur ou sur votre téléphone, ou rendez-vous sur account.cortexkit.io.
 
 remove_lost_unavailable
     all: Cette version de CortexKit ne peut pas retirer un ordinateur perdu de votre compte pendant une restauration.
@@ -1925,6 +1931,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit n’a pas pu vérifier combien de place cette sauvegarde nécessite. Rien n’a changé.
         short: Espace nécessaire inconnu. Rien n’a changé.
+
+split_blocked
+    all: Les listes partagées de Fonsos et de projets n’ont pas été réunies.
+        help: Réessayez. Si cela ne fonctionne toujours pas, envoyez un rapport de diagnostic.
+
+split_report_changed
+    all: Les listes partagées de Fonsos et de projets ont encore changé pendant que vous les consultiez.
+        help: Consultez les nouvelles listes avant de les réunir.
 
 stack_container_unproven
     all: Claude Code n’a pas été arrêté, car il n’est pas certain que ce programme appartienne à cette installation.

@@ -29,6 +29,7 @@ pub(super) mod tests;
 
 use std::cell::RefCell;
 use std::collections::{BTreeSet, HashMap};
+use std::ops::Range;
 use std::sync::Arc;
 
 use occipital_chat_list::{Change, Cut, Entry, Held, Kind, State};
@@ -42,10 +43,15 @@ use super::follow::Target;
 use super::pace::Front;
 use super::shown::Unsent;
 use super::thing::{self, Does, Made, Outside, Setting, line, thing_with_clock};
+use crate::Language;
 use crate::model_names;
 use crate::rows::items::{self, Item, LineTone, PassedOn};
 use crate::rows::steps::{Gap, Laid, LaidThing, Parts, Thing, Touched};
-use crate::{Language, transcript::ModelFallback};
+use crate::transcript::{ModelFallback, OlderUnavailable, computer_where};
+
+/// The key of the row that says that the chat has older messages which can't be
+/// read. It is an [`Item::Line`] above everything else and belongs to no entry.
+pub const OLDER_UNAVAILABLE: &str = "older-unavailable";
 
 /// What a chat's things are made from.
 #[derive(Clone, Copy)]
@@ -84,8 +90,10 @@ pub struct Making {
     parts: Parts,
     setting: Option<Setting>,
     /// The list's entries by their place, and under them the turn's end and
-    /// the unsent messages.
+    /// the unsent messages. Above them is one row if `older` is there.
     rows: Vec<Row>,
+    /// Why the messages above the list can't be read.
+    older: Option<OlderUnavailable>,
     /// How many of `rows` are the list's.
     listed: usize,
     front: Option<Upto>,
@@ -126,7 +134,7 @@ struct Upto {
 /// that Chat Views gives, which are letters, digits, dots and "~".
 const LAST: char = char::MAX;
 
-/// One entry of the list, or a row under it.
+/// One entry of the list, or a row above or under it.
 struct Row {
     spot: Spot,
     /// What was handed in for a row under the list.
@@ -220,6 +228,14 @@ pub(super) fn is_the_persons(kind: Kind) -> bool {
 }
 
 impl Row {
+    /// The row above the list. Its place is before every other.
+    fn above() -> Self {
+        Self::at(Spot {
+            place: "".into(),
+            id: "".into(),
+        })
+    }
+
     fn new(entry: &Entry) -> Self {
         Self {
             person: is_the_persons(entry.kind),
@@ -366,7 +382,20 @@ impl Making {
     /// Takes what is shown from now on. The answer is what
     /// [`View::update`](crate::rows::steps::View::update) takes.
     pub fn update(&mut self, seen: Seen, news: News) -> Touched {
+        self.update_below(None, seen, news)
+    }
+
+    /// The same with a row above the list, if its older messages can't be read.
+    pub(super) fn update_below(
+        &mut self,
+        older: Option<OlderUnavailable>,
+        seen: Seen,
+        news: News,
+    ) -> Touched {
         let mut work = Work::default();
+        // First, so that every place in `work` is already the one it has below
+        // this row.
+        self.put_above(older, &mut work);
         if let Some(cut) = news.cut {
             self.splice(cut, &mut work);
         }
@@ -423,7 +452,7 @@ impl Making {
         &self.parts
     }
 
-    /// The things that show, from the top, with those under the list.
+    /// The things that show, from the top, with those above and under the list.
     pub fn things(&self) -> impl DoubleEndedIterator<Item = &Thing> {
         self.rows.iter().flat_map(|row| &row.shown)
     }
@@ -454,7 +483,7 @@ impl Making {
     /// The entries of the list from this one on, by their names and those of
     /// their stored messages. None when it isn't among them.
     pub(super) fn from(&self, id: &str) -> impl Iterator<Item = (&str, Option<&str>)> {
-        let listed = self.rows.get(..self.listed).unwrap_or_default();
+        let listed = self.rows.get(self.listed()).unwrap_or_default();
         let from = listed.iter().skip_while(move |row| {
             super::cost::visits(1);
             *row.spot.id != *id
@@ -465,34 +494,89 @@ impl Making {
     /// Whether this entry is in the list, shown or not. It is found by its
     /// place, not by going over the list.
     pub(super) fn has(&self, entry: &Entry) -> bool {
-        self.at(&Spot::of(entry)).is_some_and(|at| at < self.listed)
+        self.at(&Spot::of(entry))
+            .is_some_and(|at| self.listed().contains(&at))
     }
 
     /// The name of the list's newest entry, shown or not.
     pub(super) fn newest(&self) -> Option<&str> {
-        let last = self.listed.checked_sub(1)?;
-        self.rows.get(last).map(|row| &*row.spot.id)
+        let last = self.rows.get(self.listed())?.last();
+        last.map(|row| &*row.spot.id)
+    }
+
+    /// The name of the list's oldest entry, shown or not.
+    pub(super) fn oldest(&self) -> Option<&str> {
+        let first = self.rows.get(self.listed())?.first();
+        first.map(|row| &*row.spot.id)
     }
 
     /// Whether what stands under this name is a message that the list doesn't
     /// have yet.
     pub(super) fn is_unsent(&self, id: &str) -> bool {
-        let under = self.rows.get(self.listed..).unwrap_or_default();
+        let under = self.rows.get(self.listed().end..).unwrap_or_default();
         under.iter().any(|row| *row.spot.id == *id)
+    }
+
+    /// Where the list's own rows are among all of them.
+    fn listed(&self) -> Range<usize> {
+        let from = usize::from(self.older.is_some());
+        from..from + self.listed
+    }
+
+    /// Puts the row about older messages above the list, or takes it away.
+    fn put_above(&mut self, older: Option<OlderUnavailable>, work: &mut Work) {
+        if self.older == older {
+            return;
+        }
+        if self.older.is_some() {
+            let row = self.rows.remove(0);
+            self.untie(&row, work);
+            work.gone.insert(0);
+        }
+        self.older = older;
+        if older.is_some() {
+            let row = Row::above();
+            work.make.insert(row.spot.clone());
+            self.rows.insert(0, row);
+        }
+    }
+
+    /// Words the row about older messages.
+    fn make_above(&mut self, spot: &Spot, seen: Seen, work: &mut Work) {
+        let (Some(older), Some(row)) = (self.older, self.rows.first_mut()) else {
+            return;
+        };
+        let language = seen.setting.language;
+        let noting = Noting {
+            outside: seen.outside,
+            asked: RefCell::default(),
+        };
+        let computer = computer_where(noting.computer().as_deref(), language);
+        let words = older.words(computer, language);
+        self.asked.forget(spot, &row.asked);
+        let asked = noting.asked.into_inner();
+        row.asked = self.asked.note(spot, asked, &mut work.make);
+        row.made = Item::Line(line(OLDER_UNAVAILABLE.into(), LineTone::Quiet, words)).into();
+        row.made_in = Some(language);
+        work.made += 1;
+        work.lay.insert(0);
     }
 
     /// Puts the cut's rows in the place of those it takes out.
     fn splice(&mut self, cut: &Cut, work: &mut Work) {
         super::cost::visits(cut.rows.len());
-        let from = cut.from.min(self.listed);
-        let unsent = self.rows.len() - self.listed;
+        // The cut counts from the list's first row.
+        let first = cut.from.min(self.listed);
+        let above = self.listed().start;
+        let from = above + first;
+        let unsent = self.rows.len() - self.listed().end;
         let mut old = self.rows.split_off(from);
         let below = old.split_off(cut.gone.min(old.len()));
         let mut old: Vec<Option<Row>> = old.into_iter().map(Some).collect();
         // Where each row that stays stands now.
         let mut stays: Vec<Option<usize>> = vec![None; old.len()];
         let mut take = |at: usize, now: usize| {
-            let at = at.checked_sub(from)?;
+            let at = at.checked_sub(first)?;
             let row = old.get_mut(at)?.take()?;
             *stays.get_mut(at)? = Some(now);
             Some(row)
@@ -538,7 +622,7 @@ impl Making {
             work.lay.extend(from..self.rows.len());
         }
         self.rows.extend(below);
-        self.listed = self.rows.len() - unsent;
+        self.listed = self.rows.len() - unsent - above;
     }
 
     /// Nothing counts this row any more.
@@ -573,17 +657,18 @@ impl Making {
                 shown: front.shown,
             })
         });
-        let rows = self.rows.get(..self.listed).unwrap_or_default();
+        let listed = self.listed();
+        let rows = self.rows.get(listed.clone()).unwrap_or_default();
         let behind = |front: &Option<Upto>| match front {
-            Some(front) => rows.partition_point(|row| row.spot <= front.spot),
-            None => rows.len(),
+            Some(front) => listed.start + rows.partition_point(|row| row.spot <= front.spot),
+            None => listed.end,
         };
         // Rows wait only behind where the front stood, so the ones above
         // that place needn't be looked at. In the same list, the ones below both
         // places wait as they did.
         let (was, from) = (behind(&self.front), behind(&front));
         let end = match is_cut {
-            true => self.listed,
+            true => listed.end,
             false => was.max(from),
         };
         for at in was.min(from)..end {
@@ -636,7 +721,8 @@ impl Making {
     fn put_under(&mut self, ending: Option<&Arc<Item>>, unsent: &[Unsent], work: &mut Work) {
         let unsent = unsent.iter().map(|one| (&*one.id, &one.item));
         let under = ending.map(|item| ("", item)).into_iter().chain(unsent);
-        let held = self.rows.get(self.listed..).unwrap_or_default();
+        let end = self.listed().end;
+        let held = self.rows.get(end..).unwrap_or_default();
         let is_same = |(row, (id, item)): (&Row, (&str, &Arc<Item>))| {
             let given = row.given.as_ref();
             *row.spot.id == *id && given.is_some_and(|given| same(given, item))
@@ -644,8 +730,8 @@ impl Making {
         if held.len() == under.clone().count() && held.iter().zip(under.clone()).all(is_same) {
             return;
         }
-        self.rows.truncate(self.listed);
-        work.gone.insert(self.listed);
+        self.rows.truncate(end);
+        work.gone.insert(end);
         for (at, (id, item)) in under.enumerate() {
             work.lay.insert(self.rows.len());
             self.rows.push(Row::under(at, id, item));
@@ -693,6 +779,9 @@ impl Making {
         let Some(at) = self.at(spot) else {
             return;
         };
+        if at < self.listed().start {
+            return self.make_above(spot, seen, work);
+        }
         let (Some(row), Some(entry)) = (self.rows.get_mut(at), seen.held.entry(&spot.id)) else {
             return;
         };

@@ -18,6 +18,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-queued-refusals-v1-pretag` | Chat Views | `chat-list-queued-refusals-v1` (before tagging) |
 | `chat-list-stop-all-v1-pretag` | Chat Views | `chat-list-stop-all-v1` (before tagging) |
 | `chat-list-retry-unsent-v2` | Chat Views | The chat offers a retry on opening and withdraws it on the next update. An older sender omits `retryUnsent`. |
+| `chat-list-rollback-v1` | Chat Views | `chat-list-rollback-v1` (recording version) |
 | `chat-list-stopped-call-v2` | Chat Views | `chat-list-stopped-call-v2` (recording version) |
 | `chat-list-stopped-v2` | Chat Views | `chat-list-stopped-v2` (recording version) |
 | `chat-list-switched-v2` | Chat Views | `chat-list-switched-v2` (recording version) |

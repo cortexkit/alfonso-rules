@@ -139,6 +139,10 @@ voice_call_heading = { $camera ->
 voice_call_start_missing = Falta el inicio de esta llamada. De las llamadas largas solo se conserva la última parte.
 run_spending_unchecked = La respuesta se detuvo: no se pudieron comprobar tus gastos.
 run_spending_paused = En pausa: se alcanzó un límite de gasto.
+run_account_limit = { $time ->
+    [missing] En pausa: se alcanzó el límite de uso de la cuenta.
+   *[other] En pausa: se alcanzó el límite de uso de la cuenta. Próximo intento: { $time }.
+}
 run_sending_again_after = Todavía sin respuesta. Podrás enviar de nuevo a partir de esta hora: { $time }.
 run_wait_approval = Esperando tu aprobación.
 run_wait_answer = Esperando tu respuesta.

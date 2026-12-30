@@ -244,6 +244,22 @@ Read events en Cedar
 [ No permitir ]
 
 
+=== tool-its-service-does-not-mark
+
+Read events en Cedar
+
+¿Permitir que Read events se ejecute una vez en Cedar con la información que se muestra? Cedar no indica si la herramienta modifica datos.
+
+    Acción | Usar «Cedar» para Read events
+    Efecto | Desconocido
+
+    Qué se envía
+        (no se envía nada)
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
 === tool-read
 
 Read events en Cedar

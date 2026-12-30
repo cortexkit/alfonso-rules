@@ -488,10 +488,17 @@ join_unconfirmed = Es ist nicht klar, ob das Zusammenführen deiner Computer beg
 list_not_usable = Die Liste der neuen Versionen war nicht verwendbar.
     .help = Versuch es später noch einmal.
 lists_parted = { $computer ->
-        [missing] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von { -cortexkit } kann die Listen nicht wieder zusammenbringen.
-        [unnamed] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von { -cortexkit } kann die Listen nicht wieder zusammenbringen.
-       *[other] { $computer } und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von { -cortexkit } kann die Listen nicht wieder zusammenbringen.
+        [missing] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+        [unnamed] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+       *[other] { $computer } und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
     }
+    .help = Aktualisiere „{ -fonsos-and-projects }“ und versuch es dann noch einmal.
+permission_recovery_unavailable = Um die Berechtigungen zurückzuholen, ist eine neuere Version von „{ -connected-devices }“ nötig.
+    .help = Aktualisiere „{ -connected-devices }“ und versuch es dann noch einmal.
+split_blocked = Die geteilten Listen der Fonsos und Projekte wurden nicht zusammengeführt.
+    .help = Versuch es noch einmal. Wenn es weiterhin nicht klappt, sende einen Diagnosebericht.
+split_report_changed = Die geteilten Listen der Fonsos und Projekte haben sich noch einmal geändert, während du sie angesehen hast.
+    .help = Sieh dir die neuen Listen an, bevor du sie zusammenführst.
 message_hub_missing = Räume, Ordner und Gedächtniseinträge lassen sich noch nicht teilen, weil keiner deiner Computer der Hauptcomputer ist.
     .help = Wähle deinen Hauptcomputer.
 message_hub_not_chosen = Noch ist keiner deiner gekoppelten Computer der Hauptcomputer.
@@ -1465,7 +1472,7 @@ programs_changed = { $computer ->
     .short = Programme haben sich bei der Wiederherstellung geändert
     .help = Mach die Wiederherstellung rückgängig und erstelle dann einen neuen Plan.
 
-remove_lost_computer = Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
+remove_lost_computer = Entferne den alten Computer aus deinem Konto. Das geht in Alfonso auf einem anderen Computer oder auf deinem Telefon, oder direkt auf account.cortexkit.io.
 remove_lost_unavailable = Diese Version von { -cortexkit } kann einen verlorenen Computer während der Wiederherstellung nicht aus deinem Konto entfernen.
     .short = Die Wiederherstellung kann den Computer nicht entfernen
     .help = Entferne den verlorenen Computer zuerst aus deinem Konto und fang dann von vorn an.

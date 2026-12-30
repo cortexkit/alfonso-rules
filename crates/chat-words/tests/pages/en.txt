@@ -484,6 +484,10 @@ facts/retry_after
 facts/retry_now
     Retrying now…
 
+facts/run_account_limit
+    Paused: the account’s usage limit was reached. Next try: ‹time›.
+    Paused: the account’s usage limit was reached.
+
 facts/run_attachment_limit
     The reply stopped: an attachment is more than this model can take.
 
@@ -975,6 +979,10 @@ list/backup_restoring
 list/cannot_reach_views
     Chat Views can’t be reached right now.
 
+list/chat_needs_update
+    This chat needs a newer version of CortexKit. Update it on this computer to read it.
+    This chat needs a newer version of CortexKit. Update it on studio to read it.
+
 list/command_ended
     Ended
 
@@ -1076,6 +1084,13 @@ list/not_checked
 
 list/not_deleted
     Not deleted: ‹reason›
+
+list/older_need_update
+    Older messages need a newer version of CortexKit. Update it on this computer to read them.
+    Older messages need a newer version of CortexKit. Update it on studio to read them.
+
+list/older_unavailable
+    Older messages can’t be shown right now.
 
 list/on_ask
     On an ask

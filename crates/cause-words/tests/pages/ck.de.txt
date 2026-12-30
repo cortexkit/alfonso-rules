@@ -828,8 +828,10 @@ list_not_usable
         help: Versuch es später noch einmal.
 
 lists_parted
-    all: studio und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
-    computer without a name: Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren, aber diese Version von CortexKit kann die Listen nicht wieder zusammenbringen.
+    all: studio und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+        help: Aktualisiere „Fonsos und Projekte“ und versuch es dann noch einmal.
+    computer without a name: Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+        help: Aktualisiere „Fonsos und Projekte“ und versuch es dann noch einmal.
 
 look_at_permissions
     all: Die Berechtigungen auf diesem Computer durchsehen
@@ -1468,6 +1470,10 @@ pending_writes
     without count: Einige Änderungen sind noch nicht bei deinem früheren Hauptcomputer angekommen.
         help: Wähle wieder studio als Hauptcomputer und warte einen Moment. Führ deine Computer dann noch einmal zusammen.
 
+permission_recovery_unavailable
+    all: Um die Berechtigungen zurückzuholen, ist eine neuere Version von „Verbundene Geräte“ nötig.
+        help: Aktualisiere „Verbundene Geräte“ und versuch es dann noch einmal.
+
 permissions_not_checked
     all: Unter Windows prüft CortexKit noch nicht, wer Zugriff auf seine Ordner hat.
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: Erstellt Programme und führt Tests aus, beides auf den Build-Servern von CortexKit. Dein Konto braucht Zugang dazu.
 
 remove_lost_computer
-    all: Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
+    all: Entferne den alten Computer aus deinem Konto. Das geht in Alfonso auf einem anderen Computer oder auf deinem Telefon, oder direkt auf account.cortexkit.io.
 
 remove_lost_unavailable
     all: Diese Version von CortexKit kann einen verlorenen Computer während der Wiederherstellung nicht aus deinem Konto entfernen.
@@ -1927,6 +1933,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit konnte nicht prüfen, wie viel Platz diese Sicherung braucht. Es wurde nichts geändert.
         short: Platzbedarf unbekannt. Nichts geändert.
+
+split_blocked
+    all: Die geteilten Listen der Fonsos und Projekte wurden nicht zusammengeführt.
+        help: Versuch es noch einmal. Wenn es weiterhin nicht klappt, sende einen Diagnosebericht.
+
+split_report_changed
+    all: Die geteilten Listen der Fonsos und Projekte haben sich noch einmal geändert, während du sie angesehen hast.
+        help: Sieh dir die neuen Listen an, bevor du sie zusammenführst.
 
 stack_container_unproven
     all: Claude Code wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.

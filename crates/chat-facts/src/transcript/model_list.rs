@@ -7,7 +7,7 @@
 //! An optional `cause` tells the cases apart. The Alfonso phone app uses the
 //! same sentences.
 
-use chat_words::{Language, Of, facts, name, text};
+use chat_words::{Filling, Language, Of, Where, facts, name, text};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 
@@ -61,6 +61,23 @@ pub fn computer_within(name: Option<&str>, paired: bool, language: Language) -> 
             || text(&facts::computer_other_within(language)),
             str::to_owned,
         )
+}
+
+/// The same computer for a sentence that has a form of its own for "this computer"
+/// and one for a computer without a name. `within` is what [`computer_within`] said
+/// in the same language, or None when the app can't say which computer it is.
+pub fn computer_where(within: Option<&str>, language: Language) -> Where {
+    let within = within.map(str::trim);
+    if within == Some(&*text(&facts::computer_this_within(language))) {
+        return Where::Here;
+    }
+    let unnamed = text(&facts::computer_other_within(language));
+    let name = within.filter(|name| *name != unnamed);
+    let name = name.and_then(|name| Filling::name(name, Of::Computer, None));
+    Where::On(name.unwrap_or_else(|| {
+        let at_start = text(&facts::computer_other_start(language));
+        Filling::unnamed(&unnamed, &at_start)
+    }))
 }
 
 impl ModelList {

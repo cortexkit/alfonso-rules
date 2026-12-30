@@ -996,6 +996,14 @@ facts/retry_now
     正在重试…
 
 
+facts/run_account_limit
+    Paused: the account’s usage limit was reached. Next try: ‹time›.
+    已暂停：账户已达使用上限。下次尝试：‹time›。
+
+    Paused: the account’s usage limit was reached.
+    已暂停：账户已达使用上限。
+
+
 facts/run_attachment_limit
     The reply stopped: an attachment is more than this model can take.
     回复已停止：有附件超出了这个模型能处理的范围。
@@ -1905,6 +1913,14 @@ list/cannot_reach_views
     目前无法连接“聊天视图”。
 
 
+list/chat_needs_update
+    This chat needs a newer version of CortexKit. Update it on this computer to read it.
+    要读取这段聊天，需要较新版本的 CortexKit。请更新这台电脑上的 CortexKit。
+
+    This chat needs a newer version of CortexKit. Update it on studio to read it.
+    要读取这段聊天，需要较新版本的 CortexKit。请更新 studio 上的 CortexKit。
+
+
 list/command_ended
     Ended
     已结束
@@ -2097,6 +2113,19 @@ list/not_checked
 list/not_deleted
     Not deleted: ‹reason›
     未删除：‹reason›
+
+
+list/older_need_update
+    Older messages need a newer version of CortexKit. Update it on this computer to read them.
+    要读取较早的消息，需要较新版本的 CortexKit。请更新这台电脑上的 CortexKit。
+
+    Older messages need a newer version of CortexKit. Update it on studio to read them.
+    要读取较早的消息，需要较新版本的 CortexKit。请更新 studio 上的 CortexKit。
+
+
+list/older_unavailable
+    Older messages can’t be shown right now.
+    目前无法显示较早的消息。
 
 
 list/on_ask

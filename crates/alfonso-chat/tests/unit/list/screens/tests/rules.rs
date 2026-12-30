@@ -92,6 +92,37 @@ fn rule_2_the_line_at_the_end_and_the_rows_are_of_one_state() {
     assert_eq!(keys(&desk, 1).last().unwrap(), "ended");
 }
 
+/// An account at its limit: the line says until when, and nothing below it says that the Fonso works meanwhile. When the run goes on, it does.
+#[test]
+fn rule_2_nothing_works_while_the_line_at_the_end_says_that_it_waits() {
+    let chat_entry = |run: serde_json::Value| {
+        let mut chat = stands("working");
+        chat.content["lastRun"] = run;
+        chat
+    };
+    let mut entries = talk();
+    entries.push(stands("working"));
+    let mut desk = Desk::of(entries);
+    desk.known().ending = Some(ended("Paused: the account’s usage limit was reached."));
+    desk.shows(1, "a", Level::Everything, Part::End);
+    desk.polls();
+    assert!(desk.drawn(1).works());
+
+    desk.changes(vec![chat_entry(json!({
+        "runId": "r1", "state": "paused", "reason": "account_limit",
+        "awaits": {"party": "runner", "reason": "account_limit", "sinceMs": 1, "nextMs": 99_000_000},
+    }))]);
+    assert_eq!(desk.polls().changed, [Screen(1)]);
+    assert!(!desk.drawn(1).works());
+    // The turn is still open, so whatever asks for that gets the same as before.
+    let now = desk.screens.now(&chat("a")).unwrap();
+    assert!(now.busy() && now.in_turn());
+
+    desk.changes(vec![stands("working")]);
+    desk.polls();
+    assert!(desk.drawn(1).works());
+}
+
 /// A change of how the chat stands is one for its screens, whatever they draw.
 #[test]
 fn rule_2_every_screen_of_a_chat_is_told_how_it_stands() {

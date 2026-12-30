@@ -895,6 +895,9 @@ effect_deletes (value)
 effect_reads (value)
     all: Yalnızca okur
 
+effect_unknown (value)
+    all: Bilinmiyor
+
 email (label)
     all: E-posta
 
@@ -903,6 +906,9 @@ every_fonso_with (value)
 
 keep_their_access (sentence)
     all: Buna zaten erişimi olan Fonsolar erişimini korur.
+
+may_change_data (sentence)
+    all: Bike Rides, bu aracın verileri değiştirip değiştirmediğini belirtmiyor.
 
 missing (label)
     all: Eksik olan

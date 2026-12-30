@@ -12,6 +12,17 @@ update_computer = Para leer este chat, actualiza { -cortexkit } en { $computer }
 moved = Este Fonso está ahora en otro equipo, y esta aplicación todavía no puede leer su chat allí.
 backup_restoring = Este chat se está recuperando de la copia de seguridad.
 program_not_running = «{ $program }» no está en funcionamiento en este momento. El chat continuará cuando vuelva a funcionar.
+older_need_update = { $computer ->
+     [here] Los mensajes anteriores necesitan una versión más reciente de { -cortexkit }. Para leerlos, actualiza { -cortexkit } en este equipo.
+     [unnamed] Los mensajes anteriores necesitan una versión más reciente de { -cortexkit }. Para leerlos, actualiza { -cortexkit } en ese equipo.
+    *[other] Los mensajes anteriores necesitan una versión más reciente de { -cortexkit }. Para leerlos, actualiza { -cortexkit } en { $computer }.
+}
+older_unavailable = Los mensajes anteriores no se pueden mostrar en este momento.
+chat_needs_update = { $computer ->
+     [here] Este chat necesita una versión más reciente de { -cortexkit }. Para leerlo, actualiza { -cortexkit } en este equipo.
+     [unnamed] Este chat necesita una versión más reciente de { -cortexkit }. Para leerlo, actualiza { -cortexkit } en ese equipo.
+    *[other] Este chat necesita una versión más reciente de { -cortexkit }. Para leerlo, actualiza { -cortexkit } en { $computer }.
+}
 send_sending = Enviando…
 send_queued = En espera: se enviará cuando { $recipient } termine este turno
 send_unconfirmed = Puede que no haya llegado

@@ -23,7 +23,7 @@ What’s left to do
 After a restore, 3 automations are paused, so that you can look at them first.
 They stay paused until you turn them back on.
 Connected Devices has a problem with a sign-in or a key.
-Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+Remove the old computer from your account: in Alfonso on another computer or your phone, or at account.cortexkit.io.
 
 ## Computer · missing facts and list label
 Restoring a backup from <day of 1767312000000>

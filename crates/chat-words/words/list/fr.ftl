@@ -12,6 +12,17 @@ update_computer = Mettez { -cortexkit } à jour sur { $computer } pour lire cett
 moved = Ce Fonso se trouve maintenant sur un autre ordinateur, et cette application ne peut pas encore y lire sa discussion.
 backup_restoring = Cette discussion est en cours de restauration depuis la sauvegarde.
 program_not_running = « { $program } » est à l’arrêt pour le moment. La discussion reprendra dès que le programme sera de nouveau actif.
+older_need_update = { $computer ->
+     [here] Les messages plus anciens nécessitent une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur cet ordinateur pour les lire.
+     [unnamed] Les messages plus anciens nécessitent une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur l’autre ordinateur pour les lire.
+    *[other] Les messages plus anciens nécessitent une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur { $computer } pour les lire.
+}
+older_unavailable = Les messages plus anciens ne peuvent pas être affichés pour le moment.
+chat_needs_update = { $computer ->
+     [here] Cette discussion nécessite une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur cet ordinateur pour la lire.
+     [unnamed] Cette discussion nécessite une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur l’autre ordinateur pour la lire.
+    *[other] Cette discussion nécessite une version plus récente de { -cortexkit }. Mettez { -cortexkit } à jour sur { $computer } pour la lire.
+}
 send_sending = Envoi…
 send_queued = En attente : partira quand { $recipient } aura terminé sa réponse
 send_unconfirmed = Réception non confirmée

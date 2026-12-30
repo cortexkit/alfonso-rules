@@ -343,6 +343,10 @@ impl Content {
 pub struct SignIn {
     /// With whom. The person can have several accounts there, and nothing in a review says which.
     pub need: Need,
+    /// The computer's own name for the sign-ins of this review. It goes back exactly as it came when the person adds a key right here, and it
+    /// means nothing to them, so no page shows it. A review has only one. `None` when it names two or an empty one: nobody could say which of
+    /// them the key would be saved for, so an app offers no form for it.
+    pub reference: Option<String>,
     /// The packages that need it.
     pub needed_by: Vec<NeededBy>,
 }
@@ -915,11 +919,14 @@ fn read_need(raw: &RawValue, place: String, notes: &Notes) -> Option<NeedRow> {
 /// Several packages can need the same sign-in, and the person has to see it only once.
 fn sign_ins(rows: &[NeedRow]) -> Vec<SignIn> {
     let mut all: Vec<SignIn> = Vec::new();
+    let reference = (rows.first().map(|row| &row.reference))
+        .filter(|one| !one.is_empty() && rows.iter().all(|row| row.reference == **one));
     for row in rows {
         match all.iter_mut().find(|one| one.need == row.need) {
             Some(one) => one.needed_by.push(row.by.clone()),
             None => all.push(SignIn {
                 need: row.need.clone(),
+                reference: reference.cloned(),
                 needed_by: vec![row.by.clone()],
             }),
         }

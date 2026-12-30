@@ -23,7 +23,7 @@ Lo que queda por hacer
 Tras una restauración hay 3 automatizaciones en pausa, para que puedas revisarlas antes.
 Seguirán en pausa hasta que vuelvas a activarlas.
 «Dispositivos conectados» tiene un problema con una sesión o una clave de API.
-Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
+Quita el equipo antiguo de tu cuenta desde Alfonso en otro equipo o en tu teléfono. También puedes hacerlo en account.cortexkit.io.
 
 ## Computer · missing facts and list label
 Restaurando una copia de seguridad del <day of 1767312000000>

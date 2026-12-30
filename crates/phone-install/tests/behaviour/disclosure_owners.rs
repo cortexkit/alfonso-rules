@@ -135,3 +135,32 @@ fn a_plugin_disclosure_cannot_move_to_a_lookalike_owner_or_release() {
         assert!(phone.is_quiet(), "{field}");
     }
 }
+
+#[test]
+fn every_sign_in_has_the_one_reference_that_its_review_names() {
+    let mut review = review(
+        "google-slack-google-gmail-scope-update.json",
+        "phone-google-gmail-scope-update",
+    );
+    let first = review["needs"][0].clone();
+    let sign_ins = |review: &Value| Phone::with(review).page().review.unwrap().sign_ins.clone();
+    let reference = first["connect_ref"].as_str().unwrap();
+    for sign_in in sign_ins(&review) {
+        assert_eq!(sign_in.reference.as_deref(), Some(reference));
+    }
+
+    // Another module needs the same sign-in, and says another name for it.
+    let mut second = first.clone();
+    second["consumer"] = json!("orchard");
+    second["connect_ref"] = json!(format!("{reference}-2"));
+    review["needs"].as_array_mut().unwrap().push(second.clone());
+    // The same with another provider: then two sign-ins stand there, and neither can take a key.
+    second["provider"] = json!("slack");
+    let mut others = review.clone();
+    others["needs"][1] = second;
+    for (review, count) in [(review, 1), (others, 2)] {
+        let sign_ins = sign_ins(&review);
+        assert_eq!(sign_ins.len(), count);
+        assert!(sign_ins.iter().all(|one| one.reference.is_none()));
+    }
+}

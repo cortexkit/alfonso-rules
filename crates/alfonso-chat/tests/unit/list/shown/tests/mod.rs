@@ -4,11 +4,12 @@
 //! and holds that nothing which shows goes away or changes its place.
 //!
 //! Recorded chats are played in [`recorded`], and made-up ones in
-//! [`made_up`]. Each rule by name is in [`rules`], [`places`] and
+//! [`made_up`]. Each rule by name is in [`rules`], [`places`], [`older`] and
 //! [`unsent`], and what a look costs in [`costs`].
 
 mod costs;
 mod made_up;
+mod older;
 mod places;
 pub(in crate::list) mod recorded;
 mod rules;
@@ -21,6 +22,7 @@ use serde_json::{Value, json};
 
 use super::*;
 use crate::chat_levels::Level;
+use crate::list::making::OLDER_UNAVAILABLE;
 use crate::list::making::tests::recorded::Dice;
 use crate::list::making::tests::{
     App, answer, answered, apply, call, entry, in_state, parts, person, reply, same, say, setting,
@@ -306,6 +308,19 @@ impl Pane {
         shows
     }
 
+    /// What the line above the list says by the rules: the chat's own entry says
+    /// that there are older messages, and nothing older is left to load.
+    fn older(&self) -> Option<OlderUnavailable> {
+        let stretch = self.stretch();
+        let begins = stretch.first()?.stretch.from.is_none();
+        let member = self.held.chat()?.content.get("olderUnavailable")?;
+        let is_known = member["cause"] == "sealed_history_not_requested";
+        (begins && !member.is_null()).then_some(match is_known {
+            true => OlderUnavailable::NeedsUpdate,
+            false => OlderUnavailable::Other,
+        })
+    }
+
     /// The unsent messages that show by the rules.
     fn sends(&self) -> Vec<Unsent> {
         let at_end = self
@@ -364,7 +379,7 @@ impl Pane {
             ending,
             unsent: &self.sends(),
         };
-        let all = making.update(seen, news);
+        let all = making.update_below(self.older(), seen, news);
         same("parts", &parts(self.shown.making()), &parts(&making));
         // Rows change only with the parts that a look says it touched.
         let is_new = !touched.is_empty();
@@ -399,6 +414,10 @@ impl Pane {
         for part in making.parts().iter() {
             // The turn's end is no entry. It goes when a new turn begins.
             let Some(entry) = part.entry.as_deref() else {
+                if *part.key == *OLDER_UNAVAILABLE {
+                    assert!(self.older().is_some() && now.keys.is_empty());
+                    continue;
+                }
                 let ending = self
                     .ending
                     .as_ref()
@@ -474,14 +493,16 @@ impl Pane {
     #[track_caller]
     fn is_whole(&self) {
         let stretch = self.stretch();
-        let entries = stretch.iter().flat_map(|run| &run.entries);
+        let entries = stretch.iter().flat_map(|run| run.entries.iter().copied());
+        // The whole pane begins at the top, whether or not this one does.
+        let entries = entries.chain(self.older().and(self.held.chat()));
         let mut whole = Pane::new();
         whole.setting = self.setting.clone();
         whole.app = self.app.clone();
         whole.thinking = self.thinking;
         whole.unsent = self.sends();
         whole.ending = self.ends().1.cloned();
-        whole.opens(None, entries.map(|entry| (*entry).clone()).collect());
+        whole.opens(None, entries.cloned().collect());
         whole.looks();
         if let Some(front) = self.shown.pace.front().filter(|_| self.shown.at_end) {
             let text = self.held.entry(front.id).and_then(Entry::text);

@@ -828,8 +828,10 @@ list_not_usable
         help: Vuelve a intentarlo más tarde.
 
 lists_parted
-    all: studio y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de CortexKit no puede volver a juntar las listas.
-    computer without a name: Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de CortexKit no puede volver a juntar las listas.
+    all: studio y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
+        help: Actualiza «Fonsos y proyectos» y vuelve a intentarlo.
+    computer without a name: Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
+        help: Actualiza «Fonsos y proyectos» y vuelve a intentarlo.
 
 look_at_permissions
     all: Revisar los permisos de este equipo
@@ -1468,6 +1470,10 @@ pending_writes
     without count: Algunos cambios aún no han llegado a tu equipo principal anterior.
         help: Vuelve a elegir studio como tu equipo principal y espera un momento. Después, une tus equipos otra vez.
 
+permission_recovery_unavailable
+    all: Para recuperar los permisos hace falta una versión más reciente de «Dispositivos conectados».
+        help: Actualiza «Dispositivos conectados» y vuelve a intentarlo.
+
 permissions_not_checked
     all: En Windows, CortexKit todavía no comprueba quién tiene acceso a sus carpetas.
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: Ejecuta compilaciones y pruebas en los servidores de compilación de CortexKit. Tu cuenta necesita tener acceso a ellos.
 
 remove_lost_computer
-    all: Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
+    all: Quita el equipo antiguo de tu cuenta desde Alfonso en otro equipo o en tu teléfono. También puedes hacerlo en account.cortexkit.io.
 
 remove_lost_unavailable
     all: Esta versión de CortexKit no puede quitar un equipo perdido de tu cuenta durante una restauración.
@@ -1927,6 +1933,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit no ha podido comprobar cuánto espacio necesita esta copia de seguridad. No se ha cambiado nada.
         short: No se sabe cuánto espacio hace falta. Nada ha cambiado.
+
+split_blocked
+    all: No se han unido las listas compartidas de Fonsos y proyectos.
+        help: Vuelve a intentarlo. Si sigue sin funcionar, envía un informe de diagnóstico.
+
+split_report_changed
+    all: Las listas compartidas de Fonsos y proyectos han vuelto a cambiar mientras las revisabas.
+        help: Mira las listas nuevas antes de unirlas.
 
 stack_container_unproven
     all: Claude Code no se detuvo, porque no se sabe con certeza si pertenece a esta instalación.

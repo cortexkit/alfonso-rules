@@ -244,6 +244,22 @@ Erlauben, dass Read events einmal in Cedar ausgeführt wird? Hier ist nicht alle
 [ Nicht erlauben ]
 
 
+=== tool-its-service-does-not-mark
+
+Read events in Cedar
+
+Erlauben, dass Read events mit den gezeigten Angaben einmal in Cedar ausgeführt wird? Cedar gibt nicht an, ob das Werkzeug Daten ändert.
+
+    Aktion | „Cedar“ für Read events verwenden
+    Auswirkung | Nicht bekannt
+
+    Was gesendet wird
+        (es wird nichts gesendet)
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
 === tool-read
 
 Read events in Cedar

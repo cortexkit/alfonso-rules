@@ -103,7 +103,7 @@ fn all() -> Vec<(String, Value)> {
 
 #[test]
 fn the_english_of_each_card_is_exactly_what_its_words_say() {
-    assert_eq!((filings().len(), installs(true).len()), (15, 3));
+    assert_eq!((filings().len(), installs(true).len()), (16, 3));
     for (name, card) in all() {
         let words = explain(&card, OWNER, &reader(Language::English))
             .unwrap_or_else(|why| panic!("{name}: {why}"));
@@ -143,7 +143,7 @@ fn each_note_above_a_preview_stands_in_the_preview() {
             notes += 1;
         }
     }
-    assert_eq!(notes, 5);
+    assert_eq!(notes, 6);
 }
 
 /// The check doesn't say what the names of the Fonsos to pick are. Whoever files the card has to add that; until then the card stays English,
@@ -200,7 +200,7 @@ fn each_phrase_and_each_permission_stands_on_a_card_or_a_row() {
         .unwrap();
     let options = missing["values"][0]["options"].as_array().unwrap();
     let permissions: BTreeSet<_> = options.iter().map(text).collect();
-    assert_eq!((listed.len(), permissions.len()), (140, 63));
+    assert_eq!((listed.len(), permissions.len()), (142, 63));
 
     let (mut codes, mut choices) = (BTreeSet::new(), BTreeSet::new());
     for (_, card) in all() {
@@ -214,7 +214,7 @@ fn each_phrase_and_each_permission_stands_on_a_card_or_a_row() {
         walk(&row["words"], &mut codes, &mut choices);
     }
     // No phrase of a row is one of a card, too.
-    assert_eq!((on_cards, codes.len()), (77, 140));
+    assert_eq!((on_cards, codes.len()), (79, 142));
     assert_eq!(codes, listed);
     assert_eq!(choices, permissions);
 }

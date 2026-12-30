@@ -18,6 +18,7 @@ mod ending;
 pub mod fallback;
 mod model_gone;
 mod model_list;
+mod older_unavailable;
 mod part;
 mod queued;
 mod reply_method;
@@ -33,7 +34,8 @@ pub use ending::{
 pub use fallback::{FallbackRound, RoundEnd};
 pub use model_gone::{ModelEnd, ModelGone, Naming, Whose, choose_model};
 pub use model_list::WITHDRAWN as MODEL_LIST_WITHDRAWN;
-pub use model_list::{ModelList, computer_label, computer_within};
+pub use model_list::{ModelList, computer_label, computer_where, computer_within};
+pub use older_unavailable::{OlderUnavailable, chat_needs_update, chat_needs_update_words};
 pub use queued::{FOLDER_GONE, HoldWindow, QueuedSend, folder_gone};
 pub use reply_method::ReplyMethod;
 pub use running::{CallFacts, NoFacts, Running, moving_words};

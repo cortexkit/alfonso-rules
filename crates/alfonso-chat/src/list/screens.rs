@@ -446,7 +446,8 @@ impl Screens {
     }
 
     /// Whether the part of the chat that a screen shows begins where the chat
-    /// does. None for a reading on no screen.
+    /// does, or where its older messages can't be read any more. None for a
+    /// reading on no screen.
     pub fn edge_above(&self, of: &Reading) -> Option<Edge> {
         self.on_screen(of).next().map(|drawn| drawn.shown().above())
     }

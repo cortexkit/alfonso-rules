@@ -471,10 +471,17 @@ join_unconfirmed = Bilgisayarlarınızın birleştirilmesine başlanıp başlanm
 list_not_usable = Yeni sürümlerin listesi kullanılamadı.
     .help = Daha sonra yeniden deneyin.
 lists_parted = { $computer ->
-        [missing] Bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu { -cortexkit } sürümü listeleri yeniden bir araya getiremiyor.
-        [unnamed] Bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu { -cortexkit } sürümü listeleri yeniden bir araya getiremiyor.
-       *[other] { $computer } ile diğer bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu { -cortexkit } sürümü listeleri yeniden bir araya getiremiyor.
+        [missing] Bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+        [unnamed] Bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+       *[other] { $computer } ile diğer bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
     }
+    .help = “{ -fonsos-and-projects }” bölümünü güncelleyin, ardından yeniden deneyin.
+permission_recovery_unavailable = İzinleri geri getirmek için “{ -connected-devices }” bölümünün daha yeni bir sürümü gerekiyor.
+    .help = “{ -connected-devices }” bölümünü güncelleyin, ardından yeniden deneyin.
+split_blocked = Paylaşılan Fonso ve proje listeleri birleştirilmedi.
+    .help = Yeniden deneyin. Sorun sürerse tanılama raporu gönderin.
+split_report_changed = Paylaşılan Fonso ve proje listeleri siz incelerken yeniden değişti.
+    .help = Listeleri birleştirmeden önce yeni hâllerine bakın.
 message_hub_missing = Bilgisayarlarınızdan hiçbiri ana bilgisayar olmadığı için odalar, klasörler ve bellek kayıtları henüz paylaşılamıyor.
     .help = Ana bilgisayarınızı seçin.
 message_hub_not_chosen = Eşleştirilmiş bilgisayarlarınızdan hiçbiri henüz ana bilgisayar değil.
@@ -1448,7 +1455,7 @@ programs_changed = { $computer ->
     .short = Geri yükleme sırasında programlar değişti
     .help = Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
 
-remove_lost_computer = Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
+remove_lost_computer = Eski bilgisayarı hesabınızdan kaldırmak için başka bir bilgisayarda veya telefonunuzda Alfonso’yu kullanın ya da account.cortexkit.io adresine gidin.
 remove_lost_unavailable = { -cortexkit } uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
     .short = Kayıp bilgisayar geri yükleme sırasında kaldırılamıyor
     .help = Önce kayıp bilgisayarı hesabınızdan kaldırın, sonra yeniden başlayın.

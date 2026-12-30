@@ -132,7 +132,7 @@ impl LastRun {
 
     /// Whether the run waits because it reached a spending limit, by the
     /// run's own reason or its wait's.
-    fn at_spend_limit(&self) -> bool {
+    pub(super) fn at_spend_limit(&self) -> bool {
         self.is_open()
             && !self.at_spend_check()
             && !self.at_unsettled_spending()
@@ -623,17 +623,22 @@ pub(super) fn sign_in_words(on: Option<&str>, language: Language) -> String {
     text(&facts::wait_sign_in(language, account))
 }
 
-/// A runner can check the account before its limit resets. The check is
+/// What a queued message waits for. A runner can check the account before its limit resets. The check is
 /// not a promise that a queued message or paused reply will start then.
 pub(super) fn account_words(next: Option<i64>, now: i64, zone: Zone, language: Language) -> String {
-    let time = next
-        .filter(|at| *at > now)
-        .map(|at| at_time(at, now, zone, language));
-    text(&facts::wait_account(language, time))
+    text(&facts::wait_account(
+        language,
+        next_check(next, now, zone, language),
+    ))
+}
+
+fn next_check(next: Option<i64>, now: i64, zone: Zone, language: Language) -> Option<Filling> {
+    next.filter(|at| *at > now)
+        .map(|at| at_time(at, now, zone, language))
 }
 
 /// The line for a run paused for one of the reasons the Alfonso phone app
-/// words on its own, in its words: on its account's limit (with the time the
+/// words on its own: on its account's limit (with the time the
 /// runner tries again, when one is ahead), on the person signing in, or on
 /// its runner restarting. None for any other reason.
 fn pause_words(
@@ -644,7 +649,11 @@ fn pause_words(
     language: Language,
 ) -> Option<String> {
     Some(match reason {
-        "account_limit" => account_words(next, now, zone, language),
+        // The reply has begun, and stands still until then.
+        "account_limit" => text(&facts::run_account_limit(
+            language,
+            next_check(next, now, zone, language),
+        )),
         "auth_required" => sign_in_words(None, language),
         "restart" => text(&facts::wait_restart(language)),
         _ => return None,

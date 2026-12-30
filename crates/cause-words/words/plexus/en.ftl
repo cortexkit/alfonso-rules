@@ -400,6 +400,8 @@ secret_is_hidden = Something that looks like a password or key will be sent. It�
 reads_only = This tool reads data from { $plugin } and changes nothing.
 changes_data = This tool changes data in { $plugin }.
 can_delete_data = This tool can delete or overwrite data in { $plugin }. That can’t always be undone.
+# The service doesn’t mark this tool, so nobody knows whether it changes anything. It may only read.
+may_change_data = { $plugin } doesn’t say whether this tool changes data.
 # The service stopped the call and wants to know from the person whether it should go on.
 service_asks_too = { $plugin } asks for your confirmation before it answers this.
 action = Action
@@ -408,6 +410,8 @@ effect = Effect
 effect_reads = Reads only
 effect_changes = Changes data
 effect_deletes = Can delete data
+# Beside “Effect”, for the same tool as may_change_data.
+effect_unknown = Not known
 allow_once = Allow once
 do_not_allow = Don’t allow
 # “This” is the tool of the card, with whatever it sends later, and not only what the card shows. The other languages say “use this tool”, so that nobody

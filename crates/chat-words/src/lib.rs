@@ -23,7 +23,7 @@ mod known {
 
 pub use known::{KnownSummary, SummaryKind};
 
-pub use sentences::{Filling, Language, Of, Sentence, text};
+pub use sentences::{Filling, Language, Of, Sentence, Where, text};
 pub use words::{
     ChatKind, Held, HoldForm, Level, ModelGoneForm, Module, Month, SizeUnit, Spelling, Stretches,
     Weekday, Width, list, rows, served, steps, times,

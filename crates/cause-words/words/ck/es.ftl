@@ -498,10 +498,17 @@ join_unconfirmed = No está claro si la unión de tus equipos ha empezado.
 list_not_usable = No se pudo usar la lista de versiones nuevas.
     .help = Vuelve a intentarlo más tarde.
 lists_parted = { $computer ->
-        [missing] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de { -cortexkit } no puede volver a juntar las listas.
-        [unnamed] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de { -cortexkit } no puede volver a juntar las listas.
-       *[other] { $computer } y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada, pero la versión en uso de { -cortexkit } no puede volver a juntar las listas.
+        [missing] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
+        [unnamed] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
+       *[other] { $computer } y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
     }
+    .help = Actualiza «{ -fonsos-and-projects }» y vuelve a intentarlo.
+permission_recovery_unavailable = Para recuperar los permisos hace falta una versión más reciente de «{ -connected-devices }».
+    .help = Actualiza «{ -connected-devices }» y vuelve a intentarlo.
+split_blocked = No se han unido las listas compartidas de Fonsos y proyectos.
+    .help = Vuelve a intentarlo. Si sigue sin funcionar, envía un informe de diagnóstico.
+split_report_changed = Las listas compartidas de Fonsos y proyectos han vuelto a cambiar mientras las revisabas.
+    .help = Mira las listas nuevas antes de unirlas.
 message_hub_missing = Aún no se pueden compartir salas, carpetas ni recuerdos, porque ninguno de tus equipos es el equipo principal.
     .help = Elige tu equipo principal.
 message_hub_not_chosen = Ninguno de tus equipos vinculados es todavía el equipo principal.
@@ -1482,7 +1489,7 @@ programs_changed = { $computer ->
     .short = Los programas han cambiado durante la restauración
     .help = Deshaz la restauración y luego crea un plan nuevo.
 
-remove_lost_computer = Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
+remove_lost_computer = Quita el equipo antiguo de tu cuenta desde Alfonso en otro equipo o en tu teléfono. También puedes hacerlo en account.cortexkit.io.
 remove_lost_unavailable = Esta versión de { -cortexkit } no puede quitar un equipo perdido de tu cuenta durante una restauración.
     .short = La restauración no puede quitar el equipo perdido
     .help = Quita primero el equipo perdido de tu cuenta y luego vuelve a empezar.

@@ -12,6 +12,17 @@ update_computer = Bu sohbeti okumak için { $computer } üzerinde { -cortexkit }
 moved = Bu Fonso artık başka bir bilgisayarda. Bu uygulama, Fonsonun sohbetini orada henüz okuyamıyor.
 backup_restoring = Bu sohbet yedekten geri yükleniyor.
 program_not_running = { $program } şu anda çalışmıyor. Yeniden çalışınca sohbet devam edecek.
+older_need_update = { $computer ->
+     [here] Eski mesajları okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı bu bilgisayarda güncelleyin.
+     [unnamed] Eski mesajları okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı o bilgisayarda güncelleyin.
+    *[other] Eski mesajları okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı { $computer } üzerinde güncelleyin.
+}
+older_unavailable = Eski mesajlar şu anda gösterilemiyor.
+chat_needs_update = { $computer ->
+     [here] Bu sohbeti okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı bu bilgisayarda güncelleyin.
+     [unnamed] Bu sohbeti okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı o bilgisayarda güncelleyin.
+    *[other] Bu sohbeti okumak için { -cortexkit } yazılımının daha yeni bir sürümü gerekiyor. Yazılımı { $computer } üzerinde güncelleyin.
+}
 send_sending = Gönderiliyor…
 send_queued = Sırada: { $recipient } bu yanıtı bitirince gönderilecek
 send_unconfirmed = Ulaşmamış olabilir

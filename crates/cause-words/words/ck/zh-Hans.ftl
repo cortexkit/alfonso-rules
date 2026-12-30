@@ -474,10 +474,17 @@ join_unconfirmed = 无法确定是否已开始让你的电脑加入同一组。
 list_not_usable = 未能使用新版本的列表。
     .help = 请稍后重试。
 lists_parted = { $computer ->
-        [missing] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
-        [unnamed] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
-       *[other] { $computer } 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容，但当前运行的 { -cortexkit } 版本无法把这些列表重新合在一起。
+        [missing] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+        [unnamed] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+       *[other] { $computer } 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
     }
+    .help = 请更新“{ -fonsos-and-projects }”，然后重试。
+permission_recovery_unavailable = 需要更高版本的“{ -connected-devices }”才能恢复权限。
+    .help = 请更新“{ -connected-devices }”，然后重试。
+split_blocked = 共享的 Fonso 和项目列表没有合并。
+    .help = 请重试。如果仍然不行，请发送诊断报告。
+split_report_changed = 你查看期间，共享的 Fonso 和项目列表又发生了变化。
+    .help = 请先查看新的列表，再合并。
 message_hub_missing = 还不能共享聊天室、文件夹和记忆，因为你的电脑中还没有主电脑。
     .help = 请选择你的主电脑。
 message_hub_not_chosen = 你已配对的电脑中还没有主电脑。
@@ -1444,7 +1451,7 @@ programs_changed = { $computer ->
     .short = 恢复期间程序发生了变化
     .help = 请先撤销恢复，再制定新计划。
 
-remove_lost_computer = 请检查丢失的电脑是否仍列在“电脑”中。如果还在，请将其从你的账户中移除。
+remove_lost_computer = 请将旧电脑从你的账户中移除：可以在另一台电脑或你的手机上使用 Alfonso，也可以前往 account.cortexkit.io。
 remove_lost_unavailable = 此版本的 { -cortexkit } 无法在恢复期间从你的账户中移除丢失的电脑。
     .short = 恢复期间无法移除丢失的电脑
     .help = 请先从账户中移除丢失的电脑，再重新开始。

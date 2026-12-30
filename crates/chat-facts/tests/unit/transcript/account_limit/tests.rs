@@ -349,7 +349,9 @@ fn paused_and_queued_account_limit_use_the_same_reset_but_keep_the_retry() {
         "party": "runner", "reason": "account_limit", "sinceMs": now, "nextMs": retry,
         "poolReset": {"accounts": 2, "resetsAtMs": now + 7_000, "limitWindow": "five_hour"},
     });
-    let line = "Waiting for the Fonso’s account. Trying again at 00:26.";
+    // The reply has begun and stands still. The message hasn't, and only waits its turn.
+    let paused = "Paused: the account’s usage limit was reached. Next try: 00:26.";
+    let queued = "Waiting for the Fonso’s account. Trying again at 00:26.";
     for (pool, suffix) in [
         (
             Some(wait["poolReset"].clone()),
@@ -382,12 +384,12 @@ fn paused_and_queued_account_limit_use_the_same_reset_but_keep_the_retry() {
         .unwrap();
         assert_eq!(run.account_limit_reset(), send.account_limit_reset());
         assert_eq!(run.account_limit_reset().is_some(), !suffix.is_empty());
-        assert_eq!(words(&run, now), format!("{line}{suffix}"));
+        assert_eq!(words(&run, now), format!("{paused}{suffix}"));
         assert_eq!(
             send.waits("Helper", now, Zone::Utc, Language::English)
                 .unwrap()
                 .line,
-            format!("{line}{suffix}")
+            format!("{queued}{suffix}")
         );
     }
 }

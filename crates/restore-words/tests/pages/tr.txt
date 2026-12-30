@@ -23,7 +23,7 @@ Yapılacaklar
 Geri yüklemeden sonra 3 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
 Siz yeniden açana kadar duraklatılmış kalırlar.
 Bağlı Cihazlar bir oturumla veya anahtarla ilgili sorun yaşıyor.
-Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
+Eski bilgisayarı hesabınızdan kaldırmak için başka bir bilgisayarda veya telefonunuzda Alfonso’yu kullanın ya da account.cortexkit.io adresine gidin.
 
 ## Computer · missing facts and list label
 <day of 1767312000000> tarihli yedek geri yükleniyor

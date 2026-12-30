@@ -254,7 +254,7 @@ bcb27c4072b90cec95126363fb5e4846554aa8bedff69055792bc7b290a0807d  sandbox-escape
 f8f8879cf47505a908790ebabfed7133c391b1c19a24259f870ba1228b662d6b  sandbox-escape-v1.6/partly-read.json
 4ac1b9d1d42ee6d29970451aa9ad9cf538a9c7c4848c0f132d0a28ada11cf1c9  sandbox-escape-v1.8/asked-each-time.json
 e55e2a962b6a62764146c8ec8de1f54cd3ddeb0239755df3cbbdb96ac22e62a7  sandbox-escape-worker-title-v1.1/operator-get.json
-b0c5fe90c4d0908e1c0ddc736203e92cabce6e55bbf7779c2eab0604c481a13f  service-cards-v1/cards.json
+b7a96d605f660010e401b8ba4a06387f23f1f80b4ed93eb5d9c88b7b84f36ff2  service-cards-v1/cards.json
 16814b93c2601aa9b68105b004fb12c5981cf2a4e6123c12a708be48b21fa09b  session-cards-v1.5/desktop-list-reply.json
 027300b1e1731bf4b47fb03001723c32c846a549c90e11d63399e1c751bbf585  session-cards-v1.5/sandbox-answer-lasting-reply.json
 3bab2ef3e56569f6b787d9bf5c830a510c2d70e0a6cb33a8251c292904ea750a  session-cards-v1.5/sandbox-answer-once-reply.json

@@ -1627,7 +1627,7 @@ fn a_run_paused_on_an_account_limit_says_until_when_and_offers_no_stop() {
     assert!(
         ending
             .words
-            .starts_with("Waiting for the Fonso\u{2019}s account. Trying again at "),
+            .starts_with("Paused: the account\u{2019}s usage limit was reached. Next try: "),
         "{}",
         ending.words
     );
@@ -1640,7 +1640,10 @@ fn a_run_paused_on_an_account_limit_says_until_when_and_offers_no_stop() {
         )
         .unwrap();
     assert_eq!(late.tone, Tone::Waiting);
-    assert_eq!(late.words, "Waiting for the Fonso\u{2019}s account.");
+    assert_eq!(
+        late.words,
+        "Paused: the account\u{2019}s usage limit was reached."
+    );
     let may_stop = Sender {
         interrupt: true,
         ..Sender::default()
@@ -1744,12 +1747,12 @@ fn a_run_is_worded_from_what_it_waits_on() {
     let waits = |words: String| Some((Tone::Waiting, words));
     assert_eq!(
         ending("01-details-account-limit-floor-passed", 40),
-        waits("Waiting for the Fonso\u{2019}s account.".into())
+        waits("Paused: the account\u{2019}s usage limit was reached.".into())
     );
     assert_eq!(
         ending("02-details-account-limit", 1),
         waits(format!(
-            "Waiting for the Fonso\u{2019}s account. Trying again at {}.",
+            "Paused: the account\u{2019}s usage limit was reached. Next try: {}.",
             moment(
                 at(30),
                 now,
@@ -1889,7 +1892,7 @@ fn a_pause_without_words_shows_no_line() {
     };
     assert_eq!(
         paused(Some("account_limit")).as_deref(),
-        Some("Waiting for the Fonso\u{2019}s account.")
+        Some("Paused: the account\u{2019}s usage limit was reached.")
     );
     assert_eq!(paused(Some("maintenance_window")), None);
     assert_eq!(paused(None), None);

@@ -895,6 +895,9 @@ effect_deletes (value)
 effect_reads (value)
     all: Solo lee
 
+effect_unknown (value)
+    all: Desconocido
+
 email (label)
     all: Correo
 
@@ -903,6 +906,9 @@ every_fonso_with (value)
 
 keep_their_access (sentence)
     all: Los Fonsos que ya tienen acceso lo conservan.
+
+may_change_data (sentence)
+    all: Bike Rides no indica si la herramienta modifica datos.
 
 missing (label)
     all: Lo que falta

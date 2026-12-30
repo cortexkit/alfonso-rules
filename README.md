@@ -145,6 +145,32 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.43.0
+
+**A chat says when its older messages can't be read.** Somebody can undo an update of CortexKit on a computer. A chat there may then have older messages
+that only the newer version can read. The messages below them are served as always, and the chat's own entry says why the others are missing, in
+`olderUnavailable`. No public enum has grown, and an app compiles after a plain update.
+
+- **What to draw.** The first row of the list is an `Item::Line` of the tone `Quiet`, with the key `list::making::OLDER_UNAVAILABLE`. An app that draws the
+  lines of a chat draws this one already. It has no time, no sender and no button, and it belongs to no entry: `View::first_entry` and `View::span` give
+  `None`. Don't put it under a day of its own, count it, quote it, find it in a search, or take it for something unread.
+- **When it's there.** Only when nothing older is left to load, so `Shown::above` is `Edge::Whole` then. An app that says at such an edge that the chat begins
+  there must not say it above this row. While pages still come from above, the row isn't there. It goes by itself when the messages can be read again.
+- **What a screen has in sight.** Keep giving the keys of the first and the last row to `Drawn::sees`, this row included. An app that finds the entries in
+  sight in another way names the chat's oldest one for it.
+- **The computer's name** is what `Outside::computer` says, in the words of `transcript::computer_within`. Without it, the row says "that computer". Tell
+  `About::Computer` when the name changes.
+- **A chat of which nothing can be read** is refused, and `list::words::words` has the sentence that names the computer to update. An app with cases of its own
+  for a refusal asks `transcript::chat_needs_update` before it takes `provider_unavailable` for a busy service, and gets the sentence from
+  `chat_needs_update_words`.
+
+An app that builds rows of its own reads the fact as `Now::older_unavailable` and gets the sentence from `OlderUnavailable::words`. Only one cause leads to an
+update. For every other one, also one that nobody knows yet, the sentence gives no advice. Don't add any.
+
+**A key right from a review.** `phone_install::SignIn` has the new member `reference`, the `connect_ref` that `connect.key_deposit` needs. Offer the form only when it's there. It's the computer's own name, so don't show it. If an app builds a `SignIn` itself, for example in a test, it names the new member.
+
+**Nothing says "Working" while a run waits.** An account at its limit for days had the line "Waiting for the Fonso’s account" and right below it "Working", with the clock running. The line says "Paused: the account’s usage limit was reached. Next try: 2 Jan 23:15." now; a message that only waits its turn keeps its words. `Drawn::works` is false now while the line at the end says that the run waits (`LastRun::waits`). A short retry with a countdown, and a chat that is being summarized, still count as work. `in_turn`, `busy` and `stoppable` are as before, so Stop stays offered. An app that decides itself whether a chat works asks `Now::works` in place of `Now::in_turn`.
+
 ### Moving to 0.42.0
 
 **The age of the permissions page counts by the steady clock.** Somebody can set the phone's clock, and then "Checked 1 day ago" stood above a list

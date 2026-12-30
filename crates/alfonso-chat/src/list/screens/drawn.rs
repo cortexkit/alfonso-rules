@@ -5,7 +5,7 @@ use std::collections::{BTreeSet, HashMap, VecDeque};
 use std::time::{Duration, Instant};
 
 use super::super::follow::Sees;
-use super::super::making::{About, Making, Seen};
+use super::super::making::{About, Making, OLDER_UNAVAILABLE, Seen};
 use super::super::now::Now;
 use super::super::shared::View;
 use super::super::shown::{Edge, Look, Shown};
@@ -94,7 +94,9 @@ impl Drawn {
     }
 
     /// The Fonso works, or not everything shows yet that the list has. Never
-    /// where the chat goes on below: what is done now isn't done there.
+    /// where the chat goes on below: what is done now isn't done there. And
+    /// not while its run waits, which the last line says. The turn goes on
+    /// then, so an app that counts its time counts the wait, too.
     pub fn works(&self) -> bool {
         self.works
     }
@@ -115,11 +117,16 @@ impl Drawn {
         let making = self.shown.making();
         let between = in_sight.and_then(|(first, last)| {
             let span = |key| {
+                if key == OLDER_UNAVAILABLE {
+                    // It belongs to no entry, and the oldest one stands right
+                    // under it.
+                    return making.oldest().map(|oldest| (oldest, oldest));
+                }
                 let span = rows.span(making.parts(), key);
                 span.filter(|(_, newest)| !making.is_unsent(newest))
             };
-            // What belongs to no entry stands below everything that does. So if
-            // the first row is such a one, all of them are.
+            // Whatever else belongs to no entry stands below everything that
+            // does. So if the first row is such a one, all of them are.
             let (oldest, _) = span(first)?;
             let newest = span(last).map(|(_, newest)| newest);
             let newest = newest.or_else(|| making.newest())?;
@@ -159,7 +166,7 @@ impl Drawn {
             outside: look.outside,
         });
         let is_end = self.shown.below() != Edge::More;
-        self.works = self.shown.is_writing() || (is_end && chat.in_turn());
+        self.works = self.shown.is_writing() || (is_end && chat.works());
         looks(self) != before
     }
 

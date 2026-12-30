@@ -139,6 +139,10 @@ voice_call_heading = { $camera ->
 voice_call_start_missing = 这次通话的开头未保留。较长的通话只保留最后一段。
 run_spending_unchecked = 已停止：无法检查你的支出。
 run_spending_paused = 已暂停：已达到支出限额。
+run_account_limit = { $time ->
+    [missing] 已暂停：账户已达使用上限。
+   *[other] 已暂停：账户已达使用上限。下次尝试：{ $time }。
+}
 run_sending_again_after = 还没有回复。{ $time } 起可以再次发送。
 run_wait_approval = 等待你批准。
 run_wait_answer = 等待你回答。

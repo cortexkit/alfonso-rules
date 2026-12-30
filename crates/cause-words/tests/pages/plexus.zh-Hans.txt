@@ -895,6 +895,9 @@ effect_deletes (value)
 effect_reads (value)
     all: 只读取数据
 
+effect_unknown (value)
+    all: 未知
+
 email (label)
     all: 邮件
 
@@ -903,6 +906,9 @@ every_fonso_with (value)
 
 keep_their_access (sentence)
     all: 已经有访问权限的 Fonso 会保留权限。
+
+may_change_data (sentence)
+    all: Bike Rides 没有说明这个工具是否会更改数据。
 
 missing (label)
     all: 缺少的内容

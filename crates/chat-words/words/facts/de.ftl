@@ -144,6 +144,10 @@ voice_call_start_missing = Der Anfang dieses Anrufs fehlt hier. Bei langen Anruf
 
 run_spending_unchecked = Abgebrochen: Deine Ausgaben konnten nicht geprüft werden.
 run_spending_paused = Pausiert: Ein Ausgabenlimit wurde erreicht.
+run_account_limit = { $time ->
+    [missing] Pausiert: Das Nutzungslimit des Kontos wurde erreicht.
+   *[other] Pausiert: Das Nutzungslimit des Kontos wurde erreicht. Nächster Versuch: { $time }.
+}
 run_sending_again_after = Noch keine Antwort. Du kannst ab { $time } noch einmal senden.
 run_wait_approval = Wartet auf deine Genehmigung.
 run_wait_answer = Wartet auf deine Antwort.

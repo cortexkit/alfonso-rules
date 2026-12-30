@@ -237,6 +237,13 @@ run_spending_unchecked = Stopped: your spending couldn’t be checked.
 # The reply waits at a spending limit; the app has no details about which limit it is or when it resets.
 run_spending_paused = Paused: a spending limit was reached.
 
+# The reply waits because every account it may use is at its limit. That can take days, so it mustn’t sound as if it were being worked on. It goes on
+# by itself. The time is that of the next check, which can come before the limit is over.
+run_account_limit = { $time ->
+    [missing] Paused: the account’s usage limit was reached.
+   *[other] Paused: the account’s usage limit was reached. Next try: { $time }.
+}
+
 # The reply stopped without answering. The person can send again, but not before the displayed time.
 run_sending_again_after = No answer yet. You can send again from { $time }.
 

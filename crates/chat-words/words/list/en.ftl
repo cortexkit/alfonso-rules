@@ -39,6 +39,25 @@ backup_restoring = This chat is being brought back from the backup.
 # The chat service can be reached, but the program running this Fonso cannot. $program: its reported program name.
 program_not_running = { $program } isn’t running right now. The chat goes on when it’s back.
 
+# The first line of a chat’s list, where the messages above it can’t be read. Somebody undid an update of CortexKit, and only the newer version can read them.
+# $computer: the computer where the chat lives, e.g. Studio.
+older_need_update = { $computer ->
+     [here] Older messages need a newer version of { -cortexkit }. Update it on this computer to read them.
+     [unnamed] Older messages need a newer version of { -cortexkit }. Update it on that computer to read them.
+    *[other] Older messages need a newer version of { -cortexkit }. Update it on { $computer } to read them.
+}
+
+# The same line where the app doesn’t know why. It gives no advice, because it knows of nothing that would help.
+older_unavailable = Older messages can’t be shown right now.
+
+# In place of a chat of which nothing can be read, for the same reason as older_need_update.
+# $computer: the computer where the chat lives, e.g. Studio.
+chat_needs_update = { $computer ->
+     [here] This chat needs a newer version of { -cortexkit }. Update it on this computer to read it.
+     [unnamed] This chat needs a newer version of { -cortexkit }. Update it on that computer to read it.
+    *[other] This chat needs a newer version of { -cortexkit }. Update it on { $computer } to read it.
+}
+
 # Below a message waiting to be accepted by the service.
 send_sending = Sending…
 

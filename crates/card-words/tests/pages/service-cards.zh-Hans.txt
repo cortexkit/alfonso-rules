@@ -244,6 +244,22 @@ Cedar 中的 Read events
 [ 不允许 ]
 
 
+=== tool-its-service-does-not-mark
+
+Cedar 中的 Read events
+
+要允许 Read events 用这里显示的内容在 Cedar 中运行一次吗？Cedar 没有说明这个工具是否会更改数据。
+
+    操作 | 用“Cedar”执行 Read events
+    影响 | 未知
+
+    发送的内容
+        （不发送任何内容）
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
 === tool-read
 
 Cedar 中的 Read events

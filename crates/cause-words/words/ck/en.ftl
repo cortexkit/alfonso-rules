@@ -572,10 +572,21 @@ join_unconfirmed = It isn’t clear whether joining your computers has begun.
 list_not_usable = The list of new versions couldn’t be used.
     .help = Try again later.
 lists_parted = { $computer ->
-        [missing] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of { -cortexkit } can’t put the lists together again.
-        [unnamed] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of { -cortexkit } can’t put the lists together again.
-       *[other] { $computer } and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of { -cortexkit } can’t put the lists together again.
+        [missing] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
+        [unnamed] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
+       *[other] { $computer } and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
     }
+    .help = Update { -fonsos-and-projects }, then try again.
+# While shared lists that went apart are joined, some permissions have to be got back from the other computers. An older part can’t do that.
+permission_recovery_unavailable = Getting the permissions back needs a newer version of { -connected-devices }.
+    .help = Update { -connected-devices }, then try again.
+# Joining lists that went apart didn’t happen. The service has several reasons for it and gives none here, so nothing is said about why, or about what
+# was changed.
+split_blocked = The shared lists of Fonsos and projects weren’t joined.
+    .help = Try again. If it still doesn’t work, send a diagnostic report.
+# The lists were shown side by side, and one of them changed before the yes.
+split_report_changed = The shared lists of Fonsos and projects changed again while you were looking at them.
+    .help = Look at the new lists before you join them.
 message_hub_missing = Rooms, folders and memories can’t be shared yet, because none of your computers is the main computer.
     .help = Choose your main computer.
 message_hub_not_chosen = None of your paired computers is the main computer yet.
@@ -1682,7 +1693,9 @@ programs_changed = { $computer ->
     .short = Programs changed during the restore
     .help = Undo the restore, then make a new plan.
 
-remove_lost_computer = Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+# After a restore, while the account still lists the computer that the backup came from. It names no command, because the person may read it on a
+# phone. An app can put its own button beside it.
+remove_lost_computer = Remove the old computer from your account: in Alfonso on another computer or your phone, or at account.cortexkit.io.
 
 # This version can’t remove the lost computer from the account as part of the restore.
 remove_lost_unavailable = This version of { -cortexkit } can’t remove a lost computer from your account during a restore.

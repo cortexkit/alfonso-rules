@@ -996,6 +996,14 @@ facts/retry_now
     Şimdi yeniden deneniyor…
 
 
+facts/run_account_limit
+    Paused: the account’s usage limit was reached. Next try: ‹time›.
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı. Sonraki deneme: ‹time›.
+
+    Paused: the account’s usage limit was reached.
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı.
+
+
 facts/run_attachment_limit
     The reply stopped: an attachment is more than this model can take.
     Yanıt durdu: eklerden biri bu modelin kabul edebileceği sınırı aşıyor.
@@ -1905,6 +1913,14 @@ list/cannot_reach_views
     Sohbet Görünümleri bölümüne şu anda ulaşılamıyor.
 
 
+list/chat_needs_update
+    This chat needs a newer version of CortexKit. Update it on this computer to read it.
+    Bu sohbeti okumak için CortexKit yazılımının daha yeni bir sürümü gerekiyor. Yazılımı bu bilgisayarda güncelleyin.
+
+    This chat needs a newer version of CortexKit. Update it on studio to read it.
+    Bu sohbeti okumak için CortexKit yazılımının daha yeni bir sürümü gerekiyor. Yazılımı studio üzerinde güncelleyin.
+
+
 list/command_ended
     Ended
     Sona erdi
@@ -2097,6 +2113,19 @@ list/not_checked
 list/not_deleted
     Not deleted: ‹reason›
     Silinmedi: ‹reason›
+
+
+list/older_need_update
+    Older messages need a newer version of CortexKit. Update it on this computer to read them.
+    Eski mesajları okumak için CortexKit yazılımının daha yeni bir sürümü gerekiyor. Yazılımı bu bilgisayarda güncelleyin.
+
+    Older messages need a newer version of CortexKit. Update it on studio to read them.
+    Eski mesajları okumak için CortexKit yazılımının daha yeni bir sürümü gerekiyor. Yazılımı studio üzerinde güncelleyin.
+
+
+list/older_unavailable
+    Older messages can’t be shown right now.
+    Eski mesajlar şu anda gösterilemiyor.
 
 
 list/on_ask

@@ -244,6 +244,22 @@ Allow Read events to run once on Cedar? Not everything that will be sent is show
 [ Don’t allow ]
 
 
+=== tool-its-service-does-not-mark
+
+Read events on Cedar
+
+Allow Read events to run once on Cedar with what is shown here? Cedar doesn’t say whether this tool changes data.
+
+    Action | use “Cedar” for Read events
+    Effect | Not known
+
+    What it sends
+        (nothing is sent)
+
+[ Allow once ]
+[ Don’t allow ]
+
+
 === tool-read
 
 Read events on Cedar

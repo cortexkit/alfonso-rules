@@ -828,8 +828,10 @@ list_not_usable
         help: Daha sonra yeniden deneyin.
 
 lists_parted
-    all: studio ile diğer bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu CortexKit sürümü listeleri yeniden bir araya getiremiyor.
-    computer without a name: Bilgisayarlarınız, paylaştıkları Fonso ve proje listelerini birbirinden ayrı değiştirmiş. Hiçbir şey kaybolmadı, ancak bu CortexKit sürümü listeleri yeniden bir araya getiremiyor.
+    all: studio ile diğer bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+        help: “Fonsolar ve Projeler” bölümünü güncelleyin, ardından yeniden deneyin.
+    computer without a name: Bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+        help: “Fonsolar ve Projeler” bölümünü güncelleyin, ardından yeniden deneyin.
 
 look_at_permissions
     all: Bu bilgisayardaki izinleri gözden geçirmek
@@ -1468,6 +1470,10 @@ pending_writes
     without count: Bazı değişiklikler önceki ana bilgisayarınıza henüz ulaşmadı.
         help: Ana bilgisayarınız olarak yeniden studio bilgisayarını seçip biraz bekleyin. Ardından bilgisayarlarınızı bir kez daha birleştirin.
 
+permission_recovery_unavailable
+    all: İzinleri geri getirmek için “Bağlı Cihazlar” bölümünün daha yeni bir sürümü gerekiyor.
+        help: “Bağlı Cihazlar” bölümünü güncelleyin, ardından yeniden deneyin.
+
 permissions_not_checked
     all: CortexKit, Windows sisteminde klasörlerine kimlerin erişebildiğini henüz denetlemiyor.
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: Derlemeleri ve testleri CortexKit derleme sunucularında çalıştırır. Hesabınızın bu sunuculara erişimi olması gerekir.
 
 remove_lost_computer
-    all: Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
+    all: Eski bilgisayarı hesabınızdan kaldırmak için başka bir bilgisayarda veya telefonunuzda Alfonso’yu kullanın ya da account.cortexkit.io adresine gidin.
 
 remove_lost_unavailable
     all: CortexKit uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
@@ -1927,6 +1933,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit, bu yedek için ne kadar alan gerektiğini belirleyemedi. Hiçbir şey değişmedi.
         short: Gereken alan bilinmiyor. Hiçbir şey değişmedi.
+
+split_blocked
+    all: Paylaşılan Fonso ve proje listeleri birleştirilmedi.
+        help: Yeniden deneyin. Sorun sürerse tanılama raporu gönderin.
+
+split_report_changed
+    all: Paylaşılan Fonso ve proje listeleri siz incelerken yeniden değişti.
+        help: Listeleri birleştirmeden önce yeni hâllerine bakın.
 
 stack_container_unproven
     all: Claude Code, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.

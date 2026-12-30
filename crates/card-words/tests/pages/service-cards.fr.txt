@@ -244,6 +244,22 @@ Autoriser Read events à s’exécuter une fois dans Cedar ? Ce qui sera envoy
 [ Ne pas autoriser ]
 
 
+=== tool-its-service-does-not-mark
+
+Read events dans Cedar
+
+Autoriser Read events à s’exécuter une fois dans Cedar avec les informations affichées ? Cedar n’indique pas si l’outil modifie des données.
+
+    Action | Utiliser « Cedar » pour Read events
+    Effet | Inconnu
+
+    Ce qui est envoyé
+        (rien n’est envoyé)
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
 === tool-read
 
 Read events dans Cedar

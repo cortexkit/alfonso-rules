@@ -23,7 +23,7 @@ Was noch zu tun ist
 Nach einer Wiederherstellung sind 3 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
 Sie bleiben angehalten, bis du sie wieder einschaltest.
 „Verbundene Geräte“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
-Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
+Entferne den alten Computer aus deinem Konto. Das geht in Alfonso auf einem anderen Computer oder auf deinem Telefon, oder direkt auf account.cortexkit.io.
 
 ## Computer · missing facts and list label
 Die Sicherung vom <day of 1767312000000> wird wiederhergestellt

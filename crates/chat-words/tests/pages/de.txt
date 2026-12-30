@@ -996,6 +996,14 @@ facts/retry_now
     Neuer Versuch läuft…
 
 
+facts/run_account_limit
+    Paused: the account’s usage limit was reached. Next try: ‹time›.
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht. Nächster Versuch: ‹time›.
+
+    Paused: the account’s usage limit was reached.
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht.
+
+
 facts/run_attachment_limit
     The reply stopped: an attachment is more than this model can take.
     Die Antwort ist abgebrochen: Ein Anhang überschreitet das Limit dieses Modells.
@@ -1905,6 +1913,14 @@ list/cannot_reach_views
     „Chatansichten“ ist gerade nicht erreichbar.
 
 
+list/chat_needs_update
+    This chat needs a newer version of CortexKit. Update it on this computer to read it.
+    Für diesen Chat ist eine neuere Version von CortexKit nötig. Aktualisiere CortexKit auf diesem Computer, um ihn zu lesen.
+
+    This chat needs a newer version of CortexKit. Update it on studio to read it.
+    Für diesen Chat ist eine neuere Version von CortexKit nötig. Aktualisiere CortexKit auf studio, um ihn zu lesen.
+
+
 list/command_ended
     Ended
     Beendet
@@ -2097,6 +2113,19 @@ list/not_checked
 list/not_deleted
     Not deleted: ‹reason›
     Nicht gelöscht: ‹reason›
+
+
+list/older_need_update
+    Older messages need a newer version of CortexKit. Update it on this computer to read them.
+    Für ältere Nachrichten ist eine neuere Version von CortexKit nötig. Aktualisiere CortexKit auf diesem Computer, um sie zu lesen.
+
+    Older messages need a newer version of CortexKit. Update it on studio to read them.
+    Für ältere Nachrichten ist eine neuere Version von CortexKit nötig. Aktualisiere CortexKit auf studio, um sie zu lesen.
+
+
+list/older_unavailable
+    Older messages can’t be shown right now.
+    Ältere Nachrichten können gerade nicht angezeigt werden.
 
 
 list/on_ask

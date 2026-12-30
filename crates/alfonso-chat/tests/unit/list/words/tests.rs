@@ -170,3 +170,49 @@ fn only_a_chat_that_is_gone_or_closed_to_apps_loses_its_copy() {
     }
     assert!(!is_gone(&Failure::RouteDead));
 }
+
+#[test]
+fn a_chat_that_only_a_newer_version_can_read_says_which_computer_to_update() {
+    let recorded: Value = serde_json::from_str(include_str!(
+        "../../../../fixtures/chat-list-rollback-v1/unavailable.json"
+    ))
+    .unwrap();
+    let code = recorded["code"].as_str().unwrap();
+    let says = |computer: &str, cause: Option<Value>| {
+        let mut detail = recorded["detail"].clone();
+        if let Some(cause) = cause {
+            detail["cause"] = cause;
+        }
+        let names = Names {
+            fonso: "Sam",
+            computer,
+        };
+        words(
+            &refused(code, Some(detail)),
+            names,
+            crate::Language::English,
+        )
+    };
+    for (computer, place) in [
+        ("studio", "studio"),
+        ("this computer", "this computer"),
+        ("the other computer", "that computer"),
+        ("", "that computer"),
+        // Letters from right to left keep their direction to themselves.
+        ("סטודיו", "\u{2068}סטודיו\u{2069}"),
+    ] {
+        let expected = format!(
+            "This chat needs a newer version of CortexKit. Update it on {place} to read it."
+        );
+        assert_eq!(says(computer, None), expected);
+    }
+    // Nobody knows what would help with any other cause.
+    for cause in [json!("unknown"), json!(7), Value::Null] {
+        assert_eq!(
+            says("studio", Some(cause)),
+            "Chat Views is busy right now. The app tries again."
+        );
+    }
+    let elsewhere = refused("busy", Some(recorded["detail"].clone()));
+    assert!(!said(&elsewhere).contains("newer version"));
+}

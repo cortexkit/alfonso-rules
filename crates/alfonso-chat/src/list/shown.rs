@@ -51,7 +51,12 @@
 //!    then the chat still looks as if the Fonso were writing
 //!    ([`Shown::is_writing`]), so nothing says "stopped" over words that are
 //!    still coming.
+//! 9. **The line that says that older messages can't be read** stands above
+//!    everything else ([`OLDER_UNAVAILABLE`]), and only where nothing older is
+//!    left to load. It belongs to no entry, and it is there as long as the chat's
+//!    own entry says so.
 //!
+//! [`OLDER_UNAVAILABLE`]: super::making::OLDER_UNAVAILABLE
 #[cfg(test)]
 #[path = "../../tests/unit/list/shown/tests/mod.rs"]
 pub(super) mod tests;
@@ -68,6 +73,7 @@ use super::pace::{Listed, Pace};
 use super::thing::{Outside, Setting};
 use crate::rows::items::Item;
 use crate::rows::steps::Touched;
+use crate::transcript::OlderUnavailable;
 
 /// What a chat is drawn from.
 #[derive(Clone, Copy)]
@@ -125,7 +131,9 @@ pub enum Edge {
     /// Nothing is held of the chat yet.
     #[default]
     Unknown,
-    /// The chat begins, or ends, here.
+    /// The chat begins, or ends, here: there is nothing more to load. Older
+    /// messages that can't be read may stand above it even so, and then the
+    /// first row says that.
     Whole,
     More,
 }
@@ -297,7 +305,10 @@ impl Shown {
             ending: look.ending.filter(|_| self.at_end),
             unsent: &self.unsent,
         };
-        let touched = self.making.update(seen, news);
+        let older = look.held.chat();
+        let older = older.and_then(|chat| OlderUnavailable::of_chat(&chat.content));
+        let older = older.filter(|_| self.above == Edge::Whole);
+        let touched = self.making.update_below(older, seen, news);
         let reset_due = self.making.next_reset_wake().and_then(|wake| {
             u64::try_from(wake.saturating_sub(look.setting.now))
                 .ok()

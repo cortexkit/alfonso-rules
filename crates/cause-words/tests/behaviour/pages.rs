@@ -252,7 +252,7 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 373);
+        assert_eq!(list.causes.len(), 376);
         assert!(
             list.causes
                 .iter()

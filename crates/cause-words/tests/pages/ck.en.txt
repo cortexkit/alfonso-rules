@@ -828,8 +828,10 @@ list_not_usable
         help: Try again later.
 
 lists_parted
-    all: studio and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
-    computer without a name: Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost, but this version of CortexKit can’t put the lists together again.
+    all: studio and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
+        help: Update Fonsos and Projects, then try again.
+    computer without a name: Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
+        help: Update Fonsos and Projects, then try again.
 
 look_at_permissions
     all: Look through the permissions on this computer
@@ -1468,6 +1470,10 @@ pending_writes
     without count: Some changes haven’t reached your earlier main computer yet.
         help: Choose studio as your main computer again and wait a moment. Then join your computers once more.
 
+permission_recovery_unavailable
+    all: Getting the permissions back needs a newer version of Connected Devices.
+        help: Update Connected Devices, then try again.
+
 permissions_not_checked
     all: On Windows, CortexKit doesn’t check yet who has access to its folders.
 
@@ -1715,7 +1721,7 @@ remote_builds_detail
     all: Runs builds and tests on CortexKit’s build servers. Your account needs access to them.
 
 remove_lost_computer
-    all: Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+    all: Remove the old computer from your account: in Alfonso on another computer or your phone, or at account.cortexkit.io.
 
 remove_lost_unavailable
     all: This version of CortexKit can’t remove a lost computer from your account during a restore.
@@ -1927,6 +1933,14 @@ signature_not_accepted
 space_unknown
     all: CortexKit could not check how much room this backup needs. Nothing has changed.
         short: Space needed unknown. Nothing changed.
+
+split_blocked
+    all: The shared lists of Fonsos and projects weren’t joined.
+        help: Try again. If it still doesn’t work, send a diagnostic report.
+
+split_report_changed
+    all: The shared lists of Fonsos and projects changed again while you were looking at them.
+        help: Look at the new lists before you join them.
 
 stack_container_unproven
     all: Claude Code wasn’t stopped, because it isn’t certain that it belongs to this installation.

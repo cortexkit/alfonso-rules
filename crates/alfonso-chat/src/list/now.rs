@@ -39,8 +39,8 @@ use crate::activity::Activity;
 use crate::rows::items::Entry as RowEntry;
 use crate::rows::steps::Thing;
 use crate::transcript::{
-    self, AttachmentLimits, CallFacts, FallbackRound, LastRun, NextModel, Running, Sender,
-    countdown, fallback, turn,
+    self, AttachmentLimits, CallFacts, FallbackRound, LastRun, NextModel, OlderUnavailable,
+    Running, Sender, countdown, fallback, turn,
 };
 
 /// What the entry says, member by member.
@@ -73,6 +73,10 @@ pub struct Facts {
     /// The runner can't tell whether the program that runs the chat is still
     /// alive. The run stays active, and nothing new comes until it is found.
     pub host_unknown: bool,
+    /// The chat has older messages that can't be read now. The list says so in a
+    /// row of its own ([`super::making::OLDER_UNAVAILABLE`]), once nothing older
+    /// is left to load.
+    pub older_unavailable: Option<OlderUnavailable>,
     runs: Option<Runs>,
 }
 
@@ -223,6 +227,8 @@ impl Now {
             // These two are sent only while they are so, whatever they say.
             intake: read.sent("historyIntake").is_some(),
             host_unknown: read.sent("host").is_some(),
+            // Any form of it says at least that there are such messages.
+            older_unavailable: OlderUnavailable::of_chat(content),
             runs: read.by("running", Runs::of),
         }
     }
@@ -230,6 +236,12 @@ impl Now {
     /// Whether the chat is in a turn: busy, or its last run is still going.
     pub fn in_turn(&self) -> bool {
         turn::in_turn(self.activity.as_ref(), self.last_run.as_ref())
+    }
+
+    /// Whether the Fonso works right now: the chat is in a turn, and its run
+    /// doesn't wait for something, which the line at its end says then.
+    pub fn works(&self) -> bool {
+        turn::works(self.activity.as_ref(), self.last_run.as_ref())
     }
 
     /// Whether a call that is shown running can still be running: the chat is in

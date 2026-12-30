@@ -23,7 +23,7 @@ Ce qu’il reste à faire
 Après une restauration, 3 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
 Elles restent en pause jusqu’à ce que vous les réactiviez.
 « Appareils connectés » a un problème avec une session ou une clé.
-Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
+Retirez l’ancien ordinateur de votre compte : utilisez Alfonso sur un autre ordinateur ou sur votre téléphone, ou rendez-vous sur account.cortexkit.io.
 
 ## Computer · missing facts and list label
 Restauration de la sauvegarde du <day of 1767312000000>

@@ -11,7 +11,7 @@ use crate::refusal::{
 };
 use crate::transcript::{
     NOT_BACKED_UP, NotReadable, Restoring, Unlocking, archived_chat_id, archived_words,
-    not_backed_up_words,
+    chat_needs_update, chat_needs_update_words, computer_where, not_backed_up_words,
 };
 use alfonso_chat_facts::Language;
 use chat_words::{Of, list, name, text};
@@ -23,7 +23,8 @@ use subc_protocol::ErrorBody;
 pub struct Names<'a> {
     /// The Fonso whose chat it is.
     pub fonso: &'a str,
-    /// The computer that serves the chat, as it stands inside a sentence.
+    /// The computer that serves the chat, as it stands inside a sentence
+    /// ([`computer_within`](crate::transcript::computer_within)).
     pub computer: &'a str,
 }
 
@@ -60,6 +61,10 @@ pub fn words(failure: &Failure, names: Names<'_>, language: Language) -> String 
     }
     if let Some(unlocking) = Unlocking::from_refusal(&refusal) {
         return unlocking.words(language);
+    }
+    if chat_needs_update(&refusal) {
+        let computer = computer_where(Some(names.computer), language);
+        return chat_needs_update_words(computer, language);
     }
     if computer_restore(&refusal) {
         return text(&list::computer_restoring(

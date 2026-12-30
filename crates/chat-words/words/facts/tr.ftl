@@ -139,6 +139,10 @@ voice_call_heading = { $camera ->
 voice_call_start_missing = Bu aramanın başı burada yok. Uzun aramaların yalnızca son bölümü saklanır.
 run_spending_unchecked = Durdu: harcamalarınız kontrol edilemedi.
 run_spending_paused = Duraklatıldı: bir harcama sınırına ulaşıldı.
+run_account_limit = { $time ->
+    [missing] Duraklatıldı: hesapta kullanım sınırına ulaşıldı.
+   *[other] Duraklatıldı: hesapta kullanım sınırına ulaşıldı. Sonraki deneme: { $time }.
+}
 run_sending_again_after = Henüz yanıt yok. Yeniden gönderebileceğiniz en erken zaman: { $time }.
 run_wait_approval = Onayınız bekleniyor.
 run_wait_answer = Cevabınız bekleniyor.

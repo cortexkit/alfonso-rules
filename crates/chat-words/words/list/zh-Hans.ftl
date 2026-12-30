@@ -12,6 +12,17 @@ update_computer = 要读取这段聊天，请更新 { $computer } 上的 { -cort
 moved = 这个 Fonso 现已在另一台电脑上，这个应用还无法在那里读取它的聊天。
 backup_restoring = 正在从备份恢复这段聊天。
 program_not_running = { $program } 目前没有运行。程序恢复运行后，聊天会继续。
+older_need_update = { $computer ->
+     [here] 要读取较早的消息，需要较新版本的 { -cortexkit }。请更新这台电脑上的 { -cortexkit }。
+     [unnamed] 要读取较早的消息，需要较新版本的 { -cortexkit }。请更新那台电脑上的 { -cortexkit }。
+    *[other] 要读取较早的消息，需要较新版本的 { -cortexkit }。请更新 { $computer } 上的 { -cortexkit }。
+}
+older_unavailable = 目前无法显示较早的消息。
+chat_needs_update = { $computer ->
+     [here] 要读取这段聊天，需要较新版本的 { -cortexkit }。请更新这台电脑上的 { -cortexkit }。
+     [unnamed] 要读取这段聊天，需要较新版本的 { -cortexkit }。请更新那台电脑上的 { -cortexkit }。
+    *[other] 要读取这段聊天，需要较新版本的 { -cortexkit }。请更新 { $computer } 上的 { -cortexkit }。
+}
 send_sending = 正在发送…
 send_queued = 已排队：{ $recipient } 完成这一轮后，消息会自动发送
 send_unconfirmed = 可能没有送达

@@ -3,6 +3,7 @@
 //! pass what must never happen on a screen.
 
 use super::*;
+use crate::list::making::OLDER_UNAVAILABLE;
 use crate::list::making::tests::recorded::Dice;
 
 struct World {
@@ -13,6 +14,8 @@ struct World {
     levels: [Level; 4],
     moved: usize,
     apart: usize,
+    /// How many times a screen had the line about older messages in sight.
+    older: usize,
 }
 
 impl World {
@@ -34,6 +37,7 @@ impl World {
             levels,
             moved: 0,
             apart: 0,
+            older: 0,
         }
     }
 
@@ -83,7 +87,7 @@ impl World {
         let screen = 1 + self.dice.below(4) as u64;
         let level = self.levels[screen as usize - 1];
         let is_there = self.desk.screens.draws(Screen(screen)).is_some();
-        match self.dice.below(20) {
+        match self.dice.below(21) {
             0..=2 => {
                 let new = self.begins();
                 self.desk.changes(vec![new]);
@@ -143,6 +147,15 @@ impl World {
                 self.desk.answers = !self.desk.answers;
                 self.desk.does(Vec::new());
             }
+            19 => {
+                let mut chat = stands("done");
+                if !self.dice.once_in(4) {
+                    let cause = ["sealed_history_not_requested", "other"][self.dice.below(2)];
+                    let member = json!({"cause": cause, "sealedThrough": 20});
+                    chat.content.insert("olderUnavailable".into(), member);
+                }
+                self.desk.changes(vec![chat]);
+            }
             _ => {
                 let id = format!("u{}", self.next);
                 let unsent = unsent(&id, "On its way");
@@ -156,6 +169,11 @@ impl World {
     fn polls(&mut self) {
         let passed = self.desk.polls();
         self.moved += passed.moved.len();
+        let is_at_it = |pane: &&Pane| {
+            let first = pane.in_sight().map(|(first, _)| &pane.list[first]);
+            first.is_some_and(|row| *row.key == *OLDER_UNAVAILABLE)
+        };
+        self.older += self.desk.panes.values().filter(is_at_it).count();
         for screen in passed.moved {
             let below = self.desk.drawn(screen.0).shown().below();
             self.apart += usize::from(below == Edge::More);
@@ -165,7 +183,7 @@ impl World {
 
 #[test]
 fn whatever_happens_in_a_chat_no_screen_loses_what_it_shows() {
-    let (mut moved, mut apart) = (0, 0);
+    let (mut moved, mut apart, mut older) = (0, 0, 0);
     for case in 0..40 {
         let mut world = World::new(case);
         for _ in 0..60 {
@@ -184,6 +202,8 @@ fn whatever_happens_in_a_chat_no_screen_loses_what_it_shows() {
         }
         moved += world.moved;
         apart += world.apart;
+        older += world.older;
     }
     assert!(apart > 10 && moved > apart + 10, "{moved} {apart}");
+    assert!(older > 100, "the line was in sight only {older} times");
 }

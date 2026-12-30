@@ -1,4 +1,5 @@
 [
+  "connected_devices_update_needed",
   "needs_recovery_key",
   "recovery_key_changed",
   "recovery_key_exists",

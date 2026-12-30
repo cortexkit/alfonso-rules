@@ -102,6 +102,13 @@ pub fn answer(version: &str, modules: &[Value]) -> Vec<u8> {
         .into_bytes()
 }
 
+/// The answer of a computer that has just started: modules are missing in it.
+pub fn starting(version: &str, modules: &[Value]) -> Vec<u8> {
+    json!({"version": version, "modules": modules, "catalog_incomplete": true})
+        .to_string()
+        .into_bytes()
+}
+
 pub fn vault(version: &str, rows: &[Value]) -> Vec<u8> {
     answer(version, &[module("vault", rows)])
 }

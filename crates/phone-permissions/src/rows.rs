@@ -190,6 +190,10 @@ pub struct Row {
     /// It's over on every computer, each by its own word. As long as this is `false`, it may still be there somewhere,
     /// whatever a single [`Place`] says.
     pub revoked: bool,
+    /// The one computer on which it was removed, if that removal was meant for this computer alone and the others keep it as far as
+    /// anybody knows. `None` as well while a removal is on its way to another one, or has perhaps arrived there: after a revoke for all
+    /// computers, the first answer speaks only about the computer that gives it.
+    pub removed_only_on: Option<ComputerKey>,
     /// What the person can do with it here.
     pub offer: Offer,
 }
@@ -598,7 +602,10 @@ impl Note {
     /// The module that it's about. `None` if it's about everything on its computer.
     pub(crate) fn module(&self) -> Option<&Arc<Module>> {
         match self {
-            Self::NotYetRead { .. } | Self::Silent { .. } | Self::NotAllowed { .. } => None,
+            Self::NotYetRead { .. }
+            | Self::Silent { .. }
+            | Self::NotAllowed { .. }
+            | Self::StillStarting { .. } => None,
             Self::ModuleOff { module, .. }
             | Self::ModuleUnread { module, .. }
             | Self::NotKept { module, .. }
@@ -633,6 +640,15 @@ pub enum Note {
         computer: Arc<ComputerName>,
         /// The reason that it gave.
         why: Option<Why>,
+    },
+    /// It has just started, and its newest list said that some of its modules aren't there yet. It can't name them. What was known of
+    /// them before stays on the page, and what wasn't is missing without a trace, so **an empty list doesn't mean then that nothing is allowed.**
+    /// [`Permissions::wake`](crate::Permissions::wake) reads it again by itself.
+    StillStarting {
+        /// The computer.
+        computer: Arc<ComputerName>,
+        /// It's been so for more than five minutes. Maybe a module never comes up, so it isn't called a start any more.
+        takes_long: bool,
     },
     /// The module is off, and its rows are those from the last time that Approvals could read them.
     ModuleOff {

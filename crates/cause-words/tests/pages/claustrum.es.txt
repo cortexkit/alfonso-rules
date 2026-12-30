@@ -45,6 +45,14 @@ claude_ending
     all: Una sesión de Claude caducará pronto.
         help: Vuelve a iniciar sesión para seguir usándola.
 
+connected_devices_update_needed
+    all: Los permisos que valen en todos tus equipos están en pausa porque «Dispositivos conectados» es demasiado antiguo en este equipo.
+        help: Actualiza CortexKit en este equipo.
+    on studio: Los permisos que valen en todos tus equipos están en pausa porque «Dispositivos conectados» es demasiado antiguo en studio.
+        help: Actualiza CortexKit en studio.
+    on one without a name: Los permisos que valen en todos tus equipos están en pausa porque «Dispositivos conectados» es demasiado antiguo en ese equipo.
+        help: Actualiza CortexKit en ese equipo.
+
 earlier_recovery_key
     all: Se está usando otra vez una clave de recuperación anterior.
         help: Comprueba qué clave de recuperación abre esta bóveda. Es posible que una más reciente ya no funcione.
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: En este momento, nadie puede aprobar esto en el otro equipo.
-        help: Abre Alfonso allí y actualízalo si puedes. Después, vuelve a intentarlo.
+        help: Abre Alfonso allí e inicia sesión si te lo pide, o usa un teléfono vinculado con ese equipo. Puede que haya que actualizar Alfonso.
 
 transfer_process_changed
     all: La bóveda del otro equipo se reinició durante la solicitud.

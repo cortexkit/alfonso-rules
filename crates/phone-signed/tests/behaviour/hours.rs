@@ -22,7 +22,7 @@ fn grant(id: &str) -> String {
 }
 
 fn recorded(file: &str) -> Value {
-    sample(&format!("grant-hour-v1-pretag/{file}.json"))
+    sample(&format!("grant-hour-v1/{file}.json"))
 }
 
 /// The first recorded card as a paired phone gets it.

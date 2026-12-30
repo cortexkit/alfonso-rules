@@ -166,7 +166,7 @@ Sites web
 Ajouter un site web…
 Enregistrer les sites web: Some(WaitsForAnotherComputer); None
   Modification en cours… En attente de Laptop.
-Clé: Enregistrée. La clé n’est jamais affichée.
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
 
 [password and two behind]
 Modifier private-example
@@ -176,12 +176,12 @@ Sites web
   accounts.example
 Ajouter un site web…
 Enregistrer les sites web: Some(NotOpen); None
-Clé: Enregistrée. La clé n’est jamais affichée.
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
 Nouveau mot de passe pour private-example
 Nouveau mot de passe: ••••••••
 Remplace l’ancienne valeur sur tous vos ordinateurs.
 Annuler
-Remplacer la clé: None; None
+Remplacer le mot de passe: None; None
 
 [three behind]
 Modifier private-example
@@ -191,19 +191,19 @@ Sites web
   accounts.example
 Ajouter un site web…
 Enregistrer les sites web: Some(NotOpen); None
-Clé: Enregistrée. La clé n’est jamais affichée.
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
 Nouveau mot de passe pour private-example
 Nouveau mot de passe: ••••••••
 Remplace l’ancienne valeur sur tous vos ordinateurs.
 Annuler
-Remplacer la clé: None; None
+Remplacer le mot de passe: None; None
 
 [left while saving]
 Modifier private-example
 Sites web
 Enregistrer les sites web: Some(Ended); None
-Clé: Enregistrée. La clé n’est jamais affichée.
-Remplacer la clé: Some(Ended); LeftUnclear
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer le mot de passe: Some(Ended); LeftUnclear
   On ne sait pas si la modification a été enregistrée avant que vous quittiez la page.
 
 [named computer]

@@ -214,6 +214,10 @@ programs_warning = 这个 Fonso 可以利用这些程序的选项或项目的构
 programs_worktrees = 也适用于此项目的其他工作树
 quick_project = 在项目“{ $project }”中
 quoted = “{ $text }”
+request_also_covers = 这个请求还涉及
+
+request_covers = 这个请求涉及
+
 send_answer_again = 再次发送回答
 settings_expired = 这个请求已结束，没有得到回答
 settings_keep = 保留已批准的设置

@@ -249,7 +249,7 @@ fn an_answer_may_stand_in_a_result_and_have_no_version() {
 
 #[test]
 fn what_is_asked_for_names_the_version_that_is_there() {
-    const FEATURES: &str = r#""clientFeatures":["email-scope","email-scope-replies","last-read-permissions","incomplete-permissions","permissions-sign","permissions-went-back"]"#;
+    const FEATURES: &str = r#""clientFeatures":["email-scope","email-scope-replies","last-read-permissions","incomplete-permissions","permissions-sign","permissions-went-back","permissions-catalog-state"]"#;
     let mut all = paired(2);
     assert_eq!(all.ask(&key(0)).unwrap().params, format!("{{{FEATURES}}}"));
     hears(&mut all, 0, &vault("v1", &[]), NOW);

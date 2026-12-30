@@ -69,6 +69,31 @@ Installed("word-counter") None: 1
 
 == permission-rows-v1/aft.json
 
+== permissions-catalog-state-v1/cases.json
+-- /cases/no-module-local-desktop/0/reply
+NOTE it's still starting, so something may be missing
+-- /cases/no-module-local-desktop/2/reply
+
+-- /cases/no-module-local-desktop/3/reply
+Fonso("agent-alf") Some("Alf"): 2
+  * Hire helpers | hire helpers without asking again
+    Revoke by plexus
+    on studio:  Allowed
+  * TextEdit | the app TextEdit
+    Revoke by cerebellum
+    on studio:  Allowed
+-- /cases/one-module-local-desktop/0/reply
+NOTE it's still starting, so something may be missing
+Fonso("agent-alf") Some("Alf"): 1
+  * TextEdit | the app TextEdit
+    Revoke by cerebellum
+    on studio:  Allowed
+-- /cases/one-module-local-desktop/2/reply
+Fonso("agent-alf") Some("Alf"): 1
+  * TextEdit | the app TextEdit
+    Revoke by cerebellum
+    on studio:  Allowed
+
 == permissions-deny-revoke-plexus-v1/cases.json
 -- /cases/event-allow-unchecked/inventory_after
 Fonso("agent-alf") Some("Alf"): 2
@@ -627,8 +652,6 @@ Fonso("agent-alf") Some("Alf"): 0
     on studio: removed on all My Computer (00000000) = studio Removed, Juniper (00000000) = mbp Removed
 
 == permissions-fleet-v1/served-list-removal-retention-expired.json
--- /reply
-
 
 == permissions-fleet-v1/served-list-removed.json
 

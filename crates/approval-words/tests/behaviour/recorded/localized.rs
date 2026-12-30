@@ -18,22 +18,22 @@ use super::{APP, Replay, cards, directories, manifest, names, read, snapshot, te
 const SHORTER_CARDS: [(&str, &str, &[&str]); 6] = [
     (
         "card-words",
-        "card-words-v1-pretag",
+        "card-words-v1-0.98.0",
         &["card-words/fixtures/card-words-v1.1"],
     ),
     (
         "phone-approval",
-        "phone-ordinary-cards-v1-pretag",
+        "phone-ordinary-cards-v1-0.98.0",
         &["phone-approval/fixtures/phone-ordinary-cards-v1.7"],
     ),
     (
         "phone-approval",
-        "served-time-v1-pretag",
+        "served-time-v1-0.98.0",
         &["phone-approval/fixtures/served-time-v1"],
     ),
     (
         "phone-approval",
-        "session-cards-v1-pretag",
+        "session-cards-v1-0.98.0",
         &[
             "card-words/fixtures/session-cards-v1.5",
             "phone-approval/fixtures/session-cards-v1",
@@ -41,7 +41,7 @@ const SHORTER_CARDS: [(&str, &str, &[&str]); 6] = [
     ),
     (
         "phone-approval",
-        "tool-permission-v1.1-pretag",
+        "tool-permission-v1.1-0.98.0",
         &[
             "phone-approval/fixtures/tool-permission-v1.5",
             "phone-approval/fixtures/tool-permission-v1.1",
@@ -49,7 +49,7 @@ const SHORTER_CARDS: [(&str, &str, &[&str]); 6] = [
     ),
     (
         "phone-approval",
-        "windows-paths-v1-pretag",
+        "windows-paths-v1-0.98.0",
         &["phone-approval/fixtures/windows-paths-v1"],
     ),
 ];
@@ -66,9 +66,9 @@ fn shorter_cards_keep_the_choice_ids_of_their_predecessors() {
     }
     let mut matched = 0;
     let mut differences = Vec::new();
-    for (owner, pretag, previous) in SHORTER_CARDS {
+    for (owner, tagged, previous) in SHORTER_CARDS {
         let fixtures = manifest().join("..").join(owner).join("fixtures");
-        for file in files(&fixtures.join(pretag)) {
+        for file in files(&fixtures.join(tagged)) {
             let filename = file.file_name().unwrap().to_str().unwrap();
             // Some newer sets only supplied a subset of the files. Use the newest copy of each file.
             let Some(before) = previous
@@ -90,18 +90,18 @@ fn shorter_cards_keep_the_choice_ids_of_their_predecessors() {
                 }
                 matched += 1;
                 let Some(new) = successors.get(&at) else {
-                    differences.push(format!("{pretag}/{at}: no card at the recorded location"));
+                    differences.push(format!("{tagged}/{at}: no card at the recorded location"));
                     continue;
                 };
                 let mut expected = expected;
-                if pretag == "windows-paths-v1-pretag" && filename == "tool-exec.json" {
+                if tagged == "windows-paths-v1-0.98.0" && filename == "tool-exec.json" {
                     // This command now asks about this run only, not future runs.
                     expected.retain(|id| id != "allow_scope");
                 }
                 let actual = choices(new);
                 if actual != expected {
                     differences.push(format!(
-                        "{pretag}/{at}: {}: {actual:?}, expected {expected:?}",
+                        "{tagged}/{at}: {}: {actual:?}, expected {expected:?}",
                         new["prompt"]
                     ));
                 }
@@ -117,12 +117,12 @@ fn shorter_cards_name_everything_a_yes_allows() {
     let mut seen = 0;
     let mut with_home = 0;
     let mut missing = BTreeSet::new();
-    for (owner, pretag, _) in SHORTER_CARDS {
+    for (owner, tagged, _) in SHORTER_CARDS {
         let dir = manifest()
             .join("..")
             .join(owner)
             .join("fixtures")
-            .join(pretag);
+            .join(tagged);
         for file in files(&dir) {
             let sample = read(&file);
             let mut found = Vec::new();
@@ -189,7 +189,7 @@ fn shorter_cards_name_everything_a_yes_allows() {
                 let left = said::left_out(&allowed, &filed);
                 if left != said::LeftOut::default() {
                     missing.insert(format!(
-                        "{pretag}/{at}: filed {} leaves out {left:?}",
+                        "{tagged}/{at}: filed {} leaves out {left:?}",
                         card["prompt"]
                     ));
                 }
@@ -197,7 +197,7 @@ fn shorter_cards_name_everything_a_yes_allows() {
                     let shown = page(&reading, &App { language, ..APP });
                     if shown.left_out != LeftOut::default() {
                         missing.insert(format!(
-                            "{pretag}/{at}: {language:?} leaves out {:?}",
+                            "{tagged}/{at}: {language:?} leaves out {:?}",
                             shown.left_out
                         ));
                     }

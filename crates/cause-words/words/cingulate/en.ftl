@@ -695,6 +695,9 @@ program_file = Actual program file
 program_path = Program
 used_by_program_on = Used by { $program } on { $computer }
 
+# Label. In the history, beside a sentence that the card showed as a warning before the person answered.
+warning = Warning
+
 # Label. Beside the reason someone gave for asking, in their own words.
 what_for = What for
 

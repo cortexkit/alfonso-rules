@@ -11,9 +11,13 @@ const ZOES_PHONE: &str = "11111111111111111111111111111111";
 const V086: &str = "answer-history-v1-0.86.0";
 const V090: &str = "answer-history-v1-0.90.0";
 const V092: &str = "answer-history-v1-0.92.0";
-const PRETAG: &str = "answer-history-v1-pretag";
-const HISTORY_SETS: [&str; 4] = [V086, V090, V092, PRETAG];
-const WORD_SETS: [&str; 2] = ["answer-history-words-v1", "answer-history-words-v1-pretag"];
+const TAGGED: &str = "answer-history-v1";
+const HISTORY_SETS: [&str; 4] = [V086, V090, V092, TAGGED];
+const WORD_SETS: [&str; 3] = [
+    "answer-history-words-v1",
+    "answer-history-words-v1-0.98.0",
+    "answer-history-words-v1-0.99.0",
+];
 
 fn folder(set: &str) -> std::path::PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
@@ -139,14 +143,14 @@ fn recorded_history_without_words_or_with_an_unknown_phrase_keeps_each_entry_as_
         let answer = phone.history.answer().unwrap();
         assert!(!answer.is_incomplete, "{set}");
         assert!(answer.wording.is_none(), "{set}");
-        let command = &answer.facts[if set == PRETAG { 1 } else { 2 }];
+        let command = &answer.facts[if set == TAGGED { 1 } else { 2 }];
         assert_eq!(command.label.as_ref().unwrap().text, "Command");
         assert_eq!(text(&command.text), "rm -r old-plans");
         assert!(command.is_command, "{set}");
 
         let grant = rows.iter().find(|row| id_of(row) == "el_11").unwrap();
         match set {
-            V092 | PRETAG => assert_eq!(
+            V092 | TAGGED => assert_eq!(
                 displayed(grant.wording.as_ref().unwrap(), "choice/answer").as_deref(),
                 Some("Nicht erlaubt")
             ),
@@ -287,7 +291,7 @@ fn recorded_removals_only_say_revoked_when_an_allow_was_ended() {
         (V086, [removed, removed, removed]),
         (V090, [removed, revoked, revoked]),
         (V092, [removed, revoked, revoked]),
-        (PRETAG, [removed, revoked, revoked]),
+        (TAGGED, [removed, revoked, revoked]),
     ] {
         let mut phone = answered(recorded_in(set, "removed.json", "the removals"));
         phone.history.set_language(sentences::Language::German);
@@ -529,7 +533,7 @@ fn every_recorded_step_shows_its_page() {
 /// The three pages after each other are one list, and each row says what the table in the README says about its entry.
 #[test]
 fn the_three_pages_are_one_list_with_the_rows_of_the_table() {
-    for set in [V092, PRETAG] {
+    for set in [V092, TAGGED] {
         the_three_pages(set);
     }
 }
@@ -627,7 +631,7 @@ fn the_three_pages(set: &str) {
 /// The page of Marble has the vault's request, although Marble hasn't asked itself.
 #[test]
 fn a_fonso_finds_what_was_asked_for_it() {
-    for set in [V092, PRETAG] {
+    for set in [V092, TAGGED] {
         history_found_by_fonso(set);
     }
 }
@@ -654,7 +658,7 @@ fn history_found_by_fonso(set: &str) {
 /// Each of these entries is there for one member, as the second table of the README says.
 #[test]
 fn the_rarer_members_are_read() {
-    for set in [V092, PRETAG] {
+    for set in [V092, TAGGED] {
         rarer_members(set);
     }
 }
@@ -692,7 +696,7 @@ fn rarer_members(set: &str) {
 /// The computer's clock stood still for this recording, so the entry that remains has the very moment of the yes.
 #[test]
 fn a_recorded_delete_is_found_after_a_lost_answer() {
-    for set in [V092, PRETAG] {
+    for set in [V092, TAGGED] {
         recorded_delete(set);
     }
 }

@@ -128,26 +128,51 @@ const SINGLE_ANSWERS: (i32, i32) = (29, 28);
 #[test]
 fn every_choice_of_how_long_is_answered_as_recorded() {
     let keys = recorded_keys();
-    let sample = sample("grant-card-alternatives-v1/cases.json");
-    let card = signed(&sample["served"]["get"]["reply"]["result"]);
-    let mut answered = 0;
-    for answer in sample["answers"].as_array().unwrap() {
-        if answer["route"] == "local-desktop" {
-            // The computer itself doesn't sign.
-            continue;
+    for (set, without_hour) in [
+        ("grant-card-alternatives-v1", false),
+        ("grant-card-alternatives-v1-0.98.0", true),
+    ] {
+        let corpus = sample(&format!("{set}/cases.json"));
+        let card = signed(&corpus["served"]["get"]["reply"]["result"]);
+        let mut answered = 0;
+        for answer in corpus["answers"].as_array().unwrap() {
+            if answer["route"] == "local-desktop" {
+                continue;
+            }
+            let params = &answer["answer"]["params"];
+            if params["choiceId"] == "decline" {
+                assert_eq!(card.decline().unwrap(), without_features(params));
+            } else {
+                answer_as_recorded(&card, params, &keys, FILED).unwrap();
+            }
+            answered += 1;
         }
-        let params = &answer["answer"]["params"];
-        if params["choiceId"] == "decline" {
-            assert_eq!(card.decline().unwrap(), without_features(params));
-        } else {
-            answer_as_recorded(&card, params, &keys, FILED).unwrap();
+        assert_eq!(answered, 12, "{set}");
+        let again = &corpus["vault_refiles_after_rejection"];
+        assert_eq!(signed(&again["fresh_get"]["reply"]["result"]).only_no(), []);
+        if without_hour {
+            let mut answered = 0;
+            for answer in corpus["without_an_hour"].as_array().unwrap() {
+                let card = signed(&answer["get"]["reply"]["result"]);
+                assert_eq!(card.choices().count(), 4);
+                assert!(
+                    card.choices()
+                        .all(|choice| !matches!(choice.lasts, Some(Lasts::Hour { .. })))
+                );
+                if answer["route"] == "local-desktop" {
+                    continue;
+                }
+                let params = &answer["answer"]["params"];
+                if params["choiceId"] == "decline" {
+                    assert_eq!(card.decline().unwrap(), without_features(params));
+                } else {
+                    answer_as_recorded(&card, params, &keys, FILED).unwrap();
+                }
+                answered += 1;
+            }
+            assert_eq!(answered, 10);
         }
-        answered += 1;
     }
-    assert_eq!(answered, 12);
-    // The vault has refused one, and the new card is like the old one.
-    let again = &sample["vault_refiles_after_rejection"];
-    assert_eq!(signed(&again["fresh_get"]["reply"]["result"]).only_no(), []);
 }
 
 #[test]

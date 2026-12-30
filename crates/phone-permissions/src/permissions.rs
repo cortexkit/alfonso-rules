@@ -18,11 +18,12 @@ use crate::{
     join::{HolderGroup, Side, Stoppers, arrange, names, stoppers},
     json::Unexpected,
     limits, links,
-    list::{Answer, HeldModule, Standing, WentBack, follow, read_answer},
+    list::{Answer, HeldModule, Parts, Standing, WentBack, follow, read_answer},
     revoke::Target,
     rows::{ComputerName, Module, RowKey, Said},
     sheet::Given,
     signed::Prepare,
+    starting::Starting,
     tap::{OnList, TapState},
     words::folded,
     work::{Counter, Work},
@@ -117,9 +118,11 @@ pub enum Came<'a> {
 /// What a reading has changed.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Taken {
-    /// The list is another one, so [`Permissions::to_keep`] has something new for the disk.
+    /// The list is another one, or says now whether something of it is missing, so [`Permissions::to_keep`] has something new for
+    /// the disk.
     pub list_changed: bool,
-    /// Why the answer couldn't be read, for the record. It quotes nothing.
+    /// Why the answer couldn't be read, or what in it isn't as it has to be although its list counts. For the record. It quotes
+    /// nothing.
     pub unexpected: Option<Unexpected>,
 }
 
@@ -151,6 +154,8 @@ pub(crate) struct Lane {
     pub machine: Option<Arc<str>>,
     /// `None` until there is a list.
     pub modules: Option<Vec<HeldModule>>,
+    /// The computer's newest list lacks parts that are still starting.
+    pub starting: Option<Starting>,
     pub went_back: Option<WentBack>,
     pub can_dismiss_went_back: bool,
     /// The notice hidden while its acknowledgement is out, or until a list asked after its end arrives.
@@ -350,6 +355,8 @@ impl Permissions {
         lane.modules = Some(kept.modules);
         lane.version = kept.version;
         lane.went_back = kept.went_back;
+        lane.starting =
+            (kept.starting_since).map(|since| Starting::restored(since, kept.checked_at));
         lane.checked_at = Some(kept.checked_at);
         self.arrange();
         true
@@ -367,6 +374,7 @@ impl Permissions {
             lane.version.as_ref(),
             modules,
             lane.went_back,
+            lane.starting.map(|starting| starting.since),
         ))
     }
 
@@ -416,7 +424,8 @@ impl Permissions {
     /// The next reading of this computer. `None` if it isn't paired.
     ///
     /// It's to be made when the page opens, when the app comes to the front with it, when the computer has a new session,
-    /// after a yes on an approval while the page is there, and every 30 seconds while it's shown.
+    /// after a yes on an approval while the page is there, and every 30 seconds while it's shown. A computer that is still
+    /// starting is read more often, see [`wake`](Self::wake).
     pub fn ask(&mut self, computer: &ComputerKey) -> Option<Ask> {
         let number = self.next_number();
         let lane = (self.lanes.iter_mut()).find(|lane| lane.computer.key == *computer)?;
@@ -442,6 +451,43 @@ impl Permissions {
             computer: computer.clone(),
             params,
         })
+    }
+
+    /// When to call [`wake`](Self::wake), on the steady clock. `None` as long as no computer is still starting. It's to be looked at
+    /// again after each call that takes `&mut self`. A moment that is over means now.
+    ///
+    /// **Only while the page is in front.** Behind it nothing is read, and when it comes back, each computer is asked anyway.
+    pub fn next_wake(&self) -> Option<Millis> {
+        let wakes_at = |lane: &Lane| lane.starting?.wakes_at(lane.is_being_read());
+        self.lanes.iter().filter_map(wakes_at).min()
+    }
+
+    /// The moment of [`next_wake`](Self::next_wake) has come. `now` is the steady clock. The readings that are due are to be made like
+    /// those of [`ask`](Self::ask), and the page can have other words now, also without one.
+    ///
+    /// A computer that has just started answers before all its parts are there. It's read again after 5 seconds, then after 10, 20 and
+    /// 40, and from then on every 60 seconds, until all of them are there.
+    #[must_use = "the computers have to be asked"]
+    pub fn wake(&mut self, now: Millis) -> Vec<Ask> {
+        let mut due = Vec::new();
+        let mut says_more = false;
+        for lane in &mut self.lanes {
+            let is_being_read = lane.is_being_read();
+            let Some(starting) = &mut lane.starting else {
+                continue;
+            };
+            says_more |= starting.look(now);
+            if !is_being_read && starting.is_due(now) {
+                due.push(lane.computer.key.clone());
+            }
+        }
+        if says_more {
+            // It can stand on an open sheet, too.
+            self.look_at_press();
+        }
+        due.iter()
+            .filter_map(|computer| self.ask(computer))
+            .collect()
     }
 
     /// How a reading has ended when the caller uses one clock for both elapsed time and dates.
@@ -483,12 +529,15 @@ impl Permissions {
             Came::Refused(_, why) => why.cloned(),
             _ => None,
         };
+        if let Some(starting) = &mut lane.starting {
+            starting.was_read(now);
+        }
         self.answers += 1;
         lane.answered = self.answers;
         let answer = match came {
             Came::Answer(body) => read_answer(body).and_then(|answer| match answer {
                 // It says something only about the list that is still here.
-                Answer::Unchanged { version }
+                Answer::Unchanged { version, .. }
                     if asked_version.is_none()
                         || lane.version != asked_version
                         || version.is_some() && version != asked_version =>
@@ -520,23 +569,47 @@ impl Permissions {
                 lane.links_current = false;
                 taken.unexpected = Some(unexpected);
             }
-            Ok(Answer::Unchanged { .. }) => {
+            Ok(Answer::Unchanged { parts, .. }) => {
+                taken.unexpected = parts.unexpected();
+                taken.list_changed = lane.hears_of(parts, now);
+                let mut is_other = false;
+                if taken.list_changed
+                    && lane.starting.is_none()
+                    && let Some(modules) = &mut lane.modules
+                {
+                    // The same modules are all that there are now.
+                    let before = modules.len();
+                    modules.retain(|module| module.standing != Standing::Unnamed);
+                    is_other = modules.len() != before;
+                }
                 lane.links_current |= lane.whole.is_some() && lane.whole == reading.whole;
                 lane.has_answered(now);
                 self.settle(index, id);
+                if is_other {
+                    self.arrange();
+                }
                 self.settle_what_was_given(&computer, id.0);
             }
             Ok(Answer::Whole {
                 version,
                 modules,
                 went_back,
+                parts,
             }) => {
+                taken.unexpected = parts.unexpected();
+                let is_news = lane.hears_of(parts, now);
+                let are_all_named = is_news && lane.starting.is_none();
                 let old = lane.modules.take();
                 let before = old.clone();
-                let modules = follow(old.unwrap_or_default(), lane.checked_at, modules);
+                let modules = follow(
+                    old.unwrap_or_default(),
+                    lane.checked_at,
+                    modules,
+                    are_all_named,
+                );
                 let is_other = before.as_ref() != Some(&modules);
                 taken.list_changed =
-                    is_other || lane.version != version || lane.went_back != went_back;
+                    is_other || is_news || lane.version != version || lane.went_back != went_back;
                 lane.modules = Some(modules);
                 lane.whole = Some(id);
                 lane.links_current = true;
@@ -726,6 +799,7 @@ impl Lane {
             name: name.clone(),
             machine: None,
             modules: None,
+            starting: None,
             went_back: None,
             can_dismiss_went_back: false,
             dismissing_went_back: None,
@@ -743,6 +817,22 @@ impl Lane {
             links_current: false,
             whole_after: None,
         }
+    }
+
+    /// Takes over what a list says about modules that are missing in it. Returns whether that is news.
+    fn hears_of(&mut self, parts: Parts, now: Now) -> bool {
+        let was_starting = self.starting.is_some();
+        if parts == Parts::Missing {
+            self.starting.get_or_insert_with(|| Starting::new(now));
+        } else {
+            self.starting = None;
+        }
+        was_starting != self.starting.is_some()
+    }
+
+    /// Whether an answer is still to come that would count.
+    fn is_being_read(&self) -> bool {
+        self.open.iter().any(|open| open.id.0 > self.heard)
     }
 
     fn has_answered(&mut self, now: Now) {

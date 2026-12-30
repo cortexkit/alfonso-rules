@@ -61,7 +61,7 @@ Permission · The service is temporarily unavailable
 Permission · The computer refused
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12 : Impossible de révoquer.
+  studio · a12 : Impossible de révoquer. C’est toujours autorisé.
 
 Permission · A kept removal is known only here
   [As written] Use a saved key
@@ -80,7 +80,7 @@ Permission · The kept removal is still going on
   studio · b34 : Révoquée
   Un autre ordinateur : Non confirmée
   loft : Révocation en cours
-  den : En file d’attente
+  den : En attente de l’ordinateur
   workshop : État indisponible
   Cette règle reste en vigueur sur loft, den, workshop et un autre ordinateur tant que la modification n’y est pas confirmée.
 
@@ -93,12 +93,12 @@ Permission · The kept removal finished
 Permission · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   studio · b34
-  Révoquée sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs.
+  Révoquée sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs. Révoquez l’autorisation sur chaque ordinateur ci-dessous où elle est encore active.
   loft : Active
   loft : Révoquée
   loft : Expirée
   loft : Remplacée
-  loft : En file d’attente
+  loft : En attente de l’ordinateur
   loft : Révocation en cours
   loft : Non confirmée
   loft : Refusée
@@ -106,7 +106,41 @@ Permission · The kept removal couldn't be confirmed everywhere
 
 Permission · every computer confirms removal
   [As written] Use a saved key
+  Révoquée sur tous les ordinateurs.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  shed
+  Révoquée seulement sur loft.
+  [As written] Use a saved key
+  shed
+  Révoquée seulement sur loft. Le travail qui l’utilisait est en cours d’arrêt.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
   Révoquée
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Révoquée sur tous les ordinateurs.
+  loft : Révoquée
+  shed : Révoquée
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Révoquée sur tous les ordinateurs. Le travail qui l’utilisait est en cours d’arrêt.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Révoquée sur loft. Impossible de le confirmer sur d’autres ordinateurs.
+  shed : Révoquée
+  shed : Expirée
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  loft
+  loft : Impossible de révoquer.
+  Bloquée par une autre règle
 
 Refusal · In force
   [As written] Use a saved key
@@ -203,7 +237,7 @@ Refusal · The kept removal is still going on
   studio · b34 : Retiré
   Un autre ordinateur : Non confirmée
   loft : Retrait en cours
-  den : En file d’attente
+  den : En attente de l’ordinateur
   workshop : État indisponible
   Cette règle reste en vigueur sur loft, den, workshop et un autre ordinateur tant que la modification n’y est pas confirmée.
 
@@ -218,12 +252,12 @@ Refusal · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Non autorisé
   studio · b34
-  Retiré sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs.
+  Retiré sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs. Retirez-le sur chaque ordinateur ci-dessous où il est encore actif.
   loft : Active
   loft : Retiré
   loft : Expirée
   loft : Remplacée
-  loft : En file d’attente
+  loft : En attente de l’ordinateur
   loft : Modification en cours
   loft : Non confirmée
   loft : Refusée
@@ -231,7 +265,45 @@ Refusal · The kept removal couldn't be confirmed everywhere
 
 Refusal · every computer confirms removal
   [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  Non autorisé
+  shed
+  Retiré seulement sur loft.
+  [As written] Use a saved key
+  Non autorisé
+  shed
+  Retiré seulement sur loft.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
   Retiré
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+  loft : Retiré
+  shed : Retiré
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Non autorisé
+  Retiré sur loft. Impossible de le confirmer sur d’autres ordinateurs.
+  shed : Retiré
+  shed : Expirée
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  Non autorisé
+  loft
+  loft : Impossible d’autoriser cela à nouveau. Ce n’est toujours pas autorisé.
+  Bloquée par une autre règle
 
 Unknown effect · In force
   [As written] Use a saved key
@@ -329,7 +401,7 @@ Unknown effect · The kept removal is still going on
   studio · b34 : Retiré
   Un autre ordinateur : Non confirmée
   loft : Retrait en cours
-  den : En file d’attente
+  den : En attente de l’ordinateur
   workshop : État indisponible
   Cette règle reste en vigueur sur loft, den, workshop et un autre ordinateur tant que la modification n’y est pas confirmée.
 
@@ -344,12 +416,12 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Cette application ne peut pas dire ce que cela autorise
   studio · b34
-  Retiré sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs.
+  Retiré sur studio · a12. Impossible de le confirmer sur d’autres ordinateurs. Retirez-le sur chaque ordinateur ci-dessous où il est encore actif.
   loft : Active
   loft : Retiré
   loft : Expirée
   loft : Remplacée
-  loft : En file d’attente
+  loft : En attente de l’ordinateur
   loft : Modification en cours
   loft : Non confirmée
   loft : Refusée
@@ -358,7 +430,48 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
 Unknown effect · every computer confirms removal
   [As written] Use a saved key
   Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  shed
+  Retiré seulement sur loft.
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  shed
+  Retiré seulement sur loft.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
   Retiré
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+  loft : Retiré
+  shed : Retiré
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur loft. Impossible de le confirmer sur d’autres ordinateurs.
+  shed : Retiré
+  shed : Expirée
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  loft
+  loft : Impossible de révoquer.
+  Bloquée par une autre règle
 
 Signed Confirm · On its way
   [As written] Use a saved key
@@ -383,7 +496,7 @@ Signed Confirm · The computer refused
 Signed Confirm · It never reached the computer
   [As written] Use a saved key
   studio · a12
-  Impossible de joindre studio · a12
+  Impossible de joindre studio · a12. Rien n’a été modifié.
 
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
@@ -421,7 +534,7 @@ Signed AllowAgain · It never reached the computer
   [As written] Use a saved key
   Non autorisé
   studio · a12
-  Impossible de joindre studio · a12
+  Impossible de joindre studio · a12. Rien n’a été modifié.
 
 Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
@@ -464,9 +577,9 @@ A refusal and a silent computer, with others outside the list
   Prend fin automatiquement
   studio · a12 : Dernière vérification : <at 1799999999999>
   loft : Pas encore vérifié
-  L’autre ordinateur n’est pas associé à cet iPhone. · Un autre ordinateur : Également non autorisé, d’après les autres ordinateurs
-  Cet iPhone ne peut pas vérifier l’autre ordinateur pour le moment. · studio · b34 : Également non autorisé, d’après les autres ordinateurs
-  Cet iPhone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · island : Également non autorisé, d’après les autres ordinateurs
+  Un autre ordinateur : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à cet iPhone. Modifiez ce refus là-bas.
+  studio · b34 : Également non autorisé, d’après les autres ordinateurs · Cet iPhone ne peut pas vérifier l’autre ordinateur pour le moment.
+  island : Également non autorisé, d’après les autres ordinateurs · Cet iPhone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   studio · b34 : Pas encore reçu
   Autoriser à nouveau…
 
@@ -492,7 +605,7 @@ Who has permissions · Fonso
   3 autorisations
 
 Who has permissions · Fonso
-  un Fonso
+  Fonso inconnu
   example
   3 autorisations
 
@@ -598,13 +711,55 @@ What the permissions list doesn't know
   studio · b34 ne répond pas
   Dernier relevé de ses autorisations : <at 1800000000000>.
   Ces ordinateurs ne répondent pas, leurs autorisations ne figurent donc pas ici : studio · a12, loft et shed.
-  Cette connexion n’est pas autorisée à voir les autorisations sur studio · a12.
+  Cet iPhone n’est pas autorisé à voir les autorisations sur studio · a12.
+  loft est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  studio · a12 n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
   Le service « Connexions aux services » est désactivé sur studio · b34
   Dernier relevé de ces autorisations : <at 1800000000000>.
   Impossible de lire ce que « Connexions aux services » autorise sur studio · a12.
   Il manque ici 1 règle sur les e-mails tant que studio · b34 n’a pas répondu.
   Certaines autorisations du service « Connexions aux services » sur studio · a12 n’ont pas pu être lues. Elles restent sans effet tant qu’elles sont illisibles.
   2 autorisations ne peuvent pas s’afficher. Consultez-les sur loft.
+
+One computer still starting · the empty list
+  loft est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting · a Fonso without permissions
+  loft est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting, for long · the empty list
+  loft n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting, for long · a Fonso without permissions
+  loft n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting · the empty list
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting · a Fonso without permissions
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting, for long · the empty list
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting · the empty list
+  loft est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  shed est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting · a Fonso without permissions
+  loft est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  shed est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting, for long · the empty list
+  loft n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  shed n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting, for long · a Fonso without permissions
+  loft n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  shed n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
 
 What ends with a permission
   Ces autorisations prennent fin en même temps que celle du dessus.
@@ -623,8 +778,8 @@ Revoke a rule for a single address
   Cedar et ses agents auxiliaires devront demander à nouveau.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   Toujours autorisé sur shed (impossible à joindre).
-  L’autre ordinateur n’est pas associé à ce téléphone. · studio · ef5 : Également autorisé, d’après les autres ordinateurs
-  Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs
+  studio · ef5 : Également autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Révoquez l’autorisation là-bas.
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   Sur ces ordinateurs
   studio · a12 et studio · b34
   Révoquer sur ces ordinateurs
@@ -651,8 +806,8 @@ Allow mail to a domain again
   Cedar vous le demandera la prochaine fois.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   Toujours non autorisé sur shed (impossible à joindre).
-  L’autre ordinateur n’est pas associé à ce téléphone. · studio · ef5 : Également non autorisé, d’après les autres ordinateurs
-  Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs
+  studio · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   Sur ces ordinateurs
   studio · a12 et studio · b34
   Autoriser à nouveau sur ces ordinateurs
@@ -678,8 +833,8 @@ Revoke a rule for any recipient
   Cedar et ses agents auxiliaires devront demander à nouveau.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   Toujours autorisé sur shed (impossible à joindre).
-  L’autre ordinateur n’est pas associé à ce téléphone. · studio · ef5 : Également autorisé, d’après les autres ordinateurs
-  Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs
+  studio · ef5 : Également autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Révoquez l’autorisation là-bas.
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   Sur ces ordinateurs
   studio · a12 et studio · b34
   Révoquer sur ces ordinateurs
@@ -705,8 +860,8 @@ Allow replies again
   Cedar vous le demandera la prochaine fois.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   Toujours non autorisé sur shed (impossible à joindre).
-  L’autre ordinateur n’est pas associé à ce téléphone. · studio · ef5 : Également non autorisé, d’après les autres ordinateurs
-  Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs
+  studio · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   Sur ces ordinateurs
   studio · a12 et studio · b34
   Autoriser à nouveau sur ces ordinateurs
@@ -731,8 +886,8 @@ What the question can't read about an email rule
   Cedar vous le demandera la prochaine fois.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   Toujours non autorisé sur shed (impossible à joindre).
-  L’autre ordinateur n’est pas associé à ce téléphone. · studio · ef5 : Également non autorisé, d’après les autres ordinateurs
-  Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici. · Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs
+  studio · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
   Sur ces ordinateurs
   studio · a12 et studio · b34
   Autoriser à nouveau sur ces ordinateurs
@@ -808,7 +963,7 @@ No answer from its computer
   Impossible de joindre studio · a12. Rien n’a été modifié.
 
 No permission to read
-  Cette connexion n’est pas autorisée à voir les autorisations sur studio · b34.
+  Ce téléphone n’est pas autorisé à voir les autorisations sur studio · b34.
 
 The service's answer can't be read
   Impossible de lire ce que « Vault » autorise sur studio · a12.
@@ -857,6 +1012,20 @@ Confirm several permissions on a phone
   Confirmer avec votre empreinte
   Faites défiler jusqu’en bas pour pouvoir confirmer
 
+Allow again on some computers
+  Laisser Cedar refaire la demande ?
+  Pour : Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur studio, loft · fed7 et un autre ordinateur · fed7
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur studio, loft · fed7 et un autre ordinateur · fed7.
+  Cedar vous le demandera la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
 Allow again while another computer does not answer
   Autoriser à nouveau ?
   Pour : Cedar
@@ -884,6 +1053,36 @@ Allow again for an unnamed Fonso while another computer does not answer
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
   studio · b34 ne répond pas
   S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again while another computer is still starting
+  Autoriser à nouveau ?
+  Pour : Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  studio · b34 est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  S’il y existe une autorisation plus ancienne pour cela, Cedar peut l’utiliser sans demander.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again while another computer is still starting, for long
+  Autoriser à nouveau ?
+  Pour : Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  studio · b34 n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  S’il y existe une autorisation plus ancienne pour cela, Cedar peut l’utiliser sans demander.
   Autoriser à nouveau avec votre empreinte
   Faites défiler jusqu’en bas pour autoriser à nouveau
 
@@ -1619,7 +1818,7 @@ Checking who is asking
   En attente : confirmez que c’est vous…
 
 Deleting
-  Suppression…
+  Suppression de l’historique sur studio · a12…
 
 The deletion reply was lost
   La réponse envoyée par studio · a12 a été perdue. On vérifie si l’historique a été supprimé…
@@ -1643,23 +1842,23 @@ The deletion was refused
   Rien n’a été supprimé. studio · a12 a refusé la demande.
 
 History delete · verification unavailable · NoScreenLock
-  La vérification de l’identité est indisponible pour le moment.
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
   Cet iPhone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
 
 History delete · verification unavailable · NoFinger
-  La vérification de l’identité est indisponible pour le moment.
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
   Cet iPhone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Enregistrez votre empreinte ou votre visage dans les Réglages.
 
 History delete · verification unavailable · NoSensor
-  La vérification de l’identité est indisponible pour le moment.
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
   Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
 
 History delete · verification unavailable · KeyGone
-  La vérification de l’identité est indisponible pour le moment.
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
   Cet iPhone ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
 
 History delete · verification unavailable · Other
-  La vérification de l’identité est indisponible pour le moment.
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
   Cet iPhone n’a pas pu confirmer que c’est vous. Réessayez.
 
 Project folder · Approved

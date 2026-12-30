@@ -91,6 +91,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Fonso 的权限
 Card question: Cedar 想读取 /example/orchard/a�.txt
+Over what isn’t named: 这个请求涉及
 Unnamed path: /example/orchard/a‮.txt
 Unnamed pattern: /example/orchard/a‮.txt
 操作: 读取文件
@@ -146,7 +147,7 @@ Hint: 需要验证身份才能批准
 Option: 不运行
 
 === card-words/approvals-cards-v1/sandbox.json ===
-=== card-words/card-words-v1-pretag/cards.json/sandbox-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/sandbox-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/sandbox-app/reply/result ===
 Card texts: zh-Hans
 Who: ALF 有事询问
@@ -202,7 +203,7 @@ Option: 允许一次
 Option: 在这个辅助智能体结束工作之前允许读取 inventory.txt
 Option: 不允许
 
-=== card-words/card-words-v1-pretag/cards.json/command-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/command-app/reply/result ===
 Card texts: English
 List: A Fonso wants to run: ls
 Who: 一个 Fonso 有事询问
@@ -217,7 +218,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/common-folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/common-folder-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read 2 files or folders in /example/orchard
 Who: 一个 Fonso 有事询问
@@ -233,7 +234,7 @@ Option: Allow once
 Option: Always allow reading everything in /example/orchard
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/file-app-after-name/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/file-app-after-name/reply/result ===
 Card texts: English
 List: Cedar wants to read inventory.txt
 Who: Cedar 有事询问
@@ -248,7 +249,7 @@ Option: Allow once
 Option: Always allow reading /example/orchard/inventory.txt
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/file-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/file-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read inventory.txt
 Who: 一个 Fonso 有事询问
@@ -263,7 +264,7 @@ Option: Allow once
 Option: Always allow reading /example/orchard/inventory.txt
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/folder-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read orchard
 Who: 一个 Fonso 有事询问
@@ -278,7 +279,7 @@ Option: Allow once
 Option: Always allow reading everything in /example/orchard
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/hidden-path-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/hidden-path-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read a�.txt
 Who: 一个 Fonso 有事询问
@@ -286,6 +287,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Fonso permission
 Card question: A Fonso wants to read a�.txt
+Over what isn’t named: 这个请求涉及
 Unnamed path: /example/orchard/a‮.txt
 Unnamed pattern: /example/orchard/a‮.txt
 Folder: /example/orchard
@@ -294,7 +296,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Don't allow
 Only decline: 这个请求含有这部手机无法显示的字符，因此不能在这里允许。你仍可以拒绝。
 
-=== card-words/card-words-v1-pretag/cards.json/home-common-folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-common-folder-app/reply/result ===
 Card texts: English
 List: ALF wants to read 2 files or folders in ~/Work
 Who: ALF 有事询问
@@ -310,7 +312,7 @@ Option: Allow once
 Option: Always allow reading everything in ~/Work
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/home-file-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-file-app/reply/result ===
 Card texts: English
 List: ALF wants to read inventory.txt
 Who: ALF 有事询问
@@ -326,7 +328,7 @@ Option: Allow once
 Option: Always allow reading ~/Work/…/inventory.txt
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/home-folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-folder-app/reply/result ===
 Card texts: zh-Hans
 List: ALF 想读取 inventory.txt
 Who: ALF 有事询问
@@ -340,7 +342,7 @@ Option: 允许一次
 Option: 始终允许读取 ~/Work 中的所有内容
 Option: 不允许
 
-=== card-words/card-words-v1-pretag/cards.json/home-itself-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-itself-app/reply/result ===
 Card texts: English
 List: ALF wants to read alice
 Who: ALF 有事询问
@@ -355,7 +357,7 @@ Option: Allow once
 Option: Always allow reading everything in /Users/alice
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/home-long-folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-long-folder-app/reply/result ===
 Card texts: English
 List: ALF wants to read inventory.txt
 Who: ALF 有事询问
@@ -371,7 +373,7 @@ Option: Allow once
 Option: Always allow reading everything in ~/Work/…/orchard-with-the-long-folder-name
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/home-neighbor-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/home-neighbor-app/reply/result ===
 Card texts: English
 List: ALF wants to read notes.txt
 Who: ALF 有事询问
@@ -386,7 +388,7 @@ Option: Allow once
 Option: Always allow reading everything in /Users/alice-work
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/line-break-path-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/line-break-path-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read a
 b.txt
@@ -396,6 +398,7 @@ Filed by: 来自“Agent Foundational Toolkit”
 Card title: Fonso permission
 Card question: A Fonso wants to read a
 b.txt
+Over what isn’t named: 这个请求涉及
 Unnamed path: /example/orchard/a
 b.txt
 Unnamed pattern: /example/orchard/a
@@ -406,7 +409,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Don't allow
 Only decline: 这个请求含有这部手机无法显示的字符，因此不能在这里允许。你仍可以拒绝。
 
-=== card-words/card-words-v1-pretag/cards.json/macos-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/macos-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
 Card texts: English
 List: Cedar Sync needs macOS permission to access /example/orchard
@@ -419,7 +422,7 @@ Card question: Cedar Sync needs macOS permission to access /example/orchard
 Folder: /example/orchard
 Reason: Open System Settings.
 
-=== card-words/card-words-v1-pretag/cards.json/quick-session-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/quick-session-app/reply/result ===
 Card texts: English
 List: A quick session wants to read inventory.txt
 Who: 一个快速聊天有事询问
@@ -433,7 +436,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/sandbox-always-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/sandbox-always-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
 Card texts: zh-Hans
 Who: 一个 Fonso 有事询问
@@ -460,7 +463,7 @@ Option: 始终允许这些程序用于此项目
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== card-words/card-words-v1-pretag/cards.json/sandbox-always-label-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/sandbox-always-label-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
 Card texts: zh-Hans
 Who: 一个 Fonso 有事询问
@@ -487,7 +490,7 @@ Option: 在此项目中，始终允许这些程序在沙盒之外运行
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== card-words/card-words-v1-pretag/cards.json/sandbox-without-note-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/sandbox-without-note-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
 Card texts: zh-Hans
 Who: 一个 Fonso 有事询问
@@ -506,7 +509,7 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== card-words/card-words-v1-pretag/cards.json/separate-folders-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/separate-folders-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
 Who: 一个 Fonso 有事询问
@@ -523,7 +526,7 @@ Option: Allow once
 Option: Always allow reading everything under “Covers”
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/unnamed-file-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/unnamed-file-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
 Who: 一个 Fonso 有事询问
@@ -536,7 +539,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/unworded-file-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/unworded-file-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read inventory.txt
 Who: 一个 Fonso 有事询问
@@ -551,7 +554,7 @@ Option: Allow once
 Option: Always allow reading /example/orchard/inventory.txt
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/windows-file-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/windows-file-app/reply/result ===
 Card texts: English
 List: ALF wants to read plan.md
 Who: ALF 有事询问
@@ -566,7 +569,7 @@ Option: Allow once
 Option: Always allow reading everything in C:\Users\zoe\garden
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/worker-app-after-name/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/worker-app-after-name/reply/result ===
 Card texts: zh-Hans
 List: Cedar 的一个辅助智能体想读取 inventory.txt
 Who: Cedar 的一个辅助智能体有事询问
@@ -583,7 +586,7 @@ Option: 允许一次
 Option: 在这个辅助智能体结束工作之前允许读取 /example/orchard/inventory.txt
 Option: 不允许
 
-=== card-words/card-words-v1-pretag/cards.json/worker-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/worker-app/reply/result ===
 Card texts: zh-Hans
 List: 一个 Fonso 想读取 inventory.txt
 Who: 一个辅助智能体有事询问
@@ -600,7 +603,7 @@ Option: 允许一次
 Option: 在这个辅助智能体结束工作之前允许读取 /example/orchard/inventory.txt
 Option: 不允许
 
-=== card-words/card-words-v1-pretag/cards.json/worker-folder-app-after-name/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/worker-folder-app-after-name/reply/result ===
 Card texts: English
 List: One of Cedar's workers wants to read inventory.txt
 Who: Cedar 的一个辅助智能体有事询问
@@ -617,7 +620,7 @@ Option: Allow once
 Option: Until this worker ends, allow reading everything in /example/orchard
 Option: Don't allow
 
-=== card-words/card-words-v1-pretag/cards.json/worker-folder-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/worker-folder-app/reply/result ===
 Card texts: English
 List: A Fonso wants to read inventory.txt
 Who: 一个辅助智能体有事询问
@@ -658,6 +661,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Fonso permission
 Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
@@ -726,6 +730,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Fonso permission
 Card question: A Fonso wants to read /example/orchard/a�.txt
+Over what isn’t named: 这个请求涉及
 Unnamed path: /example/orchard/a‮.txt
 Unnamed pattern: /example/orchard/a‮.txt
 Action: Reads files
@@ -826,6 +831,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Worker permission
 Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
@@ -846,6 +852,7 @@ Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 Card title: Worker permission
 Card question: A Fonso wants to read /example/orchard/inventory.txt
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
@@ -860,8 +867,8 @@ Option: Don't allow
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/0 ===
 === card-words/card-words-v1/cards.json/plugin-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/0 ===
-=== card-words/card-words-v1-pretag/cards.json/plugin-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1-0.98.0/cards.json/plugin-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/0 ===
 === card-words/card-words-v1.1/cards.json/plugin-app/reply/result ===
 Card texts: English
@@ -884,8 +891,8 @@ Option: Don't send
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/1 ===
 === card-words/card-words-v1/cards.json/picks-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/1 ===
-=== card-words/card-words-v1-pretag/cards.json/picks-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1-0.98.0/cards.json/picks-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/1 ===
 === card-words/card-words-v1.1/cards.json/picks-app/reply/result ===
 Card texts: English
@@ -908,8 +915,8 @@ Option: Not now
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/2 ===
 === card-words/card-words-v1/cards.json/automation-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/2 ===
-=== card-words/card-words-v1-pretag/cards.json/automation-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1-0.98.0/cards.json/automation-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/2 ===
 === card-words/card-words-v1.1/cards.json/automation-app/reply/result ===
 Card texts: English
@@ -935,8 +942,8 @@ Option: Not now
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/3 ===
 === card-words/card-words-v1/cards.json/password-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/3 ===
-=== card-words/card-words-v1-pretag/cards.json/password-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1-0.98.0/cards.json/password-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/3 ===
 === card-words/card-words-v1.1/cards.json/password-app/reply/result ===
 Card texts: English
@@ -958,9 +965,9 @@ Option: Not now
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/4 ===
 === card-words/card-words-v1/cards.json/spending-app/reply/result ===
 === card-words/card-words-v1/cards.json/spending-refiled-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/4 ===
-=== card-words/card-words-v1-pretag/cards.json/spending-app/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/spending-refiled-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1-0.98.0/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/spending-refiled-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/4 ===
 === card-words/card-words-v1.1/cards.json/spending-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/spending-refiled-app/reply/result ===
@@ -979,7 +986,7 @@ Option: Allow $2.50 over the limit
 Option: Not now
 
 === card-words/card-words-v1/cards.json/plugin-app-without-signing/reply/result ===
-=== card-words/card-words-v1-pretag/cards.json/plugin-app-without-signing/reply/result ===
+=== card-words/card-words-v1-0.98.0/cards.json/plugin-app-without-signing/reply/result ===
 === card-words/card-words-v1.1/cards.json/plugin-app-without-signing/reply/result ===
 Card texts: English
 List: Cedar wants to send an email with Gmail.
@@ -1124,36 +1131,71 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
-=== card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap/answer/reply/result/elicitation ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap_and_check/answer/reply/result/elicitation ===
 Card texts: zh-Hans
-Who: Lark 的一个辅助智能体有事询问
-Work: 辅助智能体的任务：“Restore the index”
+Who: ALF 有事询问
+Place: 在 studio 上
+State: 你选择了：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: printf 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory of the example folder.
+
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap/get/reply/result ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap/list/reply/result/records/0 ===
+Card texts: zh-Hans
+Who: ALF 有事询问
 Place: 在 studio 上
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
 Target: Shell 命令
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
+Command: printf 'Garden inventory'
 Folder: /example/orchard
 Shell: /example/bin/sh
-Continues: 如果允许，它会在后台继续运行。
-Whose reason: 原因（Lark 的原话）
-Reason: Show the inventory report in the example folder.
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory of the example folder.
 End: <left until 5600000> 后过期
 Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
-=== phone-approval/folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/watch/items/1/card ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/watch/items/1/card ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/watch/items/1/card ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap_and_check/answer_without_check_refused/reply/result/elicitation ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap_and_check/get/reply/result ===
+=== phone-approval/card-check-setting-v1-0.98.0/phone.json/sandbox/tap_and_check/list/reply/result/records/0 ===
+Card texts: zh-Hans
+Who: ALF 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command: printf 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: 原因（ALF 的原话）
+Reason: Show the inventory of the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-without/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1/cards.json/phone-without/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/phone-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/phone-without/watch/items/1/card ===
 Card texts: zh-Hans
 List: ALF 想更改 inventory.txt
 Who: ALF 有事询问
@@ -1167,9 +1209,9 @@ Option: 允许一次
 Option: 始终允许更改 ~/Work/orchard 中的所有内容
 Option: 不允许
 
-=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/answer/reply/result/elicitation ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/app/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/old_app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/narrower/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1/answers.json/narrower/app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/narrower/old_app/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 inventory.txt
 Who: ALF 有事询问
@@ -1183,16 +1225,16 @@ Card question: ALF 想更改 inventory.txt
 文件夹: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
 适用范围: ~/Work/orchard/plans/2027/may/week-two-inventory-archive 及其中的所有内容
 
-=== phone-approval/folder-choice-v1-pretag/answers.json/not-offered/reply/result/elicitation ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/watch/items/1/card ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/watch/items/1/card ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/get/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/list/reply/result/records/0 ===
-=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1/answers.json/not-offered/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-with/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/desktop-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-with/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/paired_app-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1/cards.json/phone-with/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/phone-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1/cards.json/phone-with/watch/items/1/card ===
 Card texts: zh-Hans
 List: ALF 想更改 inventory.txt
 Who: ALF 有事询问
@@ -1211,9 +1253,9 @@ Option: 始终允许更改 ~/Work/orchard 中的所有内容
 Option: 始终允许更改 ~/Work 中的所有内容
 Option: 不允许
 
-=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/answer/reply/result/elicitation ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/app/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/old_app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/suggested/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1/answers.json/suggested/app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/suggested/old_app/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 inventory.txt
 Who: ALF 有事询问
@@ -1224,12 +1266,13 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Card title: Fonso 的权限
 Card question: ALF 想更改 inventory.txt
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /Users/alice/Work/orchard/**
 文件夹: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
 
-=== phone-approval/folder-choice-v1-pretag/answers.json/wider/answer/reply/result/elicitation ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/wider/app/reply/result ===
-=== phone-approval/folder-choice-v1-pretag/answers.json/wider/old_app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/wider/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1/answers.json/wider/app/reply/result ===
+=== phone-approval/folder-choice-v1/answers.json/wider/old_app/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 inventory.txt
 Who: ALF 有事询问
@@ -1242,7 +1285,7 @@ Card title: Fonso 的权限
 Card question: ALF 想更改 inventory.txt
 文件夹: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
 
-=== phone-approval/folder-choice-v1-pretag/cards.json/rtl-folder/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/rtl-folder/get/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 plan.md
 Who: ALF 有事询问
@@ -1257,7 +1300,7 @@ Option: 始终允许更改 ⁨~/Work/מסמכים/notes⁩ 中的所有内容
 Option: 始终允许更改 ⁨~/Work/מסמכים⁩ 中的所有内容
 Option: 不允许
 
-=== phone-approval/folder-choice-v1-pretag/cards.json/windows-drive/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/windows-drive/get/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 plan.md
 Who: ALF 有事询问
@@ -1272,7 +1315,7 @@ Option: 始终允许更改 C:\Users\zoe\garden\notes 中的所有内容
 Option: 始终允许更改 C:\Users\zoe\garden 中的所有内容
 Option: 不允许
 
-=== phone-approval/folder-choice-v1-pretag/cards.json/windows-share/get/reply/result ===
+=== phone-approval/folder-choice-v1/cards.json/windows-share/get/reply/result ===
 Card texts: zh-Hans
 List: ALF 想更改 plan.md
 Who: ALF 有事询问
@@ -1287,8 +1330,110 @@ Option: 始终允许更改 \\server\share\garden\notes 中的所有内容
 Option: 始终允许更改 \\server\share\garden 中的所有内容
 Option: 不允许
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/1/reply/result/records/0 ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/2/reply/result ===
+=== phone-approval/local-secret-cards-served-v1.4/git-fetch-get-pending.json/result ===
+Card texts: zh-Hans
+List: 要允许 Git 使用你已保存的登录信息从 example.test/org/repo 下载数据吗？
+Who: ALF 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 允许使用 Git 下载吗？
+Card question: 要允许 Git 使用你已保存的登录信息从 example.test/org/repo 下载数据吗？
+Target: example.test/org/repo
+工作方式: Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 example.test 的请求中。
+命令: git-remote-https origin https://example.test/org/repo.git
+文件夹: /work/project
+Fonso 的说明: fetch the fake repository
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“拒绝”
+Option: 允许一次
+Option: 允许一小时
+Option: 允许至本次聊天结束
+Option: 拒绝
+
+=== phone-approval/local-secret-cards-served-v1.4/git-push-get-pending.json/result ===
+Card texts: zh-Hans
+List: 要允许 Git 使用你已保存的登录信息向 example.test/org/repo 上传更改吗？
+Who: ALF 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 允许使用 Git 上传更改吗？
+Card question: 要允许 Git 使用你已保存的登录信息向 example.test/org/repo 上传更改吗？
+Target: example.test/org/repo
+工作方式: Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 example.test 的请求中。
+命令: git-remote-https origin https://example.test/org/repo.git
+文件夹: /work/project
+Fonso 的说明: push the fake repository
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“拒绝”
+Option: 允许一次
+Option: 允许一小时
+Option: 允许至本次聊天结束
+Option: 拒绝
+
+=== phone-approval/local-secret-cards-served-v1.4/ssh-agent-get-pending.json/result ===
+Card texts: zh-Hans
+List: 要使用你的 SSH 密钥登录 alice@example.test 吗？
+Who: ALF 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 允许通过 SSH 登录吗？
+Card question: 要使用你的 SSH 密钥登录 alice@example.test 吗？
+Target: alice@example.test
+同意后允许的操作: 登录后，这个 Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
+命令: ssh alice@example.test
+文件夹: /work/project
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“拒绝”
+Option: 允许一次
+Option: 允许一小时
+Option: 允许至本次聊天结束
+Option: 拒绝
+
+=== phone-approval/local-secret-cards-served-v1.4/ssh-passphrase-get-pending.json/result ===
+Card texts: zh-Hans
+List: 要输入 SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码并登录 alice@example.test 吗？
+Who: ALF 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 要输入 SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码并登录 alice@example.test 吗？
+Card question: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，这个 Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
+Target: alice@example.test
+命令: ssh alice@example.test
+文件夹: /work/project
+Field: SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码
+In the field: 在这里输入
+Sealed: 已在这部手机上加密。只有 studio 上的 Agent Foundational Toolkit 能打开。
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“拒绝”
+Option: 发送
+Waits: 请先输入内容。
+Option: 拒绝
+
+=== phone-approval/local-secret-cards-served-v1.4/sudo-typed-get-pending.json/result ===
+Card texts: zh-Hans
+List: 要输入密码，以管理员身份在 fake-computer 上运行一条命令吗？
+Who: ALF 的一个辅助智能体有事询问
+Place: 在 studio 上
+Filed by: 来自“Agent Foundational Toolkit”
+Card title: 要输入密码，以管理员身份在 fake-computer 上运行一条命令吗？
+Card question: 以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
+Target: fake-computer
+命令: /usr/bin/sudo -S -k -- id
+文件夹: /work/project
+Fonso 的说明: Inspect the fake deployment
+Fonso 预期的结果: The fake change succeeds
+Fonso 认为这条命令造成的更改可以撤销吗？: Fonso 不知道
+Field: alice 在 fake-computer 上的密码
+In the field: 在这里输入
+Sealed: 已在这部手机上加密。只有 studio 上的 Agent Foundational Toolkit 能打开。
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“拒绝”
+Option: 发送
+Waits: 请先输入内容。
+Option: 拒绝
+
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/1/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/2/reply/result ===
 Card texts: English
 List: Let Cedar open the orchard notes page in Cedar Browser?
 Who: Cedar 有事询问
@@ -1303,7 +1448,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/11/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/11/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to change the watering schedule?
 Who: Cedar 有事询问
@@ -1317,7 +1462,7 @@ Card question: Allow Cedar to change the watering schedule?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/13/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/13/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to change the watering schedule?
 Who: Cedar 有事询问
@@ -1330,9 +1475,9 @@ Card question: Allow Cedar to change the watering schedule?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/15/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/16/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/17/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/15/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/16/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/17/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to read the orchard weather log?
 Who: Cedar 有事询问
@@ -1346,8 +1491,8 @@ Card question: Allow Cedar to read the orchard weather log?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/19/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/20/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/19/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/20/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to download the soil report?
 Who: Cedar 有事询问
@@ -1361,7 +1506,7 @@ Card question: Allow Cedar to download the soil report?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/23/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/23/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to rename the orchard notes file?
 Who: Cedar 有事询问
@@ -1374,8 +1519,8 @@ Card question: Allow Cedar to rename the orchard notes file?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/25/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/26/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/25/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/26/reply/result ===
 Card texts: English
 List: Allow Cedar to export the orchard calendar?
 Who: Cedar 有事询问
@@ -1388,7 +1533,7 @@ Card question: Allow Cedar to export the orchard calendar?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/3/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/3/reply/result/elicitation ===
 Card texts: English
 List: Let Cedar open the orchard notes page in Cedar Browser?
 Who: Cedar 有事询问
@@ -1402,8 +1547,8 @@ Card question: Let Cedar open the orchard notes page in Cedar Browser?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/30/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/32/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/30/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/32/reply/result/elicitation ===
 Card texts: English
 List: Let Cedar open the spring orchard notes in Cedar Browser?
 Who: Cedar 有事询问
@@ -1416,9 +1561,9 @@ Card question: Let Cedar open the spring orchard notes in Cedar Browser?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/31/reply/result/records/0 ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/33/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/31/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/33/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/42/reply/result/records/0 ===
 Card texts: English
 List: Let Cedar open the spring orchard notes in Cedar Browser?
 Who: Cedar 有事询问
@@ -1433,7 +1578,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/35/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/35/reply/result ===
 Card texts: English
 List: Let Cedar export the autumn orchard list?
 Who: Cedar 有事询问
@@ -1448,8 +1593,8 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/37/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/1 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/37/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/42/reply/result/records/1 ===
 Card texts: English
 List: Let Cedar export the autumn orchard list?
 Who: Cedar 有事询问
@@ -1464,8 +1609,8 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/39/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/2 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/39/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/42/reply/result/records/2 ===
 Card texts: English
 List: Allow Cedar to keep the orchard dashboard open?
 Who: Cedar 有事询问
@@ -1480,8 +1625,8 @@ Card without an answer: If you don't answer, the dashboard stays closed.
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/41/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/3 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/41/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/42/reply/result/records/3 ===
 Card texts: English
 List: Allow Cedar to sync orchard settings on all paired computers?
 Who: Cedar 有事询问
@@ -1497,7 +1642,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/47/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/47/reply/result ===
 Card texts: English
 List: Ring the orchard bell for Cedar?
 Who: Cedar 有事询问
@@ -1512,7 +1657,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/6/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/6/reply/result/elicitation ===
 Card texts: English
 List: Let Cedar share your orchard shopping list?
 Who: Cedar 有事询问
@@ -1525,8 +1670,8 @@ Card question: Let Cedar share your orchard shopping list?
 Target: Cedar Browser
 Site: orchard.example
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/9/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/10/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/consent.json/steps/10/reply/result/elicitation ===
 Card texts: English
 List: Allow Cedar to change the watering schedule?
 Who: Cedar 有事询问
@@ -1542,9 +1687,9 @@ Option: Allow once
 Hint: 需要验证身份才能批准
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/1/reply/result/records/0 ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/2/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/3/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/macos-permission.json/steps/1/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/macos-permission.json/steps/2/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/macos-permission.json/steps/3/reply/result/elicitation ===
 Card texts: English
 List: Cedar Sync needs macOS permission to access /protected/cedar-vault
 Who: Cedar 有事询问
@@ -1556,7 +1701,7 @@ Card question: Cedar Sync needs macOS permission to access /protected/cedar-vaul
 Folder: /protected/cedar-vault
 Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/5/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/macos-permission.json/steps/5/reply/result ===
 Card texts: English
 List: Cedar Sync needs macOS permission to access /protected/cedar-vault
 Who: Cedar 有事询问
@@ -1569,8 +1714,8 @@ Card question: Cedar Sync needs macOS permission to access /protected/cedar-vaul
 Folder: /protected/cedar-vault
 Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/17/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/2 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/17/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/18/reply/result/records/2 ===
 Card texts: English
 List: Allow Cedar to open the winter orchard ledger?
 Who: Cedar 有事询问
@@ -1585,8 +1730,8 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/7/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/1 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/7/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/18/reply/result/records/1 ===
 Card texts: English
 List: Allow Cedar to open the orchard ledger?
 Who: Cedar 有事询问
@@ -1601,8 +1746,8 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/8/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/8/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/refusals.json/steps/18/reply/result/records/0 ===
 Card texts: English
 List: Cedar wants to read ledger.csv
 Who: Cedar 有事询问
@@ -1617,9 +1762,9 @@ Option: Allow once
 Option: Always allow reading /example/orchard/ledger.csv
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/1/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/9/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/21/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/21/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
@@ -1642,7 +1787,7 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/10/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/10/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
 Card texts: zh-Hans
@@ -1664,8 +1809,8 @@ Programs section: 从现在起
 程序: /example/bin/cedar-inventory
 程序: /example/bin/cedar-report
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/13/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/14/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/13/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/14/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
@@ -1687,8 +1832,8 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/2/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/15/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/15/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
@@ -1708,7 +1853,7 @@ Shell: /example/bin/sh
 Whose reason: 原因（Cedar 的原话）
 Reason: List the orchard folder outside the sandbox
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/26/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/26/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
 Card texts: zh-Hans
@@ -1725,8 +1870,8 @@ Shell: /example/bin/sh
 Whose reason: 原因（Cedar 的原话）
 Reason: List the orchard folder outside the sandbox
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/28/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/29/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/29/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
@@ -1746,8 +1891,8 @@ Shell: /example/bin/sh
 Whose reason: 原因（Cedar 的原话）
 Reason: List the orchard folder outside the sandbox
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/5/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/22/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/22/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
@@ -1766,7 +1911,7 @@ Shell: /example/bin/sh
 Whose reason: 原因（Cedar 的原话）
 Reason: List the orchard folder outside the sandbox
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/8/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/8/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
 Card texts: zh-Hans
@@ -1793,9 +1938,9 @@ Option: 运行一次
 Option: 始终允许这些程序用于此项目
 Option: 不运行
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/1/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/3/reply/result/records/0 ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/4/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/target-id.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/target-id.json/steps/3/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/target-id.json/steps/4/reply/result ===
 Card texts: English
 List: Cedar wants to send the harvest list to the orchard club.
 Who: Cedar 有事询问
@@ -1810,7 +1955,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/1/reply/result ===
 Card texts: English
 List: Cedar wants to read plan.md
 Who: Cedar 有事询问
@@ -1825,7 +1970,7 @@ Option: Allow once
 Option: Always allow reading /example/orchard/plan.md
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/10/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/10/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to run: ls -la /example/cedar-orchard
 Who: Cedar 有事询问
@@ -1838,7 +1983,7 @@ Card question: Cedar wants to run: ls -la /example/cedar-orchard
 Command: ls -la /example/cedar-orchard
 Reason: Prune the orchard branches
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/14/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/14/reply/result ===
 Card texts: English
 List: River wants to read seeds.csv
 Who: Cedar 的一个辅助智能体有事询问
@@ -1855,7 +2000,7 @@ Option: Allow once
 Option: Until this worker ends, allow reading /example/orchard/seeds.csv
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/15/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/15/reply/result/elicitation ===
 Card texts: English
 List: River wants to read seeds.csv
 Who: Cedar 的一个辅助智能体有事询问
@@ -1866,13 +2011,14 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/seeds.csv
 Folder: /example/orchard
 Reason: Read the seed inventory
 Fonso's note: River needs the seed inventory for the spring plan
 Note: River needs the seed inventory for the spring plan
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/2/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to read plan.md
 Who: Cedar 有事询问
@@ -1883,12 +2029,13 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read plan.md
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/plan.md
 Folder: /example/orchard
 Reason: Read the watering plan
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/22/reply/result/elicitation ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/23/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/22/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/23/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to read repeat.md
 Who: Cedar 有事询问
@@ -1899,11 +2046,12 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read repeat.md
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/repeat.md
 Folder: /example/orchard
 Reason: Read the pruning notes
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/26/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/26/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to read withdrawn.md
 Who: Cedar 有事询问
@@ -1913,12 +2061,13 @@ State: 在你回答之前已撤回
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read withdrawn.md
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/withdrawn.md
 Folder: /example/orchard
 Reason: Read the compost log
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/28/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/29/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/28/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/29/reply/result/elicitation ===
 Card texts: English
 List: A quick session wants to read summary.txt
 Who: 一个快速聊天有事询问
@@ -1932,7 +2081,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/30/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/30/reply/result/elicitation ===
 Card texts: English
 List: A quick session wants to read summary.txt
 Who: 一个快速聊天有事询问
@@ -1946,8 +2095,8 @@ Card question: A quick session wants to read summary.txt
 Folder: /example/orchard
 Reason: Read today's orchard summary
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/32/reply/result ===
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/33/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/32/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/33/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to change irrigation.conf
 Who: Cedar 有事询问
@@ -1964,7 +2113,7 @@ Option: Always allow changes to /example/orchard/irrigation.conf
 Hint: 需要验证身份才能批准
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/34/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/34/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to change irrigation.conf
 Who: Cedar 有事询问
@@ -1975,11 +2124,12 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change irrigation.conf
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/irrigation.conf
 Folder: /example/orchard
 Reason: Change the irrigation configuration
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/5/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/5/reply/result ===
 Card texts: English
 List: Cedar wants to change notes.md
 Who: Cedar 有事询问
@@ -1994,7 +2144,7 @@ Option: Allow once
 Option: Always allow changes to /example/orchard/notes.md
 Option: Don't allow
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/6/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/6/reply/result/elicitation ===
 Card texts: English
 List: Cedar wants to change notes.md
 Who: Cedar 有事询问
@@ -2005,11 +2155,12 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change notes.md
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/notes.md
 Folder: /example/orchard
 Reason: Update the harvest notes
 
-=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/9/reply/result ===
 Card texts: English
 List: Cedar wants to run: ls -la /example/cedar-orchard
 Who: Cedar 有事询问
@@ -2023,6 +2174,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/always-with-checkbox/reply/result/elicitation ===
 === phone-approval/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.5/always.json/always-with-checkbox/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
@@ -2050,6 +2202,7 @@ Worktrees: 也适用于此项目的其他工作树
 [x]: /example/orchard-spring
 [x]: /example/orchard-autumn
 
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/always-without-checkbox/reply/result/elicitation ===
 === phone-approval/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.5/always.json/always-without-checkbox/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.6/always.json/always-without-checkbox/reply/result/elicitation ===
@@ -2074,6 +2227,7 @@ Programs section: 从现在起
 程序: /example/bin/inventory
 程序: /example/bin/report
 
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-with-feature/reply/result ===
 === phone-approval/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
 === card-words/sandbox-escape-v1.5/always.json/get-with-feature/reply/result ===
 === card-words/sandbox-escape-v1.6/always.json/get-with-feature/reply/result ===
@@ -2106,6 +2260,7 @@ Option: 运行一次
 Option: 始终允许这些程序用于此项目
 Option: 不运行
 
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
 === phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
 === card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
 === card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
@@ -2127,6 +2282,7 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
+=== phone-approval/sandbox-escape-v1-0.98.0/cases.json/decline/reply/result/elicitation ===
 === phone-approval/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.6/cases.json/decline/reply/result/elicitation ===
 Card texts: zh-Hans
@@ -2145,6 +2301,7 @@ Continues: 如果允许，它会在后台继续运行。
 Whose reason: 原因（Lark 的原话）
 Reason: Show the inventory report in the example folder.
 
+=== phone-approval/sandbox-escape-v1-0.98.0/cases.json/desktop-get/reply/result ===
 === phone-approval/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
 === card-words/sandbox-escape-v1.6/cases.json/desktop-get/reply/result ===
 Card texts: zh-Hans
@@ -2166,6 +2323,7 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
+=== phone-approval/sandbox-escape-v1-0.98.0/cases.json/phone-get/reply/result ===
 === phone-approval/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
 === card-words/sandbox-escape-v1.6/cases.json/phone-get/reply/result ===
 Card texts: zh-Hans
@@ -2186,6 +2344,7 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
+=== phone-approval/sandbox-escape-v1-0.98.0/cases.json/run-once/reply/result/elicitation ===
 === phone-approval/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.6/cases.json/run-once/reply/result/elicitation ===
 Card texts: zh-Hans
@@ -2205,6 +2364,7 @@ Continues: 如果允许，它会在后台继续运行。
 Whose reason: 原因（Lark 的原话）
 Reason: Show the inventory report in the example folder.
 
+=== phone-approval/sandbox-escape-v1-0.98.0/partly-read.json/desktop-get/reply/result ===
 === phone-approval/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
 === card-words/sandbox-escape-v1.5/partly-read.json/desktop-get/reply/result ===
 === card-words/sandbox-escape-v1.6/partly-read.json/desktop-get/reply/result ===
@@ -2228,6 +2388,7 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
+=== phone-approval/sandbox-escape-v1-0.98.0/partly-read.json/phone-get/reply/result ===
 === phone-approval/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
 === card-words/sandbox-escape-v1.5/partly-read.json/phone-get/reply/result ===
 === card-words/sandbox-escape-v1.6/partly-read.json/phone-get/reply/result ===
@@ -2250,9 +2411,30 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
-=== phone-approval/served-time-v1-pretag/phone-consent.json/already_answered/reply/result/elicitation ===
-=== phone-approval/served-time-v1-pretag/phone-consent.json/answer/reply/result/elicitation ===
-=== phone-approval/served-time-v1-pretag/phone-consent.json/conflict/reply/result/elicitation ===
+=== phone-approval/sandbox-escape-worker-title-v1-0.98.0/operator-get.json/reply/result ===
+=== card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
+Card texts: zh-Hans
+Who: Lark 的一个辅助智能体有事询问
+Work: 辅助智能体的任务：“Restore the index”
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/already_answered/reply/result/elicitation ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/answer/reply/result/elicitation ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/conflict/reply/result/elicitation ===
 Card texts: English
 List: Allow interaction with this app?
 Who: ALF 有事询问
@@ -2265,7 +2447,7 @@ Card title: Allow app access
 Card question: Allow interaction with this app?
 Target: TextEdit
 
-=== phone-approval/served-time-v1-pretag/phone-consent.json/get/reply/result ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/get/reply/result ===
 Card texts: English
 List: Allow interaction with this app?
 Who: ALF 有事询问
@@ -2279,8 +2461,8 @@ Without an answer: 如果你不回答：“Not now”
 Option: Allow once
 Option: Not now
 
-=== phone-approval/served-time-v1-pretag/phone-consent.json/get_without_feature/reply/result ===
-=== phone-approval/served-time-v1-pretag/phone-consent.json/watch_item/card ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/get_without_feature/reply/result ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/watch_item/card ===
 Card texts: English
 List: Allow interaction with this app?
 Who: ALF 有事询问
@@ -2294,7 +2476,7 @@ Without an answer: 如果你不回答：“Not now”
 Option: Allow once
 Option: Not now
 
-=== phone-approval/served-time-v1-pretag/phone-consent.json/list/reply/result/records/0 ===
+=== phone-approval/served-time-v1-0.98.0/phone-consent.json/list/reply/result/records/0 ===
 Card texts: English
 List: Allow interaction with this app?
 Who: ALF 有事询问
@@ -2308,8 +2490,8 @@ Without an answer: 如果你不回答：“Not now”
 Option: Allow once
 Option: Not now
 
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/answer/reply/result/elicitation ===
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/conflict/reply/result/elicitation ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/answer/reply/result/elicitation ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/conflict/reply/result/elicitation ===
 Card texts: English
 List: ALF wants to read inventory.txt
 Who: ALF 有事询问
@@ -2320,14 +2502,15 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 30000>
 Card title: Fonso permission
 Card question: ALF wants to read inventory.txt
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /example/orchard/inventory.txt
 Folder: /example/orchard
 Reason: Read the garden inventory.
 
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/get/reply/result ===
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/get_without_feature/reply/result ===
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/list/reply/result/records/0 ===
-=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/watch_item/card ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/get/reply/result ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/get_without_feature/reply/result ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/list/reply/result/records/0 ===
+=== phone-approval/served-time-v1-0.98.0/phone-tool-permission.json/watch_item/card ===
 Card texts: English
 List: ALF wants to read inventory.txt
 Who: ALF 有事询问
@@ -2342,11 +2525,11 @@ Option: Allow once
 Option: Always allow reading /example/orchard/inventory.txt
 Option: Don't allow
 
-=== phone-approval/session-cards-v1-pretag/access-answer-lasting-reply.json/result/elicitation ===
-=== phone-approval/session-cards-v1-pretag/access-desktop-get-reply.json/result ===
-=== phone-approval/session-cards-v1-pretag/access-phone-get-reply.json/result ===
-=== phone-approval/session-cards-v1-pretag/access-watch-created.json/card ===
-=== phone-approval/session-cards-v1-pretag/desktop-list-reply.json/result/records/0 ===
+=== phone-approval/session-cards-v1-0.98.0/access-answer-lasting-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-0.98.0/access-desktop-get-reply.json/result ===
+=== phone-approval/session-cards-v1-0.98.0/access-phone-get-reply.json/result ===
+=== phone-approval/session-cards-v1-0.98.0/access-watch-created.json/card ===
+=== phone-approval/session-cards-v1-0.98.0/desktop-list-reply.json/result/records/0 ===
 Card texts: English
 List: A quick session wants to read inventory.txt
 Who: 一个快速聊天有事询问
@@ -2360,7 +2543,7 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/session-cards-v1-pretag/access-answer-once-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-0.98.0/access-answer-once-reply.json/result/elicitation ===
 Card texts: English
 List: A quick session wants to read inventory.txt
 Who: 一个快速聊天有事询问
@@ -2374,9 +2557,9 @@ Card question: A quick session wants to read inventory.txt
 Folder: /example/orchard
 Reason: Read the garden inventory.
 
-=== phone-approval/session-cards-v1-pretag/desktop-list-reply.json/result/records/1 ===
-=== phone-approval/session-cards-v1-pretag/sandbox-desktop-get-reply.json/result ===
-=== phone-approval/session-cards-v1-pretag/sandbox-watch-created.json/card ===
+=== phone-approval/session-cards-v1-0.98.0/desktop-list-reply.json/result/records/1 ===
+=== phone-approval/session-cards-v1-0.98.0/sandbox-desktop-get-reply.json/result ===
+=== phone-approval/session-cards-v1-0.98.0/sandbox-watch-created.json/card ===
 === card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
 === card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
 === card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
@@ -2399,8 +2582,8 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== phone-approval/session-cards-v1-pretag/sandbox-answer-lasting-reply.json/result/elicitation ===
-=== phone-approval/session-cards-v1-pretag/sandbox-phone-get-reply.json/result ===
+=== phone-approval/session-cards-v1-0.98.0/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-0.98.0/sandbox-phone-get-reply.json/result ===
 === card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
 === card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
 Card texts: zh-Hans
@@ -2421,7 +2604,7 @@ Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Option: 不运行
 
-=== phone-approval/session-cards-v1-pretag/sandbox-answer-once-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-0.98.0/sandbox-answer-once-reply.json/result/elicitation ===
 === card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
 Card texts: zh-Hans
 Who: 一个快速聊天有事询问
@@ -2440,8 +2623,8 @@ Continues: 如果允许，它会在后台继续运行。
 Whose reason: 原因（Fonso 的原话）
 Reason: Show the inventory report in the example folder.
 
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-answer-reply.json/result/elicitation ===
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-answer-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-answer-reply.json/result/elicitation ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-get-after-answer-reply.json/result ===
 Card texts: English
 List: A Fonso wants to read y
 Who: 一个辅助智能体有事询问
@@ -2452,13 +2635,14 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /x/y
 Folder: /x
 Reason: Inspect the requested path
 Fonso's note: Please approve this read
 Note: Please approve this read
 
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-head-deny-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-get-after-head-deny-reply.json/result ===
 Card texts: English
 List: A Fonso wants to read alternative
 Who: 一个辅助智能体有事询问
@@ -2468,13 +2652,14 @@ State: 一个 Fonso 已拒绝
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read alternative
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /tmp/alternative
 Folder: /tmp
 Reason: Inspect file
 Fonso's note: Please decide
 Note: Please decide
 
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-worker-withdraw-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-get-after-worker-withdraw-reply.json/result ===
 Card texts: English
 List: A Fonso wants to read y
 Who: 一个辅助智能体有事询问
@@ -2484,12 +2669,13 @@ State: 在你回答之前已撤回
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /x/y
 Folder: /x
 Reason: Inspect the requested path
 
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-reply.json/result ===
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/1 ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-get-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-list-reply.json/result/records/1 ===
 Card texts: English
 List: A Fonso wants to read y
 Who: 一个辅助智能体有事询问
@@ -2506,9 +2692,9 @@ Option: Allow once
 Option: Until this worker ends, allow reading /x/y
 Option: Don't allow
 
-=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/0 ===
-=== phone-approval/tool-permission-v1.1-pretag/escalator-phone-pending-reply.json/result/records/0 ===
-=== phone-approval/tool-permission-v1.1-pretag/phone-macos-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/access-escalated-phone-list-reply.json/result/records/0 ===
+=== phone-approval/tool-permission-v1.1-0.98.0/escalator-phone-pending-reply.json/result/records/0 ===
+=== phone-approval/tool-permission-v1.1-0.98.0/phone-macos-reply.json/result ===
 Card texts: English
 List: Terminal needs macOS permission to access /protected
 Who: 一个 Fonso 有事询问
@@ -2520,7 +2706,7 @@ Card question: Terminal needs macOS permission to access /protected
 Folder: /protected
 Reason: Open System Settings, Privacy & Security, Files and Folders
 
-=== phone-approval/tool-permission-v1.1-pretag/named-head-phone-get-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/named-head-phone-get-reply.json/result ===
 Card texts: English
 List: Navigator wants to read notes
 Who: Navigator 有事询问
@@ -2535,7 +2721,7 @@ Option: Allow once
 Option: Always allow reading /example/notes
 Option: Don't allow
 
-=== phone-approval/tool-permission-v1.1-pretag/operator-app-answer-reply.json/result/elicitation ===
+=== phone-approval/tool-permission-v1.1-0.98.0/operator-app-answer-reply.json/result/elicitation ===
 Card texts: English
 List: A Fonso wants to run: pwd
 Who: 一个 Fonso 有事询问
@@ -2549,8 +2735,8 @@ Card question: A Fonso wants to run: pwd
 Command: pwd
 Reason: Inspect directory
 
-=== phone-approval/tool-permission-v1.1-pretag/phone-get-escalated-reply.json/result ===
-=== phone-approval/tool-permission-v1.1-pretag/phone-list-reply.json/result/records/0 ===
+=== phone-approval/tool-permission-v1.1-0.98.0/phone-get-escalated-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-0.98.0/phone-list-reply.json/result/records/0 ===
 Card texts: English
 List: A Fonso wants to read file
 Who: 一个辅助智能体有事询问
@@ -2567,7 +2753,7 @@ Option: Allow once
 Option: Until this worker ends, allow reading /tmp/file
 Option: Don't allow
 
-=== phone-approval/tool-permission-v1.1-pretag/phone-settled-reply.json/result/elicitation ===
+=== phone-approval/tool-permission-v1.1-0.98.0/phone-settled-reply.json/result/elicitation ===
 Card texts: English
 List: A Fonso wants to read file
 Who: 一个辅助智能体有事询问
@@ -2578,13 +2764,14 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: /tmp/file
 Folder: /tmp
 Reason: Inspect file
 Fonso's note: Please decide
 Note: Please decide
 
-=== phone-approval/windows-paths-v1-pretag/covered-folders.json/folder/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/covered-folders.json/folder/get/reply/result ===
 Card texts: English
 List: ALF wants to change plan.txt
 Who: ALF 有事询问
@@ -2599,7 +2786,7 @@ Option: Allow once
 Option: Always allow changes to everything in C:\Users\zoe\garden
 Option: Don't allow
 
-=== phone-approval/windows-paths-v1-pretag/covered-folders.json/mixed_form/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/covered-folders.json/mixed_form/get/reply/result ===
 Card texts: English
 List: ALF wants to change plan.txt
 Who: ALF 有事询问
@@ -2615,7 +2802,7 @@ Option: Allow once
 Option: Always allow changes to everything under “Covers”
 Option: Don't allow
 
-=== phone-approval/windows-paths-v1-pretag/covered-folders.json/whole_drive/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/covered-folders.json/whole_drive/get/reply/result ===
 Card texts: English
 List: ALF wants to change plan.txt
 Who: ALF 有事询问
@@ -2630,7 +2817,7 @@ Option: Allow once
 Option: Always allow changes to everything in C:\
 Option: Don't allow
 
-=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
 Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
@@ -2646,7 +2833,7 @@ Shell: C:\Program Files\Git\bin\bash.exe
 Whose reason: 原因（ALF 的原话）
 Reason: Build the garden report.
 
-=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/sandbox-escape.json/local_desktop/get/reply/result ===
 Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
@@ -2675,7 +2862,7 @@ Option: 始终允许这些程序用于此项目
 Hint: 需要验证身份才能批准
 Option: 不运行
 
-=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/phone/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/sandbox-escape.json/phone/answer/reply/result/elicitation ===
 Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
@@ -2697,7 +2884,7 @@ Worktrees: 也适用于此项目的其他工作树
 [x]: C:\Users\zoe\garden-spring
 [x]: \\server\share\garden
 
-=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/phone/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/sandbox-escape.json/phone/get/reply/result ===
 Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
@@ -2724,8 +2911,8 @@ Option: 运行一次
 Option: 始终允许这些程序用于此项目
 Option: 不运行
 
-=== phone-approval/windows-paths-v1-pretag/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
-=== phone-approval/windows-paths-v1-pretag/tool-exec.json/phone/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-exec.json/phone/answer/reply/result/elicitation ===
 Card texts: English
 List: ALF wants to run: wc -l report.txt
 Who: ALF 有事询问
@@ -2740,8 +2927,8 @@ Folder: C:\Users\zoe\garden
 Command: wc -l report.txt
 Reason: Bring the garden report up to date.
 
-=== phone-approval/windows-paths-v1-pretag/tool-exec.json/local_desktop/get/reply/result ===
-=== phone-approval/windows-paths-v1-pretag/tool-exec.json/phone/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-exec.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-exec.json/phone/get/reply/result ===
 Card texts: English
 List: ALF wants to run: wc -l report.txt
 Who: ALF 有事询问
@@ -2756,8 +2943,8 @@ Without an answer: 如果你不回答：“Don't allow”
 Option: Allow once
 Option: Don't allow
 
-=== phone-approval/windows-paths-v1-pretag/tool-read.json/local_desktop/answer/reply/result/elicitation ===
-=== phone-approval/windows-paths-v1-pretag/tool-read.json/phone/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-read.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-read.json/phone/answer/reply/result/elicitation ===
 Card texts: English
 List: ALF wants to read report.txt
 Who: ALF 有事询问
@@ -2768,12 +2955,13 @@ Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to read report.txt
+Over what isn’t named: 这个请求涉及
 Unnamed pattern: C:\Users\zoe\report.txt
 Folder: C:\Users\zoe
 Reason: Bring the garden report up to date.
 
-=== phone-approval/windows-paths-v1-pretag/tool-read.json/local_desktop/get/reply/result ===
-=== phone-approval/windows-paths-v1-pretag/tool-read.json/phone/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-read.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-read.json/phone/get/reply/result ===
 Card texts: English
 List: ALF wants to read report.txt
 Who: ALF 有事询问
@@ -2788,8 +2976,8 @@ Option: Allow once
 Option: Always allow reading C:\Users\zoe\report.txt
 Option: Don't allow
 
-=== phone-approval/windows-paths-v1-pretag/tool-write.json/local_desktop/answer/reply/result/elicitation ===
-=== phone-approval/windows-paths-v1-pretag/tool-write.json/phone/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-write.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-write.json/phone/answer/reply/result/elicitation ===
 Card texts: English
 List: ALF wants to change 2 files or folders in \\server\share\folder
 Who: ALF 有事询问
@@ -2805,8 +2993,8 @@ Files and folders: \\server\share\folder\a.txt
 Reason: Bring the garden report up to date.
 Covers: \\server\share\folder\*.txt
 
-=== phone-approval/windows-paths-v1-pretag/tool-write.json/local_desktop/get/reply/result ===
-=== phone-approval/windows-paths-v1-pretag/tool-write.json/phone/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-write.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-0.98.0/tool-write.json/phone/get/reply/result ===
 Card texts: English
 List: ALF wants to change 2 files or folders in \\server\share\folder
 Who: ALF 有事询问

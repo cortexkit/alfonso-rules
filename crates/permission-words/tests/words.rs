@@ -1,6 +1,7 @@
 //! Read the same pages in every language and replay the recorded examples through the rules.
 
 mod cases;
+mod ends;
 mod reasons;
 mod recordings;
 
@@ -86,6 +87,7 @@ fn plain(effect: rules::Effect, places: Vec<rules::Place>) -> rules::Row {
         places,
         elsewhere: vec![],
         revoked: false,
+        removed_only_on: None,
         offer: rules::Offer::Nothing,
     }
 }
@@ -285,8 +287,10 @@ fn app_lines(says: &permissions::RowSays) -> impl Iterator<Item = &Sentence> {
 fn an_unqualified_revoke_requires_every_computers_word() {
     let mut observed = false;
     random_rows(|row, says| {
-        if app_lines(&says).any(|line| text(line) == "Revoked") {
+        let says_it = |words: &str| app_lines(&says).any(|line| text(line) == words);
+        if says_it("Revoked") || says_it("Revoked on all computers.") {
             observed = true;
+            assert_eq!(says_it("Revoked on all computers."), row.places.len() > 1);
             assert!(row.elsewhere.is_empty());
             assert!(
                 row.places
@@ -355,6 +359,77 @@ fn a_page_whose_computers_cannot_be_read_does_not_say_that_it_reads() {
         empty(Vec::new(), true),
         Some("Nothing is allowed without asking.".to_owned())
     );
+}
+
+/// Nothing that a computer could still add to is called empty, in any language, and the sentence stands there once.
+#[test]
+fn a_computer_that_is_still_starting_is_named_in_place_of_an_empty_list() {
+    for language in Language::ALL {
+        let app = app(language, Device::IPhone, CheckBy::FaceId);
+        let starting = |i, takes_long| rules::Note::StillStarting {
+            computer: computer(i),
+            takes_long,
+        };
+        let silent = rules::Note::Silent {
+            computer: computer(3),
+            since: None,
+            why: None,
+        };
+        let page = |holders: Vec<rules::HolderRow>, notes: Vec<rules::Note>| {
+            let says = permissions::page(
+                &rules::Page {
+                    holders,
+                    nothing: false,
+                    checked_at: None,
+                    notes: notes.into(),
+                    said: Vec::new(),
+                    went_back: Vec::new(),
+                },
+                &app,
+            );
+            (says.empty, says.notes)
+        };
+        let note = |note: &rules::Note| permissions::note(note, &app);
+        for takes_long in [false, true] {
+            let (first, second) = (starting(2, takes_long), starting(0, takes_long));
+            let all = vec![silent.clone(), first.clone(), second.clone()];
+            let (empty, notes) = page(Vec::new(), all.clone());
+            assert_eq!(empty, Some(note(&first).title));
+            assert_eq!(notes, [note(&silent), note(&second)]);
+
+            let its = cases::empty_page(all.clone().into());
+            assert_eq!(
+                permissions::empty_holder(&its, language),
+                Some(note(&first).title)
+            );
+            assert_eq!(
+                permissions::holder_notes(&its, &app),
+                [note(&silent), note(&second)]
+            );
+
+            // With rows it's a note like any other, and so it is while the page still reads.
+            let some = vec![its.holder.clone()];
+            let (empty, notes) = page(some, all.clone());
+            assert_eq!((empty, notes.len()), (None, 3));
+            let awaited = rules::Note::NotYetRead {
+                computer: computer(1),
+                since: None,
+            };
+            let (empty, notes) = page(Vec::new(), vec![awaited, first.clone()]);
+            assert_eq!(empty, page(Vec::new(), Vec::new()).0);
+            assert_eq!(notes[1], note(&first));
+        }
+        assert_ne!(
+            note(&starting(2, false)).title,
+            note(&starting(2, true)).title
+        );
+        // Without such a computer everything is as it was.
+        let its = cases::empty_page([silent.clone()].into());
+        let none_here = permissions::empty_holder(&its, language);
+        let none = permissions::empty_holder(&cases::empty_page([].into()), language);
+        assert!(none_here.is_some() && none.is_some() && none != none_here);
+        assert_eq!(permissions::holder_notes(&its, &app), [note(&silent)]);
+    }
 }
 
 #[test]

@@ -1058,6 +1058,16 @@ set_local_approval_key = { $change ->
                *[other] Alfonso, { $computer } bilgisayarından gelen istekleri onaylamak için yeni bir onay anahtarı kullanabilsin mi?
             }
     }
+set_local_approval_key_on_computers = { $computer ->
+        [here] Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+        [unnamed] Bilgisayarlarınızdan birindeki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+       *[other] { $computer } bilgisayarındaki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+    }
+start_as_new_computer = { $computer ->
+        [here] { -connected-devices } bölümünde bu bilgisayara yeni bir kimlik verilsin mi? Bu bilgisayarın tüm eşleştirmeleri sona erer.
+        [unnamed] { -connected-devices } bölümünde bilgisayarlarınızdan birine yeni bir kimlik verilsin mi? O bilgisayarın tüm eşleştirmeleri sona erer.
+       *[other] { -connected-devices } bölümünde { $computer } bilgisayarına yeni bir kimlik verilsin mi? O bilgisayarın tüm eşleştirmeleri sona erer.
+    }
 use_shared_permissions_before_sync = { $computer ->
         [here] Tüm bilgisayarlarınız için verdiğiniz izinler burada yeniden kullanılsın mı? Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar burada yeniden geçerli olur.
         [unnamed] Tüm bilgisayarlarınız için verdiğiniz izinler bilgisayarlarınızdan birinde yeniden kullanılsın mı? Bu arada başka bir bilgisayarda geri aldığınız izinler, izinleri geri aldığınız bilgisayar açılana kadar onay isteğinin geldiği bilgisayarda yeniden geçerli olur.

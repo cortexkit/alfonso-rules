@@ -49,7 +49,7 @@ history_delete_yes = { $check_by ->
 
 history_deleted = Gelöscht
 
-history_deleting = Wird gelöscht…
+history_deleting = Verlauf auf { $computer } wird gelöscht…
 
 history_device_unknown = ein Gerät, das diese App nicht kennt
 
@@ -75,7 +75,7 @@ history_missing_before = Antworten von dort aus der Zeit vor dem { $date } fehle
 
 history_needs_update = { $computer } braucht ein Update, um einen Verlauf zu führen.
 
-history_no_check = Die Identitätsprüfung ist gerade nicht verfügbar.
+history_no_check = { WORDS($device, -this-device-first) } kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
 
 history_nobody = Es ist nicht bekannt, wer gefragt hat
 

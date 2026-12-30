@@ -1081,6 +1081,16 @@ set_local_approval_key = { $change ->
                *[other] Darf Alfonso mit einem neuen Genehmigungsschlüssel Anfragen von { $computer } genehmigen?
             }
     }
+set_local_approval_key_on_computers = { $computer ->
+        [here] Darf Alfonso einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+        [unnamed] Darf Alfonso auf einem deiner Computer einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+       *[other] Darf Alfonso auf { $computer } einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+    }
+start_as_new_computer = { $computer ->
+        [here] Diesem Computer in „{ -connected-devices }“ eine neue Identität geben? Alle seine Kopplungen enden damit.
+        [unnamed] Einem deiner Computer in „{ -connected-devices }“ eine neue Identität geben? Alle seine Kopplungen enden damit.
+       *[other] { $computer } in „{ -connected-devices }“ eine neue Identität geben? Alle Kopplungen dieses Computers enden damit.
+    }
 use_shared_permissions_before_sync = { $computer ->
         [here] Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.
         [unnamed] Die Berechtigungen für alle deine Computer auf einem deiner Computer wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf dem anfragenden Computer wieder gelten, bis der Computer, auf dem du sie widerrufen hast, eingeschaltet ist.

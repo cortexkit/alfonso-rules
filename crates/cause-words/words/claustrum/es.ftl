@@ -23,6 +23,16 @@ claude_ended = Una sesión de Claude ha terminado.
     .help = Vuelve a iniciar sesión para seguir usándola.
 claude_ending = Una sesión de Claude caducará pronto.
     .help = Vuelve a iniciar sesión para seguir usándola.
+connected_devices_update_needed = { $computer ->
+        [here] Los permisos que valen en todos tus equipos están en pausa porque «{ -connected-devices }» es demasiado antiguo en este equipo.
+        [unnamed] Los permisos que valen en todos tus equipos están en pausa porque «{ -connected-devices }» es demasiado antiguo en ese equipo.
+       *[other] Los permisos que valen en todos tus equipos están en pausa porque «{ -connected-devices }» es demasiado antiguo en { $computer }.
+    }
+    .help = { $computer ->
+        [here] Actualiza CortexKit en este equipo.
+        [unnamed] Actualiza CortexKit en ese equipo.
+       *[other] Actualiza CortexKit en { $computer }.
+    }
 earlier_recovery_key = Se está usando otra vez una clave de recuperación anterior.
     .help = Comprueba qué clave de recuperación abre esta bóveda. Es posible que una más reciente ya no funcione.
 empty_vault_key_missing = Falta la clave de esta bóveda.
@@ -213,7 +223,7 @@ transfer_key_unavailable = El otro equipo no puede compartir la clave de recuper
 transfer_name_unusable = La bóveda no pudo usar los nombres de los equipos que envió el otro equipo.
     .help = Revisa los nombres en «{ -connected-devices }» y vuelve a intentarlo.
 transfer_no_reader = En este momento, nadie puede aprobar esto en el otro equipo.
-    .help = Abre Alfonso allí y actualízalo si puedes. Después, vuelve a intentarlo.
+    .help = Abre Alfonso allí e inicia sesión si te lo pide, o usa un teléfono vinculado con ese equipo. Puede que haya que actualizar Alfonso.
 transfer_process_changed = La bóveda del otro equipo se reinició durante la solicitud.
     .help = Vuelve a intentarlo cuando esté en marcha.
 transfer_receiver_busy = { $computer ->

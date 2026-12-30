@@ -23,6 +23,16 @@ claude_ended = Eine Anmeldung für Claude gilt nicht mehr.
     .help = Melde dich neu an, um sie weiter zu verwenden.
 claude_ending = Eine Anmeldung für Claude läuft bald ab.
     .help = Melde dich neu an, um sie weiter zu verwenden.
+connected_devices_update_needed = { $computer ->
+        [here] Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „{ -connected-devices }“ auf diesem Computer zu alt ist.
+        [unnamed] Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „{ -connected-devices }“ auf dem betreffenden Computer zu alt ist.
+       *[other] Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „{ -connected-devices }“ auf { $computer } zu alt ist.
+    }
+    .help = { $computer ->
+        [here] Aktualisiere CortexKit auf diesem Computer.
+        [unnamed] Aktualisiere CortexKit dort.
+       *[other] Aktualisiere CortexKit auf { $computer }.
+    }
 earlier_recovery_key = Ein früherer Wiederherstellungsschlüssel ist wieder in Gebrauch.
     .help = Prüfe, welcher Wiederherstellungsschlüssel diesen Tresor öffnet. Ein neuerer funktioniert vielleicht nicht mehr.
 empty_vault_key_missing = Der Schlüssel dieses Tresors fehlt.
@@ -206,7 +216,7 @@ transfer_key_unavailable = Der andere Computer kann den angefragten Wiederherste
 transfer_name_unusable = Der Tresor konnte die Computernamen nicht verwenden, die der andere Computer geschickt hat.
     .help = Prüfe die Namen unter „{ -connected-devices }“. Versuch es dann noch einmal.
 transfer_no_reader = Im Moment kann das auf dem anderen Computer niemand genehmigen.
-    .help = Öffne dort Alfonso und aktualisiere es, wenn das möglich ist. Versuch es dann noch einmal.
+    .help = Öffne dort Alfonso und melde dich an, falls es danach fragt, oder verwende ein Telefon, das mit dem Computer gekoppelt ist. Vielleicht muss Alfonso aktualisiert werden.
 transfer_process_changed = Der Tresor auf dem anderen Computer ist während der Anfrage neu gestartet.
     .help = Versuch es noch einmal, wenn er läuft.
 transfer_receiver_busy = { $computer ->

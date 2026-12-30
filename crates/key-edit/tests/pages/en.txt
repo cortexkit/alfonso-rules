@@ -166,7 +166,7 @@ Websites
 Add a website…
 Save websites: Some(WaitsForAnotherComputer); None
   Changing… Waiting for Laptop.
-Key: Saved. It’s never shown.
+Password: Saved. It’s never shown.
 
 [password and two behind]
 Edit private-example
@@ -176,12 +176,12 @@ Websites
   accounts.example
 Add a website…
 Save websites: Some(NotOpen); None
-Key: Saved. It’s never shown.
+Password: Saved. It’s never shown.
 New password for private-example
 New password: ••••••••
 It takes the place of the old one on all your computers.
 Cancel
-Replace key: None; None
+Replace password: None; None
 
 [three behind]
 Edit private-example
@@ -191,19 +191,19 @@ Websites
   accounts.example
 Add a website…
 Save websites: Some(NotOpen); None
-Key: Saved. It’s never shown.
+Password: Saved. It’s never shown.
 New password for private-example
 New password: ••••••••
 It takes the place of the old one on all your computers.
 Cancel
-Replace key: None; None
+Replace password: None; None
 
 [left while saving]
 Edit private-example
 Websites
 Save websites: Some(Ended); None
-Key: Saved. It’s never shown.
-Replace key: Some(Ended); LeftUnclear
+Password: Saved. It’s never shown.
+Replace password: Some(Ended); LeftUnclear
   It isn’t clear whether this was saved before you left.
 
 [named computer]

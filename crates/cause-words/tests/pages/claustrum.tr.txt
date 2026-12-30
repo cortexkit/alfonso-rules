@@ -45,6 +45,14 @@ claude_ending
     all: Bir Claude oturumu yakında sona erecek.
         help: Kullanmaya devam etmek için yeniden oturum açın.
 
+connected_devices_update_needed
+    all: Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü bu bilgisayardaki Bağlı Cihazlar sürümü çok eski.
+        help: Bu bilgisayarda CortexKit yazılımını güncelleyin.
+    on studio: Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü studio bilgisayarındaki Bağlı Cihazlar sürümü çok eski.
+        help: studio bilgisayarında CortexKit yazılımını güncelleyin.
+    on one without a name: Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü o bilgisayardaki Bağlı Cihazlar sürümü çok eski.
+        help: O bilgisayarda CortexKit yazılımını güncelleyin.
+
 earlier_recovery_key
     all: Önceki bir kurtarma anahtarı yeniden kullanılıyor.
         help: Bu kasayı hangi kurtarma anahtarının açtığına bakın. Daha yeni olan artık çalışmıyor olabilir.
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: Şu anda diğer bilgisayarda bunu onaylayabilecek kimse yok.
-        help: Orada Alfonso uygulamasını açın ve mümkünse güncelleyin, ardından yeniden deneyin.
+        help: Orada Alfonso uygulamasını açın ve isterse oturum açın ya da o bilgisayarla eşleştirilmiş bir telefon kullanın. Alfonso uygulamasını güncellemeniz gerekebilir.
 
 transfer_process_changed
     all: Diğer bilgisayardaki kasa istek sırasında yeniden başladı.

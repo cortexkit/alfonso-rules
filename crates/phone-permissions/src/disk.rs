@@ -41,6 +41,10 @@ struct Kept<'a> {
         skip_serializing_if = "Option::is_none"
     )]
     went_back: Option<WentBack>,
+    /// Since when the lists of this computer have lacked modules that are still starting. A file without it is from a list that
+    /// didn't say so.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    starting_since: Option<Millis>,
     /// This file has the reasons why modules couldn't be read, as far as there were any. An older version of the app has left them out.
     #[serde(default)]
     has_reasons: bool,
@@ -65,13 +69,24 @@ pub(crate) fn write(
     version: Option<&Arc<str>>,
     modules: &[HeldModule],
     went_back: Option<WentBack>,
+    starting_since: Option<Millis>,
 ) -> Vec<u8> {
-    let bytes = write_with(checked_at, version, modules, went_back, true);
+    let write_with = |with_reasons| {
+        write_with(
+            checked_at,
+            version,
+            modules,
+            went_back,
+            starting_since,
+            with_reasons,
+        )
+    };
+    let bytes = write_with(true);
     if bytes.len() <= KEPT || modules.iter().all(|module| module.why.is_none()) {
         return bytes;
     }
     // Reasons must not cost the next start its rows.
-    write_with(checked_at, version, modules, went_back, false)
+    write_with(false)
 }
 
 fn write_with(
@@ -79,6 +94,7 @@ fn write_with(
     version: Option<&Arc<str>>,
     modules: &[HeldModule],
     went_back: Option<WentBack>,
+    starting_since: Option<Millis>,
     with_reasons: bool,
 ) -> Vec<u8> {
     let mut is_whole = true;
@@ -127,6 +143,7 @@ fn write_with(
         version: version.filter(|_| is_whole).cloned(),
         modules,
         went_back,
+        starting_since,
         has_reasons: with_reasons,
     };
     serde_json::to_vec(&kept).unwrap_or_default()
@@ -143,6 +160,7 @@ pub(crate) struct Restored {
     pub version: Option<Arc<str>>,
     pub modules: Vec<HeldModule>,
     pub went_back: Option<WentBack>,
+    pub starting_since: Option<Millis>,
 }
 
 /// `None` if there's no list in it that this version of the app can read.
@@ -179,5 +197,6 @@ pub(crate) fn read(bytes: &[u8]) -> Option<Restored> {
         version: (kept.version).filter(|_| is_same && (kept.has_reasons || all_listed)),
         modules: kept.modules,
         went_back: kept.went_back,
+        starting_since: kept.starting_since,
     })
 }

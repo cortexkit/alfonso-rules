@@ -23,6 +23,16 @@ claude_ended = Une session Claude n’est plus valable.
     .help = Reconnectez-vous pour continuer à l’utiliser.
 claude_ending = Une session Claude va bientôt expirer.
     .help = Reconnectez-vous pour continuer à l’utiliser.
+connected_devices_update_needed = { $computer ->
+        [here] Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « { -connected-devices } » sur cet ordinateur est trop ancienne.
+        [unnamed] Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « { -connected-devices } » sur l’ordinateur concerné est trop ancienne.
+       *[other] Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « { -connected-devices } » sur { $computer } est trop ancienne.
+    }
+    .help = { $computer ->
+        [here] Mettez CortexKit à jour sur cet ordinateur.
+        [unnamed] Mettez CortexKit à jour sur l’ordinateur concerné.
+       *[other] Mettez CortexKit à jour sur { $computer }.
+    }
 earlier_recovery_key = Une ancienne clé de récupération est de nouveau utilisée.
     .help = Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
 empty_vault_key_missing = La clé de ce coffre est introuvable.
@@ -217,7 +227,7 @@ transfer_key_unavailable = L’autre ordinateur ne peut pas partager la clé de 
 transfer_name_unusable = Le coffre n’a pas pu utiliser les noms d’ordinateur envoyés par l’autre ordinateur.
     .help = Vérifiez les noms dans « { -connected-devices } », puis réessayez.
 transfer_no_reader = Personne ne peut approuver cela sur l’autre ordinateur en ce moment.
-    .help = Ouvrez-y Alfonso et mettez-le à jour si possible, puis réessayez.
+    .help = Ouvrez-y Alfonso et connectez-vous s’il vous le demande, ou utilisez un téléphone associé à cet ordinateur. Alfonso a peut-être besoin d’une mise à jour.
 transfer_process_changed = Le coffre de l’autre ordinateur a redémarré pendant la demande.
     .help = Réessayez quand il sera en marche.
 transfer_receiver_busy = { $computer ->

@@ -423,7 +423,7 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
         .then(|| w::approval::approval_open_permissions(lang)),
         card,
     };
-    shown.left_out = said::left_out(reading, &shown);
+    shown.left_out = said::left_out(reading, &shown, lang);
     shown
 }
 

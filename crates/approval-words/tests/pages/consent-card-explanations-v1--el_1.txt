@@ -1,0 +1,14 @@
+=== flow-install-app-get.json/result ===
+Who: Agent Coordination asks
+Place: On studio
+Card title: Approve Meadow Digest version 2
+Card question: Send a daily summary of the agent's board.
+Target: Meadow Digest
+What the author says this flow does: Meadow Digest reads the agent's board each morning.
+It sends a short summary to the inbox, including café notes.
+What the author says changed: Version 2 groups open items by project.
+It no longer sends a second evening summary.
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now

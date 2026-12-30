@@ -1131,6 +1131,16 @@ set_local_approval_key = { $change ->
                *[other] Autoriser Alfonso à utiliser une nouvelle clé d’approbation pour approuver les demandes de { $computer } ?
             }
     }
+set_local_approval_key_on_computers = { $computer ->
+        [here] Autoriser Alfonso à utiliser une nouvelle clé d’approbation ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+        [unnamed] Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur l’un de vos ordinateurs ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+       *[other] Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur { $computer } ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+    }
+start_as_new_computer = { $computer ->
+        [here] Donner à cet ordinateur une nouvelle identité dans « { -connected-devices } » ? Toutes ses associations prendront fin.
+        [unnamed] Donner à l’un de vos ordinateurs une nouvelle identité dans « { -connected-devices } » ? Toutes ses associations prendront fin.
+       *[other] Donner à { $computer } une nouvelle identité dans « { -connected-devices } » ? Toutes ses associations prendront fin.
+    }
 use_shared_permissions_before_sync = { $computer ->
         [here] Utiliser à nouveau ici les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables ici, jusqu’à ce que cet autre ordinateur soit allumé.
         [unnamed] Utiliser à nouveau sur l’un de vos ordinateurs les autorisations pour tous vos ordinateurs ? Les autorisations que vous avez révoquées entre-temps sur un autre ordinateur seraient à nouveau valables sur l’ordinateur qui fait la demande, jusqu’à ce que l’autre ordinateur soit allumé.

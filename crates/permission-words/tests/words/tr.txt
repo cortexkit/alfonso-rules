@@ -61,7 +61,7 @@ Permission · The service is temporarily unavailable
 Permission · The computer refused
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: Bu izin geri alınamadı.
+  studio · a12: Bu izin geri alınamadı. Hâlâ izin veriliyor.
 
 Permission · A kept removal is known only here
   [As written] Use a saved key
@@ -80,7 +80,7 @@ Permission · The kept removal is still going on
   studio · b34: Geri alındı
   Başka bir bilgisayar: Doğrulanmadı
   loft: Geri alınıyor
-  den: Sırada
+  den: Bilgisayarı bekliyor
   workshop: Durumu bilinmiyor
   Bu kural loft, den, workshop ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
 
@@ -93,12 +93,12 @@ Permission · The kept removal finished
 Permission · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   studio · b34
-  studio · a12 bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio · a12 bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   loft: Geçerli
   loft: Geri alındı
   loft: Süresi doldu
   loft: Yerine başkası geçti
-  loft: Sırada
+  loft: Bilgisayarı bekliyor
   loft: Geri alınıyor
   loft: Doğrulanmadı
   loft: Reddedildi
@@ -106,7 +106,41 @@ Permission · The kept removal couldn't be confirmed everywhere
 
 Permission · every computer confirms removal
   [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  shed
+  Yalnızca loft bilgisayarında geri alındı.
+  [As written] Use a saved key
+  shed
+  Yalnızca loft bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
   Geri alındı
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı.
+  loft: Geri alındı
+  shed: Geri alındı
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı. Bu izni kullanan işler durduruluyor.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  loft bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  shed: Geri alındı
+  shed: Süresi doldu
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  loft
+  loft: Bu izin geri alınamadı.
+  Başka bir kural engelliyor
 
 Refusal · In force
   [As written] Use a saved key
@@ -203,7 +237,7 @@ Refusal · The kept removal is still going on
   studio · b34: Kaldırıldı
   Başka bir bilgisayar: Doğrulanmadı
   loft: Kaldırılıyor
-  den: Sırada
+  den: Bilgisayarı bekliyor
   workshop: Durumu bilinmiyor
   Bu kural loft, den, workshop ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
 
@@ -218,12 +252,12 @@ Refusal · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   İzin verilmedi
   studio · b34
-  studio · a12 bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  studio · a12 bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
   loft: Geçerli
   loft: Kaldırıldı
   loft: Süresi doldu
   loft: Yerine başkası geçti
-  loft: Sırada
+  loft: Bilgisayarı bekliyor
   loft: Değiştiriliyor
   loft: Doğrulanmadı
   loft: Reddedildi
@@ -231,7 +265,45 @@ Refusal · The kept removal couldn't be confirmed everywhere
 
 Refusal · every computer confirms removal
   [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  İzin verilmedi
+  shed
+  Yalnızca loft bilgisayarında kaldırıldı.
+  [As written] Use a saved key
+  İzin verilmedi
+  shed
+  Yalnızca loft bilgisayarında kaldırıldı.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
   Kaldırıldı
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+  loft: Kaldırıldı
+  shed: Kaldırıldı
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  İzin verilmedi
+  loft bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  shed: Kaldırıldı
+  shed: Süresi doldu
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  İzin verilmedi
+  loft
+  loft: Buna yeniden izin verilemedi. Hâlâ izin verilmiyor.
+  Başka bir kural engelliyor
 
 Unknown effect · In force
   [As written] Use a saved key
@@ -329,7 +401,7 @@ Unknown effect · The kept removal is still going on
   studio · b34: Kaldırıldı
   Başka bir bilgisayar: Doğrulanmadı
   loft: Kaldırılıyor
-  den: Sırada
+  den: Bilgisayarı bekliyor
   workshop: Durumu bilinmiyor
   Bu kural loft, den, workshop ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
 
@@ -344,12 +416,12 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Bu uygulama bunun neye izin verdiğini anlayamıyor
   studio · b34
-  studio · a12 bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  studio · a12 bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
   loft: Geçerli
   loft: Kaldırıldı
   loft: Süresi doldu
   loft: Yerine başkası geçti
-  loft: Sırada
+  loft: Bilgisayarı bekliyor
   loft: Değiştiriliyor
   loft: Doğrulanmadı
   loft: Reddedildi
@@ -358,7 +430,48 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
 Unknown effect · every computer confirms removal
   [As written] Use a saved key
   Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  shed
+  Yalnızca loft bilgisayarında kaldırıldı.
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  shed
+  Yalnızca loft bilgisayarında kaldırıldı.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
   Kaldırıldı
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+  loft: Kaldırıldı
+  shed: Kaldırıldı
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  loft bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  shed: Kaldırıldı
+  shed: Süresi doldu
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  loft
+  loft: Bu izin geri alınamadı.
+  Başka bir kural engelliyor
 
 Signed Confirm · On its way
   [As written] Use a saved key
@@ -383,7 +496,7 @@ Signed Confirm · The computer refused
 Signed Confirm · It never reached the computer
   [As written] Use a saved key
   studio · a12
-  studio · a12 bilgisayarına ulaşılamıyor
+  studio · a12 bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
 
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
@@ -421,7 +534,7 @@ Signed AllowAgain · It never reached the computer
   [As written] Use a saved key
   İzin verilmedi
   studio · a12
-  studio · a12 bilgisayarına ulaşılamıyor
+  studio · a12 bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
 
 Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
@@ -464,9 +577,9 @@ A refusal and a silent computer, with others outside the list
   Kendiliğinden sona erer
   studio · a12: Son kontrol: <at 1799999999999>
   loft: Henüz kontrol edilmedi
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · studio · b34: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  Bu iPhone bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · island: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  Başka bir bilgisayar: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  studio · b34: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  island: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   studio · b34: Henüz ulaşmadı
   Yeniden izin vermek…
 
@@ -492,7 +605,7 @@ Who has permissions · Fonso
   3 izin
 
 Who has permissions · Fonso
-  bir Fonso
+  Bilinmeyen Fonso
   example
   3 izin
 
@@ -598,13 +711,55 @@ What the permissions list doesn't know
   studio · b34 bilgisayarı yanıt vermiyor
   İzinlerinin okunduğu zaman: <at 1800000000000>.
   Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio · a12, loft ve shed.
-  Bu bağlantının studio · a12 bilgisayarındaki izinleri görmesine izin verilmiyor.
+  Bu iPhone için studio · a12 bilgisayarındaki izinleri görme izni yok.
+  loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  studio · a12 henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
   Hizmet Bağlantıları, studio · b34 bilgisayarında kapalı
   Bu izinlerin okunduğu zaman: <at 1800000000000>.
   studio · a12 bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
   studio · b34 yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
   studio · a12 bilgisayarındaki Hizmet Bağlantıları hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
   2 izin gösterilemiyor. Bu izinlere loft bilgisayarında bakın.
+
+One computer still starting · the empty list
+  loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting · a Fonso without permissions
+  loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting, for long · the empty list
+  loft henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting, for long · a Fonso without permissions
+  loft henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting · the empty list
+  Bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting · a Fonso without permissions
+  Bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting, for long · the empty list
+  Bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  Bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting · the empty list
+  loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  shed hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting · a Fonso without permissions
+  loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  shed hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting, for long · the empty list
+  loft henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  shed henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting, for long · a Fonso without permissions
+  loft henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  shed henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
 
 What ends with a permission
   Üstteki izin sona erdiğinde bu izinler de sona erer.
@@ -623,8 +778,8 @@ Revoke a rule for a single address
   Cedar ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ulaşılamayan shed üzerinde hâlâ izin veriliyor.
-  O bilgisayar bu telefon ile eşleştirilmemiş. · studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
-  Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu telefon ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
   Bu bilgisayarlarda geri almak
@@ -651,8 +806,8 @@ Allow mail to a domain again
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ulaşılamayan shed üzerinde hâlâ izin verilmiyor.
-  O bilgisayar bu telefon ile eşleştirilmemiş. · studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
   Bu bilgisayarlarda yeniden izin vermek
@@ -678,8 +833,8 @@ Revoke a rule for any recipient
   Cedar ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ulaşılamayan shed üzerinde hâlâ izin veriliyor.
-  O bilgisayar bu telefon ile eşleştirilmemiş. · studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
-  Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu telefon ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
   Bu bilgisayarlarda geri almak
@@ -705,8 +860,8 @@ Allow replies again
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ulaşılamayan shed üzerinde hâlâ izin verilmiyor.
-  O bilgisayar bu telefon ile eşleştirilmemiş. · studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
   Bu bilgisayarlarda yeniden izin vermek
@@ -731,8 +886,8 @@ What the question can't read about an email rule
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ulaşılamayan shed üzerinde hâlâ izin verilmiyor.
-  O bilgisayar bu telefon ile eşleştirilmemiş. · studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor. · Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  studio · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
   Bu bilgisayarlarda yeniden izin vermek
@@ -808,7 +963,7 @@ No answer from its computer
   studio · a12 bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
 
 No permission to read
-  Bu bağlantının studio · b34 bilgisayarındaki izinleri görmesine izin verilmiyor.
+  Bu telefon için studio · b34 bilgisayarındaki izinleri görme izni yok.
 
 The service's answer can't be read
   studio · a12 bilgisayarında Vault hizmetinin nelere izin verdiği okunamadı.
@@ -857,6 +1012,20 @@ Confirm several permissions on a phone
   Parmak izinizle onaylamak
   Onaylamak için aşağı kaydırın
 
+Allow again on some computers
+  Cedar yeniden izin isteyebilsin mi?
+  Kimin için: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Şurada geçerli: studio, loft · fed7 ve başka bir bilgisayar · fed7
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak şu bilgisayarlarda kalkar: studio, loft · fed7 ve başka bir bilgisayar · fed7.
+  Cedar bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
 Allow again while another computer does not answer
   Buna yeniden izin verilsin mi?
   Kimin için: Cedar
@@ -884,6 +1053,36 @@ Allow again for an unnamed Fonso while another computer does not answer
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   studio · b34 bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again while another computer is still starting
+  Buna yeniden izin verilsin mi?
+  Kimin için: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  studio · b34 hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again while another computer is still starting, for long
+  Buna yeniden izin verilsin mi?
+  Kimin için: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  studio · b34 henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
   Parmak izinizle yeniden izin vermek
   Yeniden izin vermek için sona kadar kaydırın
 
@@ -1619,7 +1818,7 @@ Checking who is asking
   Siz olduğunuzu doğrulamanız bekleniyor…
 
 Deleting
-  Siliniyor…
+  studio · a12 bilgisayarındaki geçmiş siliniyor…
 
 The deletion reply was lost
   studio · a12 bilgisayarının yanıtı ulaşmadı. Geçmişin silinip silinmediği kontrol ediliyor…
@@ -1643,23 +1842,23 @@ The deletion was refused
   Silinmedi. studio · a12 isteği reddetti.
 
 History delete · verification unavailable · NoScreenLock
-  Kimlik doğrulaması şu anda kullanılamıyor.
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
   Bu iPhone’da parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Ayarlar uygulamasında bir parola ayarlayın.
 
 History delete · verification unavailable · NoFinger
-  Kimlik doğrulaması şu anda kullanılamıyor.
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
   Bu iPhone’un siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor. Yalnızca parola yetmez. Parmak izinizi veya yüzünüzü Ayarlar uygulamasında kaydedin.
 
 History delete · verification unavailable · NoSensor
-  Kimlik doğrulaması şu anda kullanılamıyor.
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
   Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
 
 History delete · verification unavailable · KeyGone
-  Kimlik doğrulaması şu anda kullanılamıyor.
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
   Bu iPhone onay anahtarını artık kullanamıyor. Onay vermek için yeniden ayarlayın.
 
 History delete · verification unavailable · Other
-  Kimlik doğrulaması şu anda kullanılamıyor.
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
   Bu iPhone siz olduğunuzu doğrulayamadı. Yeniden deneyin.
 
 Project folder · Approved
@@ -1863,6 +2062,162 @@ Recorded permissions · made-up-stopped-v1/list-all.json
   İzin verilmedi
   studio
   Yeniden izin vermek…
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  İzinler okunuyor…
+  mbp henüz yanıt vermedi
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  Fonsolarınızın size sormadan yapabilecekleri.
+  mbp henüz yanıt vermedi
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Geri almak
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Geri almak
 
 Recorded permissions · permissions-deny-revoke-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2383,7 +2738,7 @@ Recorded permissions · permissions-fleet-v1/served-list-applied.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.json
@@ -2392,7 +2747,7 @@ Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.jso
   [As written] connection:notes
   [As written] List notes
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Travel computer: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  Travel computer: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-awaiting-removal-record.json
@@ -2410,8 +2765,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-local-des
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2420,8 +2774,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-paired-de
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2430,8 +2783,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-paired-ph
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2440,8 +2792,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2450,8 +2801,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2460,8 +2810,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2470,7 +2819,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-local-deskt
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2479,7 +2828,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-local
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Süresi doldu
   Birch: Yerine başkası geçti
@@ -2491,7 +2840,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-paire
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Süresi doldu
   Birch: Yerine başkası geçti
@@ -2503,7 +2852,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-paire
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Süresi doldu
   Birch: Yerine başkası geçti
@@ -2515,7 +2864,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-l
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2524,7 +2873,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-p
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2533,7 +2882,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-p
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2542,7 +2891,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-paired-desk
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2551,7 +2900,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-paired-phon
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
 
@@ -2560,15 +2909,15 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-local-removal.json
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı.
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  Yalnızca studio bilgisayarında geri alındı.
+  mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirmation-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
   Geri almak
@@ -2578,7 +2927,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
   Geri almak
@@ -2588,7 +2937,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
   Geri almak
@@ -2628,8 +2977,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2638,8 +2986,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2648,8 +2995,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2659,7 +3005,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-removal-in-progres
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio bilgisayarında geri alındı. Diğer bilgisayarlarda geri alınıyor…
-  studio: Sırada
+  studio: Bilgisayarı bekliyor
   mbp: Doğrulanmadı
   Bu kural studio ve mbp üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
 
@@ -2669,7 +3015,7 @@ Recorded permissions · permissions-fleet-v1/served-list-key-unknown.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-local-published.json
@@ -2694,9 +3040,9 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-membership.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
@@ -2705,8 +3051,8 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-name-change.json
@@ -2715,8 +3061,8 @@ Recorded permissions · permissions-fleet-v1/served-list-name-change.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
@@ -2725,7 +3071,7 @@ Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-pending.json
@@ -2750,7 +3096,7 @@ Recorded permissions · permissions-fleet-v1/served-list-refused.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-removal-applied.json
@@ -2758,8 +3104,7 @@ Recorded permissions · permissions-fleet-v1/served-list-removal-applied.json
   mbp henüz yanıt vermedi
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Geri alındı
-  studio bilgisayarında geri alındı.
+  Tüm bilgisayarlarda geri alındı.
   studio: Geri alındı
   mbp: Geri alındı
 
@@ -2782,8 +3127,8 @@ Recorded permissions · permissions-fleet-v1/served-list-status-unavailable.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Başka bir bilgisayar: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-superseded.json
@@ -2800,7 +3145,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unconfirmed.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-unknown.json
@@ -2809,7 +3154,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unknown.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
 
 Recorded permissions · permissions-fleet-v1/served-list-waiting-guard.json
@@ -3147,7 +3492,7 @@ Recorded permissions · permissions-last-read-v1/non-durable.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3182,7 +3527,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-local-desktop.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3205,7 +3550,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3226,7 +3571,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3246,7 +3591,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3272,7 +3617,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3299,7 +3644,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-targets.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3322,7 +3667,7 @@ Recorded permissions · permissions-last-read-v1/revoke-deny.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3345,7 +3690,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-all-computers.jso
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3368,7 +3713,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-row-changed.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3391,7 +3736,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-this-computer.jso
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3414,7 +3759,7 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-single.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3437,7 +3782,7 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-targets.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3497,7 +3842,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3523,7 +3868,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3553,7 +3898,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3574,7 +3919,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3600,7 +3945,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3630,7 +3975,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3681,7 +4026,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-du
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3716,7 +4061,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3739,7 +4084,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3760,7 +4105,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3780,7 +4125,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3806,7 +4151,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3833,7 +4178,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3856,7 +4201,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3879,7 +4224,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3902,7 +4247,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3925,7 +4270,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3948,7 +4293,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3971,7 +4316,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3994,7 +4339,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4020,7 +4365,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4050,7 +4395,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4071,7 +4416,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4097,7 +4442,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4127,7 +4472,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Bu iPhone şu anda o bilgisayarı kontrol edemiyor. · mbp: Durumu bilinmiyor
+  mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Geri almak
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4449,7 +4794,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp henüz yanıt vermedi
   [As written] Send email
   [As written] Sending email to anna@example.com
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Durumu bilinmiyor
+  Laptop: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   studio bilgisayarı için onayınız gerekiyor
   Geri almak
   Onaylamak…
@@ -4473,7 +4818,7 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Durumu bilinmiyor
+  Laptop: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Yeniden izin vermek…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4481,7 +4826,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp henüz yanıt vermedi
   [As written] Send email
   [As written] Sending email to anna@example.com
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
   studio bilgisayarı için onayınız gerekiyor
   Geri almak
   Onaylamak…
@@ -4500,14 +4845,14 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to press@example.com.
   İzin verilmedi
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Mini: Durumu bilinmiyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Mini: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Yeniden izin vermek…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
   Yeniden izin vermek…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4515,7 +4860,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp henüz yanıt vermedi
   [As written] Send email
   [As written] Sending email to anna@example.com
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
   studio bilgisayarı için onayınız gerekiyor
   Geri almak
   Onaylamak…
@@ -4534,14 +4879,14 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to press@example.com.
   İzin verilmedi
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Mini: Durumu bilinmiyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Mini: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Yeniden izin vermek…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
-  O bilgisayar bu iPhone ile eşleştirilmemiş. · Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor
+  Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
   Yeniden izin vermek…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4969,6 +5314,511 @@ Recorded permissions · permissions-went-back-v1/two-restores.json
   [As written] sending email to anyone
   studio
   Geri almak
+
+Recorded history · answer-history-v1/deleted.json
+  Geçmiş
+  <day of 1800028800000>
+  <at 1800028800000>
+  Geçmiş silindi
+  Silindi
+  Zoe's phone
+  Cevaplanan istek
+  Geçmiş silindi
+  studio bilgisayarında
+  Cevabınız
+  Silindi
+  Ne zaman
+  <at 1800028800000>
+  Cihaz
+  Zoe's phone
+  Kimlik doğrulaması
+  Doğrulandı
+
+Recorded history · answer-history-v1/empty.json
+  Geçmiş
+  Burada henüz bir şey yok. Bir isteği cevapladığınızda burada görünür.
+
+Recorded history · answer-history-v1/given.json
+  Geçmiş
+  <day of 1799827205000>
+  <at 1799827205000>
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
+  İzinler sayfasında
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
+  studio bilgisayarında
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827205000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: okuma izni. Marble için, Studio bilgisayarında.
+  Marble
+  Her zaman için izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Gmail: okuma izni. Marble için, Studio bilgisayarında.
+  studio bilgisayarında
+  Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827205000>
+  Cihaz
+  Zoe's phone
+  Marble adlı Fonsonun izinleri
+  <day of 1799827204000>
+  <at 1799827204000>
+  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
+  Cedar
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827204000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
+  Cedar
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827203000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: okuma izni. Marble için, Studio bilgisayarında.
+  Marble
+  Her zaman için izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  mail-1: okuma izni. Marble için, Studio bilgisayarında.
+  studio bilgisayarında
+  Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827202000>
+  Cihaz
+  Zoe's phone
+  Marble adlı Fonsonun izinleri
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 Fonso için 2 izin, Studio bilgisayarında
+  Cedar ve Marble
+  Her zaman için izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  2 Fonso için 2 izin, Studio bilgisayarında
+  studio bilgisayarında
+  Cedar ve Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827201000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  Cedar adlı Fonsonun izinleri
+  Marble adlı Fonsonun izinleri
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
+  Cedar
+  Her zaman için izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827200000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Cedar adlı Fonsonun izinleri
+
+Recorded history · answer-history-v1/members.json
+  Geçmiş
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 Fonso için 2 izin, 2 bilgisayarda
+  [As written] Credential Vault
+  Cedar ve Marble için
+  İzin verilmedi
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Allow this access?
+  [As written] Credential Vault
+  studio bilgisayarında
+  Cedar ve Marble için
+  Cevabınız
+  İzin verilmedi
+  Ne zaman
+  <at 1799845200000>
+  Cihaz
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Send an email
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Send an email
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799841600000>
+  Cihaz
+  Zoe's phone
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Install Garden Planner
+  Cedar
+  [As written] Allowed
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Install Garden Planner
+  Cedar, studio bilgisayarında sordu
+  [As written] Garden beds
+  [As written] Garden Club
+  Cevabınız
+  [As written] Allowed
+  Ne zaman
+  <at 1799838000000>
+  Cihaz
+  Zoe's phone
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Publish the garden plan?
+  Cedar
+  [As written] Allowed once
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Publish the garden plan?
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799834400000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Kaydedilirken kısaltıldı.
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open the weather page?
+  Cedar
+  [As written] Allowed once
+  Zoe's old phone, artık eşleştirilmiş değil
+  Cevaplanan istek
+  [As written] Open the weather page?
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  Zoe's old phone, artık eşleştirilmiş değil
+
+Recorded history · answer-history-v1/members.json
+  Geçmiş
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 Fonso için 2 izin, 2 bilgisayarda
+  [As written] Credential Vault
+  Cedar ve Marble için
+  İzin verilmedi
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Allow this access?
+  [As written] Credential Vault
+  studio bilgisayarında
+  Cedar ve Marble için
+  Cevabınız
+  İzin verilmedi
+  Ne zaman
+  <at 1799845200000>
+  Cihaz
+  Zoe's phone
+
+Recorded history · answer-history-v1/pages.json
+  Geçmiş
+  <day of 1800010800000>
+  <at 1800010800000>
+  Gizli bilgi “weather-key”, yalnızca şuraya gönderilir: api.weather.example/v1. Cedar için, 2 bilgisayarda.
+  [As written] Credential Vault
+  Cedar için
+  İzin verilmedi
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Allow this access?
+  [As written] Credential Vault
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  İzin verilmedi
+  Ne zaman
+  <at 1800010800000>
+  Cihaz
+  Zoe's phone
+  <day of 1800007200000>
+  <at 1800007200000>
+  [As written] Run: rm -r old-plans
+  [As written] Quick session
+  [As written] Not allowed
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Session permission
+  [As written] Quick session
+  studio bilgisayarında
+  Cevabınız
+  [As written] Not allowed
+  Ne zaman
+  <at 1800007200000>
+  Cihaz
+  Zoe's phone
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Marble, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Always allowed
+  Ne zaman
+  <at 1800003600000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Marble adlı Fonsonun izinleri
+  <day of 1799928000000>
+  <at 1799928000000>
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  [As written] Allowed once
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  studio bilgisayarında
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799928000000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+
+Recorded history · answer-history-v1/pages.json
+  Geçmiş
+  <day of 1799924400000>
+  <at 1799924400000>
+  2 kayıtlı gizli bilgiyi kullanmak
+  Cedar
+  Kısmen izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Secret use approval
+  Cedar, studio bilgisayarında sordu
+  İzin verildi
+  İzin verilmedi
+  Cevabınız
+  Kısmen izin verildi
+  Ne zaman
+  <at 1799924400000>
+  Cihaz
+  Zoe's phone
+  Cedar adlı Fonsonun izinleri
+  <day of 1799917200000>
+  <at 1799917200000>
+  [As written] Send email with Gmail
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Send email with Gmail
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799917200000>
+  Cihaz
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Open the garden forum?
+  Birch
+  [As written] Not allowed
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Open the garden forum?
+  Birch, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Not allowed
+  Ne zaman
+  <at 1799841600000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799838000000>
+  <at 1799838000000>
+  Bir komutu korumalı alanın dışında çalıştırmak
+  Cedar için çalışan yardımcı ajan
+  Bir kez izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Run one command outside the sandbox?
+  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799838000000>
+  Cihaz
+  Zoe's phone
+
+Recorded history · answer-history-v1/pages.json
+  Geçmiş
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open your seed orders?
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Open your seed orders?
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Allowed once
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  Zoe's phone
+  Kimlik doğrulaması
+  Doğrulandı
+
+Recorded history · answer-history-v1/pages.json
+  Geçmiş
+  <day of 1799920800000>
+  <at 1799920800000>
+  [As written] Change /Users/zoe/taxes
+  Cedar için çalışan yardımcı ajan
+  [As written] Not allowed
+  Cedar tarafından
+  Cevaplanan istek
+  [As written] Worker permission
+  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  Cedar adlı Fonsonun cevabı
+  [As written] Not allowed
+  Ne zaman
+  <at 1799920800000>
+  Cihaz
+  Cedar
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Read /Users/zoe/garden/beds.csv
+  Cedar için çalışan yardımcı ajan
+  [As written] Allowed once
+  Cedar tarafından
+  Cevaplanan istek
+  [As written] Worker permission
+  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  Cedar adlı Fonsonun cevabı
+  [As written] Allowed once
+  Ne zaman
+  <at 1799834400000>
+  Cihaz
+  Cedar
+
+Recorded history · answer-history-v1/pages.json
+  Geçmiş
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Marble, studio bilgisayarında sordu
+  Cevabınız
+  [As written] Always allowed
+  Ne zaman
+  <at 1800003600000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Marble adlı Fonsonun izinleri
+
+Recorded history · answer-history-v1/removed.json
+  Geçmiş
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  studio bilgisayarında
+  Cevabınız
+  [As written] Removed
+  Ne zaman
+  <at 1799838000000>
+  Cihaz
+  Zoe's phone
+  Kimlik doğrulaması
+  Doğrulandı
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  studio bilgisayarında, Cedar için
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799834400000>
+  Cihaz
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Revoked · Send email from this account
+  studio bilgisayarında, Cedar için
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  Zoe's phone
 
 Recorded history · answer-history-v1-0.86.0/deleted.json
   Geçmiş
@@ -6487,511 +7337,6 @@ Recorded history · answer-history-v1-0.92.0/removed.json
   Cihaz
   Zoe's phone
 
-Recorded history · answer-history-v1-pretag/deleted.json
-  Geçmiş
-  <day of 1800028800000>
-  <at 1800028800000>
-  Geçmiş silindi
-  Silindi
-  Zoe's phone
-  Cevaplanan istek
-  Geçmiş silindi
-  studio bilgisayarında
-  Cevabınız
-  Silindi
-  Ne zaman
-  <at 1800028800000>
-  Cihaz
-  Zoe's phone
-  Kimlik doğrulaması
-  Doğrulandı
-
-Recorded history · answer-history-v1-pretag/empty.json
-  Geçmiş
-  Burada henüz bir şey yok. Bir isteği cevapladığınızda burada görünür.
-
-Recorded history · answer-history-v1-pretag/given.json
-  Geçmiş
-  <day of 1799827205000>
-  <at 1799827205000>
-  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
-  İzinler sayfasında
-  Yeniden izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
-  studio bilgisayarında
-  Cevabınız
-  Yeniden izin verildi
-  Ne zaman
-  <at 1799827205000>
-  Cihaz
-  Zoe's phone
-  <day of 1799827205000>
-  <at 1799827205000>
-  Gmail: okuma izni. Marble için, Studio bilgisayarında.
-  Marble
-  Her zaman için izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  Gmail: okuma izni. Marble için, Studio bilgisayarında.
-  studio bilgisayarında
-  Marble için
-  Cevabınız
-  Her zaman için izin verildi
-  Ne zaman
-  <at 1799827205000>
-  Cihaz
-  Zoe's phone
-  Marble adlı Fonsonun izinleri
-  <day of 1799827204000>
-  <at 1799827204000>
-  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
-  Cedar
-  Yeniden izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
-  studio bilgisayarında
-  Cedar için
-  Cevabınız
-  Yeniden izin verildi
-  Ne zaman
-  <at 1799827204000>
-  Cihaz
-  Zoe's phone
-  <day of 1799827203000>
-  <at 1799827203000>
-  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
-  Cedar
-  Yeniden izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
-  studio bilgisayarında
-  Cedar için
-  Cevabınız
-  Yeniden izin verildi
-  Ne zaman
-  <at 1799827203000>
-  Cihaz
-  Zoe's phone
-  <day of 1799827202000>
-  <at 1799827202000>
-  mail-1: okuma izni. Marble için, Studio bilgisayarında.
-  Marble
-  Her zaman için izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  mail-1: okuma izni. Marble için, Studio bilgisayarında.
-  studio bilgisayarında
-  Marble için
-  Cevabınız
-  Her zaman için izin verildi
-  Ne zaman
-  <at 1799827202000>
-  Cihaz
-  Zoe's phone
-  Marble adlı Fonsonun izinleri
-  <day of 1799827201000>
-  <at 1799827201000>
-  2 Fonso için 2 izin, Studio bilgisayarında
-  Cedar ve Marble
-  Her zaman için izin verildi
-  bu uygulamanın tanımadığı bir cihaz
-  Cevaplanan istek
-  2 Fonso için 2 izin, Studio bilgisayarında
-  studio bilgisayarında
-  Cedar ve Marble için
-  Cevabınız
-  Her zaman için izin verildi
-  Ne zaman
-  <at 1799827201000>
-  Cihaz
-  Bu uygulamanın tanımadığı bir cihaz
-  Cedar adlı Fonsonun izinleri
-  Marble adlı Fonsonun izinleri
-  <day of 1799827200000>
-  <at 1799827200000>
-  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
-  Cedar
-  Her zaman için izin verildi
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
-  studio bilgisayarında
-  Cedar için
-  Cevabınız
-  Her zaman için izin verildi
-  Ne zaman
-  <at 1799827200000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-  Cedar adlı Fonsonun izinleri
-
-Recorded history · answer-history-v1-pretag/members.json
-  Geçmiş
-  <day of 1799845200000>
-  <at 1799845200000>
-  2 Fonso için 2 izin, 2 bilgisayarda
-  [As written] Credential Vault
-  Cedar ve Marble için
-  İzin verilmedi
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Allow this access?
-  [As written] Credential Vault
-  studio bilgisayarında
-  Cedar ve Marble için
-  Cevabınız
-  İzin verilmedi
-  Ne zaman
-  <at 1799845200000>
-  Cihaz
-  Zoe's phone
-  <day of 1799841600000>
-  <at 1799841600000>
-  [As written] Send an email
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Send an email
-  Cedar, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799841600000>
-  Cihaz
-  Zoe's phone
-  <day of 1799838000000>
-  <at 1799838000000>
-  [As written] Install Garden Planner
-  Cedar
-  [As written] Allowed
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Install Garden Planner
-  Cedar, studio bilgisayarında sordu
-  [As written] Garden beds
-  [As written] Garden Club
-  Cevabınız
-  [As written] Allowed
-  Ne zaman
-  <at 1799838000000>
-  Cihaz
-  Zoe's phone
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Publish the garden plan?
-  Cedar
-  [As written] Allowed once
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  [As written] Publish the garden plan?
-  Cedar, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799834400000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-  Kaydedilirken kısaltıldı.
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Open the weather page?
-  Cedar
-  [As written] Allowed once
-  Zoe's old phone, artık eşleştirilmiş değil
-  Cevaplanan istek
-  [As written] Open the weather page?
-  Cedar, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799830800000>
-  Cihaz
-  Zoe's old phone, artık eşleştirilmiş değil
-
-Recorded history · answer-history-v1-pretag/members.json
-  Geçmiş
-  <day of 1799845200000>
-  <at 1799845200000>
-  2 Fonso için 2 izin, 2 bilgisayarda
-  [As written] Credential Vault
-  Cedar ve Marble için
-  İzin verilmedi
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Allow this access?
-  [As written] Credential Vault
-  studio bilgisayarında
-  Cedar ve Marble için
-  Cevabınız
-  İzin verilmedi
-  Ne zaman
-  <at 1799845200000>
-  Cihaz
-  Zoe's phone
-
-Recorded history · answer-history-v1-pretag/pages.json
-  Geçmiş
-  <day of 1800010800000>
-  <at 1800010800000>
-  Gizli bilgi “weather-key”, yalnızca şuraya gönderilir: api.weather.example/v1. Cedar için, 2 bilgisayarda.
-  [As written] Credential Vault
-  Cedar için
-  İzin verilmedi
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Allow this access?
-  [As written] Credential Vault
-  studio bilgisayarında
-  Cedar için
-  Cevabınız
-  İzin verilmedi
-  Ne zaman
-  <at 1800010800000>
-  Cihaz
-  Zoe's phone
-  <day of 1800007200000>
-  <at 1800007200000>
-  [As written] Run: rm -r old-plans
-  [As written] Quick session
-  [As written] Not allowed
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Session permission
-  [As written] Quick session
-  studio bilgisayarında
-  Cevabınız
-  [As written] Not allowed
-  Ne zaman
-  <at 1800007200000>
-  Cihaz
-  Zoe's phone
-  <day of 1800003600000>
-  <at 1800003600000>
-  [As written] Change /Users/zoe/garden/plan.md
-  Marble
-  [As written] Always allowed
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  [As written] Fonso permission
-  Marble, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Always allowed
-  Ne zaman
-  <at 1800003600000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-  Marble adlı Fonsonun izinleri
-  <day of 1799928000000>
-  <at 1799928000000>
-  [As written] Change the planting board
-  [As written] Laptop · Marble
-  [As written] Allowed once
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  [As written] Change the planting board
-  [As written] Laptop · Marble
-  studio bilgisayarında
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799928000000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-
-Recorded history · answer-history-v1-pretag/pages.json
-  Geçmiş
-  <day of 1799924400000>
-  <at 1799924400000>
-  2 kayıtlı gizli bilgiyi kullanmak
-  Cedar
-  Kısmen izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Secret use approval
-  Cedar, studio bilgisayarında sordu
-  İzin verildi
-  İzin verilmedi
-  Cevabınız
-  Kısmen izin verildi
-  Ne zaman
-  <at 1799924400000>
-  Cihaz
-  Zoe's phone
-  Cedar adlı Fonsonun izinleri
-  <day of 1799917200000>
-  <at 1799917200000>
-  [As written] Send email with Gmail
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Send email with Gmail
-  Cedar, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799917200000>
-  Cihaz
-  Zoe's phone
-  <day of 1799841600000>
-  <at 1799841600000>
-  [As written] Open the garden forum?
-  Birch
-  [As written] Not allowed
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  [As written] Open the garden forum?
-  Birch, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Not allowed
-  Ne zaman
-  <at 1799841600000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-  <day of 1799838000000>
-  <at 1799838000000>
-  Bir komutu korumalı alanın dışında çalıştırmak
-  Cedar için çalışan yardımcı ajan
-  Bir kez izin verildi
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Run one command outside the sandbox?
-  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
-  Cevabınız
-  Bir kez izin verildi
-  Ne zaman
-  <at 1799838000000>
-  Cihaz
-  Zoe's phone
-
-Recorded history · answer-history-v1-pretag/pages.json
-  Geçmiş
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Open your seed orders?
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Open your seed orders?
-  Cedar, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Allowed once
-  Ne zaman
-  <at 1799830800000>
-  Cihaz
-  Zoe's phone
-  Kimlik doğrulaması
-  Doğrulandı
-
-Recorded history · answer-history-v1-pretag/pages.json
-  Geçmiş
-  <day of 1799920800000>
-  <at 1799920800000>
-  [As written] Change /Users/zoe/taxes
-  Cedar için çalışan yardımcı ajan
-  [As written] Not allowed
-  Cedar tarafından
-  Cevaplanan istek
-  [As written] Worker permission
-  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
-  Cedar adlı Fonsonun cevabı
-  [As written] Not allowed
-  Ne zaman
-  <at 1799920800000>
-  Cihaz
-  Cedar
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Read /Users/zoe/garden/beds.csv
-  Cedar için çalışan yardımcı ajan
-  [As written] Allowed once
-  Cedar tarafından
-  Cevaplanan istek
-  [As written] Worker permission
-  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
-  Cedar adlı Fonsonun cevabı
-  [As written] Allowed once
-  Ne zaman
-  <at 1799834400000>
-  Cihaz
-  Cedar
-
-Recorded history · answer-history-v1-pretag/pages.json
-  Geçmiş
-  <day of 1800003600000>
-  <at 1800003600000>
-  [As written] Change /Users/zoe/garden/plan.md
-  Marble
-  [As written] Always allowed
-  studio bilgisayarındaki Alfonso
-  Cevaplanan istek
-  [As written] Fonso permission
-  Marble, studio bilgisayarında sordu
-  Cevabınız
-  [As written] Always allowed
-  Ne zaman
-  <at 1800003600000>
-  Cihaz
-  studio bilgisayarındaki Alfonso
-  Marble adlı Fonsonun izinleri
-
-Recorded history · answer-history-v1-pretag/removed.json
-  Geçmiş
-  <day of 1799838000000>
-  <at 1799838000000>
-  [As written] Removed a "Don't allow" · Sending email to example.test
-  [As written] Laptop · Marble
-  [As written] Removed
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Removed a "Don't allow" · Sending email to example.test
-  [As written] Laptop · Marble
-  studio bilgisayarında
-  Cevabınız
-  [As written] Removed
-  Ne zaman
-  <at 1799838000000>
-  Cihaz
-  Zoe's phone
-  Kimlik doğrulaması
-  Doğrulandı
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Revoked · use weather-key on api.weather.example/v1
-  Cedar
-  [As written] Revoked
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Revoked · use weather-key on api.weather.example/v1
-  studio bilgisayarında, Cedar için
-  Cevabınız
-  [As written] Revoked
-  Ne zaman
-  <at 1799834400000>
-  Cihaz
-  Zoe's phone
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Revoked · Send email from this account
-  Cedar
-  [As written] Revoked
-  Zoe's phone
-  Cevaplanan istek
-  [As written] Revoked · Send email from this account
-  studio bilgisayarında, Cedar için
-  Cevabınız
-  [As written] Revoked
-  Ne zaman
-  <at 1799830800000>
-  Cihaz
-  Zoe's phone
-
 Recorded history · answer-history-words-v1/deleted.json
   Geçmiş
   <day of 1799827200000>
@@ -7755,7 +8100,7 @@ Recorded history · answer-history-words-v1/saved-answers.json
   Cihaz
   Bu uygulamanın tanımadığı bir cihaz
 
-Recorded history · answer-history-words-v1-pretag/deleted.json
+Recorded history · answer-history-words-v1-0.98.0/deleted.json
   Geçmiş
   <day of 1799827200000>
   <at 1799827200000>
@@ -7774,7 +8119,7 @@ Recorded history · answer-history-words-v1-pretag/deleted.json
   Kimlik doğrulaması
   Doğrulandı
 
-Recorded history · answer-history-words-v1-pretag/lifted.json
+Recorded history · answer-history-words-v1-0.98.0/lifted.json
   Geçmiş
   <day of 1799827205000>
   <at 1799827205000>
@@ -7893,7 +8238,7 @@ Recorded history · answer-history-words-v1-pretag/lifted.json
   studio bilgisayarındaki Alfonso
   Cedar adlı Fonsonun izinleri
 
-Recorded history · answer-history-words-v1-pretag/permission-requests.json
+Recorded history · answer-history-words-v1-0.98.0/permission-requests.json
   Geçmiş
   <day of 1799874000000>
   <at 1799874000000>
@@ -8093,7 +8438,7 @@ Recorded history · answer-history-words-v1-pretag/permission-requests.json
   Cihaz
   studio bilgisayarındaki Alfonso
 
-Recorded history · answer-history-words-v1-pretag/removed.json
+Recorded history · answer-history-words-v1-0.98.0/removed.json
   Geçmiş
   <day of 1799838000000>
   <at 1799838000000>
@@ -8144,7 +8489,7 @@ Recorded history · answer-history-words-v1-pretag/removed.json
   Cihaz
   Zoe's phone
 
-Recorded history · answer-history-words-v1-pretag/reported.json
+Recorded history · answer-history-words-v1-0.98.0/reported.json
   Geçmiş
   <day of 1799827208000>
   <at 1799827208000>
@@ -8289,7 +8634,7 @@ Recorded history · answer-history-words-v1-pretag/reported.json
   Cihaz
   Zoe's phone
 
-Recorded history · answer-history-words-v1-pretag/saved-answers.json
+Recorded history · answer-history-words-v1-0.98.0/saved-answers.json
   Geçmiş
   <day of 1799827200016>
   <at 1799827200016>
@@ -8548,6 +8893,819 @@ Recorded history · answer-history-words-v1-pretag/saved-answers.json
   <at 1799827200000>
   Cihaz
   Bu uygulamanın tanımadığı bir cihaz
+
+Recorded history · answer-history-words-v1-0.99.0/deleted.json
+  Geçmiş
+  <day of 1799827200000>
+  <at 1799827200000>
+  Geçmiş silindi
+  Silindi
+  Zoe's phone
+  Cevaplanan istek
+  Geçmiş silindi
+  studio bilgisayarında
+  Cevabınız
+  Silindi
+  Ne zaman
+  <at 1799827200000>
+  Cihaz
+  Zoe's phone
+  Kimlik doğrulaması
+  Doğrulandı
+
+Recorded history · answer-history-words-v1-0.99.0/lifted.json
+  Geçmiş
+  <day of 1799827205000>
+  <at 1799827205000>
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
+  İzinler sayfasında
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Her Fonso · Garden Mail
+  studio bilgisayarında
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827205000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: okuma izni. Marble için, Studio bilgisayarında.
+  Marble
+  Her zaman için izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Gmail: okuma izni. Marble için, Studio bilgisayarında.
+  studio bilgisayarında
+  Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827205000>
+  Cihaz
+  Zoe's phone
+  Marble adlı Fonsonun izinleri
+  <day of 1799827204000>
+  <at 1799827204000>
+  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
+  Cedar
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda 2 “İzin verme” kuralı geri alındı · Cedar · Gmail
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827204000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
+  Cedar
+  Yeniden izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  Tüm bilgisayarlarda bir “İzin verme” kuralı geri alındı · Cedar · Gmail
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Yeniden izin verildi
+  Ne zaman
+  <at 1799827203000>
+  Cihaz
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: okuma izni. Marble için, Studio bilgisayarında.
+  Marble
+  Her zaman için izin verildi
+  Zoe's phone
+  Cevaplanan istek
+  mail-1: okuma izni. Marble için, Studio bilgisayarında.
+  studio bilgisayarında
+  Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827202000>
+  Cihaz
+  Zoe's phone
+  Marble adlı Fonsonun izinleri
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 Fonso için 2 izin, Studio bilgisayarında
+  Cedar ve Marble
+  Her zaman için izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  2 Fonso için 2 izin, Studio bilgisayarında
+  studio bilgisayarında
+  Cedar ve Marble için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827201000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  Cedar adlı Fonsonun izinleri
+  Marble adlı Fonsonun izinleri
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
+  Cedar
+  Her zaman için izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  Gmail: okuma izni. Cedar için, Studio bilgisayarında.
+  studio bilgisayarında
+  Cedar için
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827200000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Cedar adlı Fonsonun izinleri
+
+Recorded history · answer-history-words-v1-0.99.0/permission-requests.json
+  Geçmiş
+  <day of 1799874000000>
+  <at 1799874000000>
+  [As written] Water the garden
+  Cedar
+  Bu görev için izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Water the garden
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bu görev için izin verildi
+  Ne zaman
+  <at 1799874000000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Cedar adlı Fonsonun izinleri
+  <day of 1799870400000>
+  <at 1799870400000>
+  [As written] Water the garden
+  Cedar
+  Bu çalıştırma için izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Water the garden
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bu çalıştırma için izin verildi
+  Ne zaman
+  <at 1799870400000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799866800000>
+  <at 1799866800000>
+  Şunu okumak: /orchard/inventory
+  Cedar için çalışan yardımcı ajan
+  Bu yardımcı ajanın işi bitene kadar izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Worker permission
+  Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  Cevabınız
+  Bu yardımcı ajanın işi bitene kadar izin verildi
+  Ne zaman
+  <at 1799866800000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  Cedar adlı Fonsonun izinleri
+  <day of 1799863200000>
+  <at 1799863200000>
+  Şunu çalıştırmak: printf 'Orchard\n'…
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799863200000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799859600000>
+  <at 1799859600000>
+  Şunu çalıştırmak: printf 'Orchard\n'
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799859600000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799856000000>
+  <at 1799856000000>
+  Bir dosyayı değiştirmek
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799856000000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799852400000>
+  <at 1799852400000>
+  2 dosya veya klasörü değiştirmek
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799852400000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799848800000>
+  <at 1799848800000>
+  /orchard içindeki 2 dosya veya klasörü değiştirmek
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799848800000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799845200000>
+  <at 1799845200000>
+  Şunu değiştirmek: /orchard/inventory
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799845200000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799841600000>
+  <at 1799841600000>
+  Bir dosyayı okumak
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799841600000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799838000000>
+  <at 1799838000000>
+  2 dosya veya klasörü okumak
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799838000000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799834400000>
+  <at 1799834400000>
+  /orchard içindeki 2 dosya veya klasörü okumak
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799834400000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+  <day of 1799830800000>
+  <at 1799830800000>
+  Şunu okumak: /orchard/inventory
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Fonso permission
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
+
+Recorded history · answer-history-words-v1-0.99.0/removed.json
+  Geçmiş
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  studio bilgisayarında
+  Cevabınız
+  [As written] Removed
+  Ne zaman
+  <at 1799838000000>
+  Cihaz
+  Zoe's phone
+  Kimlik doğrulaması
+  Doğrulandı
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  studio bilgisayarında, Cedar için
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799834400000>
+  Cihaz
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Cevaplanan istek
+  [As written] Revoked · Send email from this account
+  studio bilgisayarında, Cedar için
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-0.99.0/reported.json
+  Geçmiş
+  <day of 1799827208000>
+  <at 1799827208000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  [As written] You
+  [As written] Revoked
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  [As written] You
+  studio bilgisayarında
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799827208000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827207000>
+  <at 1799827207000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  [As written] Revoked
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  studio bilgisayarında
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799827207000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827206000>
+  <at 1799827206000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  kimin cevapladığı bilinmiyor
+  Cevaplanan istek
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  studio bilgisayarında
+  Cevap
+  [As written] Removed
+  Ne zaman
+  <at 1799827206000>
+  Cihaz
+  Bilinmiyor
+  <day of 1799827205000>
+  <at 1799827205000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  studio bilgisayarında
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799827205000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827204000>
+  <at 1799827204000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  studio bilgisayarında
+  Cevabınız
+  [As written] Removed
+  Ne zaman
+  <at 1799827204000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827203000>
+  <at 1799827203000>
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  Kimin sorduğu bilinmiyor
+  [As written] Revoked
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  studio bilgisayarında
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799827203000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827202000>
+  <at 1799827202000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  studio bilgisayarında
+  Cevabınız
+  [As written] Removed
+  Ne zaman
+  <at 1799827202000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827201000>
+  <at 1799827201000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  studio bilgisayarında
+  Cevabınız
+  [As written] Revoked
+  Ne zaman
+  <at 1799827201000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200000>
+  <at 1799827200000>
+  Geri alındı · Hizmet Bağlantıları bölümündeki bir izin
+  Siz
+  Geri alındı
+  Zoe's phone
+  Cevaplanan istek
+  Geri alındı · Hizmet Bağlantıları bölümündeki bir izin
+  Siz
+  studio bilgisayarında
+  Cevabınız
+  Geri alındı
+  Ne zaman
+  <at 1799827200000>
+  Cihaz
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-0.99.0/saved-answers.json
+  Geçmiş
+  <day of 1799827200016>
+  <at 1799827200016>
+  Gizli bilgi “orchard”, yalnızca şuraya gönderilir: example.com. Cedar için, Studio bilgisayarında.
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Gizli bilgi “orchard”, yalnızca şuraya gönderilir: example.com. Cedar için, Studio bilgisayarında.
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200016>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200015>
+  <at 1799827200015>
+  5 izin, Studio bilgisayarında
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  5 izin, Studio bilgisayarında
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200015>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200014>
+  <at 1799827200014>
+  Ayarları değiştirmek: Orchard, Garden
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Ayarları değiştirmek: Orchard, Garden
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200014>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200013>
+  <at 1799827200013>
+  CortexKit hizmetinin ayarlarını değiştirmek
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  CortexKit hizmetinin ayarlarını değiştirmek
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200013>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200012>
+  <at 1799827200012>
+  Orchard bölümünün ayarlarını değiştirmek
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Orchard bölümünün ayarlarını değiştirmek
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200012>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200011>
+  <at 1799827200011>
+  2 kayıtlı gizli bilgiyi kullanmak
+  Kimin sorduğu bilinmiyor
+  Kısmen izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  2 kayıtlı gizli bilgiyi kullanmak
+  studio bilgisayarında
+  İzin verildi
+  İzin verilmedi
+  Cevabınız
+  Kısmen izin verildi
+  Ne zaman
+  <at 1799827200011>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200010>
+  <at 1799827200010>
+  “orchard” ile şuraya SSH bağlantısı kurmak: cedar@example.com
+  Kimin sorduğu bilinmiyor
+  Her zaman için izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  “orchard” ile şuraya SSH bağlantısı kurmak: cedar@example.com
+  studio bilgisayarında
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827200010>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200009>
+  <at 1799827200009>
+  “orchard” parolasını sudo için kullanmak
+  Kimin sorduğu bilinmiyor
+  Bir günlüğüne izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  “orchard” parolasını sudo için kullanmak
+  studio bilgisayarında
+  Cevabınız
+  Bir günlüğüne izin verildi
+  Ne zaman
+  <at 1799827200009>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200008>
+  <at 1799827200008>
+  “orchard” ile şurada oturum açmak: example.com
+  Kimin sorduğu bilinmiyor
+  Bir saatliğine izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  “orchard” ile şurada oturum açmak: example.com
+  studio bilgisayarında
+  Cevabınız
+  Bir saatliğine izin verildi
+  Ne zaman
+  <at 1799827200008>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200007>
+  <at 1799827200007>
+  “orchard” gizli bilgisini şunun için kullanmak: example.com
+  Kimin sorduğu bilinmiyor
+  Bir kez izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  “orchard” gizli bilgisini şunun için kullanmak: example.com
+  studio bilgisayarında
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799827200007>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200006>
+  <at 1799827200006>
+  [As written] Let Garden access /orchard
+  Kimin sorduğu bilinmiyor
+  [As written] Not allowed
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] macOS permission
+  studio bilgisayarında
+  Cevabınız
+  [As written] Not allowed
+  Ne zaman
+  <at 1799827200006>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200005>
+  <at 1799827200005>
+  Studio bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Studio bilgisayarı için geçiş anahtarlı kurtarma dosyası oluşturmak
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200005>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200004>
+  <at 1799827200004>
+  “orchard” programına kasaya daha fazla erişim vermek
+  Kimin sorduğu bilinmiyor
+  İzin verilmedi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  “orchard” programına kasaya daha fazla erişim vermek
+  studio bilgisayarında
+  Cevabınız
+  İzin verilmedi
+  Ne zaman
+  <at 1799827200004>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200003>
+  <at 1799827200003>
+  Yeni “orchard” programının kasayı kullanmasını sağlamak
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Yeni “orchard” programının kasayı kullanmasını sağlamak
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200003>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200002>
+  <at 1799827200002>
+  “garden v2” otomasyonunu yüklemek
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Install Garden?
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200002>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200001>
+  <at 1799827200001>
+  orchard v2 paketini yüklemek
+  Kimin sorduğu bilinmiyor
+  İzin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  [As written] Install Orchard?
+  studio bilgisayarında
+  Cevabınız
+  İzin verildi
+  Ne zaman
+  <at 1799827200001>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+  <day of 1799827200000>
+  <at 1799827200000>
+  Bir komutu korumalı alanın dışında çalıştırmak
+  Kimin sorduğu bilinmiyor
+  Her zaman için izin verildi
+  bu uygulamanın tanımadığı bir cihaz
+  Cevaplanan istek
+  Bir komutu korumalı alanın dışında çalıştırmak
+  studio bilgisayarında
+  Cevabınız
+  Her zaman için izin verildi
+  Ne zaman
+  <at 1799827200000>
+  Cihaz
+  Bu uygulamanın tanımadığı bir cihaz
+
+Recorded history · answer-history-words-v1-0.99.0/warned.json
+  Geçmiş
+  <day of 1799830800000>
+  <at 1799830800000>
+  watering-plan v2 paketini yüklemek
+  Cedar
+  Bir kez izin verildi
+  studio bilgisayarındaki Alfonso
+  Cevaplanan istek
+  [As written] Update the watering plan?
+  Cedar, studio bilgisayarında sordu
+  Cevabınız
+  Bir kez izin verildi
+  Ne zaman
+  <at 1799830800000>
+  Cihaz
+  studio bilgisayarındaki Alfonso
 
 Recorded history · approvals-history-removals-v1/ability-reduced.json
   Geçmiş

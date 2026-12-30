@@ -1,0 +1,258 @@
+[saved]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example  [Quitar]
+  old.example  [Quitar]
+Añadir un sitio web…
+Guardar sitios web: Some(NothingChanged); None
+Solo en accounts.example
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar…
+
+[another website]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example  [Quitar]
+  new.example  [Quitar]
+Añadir un sitio web…
+Los Fonsos piden permiso antes de usar este acceso en un sitio nuevo.
+Los Fonsos ya no pueden usar este acceso en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Guardar sitios web: None; None
+Ya no se aplica a ningún sitio
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar…
+
+[a port]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example  [Quitar]
+  new.example:8443  [Quitar]
+    No incluyas el puerto en la dirección de este inicio de sesión.
+Añadir un sitio web…
+Guardar sitios web: Some(SomethingWrong); None
+Ya no se aplica a ningún sitio
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar…
+
+[one website less on this computer only]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Los Fonsos ya no pueden usar este acceso en los sitios que has quitado.
+Guardar sitios web: None; None
+Ya no se aplica a ningún sitio
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar…
+
+[no answer]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Los Fonsos ya no pueden usar este acceso en los sitios que has quitado.
+Guardar sitios web: None; Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+Ya no se aplica a ningún sitio
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar…
+
+[waiting for a replacement]
+Editar private-example
+Cambiando… En espera de Laptop.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(WaitsForAnotherComputer); None
+  Cambiando… En espera de Laptop.
+Contraseña: Guardada. La contraseña nunca se muestra.
+
+[replacement]
+Editar private-example
+Editar…
+Laptop aún tiene la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+1 permiso se mantiene y usa la nueva contraseña.
+Cancelar
+Reemplazar contraseña: None; None
+
+[a character that can’t be sent]
+Editar private-example
+Editar…
+Laptop aún tiene la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+1 permiso se mantiene y usa la nueva contraseña.
+La contraseña contiene un carácter que no se puede enviar.
+Cancelar
+Reemplazar contraseña: Some(SomethingWrong); None
+
+[too long]
+Editar private-example
+Editar…
+Laptop aún tiene la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+1 permiso se mantiene y usa la nueva contraseña.
+El valor nuevo es demasiado largo.
+Cancelar
+Reemplazar contraseña: Some(SomethingWrong); None
+
+[changed elsewhere]
+Editar private-example
+Editar…
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+Cancelar
+Reemplazar contraseña: None; Changed
+  Este acceso cambió. Revísalo antes de guardar.
+  El valor nuevo sigue en el campo.
+
+[different versions]
+Editar private-example
+Laptop aún tiene la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(DifferentVersions); None
+  Elige qué copia quieres conservar antes de cambiar este acceso.
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+1 permiso se mantiene y usa la nueva contraseña.
+Cancelar
+Reemplazar contraseña: Some(DifferentVersions); Changed
+  Elige qué copia quieres conservar antes de cambiar este acceso.
+  Este acceso cambió. Revísalo antes de guardar.
+  El valor nuevo sigue en el campo.
+
+[deleted elsewhere]
+Editar private-example
+Este acceso ya no existe.
+Sitios web
+Guardar sitios web: Some(Gone); Missing
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar contraseña: Some(Gone); Missing
+
+[left while saving]
+Editar private-example
+Sitios web
+Guardar sitios web: Some(Ended); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar contraseña: Some(Ended); LeftUnclear
+  No está claro si el cambio se guardó antes de salir.
+
+[no name]
+Editar acceso guardado
+Editar…
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Contraseña: Guardada. La contraseña nunca se muestra.
+Nueva contraseña
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+Cancelar
+Reemplazar contraseña: None; None
+
+[what stays]
+1 permiso se mantiene y usa la nueva contraseña.
+3 permisos se mantienen y usan la nueva contraseña.
+1 automatización se mantiene y usa la nueva contraseña.
+3 automatizaciones se mantienen y usan la nueva contraseña.
+1 permiso y 1 automatización se mantienen y usan la nueva contraseña.
+3 permisos y 3 automatizaciones se mantienen y usan la nueva contraseña.
+Al menos 1 permiso se mantiene y usa la nueva contraseña.
+Al menos 3 permisos se mantienen y usan la nueva contraseña.
+Al menos 1 automatización se mantiene y usa la nueva contraseña.
+Al menos 3 automatizaciones se mantienen y usan la nueva contraseña.
+Al menos 1 permiso y 1 automatización se mantienen y usan la nueva contraseña.
+Al menos 3 permisos y 3 automatizaciones se mantienen y usan la nueva contraseña.
+
+[no changes from this phone]
+Unsupported: La «Bóveda de credenciales» del otro equipo no admite esta solicitud.
+ReadOnly: Este teléfono no puede cambiar los accesos guardados en esta bóveda.
+Elsewhere: Cambia este acceso en el equipo que lo guarda.
+MissingSetup: El equipo Studio aún no está listo para cambiar accesos guardados.
+
+[refused by a named computer]
+last_website: Un acceso guardado necesita al menos un sitio web.
+limit_exceeded: La bóveda no pudo guardar tantos sitios o una dirección tan larga.
+limit_exceeded question_too_long: Añade menos sitios web a la vez.
+secret_multi_host_disabled: Esta bóveda no permite usar un acceso en varios sitios.
+secret_basic_auth_disabled: Esta bóveda no permite el inicio de sesión Basic para este cambio.
+secret_port_unsupported: Esta bóveda no puede guardar un acceso para ese puerto o dirección IP.
+secret_key_unusable placeholder_text: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_key_unusable too_short: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_key_unusable unsendable_character: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_home_elsewhere: Cambia este acceso en el equipo que lo guarda.
+secret_remote_setup_incomplete: El equipo Studio aún no está listo para cambiar accesos guardados.
+sync_not_ready: Studio no puede compartir en este momento los cambios en los accesos guardados.
+sync_update_needed: Esta bóveda no puede leer un cambio hecho en otro equipo.
+sync_update_needed: Actualiza CortexKit en Studio.
+op_version_unsupported: La «Bóveda de credenciales» del otro equipo no admite esta solicitud.
+op_version_unsupported: Actualízala en ese equipo.
+statement_outdated: Actualiza Alfonso en este teléfono antes de volver a intentarlo.
+phone_not_registered: Este teléfono ya no está vinculado con el equipo.
+pairing_unavailable: La bóveda no pudo verificar la vinculación de este teléfono.
+phone_not_attested: Esta versión de Alfonso no puede cambiar accesos guardados desde un teléfono.
+approval_unavailable: La bóveda no pudo obtener la confirmación.
+invalid_params: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+not_known_here: No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+
+[refused by an unnamed computer]
+last_website: Un acceso guardado necesita al menos un sitio web.
+limit_exceeded: La bóveda no pudo guardar tantos sitios o una dirección tan larga.
+limit_exceeded question_too_long: Añade menos sitios web a la vez.
+secret_multi_host_disabled: Esta bóveda no permite usar un acceso en varios sitios.
+secret_basic_auth_disabled: Esta bóveda no permite el inicio de sesión Basic para este cambio.
+secret_port_unsupported: Esta bóveda no puede guardar un acceso para ese puerto o dirección IP.
+secret_key_unusable placeholder_text: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_key_unusable too_short: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_key_unusable unsendable_character: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+secret_home_elsewhere: Cambia este acceso en el equipo que lo guarda.
+secret_remote_setup_incomplete: Ese equipo aún no está listo para cambiar accesos guardados.
+sync_not_ready: Ese equipo no puede compartir en este momento los cambios en los accesos guardados.
+sync_update_needed: Esta bóveda no puede leer un cambio hecho en otro equipo.
+sync_update_needed: Actualiza CortexKit en el equipo donde está la bóveda.
+op_version_unsupported: La «Bóveda de credenciales» del otro equipo no admite esta solicitud.
+op_version_unsupported: Actualízala en ese equipo.
+statement_outdated: Actualiza Alfonso en este teléfono antes de volver a intentarlo.
+phone_not_registered: Este teléfono ya no está vinculado con el equipo.
+pairing_unavailable: La bóveda no pudo verificar la vinculación de este teléfono.
+phone_not_attested: Esta versión de Alfonso no puede cambiar accesos guardados desde un teléfono.
+approval_unavailable: La bóveda no pudo obtener la confirmación.
+invalid_params: «Bóveda de credenciales» no pudo guardar el cambio. No cambió nada. Puedes volver a intentarlo.
+not_known_here: No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.

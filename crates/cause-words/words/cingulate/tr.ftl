@@ -457,6 +457,7 @@ no_arguments = yok
 program_file = Asıl program dosyası
 program_path = Program
 used_by_program_on = { $computer } bilgisayarındaki { $program } programı kullanır
+warning = Uyarı
 what_for = Ne için
 a_permission_in = { $module } bölümündeki bir izin
 about = İlgili öğe

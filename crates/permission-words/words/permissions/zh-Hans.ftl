@@ -12,6 +12,8 @@ comma = { $left }、{ $right }
 
 holder_project = “{ $project }”项目中的所有人
 
+holder_unknown = 未知 Fonso
+
 holder_with_workers = { $name } 及其辅助智能体
 
 holder_with_workers_unknown = 未知 Fonso 及其辅助智能体
@@ -116,6 +118,18 @@ perm_elsewhere_not_known = { WORDS($device, -this-device) }不知道那台电脑
 
 perm_elsewhere_not_paired = 那台电脑未与{ WORDS($device, -this-device) }配对。
 
+perm_elsewhere_not_paired_allowed = { $device ->
+        [iphone] 那台电脑未与{ WORDS($device, -this-device) } 配对。请在那台电脑上撤销。
+        [ipad] 那台电脑未与{ WORDS($device, -this-device) } 配对。请在那台电脑上撤销。
+       *[other] 那台电脑未与{ WORDS($device, -this-device) }配对。请在那台电脑上撤销。
+    }
+
+perm_elsewhere_not_paired_refused = { $device ->
+        [iphone] 那台电脑未与{ WORDS($device, -this-device) } 配对。请在那台电脑上更改。
+        [ipad] 那台电脑未与{ WORDS($device, -this-device) } 配对。请在那台电脑上更改。
+       *[other] 那台电脑未与{ WORDS($device, -this-device) }配对。请在那台电脑上更改。
+    }
+
 perm_elsewhere_not_read = { WORDS($device, -this-device) }目前无法检查那台电脑。
 
 perm_flows = 自动化
@@ -178,7 +192,9 @@ perm_not_known = 不清楚这项权限是否已撤销。
 
 perm_not_reached = { $computer } 尚未确认。这项权限在那台电脑上可能仍然有效。
 
-perm_not_revoked = 未能撤销。
+perm_not_revoked = 未能撤销。目前仍然允许。
+
+perm_not_revoked_only = 未能撤销。
 
 perm_not_since = { $time } 之后未再检查
 
@@ -188,7 +204,11 @@ perm_note_from = 它的权限信息截至 { $time }。
 
 perm_note_incomplete = { $computer } 上“{ $service }”的部分权限无法读取。在能够读取之前，这些权限不会生效。
 
-perm_note_not_allowed = 此连接无权查看 { $computer } 上的权限。
+perm_note_not_allowed = { $device ->
+        [iphone] { WORDS($device, -this-device) } 无权查看 { $computer } 上的权限。
+        [ipad] { WORDS($device, -this-device) } 无权查看 { $computer } 上的权限。
+       *[other] { WORDS($device, -this-device) }无权查看 { $computer } 上的权限。
+    }
 
 perm_note_not_kept = { $count ->
    *[other] { $computer } 响应之前，这里会缺少 { NUMBER($count) } 条邮件规则。
@@ -210,6 +230,10 @@ perm_note_silent = { $computer } 没有响应，因此这里没有列出它的�
 
 perm_note_silent_many = 以下电脑未回应，因此此处未列出它们的权限：{ $computers }。
 
+perm_note_starting = { $computer } 仍在启动，因此这里可能缺少它的部分权限。
+
+perm_note_starting_long = { $computer } 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
+
 perm_note_unread = 无法读取“{ $service }”在 { $computer } 上允许了什么。
 
 perm_nothing = 没有任何操作可以不经询问就进行。
@@ -230,9 +254,15 @@ perm_refused = 不允许
 
 perm_removal_unreadable = 无法读取移除的进度。
 
-perm_removed_failed = 已在 { $computer } 上移除。未能确认其他电脑上的移除。
+perm_removed_failed = 已在 { $computer } 上移除。未能确认其他电脑上的移除。请在下方它仍然有效的电脑上移除。
+
+perm_removed_everywhere = 已从所有电脑上移除。
 
 perm_removed_here = 已从 { $computer } 上移除。
+
+perm_removed_not_confirmed = 已在 { $computer } 上移除。未能确认其他电脑上的移除。
+
+perm_removed_only_here = 只在 { $computer } 上移除了。
 
 perm_removing = 已在 { $computer } 上移除。正在其他电脑上移除…
 
@@ -242,13 +272,23 @@ perm_revoke_unreadable = 无法读取撤销的进度。
 
 perm_revoked = 已撤销
 
-perm_revoked_failed = 已在 { $computer } 上撤销。未能确认其他电脑上的撤销。
+perm_revoked_everywhere = 已在所有电脑上撤销。
+
+perm_revoked_everywhere_stopping = 已在所有电脑上撤销。正在停止那些使用了这项权限的工作。
+
+perm_revoked_failed = 已在 { $computer } 上撤销。未能确认其他电脑上的撤销。请在下方这项权限仍然有效的电脑上撤销。
 
 perm_revoked_here = 已在 { $computer } 上撤销。
+
+perm_revoked_not_confirmed = 已在 { $computer } 上撤销。未能确认其他电脑上的撤销。
+
+perm_revoked_only_here = 只在 { $computer } 上撤销了。
 
 perm_revoked_stopping = 已撤销。正在停止使用这项权限的工作。
 
 perm_revoked_stopping_on = 已在 { $computer } 上撤销。正在停止使用这项权限的工作。
+
+perm_revoked_stopping_only_on = 只在 { $computer } 上撤销了。正在停止那些使用了这项权限的工作。
 
 perm_revoking = 正在撤销…
 
@@ -283,6 +323,8 @@ perm_sheet_confirm_yes = { $check_by ->
 }
 
 perm_sheet_goes_away_all = 这条禁止规则会从你的所有电脑上移除。
+
+perm_sheet_goes_away_on = 这条禁止规则会从 { $computers } 上移除。
 
 perm_sheet_not_signed = { WORDS($device, -this-device) }未能签名，因此没有任何更改。请重试。
 
@@ -322,7 +364,7 @@ perm_state_other = 状态不可用
 
 perm_state_pending = 正在移除
 
-perm_state_queued = 等待发送
+perm_state_queued = 等待那台电脑
 
 perm_state_refused = 已拒绝
 

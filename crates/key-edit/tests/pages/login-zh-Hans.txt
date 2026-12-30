@@ -1,0 +1,258 @@
+[saved]
+编辑 private-example
+编辑…
+网站
+  accounts.example  [移除]
+  old.example  [移除]
+添加网站…
+保存网站: Some(NothingChanged); None
+仅限 accounts.example
+密码: 已保存. 密码不会显示。
+替换…
+
+[another website]
+编辑 private-example
+编辑…
+网站
+  accounts.example  [移除]
+  new.example  [移除]
+添加网站…
+Fonso 在新网站上使用此登录信息前会先征求同意。
+Fonso 无法再在你移除的网站上使用此登录信息。其他电脑收到更改后也会停止使用。
+保存网站: None; None
+不再适用于任何网站
+密码: 已保存. 密码不会显示。
+替换…
+
+[a port]
+编辑 private-example
+编辑…
+网站
+  accounts.example  [移除]
+  new.example:8443  [移除]
+    此登录地址中不要包含端口。
+添加网站…
+保存网站: Some(SomethingWrong); None
+不再适用于任何网站
+密码: 已保存. 密码不会显示。
+替换…
+
+[one website less on this computer only]
+编辑 private-example
+编辑…
+网站
+  accounts.example
+添加网站…
+Fonso 无法再在你移除的网站上使用此登录信息。
+保存网站: None; None
+不再适用于任何网站
+密码: 已保存. 密码不会显示。
+替换…
+
+[no answer]
+编辑 private-example
+编辑…
+网站
+  accounts.example
+添加网站…
+Fonso 无法再在你移除的网站上使用此登录信息。
+保存网站: None; Unclear
+  无法确定是否已保存。请检查后再试。
+不再适用于任何网站
+密码: 已保存. 密码不会显示。
+替换…
+
+[waiting for a replacement]
+编辑 private-example
+正在更改…正在等待 Laptop。
+网站
+  accounts.example
+添加网站…
+保存网站: Some(WaitsForAnotherComputer); None
+  正在更改…正在等待 Laptop。
+密码: 已保存. 密码不会显示。
+
+[replacement]
+编辑 private-example
+编辑…
+Laptop 仍保留旧值。
+网站
+  accounts.example
+添加网站…
+保存网站: Some(NotOpen); None
+密码: 已保存. 密码不会显示。
+private-example 的新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+1 项权限会保留并使用新密码。
+取消
+替换密码: None; None
+
+[a character that can’t be sent]
+编辑 private-example
+编辑…
+Laptop 仍保留旧值。
+网站
+  accounts.example
+添加网站…
+保存网站: Some(NotOpen); None
+密码: 已保存. 密码不会显示。
+private-example 的新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+1 项权限会保留并使用新密码。
+密码包含无法发送的字符。
+取消
+替换密码: Some(SomethingWrong); None
+
+[too long]
+编辑 private-example
+编辑…
+Laptop 仍保留旧值。
+网站
+  accounts.example
+添加网站…
+保存网站: Some(NotOpen); None
+密码: 已保存. 密码不会显示。
+private-example 的新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+1 项权限会保留并使用新密码。
+输入的内容过长。
+取消
+替换密码: Some(SomethingWrong); None
+
+[changed elsewhere]
+编辑 private-example
+编辑…
+网站
+  accounts.example
+添加网站…
+保存网站: Some(NotOpen); None
+密码: 已保存. 密码不会显示。
+private-example 的新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+取消
+替换密码: None; Changed
+  此登录信息已更改。请检查后再保存。
+  新值仍保留在输入框中。
+
+[different versions]
+编辑 private-example
+Laptop 仍保留旧值。
+网站
+  accounts.example
+添加网站…
+保存网站: Some(DifferentVersions); None
+  请先选择要保留的副本，再更改此登录信息。
+密码: 已保存. 密码不会显示。
+private-example 的新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+1 项权限会保留并使用新密码。
+取消
+替换密码: Some(DifferentVersions); Changed
+  请先选择要保留的副本，再更改此登录信息。
+  此登录信息已更改。请检查后再保存。
+  新值仍保留在输入框中。
+
+[deleted elsewhere]
+编辑 private-example
+此登录信息已不存在。
+网站
+保存网站: Some(Gone); Missing
+密码: 已保存. 密码不会显示。
+替换密码: Some(Gone); Missing
+
+[left while saving]
+编辑 private-example
+网站
+保存网站: Some(Ended); None
+密码: 已保存. 密码不会显示。
+替换密码: Some(Ended); LeftUnclear
+  无法确定你离开页面之前是否已保存。
+
+[no name]
+编辑登录信息
+编辑…
+网站
+  accounts.example
+添加网站…
+保存网站: Some(NotOpen); None
+密码: 已保存. 密码不会显示。
+新密码
+新密码: ••••••••
+新值会在你的所有电脑上替换旧值。
+取消
+替换密码: None; None
+
+[what stays]
+1 项权限会保留并使用新密码。
+3 项权限会保留并使用新密码。
+1 项自动化会保留并使用新密码。
+3 项自动化会保留并使用新密码。
+1 项权限和 1 项自动化会保留并使用新密码。
+3 项权限和 3 项自动化会保留并使用新密码。
+至少有 1 项权限会保留并使用新密码。
+至少有 3 项权限会保留并使用新密码。
+至少有 1 项自动化会保留并使用新密码。
+至少有 3 项自动化会保留并使用新密码。
+至少有 1 项权限和 1 项自动化会保留并使用新密码。
+至少有 3 项权限和 3 项自动化会保留并使用新密码。
+
+[no changes from this phone]
+Unsupported: 另一台电脑上的“凭据保险库”不支持这个请求。
+ReadOnly: 此手机无法更改这个保险库中的登录信息。
+Elsewhere: 请在保管此登录信息的电脑上更改。
+MissingSetup: Studio 尚未准备好更改已保存的登录信息。
+
+[refused by a named computer]
+last_website: 登录信息至少需要一个网站。
+limit_exceeded: 保险库无法保存这么多网站或这么长的地址。
+limit_exceeded question_too_long: 请减少一次添加的网站数量。
+secret_multi_host_disabled: 这个保险库不允许在多个网站使用同一登录信息。
+secret_basic_auth_disabled: 这个保险库不允许在本次更改中使用 Basic 登录。
+secret_port_unsupported: 这个保险库无法为该端口或 IP 地址保存登录信息。
+secret_key_unusable placeholder_text: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_key_unusable too_short: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_key_unusable unsendable_character: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_home_elsewhere: 请在保管此登录信息的电脑上更改。
+secret_remote_setup_incomplete: Studio 尚未准备好更改已保存的登录信息。
+sync_not_ready: Studio 目前无法共享对已保存登录信息的更改。
+sync_update_needed: 这个保险库读不了在另一台电脑上做的一项更改。
+sync_update_needed: 请更新 Studio 上的 CortexKit。
+op_version_unsupported: 另一台电脑上的“凭据保险库”不支持这个请求。
+op_version_unsupported: 请在那台电脑上更新它。
+statement_outdated: 请更新此手机上的 Alfonso，然后重试。
+phone_not_registered: 此手机已不再与电脑配对。
+pairing_unavailable: 保险库无法验证此手机的配对。
+phone_not_attested: 此版本的 Alfonso 无法通过手机更改登录信息。
+approval_unavailable: 保险库没有得到确认。
+invalid_params: “凭据保险库”未能保存。没有任何更改。你可以重试。
+not_known_here: 无法确定是否已保存。请检查后再试。
+
+[refused by an unnamed computer]
+last_website: 登录信息至少需要一个网站。
+limit_exceeded: 保险库无法保存这么多网站或这么长的地址。
+limit_exceeded question_too_long: 请减少一次添加的网站数量。
+secret_multi_host_disabled: 这个保险库不允许在多个网站使用同一登录信息。
+secret_basic_auth_disabled: 这个保险库不允许在本次更改中使用 Basic 登录。
+secret_port_unsupported: 这个保险库无法为该端口或 IP 地址保存登录信息。
+secret_key_unusable placeholder_text: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_key_unusable too_short: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_key_unusable unsendable_character: “凭据保险库”未能保存。没有任何更改。你可以重试。
+secret_home_elsewhere: 请在保管此登录信息的电脑上更改。
+secret_remote_setup_incomplete: 那台电脑尚未准备好更改已保存的登录信息。
+sync_not_ready: 那台电脑目前无法共享对已保存登录信息的更改。
+sync_update_needed: 这个保险库读不了在另一台电脑上做的一项更改。
+sync_update_needed: 请更新保险库所在电脑上的 CortexKit。
+op_version_unsupported: 另一台电脑上的“凭据保险库”不支持这个请求。
+op_version_unsupported: 请在那台电脑上更新它。
+statement_outdated: 请更新此手机上的 Alfonso，然后重试。
+phone_not_registered: 此手机已不再与电脑配对。
+pairing_unavailable: 保险库无法验证此手机的配对。
+phone_not_attested: 此版本的 Alfonso 无法通过手机更改登录信息。
+approval_unavailable: 保险库没有得到确认。
+invalid_params: “凭据保险库”未能保存。没有任何更改。你可以重试。
+not_known_here: 无法确定是否已保存。请检查后再试。

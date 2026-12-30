@@ -12,6 +12,7 @@ bf8739d535539651d9983693e8854d4d043f3d4772b342d030d8ddc38438feb2  permission-ide
 398192c6580c895a1ccec0bfb289c1d2fc4260b2244ab4116594c40df201cfe0  permission-identity-plexus-0.1.14/shared-always-allow-v1/permissions-list.json
 8b579c48c91fb48fff032e6d241f1a78ce9996eef365c47fd869f85f7426a2a3  permission-identity-plexus-0.1.14/shared-dont-allow-v1/permissions-list.json
 302ef43e4789bf0106bb47e5195d6023436326c5c383e39f5b6d33b53bbfb81a  permission-rows-v1/aft.json
+68836b20b6a2766d3900a57987f04bf8b4127cbdab920cc0953b2a18e737f6dd  permissions-catalog-state-v1/cases.json
 b9644c1c588801c2579ea1b6c181a5f0e01ba7bc0994a6913ded8949da25baf0  permissions-deny-revoke-plexus-v1/cases.json
 c6ba9bc53eed3a33684b6446f0794c115415f8b5a2adaf2ae06a4354505fd96b  permissions-deny-revoke-v1/cases.json
 c9dd6f5ede7bf31f43a0e027f42e9c585c2888f14df19ab877a3f3ffe7503abf  permissions-email-scope-v1/served-list-after-revoke.json

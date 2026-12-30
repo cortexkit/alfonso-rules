@@ -1,0 +1,8 @@
+=== expired-answer-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Expired without an answer
+Ended: <at 10001>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

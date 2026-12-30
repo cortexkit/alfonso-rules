@@ -166,7 +166,7 @@ private-example 的新密钥
 添加网站…
 保存网站: Some(WaitsForAnotherComputer); None
   正在更改…正在等待 Laptop。
-密钥: 已保存. 密钥不会显示。
+密码: 已保存. 密码不会显示。
 
 [password and two behind]
 编辑 private-example
@@ -176,12 +176,12 @@ Laptop 和另一台电脑仍保留旧值。
   accounts.example
 添加网站…
 保存网站: Some(NotOpen); None
-密钥: 已保存. 密钥不会显示。
+密码: 已保存. 密码不会显示。
 private-example 的新密码
 新密码: ••••••••
 新值会在你的所有电脑上替换旧值。
 取消
-替换密钥: None; None
+替换密码: None; None
 
 [three behind]
 编辑 private-example
@@ -191,19 +191,19 @@ private-example 的新密码
   accounts.example
 添加网站…
 保存网站: Some(NotOpen); None
-密钥: 已保存. 密钥不会显示。
+密码: 已保存. 密码不会显示。
 private-example 的新密码
 新密码: ••••••••
 新值会在你的所有电脑上替换旧值。
 取消
-替换密钥: None; None
+替换密码: None; None
 
 [left while saving]
 编辑 private-example
 网站
 保存网站: Some(Ended); None
-密钥: 已保存. 密钥不会显示。
-替换密钥: Some(Ended); LeftUnclear
+密码: 已保存. 密码不会显示。
+替换密码: Some(Ended); LeftUnclear
   无法确定你离开页面之前是否已保存。
 
 [named computer]

@@ -1,0 +1,17 @@
+=== head-takeover-phone-get.json/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Allow control of your mouse and keyboard?
+Card question: Takeover lets the agent bring apps to the front, type into them, and move your real mouse pointer. It can reach every application on the screen. Touch your mouse or keyboard to stop it.
+Target: your mouse and keyboard
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow this takeover once
+Option: Use the whole computer for 30 minutes
+Detail: Covers every app, including taking over your mouse and keyboard.
+Option: Always allow the whole computer
+Detail: Covers every app, including taking over your mouse and keyboard.
+Option: Don't allow

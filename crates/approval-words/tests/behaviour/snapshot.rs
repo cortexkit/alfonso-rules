@@ -50,6 +50,7 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
                 out.own("Card question", prompt);
             }
         }
+        out.maybe("Over what isn’t named", &shown.left_out.heading);
         if let Some(command) = &shown.left_out.command {
             out.raw("Unnamed command", command);
         }

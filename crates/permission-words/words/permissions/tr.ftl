@@ -12,6 +12,8 @@ comma = { $left }, { $right }
 
 holder_project = “{ $project }” projesindeki herkes
 
+holder_unknown = Bilinmeyen Fonso
+
 holder_with_workers = { $name } ve yardımcı ajanları
 
 holder_with_workers_unknown = Bilinmeyen Fonso ve yardımcı ajanları
@@ -118,6 +120,10 @@ perm_elsewhere_not_known = { WORDS($device, -this-device-first) } bunun burada g
 
 perm_elsewhere_not_paired = O bilgisayar { WORDS($device, -this-device) } ile eşleştirilmemiş.
 
+perm_elsewhere_not_paired_allowed = O bilgisayar { WORDS($device, -this-device) } ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
+
+perm_elsewhere_not_paired_refused = O bilgisayar { WORDS($device, -this-device) } ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+
 perm_elsewhere_not_read = { WORDS($device, -this-device-first) } şu anda o bilgisayarı kontrol edemiyor.
 
 perm_flows = Otomasyonlar
@@ -180,7 +186,9 @@ perm_not_known = Bu iznin geri alınıp alınmadığı bilinmiyor.
 
 perm_not_reached = { $computer } henüz bu değişikliği onaylamadı. İzin o bilgisayarda hâlâ geçerli olabilir.
 
-perm_not_revoked = Bu izin geri alınamadı.
+perm_not_revoked = Bu izin geri alınamadı. Hâlâ izin veriliyor.
+
+perm_not_revoked_only = Bu izin geri alınamadı.
 
 perm_not_since = Son kontrol: { $time }
 
@@ -190,7 +198,7 @@ perm_note_from = İzinlerinin okunduğu zaman: { $time }.
 
 perm_note_incomplete = { $computer } bilgisayarındaki { $service } hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
 
-perm_note_not_allowed = Bu bağlantının { $computer } bilgisayarındaki izinleri görmesine izin verilmiyor.
+perm_note_not_allowed = { WORDS($device, -this-device-first) } için { $computer } bilgisayarındaki izinleri görme izni yok.
 
 perm_note_not_kept = { $count ->
     [one] { $computer } yanıt verene kadar burada e-postayla ilgili { NUMBER($count) } kural eksik.
@@ -214,6 +222,10 @@ perm_note_silent = { $computer } yanıt vermiyor, bu yüzden izinleri burada lis
 
 perm_note_silent_many = Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: { $computers }.
 
+perm_note_starting = { $computer } hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+perm_note_starting_long = { $computer } henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
 perm_note_unread = { $computer } bilgisayarında { $service } hizmetinin nelere izin verdiği okunamadı.
 
 perm_nothing = Sorulmadan hiçbir şeye izin verilmiyor.
@@ -234,9 +246,15 @@ perm_refused = İzin verilmedi
 
 perm_removal_unreadable = Kaldırma işleminin ne durumda olduğu okunamıyor.
 
-perm_removed_failed = { $computer } bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+perm_removed_failed = { $computer } bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+
+perm_removed_everywhere = Tüm bilgisayarlarda kaldırıldı.
 
 perm_removed_here = { $computer } bilgisayarında kaldırıldı.
+
+perm_removed_not_confirmed = { $computer } bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+
+perm_removed_only_here = Yalnızca { $computer } bilgisayarında kaldırıldı.
 
 perm_removing = { $computer } bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
 
@@ -246,13 +264,23 @@ perm_revoke_unreadable = Geri alma işleminin ne durumda olduğu okunamadı.
 
 perm_revoked = Geri alındı
 
-perm_revoked_failed = { $computer } bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+perm_revoked_everywhere = Tüm bilgisayarlarda geri alındı.
+
+perm_revoked_everywhere_stopping = Tüm bilgisayarlarda geri alındı. Bu izni kullanan işler durduruluyor.
+
+perm_revoked_failed = { $computer } bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
 
 perm_revoked_here = { $computer } bilgisayarında geri alındı.
+
+perm_revoked_not_confirmed = { $computer } bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+
+perm_revoked_only_here = Yalnızca { $computer } bilgisayarında geri alındı.
 
 perm_revoked_stopping = Geri alındı. Bu izni kullanan işler durduruluyor.
 
 perm_revoked_stopping_on = { $computer } bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+
+perm_revoked_stopping_only_on = Yalnızca { $computer } bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
 
 perm_revoking = Geri alınıyor…
 
@@ -288,6 +316,8 @@ perm_sheet_confirm_yes = { $check_by ->
 }
 
 perm_sheet_goes_away_all = Bu yasak tüm bilgisayarlarınızda kalkar.
+
+perm_sheet_goes_away_on = Bu yasak şu bilgisayarlarda kalkar: { $computers }.
 
 perm_sheet_not_signed = { WORDS($device, -this-device-first) } imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
 
@@ -327,7 +357,7 @@ perm_state_other = Durumu bilinmiyor
 
 perm_state_pending = Kaldırılıyor
 
-perm_state_queued = Sırada
+perm_state_queued = Bilgisayarı bekliyor
 
 perm_state_refused = Reddedildi
 

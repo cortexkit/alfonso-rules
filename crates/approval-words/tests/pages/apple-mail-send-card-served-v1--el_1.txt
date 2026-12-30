@@ -1,0 +1,24 @@
+=== local-desktop-get.json/reply/result ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Send email with Apple Mail
+Card question: Send this email with Apple Mail?
+Target: Apple Mail
+End: Expires in <left until 5030000>
+Without an answer: If you don’t answer: “Don't send”
+Read first: Email · Shown only here
+Reading: Opening…
+Option: Send
+Option: Don't send
+
+=== phone-answer.json/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Send”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Send email with Apple Mail
+Card question: Send this email with Apple Mail?
+Target: Apple Mail

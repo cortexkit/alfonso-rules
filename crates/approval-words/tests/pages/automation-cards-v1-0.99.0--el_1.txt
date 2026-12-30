@@ -1,0 +1,325 @@
+=== cards.json/cases/grant-lost/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: host-flow lost a permission
+Card question: host-flow stopped because Service Connections refused one of its permissions at 2026-05-01 02:00 CEST. Check now tries the permission again. Keep disabled stops checking.
+Target: host-flow
+Provider: plexus
+Grant: Read GitHub for cortexkit/basal
+Refused at: 2026-05-01 02:00 CEST
+End: Expires in <left until 91400000>
+Card without an answer: If you don't answer, Automations keeps checking in the background and changes nothing.
+Option: Check now
+Hint: Verify it’s you to approve
+Option: Keep disabled
+
+=== cards.json/cases/install-agent/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: New automation
+Card question: Install agent queue?
+Target: agent-queue v1
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: Sample Agent
+The room rm_sample
+Other Agent, by a mention in the room rm_sample
+Code hash: 57265a14f8495b424c06424a27febac2e87b0a0f5242d36308d22642192e37b1
+Works for: Sample Agent
+Automation: agent-queue
+Version: 1
+Sends digests to: Sample Agent, delivered with its next turn
+Author: Sample Agent (verified)
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/install-everyone/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: New automation
+Card question: Install everyone queue?
+Target: everyone-queue v1
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: A Fonso in its audience
+Code hash: df3dec52b60c0d016962d1bd1ab208f306afa95e34a8d9ee1d3e6846a272e294
+Works for: Every Fonso in every workspace
+Acts for at most: 64 Fonsos per run
+Automation: everyone-queue
+Version: 1
+Sends digests to: One of these Fonsos, chosen each time, delivered with its next turn
+Author: Sample Agent (verified)
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/install-moved/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: New automation
+Card question: Install moved room queue?
+Target: moved-room-queue v1
+Oddity: This automation ran on another computer. Approving it lets it run here too.
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: Sample Agent
+The room rm_sample
+Other Agent, by a mention in the room rm_sample
+Code hash: c98a04942432ac1e9ea949074d33bbfb71e427a0799f1453db0a7400b4932954
+Works for: Sample Agent
+Automation: moved-room-queue
+Version: 1
+Sends digests to: Sample Agent, delivered with its next turn
+Author: Sample Agent
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/install-operator/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: New automation
+Card question: Install operator queue?
+Target: operator-queue v1
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: Other Agent, waking it
+Code hash: a354d6befccff59dd35c46e96d05c5f9e0e158b6b44fba780461d41d07c7fdd9
+Automation: operator-queue
+Version: 1
+Sends digests to: Other Agent, may wake it
+Author: You
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/install-removed/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: Automation update
+Card question: Update removed queue to version 2?
+Target: removed-queue v2
+Oddity: You removed this automation. Approving it lets it run again.
+Comparison: What changed
+Author's note: Checks twice as often so the queue stays short.
+Difference: Runs
+Change: Changed
+Text: Every hour
+Text: Every 30 minutes
+Rest: Everything else is the same as “version 1, which you approved”.
+Code hash: df9c5d810b8014fb8672811543a246ecec2c446323e722f40c3abd6de9979b78
+Automation: removed-queue
+Version: 2
+Author: Sample Agent (verified)
+What it does: Checks the queue every half hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 48 times, every 30 minutes; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/install-workspace/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: New automation
+Card question: Install workspace queue?
+Target: workspace-queue v1
+Oddity: Why you're asked: Automations couldn't read your approval settings.
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: A Fonso in its audience
+Code hash: fdb9e4c9b75158d720b9b98eb2a1233b976267405962a442097a5786f784f095
+Works for: Every Fonso in the workspace Home
+Acts for at most: 64 Fonsos per run
+Automation: workspace-queue
+Version: 1
+Sends digests to: One of these Fonsos, chosen each time, delivered with its next turn
+Author: Sample Agent (verified)
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/moved/desktop ===
+Who: Wren asks
+Place: On studio
+Filed by: From Automations
+Card title: New flow
+Card question: Install moved queue?
+Target: moved-queue v1
+Capabilities: What it can do
+Runs: Every hour
+Can read: Nothing
+Can change: Nothing
+Notifies: ag_vector_sample
+Code hash: 15b6d2d98cb39a26456ee5722f21701111f5242bec3f5cd61e64bb55e6b102e5
+Flow: moved-queue
+Version: 1
+Came with a move: This automation ran on another computer. Approving it lets it run here too.
+Sends digests to: ag_vector_sample, delivered with its next turn
+Author: Sample Agent
+What it does: Checks the queue once an hour.
+Source (JavaScript): return 1;
+What a trial has shown: In the last 24 hours it would have run 24 times, every hour; the dry run tried the newest 0.
+Without an answer: If you don’t answer: “Decline”
+Option: Approve
+Option: Decline
+
+=== cards.json/cases/reconcile/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: A run of host-flow may not have finished
+Card question: host-flow sent a call to Mock Service (post) at 2026-05-01 02:00 CEST, and then the connection closed before a reply came. Automations can't tell whether it took effect.
+Target: host-flow
+Run: 2026-05-01 02:00 CEST
+Call in doubt: mock.post, attempt 1
+Why unknown: The connection closed before a reply came.
+End: Expires in <left until 91400000>
+Card without an answer: If nobody decides within a day, this run ends and the automation goes on. Its next run may do the same step again.
+Option: Send the call again
+Hint: Verify it’s you to approve
+Option: Continue as applied
+Hint: Verify it’s you to approve
+Option: Cancel the run
+Hint: Verify it’s you to approve
+Option: Leave it unresolved
+
+=== cards.json/cases/reconcile-once/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: A run of host-flow may not have finished
+Card question: host-flow sent a call to Mock Service (post) at 2026-05-01 02:00 CEST, and then the connection closed before a reply came. Automations can't tell whether it took effect.
+Target: host-flow
+Run: 2026-05-01 02:00 CEST
+Call in doubt: mock.post, attempt 1
+Why unknown: The connection closed before a reply came.
+End: Expires in <left until 91400000>
+Card without an answer: If nobody decides within a day, this run ends.
+Option: Send the call again
+Hint: Verify it’s you to approve
+Option: Continue as applied
+Hint: Verify it’s you to approve
+Option: Cancel the run
+Hint: Verify it’s you to approve
+Option: Leave it unresolved
+
+=== cards.json/cases/reenable/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: host-flow was disabled
+Card question: Automations stopped host-flow at 2026-05-01 02:00 CEST because it reached its limit of 1 call per minute.
+Target: host-flow
+Disabled at: 2026-05-01 02:00 CEST
+Why disabled: It hit its limit of 1 call per 60-second window in 1 window in a row.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep disabled”
+Option: Re-enable the automation
+Hint: Verify it’s you to approve
+Option: Keep disabled
+
+=== cards.json/cases/resume-file/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: Start a file watch again?
+Card question: You removed a watch for this target. Athena wants to start one with the settings below.
+Target: File watch
+Automation: File watch
+File: /work/basal/build.log
+Wake when the file: contains
+Text: BUILD FAILED
+Check every: 15 minutes
+Ends: 2026-05-31 02:00 CEST
+Note for the Fonso: Check the build.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep it off”
+Option: Resume
+Hint: Verify it’s you to approve
+Option: Keep it off
+
+=== cards.json/cases/resume-file-changed-condition/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: Start a file watch again?
+Card question: You removed a watch for this target. Athena wants to start one with the settings below.
+Target: File watch
+Automation: File watch
+File: /work/basal/build.log
+Wake when the file: lacks
+Text: BUILD RUNNING
+Check every: 15 minutes
+Ends: 2026-05-31 02:00 CEST
+Note for the Fonso: Check the build.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep it off”
+Option: Resume
+Hint: Verify it’s you to approve
+Option: Keep it off
+
+=== cards.json/cases/resume-git-long-note/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: Start a Git watch again?
+Card question: You removed a watch for this target. Athena wants to start one with the settings below.
+Target: Git watch
+Automation: Git watch
+Repository: /work/basal
+Ref: main
+Wake when: new commit
+Commit subject contains: Release
+Check every: 1 hour
+Ends: Until stopped
+Note for the Fonso: Tell Ayşe. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter. All settings matter.!!!!!!!!!!!
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep it off”
+Option: Resume
+Hint: Verify it’s you to approve
+Option: Keep it off
+
+=== cards.json/cases/resume-github/desktop ===
+Who: Automations asks
+Place: On studio
+Card title: Start a GitHub watch again?
+Card question: You removed a watch for this target. Athena wants to start one with the settings below.
+Target: GitHub watch
+Automation: GitHub watch
+Repository: cortexkit/basal
+Kind: PR
+Number: 412
+Wake when: merged
+Ends: Until stopped
+Note for the Fonso: Tag the release.
+End: Expires in <left until 91400000>
+Without an answer: If you don’t answer: “Keep it off”
+Option: Resume
+Hint: Verify it’s you to approve
+Option: Keep it off

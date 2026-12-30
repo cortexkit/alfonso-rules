@@ -49,7 +49,7 @@ history_delete_yes = { $check_by ->
 
 history_deleted = Silindi
 
-history_deleting = Siliniyor…
+history_deleting = { $computer } bilgisayarındaki geçmiş siliniyor…
 
 history_device_unknown = bu uygulamanın tanımadığı bir cihaz
 
@@ -75,7 +75,7 @@ history_missing_before = Bu tarihten önceki cevapları burada eksik: { $date }.
 
 history_needs_update = { $computer } bilgisayarının geçmiş tutması için güncellenmesi gerekiyor.
 
-history_no_check = Kimlik doğrulaması şu anda kullanılamıyor.
+history_no_check = { WORDS($device, -this-device-first) } şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
 
 history_nobody = Kimin sorduğu bilinmiyor
 

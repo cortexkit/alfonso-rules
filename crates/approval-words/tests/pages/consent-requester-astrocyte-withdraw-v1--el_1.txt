@@ -1,0 +1,13 @@
+=== withdraw-pending-phone-answer-reply.json/result/elicitation ===
+Who: Juniper asks
+Place: On studio
+Filed by: From Spending Tracker
+State: Withdrawn before you answered
+Ended: <at 10000>
+Question: Juniper wants to make “one 10-second video”
+Kind: Video
+Model: example-model · Example Films
+Estimated cost: $1.12 · $1.68 to reserve
+Project: Orchard
+Why you’re asked: Orchard · Video · Ask every time
+Target: Spending Tracker

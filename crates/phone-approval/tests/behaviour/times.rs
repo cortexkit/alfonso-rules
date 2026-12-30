@@ -195,10 +195,10 @@ fn the_asker_waits_for_a_while() {
 /// same moment. The phone's own time of day is decades away from the recorded one, so only that number can be right.
 #[test]
 fn recorded_by_the_computer() {
-    for pretag in [false, true] {
+    for tagged in [false, true] {
         computer_time(&crate::recording(
             "served-time-v1/phone-consent.json",
-            pretag,
+            tagged,
         ));
     }
 }

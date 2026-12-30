@@ -1,0 +1,43 @@
+=== desktop-list-pending-reply.json/result/records/0 ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Decline
+Signed question: A Fonso this phone doesn’t know wants to use a secret
+Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.
+Asker: Not one of your Fonsos.
+Selected: [x]
+Saved item: key
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Lengths: How long
+Length: Once
+Length: For an hour after you allow it
+Length: For a day
+Length: Until you revoke it
+Reach: Only on studio
+Covers: Covers only this Fonso, not its workers.
+Yes: Allow once with your fingerprint
+
+=== secret-use-allow-reply.json/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+State: Allowed on another device
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1794355300123>
+Signed question: A Fonso this phone doesn’t know wants to use a secret
+Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.
+Asker: Not one of your Fonsos.
+Selected: [x]
+Saved item: key
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Lengths: How long
+Length: Once
+Length: For an hour after you allow it
+Length: For a day
+Length: Until you revoke it
+Reach: Only on studio
+Covers: Covers only this Fonso, not its workers.

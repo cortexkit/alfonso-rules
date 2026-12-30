@@ -49,7 +49,7 @@ history_delete_yes = { $check_by ->
 
 history_deleted = 已删除
 
-history_deleting = 正在删除…
+history_deleting = 正在删除 { $computer } 上的历史记录…
 
 history_device_unknown = 一台这个应用无法识别的设备
 
@@ -75,7 +75,11 @@ history_missing_before = 这里没有这台电脑在 { $date } 之前保存的�
 
 history_needs_update = { $computer } 需要先更新，才能保存历史记录。
 
-history_no_check = 目前无法验证身份。
+history_no_check = { $device ->
+        [iphone] { WORDS($device, -this-device) } 目前无法验证你的身份。没有删除任何内容。
+        [ipad] { WORDS($device, -this-device) } 目前无法验证你的身份。没有删除任何内容。
+       *[other] { WORDS($device, -this-device) }目前无法验证你的身份。没有删除任何内容。
+    }
 
 history_nobody = 不清楚是谁请求的
 

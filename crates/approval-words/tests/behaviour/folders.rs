@@ -313,7 +313,7 @@ fn a_windows_folder_and_file_match_without_rewriting_the_separators() {
 fn nothing_of_a_recorded_folder_card_is_left_unsaid() {
     let at = |case: &str| {
         sample_card(
-            "folder-choice-v1-pretag/cards.json",
+            "folder-choice-v1/cards.json",
             &format!("/{case}/get/reply/result"),
         )
     };
@@ -335,5 +335,48 @@ fn nothing_of_a_recorded_folder_card_is_left_unsaid() {
             }
         }
         assert_eq!(left(&at("phone-without"), language), LeftOut::default());
+    }
+}
+
+#[test]
+fn what_a_card_leaves_out_has_a_heading_that_fits_what_the_card_says() {
+    let mut card = ordinary();
+    card["facts"] = json!([]);
+    card["words"]["facts"] = json!([]);
+    let heading = |card: &Value, language| {
+        let left = left(card, language);
+        assert_eq!(left.paths, [FILE]);
+        text(&left.heading.expect("a heading above it"))
+    };
+    // The question has the short name of the file, so the whole path is nothing further.
+    let headings = Language::ALL.map(|language| heading(&card, language));
+    assert_eq!(
+        headings,
+        Language::ALL.map(|language| match language {
+            Language::English => "This request covers",
+            Language::German => "Diese Anfrage umfasst",
+            Language::Spanish => "Esta solicitud incluye",
+            Language::French => "Cette demande porte sur",
+            Language::Turkish => "Bu istek şunları kapsıyor",
+            Language::SimplifiedChinese => "这个请求涉及",
+        })
+    );
+    // And here nothing has its name.
+    card.as_object_mut().unwrap().remove("words");
+    card["title"] = json!("A change");
+    card["prompt"] = json!("Change something?");
+    for option in card["options"].as_array_mut().unwrap() {
+        option.as_object_mut().unwrap().remove("detail");
+    }
+    for language in Language::ALL {
+        let expected = match language {
+            Language::English => "This request also covers",
+            Language::German => "Diese Anfrage umfasst auch",
+            Language::Spanish => "Esta solicitud también incluye",
+            Language::French => "Cette demande porte aussi sur",
+            Language::Turkish => "Bu istek şunları da kapsıyor",
+            Language::SimplifiedChinese => "这个请求还涉及",
+        };
+        assert_eq!(heading(&card, language), expected);
     }
 }

@@ -56,6 +56,9 @@ Some existing headings in `pages.txt` also have no standalone output:
 
 ## Other recordings
 
+`permissions-catalog-state-v1/cases.json` is from Approvals `v0.98.0`. It records the replies when modules are missing from the catalog,
+including an unchanged reply that still says the list is incomplete. `tests/behaviour/starting.rs` hears each case step by step.
+
 | Folder | Source and what it records |
 |---|---|
 | `causes-cingulate-v1` | Why Approvals (`cingulate`) refused something, or couldn't read it: a refused list, a module without its list, removals, and both size refusals of `permissions.prepare`. Unchanged files of the set `causes-cingulate-v1.1`, taken from the finished files before Approvals gave them that tag. The SHA-256 of that set's own `SHA256SUMS` is `25916c276efaf9cc2ad907871017833f0523a40686dbcb7505c6b33746474937` |

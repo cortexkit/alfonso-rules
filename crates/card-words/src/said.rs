@@ -110,7 +110,90 @@ pub fn left_out<'a>(allowed: &Allowed<'a>, shown: &Shown<'_>) -> LeftOut<'a> {
     }
 }
 
+/// Whether a text on the card says a part of what is left out: the short name of a file or folder, the program of a command, or as much
+/// as stood before a "…".
+///
+/// Then the bare lines below the question aren't something further. They say completely what the card has said too briefly. It looks
+/// generously for such a part, because a heading with "also" is wrong as soon as there's one.
+pub fn says_a_part(left: &LeftOut<'_>, shown: &Shown<'_>) -> bool {
+    let command = left.command.map(|whole| {
+        let program = whole.split_whitespace().next().unwrap_or(whole);
+        (whole, last_part(program))
+    });
+    let paths = left.paths.iter().map(|path| (*path, last_part(path)));
+    let pattern = left.pattern.map(|pattern| {
+        let folder = whole_folder(pattern).unwrap_or(pattern);
+        (folder, last_part(folder))
+    });
+    let mut all = command.into_iter().chain(paths).chain(pattern);
+    let texts: Vec<&str> = [&shown.question[..], &shown.rows[..], &shown.buttons[..]]
+        .into_iter()
+        .flatten()
+        .flat_map(Text::parts)
+        .collect();
+    all.any(|(whole, short)| {
+        let short = if short.is_empty() { whole } else { short };
+        (texts.iter()).any(|text| has_word(text, short) || is_cut_from(text, whole))
+    })
+}
+
+/// Whether it stands there with nothing of a longer word before or behind it, in capital letters or not.
+fn has_word(text: &str, word: &str) -> bool {
+    let (text, word) = (readable(text), readable(word));
+    if word.is_empty() {
+        return false;
+    }
+    text.match_indices(&word).any(|(at, _)| {
+        let before = text.get(..at).and_then(|before| before.chars().next_back());
+        let after = (text.get(at + word.len()..)).and_then(|after| after.chars().next());
+        ![before, after]
+            .into_iter()
+            .flatten()
+            .any(char::is_alphanumeric)
+    })
+}
+
+/// Only what somebody can read. The approval service writes "�" for a sign that nobody can see or that turns the direction of the text, and
+/// the path itself still has it. That's the same file.
+fn readable(text: &str) -> String {
+    let is_hidden = |sign: char| {
+        sign.is_control()
+            || matches!(sign, '\u{fffd}' | '\u{ad}' | '\u{61c}' | '\u{feff}')
+            || matches!(sign, '\u{200b}'..='\u{200f}' | '\u{202a}'..='\u{202e}' | '\u{2060}'..='\u{2069}')
+    };
+    text.replace(is_hidden, "").to_lowercase()
+}
+
+/// Whether the last word before a "…" stands in it, or the first one behind.
+fn is_cut_from(text: &str, whole: &str) -> bool {
+    text.match_indices('…').any(|(at, mark)| {
+        let before = text
+            .get(..at)
+            .and_then(|it| it.split_whitespace().next_back());
+        let after = (text.get(at + mark.len()..)).and_then(|it| it.split_whitespace().next());
+        // A few letters stand in nearly every path.
+        let is_in = |part: &str| part.chars().count() > 3 && whole.contains(part);
+        before.is_some_and(is_in) || after.is_some_and(is_in)
+    })
+}
+
 impl Text<'_> {
+    /// What can be read, piece by piece.
+    fn parts(&self) -> Vec<&str> {
+        match self {
+            Self::Ours(sentence) => (sentence.pieces.iter())
+                .filter_map(|piece| match piece {
+                    Piece::Name { text, .. } | Piece::Quote { text, .. } | Piece::Words(text) => {
+                        Some(text.as_str())
+                    }
+                    _ => None,
+                })
+                .collect(),
+            Self::Filed(text) => vec![text],
+            Self::Everything => Vec::new(),
+        }
+    }
+
     fn names(&self, whole: &str) -> bool {
         match self {
             Self::Ours(sentence) => sentence.pieces.iter().any(|piece| match piece {

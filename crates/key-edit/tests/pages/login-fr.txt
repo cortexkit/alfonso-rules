@@ -1,0 +1,258 @@
+[saved]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example  [Retirer]
+  old.example  [Retirer]
+Ajouter un site web…
+Enregistrer les sites web: Some(NothingChanged); None
+Uniquement sur accounts.example
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer…
+
+[another website]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example  [Retirer]
+  new.example  [Retirer]
+Ajouter un site web…
+Les Fonsos demandent votre accord avant d’utiliser cet identifiant sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser cet identifiant sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Enregistrer les sites web: None; None
+Sur aucun site désormais
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer…
+
+[a port]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example  [Retirer]
+  new.example:8443  [Retirer]
+    Retirez le port de l’adresse de cette connexion.
+Ajouter un site web…
+Enregistrer les sites web: Some(SomethingWrong); None
+Sur aucun site désormais
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer…
+
+[one website less on this computer only]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example
+Ajouter un site web…
+Les Fonsos ne peuvent plus utiliser cet identifiant sur les sites retirés.
+Enregistrer les sites web: None; None
+Sur aucun site désormais
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer…
+
+[no answer]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example
+Ajouter un site web…
+Les Fonsos ne peuvent plus utiliser cet identifiant sur les sites retirés.
+Enregistrer les sites web: None; Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+Sur aucun site désormais
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer…
+
+[waiting for a replacement]
+Modifier private-example
+Modification en cours… En attente de Laptop.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(WaitsForAnotherComputer); None
+  Modification en cours… En attente de Laptop.
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+
+[replacement]
+Modifier private-example
+Modifier…
+Laptop a encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+1 autorisation reste en place et utilise le nouveau mot de passe.
+Annuler
+Remplacer le mot de passe: None; None
+
+[a character that can’t be sent]
+Modifier private-example
+Modifier…
+Laptop a encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+1 autorisation reste en place et utilise le nouveau mot de passe.
+Le mot de passe contient un caractère qui ne peut pas être envoyé.
+Annuler
+Remplacer le mot de passe: Some(SomethingWrong); None
+
+[too long]
+Modifier private-example
+Modifier…
+Laptop a encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+1 autorisation reste en place et utilise le nouveau mot de passe.
+La nouvelle valeur est trop longue.
+Annuler
+Remplacer le mot de passe: Some(SomethingWrong); None
+
+[changed elsewhere]
+Modifier private-example
+Modifier…
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+Annuler
+Remplacer le mot de passe: None; Changed
+  Cet identifiant a changé. Vérifiez-le avant d’enregistrer.
+  La nouvelle valeur est toujours dans le champ.
+
+[different versions]
+Modifier private-example
+Laptop a encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(DifferentVersions); None
+  Choisissez la copie à conserver avant de modifier cet identifiant.
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+1 autorisation reste en place et utilise le nouveau mot de passe.
+Annuler
+Remplacer le mot de passe: Some(DifferentVersions); Changed
+  Choisissez la copie à conserver avant de modifier cet identifiant.
+  Cet identifiant a changé. Vérifiez-le avant d’enregistrer.
+  La nouvelle valeur est toujours dans le champ.
+
+[deleted elsewhere]
+Modifier private-example
+Cet identifiant n’existe plus.
+Sites web
+Enregistrer les sites web: Some(Gone); Missing
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer le mot de passe: Some(Gone); Missing
+
+[left while saving]
+Modifier private-example
+Sites web
+Enregistrer les sites web: Some(Ended); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Remplacer le mot de passe: Some(Ended); LeftUnclear
+  On ne sait pas si la modification a été enregistrée avant que vous quittiez la page.
+
+[no name]
+Modifier l’identifiant enregistré
+Modifier…
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Mot de passe: Enregistré. Le mot de passe n’est jamais affiché.
+Nouveau mot de passe
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+Annuler
+Remplacer le mot de passe: None; None
+
+[what stays]
+1 autorisation reste en place et utilise le nouveau mot de passe.
+3 autorisations restent en place et utilisent le nouveau mot de passe.
+1 automatisation reste en place et utilise le nouveau mot de passe.
+3 automatisations restent en place et utilisent le nouveau mot de passe.
+1 autorisation et 1 automatisation restent en place et utilisent le nouveau mot de passe.
+3 autorisations et 3 automatisations restent en place et utilisent le nouveau mot de passe.
+Au moins 1 autorisation reste en place et utilise le nouveau mot de passe.
+Au moins 3 autorisations restent en place et utilisent le nouveau mot de passe.
+Au moins 1 automatisation reste en place et utilise le nouveau mot de passe.
+Au moins 3 automatisations restent en place et utilisent le nouveau mot de passe.
+Au moins 1 autorisation et 1 automatisation restent en place et utilisent le nouveau mot de passe.
+Au moins 3 autorisations et 3 automatisations restent en place et utilisent le nouveau mot de passe.
+
+[no changes from this phone]
+Unsupported: Sur l’autre ordinateur, « Coffre d’identifiants » ne prend pas en charge cette demande.
+ReadOnly: Ce téléphone ne peut pas modifier les identifiants enregistrés dans ce coffre.
+Elsewhere: Modifiez cet identifiant sur l’ordinateur qui le conserve.
+MissingSetup: Studio n’est pas prêt à modifier les identifiants enregistrés.
+
+[refused by a named computer]
+last_website: Un identifiant enregistré doit avoir au moins un site web.
+limit_exceeded: Le coffre n’a pas pu enregistrer autant de sites ou une adresse aussi longue.
+limit_exceeded question_too_long: Ajoutez moins de sites à la fois.
+secret_multi_host_disabled: Ce coffre n’autorise pas l’utilisation d’un identifiant sur plusieurs sites.
+secret_basic_auth_disabled: Ce coffre n’autorise pas l’authentification Basic pour cette modification.
+secret_port_unsupported: Ce coffre ne peut pas enregistrer d’identifiant pour ce port ou cette adresse IP.
+secret_key_unusable placeholder_text: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_key_unusable too_short: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_key_unusable unsendable_character: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_home_elsewhere: Modifiez cet identifiant sur l’ordinateur qui le conserve.
+secret_remote_setup_incomplete: Studio n’est pas prêt à modifier les identifiants enregistrés.
+sync_not_ready: Studio ne peut pas partager les modifications des identifiants enregistrés pour le moment.
+sync_update_needed: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+sync_update_needed: Mettez CortexKit à jour sur Studio.
+op_version_unsupported: Sur l’autre ordinateur, « Coffre d’identifiants » ne prend pas en charge cette demande.
+op_version_unsupported: Mettez « Coffre d’identifiants » à jour sur cet autre ordinateur.
+statement_outdated: Mettez Alfonso à jour sur ce téléphone avant de réessayer.
+phone_not_registered: Ce téléphone n’est plus associé à l’ordinateur.
+pairing_unavailable: Le coffre n’a pas pu vérifier l’association de ce téléphone.
+phone_not_attested: Cette version d’Alfonso ne peut pas modifier d’identifiants enregistrés depuis un téléphone.
+approval_unavailable: Le coffre n’a pas pu obtenir de confirmation.
+invalid_params: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+not_known_here: On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+
+[refused by an unnamed computer]
+last_website: Un identifiant enregistré doit avoir au moins un site web.
+limit_exceeded: Le coffre n’a pas pu enregistrer autant de sites ou une adresse aussi longue.
+limit_exceeded question_too_long: Ajoutez moins de sites à la fois.
+secret_multi_host_disabled: Ce coffre n’autorise pas l’utilisation d’un identifiant sur plusieurs sites.
+secret_basic_auth_disabled: Ce coffre n’autorise pas l’authentification Basic pour cette modification.
+secret_port_unsupported: Ce coffre ne peut pas enregistrer d’identifiant pour ce port ou cette adresse IP.
+secret_key_unusable placeholder_text: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_key_unusable too_short: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_key_unusable unsendable_character: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+secret_home_elsewhere: Modifiez cet identifiant sur l’ordinateur qui le conserve.
+secret_remote_setup_incomplete: L’ordinateur concerné n’est pas prêt à modifier les identifiants enregistrés.
+sync_not_ready: L’ordinateur concerné ne peut pas partager les modifications des identifiants enregistrés pour le moment.
+sync_update_needed: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+sync_update_needed: Mettez CortexKit à jour sur l’ordinateur où se trouve le coffre.
+op_version_unsupported: Sur l’autre ordinateur, « Coffre d’identifiants » ne prend pas en charge cette demande.
+op_version_unsupported: Mettez « Coffre d’identifiants » à jour sur cet autre ordinateur.
+statement_outdated: Mettez Alfonso à jour sur ce téléphone avant de réessayer.
+phone_not_registered: Ce téléphone n’est plus associé à l’ordinateur.
+pairing_unavailable: Le coffre n’a pas pu vérifier l’association de ce téléphone.
+phone_not_attested: Cette version d’Alfonso ne peut pas modifier d’identifiants enregistrés depuis un téléphone.
+approval_unavailable: Le coffre n’a pas pu obtenir de confirmation.
+invalid_params: « Coffre d’identifiants » n’a pas pu enregistrer la modification. Rien n’a changé. Vous pouvez réessayer.
+not_known_here: On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.

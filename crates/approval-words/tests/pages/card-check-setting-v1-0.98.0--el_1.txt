@@ -1,0 +1,83 @@
+=== phone.json/sandbox/tap/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: printf 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Why, in ALF’s words
+Reason: Show the inventory of the example folder.
+
+=== phone.json/sandbox/tap/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: printf 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Why, in ALF’s words
+Reason: Show the inventory of the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== phone.json/sandbox/tap_and_check/answer_without_check_refused/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: printf 'Garden inventory'
+Folder: /example/orchard
+Shell: /example/bin/sh
+Whose reason: Why, in ALF’s words
+Reason: Show the inventory of the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== phone.json/website/tap/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Use garden.example
+Card question: Let ALF browse garden.example?
+Target: garden.example
+
+=== phone.json/website/tap/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Use garden.example
+Card question: Let ALF browse garden.example?
+Target: garden.example
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow
+Option: Don't allow
+
+=== phone.json/website/tap_and_check/answer_without_check_refused/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Use garden.example
+Card question: Let ALF browse garden.example?
+Target: garden.example
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow
+Hint: Verify it’s you to approve
+Option: Don't allow

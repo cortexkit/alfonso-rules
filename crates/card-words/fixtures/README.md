@@ -39,9 +39,9 @@ These six folders are recordings of Approvals 0.90.0, copied before the Approval
 
 In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.
 
-`card-words-v1-pretag/cards.json` is the unchanged recording from `cingulate/test-vectors/card-words-v1` for Approvals 0.98.0, before its release tag.
+`card-words-v1-0.98.0/cards.json` is the unchanged recording from `cingulate/test-vectors/card-words-v1` at `v0.98.0`.
 The SHA-256 of the source set's `SHA256SUMS` is `2b116bd5518dec5e86f6439f1993058e575eb1e67acff9091776ad12db496e85`.
-The other pretag cards are shared from `phone-approval/fixtures`; the pretag history replies are shared from `phone-history/fixtures`.
+Other v0.98.0 cards are shared from `phone-approval/fixtures`; the v0.98.0 history replies are shared from `phone-history/fixtures`.
 
 `permission-rows/` contains example replies for the Permissions page. `aft.json` comes from Agent Foundational Toolkit after 0.76.0 and `prefrontal.json` from Agent Coordination after 0.1.3. `plexus.json` is the `list.json` recording that Service Connections 0.1.12 published under the tag `permission-words-v1.1`. Three of its 95 rows intentionally omit `words` and stay in English: a shortened name, an unnamed bot and a row with too many repositories. `tests/rows.rs` reads each row in every language.
 
@@ -55,8 +55,8 @@ The other pretag cards are shared from `phone-approval/fixtures`; the pretag his
 
 `permissions-last-read-v1.3/row-words.json` is from the same version (`SHA256SUMS` begins with `cdf6fe44`; its other files have no words and aren't here): rows of three invented services on the page of the permissions, with the two sentences that Approvals adds to a row itself. `tests/rows.rs` reads them.
 
-`deny-words-v1/samples.json` is from the library of Approvals for permissions, for its version 0.6.7 and before that was released: 24 refusals that count on all computers, each with its English line and the phrase that says it.
+`deny-words-v1/vectors.json` is from `cingulate/test-vectors/deny-words-v1` at `v0.98.0`: the same 24 refusals that count on all computers, each with its English line and the structured phrase for translation.
 
-`folder-choice-v1/` isn't here yet. It's the recording of Approvals 0.98.0 for cards on which the person chooses for which folder a lasting yes counts. Copy it unchanged, add its lines to `SHA256SUMS`, and add its cards to `cards` in `tests/folders.rs`. Until then that test reads the invented cards in `tests/filings/folders.json`, and `tests/pages/folders.*.txt` has each of them as a person reads it.
+`tests/folders.rs` uses the tagged `folder-choice-v1` cards shared from `phone-approval/fixtures`, alongside the invented cards in `tests/filings/folders.json`. `tests/pages/folders.*.txt` has each of them as a person reads it.
 
 `operator-questions-v1/` has the 23 questions of “Verify it’s you” that Service Connections 0.1.23 asks with `words`, one request for each, recorded before the release tag for them. Their own checksums are kept unchanged. `tests/beside.rs` reads each one as a phone does, and `tests/pages/operator-questions.*.txt` has them as a person reads them. The words are in `cause-words/words/plexus`. A question with a name that had to be cut comes without `words` and stays in English.

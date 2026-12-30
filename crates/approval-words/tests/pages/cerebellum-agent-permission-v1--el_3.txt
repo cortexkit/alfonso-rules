@@ -1,0 +1,24 @@
+=== head-website-public-in-call-phone-get.json/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Allow access to example.com?
+Card question: Let the agent use its own browser on example.com to read pages and click and make changes that can be undone.
+Target: example.com
+Standing access: example.com and its subdomains
+Can: It can open and read pages there and click ordinary buttons and links
+Can: It can also make changes on those sites that can be undone afterwards
+Can't: It can't submit sign-in forms, payment forms or forms whose purpose it couldn't check
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow on example.com for 30 minutes
+Detail: Up to filling in forms and other changes that can be undone.
+Option: Always allow on example.com and its subdomains
+Detail: Up to filling in forms and other changes that can be undone.
+Option: Allow on all sites for 30 minutes
+Detail: Covers every public site. Sign-in and payment pages still ask.
+Option: Always allow on all sites
+Detail: Covers every public site. Sign-in and payment pages still ask.
+Option: Don't allow

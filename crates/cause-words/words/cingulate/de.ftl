@@ -556,6 +556,7 @@ no_arguments = keine
 program_file = Tatsächliche Programmdatei
 program_path = Programm
 used_by_program_on = Wird von { $program } auf { $computer } verwendet
+warning = Warnung
 what_for = Wofür
 a_permission_in = eine Berechtigung in „{ $module }“
 about = Betrifft

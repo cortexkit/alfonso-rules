@@ -73,9 +73,9 @@ pub struct PageWords {
     /// Heading over everything else.
     pub other: Sentence,
     /// What stands in place of the list when it has no rows. Nothing when no computer is being waited for and some couldn't be
-    /// read: the notes say so.
+    /// read: the notes say so. When a computer is still starting, it's the sentence about that, and then it isn't among the notes.
     pub empty: Option<Sentence>,
-    /// What isn't known about the list.
+    /// What isn't known about the list, and isn't said by [`empty`](Self::empty).
     pub notes: Vec<NoteSays>,
     /// Where permissions were brought back from a backup, and the offered dismiss buttons.
     pub restored: Vec<(Sentence, Option<Sentence>)>,
@@ -84,25 +84,66 @@ pub struct PageWords {
 /// The titles and notes around the list. Call [`checked`] with `page.checked_at` for its age.
 pub fn page(page: &Page, app: &App<'_>) -> PageWords {
     let l = app.language;
+    let is_reading = page.notes.is_empty() || page.notes.iter().any(is_awaited);
+    let starting = (page.holders.is_empty() && !is_reading)
+        .then(|| first_starting(&page.notes, l))
+        .flatten();
     PageWords {
         title: w::perm_title(l),
         intro: w::perm_intro(l),
         search: w::perm_search(l),
         fonsos: w::perm_heading_fonsos(l),
         other: w::perm_heading_other(l),
-        empty: match &page.notes[..] {
+        notes: if starting.is_some() {
+            notes_beside(&page.notes, app)
+        } else {
+            notes(&page.notes, app)
+        },
+        empty: match starting {
             _ if !page.holders.is_empty() => None,
             _ if page.nothing => Some(w::perm_nothing(l)),
-            notes if notes.is_empty() || notes.iter().any(is_awaited) => Some(w::perm_reading(l)),
-            _ => None,
+            _ if is_reading => Some(w::perm_reading(l)),
+            starting => starting,
         },
-        notes: notes(&page.notes, app),
         restored: page.went_back.iter().map(|one| went_back(one, l)).collect(),
     }
 }
 
 fn is_awaited(note: &Note) -> bool {
     matches!(note, Note::NotYetRead { .. })
+}
+
+/// What an empty page says in place of its list when a computer can still add something to it.
+fn first_starting(notes: &[Note], lang: Language) -> Option<Sentence> {
+    notes.iter().find_map(|note| match note {
+        Note::StillStarting {
+            computer,
+            takes_long,
+        } => Some(starting(computer, *takes_long, lang)),
+        _ => None,
+    })
+}
+
+/// The notes without the one that [`first_starting`] has said already.
+fn notes_beside(all: &[Note], app: &App<'_>) -> Vec<NoteSays> {
+    let mut left = all.to_vec();
+    if let Some(at) = (left.iter()).position(|note| matches!(note, Note::StillStarting { .. })) {
+        left.remove(at);
+    }
+    notes(&left, app)
+}
+
+fn starting(
+    computer: &phone_permissions::ComputerName,
+    takes_long: bool,
+    lang: Language,
+) -> Sentence {
+    let name = names::computer(lang, computer);
+    if takes_long {
+        w::perm_note_starting_long(lang, name)
+    } else {
+        w::perm_note_starting(lang, name)
+    }
 }
 
 /// What stands in place of results when nobody matches the search.
@@ -127,7 +168,7 @@ pub struct HolderSays {
 /// The name, count and distinguishing id or folder on one line of the list.
 pub fn holder(row: &HolderRow, lang: Language) -> HolderSays {
     HolderSays {
-        title: holder_name(&row.key, row.name.as_deref(), lang),
+        title: holder_title(&row.key, row.name.as_deref(), lang),
         count: w::perm_count(lang, row.count.into()),
         note: (matches!(row.key, HolderKey::Installed(_)) && row.name.is_some())
             .then(|| w::perm_installed(lang)),
@@ -145,6 +186,15 @@ pub(super) fn identity(key: &HolderKey, needed: bool, lang: Language) -> Option<
         _ => return None,
     };
     Filling::name(id, Of::Address, None).map(|id| names::alone(lang, id))
+}
+
+/// The holder as a title that stands by itself, where "a Fonso" would read like the beginning of a sentence.
+fn holder_title(key: &HolderKey, name: Option<&str>, lang: Language) -> Sentence {
+    let named = |id: &str| name.and_then(|name| Filling::name(name, Of::Fonso, Some(id)));
+    match key {
+        HolderKey::Fonso(id) if named(id.as_str()).is_none() => w::holder_unknown(lang),
+        _ => holder_name(key, name, lang),
+    }
 }
 
 pub(super) fn holder_name(key: &HolderKey, name: Option<&str>, lang: Language) -> Sentence {
@@ -174,15 +224,25 @@ pub(super) fn holder_name(key: &HolderKey, name: Option<&str>, lang: Language) -
     }
 }
 
-/// The empty line on a page for one person, project or program.
+/// The empty line on a page for one person, project or program. When a computer is still starting, it says that, and no page says
+/// that there are no permissions. Draw [`holder_notes`] beside it, so that the sentence doesn't stand there twice.
 pub fn empty_holder(page: &phone_permissions::HolderPage, lang: Language) -> Option<Sentence> {
     page.rows.is_empty().then(|| {
         if page.notes.is_empty() {
             w::perm_none(lang)
         } else {
-            w::perm_none_here(lang)
+            first_starting(&page.notes, lang).unwrap_or_else(|| w::perm_none_here(lang))
         }
     })
+}
+
+/// What isn't known about the permissions on a page for one person, project or program, and isn't said by [`empty_holder`].
+pub fn holder_notes(page: &phone_permissions::HolderPage, app: &App<'_>) -> Vec<NoteSays> {
+    if page.rows.is_empty() {
+        notes_beside(&page.notes, app)
+    } else {
+        notes(&page.notes, app)
+    }
 }
 
 /// The title, count and button above several permissions waiting for confirmation.
@@ -216,6 +276,10 @@ pub fn note(note: &Note, app: &App<'_>) -> Heading {
             from(*since),
         ),
         Note::NotAllowed { computer, .. } => Heading::new(not_allowed(computer, app), None),
+        Note::StillStarting {
+            computer,
+            takes_long,
+        } => Heading::new(starting(computer, *takes_long, l), None),
         Note::ModuleOff {
             computer,
             module,
@@ -266,6 +330,7 @@ fn reasons(note: &Note) -> Vec<Reason> {
             why,
         } => Reason::list(why.as_ref(), computer, Some(&module.id)),
         Note::NotYetRead { .. }
+        | Note::StillStarting { .. }
         | Note::NotKept { .. }
         | Note::ModuleIncomplete { .. }
         | Note::RowsUnreadable { .. } => Vec::new(),
@@ -273,7 +338,11 @@ fn reasons(note: &Note) -> Vec<Reason> {
 }
 
 fn not_allowed(computer: &phone_permissions::ComputerName, app: &App<'_>) -> Sentence {
-    w::perm_note_not_allowed(app.language, names::computer(app.language, computer))
+    w::perm_note_not_allowed(
+        app.language,
+        names::computer(app.language, computer),
+        app.device.into(),
+    )
 }
 
 /// The notice about a restored list, with a dismiss button only when offered.

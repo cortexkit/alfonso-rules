@@ -1,0 +1,258 @@
+[saved]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example  [Entfernen]
+  old.example  [Entfernen]
+Website hinzufügen…
+Websites speichern: Some(NothingChanged); None
+Nur auf accounts.example
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Ersetzen…
+
+[another website]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example  [Entfernen]
+  new.example  [Entfernen]
+Website hinzufügen…
+Fonsos fragen nach, bevor sie den Login auf einer neuen Website verwenden.
+Fonsos können den Login auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Websites speichern: None; None
+Auf keiner Website mehr
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Ersetzen…
+
+[a port]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example  [Entfernen]
+  new.example:8443  [Entfernen]
+    Lass den Port in der Adresse für diese Anmeldung weg.
+Website hinzufügen…
+Websites speichern: Some(SomethingWrong); None
+Auf keiner Website mehr
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Ersetzen…
+
+[one website less on this computer only]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example
+Website hinzufügen…
+Fonsos können den Login auf den Websites, die du entfernt hast, nicht mehr verwenden.
+Websites speichern: None; None
+Auf keiner Website mehr
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Ersetzen…
+
+[no answer]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example
+Website hinzufügen…
+Fonsos können den Login auf den Websites, die du entfernt hast, nicht mehr verwenden.
+Websites speichern: None; Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+Auf keiner Website mehr
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Ersetzen…
+
+[waiting for a replacement]
+private-example bearbeiten
+Wird geändert… Warte auf Laptop.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(WaitsForAnotherComputer); None
+  Wird geändert… Warte auf Laptop.
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+
+[replacement]
+private-example bearbeiten
+Bearbeiten…
+Laptop hat noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+Abbrechen
+Passwort ersetzen: None; None
+
+[a character that can’t be sent]
+private-example bearbeiten
+Bearbeiten…
+Laptop hat noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+Das Passwort enthält ein Zeichen, das nicht gesendet werden kann.
+Abbrechen
+Passwort ersetzen: Some(SomethingWrong); None
+
+[too long]
+private-example bearbeiten
+Bearbeiten…
+Laptop hat noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+Der neue Wert ist zu lang.
+Abbrechen
+Passwort ersetzen: Some(SomethingWrong); None
+
+[changed elsewhere]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+Abbrechen
+Passwort ersetzen: None; Changed
+  Dieser Login wurde geändert. Prüfe ihn vor dem Speichern.
+  Der neue Wert steht noch im Feld.
+
+[different versions]
+private-example bearbeiten
+Laptop hat noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(DifferentVersions); None
+  Wähle vor dem Ändern dieses Logins, welche Kopie du behalten möchtest.
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+Abbrechen
+Passwort ersetzen: Some(DifferentVersions); Changed
+  Wähle vor dem Ändern dieses Logins, welche Kopie du behalten möchtest.
+  Dieser Login wurde geändert. Prüfe ihn vor dem Speichern.
+  Der neue Wert steht noch im Feld.
+
+[deleted elsewhere]
+private-example bearbeiten
+Diesen Login gibt es nicht mehr.
+Websites
+Websites speichern: Some(Gone); Missing
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Passwort ersetzen: Some(Gone); Missing
+
+[left while saving]
+private-example bearbeiten
+Websites
+Websites speichern: Some(Ended); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Passwort ersetzen: Some(Ended); LeftUnclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde, bevor du die Seite verlassen hast.
+
+[no name]
+Login bearbeiten
+Bearbeiten…
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Neues Passwort
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+Abbrechen
+Passwort ersetzen: None; None
+
+[what stays]
+1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+3 Berechtigungen bleiben bestehen und nutzen das neue Passwort.
+1 Automatisierung bleibt bestehen und nutzt das neue Passwort.
+3 Automatisierungen bleiben bestehen und nutzen das neue Passwort.
+1 Berechtigung und 1 Automatisierung bleiben bestehen und nutzen das neue Passwort.
+3 Berechtigungen und 3 Automatisierungen bleiben bestehen und nutzen das neue Passwort.
+Mindestens 1 Berechtigung bleibt bestehen und nutzt das neue Passwort.
+Mindestens 3 Berechtigungen bleiben bestehen und nutzen das neue Passwort.
+Mindestens 1 Automatisierung bleibt bestehen und nutzt das neue Passwort.
+Mindestens 3 Automatisierungen bleiben bestehen und nutzen das neue Passwort.
+Mindestens 1 Berechtigung und 1 Automatisierung bleiben bestehen und nutzen das neue Passwort.
+Mindestens 3 Berechtigungen und 3 Automatisierungen bleiben bestehen und nutzen das neue Passwort.
+
+[no changes from this phone]
+Unsupported: Der „Zugangsdaten-Tresor“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+ReadOnly: Dieses Telefon kann keine Logins in diesem Tresor ändern.
+Elsewhere: Ändere diesen Login auf dem Computer, der ihn verwahrt.
+MissingSetup: Studio ist noch nicht bereit, gespeicherte Logins zu ändern.
+
+[refused by a named computer]
+last_website: Ein Login braucht mindestens eine Website.
+limit_exceeded: Der Tresor konnte nicht so viele Websites oder eine so lange Adresse speichern.
+limit_exceeded question_too_long: Füge weniger Websites auf einmal hinzu.
+secret_multi_host_disabled: Dieser Tresor erlaubt keinen Login für mehrere Websites.
+secret_basic_auth_disabled: Dieser Tresor erlaubt bei dieser Änderung keine Basic-Anmeldung.
+secret_port_unsupported: Dieser Tresor kann keinen Login für diesen Port oder diese IP-Adresse speichern.
+secret_key_unusable placeholder_text: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_key_unusable too_short: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_key_unusable unsendable_character: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_home_elsewhere: Ändere diesen Login auf dem Computer, der ihn verwahrt.
+secret_remote_setup_incomplete: Studio ist noch nicht bereit, gespeicherte Logins zu ändern.
+sync_not_ready: Studio kann Änderungen an gespeicherten Logins gerade nicht teilen.
+sync_update_needed: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+sync_update_needed: Aktualisiere CortexKit auf Studio.
+op_version_unsupported: Der „Zugangsdaten-Tresor“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+op_version_unsupported: Aktualisiere ihn dort.
+statement_outdated: Aktualisiere Alfonso auf diesem Telefon und versuche es erneut.
+phone_not_registered: Dieses Telefon ist nicht mehr mit dem Computer gekoppelt.
+pairing_unavailable: Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+phone_not_attested: Diese Alfonso-Version kann keine Logins vom Telefon aus ändern.
+approval_unavailable: Der Tresor hat keine Bestätigung bekommen.
+invalid_params: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+not_known_here: Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+
+[refused by an unnamed computer]
+last_website: Ein Login braucht mindestens eine Website.
+limit_exceeded: Der Tresor konnte nicht so viele Websites oder eine so lange Adresse speichern.
+limit_exceeded question_too_long: Füge weniger Websites auf einmal hinzu.
+secret_multi_host_disabled: Dieser Tresor erlaubt keinen Login für mehrere Websites.
+secret_basic_auth_disabled: Dieser Tresor erlaubt bei dieser Änderung keine Basic-Anmeldung.
+secret_port_unsupported: Dieser Tresor kann keinen Login für diesen Port oder diese IP-Adresse speichern.
+secret_key_unusable placeholder_text: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_key_unusable too_short: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_key_unusable unsendable_character: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+secret_home_elsewhere: Ändere diesen Login auf dem Computer, der ihn verwahrt.
+secret_remote_setup_incomplete: Der Computer ist noch nicht bereit, gespeicherte Logins zu ändern.
+sync_not_ready: Der Computer kann Änderungen an gespeicherten Logins gerade nicht teilen.
+sync_update_needed: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+sync_update_needed: Aktualisiere CortexKit auf dem Computer mit dem Tresor.
+op_version_unsupported: Der „Zugangsdaten-Tresor“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+op_version_unsupported: Aktualisiere ihn dort.
+statement_outdated: Aktualisiere Alfonso auf diesem Telefon und versuche es erneut.
+phone_not_registered: Dieses Telefon ist nicht mehr mit dem Computer gekoppelt.
+pairing_unavailable: Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+phone_not_attested: Diese Alfonso-Version kann keine Logins vom Telefon aus ändern.
+approval_unavailable: Der Tresor hat keine Bestätigung bekommen.
+invalid_params: Der „Zugangsdaten-Tresor“ konnte die Änderung nicht speichern. Es wurde nichts geändert. Du kannst es noch einmal versuchen.
+not_known_here: Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.

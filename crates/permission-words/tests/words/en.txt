@@ -61,7 +61,7 @@ Permission · The service is temporarily unavailable
 Permission · The computer refused
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: Couldn’t revoke this.
+  studio · a12: Couldn’t revoke this. It’s still allowed.
 
 Permission · A kept removal is known only here
   [As written] Use a saved key
@@ -80,7 +80,7 @@ Permission · The kept removal is still going on
   studio · b34: Revoked
   Another computer: Not confirmed
   loft: Being revoked
-  den: Queued
+  den: Waits for the computer
   workshop: Status unavailable
   It still counts on loft, den, workshop and another computer until the change is confirmed there.
 
@@ -93,12 +93,12 @@ Permission · The kept removal finished
 Permission · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   studio · b34
-  Revoked on studio · a12. It couldn’t be confirmed elsewhere.
+  Revoked on studio · a12. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   loft: Active
   loft: Revoked
   loft: Expired
   loft: Replaced
-  loft: Queued
+  loft: Waits for the computer
   loft: Being revoked
   loft: Not confirmed
   loft: Refused
@@ -106,7 +106,41 @@ Permission · The kept removal couldn't be confirmed everywhere
 
 Permission · every computer confirms removal
   [As written] Use a saved key
+  Revoked on all computers.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  shed
+  Revoked on loft only.
+  [As written] Use a saved key
+  shed
+  Revoked on loft only. Stopping work that was using it.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
   Revoked
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Revoked on all computers.
+  loft: Revoked
+  shed: Revoked
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Revoked on all computers. Stopping work that was using it.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Revoked on loft. It couldn’t be confirmed elsewhere.
+  shed: Revoked
+  shed: Expired
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  loft
+  loft: Couldn’t revoke this.
+  Stopped by another rule
 
 Refusal · In force
   [As written] Use a saved key
@@ -203,7 +237,7 @@ Refusal · The kept removal is still going on
   studio · b34: Removed
   Another computer: Not confirmed
   loft: Being removed
-  den: Queued
+  den: Waits for the computer
   workshop: Status unavailable
   It still counts on loft, den, workshop and another computer until the change is confirmed there.
 
@@ -218,12 +252,12 @@ Refusal · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Not allowed
   studio · b34
-  Removed on studio · a12. It couldn’t be confirmed elsewhere.
+  Removed on studio · a12. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
   loft: Active
   loft: Removed
   loft: Expired
   loft: Replaced
-  loft: Queued
+  loft: Waits for the computer
   loft: Being changed
   loft: Not confirmed
   loft: Refused
@@ -231,7 +265,45 @@ Refusal · The kept removal couldn't be confirmed everywhere
 
 Refusal · every computer confirms removal
   [As written] Use a saved key
+  Removed on all computers.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  Not allowed
+  shed
+  Removed on loft only.
+  [As written] Use a saved key
+  Not allowed
+  shed
+  Removed on loft only.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
   Removed
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Removed on all computers.
+  loft: Removed
+  shed: Removed
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Removed on all computers.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Not allowed
+  Removed on loft. It couldn’t be confirmed elsewhere.
+  shed: Removed
+  shed: Expired
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  Not allowed
+  loft
+  loft: Couldn’t allow this again. It’s still not allowed.
+  Stopped by another rule
 
 Unknown effect · In force
   [As written] Use a saved key
@@ -329,7 +401,7 @@ Unknown effect · The kept removal is still going on
   studio · b34: Removed
   Another computer: Not confirmed
   loft: Being removed
-  den: Queued
+  den: Waits for the computer
   workshop: Status unavailable
   It still counts on loft, den, workshop and another computer until the change is confirmed there.
 
@@ -344,12 +416,12 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   This app can’t tell what this allows
   studio · b34
-  Removed on studio · a12. It couldn’t be confirmed elsewhere.
+  Removed on studio · a12. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
   loft: Active
   loft: Removed
   loft: Expired
   loft: Replaced
-  loft: Queued
+  loft: Waits for the computer
   loft: Being changed
   loft: Not confirmed
   loft: Refused
@@ -358,7 +430,48 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
 Unknown effect · every computer confirms removal
   [As written] Use a saved key
   This app can’t tell what this allows
+  Removed on all computers.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  shed
+  Removed on loft only.
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  shed
+  Removed on loft only.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  This app can’t tell what this allows
   Removed
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on all computers.
+  loft: Removed
+  shed: Removed
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on all computers.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on loft. It couldn’t be confirmed elsewhere.
+  shed: Removed
+  shed: Expired
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  loft
+  loft: Couldn’t revoke this.
+  Stopped by another rule
 
 Signed Confirm · On its way
   [As written] Use a saved key
@@ -383,7 +496,7 @@ Signed Confirm · The computer refused
 Signed Confirm · It never reached the computer
   [As written] Use a saved key
   studio · a12
-  Can’t reach studio · a12
+  studio · a12 couldn’t be reached. Nothing was changed.
 
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
@@ -421,7 +534,7 @@ Signed AllowAgain · It never reached the computer
   [As written] Use a saved key
   Not allowed
   studio · a12
-  Can’t reach studio · a12
+  studio · a12 couldn’t be reached. Nothing was changed.
 
 Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
@@ -464,9 +577,9 @@ A refusal and a silent computer, with others outside the list
   Ends by itself
   studio · a12: Not checked since <at 1799999999999>
   loft: Not checked yet
-  That computer isn’t paired with this iPhone. · Another computer: Also not allowed, as far as the other computers know
-  This iPhone can’t check that computer right now. · studio · b34: Also not allowed, as far as the other computers know
-  This iPhone doesn’t know whether it’s one of the computers shown here. · island: Also not allowed, as far as the other computers know
+  Another computer: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
+  studio · b34: Also not allowed, as far as the other computers know · This iPhone can’t check that computer right now.
+  island: Also not allowed, as far as the other computers know · This iPhone doesn’t know whether it’s one of the computers shown here.
   studio · b34: Not there yet
   Allow again…
 
@@ -492,7 +605,7 @@ Who has permissions · Fonso
   3 permissions
 
 Who has permissions · Fonso
-  a Fonso
+  Unknown Fonso
   example
   3 permissions
 
@@ -598,13 +711,55 @@ What the permissions list doesn't know
   studio · b34 isn’t answering
   Its permissions are from <at 1800000000000>.
   These computers aren’t answering, so their permissions aren’t listed here: studio · a12, loft and shed.
-  This connection isn’t allowed to view permissions on studio · a12.
+  This iPhone isn’t allowed to view permissions on studio · a12.
+  loft is still starting, so some of its permissions may be missing here.
+  studio · a12 hasn’t started everything yet, so some of its permissions may be missing here.
   Service Connections is off on studio · b34
   These are from <at 1800000000000>.
   Couldn’t read what Service Connections allows on studio · a12.
   1 rule about mail is missing here until studio · b34 answers.
   Some permissions of Service Connections on studio · a12 couldn’t be read. They don’t apply until they can be.
   2 permissions can’t be shown. See them on loft.
+
+One computer still starting · the empty list
+  loft is still starting, so some of its permissions may be missing here.
+
+One computer still starting · a Fonso without permissions
+  loft is still starting, so some of its permissions may be missing here.
+
+One computer still starting, for long · the empty list
+  loft hasn’t started everything yet, so some of its permissions may be missing here.
+
+One computer still starting, for long · a Fonso without permissions
+  loft hasn’t started everything yet, so some of its permissions may be missing here.
+
+A computer without a name still starting · the empty list
+  The computer is still starting, so some of its permissions may be missing here.
+
+A computer without a name still starting · a Fonso without permissions
+  The computer is still starting, so some of its permissions may be missing here.
+
+A computer without a name still starting, for long · the empty list
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+Two computers still starting · the empty list
+  loft is still starting, so some of its permissions may be missing here.
+  shed is still starting, so some of its permissions may be missing here.
+
+Two computers still starting · a Fonso without permissions
+  loft is still starting, so some of its permissions may be missing here.
+  shed is still starting, so some of its permissions may be missing here.
+
+Two computers still starting, for long · the empty list
+  loft hasn’t started everything yet, so some of its permissions may be missing here.
+  shed hasn’t started everything yet, so some of its permissions may be missing here.
+
+Two computers still starting, for long · a Fonso without permissions
+  loft hasn’t started everything yet, so some of its permissions may be missing here.
+  shed hasn’t started everything yet, so some of its permissions may be missing here.
 
 What ends with a permission
   These permissions end with the one above.
@@ -623,8 +778,8 @@ Revoke a rule for a single address
   Cedar and its workers will have to ask again.
   What you allowed before counts again, unless another “Don’t allow” covers it.
   Still allowed on shed, which can’t be reached.
-  That computer isn’t paired with this phone. · studio · ef5: Also allowed, as far as the other computers know
-  This phone doesn’t know whether it’s one of the computers shown here. · Another computer · ef5: Also allowed, as far as the other computers know
+  studio · ef5: Also allowed, as far as the other computers know · That computer isn’t paired with this phone. Revoke it there.
+  Another computer · ef5: Also allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
   On these computers
   studio · a12 and studio · b34
   Revoke on these computers
@@ -651,8 +806,8 @@ Allow mail to a domain again
   Cedar will ask you the next time.
   What you allowed before counts again, unless another “Don’t allow” covers it.
   Still not allowed on shed, which can’t be reached.
-  That computer isn’t paired with this phone. · studio · ef5: Also not allowed, as far as the other computers know
-  This phone doesn’t know whether it’s one of the computers shown here. · Another computer · ef5: Also not allowed, as far as the other computers know
+  studio · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
   On these computers
   studio · a12 and studio · b34
   Allow again on these computers
@@ -678,8 +833,8 @@ Revoke a rule for any recipient
   Cedar and its workers will have to ask again.
   What you allowed before counts again, unless another “Don’t allow” covers it.
   Still allowed on shed, which can’t be reached.
-  That computer isn’t paired with this phone. · studio · ef5: Also allowed, as far as the other computers know
-  This phone doesn’t know whether it’s one of the computers shown here. · Another computer · ef5: Also allowed, as far as the other computers know
+  studio · ef5: Also allowed, as far as the other computers know · That computer isn’t paired with this phone. Revoke it there.
+  Another computer · ef5: Also allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
   On these computers
   studio · a12 and studio · b34
   Revoke on these computers
@@ -705,8 +860,8 @@ Allow replies again
   Cedar will ask you the next time.
   What you allowed before counts again, unless another “Don’t allow” covers it.
   Still not allowed on shed, which can’t be reached.
-  That computer isn’t paired with this phone. · studio · ef5: Also not allowed, as far as the other computers know
-  This phone doesn’t know whether it’s one of the computers shown here. · Another computer · ef5: Also not allowed, as far as the other computers know
+  studio · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
   On these computers
   studio · a12 and studio · b34
   Allow again on these computers
@@ -731,8 +886,8 @@ What the question can't read about an email rule
   Cedar will ask you the next time.
   What you allowed before counts again, unless another “Don’t allow” covers it.
   Still not allowed on shed, which can’t be reached.
-  That computer isn’t paired with this phone. · studio · ef5: Also not allowed, as far as the other computers know
-  This phone doesn’t know whether it’s one of the computers shown here. · Another computer · ef5: Also not allowed, as far as the other computers know
+  studio · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
   On these computers
   studio · a12 and studio · b34
   Allow again on these computers
@@ -808,7 +963,7 @@ No answer from its computer
   studio · a12 couldn’t be reached. Nothing was changed.
 
 No permission to read
-  This connection isn’t allowed to view permissions on studio · b34.
+  This phone isn’t allowed to view permissions on studio · b34.
 
 The service's answer can't be read
   Couldn’t read what Vault allows on studio · a12.
@@ -857,6 +1012,20 @@ Confirm several permissions on a phone
   Confirm with your fingerprint
   Scroll down to confirm
 
+Allow again on some computers
+  Let Cedar ask again?
+  For: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On studio, loft · fed7 and another computer · fed7
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on studio, loft · fed7 and another computer · fed7.
+  Cedar will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
 Allow again while another computer does not answer
   Allow this again?
   For: Cedar
@@ -884,6 +1053,36 @@ Allow again for an unnamed Fonso while another computer does not answer
   What you allowed before counts again, unless another “Don’t allow” covers it.
   studio · b34 isn’t answering
   If it has an older permission for this, that permission counts there again without a question.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again while another computer is still starting
+  Allow this again?
+  For: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  studio · b34 is still starting, so some of its permissions may be missing here.
+  If it has an older permission for this, Cedar can use it there without asking.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again while another computer is still starting, for long
+  Allow this again?
+  For: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  studio · b34 hasn’t started everything yet, so some of its permissions may be missing here.
+  If it has an older permission for this, Cedar can use it there without asking.
   Allow again with your fingerprint
   Scroll down to allow again
 
@@ -1619,7 +1818,7 @@ Checking who is asking
   Waiting for you to verify it’s you…
 
 Deleting
-  Deleting…
+  Deleting the history on studio · a12…
 
 The deletion reply was lost
   studio · a12’s reply was lost. Checking whether the history was deleted…
@@ -1643,23 +1842,23 @@ The deletion was refused
   Not deleted. studio · a12 refused it.
 
 History delete · verification unavailable · NoScreenLock
-  Identity check isn’t available right now.
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
   This iPhone doesn’t have a passcode, so it can’t verify it’s you. Set one up in Settings.
 
 History delete · verification unavailable · NoFinger
-  Identity check isn’t available right now.
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
   This iPhone needs a fingerprint or your face to verify it’s you; a passcode alone isn’t enough. Add one in Settings.
 
 History delete · verification unavailable · NoSensor
-  Identity check isn’t available right now.
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
   This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
 
 History delete · verification unavailable · KeyGone
-  Identity check isn’t available right now.
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
   This iPhone can’t use its approval key any more. Set up approvals again.
 
 History delete · verification unavailable · Other
-  Identity check isn’t available right now.
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
   This iPhone couldn’t verify it’s you. Try again.
 
 Project folder · Approved
@@ -1863,6 +2062,162 @@ Recorded permissions · made-up-stopped-v1/list-all.json
   Not allowed
   studio
   Allow again…
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  Reading permissions…
+  mbp hasn’t answered yet
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  studio is still starting, so some of its permissions may be missing here.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
+
+Recorded permissions · permissions-catalog-state-v1/cases.json
+  What your Fonsos may do without asking you.
+  mbp hasn’t answered yet
+  [As written] Hire helpers
+  [As written] hire helpers without asking again
+  studio
+  Revoke
+  [As written] TextEdit
+  [As written] the app TextEdit
+  studio
+  Revoke
 
 Recorded permissions · permissions-deny-revoke-v1/cases.json
   What your Fonsos may do without asking you.
@@ -2383,7 +2738,7 @@ Recorded permissions · permissions-fleet-v1/served-list-applied.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Also allowed, as far as the other computers know
+  mbp: Also allowed, as far as the other computers know · This iPhone can’t check that computer right now.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.json
@@ -2392,7 +2747,7 @@ Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.jso
   [As written] connection:notes
   [As written] List notes
   studio
-  That computer isn’t paired with this iPhone. · Travel computer: Also allowed, as far as the other computers know
+  Travel computer: Also allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Revoke it there.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-awaiting-removal-record.json
@@ -2410,8 +2765,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-local-des
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2420,8 +2774,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-paired-de
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2430,8 +2783,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-complete-paired-ph
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2440,8 +2792,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2450,8 +2801,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2460,8 +2810,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-error-then-record-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2470,7 +2819,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-local-deskt
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2479,7 +2828,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-local
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Expired
   Birch: Replaced
@@ -2491,7 +2840,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-paire
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Expired
   Birch: Replaced
@@ -2503,7 +2852,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-mixed-paire
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Expired
   Birch: Replaced
@@ -2515,7 +2864,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-l
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2524,7 +2873,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-p
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2533,7 +2882,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-not-found-p
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2542,7 +2891,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-paired-desk
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2551,7 +2900,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-failed-paired-phon
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
 
@@ -2560,15 +2909,15 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-local-removal.json
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio.
-  This iPhone can’t check that computer right now. · mbp: Also allowed, as far as the other computers know
+  Revoked on studio only.
+  mbp: Also allowed, as far as the other computers know · This iPhone can’t check that computer right now.
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirmation-local-desktop.json
   What your Fonsos may do without asking you.
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
   Revoke
@@ -2578,7 +2927,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
   Revoke
@@ -2588,7 +2937,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked on studio. It couldn’t be confirmed elsewhere.
+  Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
   studio: Revoked
   mbp: Active
   Revoke
@@ -2628,8 +2977,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2638,8 +2986,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2648,8 +2995,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-record-then-error-
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2659,7 +3005,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-removal-in-progres
   [As written] Hire helpers
   [As written] hire helpers without asking again
   Revoked on studio. Revoking on other computers…
-  studio: Queued
+  studio: Waits for the computer
   mbp: Not confirmed
   It still counts on studio and mbp until the change is confirmed there.
 
@@ -2669,7 +3015,7 @@ Recorded permissions · permissions-fleet-v1/served-list-key-unknown.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-local-published.json
@@ -2694,9 +3040,9 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-membership.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
@@ -2705,8 +3051,8 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Also allowed, as far as the other computers know
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  mbp: Also allowed, as far as the other computers know · This iPhone can’t check that computer right now.
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-name-change.json
@@ -2715,8 +3061,8 @@ Recorded permissions · permissions-fleet-v1/served-list-name-change.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Also allowed, as far as the other computers know
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  mbp: Also allowed, as far as the other computers know · This iPhone can’t check that computer right now.
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
@@ -2725,7 +3071,7 @@ Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-pending.json
@@ -2750,7 +3096,7 @@ Recorded permissions · permissions-fleet-v1/served-list-refused.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-removal-applied.json
@@ -2758,8 +3104,7 @@ Recorded permissions · permissions-fleet-v1/served-list-removal-applied.json
   mbp hasn’t answered yet
   [As written] Hire helpers
   [As written] hire helpers without asking again
-  Revoked
-  Revoked on studio.
+  Revoked on all computers.
   studio: Revoked
   mbp: Revoked
 
@@ -2782,8 +3127,8 @@ Recorded permissions · permissions-fleet-v1/served-list-status-unavailable.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
-  That computer isn’t paired with this iPhone. · Another computer: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
+  Another computer: Status unavailable · That computer isn’t paired with this iPhone.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-superseded.json
@@ -2800,7 +3145,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unconfirmed.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-unknown.json
@@ -2809,7 +3154,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unknown.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
 
 Recorded permissions · permissions-fleet-v1/served-list-waiting-guard.json
@@ -3147,7 +3492,7 @@ Recorded permissions · permissions-last-read-v1/non-durable.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3182,7 +3527,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-local-desktop.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3205,7 +3550,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3226,7 +3571,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3246,7 +3591,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3272,7 +3617,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3299,7 +3644,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-targets.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3322,7 +3667,7 @@ Recorded permissions · permissions-last-read-v1/revoke-deny.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3345,7 +3690,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-all-computers.jso
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3368,7 +3713,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-row-changed.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3391,7 +3736,7 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-this-computer.jso
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3414,7 +3759,7 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-single.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3437,7 +3782,7 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-targets.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3497,7 +3842,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3523,7 +3868,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3553,7 +3898,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3574,7 +3919,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3600,7 +3945,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3630,7 +3975,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3681,7 +4026,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-du
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3716,7 +4061,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3739,7 +4084,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3760,7 +4105,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3780,7 +4125,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3806,7 +4151,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3833,7 +4178,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3856,7 +4201,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3879,7 +4224,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3902,7 +4247,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3925,7 +4270,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3948,7 +4293,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3971,7 +4316,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3994,7 +4339,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4020,7 +4365,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4050,7 +4395,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4071,7 +4416,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4097,7 +4442,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4127,7 +4472,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   studio: Not checked since <at 1060000>
-  This iPhone can’t check that computer right now. · mbp: Status unavailable
+  mbp: Status unavailable · This iPhone can’t check that computer right now.
   Revoke
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -4449,7 +4794,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp hasn’t answered yet
   [As written] Send email
   [As written] Sending email to anna@example.com
-  That computer isn’t paired with this iPhone. · Laptop: Status unavailable
+  Laptop: Status unavailable · That computer isn’t paired with this iPhone.
   Needs your confirmation for studio
   Revoke
   Confirm…
@@ -4473,7 +4818,7 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to news@example.com.
   Not allowed
   studio
-  That computer isn’t paired with this iPhone. · Laptop: Status unavailable
+  Laptop: Status unavailable · That computer isn’t paired with this iPhone.
   Allow again…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4481,7 +4826,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp hasn’t answered yet
   [As written] Send email
   [As written] Sending email to anna@example.com
-  That computer isn’t paired with this iPhone. · Laptop: Also allowed, as far as the other computers know
+  Laptop: Also allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Revoke it there.
   Needs your confirmation for studio
   Revoke
   Confirm…
@@ -4500,14 +4845,14 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to press@example.com.
   Not allowed
   studio
-  That computer isn’t paired with this iPhone. · Laptop: Also not allowed, as far as the other computers know
-  That computer isn’t paired with this iPhone. · Mini: Status unavailable
+  Laptop: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
+  Mini: Status unavailable · That computer isn’t paired with this iPhone.
   Allow again…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   Not allowed
   studio
-  That computer isn’t paired with this iPhone. · Laptop: Also not allowed, as far as the other computers know
+  Laptop: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
   Allow again…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4515,7 +4860,7 @@ Recorded permissions · permissions-sign-v1/list.json
   mbp hasn’t answered yet
   [As written] Send email
   [As written] Sending email to anna@example.com
-  That computer isn’t paired with this iPhone. · Laptop: Also allowed, as far as the other computers know
+  Laptop: Also allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Revoke it there.
   Needs your confirmation for studio
   Revoke
   Confirm…
@@ -4534,14 +4879,14 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] No Fonso may send email with Gmail to press@example.com.
   Not allowed
   studio
-  That computer isn’t paired with this iPhone. · Laptop: Also not allowed, as far as the other computers know
-  That computer isn’t paired with this iPhone. · Mini: Status unavailable
+  Laptop: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
+  Mini: Status unavailable · That computer isn’t paired with this iPhone.
   Allow again…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   Not allowed
   studio
-  That computer isn’t paired with this iPhone. · Laptop: Also not allowed, as far as the other computers know
+  Laptop: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
   Allow again…
 
 Recorded permissions · permissions-sign-v1/list.json
@@ -4969,6 +5314,511 @@ Recorded permissions · permissions-went-back-v1/two-restores.json
   [As written] sending email to anyone
   studio
   Revoke
+
+Recorded history · answer-history-v1/deleted.json
+  History
+  <day of 1800028800000>
+  <at 1800028800000>
+  History deleted
+  Deleted
+  Zoe's phone
+  Answered request
+  History deleted
+  On studio
+  Your answer
+  Deleted
+  When
+  <at 1800028800000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-v1/empty.json
+  History
+  Nothing here yet. When you answer a request, it appears here.
+
+Recorded history · answer-history-v1/given.json
+  History
+  <day of 1799827205000>
+  <at 1799827205000>
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On the Permissions page
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On studio
+  Your answer
+  Allowed again
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  Gmail: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827204000>
+  <at 1799827204000>
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827204000>
+  From
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827203000>
+  From
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  mail-1: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827202000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 permissions for 2 Fonsos, on Studio.
+  Cedar and Marble
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  2 permissions for 2 Fonsos, on Studio.
+  On studio
+  For Cedar and Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  Cedar’s permissions
+  Marble’s permissions
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: read. For Cedar, on Studio.
+  Cedar
+  Always allowed
+  Alfonso on studio
+  Answered request
+  Gmail: read. For Cedar, on Studio.
+  On studio
+  For Cedar
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+
+Recorded history · answer-history-v1/members.json
+  History
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 permissions for 2 Fonsos, on 2 computers.
+  [As written] Credential Vault
+  For Cedar and Marble
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar and Marble
+  Your answer
+  Not allowed
+  When
+  <at 1799845200000>
+  From
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Send an email
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Send an email
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799841600000>
+  From
+  Zoe's phone
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Install Garden Planner
+  Cedar
+  [As written] Allowed
+  Zoe's phone
+  Answered request
+  [As written] Install Garden Planner
+  Cedar asked, on studio
+  [As written] Garden beds
+  [As written] Garden Club
+  Your answer
+  [As written] Allowed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Publish the garden plan?
+  Cedar
+  [As written] Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Publish the garden plan?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799834400000>
+  From
+  Alfonso on studio
+  Shortened when it was saved.
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open the weather page?
+  Cedar
+  [As written] Allowed once
+  Zoe's old phone, no longer paired
+  Answered request
+  [As written] Open the weather page?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799830800000>
+  From
+  Zoe's old phone, no longer paired
+
+Recorded history · answer-history-v1/members.json
+  History
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 permissions for 2 Fonsos, on 2 computers.
+  [As written] Credential Vault
+  For Cedar and Marble
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar and Marble
+  Your answer
+  Not allowed
+  When
+  <at 1799845200000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-v1/pages.json
+  History
+  <day of 1800010800000>
+  <at 1800010800000>
+  Secret weather-key, sent only to api.weather.example/v1. For Cedar, on 2 computers.
+  [As written] Credential Vault
+  For Cedar
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar
+  Your answer
+  Not allowed
+  When
+  <at 1800010800000>
+  From
+  Zoe's phone
+  <day of 1800007200000>
+  <at 1800007200000>
+  [As written] Run: rm -r old-plans
+  [As written] Quick session
+  [As written] Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Session permission
+  [As written] Quick session
+  On studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1800007200000>
+  From
+  Zoe's phone
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Marble asked, on studio
+  Your answer
+  [As written] Always allowed
+  When
+  <at 1800003600000>
+  From
+  Alfonso on studio
+  Marble’s permissions
+  <day of 1799928000000>
+  <at 1799928000000>
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  [As written] Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799928000000>
+  From
+  Alfonso on studio
+
+Recorded history · answer-history-v1/pages.json
+  History
+  <day of 1799924400000>
+  <at 1799924400000>
+  Use 2 saved secrets
+  Cedar
+  Allowed in part
+  Zoe's phone
+  Answered request
+  [As written] Secret use approval
+  Cedar asked, on studio
+  Allowed
+  Not allowed
+  Your answer
+  Allowed in part
+  When
+  <at 1799924400000>
+  From
+  Zoe's phone
+  Cedar’s permissions
+  <day of 1799917200000>
+  <at 1799917200000>
+  [As written] Send email with Gmail
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Send email with Gmail
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799917200000>
+  From
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Open the garden forum?
+  Birch
+  [As written] Not allowed
+  Alfonso on studio
+  Answered request
+  [As written] Open the garden forum?
+  Birch asked, on studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1799841600000>
+  From
+  Alfonso on studio
+  <day of 1799838000000>
+  <at 1799838000000>
+  Run a command outside the sandbox
+  Cedar’s worker
+  Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Run one command outside the sandbox?
+  One of Cedar’s workers asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-v1/pages.json
+  History
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open your seed orders?
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Open your seed orders?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-v1/pages.json
+  History
+  <day of 1799920800000>
+  <at 1799920800000>
+  [As written] Change /Users/zoe/taxes
+  Cedar’s worker
+  [As written] Not allowed
+  by Cedar
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Cedar’s answer
+  [As written] Not allowed
+  When
+  <at 1799920800000>
+  From
+  Cedar
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Read /Users/zoe/garden/beds.csv
+  Cedar’s worker
+  [As written] Allowed once
+  by Cedar
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Cedar’s answer
+  [As written] Allowed once
+  When
+  <at 1799834400000>
+  From
+  Cedar
+
+Recorded history · answer-history-v1/pages.json
+  History
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Marble asked, on studio
+  Your answer
+  [As written] Always allowed
+  When
+  <at 1800003600000>
+  From
+  Alfonso on studio
+  Marble’s permissions
+
+Recorded history · answer-history-v1/removed.json
+  History
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Answered request
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799834400000>
+  From
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · Send email from this account
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
 
 Recorded history · answer-history-v1-0.86.0/deleted.json
   History
@@ -6487,511 +7337,6 @@ Recorded history · answer-history-v1-0.92.0/removed.json
   From
   Zoe's phone
 
-Recorded history · answer-history-v1-pretag/deleted.json
-  History
-  <day of 1800028800000>
-  <at 1800028800000>
-  History deleted
-  Deleted
-  Zoe's phone
-  Answered request
-  History deleted
-  On studio
-  Your answer
-  Deleted
-  When
-  <at 1800028800000>
-  From
-  Zoe's phone
-  Verify it’s you
-  Confirmed
-
-Recorded history · answer-history-v1-pretag/empty.json
-  History
-  Nothing here yet. When you answer a request, it appears here.
-
-Recorded history · answer-history-v1-pretag/given.json
-  History
-  <day of 1799827205000>
-  <at 1799827205000>
-  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
-  On the Permissions page
-  Allowed again
-  Zoe's phone
-  Answered request
-  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
-  On studio
-  Your answer
-  Allowed again
-  When
-  <at 1799827205000>
-  From
-  Zoe's phone
-  <day of 1799827205000>
-  <at 1799827205000>
-  Gmail: read. For Marble, on Studio.
-  Marble
-  Always allowed
-  Zoe's phone
-  Answered request
-  Gmail: read. For Marble, on Studio.
-  On studio
-  For Marble
-  Your answer
-  Always allowed
-  When
-  <at 1799827205000>
-  From
-  Zoe's phone
-  Marble’s permissions
-  <day of 1799827204000>
-  <at 1799827204000>
-  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
-  Cedar
-  Allowed again
-  Zoe's phone
-  Answered request
-  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
-  On studio
-  For Cedar
-  Your answer
-  Allowed again
-  When
-  <at 1799827204000>
-  From
-  Zoe's phone
-  <day of 1799827203000>
-  <at 1799827203000>
-  Took back a “Don’t allow” on all computers · Cedar · Gmail
-  Cedar
-  Allowed again
-  Zoe's phone
-  Answered request
-  Took back a “Don’t allow” on all computers · Cedar · Gmail
-  On studio
-  For Cedar
-  Your answer
-  Allowed again
-  When
-  <at 1799827203000>
-  From
-  Zoe's phone
-  <day of 1799827202000>
-  <at 1799827202000>
-  mail-1: read. For Marble, on Studio.
-  Marble
-  Always allowed
-  Zoe's phone
-  Answered request
-  mail-1: read. For Marble, on Studio.
-  On studio
-  For Marble
-  Your answer
-  Always allowed
-  When
-  <at 1799827202000>
-  From
-  Zoe's phone
-  Marble’s permissions
-  <day of 1799827201000>
-  <at 1799827201000>
-  2 permissions for 2 Fonsos, on Studio.
-  Cedar and Marble
-  Always allowed
-  a device this app doesn’t know
-  Answered request
-  2 permissions for 2 Fonsos, on Studio.
-  On studio
-  For Cedar and Marble
-  Your answer
-  Always allowed
-  When
-  <at 1799827201000>
-  From
-  A device this app doesn’t know
-  Cedar’s permissions
-  Marble’s permissions
-  <day of 1799827200000>
-  <at 1799827200000>
-  Gmail: read. For Cedar, on Studio.
-  Cedar
-  Always allowed
-  Alfonso on studio
-  Answered request
-  Gmail: read. For Cedar, on Studio.
-  On studio
-  For Cedar
-  Your answer
-  Always allowed
-  When
-  <at 1799827200000>
-  From
-  Alfonso on studio
-  Cedar’s permissions
-
-Recorded history · answer-history-v1-pretag/members.json
-  History
-  <day of 1799845200000>
-  <at 1799845200000>
-  2 permissions for 2 Fonsos, on 2 computers.
-  [As written] Credential Vault
-  For Cedar and Marble
-  Not allowed
-  Zoe's phone
-  Answered request
-  [As written] Allow this access?
-  [As written] Credential Vault
-  On studio
-  For Cedar and Marble
-  Your answer
-  Not allowed
-  When
-  <at 1799845200000>
-  From
-  Zoe's phone
-  <day of 1799841600000>
-  <at 1799841600000>
-  [As written] Send an email
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Answered request
-  [As written] Send an email
-  Cedar asked, on studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799841600000>
-  From
-  Zoe's phone
-  <day of 1799838000000>
-  <at 1799838000000>
-  [As written] Install Garden Planner
-  Cedar
-  [As written] Allowed
-  Zoe's phone
-  Answered request
-  [As written] Install Garden Planner
-  Cedar asked, on studio
-  [As written] Garden beds
-  [As written] Garden Club
-  Your answer
-  [As written] Allowed
-  When
-  <at 1799838000000>
-  From
-  Zoe's phone
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Publish the garden plan?
-  Cedar
-  [As written] Allowed once
-  Alfonso on studio
-  Answered request
-  [As written] Publish the garden plan?
-  Cedar asked, on studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799834400000>
-  From
-  Alfonso on studio
-  Shortened when it was saved.
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Open the weather page?
-  Cedar
-  [As written] Allowed once
-  Zoe's old phone, no longer paired
-  Answered request
-  [As written] Open the weather page?
-  Cedar asked, on studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799830800000>
-  From
-  Zoe's old phone, no longer paired
-
-Recorded history · answer-history-v1-pretag/members.json
-  History
-  <day of 1799845200000>
-  <at 1799845200000>
-  2 permissions for 2 Fonsos, on 2 computers.
-  [As written] Credential Vault
-  For Cedar and Marble
-  Not allowed
-  Zoe's phone
-  Answered request
-  [As written] Allow this access?
-  [As written] Credential Vault
-  On studio
-  For Cedar and Marble
-  Your answer
-  Not allowed
-  When
-  <at 1799845200000>
-  From
-  Zoe's phone
-
-Recorded history · answer-history-v1-pretag/pages.json
-  History
-  <day of 1800010800000>
-  <at 1800010800000>
-  Secret weather-key, sent only to api.weather.example/v1. For Cedar, on 2 computers.
-  [As written] Credential Vault
-  For Cedar
-  Not allowed
-  Zoe's phone
-  Answered request
-  [As written] Allow this access?
-  [As written] Credential Vault
-  On studio
-  For Cedar
-  Your answer
-  Not allowed
-  When
-  <at 1800010800000>
-  From
-  Zoe's phone
-  <day of 1800007200000>
-  <at 1800007200000>
-  [As written] Run: rm -r old-plans
-  [As written] Quick session
-  [As written] Not allowed
-  Zoe's phone
-  Answered request
-  [As written] Session permission
-  [As written] Quick session
-  On studio
-  Your answer
-  [As written] Not allowed
-  When
-  <at 1800007200000>
-  From
-  Zoe's phone
-  <day of 1800003600000>
-  <at 1800003600000>
-  [As written] Change /Users/zoe/garden/plan.md
-  Marble
-  [As written] Always allowed
-  Alfonso on studio
-  Answered request
-  [As written] Fonso permission
-  Marble asked, on studio
-  Your answer
-  [As written] Always allowed
-  When
-  <at 1800003600000>
-  From
-  Alfonso on studio
-  Marble’s permissions
-  <day of 1799928000000>
-  <at 1799928000000>
-  [As written] Change the planting board
-  [As written] Laptop · Marble
-  [As written] Allowed once
-  Alfonso on studio
-  Answered request
-  [As written] Change the planting board
-  [As written] Laptop · Marble
-  On studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799928000000>
-  From
-  Alfonso on studio
-
-Recorded history · answer-history-v1-pretag/pages.json
-  History
-  <day of 1799924400000>
-  <at 1799924400000>
-  Use 2 saved secrets
-  Cedar
-  Allowed in part
-  Zoe's phone
-  Answered request
-  [As written] Secret use approval
-  Cedar asked, on studio
-  Allowed
-  Not allowed
-  Your answer
-  Allowed in part
-  When
-  <at 1799924400000>
-  From
-  Zoe's phone
-  Cedar’s permissions
-  <day of 1799917200000>
-  <at 1799917200000>
-  [As written] Send email with Gmail
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Answered request
-  [As written] Send email with Gmail
-  Cedar asked, on studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799917200000>
-  From
-  Zoe's phone
-  <day of 1799841600000>
-  <at 1799841600000>
-  [As written] Open the garden forum?
-  Birch
-  [As written] Not allowed
-  Alfonso on studio
-  Answered request
-  [As written] Open the garden forum?
-  Birch asked, on studio
-  Your answer
-  [As written] Not allowed
-  When
-  <at 1799841600000>
-  From
-  Alfonso on studio
-  <day of 1799838000000>
-  <at 1799838000000>
-  Run a command outside the sandbox
-  Cedar’s worker
-  Allowed once
-  Zoe's phone
-  Answered request
-  [As written] Run one command outside the sandbox?
-  One of Cedar’s workers asked, on studio
-  Your answer
-  Allowed once
-  When
-  <at 1799838000000>
-  From
-  Zoe's phone
-
-Recorded history · answer-history-v1-pretag/pages.json
-  History
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Open your seed orders?
-  Cedar
-  [As written] Allowed once
-  Zoe's phone
-  Answered request
-  [As written] Open your seed orders?
-  Cedar asked, on studio
-  Your answer
-  [As written] Allowed once
-  When
-  <at 1799830800000>
-  From
-  Zoe's phone
-  Verify it’s you
-  Confirmed
-
-Recorded history · answer-history-v1-pretag/pages.json
-  History
-  <day of 1799920800000>
-  <at 1799920800000>
-  [As written] Change /Users/zoe/taxes
-  Cedar’s worker
-  [As written] Not allowed
-  by Cedar
-  Answered request
-  [As written] Worker permission
-  One of Cedar’s workers asked, on studio
-  Cedar’s answer
-  [As written] Not allowed
-  When
-  <at 1799920800000>
-  From
-  Cedar
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Read /Users/zoe/garden/beds.csv
-  Cedar’s worker
-  [As written] Allowed once
-  by Cedar
-  Answered request
-  [As written] Worker permission
-  One of Cedar’s workers asked, on studio
-  Cedar’s answer
-  [As written] Allowed once
-  When
-  <at 1799834400000>
-  From
-  Cedar
-
-Recorded history · answer-history-v1-pretag/pages.json
-  History
-  <day of 1800003600000>
-  <at 1800003600000>
-  [As written] Change /Users/zoe/garden/plan.md
-  Marble
-  [As written] Always allowed
-  Alfonso on studio
-  Answered request
-  [As written] Fonso permission
-  Marble asked, on studio
-  Your answer
-  [As written] Always allowed
-  When
-  <at 1800003600000>
-  From
-  Alfonso on studio
-  Marble’s permissions
-
-Recorded history · answer-history-v1-pretag/removed.json
-  History
-  <day of 1799838000000>
-  <at 1799838000000>
-  [As written] Removed a "Don't allow" · Sending email to example.test
-  [As written] Laptop · Marble
-  [As written] Removed
-  Zoe's phone
-  Answered request
-  [As written] Removed a "Don't allow" · Sending email to example.test
-  [As written] Laptop · Marble
-  On studio
-  Your answer
-  [As written] Removed
-  When
-  <at 1799838000000>
-  From
-  Zoe's phone
-  Verify it’s you
-  Confirmed
-  <day of 1799834400000>
-  <at 1799834400000>
-  [As written] Revoked · use weather-key on api.weather.example/v1
-  Cedar
-  [As written] Revoked
-  Zoe's phone
-  Answered request
-  [As written] Revoked · use weather-key on api.weather.example/v1
-  For Cedar, on studio
-  Your answer
-  [As written] Revoked
-  When
-  <at 1799834400000>
-  From
-  Zoe's phone
-  <day of 1799830800000>
-  <at 1799830800000>
-  [As written] Revoked · Send email from this account
-  Cedar
-  [As written] Revoked
-  Zoe's phone
-  Answered request
-  [As written] Revoked · Send email from this account
-  For Cedar, on studio
-  Your answer
-  [As written] Revoked
-  When
-  <at 1799830800000>
-  From
-  Zoe's phone
-
 Recorded history · answer-history-words-v1/deleted.json
   History
   <day of 1799827200000>
@@ -7755,7 +8100,7 @@ Recorded history · answer-history-words-v1/saved-answers.json
   From
   A device this app doesn’t know
 
-Recorded history · answer-history-words-v1-pretag/deleted.json
+Recorded history · answer-history-words-v1-0.98.0/deleted.json
   History
   <day of 1799827200000>
   <at 1799827200000>
@@ -7774,7 +8119,7 @@ Recorded history · answer-history-words-v1-pretag/deleted.json
   Verify it’s you
   Confirmed
 
-Recorded history · answer-history-words-v1-pretag/lifted.json
+Recorded history · answer-history-words-v1-0.98.0/lifted.json
   History
   <day of 1799827205000>
   <at 1799827205000>
@@ -7893,7 +8238,7 @@ Recorded history · answer-history-words-v1-pretag/lifted.json
   Alfonso on studio
   Cedar’s permissions
 
-Recorded history · answer-history-words-v1-pretag/permission-requests.json
+Recorded history · answer-history-words-v1-0.98.0/permission-requests.json
   History
   <day of 1799874000000>
   <at 1799874000000>
@@ -8093,7 +8438,7 @@ Recorded history · answer-history-words-v1-pretag/permission-requests.json
   From
   Alfonso on studio
 
-Recorded history · answer-history-words-v1-pretag/removed.json
+Recorded history · answer-history-words-v1-0.98.0/removed.json
   History
   <day of 1799838000000>
   <at 1799838000000>
@@ -8144,7 +8489,7 @@ Recorded history · answer-history-words-v1-pretag/removed.json
   From
   Zoe's phone
 
-Recorded history · answer-history-words-v1-pretag/reported.json
+Recorded history · answer-history-words-v1-0.98.0/reported.json
   History
   <day of 1799827208000>
   <at 1799827208000>
@@ -8289,7 +8634,7 @@ Recorded history · answer-history-words-v1-pretag/reported.json
   From
   Zoe's phone
 
-Recorded history · answer-history-words-v1-pretag/saved-answers.json
+Recorded history · answer-history-words-v1-0.98.0/saved-answers.json
   History
   <day of 1799827200016>
   <at 1799827200016>
@@ -8548,6 +8893,819 @@ Recorded history · answer-history-words-v1-pretag/saved-answers.json
   <at 1799827200000>
   From
   A device this app doesn’t know
+
+Recorded history · answer-history-words-v1-0.99.0/deleted.json
+  History
+  <day of 1799827200000>
+  <at 1799827200000>
+  History deleted
+  Deleted
+  Zoe's phone
+  Answered request
+  History deleted
+  On studio
+  Your answer
+  Deleted
+  When
+  <at 1799827200000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-words-v1-0.99.0/lifted.json
+  History
+  <day of 1799827205000>
+  <at 1799827205000>
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On the Permissions page
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On studio
+  Your answer
+  Allowed again
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  Gmail: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827204000>
+  <at 1799827204000>
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827204000>
+  From
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827203000>
+  From
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  mail-1: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827202000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 permissions for 2 Fonsos, on Studio.
+  Cedar and Marble
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  2 permissions for 2 Fonsos, on Studio.
+  On studio
+  For Cedar and Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  Cedar’s permissions
+  Marble’s permissions
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: read. For Cedar, on Studio.
+  Cedar
+  Always allowed
+  Alfonso on studio
+  Answered request
+  Gmail: read. For Cedar, on Studio.
+  On studio
+  For Cedar
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+
+Recorded history · answer-history-words-v1-0.99.0/permission-requests.json
+  History
+  <day of 1799874000000>
+  <at 1799874000000>
+  [As written] Water the garden
+  Cedar
+  Allowed for this task
+  Alfonso on studio
+  Answered request
+  [As written] Water the garden
+  Cedar asked, on studio
+  Your answer
+  Allowed for this task
+  When
+  <at 1799874000000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+  <day of 1799870400000>
+  <at 1799870400000>
+  [As written] Water the garden
+  Cedar
+  Allowed for this run
+  Alfonso on studio
+  Answered request
+  [As written] Water the garden
+  Cedar asked, on studio
+  Your answer
+  Allowed for this run
+  When
+  <at 1799870400000>
+  From
+  Alfonso on studio
+  <day of 1799866800000>
+  <at 1799866800000>
+  Read /orchard/inventory
+  Cedar’s worker
+  Allowed for this worker
+  Alfonso on studio
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Your answer
+  Allowed for this worker
+  When
+  <at 1799866800000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+  <day of 1799863200000>
+  <at 1799863200000>
+  Run: printf 'Orchard\n'…
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799863200000>
+  From
+  Alfonso on studio
+  <day of 1799859600000>
+  <at 1799859600000>
+  Run: printf 'Orchard\n'
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799859600000>
+  From
+  Alfonso on studio
+  <day of 1799856000000>
+  <at 1799856000000>
+  Change a file
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799856000000>
+  From
+  Alfonso on studio
+  <day of 1799852400000>
+  <at 1799852400000>
+  Change 2 files or folders
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799852400000>
+  From
+  Alfonso on studio
+  <day of 1799848800000>
+  <at 1799848800000>
+  Change 2 files or folders in /orchard
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799848800000>
+  From
+  Alfonso on studio
+  <day of 1799845200000>
+  <at 1799845200000>
+  Change /orchard/inventory
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799845200000>
+  From
+  Alfonso on studio
+  <day of 1799841600000>
+  <at 1799841600000>
+  Read a file
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799841600000>
+  From
+  Alfonso on studio
+  <day of 1799838000000>
+  <at 1799838000000>
+  Read 2 files or folders
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799838000000>
+  From
+  Alfonso on studio
+  <day of 1799834400000>
+  <at 1799834400000>
+  Read 2 files or folders in /orchard
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799834400000>
+  From
+  Alfonso on studio
+  <day of 1799830800000>
+  <at 1799830800000>
+  Read /orchard/inventory
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799830800000>
+  From
+  Alfonso on studio
+
+Recorded history · answer-history-words-v1-0.99.0/removed.json
+  History
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Answered request
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799834400000>
+  From
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · Send email from this account
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-0.99.0/reported.json
+  History
+  <day of 1799827208000>
+  <at 1799827208000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  [As written] You
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  [As written] You
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827208000>
+  From
+  A device this app doesn’t know
+  <day of 1799827207000>
+  <at 1799827207000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827207000>
+  From
+  A device this app doesn’t know
+  <day of 1799827206000>
+  <at 1799827206000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  it isn’t known by whom
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Answer
+  [As written] Removed
+  When
+  <at 1799827206000>
+  From
+  It isn’t known
+  <day of 1799827205000>
+  <at 1799827205000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827205000>
+  From
+  A device this app doesn’t know
+  <day of 1799827204000>
+  <at 1799827204000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  a device this app doesn’t know
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799827204000>
+  From
+  A device this app doesn’t know
+  <day of 1799827203000>
+  <at 1799827203000>
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  It isn’t known who asked
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827203000>
+  From
+  A device this app doesn’t know
+  <day of 1799827202000>
+  <at 1799827202000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  a device this app doesn’t know
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799827202000>
+  From
+  A device this app doesn’t know
+  <day of 1799827201000>
+  <at 1799827201000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  <day of 1799827200000>
+  <at 1799827200000>
+  Revoked · a permission in Service Connections
+  You
+  Revoked
+  Zoe's phone
+  Answered request
+  Revoked · a permission in Service Connections
+  You
+  On studio
+  Your answer
+  Revoked
+  When
+  <at 1799827200000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-0.99.0/saved-answers.json
+  History
+  <day of 1799827200016>
+  <at 1799827200016>
+  Secret orchard, sent only to example.com. For Cedar, on Studio.
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Secret orchard, sent only to example.com. For Cedar, on Studio.
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200016>
+  From
+  A device this app doesn’t know
+  <day of 1799827200015>
+  <at 1799827200015>
+  5 permissions, on Studio.
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  5 permissions, on Studio.
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200015>
+  From
+  A device this app doesn’t know
+  <day of 1799827200014>
+  <at 1799827200014>
+  Change settings of Orchard, Garden
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of Orchard, Garden
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200014>
+  From
+  A device this app doesn’t know
+  <day of 1799827200013>
+  <at 1799827200013>
+  Change settings of the CortexKit service
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of the CortexKit service
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200013>
+  From
+  A device this app doesn’t know
+  <day of 1799827200012>
+  <at 1799827200012>
+  Change settings of Orchard
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of Orchard
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200012>
+  From
+  A device this app doesn’t know
+  <day of 1799827200011>
+  <at 1799827200011>
+  Use 2 saved secrets
+  It isn’t known who asked
+  Allowed in part
+  a device this app doesn’t know
+  Answered request
+  Use 2 saved secrets
+  On studio
+  Allowed
+  Not allowed
+  Your answer
+  Allowed in part
+  When
+  <at 1799827200011>
+  From
+  A device this app doesn’t know
+  <day of 1799827200010>
+  <at 1799827200010>
+  Use “orchard” for SSH to cedar@example.com
+  It isn’t known who asked
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for SSH to cedar@example.com
+  On studio
+  Your answer
+  Always allowed
+  When
+  <at 1799827200010>
+  From
+  A device this app doesn’t know
+  <day of 1799827200009>
+  <at 1799827200009>
+  Use “orchard” for sudo
+  It isn’t known who asked
+  Allowed for a day
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for sudo
+  On studio
+  Your answer
+  Allowed for a day
+  When
+  <at 1799827200009>
+  From
+  A device this app doesn’t know
+  <day of 1799827200008>
+  <at 1799827200008>
+  Sign in to example.com with “orchard”
+  It isn’t known who asked
+  Allowed for an hour
+  a device this app doesn’t know
+  Answered request
+  Sign in to example.com with “orchard”
+  On studio
+  Your answer
+  Allowed for an hour
+  When
+  <at 1799827200008>
+  From
+  A device this app doesn’t know
+  <day of 1799827200007>
+  <at 1799827200007>
+  Use “orchard” for example.com
+  It isn’t known who asked
+  Allowed once
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for example.com
+  On studio
+  Your answer
+  Allowed once
+  When
+  <at 1799827200007>
+  From
+  A device this app doesn’t know
+  <day of 1799827200006>
+  <at 1799827200006>
+  [As written] Let Garden access /orchard
+  It isn’t known who asked
+  [As written] Not allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] macOS permission
+  On studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1799827200006>
+  From
+  A device this app doesn’t know
+  <day of 1799827200005>
+  <at 1799827200005>
+  Make a recovery passkey file for Studio
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Make a recovery passkey file for Studio
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200005>
+  From
+  A device this app doesn’t know
+  <day of 1799827200004>
+  <at 1799827200004>
+  Give orchard more access to the vault
+  It isn’t known who asked
+  Not allowed
+  a device this app doesn’t know
+  Answered request
+  Give orchard more access to the vault
+  On studio
+  Your answer
+  Not allowed
+  When
+  <at 1799827200004>
+  From
+  A device this app doesn’t know
+  <day of 1799827200003>
+  <at 1799827200003>
+  Let the new program orchard use the vault
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Let the new program orchard use the vault
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200003>
+  From
+  A device this app doesn’t know
+  <day of 1799827200002>
+  <at 1799827200002>
+  Install the automation “garden v2”
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] Install Garden?
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200002>
+  From
+  A device this app doesn’t know
+  <day of 1799827200001>
+  <at 1799827200001>
+  Install orchard v2
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] Install Orchard?
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200001>
+  From
+  A device this app doesn’t know
+  <day of 1799827200000>
+  <at 1799827200000>
+  Run a command outside the sandbox
+  It isn’t known who asked
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  Run a command outside the sandbox
+  On studio
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  A device this app doesn’t know
+
+Recorded history · answer-history-words-v1-0.99.0/warned.json
+  History
+  <day of 1799830800000>
+  <at 1799830800000>
+  Install watering-plan v2
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Update the watering plan?
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799830800000>
+  From
+  Alfonso on studio
 
 Recorded history · approvals-history-removals-v1/ability-reduced.json
   History

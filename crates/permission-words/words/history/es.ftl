@@ -49,7 +49,7 @@ history_delete_yes = { $check_by ->
 
 history_deleted = Eliminado
 
-history_deleting = Eliminando…
+history_deleting = Eliminando el historial en { $computer }…
 
 history_device_unknown = un dispositivo que esta aplicación no conoce
 
@@ -75,7 +75,7 @@ history_missing_before = Aquí faltan sus respuestas anteriores a esta fecha: { 
 
 history_needs_update = { $computer } necesita una actualización para guardar un historial.
 
-history_no_check = La verificación de identidad no está disponible ahora.
+history_no_check = { WORDS($device, -this-device-first) } no puede verificar ahora que eres tú. No se eliminó nada.
 
 history_nobody = No se sabe quién lo pidió
 

@@ -533,13 +533,13 @@ pub fn deletion(deletion: &Deletion, app: &App<'_>) -> Heading {
     let name = || names::computer(l, &deletion.computer);
     let title = match &deletion.state {
         Deleting::Verifying => outside::verifying(l),
-        Deleting::Sending => w::history_deleting(l),
+        Deleting::Sending => w::history_deleting(l, name()),
         Deleting::Checking => w::history_checking(l, name()),
         Deleting::Done => w::history_done(l, name()),
         Deleting::NotVerified => w::history_not_verified(l),
         Deleting::NoCheck(why) => {
             return Heading::new(
-                w::history_no_check(l),
+                w::history_no_check(l, app.device.into()),
                 outside::no_check(l, *why, app.device),
             );
         }

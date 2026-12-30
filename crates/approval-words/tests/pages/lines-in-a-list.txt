@@ -3,6 +3,146 @@ Above: Approval needed
 Card's line: Allow interaction with this app?
 Place: On studio
 
+=== answer-uptime-v1/conflict-answer-reply.json/result/elicitation ===
+Above: Approval needed
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== apple-mail-send-card-served-v1/local-desktop-get.json/reply/result ===
+Above: Cedar asks
+Card's line: Send this email with Apple Mail?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/grant-lost/desktop ===
+Above: Automations asks
+Card's line: host-flow stopped because Service Connections refused one of its permissions at 2026-05-01 02:00 CEST. Check now tries the permission again. Keep disabled stops checking.
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-agent/desktop ===
+Above: Wren asks
+Line: Install the automation “agent-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-everyone/desktop ===
+Above: Wren asks
+Line: Install the automation “everyone-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-moved/desktop ===
+Above: Wren asks
+Line: Install the automation “moved-room-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-operator/desktop ===
+Above: Automations asks
+Line: Install the automation “operator-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-removed/desktop ===
+Above: Wren asks
+Line: Install the automation “removed-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/install-workspace/desktop ===
+Above: Wren asks
+Line: Install the automation “workspace-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/moved/desktop ===
+Above: Wren asks
+Line: Install the automation “moved-queue”?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/reconcile/desktop ===
+Above: Automations asks
+Card's line: host-flow sent a call to Mock Service (post) at 2026-05-01 02:00 CEST, and then the connection closed before a reply came. Automations can't tell whether it took effect.
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/reenable/desktop ===
+Above: Automations asks
+Card's line: Automations stopped host-flow at 2026-05-01 02:00 CEST because it reached its limit of 1 call per minute.
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/resume-file/desktop ===
+Above: Automations asks
+Card's line: Start a file watch again?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/resume-git-long-note/desktop ===
+Above: Automations asks
+Card's line: Start a Git watch again?
+Place: On studio
+
+=== automation-cards-v1/cards.json/cases/resume-github/desktop ===
+Above: Automations asks
+Card's line: Start a GitHub watch again?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/grant-lost/desktop ===
+Above: Automations asks
+Card's line: host-flow stopped because Service Connections refused one of its permissions at 2026-05-01 02:00 CEST. Check now tries the permission again. Keep disabled stops checking.
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-agent/desktop ===
+Above: Wren asks
+Line: Install the automation “agent-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-everyone/desktop ===
+Above: Wren asks
+Line: Install the automation “everyone-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-moved/desktop ===
+Above: Wren asks
+Line: Install the automation “moved-room-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-operator/desktop ===
+Above: Automations asks
+Line: Install the automation “operator-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-removed/desktop ===
+Above: Wren asks
+Line: Install the automation “removed-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/install-workspace/desktop ===
+Above: Wren asks
+Line: Install the automation “workspace-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/moved/desktop ===
+Above: Wren asks
+Line: Install the automation “moved-queue”?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/reconcile/desktop ===
+Above: Automations asks
+Card's line: host-flow sent a call to Mock Service (post) at 2026-05-01 02:00 CEST, and then the connection closed before a reply came. Automations can't tell whether it took effect.
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/reenable/desktop ===
+Above: Automations asks
+Card's line: Automations stopped host-flow at 2026-05-01 02:00 CEST because it reached its limit of 1 call per minute.
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/resume-file/desktop ===
+Above: Automations asks
+Card's line: Start a file watch again?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/resume-git-long-note/desktop ===
+Above: Automations asks
+Card's line: Start a Git watch again?
+Place: On studio
+
+=== automation-cards-v1-0.99.0/cards.json/cases/resume-github/desktop ===
+Above: Automations asks
+Card's line: Start a GitHub watch again?
+Place: On studio
+
 === basal-flow-install-cards-served-v1.2/agent-new-phone-get.json/result ===
 Above: Automations asks
 Line: Install the automation “sample-queue”?
@@ -53,6 +193,36 @@ Above: ALF asks
 Card's line: Let ALF browse garden.example?
 Place: On studio
 
+=== card-check-setting-v1-0.98.0/phone.json/sandbox/tap/answer/reply/result/elicitation ===
+Above: ALF asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== card-check-setting-v1-0.98.0/phone.json/website/tap/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Let ALF browse garden.example?
+Place: On studio
+
+=== cerebellum-agent-permission-v1/head-app-control-phone-get.json/result ===
+Above: ALF asks
+Card's line: Allow access to Editor?
+Place: On studio
+
+=== cerebellum-agent-permission-v1/head-takeover-phone-get.json/result ===
+Above: ALF asks
+Card's line: Allow control of your mouse and keyboard?
+Place: On studio
+
+=== cerebellum-agent-permission-v1/head-website-public-in-call-phone-get.json/result ===
+Above: ALF asks
+Card's line: Allow access to example.com?
+Place: On studio
+
+=== cerebellum-agent-permission-v1/worker-app-control-phone-get.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Allow access to Editor?
+Place: On studio
+
 === config-plan-authors-v1/a-change-without-authors.json/operator_reads/0/reply/result/records/0 ===
 Above: From studio
 Line: A change to CortexKit’s settings
@@ -83,6 +253,16 @@ Above: ALF asks
 Card's line: Install Alfonso on every computer in your fleet?
 Place: On every computer
 Asked on: Asked on studio
+
+=== consent-card-explanations-v1/flow-install-app-get.json/result ===
+Above: Agent Coordination asks
+Line: Install the automation “meadow-digest”?
+Place: On studio
+
+=== consent-card-explanations-v1/package-app-get.json/result ===
+Above: Agent Coordination asks
+Card's line: Send a daily summary of the agent's board.
+Place: On studio
 
 === consent-card-no-answer-v1/operator-get-reply.json/result ===
 Above: Automations asks
@@ -175,12 +355,27 @@ Above: A Fonso asks
 Line: Spending limit reached.
 Place: On studio
 
+=== consent-requester-astrocyte-withdraw-v1/withdraw-pending-phone-answer-reply.json/result/elicitation ===
+Above: Juniper asks
+Line: Estimate: $1.12 · To reserve: $1.68 · Juniper: “one 10-second video”
+Place: On studio
+
+=== consent-requester-callosum-v1/no.json/steps/1/reply/result/elicitation ===
+Above: Connected Devices asks
+Card's line: Let Fonsos on Studio use what you allowed on all your computers?
+Place: On studio
+
 === consent-requester-engram-v1/decline-phone-answer-reply.json/result/elicitation ===
 Above: Backup and Restore asks
 Card's line: Let Laptop use your backups?
 Place: On studio
 
 === consent-requester-prefrontal-v1/core-alias-phone-get-reply.json/result ===
+Above: Agent Coordination asks
+Card's line: Allow "key-guard" in your chats?
+Place: On studio
+
+=== consent-requester-prefrontal-v1-0.98.0/desktop-approval-desktop-answer-reply.json/result/elicitation ===
 Above: Agent Coordination asks
 Card's line: Allow "key-guard" in your chats?
 Place: On studio
@@ -235,6 +430,36 @@ Above: ALF asks
 Card's line: ALF wants to use TextEdit.
 Place: On studio
 
+=== desktop-paired-vault-cards-v1/config-plan-answer-confirmed-reply.json/result/elicitation ===
+Above: From studio
+Line: A change to CortexKit’s settings
+Place: On studio
+
+=== desktop-paired-vault-cards-v1/flow-install-secrets-answer-confirmed-reply.json/result/elicitation ===
+Above: Approval needed
+Line: Install the automation “daily-fetch”?
+Place: On studio
+
+=== desktop-paired-vault-cards-v1/secret-use-answer-confirmed-reply.json/result/elicitation ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to use a secret
+Place: On studio
+
+=== desktop-paired-vault-cards-v1/vault-access-answer-confirmed-reply.json/result/elicitation ===
+Above: Approval needed
+Line: Give “sample-module” more access?
+Place: On studio
+
+=== desktop-paired-vault-cards-v1/vault-recovery-passkey-answer-confirmed-reply.json/result/elicitation ===
+Above: From studio
+Line: Make a recovery passkey file
+Place: On studio
+
+=== desktop-vault-cards-v1/desktop-list-pending-reply.json/result/records/0 ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to use a secret
+Place: On studio
+
 === flow-card-structure-v1/install-phone-get.json/result ===
 Above: Maple asks
 Card's line: Install module self-diagnosis?
@@ -260,12 +485,12 @@ Above: Automations asks
 Card's line: basal disabled host-flow at 2026-05-01 00:00 UTC: it reached its limit of 1 call per 60-second window in 1 window in a row.
 Place: On studio
 
-=== folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
+=== folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to change inventory.txt
 Place: On studio
 
-=== folder-choice-v1-pretag/cards.json/rtl-folder/get/reply/result ===
+=== folder-choice-v1/cards.json/rtl-folder/get/reply/result ===
 Above: ALF asks
 Card's line: ALF wants to change plan.md
 Place: On studio
@@ -288,6 +513,46 @@ Place: On studio
 === local-secret-cards-served-v1.3/sudo-typed-desktop-get-pending.json/result ===
 Above: One of ALF’s workers asks
 Card's line: Type the password for sudo on fake-computer?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/git-fetch-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Let Git download from example.test/org/repo with your saved sign-in?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/git-push-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Let Git upload changes to example.test/org/repo with your saved sign-in?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/ssh-agent-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Log in to alice@example.test with your SSH key?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/ssh-passphrase-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Type the password of the SSH key /home/alice/.ssh/fake_ed25519 to log in to alice@example.test?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/ssh-vault-get-pending.json/result ===
+Above: Approval needed
+Line: Something on studio wants to log in to “127.0.0.1”
+Place: On studio
+
+=== local-secret-cards-served-v1.4/sudo-typed-get-pending.json/result ===
+Above: One of ALF’s workers asks
+Card's line: Type the password to run a command as the administrator on fake-computer?
+Place: On studio
+
+=== local-secret-cards-served-v1.4/sudo-vault-get-pending.json/result ===
+Above: A Fonso asks
+Line: A Fonso this phone doesn’t know wants to run a command as the administrator
+Place: On studio
+
+=== local-secret-cards-served-v1.4/sudo-vault-worker-get-pending.json/result ===
+Above: Approval needed
+Line: Something on studio wants to run a command as the administrator
 Place: On studio
 
 === option-presence-v1/phone.json/answer/reply/result/elicitation ===
@@ -426,133 +691,133 @@ Above: Cedar asks
 Card's line: Cedar wants to write 1 path: /example/orchard/irrigation.conf
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/1/reply/result/records/0 ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/1/reply/result/records/0 ===
 Above: Cedar asks
 Card's line: Let Cedar open the orchard notes page in Cedar Browser?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/6/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/6/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Let Cedar share your orchard shopping list?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/9/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/9/reply/result ===
 Above: Cedar asks
 Card's line: Allow Cedar to change the watering schedule?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/15/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/15/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Allow Cedar to read the orchard weather log?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/19/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/19/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Allow Cedar to download the soil report?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/23/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/23/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Allow Cedar to rename the orchard notes file?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/25/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/25/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Allow Cedar to export the orchard calendar?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/30/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/30/reply/result ===
 Above: Cedar asks
 Card's line: Let Cedar open the spring orchard notes in Cedar Browser?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/35/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/35/reply/result ===
 Above: Cedar asks
 Card's line: Let Cedar export the autumn orchard list?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/39/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/39/reply/result ===
 Above: Cedar asks
 Card's line: Allow Cedar to keep the orchard dashboard open?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/41/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/41/reply/result ===
 Above: Cedar asks
 Card's line: Allow Cedar to sync orchard settings on all paired computers?
 Place: On every computer
 Asked on: Asked on studio
 
-=== phone-ordinary-cards-v1-pretag/consent.json/steps/47/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/consent.json/steps/47/reply/result ===
 Above: Cedar asks
 Card's line: Ring the orchard bell for Cedar?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/macos-permission.json/steps/1/reply/result/records/0 ===
+=== phone-ordinary-cards-v1-0.98.0/macos-permission.json/steps/1/reply/result/records/0 ===
 Above: Cedar asks
 Card's line: Cedar Sync needs macOS permission to access /protected/cedar-vault
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/refusals.json/steps/7/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/refusals.json/steps/7/reply/result ===
 Above: Cedar asks
 Card's line: Allow Cedar to open the orchard ledger?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/refusals.json/steps/8/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/refusals.json/steps/8/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to read ledger.csv
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/refusals.json/steps/17/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/refusals.json/steps/17/reply/result ===
 Above: Cedar asks
 Card's line: Allow Cedar to open the winter orchard ledger?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/1/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/sandbox-escape.json/steps/1/reply/result ===
 Above: Cedar asks
 Line: Run one command outside the sandbox?
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/target-id.json/steps/1/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/target-id.json/steps/1/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to send the harvest list to the orchard club.
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/1/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/1/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to read plan.md
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/5/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/5/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to change notes.md
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/9/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/9/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to run: ls -la /example/cedar-orchard
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/14/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/14/reply/result ===
 Above: One of Cedar’s workers asks
 Card's line: River wants to read seeds.csv
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/22/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/22/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Cedar wants to read repeat.md
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/26/reply/result/elicitation ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/26/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Cedar wants to read withdrawn.md
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/28/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/28/reply/result ===
 Above: A quick session asks
 Card's line: A quick session wants to read summary.txt
 Place: On studio
 
-=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/32/reply/result ===
+=== phone-ordinary-cards-v1-0.98.0/tool-permission.json/steps/32/reply/result ===
 Above: Cedar asks
 Card's line: Cedar wants to change irrigation.conf
 Place: On studio
@@ -698,6 +963,16 @@ Above: One of Lark’s workers asks
 Line: Run one command outside the sandbox?
 Place: On studio
 
+=== sandbox-escape-v1-0.98.0/always.json/always-with-checkbox/reply/result/elicitation ===
+Above: Lark asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== sandbox-escape-v1-0.98.0/cases.json/desktop-get/reply/result ===
+Above: One of Lark’s workers asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
 === sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
 Above: Lark asks
 Line: Run one command outside the sandbox?
@@ -709,6 +984,11 @@ Line: Run one command outside the sandbox?
 Place: On studio
 
 === sandbox-escape-worker-title-v1/operator-get.json/reply/result ===
+Above: One of Lark’s workers asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== sandbox-escape-worker-title-v1-0.98.0/operator-get.json/reply/result ===
 Above: One of Lark’s workers asks
 Line: Run one command outside the sandbox?
 Place: On studio
@@ -728,12 +1008,12 @@ Above: ALF asks
 Card's line: ALF wants to read 1 path: /example/orchard/inventory.txt
 Place: On studio
 
-=== served-time-v1-pretag/phone-consent.json/already_answered/reply/result/elicitation ===
+=== served-time-v1-0.98.0/phone-consent.json/already_answered/reply/result/elicitation ===
 Above: ALF asks
 Card's line: Allow interaction with this app?
 Place: On studio
 
-=== served-time-v1-pretag/phone-tool-permission.json/answer/reply/result/elicitation ===
+=== served-time-v1-0.98.0/phone-tool-permission.json/answer/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to read inventory.txt
 Place: On studio
@@ -748,12 +1028,12 @@ Above: A quick session asks
 Line: Run one command outside the sandbox?
 Place: On studio
 
-=== session-cards-v1-pretag/access-answer-lasting-reply.json/result/elicitation ===
+=== session-cards-v1-0.98.0/access-answer-lasting-reply.json/result/elicitation ===
 Above: A quick session asks
 Card's line: A quick session wants to read inventory.txt
 Place: On studio
 
-=== session-cards-v1-pretag/desktop-list-reply.json/result/records/1 ===
+=== session-cards-v1-0.98.0/desktop-list-reply.json/result/records/1 ===
 Above: A quick session asks
 Line: Run one command outside the sandbox?
 Place: On studio
@@ -788,32 +1068,32 @@ Above: A Fonso asks
 Card's line: Terminal needs macOS permission to access /protected
 Place: On studio
 
-=== tool-permission-v1.1-pretag/access-escalated-phone-answer-reply.json/result/elicitation ===
+=== tool-permission-v1.1-0.98.0/access-escalated-phone-answer-reply.json/result/elicitation ===
 Above: A worker asks
 Card's line: A Fonso wants to read y
 Place: On studio
 
-=== tool-permission-v1.1-pretag/access-escalated-phone-get-after-head-deny-reply.json/result ===
+=== tool-permission-v1.1-0.98.0/access-escalated-phone-get-after-head-deny-reply.json/result ===
 Above: A worker asks
 Card's line: A Fonso wants to read alternative
 Place: On studio
 
-=== tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/0 ===
+=== tool-permission-v1.1-0.98.0/access-escalated-phone-list-reply.json/result/records/0 ===
 Above: A Fonso asks
 Card's line: Terminal needs macOS permission to access /protected
 Place: On studio
 
-=== tool-permission-v1.1-pretag/named-head-phone-get-reply.json/result ===
+=== tool-permission-v1.1-0.98.0/named-head-phone-get-reply.json/result ===
 Above: Navigator asks
 Card's line: Navigator wants to read notes
 Place: On studio
 
-=== tool-permission-v1.1-pretag/operator-app-answer-reply.json/result/elicitation ===
+=== tool-permission-v1.1-0.98.0/operator-app-answer-reply.json/result/elicitation ===
 Above: A Fonso asks
 Card's line: A Fonso wants to run: pwd
 Place: On studio
 
-=== tool-permission-v1.1-pretag/phone-get-escalated-reply.json/result ===
+=== tool-permission-v1.1-0.98.0/phone-get-escalated-reply.json/result ===
 Above: A worker asks
 Card's line: A Fonso wants to read file
 Place: On studio
@@ -853,6 +1133,16 @@ Above: ALF asks
 Card's line: Create this draft in Mail once?
 Place: On studio
 
+=== transient-preview-v1-0.98.0/restart.json/approve_after_restart/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Create this draft in Mail once?
+Place: On studio
+
+=== vault-recovery-passkey-served-v1.1/answer-phone-allow-reply.json/result/elicitation ===
+Above: From studio
+Line: Make a recovery passkey file
+Place: On studio
+
 === windows-paths-v1/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Line: Run one command outside the sandbox?
@@ -873,27 +1163,27 @@ Above: ALF asks
 Card's line: ALF wants to write 2 paths under \\server\share\folder
 Place: On studio
 
-=== windows-paths-v1-pretag/covered-folders.json/folder/get/reply/result ===
+=== windows-paths-v1-0.98.0/covered-folders.json/folder/get/reply/result ===
 Above: ALF asks
 Card's line: ALF wants to change plan.txt
 Place: On studio
 
-=== windows-paths-v1-pretag/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+=== windows-paths-v1-0.98.0/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Line: Run one command outside the sandbox?
 Place: On studio
 
-=== windows-paths-v1-pretag/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
+=== windows-paths-v1-0.98.0/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to run: wc -l report.txt
 Place: On studio
 
-=== windows-paths-v1-pretag/tool-read.json/local_desktop/answer/reply/result/elicitation ===
+=== windows-paths-v1-0.98.0/tool-read.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to read report.txt
 Place: On studio
 
-=== windows-paths-v1-pretag/tool-write.json/local_desktop/answer/reply/result/elicitation ===
+=== windows-paths-v1-0.98.0/tool-write.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to change 2 files or folders in \\server\share\folder
 Place: On studio
@@ -963,7 +1253,7 @@ Above: A worker asks
 Line: One of a Fonso’s workers wants to use a secret
 Place: On studio
 
-=== grant-hour-v1-pretag/key-card.json/local-desktop/another_time/reply/result/elicitation ===
+=== grant-hour-v1/key-card.json/local-desktop/another_time/reply/result/elicitation ===
 Above: Credential Vault asks
 Line: Allow this access?
 Place: On studio

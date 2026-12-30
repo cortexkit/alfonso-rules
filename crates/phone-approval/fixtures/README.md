@@ -21,15 +21,15 @@ read.
 
 `consent-card-picks-v3` is a list in two layers, mail accounts and their mailboxes, **from before its tag:** only what a phone reads and sends.
 
-`config-plan-waiting-v1` and `config-plan-texts-v1` are the tags of the same names; their
-`SHA256SUMS` begin with `02e24e0c` and `852f2c0b`. Each has a README and checksums of its own, which also name files that no phone has to do with and that
-are missing here.
+`config-plan-waiting-v1` and `config-plan-texts-v1` are from Approvals `v0.98.0`; their
+`SHA256SUMS` begin with `e9a1df1e` and `207e0cad`. Each has a README and checksums of its own. The manifests also name files that the
+phone tests do not read and that are not copied here.
 
-`config-plan-authors-v1` says who changed a setting and what the two answers do, **from before its tag.** Its `SHA256SUMS` begins with
-`6eca98fb` and names two more files: what the service refuses, and a filing whose code no app sees before the answer.
+`config-plan-authors-v1` says who changed a setting and what the two answers do, as recorded at `v0.98.0`. Its `SHA256SUMS` begins with
+`e051a304` and names two more files: the service's refusals, and an approval request with details that Approvals keeps until the answer.
 
-`config-plan-filed-v1` holds seven settings cards from Approvals' `config-plan-filed-v1.1` recordings (`SHA256SUMS`
-starts with `0132f2f4`). Personal, service and project settings each have a card with and without `declineDoes`. A program waiting
+`config-plan-filed-v1` holds seven settings cards from Approvals `v0.98.0`.
+Personal, service and project settings each have a card with and without `declineDoes`. A program waiting
 for approval before it writes the file has no change to undo.
 
 `config-field-texts` is from Connected Devices (Callosum), given out on 24 December 2026, before that repository had a tag for it: what it
@@ -55,7 +55,7 @@ These are the names of the published recording sets:
 
 | Corpus | Service |
 |---|---|
-| `bot-grants-served-v1` | Approvals, `ck-cingulate` 0.48.0 or later |
+| `bot-grants-served-v1` | Approvals, `v0.98.0` |
 | `bot-grants-served-v1.3` | Approvals and Credential Vault, `bot-grants-served-v1.3`: three cards for a bot, one with seven groups for 42 repositories |
 | `budget-card-wait-v1` | Spending Tracker, `budget-card-wait-v1` |
 | `config-plan-local-v1.1` | Approvals, `config-plan-local-v1.1` |
@@ -80,16 +80,36 @@ Only the phone `get` replies and the `allowance-exhausted` and `rule-ask` phone 
 
 Only the files that the tests read are here. `SHA256SUMS` has their checksums: `shasum -a 256 -c SHA256SUMS` in this folder.
 
-These are unchanged files from Approvals 0.98.0 (`cingulate/test-vectors`), recorded before the release tag.
-They sit beside the earlier sets so the tests still cover open cards filed before the update.
+These are unchanged files from Approvals `v0.98.0` (`cingulate/test-vectors`).
+Where the older set already had the unversioned folder name, the tagged copy ends in `-0.98.0` so both can be read.
 
 | Folder | SHA-256 of the source set's `SHA256SUMS` |
 | --- | --- |
-| `phone-ordinary-cards-v1-pretag` | `cecf0eb2be548afa50c8b11c4a6dd0cc175fbac603b94b9324c8f19a094f7f5b` |
-| `tool-permission-v1.1-pretag` | `ab81bf6940544e72d9f18acda3699822ad195fa4f597f6494587af0eb82541e7` |
-| `session-cards-v1-pretag` | `c044d759abdcfb8319b07e5bb113556413d8c9bf1a03002d1449d00784bbf83b` |
-| `served-time-v1-pretag` | `852f02ab35aa7ac96e6ad7877624d2833bc8e72a8342d8030ca898e163d68ea0` |
-| `windows-paths-v1-pretag` | `5f0158c8624139689b810bf9fd39d66f1c8a518111aa9f140e94a5c6ed795ef7` |
+| `phone-ordinary-cards-v1-0.98.0` | `cecf0eb2be548afa50c8b11c4a6dd0cc175fbac603b94b9324c8f19a094f7f5b` |
+| `tool-permission-v1.1-0.98.0` | `ab81bf6940544e72d9f18acda3699822ad195fa4f597f6494587af0eb82541e7` |
+| `session-cards-v1-0.98.0` | `c044d759abdcfb8319b07e5bb113556413d8c9bf1a03002d1449d00784bbf83b` |
+| `served-time-v1-0.98.0` | `852f02ab35aa7ac96e6ad7877624d2833bc8e72a8342d8030ca898e163d68ea0` |
+| `windows-paths-v1-0.98.0` | `5f0158c8624139689b810bf9fd39d66f1c8a518111aa9f140e94a5c6ed795ef7` |
+
+`consent-card-text-v1`, `consent-phone-v1` and `consent-phone-settled-v1` use the card labels in `v0.98.0`.
+`folder-choice-v1` has the tagged card and answer recordings described in its own README.
+`card-check-setting-v1-0.98.0`, `sandbox-escape-v1-0.98.0` and `sandbox-escape-worker-title-v1-0.98.0` add the tagged cards with words
+alongside the older ones. `transient-preview-v1-0.98.0` records restart and two-device outcomes without replacing the earlier stories.
+`consent-requester-prefrontal-v1-0.98.0` covers the card as the operator's desktop reads and answers it; the older phone case stays.
+
+| New set at `v0.98.0` | What the selected app replies show |
+|---|---|
+| `answer-uptime-v1` | Answers and conflicts with elapsed time apart from wall-clock time |
+| `apple-mail-send-card-served-v1` | An Apple Mail draft on desktop and phone, reading the text and sending it |
+| `automation-cards-v1` | Automations that move, resume, stop or have an unknown outcome |
+| `automation-cards-v1-0.99.0` | The same from Approvals `v0.99.0`: the reasons stand among the warnings, no longer among the facts |
+| `cerebellum-agent-permission-v1` | Browser and Computer Use permissions asked by a head or a worker |
+| `consent-card-explanations-v1` | Explanations on package and automation install cards |
+| `consent-requester-astrocyte-withdraw-v1` | The phone answer after Spending Tracker withdraws its question |
+| `consent-requester-callosum-v1` | The answer or withdrawal of a question about keeping earlier permissions |
+| `desktop-paired-vault-cards-v1`, `desktop-vault-cards-v1` | Vault and settings questions on another computer and on the computer that filed them |
+| `local-secret-cards-served-v1.4` | The newer cards for local secrets, including the worker's request |
+| `vault-recovery-passkey-served-v1.1` | Credential Vault recovery on the desktop and answers on a phone |
 
 When the service records new ones, copy the files anew and make `SHA256SUMS` anew. `tests/behaviour/recorded.rs` has the
 page of each important card as a whole, and looks at every card in this folder for texts that got lost.

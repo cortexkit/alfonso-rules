@@ -1031,6 +1031,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von Laptop genehmigt?
     change replace, on one without a name: Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von einem deiner Computer genehmigt?
 
+set_local_approval_key_on_computers (sentence)
+    all: Darf Alfonso einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+    all, on Laptop: Darf Alfonso auf Laptop einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+    all, on one without a name: Darf Alfonso auf einem deiner Computer einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+
+start_as_new_computer (sentence)
+    all: Diesem Computer in „Verbundene Geräte“ eine neue Identität geben? Alle seine Kopplungen enden damit.
+    all, on Laptop: Laptop in „Verbundene Geräte“ eine neue Identität geben? Alle Kopplungen dieses Computers enden damit.
+    all, on one without a name: Einem deiner Computer in „Verbundene Geräte“ eine neue Identität geben? Alle seine Kopplungen enden damit.
+
 stop_asking (sentence)
     all: Fonsos auf c1 fragen nicht mehr um Erlaubnis für das, was du für alle deine Computer erlaubt hast
     target without a name: Fonsos auf c2 fragen nicht mehr um Erlaubnis für das, was du für alle deine Computer erlaubt hast

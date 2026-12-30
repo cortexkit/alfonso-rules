@@ -1136,6 +1136,11 @@ pub(crate) fn replaces(lang: Language, permission: &Permission) -> Option<Senten
 }
 
 pub(crate) fn on(lang: Language, computers: &[Computer], are_all: bool) -> Option<Sentence> {
+    listed(lang, computers, are_all).map(|names| w::signed::perm_sheet_on(lang, names))
+}
+
+/// The computers as a list inside a sentence, with the marks that tell them apart.
+pub(crate) fn listed(lang: Language, computers: &[Computer], are_all: bool) -> Option<Filling> {
     let mut names: Vec<_> = computers
         .iter()
         .map(|one| {
@@ -1159,8 +1164,7 @@ pub(crate) fn on(lang: Language, computers: &[Computer], are_all: bool) -> Optio
         names.truncate(2);
         more as u64
     };
-    let names = Filling::named_list(lang, names, more)?;
-    Some(w::signed::perm_sheet_on(lang, names))
+    Filling::named_list(lang, names, more)
 }
 
 fn row(lang: Language, row: &Row, device: Device) -> PermissionRow {

@@ -208,7 +208,12 @@ fn an_option_with_a_check_of_its_own() {
 /// The person says on the computer whether an ordinary yes needs the check, and the card has the outcome, also for a command.
 #[test]
 fn whether_a_yes_is_checked_is_a_setting_of_the_person() {
-    let recorded = sample("card-check-setting-v1/phone.json");
+    for set in ["card-check-setting-v1", "card-check-setting-v1-0.98.0"] {
+        check_setting(sample(&format!("{set}/phone.json")));
+    }
+}
+
+fn check_setting(recorded: Value) {
     for (what, yes, no) in [
         ("website", "allow", "deny"),
         ("sandbox", "run_once", "decline"),

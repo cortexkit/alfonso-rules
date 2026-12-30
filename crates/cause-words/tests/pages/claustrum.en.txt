@@ -45,6 +45,14 @@ claude_ending
     all: A Claude sign-in ends soon.
         help: Sign in again to keep using it.
 
+connected_devices_update_needed
+    all: Permissions that count on all your computers are paused, because Connected Devices on this computer is too old.
+        help: Update CortexKit on this computer.
+    on studio: Permissions that count on all your computers are paused, because Connected Devices on studio is too old.
+        help: Update CortexKit on studio.
+    on one without a name: Permissions that count on all your computers are paused, because Connected Devices on that computer is too old.
+        help: Update CortexKit on that computer.
+
 earlier_recovery_key
     all: An earlier recovery key is in use again.
         help: Check which recovery key opens this vault. A newer one may no longer work.
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: Nobody can approve this on the other computer at the moment.
-        help: Open Alfonso there and update it if you can. Then try again.
+        help: Open Alfonso there and sign in if it asks you to, or use a phone that is paired with that computer. Alfonso may need an update.
 
 transfer_process_changed
     all: The vault on the other computer restarted during the request.

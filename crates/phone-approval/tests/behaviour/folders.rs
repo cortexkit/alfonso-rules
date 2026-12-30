@@ -258,8 +258,8 @@ fn the_opt_in_is_the_same_for_all_calls_and_defaults_to_the_old_list() {
     }
 }
 
-const RECORDED: &str = "folder-choice-v1-pretag/cards.json";
-const RECORDED_ANSWERS: &str = "folder-choice-v1-pretag/answers.json";
+const RECORDED: &str = "folder-choice-v1/cards.json";
+const RECORDED_ANSWERS: &str = "folder-choice-v1/answers.json";
 
 #[test]
 fn every_recorded_folder_can_be_chosen_and_answered() {

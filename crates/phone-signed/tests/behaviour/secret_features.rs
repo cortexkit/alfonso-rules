@@ -22,7 +22,12 @@ const ROUTES: [&str; 3] = ["paired-phone", "paired-desktop", "local-desktop"];
 
 #[test]
 fn recorded_hour_counts_from_the_signature() {
-    let corpus = sample("secret-hour-v1/worker-card.json");
+    for set in ["secret-hour-v1", "secret-hour-v1-0.98.0"] {
+        hour_from_signature(sample(&format!("{set}/worker-card.json")));
+    }
+}
+
+fn hour_from_signature(corpus: Value) {
     for route in ROUTES {
         let case = &corpus[route];
         let card = read_case(case);

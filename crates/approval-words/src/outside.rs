@@ -49,6 +49,11 @@ pub fn computers(lang: Language, computers: &[Computer], show_all: bool) -> Opti
     signed::on(lang, computers, show_all)
 }
 
+/// The same computers, all of them, as a list to fill into another sentence.
+pub fn listed_computers(lang: Language, computers: &[Computer]) -> Option<Filling> {
+    signed::listed(lang, computers, true)
+}
+
 /// The end of an approval or a permission, as an absolute moment for the app to display.
 pub fn until(lang: Language, time: Millis) -> Sentence {
     w::signed::lasts_until(lang, Filling::time(time))

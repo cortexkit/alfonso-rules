@@ -727,6 +727,34 @@ fn a_computer_without_the_refusal_says_that_the_fonso_asks_again() {
     assert!(matches!(&shown.not_known[..], [Note::Silent { .. }]) && !shown.asks_again);
 }
 
+/// The module that watches over the refusal isn't there yet on the second computer, and it can have an older permission that counts
+/// again. Once its list names that module, what else is missing there doesn't matter for this sheet.
+#[test]
+fn a_computer_that_is_still_starting_is_not_known_on_the_sheet() {
+    let mut all = lifting();
+    hears(&mut all, 1, &starting("v1", &[]), NOW);
+    let shown = sheet(&all);
+    assert!(
+        matches!(&shown.not_known[..], [Note::StillStarting { computer, takes_long: false }] if computer.key == key(1)),
+        "{:?}",
+        shown.not_known
+    );
+    assert!(!shown.asks_again);
+    // The words of the sheet are other ones after five minutes, so it's another sheet.
+    let _ = all.wake(NOW + 5 * MINUTE);
+    let later = sheet(&all);
+    assert!(matches!(
+        &later.not_known[..],
+        [Note::StillStarting {
+            takes_long: true,
+            ..
+        }]
+    ));
+    assert_ne!(later.id, shown.id);
+    hears(&mut all, 1, &starting("v2", &[module("plexus", &[])]), NOW);
+    assert_eq!(sheet(&all).not_known, []);
+}
+
 fn sheet_is_for_a_fonso(sheet: &Sheet) -> bool {
     matches!(
         sheet.holder,

@@ -565,6 +565,14 @@ fn recorded_cards_and_answers_match_their_pages() {
             // Invented fixtures have their own page tests rather than standing in for recordings.
             continue;
         }
+        // The paired app already knows which vault served these records.
+        let vault = matches!(
+            set,
+            "desktop-paired-vault-cards-v1"
+                | "desktop-vault-cards-v1"
+                | "local-secret-cards-served-v1.4"
+        )
+        .then_some(HOME);
         for file in directories(&folder)
             .into_iter()
             .filter(|file| file.extension().is_some_and(|ext| ext == "json"))
@@ -575,8 +583,8 @@ fn recorded_cards_and_answers_match_their_pages() {
             cards(&sample, filename, &mut found);
             for (at, card) in found {
                 seen += 1;
-                let phone = Replay::new(card);
-                add_to_list(&mut snapshots, set, &at, card, None);
+                let phone = Replay::at_vault(card, vault);
+                add_to_list(&mut snapshots, set, &at, card, vault);
                 add(
                     &mut snapshots,
                     set,
@@ -815,8 +823,8 @@ fn replay_answers(pages: &mut Snapshots) {
             Some("consent-phone-v1"),
         ),
         (
-            "session-cards-v1-pretag",
-            "tool-permission-v1.1-pretag",
+            "session-cards-v1-0.98.0",
+            "tool-permission-v1.1-0.98.0",
             None,
         ),
     ] {
@@ -1023,7 +1031,7 @@ fn replay_signed_cards(pages: &mut Snapshots) {
         ("secret-sign-in-v1", "permission-card.json", HERE),
         ("secret-sign-in-v1", "worker-card.json", HERE),
         ("secret-hour-v1", "worker-card.json", HERE),
-        ("grant-hour-v1-pretag", "key-card.json", HERE),
+        ("grant-hour-v1", "key-card.json", HERE),
         ("secret-use-approval-v2", "single-phone-get.json", HOME),
         ("flow-install-secrets-v2", "phone-get.json", HOME),
         (

@@ -370,7 +370,13 @@ impl Permissions {
             let mut pressed = signs.pressed.iter();
             (note.module()).is_none_or(|module| pressed.any(|one| one.key.module == module.id))
         };
-        let notes = self.lanes.iter().filter(is_for).flat_map(Lane::notes);
+        let notes = self.lanes.iter().filter(is_for).flat_map(|lane| {
+            // What a computer that is still starting has already named is said by the list, or by a note of its own.
+            let is_named = (signs.pressed.iter()).all(|one| lane.module(&one.key.module).is_some());
+            let mut notes = lane.notes();
+            notes.retain(|note| !(is_named && matches!(note, Note::StillStarting { .. })));
+            notes
+        });
         sheet.not_known = notes.filter(is_about_it).collect();
         let is_a_fonso =
             (signs.pressed.first()).is_some_and(|one| one.row.text.holder.is_a_fonso());

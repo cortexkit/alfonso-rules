@@ -1031,6 +1031,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: Replace the approval key Alfonso uses to approve requests from Laptop?
     change replace, on one without a name: Replace the approval key Alfonso uses to approve requests from one of your computers?
 
+set_local_approval_key_on_computers (sentence)
+    all: Let Alfonso use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+    all, on Laptop: Let Alfonso on Laptop use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+    all, on one without a name: Let Alfonso on one of your computers use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+
+start_as_new_computer (sentence)
+    all: Give this computer a new identity in Connected Devices? Every pairing on it ends.
+    all, on Laptop: Give Laptop a new identity in Connected Devices? Every pairing on it ends.
+    all, on one without a name: Give one of your computers a new identity in Connected Devices? Every pairing on it ends.
+
 stop_asking (sentence)
     all: Fonsos on c1 no longer ask about what you allowed for all your computers
     target without a name: Fonsos on c2 no longer ask about what you allowed for all your computers

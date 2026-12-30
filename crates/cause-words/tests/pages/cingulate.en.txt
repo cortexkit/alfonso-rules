@@ -860,6 +860,9 @@ wants_to_run (sentence)
     without asker: A Fonso wants to run: model.json
     who session: A quick session wants to run: model.json
 
+warning (label)
+    all: Warning
+
 what_for (label)
     all: What for
 

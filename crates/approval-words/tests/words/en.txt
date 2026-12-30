@@ -198,6 +198,12 @@ approval/comparison_title
 approval/details
   Details
 
+approval/request_also_covers
+  This request also covers
+
+approval/request_covers
+  This request covers
+
 approval/entry_added
   Added
 

@@ -406,7 +406,7 @@ fn refusal(line: &Value, phrase: &Value) -> Value {
 /// The recorded refusals for all computers: the English of each is the line that came, and each has its sentence in every language.
 #[test]
 fn every_recorded_refusal_has_its_sentence() {
-    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/deny-words-v1/samples.json");
+    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/deny-words-v1/vectors.json");
     let samples: Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
     let cases = samples["cases"].as_array().unwrap();
     assert_eq!(cases.len(), 24);

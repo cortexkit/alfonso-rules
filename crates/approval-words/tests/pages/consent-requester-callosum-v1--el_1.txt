@@ -1,0 +1,52 @@
+=== no.json/steps/1/reply/result/elicitation ===
+Who: Connected Devices asks
+Place: On studio
+State: You chose: “Wait for the others”
+Ended: <at 1798311720000>
+Card title: Use the permissions for all your computers again?
+Card question: Let Fonsos on Studio use what you allowed on all your computers?
+Target: Studio
+This computer: Studio, back in your account since 26 December
+Couldn't reach: Laptop, Server
+What can happen: What you took away on another computer meanwhile is allowed on Studio again until that computer is on
+
+=== withdrawn.json/steps/3/reply/result ===
+Who: Connected Devices asks
+Place: On studio
+State: Withdrawn before you answered
+Ended: <at 1798311780000>
+Card title: Use the permissions for all your computers again?
+Card question: Let Fonsos on Studio use what you allowed on all your computers?
+Target: Studio
+This computer: Studio, back in your account since 26 December
+Couldn't reach: Laptop, Server
+What can happen: What you took away on another computer meanwhile is allowed on Studio again until that computer is on
+
+=== yes.json/steps/2/reply/result ===
+Who: Connected Devices asks
+Place: On studio
+Card title: Use the permissions for all your computers again?
+Card question: Let Fonsos on Studio use what you allowed on all your computers?
+Target: Studio
+This computer: Studio, back in your account since 26 December
+Couldn't reach: Laptop, Server
+What can happen: What you took away on another computer meanwhile is allowed on Studio again until that computer is on
+Card without an answer: Fonsos on Studio go on asking you each time until another of your computers is on.
+Option: Use them now
+Detail: Fonsos on Studio stop asking for what you allowed on all your computers
+Hint: Verify it’s you to approve
+Option: Wait for the others
+Detail: Fonsos on Studio ask you each time until then
+
+=== yes.json/steps/5/reply/result/elicitation ===
+Who: Connected Devices asks
+Place: On studio
+State: You chose: “Use them now”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1798311960000>
+Card title: Use the permissions for all your computers again?
+Card question: Let Fonsos on Studio use what you allowed on all your computers?
+Target: Studio
+This computer: Studio, back in your account since 26 December
+Couldn't reach: Laptop, Server
+What can happen: What you took away on another computer meanwhile is allowed on Studio again until that computer is on

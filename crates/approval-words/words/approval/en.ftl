@@ -230,6 +230,12 @@ comparison_title = What changed
 # Heading above the text document the person must read before allowing the request.
 details = Details
 
+# Heading right below the question of a card, above a list of files, folders or a command that the card doesn’t mention anywhere, although an answer counts for them. It’s true for a yes and a no.
+request_also_covers = This request also covers
+
+# The same when the card has mentioned one of them, only too briefly: “config.toml” for /home/ada/app/config.toml. So it’s nothing further.
+request_covers = This request covers
+
 # Badges beside compared settings or automation rows: a new, changed or removed entry, not proof it is in effect.
 # This badge is for an entry absent from the earlier version.
 entry_added = Added

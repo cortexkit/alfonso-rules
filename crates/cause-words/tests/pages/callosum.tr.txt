@@ -1031,6 +1031,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: Alfonso uygulamasının Laptop bilgisayarından gelen istekleri onaylamak için kullandığı onay anahtarı değiştirilsin mi?
     change replace, on one without a name: Alfonso uygulamasının bilgisayarlarınızdan birinden gelen istekleri onaylamak için kullandığı onay anahtarı değiştirilsin mi?
 
+set_local_approval_key_on_computers (sentence)
+    all: Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+    all, on Laptop: Laptop bilgisayarındaki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+    all, on one without a name: Bilgisayarlarınızdan birindeki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+
+start_as_new_computer (sentence)
+    all: Bağlı Cihazlar bölümünde bu bilgisayara yeni bir kimlik verilsin mi? Bu bilgisayarın tüm eşleştirmeleri sona erer.
+    all, on Laptop: Bağlı Cihazlar bölümünde Laptop bilgisayarına yeni bir kimlik verilsin mi? O bilgisayarın tüm eşleştirmeleri sona erer.
+    all, on one without a name: Bağlı Cihazlar bölümünde bilgisayarlarınızdan birine yeni bir kimlik verilsin mi? O bilgisayarın tüm eşleştirmeleri sona erer.
+
 stop_asking (sentence)
     all: c1 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz
     target without a name: c2 bilgisayarındaki Fonsolar, tüm bilgisayarlarınız için izin verdiğiniz şeyleri artık size sormaz

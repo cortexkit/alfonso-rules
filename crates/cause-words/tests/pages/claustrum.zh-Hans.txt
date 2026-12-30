@@ -45,6 +45,14 @@ claude_ending
     all: 有一个 Claude 登录即将过期。
         help: 要继续使用，请重新登录。
 
+connected_devices_update_needed
+    all: 对你所有电脑有效的权限已暂停，因为这台电脑上的“已连接的设备”版本过旧。
+        help: 请更新这台电脑上的 CortexKit。
+    on studio: 对你所有电脑有效的权限已暂停，因为 studio 上的“已连接的设备”版本过旧。
+        help: 请更新 studio 上的 CortexKit。
+    on one without a name: 对你所有电脑有效的权限已暂停，因为那台电脑上的“已连接的设备”版本过旧。
+        help: 请更新那台电脑上的 CortexKit。
+
 earlier_recovery_key
     all: 以前的一个恢复密钥又开始使用了。
         help: 请查看哪个恢复密钥能打开这个保险库。较新的那个可能已经无效。
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: 目前没有人能在另一台电脑上批准这个请求。
-        help: 请在那里打开 Alfonso，可以的话更新它，然后重试。
+        help: 请在那里打开 Alfonso，并在它要求时登录，或者使用与那台电脑配对的手机。Alfonso 可能需要更新。
 
 transfer_process_changed
     all: 另一台电脑上的保险库在请求期间重新启动了。

@@ -1,4 +1,4 @@
-=== card-words-v1-pretag cards command-app reply result
+=== card-words-v1-0.98.0 cards command-app reply result
 
 Fonso 的权限
 
@@ -12,7 +12,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards common-folder-app reply result
+=== card-words-v1-0.98.0 cards common-folder-app reply result
 
 Fonso 的权限
 
@@ -27,7 +27,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards file-app reply result
+=== card-words-v1-0.98.0 cards file-app reply result
 
 Fonso 的权限
 
@@ -43,7 +43,7 @@ Fonso 的权限
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards file-app-after-name reply result
+=== card-words-v1-0.98.0 cards file-app-after-name reply result
 
 Fonso 的权限
 
@@ -59,7 +59,7 @@ Cedar 想读取 inventory.txt
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards folder-app reply result
+=== card-words-v1-0.98.0 cards folder-app reply result
 
 Fonso 的权限
 
@@ -73,7 +73,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards hidden-path-app reply result
+=== card-words-v1-0.98.0 cards hidden-path-app reply result
 
 Fonso 的权限
 
@@ -87,7 +87,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-common-folder-app reply result
+=== card-words-v1-0.98.0 cards home-common-folder-app reply result
 
 Fonso 的权限
 
@@ -102,7 +102,7 @@ ALF 想读取 ~/Work 中的 2 个文件或文件夹
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-file-app reply result
+=== card-words-v1-0.98.0 cards home-file-app reply result
 
 Fonso 的权限
 
@@ -117,7 +117,7 @@ ALF 想读取 inventory.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-folder-app reply result
+=== card-words-v1-0.98.0 cards home-folder-app reply result
 
 Fonso 的权限
 
@@ -130,7 +130,7 @@ ALF 想读取 inventory.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-itself-app reply result
+=== card-words-v1-0.98.0 cards home-itself-app reply result
 
 Fonso 的权限
 
@@ -144,7 +144,7 @@ ALF 想读取 alice
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-long-folder-app reply result
+=== card-words-v1-0.98.0 cards home-long-folder-app reply result
 
 Fonso 的权限
 
@@ -159,7 +159,7 @@ ALF 想读取 inventory.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards home-neighbor-app reply result
+=== card-words-v1-0.98.0 cards home-neighbor-app reply result
 
 Fonso 的权限
 
@@ -173,7 +173,7 @@ ALF 想读取 notes.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards macos-app reply result
+=== card-words-v1-0.98.0 cards macos-app reply result
 
 macOS 权限
 
@@ -184,7 +184,7 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
 
 
 
-=== card-words-v1-pretag cards quick-session-app reply result
+=== card-words-v1-0.98.0 cards quick-session-app reply result
 
 快速聊天的权限
 
@@ -197,7 +197,7 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards sandbox-always-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-app reply result
 
 要在沙盒之外运行一条命令吗？
 
@@ -211,7 +211,7 @@ Shell 命令
 [ 始终允许这些程序用于此项目 ]
 
 
-=== card-words-v1-pretag cards sandbox-always-label-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-label-app reply result
 
 要在沙盒之外运行一条命令吗？
 
@@ -225,7 +225,7 @@ Shell 命令
 [ 在此项目中，始终允许这些程序在沙盒之外运行 ]
 
 
-=== card-words-v1-pretag cards sandbox-app reply result
+=== card-words-v1-0.98.0 cards sandbox-app reply result
 
 要在沙盒之外运行一条命令吗？
 
@@ -240,7 +240,7 @@ Shell 命令
 [ 不运行 ]
 
 
-=== card-words-v1-pretag cards sandbox-without-note-app reply result
+=== card-words-v1-0.98.0 cards sandbox-without-note-app reply result
 
 要在沙盒之外运行一条命令吗？
 
@@ -253,7 +253,7 @@ Shell 命令
 [ 不运行 ]
 
 
-=== card-words-v1-pretag cards separate-folders-app reply result
+=== card-words-v1-0.98.0 cards separate-folders-app reply result
 
 Fonso 的权限
 
@@ -269,7 +269,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards unnamed-file-app reply result
+=== card-words-v1-0.98.0 cards unnamed-file-app reply result
 
 Fonso 的权限
 
@@ -281,7 +281,7 @@ Fonso 的权限
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards windows-file-app reply result
+=== card-words-v1-0.98.0 cards windows-file-app reply result
 
 Fonso 的权限
 
@@ -295,7 +295,7 @@ ALF 想读取 plan.md
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards worker-app reply result
+=== card-words-v1-0.98.0 cards worker-app reply result
 
 辅助智能体的权限
 
@@ -310,7 +310,7 @@ ALF 想读取 plan.md
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards worker-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-app-after-name reply result
 
 辅助智能体的权限
 
@@ -325,7 +325,7 @@ Cedar 的一个辅助智能体想读取 inventory.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards worker-folder-app reply result
+=== card-words-v1-0.98.0 cards worker-folder-app reply result
 
 辅助智能体的权限
 
@@ -340,7 +340,7 @@ Cedar 的一个辅助智能体想读取 inventory.txt
 [ 不允许 ]
 
 
-=== card-words-v1-pretag cards worker-folder-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-folder-app-after-name reply result
 
 辅助智能体的权限
 
@@ -355,7 +355,7 @@ Cedar 的一个辅助智能体想读取 inventory.txt
 [ 不允许 ]
 
 
-=== phone-ordinary-cards-v1-pretag sandbox-escape steps 8 reply result
+=== phone-ordinary-cards-v1-0.98.0 sandbox-escape steps 8 reply result
 
 要在沙盒之外运行一条命令吗？
 

@@ -61,7 +61,7 @@ Permission · The service is temporarily unavailable
 Permission · The computer refused
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: Konnte nicht widerrufen werden.
+  studio · a12: Konnte nicht widerrufen werden. Es ist weiterhin erlaubt.
 
 Permission · A kept removal is known only here
   [As written] Use a saved key
@@ -80,7 +80,7 @@ Permission · The kept removal is still going on
   studio · b34: Wurde widerrufen
   Ein anderer Computer: Nicht bestätigt
   loft: Wird widerrufen
-  den: Noch nicht gesendet
+  den: Wartet auf den Computer
   workshop: Status nicht verfügbar
   Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
 
@@ -93,12 +93,12 @@ Permission · The kept removal finished
 Permission · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   studio · b34
-  Wurde auf studio · a12 widerrufen. Auf anderen Computern konnte das nicht bestätigt werden.
+  Wurde auf studio · a12 widerrufen. Auf anderen Computern konnte das nicht bestätigt werden. Widerrufe die Berechtigung auf jedem Computer unten, auf dem sie noch aktiv ist.
   loft: Aktiv
   loft: Wurde widerrufen
   loft: Abgelaufen
   loft: Ersetzt
-  loft: Noch nicht gesendet
+  loft: Wartet auf den Computer
   loft: Wird widerrufen
   loft: Nicht bestätigt
   loft: Abgelehnt
@@ -106,7 +106,41 @@ Permission · The kept removal couldn't be confirmed everywhere
 
 Permission · every computer confirms removal
   [As written] Use a saved key
+  Wurde auf allen Computern widerrufen.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  shed
+  Wurde nur auf loft widerrufen.
+  [As written] Use a saved key
+  shed
+  Wurde nur auf loft widerrufen. Laufende Arbeit mit dieser Berechtigung wird gestoppt.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
   Wurde widerrufen
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Wurde auf allen Computern widerrufen.
+  loft: Wurde widerrufen
+  shed: Wurde widerrufen
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Wurde auf allen Computern widerrufen. Arbeit mit dieser Berechtigung wird gestoppt.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Wurde auf loft widerrufen. Auf anderen Computern konnte das nicht bestätigt werden.
+  shed: Wurde widerrufen
+  shed: Abgelaufen
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  loft
+  loft: Konnte nicht widerrufen werden.
+  Gilt nicht wegen einer anderen Regel
 
 Refusal · In force
   [As written] Use a saved key
@@ -203,7 +237,7 @@ Refusal · The kept removal is still going on
   studio · b34: Entfernt
   Ein anderer Computer: Nicht bestätigt
   loft: Wird entfernt
-  den: Noch nicht gesendet
+  den: Wartet auf den Computer
   workshop: Status nicht verfügbar
   Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
 
@@ -218,12 +252,12 @@ Refusal · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Nicht erlaubt
   studio · b34
-  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden. Entferne es auf jedem Computer unten, auf dem es noch aktiv ist.
   loft: Aktiv
   loft: Entfernt
   loft: Abgelaufen
   loft: Ersetzt
-  loft: Noch nicht gesendet
+  loft: Wartet auf den Computer
   loft: Wird geändert
   loft: Nicht bestätigt
   loft: Abgelehnt
@@ -231,7 +265,45 @@ Refusal · The kept removal couldn't be confirmed everywhere
 
 Refusal · every computer confirms removal
   [As written] Use a saved key
+  Auf allen Computern entfernt.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  Nicht erlaubt
+  shed
+  Nur auf loft entfernt.
+  [As written] Use a saved key
+  Nicht erlaubt
+  shed
+  Nur auf loft entfernt.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
   Entfernt
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Auf allen Computern entfernt.
+  loft: Entfernt
+  shed: Entfernt
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Auf allen Computern entfernt.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Nicht erlaubt
+  Auf loft entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  shed: Entfernt
+  shed: Abgelaufen
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  Nicht erlaubt
+  loft
+  loft: Das konnte nicht wieder erlaubt werden. Es ist weiterhin nicht erlaubt.
+  Gilt nicht wegen einer anderen Regel
 
 Unknown effect · In force
   [As written] Use a saved key
@@ -329,7 +401,7 @@ Unknown effect · The kept removal is still going on
   studio · b34: Entfernt
   Ein anderer Computer: Nicht bestätigt
   loft: Wird entfernt
-  den: Noch nicht gesendet
+  den: Wartet auf den Computer
   workshop: Status nicht verfügbar
   Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
 
@@ -344,12 +416,12 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Diese App erkennt nicht, was das erlaubt
   studio · b34
-  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden. Entferne es auf jedem Computer unten, auf dem es noch aktiv ist.
   loft: Aktiv
   loft: Entfernt
   loft: Abgelaufen
   loft: Ersetzt
-  loft: Noch nicht gesendet
+  loft: Wartet auf den Computer
   loft: Wird geändert
   loft: Nicht bestätigt
   loft: Abgelehnt
@@ -358,7 +430,48 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
 Unknown effect · every computer confirms removal
   [As written] Use a saved key
   Diese App erkennt nicht, was das erlaubt
+  Auf allen Computern entfernt.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  shed
+  Nur auf loft entfernt.
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  shed
+  Nur auf loft entfernt.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
   Entfernt
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  Auf allen Computern entfernt.
+  loft: Entfernt
+  shed: Entfernt
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  Auf allen Computern entfernt.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  Auf loft entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  shed: Entfernt
+  shed: Abgelaufen
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  loft
+  loft: Konnte nicht widerrufen werden.
+  Gilt nicht wegen einer anderen Regel
 
 Signed Confirm · On its way
   [As written] Use a saved key
@@ -383,7 +496,7 @@ Signed Confirm · The computer refused
 Signed Confirm · It never reached the computer
   [As written] Use a saved key
   studio · a12
-  studio · a12 ist nicht erreichbar
+  studio · a12 war nicht erreichbar. Es wurde nichts geändert.
 
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
@@ -421,7 +534,7 @@ Signed AllowAgain · It never reached the computer
   [As written] Use a saved key
   Nicht erlaubt
   studio · a12
-  studio · a12 ist nicht erreichbar
+  studio · a12 war nicht erreichbar. Es wurde nichts geändert.
 
 Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
@@ -464,9 +577,9 @@ A refusal and a silent computer, with others outside the list
   Endet automatisch
   studio · a12: Nicht erneut geprüft · Stand: <at 1799999999999>
   loft: Noch nicht geprüft
-  Dieses iPhone ist nicht mit dem anderen Computer gekoppelt. · Ein anderer Computer: Soweit die anderen Computer wissen, auch nicht erlaubt
-  Dieses iPhone kann das gerade nicht auf diesem anderen Computer prüfen. · studio · b34: Soweit die anderen Computer wissen, auch nicht erlaubt
-  Dieses iPhone weiß nicht, ob das einer der hier gezeigten Computer ist. · island: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Ein anderer Computer: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses iPhone ist nicht mit dem anderen Computer gekoppelt. Ändere es dort.
+  studio · b34: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses iPhone kann das gerade nicht auf diesem anderen Computer prüfen.
+  island: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses iPhone weiß nicht, ob das einer der hier gezeigten Computer ist.
   studio · b34: Noch nicht angekommen
   Wieder erlauben…
 
@@ -492,7 +605,7 @@ Who has permissions · Fonso
   3 Berechtigungen
 
 Who has permissions · Fonso
-  ein Fonso
+  Unbekannter Fonso
   example
   3 Berechtigungen
 
@@ -598,13 +711,55 @@ What the permissions list doesn't know
   studio · b34 antwortet nicht
   Stand der Berechtigungen: <at 1800000000000>.
   Diese Computer antworten nicht. Ihre Berechtigungen stehen deshalb nicht in der Liste: studio · a12, loft und shed.
-  Diese Verbindung darf die Berechtigungen auf studio · a12 nicht einsehen.
+  Dieses iPhone darf die Berechtigungen auf studio · a12 nicht einsehen.
+  loft startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  studio · a12 hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
   „Dienstverbindungen“ ist auf studio · b34 ausgeschaltet
   Stand der Angaben: <at 1800000000000>.
   Es konnte nicht gelesen werden, was „Dienstverbindungen“ auf studio · a12 erlaubt.
   1 E-Mail-Regel fehlt hier, bis studio · b34 antwortet.
   Einige Berechtigungen von „Dienstverbindungen“ auf studio · a12 konnten nicht gelesen werden. Solange das so ist, gelten sie nicht.
   2 Berechtigungen können nicht angezeigt werden. Sieh sie dir auf loft an.
+
+One computer still starting · the empty list
+  loft startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+One computer still starting · a Fonso without permissions
+  loft startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+One computer still starting, for long · the empty list
+  loft hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+One computer still starting, for long · a Fonso without permissions
+  loft hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+A computer without a name still starting · the empty list
+  Der Computer startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+A computer without a name still starting · a Fonso without permissions
+  Der Computer startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+A computer without a name still starting, for long · the empty list
+  Der Computer hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  Der Computer hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+Two computers still starting · the empty list
+  loft startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  shed startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+Two computers still starting · a Fonso without permissions
+  loft startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  shed startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+Two computers still starting, for long · the empty list
+  loft hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  shed hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+Two computers still starting, for long · a Fonso without permissions
+  loft hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  shed hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
 
 What ends with a permission
   Diese Berechtigungen enden mit der Berechtigung darüber.
@@ -623,8 +778,8 @@ Revoke a rule for a single address
   Cedar und alle eigenen Hilfsagenten müssen dann wieder fragen.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   Weiterhin erlaubt auf shed (nicht erreichbar).
-  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch erlaubt
-  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  studio · ef5: Soweit die anderen Computer wissen, auch erlaubt · Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. Widerrufe die Berechtigung dort.
+  Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt · Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist.
   Auf diesen Computern
   studio · a12 und studio · b34
   Auf diesen Computern widerrufen
@@ -651,8 +806,8 @@ Allow mail to a domain again
   Cedar fragt dich beim nächsten Mal.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   Weiterhin nicht erlaubt auf shed (nicht erreichbar).
-  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
-  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. Ändere es dort.
+  Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist.
   Auf diesen Computern
   studio · a12 und studio · b34
   Auf diesen Computern wieder erlauben
@@ -678,8 +833,8 @@ Revoke a rule for any recipient
   Cedar und alle eigenen Hilfsagenten müssen dann wieder fragen.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   Weiterhin erlaubt auf shed (nicht erreichbar).
-  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch erlaubt
-  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  studio · ef5: Soweit die anderen Computer wissen, auch erlaubt · Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. Widerrufe die Berechtigung dort.
+  Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt · Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist.
   Auf diesen Computern
   studio · a12 und studio · b34
   Auf diesen Computern widerrufen
@@ -705,8 +860,8 @@ Allow replies again
   Cedar fragt dich beim nächsten Mal.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   Weiterhin nicht erlaubt auf shed (nicht erreichbar).
-  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
-  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. Ändere es dort.
+  Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist.
   Auf diesen Computern
   studio · a12 und studio · b34
   Auf diesen Computern wieder erlauben
@@ -731,8 +886,8 @@ What the question can't read about an email rule
   Cedar fragt dich beim nächsten Mal.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   Weiterhin nicht erlaubt auf shed (nicht erreichbar).
-  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
-  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. Ändere es dort.
+  Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt · Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist.
   Auf diesen Computern
   studio · a12 und studio · b34
   Auf diesen Computern wieder erlauben
@@ -808,7 +963,7 @@ No answer from its computer
   studio · a12 war nicht erreichbar. Es wurde nichts geändert.
 
 No permission to read
-  Diese Verbindung darf die Berechtigungen auf studio · b34 nicht einsehen.
+  Dieses Telefon darf die Berechtigungen auf studio · b34 nicht einsehen.
 
 The service's answer can't be read
   Es konnte nicht gelesen werden, was „Vault“ auf studio · a12 erlaubt.
@@ -857,6 +1012,20 @@ Confirm several permissions on a phone
   Mit deinem Fingerabdruck bestätigen
   Zum Bestätigen bis ans Ende scrollen
 
+Allow again on some computers
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf studio, loft · fed7 und einem anderen Computer · fed7
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf studio, loft · fed7 und einem anderen Computer · fed7 nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
 Allow again while another computer does not answer
   Dieses Verbot aufheben?
   Für: Cedar
@@ -884,6 +1053,36 @@ Allow again for an unnamed Fonso while another computer does not answer
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
   studio · b34 antwortet nicht
   Falls es dort eine ältere Berechtigung dafür gibt, gilt sie dort wieder ohne Nachfrage.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Allow again while another computer is still starting
+  Dieses Verbot aufheben?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  studio · b34 startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  Falls es dort eine ältere Berechtigung dafür gibt, kann Cedar sie ohne Nachfrage nutzen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Allow again while another computer is still starting, for long
+  Dieses Verbot aufheben?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  studio · b34 hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+  Falls es dort eine ältere Berechtigung dafür gibt, kann Cedar sie ohne Nachfrage nutzen.
   Mit deinem Fingerabdruck wieder erlauben
   Scrolle nach unten, um es wieder zu erlauben
 
@@ -1619,7 +1818,7 @@ Checking who is asking
   Wartet auf deine Bestätigung, dass du es bist…
 
 Deleting
-  Wird gelöscht…
+  Verlauf auf studio · a12 wird gelöscht…
 
 The deletion reply was lost
   Die Antwort von studio · a12 ist verloren gegangen. Es wird geprüft, ob der Verlauf gelöscht wurde…
@@ -1643,23 +1842,23 @@ The deletion was refused
   Nicht gelöscht. studio · a12 hat es abgelehnt.
 
 History delete · verification unavailable · NoScreenLock
-  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
   Dieses iPhone hat keinen Code und kann deshalb nicht bestätigen, dass du es bist. Richte in „Einstellungen“ einen Code ein.
 
 History delete · verification unavailable · NoFinger
-  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
   Dieses iPhone braucht deinen Fingerabdruck oder dein Gesicht, um zu bestätigen, dass du es bist. Ein Code allein reicht nicht. Richte Fingerabdruck oder Gesicht in „Einstellungen“ ein.
 
 History delete · verification unavailable · NoSensor
-  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
   Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
 
 History delete · verification unavailable · KeyGone
-  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
   Dieses iPhone kann seinen Genehmigungsschlüssel nicht mehr verwenden. Richte Genehmigungen neu ein.
 
 History delete · verification unavailable · Other
-  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann gerade nicht prüfen, ob du es bist. Es wurde nichts gelöscht.
   Dieses iPhone konnte nicht bestätigen, dass du es bist. Versuch es noch einmal.
 
 Project folder · Approved

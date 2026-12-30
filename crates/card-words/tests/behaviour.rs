@@ -492,21 +492,21 @@ fn recordings() -> impl Iterator<Item = (bool, Value)> {
         (false, include_str!("../fixtures/card-words-v1/cards.json")),
         (
             true,
-            include_str!("../fixtures/card-words-v1-pretag/cards.json"),
+            include_str!("../fixtures/card-words-v1-0.98.0/cards.json"),
         ),
     ]
     .into_iter()
-    .map(|(pretag, recording)| (pretag, serde_json::from_str(recording).unwrap()))
+    .map(|(tagged, recording)| (tagged, serde_json::from_str(recording).unwrap()))
 }
 
 #[test]
 fn served_recording_reads_whole_in_all_six_languages() {
-    for (pretag, recording) in recordings() {
-        served_recording_reads_whole(&recording, pretag);
+    for (tagged, recording) in recordings() {
+        served_recording_reads_whole(&recording, tagged);
     }
 }
 
-fn served_recording_reads_whole(recording: &Value, pretag: bool) {
+fn served_recording_reads_whole(recording: &Value, tagged: bool) {
     let recorded = |name| &recording[name]["reply"]["result"];
     for language in Language::ALL {
         let reader = reader(language);
@@ -520,7 +520,7 @@ fn served_recording_reads_whole(recording: &Value, pretag: bool) {
             "password-app",
         ] {
             let card = recorded(label);
-            if pretag && label == "spending-refiled-app" {
+            if tagged && label == "spending-refiled-app" {
                 assert_refiled_stays_in_english(card, &reader);
                 continue;
             }
@@ -529,7 +529,7 @@ fn served_recording_reads_whole(recording: &Value, pretag: bool) {
             assert!(!words.all().collect::<Vec<_>>().is_empty());
         }
         let requester = recorded("picks-requester-get");
-        if pretag {
+        if tagged {
             assert_eq!(
                 explain(requester, "example", &reader).unwrap_err().reason,
                 Why::MissingWords
@@ -544,7 +544,7 @@ fn served_recording_reads_whole(recording: &Value, pretag: bool) {
             );
         }
         for card in recorded("app-list")["records"].as_array().unwrap() {
-            if pretag && card["elicitationId"] == recorded("spending-refiled-app")["elicitationId"]
+            if tagged && card["elicitationId"] == recorded("spending-refiled-app")["elicitationId"]
             {
                 assert_refiled_stays_in_english(card, &reader);
             } else {
@@ -552,7 +552,7 @@ fn served_recording_reads_whole(recording: &Value, pretag: bool) {
             }
         }
         let sandbox = explain(recorded("sandbox-app"), "example", &reader);
-        if pretag {
+        if tagged {
             let words = sandbox.unwrap();
             assert!(matches!(words.command_note(), Some(Text::Ours(_))));
             assert!(words.option("run_once", OfOption::Label).is_some());
@@ -571,7 +571,7 @@ fn served_recording_reads_whole(recording: &Value, pretag: bool) {
         }
         let initial = explain(recorded("spending-app"), "example", &reader).unwrap();
         let refiled = recorded("spending-refiled-app");
-        if pretag {
+        if tagged {
             assert_eq!(initial.filed("title"), refiled["title"].as_str());
             continue;
         }

@@ -306,11 +306,12 @@ fn the_recorded_entries_say_exactly_what_their_words_say() {
     for (recording, with_words) in [
         ("answer-history-words-v1", 44),
         ("answer-history-v1.5", 13),
-        ("../../phone-history/fixtures/answer-history-v1-pretag", 13),
+        ("../../phone-history/fixtures/answer-history-v1", 13),
         (
-            "../../phone-history/fixtures/answer-history-words-v1-pretag",
+            "../../phone-history/fixtures/answer-history-words-v1-0.98.0",
             44,
         ),
+        (NEWEST_WORDS, 45),
     ] {
         let mut read = 0;
         for (name, mut entry) in recorded(recording) {
@@ -342,10 +343,11 @@ fn the_recorded_entries_say_exactly_what_their_words_say() {
         }
         assert_eq!(read, with_words, "{recording}");
     }
-    assert_eq!(named, ["saved-answers \"el_orchard_15\""; 2]);
+    assert_eq!(named, ["saved-answers \"el_orchard_15\""; 3]);
 }
 
-const PRETAG_WORDS: &str = "../../phone-history/fixtures/answer-history-words-v1-pretag";
+const TAGGED_WORDS: &str = "../../phone-history/fixtures/answer-history-words-v1-0.98.0";
+const NEWEST_WORDS: &str = "../../phone-history/fixtures/answer-history-words-v1-0.99.0";
 
 fn long_report_ending(entry: &Value) -> Option<&'static str> {
     match entry["id"].as_str() {
@@ -357,7 +359,7 @@ fn long_report_ending(entry: &Value) -> Option<&'static str> {
 
 #[test]
 fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
-    let entries: Vec<_> = recorded(PRETAG_WORDS)
+    let entries: Vec<_> = recorded(TAGGED_WORDS)
         .into_iter()
         .filter_map(|(_, entry)| Some((long_report_ending(&entry)?, entry)))
         .collect();
@@ -411,7 +413,7 @@ fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
 /// "This computer" in a removal is the one that keeps the history, and a phone says its name.
 #[test]
 fn a_phone_says_on_which_computer_a_permission_was_revoked() {
-    for recording in ["answer-history-words-v1", PRETAG_WORDS] {
+    for recording in ["answer-history-words-v1", TAGGED_WORDS, NEWEST_WORDS] {
         revoked_on_computer(recording);
     }
 }

@@ -524,7 +524,7 @@ fn an_hour_from_the_yes_is_answered_as_recorded() {
         .map(|key| (key.fingerprint().as_str().to_owned(), key))
         .into();
     for file in ["key-card", "login-card-in-its-last-hour"] {
-        let all = recorded(&format!("grant-hour-v1-pretag/{file}.json"));
+        let all = recorded(&format!("grant-hour-v1/{file}.json"));
         for route in ["paired-phone", "paired-desktop", "local-desktop"] {
             let card = &all[route]["get"]["reply"]["result"];
             for answer in ["answer", "another_time"] {
@@ -545,8 +545,8 @@ fn an_hour_from_the_yes_is_answered_as_recorded() {
 #[test]
 fn an_hour_with_a_refused_time_is_signed_again_by_the_clock_of_the_computer() {
     let hour = "grant:39393939393939393939393939393939";
-    let all = recorded("grant-hour-v1-pretag/time-refusals.json");
-    let first = recorded("grant-hour-v1-pretag/key-card.json");
+    let all = recorded("grant-hour-v1/time-refusals.json");
+    let first = recorded("grant-hour-v1/key-card.json");
     let card = &first["paired-phone"]["get"]["reply"]["result"];
     for code in ["signed_before_card", "signed_ahead", "hour_over"] {
         let mut phone = Phone::new();

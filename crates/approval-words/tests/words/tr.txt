@@ -584,6 +584,12 @@ approval/quick_project
 approval/quoted
   $text=Harbour Studio → “Harbour Studio”
 
+approval/request_also_covers
+  Bu istek şunları da kapsıyor
+
+approval/request_covers
+  Bu istek şunları kapsıyor
+
 approval/send_answer_again
   Cevabı yeniden gönder
 

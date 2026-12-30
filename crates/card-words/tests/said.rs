@@ -1,6 +1,6 @@
 //! The comparison of what a card allows with what it says.
 
-use card_words::said::{Allowed, LeftOut, Shown, Text, left_out};
+use card_words::said::{Allowed, LeftOut, Shown, Text, left_out, says_a_part};
 use sentences::{Language, Of, Piece, Sentence};
 
 const PLAN: &str = "/home/ada/notes/plan.md";
@@ -293,4 +293,66 @@ fn what_is_left_out_comes_back_as_it_was_filed_and_in_its_order() {
         Text::Filed("/a\n/b\n/c"),
     ];
     assert_eq!(left_out(&allowed, &shown), LeftOut::default());
+}
+
+/// "This request also covers" is only true if the card has said nothing of it.
+#[test]
+fn a_part_of_what_is_left_out_can_stand_on_the_card_already() {
+    let says = |allowed: Allowed<'_>, texts: &[&str]| {
+        let shown = Shown {
+            question: texts.iter().map(|text| Text::Filed(text)).collect(),
+            ..Shown::default()
+        };
+        let left = left_out(&allowed, &shown);
+        assert_ne!(left, LeftOut::default(), "{texts:?}");
+        says_a_part(&left, &shown)
+    };
+    assert!(!says(plan(), &["Juniper wants to read a file"]));
+    assert!(!says(plan(), &["Juniper wants to read explan.mdx"]));
+    assert!(says(plan(), &["Juniper wants to read plan.md."]));
+    assert!(says(plan(), &["Juniper wants to read “Plan.md” now"]));
+    assert!(says(plan(), &["Juniper wants to read /home/ada/no…"]));
+    assert!(says(plan(), &["Juniper wants to read …tes/plan.md, again"]));
+
+    let turned = Allowed {
+        paths: vec!["/home/ada/a\u{202e}.txt"],
+        ..plan()
+    };
+    assert!(
+        says(turned, &["Juniper wants to read a\u{fffd}.txt"]),
+        "it's the same file"
+    );
+
+    let two = || Allowed {
+        paths: vec![PLAN, "/home/ada/keys/deploy.pem"],
+        ..plan()
+    };
+    assert!(!says(two(), &["Juniper wants to change two files"]));
+    assert!(
+        says(two(), &["Juniper wants to change plan.md"]),
+        "one is enough"
+    );
+
+    let command = || Allowed {
+        command: Some("/usr/bin/git push --force origin main"),
+        ..Allowed::default()
+    };
+    assert!(!says(command(), &["Juniper wants to run a command"]));
+    assert!(says(command(), &["Juniper wants to run git"]));
+    assert!(says(
+        command(),
+        &["Juniper wants to run a command: push --force…"]
+    ));
+
+    let folder = || Allowed {
+        pattern: Some("/home/ada/notes/**"),
+        ..Allowed::default()
+    };
+    assert!(!says(folder(), &["Juniper wants to read a file"]));
+    assert!(says(folder(), &["Juniper wants to read a file in notes"]));
+    let disk = Allowed {
+        pattern: Some("/**"),
+        ..Allowed::default()
+    };
+    assert!(!says(disk, &["Juniper wants to read a file"]));
 }

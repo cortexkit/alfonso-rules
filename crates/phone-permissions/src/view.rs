@@ -3,7 +3,7 @@
 use std::{collections::HashMap, sync::Arc};
 
 use card_words::filed::{self, RowWords};
-use phone_merge::{FonsoId, Millis};
+use phone_merge::{ComputerKey, FonsoId, Millis};
 
 use crate::{
     held::{HeldKept, Holder, Kind, Removal, Stop, Told},
@@ -11,7 +11,7 @@ use crate::{
     limits,
     list::Standing,
     mail::MailScope,
-    permissions::{Ids, Lane, Permissions, Trouble},
+    permissions::{Ids, Lane, Permissions, Tap, Trouble},
     rows::{
         AllowedOn, AllowedState, ComputerName, Effect, Elsewhere, Ends, EndsWith, Found, HolderKey,
         HolderPage, HolderRow, Kept, Mail, MailRule, NotHere, Note, OtherRow, Page,
@@ -30,7 +30,10 @@ impl Permissions {
     pub fn page(&self) -> Page {
         let is_complete = |lane: &Lane| {
             let modules = lane.modules.as_deref().unwrap_or_default();
-            lane.is_read && lane.trouble.is_none() && modules.iter().all(|one| one.is_complete())
+            lane.is_read
+                && lane.trouble.is_none()
+                && lane.starting.is_none()
+                && modules.iter().all(|one| one.is_complete())
         };
         Page {
             holders: self
@@ -291,10 +294,69 @@ impl Permissions {
                 && !has_more(group)
                 && places.iter().all(is_over)
                 && !places.iter().zip(&group.copies).any(is_fleet_reply),
+            removed_only_on: self.removed_only_on(group, &places, &elsewhere),
             places,
             elsewhere,
             offer: self.offer(group),
         }
+    }
+
+    /// See [`Row::removed_only_on`]. It says nothing as soon as something doesn't fit, because the word "only" is about the others, too.
+    fn removed_only_on(
+        &self,
+        group: &Group,
+        places: &[Place],
+        elsewhere: &[Elsewhere],
+    ) -> Option<ComputerKey> {
+        let mut removed = None;
+        for (place, copy) in places.iter().zip(&group.copies) {
+            if self.was_revoked_for_all(copy) {
+                return None;
+            }
+            match &place.state {
+                PlaceState::Revoked { .. } | PlaceState::Kept(Kept::Here) => {
+                    if removed.replace(&place.computer.key).is_some() {
+                        return None;
+                    }
+                }
+                PlaceState::Allowed | PlaceState::NotReached | PlaceState::NotRevoked(..) => {}
+                PlaceState::Revoking { .. }
+                | PlaceState::Pending { .. }
+                | PlaceState::NotKnown
+                | PlaceState::Kept(_)
+                | PlaceState::Signed { .. } => return None,
+            }
+        }
+        let removed = removed?;
+        let is_removed_there = |copy: &Copy| {
+            let shared = copy.row.shared.iter();
+            shared.flat_map(|one| one.computers.iter()).any(|told| {
+                let lane = self.lane_of(&told.machine, Ids::OfTheList);
+                let is_it = told.itself || lane.is_some_and(|lane| lane.computer.key == *removed);
+                let is_gone =
+                    told.state.is_over() || self.own_word(copy, &told.machine) == OwnWord::HasItNot;
+                !is_it && is_gone
+            })
+        };
+        let others_keep_it = (places.len() > 1 || !elsewhere.is_empty())
+            && elsewhere
+                .iter()
+                .all(|one| one.state == AllowedState::Active)
+            && !has_more(group)
+            && !group.copies.iter().any(is_removed_there);
+        others_keep_it.then(|| removed.clone())
+    }
+
+    /// Whether a revoke for all computers is on its way or was taken, also one from another row of the same grant.
+    fn was_revoked_for_all(&self, copy: &Copy) -> bool {
+        let is_taken = |tap: &Tap| {
+            tap.target.fleet
+                && matches!(tap.state, TapState::Revoked { .. })
+                && tap.target.module == copy.module.id
+                && copy.row.grant().is_some()
+                && tap.target.row.grant() == copy.row.grant()
+        };
+        self.fleet_revoke_under_way(&copy.module.id, &copy.row) || self.taps.values().any(is_taken)
     }
 
     fn identity(&self, group: &Group) -> Option<PermissionIdentity> {
@@ -707,6 +769,7 @@ fn has_more(group: &Group) -> bool {
     shared.any(|shared| shared.more)
 }
 
+#[derive(PartialEq, Eq)]
 enum OwnWord {
     HasIt,
     HasItNot,
@@ -744,6 +807,12 @@ impl Lane {
                 since,
             }),
             None => {}
+        }
+        if let Some(starting) = lane.starting {
+            notes.push(Note::StillStarting {
+                computer: computer(),
+                takes_long: starting.takes_long,
+            });
         }
         for held in modules {
             let module = lane.module_name(&held.id);

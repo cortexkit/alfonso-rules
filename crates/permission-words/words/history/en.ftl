@@ -49,7 +49,7 @@ history_delete_yes = { $check_by ->
 
 history_deleted = Deleted
 
-history_deleting = Deleting…
+history_deleting = Deleting the history on { $computer }…
 
 history_device_unknown = a device this app doesn’t know
 
@@ -77,7 +77,8 @@ history_missing_before = Its answers from before { $date } are missing here.
 
 history_needs_update = { $computer } needs an update to keep a history.
 
-history_no_check = Identity check isn’t available right now.
+# The delete is only sent after the check, so nothing was deleted. Below it stands why the check can’t be done.
+history_no_check = { WORDS($device, -this-device-first) } can’t check that it’s you right now. Nothing was deleted.
 
 history_nobody = It isn’t known who asked
 

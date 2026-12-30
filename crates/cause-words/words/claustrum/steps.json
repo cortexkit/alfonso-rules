@@ -1,6 +1,7 @@
 {
   "claude_ended": "open_sign_ins",
   "claude_ending": "open_sign_ins",
+  "connected_devices_update_needed": "open_updates",
   "key_name_not_current": "restart_module",
   "needs_sign_in": "open_sign_ins",
   "password_needed": "unlock_vault",

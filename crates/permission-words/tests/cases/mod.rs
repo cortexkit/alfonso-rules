@@ -176,6 +176,63 @@ pub(super) fn permissions(page: &mut Page) {
         );
         row.revoked = true;
         page.row(words::row(&row, &around));
+        page.case(&format!(
+            "{group} · removed only here, and still on the other"
+        ));
+        for state in [
+            S::Kept(Kept::Here),
+            S::Revoked {
+                stopping: true,
+                why: None,
+            },
+        ] {
+            let mut row = plain(effect, vec![place(2, state), place(3, S::Allowed)]);
+            row.removed_only_on = Some(computer(2).key.clone());
+            page.row(words::row(&row, &around));
+        }
+        page.case(&format!(
+            "{group} · the only computer that had it has removed it"
+        ));
+        let gone = |stopping| S::Revoked {
+            stopping,
+            why: None,
+        };
+        let mut row = plain(effect, vec![place(2, gone(false))]);
+        row.revoked = true;
+        page.row(words::row(&row, &around));
+        page.case(&format!(
+            "{group} · the record names every computer as done"
+        ));
+        let both = [Some("loft"), Some("shed")].map(|name| cleared(outside(name, false)));
+        let mut row = plain(
+            effect,
+            vec![place(2, S::Kept(Kept::Everywhere { on: both.into() }))],
+        );
+        row.revoked = true;
+        page.row(words::row(&row, &around));
+        page.case(&format!("{group} · gone everywhere while work is stopping"));
+        let mut row = plain(effect, vec![place(2, gone(true)), place(3, gone(false))]);
+        row.revoked = true;
+        page.row(words::row(&row, &around));
+        page.case(&format!("{group} · unconfirmed, but over on each computer"));
+        let over = [A::Removed, A::Expired].map(|state| p::AllowedOn {
+            computer: outside(Some("shed"), false),
+            state,
+        });
+        page.row(words::row(
+            &plain(
+                effect,
+                vec![place(2, S::Kept(Kept::Failed { on: over.into() }))],
+            ),
+            &around,
+        ));
+        page.case(&format!("{group} · refused while something else stops it"));
+        let mut row = plain(
+            effect,
+            vec![place(2, S::NotRevoked(N::Refused { code: None }, None))],
+        );
+        row.places[0].stopped_by = Some(p::StoppedBy::Another);
+        page.row(words::row(&row, &around));
     }
     for (effect, change) in [(Effect::Allowed, Confirm), (Effect::Refused, AllowAgain)] {
         for (case, state) in [
@@ -378,6 +435,14 @@ pub(super) fn permissions(page: &mut Page) {
                 computer: computer(0),
                 why: None,
             },
+            p::Note::StillStarting {
+                computer: computer(2),
+                takes_long: false,
+            },
+            p::Note::StillStarting {
+                computer: computer(0),
+                takes_long: true,
+            },
             p::Note::ModuleOff {
                 computer: computer(1),
                 module: module.clone(),
@@ -407,5 +472,67 @@ pub(super) fn permissions(page: &mut Page) {
         &app,
     ) {
         page.heading(one);
+    }
+    let nameless = Arc::new(p::ComputerName {
+        key: "computer-9".into(),
+        name: "".into(),
+        mark: None,
+    });
+    for (label, computers) in [
+        ("One computer", vec![computer(2)]),
+        ("A computer without a name", vec![nameless]),
+        ("Two computers", vec![computer(2), computer(3)]),
+    ] {
+        for takes_long in [false, true] {
+            let notes: Arc<[p::Note]> = (computers.iter())
+                .map(|computer| p::Note::StillStarting {
+                    computer: computer.clone(),
+                    takes_long,
+                })
+                .collect();
+            let time = if takes_long { ", for long" } else { "" };
+            page.case(&format!("{label} still starting{time} · the empty list"));
+            let says = words::page(
+                &p::Page {
+                    holders: Vec::new(),
+                    nothing: false,
+                    checked_at: Some(NOW),
+                    notes: notes.clone(),
+                    said: Vec::new(),
+                    went_back: Vec::new(),
+                },
+                &app,
+            );
+            page.maybe(says.empty);
+            for one in says.notes {
+                page.heading(one);
+            }
+            page.case(&format!(
+                "{label} still starting{time} · a Fonso without permissions"
+            ));
+            let its = empty_page(notes);
+            page.maybe(words::empty_holder(&its, page.language));
+            for one in words::holder_notes(&its, &app) {
+                page.heading(one);
+            }
+        }
+    }
+}
+
+/// The page of a Fonso that has nothing on the list.
+pub(super) fn empty_page(notes: Arc<[p::Note]>) -> p::HolderPage {
+    p::HolderPage {
+        holder: p::HolderRow {
+            key: p::HolderKey::Fonso("example".into()),
+            name: Some("Cedar".into()),
+            needs_id: false,
+            count: 0,
+        },
+        rows: Vec::new(),
+        checked_at: Some(NOW),
+        notes,
+        said: Vec::new(),
+        changes_at: None,
+        confirm_all: Vec::new(),
     }
 }

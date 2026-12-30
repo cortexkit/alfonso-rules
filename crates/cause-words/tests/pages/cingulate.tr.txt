@@ -860,6 +860,9 @@ wants_to_run (sentence)
     without asker: Bir Fonso şunu çalıştırmak istiyor: model.json
     who session: Bir hızlı sohbet şunu çalıştırmak istiyor: model.json
 
+warning (label)
+    all: Uyarı
+
 what_for (label)
     all: Ne için
 

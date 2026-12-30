@@ -59,6 +59,9 @@
 //! - **A row never leaves by itself.** Only a list without it takes it away, and only if that list can prove it: the module
 //!   was read, by itself or from the memory of Approvals, and nothing of it is missing or unreadable. Until then the row
 //!   stays with the moment at which it was seen last, and can't be revoked.
+//! - **A computer that has just started doesn't know all of its permissions yet.** It says so, and then a module that its list doesn't
+//!   name is only not there yet. Its rows stay, no page is called empty, and it's read again soon. The next list without that word
+//!   proves that what it doesn't name is gone. An older computer can't say it, so there it's never proof.
 //! - **What isn't understood keeps its row.** An unknown holder is never the person, and an unknown effect may allow
 //!   something. What can't even be read as a row is counted at its module.
 //! - **One permission is one row,** whichever computers have sent it: the same row of the same grant, while everything that
@@ -95,7 +98,8 @@
 //! 1. Give the paired computers and the Fonsos at the start and whenever they change: [`Permissions::set_computers`],
 //!    [`Permissions::set_fonsos`]. Then [`Permissions::restore`] what is on the disk.
 //! 2. [Ask](Permissions::ask) each computer when the page opens, when the app comes to the front with it, for a new session,
-//!    after a yes on an approval while the page is there, and every 30 seconds while it's shown.
+//!    after a yes on an approval while the page is there, and every 30 seconds while it's shown. While it's in front, also
+//!    [wake](Permissions::wake) this at [`Permissions::next_wake`], for a computer that is still starting.
 //! 3. Bring every [`Ask`] back exactly once with [`Permissions::heard_at`], also when nothing has come. A computer without a
 //!    session is waited for like for every tap: 30 seconds. With a refusal goes its reason, if [`Why::of_detail`] finds one in the
 //!    `detail`. The answers themselves are read here.
@@ -122,6 +126,7 @@
 //! the rows of all computers, and `view` what the screen shows of them. `asking` and `revoke` go from the tap to the end, and
 //! `tap` says how long the end of a revoke is remembered. `signed` has the way of what needs a signature up to the
 //! prepared records, and `sheet` from there to the end. `ordered` is for another page that ends a permission of its own.
+//! `starting` says how long a computer has been starting and when it's read again.
 //! `disk` has the format for the next start, `permissions` holds everything, and `limits` says how much is taken from outside.
 
 mod asking;
@@ -139,6 +144,7 @@ mod revoke;
 mod rows;
 mod sheet;
 mod signed;
+mod starting;
 mod tap;
 mod view;
 mod words;
@@ -171,11 +177,12 @@ pub use phone_signed;
 pub use service_answers::Why;
 
 /// What the phone understands of a list. It goes with every reading, because what a computer sends depends on it.
-pub const CLIENT_FEATURES: [&str; 6] = [
+pub const CLIENT_FEATURES: [&str; 7] = [
     "email-scope",
     "email-scope-replies",
     "last-read-permissions",
     "incomplete-permissions",
     "permissions-sign",
     "permissions-went-back",
+    "permissions-catalog-state",
 ];

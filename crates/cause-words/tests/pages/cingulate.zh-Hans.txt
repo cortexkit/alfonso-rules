@@ -860,6 +860,9 @@ wants_to_run (sentence)
     without asker: 一个 Fonso 想运行：model.json
     who session: 一个快速聊天想运行：model.json
 
+warning (label)
+    all: 警告
+
 what_for (label)
     all: 用途
 

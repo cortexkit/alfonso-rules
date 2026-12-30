@@ -16,7 +16,7 @@ mod f;
 mod h;
 #[allow(dead_code)]
 #[path = "../../../phone-permissions/tests/behaviour/support.rs"]
-mod p;
+pub(crate) mod p;
 
 fn fixtures(name: &str) -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))

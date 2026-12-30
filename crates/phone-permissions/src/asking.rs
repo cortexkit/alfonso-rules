@@ -1055,7 +1055,7 @@ impl Permissions {
             && !(copy.row.needs_a_lift && self.is_given(copy))
     }
 
-    fn fleet_revoke_under_way(&self, module: &str, row: &Held) -> bool {
+    pub(crate) fn fleet_revoke_under_way(&self, module: &str, row: &Held) -> bool {
         row.grant().is_some_and(|grant| {
             self.listed_revoke(module, grant) == Some(true)
                 || self

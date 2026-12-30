@@ -454,6 +454,7 @@ no_arguments = 无
 program_file = 实际程序文件
 program_path = 程序
 used_by_program_on = 供 { $computer } 上的 { $program } 使用
+warning = 警告
 what_for = 用途
 a_permission_in = “{ $module }”中的一项权限
 about = 相关内容

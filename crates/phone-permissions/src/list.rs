@@ -21,13 +21,46 @@ use crate::{
 /// What an answer to `permissions.list_all` says.
 pub(crate) enum Answer {
     /// The list is still the one whose version the question named.
-    Unchanged { version: Option<Arc<str>> },
+    Unchanged {
+        version: Option<Arc<str>>,
+        parts: Parts,
+    },
     /// All modules.
     Whole {
         version: Option<Arc<str>>,
         modules: Vec<Sent>,
         went_back: Option<WentBack>,
+        parts: Parts,
     },
+}
+
+/// Whether every module that a computer has is in its answer.
+///
+/// **An answer that doesn't say that some are missing isn't proof that none is:** an older computer can't say it. See
+/// [`follow`] for when it proves something all the same.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(crate) enum Parts {
+    /// It doesn't say that one is missing.
+    All,
+    /// The member that would say it has a value that nobody knows. It counts as if it weren't there.
+    Odd,
+    /// The computer is still starting, and modules are missing that it can't name.
+    Missing,
+}
+
+impl Parts {
+    fn read(members: &Members<'_>) -> Self {
+        match members.get("catalog_incomplete") {
+            crate::json::Member::Absent => Self::All,
+            _ if members.is_true("catalog_incomplete") => Self::Missing,
+            _ => Self::Odd,
+        }
+    }
+
+    /// For the record.
+    pub fn unexpected(self) -> Option<Unexpected> {
+        (self == Self::Odd).then(|| Unexpected::new("`catalog_incomplete` is there and not `true`"))
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -106,8 +139,8 @@ pub(crate) enum Standing {
     Remembered { read_at: Option<Millis> },
     /// There are none: the module couldn't be read, or the answer uses a word that isn't known.
     Unread,
-    /// The answer didn't name the module, and an older one did. Services come late after a start of the computer, and
-    /// Approvals can't say that it hasn't seen all of them. So this is no proof that nothing is allowed there any more.
+    /// The answer didn't name the module, and an older one did. Services come late after a start of the computer, and an
+    /// older Approvals can't say that it hasn't seen all of them. So this is no proof that nothing is allowed there any more.
     Unnamed,
 }
 
@@ -121,8 +154,9 @@ pub(crate) fn read_answer(body: &[u8]) -> Result<Answer, Unexpected> {
     let version = (members.text("version"))
         .filter(|version| !version.trim().is_empty() && version.len() <= limits::VERSION)
         .map(Into::into);
+    let parts = Parts::read(&members);
     if members.is_true("unchanged") {
-        return Ok(Answer::Unchanged { version });
+        return Ok(Answer::Unchanged { version, parts });
     }
     let modules = modules(&members)?
         .into_iter()
@@ -136,6 +170,7 @@ pub(crate) fn read_answer(body: &[u8]) -> Result<Answer, Unexpected> {
         version,
         modules,
         went_back,
+        parts,
     })
 }
 
@@ -174,7 +209,8 @@ pub(crate) fn listed_grants<'a>(body: &'a [u8], name: &str) -> Option<Vec<&'a Ra
         .into_iter()
         .find(|(id, _)| **id == *name);
     let Some((_, entry)) = entry else {
-        return Some(Vec::new());
+        // On a computer that is still starting it's only not there yet.
+        return (Parts::read(&members) != Parts::Missing).then(Vec::new);
     };
     if entry.text("status").as_deref() != Some("ok")
         || (entry.has("incomplete") && !entry.is_false("incomplete"))
@@ -387,10 +423,14 @@ impl HeldModule {
 
 /// Puts a new answer in the place of the old one. **Whatever was allowed and isn't disproved stays,** with the moment at
 /// which it was seen last.
+///
+/// `are_all_named` says that the new answer proves that a module which it doesn't name isn't there any more: the one before
+/// said that some were missing, so this computer can say it, and now it doesn't.
 pub(crate) fn follow(
     old: Vec<HeldModule>,
     old_checked_at: Option<Millis>,
     new: Vec<Sent>,
+    are_all_named: bool,
 ) -> Vec<HeldModule> {
     let mut old: HashMap<Arc<str>, HeldModule> =
         old.into_iter().map(|one| (one.id.clone(), one)).collect();
@@ -403,6 +443,9 @@ pub(crate) fn follow(
         };
         module.rows.shrink_to_fit();
         all.push(module);
+    }
+    if are_all_named {
+        old.clear();
     }
     // In the order of their ids, as the computer sends them.
     let mut unnamed: Vec<HeldModule> =

@@ -48,6 +48,26 @@ fn a_shared_revoke_requires_exactly_one_identifiable_allow_row() {
     assert_eq!(scoped(&reply, "provider-row"), Err(UnclearTarget));
 }
 
+/// "There isn't one" would be too much: the module isn't there yet.
+#[test]
+fn a_module_that_is_missing_while_its_computer_starts_is_not_an_empty_one() {
+    for (more, expected) in [
+        (json!({}), CannotRevokeAll::UnclearTarget),
+        (
+            json!({"catalog_incomplete": true}),
+            CannotRevokeAll::NotListed,
+        ),
+    ] {
+        let mut reply = served_list();
+        reply["modules"] = json!([]);
+        reply
+            .as_object_mut()
+            .unwrap()
+            .extend(more.as_object().unwrap().clone());
+        assert_eq!(scoped(&reply, "provider-row"), Err(expected));
+    }
+}
+
 #[test]
 fn a_shared_revoke_requires_the_computer_to_offer_it_in_a_fresh_list() {
     let mut reply = served_list();

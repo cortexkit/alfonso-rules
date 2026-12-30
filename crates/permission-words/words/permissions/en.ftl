@@ -12,6 +12,9 @@ comma = { $left }, { $right }
 
 holder_project = Everyone in “{ $project }”
 
+# The title of a row and of a page. Inside a sentence such a Fonso is “a Fonso”.
+holder_unknown = Unknown Fonso
+
 holder_with_workers = { $name } and its workers
 
 holder_with_workers_unknown = Unknown Fonso and its workers
@@ -119,6 +122,12 @@ perm_elsewhere_not_known = { WORDS($device, -this-device-first) } doesn’t know
 
 perm_elsewhere_not_paired = That computer isn’t paired with { WORDS($device, -this-device) }.
 
+# The permission is still allowed on a computer that this device can’t reach, so the person has to go there.
+perm_elsewhere_not_paired_allowed = That computer isn’t paired with { WORDS($device, -this-device) }. Revoke it there.
+
+# The same for a “no” that’s known to count on that computer.
+perm_elsewhere_not_paired_refused = That computer isn’t paired with { WORDS($device, -this-device) }. Change it there.
+
 perm_elsewhere_not_read = { WORDS($device, -this-device-first) } can’t check that computer right now.
 
 perm_flows = Automations
@@ -182,7 +191,11 @@ perm_not_known = It isn’t known whether this was revoked.
 
 perm_not_reached = { $computer } hasn’t confirmed this yet. The permission may still count there.
 
-perm_not_revoked = Couldn’t revoke this.
+# The computer said no, and its newest list still has the permission.
+perm_not_revoked = Couldn’t revoke this. It’s still allowed.
+
+# The same when it isn’t certain that it allows something now: something else stops it, its time is over, or the list is old.
+perm_not_revoked_only = Couldn’t revoke this.
 
 perm_not_since = Not checked since { $time }
 
@@ -192,7 +205,7 @@ perm_note_from = Its permissions are from { $time }.
 
 perm_note_incomplete = Some permissions of { $service } on { $computer } couldn’t be read. They don’t apply until they can be.
 
-perm_note_not_allowed = This connection isn’t allowed to view permissions on { $computer }.
+perm_note_not_allowed = { WORDS($device, -this-device-first) } isn’t allowed to view permissions on { $computer }.
 
 perm_note_not_kept = { $count ->
     [one] { NUMBER($count) } rule about mail is missing here until { $computer } answers.
@@ -216,6 +229,12 @@ perm_note_silent = { $computer } isn’t answering, so its permissions aren’t 
 
 perm_note_silent_many = These computers aren’t answering, so their permissions aren’t listed here: { $computers }.
 
+# It has just been switched on, and not all parts of CortexKit run there yet. It stands on an empty page in place of “No permissions”, too.
+perm_note_starting = { $computer } is still starting, so some of its permissions may be missing here.
+
+# The same after five minutes. Maybe one part never starts, so don’t say that the computer is starting.
+perm_note_starting_long = { $computer } hasn’t started everything yet, so some of its permissions may be missing here.
+
 perm_note_unread = Couldn’t read what { $service } allows on { $computer }.
 
 perm_nothing = Nothing is allowed without asking.
@@ -237,9 +256,18 @@ perm_refused = Not allowed
 
 perm_removal_unreadable = How far the removal is can’t be read.
 
-perm_removed_failed = Removed on { $computer }. It couldn’t be confirmed elsewhere.
+perm_removed_failed = Removed on { $computer }. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+
+# Every computer that is known to have had it has said that it’s gone.
+perm_removed_everywhere = Removed on all computers.
 
 perm_removed_here = Removed on { $computer }.
+
+# In place of perm_removed_failed when it’s over on each of the computers below, so there’s nothing left to do.
+perm_removed_not_confirmed = Removed on { $computer }. It couldn’t be confirmed elsewhere.
+
+# It was removed on this one computer, and others still have it as far as anybody knows.
+perm_removed_only_here = Removed on { $computer } only.
 
 perm_removing = Removed on { $computer }. Removing on other computers…
 
@@ -247,16 +275,29 @@ perm_revoke = Revoke
 
 perm_revoke_unreadable = How far the revocation is can’t be read.
 
-# On a row without a computer name, every place has confirmed that this permission no longer counts.
+# Only one computer is known to have had this permission, and it has said that it’s gone.
 perm_revoked = Revoked
 
-perm_revoked_failed = Revoked on { $computer }. It couldn’t be confirmed elsewhere.
+# Every computer that is known to have had it has said that it’s gone.
+perm_revoked_everywhere = Revoked on all computers.
+
+perm_revoked_everywhere_stopping = Revoked on all computers. Stopping work that was using it.
+
+perm_revoked_failed = Revoked on { $computer }. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
 
 perm_revoked_here = Revoked on { $computer }.
+
+# In place of perm_revoked_failed when it’s over on each of the computers below, so there’s nothing left to do.
+perm_revoked_not_confirmed = Revoked on { $computer }. It couldn’t be confirmed elsewhere.
+
+# It was revoked on this one computer, and others still have it as far as anybody knows.
+perm_revoked_only_here = Revoked on { $computer } only.
 
 perm_revoked_stopping = Revoked. Stopping work that was using it.
 
 perm_revoked_stopping_on = Revoked on { $computer }. Stopping work that was using it.
+
+perm_revoked_stopping_only_on = Revoked on { $computer } only. Stopping work that was using it.
 
 perm_revoking = Revoking…
 
@@ -296,6 +337,8 @@ perm_sheet_confirm_yes = { $check_by ->
 
 perm_sheet_goes_away_all = This “no” goes away on all your computers.
 
+perm_sheet_goes_away_on = This “no” goes away on { $computers }.
+
 perm_sheet_not_signed = { WORDS($device, -this-device-first) } couldn’t sign, so nothing was changed. Try again.
 
 perm_sheet_scroll = Scroll down to confirm
@@ -334,7 +377,8 @@ perm_state_other = Status unavailable
 
 perm_state_pending = Being removed
 
-perm_state_queued = Queued
+# Stands after the name of the computer that it waits for, as in “loft: Waits for the computer”.
+perm_state_queued = Waits for the computer
 
 perm_state_refused = Refused
 

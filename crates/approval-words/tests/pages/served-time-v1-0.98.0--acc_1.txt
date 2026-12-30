@@ -1,0 +1,26 @@
+=== phone-tool-permission.json/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 30000>
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Over what isn’t named: This request covers
+Unnamed pattern: /example/orchard/inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+
+=== phone-tool-permission.json/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/orchard/inventory.txt
+Option: Don't allow

@@ -3,7 +3,9 @@
 use card_words::said::{self, Text};
 use phone_approval::{CardText, PageReading};
 
-use crate::{CardSays, CardWording, FolderWords, Shown, card::everything_path};
+use sentences::{Language, Sentence};
+
+use crate::{CardSays, CardWording, FolderWords, Shown, card::everything_path, w};
 
 /// Bare values to draw below the question, without shortening or translating them.
 ///
@@ -11,6 +13,11 @@ use crate::{CardSays, CardWording, FolderWords, Shown, card::everything_path};
 /// the way every other raw text of a card is drawn.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct LeftOut {
+    /// The heading above them, right below the question. It's there whenever one of the others is.
+    ///
+    /// "This request also covers" stands there only if the card says nothing of them at all. If it has the short name of a file, its
+    /// whole path isn't something further, so then it's "This request covers".
+    pub heading: Option<Sentence>,
     /// The command as filed.
     pub command: Option<String>,
     /// The unnamed paths in the card's order.
@@ -19,7 +26,7 @@ pub struct LeftOut {
     pub pattern: Option<String>,
 }
 
-pub(crate) fn left_out(reading: &PageReading<'_>, drawn: &Shown) -> LeftOut {
+pub(crate) fn left_out(reading: &PageReading<'_>, drawn: &Shown, language: Language) -> LeftOut {
     let page = reading.page();
     let Some(what) = &page.what else {
         return LeftOut::default();
@@ -74,7 +81,15 @@ pub(crate) fn left_out(reading: &PageReading<'_>, drawn: &Shown) -> LeftOut {
         folders(&mut shown, group);
     }
     let left = said::left_out(&allowed, &shown);
+    if left == said::LeftOut::default() {
+        return LeftOut::default();
+    }
     LeftOut {
+        heading: Some(if said::says_a_part(&left, &shown) {
+            w::approval::request_covers(language)
+        } else {
+            w::approval::request_also_covers(language)
+        }),
         command: left.command.map(str::to_owned),
         paths: left.paths.into_iter().map(str::to_owned).collect(),
         pattern: left.pattern.map(str::to_owned),

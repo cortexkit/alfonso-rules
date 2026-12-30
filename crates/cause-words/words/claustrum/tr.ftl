@@ -23,6 +23,16 @@ claude_ended = Bir Claude oturumu sona erdi.
     .help = Kullanmaya devam etmek için yeniden oturum açın.
 claude_ending = Bir Claude oturumu yakında sona erecek.
     .help = Kullanmaya devam etmek için yeniden oturum açın.
+connected_devices_update_needed = { $computer ->
+        [here] Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü bu bilgisayardaki { -connected-devices } sürümü çok eski.
+        [unnamed] Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü o bilgisayardaki { -connected-devices } sürümü çok eski.
+       *[other] Tüm bilgisayarlarınızda geçerli olan izinler duraklatıldı, çünkü { $computer } bilgisayarındaki { -connected-devices } sürümü çok eski.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
+        [unnamed] O bilgisayarda CortexKit yazılımını güncelleyin.
+       *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
+    }
 earlier_recovery_key = Önceki bir kurtarma anahtarı yeniden kullanılıyor.
     .help = Bu kasayı hangi kurtarma anahtarının açtığına bakın. Daha yeni olan artık çalışmıyor olabilir.
 empty_vault_key_missing = Bu kasanın anahtarı bulunamıyor.
@@ -210,7 +220,7 @@ transfer_key_unavailable = Diğer bilgisayar, istenen kurtarma anahtarını payl
 transfer_name_unusable = Kasa, diğer bilgisayarın gönderdiği bilgisayar adlarını kullanamadı.
     .help = { -connected-devices } bölümündeki adları kontrol edin, ardından yeniden deneyin.
 transfer_no_reader = Şu anda diğer bilgisayarda bunu onaylayabilecek kimse yok.
-    .help = Orada Alfonso uygulamasını açın ve mümkünse güncelleyin, ardından yeniden deneyin.
+    .help = Orada Alfonso uygulamasını açın ve isterse oturum açın ya da o bilgisayarla eşleştirilmiş bir telefon kullanın. Alfonso uygulamasını güncellemeniz gerekebilir.
 transfer_process_changed = Diğer bilgisayardaki kasa istek sırasında yeniden başladı.
     .help = Kasa çalışmaya başlayınca yeniden deneyin.
 transfer_receiver_busy = { $computer ->

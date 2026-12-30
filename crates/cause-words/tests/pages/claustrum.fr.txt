@@ -45,6 +45,14 @@ claude_ending
     all: Une session Claude va bientôt expirer.
         help: Reconnectez-vous pour continuer à l’utiliser.
 
+connected_devices_update_needed
+    all: Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « Appareils connectés » sur cet ordinateur est trop ancienne.
+        help: Mettez CortexKit à jour sur cet ordinateur.
+    on studio: Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « Appareils connectés » sur studio est trop ancienne.
+        help: Mettez CortexKit à jour sur studio.
+    on one without a name: Les autorisations valables sur tous vos ordinateurs sont suspendues, car la version de « Appareils connectés » sur l’ordinateur concerné est trop ancienne.
+        help: Mettez CortexKit à jour sur l’ordinateur concerné.
+
 earlier_recovery_key
     all: Une ancienne clé de récupération est de nouveau utilisée.
         help: Vérifiez quelle clé de récupération ouvre ce coffre. Une clé plus récente ne fonctionne peut-être plus.
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: Personne ne peut approuver cela sur l’autre ordinateur en ce moment.
-        help: Ouvrez-y Alfonso et mettez-le à jour si possible, puis réessayez.
+        help: Ouvrez-y Alfonso et connectez-vous s’il vous le demande, ou utilisez un téléphone associé à cet ordinateur. Alfonso a peut-être besoin d’une mise à jour.
 
 transfer_process_changed
     all: Le coffre de l’autre ordinateur a redémarré pendant la demande.

@@ -251,8 +251,8 @@ fn the_check_says_what_is_allowed() {
 
 #[test]
 fn programs_of_a_windows_computer() {
-    for pretag in [false, true] {
-        let path = crate::recording("windows-paths-v1/sandbox-escape.json", pretag);
+    for tagged in [false, true] {
+        let path = crate::recording("windows-paths-v1/sandbox-escape.json", tagged);
         let recorded = &sample(&path)["phone"];
         let get = &recorded["get"]["reply"]["result"];
         let mut phone = open(get);

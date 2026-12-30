@@ -1031,6 +1031,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: 要更换 Alfonso 用来批准来自 Laptop 的请求的批准密钥吗？
     change replace, on one without a name: 要更换 Alfonso 用来批准来自你的一台电脑的请求的批准密钥吗？
 
+set_local_approval_key_on_computers (sentence)
+    all: 要允许 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+    all, on Laptop: 要允许 Laptop 上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+    all, on one without a name: 要允许你的一台电脑上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+
+start_as_new_computer (sentence)
+    all: 要在“已连接的设备”中为这台电脑设置新的身份吗？它的所有配对都会结束。
+    all, on Laptop: 要在“已连接的设备”中为 Laptop 设置新的身份吗？它的所有配对都会结束。
+    all, on one without a name: 要在“已连接的设备”中为你的一台电脑设置新的身份吗？它的所有配对都会结束。
+
 stop_asking (sentence)
     all: 对于你已允许用于所有电脑的事项，c1 上的 Fonso 不再询问你
     target without a name: 对于你已允许用于所有电脑的事项，c2 上的 Fonso 不再询问你

@@ -1,0 +1,258 @@
+[saved]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example  [Kaldır]
+  old.example  [Kaldır]
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NothingChanged); None
+Yalnızca şurada: accounts.example
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Değiştir…
+
+[another website]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example  [Kaldır]
+  new.example  [Kaldır]
+Web sitesi ekle…
+Fonsolar, bu giriş bilgisini yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık bu giriş bilgisini kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Web sitelerini kaydet: None; None
+Artık hiçbir sitede geçerli değil
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Değiştir…
+
+[a port]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example  [Kaldır]
+  new.example:8443  [Kaldır]
+    Bu oturum açma adresine bağlantı noktası eklemeyin.
+Web sitesi ekle…
+Web sitelerini kaydet: Some(SomethingWrong); None
+Artık hiçbir sitede geçerli değil
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Değiştir…
+
+[one website less on this computer only]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Fonsolar, kaldırdığınız sitelerde artık bu giriş bilgisini kullanamaz.
+Web sitelerini kaydet: None; None
+Artık hiçbir sitede geçerli değil
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Değiştir…
+
+[no answer]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Fonsolar, kaldırdığınız sitelerde artık bu giriş bilgisini kullanamaz.
+Web sitelerini kaydet: None; Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+Artık hiçbir sitede geçerli değil
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Değiştir…
+
+[waiting for a replacement]
+private-example kaydını düzenle
+Değiştiriliyor… İşlemin tamamlanması için Laptop bekleniyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(WaitsForAnotherComputer); None
+  Değiştiriliyor… İşlemin tamamlanması için Laptop bekleniyor.
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+
+[replacement]
+private-example kaydını düzenle
+Düzenle…
+Laptop hâlâ eski değeri saklıyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+1 izin korunur ve yeni parolayı kullanır.
+Vazgeç
+Parolayı değiştir: None; None
+
+[a character that can’t be sent]
+private-example kaydını düzenle
+Düzenle…
+Laptop hâlâ eski değeri saklıyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+1 izin korunur ve yeni parolayı kullanır.
+Parolada gönderilemeyen bir karakter var.
+Vazgeç
+Parolayı değiştir: Some(SomethingWrong); None
+
+[too long]
+private-example kaydını düzenle
+Düzenle…
+Laptop hâlâ eski değeri saklıyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+1 izin korunur ve yeni parolayı kullanır.
+Girdiğiniz değer çok uzun.
+Vazgeç
+Parolayı değiştir: Some(SomethingWrong); None
+
+[changed elsewhere]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+Vazgeç
+Parolayı değiştir: None; Changed
+  Bu giriş bilgisi değişti. Kaydetmeden önce kontrol edin.
+  Girdiğiniz yeni değer kutuda duruyor.
+
+[different versions]
+private-example kaydını düzenle
+Laptop hâlâ eski değeri saklıyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(DifferentVersions); None
+  Bu giriş bilgisini değiştirmeden önce hangi kopyayı saklayacağınızı seçin.
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+1 izin korunur ve yeni parolayı kullanır.
+Vazgeç
+Parolayı değiştir: Some(DifferentVersions); Changed
+  Bu giriş bilgisini değiştirmeden önce hangi kopyayı saklayacağınızı seçin.
+  Bu giriş bilgisi değişti. Kaydetmeden önce kontrol edin.
+  Girdiğiniz yeni değer kutuda duruyor.
+
+[deleted elsewhere]
+private-example kaydını düzenle
+Bu giriş bilgisi artık yok.
+Web siteleri
+Web sitelerini kaydet: Some(Gone); Missing
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Parolayı değiştir: Some(Gone); Missing
+
+[left while saving]
+private-example kaydını düzenle
+Web siteleri
+Web sitelerini kaydet: Some(Ended); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Parolayı değiştir: Some(Ended); LeftUnclear
+  Değişikliğin, siz sayfadan çıkmadan önce kaydedilip kaydedilmediği belli değil.
+
+[no name]
+Giriş bilgisini düzenle
+Düzenle…
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+Vazgeç
+Parolayı değiştir: None; None
+
+[what stays]
+1 izin korunur ve yeni parolayı kullanır.
+3 izin korunur ve yeni parolayı kullanır.
+1 otomasyon korunur ve yeni parolayı kullanır.
+3 otomasyon korunur ve yeni parolayı kullanır.
+1 izin ve 1 otomasyon korunur ve yeni parolayı kullanır.
+3 izin ve 3 otomasyon korunur ve yeni parolayı kullanır.
+En az 1 izin korunur ve yeni parolayı kullanır.
+En az 3 izin korunur ve yeni parolayı kullanır.
+En az 1 otomasyon korunur ve yeni parolayı kullanır.
+En az 3 otomasyon korunur ve yeni parolayı kullanır.
+En az 1 izin ve 1 otomasyon korunur ve yeni parolayı kullanır.
+En az 3 izin ve 3 otomasyon korunur ve yeni parolayı kullanır.
+
+[no changes from this phone]
+Unsupported: Diğer bilgisayardaki Kimlik Bilgileri Kasası bu isteği desteklemiyor.
+ReadOnly: Bu telefondan bu kasadaki giriş bilgilerini değiştiremezsiniz.
+Elsewhere: Bu giriş bilgisini, kayıtlı olduğu bilgisayarda değiştirin.
+MissingSetup: Studio bilgisayarı, kayıtlı giriş bilgilerini değiştirmeye henüz hazır değil.
+
+[refused by a named computer]
+last_website: Bir giriş bilgisi için en az bir web sitesi gerekir.
+limit_exceeded: Kasa bu kadar çok siteyi veya bu kadar uzun bir adresi kaydedemedi.
+limit_exceeded question_too_long: Bir seferde daha az site ekleyin.
+secret_multi_host_disabled: Bu kasa, aynı giriş bilgisinin birden çok sitede kullanılmasına izin vermiyor.
+secret_basic_auth_disabled: Bu kasa, bu değişiklikte Basic ile oturum açmaya izin vermiyor.
+secret_port_unsupported: Bu kasa, söz konusu bağlantı noktası veya IP adresi için giriş bilgisi kaydedemiyor.
+secret_key_unusable placeholder_text: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_key_unusable too_short: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_key_unusable unsendable_character: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_home_elsewhere: Bu giriş bilgisini, kayıtlı olduğu bilgisayarda değiştirin.
+secret_remote_setup_incomplete: Studio bilgisayarı, kayıtlı giriş bilgilerini değiştirmeye henüz hazır değil.
+sync_not_ready: Studio bilgisayarı şu anda kayıtlı giriş bilgilerindeki değişiklikleri paylaşamıyor.
+sync_update_needed: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+sync_update_needed: Studio bilgisayarında CortexKit yazılımını güncelleyin.
+op_version_unsupported: Diğer bilgisayardaki Kimlik Bilgileri Kasası bu isteği desteklemiyor.
+op_version_unsupported: Kimlik Bilgileri Kasası bölümünü o bilgisayarda güncelleyin.
+statement_outdated: Yeniden denemeden önce bu telefondaki Alfonso uygulamasını güncelleyin.
+phone_not_registered: Bu telefonun bilgisayarla eşleştirmesi artık geçerli değil.
+pairing_unavailable: Kasa, telefonun eşleştirmesini doğrulayamadı.
+phone_not_attested: Alfonso uygulamasının bu sürümü telefondan giriş bilgisi değiştiremiyor.
+approval_unavailable: Kasa onay alamadı.
+invalid_params: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+not_known_here: Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+
+[refused by an unnamed computer]
+last_website: Bir giriş bilgisi için en az bir web sitesi gerekir.
+limit_exceeded: Kasa bu kadar çok siteyi veya bu kadar uzun bir adresi kaydedemedi.
+limit_exceeded question_too_long: Bir seferde daha az site ekleyin.
+secret_multi_host_disabled: Bu kasa, aynı giriş bilgisinin birden çok sitede kullanılmasına izin vermiyor.
+secret_basic_auth_disabled: Bu kasa, bu değişiklikte Basic ile oturum açmaya izin vermiyor.
+secret_port_unsupported: Bu kasa, söz konusu bağlantı noktası veya IP adresi için giriş bilgisi kaydedemiyor.
+secret_key_unusable placeholder_text: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_key_unusable too_short: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_key_unusable unsendable_character: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+secret_home_elsewhere: Bu giriş bilgisini, kayıtlı olduğu bilgisayarda değiştirin.
+secret_remote_setup_incomplete: O bilgisayar, kayıtlı giriş bilgilerini değiştirmeye henüz hazır değil.
+sync_not_ready: O bilgisayar şu anda kayıtlı giriş bilgilerindeki değişiklikleri paylaşamıyor.
+sync_update_needed: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+sync_update_needed: Kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
+op_version_unsupported: Diğer bilgisayardaki Kimlik Bilgileri Kasası bu isteği desteklemiyor.
+op_version_unsupported: Kimlik Bilgileri Kasası bölümünü o bilgisayarda güncelleyin.
+statement_outdated: Yeniden denemeden önce bu telefondaki Alfonso uygulamasını güncelleyin.
+phone_not_registered: Bu telefonun bilgisayarla eşleştirmesi artık geçerli değil.
+pairing_unavailable: Kasa, telefonun eşleştirmesini doğrulayamadı.
+phone_not_attested: Alfonso uygulamasının bu sürümü telefondan giriş bilgisi değiştiremiyor.
+approval_unavailable: Kasa onay alamadı.
+invalid_params: Kimlik Bilgileri Kasası değişikliği kaydedemedi. Hiçbir şey değişmedi. Yeniden deneyebilirsiniz.
+not_known_here: Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.

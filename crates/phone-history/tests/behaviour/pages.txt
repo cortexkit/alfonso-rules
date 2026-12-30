@@ -985,41 +985,41 @@ None, empty: None, missing: []
     detail: Kept by: Service Connections
     detail: Revoked on: This computer
 
-== answer-history-v1-pretag/deleted.json 0: a declined check
+== answer-history-v1/deleted.json 0: a declined check
 NotVerified
 
-== answer-history-v1-pretag/deleted.json 1: deleted
+== answer-history-v1/deleted.json 1: deleted
 Done
 
-== answer-history-v1-pretag/deleted.json 2: the list after deleting
+== answer-history-v1/deleted.json 2: the list after deleting
 None, empty: None, missing: []
 * 1800028800000 | (nobody that is named) | History deleted | Deleted | this phone
     HistoryDeleted, Deleted
     summary: History deleted
     verified
 
-== answer-history-v1-pretag/empty.json 0: nothing answered yet
+== answer-history-v1/empty.json 0: nothing answered yet
 None, empty: Some(NothingYet), missing: []
 
-== answer-history-v1-pretag/given.json 0: a plugin switch
+== answer-history-v1/given.json 0: a plugin switch
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 1: installing from the Catalog
+== answer-history-v1/given.json 1: installing from the Catalog
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 2: without names
+== answer-history-v1/given.json 2: without names
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 3: taking back one denial
+== answer-history-v1/given.json 3: taking back one denial
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 4: taking back two denials
+== answer-history-v1/given.json 4: taking back two denials
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 5: a permission and a lift
+== answer-history-v1/given.json 5: a permission and a lift
 (not a call of this page)
 
-== answer-history-v1-pretag/given.json 6: the permissions given and denials lifted
+== answer-history-v1/given.json 6: the permissions given and denials lifted
 None, empty: None, missing: []
 * 1799827205000 | (nobody that is named) | Took back a "Don't allow" on all computers · Every Fonso · Garden Mail | Allowed again | this phone
     DenialLifted, AllowedAgain
@@ -1061,7 +1061,7 @@ None, empty: None, missing: []
     detail: Computers: Studio
     leads to the permissions of Cedar
 
-== answer-history-v1-pretag/members.json 0: rarer members
+== answer-history-v1/members.json 0: rarer members
 None, empty: None, missing: []
 * 1799845200000 | "Credential Vault" for Cedar and Marble | 2 permissions for 2 Fonsos, on 2 computers. | Not allowed | this phone
     Request(Permission), NotAllowed
@@ -1117,7 +1117,7 @@ None, empty: None, missing: []
     about: browser "Browser"
     fact: Site: weather.example
 
-== answer-history-v1-pretag/members.json 1: found by a Fonso it was for
+== answer-history-v1/members.json 1: found by a Fonso it was for
 None, empty: None, missing: []
 * 1799845200000 | "Credential Vault" for Cedar and Marble | 2 permissions for 2 Fonsos, on 2 computers. | Not allowed | this phone
     Request(Permission), NotAllowed
@@ -1131,7 +1131,7 @@ None, empty: None, missing: []
     detail: Marble: Secret weather-key · Can send: Use this secret · Sent only to api.weather.example/v1 · Covers only this Fonso, not its workers
     detail: Computers: Studio, Laptop
 
-== answer-history-v1-pretag/pages.json 0: first page
+== answer-history-v1/pages.json 0: first page
 Can, empty: None, missing: []
 * 1800010800000 | "Credential Vault" for Cedar | Secret weather-key, sent only to api.weather.example/v1. For Cedar, on 2 computers. | Not allowed | this phone
     Request(Permission), NotAllowed
@@ -1168,7 +1168,7 @@ Can, empty: None, missing: []
     fact: Paired computer: “Laptop” is paired with this computer.
     fact: Site: board.example
 
-== answer-history-v1-pretag/pages.json 1: next page
+== answer-history-v1/pages.json 1: next page
 Can, empty: None, missing: []
 * 1799924400000 | Cedar | Use 2 saved secrets | Allowed in part | this phone
     Request(SecretUse), Allowed
@@ -1204,7 +1204,7 @@ Can, empty: None, missing: []
     detail: Folder: /Users/zoe/garden
     detail: What for: The pump is reached only from outside the sandbox.
 
-== answer-history-v1-pretag/pages.json 2: last page
+== answer-history-v1/pages.json 2: last page
 None, empty: None, missing: []
 * 1799830800000 | Cedar | Open your seed orders? | Allowed once | this phone
     Request(Consent), Allowed
@@ -1215,7 +1215,7 @@ None, empty: None, missing: []
     fact: Site: seeds.example
     verified
 
-== answer-history-v1-pretag/pages.json 3: answered by a Fonso
+== answer-history-v1/pages.json 3: answered by a Fonso
 None, empty: None, missing: []
 * 1799920800000 | Cedar's worker "Water the beds" | Change /Users/zoe/taxes | Not allowed | by Cedar
     Request(ToolPermission), NotAllowed
@@ -1232,7 +1232,7 @@ None, empty: None, missing: []
     fact: Folder: /Users/zoe/garden
     fact: Reason: Prepares the spring plan.
 
-== answer-history-v1-pretag/pages.json 4: one agent
+== answer-history-v1/pages.json 4: one agent
 None, empty: None, missing: []
 * 1800003600000 | Marble | Change /Users/zoe/garden/plan.md | Always allowed | Alfonso on studio
     Request(ToolPermission), Allowed
@@ -1244,49 +1244,49 @@ None, empty: None, missing: []
     fact: Covers: /Users/zoe/garden/plan.md
     leads to the permissions of Marble
 
-== answer-history-v1-pretag/refusals.json 0: a wrong parameter
+== answer-history-v1/refusals.json 0: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 1: a wrong parameter
+== answer-history-v1/refusals.json 1: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 2: a wrong parameter
+== answer-history-v1/refusals.json 2: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 3: a wrong parameter
+== answer-history-v1/refusals.json 3: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 4: a wrong parameter
+== answer-history-v1/refusals.json 4: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 5: a wrong parameter
+== answer-history-v1/refusals.json 5: a wrong parameter
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_invalid_request") })]
 
-== answer-history-v1-pretag/refusals.json 6: not an app of the person
+== answer-history-v1/refusals.json 6: not an app of the person
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_operator_required") })]
 
-== answer-history-v1-pretag/refusals.json 7: not an app of the person
+== answer-history-v1/refusals.json 7: not an app of the person
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_operator_required") })]
 
-== answer-history-v1-pretag/refusals.json 8: not an app of the person
+== answer-history-v1/refusals.json 8: not an app of the person
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_operator_required") })]
 
-== answer-history-v1-pretag/refusals.json 9: not an app of the person
+== answer-history-v1/refusals.json 9: not an app of the person
 None, empty: None, missing: [(0, Refused { code: Some("elicitation_operator_required") })]
 
-== answer-history-v1-pretag/removed.json 0: a declined question
+== answer-history-v1/removed.json 0: a declined question
 (not a call of this page)
 
-== answer-history-v1-pretag/removed.json 1: removed on this computer
+== answer-history-v1/removed.json 1: removed on this computer
 (not a call of this page)
 
-== answer-history-v1-pretag/removed.json 2: removed on all computers
+== answer-history-v1/removed.json 2: removed on all computers
 (not a call of this page)
 
-== answer-history-v1-pretag/removed.json 3: a removed "Don't allow"
+== answer-history-v1/removed.json 3: a removed "Don't allow"
 (not a call of this page)
 
-== answer-history-v1-pretag/removed.json 4: the removals
+== answer-history-v1/removed.json 4: the removals
 None, empty: None, missing: []
 * 1799838000000 | "Laptop · Marble" | Removed a "Don't allow" · Sending email to example.test | Removed | this phone
     PermissionRemoved, Removed

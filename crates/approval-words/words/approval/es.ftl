@@ -229,6 +229,10 @@ programs_warning = El Fonso puede hacer que estos programas ejecuten cualquier c
 programs_worktrees = También en las demás copias de trabajo de este proyecto
 quick_project = En el proyecto «{ $project }»
 quoted = «{ $text }»
+request_also_covers = Esta solicitud también incluye
+
+request_covers = Esta solicitud incluye
+
 send_answer_again = Enviar la respuesta de nuevo
 settings_expired = Esta solicitud terminó sin respuesta
 settings_keep = Conservar los ajustes aprobados

@@ -70,13 +70,16 @@ const NEWER: [&str; 6] = [
     "session-cards-v1.5",
 ];
 
-const PRETAG: [&str; 6] = [
-    "card-words-v1-pretag",
-    "../../phone-approval/fixtures/phone-ordinary-cards-v1-pretag",
-    "../../phone-approval/fixtures/served-time-v1-pretag",
-    "../../phone-approval/fixtures/session-cards-v1-pretag",
-    "../../phone-approval/fixtures/tool-permission-v1.1-pretag",
-    "../../phone-approval/fixtures/windows-paths-v1-pretag",
+const TAGGED: [&str; 9] = [
+    "card-words-v1-0.98.0",
+    "../../phone-approval/fixtures/card-check-setting-v1-0.98.0",
+    "../../phone-approval/fixtures/phone-ordinary-cards-v1-0.98.0",
+    "../../phone-approval/fixtures/sandbox-escape-v1-0.98.0",
+    "../../phone-approval/fixtures/sandbox-escape-worker-title-v1-0.98.0",
+    "../../phone-approval/fixtures/served-time-v1-0.98.0",
+    "../../phone-approval/fixtures/session-cards-v1-0.98.0",
+    "../../phone-approval/fixtures/tool-permission-v1.1-0.98.0",
+    "../../phone-approval/fixtures/windows-paths-v1-0.98.0",
 ];
 
 /// All cards with words that Approvals wrote itself in those recordings, each called by its place. The same recording has cards of other
@@ -214,9 +217,9 @@ fn the_cards_of_approvals_say_exactly_what_their_words_say() {
     assert_eq!(prompt.path, "prompt");
     assert_eq!(prompt.filed.replace(", D:", " and D:"), prompt.rendered);
 
-    let pretag = recorded_newer(&PRETAG);
-    assert!(!pretag.is_empty());
-    whole_cards::prove(FILED_BY, &pretag, zone());
+    let tagged = recorded_newer(&TAGGED);
+    assert!(!tagged.is_empty());
+    whole_cards::prove(FILED_BY, &tagged, zone());
 }
 
 #[test]
@@ -228,7 +231,7 @@ fn the_cards_of_approvals_read_whole_in_every_language() {
     whole_cards::pages(
         "approvals-cards-pretag",
         FILED_BY,
-        &different_newer(&PRETAG),
+        &different_newer(&TAGGED),
         zone(),
     );
 }
@@ -251,13 +254,14 @@ fn history_replies() -> Vec<String> {
         of("answer-history-words-v1", &words),
         of("answer-history-v1.5", &newer),
         of(
-            "../../phone-history/fixtures/answer-history-words-v1-pretag",
+            "../../phone-history/fixtures/answer-history-words-v1-0.98.0",
             &words,
         ),
         of(
-            "../../phone-history/fixtures/answer-history-v1-pretag",
-            &newer,
+            "../../phone-history/fixtures/answer-history-words-v1-0.99.0",
+            &["reported", "warned"],
         ),
+        of("../../phone-history/fixtures/answer-history-v1", &newer),
         vec!["tests/filings/program-entries.json".to_owned()],
         of(
             "history-given-v1.2",
@@ -319,7 +323,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
         .into_iter()
         .chain(own())
         .chain(recorded_newer(&NEWER))
-        .chain(recorded_newer(&PRETAG));
+        .chain(recorded_newer(&TAGGED));
     for (_, card) in cards {
         walk(&card["words"], &mut codes, &mut levels);
     }
@@ -328,7 +332,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     for reply in history_replies() {
         words_in(&json_at(&reply), "answeredAtMs", &mut history);
     }
-    assert_eq!(history.len(), 57 + 59 + 11 + 2);
+    assert_eq!(history.len(), 57 + 59 + 10 + 11 + 2);
     for words in &history {
         walk(words, &mut codes, &mut levels);
     }
@@ -356,7 +360,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     .into_iter()
     .map(str::to_owned)
     .collect();
-    assert_eq!(listed.len(), 212 + typed.len());
+    assert_eq!(listed.len(), 213 + typed.len());
     assert!(codes.contains("program_file"));
     assert!(codes.is_disjoint(&typed));
     assert_eq!(

@@ -1,5 +1,7 @@
 //! Tests the phone-facing interface and replays the vault's recordings.
 
+#[path = "behaviour/login.rs"]
+mod login;
 #[path = "behaviour/pages.rs"]
 mod pages;
 #[path = "behaviour/random.rs"]

@@ -1,0 +1,15 @@
+=== worker-app-control-phone-get.json/result ===
+Who: One of ALF’s workers asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Allow access to Editor?
+Card question: Covers reading and acting inside this application.
+Target: Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Use Editor for 30 minutes
+Option: Use the whole computer for 30 minutes
+Detail: Covers every app, including taking over your mouse and keyboard.
+Option: Don't allow

@@ -10,8 +10,9 @@ invented names, addresses and IDs. Each copy's README describes its steps.
 | `answer-history-v1-0.90.0` | `v0.90.0` | `b2134e9238fb5684f6819b61baf97cf422ac6e3af36d110ec606becc60adc3d8` |
 | `answer-history-v1-0.92.0` | `v0.92.0` (`a3362115`) | `3e59d66dc29f1d05d4e80a6529aba7ea89af63054f4c8f8613086e2f900d2247` |
 | `answer-history-words-v1` | `v0.92.0` (`a3362115`) | `e7f39cfa172ae83146d7e05ca76141f5cdacc2019e83c51c539679247a0e7319` |
-| `answer-history-v1-pretag` | 0.98.0, before tag | `80bfba3b9a4ed5a918d8d616a90ce6feb1ba52265c3c2ee2b6d47e0756a42cd6` |
-| `answer-history-words-v1-pretag` | 0.98.0, before tag | `9383d6a0a8dc42534dcf00146e41ff94700bfc8400c483f2a37312d2515d9fc1` |
+| `answer-history-v1` | `v0.98.0` | `80bfba3b9a4ed5a918d8d616a90ce6feb1ba52265c3c2ee2b6d47e0756a42cd6` |
+| `answer-history-words-v1-0.98.0` | `v0.98.0` | `76b7413550d4947a49160f9df0f8df139ecd9a0b4fdd67ddc079e1bfb45d8097` |
+| `answer-history-words-v1-0.99.0` | `v0.99.0` | `9c65a7e697621ebd6f0cda2349ffbc91bc36d5b1d6098bcbf324cb1ca409ae28` |
 
 Check each folder with `shasum -a 256 -c SHA256SUMS`. When Approvals records new files, copy
 the folder as published and record its tag and manifest hash here. Don't edit a recording to
@@ -25,9 +26,9 @@ entries also carry words for translation.
 `answer-history-words-v1` is the unchanged copy of `test-vectors/answer-history-words-v1`.
 It includes saved answers that name the computer keeping them and reports of ended permissions.
 
-The pretag replies are unchanged from `cingulate/test-vectors/answer-history-v1` and `cingulate/test-vectors/answer-history-words-v1`.
-Their source manifests have SHA-256 `56d213c575ea803f8532e3e7b5eeb75fde3d6c94a150e2cce2e253feddace8d6`
-and `76b7413550d4947a49160f9df0f8df139ecd9a0b4fdd67ddc079e1bfb45d8097`, respectively.
+The v0.98.0 replies keep shorter facts for permission requests and include two more reports of ended permissions before the history is
+read again. The older pages stay so the reader still sees how history looked before the update.
+From v0.99.0 on, an entry also keeps the warnings that its card showed, as the first facts (`warned.json`).
 
 `tests/behaviour/pages.txt` has what the page makes of each step in the versioned `answer-history-v1` recordings. Not
 recorded are a paired computer (`deviceKind: "computer"`), a lasting yes for somebody who didn't

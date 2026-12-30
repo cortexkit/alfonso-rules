@@ -1,4 +1,4 @@
-=== card-words-v1-pretag cards command-app reply result
+=== card-words-v1-0.98.0 cards command-app reply result
 
 Autorisation pour un Fonso
 
@@ -12,7 +12,7 @@ Un Fonso veut exécuter cette commande : ls
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards common-folder-app reply result
+=== card-words-v1-0.98.0 cards common-folder-app reply result
 
 Autorisation pour un Fonso
 
@@ -27,7 +27,7 @@ Un Fonso veut lire 2 fichiers ou dossiers dans /example/orchard
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards file-app reply result
+=== card-words-v1-0.98.0 cards file-app reply result
 
 Autorisation pour un Fonso
 
@@ -43,7 +43,7 @@ Un Fonso veut lire inventory.txt
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards file-app-after-name reply result
+=== card-words-v1-0.98.0 cards file-app-after-name reply result
 
 Autorisation pour un Fonso
 
@@ -59,7 +59,7 @@ Cedar veut lire inventory.txt
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards folder-app reply result
+=== card-words-v1-0.98.0 cards folder-app reply result
 
 Autorisation pour un Fonso
 
@@ -73,7 +73,7 @@ Un Fonso veut lire orchard
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards hidden-path-app reply result
+=== card-words-v1-0.98.0 cards hidden-path-app reply result
 
 Autorisation pour un Fonso
 
@@ -87,7 +87,7 @@ Un Fonso veut lire a�.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-common-folder-app reply result
+=== card-words-v1-0.98.0 cards home-common-folder-app reply result
 
 Autorisation pour un Fonso
 
@@ -102,7 +102,7 @@ ALF veut lire 2 fichiers ou dossiers dans ~/Work
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-file-app reply result
+=== card-words-v1-0.98.0 cards home-file-app reply result
 
 Autorisation pour un Fonso
 
@@ -117,7 +117,7 @@ ALF veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-folder-app reply result
+=== card-words-v1-0.98.0 cards home-folder-app reply result
 
 Autorisation pour un Fonso
 
@@ -130,7 +130,7 @@ ALF veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-itself-app reply result
+=== card-words-v1-0.98.0 cards home-itself-app reply result
 
 Autorisation pour un Fonso
 
@@ -144,7 +144,7 @@ ALF veut lire alice
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-long-folder-app reply result
+=== card-words-v1-0.98.0 cards home-long-folder-app reply result
 
 Autorisation pour un Fonso
 
@@ -159,7 +159,7 @@ ALF veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards home-neighbor-app reply result
+=== card-words-v1-0.98.0 cards home-neighbor-app reply result
 
 Autorisation pour un Fonso
 
@@ -173,7 +173,7 @@ ALF veut lire notes.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards macos-app reply result
+=== card-words-v1-0.98.0 cards macos-app reply result
 
 Autorisation macOS
 
@@ -184,7 +184,7 @@ Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orcha
 
 
 
-=== card-words-v1-pretag cards quick-session-app reply result
+=== card-words-v1-0.98.0 cards quick-session-app reply result
 
 Autorisation pour une discussion rapide
 
@@ -197,7 +197,7 @@ Une discussion rapide veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards sandbox-always-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-app reply result
 
 Exécuter une commande hors du bac à sable ?
 
@@ -211,7 +211,7 @@ Commande shell
 [ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]
 
 
-=== card-words-v1-pretag cards sandbox-always-label-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-label-app reply result
 
 Exécuter une commande hors du bac à sable ?
 
@@ -225,7 +225,7 @@ Commande shell
 [ Toujours autoriser : exécuter ces programmes hors du bac à sable dans ce projet ]
 
 
-=== card-words-v1-pretag cards sandbox-app reply result
+=== card-words-v1-0.98.0 cards sandbox-app reply result
 
 Exécuter une commande hors du bac à sable ?
 
@@ -240,7 +240,7 @@ Commande shell
 [ Ne pas exécuter ]
 
 
-=== card-words-v1-pretag cards sandbox-without-note-app reply result
+=== card-words-v1-0.98.0 cards sandbox-without-note-app reply result
 
 Exécuter une commande hors du bac à sable ?
 
@@ -253,7 +253,7 @@ Commande shell
 [ Ne pas exécuter ]
 
 
-=== card-words-v1-pretag cards separate-folders-app reply result
+=== card-words-v1-0.98.0 cards separate-folders-app reply result
 
 Autorisation pour un Fonso
 
@@ -269,7 +269,7 @@ Un Fonso veut lire 2 fichiers ou dossiers : C:\orchard\plan.md et D:\inventory.
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards unnamed-file-app reply result
+=== card-words-v1-0.98.0 cards unnamed-file-app reply result
 
 Autorisation pour un Fonso
 
@@ -281,7 +281,7 @@ Un Fonso veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette de
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards windows-file-app reply result
+=== card-words-v1-0.98.0 cards windows-file-app reply result
 
 Autorisation pour un Fonso
 
@@ -295,7 +295,7 @@ ALF veut lire plan.md
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards worker-app reply result
+=== card-words-v1-0.98.0 cards worker-app reply result
 
 Autorisation pour un agent auxiliaire
 
@@ -310,7 +310,7 @@ Un Fonso veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards worker-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-app-after-name reply result
 
 Autorisation pour un agent auxiliaire
 
@@ -325,7 +325,7 @@ Un agent auxiliaire lancé par Cedar veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards worker-folder-app reply result
+=== card-words-v1-0.98.0 cards worker-folder-app reply result
 
 Autorisation pour un agent auxiliaire
 
@@ -340,7 +340,7 @@ Un Fonso veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== card-words-v1-pretag cards worker-folder-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-folder-app-after-name reply result
 
 Autorisation pour un agent auxiliaire
 
@@ -355,7 +355,7 @@ Un agent auxiliaire lancé par Cedar veut lire inventory.txt
 [ Ne pas autoriser ]
 
 
-=== phone-ordinary-cards-v1-pretag sandbox-escape steps 8 reply result
+=== phone-ordinary-cards-v1-0.98.0 sandbox-escape steps 8 reply result
 
 Exécuter une commande hors du bac à sable ?
 

@@ -1,4 +1,4 @@
-=== card-words-v1-pretag cards command-app reply result
+=== card-words-v1-0.98.0 cards command-app reply result
 
 Fonso için izin
 
@@ -12,7 +12,7 @@ Bir Fonso şunu çalıştırmak istiyor: ls
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards common-folder-app reply result
+=== card-words-v1-0.98.0 cards common-folder-app reply result
 
 Fonso için izin
 
@@ -27,7 +27,7 @@ Bir Fonso şu klasörde 2 dosya veya klasör okumak istiyor: /example/orchard
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards file-app reply result
+=== card-words-v1-0.98.0 cards file-app reply result
 
 Fonso için izin
 
@@ -43,7 +43,7 @@ Bir Fonso şunu okumak istiyor: inventory.txt
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards file-app-after-name reply result
+=== card-words-v1-0.98.0 cards file-app-after-name reply result
 
 Fonso için izin
 
@@ -59,7 +59,7 @@ Cedar şunu okumak istiyor: inventory.txt
 Skip the orchard� report.
 
 
-=== card-words-v1-pretag cards folder-app reply result
+=== card-words-v1-0.98.0 cards folder-app reply result
 
 Fonso için izin
 
@@ -73,7 +73,7 @@ Bir Fonso şunu okumak istiyor: orchard
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards hidden-path-app reply result
+=== card-words-v1-0.98.0 cards hidden-path-app reply result
 
 Fonso için izin
 
@@ -87,7 +87,7 @@ Bir Fonso şunu okumak istiyor: a�.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-common-folder-app reply result
+=== card-words-v1-0.98.0 cards home-common-folder-app reply result
 
 Fonso için izin
 
@@ -102,7 +102,7 @@ ALF şu klasörde 2 dosya veya klasör okumak istiyor: ~/Work
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-file-app reply result
+=== card-words-v1-0.98.0 cards home-file-app reply result
 
 Fonso için izin
 
@@ -117,7 +117,7 @@ ALF şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-folder-app reply result
+=== card-words-v1-0.98.0 cards home-folder-app reply result
 
 Fonso için izin
 
@@ -130,7 +130,7 @@ ALF şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-itself-app reply result
+=== card-words-v1-0.98.0 cards home-itself-app reply result
 
 Fonso için izin
 
@@ -144,7 +144,7 @@ ALF şunu okumak istiyor: alice
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-long-folder-app reply result
+=== card-words-v1-0.98.0 cards home-long-folder-app reply result
 
 Fonso için izin
 
@@ -159,7 +159,7 @@ ALF şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards home-neighbor-app reply result
+=== card-words-v1-0.98.0 cards home-neighbor-app reply result
 
 Fonso için izin
 
@@ -173,7 +173,7 @@ ALF şunu okumak istiyor: notes.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards macos-app reply result
+=== card-words-v1-0.98.0 cards macos-app reply result
 
 macOS izni
 
@@ -184,7 +184,7 @@ Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: 
 
 
 
-=== card-words-v1-pretag cards quick-session-app reply result
+=== card-words-v1-0.98.0 cards quick-session-app reply result
 
 Hızlı sohbet için izin
 
@@ -197,7 +197,7 @@ Bir hızlı sohbet şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards sandbox-always-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-app reply result
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
 
@@ -211,7 +211,7 @@ Kabuk komutu
 [ Her zaman bu programlara bu proje için izin ver ]
 
 
-=== card-words-v1-pretag cards sandbox-always-label-app reply result
+=== card-words-v1-0.98.0 cards sandbox-always-label-app reply result
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
 
@@ -225,7 +225,7 @@ Kabuk komutu
 [ Her zaman bu programların bu projede korumalı alanın dışında çalışmasına izin ver ]
 
 
-=== card-words-v1-pretag cards sandbox-app reply result
+=== card-words-v1-0.98.0 cards sandbox-app reply result
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
 
@@ -240,7 +240,7 @@ Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut b
 [ Çalıştırma ]
 
 
-=== card-words-v1-pretag cards sandbox-without-note-app reply result
+=== card-words-v1-0.98.0 cards sandbox-without-note-app reply result
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
 
@@ -253,7 +253,7 @@ Kabuk komutu
 [ Çalıştırma ]
 
 
-=== card-words-v1-pretag cards separate-folders-app reply result
+=== card-words-v1-0.98.0 cards separate-folders-app reply result
 
 Fonso için izin
 
@@ -269,7 +269,7 @@ Bir Fonso 2 dosya veya klasör okumak istiyor: C:\orchard\plan.md ve D:\inventor
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards unnamed-file-app reply result
+=== card-words-v1-0.98.0 cards unnamed-file-app reply result
 
 Fonso için izin
 
@@ -281,7 +281,7 @@ Bir Fonso bir dosya okumak istiyor ama hangisi olduğunu söylemedi. Bu isteği 
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards windows-file-app reply result
+=== card-words-v1-0.98.0 cards windows-file-app reply result
 
 Fonso için izin
 
@@ -295,7 +295,7 @@ ALF şunu okumak istiyor: plan.md
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards worker-app reply result
+=== card-words-v1-0.98.0 cards worker-app reply result
 
 Yardımcı ajan için izin
 
@@ -310,7 +310,7 @@ Bir Fonso şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards worker-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-app-after-name reply result
 
 Yardımcı ajan için izin
 
@@ -325,7 +325,7 @@ Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards worker-folder-app reply result
+=== card-words-v1-0.98.0 cards worker-folder-app reply result
 
 Yardımcı ajan için izin
 
@@ -340,7 +340,7 @@ Bir Fonso şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== card-words-v1-pretag cards worker-folder-app-after-name reply result
+=== card-words-v1-0.98.0 cards worker-folder-app-after-name reply result
 
 Yardımcı ajan için izin
 
@@ -355,7 +355,7 @@ Cedar için çalışan bir yardımcı ajan şunu okumak istiyor: inventory.txt
 [ İzin verme ]
 
 
-=== phone-ordinary-cards-v1-pretag sandbox-escape steps 8 reply result
+=== phone-ordinary-cards-v1-0.98.0 sandbox-escape steps 8 reply result
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
 

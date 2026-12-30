@@ -180,6 +180,9 @@ fn shown(all: &Permissions) -> String {
             Note::ModuleIncomplete { module, .. } => {
                 format!("{} couldn't read all of its own", module.id)
             }
+            Note::StillStarting { .. } => {
+                "it's still starting, so something may be missing".to_owned()
+            }
             Note::RowsUnreadable { module, count, .. } => {
                 format!("{count} of {} can't be shown", module.id)
             }

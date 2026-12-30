@@ -1296,6 +1296,20 @@ set_local_approval_key = { $change ->
             }
     }
 
+# Asked before Alfonso on this computer gains a new key for answering approvals, when the computer is paired with others. Yes also lets what the person allows with the key count on those computers that let this one add apps.
+set_local_approval_key_on_computers = { $computer ->
+        [here] Let Alfonso use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+        [unnamed] Let Alfonso on one of your computers use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+       *[other] Let Alfonso on { $computer } use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+    }
+
+# Asked when starting over and the vault no longer has the identity of the computer. Yes gives the computer a new identity and ends its pairings with phones and other computers.
+start_as_new_computer = { $computer ->
+        [here] Give this computer a new identity in { -connected-devices }? Every pairing on it ends.
+        [unnamed] Give one of your computers a new identity in { -connected-devices }? Every pairing on it ends.
+       *[other] Give { $computer } a new identity in { -connected-devices }? Every pairing on it ends.
+    }
+
 # Asked before a returned computer uses shared permissions without hearing from the other computers. Yes starts using them here again; the warning says that permissions taken away meanwhile can count here temporarily.
 use_shared_permissions_before_sync = { $computer ->
         [here] Use the permissions for all your computers here again? What you took away on another computer meanwhile would be allowed here again until that computer is on.

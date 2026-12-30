@@ -111,16 +111,16 @@ fn what(kind: Kind, title: &str, prompt: &str) -> What {
 
 #[test]
 fn a_permission_that_a_fonso_has_passed_on() {
-    for pretag in [false, true] {
-        passed_on_permission(pretag);
+    for tagged in [false, true] {
+        passed_on_permission(tagged);
     }
 }
 
-fn passed_on_permission(pretag: bool) {
+fn passed_on_permission(tagged: bool) {
     let page = page(&sample_card(
         &crate::recording(
             "tool-permission-v1.1/phone-get-escalated-reply.json",
-            pretag,
+            tagged,
         ),
         "",
     ));
@@ -144,7 +144,7 @@ fn passed_on_permission(pretag: bool) {
             has_lasting_yes: true,
         }),
         note: Some(text("Please decide")),
-        facts: if pretag {
+        facts: if tagged {
             vec![
                 fact(0, "Folder", "/tmp"),
                 fact(1, "Reason", "Inspect file"),
@@ -161,7 +161,7 @@ fn passed_on_permission(pretag: bool) {
         ..what(
             Kind::ToolPermission,
             "Worker permission",
-            if pretag {
+            if tagged {
                 "A Fonso wants to read file"
             } else {
                 "A Fonso wants to read 1 path: /tmp/file"
@@ -172,7 +172,7 @@ fn passed_on_permission(pretag: bool) {
         offer("allow_once", "Allow once", true),
         offer(
             "allow_scope",
-            if pretag {
+            if tagged {
                 "Until this worker ends, allow reading /tmp/file"
             } else {
                 "Allow for this task"
@@ -502,14 +502,14 @@ fn an_ordinary_request_with_a_preview() {
 
 #[test]
 fn a_card_that_only_informs() {
-    for pretag in [false, true] {
-        informing_card(pretag);
+    for tagged in [false, true] {
+        informing_card(tagged);
     }
 }
 
-fn informing_card(pretag: bool) {
+fn informing_card(tagged: bool) {
     let page = page(&sample_card(
-        &crate::recording("tool-permission-v1.1/phone-macos-reply.json", pretag),
+        &crate::recording("tool-permission-v1.1/phone-macos-reply.json", tagged),
         "",
     ));
     let who = Who::Fonso(Fonso {
@@ -632,7 +632,9 @@ fn the_part_that_filed_a_request_is_named_beside_a_fonso() {
             "/reply/result",
         ),
     ] {
-        assert_eq!(filed_by(path, pointer), None, "{path}");
+        for path in recordings(path) {
+            assert_eq!(filed_by(&path, pointer), None, "{path}");
+        }
     }
 }
 
@@ -888,7 +890,7 @@ fn a_question_about_an_automation_can_be_answered() {
 /// nobody here asks how a path has to look.
 #[test]
 fn a_path_of_a_windows_computer_is_shown_as_it_is() {
-    for set in ["windows-paths-v1", "windows-paths-v1-pretag"] {
+    for set in ["windows-paths-v1", "windows-paths-v1-0.98.0"] {
         windows_paths(set);
     }
 }
@@ -1306,15 +1308,15 @@ fn recorded_refusals_of_other_answers() {
     }
 
     // A reply that is a refusal, with the card beside it or without.
-    for pretag in [false, true] {
-        refusals_with_or_without_card(pretag);
+    for tagged in [false, true] {
+        refusals_with_or_without_card(tagged);
     }
 }
 
-fn refusals_with_or_without_card(pretag: bool) {
+fn refusals_with_or_without_card(tagged: bool) {
     use phone_approval::Line;
     let quick = sample_card(
-        &crate::recording("session-cards-v1/access-phone-get-reply.json", pretag),
+        &crate::recording("session-cards-v1/access-phone-get-reply.json", tagged),
         "",
     );
     for (path, state, line) in [
@@ -1336,7 +1338,7 @@ fn refusals_with_or_without_card(pretag: bool) {
     ] {
         let mut phone = Phone::with(&quick);
         let (number, _) = answer_of(&phone.taps("allow_once")).unwrap();
-        phone.is_answered(number, bytes(&sample(&crate::recording(path, pretag))));
+        phone.is_answered(number, bytes(&sample(&crate::recording(path, tagged))));
         assert_eq!((phone.state(), phone.page().line), (state, line), "{path}");
     }
 }
@@ -1556,9 +1558,18 @@ fn nothing_is_lost() {
                     continue;
                 }
                 let shown = format!("{:?} {own:?}", page.what);
-                let mut texts = vec![&card["title"], &card["escalationNote"]];
-                // On a card with a signature, what it's about and what is asked are the app's own sentences about what is signed.
-                if own.is_none() {
+                let mut texts = vec![&card["escalationNote"]];
+                // Vault reviews show the purpose and scope of the signed request, not the unsigned filing's title or question.
+                let is_vault_review = matches!(
+                    page.signed
+                        .as_ref()
+                        .and_then(|signed| signed.facts.as_deref()),
+                    Some(phone_signed::Facts::SecretUse(_) | phone_signed::Facts::VaultAccess(_))
+                );
+                if !is_vault_review {
+                    texts.push(&card["title"]);
+                }
+                if own.is_none() && !is_vault_review {
                     texts.extend([&card["prompt"], &card["target"]["label"]]);
                 }
                 for fact in card["facts"].as_array().unwrap() {

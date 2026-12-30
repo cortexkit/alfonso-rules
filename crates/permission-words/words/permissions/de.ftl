@@ -12,6 +12,8 @@ comma = { $left }, { $right }
 
 holder_project = Alle im Projekt „{ $project }“
 
+holder_unknown = Unbekannter Fonso
+
 holder_with_workers = { $name } mit allen eigenen Hilfsagenten
 
 holder_with_workers_unknown = Unbekannter Fonso und seine Hilfsagenten
@@ -118,6 +120,10 @@ perm_elsewhere_not_known = { WORDS($device, -this-device-first) } weiß nicht, o
 
 perm_elsewhere_not_paired = { WORDS($device, -this-device-first) } ist nicht mit dem anderen Computer gekoppelt.
 
+perm_elsewhere_not_paired_allowed = { WORDS($device, -this-device-first) } ist nicht mit dem anderen Computer gekoppelt. Widerrufe die Berechtigung dort.
+
+perm_elsewhere_not_paired_refused = { WORDS($device, -this-device-first) } ist nicht mit dem anderen Computer gekoppelt. Ändere es dort.
+
 perm_elsewhere_not_read = { WORDS($device, -this-device-first) } kann das gerade nicht auf diesem anderen Computer prüfen.
 
 perm_flows = Automatisierungen
@@ -180,7 +186,9 @@ perm_not_known = Es ist nicht bekannt, ob das widerrufen wurde.
 
 perm_not_reached = { $computer } hat das noch nicht bestätigt. Die Berechtigung gilt dort vielleicht noch.
 
-perm_not_revoked = Konnte nicht widerrufen werden.
+perm_not_revoked = Konnte nicht widerrufen werden. Es ist weiterhin erlaubt.
+
+perm_not_revoked_only = Konnte nicht widerrufen werden.
 
 perm_not_since = Nicht erneut geprüft · Stand: { $time }
 
@@ -190,7 +198,7 @@ perm_note_from = Stand der Berechtigungen: { $time }.
 
 perm_note_incomplete = Einige Berechtigungen von „{ $service }“ auf { $computer } konnten nicht gelesen werden. Solange das so ist, gelten sie nicht.
 
-perm_note_not_allowed = Diese Verbindung darf die Berechtigungen auf { $computer } nicht einsehen.
+perm_note_not_allowed = { WORDS($device, -this-device-first) } darf die Berechtigungen auf { $computer } nicht einsehen.
 
 perm_note_not_kept = { $count ->
     [one] { NUMBER($count) } E-Mail-Regel fehlt hier, bis { $computer } antwortet.
@@ -214,6 +222,10 @@ perm_note_silent = { $computer } antwortet nicht, deshalb fehlen hier die Berech
 
 perm_note_silent_many = Diese Computer antworten nicht. Ihre Berechtigungen stehen deshalb nicht in der Liste: { $computers }.
 
+perm_note_starting = { $computer } startet noch, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
+perm_note_starting_long = { $computer } hat noch nicht alles gestartet, deshalb fehlen hier vielleicht einige Berechtigungen von dort.
+
 perm_note_unread = Es konnte nicht gelesen werden, was „{ $service }“ auf { $computer } erlaubt.
 
 perm_nothing = Ohne Nachfrage ist nichts erlaubt.
@@ -234,9 +246,15 @@ perm_refused = Nicht erlaubt
 
 perm_removal_unreadable = Der Fortschritt beim Entfernen konnte nicht ermittelt werden.
 
-perm_removed_failed = Auf { $computer } entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+perm_removed_failed = Auf { $computer } entfernt. Auf anderen Computern konnte das nicht bestätigt werden. Entferne es auf jedem Computer unten, auf dem es noch aktiv ist.
+
+perm_removed_everywhere = Auf allen Computern entfernt.
 
 perm_removed_here = Auf { $computer } entfernt.
+
+perm_removed_not_confirmed = Auf { $computer } entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+
+perm_removed_only_here = Nur auf { $computer } entfernt.
 
 perm_removing = Auf { $computer } entfernt. Wird auf anderen Computern entfernt…
 
@@ -246,13 +264,23 @@ perm_revoke_unreadable = Es konnte nicht gelesen werden, wo das schon widerrufen
 
 perm_revoked = Wurde widerrufen
 
-perm_revoked_failed = Wurde auf { $computer } widerrufen. Auf anderen Computern konnte das nicht bestätigt werden.
+perm_revoked_everywhere = Wurde auf allen Computern widerrufen.
+
+perm_revoked_everywhere_stopping = Wurde auf allen Computern widerrufen. Arbeit mit dieser Berechtigung wird gestoppt.
+
+perm_revoked_failed = Wurde auf { $computer } widerrufen. Auf anderen Computern konnte das nicht bestätigt werden. Widerrufe die Berechtigung auf jedem Computer unten, auf dem sie noch aktiv ist.
 
 perm_revoked_here = Wurde auf { $computer } widerrufen.
+
+perm_revoked_not_confirmed = Wurde auf { $computer } widerrufen. Auf anderen Computern konnte das nicht bestätigt werden.
+
+perm_revoked_only_here = Wurde nur auf { $computer } widerrufen.
 
 perm_revoked_stopping = Wurde widerrufen. Arbeit mit dieser Berechtigung wird gestoppt.
 
 perm_revoked_stopping_on = Wurde auf { $computer } widerrufen. Laufende Arbeit mit dieser Berechtigung wird gestoppt.
+
+perm_revoked_stopping_only_on = Wurde nur auf { $computer } widerrufen. Laufende Arbeit mit dieser Berechtigung wird gestoppt.
 
 perm_revoking = Wird widerrufen…
 
@@ -288,6 +316,8 @@ perm_sheet_confirm_yes = { $check_by ->
 }
 
 perm_sheet_goes_away_all = Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+
+perm_sheet_goes_away_on = Dieses „Nein“ gilt dann auf { $computers } nicht mehr.
 
 perm_sheet_not_signed = { WORDS($device, -this-device-first) } konnte nicht unterschreiben. Es wurde nichts geändert. Versuch es erneut.
 
@@ -327,7 +357,7 @@ perm_state_other = Status nicht verfügbar
 
 perm_state_pending = Wird entfernt
 
-perm_state_queued = Noch nicht gesendet
+perm_state_queued = Wartet auf den Computer
 
 perm_state_refused = Abgelehnt
 

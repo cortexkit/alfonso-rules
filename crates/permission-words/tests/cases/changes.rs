@@ -260,7 +260,7 @@ pub(crate) fn changes(page: &mut Page) {
         }
     }
 
-    let empty = p::SheetPart {
+    let whole = p::SheetPart {
         lines: vec![phone_signed::PermissionLine {
             text: "Cedar may mail the press list.".into(),
             leaves_out: vec!["Only with the work account.".into()],
@@ -285,7 +285,7 @@ pub(crate) fn changes(page: &mut Page) {
             })
             .collect(),
         ),
-        ..empty.clone()
+        ..whole.clone()
     };
     let mut sheet = p::Sheet {
         id: p::QuestionId(2),
@@ -294,7 +294,7 @@ pub(crate) fn changes(page: &mut Page) {
         holder: p::HolderKey::Fonso("example".into()),
         holder_name: Some("Cedar".into()),
         needs_id: false,
-        parts: vec![empty.clone(), some],
+        parts: vec![whole.clone(), some.clone()],
         belongs_together: true,
         waiting: Some(3),
         left_out: left,
@@ -316,8 +316,12 @@ pub(crate) fn changes(page: &mut Page) {
         (Device::Computer, CheckBy::ThenVerify),
     ];
     sheet.left_out.clear();
-    sheet.parts = vec![empty];
+    sheet.parts = vec![some];
     sheet.waiting = None;
+    sheet.change = p::SignedChange::AllowAgain;
+    page.case("Allow again on some computers");
+    draw_sheet(page, words::sheet(&sheet, None, &app));
+    sheet.parts = vec![whole];
     let silent = p::Note::Silent {
         computer: computer(1),
         since: None,
@@ -332,6 +336,18 @@ pub(crate) fn changes(page: &mut Page) {
     page.case("Allow again for an unnamed Fonso while another computer does not answer");
     draw_sheet(page, words::sheet(&sheet, None, &app));
     sheet.holder_name = named;
+    sheet.not_known.clear();
+    for takes_long in [false, true] {
+        sheet.not_known = vec![p::Note::StillStarting {
+            computer: computer(1),
+            takes_long,
+        }];
+        let time = if takes_long { ", for long" } else { "" };
+        page.case(&format!(
+            "Allow again while another computer is still starting{time}"
+        ));
+        draw_sheet(page, words::sheet(&sheet, None, &app));
+    }
     sheet.not_known.clear();
     sheet.asks_again = asks;
     for (device, check) in all {

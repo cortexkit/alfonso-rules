@@ -586,6 +586,12 @@ approval/quick_project
 approval/quoted
   $text=Harbour Studio → « Harbour Studio »
 
+approval/request_also_covers
+  Cette demande porte aussi sur
+
+approval/request_covers
+  Cette demande porte sur
+
 approval/send_answer_again
   Renvoyer la réponse
 

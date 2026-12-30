@@ -436,6 +436,7 @@ fn not_known(one: &Note, sheet: &Sheet, app: &App<'_>) -> Heading {
         Note::Silent { computer, .. } => w::perm_note_quiet(l, names::computer(l, computer)),
         Note::NotYetRead { .. }
         | Note::NotAllowed { .. }
+        | Note::StillStarting { .. }
         | Note::ModuleOff { .. }
         | Note::ModuleUnread { .. } => says.title,
         // These have their own word on whether what can't be read counts.
@@ -470,10 +471,12 @@ pub fn sheet(sheet: &Sheet, cannot_sign: Option<&NotHere>, app: &App<'_>) -> She
         });
     }
     if !confirm {
-        if let [part] = sheet.parts.as_slice()
-            && part.computers.is_none()
-        {
-            afterwards.push(w::perm_sheet_goes_away_all(l));
+        if let [part] = sheet.parts.as_slice() {
+            afterwards.extend(match &part.computers {
+                None => Some(w::perm_sheet_goes_away_all(l)),
+                Some(some) => outside::listed_computers(l, some)
+                    .map(|names| w::perm_sheet_goes_away_on(l, names)),
+            });
         }
         if sheet.asks_again {
             afterwards.push(asks_again(

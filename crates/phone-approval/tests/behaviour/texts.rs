@@ -221,16 +221,24 @@ fn the_recorded_ways() {
 }
 
 #[test]
-fn recorded_gmail_send_offers_the_body_and_checks_the_wider_yes() {
-    let folder = "gmail-send-card-served-v2";
-    for (name, get, open) in [
-        ("phone-answer", "phone-get", "phone-preview-open"),
+fn recorded_mail_send_offers_the_body_and_checks_the_wider_yes() {
+    let gmail = "gmail-send-card-served-v2";
+    for (folder, name, get, open) in [
+        (gmail, "phone-answer", "phone-get", "phone-preview-open"),
         (
+            "apple-mail-send-card-served-v1",
+            "phone-answer",
+            "phone-get",
+            "phone-preview-open",
+        ),
+        (
+            gmail,
             "always-allow-phone-answer-send",
             "always-allow-phone-get",
             "always-allow-phone-preview-open",
         ),
         (
+            gmail,
             "always-allow-phone-answer",
             "always-allow-phone-get",
             "always-allow-phone-preview-open",
@@ -242,7 +250,7 @@ fn recorded_gmail_send_offers_the_body_and_checks_the_wider_yes() {
         let option = expected["params"]["choiceId"].as_str().unwrap();
         let mut phone = Phone::new();
         phone.now.real = card["createdAtMs"].as_i64().unwrap();
-        phone.opens(None, "el_1");
+        phone.opens(None, card["elicitationId"].as_str().unwrap());
         let (text, params) = opening_of(&phone.reads(&card)).unwrap();
         assert_eq!(
             without_features(&params),
@@ -584,6 +592,30 @@ fn one_card_on_two_devices() {
     assert_eq!(settled.by, By::AnotherDevice, "it was allowed there");
 }
 
+#[test]
+fn the_recorded_first_challenge_can_now_settle_the_card() {
+    let recorded = sample("transient-preview-v1-0.98.0/two-devices.json");
+    let card = sample("transient-preview-v1/phone.json")["get"]["reply"]["result"].clone();
+    let mut phone = Phone::new();
+    phone.now.real = card["createdAtMs"].as_i64().unwrap();
+    phone.opens(None, card["elicitationId"].as_str().unwrap());
+    let (text, _) = opening_of(&phone.reads(&card)).unwrap();
+    let opened = &recorded["phone_open"]["reply"];
+    phone.does(Event::TextCame(text, TextEnd::Answered(bytes(opened))));
+    is_read(&mut phone, text);
+    let (answer, params) = answer_of(&phone.taps("create_once")).unwrap();
+    let taken = &recorded["phone_approve_with_first_challenge"];
+    assert_eq!(
+        without_features(&params),
+        without_features(&taken["params"])
+    );
+    phone.is_answered(answer, bytes(&taken["reply"]));
+    let State::Settled(settled) = phone.state() else {
+        panic!("{:?}", phone.state());
+    };
+    assert_eq!(settled.by, By::ThisPhone);
+}
+
 /// Nobody knows whether the yes has arrived. If the card still waits, another yes needs the text once more.
 #[test]
 fn after_a_doubt_the_text_is_opened_anew() {
@@ -668,7 +700,12 @@ fn a_text_that_cannot_be_opened_leaves_the_no() {
 /// Approvals has forgotten the text with its restart, and the card is over.
 #[test]
 fn a_restart_of_approvals_ends_the_card() {
-    let recorded = sample("transient-preview-v1/restart.json");
+    for set in ["transient-preview-v1", "transient-preview-v1-0.98.0"] {
+        restart(sample(&format!("{set}/restart.json")));
+    }
+}
+
+fn restart(recorded: Value) {
     let ended = &recorded["get_after_restart"]["reply"]["result"];
     let mut card = sample("transient-preview-v1/phone.json")["get"]["reply"]["result"].clone();
     card["expiresAtMs"] = json!(START + 60 * SECOND);

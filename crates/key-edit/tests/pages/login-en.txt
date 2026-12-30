@@ -1,0 +1,258 @@
+[saved]
+Edit private-example
+Edit…
+Websites
+  accounts.example  [Remove]
+  old.example  [Remove]
+Add a website…
+Save websites: Some(NothingChanged); None
+Only on accounts.example
+Password: Saved. It’s never shown.
+Replace…
+
+[another website]
+Edit private-example
+Edit…
+Websites
+  accounts.example  [Remove]
+  new.example  [Remove]
+Add a website…
+Fonsos ask before they use the login on a new website.
+Fonsos can’t use the login there any more. Other computers stop when they receive this change.
+Save websites: None; None
+On no website any more
+Password: Saved. It’s never shown.
+Replace…
+
+[a port]
+Edit private-example
+Edit…
+Websites
+  accounts.example  [Remove]
+  new.example:8443  [Remove]
+    Leave the port out of this sign-in’s address.
+Add a website…
+Save websites: Some(SomethingWrong); None
+On no website any more
+Password: Saved. It’s never shown.
+Replace…
+
+[one website less on this computer only]
+Edit private-example
+Edit…
+Websites
+  accounts.example
+Add a website…
+Fonsos can’t use the login there any more.
+Save websites: None; None
+On no website any more
+Password: Saved. It’s never shown.
+Replace…
+
+[no answer]
+Edit private-example
+Edit…
+Websites
+  accounts.example
+Add a website…
+Fonsos can’t use the login there any more.
+Save websites: None; Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+On no website any more
+Password: Saved. It’s never shown.
+Replace…
+
+[waiting for a replacement]
+Edit private-example
+Changing… Waiting for Laptop.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(WaitsForAnotherComputer); None
+  Changing… Waiting for Laptop.
+Password: Saved. It’s never shown.
+
+[replacement]
+Edit private-example
+Edit…
+Laptop still has the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Password: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+1 permission stays and uses the new password.
+Cancel
+Replace password: None; None
+
+[a character that can’t be sent]
+Edit private-example
+Edit…
+Laptop still has the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Password: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+1 permission stays and uses the new password.
+The password contains a character that can’t be sent.
+Cancel
+Replace password: Some(SomethingWrong); None
+
+[too long]
+Edit private-example
+Edit…
+Laptop still has the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Password: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+1 permission stays and uses the new password.
+The new value is too long.
+Cancel
+Replace password: Some(SomethingWrong); None
+
+[changed elsewhere]
+Edit private-example
+Edit…
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Password: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+Cancel
+Replace password: None; Changed
+  This login was changed. Check it before you save.
+  Your new value is still in the field.
+
+[different versions]
+Edit private-example
+Laptop still has the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(DifferentVersions); None
+  Choose which copy to keep before changing this login.
+Password: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+1 permission stays and uses the new password.
+Cancel
+Replace password: Some(DifferentVersions); Changed
+  Choose which copy to keep before changing this login.
+  This login was changed. Check it before you save.
+  Your new value is still in the field.
+
+[deleted elsewhere]
+Edit private-example
+This login doesn’t exist any more.
+Websites
+Save websites: Some(Gone); Missing
+Password: Saved. It’s never shown.
+Replace password: Some(Gone); Missing
+
+[left while saving]
+Edit private-example
+Websites
+Save websites: Some(Ended); None
+Password: Saved. It’s never shown.
+Replace password: Some(Ended); LeftUnclear
+  It isn’t clear whether this was saved before you left.
+
+[no name]
+Edit login
+Edit…
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Password: Saved. It’s never shown.
+New password
+New password: ••••••••
+It takes the place of the old one on all your computers.
+Cancel
+Replace password: None; None
+
+[what stays]
+1 permission stays and uses the new password.
+3 permissions stay and use the new password.
+1 automation stays and uses the new password.
+3 automations stay and use the new password.
+1 permission and 1 automation stay and use the new password.
+3 permissions and 3 automations stay and use the new password.
+At least 1 permission stays and uses the new password.
+At least 3 permissions stay and use the new password.
+At least 1 automation stays and uses the new password.
+At least 3 automations stay and use the new password.
+At least 1 permission and 1 automation stay and use the new password.
+At least 3 permissions and 3 automations stay and use the new password.
+
+[no changes from this phone]
+Unsupported: The Credential Vault on the other computer doesn’t support this request.
+ReadOnly: This phone can’t change logins in this vault.
+Elsewhere: Change this login on the computer that keeps it.
+MissingSetup: Studio isn’t ready to change saved logins.
+
+[refused by a named computer]
+last_website: A login needs at least one website.
+limit_exceeded: The vault couldn’t save this many websites or such a long address.
+limit_exceeded question_too_long: Add fewer websites at once.
+secret_multi_host_disabled: This vault doesn’t allow a login on multiple websites.
+secret_basic_auth_disabled: This vault doesn’t allow Basic sign-in for this change.
+secret_port_unsupported: This vault can’t save a login for that port or IP address.
+secret_key_unusable placeholder_text: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_key_unusable too_short: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_key_unusable unsendable_character: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_home_elsewhere: Change this login on the computer that keeps it.
+secret_remote_setup_incomplete: Studio isn’t ready to change saved logins.
+sync_not_ready: Studio can’t share changes to saved logins right now.
+sync_update_needed: This vault can’t read a change made on another computer.
+sync_update_needed: Update CortexKit on Studio.
+op_version_unsupported: The Credential Vault on the other computer doesn’t support this request.
+op_version_unsupported: Update it on that computer.
+statement_outdated: Update Alfonso on this phone before trying again.
+phone_not_registered: This phone isn’t paired with the computer any more.
+pairing_unavailable: The vault couldn’t check this phone’s pairing.
+phone_not_attested: This version of Alfonso can’t change logins from a phone.
+approval_unavailable: The vault couldn’t get confirmation.
+invalid_params: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+not_known_here: It isn’t clear whether this was saved. Check it before you try again.
+
+[refused by an unnamed computer]
+last_website: A login needs at least one website.
+limit_exceeded: The vault couldn’t save this many websites or such a long address.
+limit_exceeded question_too_long: Add fewer websites at once.
+secret_multi_host_disabled: This vault doesn’t allow a login on multiple websites.
+secret_basic_auth_disabled: This vault doesn’t allow Basic sign-in for this change.
+secret_port_unsupported: This vault can’t save a login for that port or IP address.
+secret_key_unusable placeholder_text: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_key_unusable too_short: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_key_unusable unsendable_character: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+secret_home_elsewhere: Change this login on the computer that keeps it.
+secret_remote_setup_incomplete: That computer isn’t ready to change saved logins.
+sync_not_ready: That computer can’t share changes to saved logins right now.
+sync_update_needed: This vault can’t read a change made on another computer.
+sync_update_needed: Update CortexKit on that computer.
+op_version_unsupported: The Credential Vault on the other computer doesn’t support this request.
+op_version_unsupported: Update it on that computer.
+statement_outdated: Update Alfonso on this phone before trying again.
+phone_not_registered: This phone isn’t paired with the computer any more.
+pairing_unavailable: The vault couldn’t check this phone’s pairing.
+phone_not_attested: This version of Alfonso can’t change logins from a phone.
+approval_unavailable: The vault couldn’t get confirmation.
+invalid_params: The Credential Vault couldn’t save this. Nothing was changed. You can try again.
+not_known_here: It isn’t clear whether this was saved. Check it before you try again.

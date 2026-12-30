@@ -1043,6 +1043,16 @@ set_local_approval_key = { $change ->
                *[other] 要允许 Alfonso 使用新的批准密钥来批准来自 { $computer } 的请求吗？
             }
     }
+set_local_approval_key_on_computers = { $computer ->
+        [here] 要允许 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+        [unnamed] 要允许你的一台电脑上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+       *[other] 要允许 { $computer } 上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+    }
+start_as_new_computer = { $computer ->
+        [here] 要在“{ -connected-devices }”中为这台电脑设置新的身份吗？它的所有配对都会结束。
+        [unnamed] 要在“{ -connected-devices }”中为你的一台电脑设置新的身份吗？它的所有配对都会结束。
+       *[other] 要在“{ -connected-devices }”中为 { $computer } 设置新的身份吗？它的所有配对都会结束。
+    }
 use_shared_permissions_before_sync = { $computer ->
         [here] 要在这里重新使用适用于你所有电脑的权限吗？如果重新使用，你这段时间在另一台电脑上撤销的权限会在这里重新生效，直到撤销权限的那台电脑开机。
         [unnamed] 要在你的一台电脑上重新使用适用于你所有电脑的权限吗？如果重新使用，你这段时间在另一台电脑上撤销的权限会在发出请求的电脑上重新生效，直到撤销权限的那台电脑开机。

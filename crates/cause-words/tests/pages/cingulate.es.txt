@@ -870,6 +870,9 @@ wants_to_run (sentence)
     without asker: Un Fonso quiere ejecutar: model.json
     who session: Un chat rápido quiere ejecutar: model.json
 
+warning (label)
+    all: Advertencia
+
 what_for (label)
     all: Para qué
 

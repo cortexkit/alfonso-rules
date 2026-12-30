@@ -26,6 +26,17 @@ claude_ended = A Claude sign-in has ended.
     .help = Sign in again to keep using it.
 claude_ending = A Claude sign-in ends soon.
     .help = Sign in again to keep using it.
+# Permissions that a person gave for all their computers are exchanged through Connected Devices, and the one on this computer is too old for it.
+connected_devices_update_needed = { $computer ->
+        [here] Permissions that count on all your computers are paused, because { -connected-devices } on this computer is too old.
+        [unnamed] Permissions that count on all your computers are paused, because { -connected-devices } on that computer is too old.
+       *[other] Permissions that count on all your computers are paused, because { -connected-devices } on { $computer } is too old.
+    }
+    .help = { $computer ->
+        [here] Update CortexKit on this computer.
+        [unnamed] Update CortexKit on that computer.
+       *[other] Update CortexKit on { $computer }.
+    }
 # A recovery key opens the vault when its own key is lost.
 earlier_recovery_key = An earlier recovery key is in use again.
     .help = Check which recovery key opens this vault. A newer one may no longer work.
@@ -242,7 +253,7 @@ transfer_name_unusable = The vault couldn’t use the computer names that the ot
     .help = Check the names in { -connected-devices }, then try again.
 # No app is there that can show the question on the other computer, or the one that is there is too old for it.
 transfer_no_reader = Nobody can approve this on the other computer at the moment.
-    .help = Open Alfonso there and update it if you can. Then try again.
+    .help = Open Alfonso there and sign in if it asks you to, or use a phone that is paired with that computer. Alfonso may need an update.
 # The other vault no longer knows the request, because it started anew in between.
 transfer_process_changed = The vault on the other computer restarted during the request.
     .help = Try again when it’s running.

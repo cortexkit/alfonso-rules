@@ -166,7 +166,7 @@ Websites
 Website hinzufügen…
 Websites speichern: Some(WaitsForAnotherComputer); None
   Wird geändert… Warte auf Laptop.
-Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
 
 [password and two behind]
 private-example bearbeiten
@@ -176,12 +176,12 @@ Websites
   accounts.example
 Website hinzufügen…
 Websites speichern: Some(NotOpen); None
-Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
 Neues Passwort für private-example
 Neues Passwort: ••••••••
 Ersetzt den alten Wert auf all deinen Computern.
 Abbrechen
-Schlüssel ersetzen: None; None
+Passwort ersetzen: None; None
 
 [three behind]
 private-example bearbeiten
@@ -191,19 +191,19 @@ Websites
   accounts.example
 Website hinzufügen…
 Websites speichern: Some(NotOpen); None
-Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
 Neues Passwort für private-example
 Neues Passwort: ••••••••
 Ersetzt den alten Wert auf all deinen Computern.
 Abbrechen
-Schlüssel ersetzen: None; None
+Passwort ersetzen: None; None
 
 [left while saving]
 private-example bearbeiten
 Websites
 Websites speichern: Some(Ended); None
-Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
-Schlüssel ersetzen: Some(Ended); LeftUnclear
+Passwort: Gespeichert. Das Passwort wird nie angezeigt.
+Passwort ersetzen: Some(Ended); LeftUnclear
   Es ist nicht klar, ob die Änderung gespeichert wurde, bevor du die Seite verlassen hast.
 
 [named computer]

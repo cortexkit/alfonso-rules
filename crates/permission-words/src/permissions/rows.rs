@@ -160,9 +160,17 @@ pub fn row(row: &Row, around: &Around<'_>) -> RowSays {
                 .iter()
                 .any(|p| matches!(p.state, PlaceState::Revoked { stopping: true, .. }))
         {
-            w::perm_revoked_stopping(l)
-        } else {
+            if had_several(row) {
+                w::perm_revoked_everywhere_stopping(l)
+            } else {
+                w::perm_revoked_stopping(l)
+            }
+        } else if !had_several(row) {
             removed(l, row.effect)
+        } else if row.effect == Effect::Allowed {
+            w::perm_revoked_everywhere(l)
+        } else {
+            w::perm_removed_everywhere(l)
         }
     });
     let alike = stopped_alike(row);
@@ -251,9 +259,9 @@ pub fn row(row: &Row, around: &Around<'_>) -> RowSays {
     let places: Vec<_> = row
         .places
         .iter()
-        .map(|p| place_words(p, row, all_gone, alike, app))
+        .map(|p| place_words(p, row, all_gone, alike, around))
         .collect();
-    let shared_status = shared_status(row, l);
+    let shared_status = shared_status(row, around);
     lines.extend(
         places
             .iter()
@@ -401,8 +409,21 @@ fn ends(ends: Ends, now: Millis, lang: Language) -> Option<Timed> {
     })
 }
 
-fn place_words(place: &Place, row: &Row, all_gone: bool, alike: bool, app: &App<'_>) -> PlaceWords {
-    let l = app.language;
+/// Whether more than one computer is known to have had it. Only then "on all computers" says something.
+fn had_several(row: &Row) -> bool {
+    let in_its_record =
+        |p: &Place| matches!(&p.state, PlaceState::Kept(Kept::Everywhere { on }) if on.len() > 1);
+    row.places.len() > 1 || row.places.iter().any(in_its_record)
+}
+
+fn place_words(
+    place: &Place,
+    row: &Row,
+    all_gone: bool,
+    alike: bool,
+    around: &Around<'_>,
+) -> PlaceWords {
+    let l = around.app.language;
     let computer = || names::computer(l, &place.computer);
     let prefix = |words| w::perm_state_on(l, computer(), words);
     let seen = match place.seen {
@@ -411,10 +432,11 @@ fn place_words(place: &Place, row: &Row, all_gone: bool, alike: bool, app: &App<
         Seen::NotSince(Some(at)) => Some(prefix(w::perm_not_since(l, Filling::time(at)).fill())),
         Seen::NotSince(None) => Some(prefix(w::perm_not_checked(l).fill())),
     };
-    let status = if all_gone && matches!(place.state, PlaceState::Revoked { .. }) {
+    // The row has said it for all of them.
+    let status = if all_gone {
         None
     } else {
-        status(place, row.effect, l)
+        status(place, row, around)
             .map(|(words, named)| if named { words } else { prefix(words.fill()) })
     };
     let stopped = (!alike)
@@ -463,7 +485,7 @@ fn stopped(by: &StoppedBy, lang: Language) -> Sentence {
     }
 }
 
-fn shared_status(row: &Row, lang: Language) -> Option<Sentence> {
+fn shared_status(row: &Row, around: &Around<'_>) -> Option<Sentence> {
     if row.places.len() < 2 || !row.elsewhere.is_empty() {
         return None;
     }
@@ -478,7 +500,7 @@ fn shared_status(row: &Row, lang: Language) -> Option<Sentence> {
         {
             return None;
         }
-        status(place, row.effect, lang).and_then(|(words, named)| (!named).then_some(words))
+        status(place, row, around).and_then(|(words, named)| (!named).then_some(words))
     };
     // Omit the names only when the very same status is known for every computer.
     let same = line(first)?;
@@ -487,10 +509,35 @@ fn shared_status(row: &Row, lang: Language) -> Option<Sentence> {
         .then_some(same)
 }
 
-fn status(place: &Place, effect: Effect, lang: Language) -> Option<(Sentence, bool)> {
-    let l = lang;
-    let refusal = effect == Effect::Refused;
+/// Whether the permission surely lets something happen on this computer now, by the computer's own newest list.
+fn is_still_allowed(place: &Place, row: &Row, now: Millis) -> bool {
+    row.effect == Effect::Allowed
+        && place.seen == Seen::WithTheList
+        && place.stopped_by.is_none()
+        && place.waiting.is_none()
+        && !row.ends.over
+        && row.ends.at.is_none_or(|at| at > now)
+}
+
+fn status(place: &Place, row: &Row, around: &Around<'_>) -> Option<(Sentence, bool)> {
+    let (l, effect) = (around.app.language, row.effect);
     let computer = || names::computer(l, &place.computer);
+    let only_here = row.removed_only_on.as_ref() == Some(&place.computer.key);
+    let revoked_here = || {
+        if only_here {
+            w::perm_revoked_only_here(l, computer())
+        } else {
+            w::perm_revoked_here(l, computer())
+        }
+    };
+    let removed_here = || {
+        if only_here {
+            w::perm_removed_only_here(l, computer())
+        } else {
+            w::perm_removed_here(l, computer())
+        }
+    };
+    let refusal = effect == Effect::Refused;
     let line = match &place.state {
         PlaceState::Allowed => return None,
         PlaceState::Revoking {
@@ -502,15 +549,17 @@ fn status(place: &Place, effect: Effect, lang: Language) -> Option<(Sentence, bo
         PlaceState::Revoking { .. } => w::perm_revoking(l),
         PlaceState::Revoked { stopping, .. } if effect == Effect::Allowed => {
             return Some((
-                if *stopping {
+                if *stopping && only_here {
+                    w::perm_revoked_stopping_only_on(l, computer())
+                } else if *stopping {
                     w::perm_revoked_stopping_on(l, computer())
                 } else {
-                    w::perm_revoked_here(l, computer())
+                    revoked_here()
                 },
                 true,
             ));
         }
-        PlaceState::Revoked { .. } => return Some((w::perm_removed_here(l, computer()), true)),
+        PlaceState::Revoked { .. } => return Some((removed_here(), true)),
         PlaceState::Pending { .. } if refusal => {
             return Some((w::perm_again_pending(l, computer()), true));
         }
@@ -532,16 +581,19 @@ fn status(place: &Place, effect: Effect, lang: Language) -> Option<(Sentence, bo
             NotRevoked::RowChanged => w::perm_changed(l),
             NotRevoked::Unavailable => return Some((w::perm_unavailable(l, computer()), true)),
             NotRevoked::Refused { .. } if refusal => w::perm_again_not(l),
-            NotRevoked::Refused { .. } => w::perm_not_revoked(l),
+            NotRevoked::Refused { .. } if is_still_allowed(place, row, around.now) => {
+                w::perm_not_revoked(l)
+            }
+            NotRevoked::Refused { .. } => w::perm_not_revoked_only(l),
         },
         PlaceState::Kept(kept) => {
             // The kept record reports on its own scope, not necessarily every place on the merged row.
             let words = match kept {
                 Kept::Here | Kept::Everywhere { .. } => {
                     if effect == Effect::Allowed {
-                        w::perm_revoked_here(l, computer())
+                        revoked_here()
                     } else {
-                        w::perm_removed_here(l, computer())
+                        removed_here()
                     }
                 }
                 Kept::Removing { .. } => {
@@ -551,11 +603,14 @@ fn status(place: &Place, effect: Effect, lang: Language) -> Option<(Sentence, bo
                         w::perm_removing(l, computer())
                     }
                 }
-                Kept::Failed { .. } => {
-                    if effect == Effect::Allowed {
-                        w::perm_revoked_failed(l, computer())
-                    } else {
-                        w::perm_removed_failed(l, computer())
+                Kept::Failed { on } => {
+                    // The computers of this list stand right below the sentence, each with its state.
+                    let is_left = on.iter().any(|one| !one.state.is_over());
+                    match (effect == Effect::Allowed, is_left) {
+                        (true, true) => w::perm_revoked_failed(l, computer()),
+                        (true, false) => w::perm_revoked_not_confirmed(l, computer()),
+                        (false, true) => w::perm_removed_failed(l, computer()),
+                        (false, false) => w::perm_removed_not_confirmed(l, computer()),
                     }
                 }
                 Kept::Unreadable => {
@@ -583,8 +638,9 @@ fn status(place: &Place, effect: Effect, lang: Language) -> Option<(Sentence, bo
                 return Some((w::perm_signed_not_confirmed(l, computer()), true));
             }
             (SignedChange::AllowAgain, SignedState::Refused) => w::perm_again_not(l),
+            // It never arrived and doesn't go again, so everything is as before.
             (_, SignedState::NotReached) => {
-                return Some((outside::cannot_reach(l, computer()), true));
+                return Some((w::perm_ask_no_answer(l, computer()), true));
             }
         },
     };
@@ -652,6 +708,12 @@ pub(super) fn elsewhere(one: &Elsewhere, effect: Effect, app: &App<'_>, asked: b
         _ => w::perm_state_other(l),
     };
     let reason = match one.why {
+        NotHere::NotPaired if (effect, one.state) == (Effect::Allowed, AllowedState::Active) => {
+            w::perm_elsewhere_not_paired_allowed(l, app.device.into())
+        }
+        NotHere::NotPaired if (effect, one.state) == (Effect::Refused, AllowedState::Active) => {
+            w::perm_elsewhere_not_paired_refused(l, app.device.into())
+        }
         NotHere::NotPaired => w::perm_elsewhere_not_paired(l, app.device.into()),
         NotHere::NotRead => w::perm_elsewhere_not_read(l, app.device.into()),
         NotHere::NotKnown => w::perm_elsewhere_not_known(l, app.device.into()),
@@ -659,8 +721,8 @@ pub(super) fn elsewhere(one: &Elsewhere, effect: Effect, app: &App<'_>, asked: b
     };
     w::state_with_reason(
         l,
-        w::perm_state_on(l, place, status.fill()).fill(),
         reason.fill(),
+        w::perm_state_on(l, place, status.fill()).fill(),
     )
 }
 

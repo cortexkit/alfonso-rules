@@ -12,6 +12,8 @@ comma = { $left }, { $right }
 
 holder_project = Tout le monde dans « { $project } »
 
+holder_unknown = Fonso inconnu
+
 holder_with_workers = { $name } et ses agents auxiliaires
 
 holder_with_workers_unknown = Fonso inconnu et ses agents auxiliaires
@@ -120,6 +122,10 @@ perm_elsewhere_not_known = { WORDS($device, -this-device-first) } ne sait pas si
 
 perm_elsewhere_not_paired = L’autre ordinateur n’est pas associé à { WORDS($device, -this-device) }.
 
+perm_elsewhere_not_paired_allowed = L’autre ordinateur n’est pas associé à { WORDS($device, -this-device) }. Révoquez l’autorisation là-bas.
+
+perm_elsewhere_not_paired_refused = L’autre ordinateur n’est pas associé à { WORDS($device, -this-device) }. Modifiez ce refus là-bas.
+
 perm_elsewhere_not_read = { WORDS($device, -this-device-first) } ne peut pas vérifier l’autre ordinateur pour le moment.
 
 perm_flows = Automatisations
@@ -182,7 +188,9 @@ perm_not_known = On ne sait pas si cette autorisation a été révoquée.
 
 perm_not_reached = { $computer } n’a pas encore confirmé la révocation. L’autorisation y est peut-être encore valable.
 
-perm_not_revoked = Impossible de révoquer.
+perm_not_revoked = Impossible de révoquer. C’est toujours autorisé.
+
+perm_not_revoked_only = Impossible de révoquer.
 
 perm_not_since = Dernière vérification : { $time }
 
@@ -192,7 +200,7 @@ perm_note_from = Dernier relevé de ses autorisations : { $time }.
 
 perm_note_incomplete = Certaines autorisations du service « { $service } » sur { $computer } n’ont pas pu être lues. Elles restent sans effet tant qu’elles sont illisibles.
 
-perm_note_not_allowed = Cette connexion n’est pas autorisée à voir les autorisations sur { $computer }.
+perm_note_not_allowed = { WORDS($device, -this-device-first) } n’est pas autorisé à voir les autorisations sur { $computer }.
 
 perm_note_not_kept = { $count ->
     [one] Il manque ici { NUMBER($count) } règle sur les e-mails tant que { $computer } n’a pas répondu.
@@ -218,6 +226,10 @@ perm_note_silent = { $computer } ne répond pas, ses autorisations ne sont donc 
 
 perm_note_silent_many = Ces ordinateurs ne répondent pas, leurs autorisations ne figurent donc pas ici : { $computers }.
 
+perm_note_starting = { $computer } est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+perm_note_starting_long = { $computer } n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
 perm_note_unread = Impossible de lire ce que « { $service } » autorise sur { $computer }.
 
 perm_nothing = Rien n’est autorisé sans vous demander d’abord.
@@ -238,9 +250,15 @@ perm_refused = Non autorisé
 
 perm_removal_unreadable = Impossible de lire où en est le retrait.
 
-perm_removed_failed = Retiré sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs.
+perm_removed_failed = Retiré sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs. Retirez-le sur chaque ordinateur ci-dessous où il est encore actif.
+
+perm_removed_everywhere = Retiré sur tous les ordinateurs.
 
 perm_removed_here = Retiré sur { $computer }.
+
+perm_removed_not_confirmed = Retiré sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs.
+
+perm_removed_only_here = Retiré seulement sur { $computer }.
 
 perm_removing = Retiré sur { $computer }. Retrait en cours sur d’autres ordinateurs…
 
@@ -250,13 +268,23 @@ perm_revoke_unreadable = Impossible de lire où en est la révocation.
 
 perm_revoked = Révoquée
 
-perm_revoked_failed = Révoquée sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs.
+perm_revoked_everywhere = Révoquée sur tous les ordinateurs.
+
+perm_revoked_everywhere_stopping = Révoquée sur tous les ordinateurs. Le travail qui l’utilisait est en cours d’arrêt.
+
+perm_revoked_failed = Révoquée sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs. Révoquez l’autorisation sur chaque ordinateur ci-dessous où elle est encore active.
 
 perm_revoked_here = Révoquée sur { $computer }.
+
+perm_revoked_not_confirmed = Révoquée sur { $computer }. Impossible de le confirmer sur d’autres ordinateurs.
+
+perm_revoked_only_here = Révoquée seulement sur { $computer }.
 
 perm_revoked_stopping = Révoquée. Le travail qui l’utilisait est en cours d’arrêt.
 
 perm_revoked_stopping_on = Révoquée sur { $computer }. Le travail qui l’utilisait est en cours d’arrêt.
+
+perm_revoked_stopping_only_on = Révoquée seulement sur { $computer }. Le travail qui l’utilisait est en cours d’arrêt.
 
 perm_revoking = Révocation…
 
@@ -293,6 +321,8 @@ perm_sheet_confirm_yes = { $check_by ->
 }
 
 perm_sheet_goes_away_all = Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+
+perm_sheet_goes_away_on = Ce refus cessera de s’appliquer sur { $computers }.
 
 perm_sheet_not_signed = { WORDS($device, -this-device-first) } n’a pas pu signer. Rien n’a changé. Réessayez.
 
@@ -332,7 +362,7 @@ perm_state_other = État indisponible
 
 perm_state_pending = Retrait en cours
 
-perm_state_queued = En file d’attente
+perm_state_queued = En attente de l’ordinateur
 
 perm_state_refused = Refusée
 

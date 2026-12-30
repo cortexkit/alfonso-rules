@@ -35,6 +35,8 @@ struct World {
     /// It doesn't take a tap.
     is_strict: bool,
     is_silent: bool,
+    /// The module isn't up yet, and the computer says that something is missing.
+    is_starting: bool,
     /// Each with whether it waits.
     grants: BTreeMap<String, (Held, bool)>,
     denies: BTreeMap<String, Held>,
@@ -113,6 +115,9 @@ impl World {
     }
 
     fn answer(&self, known: &mut Known) -> Vec<u8> {
+        if self.is_starting {
+            return starting("nothing", &[]);
+        }
         let rows = self.rows(known);
         let version = json!(rows).to_string();
         // A real hash takes most of the test's time when nothing is optimized.
@@ -277,6 +282,7 @@ fn whatever_happens_only_what_was_read_is_signed_and_only_lists_say_what_counts(
     let mut gone_sheets = 0;
     let mut sent_again = 0;
     let mut after_a_start = 0;
+    let mut not_up_yet = 0;
     cases(500, |random| {
         let mut worlds: [World; 3] = Default::default();
         for world in &mut worlds {
@@ -302,7 +308,7 @@ fn whatever_happens_only_what_was_read_is_signed_and_only_lists_say_what_counts(
                 way.extend((0..3).map(|index| (index, news.clone())));
             };
             let mut asked = Vec::new();
-            match random.below(24) {
+            match random.below(25) {
                 0 | 1 => {
                     number += 1;
                     let id = format!("{number:032x}");
@@ -444,9 +450,14 @@ fn whatever_happens_only_what_was_read_is_signed_and_only_lists_say_what_counts(
                         asked.extend(all.ask(&computer));
                     }
                 }
+                24 => worlds[on].is_starting = true,
                 20 if random.once_in(3) => all.dismiss(),
                 21 if random.once_in(3) => all.close(),
                 _ => {}
+            }
+
+            for world in &mut worlds {
+                world.is_starting &= !random.once_in(5);
             }
 
             // The person at the phone's check.
@@ -584,8 +595,15 @@ fn whatever_happens_only_what_was_read_is_signed_and_only_lists_say_what_counts(
                     Some(answer) if !random.once_in(8) => {
                         if is_new {
                             let body: Value = serde_json::from_slice(answer).expect("JSON");
-                            let rows = body["modules"][0]["grants"].as_array().expect("rows");
-                            told[index] = Some(rows.clone());
+                            if body.get("catalog_incomplete").is_some() {
+                                // What was there still is, but nobody says any more how it stands.
+                                not_up_yet += u32::from(told[index].is_some());
+                                let rows = told[index].iter_mut().flatten();
+                                rows.for_each(|row| *row = without(row.clone(), "waiting"));
+                            } else {
+                                let rows = body["modules"][0]["grants"].as_array().expect("rows");
+                                told[index] = Some(rows.clone());
+                            }
                         }
                         let taken = all.heard(reading.ask.id, Came::Answer(answer), now);
                         assert_eq!(taken.unexpected, None);
@@ -677,9 +695,10 @@ fn whatever_happens_only_what_was_read_is_signed_and_only_lists_say_what_counts(
         gone_sheets,
         sent_again,
         after_a_start,
+        not_up_yet,
     ];
     assert!(
         seen.iter().all(|times| *times > 40),
-        "{seen:?}: confirmed, lifted, another device, prepared wrongly, sheets that went, sent again, after a start"
+        "{seen:?}: confirmed, lifted, another device, prepared wrongly, sheets that went, sent again, after a start, not up yet"
     );
 }

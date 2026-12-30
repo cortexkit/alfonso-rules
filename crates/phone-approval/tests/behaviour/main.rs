@@ -42,19 +42,20 @@ use phone_approval_fakes::{
     ordinary_choices as choice_support, phone as support, signed_cards as signed_support,
 };
 
-fn recording(path: &str, pretag: bool) -> String {
+fn recording(path: &str, tagged: bool) -> String {
     let (set, file) = path.split_once('/').unwrap();
-    if pretag
+    if tagged
         && matches!(
             set,
             "phone-ordinary-cards-v1"
                 | "served-time-v1"
                 | "session-cards-v1"
+                | "sandbox-escape-worker-title-v1"
                 | "tool-permission-v1.1"
                 | "windows-paths-v1"
         )
     {
-        format!("{set}-pretag/{file}")
+        format!("{set}-0.98.0/{file}")
     } else {
         path.to_owned()
     }

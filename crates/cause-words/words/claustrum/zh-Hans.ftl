@@ -23,6 +23,16 @@ claude_ended = 有一个 Claude 登录已失效。
     .help = 要继续使用，请重新登录。
 claude_ending = 有一个 Claude 登录即将过期。
     .help = 要继续使用，请重新登录。
+connected_devices_update_needed = { $computer ->
+        [here] 对你所有电脑有效的权限已暂停，因为这台电脑上的“{ -connected-devices }”版本过旧。
+        [unnamed] 对你所有电脑有效的权限已暂停，因为那台电脑上的“{ -connected-devices }”版本过旧。
+       *[other] 对你所有电脑有效的权限已暂停，因为 { $computer } 上的“{ -connected-devices }”版本过旧。
+    }
+    .help = { $computer ->
+        [here] 请更新这台电脑上的 CortexKit。
+        [unnamed] 请更新那台电脑上的 CortexKit。
+       *[other] 请更新 { $computer } 上的 CortexKit。
+    }
 earlier_recovery_key = 以前的一个恢复密钥又开始使用了。
     .help = 请查看哪个恢复密钥能打开这个保险库。较新的那个可能已经无效。
 empty_vault_key_missing = 找不到这个保险库的密钥。
@@ -198,7 +208,7 @@ transfer_key_unavailable = 另一台电脑无法提供所请求的恢复密钥�
 transfer_name_unusable = 保险库无法使用另一台电脑发来的电脑名称。
     .help = 请检查“{ -connected-devices }”中的名称，然后重试。
 transfer_no_reader = 目前没有人能在另一台电脑上批准这个请求。
-    .help = 请在那里打开 Alfonso，可以的话更新它，然后重试。
+    .help = 请在那里打开 Alfonso，并在它要求时登录，或者使用与那台电脑配对的手机。Alfonso 可能需要更新。
 transfer_process_changed = 另一台电脑上的保险库在请求期间重新启动了。
     .help = 请等它运行后再试。
 transfer_receiver_busy = { $computer ->

@@ -226,6 +226,10 @@ programs_warning = Fonso bu programlarla her türlü kodu çalıştırabilir: pr
 programs_worktrees = Bu projenin diğer çalışma kopyalarında da
 quick_project = “{ $project }” projesinde
 quoted = “{ $text }”
+request_also_covers = Bu istek şunları da kapsıyor
+
+request_covers = Bu istek şunları kapsıyor
+
 send_answer_again = Cevabı yeniden gönder
 settings_expired = Bu istek cevaplanmadan sona erdi
 settings_keep = Onaylı ayarları koru

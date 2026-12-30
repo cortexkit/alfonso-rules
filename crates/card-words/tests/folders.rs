@@ -16,7 +16,7 @@ const EN: Language = Language::English;
 fn cards() -> Vec<(String, Value)> {
     let filed: Value = serde_json::from_str(include_str!("filings/folders.json")).unwrap();
     let recorded: Value = serde_json::from_str(include_str!(
-        "../../phone-approval/fixtures/folder-choice-v1-pretag/cards.json"
+        "../../phone-approval/fixtures/folder-choice-v1/cards.json"
     ))
     .unwrap();
     let invented = (filed.as_array().unwrap().iter()).map(|one| {

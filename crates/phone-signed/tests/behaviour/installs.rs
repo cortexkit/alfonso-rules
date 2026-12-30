@@ -99,8 +99,14 @@ fn installs_on_a_new_computer_go_to_the_vault_first_and_the_card_hears_no_envelo
         .flat_map(|case| case["calls"].as_array().unwrap())
         .collect();
     let mut compared = 0;
-    for name in ["fleet-connect-only", "fleet-bound-credential"] {
-        let recorded = grants(name);
+    for (set, name) in [
+        ("flow-install-grants-v1", "fleet-connect-only"),
+        ("flow-install-grants-v1", "fleet-bound-credential"),
+        ("flow-install-grants-v1-0.98.0", "fleet-connect-only"),
+        ("flow-install-grants-v1-0.98.0", "fleet-bound-credential"),
+    ] {
+        let all = sample(&format!("{set}/{name}.json"));
+        let recorded = &all["routes"]["paired-phone"];
         let card = signed(&recorded["get"]["reply"]["result"]);
         assert_eq!(card.only_no(), [], "{name}");
         // Only the approval key counts here.
@@ -132,7 +138,37 @@ fn installs_on_a_new_computer_go_to_the_vault_first_and_the_card_hears_no_envelo
         assert_eq!(both.call, VaultCall::SecretApprove);
         compared += 1;
     }
-    assert_eq!(compared, 2);
+    assert_eq!(compared, 4);
+}
+
+#[test]
+fn a_saved_key_and_connection_use_one_recorded_signature() {
+    let all = sample("flow-install-grants-v1-0.98.0/saved-key-and-connection.json");
+    for route in ["paired-phone", "paired-desktop", "local-desktop"] {
+        let recorded = &all["routes"][route];
+        let card = signed(&recorded["get"]["reply"]["result"]);
+        assert!(card.signs_a_list(), "{route}");
+        let key =
+            phone_signed::PublicKey::new(&decode(&recorded["signer_public_keys_sec1_b64url"][0]))
+                .unwrap();
+        let params = &recorded["approve"]["params"];
+        let made = card
+            .prepare("install", bare(key.fingerprint()), at(FILED))
+            .unwrap();
+        let mut expected = without_features(params);
+        let signature = &mut expected["grantListSignature"]["signature_b64url"];
+        let recorded_signature = decode(signature);
+        *signature = small(signature);
+        assert_eq!(
+            made.answer(&recorded_signature, &key).unwrap(),
+            expected,
+            "{route}"
+        );
+        assert_eq!(
+            card.decline().unwrap(),
+            without_features(&recorded["decline"]["answer"]["params"]),
+        );
+    }
 }
 
 fn hex(digits: &Value) -> Vec<u8> {

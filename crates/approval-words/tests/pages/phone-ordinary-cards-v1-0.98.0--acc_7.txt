@@ -1,0 +1,12 @@
+=== tool-permission.json/steps/26/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read withdrawn.md
+Over what isn’t named: This request covers
+Unnamed pattern: /example/orchard/withdrawn.md
+Folder: /example/orchard
+Reason: Read the compost log

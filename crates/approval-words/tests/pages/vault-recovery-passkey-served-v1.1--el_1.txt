@@ -1,0 +1,6 @@
+=== answer-phone-allow-reply.json/result/elicitation ===
+Who: Credential Vault asks
+Place: On studio
+Card title: Make a recovery passkey file
+Card question: For computer 9a2db2e2. Your device makes a passkey file that can restore this computer's vault.
+Target: Recovery passkey

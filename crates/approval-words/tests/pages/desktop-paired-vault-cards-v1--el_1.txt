@@ -1,0 +1,139 @@
+=== config-plan-answer-confirmed-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: You allowed it
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+
+=== config-plan-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5300000>
+Option: Don’t use the new settings
+Signed question: A change to a CortexKit setting
+Explanation: It doesn’t count until you approve it.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+No yes: This request needs something besides your approval, and this version of Alfonso can’t ask for it.
+
+=== flow-install-secrets-answer-confirmed-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1700000000000>
+Signed question: Install the automation “daily-fetch”?
+Explanation: Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
+Runs on: Runs on another computer
+Version: Version 7
+Allows: What you allow
+Subject: Secret
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Subject: Secret
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Unsigned claims: What it says about itself
+Title: Install daily-fetch
+
+=== flow-install-secrets-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Decline
+Signed question: Install the automation “daily-fetch”?
+Explanation: Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
+Runs on: Runs on another computer
+Version: Version 7
+Allows: What you allow
+Subject: Secret
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Subject: Secret
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+Methods: Only GET requests
+Lasts: As long as this version is installed
+Unsigned claims: What it says about itself
+Title: Install daily-fetch
+No yes: This request needs something besides your approval, and this version of Alfonso can’t ask for it.
+
+=== secret-use-answer-confirmed-reply.json/result/elicitation ===
+Who: A Fonso asks
+Place: On studio
+State: You allowed it
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1700000000000>
+Signed question: A Fonso this phone doesn’t know wants to use a secret
+Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.
+Asker: Not one of your Fonsos.
+Selected: [ ]
+Saved item: key
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+
+=== secret-use-get-reply.json/result ===
+Who: A Fonso asks
+Place: On studio
+End: Expires in <left until 5600000>
+Option: Decline
+Signed question: A Fonso this phone doesn’t know wants to use a secret
+Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.
+Asker: Not one of your Fonsos.
+Selected: [ ]
+Saved item: key
+Destination: Sent only to
+Address: x.test/repos/a
+Key placement: Key goes in the “X-Api-Key” header
+No yes: This request needs something besides your approval, and this version of Alfonso can’t ask for it.
+
+=== vault-access-answer-confirmed-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: You allowed it
+Explanation: It can use this access now.
+Ended: <at 4000000000000>
+Signed question: Give “sample-module” more access?
+Explanation: It will be able to:
+Vault grant: Read “apikey:openai”
+Lasts: Until you revoke it
+
+=== vault-access-get-reply.json/result ===
+Who: Approval needed
+Place: On studio
+End: Expires in <left until 8600000>
+Option: Decline
+Signed question: Give “sample-module” more access?
+Explanation: It will be able to:
+Vault grant: Read “apikey:openai”
+Lasts: Until you revoke it
+No yes: This request needs something besides your approval, and this version of Alfonso can’t ask for it.
+
+=== vault-recovery-passkey-answer-confirmed-reply.json/result/elicitation ===
+Who: Credential Vault asks
+Place: On studio
+Card title: Make a recovery passkey file
+Card question: For computer 9a2db2e2. Your device makes a passkey file that can restore this computer's vault.
+Target: Recovery passkey

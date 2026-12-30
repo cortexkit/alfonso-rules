@@ -16,7 +16,7 @@ use serde_json::{Value, json};
 use crate::support::{OTHER, OWN, Phone, SECOND, answer_of, bytes, card, check_of, with};
 
 pub(super) const ORDINARY_SETS: [&str; 2] =
-    ["phone-ordinary-cards-v1", "phone-ordinary-cards-v1-pretag"];
+    ["phone-ordinary-cards-v1", "phone-ordinary-cards-v1-0.98.0"];
 
 const FILES: [&str; 5] = [
     "consent",
@@ -344,7 +344,7 @@ fn expected(set: &str) -> BTreeMap<(&'static str, &'static str), Vec<&'static st
     const PERMISSION: &str = "open [allow_once allow_scope deny]";
     const YES: &str = "allowed 'Allow once' by ThisPhone";
     const RUN: &str = "allowed 'Run once' by ThisPhone";
-    let (lasting, before_denial) = if set.ends_with("-pretag") {
+    let (lasting, before_denial) = if set.ends_with("-0.98.0") {
         (
             "allowed 'Always allow changes to /example/orchard/notes.md' by ThisPhone",
             OPEN,

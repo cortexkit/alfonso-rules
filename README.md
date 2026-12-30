@@ -146,6 +146,51 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.46.0
+
+**What a card allows without saying it has a heading.** `approval_words::Shown::left_out` has the files, folders or the command that no text of the card names. Without
+words, a lone path below the question explained nothing. Now `left_out.heading` stands above them: "This request also covers", or "This request covers" when the card has
+only the short name of one of them, or the program of a command. Draw it right below the question, whenever it's there, and choose neither yourself. An app that builds a `LeftOut` has one more member to give.
+
+**A computer that has just started isn't called empty any more.** It answers `permissions.list_all` before all its parts are there. The page then said "Nothing is
+allowed without asking." or "No permissions." although there were some. Since 0.76.0, Approvals says that parts are missing, in `catalog_incomplete`, to an app
+that asks for it. Now the page says "studio is still starting, so some of its permissions may be missing here." After five minutes it's "studio hasn’t started everything yet, …".
+
+- **One changed call on the page of a Fonso:** draw `permission_words::permissions::holder_notes(&page, app)` in place of `notes(&page.notes, app)`. On an empty page,
+  `empty_holder` says the new sentence, and `holder_notes` leaves it out of the notes. With the old call it stands there twice. The first page needs nothing:
+  `PageWords::empty` has the sentence there, and `PageWords::notes` doesn't repeat it.
+- **One wake-up, only while a page of permissions is in front:** after each call to `Permissions`, look at `next_wake()`. At that moment of the steady clock, the one
+  that `heard_at` gets, call `wake(now)`, make each `Ask` that it gives and bring it back like every other one. Then draw the page anew, also when there was no `Ask`:
+  the words can have changed. The readings come 5 seconds after the first such answer, then after 10, 20 and 40, and from then on every 60 seconds. Behind another
+  page or app, don't call it. Every reading that an app makes today stays, also the one when the page comes back. An app that doesn't call `wake` shows the same
+  words but reads only as often as before.
+- **An app that matches `Note` itself** has one more: `Note::StillStarting { computer, takes_long }`. It can stand in `Sheet::not_known`, too.
+- **What was known stays.** The rows of a part that isn't there yet stand on the page as they were read last, with "Not checked since …" and without a button, and what
+  became of a revoke stays, too. Only the first list without the word takes away what it doesn't name. An older computer can't say that something is missing, so on its
+  lists nothing changes.
+- **Kept lists:** the feature `permissions-catalog-state` is new in `CLIENT_FEATURES`, so each computer sends its whole list once after the update. Write `to_keep` as
+  before, when `Taken::list_changed` says so. It has the new state in it.
+- **`Taken::unexpected` can be there although the list counts:** when `catalog_incomplete` has a value that nobody knows. Record it as before, and don't take it for a
+  reading that failed.
+
+**The pages of permissions and of the history say more about how something ended.** A sentence now says what is so now, on which computer, and what the person can do,
+where it used to leave that out. Only the words change: **no call to `permission-words` has another argument, and every call returns the same type as before.** Take the
+sentences as they come, and remove the app's own sentence wherever it stood beside or in place of one of these:
+
+- **After a revoke:** "Revoked on all computers." when more than one had it and each has said that it's gone, "Revoked on studio only." while others still have it as far as
+  anybody knows, and "Couldn’t revoke this. It’s still allowed." when the computer's newest list still has it and nothing else keeps it from counting. If the other computers
+  couldn't confirm a removal, it says to revoke it on those below. So draw the lines of `RowSays` in their order: the computers with their states follow that sentence.
+- **After "Allow again" or "Confirm":** a signature that never reached its computer has "studio couldn’t be reached. Nothing was changed." The sheet of "Allow again" names the
+  computers when a "no" goes away only on some: "This “no” goes away on home-pc and studio." It's among `SheetSays::afterwards`.
+- **Who and where:** "This iPhone isn’t allowed to view permissions on studio.", "Deleting the history on studio…", and "Unknown Fonso" as the title that `holder` gives to a Fonso
+  without a name. Inside a sentence it's still "a Fonso". A "no" on a computer that isn't paired says "Change it there." In place of "Queued" stands "Waits for the computer".
+- **When the identity check can't be done,** the end of a delete says that nothing was deleted.
+- **An app that builds a `phone_permissions::Row` itself,** for example for a preview, has one more member to give: `removed_only_on`. It's the one computer on which something was
+  removed while the others keep it. `None` is always safe.
+
+**Words only, nothing to do:** the page on which a saved website login is changed (`key-edit`) says "login" and "password" and no longer "key". The two new questions of
+Connected Devices, "Let Alfonso use a new approval key? …" and "Give this computer a new identity …?", the vault's new reason, and the "Warning" that the history keeps from a card stand in all six languages.
+
 ### Moving to 0.45.0
 
 **The line at the chat's end keeps the last step.** Most of a turn is thinking, so the line said "Thinking…" nearly all the time. Now that stands only until

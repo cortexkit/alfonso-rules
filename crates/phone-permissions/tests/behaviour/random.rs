@@ -22,6 +22,8 @@ fn refuses(row: &Value) -> bool {
 struct World {
     modules: [Guard; 2],
     is_silent: bool,
+    /// Its Approvals is new enough to say that a module isn't there yet.
+    can_say_so: bool,
 }
 
 #[derive(Default)]
@@ -31,7 +33,10 @@ struct Guard {
     is_off: bool,
     /// It can't read this one of its own rows.
     unread: Option<String>,
+    /// It isn't up yet, so its computer can't name it.
     is_unnamed: bool,
+    /// The person has removed the whole module, and what it allowed is gone with it.
+    is_removed: bool,
     /// What Approvals has read last, and whether that was all.
     memory: Option<(BTreeSet<String>, bool)>,
 }
@@ -41,7 +46,7 @@ impl World {
     fn answer(&mut self, params: &str) -> Vec<u8> {
         let mut modules = Vec::new();
         for (guard, name) in self.modules.iter_mut().zip(MODULES) {
-            if guard.is_unnamed {
+            if guard.is_unnamed || guard.is_removed {
                 continue;
             }
             let row = |id: &String| {
@@ -84,6 +89,16 @@ impl World {
             }
             modules.push(entry);
         }
+        let is_starting = self.can_say_so
+            && self
+                .modules
+                .iter()
+                .any(|one| one.is_unnamed && !one.is_removed);
+        let more = if is_starting {
+            json!({"catalog_incomplete": true})
+        } else {
+            json!({})
+        };
         // Like the real one, the version is made of nothing but what the list says.
         let version = json!(modules).to_string();
         let version = format!(
@@ -97,9 +112,13 @@ impl World {
             .get("since_version")
             .is_some_and(|since| *since == *version)
         {
-            return unchanged(&version);
+            return with(json!({"version": version, "unchanged": true}), more)
+                .to_string()
+                .into_bytes();
         }
-        answer(&version, &modules)
+        with(json!({"version": version, "modules": modules}), more)
+            .to_string()
+            .into_bytes()
     }
 
     /// What becomes of a removal. `Null` if no answer ever comes.
@@ -160,29 +179,39 @@ struct Told {
     rows: BTreeMap<&'static str, BTreeMap<String, (Value, bool)>>,
     /// The modules of which the newest list has everything.
     whole: BTreeSet<&'static str>,
+    /// The modules that the newest list names.
+    named: BTreeSet<&'static str>,
+    /// The newest list said that modules are missing in it.
+    is_starting: bool,
     newest: Option<AskId>,
 }
 
 impl Told {
-    fn hear(&mut self, ask: AskId, body: &[u8]) {
+    /// `counts` is false for "unchanged" about a list that isn't the newest one any more.
+    fn hear(&mut self, ask: AskId, body: &[u8], counts: bool) {
         if self.newest.is_some_and(|newest| ask < newest) {
             return;
         }
         self.newest = Some(ask);
         let body: Value = serde_json::from_slice(body).expect("JSON");
         let Some(modules) = body["modules"].as_array() else {
-            // Nothing has changed.
+            // Nothing has changed, but maybe these are all by now.
+            if counts {
+                self.hears_whether_it_starts(&body);
+            }
             return;
         };
         for (_, is_new) in self.rows.values_mut().flat_map(BTreeMap::values_mut) {
             *is_new = false;
         }
         self.whole.clear();
+        self.named.clear();
         for entry in modules {
             let name = MODULES
                 .iter()
                 .find(|name| entry["module"] == **name)
                 .expect("a module");
+            self.named.insert(name);
             let part = if entry["status"] == "ok" {
                 entry
             } else {
@@ -199,6 +228,22 @@ impl Told {
             for row in rows {
                 let id = row["id"].as_str().expect("an id").to_owned();
                 known.insert(id, (row.clone(), true));
+            }
+        }
+        self.hears_whether_it_starts(&body);
+    }
+
+    /// Only a computer that has just said that something is missing proves something by not saying it.
+    fn hears_whether_it_starts(&mut self, body: &Value) {
+        let was_starting = std::mem::replace(
+            &mut self.is_starting,
+            body.get("catalog_incomplete").is_some(),
+        );
+        if was_starting && !self.is_starting {
+            for (name, known) in &mut self.rows {
+                if !self.named.contains(name) {
+                    known.clear();
+                }
             }
         }
     }
@@ -238,15 +283,21 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
     let mut not_here = 0;
     let mut on_some = 0;
     let mut on_all = 0;
+    let mut kept_while_starting = 0;
+    let mut woken = 0;
     cases(1_000, |random| {
         let mut worlds: [World; 3] = Default::default();
+        for world in &mut worlds {
+            world.can_say_so = !random.once_in(4);
+        }
         let mut told: [Told; 3] = Default::default();
         let mut all = paired(3);
         let mut readings: Vec<Reading> = Vec::new();
         let mut sendings: Vec<Sending> = Vec::new();
         let mut number = 0;
         let mut named: Option<(usize, String)> = None;
-        for _ in 0..150 {
+        for step in 0..150 {
+            let now = NOW + step * 3_000;
             let on = random.below(3);
             let guard = random.below(2);
             match random.below(31) {
@@ -284,6 +335,7 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                             if is_installed {
                                 row = without(row, "agent_id");
                             }
+                            world.modules[guard].is_removed = false;
                             let live = &mut world.modules[guard].live;
                             live.insert(id.clone(), (row, false));
                         }
@@ -354,7 +406,7 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                         }
                     }
                 }
-                16 | 17 | 24..=27 => {
+                16 | 17 | 24..=27 | 29 => {
                     if let Some(Asking::Ask(asked)) = all.asking() {
                         let asked = asked.clone();
                         let choice = random.one_of(&asked.choices);
@@ -421,6 +473,30 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                     }
                     named = Some((on, id));
                 }
+                // The page is in front, and a computer that is still starting is read again by itself.
+                28 => {
+                    if all.next_wake().is_some_and(|at| at <= now) {
+                        for ask in all.wake(now) {
+                            let computer = (0..3)
+                                .find(|index| key(*index) == ask.computer)
+                                .expect("paired");
+                            assert!(told[computer].is_starting, "nothing is missing there");
+                            woken += 1;
+                            readings.push(Reading {
+                                computer,
+                                ask,
+                                answer: None,
+                            });
+                        }
+                    }
+                    assert!(all.next_wake().is_none_or(|at| at > now));
+                }
+                30 if random.once_in(12) => {
+                    let guard = &mut worlds[on].modules[guard];
+                    guard.live.clear();
+                    guard.memory = None;
+                    guard.is_removed = true;
+                }
                 _ => {}
             }
             if let Some(prepare) = all.to_prepare() {
@@ -450,8 +526,9 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                 let reading = readings.swap_remove(random.below(readings.len()));
                 match &reading.answer {
                     Some(answer) if !random.once_in(6) => {
-                        told[reading.computer].hear(reading.ask.id, answer);
-                        let taken = all.heard(reading.ask.id, Came::Answer(answer), NOW);
+                        let taken = all.heard(reading.ask.id, Came::Answer(answer), now);
+                        let counts = taken.unexpected.is_none();
+                        told[reading.computer].hear(reading.ask.id, answer, counts);
                         // "Unchanged" can be about a list that an older answer has replaced meanwhile. Then it says nothing.
                         let is_whole = String::from_utf8_lossy(answer).contains("modules");
                         assert!(taken.unexpected.is_none() || !is_whole);
@@ -459,7 +536,7 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                     _ => {
                         let newest = &mut told[reading.computer].newest;
                         *newest = (*newest).max(Some(reading.ask.id));
-                        let _ = all.heard(reading.ask.id, Came::NoAnswer, NOW);
+                        let _ = all.heard(reading.ask.id, Came::NoAnswer, now);
                     }
                 }
             }
@@ -651,8 +728,20 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
                 on_some += u32::from(matches!(several, Some(Choice::These { .. })));
                 on_all += u32::from(several == Some(Choice::Everywhere));
             }
-            if all.page().nothing {
+            let page = all.page();
+            if page.nothing {
                 assert!(rows.is_empty() && told.iter().all(|told| told.newest.is_some()));
+                assert!(told.iter().all(|told| !told.is_starting));
+            }
+            for (index, told) in told.iter().enumerate() {
+                let is_said = page.notes.iter().any(|note| {
+                    matches!(note, Note::StillStarting { computer, .. } if computer.key == key(index))
+                });
+                assert_eq!(is_said, told.is_starting, "on {}", NAMES[index]);
+                let is_kept = told.is_starting
+                    && (told.rows.iter())
+                        .any(|(name, rows)| !told.named.contains(name) && !rows.is_empty());
+                kept_while_starting += u32::from(is_kept);
             }
         }
     });
@@ -670,6 +759,10 @@ fn whatever_happens_nothing_that_is_allowed_is_lost_and_nothing_looks_revoked_th
     assert!(
         seen.iter().all(|times| *times > 200),
         "{seen:?}: allowed again, led to a refusal, without a name, not here, prepared"
+    );
+    assert!(
+        kept_while_starting > 1_000 && woken > 200,
+        "{kept_while_starting} with rows of a module that isn't up yet, {woken} read again"
     );
     // Rarer, because several computers have to have the same row and to answer at the same time.
     assert!(

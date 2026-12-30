@@ -61,7 +61,7 @@ Permission · The service is temporarily unavailable
 Permission · The computer refused
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: No se pudo revocar.
+  studio · a12: No se pudo revocar. Sigue permitido.
 
 Permission · A kept removal is known only here
   [As written] Use a saved key
@@ -80,7 +80,7 @@ Permission · The kept removal is still going on
   studio · b34: Revocado
   Otro equipo: Sin confirmar
   loft: Se está revocando
-  den: En cola
+  den: En espera del equipo
   workshop: Estado no disponible
   Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
 
@@ -93,12 +93,12 @@ Permission · The kept removal finished
 Permission · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   studio · b34
-  Revocado en studio · a12. No se pudo confirmar en otros equipos.
+  Revocado en studio · a12. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
   loft: Activo
   loft: Revocado
   loft: Caducado
   loft: Sustituido
-  loft: En cola
+  loft: En espera del equipo
   loft: Se está revocando
   loft: Sin confirmar
   loft: Rechazado
@@ -106,7 +106,41 @@ Permission · The kept removal couldn't be confirmed everywhere
 
 Permission · every computer confirms removal
   [As written] Use a saved key
+  Revocado en todos los equipos.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  shed
+  Se revocó solo en loft.
+  [As written] Use a saved key
+  shed
+  Se revocó solo en loft. Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
   Revocado
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Revocado en todos los equipos.
+  loft: Revocado
+  shed: Revocado
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Se revocó en todos los equipos. Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Revocado en loft. No se pudo confirmar en otros equipos.
+  shed: Revocado
+  shed: Caducado
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  loft
+  loft: No se pudo revocar.
+  Bloqueado por otra regla
 
 Refusal · In force
   [As written] Use a saved key
@@ -203,7 +237,7 @@ Refusal · The kept removal is still going on
   studio · b34: Quitado
   Otro equipo: Sin confirmar
   loft: Se está quitando
-  den: En cola
+  den: En espera del equipo
   workshop: Estado no disponible
   Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
 
@@ -218,12 +252,12 @@ Refusal · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   No permitido
   studio · b34
-  Quitado en studio · a12. No se pudo confirmar en otros equipos.
+  Quitado en studio · a12. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
   loft: Activo
   loft: Quitado
   loft: Caducado
   loft: Sustituido
-  loft: En cola
+  loft: En espera del equipo
   loft: Se está cambiando
   loft: Sin confirmar
   loft: Rechazado
@@ -231,7 +265,45 @@ Refusal · The kept removal couldn't be confirmed everywhere
 
 Refusal · every computer confirms removal
   [As written] Use a saved key
+  Quitado en todos los equipos.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  No permitido
+  shed
+  Se quitó solo en loft.
+  [As written] Use a saved key
+  No permitido
+  shed
+  Se quitó solo en loft.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
   Quitado
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Quitado en todos los equipos.
+  loft: Quitado
+  shed: Quitado
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Quitado en todos los equipos.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  No permitido
+  Quitado en loft. No se pudo confirmar en otros equipos.
+  shed: Quitado
+  shed: Caducado
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  No permitido
+  loft
+  loft: No se pudo volver a permitir. Sigue sin estar permitido.
+  Bloqueado por otra regla
 
 Unknown effect · In force
   [As written] Use a saved key
@@ -329,7 +401,7 @@ Unknown effect · The kept removal is still going on
   studio · b34: Quitado
   Otro equipo: Sin confirmar
   loft: Se está quitando
-  den: En cola
+  den: En espera del equipo
   workshop: Estado no disponible
   Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
 
@@ -344,12 +416,12 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
   [As written] Use a saved key
   Esta aplicación no puede saber qué permite esta regla
   studio · b34
-  Quitado en studio · a12. No se pudo confirmar en otros equipos.
+  Quitado en studio · a12. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
   loft: Activo
   loft: Quitado
   loft: Caducado
   loft: Sustituido
-  loft: En cola
+  loft: En espera del equipo
   loft: Se está cambiando
   loft: Sin confirmar
   loft: Rechazado
@@ -358,7 +430,48 @@ Unknown effect · The kept removal couldn't be confirmed everywhere
 Unknown effect · every computer confirms removal
   [As written] Use a saved key
   Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  shed
+  Se quitó solo en loft.
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  shed
+  Se quitó solo en loft.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
   Quitado
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+  loft: Quitado
+  shed: Quitado
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en loft. No se pudo confirmar en otros equipos.
+  shed: Quitado
+  shed: Caducado
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  loft
+  loft: No se pudo revocar.
+  Bloqueado por otra regla
 
 Signed Confirm · On its way
   [As written] Use a saved key
@@ -383,7 +496,7 @@ Signed Confirm · The computer refused
 Signed Confirm · It never reached the computer
   [As written] Use a saved key
   studio · a12
-  No se puede conectar con studio · a12
+  No se pudo conectar con studio · a12. No se cambió nada.
 
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
@@ -421,7 +534,7 @@ Signed AllowAgain · It never reached the computer
   [As written] Use a saved key
   No permitido
   studio · a12
-  No se puede conectar con studio · a12
+  No se pudo conectar con studio · a12. No se cambió nada.
 
 Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
@@ -464,9 +577,9 @@ A refusal and a silent computer, with others outside the list
   Termina por sí solo
   studio · a12: Última comprobación: <at 1799999999999>
   loft: Todavía sin comprobar
-  Ese equipo no está vinculado con este iPhone. · Otro equipo: Tampoco permitido, según lo que saben los otros equipos
-  Este iPhone no puede comprobar ese equipo ahora. · studio · b34: Tampoco permitido, según lo que saben los otros equipos
-  Este iPhone no sabe si es uno de los equipos que aparecen aquí. · island: Tampoco permitido, según lo que saben los otros equipos
+  Otro equipo: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este iPhone. Cámbialo allí.
+  studio · b34: Tampoco permitido, según lo que saben los otros equipos · Este iPhone no puede comprobar ese equipo ahora.
+  island: Tampoco permitido, según lo que saben los otros equipos · Este iPhone no sabe si es uno de los equipos que aparecen aquí.
   studio · b34: Todavía no ha llegado
   Volver a permitir…
 
@@ -492,7 +605,7 @@ Who has permissions · Fonso
   3 permisos
 
 Who has permissions · Fonso
-  un Fonso
+  Fonso desconocido
   example
   3 permisos
 
@@ -598,13 +711,55 @@ What the permissions list doesn't know
   studio · b34 no responde
   Última lectura de sus permisos: <at 1800000000000>.
   Estos equipos no responden, así que sus permisos no aparecen aquí: studio · a12, loft y shed.
-  Esta conexión no tiene permiso para ver los permisos de studio · a12.
+  Este iPhone no tiene permiso para ver los permisos de studio · a12.
+  loft todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  studio · a12 todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
   El servicio «Conexiones con servicios» está desactivado en studio · b34
   Última lectura: <at 1800000000000>.
   No se pudo leer lo que «Conexiones con servicios» permite en studio · a12.
   Aquí falta 1 regla sobre el correo hasta que studio · b34 responda.
   No se pudieron leer algunos permisos de «Conexiones con servicios» en studio · a12. No se aplican hasta que se puedan leer.
   2 permisos no se pueden mostrar. Míralos en loft.
+
+One computer still starting · the empty list
+  loft todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting · a Fonso without permissions
+  loft todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting, for long · the empty list
+  loft todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting, for long · a Fonso without permissions
+  loft todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting · the empty list
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting · a Fonso without permissions
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting, for long · the empty list
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting · the empty list
+  loft todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  shed todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting · a Fonso without permissions
+  loft todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  shed todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting, for long · the empty list
+  loft todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  shed todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting, for long · a Fonso without permissions
+  loft todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  shed todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
 
 What ends with a permission
   Estos permisos terminan junto con el permiso de arriba.
@@ -623,8 +778,8 @@ Revoke a rule for a single address
   Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   Sigue permitido en shed: no se puede conectar.
-  Ese equipo no está vinculado con este teléfono. · studio · ef5: También permitido, según lo que saben los otros equipos
-  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: También permitido, según lo que saben los otros equipos
+  studio · ef5: También permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Revoca el permiso allí.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
   En estos equipos
   studio · a12 y studio · b34
   Revocar en estos equipos
@@ -651,8 +806,8 @@ Allow mail to a domain again
   Cedar te preguntará la próxima vez.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   Sigue sin estar permitido en shed: no se puede conectar.
-  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
-  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  studio · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
   En estos equipos
   studio · a12 y studio · b34
   Volver a permitir en estos equipos
@@ -678,8 +833,8 @@ Revoke a rule for any recipient
   Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   Sigue permitido en shed: no se puede conectar.
-  Ese equipo no está vinculado con este teléfono. · studio · ef5: También permitido, según lo que saben los otros equipos
-  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: También permitido, según lo que saben los otros equipos
+  studio · ef5: También permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Revoca el permiso allí.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
   En estos equipos
   studio · a12 y studio · b34
   Revocar en estos equipos
@@ -705,8 +860,8 @@ Allow replies again
   Cedar te preguntará la próxima vez.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   Sigue sin estar permitido en shed: no se puede conectar.
-  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
-  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  studio · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
   En estos equipos
   studio · a12 y studio · b34
   Volver a permitir en estos equipos
@@ -731,8 +886,8 @@ What the question can't read about an email rule
   Cedar te preguntará la próxima vez.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   Sigue sin estar permitido en shed: no se puede conectar.
-  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
-  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  studio · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
   En estos equipos
   studio · a12 y studio · b34
   Volver a permitir en estos equipos
@@ -808,7 +963,7 @@ No answer from its computer
   No se pudo conectar con studio · a12. No se cambió nada.
 
 No permission to read
-  Esta conexión no tiene permiso para ver los permisos de studio · b34.
+  Este teléfono no tiene permiso para ver los permisos de studio · b34.
 
 The service's answer can't be read
   No se pudo leer lo que «Vault» permite en studio · a12.
@@ -857,6 +1012,20 @@ Confirm several permissions on a phone
   Confirmar con tu huella
   Desplázate hasta el final para confirmar
 
+Allow again on some computers
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En studio, loft · fed7 y otro equipo · fed7
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en studio, loft · fed7 y otro equipo · fed7.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
 Allow again while another computer does not answer
   ¿Volver a permitir esto?
   Para: Cedar
@@ -884,6 +1053,36 @@ Allow again for an unnamed Fonso while another computer does not answer
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
   studio · b34 no responde
   Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again while another computer is still starting
+  ¿Volver a permitir esto?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  studio · b34 todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  Si allí hay un permiso anterior para esto, Cedar puede usarlo sin preguntar.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again while another computer is still starting, for long
+  ¿Volver a permitir esto?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  studio · b34 todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  Si allí hay un permiso anterior para esto, Cedar puede usarlo sin preguntar.
   Volver a permitir con tu huella
   Desplázate hasta el final para volver a permitirlo
 
@@ -1619,7 +1818,7 @@ Checking who is asking
   Esperando a que verifiques que eres tú…
 
 Deleting
-  Eliminando…
+  Eliminando el historial en studio · a12…
 
 The deletion reply was lost
   Se perdió la respuesta de studio · a12. Comprobando si el historial se eliminó…
@@ -1643,23 +1842,23 @@ The deletion was refused
   No se eliminó. studio · a12 lo rechazó.
 
 History delete · verification unavailable · NoScreenLock
-  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
   Este iPhone no tiene un código, así que no puede verificar que eres tú. Configura un código en Ajustes.
 
 History delete · verification unavailable · NoFinger
-  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
   Este iPhone necesita una huella o tu rostro para verificar que eres tú; con un código no basta. Añade una huella o tu rostro en Ajustes.
 
 History delete · verification unavailable · NoSensor
-  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
   Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
 
 History delete · verification unavailable · KeyGone
-  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
   Este iPhone ya no puede usar su clave de aprobación. Vuelve a configurar las aprobaciones.
 
 History delete · verification unavailable · Other
-  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
   Este iPhone no pudo verificar que eres tú. Inténtalo de nuevo.
 
 Project folder · Approved

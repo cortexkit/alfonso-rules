@@ -14,7 +14,7 @@ use crate::{
 mod words {
     include!(concat!(env!("OUT_DIR"), "/words.rs"));
 }
-use words::edit as w;
+use words::{Kind as Saved, edit as w};
 
 /// What a website field needs.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -60,7 +60,8 @@ impl Field {
                 AddressTrouble::PublicDomain => w::address_public(l),
                 AddressTrouble::Port => w::address_port(l),
                 AddressTrouble::NoPortHere => w::address_login_port(l),
-                AddressTrouble::NoPortsYet => w::ports_off(l),
+                // A login’s address never has a port, so this is about an API key.
+                AddressTrouble::NoPortsYet => w::ports_off(l, Saved::Key),
                 AddressTrouble::UseTheName => w::address_use_name(l),
                 AddressTrouble::NumberForm => w::address_number(l),
                 AddressTrouble::NumberRefused => w::address_number_refused(l),
@@ -168,7 +169,7 @@ pub struct Labels {
     pub edit: Sentence,
     /// The websites heading.
     pub websites: Sentence,
-    /// The key heading.
+    /// The heading above the saved value: “Key”, or “Password” for a login.
     pub key: Sentence,
     /// Add a website field.
     pub add: Sentence,
@@ -180,7 +181,7 @@ pub struct Labels {
     pub save_websites: Sentence,
     /// Open the replacement field.
     pub replace: Sentence,
-    /// Save the replacement value.
+    /// Save the replacement value: “Replace key”, or “Replace password” for a login.
     pub replace_key: Sentence,
     /// The old value is already saved.
     pub saved: Sentence,
@@ -229,7 +230,7 @@ pub struct Page {
     pub replacement_keeps: Option<Sentence>,
     /// What is wrong with the new key, if anything.
     pub key_problem: Option<Sentence>,
-    /// How to draw and enable Replace key.
+    /// How to draw and enable `labels.replace_key`.
     pub replace_key: Button,
     /// The list line for a key waiting for a replacement.
     pub awaits: Option<Sentence>,
@@ -259,6 +260,7 @@ impl KeyEdit {
     pub fn page(&self, language: Language) -> Page {
         let l = language;
         let kind = self.row.as_ref().map(|row| row.kind);
+        let is = self.saved();
         let busy = self.under_way().is_some();
         let can_type = !busy && !self.closed && kind.is_some();
         let (websites, wanted) = self
@@ -281,7 +283,7 @@ impl KeyEdit {
             .is_some_and(|row| row.items.is_some() && !row.local);
         let website_hints = wanted
             .as_deref()
-            .map(|sites| hints(l, saved, sites, shared))
+            .map(|sites| hints(l, is, saved, sites, shared))
             .unwrap_or_default();
         let awaits = self
             .row
@@ -301,17 +303,16 @@ impl KeyEdit {
                 )),
                 many => Some(w::behind_many(l, many.len() as u64)),
             });
-        let kept = self.row.as_ref().and_then(|row| kept(l, row.kept));
-        let new_value = if kind == Some(Kind::Login) {
-            w::new_password(l)
-        } else {
-            w::new_key(l)
+        let kept = self.row.as_ref().and_then(|row| kept(l, is, row.kept));
+        let new_value = match is {
+            Saved::Login => w::new_password(l),
+            Saved::Key => w::new_key(l),
         };
         let name = || Filling::name(&self.name, Of::Other, None);
         Page {
             kind,
-            title: name().map_or_else(|| w::edit_unnamed(l), |name| w::edit_named(l, name)),
-            labels: labels(l),
+            title: name().map_or_else(|| w::edit_unnamed(l, is), |name| w::edit_named(l, name)),
+            labels: labels(l, is),
             offer_edit: self.base_block().is_none(),
             offer_replace: !busy && !self.replace_open && self.base_block().is_none(),
             can_add: can_type && kind.is_some_and(|kind| websites.len() < row::max_websites(kind)),
@@ -322,10 +323,10 @@ impl KeyEdit {
             website_hints,
             save_websites: self.button(l, Part::Websites, wanted.as_deref(), awaits.as_ref()),
             replace_open: self.replace_open,
-            replace_title: match (kind, name()) {
-                (Some(Kind::Login), Some(name)) => w::new_password_for(l, name),
-                (_, Some(name)) => w::new_key_for(l, name),
-                _ => new_value.clone(),
+            replace_title: match (is, name()) {
+                (Saved::Login, Some(name)) => w::new_password_for(l, name),
+                (Saved::Key, Some(name)) => w::new_key_for(l, name),
+                (_, None) => new_value.clone(),
             },
             new_value,
             replacement_goes: if self.row.as_ref().is_some_and(|row| row.local) {
@@ -340,6 +341,7 @@ impl KeyEdit {
             key_problem: match self.key_judgment() {
                 Looked::TooShort => self.known(l, "secret_key_too_short").into_iter().next(),
                 Looked::Placeholder => self.known(l, "secret_key_placeholder").into_iter().next(),
+                Looked::CantBeSent if is == Saved::Login => Some(w::password_unsendable(l)),
                 Looked::CantBeSent => self.known(l, "secret_key_unsendable").into_iter().next(),
                 Looked::TooLong => Some(w::value_long(l)),
                 _ => None,
@@ -352,8 +354,16 @@ impl KeyEdit {
                 .as_ref()
                 .map(|row| row.coverage.clone())
                 .unwrap_or_default(),
-            missing: self.missing.then(|| w::missing(l)),
+            missing: self.missing.then(|| w::missing(l, is)),
             closed: self.closed,
+        }
+    }
+
+    /// Which words fit what is saved. A page whose row is gone goes on with the kind it had.
+    fn saved(&self) -> Saved {
+        match self.last_kind {
+            Some(Kind::Login) => Saved::Login,
+            Some(Kind::ApiKey) | None => Saved::Key,
         }
     }
 
@@ -364,19 +374,22 @@ impl KeyEdit {
         wanted: Option<&[Website]>,
         awaits: Option<&Sentence>,
     ) -> Button {
+        let is = self.saved();
         let blocked = self.blocked(part, wanted);
         let why = match blocked {
             Some(Blocked::NoConnection) => Some(w::no_connection(l)),
             Some(Blocked::NoChangesHere(NoChanges::Unsupported)) => {
                 self.known(l, "vault_update_needed").into_iter().next()
             }
-            Some(Blocked::NoChangesHere(NoChanges::ReadOnly)) => Some(w::read_only(l)),
-            Some(Blocked::NoChangesHere(NoChanges::Elsewhere)) => Some(w::home_elsewhere(l)),
-            Some(Blocked::NoChangesHere(NoChanges::MissingSetup)) => {
-                Some(w::home_incomplete(l, computer(l, self.computer.as_deref())))
-            }
+            Some(Blocked::NoChangesHere(NoChanges::ReadOnly)) => Some(w::read_only(l, is)),
+            Some(Blocked::NoChangesHere(NoChanges::Elsewhere)) => Some(w::home_elsewhere(l, is)),
+            Some(Blocked::NoChangesHere(NoChanges::MissingSetup)) => Some(w::home_incomplete(
+                l,
+                computer(l, self.computer.as_deref()),
+                is,
+            )),
             Some(Blocked::WaitsForAnotherComputer) => awaits.cloned(),
-            Some(Blocked::DifferentVersions) => Some(w::different_versions(l)),
+            Some(Blocked::DifferentVersions) => Some(w::different_versions(l, is)),
             _ => None,
         };
         let note = self.notes[if part == Part::Websites { 0 } else { 1 }];
@@ -384,7 +397,7 @@ impl KeyEdit {
             Note::None => (Said::None, Vec::new()),
             Note::Done => (Said::Done, Vec::new()),
             Note::Changed => {
-                let mut lines = vec![w::changed(l)];
+                let mut lines = vec![w::changed(l, is)];
                 if part == Part::Websites && self.draft.touched {
                     lines.push(w::websites_stay(l));
                 }
@@ -423,23 +436,30 @@ impl KeyEdit {
     }
 
     fn refusal_lines(&self, l: Language, refusal: Refusal) -> Vec<Sentence> {
+        let is = self.saved();
         vec![match refusal {
+            // These rules are about the form of an API key, and their words say so. The vault has none for a password.
+            Refusal::Known(code) if is == Saved::Login && code.starts_with("secret_key_") => {
+                w::refused(l)
+            }
             Refusal::Known(code) => return self.known(l, code),
             Refusal::Waiting | Refusal::DifferentVersions => return Vec::new(),
             Refusal::Other => w::refused(l),
             Refusal::QuestionTooLong => w::question_too_long(l),
-            Refusal::LastWebsite => w::last_website(l),
+            Refusal::LastWebsite => w::last_website(l, is),
             Refusal::TooMany => w::limits(l),
-            Refusal::MultiHostOff => w::multi_host_off(l),
+            Refusal::MultiHostOff => w::multi_host_off(l, is),
             Refusal::BasicSignInOff => w::basic_off(l),
-            Refusal::PortsOff => w::ports_off(l),
-            Refusal::HomeElsewhere => w::home_elsewhere(l),
-            Refusal::HomeIncomplete => w::home_incomplete(l, computer(l, self.computer.as_deref())),
+            Refusal::PortsOff => w::ports_off(l, is),
+            Refusal::HomeElsewhere => w::home_elsewhere(l, is),
+            Refusal::HomeIncomplete => {
+                w::home_incomplete(l, computer(l, self.computer.as_deref()), is)
+            }
             Refusal::UpdatePhone => w::update_phone(l),
             Refusal::NotPaired => w::not_paired(l),
             Refusal::PairingUnavailable => w::pairing_unavailable(l),
-            Refusal::NotAttested => w::not_attested(l),
-            Refusal::SyncOff => w::sync_off(l, computer(l, self.computer.as_deref())),
+            Refusal::NotAttested => w::not_attested(l, is),
+            Refusal::SyncOff => w::sync_off(l, computer(l, self.computer.as_deref()), is),
         }]
     }
 
@@ -471,23 +491,29 @@ impl KeyEdit {
     }
 }
 
-fn hints(l: Language, saved: &[Website], wanted: &[Website], shared: bool) -> Vec<Sentence> {
+fn hints(
+    l: Language,
+    is: Saved,
+    saved: &[Website],
+    wanted: &[Website],
+    shared: bool,
+) -> Vec<Sentence> {
     let mut hints = Vec::new();
     let added: Vec<_> = wanted
         .iter()
         .filter(|site| !saved.iter().any(|old| old.same(site)))
         .collect();
     if !added.is_empty() {
-        hints.push(w::sites_added(l));
+        hints.push(w::sites_added(l, is));
     }
     if saved
         .iter()
         .any(|old| !wanted.iter().any(|site| old.same(site)))
     {
         hints.push(if shared {
-            w::sites_removed_shared(l)
+            w::sites_removed_shared(l, is)
         } else {
-            w::sites_removed(l)
+            w::sites_removed(l, is)
         });
     }
     if added
@@ -504,19 +530,23 @@ fn hints(l: Language, saved: &[Website], wanted: &[Website], shared: bool) -> Ve
     hints
 }
 
-fn labels(l: Language) -> Labels {
+fn labels(l: Language, is: Saved) -> Labels {
+    let (saved, never_shown) = match is {
+        Saved::Login => (w::saved_password(l), w::password_never_shown(l)),
+        Saved::Key => (w::saved(l), w::never_shown(l)),
+    };
     Labels {
         edit: w::edit(l),
         websites: w::websites(l),
-        key: w::key(l),
+        key: w::key(l, is),
         add: w::add(l),
         remove: w::remove(l),
         cancel: w::cancel(l),
         save_websites: w::save_websites(l),
         replace: w::replace(l),
-        replace_key: w::replace_key(l),
-        saved: w::saved(l),
-        never_shown: w::never_shown(l),
+        replace_key: w::replace_key(l, is),
+        saved,
+        never_shown,
         current_websites: w::current_websites(l),
     }
 }
@@ -539,7 +569,7 @@ fn computer_start(l: Language, name: Option<&str>) -> Filling {
         })
 }
 
-fn kept(l: Language, counts: Kept) -> Option<Sentence> {
+fn kept(l: Language, is: Saved, counts: Kept) -> Option<Sentence> {
     let Kept {
         permissions,
         automations,
@@ -547,11 +577,11 @@ fn kept(l: Language, counts: Kept) -> Option<Sentence> {
     } = counts;
     Some(match (permissions, automations, at_least) {
         (0, 0, _) => return None,
-        (p, 0, false) => w::keeps_permissions(l, p),
-        (p, 0, true) => w::keeps_at_least_permissions(l, p),
-        (0, a, false) => w::keeps_automations(l, a),
-        (0, a, true) => w::keeps_at_least_automations(l, a),
-        (p, a, false) => w::keeps_both(l, p, a),
-        (p, a, true) => w::keeps_at_least_both(l, p, a),
+        (p, 0, false) => w::keeps_permissions(l, p, is),
+        (p, 0, true) => w::keeps_at_least_permissions(l, p, is),
+        (0, a, false) => w::keeps_automations(l, a, is),
+        (0, a, true) => w::keeps_at_least_automations(l, a, is),
+        (p, a, false) => w::keeps_both(l, p, is, a),
+        (p, a, true) => w::keeps_at_least_both(l, p, is, a),
     })
 }

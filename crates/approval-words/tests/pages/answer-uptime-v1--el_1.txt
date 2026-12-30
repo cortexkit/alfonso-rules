@@ -1,0 +1,9 @@
+=== conflict-answer-reply.json/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

@@ -18,6 +18,8 @@ pub struct KeyEdit {
     connected: bool,
     changes: Result<(), NoChanges>,
     pub(crate) row: Option<Row>,
+    /// The kind of the newest row, kept for the words after the row is gone.
+    pub(crate) last_kind: Option<Kind>,
     pub(crate) draft: Draft,
     pub(crate) draft_began: Vec<Website>,
     pub(crate) key_began: Vec<Website>,
@@ -174,6 +176,7 @@ impl KeyEdit {
             connected: false,
             changes: Err(NoChanges::Unsupported),
             row: None,
+            last_kind: None,
             draft: Draft::default(),
             draft_began: Vec::new(),
             key_began: Vec::new(),
@@ -689,6 +692,7 @@ impl KeyEdit {
                 self.notes[i] = Note::Changed;
             }
         }
+        self.last_kind = Some(row.kind);
         self.row = Some(row);
         if !self.draft.touched {
             self.reset_websites();

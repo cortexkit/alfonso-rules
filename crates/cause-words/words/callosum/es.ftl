@@ -1106,6 +1106,16 @@ set_local_approval_key = { $change ->
                *[other] ¿Permitir que Alfonso use una clave de aprobación nueva para aprobar las solicitudes de { $computer }?
             }
     }
+set_local_approval_key_on_computers = { $computer ->
+        [here] ¿Permitir que Alfonso use una clave de aprobación nueva? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+        [unnamed] ¿Permitir que Alfonso use una clave de aprobación nueva en uno de tus equipos? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+       *[other] ¿Permitir que Alfonso use una clave de aprobación nueva en { $computer }? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+    }
+start_as_new_computer = { $computer ->
+        [here] ¿Dar a este equipo una identidad nueva en «{ -connected-devices }»? Todas sus vinculaciones terminarán.
+        [unnamed] ¿Dar a uno de tus equipos una identidad nueva en «{ -connected-devices }»? Todas sus vinculaciones terminarán.
+       *[other] ¿Dar a { $computer } una identidad nueva en «{ -connected-devices }»? Todas sus vinculaciones terminarán.
+    }
 use_shared_permissions_before_sync = { $computer ->
         [here] ¿Volver a usar aquí los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer aquí hasta que ese otro equipo esté encendido.
         [unnamed] ¿Volver a usar en uno de tus equipos los permisos para todos tus equipos? Los permisos que mientras tanto hayas revocado en otro equipo volverían a valer en el equipo que pide la confirmación hasta que el otro equipo esté encendido.

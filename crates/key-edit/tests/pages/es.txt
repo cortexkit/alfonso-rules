@@ -166,7 +166,7 @@ Sitios web
 Añadir un sitio web…
 Guardar sitios web: Some(WaitsForAnotherComputer); None
   Cambiando… En espera de Laptop.
-Clave: Guardada. La clave nunca se muestra.
+Contraseña: Guardada. La contraseña nunca se muestra.
 
 [password and two behind]
 Editar private-example
@@ -176,12 +176,12 @@ Sitios web
   accounts.example
 Añadir un sitio web…
 Guardar sitios web: Some(NotOpen); None
-Clave: Guardada. La clave nunca se muestra.
+Contraseña: Guardada. La contraseña nunca se muestra.
 Nueva contraseña para private-example
 Nueva contraseña: ••••••••
 Reemplaza a la anterior en todos tus equipos.
 Cancelar
-Reemplazar clave: None; None
+Reemplazar contraseña: None; None
 
 [three behind]
 Editar private-example
@@ -191,19 +191,19 @@ Sitios web
   accounts.example
 Añadir un sitio web…
 Guardar sitios web: Some(NotOpen); None
-Clave: Guardada. La clave nunca se muestra.
+Contraseña: Guardada. La contraseña nunca se muestra.
 Nueva contraseña para private-example
 Nueva contraseña: ••••••••
 Reemplaza a la anterior en todos tus equipos.
 Cancelar
-Reemplazar clave: None; None
+Reemplazar contraseña: None; None
 
 [left while saving]
 Editar private-example
 Sitios web
 Guardar sitios web: Some(Ended); None
-Clave: Guardada. La clave nunca se muestra.
-Reemplazar clave: Some(Ended); LeftUnclear
+Contraseña: Guardada. La contraseña nunca se muestra.
+Reemplazar contraseña: Some(Ended); LeftUnclear
   No está claro si el cambio se guardó antes de salir.
 
 [named computer]

@@ -613,6 +613,7 @@ no_arguments = aucun
 program_file = Fichier réel du programme
 program_path = Programme
 used_by_program_on = Utilisé par { $program } sur { $computer }
+warning = Avertissement
 what_for = Pour quoi faire
 a_permission_in = une autorisation dans « { $module } »
 about = Concerne

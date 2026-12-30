@@ -1076,6 +1076,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de Laptop?
     change replace, on one without a name: ¿Sustituir la clave de aprobación que Alfonso usa para aprobar las solicitudes de uno de tus equipos?
 
+set_local_approval_key_on_computers (sentence)
+    all: ¿Permitir que Alfonso use una clave de aprobación nueva? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+    all, on Laptop: ¿Permitir que Alfonso use una clave de aprobación nueva en Laptop? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+    all, on one without a name: ¿Permitir que Alfonso use una clave de aprobación nueva en uno de tus equipos? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+
+start_as_new_computer (sentence)
+    all: ¿Dar a este equipo una identidad nueva en «Dispositivos conectados»? Todas sus vinculaciones terminarán.
+    all, on Laptop: ¿Dar a Laptop una identidad nueva en «Dispositivos conectados»? Todas sus vinculaciones terminarán.
+    all, on one without a name: ¿Dar a uno de tus equipos una identidad nueva en «Dispositivos conectados»? Todas sus vinculaciones terminarán.
+
 stop_asking (sentence)
     all: Los Fonsos en c1 dejan de preguntarte por lo que permitiste para todos tus equipos
     target without a name: Los Fonsos en c2 dejan de preguntarte por lo que permitiste para todos tus equipos

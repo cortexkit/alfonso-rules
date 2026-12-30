@@ -21,7 +21,7 @@ fn button(out: &mut String, label: &Sentence, button: &Button) {
     }
 }
 
-fn draw(out: &mut String, scenario: &str, page: Page, l: Language) {
+pub(super) fn draw(out: &mut String, scenario: &str, page: Page, l: Language) {
     writeln!(out, "[{scenario}]\n{}", shown(&page.title)).unwrap();
     if page.offer_edit {
         writeln!(out, "{}", shown(&page.labels.edit)).unwrap();
@@ -232,21 +232,24 @@ fn computer_words(out: &mut String, language: Language) {
     }
 }
 
+/// Compares the pages with the stored file, or writes that file if `WRITE_KEY_EDIT_PAGES` is set.
+pub(super) fn reads_as_reviewed(name: &str, now: &str) {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/pages");
+    let path = dir.join(format!("{name}.txt"));
+    if std::env::var_os("WRITE_KEY_EDIT_PAGES").is_some() {
+        fs::create_dir_all(&dir).unwrap();
+        fs::write(&path, now).unwrap();
+    }
+    assert_eq!(
+        fs::read_to_string(path).unwrap_or_default(),
+        now,
+        "{name}: run with WRITE_KEY_EDIT_PAGES=1"
+    );
+}
+
 #[test]
 fn every_language_reads_as_reviewed() {
     for language in Language::ALL {
-        let tag = language.tag();
-        let now = pages(language);
-        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/pages");
-        let path = dir.join(format!("{tag}.txt"));
-        if std::env::var_os("WRITE_KEY_EDIT_PAGES").is_some() {
-            fs::create_dir_all(&dir).unwrap();
-            fs::write(&path, &now).unwrap();
-        }
-        assert_eq!(
-            fs::read_to_string(path).unwrap_or_default(),
-            now,
-            "{language:?}: run with WRITE_KEY_EDIT_PAGES=1"
-        );
+        reads_as_reviewed(language.tag(), &pages(language));
     }
 }

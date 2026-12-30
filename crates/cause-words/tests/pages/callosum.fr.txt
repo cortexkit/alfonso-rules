@@ -1076,6 +1076,16 @@ set_local_approval_key (sentence)
     change replace, on Laptop: Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de Laptop ?
     change replace, on one without a name: Remplacer la clé d’approbation qu’Alfonso utilise pour approuver les demandes de l’un de vos ordinateurs ?
 
+set_local_approval_key_on_computers (sentence)
+    all: Autoriser Alfonso à utiliser une nouvelle clé d’approbation ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+    all, on Laptop: Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur Laptop ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+    all, on one without a name: Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur l’un de vos ordinateurs ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+
+start_as_new_computer (sentence)
+    all: Donner à cet ordinateur une nouvelle identité dans « Appareils connectés » ? Toutes ses associations prendront fin.
+    all, on Laptop: Donner à Laptop une nouvelle identité dans « Appareils connectés » ? Toutes ses associations prendront fin.
+    all, on one without a name: Donner à l’un de vos ordinateurs une nouvelle identité dans « Appareils connectés » ? Toutes ses associations prendront fin.
+
 stop_asking (sentence)
     all: Les Fonsos sur c1 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs
     target without a name: Les Fonsos sur c2 ne vous demandent plus votre accord pour ce que vous avez autorisé pour tous vos ordinateurs

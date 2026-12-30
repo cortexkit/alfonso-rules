@@ -182,7 +182,11 @@ fn page_texts(page: &Page) -> Vec<&CardText> {
 fn recorded_text_paths_name_the_words_that_were_filed() {
     let mut checked = 0;
     for (sample, card) in recordings() {
-        let page = Phone::with(&card).page();
+        // A settled card already in hand needn't start another read. Replay a reply to an open read instead.
+        let mut phone = Phone::new();
+        phone.opens(None, card["elicitationId"].as_str().unwrap());
+        phone.reads(&card);
+        let page = phone.page();
         let row = glance(&to_raw_value(&card).unwrap().into(), &names());
         let row = match &row.glance().line {
             GlanceLine::Question(question) => Some(question),

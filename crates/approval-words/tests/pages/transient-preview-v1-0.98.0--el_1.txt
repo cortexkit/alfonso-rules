@@ -1,0 +1,37 @@
+=== restart.json/approve_after_restart/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+State: Withdrawn before you answered
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== two-devices.json/paired_desktop_repeat_after_settlement/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+State: You chose: “Create draft once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+
+=== two-devices.json/second_phone_with_phones_challenge/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+Card title: Create a Mail draft
+Card question: Create this draft in Mail once?
+Target: Mail
+Sync: Mail may sync the draft to the mail account
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Draft · Shown only here
+Reading: Opening…
+Option: Create draft once
+Option: Don't allow

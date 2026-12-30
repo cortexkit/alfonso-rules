@@ -166,7 +166,7 @@ Web siteleri
 Web sitesi ekle…
 Web sitelerini kaydet: Some(WaitsForAnotherComputer); None
   Değiştiriliyor… İşlemin tamamlanması için Laptop bekleniyor.
-Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
 
 [password and two behind]
 private-example kaydını düzenle
@@ -176,12 +176,12 @@ Web siteleri
   accounts.example
 Web sitesi ekle…
 Web sitelerini kaydet: Some(NotOpen); None
-Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
 private-example için yeni parola
 Yeni parola: ••••••••
 Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
 Vazgeç
-Anahtarı değiştir: None; None
+Parolayı değiştir: None; None
 
 [three behind]
 private-example kaydını düzenle
@@ -191,19 +191,19 @@ Web siteleri
   accounts.example
 Web sitesi ekle…
 Web sitelerini kaydet: Some(NotOpen); None
-Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
 private-example için yeni parola
 Yeni parola: ••••••••
 Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
 Vazgeç
-Anahtarı değiştir: None; None
+Parolayı değiştir: None; None
 
 [left while saving]
 private-example kaydını düzenle
 Web siteleri
 Web sitelerini kaydet: Some(Ended); None
-Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
-Anahtarı değiştir: Some(Ended); LeftUnclear
+Parola: Kayıtlı. Parola hiçbir zaman gösterilmez.
+Parolayı değiştir: Some(Ended); LeftUnclear
   Değişikliğin, siz sayfadan çıkmadan önce kaydedilip kaydedilmediği belli değil.
 
 [named computer]

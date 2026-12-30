@@ -45,6 +45,14 @@ claude_ending
     all: Eine Anmeldung für Claude läuft bald ab.
         help: Melde dich neu an, um sie weiter zu verwenden.
 
+connected_devices_update_needed
+    all: Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „Verbundene Geräte“ auf diesem Computer zu alt ist.
+        help: Aktualisiere CortexKit auf diesem Computer.
+    on studio: Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „Verbundene Geräte“ auf studio zu alt ist.
+        help: Aktualisiere CortexKit auf studio.
+    on one without a name: Berechtigungen, die auf allen deinen Computern gelten, sind pausiert, weil „Verbundene Geräte“ auf dem betreffenden Computer zu alt ist.
+        help: Aktualisiere CortexKit dort.
+
 earlier_recovery_key
     all: Ein früherer Wiederherstellungsschlüssel ist wieder in Gebrauch.
         help: Prüfe, welcher Wiederherstellungsschlüssel diesen Tresor öffnet. Ein neuerer funktioniert vielleicht nicht mehr.
@@ -386,7 +394,7 @@ transfer_name_unusable
 
 transfer_no_reader
     all: Im Moment kann das auf dem anderen Computer niemand genehmigen.
-        help: Öffne dort Alfonso und aktualisiere es, wenn das möglich ist. Versuch es dann noch einmal.
+        help: Öffne dort Alfonso und melde dich an, falls es danach fragt, oder verwende ein Telefon, das mit dem Computer gekoppelt ist. Vielleicht muss Alfonso aktualisiert werden.
 
 transfer_process_changed
     all: Der Tresor auf dem anderen Computer ist während der Anfrage neu gestartet.

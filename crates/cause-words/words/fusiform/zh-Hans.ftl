@@ -70,3 +70,5 @@ vault_locked = “{ -credential-vault }”已锁定，因此“{ -model-catalog 
         [unnamed] 请登录那台电脑，或解锁保险库。之后模型会自动恢复。
        *[other] 请登录 { $computer }，或解锁保险库。之后模型会自动恢复。
     }
+vault_not_answering = “{ -model-catalog }”正在等待“{ -credential-vault }”。在保险库回应之前，目录不会提供任何模型。
+    .help = 如果一直这样，请重新启动电脑。

@@ -308,3 +308,32 @@ fn a_windows_folder_and_file_match_without_rewriting_the_separators() {
     assert_eq!(missing.paths, [file]);
     assert_eq!(missing.pattern.as_deref(), Some(r"C:\Work\garden\**"));
 }
+
+#[test]
+fn nothing_of_a_recorded_folder_card_is_left_unsaid() {
+    let at = |case: &str| {
+        sample_card(
+            "folder-choice-v1-pretag/cards.json",
+            &format!("/{case}/get/reply/result"),
+        )
+    };
+    for language in Language::ALL {
+        for case in ["phone-with", "rtl-folder", "windows-drive", "windows-share"] {
+            let card = at(case);
+            let mut phone = Phone::with_draws(&card, GROUP);
+            for option in card["options"].as_array().unwrap() {
+                let Some(_) = option["folder"].as_str() else {
+                    continue;
+                };
+                phone.does(Event::ChooseFolder {
+                    version: phone.page().version,
+                    option: option["id"].as_str().unwrap().into(),
+                });
+                let shown = show(&phone, language);
+                assert_eq!(shown.folder_choice.unwrap().option, option["id"], "{case}");
+                assert_eq!(shown.left_out, LeftOut::default(), "{case} {language:?}");
+            }
+        }
+        assert_eq!(left(&at("phone-without"), language), LeftOut::default());
+    }
+}

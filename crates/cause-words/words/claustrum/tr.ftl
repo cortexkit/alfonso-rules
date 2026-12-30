@@ -6,6 +6,12 @@ account_device_requested = Yeni bir cihaz hesabınıza katılmak istiyor.
     .help = Cihazı tanımıyorsanız isteği durdurun.
 account_link_requested = Biri hesabınıza başka bir hesap bağlamak istedi.
     .help = Bu siz değilseniz isteği durdurun.
+account_password_missing = { $computer ->
+        [here] Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+        [unnamed] O bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+       *[other] { $computer } bilgisayarındaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+    }
+    .help = Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
 account_removal_requested = Biri hesabınızdan bir cihazı kaldırmak istedi.
     .help = Bu siz değilseniz isteği durdurun.
 approval_declined = Onaylamayı reddettiniz.
@@ -39,6 +45,16 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } bilgisayarı kasayı açamıyor ve kurtarma anahtarı da yok.
     }
     .help = Asıl anahtar olmadan kayıtlı öğeler açılamaz.
+key_name_not_current = Kasanın kendi anahtarını yeniden bulmasına yardımcı olan kayıt güncel değil.
+    .help = { -credential-vault } bölümünü yeniden başlatın. Sorun sürerse bilgisayarı yeniden başlatın.
+key_name_unreadable = Kasa, kendi anahtarını yeniden bulmasına yardımcı olan kaydı kontrol edemiyor.
+    .help = Kaydı silmeyin. Ne yapmanız gerektiğini görmek için CortexKit kendini denetlesin.
+key_source_not_this_computer = { $computer ->
+        [here] Kasanın anahtarının nerede saklandığını gösteren kayıt bu bilgisayara ait değil.
+        [unnamed] Kasanın anahtarının nerede saklandığını gösteren kayıt o bilgisayara ait değil.
+       *[other] Kasanın anahtarının nerede saklandığını gösteren kayıt { $computer } bilgisayarına ait değil.
+    }
+    .help = Kaydı silmeyin. Sonraki adımı görmek için kasa anahtarının durumuna bakın.
 key_source_unreadable = Kasa, anahtarının nerede saklandığını gösteren kaydı okuyamıyor.
     .help = Kaydın onarılabilmesi için bir tanılama raporu gönderin.
 key_store_unavailable = { $computer ->
@@ -63,12 +79,24 @@ recovery_input_invalid = Kasa kurtarma verilerini açamadı.
     .help = Kurtarma kelimelerinizi, dosyanın parolasını veya geçiş anahtarını kontrol edin. Dosya da değişmiş olabilir.
 recovery_key_absent = Bu kasanın kurtarma anahtarı yok.
     .help = Kasayı geri yüklemeniz gerekmeden bir tane oluşturun.
+recovery_key_changed = { $computer ->
+        [here] Bu bilgisayardaki kurtarma anahtarı istek açıkken değişti.
+        [unnamed] O bilgisayardaki kurtarma anahtarı istek açıkken değişti.
+       *[other] { $computer } bilgisayarındaki kurtarma anahtarı istek açıkken değişti.
+    }
+    .help = Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
 recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
     .help = { $computer ->
         [here] Aynı kurtarma anahtarını burada da kullanın.
         [unnamed] Aynı kurtarma anahtarını bu kasa için de kullanın.
        *[other] Aynı kurtarma anahtarını { $computer } bilgisayarında da kullanın.
     }
+recovery_key_exists = { $computer ->
+        [here] Bu bilgisayarda zaten farklı bir kurtarma anahtarı var.
+        [unnamed] O bilgisayarda zaten farklı bir kurtarma anahtarı var.
+       *[other] { $computer } bilgisayarında zaten farklı bir kurtarma anahtarı var.
+    }
+    .help = Bu anahtarı yalnızca gerçekten istiyorsanız değiştirin. Buluttaki yedekleriniz için ona hâlâ ihtiyaç olabilir.
 recovery_key_unreadable = Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
     .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
 recovery_key_wrong = Bu kurtarma anahtarı yedeği açmıyor.
@@ -155,6 +183,54 @@ sync_update_needed = Bu kasa, başka bir bilgisayarda yapılan bir değişikliğ
         [unnamed] Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
        *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
     }
+transfer_approval_invalid = Diğer bilgisayardaki kasa onayı doğrulayamadı.
+    .help = Onay verdiğiniz cihazın orada hâlâ bağlı olduğunu kontrol edin, ardından yeniden deneyin.
+transfer_approvals_unavailable = Diğer bilgisayardaki kasa, orada onay isteyip isteyemeyeceğini kontrol edemedi.
+    .help = O bilgisayardaki Alfonso uygulamasını kontrol edin, ardından yeniden deneyin.
+transfer_binding_changed = Diğer bilgisayarla olan bağlantı artık doğrulanamıyor.
+    .help = Yeniden denemeden önce { -connected-devices } bölümünde diğer bilgisayara bakın.
+transfer_capacity = Diğer bilgisayardaki kasa şu anda başka istek alamıyor.
+    .help = Açık istekler bitince yeniden deneyin.
+transfer_clock = İki bilgisayarın saati aynı zamanı göstermiyor olabilir.
+    .help = Her iki bilgisayarda da tarihi ve saati kontrol edin, ardından yeniden deneyin.
+transfer_computer_removed = { $computer ->
+        [here] Bu bilgisayar hesabınızdan kaldırıldı.
+        [unnamed] O bilgisayar hesabınızdan kaldırıldı.
+       *[other] { $computer } bilgisayarı hesabınızdan kaldırıldı.
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+        [unnamed] O bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+       *[other] O bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+    }
+transfer_expired = İsteği onaylama süresi doldu.
+    .help = Kurtarma anahtarına hâlâ ihtiyacınız varsa yeniden isteyin.
+transfer_key_unavailable = Diğer bilgisayar, istenen kurtarma anahtarını paylaşamıyor.
+    .help = Yeniden denemeden önce o bilgisayardaki kurtarma anahtarını kontrol edin.
+transfer_name_unusable = Kasa, diğer bilgisayarın gönderdiği bilgisayar adlarını kullanamadı.
+    .help = { -connected-devices } bölümündeki adları kontrol edin, ardından yeniden deneyin.
+transfer_no_reader = Şu anda diğer bilgisayarda bunu onaylayabilecek kimse yok.
+    .help = Orada Alfonso uygulamasını açın ve mümkünse güncelleyin, ardından yeniden deneyin.
+transfer_process_changed = Diğer bilgisayardaki kasa istek sırasında yeniden başladı.
+    .help = Kasa çalışmaya başlayınca yeniden deneyin.
+transfer_receiver_busy = { $computer ->
+        [here] Diğer bilgisayarda bu bilgisayardan gelen açık bir istek zaten var.
+        [unnamed] Diğer bilgisayarda aynı bilgisayardan gelen açık bir istek zaten var.
+       *[other] Diğer bilgisayarda { $computer } bilgisayarından gelen açık bir istek zaten var.
+    }
+    .help = O istek kapanınca yeniden deneyin veya isteği orada reddedin.
+transfer_reply_invalid = Kasa, diğer bilgisayardan gelen yanıtı doğrulayamadı.
+    .help = Alfonso uygulamasının her iki bilgisayarda da güncel olduğunu kontrol edin, ardından yeniden deneyin.
+transfer_request_conflict = Diğer bilgisayardaki kasada bu istek için farklı bilgiler var.
+    .help = Yeniden denemeden önce kasanın durumuna bakın.
+transfer_request_unknown = Diğer bilgisayardaki kasa isteği bulamadı.
+    .help = Yeniden denemeden önce kasanın durumuna bakın.
+transfer_sender_changed = Diğer bilgisayarla ilgili bilgiler istek sırasında değişti.
+    .help = Yeniden denemeden önce { -connected-devices } bölümünde diğer bilgisayara bakın.
+transfer_sender_unavailable = Diğer bilgisayardaki kasa yanıt vermedi.
+    .help = O bilgisayarın çevrimiçi olduğundan ve kasasının açık olduğundan emin olun, ardından yeniden deneyin.
+transfer_version = Diğer bilgisayardaki { -credential-vault } bu isteği desteklemiyor.
+    .help = { -credential-vault } bölümünü o bilgisayarda güncelleyin.
 vault_folder_moved = Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
     .help = Klasörü ilk yerine geri taşıyın. Kısayol işe yaramaz.
 vault_folder_moved_recoverable = Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
@@ -169,5 +245,7 @@ vault_locked = Kasa kilitli.
     }
 vault_stalled = { -credential-vault } kendi durumunu kontrol etmeyi bıraktı.
     .help = { -credential-vault } bölümünü yeniden başlatın.
+vault_update_needed = Diğer bilgisayardaki { -credential-vault } bu isteği desteklemiyor.
+    .help = { -credential-vault } bölümünü o bilgisayarda güncelleyin.
 writer_changed = Kasanın verilerini başka bir program devraldı. Bu kasa artık değişiklikleri kaydetmiyor.
     .help = { -credential-vault } bölümünü yeniden başlatın.

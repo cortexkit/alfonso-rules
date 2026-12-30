@@ -199,7 +199,7 @@ ask_change_level = { $from ->
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_control_parts = autoriser 30 min max : arrêter, lancer, remplacer des parties de { -cortexkit }, appliquer des réglages. { $who ->
+ask_control_parts = autoriser ½ h max : arrêter/lancer/remplacer des parties { -cortexkit }, appliquer les réglages changés. { $who ->
         [alfonso] Demande d’Alfonso
         [unknown] Programme inconnu !
        *[program] { $program ->
@@ -207,7 +207,7 @@ ask_control_parts = autoriser 30 min max : arrêter, lancer, remplacer des part
            *[other] Programme : « { $program } »
         }
     }
-    .alone = Autoriser 30 min max : arrêter, lancer, remplacer des parties de { -cortexkit }, appliquer des réglages ? { $who ->
+    .alone = Autoriser ½ h max : arrêter/lancer/remplacer des parties { -cortexkit }, appliquer les réglages changés ? { $who ->
         [alfonso] Demande d’Alfonso.
         [unknown] Programme inconnu !
        *[program] { $program ->
@@ -217,7 +217,7 @@ ask_control_parts = autoriser 30 min max : arrêter, lancer, remplacer des part
     }
 ask_delete_account = supprimer votre compte { -cortexkit }. Une fois commencée, la suppression ne peut plus être annulée
     .alone = Supprimer votre compte { -cortexkit } ? Une fois commencée, la suppression ne peut plus être annulée.
-ask_keep_level = garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. { $who ->
+ask_keep_level = garder ce niveau de sécurité même après mise à jour. Aucun réglage ne change maintenant. { $who ->
         [alfonso] Demandé par Alfonso
         [unknown] Attention : programme inconnu
        *[program] { $program ->
@@ -225,7 +225,7 @@ ask_keep_level = garder ce niveau de sécurité après mise à jour. Aucun régl
            *[other] Demandé par le programme « { $program } »
         }
     }
-    .alone = Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. { $who ->
+    .alone = Garder ce niveau de sécurité même après mise à jour ? Aucun réglage ne change maintenant. { $who ->
         [alfonso] Demandé par Alfonso.
         [unknown] Attention : programme inconnu.
        *[program] { $program ->
@@ -249,16 +249,16 @@ ask_prepare_update = préparer une mise à jour du service { -cortexkit }, véri
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_protection_off = ne plus protéger les réglages { -cortexkit }. Tout programme que vous lancez pourra les modifier. { $who ->
-        [alfonso] Demandé par Alfonso
+ask_protection_off = désactiver la protection des réglages { -cortexkit }. Tout programme que vous lancez pourra les changer. { $who ->
+        [alfonso] Demande d’Alfonso
         [unknown] Programme inconnu !
        *[program] { $program ->
             [missing] Programme inconnu !
            *[other] Programme : « { $program } »
         }
     }
-    .alone = Ne plus protéger les réglages { -cortexkit } ? Tout programme que vous lancez pourra les modifier. { $who ->
-        [alfonso] Demandé par Alfonso.
+    .alone = Désactiver la protection des réglages { -cortexkit } ? Tout programme que vous lancez pourra les changer. { $who ->
+        [alfonso] Demande d’Alfonso.
         [unknown] Programme inconnu !
        *[program] { $program ->
             [missing] Programme inconnu !

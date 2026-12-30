@@ -2189,12 +2189,12 @@ signed/undo_no
   $fonso=Juniper → Selon Juniper, cette action est irréversible
 
 signed/undo_unknown
-  $fonso=[unnamed] → Le Fonso ne sait pas si cette action peut être annulée
-  $fonso=Juniper → Juniper ne sait pas si cette action peut être annulée
+  $fonso=[unnamed] → Le Fonso ne sait pas s’il sera possible de revenir en arrière
+  $fonso=Juniper → Juniper ne sait pas s’il sera possible de revenir en arrière
 
 signed/undo_yes
-  $fonso=[unnamed] → Selon le Fonso, cette action peut être annulée
-  $fonso=Juniper → Selon Juniper, cette action peut être annulée
+  $fonso=[unnamed] → Selon le Fonso, il sera possible de revenir en arrière
+  $fonso=Juniper → Selon Juniper, il sera possible de revenir en arrière
 
 signed/unnamed_thing
   $device=android_phone → Cet élément n’a pas de nom que ce téléphone puisse vérifier.
@@ -2421,38 +2421,38 @@ signed/confirm_action
   $action=allow, $check_by=then_verify → Autoriser, puis confirmer que c’est vous
   $action=allow, $check_by=touch_id → Autoriser avec Touch ID
   $action=allow, $check_by=windows_hello → Autoriser avec Windows Hello
-  $action=allow_all, $check_by=face, $total=0 → Tout autoriser (0) avec votre visage
-  $action=allow_all, $check_by=face, $total=1 → Tout autoriser (1) avec votre visage
-  $action=allow_all, $check_by=face, $total=2 → Tout autoriser (2) avec votre visage
-  $action=allow_all, $check_by=face, $total=5 → Tout autoriser (5) avec votre visage
-  $action=allow_all, $check_by=face_id, $total=0 → Tout autoriser (0) avec Face ID
-  $action=allow_all, $check_by=face_id, $total=1 → Tout autoriser (1) avec Face ID
-  $action=allow_all, $check_by=face_id, $total=2 → Tout autoriser (2) avec Face ID
-  $action=allow_all, $check_by=face_id, $total=5 → Tout autoriser (5) avec Face ID
-  $action=allow_all, $check_by=fingerprint, $total=0 → Tout autoriser (0) avec votre empreinte
-  $action=allow_all, $check_by=fingerprint, $total=1 → Tout autoriser (1) avec votre empreinte
-  $action=allow_all, $check_by=fingerprint, $total=2 → Tout autoriser (2) avec votre empreinte
-  $action=allow_all, $check_by=fingerprint, $total=5 → Tout autoriser (5) avec votre empreinte
-  $action=allow_all, $check_by=password, $total=0 → Tout autoriser (0) avec votre mot de passe
-  $action=allow_all, $check_by=password, $total=1 → Tout autoriser (1) avec votre mot de passe
-  $action=allow_all, $check_by=password, $total=2 → Tout autoriser (2) avec votre mot de passe
-  $action=allow_all, $check_by=password, $total=5 → Tout autoriser (5) avec votre mot de passe
-  $action=allow_all, $check_by=screen_lock, $total=0 → Tout autoriser (0) avec le verrouillage de l’écran
-  $action=allow_all, $check_by=screen_lock, $total=1 → Tout autoriser (1) avec le verrouillage de l’écran
-  $action=allow_all, $check_by=screen_lock, $total=2 → Tout autoriser (2) avec le verrouillage de l’écran
-  $action=allow_all, $check_by=screen_lock, $total=5 → Tout autoriser (5) avec le verrouillage de l’écran
-  $action=allow_all, $check_by=then_verify, $total=0 → Tout autoriser (0), puis confirmer que c’est vous
-  $action=allow_all, $check_by=then_verify, $total=1 → Tout autoriser (1), puis confirmer que c’est vous
-  $action=allow_all, $check_by=then_verify, $total=2 → Tout autoriser (2), puis confirmer que c’est vous
-  $action=allow_all, $check_by=then_verify, $total=5 → Tout autoriser (5), puis confirmer que c’est vous
-  $action=allow_all, $check_by=touch_id, $total=0 → Tout autoriser (0) avec Touch ID
-  $action=allow_all, $check_by=touch_id, $total=1 → Tout autoriser (1) avec Touch ID
-  $action=allow_all, $check_by=touch_id, $total=2 → Tout autoriser (2) avec Touch ID
-  $action=allow_all, $check_by=touch_id, $total=5 → Tout autoriser (5) avec Touch ID
-  $action=allow_all, $check_by=windows_hello, $total=0 → Tout autoriser (0) avec Windows Hello
-  $action=allow_all, $check_by=windows_hello, $total=1 → Tout autoriser (1) avec Windows Hello
-  $action=allow_all, $check_by=windows_hello, $total=2 → Tout autoriser (2) avec Windows Hello
-  $action=allow_all, $check_by=windows_hello, $total=5 → Tout autoriser (5) avec Windows Hello
+  $action=allow_all, $check_by=face, $total=0 → Autoriser les 0 demandes avec votre visage
+  $action=allow_all, $check_by=face, $total=1 → Autoriser les 1 demandes avec votre visage
+  $action=allow_all, $check_by=face, $total=2 → Autoriser les 2 demandes avec votre visage
+  $action=allow_all, $check_by=face, $total=5 → Autoriser les 5 demandes avec votre visage
+  $action=allow_all, $check_by=face_id, $total=0 → Autoriser les 0 demandes avec Face ID
+  $action=allow_all, $check_by=face_id, $total=1 → Autoriser les 1 demandes avec Face ID
+  $action=allow_all, $check_by=face_id, $total=2 → Autoriser les 2 demandes avec Face ID
+  $action=allow_all, $check_by=face_id, $total=5 → Autoriser les 5 demandes avec Face ID
+  $action=allow_all, $check_by=fingerprint, $total=0 → Autoriser les 0 demandes avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=1 → Autoriser les 1 demandes avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=2 → Autoriser les 2 demandes avec votre empreinte
+  $action=allow_all, $check_by=fingerprint, $total=5 → Autoriser les 5 demandes avec votre empreinte
+  $action=allow_all, $check_by=password, $total=0 → Autoriser les 0 demandes avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=1 → Autoriser les 1 demandes avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=2 → Autoriser les 2 demandes avec votre mot de passe
+  $action=allow_all, $check_by=password, $total=5 → Autoriser les 5 demandes avec votre mot de passe
+  $action=allow_all, $check_by=screen_lock, $total=0 → Autoriser les 0 demandes avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=1 → Autoriser les 1 demandes avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=2 → Autoriser les 2 demandes avec le verrouillage de l’écran
+  $action=allow_all, $check_by=screen_lock, $total=5 → Autoriser les 5 demandes avec le verrouillage de l’écran
+  $action=allow_all, $check_by=then_verify, $total=0 → Autoriser les 0 demandes, puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=1 → Autoriser les 1 demandes, puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=2 → Autoriser les 2 demandes, puis confirmer que c’est vous
+  $action=allow_all, $check_by=then_verify, $total=5 → Autoriser les 5 demandes, puis confirmer que c’est vous
+  $action=allow_all, $check_by=touch_id, $total=0 → Autoriser les 0 demandes avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=1 → Autoriser les 1 demandes avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=2 → Autoriser les 2 demandes avec Touch ID
+  $action=allow_all, $check_by=touch_id, $total=5 → Autoriser les 5 demandes avec Touch ID
+  $action=allow_all, $check_by=windows_hello, $total=0 → Autoriser les 0 demandes avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=1 → Autoriser les 1 demandes avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=2 → Autoriser les 2 demandes avec Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=5 → Autoriser les 5 demandes avec Windows Hello
   $action=allow_both, $check_by=face → Autoriser les deux avec votre visage
   $action=allow_both, $check_by=face_id → Autoriser les deux avec Face ID
   $action=allow_both, $check_by=fingerprint → Autoriser les deux avec votre empreinte
@@ -2634,6 +2634,110 @@ signed/requester_label
   $asker=unknown_worker → Un agent auxiliaire
   $asker=worker, $fonso=[unnamed] → Un agent auxiliaire lancé par un Fonso
   $asker=worker, $fonso=Juniper → Un agent auxiliaire lancé par Juniper
+
+standing/settings_waits
+  $device=android_phone, $home=[unnamed] → L’ordinateur vous interrogera une fois sur ce téléphone
+  $device=android_phone, $home=studio → studio vous interrogera une fois sur ce téléphone
+  $device=computer, $home=[unnamed] → L’ordinateur vous interrogera une fois sur cet ordinateur
+  $device=computer, $home=studio → studio vous interrogera une fois sur cet ordinateur
+  $device=ipad, $home=[unnamed] → L’ordinateur vous interrogera une fois sur cet iPad
+  $device=ipad, $home=studio → studio vous interrogera une fois sur cet iPad
+  $device=iphone, $home=[unnamed] → L’ordinateur vous interrogera une fois sur cet iPhone
+  $device=iphone, $home=studio → studio vous interrogera une fois sur cet iPhone
+
+standing/settings_waits_then
+  $device=android_phone, $home=[unnamed] → Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse compte alors.
+  $device=android_phone, $home=studio → Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
+  $device=computer, $home=[unnamed] → Répondez ici, puis autorisez cet ordinateur à approuver sur l’ordinateur. Votre réponse compte alors.
+  $device=computer, $home=studio → Répondez ici, puis autorisez cet ordinateur à approuver sur studio. Votre réponse compte alors.
+  $device=ipad, $home=[unnamed] → Répondez ici, puis autorisez cet iPad à approuver sur l’ordinateur. Votre réponse compte alors.
+  $device=ipad, $home=studio → Répondez ici, puis autorisez cet iPad à approuver sur studio. Votre réponse compte alors.
+  $device=iphone, $home=[unnamed] → Répondez ici, puis autorisez cet iPhone à approuver sur l’ordinateur. Votre réponse compte alors.
+  $device=iphone, $home=studio → Répondez ici, puis autorisez cet iPhone à approuver sur studio. Votre réponse compte alors.
+
+standing/settings_not_listed
+  $device=android_phone, $home=[unnamed] → Ce téléphone ne permet pas d’approuver sur l’ordinateur
+  $device=android_phone, $home=studio → Ce téléphone ne permet pas d’approuver sur studio
+  $device=computer, $home=[unnamed] → Cet ordinateur ne permet pas d’approuver sur l’ordinateur
+  $device=computer, $home=studio → Cet ordinateur ne permet pas d’approuver sur studio
+  $device=ipad, $home=[unnamed] → Cet iPad ne permet pas d’approuver sur l’ordinateur
+  $device=ipad, $home=studio → Cet iPad ne permet pas d’approuver sur studio
+  $device=iphone, $home=[unnamed] → Cet iPhone ne permet pas d’approuver sur l’ordinateur
+  $device=iphone, $home=studio → Cet iPhone ne permet pas d’approuver sur studio
+
+standing/settings_not_listed_there
+  $device=android_phone, $home=[unnamed] → L’ordinateur n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur l’ordinateur.
+  $device=android_phone, $home=studio → studio n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur studio.
+  $device=computer, $home=[unnamed] → L’ordinateur n’accepte pas les réponses de cet ordinateur. Approuvez ou annulez cette modification directement sur l’ordinateur.
+  $device=computer, $home=studio → studio n’accepte pas les réponses de cet ordinateur. Approuvez ou annulez cette modification directement sur studio.
+  $device=ipad, $home=[unnamed] → L’ordinateur n’accepte pas les réponses de cet iPad. Approuvez ou annulez cette modification directement sur l’ordinateur.
+  $device=ipad, $home=studio → studio n’accepte pas les réponses de cet iPad. Approuvez ou annulez cette modification directement sur studio.
+  $device=iphone, $home=[unnamed] → L’ordinateur n’accepte pas les réponses de cet iPhone. Approuvez ou annulez cette modification directement sur l’ordinateur.
+  $device=iphone, $home=studio → studio n’accepte pas les réponses de cet iPhone. Approuvez ou annulez cette modification directement sur studio.
+
+standing/settings_open_computer
+  $device=android_phone, $home=[unnamed] → Ce téléphone sur l’ordinateur
+  $device=android_phone, $home=studio → Ce téléphone sur studio
+  $device=computer, $home=[unnamed] → Cet ordinateur sur l’ordinateur
+  $device=computer, $home=studio → Cet ordinateur sur studio
+  $device=ipad, $home=[unnamed] → Cet iPad sur l’ordinateur
+  $device=ipad, $home=studio → Cet iPad sur studio
+  $device=iphone, $home=[unnamed] → Cet iPhone sur l’ordinateur
+  $device=iphone, $home=studio → Cet iPhone sur studio
+
+standing/verify_there
+  $home=[unnamed] → Confirmez cela sur l’ordinateur
+  $home=studio → Confirmez cela sur studio
+
+standing/verify_waits
+  $device=android_phone, $home=[unnamed] → L’ordinateur n’a pas encore autorisé les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+  $device=android_phone, $home=studio → studio n’a pas encore autorisé les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+  $device=computer, $home=[unnamed] → L’ordinateur n’a pas encore autorisé les approbations de cet ordinateur. Un oui donné ici ne compte donc pas.
+  $device=computer, $home=studio → studio n’a pas encore autorisé les approbations de cet ordinateur. Un oui donné ici ne compte donc pas.
+  $device=ipad, $home=[unnamed] → L’ordinateur n’a pas encore autorisé les approbations de cet iPad. Un oui donné ici ne compte donc pas.
+  $device=ipad, $home=studio → studio n’a pas encore autorisé les approbations de cet iPad. Un oui donné ici ne compte donc pas.
+  $device=iphone, $home=[unnamed] → L’ordinateur n’a pas encore autorisé les approbations de cet iPhone. Un oui donné ici ne compte donc pas.
+  $device=iphone, $home=studio → studio n’a pas encore autorisé les approbations de cet iPhone. Un oui donné ici ne compte donc pas.
+
+standing/verify_not_listed
+  $device=android_phone, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+  $device=android_phone, $home=studio → studio n’accepte pas les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+  $device=computer, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet ordinateur. Un oui donné ici ne compte donc pas.
+  $device=computer, $home=studio → studio n’accepte pas les approbations de cet ordinateur. Un oui donné ici ne compte donc pas.
+  $device=ipad, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet iPad. Un oui donné ici ne compte donc pas.
+  $device=ipad, $home=studio → studio n’accepte pas les approbations de cet iPad. Un oui donné ici ne compte donc pas.
+  $device=iphone, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet iPhone. Un oui donné ici ne compte donc pas.
+  $device=iphone, $home=studio → studio n’accepte pas les approbations de cet iPhone. Un oui donné ici ne compte donc pas.
+
+standing/computer_not_listed
+  $device=android_phone, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de ce téléphone
+  $device=android_phone, $home=studio → studio n’accepte pas les approbations de ce téléphone
+  $device=computer, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet ordinateur
+  $device=computer, $home=studio → studio n’accepte pas les approbations de cet ordinateur
+  $device=ipad, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet iPad
+  $device=ipad, $home=studio → studio n’accepte pas les approbations de cet iPad
+  $device=iphone, $home=[unnamed] → L’ordinateur n’accepte pas les approbations de cet iPhone
+  $device=iphone, $home=studio → studio n’accepte pas les approbations de cet iPhone
+
+standing/computer_not_listed_then
+  $device=android_phone, $home=[unnamed] → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur l’ordinateur. Si vous redemandez, l’ordinateur vous interrogera une fois de plus après la prochaine approbation de ce téléphone.
+  $device=android_phone, $home=studio → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur studio. Si vous redemandez, studio vous interrogera une fois de plus après la prochaine approbation de ce téléphone.
+  $device=computer, $home=[unnamed] → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur l’ordinateur. Si vous redemandez, l’ordinateur vous interrogera une fois de plus après la prochaine approbation de cet ordinateur.
+  $device=computer, $home=studio → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur studio. Si vous redemandez, studio vous interrogera une fois de plus après la prochaine approbation de cet ordinateur.
+  $device=ipad, $home=[unnamed] → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur l’ordinateur. Si vous redemandez, l’ordinateur vous interrogera une fois de plus après la prochaine approbation de cet iPad.
+  $device=ipad, $home=studio → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur studio. Si vous redemandez, studio vous interrogera une fois de plus après la prochaine approbation de cet iPad.
+  $device=iphone, $home=[unnamed] → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur l’ordinateur. Si vous redemandez, l’ordinateur vous interrogera une fois de plus après la prochaine approbation de cet iPhone.
+  $device=iphone, $home=studio → Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur studio. Si vous redemandez, studio vous interrogera une fois de plus après la prochaine approbation de cet iPhone.
+
+standing/ask_again
+  Redemander
+
+standing/ask_again_refused
+  $home=[unnamed] → Cela n’a pas réussi. Rien n’a changé sur l’ordinateur.
+  $home=studio → Cela n’a pas réussi. Rien n’a changé sur studio.
+
+standing/ask_again_unknown
+  On ne sait pas si cela a réussi.
 
 Terms not reached by a message
   -check-method[then_verify] → la vérification du système

@@ -252,9 +252,9 @@ download_missing = Setup can’t check the app, because the downloaded file isn�
 # This one stands behind the others in a terminal. The person doesn’t have to do anything. R is a key on the keyboard and stays R in every
 # language.
 drain_press_r = Press R to restart it now.
-# The person has pressed R. The part didn’t wait for the answer that a Fonso was writing, so that answer begins anew. Nothing has to be asked
-# again.
-drain_restarting_now = { $module } is restarting now. The answer begins again from the start.
+# The person has pressed R. The part didn’t wait for the step it was on. What a Fonso was writing just then is written again; every step that
+# was finished stays. Nothing has to be asked again.
+drain_restarting_now = { $module } is restarting now. Only what it’s writing at the moment is written again.
 # A piece: a length of time in its basic form. It fills $age, $left and $limit below. $unit is a second or a minute, and [other] is the minute.
 drain_time = { $unit ->
         [second] { $count ->
@@ -272,14 +272,14 @@ drain_wait_general = { $module } finishes the work it’s doing before it restar
 # The same for an older version, which doesn’t say how much time is left. $limit is a length of time from drain_time: the whole of it, counted
 # from the beginning, and not what is left. So this sentence must not say “more” or “left”.
 drain_wait_legacy = { $module } finishes the work it’s doing before it restarts. This can take up to { $limit }.
-# The part has said what it still finishes. $work is one piece from drain_work_count or several, joined with commas: “2 answers, a summary, 3
+# The part has said what is still running in it. It waits only until each of these has finished the step it’s on, not until they’re done. $work is one piece from drain_work_count or several, joined with commas: “2 answers, a summary, 3
 # more”. They can be one or many, of any gender, so nothing in the sentence may depend on them. $age and $left are lengths of time from
 # drain_time. $age is how long the oldest piece of work has been running. If a Fonso is writing in it at the moment, or using a tool, the
 # sentence names that. Otherwise the work can be anything, and “this” has to fit one piece as well as several.
 drain_wait_named = { $phase ->
-        [answer] { $module } finishes { $work } before it restarts. The oldest answer has been running for { $age }. This can take up to { $left } more.
-        [tool] { $module } finishes { $work } before it restarts. The oldest tool call has been running for { $age }. This can take up to { $left } more.
-       *[other] { $module } finishes { $work } before it restarts. This has been running for { $age } and can take up to { $left } more.
+        [answer] { $module } waits for the current step of { $work } before it restarts. The oldest answer has been running for { $age }. This can take up to { $left } more.
+        [tool] { $module } waits for the current step of { $work } before it restarts. The oldest tool call has been running for { $age }. This can take up to { $left } more.
+       *[other] { $module } waits for the current step of { $work } before it restarts. This has been running for { $age } and can take up to { $left } more.
     }
 # A piece: one kind of work and how much of it there is, in its basic form. It fills $work in drain_wait_named, alone or in a list with
 # commas. chat: what a Fonso is answering in a chat. worker: a task that an agent does for a Fonso. consultation: several models are asked for

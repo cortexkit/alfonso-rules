@@ -197,19 +197,19 @@ ask_change_level = { $from ->
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_control_parts = bis zu 30 min erlauben: Teile von { -cortexkit } stoppen, starten, ersetzen, Einstellungen anwenden. { $who ->
-        [alfonso] Angefordert von Alfonso
-        [unknown] Unbekanntes Programm!
+ask_control_parts = max. 30 min erlauben: { -cortexkit }-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden. { $who ->
+        [alfonso] Anfrage von Alfonso
+        [unknown] Programm unbekannt!
        *[program] { $program ->
-            [missing] Unbekanntes Programm!
+            [missing] Programm unbekannt!
            *[other] Programm: „{ $program }“
         }
     }
-    .alone = Bis zu 30 min erlauben: Teile von { -cortexkit } stoppen, starten, ersetzen, Einstellungen anwenden? { $who ->
-        [alfonso] Angefordert von Alfonso.
-        [unknown] Unbekanntes Programm!
+    .alone = Max. 30 min erlauben: { -cortexkit }-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden? { $who ->
+        [alfonso] Anfrage von Alfonso.
+        [unknown] Programm unbekannt!
        *[program] { $program ->
-            [missing] Unbekanntes Programm!
+            [missing] Programm unbekannt!
            *[other] Programm: „{ $program }“.
         }
     }
@@ -231,7 +231,7 @@ ask_keep_level = die Sicherheitsstufe auch nach Updates beibehalten. Jetzt ände
            *[other] Angefordert vom Programm „{ $program }“.
         }
     }
-ask_prepare_update = ein Update für den { -cortexkit }-Dienst vorbereiten. Vor dem Start wird der Dienst geprüft. { $who ->
+ask_prepare_update = ein Update für den { -cortexkit }-Dienst vorbereiten. Das Update wird vorab geprüft. { $who ->
         [alfonso] Angefordert von Alfonso
         [unknown] Achtung: unbekanntes Programm
        *[program] { $program ->
@@ -239,7 +239,7 @@ ask_prepare_update = ein Update für den { -cortexkit }-Dienst vorbereiten. Vor 
            *[other] Angefordert vom Programm „{ $program }“
         }
     }
-    .alone = Ein Update für den { -cortexkit }-Dienst vorbereiten? Vor dem Start wird der Dienst geprüft. { $who ->
+    .alone = Ein Update für den { -cortexkit }-Dienst vorbereiten? Das Update wird vorab geprüft. { $who ->
         [alfonso] Angefordert von Alfonso.
         [unknown] Achtung: unbekanntes Programm.
        *[program] { $program ->
@@ -248,19 +248,19 @@ ask_prepare_update = ein Update für den { -cortexkit }-Dienst vorbereiten. Vor 
         }
     }
 ask_protection_off = Schutz der { -cortexkit }-Einstellungen abschalten. Jedes Programm, das du startest, kann sie ändern. { $who ->
-        [alfonso] Alfonso fragt
+        [alfonso] Anfrage von Alfonso
         [unknown] Unbekanntes Programm!
        *[program] { $program ->
             [missing] Unbekanntes Programm!
-           *[other] Programm „{ $program }“ fragt
+           *[other] Programm: „{ $program }“
         }
     }
     .alone = Schutz der { -cortexkit }-Einstellungen abschalten? Jedes Programm, das du startest, kann sie ändern. { $who ->
-        [alfonso] Alfonso fragt.
+        [alfonso] Anfrage von Alfonso.
         [unknown] Unbekanntes Programm!
        *[program] { $program ->
             [missing] Unbekanntes Programm!
-           *[other] Programm „{ $program }“ fragt.
+           *[other] Programm: „{ $program }“.
         }
     }
 ask_protection_on = den Einstellungsschutz einschalten. Änderungen brauchen deine Genehmigung. { $who ->

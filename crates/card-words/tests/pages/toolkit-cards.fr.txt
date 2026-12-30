@@ -169,7 +169,7 @@ Cedar veut lire /example/orchard
 
     Action | Lire des fichiers
     Fichiers et dossiers | /example/orchard
-    Raison | S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    Raison | S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours inaccessibles, comme les identifiants enregistrés.
 
 [ Autoriser une fois ]
 [ Toujours autoriser : lire tout ce qui est dans orchard ]
@@ -214,7 +214,7 @@ Cedar veut modifier /example/orchard
 
     Action | Modifier des fichiers
     Fichiers et dossiers | /example/orchard
-    Raison | S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    Raison | S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours inaccessibles, comme les identifiants enregistrés.
 
 [ Autoriser une fois ]
 [ Toujours autoriser : modifier tout ce qui est dans orchard ]
@@ -263,6 +263,68 @@ Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orcha
 
 
 
+=== invented-program-with-always-0.81
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable. « terraform » peut modifier tout ce que votre compte utilisateur peut modifier. « terraform » exécute des fichiers de ce projet. Avec « Toujours autoriser », un Fonso peut exécuter n’importe quoi hors du bac à sable par l’intermédiaire de ce programme. « terraform » a changé depuis que vous l’avez autorisé.
+
+
+[ Exécuter une fois ]
+[ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]
+[ Ne pas exécuter ]
+
+
+=== invented-program-asked-once-0.82
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable. « docker » peut donner à une commande accès à n’importe quel dossier de cet ordinateur. « docker » exécute des fichiers de ce projet.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== invented-administrator-command
+
+Exécuter une commande en tant qu’administrateur sur studio ?
+
+La commande obtient un accès complet à tout l’ordinateur.
+
+studio
+
+    Commande | sudo apt update
+    Dossier | /example/orchard
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== invented-administrator-command-on-a-mac
+
+Exécuter une commande en tant qu’administrateur sur studio ?
+
+La commande obtient un accès complet à tout l’ordinateur. Après votre accord, votre Mac vous demandera, sur son propre écran, votre empreinte ou votre mot de passe.
+
+studio
+
+    Commande | sudo softwareupdate --install --all
+    Dossier | /example/orchard
+    Selon le Fonso | Install the updates of the system.
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
 === asked-each-time
 
 Exécuter une commande hors du bac à sable ?
@@ -272,6 +334,21 @@ S’exécute hors du bac à sable « Standard », avec un accès complet à 
 Commande shell
 
 Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== one-program-asked-each-time
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable. Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
 
 
 [ Exécuter une fois ]

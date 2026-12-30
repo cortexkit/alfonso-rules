@@ -440,7 +440,7 @@ local_secret_ssh_passphrase (label)
     all: SSH 密钥 model.json 的密码
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
+    all: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，这个 Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
 
 local_secret_ssh_passphrase_title (title)
     all: 要输入 SSH 密钥 model.json 的密码并登录 model.json@model.json 吗？
@@ -449,7 +449,7 @@ local_secret_ssh_prompt (sentence)
     all: 要使用你的 SSH 密钥登录 model.json@model.json 吗？
 
 local_secret_ssh_shell (value)
-    all: 登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
+    all: 登录后，这个 Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
 
 local_secret_ssh_title (title)
     all: 允许通过 SSH 登录吗？
@@ -474,6 +474,9 @@ local_secret_undoable_unknown (value)
 
 local_secret_undoable_yes (value)
     all: 可以
+
+only_this_program_runs_outside (sentence)
+    all: 只有这个程序在沙盒之外运行。命令的其余部分仍在沙盒之内。
 
 permission_bash (sentence)
     all: 运行这条命令需要你的允许。
@@ -540,5 +543,35 @@ permission_write_file (sentence)
 permission_write_tree (sentence)
     all: 适用于读取和更改这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 
+program_door_can_change_whole_login (sentence)
+    all: “model.json”可以更改你的用户账户能更改的一切。
+
+program_door_can_open_any_folder (sentence)
+    all: “model.json”可以向命令开放这台电脑上的任何文件夹。
+
+program_door_pin_changed (sentence)
+    all: “model.json”在你允许它之后发生了变化。
+
+program_door_runs_project_code (sentence)
+    all: “model.json”会运行这个项目中的文件。如果选择“始终允许”，Fonso 就可以借此在沙盒之外执行任意代码。
+
+program_door_runs_project_files (sentence)
+    all: “model.json”会运行这个项目中的文件。
+
 sandbox_escape_agent_writable (sentence)
     all: 每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。
+
+sudo_consent_dont_run (label)
+    all: 不运行
+
+sudo_consent_fingerprint (sentence)
+    all: 这条命令将获得对整台电脑的完全访问权限。你同意后，Mac 会在它自己的屏幕上要求你提供指纹或密码。
+
+sudo_consent_full_access (sentence)
+    all: 这条命令将获得对整台电脑的完全访问权限。
+
+sudo_consent_run_once (label)
+    all: 运行一次
+
+sudo_consent_title (title)
+    all: 要在 model.json 上以管理员身份运行一条命令吗？

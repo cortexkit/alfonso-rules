@@ -1,10 +1,10 @@
 //! Approval words shared with pages outside the approval cards.
 
-use phone_approval::{NoCheck, NotHere};
+use phone_approval::{NoCheck, NotHere, Pale, SignedLine, TicksAllow};
 use phone_signed::{Computer, TimeState};
 use sentences::{Filling, Language, Millis, Of, Sentence};
 
-use crate::{Device, signed, w};
+use crate::{Device, TicksWords, approval, signed, w};
 
 /// Why the system could not verify the person.
 pub fn no_check(lang: Language, why: NoCheck, device: Device) -> Sentence {
@@ -82,4 +82,45 @@ pub fn on(lang: Language, computer: Filling) -> Sentence {
 /// The button offered with a retryable problem.
 pub fn try_again(lang: Language) -> Sentence {
     w::approval::try_again(lang)
+}
+
+/// What the ticks in a list allow for good, or why nobody can say it. The lines of each permission stay in the [`TicksAllow`].
+pub fn ticks(lang: Language, ticks: &TicksAllow, device: Device) -> TicksWords {
+    approval::ticks(lang, ticks, device)
+}
+
+/// Why nobody can say yes here to something that needs a signature. `computer` is the one that the signature is for, and the vault in
+/// these sentences is that computer’s, too.
+pub fn pale(lang: Language, pale: &Pale, computer: Option<&str>, device: Device) -> Sentence {
+    approval::pale(lang, pale, computer, (computer, None), device)
+}
+
+/// What just became of a signature. `computer` as in [`pale`].
+pub fn signed_line(
+    lang: Language,
+    line: &SignedLine,
+    computer: Option<&str>,
+    device: Device,
+) -> Sentence {
+    signed::line(lang, line, computer, (computer, None), device)
+}
+
+/// The person didn't finish verifying that it's them, so nothing was approved.
+pub fn nothing_approved(lang: Language) -> Sentence {
+    w::approval::line_nothing_approved(lang)
+}
+
+/// How long something can still be answered. `until` is on the app's steady clock, which goes on evenly and isn't the time of day.
+pub fn expires_in(lang: Language, until: Millis) -> Sentence {
+    w::approval::approval_expires_in(lang, until)
+}
+
+/// A yes has to wait until all that it allows was on the screen.
+pub fn scroll_to_the_end(lang: Language) -> Sentence {
+    w::approval::ticks_to_the_end(lang)
+}
+
+/// How many of so many options have to be chosen.
+pub fn choose(lang: Language, least: u64, most: u64, options: u64) -> Sentence {
+    approval::choose(lang, least, most, options)
 }

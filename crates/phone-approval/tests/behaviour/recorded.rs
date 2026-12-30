@@ -79,6 +79,7 @@ fn bare(page: &Page, who: Who, what: What, options: Vec<Offer>) -> Page {
         folder_choice: None,
         only_decline: None,
         signed: None,
+        key_note: None,
         line: None,
     }
 }

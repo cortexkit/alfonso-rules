@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: Onay gerekiyor
+Place: studio bilgisayarında
+Option: Onaylı ayarları koru
+Signed question: CortexKit dosyalarında 2 ayar değiştirildi
+Explanation: Siz onaylayana kadar geçerli değiller.
+Module: Adsız hizmet
+Old exact: kapalı
+New exact: açık
+Old source: Varsayılan
+New source: Sizin ayarınız
+Applies: Hemen geçerli olur
+Changed: Bir Fonso değiştirdi
+Module: Adsız hizmet
+Old exact: 1800
+New exact: 8100
+Old source: Varsayılan
+New source: Proje ayarı
+Applies: Hemen geçerli olur
+Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişti.
+Written: Yardımcı ajan şunu yazdı: “Raise the wait for the long build”
+Others: Bunu bir kişi veya başka bir program da değiştirdi.
+Projects: Projeler
+If not: Onaylı ayarları korursanız dosya olduğu gibi kalır, içindeki yeni değerler ise geçerli olmaz.
+Yes: Yeni ayarları parmak izinizle kullan
+About this device: studio bilgisayarı bu telefon hakkında bir kez soru soracak
+Explanation: Burada cevaplayın, sonra studio bilgisayarında bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+
+=== changed settings, not_listed ===
+Who: Onay gerekiyor
+Place: studio bilgisayarında
+Signed question: CortexKit dosyalarında 2 ayar değiştirildi
+Explanation: Siz onaylayana kadar geçerli değiller.
+Module: Adsız hizmet
+Old exact: kapalı
+New exact: açık
+Old source: Varsayılan
+New source: Sizin ayarınız
+Applies: Hemen geçerli olur
+Changed: Bir Fonso değiştirdi
+Module: Adsız hizmet
+Old exact: 1800
+New exact: 8100
+Old source: Varsayılan
+New source: Proje ayarı
+Applies: Hemen geçerli olur
+Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişti.
+Written: Yardımcı ajan şunu yazdı: “Raise the wait for the long build”
+Others: Bunu bir kişi veya başka bir program da değiştirdi.
+Projects: Projeler
+About this device: Bu telefon studio bilgisayarında onay veremiyor
+Explanation: studio bilgisayarı bu telefondan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+Computer's page: studio bilgisayarında bu telefon
+
+=== every sentence ===
+Settings, waits: studio bilgisayarı bu telefon hakkında bir kez soru soracak
+Below: Burada cevaplayın, sonra studio bilgisayarında bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+Settings, not listed: Bu telefon studio bilgisayarında onay veremiyor
+Below: studio bilgisayarı bu telefondan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+Verify, waits: Bunu studio bilgisayarında onaylayın
+Below: studio bilgisayarı bu telefondan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+Verify, not listed: Bunu studio bilgisayarında onaylayın
+Below: studio bilgisayarı bu telefondan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+Computer's page: studio bilgisayarı bu telefondan gelen onayları kabul etmiyor
+Below: Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan studio bilgisayarında onaylayın. Yeniden sorarsanız studio bilgisayarı bu telefonun bir sonraki onayından sonra bir kez daha sorar.
+Link: studio bilgisayarında bu telefon
+Button: Yeniden sor
+Refused: Bu işe yaramadı. studio bilgisayarında hiçbir şey değişmedi.
+End unknown: İşlemin başarılı olup olmadığı bilinmiyor.
+
+=== a computer without a name ===
+Settings, waits: O bilgisayar, bu telefon hakkında bir kez soru soracak
+Below: Burada cevaplayın, sonra o bilgisayarda bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+Settings, not listed: Bu telefon o bilgisayarda onay veremiyor
+Below: O bilgisayar bu telefondan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan o bilgisayarda onaylayın veya geri alın.
+Verify, waits: Bunu o bilgisayarda onaylayın
+Below: O bilgisayar bu telefondan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+Verify, not listed: Bunu o bilgisayarda onaylayın
+Below: O bilgisayar bu telefondan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+Computer's page: O bilgisayar bu telefondan gelen onayları kabul etmiyor
+Below: Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan o bilgisayarda onaylayın. Yeniden sorarsanız o bilgisayar, bu telefonun bir sonraki onayından sonra bir kez daha sorar.
+Link: O bilgisayarda bu telefon
+Button: Yeniden sor
+Refused: Bu işe yaramadı. O bilgisayarda hiçbir şey değişmedi.
+End unknown: İşlemin başarılı olup olmadığı bilinmiyor.

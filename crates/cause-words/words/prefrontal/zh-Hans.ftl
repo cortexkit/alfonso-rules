@@ -721,6 +721,26 @@ starts_failed = “{ -agent-coordination }”多次未能正常启动，因此�
     .help = 请安装更新的版本，或让 { -cortexkit } 自行检查。
 switch_check_stalled = 对这个 Fonso 的记忆的检查一小时内没有完成，因此没有任何变化。
     .help = 请过一段时间再试。
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] 这台电脑没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+            [unnamed] 那台电脑没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+           *[other] { $computer } 没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] 这台电脑没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+                [unnamed] 那台电脑没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+               *[other] { $computer } 没有足够的可用磁盘空间来更换程序。没有移动任何内容。
+            }
+           *[other] { $computer ->
+                [here] 更换程序需要 { $needed } 的可用磁盘空间，而这台电脑只有 { $free }。没有移动任何内容。
+                [unnamed] 更换程序需要 { $needed } 的可用磁盘空间，而那台电脑只有 { $free }。没有移动任何内容。
+               *[other] 更换程序需要 { $needed } 的可用磁盘空间，而 { $computer } 只有 { $free }。没有移动任何内容。
+            }
+        }
+    }
+    .help = 请腾出一些空间，然后重试。
 switch_part_not_understood = “{ $module }”的回应，当前运行的 { -cortexkit } 版本 读不了。
     .help = 请更新 { -cortexkit }，然后重试。
 switch_part_refused = “{ $module }”拒绝了更换程序过程中的一个步骤。
@@ -865,6 +885,11 @@ change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
         [older_messages_differ] 这个 Fonso 的旧消息列表与上次更换时的不一致。在更新之前，重试没有用。
         [older_messages_not_saved] { $from } 还不能为 { $to } 保存这个 Fonso 的旧消息。
         [older_messages_not_read] { $to } 还不能读取这个 Fonso 的旧消息。请更新 { -cortexkit }，然后重试。
+        [not_enough_space] { $computer ->
+            [here] 这台电脑没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+            [unnamed] 你的一台电脑没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+           *[other] { $computer } 没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+        }
         [memory_left_behind] { $to } 没有收到这个 Fonso 的记忆。请重试。如果又停在这里，{ $from } 需要更新。
         [spending_limit] 需要先为 Fonso 的聊天生成摘要，但已达到支出限额。请提高限额，或在限额重置后重试。
        *[other] 没有迁移任何内容。这个 Fonso 的页面上有更多说明。

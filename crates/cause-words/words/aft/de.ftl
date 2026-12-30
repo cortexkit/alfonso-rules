@@ -335,3 +335,15 @@ permission_row_remote_read = { $agent } auf { $computer }, nur lesen
 permission_row_remote_write = { $agent } auf { $computer }, lesen und ändern
 permission_row_write_file = die Datei { $file } lesen und ändern
 permission_row_write_tree = Dateien in { $folder } lesen und ändern
+
+only_this_program_runs_outside = Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin.
+program_door_can_change_whole_login = „{ $program }“ kann alles ändern, was dein Benutzerkonto ändern kann.
+program_door_can_open_any_folder = „{ $program }“ kann einem Befehl Zugriff auf jeden Ordner auf diesem Computer geben.
+program_door_pin_changed = „{ $program }“ hat sich geändert, seit du es erlaubt hast.
+program_door_runs_project_code = „{ $program }“ führt Dateien aus diesem Projekt aus. Mit „Immer erlauben“ kann ein Fonso darüber alles außerhalb der Sandbox ausführen.
+program_door_runs_project_files = „{ $program }“ führt Dateien aus diesem Projekt aus.
+sudo_consent_dont_run = Nicht ausführen
+sudo_consent_fingerprint = Der Befehl bekommt vollen Zugriff auf den ganzen Computer. Nach deinem Ja fragt dein Mac dort nach deinem Fingerabdruck oder Passwort.
+sudo_consent_full_access = Der Befehl bekommt vollen Zugriff auf den ganzen Computer.
+sudo_consent_run_once = Einmal ausführen
+sudo_consent_title = Einen Befehl auf { $computer } als Administrator ausführen?

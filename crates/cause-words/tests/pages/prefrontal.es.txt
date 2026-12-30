@@ -1078,6 +1078,16 @@ switch_check_stalled
     all: La comprobación de la memoria de este Fonso no terminó en una hora, así que no ha cambiado nada.
         help: Vuelve a intentarlo más tarde.
 
+switch_not_enough_space
+    all: El cambio necesita 5 MB de espacio libre en el disco y este equipo tiene 5 MB. No se ha trasladado nada.
+        help: Libera espacio y vuelve a intentarlo.
+    on studio: El cambio necesita 5 MB de espacio libre en el disco y studio tiene 5 MB. No se ha trasladado nada.
+        help: Libera espacio y vuelve a intentarlo.
+    on one without a name: El cambio necesita 5 MB de espacio libre en el disco y ese equipo tiene 5 MB. No se ha trasladado nada.
+        help: Libera espacio y vuelve a intentarlo.
+    without free: Este equipo no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+        help: Libera espacio y vuelve a intentarlo.
+
 switch_part_not_understood
     all: «Bóveda de credenciales» dio una respuesta que la versión en uso de CortexKit no puede leer.
         help: Actualiza CortexKit y vuelve a intentarlo.
@@ -1359,6 +1369,7 @@ change_not_possible (sentence)
     why older_messages_differ: Se abandonó el cambio de claude-code a claude-code. La lista de mensajes antiguos del Fonso no coincide con la de su último cambio. Volver a intentarlo no servirá hasta que haya una actualización.
     why older_messages_not_saved: Se abandonó el cambio de claude-code a claude-code. claude-code aún no puede guardar los mensajes antiguos del Fonso para claude-code.
     why older_messages_not_read: Se abandonó el cambio de claude-code a claude-code. claude-code aún no puede leer los mensajes antiguos del Fonso. Actualiza CortexKit y vuelve a intentarlo.
+    why not_enough_space: Se abandonó el cambio de claude-code a claude-code. Este equipo no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
     why memory_left_behind: Se abandonó el cambio de claude-code a claude-code. claude-code no recibió la memoria del Fonso. Vuelve a intentarlo. Si se detiene otra vez ahí, claude-code necesita una actualización.
     why spending_limit: Se abandonó el cambio de claude-code a claude-code. Primero había que resumir el chat del Fonso, pero se ha alcanzado un límite de gasto. Aumenta el límite o vuelve a intentarlo cuando se renueve.
     why other: Se abandonó el cambio de claude-code a claude-code. No se trasladó nada. En la página del Fonso hay más información.

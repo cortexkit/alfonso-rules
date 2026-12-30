@@ -13,7 +13,8 @@
 //!
 //! # The way through the crate
 //!
-//! `approval`, `media`, `signed` and `settings` follow the respective parts of the page, and `glance` has the line in a list. `parts` keeps outside words from reshaping a
+//! `approval`, `media`, `signed` and `settings` follow the respective parts of the page, and `glance` has the line in a list. [`standing`] says
+//! whether approvals from this device count on a computer, on the three pages that show it. `parts` keeps outside words from reshaping a
 //! sentence, and the Fluent files under `words` lay out the app's words and their places.
 
 // A panic in this crate would end the host app on a phone. The build checks the words and their values before the app uses them.
@@ -40,6 +41,7 @@ mod parts;
 mod said;
 mod settings;
 mod signed;
+pub mod standing;
 mod transfer;
 #[cfg(test)]
 mod words_tests;

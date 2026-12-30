@@ -199,7 +199,7 @@ download_failed = 下载没有完成。
 download_missing = 下载的文件已经不在了，因此初始设置无法检查应用。
     .help = 请自己打开应用。
 drain_press_r = 按 R 键可立即重新启动这个部分。
-drain_restarting_now = “{ $module }”正在重新启动。Fonso 会从头写这条回复。
+drain_restarting_now = “{ $module }”正在重新启动。只有正在写的部分会重新写。
 drain_time = { $unit ->
         [second] { $count } 秒
        *[other] { $count } 分钟
@@ -207,9 +207,9 @@ drain_time = { $unit ->
 drain_wait_general = “{ $module }”会先完成手头的工作，再重新启动。最多还需要 { $left }。
 drain_wait_legacy = “{ $module }”会先完成手头的工作，再重新启动。这最多需要 { $limit }。
 drain_wait_named = { $phase ->
-        [answer] “{ $module }”会在重新启动前完成以下工作：{ $work }。最早开始的那条回复已写了 { $age }。最多还要等 { $left }。
-        [tool] “{ $module }”会在重新启动前完成以下工作：{ $work }。最早的一次工具调用已运行 { $age }。最多还要等 { $left }。
-       *[other] “{ $module }”会在重新启动前完成以下工作：{ $work }。手头的工作已持续 { $age }，最多还要等 { $left }。
+        [answer] “{ $module }”只等以下各项工作完成各自的当前步骤，再重新启动：{ $work }。最早开始的那条回复已写了 { $age }。最多还要等 { $left }。
+        [tool] “{ $module }”只等以下各项工作完成各自的当前步骤，再重新启动：{ $work }。最早的一次工具调用已运行 { $age }。最多还要等 { $left }。
+       *[other] “{ $module }”只等以下各项工作完成各自的当前步骤，再重新启动：{ $work }。手头的工作已持续 { $age }，最多还要等 { $left }。
     }
 drain_work_count = { $kind ->
         [chat] { $count ->

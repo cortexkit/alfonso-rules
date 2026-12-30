@@ -151,3 +151,62 @@
     [or�chard]
         仅适用于此文件所在文件夹内的所有内容。
         [ 在 or�chard 中始终允许 ]
+
+=== recorded: phone-with
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    [Work]
+        适用于 Work 中的所有内容。
+        [ 在 Work 中始终允许 ]
+  * [orchard]
+        适用于这个项目（推荐项目）。
+        [ 在 orchard 中始终允许 ]
+    [plans]
+        适用于项目中的这个文件夹。
+        [ 在 plans 中始终允许 ]
+    [2027]
+        适用于项目中的这个文件夹。
+        [ 在 2027 中始终允许 ]
+    [may]
+        适用于项目中的这个文件夹。
+        [ 在 may 中始终允许 ]
+    [week-two-inventory-archive]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 week-two-inventory-archive 中始终允许 ]
+
+=== recorded: rtl-folder
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    Work
+    [⁨מסמכים⁩]
+        适用于 ⁨מסמכים⁩ 中的所有内容。
+        [ 在 ⁨מסמכים⁩ 中始终允许 ]
+  * [notes]
+        仅适用于此文件所在文件夹内的所有内容（推荐文件夹）。
+        [ 在 notes 中始终允许 ]
+
+=== recorded: windows-drive
+
+始终允许更改所选文件夹中的所有内容
+    C:\
+    Users
+    zoe
+    [garden]
+        适用于 garden 中的所有内容。
+        [ 在 garden 中始终允许 ]
+  * [notes]
+        仅适用于此文件所在文件夹内的所有内容（推荐文件夹）。
+        [ 在 notes 中始终允许 ]
+
+=== recorded: windows-share
+
+始终允许更改所选文件夹中的所有内容
+    \\server\share
+    [garden]
+        适用于 garden 中的所有内容。
+        [ 在 garden 中始终允许 ]
+  * [notes]
+        仅适用于此文件所在文件夹内的所有内容（推荐文件夹）。
+        [ 在 notes 中始终允许 ]

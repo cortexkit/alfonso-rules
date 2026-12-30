@@ -198,7 +198,7 @@ fn all_sentences_read_as_they_did() {
 fn aft_pages_keep_the_released_causes_phrases_and_commands() {
     let list = CauseList::parse(include_str!("../../words/aft/causes.json")).unwrap();
     assert_eq!(list.causes.len(), 68);
-    assert_eq!(list.phrases.len(), 47);
+    assert_eq!(list.phrases.len(), 58);
     let commands = [
         ("bubblewrap_install_apt", "sudo apt install bubblewrap"),
         ("bubblewrap_install_dnf", "sudo dnf install bubblewrap"),

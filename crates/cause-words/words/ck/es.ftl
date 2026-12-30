@@ -199,7 +199,7 @@ download_failed = La descarga no terminó.
 download_missing = La configuración inicial no puede comprobar la aplicación, porque el archivo descargado ya no está.
     .help = Abre tú la aplicación.
 drain_press_r = Pulsa R para reiniciar esta parte ahora.
-drain_restarting_now = «{ $module }» se está reiniciando ahora. El Fonso vuelve a escribir su respuesta desde el principio.
+drain_restarting_now = «{ $module }» se está reiniciando ahora. Solo vuelve a escribirse lo que se está escribiendo en este momento.
 drain_time = { $unit ->
         [second] { $count ->
                 [one] 1 segundo
@@ -215,9 +215,9 @@ drain_time = { $unit ->
 drain_wait_general = «{ $module }» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta { $left } más.
 drain_wait_legacy = «{ $module }» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta { $limit }.
 drain_wait_named = { $phase ->
-        [answer] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. La respuesta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
-        [tool] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. La llamada a una herramienta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
-       *[other] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. El trabajo lleva { $age } en marcha. Quedan como máximo { $left } de espera.
+        [answer] Antes de reiniciarse, «{ $module }» solo espera a que termine el paso actual de cada tarea: { $work }. La respuesta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
+        [tool] Antes de reiniciarse, «{ $module }» solo espera a que termine el paso actual de cada tarea: { $work }. La llamada a una herramienta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
+       *[other] Antes de reiniciarse, «{ $module }» solo espera a que termine el paso actual de cada tarea: { $work }. El trabajo lleva { $age } en marcha. Quedan como máximo { $left } de espera.
     }
 drain_work_count = { $kind ->
         [chat] { $count ->

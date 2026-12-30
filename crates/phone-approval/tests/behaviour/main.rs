@@ -8,6 +8,7 @@ mod choices;
 mod folders;
 mod glance;
 mod in_words;
+mod key_standing;
 mod media;
 mod newer;
 mod noise;

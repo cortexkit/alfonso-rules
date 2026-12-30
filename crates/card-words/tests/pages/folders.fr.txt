@@ -151,3 +151,62 @@ Toujours autoriser : modifier tout ce qui est dans le dossier choisi
     [or�chard]
         S’applique à tout le contenu du dossier de ce fichier et à rien en dehors.
         [ Toujours autoriser dans or�chard ]
+
+=== recorded: phone-with
+
+Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+    ~
+    [Work]
+        S’applique à tout ce qui est dans Work.
+        [ Toujours autoriser dans Work ]
+  * [orchard]
+        S’applique à ce projet (suggéré).
+        [ Toujours autoriser dans orchard ]
+    [plans]
+        S’applique à ce dossier du projet.
+        [ Toujours autoriser dans plans ]
+    [2027]
+        S’applique à ce dossier du projet.
+        [ Toujours autoriser dans 2027 ]
+    [may]
+        S’applique à ce dossier du projet.
+        [ Toujours autoriser dans may ]
+    [week-two-inventory-archive]
+        S’applique à tout le contenu du dossier de ce fichier et à rien en dehors.
+        [ Toujours autoriser dans week-two-inventory-archive ]
+
+=== recorded: rtl-folder
+
+Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+    ~
+    Work
+    [⁨מסמכים⁩]
+        S’applique à tout ce qui est dans ⁨מסמכים⁩.
+        [ Toujours autoriser dans ⁨מסמכים⁩ ]
+  * [notes]
+        S’applique à tout le contenu du dossier de ce fichier (dossier suggéré) et à rien en dehors.
+        [ Toujours autoriser dans notes ]
+
+=== recorded: windows-drive
+
+Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+    C:\
+    Users
+    zoe
+    [garden]
+        S’applique à tout ce qui est dans garden.
+        [ Toujours autoriser dans garden ]
+  * [notes]
+        S’applique à tout le contenu du dossier de ce fichier (dossier suggéré) et à rien en dehors.
+        [ Toujours autoriser dans notes ]
+
+=== recorded: windows-share
+
+Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+    \\server\share
+    [garden]
+        S’applique à tout ce qui est dans garden.
+        [ Toujours autoriser dans garden ]
+  * [notes]
+        S’applique à tout le contenu du dossier de ce fichier (dossier suggéré) et à rien en dehors.
+        [ Toujours autoriser dans notes ]

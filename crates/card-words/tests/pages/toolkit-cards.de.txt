@@ -263,6 +263,68 @@ Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orch
 
 
 
+=== invented-program-with-always-0.81
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin. „terraform“ kann alles ändern, was dein Benutzerkonto ändern kann. „terraform“ führt Dateien aus diesem Projekt aus. Mit „Immer erlauben“ kann ein Fonso darüber alles außerhalb der Sandbox ausführen. „terraform“ hat sich geändert, seit du es erlaubt hast.
+
+
+[ Einmal ausführen ]
+[ Immer erlauben: diese Programme für dieses Projekt ]
+[ Nicht ausführen ]
+
+
+=== invented-program-asked-once-0.82
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin. „docker“ kann einem Befehl Zugriff auf jeden Ordner auf diesem Computer geben. „docker“ führt Dateien aus diesem Projekt aus.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== invented-administrator-command
+
+Einen Befehl auf studio als Administrator ausführen?
+
+Der Befehl bekommt vollen Zugriff auf den ganzen Computer.
+
+studio
+
+    Befehl | sudo apt update
+    Ordner | /example/orchard
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== invented-administrator-command-on-a-mac
+
+Einen Befehl auf studio als Administrator ausführen?
+
+Der Befehl bekommt vollen Zugriff auf den ganzen Computer. Nach deinem Ja fragt dein Mac dort nach deinem Fingerabdruck oder Passwort.
+
+studio
+
+    Befehl | sudo softwareupdate --install --all
+    Ordner | /example/orchard
+    Der Fonso sagt | Install the updates of the system.
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
 === asked-each-time
 
 Einen Befehl außerhalb der Sandbox ausführen?
@@ -272,6 +334,21 @@ Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugan
 Shell-Befehl
 
 Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]
+
+
+=== one-program-asked-each-time
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin. Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
 
 
 [ Einmal ausführen ]

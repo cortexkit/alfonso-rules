@@ -448,7 +448,7 @@ Mara reste sur OpenCode 2
 === change-not-possible
 --- on that computer
 Mara reste sur OpenCode 2
-    OpenCode 2 reste en place, car le passage à Claude Code a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+    Le changement de programme (OpenCode 2 → Claude Code) a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
 
 === message-not-delivered-offline
 --- on that computer
@@ -699,87 +699,100 @@ Impossible d’enregistrer certains fichiers propres à Mara sur le nouvel ordin
 === change-not-possible-unknown-chat
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
 
 === change-not-possible-memory-moving
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
 
 === change-not-possible-memory-moved
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
 
 === change-not-possible-busy
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
 
 === change-not-possible-needs-an-answer
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
 
 === change-not-possible-memory-behind
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
 
 === change-not-possible-summaries-off
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
 
 === change-not-possible-other-change-open
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Un autre changement est déjà ouvert pour la discussion du Fonso.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Un autre changement est déjà ouvert pour la discussion du Fonso.
 
 === change-not-possible-no-cut
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
 
 === change-not-possible-no-history
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
 
 === change-not-possible-memory-not-ready
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
 
 === change-not-possible-memory-refused
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. « Gestionnaire de contexte et de mémoire » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. « Gestionnaire de contexte et de mémoire » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
 
 === change-not-possible-older-messages-differ
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
 
 === change-not-possible-older-messages-not-saved
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Claude Code ne peut pas encore enregistrer les anciens messages du Fonso pour OpenCode.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Claude Code ne peut pas encore enregistrer les anciens messages du Fonso pour OpenCode.
 
 === change-not-possible-older-messages-not-read
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. OpenCode ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. OpenCode ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
+
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara reste sur Claude Code
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Cet ordinateur n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+
+--- on a phone, from Studio
+Mara reste sur Claude Code
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Studio n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+
+--- on a phone, from a computer without a name
+Mara reste sur Claude Code
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. L’un de vos ordinateurs n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
 
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. OpenCode n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, Claude Code a besoin d’une mise à jour.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. OpenCode n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, Claude Code a besoin d’une mise à jour.
 
 === change-not-possible-other
 --- on that computer
 Mara reste sur Claude Code
-    Claude Code reste en place, car le passage à OpenCode a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
+    Le changement de programme (Claude Code → OpenCode) a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
 
 === change-part-refused
 --- on that computer

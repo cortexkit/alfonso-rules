@@ -189,6 +189,10 @@ fn each_phrase_and_each_permission_stands_on_a_card_or_a_row() {
     }
     let list = json_at("../cause-words/words/plexus/causes.json");
     let phrases = list["phrases"].as_array().unwrap();
+    // The questions of “Verify it’s you” stand on no card. `beside.rs` reads a recorded request for each of them.
+    let (questions, phrases): (Vec<_>, Vec<_>) =
+        phrases.iter().partition(|one| one["as"] == "system_reason");
+    assert_eq!(questions.len(), 23);
     let listed: BTreeSet<_> = phrases.iter().map(|one| text(&one["code"])).collect();
     let missing = phrases
         .iter()

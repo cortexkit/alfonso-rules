@@ -549,10 +549,10 @@ approval/pick_up_to
   $maximum=5 → Wähle höchstens 5
 
 approval/programs_ask
-  Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt?
+  Immer erlauben, dass diese Programme in diesem Projekt außerhalb der Sandbox laufen?
 
 approval/programs_ask_worktrees
-  Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt und seinen anderen Arbeitskopien?
+  Immer erlauben, dass diese Programme in diesem Projekt und seinen anderen Arbeitskopien außerhalb der Sandbox laufen?
 
 approval/programs_from_now_on
   Von jetzt an
@@ -2620,6 +2620,110 @@ signed/requester_label
   $asker=unknown_worker → Ein Hilfsagent
   $asker=worker, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos
   $asker=worker, $fonso=Juniper → Ein Hilfsagent von Juniper
+
+standing/settings_waits
+  $device=android_phone, $home=[unnamed] → Der Computer stellt einmal eine Frage zu diesem Telefon
+  $device=android_phone, $home=studio → studio stellt einmal eine Frage zu diesem Telefon
+  $device=computer, $home=[unnamed] → Der Computer stellt einmal eine Frage zu diesem Computer
+  $device=computer, $home=studio → studio stellt einmal eine Frage zu diesem Computer
+  $device=ipad, $home=[unnamed] → Der Computer stellt einmal eine Frage zu diesem iPad
+  $device=ipad, $home=studio → studio stellt einmal eine Frage zu diesem iPad
+  $device=iphone, $home=[unnamed] → Der Computer stellt einmal eine Frage zu diesem iPhone
+  $device=iphone, $home=studio → studio stellt einmal eine Frage zu diesem iPhone
+
+standing/settings_waits_then
+  $device=android_phone, $home=[unnamed] → Antworte hier und erlaube dann auf dem Computer Genehmigungen von diesem Telefon. Erst dann gilt deine Antwort.
+  $device=android_phone, $home=studio → Antworte hier und erlaube dann auf studio Genehmigungen von diesem Telefon. Erst dann gilt deine Antwort.
+  $device=computer, $home=[unnamed] → Antworte hier und erlaube dann auf dem Computer Genehmigungen von diesem Computer. Erst dann gilt deine Antwort.
+  $device=computer, $home=studio → Antworte hier und erlaube dann auf studio Genehmigungen von diesem Computer. Erst dann gilt deine Antwort.
+  $device=ipad, $home=[unnamed] → Antworte hier und erlaube dann auf dem Computer Genehmigungen von diesem iPad. Erst dann gilt deine Antwort.
+  $device=ipad, $home=studio → Antworte hier und erlaube dann auf studio Genehmigungen von diesem iPad. Erst dann gilt deine Antwort.
+  $device=iphone, $home=[unnamed] → Antworte hier und erlaube dann auf dem Computer Genehmigungen von diesem iPhone. Erst dann gilt deine Antwort.
+  $device=iphone, $home=studio → Antworte hier und erlaube dann auf studio Genehmigungen von diesem iPhone. Erst dann gilt deine Antwort.
+
+standing/settings_not_listed
+  $device=android_phone, $home=[unnamed] → Mit diesem Telefon kannst du auf dem Computer nicht genehmigen
+  $device=android_phone, $home=studio → Mit diesem Telefon kannst du auf studio nicht genehmigen
+  $device=computer, $home=[unnamed] → Mit diesem Computer kannst du auf dem Computer nicht genehmigen
+  $device=computer, $home=studio → Mit diesem Computer kannst du auf studio nicht genehmigen
+  $device=ipad, $home=[unnamed] → Mit diesem iPad kannst du auf dem Computer nicht genehmigen
+  $device=ipad, $home=studio → Mit diesem iPad kannst du auf studio nicht genehmigen
+  $device=iphone, $home=[unnamed] → Mit diesem iPhone kannst du auf dem Computer nicht genehmigen
+  $device=iphone, $home=studio → Mit diesem iPhone kannst du auf studio nicht genehmigen
+
+standing/settings_not_listed_there
+  $device=android_phone, $home=[unnamed] → Der Computer nimmt keine Antworten von diesem Telefon an. Genehmige diese Änderung direkt auf dem Computer oder nimm sie dort zurück.
+  $device=android_phone, $home=studio → studio nimmt keine Antworten von diesem Telefon an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+  $device=computer, $home=[unnamed] → Der Computer nimmt keine Antworten von diesem Computer an. Genehmige diese Änderung direkt auf dem Computer oder nimm sie dort zurück.
+  $device=computer, $home=studio → studio nimmt keine Antworten von diesem Computer an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+  $device=ipad, $home=[unnamed] → Der Computer nimmt keine Antworten von diesem iPad an. Genehmige diese Änderung direkt auf dem Computer oder nimm sie dort zurück.
+  $device=ipad, $home=studio → studio nimmt keine Antworten von diesem iPad an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+  $device=iphone, $home=[unnamed] → Der Computer nimmt keine Antworten von diesem iPhone an. Genehmige diese Änderung direkt auf dem Computer oder nimm sie dort zurück.
+  $device=iphone, $home=studio → studio nimmt keine Antworten von diesem iPhone an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+
+standing/settings_open_computer
+  $device=android_phone, $home=[unnamed] → Dieses Telefon auf dem Computer
+  $device=android_phone, $home=studio → Dieses Telefon auf studio
+  $device=computer, $home=[unnamed] → Dieser Computer auf dem Computer
+  $device=computer, $home=studio → Dieser Computer auf studio
+  $device=ipad, $home=[unnamed] → Dieses iPad auf dem Computer
+  $device=ipad, $home=studio → Dieses iPad auf studio
+  $device=iphone, $home=[unnamed] → Dieses iPhone auf dem Computer
+  $device=iphone, $home=studio → Dieses iPhone auf studio
+
+standing/verify_there
+  $home=[unnamed] → Bestätige das auf dem Computer
+  $home=studio → Bestätige das auf studio
+
+standing/verify_waits
+  $device=android_phone, $home=[unnamed] → Der Computer hat Genehmigungen von diesem Telefon noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=android_phone, $home=studio → studio hat Genehmigungen von diesem Telefon noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=computer, $home=[unnamed] → Der Computer hat Genehmigungen von diesem Computer noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=computer, $home=studio → studio hat Genehmigungen von diesem Computer noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=ipad, $home=[unnamed] → Der Computer hat Genehmigungen von diesem iPad noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=ipad, $home=studio → studio hat Genehmigungen von diesem iPad noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=iphone, $home=[unnamed] → Der Computer hat Genehmigungen von diesem iPhone noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+  $device=iphone, $home=studio → studio hat Genehmigungen von diesem iPhone noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+
+standing/verify_not_listed
+  $device=android_phone, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem Telefon an. Deshalb gilt ein Ja von hier nicht.
+  $device=android_phone, $home=studio → studio nimmt keine Genehmigungen von diesem Telefon an. Deshalb gilt ein Ja von hier nicht.
+  $device=computer, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem Computer an. Deshalb gilt ein Ja von hier nicht.
+  $device=computer, $home=studio → studio nimmt keine Genehmigungen von diesem Computer an. Deshalb gilt ein Ja von hier nicht.
+  $device=ipad, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem iPad an. Deshalb gilt ein Ja von hier nicht.
+  $device=ipad, $home=studio → studio nimmt keine Genehmigungen von diesem iPad an. Deshalb gilt ein Ja von hier nicht.
+  $device=iphone, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem iPhone an. Deshalb gilt ein Ja von hier nicht.
+  $device=iphone, $home=studio → studio nimmt keine Genehmigungen von diesem iPhone an. Deshalb gilt ein Ja von hier nicht.
+
+standing/computer_not_listed
+  $device=android_phone, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem Telefon an
+  $device=android_phone, $home=studio → studio nimmt keine Genehmigungen von diesem Telefon an
+  $device=computer, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem Computer an
+  $device=computer, $home=studio → studio nimmt keine Genehmigungen von diesem Computer an
+  $device=ipad, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem iPad an
+  $device=ipad, $home=studio → studio nimmt keine Genehmigungen von diesem iPad an
+  $device=iphone, $home=[unnamed] → Der Computer nimmt keine Genehmigungen von diesem iPhone an
+  $device=iphone, $home=studio → studio nimmt keine Genehmigungen von diesem iPhone an
+
+standing/computer_not_listed_then
+  $device=android_phone, $home=[unnamed] → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf dem Computer. Wenn du erneut fragst, stellt der Computer die Frage noch einmal, sobald dieses Telefon das nächste Mal etwas genehmigt hat.
+  $device=android_phone, $home=studio → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf studio. Wenn du erneut fragst, stellt studio die Frage noch einmal, sobald dieses Telefon das nächste Mal etwas genehmigt hat.
+  $device=computer, $home=[unnamed] → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf dem Computer. Wenn du erneut fragst, stellt der Computer die Frage noch einmal, sobald dieser Computer das nächste Mal etwas genehmigt hat.
+  $device=computer, $home=studio → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf studio. Wenn du erneut fragst, stellt studio die Frage noch einmal, sobald dieser Computer das nächste Mal etwas genehmigt hat.
+  $device=ipad, $home=[unnamed] → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf dem Computer. Wenn du erneut fragst, stellt der Computer die Frage noch einmal, sobald dieses iPad das nächste Mal etwas genehmigt hat.
+  $device=ipad, $home=studio → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf studio. Wenn du erneut fragst, stellt studio die Frage noch einmal, sobald dieses iPad das nächste Mal etwas genehmigt hat.
+  $device=iphone, $home=[unnamed] → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf dem Computer. Wenn du erneut fragst, stellt der Computer die Frage noch einmal, sobald dieses iPhone das nächste Mal etwas genehmigt hat.
+  $device=iphone, $home=studio → Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf studio. Wenn du erneut fragst, stellt studio die Frage noch einmal, sobald dieses iPhone das nächste Mal etwas genehmigt hat.
+
+standing/ask_again
+  Erneut fragen
+
+standing/ask_again_refused
+  $home=[unnamed] → Das hat nicht geklappt. Auf dem Computer hat sich nichts geändert.
+  $home=studio → Das hat nicht geklappt. Auf studio hat sich nichts geändert.
+
+standing/ask_again_unknown
+  Ob es geklappt hat, ist nicht bekannt.
 
 Terms not reached by a message
   -check-method[then_verify] → der Prüfung des Systems

@@ -1,0 +1,28 @@
+=== cards.json/desktop-with/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change inventory.txt
+Folder: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in ~/Work/…/week-two-inventory-archive
+Option: Always allow changes to everything in ~/Work/orchard/plans/2027/may
+Option: Always allow changes to everything in ~/Work/orchard/plans/2027
+Option: Always allow changes to everything in ~/Work/orchard/plans
+Option: Always allow changes to everything in ~/Work/orchard
+Option: Always allow changes to everything in ~/Work
+Option: Don't allow
+
+=== cards.json/desktop-without/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change inventory.txt
+Folder: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in ~/Work/orchard
+Option: Don't allow

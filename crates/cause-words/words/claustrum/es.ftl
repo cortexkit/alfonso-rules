@@ -6,6 +6,12 @@ account_device_requested = Un dispositivo nuevo quiere unirse a tu cuenta.
     .help = Si no lo reconoces, detén la solicitud.
 account_link_requested = Alguien ha pedido vincular otra cuenta a la tuya.
     .help = Si no fuiste tú, detén la solicitud.
+account_password_missing = { $computer ->
+        [here] Tu cuenta de usuario en este equipo no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+        [unnamed] Tu cuenta de usuario en ese equipo no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+       *[other] Tu cuenta de usuario en { $computer } no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+    }
+    .help = Ponle una contraseña y vuelve a intentarlo.
 account_removal_requested = Alguien ha pedido quitar un dispositivo de tu cuenta.
     .help = Si no fuiste tú, detén la solicitud.
 approval_declined = Rechazaste la solicitud de confirmación.
@@ -39,6 +45,16 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } no puede abrir la bóveda y no hay clave de recuperación.
     }
     .help = Sin la clave original, no se puede abrir lo que hay guardado en ella.
+key_name_not_current = El registro que ayuda a la bóveda a volver a encontrar su propia clave no está al día.
+    .help = Reinicia «{ -credential-vault }». Si sigue así, reinicia el equipo.
+key_name_unreadable = La bóveda no puede comprobar el registro que la ayuda a volver a encontrar su propia clave.
+    .help = No elimines el registro. Deja que CortexKit se revise a sí mismo para saber qué hacer.
+key_source_not_this_computer = { $computer ->
+        [here] El registro que indica dónde se guarda la clave de la bóveda no pertenece a este equipo.
+        [unnamed] El registro que indica dónde se guarda la clave de la bóveda no pertenece a ese equipo.
+       *[other] El registro que indica dónde se guarda la clave de la bóveda no pertenece a { $computer }.
+    }
+    .help = No elimines el registro. Mira el estado de la clave de la bóveda para ver el siguiente paso.
 key_source_unreadable = La bóveda no puede leer el registro que indica dónde se guarda su clave.
     .help = Envía un informe de diagnóstico para que se pueda reparar ese registro.
 key_store_unavailable = { $computer ->
@@ -63,12 +79,24 @@ recovery_input_invalid = La bóveda no pudo abrir los datos de recuperación.
     .help = Revisa tus palabras de recuperación, la contraseña del archivo o la llave de acceso. También es posible que el archivo haya cambiado.
 recovery_key_absent = Esta bóveda no tiene clave de recuperación.
     .help = Crea una antes de que necesites restaurar la bóveda.
+recovery_key_changed = { $computer ->
+        [here] La clave de recuperación de este equipo cambió mientras la solicitud estaba abierta.
+        [unnamed] La clave de recuperación de ese equipo cambió mientras la solicitud estaba abierta.
+       *[other] La clave de recuperación de { $computer } cambió mientras la solicitud estaba abierta.
+    }
+    .help = Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
 recovery_key_elsewhere = Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
     .help = { $computer ->
         [here] Usa aquí la misma clave de recuperación.
         [unnamed] Usa la misma clave de recuperación para esta bóveda.
        *[other] Usa en { $computer } la misma clave de recuperación.
     }
+recovery_key_exists = { $computer ->
+        [here] Este equipo ya tiene otra clave de recuperación.
+        [unnamed] Ese equipo ya tiene otra clave de recuperación.
+       *[other] { $computer } ya tiene otra clave de recuperación.
+    }
+    .help = Reemplázala solo si de verdad quieres hacerlo. Es posible que tus copias de seguridad en la nube aún la necesiten.
 recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que tiene guardada.
     .help = Comprueba la clave de recuperación antes de confiar en ella.
 recovery_key_wrong = Esta clave de recuperación no abre la copia de seguridad.
@@ -158,6 +186,54 @@ sync_update_needed = Esta bóveda no puede leer un cambio hecho en otro equipo.
         [unnamed] Actualiza CortexKit en el equipo donde está esta bóveda.
        *[other] Actualiza CortexKit en { $computer }.
     }
+transfer_approval_invalid = La bóveda del otro equipo no pudo verificar la aprobación.
+    .help = Comprueba que el dispositivo con el que apruebas siga conectado allí y vuelve a intentarlo.
+transfer_approvals_unavailable = La bóveda del otro equipo no pudo comprobar si puede pedir una aprobación allí.
+    .help = Revisa Alfonso en ese equipo y vuelve a intentarlo.
+transfer_binding_changed = Ya no se pudo verificar la conexión con el otro equipo.
+    .help = Revisa el otro equipo en «{ -connected-devices }» antes de volver a intentarlo.
+transfer_capacity = La bóveda del otro equipo no puede recibir más solicitudes en este momento.
+    .help = Vuelve a intentarlo cuando terminen las que tiene abiertas.
+transfer_clock = Es posible que los relojes de los dos equipos no marquen la misma hora.
+    .help = Comprueba la fecha y la hora en los dos equipos y vuelve a intentarlo.
+transfer_computer_removed = { $computer ->
+        [here] Se ha quitado este equipo de tu cuenta.
+        [unnamed] Se ha quitado ese equipo de tu cuenta.
+       *[other] Se ha quitado el equipo { $computer } de tu cuenta.
+    }
+    .help = { $computer ->
+        [here] Vuelve a iniciar sesión en tu cuenta desde este equipo y después inténtalo de nuevo.
+        [unnamed] Vuelve a iniciar sesión en tu cuenta desde ese equipo y después inténtalo de nuevo.
+       *[other] Vuelve a iniciar sesión en tu cuenta desde ese equipo y después inténtalo de nuevo.
+    }
+transfer_expired = Se acabó el tiempo para aprobar la solicitud.
+    .help = Vuelve a pedir la clave de recuperación si aún la necesitas.
+transfer_key_unavailable = El otro equipo no puede compartir la clave de recuperación solicitada.
+    .help = Comprueba la clave de recuperación de ese equipo antes de volver a intentarlo.
+transfer_name_unusable = La bóveda no pudo usar los nombres de los equipos que envió el otro equipo.
+    .help = Revisa los nombres en «{ -connected-devices }» y vuelve a intentarlo.
+transfer_no_reader = En este momento, nadie puede aprobar esto en el otro equipo.
+    .help = Abre Alfonso allí y actualízalo si puedes. Después, vuelve a intentarlo.
+transfer_process_changed = La bóveda del otro equipo se reinició durante la solicitud.
+    .help = Vuelve a intentarlo cuando esté en marcha.
+transfer_receiver_busy = { $computer ->
+        [here] El otro equipo ya tiene abierta una solicitud de este equipo.
+        [unnamed] El otro equipo ya tiene abierta una solicitud del mismo equipo.
+       *[other] El otro equipo ya tiene abierta una solicitud de { $computer }.
+    }
+    .help = Vuelve a intentarlo cuando esa solicitud se cierre o recházala allí.
+transfer_reply_invalid = La bóveda no pudo verificar la respuesta del otro equipo.
+    .help = Comprueba que Alfonso esté al día en los dos equipos y vuelve a intentarlo.
+transfer_request_conflict = La bóveda del otro equipo tiene información diferente sobre esta solicitud.
+    .help = Mira el estado de la bóveda antes de volver a intentarlo.
+transfer_request_unknown = La bóveda del otro equipo no encontró la solicitud.
+    .help = Mira el estado de la bóveda antes de volver a intentarlo.
+transfer_sender_changed = La información sobre el otro equipo cambió durante la solicitud.
+    .help = Revisa el otro equipo en «{ -connected-devices }» antes de volver a intentarlo.
+transfer_sender_unavailable = La bóveda del otro equipo no respondió.
+    .help = Asegúrate de que ese equipo esté en línea y su bóveda esté abierta. Después, vuelve a intentarlo.
+transfer_version = La «{ -credential-vault }» del otro equipo no admite esta solicitud.
+    .help = Actualízala en ese equipo.
 vault_folder_moved = La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
     .help = Devuelve la carpeta a su ubicación original. Un acceso directo no sirve.
 vault_folder_moved_recoverable = La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
@@ -172,5 +248,7 @@ vault_locked = La bóveda está bloqueada.
     }
 vault_stalled = «{ -credential-vault }» ha dejado de comprobar su propio estado.
     .help = Reinicia «{ -credential-vault }».
+vault_update_needed = La «{ -credential-vault }» del otro equipo no admite esta solicitud.
+    .help = Actualízala en ese equipo.
 writer_changed = Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.
     .help = Reinicia «{ -credential-vault }».

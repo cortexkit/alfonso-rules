@@ -63,7 +63,7 @@ example.test/org/repo
 
 alice@example.test
 
-    同意后允许的操作 | 登录后，Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
+    同意后允许的操作 | 登录后，这个 Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
     命令 | ssh alice@example.test
     文件夹 | /work/project
 
@@ -77,7 +77,7 @@ alice@example.test
 
 要输入 SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码并登录 alice@example.test 吗？
 
-“智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
+“智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，这个 Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
 
 alice@example.test
 
@@ -263,6 +263,68 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
 
 
 
+=== invented-program-with-always-0.81
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+只有这个程序在沙盒之外运行。命令的其余部分仍在沙盒之内。“terraform”可以更改你的用户账户能更改的一切。“terraform”会运行这个项目中的文件。如果选择“始终允许”，Fonso 就可以借此在沙盒之外执行任意代码。“terraform”在你允许它之后发生了变化。
+
+
+[ 运行一次 ]
+[ 始终允许这些程序用于此项目 ]
+[ 不运行 ]
+
+
+=== invented-program-asked-once-0.82
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+只有这个程序在沙盒之外运行。命令的其余部分仍在沙盒之内。“docker”可以向命令开放这台电脑上的任何文件夹。“docker”会运行这个项目中的文件。
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== invented-administrator-command
+
+要在 studio 上以管理员身份运行一条命令吗？
+
+这条命令将获得对整台电脑的完全访问权限。
+
+studio
+
+    命令 | sudo apt update
+    文件夹 | /example/orchard
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== invented-administrator-command-on-a-mac
+
+要在 studio 上以管理员身份运行一条命令吗？
+
+这条命令将获得对整台电脑的完全访问权限。你同意后，Mac 会在它自己的屏幕上要求你提供指纹或密码。
+
+studio
+
+    命令 | sudo softwareupdate --install --all
+    文件夹 | /example/orchard
+    Fonso 的说明 | Install the updates of the system.
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
 === asked-each-time
 
 要在沙盒之外运行一条命令吗？
@@ -272,6 +334,21 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
 Shell 命令
 
 每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。
+
+
+[ 运行一次 ]
+[ 不运行 ]
+
+
+=== one-program-asked-each-time
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+只有这个程序在沙盒之外运行。命令的其余部分仍在沙盒之内。每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。
 
 
 [ 运行一次 ]

@@ -705,7 +705,7 @@ pub struct Page {
     pub holders: Vec<HolderRow>,
     /// Whether the page may say that nothing is allowed without asking. Only when every computer has answered completely.
     pub nothing: bool,
-    /// The oldest moment at which one of the answering computers was read. The others have a [`Note`].
+    /// The oldest reading on the steady clock of the computers that answer in this run. The others have a [`Note`].
     pub checked_at: Option<Millis>,
     /// What isn't known.
     pub notes: Arc<[Note]>,
@@ -736,7 +736,8 @@ pub struct HolderPage {
     /// The broad ones first, then by name. Those with a [`parent`](Row::parent) stand directly below it, in the same order among
     /// themselves.
     pub rows: Vec<Row>,
-    /// As in [`Page::checked_at`].
+    /// The oldest known reading in Unix milliseconds from the computers that answer, including readings restored from
+    /// disk. Its presence says whether any of them has a list, even if it gives this holder nothing.
     pub checked_at: Option<Millis>,
     /// As in [`Page::notes`]. What isn't known may belong to this holder, too.
     pub notes: Arc<[Note]>,

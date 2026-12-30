@@ -105,13 +105,13 @@
           "type": "name"
         },
         {
-          "name": "other",
-          "type": "name"
-        },
-        {
           "name": "fonso",
           "type": "thing",
           "of": "fonso"
+        },
+        {
+          "name": "other",
+          "type": "name"
         }
       ]
     },
@@ -535,6 +535,10 @@
       "about": "Reading this part of these repositories keeps failing. Check the GitHub key's permissions if the problem persists.",
       "values": [
         {
+          "name": "repositories",
+          "type": "names"
+        },
+        {
           "name": "subject",
           "type": "choice",
           "options": [
@@ -544,10 +548,6 @@
             "releases",
             "something"
           ]
-        },
-        {
-          "name": "repositories",
-          "type": "names"
         }
       ]
     },
@@ -619,14 +619,6 @@
       "about": "A service changed tools Service Connections needs. Update Service Connections to use them again.",
       "values": [
         {
-          "name": "service",
-          "type": "name"
-        },
-        {
-          "name": "tools",
-          "type": "names"
-        },
-        {
           "name": "affects",
           "type": "choice",
           "options": [
@@ -634,6 +626,14 @@
             "code_search",
             "web_search"
           ]
+        },
+        {
+          "name": "service",
+          "type": "name"
+        },
+        {
+          "name": "tools",
+          "type": "names"
         }
       ]
     },
@@ -643,14 +643,6 @@
       "about": "A service stopped listing tools Service Connections needs.",
       "values": [
         {
-          "name": "service",
-          "type": "name"
-        },
-        {
-          "name": "tools",
-          "type": "names"
-        },
-        {
           "name": "affects",
           "type": "choice",
           "options": [
@@ -658,6 +650,14 @@
             "code_search",
             "web_search"
           ]
+        },
+        {
+          "name": "service",
+          "type": "name"
+        },
+        {
+          "name": "tools",
+          "type": "names"
         }
       ]
     },
@@ -809,12 +809,12 @@
       "about": "CortexKit's GitHub app is watching repositories without a key.",
       "values": [
         {
-          "name": "watched",
+          "name": "repositories",
           "type": "count",
           "optional": true
         },
         {
-          "name": "repositories",
+          "name": "watched",
           "type": "count",
           "optional": true
         }
@@ -840,13 +840,13 @@
       "about": "Name the tool and plugin when the Fonso's name isn't known.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -881,13 +881,13 @@
       "about": "Ask to run a tool once and send what the card shows.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -897,13 +897,13 @@
       "about": "Ask to run a tool once when not all arguments fit.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -929,13 +929,13 @@
       "about": "Let the named Fonso email this address without asking.",
       "values": [
         {
+          "name": "address",
+          "type": "name"
+        },
+        {
           "name": "fonso",
           "type": "thing",
           "of": "fonso"
-        },
-        {
-          "name": "address",
-          "type": "name"
         },
         {
           "name": "where",
@@ -1009,6 +1009,385 @@
         {
           "name": "count",
           "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "ask_accept_program",
+      "as": "system_reason",
+      "about": "Accept the reviewed version of a changed local program no Fonso uses.",
+      "values": [
+        {
+          "name": "command",
+          "type": "name"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_accept_program_and_tools",
+      "as": "system_reason",
+      "about": "Accept a changed program as part of approving its held tools.",
+      "values": [
+        {
+          "name": "command",
+          "type": "name"
+        },
+        {
+          "name": "count",
+          "type": "count"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_accept_program_for",
+      "as": "system_reason",
+      "about": "Accept the reviewed version of a changed local program for its current Fonsos.",
+      "values": [
+        {
+          "name": "command",
+          "type": "name"
+        },
+        {
+          "name": "fonsos",
+          "type": "names"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_add_server",
+      "as": "system_reason",
+      "about": "Add an MCP server without giving a Fonso access yet.",
+      "values": [
+        {
+          "name": "place",
+          "type": "name"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_add_server_for",
+      "as": "system_reason",
+      "about": "Add an MCP server and give the listed Fonsos access.",
+      "values": [
+        {
+          "name": "fonsos",
+          "type": "names"
+        },
+        {
+          "name": "place",
+          "type": "name"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_approve_tools",
+      "as": "system_reason",
+      "about": "Approve the named tools that were held for review.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "name"
+        },
+        {
+          "name": "tools",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_all_read",
+      "as": "system_reason",
+      "about": "Let every Fonso using the plugin read unasked; tools that change data still ask by default.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_all_use_tool",
+      "as": "system_reason",
+      "about": "Always allow a named tool for every Fonso that uses the plugin.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_email",
+      "as": "system_reason",
+      "about": "Always allow one Fonso to send mail to an address using a named plugin.",
+      "values": [
+        {
+          "name": "address",
+          "type": "name"
+        },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_use_plugin",
+      "as": "system_reason",
+      "about": "Give one Fonso access to an installed plugin.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_use_program",
+      "as": "system_reason",
+      "about": "Give the listed Fonsos access to the named local program.",
+      "values": [
+        {
+          "name": "command",
+          "type": "name"
+        },
+        {
+          "name": "fonsos",
+          "type": "names"
+        },
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_let_use_tool",
+      "as": "system_reason",
+      "about": "Always allow one Fonso to use a named tool.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_lift_deny",
+      "as": "system_reason",
+      "about": "Lift the denial that prevents one Fonso from using a tool, without promising approval-free use.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_lift_deny_email",
+      "as": "system_reason",
+      "about": "Lift the denial that prevents a Fonso from emailing an address.",
+      "values": [
+        {
+          "name": "address",
+          "type": "name"
+        },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "ask_mark_read",
+      "as": "system_reason",
+      "about": "Classify an enabled tool as read-only, which does not ask by default.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_remove_server",
+      "as": "system_reason",
+      "about": "Remove an added MCP server and the permissions attached to it.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_remove_unreadable",
+      "as": "system_reason",
+      "about": "Remove a permission whose effect could not be read."
+    },
+    {
+      "code": "ask_stop_plugin",
+      "as": "system_reason",
+      "about": "Take away one Fonso's access to an installed plugin.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        }
+      ]
+    },
+    {
+      "code": "ask_take_back_email",
+      "as": "system_reason",
+      "about": "Remove a standing allow for one Fonso to send email to one address.",
+      "values": [
+        {
+          "name": "address",
+          "type": "name"
+        },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "ask_take_back_tool",
+      "as": "system_reason",
+      "about": "Remove a standing allow for one Fonso and one tool.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_turn_on_and_mark_read",
+      "as": "system_reason",
+      "about": "Enable a tool and classify it as read-only in the same change.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_turn_on_tool",
+      "as": "system_reason",
+      "about": "Enable a tool that was turned off.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_unblock_tool",
+      "as": "system_reason",
+      "about": "Change a named tool's policy from block to ask first.",
+      "values": [
+        {
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -1528,13 +1907,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1547,9 +1922,13 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1559,8 +1938,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1573,9 +1953,8 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
         }
       ]
     },
@@ -1585,8 +1964,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1599,9 +1979,8 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
         }
       ]
     },
@@ -1611,9 +1990,9 @@
       "about": "The line below a mail permission. The address, domain, or any recipient is the destination.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "from",
@@ -1629,9 +2008,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1641,13 +2020,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1660,9 +2035,13 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1672,8 +2051,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1686,9 +2066,8 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
         }
       ]
     },
@@ -1698,8 +2077,9 @@
       "about": "The line below an action with wording from its reviewed plugin manifest.",
       "values": [
         {
-          "name": "what",
-          "type": "name"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "place",
@@ -1712,9 +2092,8 @@
           "optional": true
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "what",
+          "type": "name"
         }
       ]
     },
@@ -1724,9 +2103,9 @@
       "about": "The line below a mail permission. The address, domain, or any recipient is the destination.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
+          "name": "address",
+          "type": "name",
+          "optional": true
         },
         {
           "name": "from",
@@ -1742,9 +2121,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name",
-          "optional": true
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1754,14 +2133,14 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1783,14 +2162,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -1802,8 +2175,14 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1813,9 +2192,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -1827,8 +2205,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
         }
       ]
     },
@@ -1838,9 +2217,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -1852,8 +2230,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
         }
       ]
     },
@@ -1875,18 +2254,18 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
+          "name": "plugin",
           "type": "thing",
-          "of": "fonso"
+          "of": "plugin"
         },
         {
           "name": "tool",
           "type": "name"
         },
         {
-          "name": "plugin",
+          "name": "who",
           "type": "thing",
-          "of": "plugin"
+          "of": "fonso"
         }
       ]
     },
@@ -1896,13 +2275,13 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -1912,18 +2291,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -1935,8 +2304,18 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -1946,13 +2325,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -1964,7 +2338,12 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
         }
       ]
@@ -1975,13 +2354,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -1993,7 +2367,12 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
         }
       ]
@@ -2004,13 +2383,13 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -2020,14 +2399,14 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -2049,14 +2428,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -2068,8 +2441,14 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -2079,9 +2458,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -2093,8 +2471,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
         }
       ]
     },
@@ -2104,9 +2483,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
+          "name": "address",
+          "type": "name"
         },
         {
           "name": "place",
@@ -2118,8 +2496,9 @@
           ]
         },
         {
-          "name": "address",
-          "type": "name"
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
         }
       ]
     },
@@ -2141,18 +2520,18 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
+          "name": "plugin",
           "type": "thing",
-          "of": "fonso"
+          "of": "plugin"
         },
         {
           "name": "tool",
           "type": "name"
         },
         {
-          "name": "plugin",
+          "name": "who",
           "type": "thing",
-          "of": "plugin"
+          "of": "fonso"
         }
       ]
     },
@@ -2162,13 +2541,13 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -2178,18 +2557,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "who",
-          "type": "thing",
-          "of": "fonso"
-        },
-        {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -2201,8 +2570,18 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
+        },
+        {
+          "name": "who",
+          "type": "thing",
+          "of": "fonso"
         }
       ]
     },
@@ -2212,13 +2591,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -2230,7 +2604,12 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
         }
       ]
@@ -2241,13 +2620,8 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
+          "name": "address",
           "type": "name"
-        },
-        {
-          "name": "plugin",
-          "type": "thing",
-          "of": "plugin"
         },
         {
           "name": "place",
@@ -2259,7 +2633,12 @@
           ]
         },
         {
-          "name": "address",
+          "name": "plugin",
+          "type": "thing",
+          "of": "plugin"
+        },
+        {
+          "name": "tool",
           "type": "name"
         }
       ]
@@ -2270,13 +2649,13 @@
       "about": "The line below a tool on the Permissions page.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -2555,12 +2934,12 @@
       "about": "List the access a sign-in didn't grant, by name.",
       "values": [
         {
-          "name": "service",
-          "type": "name"
-        },
-        {
           "name": "missing",
           "type": "names"
+        },
+        {
+          "name": "service",
+          "type": "name"
         }
       ]
     },
@@ -2570,8 +2949,12 @@
       "about": "List the permissions still ungranted at Google or Slack.",
       "values": [
         {
-          "name": "service",
-          "type": "name"
+          "name": "how",
+          "type": "choice",
+          "options": [
+            "tick",
+            "allow"
+          ]
         },
         {
           "name": "permissions",
@@ -2643,12 +3026,8 @@
           ]
         },
         {
-          "name": "how",
-          "type": "choice",
-          "options": [
-            "tick",
-            "allow"
-          ]
+          "name": "service",
+          "type": "name"
         }
       ]
     },
@@ -2707,12 +3086,12 @@
       "about": "Explain how to grant the missing permissions on the service's sign-in page.",
       "values": [
         {
-          "name": "service",
-          "type": "name"
-        },
-        {
           "name": "count",
           "type": "count"
+        },
+        {
+          "name": "service",
+          "type": "name"
         }
       ]
     },
@@ -2722,13 +3101,13 @@
       "about": "Heading above the arguments for a tool listed by its server.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -2738,13 +3117,13 @@
       "about": "The tool and the plugin it runs on.",
       "values": [
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },
@@ -2802,13 +3181,13 @@
           "of": "fonso"
         },
         {
-          "name": "tool",
-          "type": "name"
-        },
-        {
           "name": "plugin",
           "type": "thing",
           "of": "plugin"
+        },
+        {
+          "name": "tool",
+          "type": "name"
         }
       ]
     },

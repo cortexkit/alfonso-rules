@@ -1,5 +1,7 @@
 //! What stays for the next start.
 
+use phone_merge::Now;
+
 use crate::support::*;
 
 fn started(kept: &[u8]) -> Permissions {
@@ -40,7 +42,16 @@ fn the_last_list_is_there_at_once_and_asks_only_for_what_has_changed() {
     ];
     let mut all = one_with(&rows);
     let off = json!({"module": "vault", "status": "ok", "grants": [rows[0], rows[1], rows[2], rows[4], rows[5]], "incomplete": true});
-    hears(&mut all, 0, &answer("v2", &[off]), NOW + HOUR);
+    let ask = all.ask(&key(0)).unwrap();
+    all.heard_at(
+        ask.id,
+        Came::Answer(&answer("v2", &[off])),
+        Now {
+            steady: 2 * HOUR,
+            real: NOW + HOUR,
+        },
+    );
+    assert_eq!(all.page().checked_at, Some(2 * HOUR));
     let before = all_rows(&all);
     assert!(before.iter().any(|row| row.places[0].stopped_by.is_some()));
     assert_eq!(before.len(), 9, "some of them from the answer before");
@@ -50,7 +61,14 @@ fn the_last_list_is_there_at_once_and_asks_only_for_what_has_changed() {
     let page = later.page();
     assert!(matches!(page.notes[0], Note::NotYetRead { since: Some(at), .. } if at == NOW + HOUR));
     assert_eq!(page.notes[1..], all.page().notes[..]);
-    assert_eq!(page.checked_at, Some(NOW + HOUR));
+    assert_eq!(
+        page.checked_at, None,
+        "no age for a reading from the previous run"
+    );
+    assert_eq!(
+        later.holder(&HolderKey::Yours, NOW + HOUR).checked_at,
+        Some(NOW + HOUR)
+    );
     assert_eq!(later.search("someone", NOW).len(), 1);
     assert!(
         later
@@ -59,7 +77,16 @@ fn the_last_list_is_there_at_once_and_asks_only_for_what_has_changed() {
             .params
             .contains(r#""since_version":"v2""#)
     );
-    hears(&mut later, 0, &unchanged("v2"), NOW + 2 * HOUR);
+    let ask = later.ask(&key(0)).unwrap();
+    later.heard_at(
+        ask.id,
+        Came::Answer(&unchanged("v2")),
+        Now {
+            steady: MINUTE,
+            real: NOW + 2 * HOUR,
+        },
+    );
+    assert_eq!(later.page().checked_at, Some(MINUTE));
     assert_eq!(later.page().notes, all.page().notes);
 }
 

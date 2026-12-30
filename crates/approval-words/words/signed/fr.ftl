@@ -300,12 +300,12 @@ undo_no = { $fonso ->
    *[other] Selon { $fonso }, cette action est irréversible
 }
 undo_unknown = { $fonso ->
-    [unnamed] Le Fonso ne sait pas si cette action peut être annulée
-   *[other] { $fonso } ne sait pas si cette action peut être annulée
+    [unnamed] Le Fonso ne sait pas s’il sera possible de revenir en arrière
+   *[other] { $fonso } ne sait pas s’il sera possible de revenir en arrière
 }
 undo_yes = { $fonso ->
-    [unnamed] Selon le Fonso, cette action peut être annulée
-   *[other] Selon { $fonso }, cette action peut être annulée
+    [unnamed] Selon le Fonso, il sera possible de revenir en arrière
+   *[other] Selon { $fonso }, il sera possible de revenir en arrière
 }
 unnamed_thing = Cet élément n’a pas de nom que { WORDS($device, -this-device) } puisse vérifier.
 wants_login = Se connecter à { $site } avec l’identifiant enregistré « { $login } » ?
@@ -451,8 +451,8 @@ confirm_action = { $action ->
        *[other] Autoriser les deux avec { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
-        [then_verify] Tout autoriser ({ $total }), puis confirmer que c’est vous
-       *[other] Tout autoriser ({ $total }) avec { WORDS($check_by, -check-method) }
+        [then_verify] Autoriser les { $total } demandes, puis confirmer que c’est vous
+       *[other] Autoriser les { $total } demandes avec { WORDS($check_by, -check-method) }
     }
     [allow_once] { $check_by ->
         [then_verify] Autoriser une fois, puis confirmer que c’est vous

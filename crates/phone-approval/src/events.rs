@@ -2,6 +2,7 @@
 
 use std::fmt;
 
+use approval_standing::Standing;
 use phone_signed::Place as Computers;
 use service_answers::Json;
 
@@ -155,6 +156,16 @@ pub enum Event {
         computer: String,
         /// What it knows about the official app.
         proof: AppProof,
+    },
+    /// Whether approvals with this phone's key count on this computer. To be said for what
+    /// [`Approval::needs_standing`](crate::Approval::needs_standing) names, and whenever it changes, also when it isn't known any more. Only
+    /// the page of changed settings shows it, see [`Page::key_note`](crate::Page::key_note). It's kept for every computer, so one word is
+    /// enough until it changes. Without this event every page is as it was before there was one.
+    Standing {
+        /// Identifies the computer, not its display name.
+        computer: String,
+        /// How the key stands there, as [`PhoneKey::view`](approval_standing::PhoneKey::view) says it.
+        standing: Standing,
     },
 
     /// Whether this device may sign for the open card, and with what. To be said for what

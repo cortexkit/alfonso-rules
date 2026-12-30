@@ -14,6 +14,14 @@ account_link_requested
     all: Jemand hat beantragt, ein weiteres Konto mit deinem zu verknüpfen.
         help: Wenn du das nicht warst, stopp die Anfrage.
 
+account_password_missing
+    all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on studio: Dein Benutzerkonto auf studio hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+    on one without a name: Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+        help: Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
+
 account_removal_requested
     all: Jemand hat beantragt, ein Gerät aus deinem Konto zu entfernen.
         help: Wenn du das nicht warst, stopp die Anfrage.
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: Ein Computer kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
         help: Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
 
+key_name_not_current
+    all: Der Eintrag, der dem Tresor hilft, seinen eigenen Schlüssel wiederzufinden, ist nicht auf dem neuesten Stand.
+        help: Starte den „Zugangsdaten-Tresor“ neu. Falls das so bleibt, starte den Computer neu.
+
+key_name_unreadable
+    all: Der Tresor kann den Eintrag nicht prüfen, der ihm hilft, seinen eigenen Schlüssel wiederzufinden.
+        help: Lösch den Eintrag nicht. Lass CortexKit sich selbst prüfen, dann siehst du, was zu tun ist.
+        command: ck doctor
+
+key_source_not_this_computer
+    all: Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu diesem Computer.
+        help: Lösch den Eintrag nicht. Sieh dir den Zustand des Tresorschlüssels an. Dort steht der nächste Schritt.
+        command: ck auth key status
+    on studio: Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu studio.
+        help: Lösch den Eintrag nicht. Sieh dir den Zustand des Tresorschlüssels an. Dort steht der nächste Schritt.
+        command: ck auth key status
+    on one without a name: Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu dem Computer.
+        help: Lösch den Eintrag nicht. Sieh dir den Zustand des Tresorschlüssels an. Dort steht der nächste Schritt.
+        command: ck auth key status
+
 key_source_unreadable
     all: Der Tresor kann nicht lesen, wo sein Schlüssel aufbewahrt wird.
         help: Schick einen Diagnosebericht, damit sich das reparieren lässt.
@@ -123,6 +151,17 @@ recovery_key_absent
         help: Erstell einen, bevor du den Tresor einmal wiederherstellen musst.
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: Der Wiederherstellungsschlüssel auf diesem Computer hat sich geändert, während die Anfrage offen war.
+        help: Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
+        command: ck auth status
+    on studio: Der Wiederherstellungsschlüssel auf studio hat sich geändert, während die Anfrage offen war.
+        help: Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
+        command: ck auth status
+    on one without a name: Der Wiederherstellungsschlüssel auf dem Computer hat sich geändert, während die Anfrage offen war.
+        help: Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
+        command: ck auth status
+
 recovery_key_elsewhere
     all: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende hier denselben Wiederherstellungsschlüssel.
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: Verwende auf studio denselben Wiederherstellungsschlüssel.
     on one without a name: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende für diesen Tresor denselben Wiederherstellungsschlüssel.
+
+recovery_key_exists
+    all: Dieser Computer hat schon einen anderen Wiederherstellungsschlüssel.
+        help: Ersetze ihn nur, wenn du das wirklich willst. Deine Sicherungen in der Cloud brauchen ihn vielleicht noch.
+    on studio: studio hat schon einen anderen Wiederherstellungsschlüssel.
+        help: Ersetze ihn nur, wenn du das wirklich willst. Deine Sicherungen in der Cloud brauchen ihn vielleicht noch.
+    on one without a name: Der Computer hat schon einen anderen Wiederherstellungsschlüssel.
+        help: Ersetze ihn nur, wenn du das wirklich willst. Deine Sicherungen in der Cloud brauchen ihn vielleicht noch.
 
 recovery_key_unreadable
     all: Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
         help: Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
 
+transfer_approval_invalid
+    all: Der Tresor auf dem anderen Computer konnte die Genehmigung nicht überprüfen.
+        help: Prüfe, ob das Gerät, mit dem du genehmigst, dort noch verbunden ist. Versuch es dann noch einmal.
+
+transfer_approvals_unavailable
+    all: Der Tresor auf dem anderen Computer konnte nicht prüfen, ob er dort um eine Genehmigung bitten kann.
+        help: Sieh auf dem anderen Computer in Alfonso nach. Versuch es dann noch einmal.
+
+transfer_binding_changed
+    all: Die Verbindung mit dem anderen Computer ließ sich nicht mehr überprüfen.
+        help: Sieh dir den anderen Computer unter „Verbundene Geräte“ an, bevor du es noch einmal versuchst.
+
+transfer_capacity
+    all: Der Tresor auf dem anderen Computer kann im Moment keine weitere Anfrage annehmen.
+        help: Versuch es noch einmal, wenn seine offenen Anfragen abgeschlossen sind.
+
+transfer_clock
+    all: Die Uhren der beiden Computer zeigen vielleicht nicht dieselbe Zeit.
+        help: Prüfe auf beiden Computern Datum und Uhrzeit. Versuch es dann noch einmal.
+
+transfer_computer_removed
+    all: Dieser Computer wurde aus deinem Konto entfernt.
+        help: Melde den Computer wieder bei deinem Konto an und versuch es dann noch einmal.
+    on studio: studio wurde aus deinem Konto entfernt.
+        help: Melde den Computer wieder bei deinem Konto an und versuch es dann noch einmal.
+    on one without a name: Der Computer wurde aus deinem Konto entfernt.
+        help: Melde den Computer wieder bei deinem Konto an und versuch es dann noch einmal.
+
+transfer_expired
+    all: Die Zeit, um die Anfrage zu genehmigen, ist abgelaufen.
+        help: Frag noch einmal an, wenn du den Wiederherstellungsschlüssel noch brauchst.
+
+transfer_key_unavailable
+    all: Der andere Computer kann den angefragten Wiederherstellungsschlüssel nicht weitergeben.
+        help: Prüfe den Wiederherstellungsschlüssel auf dem anderen Computer, bevor du es noch einmal versuchst.
+
+transfer_name_unusable
+    all: Der Tresor konnte die Computernamen nicht verwenden, die der andere Computer geschickt hat.
+        help: Prüfe die Namen unter „Verbundene Geräte“. Versuch es dann noch einmal.
+
+transfer_no_reader
+    all: Im Moment kann das auf dem anderen Computer niemand genehmigen.
+        help: Öffne dort Alfonso und aktualisiere es, wenn das möglich ist. Versuch es dann noch einmal.
+
+transfer_process_changed
+    all: Der Tresor auf dem anderen Computer ist während der Anfrage neu gestartet.
+        help: Versuch es noch einmal, wenn er läuft.
+
+transfer_receiver_busy
+    all: Auf dem anderen Computer ist schon eine Anfrage von diesem Computer offen.
+        help: Versuch es noch einmal, wenn diese Anfrage abgeschlossen ist, oder lehn sie dort ab.
+    on studio: Auf dem anderen Computer ist schon eine Anfrage von studio offen.
+        help: Versuch es noch einmal, wenn diese Anfrage abgeschlossen ist, oder lehn sie dort ab.
+    on one without a name: Auf dem anderen Computer ist schon eine Anfrage vom selben Computer offen.
+        help: Versuch es noch einmal, wenn diese Anfrage abgeschlossen ist, oder lehn sie dort ab.
+
+transfer_reply_invalid
+    all: Der Tresor konnte die Antwort des anderen Computers nicht überprüfen.
+        help: Prüfe, ob Alfonso auf beiden Computern auf dem neuesten Stand ist. Versuch es dann noch einmal.
+
+transfer_request_conflict
+    all: Der Tresor auf dem anderen Computer hat zu dieser Anfrage andere Angaben.
+        help: Sieh dir den Zustand des Tresors an, bevor du es noch einmal versuchst.
+        command: ck auth status
+
+transfer_request_unknown
+    all: Der Tresor auf dem anderen Computer konnte die Anfrage nicht finden.
+        help: Sieh dir den Zustand des Tresors an, bevor du es noch einmal versuchst.
+        command: ck auth status
+
+transfer_sender_changed
+    all: Die Angaben zum anderen Computer haben sich während der Anfrage geändert.
+        help: Sieh dir den anderen Computer unter „Verbundene Geräte“ an, bevor du es noch einmal versuchst.
+
+transfer_sender_unavailable
+    all: Der Tresor auf dem anderen Computer hat nicht geantwortet.
+        help: Sorg dafür, dass der andere Computer online ist und sein Tresor offen ist. Versuch es dann noch einmal.
+
+transfer_version
+    all: Der „Zugangsdaten-Tresor“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+        help: Aktualisiere ihn dort.
+
 vault_folder_moved
     all: Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
         help: Leg den Ordner wieder an seinen ursprünglichen Ort. Eine Verknüpfung reicht nicht.
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: Der „Zugangsdaten-Tresor“ prüft seinen eigenen Zustand nicht mehr.
         help: Starte den „Zugangsdaten-Tresor“ neu.
+
+vault_update_needed
+    all: Der „Zugangsdaten-Tresor“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+        help: Aktualisiere ihn dort.
 
 writer_changed
     all: Ein anderes Programm hat die Daten des Tresors übernommen. Dieser Tresor speichert keine Änderungen mehr.

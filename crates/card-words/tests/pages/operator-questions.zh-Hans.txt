@@ -1,0 +1,46 @@
+ask_accept_program
+    接受已更改的本地程序“Files”（npx -y @acme/mcp-files /home/example/notes --allow-delete）
+ask_accept_program_and_tools
+    接受已更改的本地程序“Files”（npx -y @acme/mcp-files /home/example/notes --allow-delete），并批准 1 个工具
+ask_accept_program_for
+    为 Ada 接受已更改的本地程序“Files”（npx -y @acme/mcp-files /home/example/notes --allow-delete）
+ask_add_server
+    添加 MCP 服务器“Team docs”（https://Docs.Example.test:443/MCP）。目前还没有 Fonso 可以使用它
+ask_add_server_for
+    为 Ada 和 Bo 添加 MCP 服务器“Team docs”（https://Docs.Example.test:443/MCP）
+ask_approve_tools
+    批准“Demo Service”中的以下工具：remove
+ask_let_all_read
+    允许所有使用 Demo Service 的 Fonso 用它读取数据，不用问你。Fonso 更改前仍会问你
+ask_let_all_use_tool
+    允许所有使用 Test Mail (work) 的 Fonso 运行“Inspect”，无需询问你
+ask_let_email
+    允许 agent-a 用 Test Mail 向 cedar@example.com 发送邮件，无需询问你
+ask_let_use_plugin
+    允许 Ada 使用 Notion workspace
+ask_let_use_program
+    允许 Ada 使用本地程序“Files”（npx -y @acme/mcp-files /home/example/notes）
+ask_let_use_tool
+    允许 agent-a 使用 Test Mail (work) 中的工具“Send mail”，无需询问你
+ask_lift_deny
+    再次允许 agent-alf 使用 Test Mail 中的工具“Draft”。你之前禁止了这样做
+ask_lift_deny_email
+    再次允许 agent-alf 向 cedar@example.test 发送邮件。你之前禁止了这样做
+ask_mark_read
+    将 Demo Service 中的工具“Search”标记为只读。工具不会先问你
+ask_remove_server
+    移除 MCP 服务器“Team docs”及为其授予的所有权限
+ask_remove_unreadable
+    移除一项“服务连接”未能读取的权限
+ask_stop_plugin
+    不再允许 Ada 使用 Notion workspace
+ask_take_back_email
+    撤销 agent-alf 无需询问你即可向 cedar@example.test 发送邮件的权限
+ask_take_back_tool
+    撤销 agent-alf 无需询问你即可使用 Test Mail 中的工具“Draft”的权限
+ask_turn_on_and_mark_read
+    重新启用 Demo Service 中的工具“Search”，并标记为只读
+ask_turn_on_tool
+    重新启用 Demo Service 中的工具“Search”
+ask_unblock_tool
+    不再阻止 Test Mail 中的“Send mail”。工具会先问你，除非你已选“始终允许”

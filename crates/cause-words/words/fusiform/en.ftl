@@ -77,3 +77,6 @@ vault_locked = The { -credential-vault } is locked, so { -model-catalog } can’
         [unnamed] Sign in at that computer or unlock the vault. The models then come back by themselves.
        *[other] Sign in at { $computer } or unlock the vault. The models then come back by themselves.
     }
+# Only at a start: the vault hasn’t answered yet. A module that runs already goes on without it.
+vault_not_answering = { -model-catalog } is waiting for the { -credential-vault }. Until the vault answers, it offers no models.
+    .help = If this lasts, restart the computer.

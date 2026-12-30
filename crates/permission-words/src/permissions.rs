@@ -285,6 +285,7 @@ pub fn went_back(notice: &WentBackNotice, lang: Language) -> (Sentence, Option<S
 }
 
 /// The age on the permissions page and the next minute, hour, or day boundary it uses.
+/// Both moments are of the steady clock, by which [`phone_permissions::Page::checked_at`] counts.
 pub fn checked(at: Millis, now: Millis, lang: Language) -> Timed {
     const MINUTE: Millis = 60_000;
     const HOUR: Millis = 60 * MINUTE;

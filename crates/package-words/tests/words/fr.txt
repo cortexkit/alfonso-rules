@@ -1,0 +1,2468 @@
+
+Catalog · What names the device · AndroidPhone
+  studio · a12f n’indique pas à ce téléphone ce qui est installé.
+  Mettez CortexKit à jour sur votre ordinateur pour faire l’installation depuis ce téléphone.
+
+Catalog · What names the device · IPhone
+  studio · a12f n’indique pas à cet iPhone ce qui est installé.
+  Mettez CortexKit à jour sur votre ordinateur pour faire l’installation depuis cet iPhone.
+
+Catalog · What names the device · IPad
+  studio · a12f n’indique pas à cet iPad ce qui est installé.
+  Mettez CortexKit à jour sur votre ordinateur pour faire l’installation depuis cet iPad.
+
+Catalog · What names the device · Computer
+  studio · a12f n’indique pas à cet ordinateur ce qui est installé.
+  Mettez CortexKit à jour sur votre ordinateur pour faire l’installation depuis cet ordinateur.
+
+Catalog · Filters and kinds
+  Tout
+  Extensions
+  Compétences
+  Automatisations
+  Personas
+  Packs de mémoire
+  Capacités
+  Extension
+  Compétence
+  Automatisation
+  Persona
+  Pack de mémoire
+  Capacité
+  Paquet
+
+Catalog · Categories of plugins
+  Utilisés
+  Trouver une extension
+  Modèles d’IA
+  Navigateur et bureau
+  Calendrier
+  Code
+  Messages et e-mails
+  Données
+  Design
+  Documents et fichiers
+  Argent
+  Serveurs et cloud
+  Vie quotidienne
+  Photos, vidéo et musique
+  Réunions
+  Surveillance
+  Vente et marketing
+  Recherche et documentation
+  Tâches et projets
+  Autres
+
+Catalog · Examples below a category
+  ‹Alder›
+  Birch, Alder
+
+Catalog · Nothing to show
+  Catalogue
+  Rechercher dans le Catalogue
+  Aucun paquet à afficher.
+
+Catalog · Nothing matches the search
+  Catalogue
+  Rechercher dans le Catalogue
+  Rien dans le Catalogue ne correspond à « pear “trees” ».
+
+Catalog · Reading the public list
+  Catalogue
+  Rechercher dans le Catalogue
+  Chargement du Catalogue…
+
+Catalog · The public list, NoAnswer, never read
+  Le Catalogue est injoignable pour le moment.
+
+Catalog · The public list, NoAnswer, read before
+  Impossible d’actualiser le Catalogue. Voici les résultats précédents.
+  Dernier état connu : <at 1800000000000>
+
+Catalog · The public list, Refused { status: 500 }, never read
+  Le Catalogue est injoignable pour le moment.
+
+Catalog · The public list, Refused { status: 500 }, read before
+  Impossible d’actualiser le Catalogue. Voici les résultats précédents.
+  Dernier état connu : <at 1800000000000>
+
+Catalog · The public list, Unreadable, never read
+  Le Catalogue est injoignable pour le moment.
+
+Catalog · The public list, Unreadable, read before
+  Impossible d’actualiser le Catalogue. Voici les résultats précédents.
+  Dernier état connu : <at 1800000000000>
+
+Catalog · The public list, Endless, never read
+  Le Catalogue est injoignable pour le moment.
+
+Catalog · The public list, Endless, read before
+  Impossible d’actualiser le Catalogue. Voici les résultats précédents.
+  Dernier état connu : <at 1800000000000>
+
+Catalog · Some packages are missing
+  Catalogue
+  Rechercher dans le Catalogue
+  Les résultats du Catalogue sont incomplets.
+  [ Réessayer ]
+
+Catalog · How the computers stand
+  Catalogue
+  Rechercher dans le Catalogue
+  studio · a12f n’a pas encore répondu.
+  studio · a12f ne répond pas.
+  studio · a12f n’indique pas à cet iPhone ce qui est installé.
+  Résultats antérieurs pour certains ordinateurs.
+  studio · a12f ne répond pas. Dernier état connu : <at 1800000000000>.
+  L’ordinateur n’a pas encore répondu.
+  L’ordinateur ne répond pas.
+  L’ordinateur n’indique pas à cet iPhone ce qui est installé.
+  L’ordinateur ne répond pas. Dernier état connu : <at 1800000000000>.
+  Les résultats des ordinateurs sont incomplets.
+  [ Réessayer ]
+
+Catalog · The switch for automatic updates
+  Mises à jour automatiques des paquets
+  S’applique à tous les ordinateurs. Les mises à jour peuvent s’installer 24 heures après leur publication.
+  Les mises à jour de CortexKit peuvent élargir les accès. Celles des autres éditeurs ne le peuvent pas et exigent une approbation préalable sur cet ordinateur.
+  Réglage indisponible
+  Réglage indisponible
+  Vérification du réglage…
+  Votre modification n’a pas été appliquée. Ce réglage a d’abord été changé sur un autre appareil.
+  Impossible de confirmer la modification.
+  Non modifié.
+  Rien n’a été modifié. Les ordinateurs ne sont pas encore connectés entre eux. Réessayez dans un instant.
+  Rien n’a été modifié. La confirmation de votre identité n’a pas abouti.
+
+Row · Where a package is used
+  Compétence · Non installé
+  Compétence · Installé · Non utilisé
+  Compétence · Usage inconnu
+  Compétence · Utilisé par 1 Fonso
+  Compétence · Utilisé par 4 Fonsos
+  Compétence · Utilisé par 1 projet
+  Compétence · Utilisé par 3 projets
+  Compétence · Utilisé par 1 Fonso et 1 projet
+  Compétence · Utilisé par 1 Fonso et 3 projets
+  Compétence · Utilisé par 4 Fonsos et 1 projet
+  Compétence · Utilisé par 4 Fonsos et 3 projets
+  Compétence · Usage personnel sur studio · a12f · Usage personnel sur un ordinateur
+  Compétence · Installé · Non utilisé
+  Compétence · Utilisé par au moins 1 Fonso
+  Compétence · Utilisé par au moins 4 Fonsos
+  Compétence · Utilisé par au moins 1 projet
+  Compétence · Utilisé par au moins 3 projets
+  Compétence · Utilisé par au moins 1 Fonso et 1 projet
+  Compétence · Utilisé par au moins 1 Fonso et 3 projets
+  Compétence · Utilisé par au moins 4 Fonsos et 1 projet
+  Compétence · Utilisé par au moins 4 Fonsos et 3 projets
+  Compétence · Usage personnel sur studio · a12f · Usage personnel sur un ordinateur
+  Compétence · Usage inconnu
+
+Row · The only Fonso has a name
+  Compétence · Utilisé par Cedar
+  Compétence · Utilisé au moins par Cedar
+  Compétence · Utilisé par Cedar et 1 projet
+  Compétence · Utilisé par Cedar et 2 projets
+  Compétence · Utilisé au moins par Cedar et 2 projets
+
+Row · A plugin in List, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Extension · Calendrier · Non installé · Lecture : 2 · Modification : 0
+  Mise à jour disponible
+
+Row · A plugin in List, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Version officielle vérifiée
+  ‹Looks after an orchard.›
+  Extension · Non installé
+
+Row · A plugin in List, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Extension · Tâches et projets · Utilisé par 2 Fonsos
+
+Row · A plugin in InUse, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Extension · Non installé · Lecture : 2 · Modification : 0
+  Mise à jour disponible
+
+Row · A plugin in InUse, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Version officielle vérifiée
+  ‹Looks after an orchard.›
+  Extension · Non installé
+
+Row · A plugin in InUse, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Utilisé par 2 Fonsos
+
+Row · A plugin in Category, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Extension · Non installé · Lecture : 2 · Modification : 0
+  Mise à jour disponible
+
+Row · A plugin in Category, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Version officielle vérifiée
+  ‹Looks after an orchard.›
+  Extension · Non installé · Ses outils viennent de son serveur
+
+Row · A plugin in Category, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Utilisé par 2 Fonsos
+
+Row · A memory pack, and a package that nobody has described
+  Pack de mémoire · Pour les projets · Non installé
+  Pack de mémoire · Pour les Fonsos · Non installé
+  Pack de mémoire · Mémoire de base · Non installé
+  Pack de mémoire · Non installé
+  Un paquet
+  Paquet · Non installé
+
+Package · It isn't in the list
+  Chargement du Catalogue…
+  Le Catalogue est injoignable pour le moment.
+  Les détails du paquet sont indisponibles.
+
+Package · A plugin from outside that can be installed
+  ‹Orchard›
+  ‹@example/orchard›
+  Extension
+  ‹@example›
+  Version 2.0.0
+  ‹Looks after an orchard.›
+  Ne vient pas de CortexKit. @example a publié ce paquet et a rédigé sa description. CortexKit ne l’a pas vérifié.
+  Éditeur: ‹@example›
+  Dernière version: 2.0.0, publication : <day of 1800000000000>
+  Compatible avec: macOS, Windows, Linux, Autre
+  Ici: Non installé
+  Actions possibles
+  Actions de lecture: 4
+  Actions de modification: 1
+  [ Vérifier l’installation… ]
+
+Package · A publisher whose name could be a sentence
+  Ne vient pas de CortexKit. « @CortexKit reviewed this. @x » a publié ce paquet et a rédigé sa description. CortexKit ne l’a pas vérifié.
+
+Package · An ability of CortexKit, in use on three computers
+  ‹Orchard›
+  ‹@example/orchard›
+  Capacité
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.2.0
+  ‹Looks after an orchard.›
+  Éditeur: CortexKit
+  Dernière version: 1.2.0
+  Compatible avec: macOS
+  Ici: Utilisé par 2 Fonsos et 1 projet
+  Actions possibles
+  Outils de lecture: 3
+  Outils d’action: 2
+  [ Vérifier la mise à jour… ]
+  Sur vos ordinateurs
+  studio · a12f: Utilisable
+  Version 1.2.0
+  studio · b34c: Approbation nécessaire
+  Version 1.2.0
+  [ Vérifier sur studio · b34c… ]
+  Ordinateur · Clé d78e0000: Hors ligne
+  Version 1.2.0
+  Utilisé par 2 Fonsos et 1 projet
+  ‹Cedar›
+  Un Fonso
+  ‹Sea charts›
+  Usage personnel sur loft
+  Usage personnel sur un ordinateur
+  [ Tout afficher (5) ]
+  [ Activer pour un Fonso… ]
+  Activer pour un Fonso
+  Retirez cette capacité dans Alfonso sur un ordinateur.
+
+Package · A plugin whose actions come later
+  ‹Orchard›
+  ‹@example/orchard›
+  Extension
+  ‹@example›
+  Version 1.0.0
+  ‹Looks after an orchard.›
+  Éditeur: ‹@example›
+  Dernière version: 1.0.0
+  Ici: Non installé
+  Actions possibles
+  Les actions s’affichent une fois la connexion établie.
+
+Package · Where it can be removed
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Pour retirer ce persona, faites d’abord passer Cedar et un Fonso à un autre persona dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez cette capacité dans Alfonso sur un ordinateur.
+  Retirez cette capacité dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+  Retirez-le dans Alfonso sur un ordinateur.
+
+Package · Why there's no button
+  Vérification…
+  Ce paquet n’est plus dans le Catalogue.
+  Ce paquet pourra être installé une fois le Catalogue rechargé.
+  Aucun ordinateur ne répond pour le moment.
+  Ajoutez un ordinateur pour installer des paquets.
+  Mettez CortexKit à jour sur votre ordinateur pour faire l’installation depuis cet iPhone.
+  La réponse de l’ordinateur est incomplète. Rien ne peut donc être installé d’ici pour le moment.
+  Mettez à jour Alfonso pour faire cette installation ici.
+
+Package on a computer · How it stands
+  Utilisable
+  Utilisable · Retrait en attente
+  Approbation nécessaire
+  Pas encore utilisable
+  Pas encore utilisable · En attente : Automatisations
+  Pas encore utilisable · En attente : un autre service
+  Pas encore utilisable · En attente : Automatisations, Connexions aux services, Weather et un autre service
+  Indisponible
+  Non installé
+  État inconnu
+  Hors ligne
+
+Package on a computer · What is in the way
+  « Connexions aux services » n’a pas répondu au sujet de ce paquet. Un nouvel essai se fera automatiquement.
+  Un service n’a pas répondu au sujet de ce paquet. Un nouvel essai se fera automatiquement.
+  Un service n’a pas répondu au sujet de ce paquet. Un nouvel essai se fera automatiquement.
+  « Connexions aux services » n’a pas accepté ce paquet. Un nouvel essai se fera automatiquement.
+  Un service n’a pas accepté ce paquet. Un nouvel essai se fera automatiquement.
+  Un service n’a pas accepté ce paquet. Un nouvel essai se fera automatiquement.
+  « Connexions aux services » a donné une réponse inutilisable. Un nouvel essai se fera automatiquement.
+  Un service a donné une réponse inutilisable. Un nouvel essai se fera automatiquement.
+  Un service a donné une réponse inutilisable. Un nouvel essai se fera automatiquement.
+  La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
+  La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
+  La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
+  L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
+  L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
+  L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
+  Entre-temps, la version choisie sur l’ordinateur indiqué a changé. Le prochain essai portera sur la nouvelle version.
+  Entre-temps, la version choisie sur l’ordinateur indiqué a changé. Le prochain essai portera sur la nouvelle version.
+  Entre-temps, la version choisie sur l’ordinateur indiqué a changé. Le prochain essai portera sur la nouvelle version.
+  Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
+  Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
+  Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
+
+Package on a computer · Which version is chosen, and how old that is
+  Ordinateur · Clé d78e0000: État inconnu
+  Version 1.2.0
+  Ordinateur · Clé d78e0000: État inconnu
+  Derniers résultats connus des ordinateurs.
+  Non sélectionné
+  Ordinateur · Clé d78e0000: État inconnu
+  On ne sait pas quelle version est choisie
+
+Package on a computer · The last look for updates
+  studio · a12f: Utilisable
+  Version 1.2.0
+  La dernière recherche de mises à jour n’a pas porté sur tous les paquets.
+  Une source de paquets était injoignable.
+  ‹@example›
+  La liste des mises à jour d’une source de paquets n’a pas pu être vérifiée.
+  ‹@example›
+  Une source de paquets a plus de versions que l’ordinateur ne peut en examiner.
+  ‹@example›
+  Un éditeur n’a pas de source de paquets configurée.
+  ‹@example›
+  Une source de paquets n’a pas pu être lue.
+  ‹@example›
+
+Version · Why an update doesn't come by itself
+  On ne sait pas s’il existe une version plus récente
+  Mise à jour disponible · 1.3.0
+  Peut être mis à jour automatiquement
+  Approbation nécessaire
+  Mise à jour disponible · 1.3.0
+  Mise à jour disponible · 1.3.0
+  Changement de version majeure
+  Mise à jour disponible · 1.3.0
+  Mise à jour automatique possible après : <at 1800000000000>
+  Mise à jour disponible · 1.3.0
+  Décision humaine requise
+  Mise à jour disponible · 1.3.0
+  L’éditeur doit d’abord être approuvé
+  Mise à jour disponible · 1.3.0
+  Nouvel accès : votre accord est nécessaire
+  Mise à jour disponible · 1.3.0
+  Choix nécessaires
+  Mise à jour disponible · 1.3.0
+  Nouvelle connexion nécessaire
+  Mise à jour disponible · 1.3.0
+  Retire un paquet
+  Mise à jour disponible · 1.3.0
+  Déjà essayé
+  Mise à jour disponible · 1.3.0
+  Vérification incomplète
+  Mise à jour disponible · 1.3.0
+  Décision humaine requise
+
+Version · Two at once, one from GitHub, one that came by itself
+  studio · b34c: Pas encore utilisable
+  ‹1.2.0›
+  ‹@example›
+  Sélectionné
+  Utilisable
+  Mise à jour automatique effectuée : <day of 1800000000000>
+  Présent seulement parce que d’autres paquets en ont besoin
+  ‹@example/grove›
+  Utilisé par 2 Fonsos et 1 projet
+  ‹Cedar›
+  Un Fonso
+  ‹Sea charts›
+  Usage personnel sur loft
+  Usage personnel sur un ordinateur
+  [ Tout afficher (5) ]
+  ‹0f1e2d›
+  ‹Old orchard›
+  ‹@example›
+  Choix actuel : 1.2.0
+  Utilisable
+  Pour les Fonsos
+  ‹Remembers trees.›
+  Dépôt: ‹example/skills› | ‹trees›
+  Somme de contrôle: ‹abababababababababababababababababababababababababababababababab›
+  ‹1.2.0›
+  ‹@example›
+  Choix non communiqué
+  Utilisable
+
+Installing · The yes, with each way to check who is there
+  [ Installer avec votre empreinte ]
+  [ Installer avec votre visage ]
+  [ Installer avec le verrouillage de l’écran ]
+  [ Installer avec Face ID ]
+  [ Installer avec Touch ID ]
+  [ Installer avec Windows Hello ]
+  [ Installer avec votre mot de passe ]
+  [ Installer, puis confirmer que c’est vous ]
+  studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Mettre à jour avec votre empreinte ]
+  [ Mettre à jour avec votre visage ]
+  [ Mettre à jour avec le verrouillage de l’écran ]
+  [ Mettre à jour avec Face ID ]
+  [ Mettre à jour avec Touch ID ]
+  [ Mettre à jour avec Windows Hello ]
+  [ Mettre à jour avec votre mot de passe ]
+  [ Mettre à jour, puis confirmer que c’est vous ]
+  studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Approuver pour studio · a12f avec votre empreinte ]
+  [ Approuver pour studio · a12f avec votre visage ]
+  [ Approuver pour studio · a12f avec le verrouillage de l’écran ]
+  [ Approuver pour studio · a12f avec Face ID ]
+  [ Approuver pour studio · a12f avec Touch ID ]
+  [ Approuver pour studio · a12f avec Windows Hello ]
+  [ Approuver pour studio · a12f avec votre mot de passe ]
+  [ Approuver pour studio · a12f, puis confirmer que c’est vous ]
+  studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Approuver pour l’ordinateur avec votre empreinte ]
+  [ Approuver pour l’ordinateur avec votre visage ]
+  [ Approuver pour l’ordinateur avec le verrouillage de l’écran ]
+  [ Approuver pour l’ordinateur avec Face ID ]
+  [ Approuver pour l’ordinateur avec Touch ID ]
+  [ Approuver pour l’ordinateur avec Windows Hello ]
+  [ Approuver pour l’ordinateur avec votre mot de passe ]
+  [ Approuver pour l’ordinateur, puis confirmer que c’est vous ]
+  L’ordinateur vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+
+Installing · Nothing is signed here, so the computer may ask
+  [ Installer, puis confirmer que c’est vous ]
+  [ Mettre à jour, puis confirmer que c’est vous ]
+  [ Approuver pour studio · a12f, puis confirmer que c’est vous ]
+
+Installing · What names the device · AndroidPhone
+  Demande non envoyée : ce téléphone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Ce téléphone n’est pas autorisé à faire cela sur studio · a12f.
+  Mettez Alfonso à jour sur ce téléphone pour voir ce récapitulatif.
+  Ce téléphone ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+
+Installing · What names the device · IPhone
+  Demande non envoyée : cet iPhone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Cet iPhone n’est pas autorisé à faire cela sur studio · a12f.
+  Mettez Alfonso à jour sur cet iPhone pour voir ce récapitulatif.
+  Cet iPhone ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+
+Installing · What names the device · IPad
+  Demande non envoyée : cet iPad n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Cet iPad n’est pas autorisé à faire cela sur studio · a12f.
+  Mettez Alfonso à jour sur cet iPad pour voir ce récapitulatif.
+  Cet iPad ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+
+Installing · What names the device · Computer
+  Demande non envoyée : cet ordinateur n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Cet ordinateur n’est pas autorisé à faire cela sur studio · a12f.
+  Mettez Alfonso à jour sur cet ordinateur pour voir ce récapitulatif.
+  Cet ordinateur ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+
+Installing · Every state of the sheet
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Vérification du paquet et de ce qu’il lui faut…
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  En attente : confirmez que c’est vous…
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Enregistrement du choix…
+  Vous pouvez maintenant fermer cette page.
+  [ Fermer ]
+  ·
+  Vérifier la mise à jour
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Enregistrement du choix…
+  Vous pouvez maintenant fermer cette page.
+  [ Fermer ]
+  ·
+  Vérifier la demande d’approbation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Enregistrement de l’approbation…
+  Vous pouvez maintenant fermer cette page.
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Vérification de l’état…
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Aucune réponse pour le moment. Vérifiez l’état avant de réessayer.
+  [ Vérifier l’état ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f n’a aucune trace de cette demande. Vérifiez à nouveau avant de l’installer.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  La version 1.2.0 est choisie pour vos ordinateurs.
+  Aucun Fonso n’a été recruté.
+  studio · a12f: Utilisable
+  studio · b34c: Pas encore utilisable
+  loft: Pas encore utilisable · En attente : Automatisations et un autre service
+  Ordinateur · Clé d78e0000: Approbation nécessaire
+  studio · a12f: Indisponible
+  studio · b34c: État inconnu
+  loft: Hors ligne
+  [ Fermer ]
+  ·
+  Vérifier la mise à jour
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  La version 1.2.0 est choisie pour vos ordinateurs.
+  studio · a12f: Utilisable
+  studio · b34c: Pas encore utilisable
+  loft: Pas encore utilisable · En attente : Automatisations et un autre service
+  Ordinateur · Clé d78e0000: Approbation nécessaire
+  studio · a12f: Indisponible
+  studio · b34c: État inconnu
+  loft: Hors ligne
+  [ Fermer ]
+  ·
+  Vérifier la demande d’approbation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  L’approbation a été enregistrée.
+  studio · a12f: Utilisable
+  studio · b34c: Pas encore utilisable
+  loft: Pas encore utilisable · En attente : Automatisations et un autre service
+  Ordinateur · Clé d78e0000: Approbation nécessaire
+  studio · a12f: Indisponible
+  studio · b34c: État inconnu
+  loft: Hors ligne
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Impossible de vérifier sur studio · a12f.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Impossible de vérifier. L’ordinateur a renvoyé des informations que cette application ne peut pas utiliser.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f a envoyé un récapitulatif plus ancien. Vérifiez à nouveau.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce fichier ne correspond pas au récapitulatif. Vérifiez à nouveau les paquets.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif n’est plus sur l’ordinateur. Vérifiez à nouveau.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Certains paquets n’ont pas pu être vérifiés.
+  « Automatisations » est désactivé sur studio · a12f. Le paquet @example/orchard 1.2.0 n’a donc pas pu être vérifié.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif se rapporte à une proposition.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  La confirmation de votre identité n’a pas abouti.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  L’ordinateur ne peut pas vérifier votre identité pour le moment.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette version n’a plus besoin d’approbation sur studio · a12f.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce qui a été choisi ne fait pas partie de ce que propose l’ordinateur. Vérifiez les choix.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Les autorisations qui correspondent aux cases cochées ont changé entre-temps.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Une autre demande pour ce récapitulatif est encore en cours.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette demande a déjà été envoyée. Vérifiez à nouveau pour continuer.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif est trop volumineux. Choisissez moins de paquets.
+  @example/orchard · 1.2.0
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un autre paquet installé a besoin de la version actuelle de ce paquet. Modifiez d’abord cet autre paquet sur l’ordinateur.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Mettez Alfonso à jour sur cet iPhone pour voir ce récapitulatif.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cet iPhone n’est pas autorisé à faire cela sur studio · a12f.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette demande a été refusée.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » n’a pas répondu pendant la vérification de ce paquet.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » n’a pas accepté les paquets.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » a envoyé une réponse inutilisable.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas accepté les paquets.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service a envoyé une réponse inutilisable.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas accepté les paquets.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service a envoyé une réponse inutilisable.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif n’est plus sur l’ordinateur. Vérifiez à nouveau.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Certains paquets n’ont pas pu être vérifiés.
+  Rien n’a été installé.
+  « Automatisations » est désactivé sur studio · a12f. Le paquet @example/orchard 1.2.0 n’a donc pas pu être vérifié.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif se rapporte à une proposition.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  La confirmation de votre identité n’a pas abouti.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  L’ordinateur ne peut pas vérifier votre identité pour le moment.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette version n’a plus besoin d’approbation sur studio · a12f.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce qui a été choisi ne fait pas partie de ce que propose l’ordinateur. Vérifiez les choix.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Les autorisations qui correspondent aux cases cochées ont changé entre-temps.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Une autre demande pour ce récapitulatif est encore en cours.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette demande a déjà été envoyée. Vérifiez à nouveau pour continuer.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce récapitulatif est trop volumineux. Choisissez moins de paquets.
+  Rien n’a été installé.
+  @example/orchard · 1.2.0
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un autre paquet installé a besoin de la version actuelle de ce paquet. Modifiez d’abord cet autre paquet sur l’ordinateur.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Mettez Alfonso à jour sur cet iPhone pour voir ce récapitulatif.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cet iPhone n’est pas autorisé à faire cela sur studio · a12f.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette demande a été refusée.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » n’a pas répondu pendant la vérification de ce paquet.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » n’a pas accepté les paquets.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  « Connexions aux services » a envoyé une réponse inutilisable.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas accepté les paquets.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service a envoyé une réponse inutilisable.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service n’a pas accepté les paquets.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Un service a envoyé une réponse inutilisable.
+  Rien n’a été installé.
+  ‹@example/orchard›
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Demande non envoyée : cet iPhone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Demande non envoyée : studio · a12f était injoignable. Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Demande non envoyée : le récapitulatif avait expiré. Rien n’a été installé.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+
+Installing · A computer without a name
+  Vérification du paquet et de ce qu’il lui faut…
+  En attente : confirmez que c’est vous…
+  Enregistrement du choix… Vous pouvez maintenant fermer cette page.
+  Vérification de l’état…
+  Aucune réponse pour le moment. Vérifiez l’état avant de réessayer.
+  L’ordinateur n’a aucune trace de cette demande. Vérifiez à nouveau avant de l’installer.
+  La version 1.2.0 est choisie pour vos ordinateurs.
+  Impossible de vérifier sur l’ordinateur.
+  Impossible de vérifier. L’ordinateur a renvoyé des informations que cette application ne peut pas utiliser.
+  L’ordinateur a envoyé un récapitulatif plus ancien. Vérifiez à nouveau.
+  Ce fichier ne correspond pas au récapitulatif. Vérifiez à nouveau les paquets.
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets.
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets.
+  Ce récapitulatif n’est plus sur l’ordinateur. Vérifiez à nouveau.
+  Certains paquets n’ont pas pu être vérifiés.
+  Ce récapitulatif se rapporte à une proposition.
+  La confirmation de votre identité n’a pas abouti.
+  L’ordinateur ne peut pas vérifier votre identité pour le moment.
+  Cette version n’a plus besoin d’approbation sur l’ordinateur.
+  Ce qui a été choisi ne fait pas partie de ce que propose l’ordinateur. Vérifiez les choix.
+  Les autorisations qui correspondent aux cases cochées ont changé entre-temps.
+  Une autre demande pour ce récapitulatif est encore en cours.
+  Cette demande a déjà été envoyée. Vérifiez à nouveau pour continuer.
+  Ce récapitulatif est trop volumineux. Choisissez moins de paquets.
+  Un autre paquet installé a besoin de la version actuelle de ce paquet. Modifiez d’abord cet autre paquet sur l’ordinateur.
+  Mettez Alfonso à jour sur cet iPhone pour voir ce récapitulatif.
+  Cet iPhone n’est pas autorisé à faire cela sur l’ordinateur.
+  Cette demande a été refusée.
+  « Connexions aux services » n’a pas répondu pendant la vérification de ce paquet.
+  « Connexions aux services » n’a pas accepté les paquets.
+  « Connexions aux services » a envoyé une réponse inutilisable.
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  Un service n’a pas accepté les paquets.
+  Un service a envoyé une réponse inutilisable.
+  Un service n’a pas répondu pendant la vérification de ce paquet.
+  Un service n’a pas accepté les paquets.
+  Un service a envoyé une réponse inutilisable.
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets. Rien n’a été installé.
+  Le récapitulatif a changé. Vérifiez à nouveau les paquets. Rien n’a été installé.
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets. Rien n’a été installé.
+  Ce récapitulatif n’est plus sur l’ordinateur. Vérifiez à nouveau. Rien n’a été installé.
+  Certains paquets n’ont pas pu être vérifiés. Rien n’a été installé.
+  Ce récapitulatif se rapporte à une proposition. Rien n’a été installé.
+  La confirmation de votre identité n’a pas abouti. Rien n’a été installé.
+  L’ordinateur ne peut pas vérifier votre identité pour le moment. Rien n’a été installé.
+  Cette version n’a plus besoin d’approbation sur l’ordinateur.
+  Ce qui a été choisi ne fait pas partie de ce que propose l’ordinateur. Vérifiez les choix. Rien n’a été installé.
+  Les autorisations qui correspondent aux cases cochées ont changé entre-temps. Rien n’a été installé.
+  Une autre demande pour ce récapitulatif est encore en cours.
+  Cette demande a déjà été envoyée. Vérifiez à nouveau pour continuer.
+  Ce récapitulatif est trop volumineux. Choisissez moins de paquets. Rien n’a été installé.
+  Un autre paquet installé a besoin de la version actuelle de ce paquet. Modifiez d’abord cet autre paquet sur l’ordinateur. Rien n’a été installé.
+  Mettez Alfonso à jour sur cet iPhone pour voir ce récapitulatif. Rien n’a été installé.
+  Cet iPhone n’est pas autorisé à faire cela sur l’ordinateur. Rien n’a été installé.
+  Cette demande a été refusée.
+  « Connexions aux services » n’a pas répondu pendant la vérification de ce paquet. Rien n’a été installé.
+  « Connexions aux services » n’a pas accepté les paquets. Rien n’a été installé.
+  « Connexions aux services » a envoyé une réponse inutilisable. Rien n’a été installé.
+  Un service n’a pas répondu pendant la vérification de ce paquet. Rien n’a été installé.
+  Un service n’a pas accepté les paquets. Rien n’a été installé.
+  Un service a envoyé une réponse inutilisable. Rien n’a été installé.
+  Un service n’a pas répondu pendant la vérification de ce paquet. Rien n’a été installé.
+  Un service n’a pas accepté les paquets. Rien n’a été installé.
+  Un service a envoyé une réponse inutilisable. Rien n’a été installé.
+  Demande non envoyée : cet iPhone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Demande non envoyée : l’ordinateur était injoignable. Rien n’a été installé.
+  Demande non envoyée : le récapitulatif avait expiré. Rien n’a été installé.
+
+Installing · A request on the page of its package
+  Vérifier l’installation
+  Enregistrement du choix…
+
+Installing · Why nobody can say yes, on a known computer
+  Cet iPhone ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+  Le récapitulatif ne correspond pas aux versions choisies pour les paquets.
+  Ce récapitulatif se rapporte à une proposition.
+  Cette version d’Alfonso ne peut pas afficher une partie de ce récapitulatif. Mettez à jour Alfonso, puis vérifiez à nouveau.
+  Certaines parties de ce récapitulatif ne concordent pas. Il ne peut donc pas être approuvé ici. Vérifiez à nouveau.
+  Ce récapitulatif contient des caractères invisibles. Ils sont signalés.
+  studio · a12f n’a pas pu tout vérifier : il manque 1 paquet.
+  studio · a12f n’a pas pu tout vérifier : il manque 3 paquets.
+  Autorisez d’abord les nouveaux accès ci-dessus.
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets.
+  Impossible de lire les autorisations que vous donneriez. Réessayez.
+  Les autorisations prennent plus de place qu’il n’y en a. Cochez moins de cases.
+  Choisissez-en de 1 à 3
+  studio · a12f n’a pas pu comparer les effets possibles de cette mise à jour. Approuvez-la dans Alfonso sur un ordinateur.
+  Cette mise à jour supprime ce que l’automatisation a enregistré. Approuvez-la dans Alfonso sur un ordinateur.
+  Cette version d’Alfonso ne peut pas lire ce choix.
+  Mettez CortexKit à jour sur studio · a12f pour pouvoir approuver cette demande ici.
+  Vérification de la demande sur studio · a12f…
+  Configuration des approbations depuis cet iPhone pour studio · a12f…
+  Pour approuver cela, définissez un code sur cet iPhone.
+  Pour approuver cela, enregistrez votre empreinte ou votre visage dans les Réglages. Sur cet iPhone, le code seul ne suffit pas.
+  Cet iPhone ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+  Cet iPhone n’est pas encore configuré pour approuver sur studio · a12f.
+  Cet iPhone n’est pas encore configuré pour approuver sur studio · a12f. Vous pouvez quand même refuser.
+  L’accès depuis un téléphone est désactivé pour le coffre sur studio · a12f.
+  Cet iPhone ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+  Confirmez d’abord cet iPhone sur studio · a12f. D’ici là, les secrets qui s’y trouvent ne peuvent pas être utilisés depuis cet iPhone. Sur studio · a12f, ouvrez « Ordinateurs » et autorisez cet iPhone à utiliser le coffre, ou exécutez la commande ci-dessous.
+  Cela concerne un ordinateur auquel cet iPhone n’est pas associé. Répondez sur un ordinateur.
+  studio · a12f est injoignable.
+
+Installing · What has just happened, on a known computer
+  Le récapitulatif a changé. Lisez la nouvelle liste avant de décider à nouveau.
+  studio · a12f n’a pas répondu.
+  Les autorisations ont changé entre-temps. Rien n’a été installé.
+  Rien n’a été approuvé. La confirmation de votre identité n’a pas abouti.
+  Demande non envoyée : cet iPhone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Demande non envoyée : studio · a12f était injoignable. Rien n’a été installé.
+  Demande non envoyée : le récapitulatif avait expiré. Rien n’a été installé.
+  Cet iPhone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
+  Cet iPhone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Enregistrez votre empreinte ou votre visage dans les Réglages.
+  Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+  Cet iPhone ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+  Cet iPhone n’a pas pu confirmer que c’est vous. Réessayez.
+  La demande a changé. Rien n’a été envoyé.
+  La signature n’a pas fonctionné. Rien n’a été envoyé.
+  Impossible d’approuver cela sur cet iPhone.
+  L’approbation n’a pas pu être vérifiée. Rien n’a été modifié.
+  Impossible de configurer cela sur studio · a12f. Réessayez.
+  Le coffre n’a pas pu être joint à temps. Rien n’a été autorisé.
+
+Installing · Why nobody can say yes, on a computer without a name
+  Cet iPhone ne sait pas de quel ordinateur il s’agit et ne peut donc rien installer ici.
+  Le récapitulatif ne correspond pas aux versions choisies pour les paquets.
+  Ce récapitulatif se rapporte à une proposition.
+  Cette version d’Alfonso ne peut pas afficher une partie de ce récapitulatif. Mettez à jour Alfonso, puis vérifiez à nouveau.
+  Certaines parties de ce récapitulatif ne concordent pas. Il ne peut donc pas être approuvé ici. Vérifiez à nouveau.
+  Ce récapitulatif contient des caractères invisibles. Ils sont signalés.
+  L’ordinateur n’a pas pu tout vérifier : il manque 1 paquet.
+  L’ordinateur n’a pas pu tout vérifier : il manque 3 paquets.
+  Autorisez d’abord les nouveaux accès ci-dessus.
+  Le récapitulatif a expiré. Vérifiez à nouveau les paquets.
+  Impossible de lire les autorisations que vous donneriez. Réessayez.
+  Les autorisations prennent plus de place qu’il n’y en a. Cochez moins de cases.
+  Choisissez-en de 1 à 3
+  L’ordinateur n’a pas pu comparer les effets possibles de cette mise à jour. Approuvez-la dans Alfonso sur un ordinateur.
+  Cette mise à jour supprime ce que l’automatisation a enregistré. Approuvez-la dans Alfonso sur un ordinateur.
+  Cette version d’Alfonso ne peut pas lire ce choix.
+  Mettez CortexKit à jour sur l’ordinateur pour pouvoir approuver cette demande ici.
+  Vérification de la demande sur l’ordinateur…
+  Configuration des approbations depuis cet iPhone pour l’ordinateur…
+  Pour approuver cela, définissez un code sur cet iPhone.
+  Pour approuver cela, enregistrez votre empreinte ou votre visage dans les Réglages. Sur cet iPhone, le code seul ne suffit pas.
+  Cet iPhone ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+  Cet iPhone n’est pas encore configuré pour approuver sur l’ordinateur.
+  Cet iPhone n’est pas encore configuré pour approuver sur l’ordinateur. Vous pouvez quand même refuser.
+  L’accès depuis un téléphone est désactivé pour le coffre sur l’ordinateur.
+  Cet iPhone ne peut pas approuver pour ce coffre. Utilisez un ordinateur.
+  Confirmez d’abord cet iPhone sur l’ordinateur. D’ici là, les secrets de l’ordinateur ne peuvent pas être utilisés depuis cet iPhone. Sur l’ordinateur, ouvrez « Ordinateurs » et autorisez cet iPhone à utiliser le coffre, ou exécutez la commande ci-dessous.
+  Cela concerne un ordinateur auquel cet iPhone n’est pas associé. Répondez sur un ordinateur.
+  L’ordinateur est injoignable.
+
+Installing · What has just happened, on a computer without a name
+  Le récapitulatif a changé. Lisez la nouvelle liste avant de décider à nouveau.
+  L’ordinateur n’a pas répondu.
+  Les autorisations ont changé entre-temps. Rien n’a été installé.
+  Rien n’a été approuvé. La confirmation de votre identité n’a pas abouti.
+  Demande non envoyée : cet iPhone n’a pas pu l’enregistrer d’abord. Rien n’a été installé.
+  Demande non envoyée : l’ordinateur était injoignable. Rien n’a été installé.
+  Demande non envoyée : le récapitulatif avait expiré. Rien n’a été installé.
+  Cet iPhone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
+  Cet iPhone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Enregistrez votre empreinte ou votre visage dans les Réglages.
+  Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+  Cet iPhone ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+  Cet iPhone n’a pas pu confirmer que c’est vous. Réessayez.
+  La demande a changé. Rien n’a été envoyé.
+  La signature n’a pas fonctionné. Rien n’a été envoyé.
+  Impossible d’approuver cela sur cet iPhone.
+  L’approbation n’a pas pu être vérifiée. Rien n’a été modifié.
+  Impossible de configurer cela sur l’ordinateur. Réessayez.
+  Le coffre n’a pas pu être joint à temps. Rien n’a été autorisé.
+
+Installing · How much has to be chosen
+  Ne choisissez rien dans « Which Fonsos may use Linear? »
+  Ne choisissez rien
+  Choisissez-en 1 au maximum dans « Which Fonsos may use Linear? »
+  Choisissez-en 1 au maximum
+  Choisissez-en 1 dans « Which Fonsos may use Linear? »
+  Choisissez-en 1
+  Choisissez-en 1 ou 2 dans « Which Fonsos may use Linear? »
+  Choisissez-en 1 ou 2
+  Choisissez-en entre 1 et 3 dans « Which Fonsos may use Linear? »
+  Choisissez-en de 1 à 3
+  Choisissez-en au moins 2 dans « Which Fonsos may use Linear? »
+  Choisissez-en au moins 2
+  Choisissez-en entre 2 et 3 dans « Which Fonsos may use Linear? »
+  Choisissez-en de 2 à 3
+
+Installing · A choice that counts on one computer only
+  Seulement sur studio · a12f
+
+Installing · What the ticks allow
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Lecture des autorisations que vous donneriez…
+  1 autorisation
+  Faites défiler jusqu’à la fin pour voir ce que vous autorisez.
+  [ Installer avec Face ID ]
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce que vous autorisez
+  Sur studio · a12f et studio · b34c
+  Remplace une autorisation précédente
+  1 autorisation
+  Faites défiler jusqu’à la fin pour voir ce que vous autorisez.
+  [ Installer avec Face ID ]
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Impossible de lire les autorisations que vous donneriez. Réessayez.
+  1 autorisation
+  Faites défiler jusqu’à la fin pour voir ce que vous autorisez.
+  [ Installer avec Face ID ]
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+  ·
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Cette demande n’indique pas quel Fonso l’a faite. Elle ne peut donc pas être autorisée.
+  1 autorisation
+  Faites défiler jusqu’à la fin pour voir ce que vous autorisez.
+  [ Installer avec Face ID ]
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+
+Installing · Too many permissions
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ce que vous autorisez
+  Sur studio · a12f et studio · b34c
+  Remplace une autorisation précédente
+  50 autorisations
+  50 autorisations, alors qu’un seul accord peut en signer 40 au maximum.
+  Elles occupent <70000 bytes>
+  [ Installer avec Face ID ]
+  Les autorisations prennent plus de place qu’il n’y en a. Cochez moins de cases.
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+
+Installing · When the review runs out
+  Expire dans <left until 90000>
+  On ne sait pas quand ce récapitulatif expire.
+
+Installing · The review changed
+  Vérifier l’installation
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Le récapitulatif a changé. Lisez la nouvelle liste avant de décider à nouveau.
+  Ce qui a changé
+  ‹@example/orchard›
+  Paquet
+  Version
+  Éditeur
+  Accès
+  Avertissements
+  Fichiers
+  Compétences incluses
+  Sessions
+  Choix
+  Utilisé par
+  Vérifications
+  Titre et résumé
+  [ Installer, puis confirmer que c’est vous ]
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+
+Installing · What an automation could do after an update
+  Vérifier la mise à jour
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Après cette mise à jour, « Tend the orchard » aura davantage d’accès
+  Peut dépenser pour des requêtes aux modèles.
+  Peut dépenser de l’argent en requêtes à un modèle avec « Short answers »
+  Peut agir sur des tableaux supplémentaires.
+  Peut lire des tableaux supplémentaires.
+  Peut vérifier l’état de Fonsos supplémentaires.
+  Peut désormais agir sur 2 Fonsos au maximum par exécution.
+  Peut désormais agir sur 20 Fonsos au maximum par exécution.
+  Peut s’adresser à un autre Fonso.
+  Peut s’adresser aux Fonsos d’un nouvel espace de travail.
+  Peut s’adresser aux Fonsos de tous les espaces de travail.
+  Peut envoyer des résumés à un destinataire supplémentaire.
+  Peut écrire dans un salon supplémentaire.
+  Peut mettre fin à des attentes sur un tableau.
+  Peut réveiller un Fonso pour lui remettre un résumé.
+  Peut joindre un résumé à un autre message sans réveiller le Fonso.
+  Peut enregistrer un résumé sans le signaler.
+  Peut envoyer des avis au propriétaire.
+  Peut signaler que des avis demandent votre attention.
+  Peut lire des informations sur des Fonsos.
+  Peut lire le texte privé de ces informations.
+  Peut utiliser une clé supplémentaire.
+  Peut utiliser une clé pour davantage de types de requêtes.
+  Une limite de dépenses pour les modèles a été supprimée.
+  Peut dépenser plus par exécution pour des requêtes aux modèles.
+  Peut dépenser plus pour des requêtes aux modèles.
+  Peut dépenser à nouveau le montant autorisé plus tôt.
+  Les réglages du modèle d’automatisation ont changé.
+  Le modèle d’automatisation a changé.
+  Peut effectuer une nouvelle action : plexus.post_forecast
+    ‹plexus.post_forecast›
+  Peut désormais modifier des données avec plexus.post_forecast
+    ‹plexus.post_forecast›
+  Peut dépenser de l’argent en requêtes à un modèle avec plexus.post_forecast
+    ‹plexus.post_forecast›
+  Peut utiliser plexus.post_forecast au nom d’un autre Fonso.
+    ‹plexus.post_forecast›
+  Peut effectuer une nouvelle action : « Weather: Post a forecast »
+    ‹plexus.post_forecast›
+  Peut désormais modifier des données avec « Weather: Post a forecast »
+    ‹plexus.post_forecast›
+  Peut dépenser de l’argent en requêtes à un modèle avec « Weather: Post a forecast »
+    ‹plexus.post_forecast›
+  Peut utiliser « Weather: Post a forecast » au nom d’un autre Fonso.
+    ‹plexus.post_forecast›
+  Peut effectuer une nouvelle action : « Weather: Post a forecast »
+    ‹plexus.post_other›
+  Peut désormais modifier des données avec « Weather: Post a forecast »
+    ‹plexus.post_other›
+  Peut dépenser de l’argent en requêtes à un modèle avec « Weather: Post a forecast »
+    ‹plexus.post_other›
+  Peut utiliser « Weather: Post a forecast » au nom d’un autre Fonso.
+    ‹plexus.post_other›
+  Peut effectuer une nouvelle action : plexus.read_forecast
+    ‹plexus.read_forecast›
+  Peut désormais modifier des données avec plexus.read_forecast
+    ‹plexus.read_forecast›
+  Peut dépenser de l’argent en requêtes à un modèle avec plexus.read_forecast
+    ‹plexus.read_forecast›
+  Peut utiliser plexus.read_forecast au nom d’un autre Fonso.
+    ‹plexus.read_forecast›
+  Peut réveiller le Fonso qui exécute cette automatisation pendant ses heures de silence.
+  Peut lire des informations sur le Fonso qui exécute cette automatisation.
+  Demande l’attribution de l’élément pull_request au Fonso qui exécute cette automatisation. « Coordination des agents » ne tient pas compte de cette demande.
+  Demande l’attribution de l’élément « a harmless thing. Nothing else » au Fonso qui exécute cette automatisation. « Coordination des agents » ne tient pas compte de cette demande.
+  Peut réveiller les Fonsos auxquels elle s’adresse pendant leurs heures de silence.
+  Peut lire des informations sur les Fonsos auxquels cette automatisation s’adresse.
+  Demande l’attribution de l’élément pull_request aux Fonsos auxquels cette automatisation s’adresse. « Coordination des agents » ne tient pas compte de cette demande.
+  Demande l’attribution de l’élément « a harmless thing. Nothing else » aux Fonsos auxquels cette automatisation s’adresse. « Coordination des agents » ne tient pas compte de cette demande.
+  Peut réveiller Cedar pendant ses heures de silence.
+    ‹cedar›
+  Peut lire des informations sur Cedar.
+    ‹cedar›
+  Demande l’attribution de l’élément pull_request à Cedar. « Coordination des agents » ne tient pas compte de cette demande.
+    ‹cedar›
+  Demande l’attribution de l’élément « a harmless thing. Nothing else » à Cedar. « Coordination des agents » ne tient pas compte de cette demande.
+    ‹cedar›
+  Peut réveiller River pendant ses heures de silence.
+    ‹river›
+  Peut lire des informations sur River.
+    ‹river›
+  Demande l’attribution de l’élément pull_request à River. « Coordination des agents » ne tient pas compte de cette demande.
+    ‹river›
+  Demande l’attribution de l’élément « a harmless thing. Nothing else » à River. « Coordination des agents » ne tient pas compte de cette demande.
+    ‹river›
+  Peut réveiller nobody-knows pendant ses heures de silence.
+  Peut lire des informations sur nobody-knows.
+  Demande l’attribution de l’élément pull_request à nobody-knows. « Coordination des agents » ne tient pas compte de cette demande.
+  Demande l’attribution de l’élément « a harmless thing. Nothing else » à nobody-knows. « Coordination des agents » ne tient pas compte de cette demande.
+  Peut mentionner d’autres Fonsos dans le salon example.
+  Peut accéder à un dossier supplémentaire : example
+  Dispose de droits plus étendus sur ce dossier : example
+  Peut désormais écrire dans ce dossier : example
+  Peut contacter un autre site : example
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : example
+  Peut démarrer quand example signale un événement.
+  Peut désormais utiliser POST sur example
+  Peut désormais utiliser DELETE sur example
+  Peut mentionner d’autres Fonsos dans le salon example.com.
+  Peut accéder à un dossier supplémentaire : example.com
+  Dispose de droits plus étendus sur ce dossier : example.com
+  Peut désormais écrire dans ce dossier : example.com
+  Peut contacter un autre site : example.com
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : example.com
+  Peut démarrer quand example.com signale un événement.
+  Peut désormais utiliser POST sur example.com
+  Peut désormais utiliser DELETE sur example.com
+  Peut mentionner d’autres Fonsos dans le salon « /example/my “own” folder ».
+  Peut accéder à un dossier supplémentaire : « /example/my “own” folder »
+  Dispose de droits plus étendus sur ce dossier : « /example/my “own” folder »
+  Peut désormais écrire dans ce dossier : « /example/my “own” folder »
+  Peut contacter un autre site : « /example/my “own” folder »
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : « /example/my “own” folder »
+  Peut démarrer quand « /example/my “own” folder » signale un événement.
+  Peut désormais utiliser POST sur « /example/my “own” folder »
+  Peut désormais utiliser DELETE sur « /example/my “own” folder »
+  Peut mentionner d’autres Fonsos dans le salon « exаmple.com ».
+  Peut accéder à un dossier supplémentaire : « exаmple.com »
+  Dispose de droits plus étendus sur ce dossier : « exаmple.com »
+  Peut désormais écrire dans ce dossier : « exаmple.com »
+  Peut contacter un autre site : « exаmple.com »
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : « exаmple.com »
+  Peut démarrer quand « exаmple.com » signale un événement.
+  Peut désormais utiliser POST sur « exаmple.com »
+  Peut désormais utiliser DELETE sur « exаmple.com »
+  Peut mentionner d’autres Fonsos dans le salon « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… ».
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut accéder à un dossier supplémentaire : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Dispose de droits plus étendus sur ce dossier : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut désormais écrire dans ce dossier : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut contacter un autre site : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut démarrer quand « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… » signale un événement.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut désormais utiliser POST sur « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut désormais utiliser DELETE sur « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Peut mentionner d’autres Fonsos dans le salon « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… ».
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut accéder à un dossier supplémentaire : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Dispose de droits plus étendus sur ce dossier : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut désormais écrire dans ce dossier : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut contacter un autre site : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut envoyer du contenu privé à un autre fournisseur de modèles : « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut démarrer quand « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… » signale un événement.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut désormais utiliser POST sur « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Peut désormais utiliser DELETE sur « /example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f… »
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  ☐ Autoriser les nouveaux accès pour « Tend the orchard »
+  [ Mettre à jour, puis confirmer que c’est vous ]
+  Autorisez d’abord les nouveaux accès ci-dessus.
+  Expire dans <left until 600000>
+  [ Vérifier à nouveau ]
+  [ Annuler ]
+
+Installing · An automation without a title could do more
+  Après cette mise à jour, « @example/orchard » aura davantage d’accès
+  Autoriser les nouveaux accès pour « @example/orchard »
+
+Review · Who asks, and what an installation doesn't do
+  Demandé par Cedar
+  Fait partie d’une demande
+  S’installe sur vos ordinateurs. Le recrutement d’un Fonso est une étape distincte.
+  Demandé par un Fonso
+  Fait partie d’une demande
+  S’installe sur vos ordinateurs. Le recrutement d’un Fonso est une étape distincte.
+  Fait partie d’une demande
+  S’installe sur vos ordinateurs. Le recrutement d’un Fonso est une étape distincte.
+
+Review · Packages that couldn't be checked on a known computer
+  « Automatisations » sur studio · a12f est trop ancien pour vérifier @example/orchard 1.2.0. Mettez à jour « Automatisations », puis relancez la vérification.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  « Automatisations » n’a pas répondu au sujet du paquet @example/orchard 1.2.0. Relancez la vérification dans un instant.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  « Automatisations » est désactivé sur studio · a12f. Le paquet @example/orchard 1.2.0 n’a donc pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur studio · a12f.
+  Aucun service sur studio · a12f ne peut exécuter @example/orchard 1.2.0.
+  Aucun service sur studio · a12f ne peut exécuter @example/orchard 1.2.0.
+  Aucun service sur studio · a12f ne peut exécuter @example/orchard 1.2.0.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  Aucun service sur studio · a12f ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  Aucun service sur studio · a12f ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  Aucun service sur studio · a12f ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  Certains paquets n’ont pas pu être vérifiés.
+  et 4 de plus
+
+Review · Packages that couldn't be checked on a computer without a name
+  « Automatisations » sur l’ordinateur est trop ancien pour vérifier @example/orchard 1.2.0. Mettez à jour « Automatisations », puis relancez la vérification.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  « Automatisations » n’a pas répondu au sujet du paquet @example/orchard 1.2.0. Relancez la vérification dans un instant.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  « Automatisations » est désactivé sur l’ordinateur. Le paquet @example/orchard 1.2.0 n’a donc pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  @example/orchard 1.2.0 n’a pas pu être vérifié sur l’ordinateur.
+  Aucun service sur l’ordinateur ne peut exécuter @example/orchard 1.2.0.
+  Aucun service sur l’ordinateur ne peut exécuter @example/orchard 1.2.0.
+  Aucun service sur l’ordinateur ne peut exécuter @example/orchard 1.2.0.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  @example/orchard 1.2.0 n’a pas été vérifié, car un paquet dont il a besoin n’a pas pu l’être.
+  Aucun service sur l’ordinateur ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  Aucun service sur l’ordinateur ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  Aucun service sur l’ordinateur ne fournit ce dont @example/orchard 1.2.0 a besoin.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  @example/orchard 1.2.0 n’a pas pu être vérifié.
+  Certains paquets n’ont pas pu être vérifiés.
+  et 4 de plus
+
+Review · What is wrong with it
+  Un élément est plus récent que cette version d’Alfonso.
+  Une partie du récapitulatif est illisible.
+  Deux parties du récapitulatif se contredisent.
+  Un élément contient des caractères invisibles.
+
+Review · What happens to a package, and who has published it
+  Vue d’ensemble / Détails
+  ‹Test-vector skill that says hello›
+  Ces paquets viennent d’éditeurs externes.
+  ‹@example/orchard-1›
+  ‹@example/orchard-2›
+  ‹@example/orchard-4›
+  ‹@example/orchard-5›
+  Un élément est plus récent que cette version d’Alfonso.
+  Une partie du récapitulatif est illisible.
+  Deux parties du récapitulatif se contredisent.
+  Un élément contient des caractères invisibles.
+  ·
+  ‹@example/orchard-0›
+  ‹@example/orchard-0›
+  Compétence
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.0.0
+  Sera installé
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  Nouveautés de la version 1.0.0 — Rédigé par CortexKit
+  1.2.0
+  ‹Finds ripe pears.›
+  Il manque peut-être des modifications antérieures.
+  ·
+  ‹@example/orchard-1›
+  ‹@example/orchard-1›
+  Persona
+  ‹@cortexkit›
+  Version 1.0.0
+  Déjà installé
+  Approbation nécessaire
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  ·
+  ‹@example/orchard-2›
+  ‹@example/orchard-2›
+  Capacité
+  ‹GitHub›
+  Version 1.0.0 → 1.0.0
+  Sera mis à jour
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  Somme de contrôle: ‹abababababababababababababababababababababababababababababababab›
+  Nouveautés — Rédigé par son éditeur
+  1.2.0
+  ‹Finds ripe pears.›
+  Il manque peut-être des modifications antérieures.
+  ·
+  ‹@example/orchard-3›
+  ‹@example/orchard-3›
+  Automatisation
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.0.0
+  À retirer
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  ·
+  ‹@example/orchard-4›
+  ‹@example/orchard-4›
+  Extension
+  ‹@cortexkit›
+  Version 1.0.0
+  État inconnu
+  Approbation nécessaire
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  ·
+  ‹@example/orchard-5›
+  ‹@example/orchard-5›
+  Pack de mémoire
+  ‹GitHub›
+  Version 1.0.0
+  Sera installé
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  Somme de contrôle: ‹abababababababababababababababababababababababababababababababab›
+  ·
+  ‹@example/orchard-6›
+  ‹@example/orchard-6›
+  Paquet
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.0.0
+  Déjà installé
+  Requis par : @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Compétences incluses: ‹pruning›
+  ‹Skills (Agent Coordination)›
+  @example/hello-skill · 1.0.0
+  ‹Adds @example/hello-skill to this computer's Fonsos.›
+
+Review · What an action of a plugin does
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lectures: 4
+  Modifications: 1
+  Connexion: ‹Weather›
+  Changements
+  ‹action_0› — Ajouté
+  Après: Lecture · Demande votre accord à chaque fois
+  ‹action_1› — Retiré
+  Après: Modification · Demande votre accord à chaque fois
+  ‹action_2› — Modifié
+  Après: Suppression · Demande votre accord à chaque fois
+  ‹action_3› — Autre modification
+  Après: Risque inconnu · Demande votre accord à chaque fois
+  ‹action_4› — Ajouté
+  Après: Modification · Sans demander votre accord
+  ‹action_5› — Retiré
+  Après: Modification · Demande votre accord à chaque fois | Cible : Adresse e-mail
+  ‹action_6› — Modifié
+  Après: Modification · Demande votre accord à chaque fois | Cibles : Adresse e-mail, Site web, Autre cible
+  ‹action_7› — Autre modification
+  Après: Modification | Envoie des e-mails. Nécessite « Envoyer une fois » ou une règle qui autorise cet envoi.
+  ‹action_8› — Ajouté
+  Après: Modification · Demande votre accord à chaque fois · Bloquée | Indisponible dans cette version.
+  ‹action_9› — Retiré
+  Après: Modification · Demande votre accord à chaque fois · Bloquée | Bloquée, car elle peut renvoyer des mots de passe ou des clés.
+  ‹action_10› — Modifié
+  Après: Modification · Demande votre accord à chaque fois | L’extension fixe ou limite certaines informations à fournir.
+  ‹Fell a tree› — Modifié
+  ‹tree›
+  Avant: ‹Read a tree› | Lecture · Demande votre accord à chaque fois
+  Après: ‹Fell a tree› | Suppression · Demande votre accord à chaque fois
+  Les informations à fournir ont changé.
+  Les champs qui servent à identifier les destinations ont changé.
+  Le texte de la demande d’approbation a changé.
+  L’aperçu avant l’approbation a changé.
+  L’origine de l’évaluation du risque a changé.
+  D’autres détails ont changé.
+  Connexion à un service — Ajouté
+  Après: ‹Weather› | ‹https://mcp.example.com›
+  Connexion retirée — Retiré
+  Avant: ‹Weather› | ‹https://mcp.example.com›
+  URL — Modifié
+  Avant: ‹https://old.example.com›
+  Après: ‹https://mcp.example.com›
+  Outils — Modifié
+  Avant: Vérifiées
+  Après: Le serveur fournit la liste d’outils.
+  Outils — Modifié
+  Avant: Vérifiées
+  Après: On ne sait pas d’où viennent ses outils.
+  Connexion — Modifié
+  Avant: ‹Slack›
+  Après: ‹Google Workspace›
+  Connexion — Le mode de connexion a changé.
+  Avant: ‹Weather›
+  Connexion — Ajouté
+  Après: ‹https://mcp.example.com›
+  Connexion — Retiré
+  Avant: ‹Weather›
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+
+Review · Where the actions of a plugin come from
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lectures: 0
+  Modifications: 1
+  Connexion: ‹Weather›
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Le serveur fournit la liste d’outils.
+  Connexion: ‹Weather›
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  On ne sait pas d’où viennent ses outils.
+  Connexion: ‹Weather›
+
+Review · What a plugin asks for at an account, and what an update does with it
+  Changements d’accès au compte
+  Cette mise à jour n’accorde et ne révoque aucune autorisation dans votre compte Google.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Google et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Mettre à jour l’extension ne lui accorde pas la nouvelle autorisation.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Google et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande moins d’accès. Cette mise à jour ne révoque pas les autorisations dans votre compte Google.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Google et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande les mêmes autorisations qu’avant.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Google et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lectures: 4
+  Modifications: 1
+  Connexion: ‹Google Workspace›
+  Autorisations demandées pour le compte
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Voici les autorisations que l’extension demande. L’installer ne les accorde pas.
+  Changements d’accès au compte
+  Cette mise à jour n’accorde et ne révoque aucune autorisation dans votre compte Slack.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Slack et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Mettre à jour l’extension ne lui accorde pas la nouvelle autorisation.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Slack et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande moins d’accès. Cette mise à jour ne révoque pas les autorisations dans votre compte Slack.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Slack et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande les mêmes autorisations qu’avant.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session Slack et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lectures: 4
+  Modifications: 1
+  Connexion: ‹Slack›
+  Autorisations demandées pour le compte
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Voici les autorisations que l’extension demande. L’installer ne les accorde pas.
+  Changements d’accès au compte
+  Cette mise à jour n’accorde et ne révoque aucune autorisation dans votre compte.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos qui peuvent utiliser cette extension actuellement le pourront encore après la mise à jour.
+  Changements d’accès au compte
+  Mettre à jour l’extension ne lui accorde pas la nouvelle autorisation.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande moins d’accès. Cette mise à jour ne révoque pas les autorisations dans votre compte.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Changements d’accès au compte
+  L’extension demande les mêmes autorisations qu’avant.
+  Après la mise à jour, les Fonsos auront à nouveau besoin d’une autorisation pour utiliser cette extension.
+  Changements d’accès au compte
+  Cette version retire la connexion. Votre session et ses autorisations restent en place.
+  N’ajoute aucune connexion à un service.
+  Les Fonsos ne pourront plus accéder à ce service via l’extension.
+  Connexion à un service
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lectures: 4
+  Modifications: 1
+  Connexion: ‹Weather›
+  Autorisations demandées pour le compte
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Voici les autorisations que l’extension demande. L’installer ne les accorde pas.
+
+Review · Who uses the packages of an update
+  Aucun accès supplémentaire.
+  Utilisé par
+  Utilisation non communiquée.
+  Utilisé par
+  Utilisation non communiquée.
+  Aucun accès supplémentaire.
+  Utilisé par
+  Aucun Fonso
+  Utilisé par
+  Aucun Fonso
+  Aucun accès supplémentaire.
+  Utilisé par 1 Fonso
+  ‹Cedar›
+  Utilisé par 1 Fonso
+  ‹Cedar›
+  Aucun accès supplémentaire.
+  Utilisé par 3 Fonsos
+  ‹Cedar›
+  ‹River›
+  Un Fonso
+  Utilisé par 3 Fonsos
+  ‹Cedar›
+  ‹River›
+  Un Fonso
+  Aucun accès supplémentaire.
+  Utilisé par
+  ‹Cedar›
+  1 autre utilisation n’est pas affichée.
+  Utilisé par
+  ‹Cedar›
+  1 autre utilisation n’est pas affichée.
+  Aucun accès supplémentaire.
+  Utilisé par
+  ‹Cedar›
+  8 autres utilisations ne sont pas affichées.
+  Utilisé par
+  ‹Cedar›
+  8 autres utilisations ne sont pas affichées.
+
+Text · Source { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  Code source
+  ‹@example/orchard›
+  Chargement du code source…
+
+Text · Source { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  Code source
+  ‹@example/orchard›
+  Chargement du code source…
+  <1000 bytes> sur <5000 bytes>
+
+Text · Source { package: "@example/orchard" }, Ready
+  Code source
+  ‹@example/orchard›
+  ‹javascript›
+
+Text · Source { package: "@example/orchard" }, Failed
+  Code source
+  ‹@example/orchard›
+  Impossible de charger le code source de cette version.
+  [ Réessayer ]
+
+Text · Files { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  Comparer les fichiers
+  ‹@example/orchard›
+  Comparaison des fichiers…
+
+Text · Files { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  Comparer les fichiers
+  ‹@example/orchard›
+  Comparaison des fichiers…
+  <1000 bytes> sur <5000 bytes>
+
+Text · Files { package: "@example/orchard" }, Ready
+  Comparer les fichiers
+  ‹@example/orchard›
+  Comparaison incomplète. Des modifications de fichiers ne sont pas affichées.
+  Changements dans les fichiers
+  ‹README.md› — Modifié
+  Avant: <100 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Après: <120 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Un fichier — Ajouté
+  Après: <1 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Les lignes modifiées ne s’affichent pas ici. Comparez-les sur un ordinateur.
+  Utilisé par
+  Aucun Fonso
+
+Text · Files { package: "@example/orchard" }, Failed
+  Comparer les fichiers
+  ‹@example/orchard›
+  Impossible de comparer ces versions.
+  [ Réessayer ]
+
+Project · Everything is known
+  ‹Sea charts›
+  Type: ‹Gardening›
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  [ Modifier… ]
+  Dossiers
+  Fonsos
+  Responsable du projet
+
+Project · It's gone from a known computer
+  ‹Sea charts›
+  studio · a12f n’a plus ce projet.
+
+Project · It's gone from a computer without a name
+  ‹Sea charts›
+  L’ordinateur n’a plus ce projet.
+
+Project · Its folders
+  Chargement des dossiers…
+  Aucun dossier pour ce projet.
+  Aucun des dossiers de ce projet n’est sur studio · a12f.
+  Aucun des dossiers de ce projet n’est sur l’ordinateur.
+  Impossible de lire les dossiers.
+  Impossible de lire les dossiers.
+  Impossible de relire les dossiers. Voici les derniers connus.
+
+Project · Its Fonsos
+  Chargement…
+  Aucun Fonso ne travaille dans ce projet.
+  Impossible de savoir qui travaille ici.
+  Impossible de savoir qui travaille ici.
+  Impossible de vérifier à nouveau qui travaille ici. Voici la dernière liste connue.
+
+Project · Its kind
+  Chargement…
+  Non défini
+  ‹gardening›
+  Impossible de lire le type
+  Non défini
+  Impossible de relire cette information. Elle a donc peut-être changé.
+  ‹Gardening›
+  Impossible de relire cette information. Elle a donc peut-être changé.
+
+Project · Its memory pack
+  Pack de mémoire: Chargement…
+  Pack de mémoire: Impossible de lire le pack de mémoire
+  Pack de mémoire: ‹@example/memory-trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Pack de mémoire: ‹@example/memory-trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Indisponible sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Indisponible sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Indisponible sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Absent sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Absent sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Absent sur studio · a12f
+  Pack de mémoire: ‹@example/memory-trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  État inconnu
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  État inconnu
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  État inconnu
+  Pack de mémoire: Chargement…
+  Pack de mémoire: Impossible de lire le pack de mémoire
+  Pack de mémoire: ‹Trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Choisi pour ce projet
+  Pack de mémoire: ‹Trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Le pack par défaut de ce type
+  Pack de mémoire: ‹Trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Le pack intégré par défaut
+  Pack de mémoire: Non défini
+  Il n’y a pas de pack par défaut pour ce projet, qui n’enregistre donc aucun nouveau souvenir.
+  Pack de mémoire: ‹Trees›
+  CortexKit ✓ Version officielle vérifiée
+  Version 1.4.0
+  Le pack intégré par défaut
+  Impossible de relire cette information. Elle a donc peut-être changé.
+  Pack de mémoire: Non défini
+  Il n’y a pas de pack par défaut pour ce projet, qui n’enregistre donc aucun nouveau souvenir.
+  Impossible de relire cette information. Elle a donc peut-être changé.
+
+Project · Its memory pack on a computer without a name
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Indisponible sur l’ordinateur
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Absent sur l’ordinateur
+
+Project · Only the computer can change it, and the way back from a change
+  [ Retirer à nouveau le type… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+  [ Revenir à « Gardening »… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+  [ Revenir à « gardening »… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+  [ Revenir à « Trees »… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+  [ Revenir à « @example/memory-trees »… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+  [ Rétablir le pack par défaut de ce type… ]
+  Changez le type ou le pack de mémoire dans Alfonso sur un ordinateur.
+
+Project · Choosing a kind
+  Type
+  Choisissez une option pour vérifier la modification avant de confirmer que c’est vous.
+  Non défini
+  ‹Gardening›
+  ‹Work on trees and beds›
+  ‹gardening›
+  ‹Work on trees and beds›
+  [ Annuler ]
+
+Project · Choosing a memory pack
+  Packs de mémoire
+  Choisissez une option pour vérifier la modification avant de confirmer que c’est vous.
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Utiliser le pack par défaut
+  Toujours utiliser le pack par défaut du type de projet
+  [ Annuler ]
+
+Project · The memory pack that is in use
+  Packs de mémoire
+  Choisissez une option pour vérifier la modification avant de confirmer que c’est vous.
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Utilisé
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Utilisé
+  Utiliser le pack par défaut
+  Utilise le pack par défaut du type de projet
+  Utilisé
+  [ Annuler ]
+
+Project · The question before a change to no kind
+  Retirer le type de ce projet ?
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Effacer le type, puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type.
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · The question before a change to another kind
+  Passer au type « Gardening » ?
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Changer de type, puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type.
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · The question before a change to a kind without a title
+  Passer au type « gardening » ?
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Changer de type, puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type.
+  Les nouveaux souvenirs utiliseront ce pack.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront le pack par défaut de ce type. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Les nouveaux souvenirs utiliseront ce pack. Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · The question before a change to another memory pack
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Utiliser « Trees », puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · The question before a change to a pack without a title
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Utiliser « @example/memory-trees », puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · The question before a change to the default
+  Utiliser le pack de mémoire par défaut ?
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Utiliser le pack par défaut, puis confirmer que c’est vous ]
+  [ Annuler ]
+  Le pack de mémoire ne change pas.
+  Le pack de mémoire ne change pas. Indisponible sur studio · a12f
+  Le pack de mémoire ne change pas. Absent sur studio · a12f
+  Le pack de mémoire ne change pas. État inconnu
+  Choisi pour ce projet Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Le pack par défaut de ce type Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Le pack intégré par défaut Aucun souvenir de ce projet n’appartient à une catégorie absente de ce pack.
+  Choisi pour ce projet 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Le pack par défaut de ce type 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Le pack intégré par défaut 1 souvenir de ce projet appartient à une catégorie absente de ce pack. Il reste enregistré, mais ne sera pas pris en compte lors de l’entretien nocturne.
+  Choisi pour ce projet 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Le pack par défaut de ce type 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Le pack intégré par défaut 12 souvenirs de ce projet appartiennent à des catégories absentes de ce pack. Ils restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Choisi pour ce projet Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Le pack par défaut de ce type Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Le pack intégré par défaut Impossible pour le moment de savoir combien de souvenirs seront laissés de côté. Les souvenirs des catégories absentes de ce pack restent enregistrés, mais ne seront pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 1 souvenir ne sera pas pris en compte lors de l’entretien nocturne.
+  Ce projet n’enregistrera plus de nouveaux souvenirs. Les souvenirs existants restent enregistrés. Choisissez un pack de mémoire ou rétablissez le type précédent pour reprendre l’enregistrement. 7 souvenirs ne seront pas pris en compte lors de l’entretien nocturne.
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+
+Project · What became of a change on a known computer
+  Vérification auprès de l’ordinateur…
+  Cette modification n’a pas pu être vérifiée.
+  L’ordinateur n’a pas pu indiquer quel pack ce projet utiliserait à la place.
+  En attente de studio · a12f…
+  Vérification : l’ordinateur a-t-il enregistré la modification ?
+  La réponse de l’ordinateur s’est perdue. On ne sait pas encore si la modification a été enregistrée.
+  Enregistré
+  Le choix précédent reste en place. La confirmation de votre identité n’a pas abouti.
+  Le projet a changé sur l’ordinateur. La page affiche son état actuel. Si vous voulez toujours effectuer cette modification, faites à nouveau votre choix.
+  La modification n’a pas été envoyée.
+  studio · a12f n’a plus ce projet.
+  Ce pack n’est plus sur studio · a12f. Installez-le sur cet ordinateur ou choisissez-en un autre.
+  Cette version ne peut pas être utilisée sur studio · a12f. Choisissez un autre pack de mémoire.
+  Ce paquet n’est pas un pack de mémoire pour les projets.
+  studio · a12f ne fait pas confiance à l’éditeur de ce pack.
+  studio · a12f n’a pas pu vous demander de confirmer que c’est vous, rien n’a donc été modifié.
+  studio · a12f demande déjà une autre confirmation. Réessayez quand elle sera terminée.
+  Cet iPhone ne peut pas modifier les projets sur studio · a12f. Faites-le dans Alfonso sur cet ordinateur.
+  L’ordinateur a refusé cette modification.
+
+Project · What became of a change on a computer without a name
+  Vérification auprès de l’ordinateur…
+  Cette modification n’a pas pu être vérifiée.
+  L’ordinateur n’a pas pu indiquer quel pack ce projet utiliserait à la place.
+  En attente de l’ordinateur…
+  Vérification : l’ordinateur a-t-il enregistré la modification ?
+  La réponse de l’ordinateur s’est perdue. On ne sait pas encore si la modification a été enregistrée.
+  Enregistré
+  Le choix précédent reste en place. La confirmation de votre identité n’a pas abouti.
+  Le projet a changé sur l’ordinateur. La page affiche son état actuel. Si vous voulez toujours effectuer cette modification, faites à nouveau votre choix.
+  La modification n’a pas été envoyée.
+  L’ordinateur n’a plus ce projet.
+  Ce pack n’est plus sur l’ordinateur. Installez-le sur cet ordinateur ou choisissez-en un autre.
+  Cette version ne peut pas être utilisée sur l’ordinateur. Choisissez un autre pack de mémoire.
+  Ce paquet n’est pas un pack de mémoire pour les projets.
+  L’ordinateur ne fait pas confiance à l’éditeur de ce pack.
+  L’ordinateur n’a pas pu vous demander de confirmer que c’est vous, rien n’a donc été modifié.
+  L’ordinateur demande déjà une autre confirmation. Réessayez quand elle sera terminée.
+  Cet iPhone ne peut pas modifier les projets sur l’ordinateur. Faites-le dans Alfonso sur cet ordinateur.
+  L’ordinateur a refusé cette modification.
+
+Project · The sheet and the page while a change isn't over
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Vérification auprès de l’ordinateur…
+  [ Annuler ]
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  [ Utiliser « Trees », puis confirmer que c’est vous ]
+  [ Annuler ]
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Cette modification n’a pas pu être vérifiée.
+  [ Vérifier à nouveau ]
+  [ Fermer ]
+  La dernière modification demande votre attention.
+  Utiliser le pack de mémoire par défaut ?
+  L’ordinateur n’a pas pu indiquer quel pack ce projet utiliserait à la place.
+  [ Fermer ]
+  La dernière modification demande votre attention.
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  En attente de studio · a12f…
+  [ Utiliser « Trees », puis confirmer que c’est vous ]
+  [ Fermer ]
+  L’ordinateur doit encore vérifier une modification.
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  Vérification : l’ordinateur a-t-il enregistré la modification ?
+  [ Vérifier l’état ]
+  [ Fermer ]
+  L’ordinateur doit encore vérifier une modification.
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Impossible de vérifier si ce projet continuera à enregistrer des souvenirs.
+  La réponse de l’ordinateur s’est perdue. On ne sait pas encore si la modification a été enregistrée.
+  [ Vérifier l’état ]
+  [ Fermer ]
+  La dernière modification demande votre attention.
+  Utiliser ce pack de mémoire ?
+  Pack de mémoire: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Enregistré
+  [ Fermer ]
+
+Project · Another reading
+  [ Réessayer ]

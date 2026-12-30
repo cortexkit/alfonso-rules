@@ -1,0 +1,46 @@
+ask_accept_program
+    das geänderte lokale Programm „Files“ (npx -y @acme/mcp-files /home/example/notes --allow-delete) akzeptieren
+ask_accept_program_and_tools
+    das geänderte lokale Programm „Files“ (npx -y @acme/mcp-files /home/example/notes --allow-delete) akzeptieren und 1 Werkzeug genehmigen
+ask_accept_program_for
+    das geänderte lokale Programm „Files“ (npx -y @acme/mcp-files /home/example/notes --allow-delete) für Ada akzeptieren
+ask_add_server
+    den MCP-Server „Team docs“ (https://Docs.Example.test:443/MCP) hinzufügen. Noch darf ihn kein Fonso verwenden
+ask_add_server_for
+    den MCP-Server „Team docs“ (https://Docs.Example.test:443/MCP) für Ada und Bo hinzufügen
+ask_approve_tools
+    das Werkzeug „remove“ in „Demo Service“ genehmigen
+ask_let_all_read
+    allen Fonsos, die Demo Service nutzen, erlauben, damit ohne Rückfrage zu lesen. Vor Änderungen fragen sie dich weiterhin
+ask_let_all_use_tool
+    jedem Fonso, der Test Mail (work) verwendet, erlauben, „Inspect“ ohne Rückfrage auszuführen
+ask_let_email
+    agent-a erlauben, mit Test Mail ohne Rückfrage E-Mails an cedar@example.com zu senden
+ask_let_use_plugin
+    Ada erlauben, Notion workspace zu verwenden
+ask_let_use_program
+    Ada erlauben, das lokale Programm „Files“ (npx -y @acme/mcp-files /home/example/notes) zu verwenden
+ask_let_use_tool
+    agent-a erlauben, das Werkzeug „Send mail“ in Test Mail (work) ohne Rückfrage zu verwenden
+ask_lift_deny
+    agent-alf wieder erlauben, das Werkzeug „Draft“ in Test Mail zu verwenden. Du hattest es verboten
+ask_lift_deny_email
+    agent-alf wieder erlauben, E-Mails an cedar@example.test zu senden. Du hattest es verboten
+ask_mark_read
+    „Search“ in Demo Service als nur lesend markieren. Das Werkzeug fragt dich dann nicht vorab
+ask_remove_server
+    den MCP-Server „Team docs“ samt allen Berechtigungen dafür entfernen
+ask_remove_unreadable
+    eine Berechtigung entfernen, die „Dienstverbindungen“ nicht lesen konnte
+ask_stop_plugin
+    Ada nicht mehr erlauben, Notion workspace zu verwenden
+ask_take_back_email
+    die Berechtigung für agent-alf widerrufen, ohne Rückfrage E-Mails an cedar@example.test zu senden
+ask_take_back_tool
+    die Berechtigung für agent-alf widerrufen, das Werkzeug „Draft“ in Test Mail ohne Rückfrage zu verwenden
+ask_turn_on_and_mark_read
+    das Werkzeug „Search“ in Demo Service wieder einschalten und als nur lesend markieren
+ask_turn_on_tool
+    das Werkzeug „Search“ in Demo Service wieder einschalten
+ask_unblock_tool
+    „Send mail“ in Test Mail nicht mehr blockieren. Das Werkzeug fragt dich vorab, außer bei „Immer erlauben“

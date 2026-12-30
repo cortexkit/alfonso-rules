@@ -39,7 +39,8 @@ pub struct Signed {
     /// The button for the yes. It's there while the request is open, and stands still while the device signs or the answer is
     /// on its way.
     pub yes: Option<Yes>,
-    /// Why there's no such button. Of several reasons it's the one that the person can do least about.
+    /// Why there's no such button. Of several reasons it's the one that the person can do least about. `None`, too, where
+    /// [`Page::key_note`](crate::Page::key_note) says that the computer takes no answer from this phone.
     pub no_yes: Option<NoYes>,
     /// The vault that a yes goes to first. `None` if it goes only to the card, or if there's only the no.
     pub vault: Option<VaultPlace>,

@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: 需要批准
+Place: 在 studio 上
+Option: 保留已批准的设置
+Signed question: CortexKit 的文件中有 2 项设置被更改
+Explanation: 在你批准之前，这些更改不会生效。
+Module: “未命名的服务”
+Old exact: 关闭
+New exact: 开启
+Old source: 默认值
+New source: 你的设置
+Applies: 批准后立即生效
+Changed: 由一个 Fonso 更改
+Module: “未命名的服务”
+Old exact: 1800
+New exact: 8100
+Old source: 默认值
+New source: 项目设置
+Applies: 批准后立即生效
+Changed: 更改发生时，一个 Fonso 的辅助智能体正在运行一条命令。
+Written: 辅助智能体写道：“Raise the wait for the long build”
+Others: 另有其他人或程序也更改过它。
+Projects: 项目
+If not: 如果保留已批准的设置，文件会保持原样，其中的新值不会生效。
+Yes: 采用新设置，用指纹验证
+About this device: studio 会询问一次有关这部手机的问题
+Explanation: 请先在这里回答，然后在 studio 上允许来自这部手机的批准。这样，你在这里的回答才会生效。
+
+=== changed settings, not_listed ===
+Who: 需要批准
+Place: 在 studio 上
+Signed question: CortexKit 的文件中有 2 项设置被更改
+Explanation: 在你批准之前，这些更改不会生效。
+Module: “未命名的服务”
+Old exact: 关闭
+New exact: 开启
+Old source: 默认值
+New source: 你的设置
+Applies: 批准后立即生效
+Changed: 由一个 Fonso 更改
+Module: “未命名的服务”
+Old exact: 1800
+New exact: 8100
+Old source: 默认值
+New source: 项目设置
+Applies: 批准后立即生效
+Changed: 更改发生时，一个 Fonso 的辅助智能体正在运行一条命令。
+Written: 辅助智能体写道：“Raise the wait for the long build”
+Others: 另有其他人或程序也更改过它。
+Projects: 项目
+About this device: 这部手机无法在 studio 上批准
+Explanation: studio 不接受来自这部手机的回答。请直接在 studio 上批准或还原此更改。
+Computer's page: studio 上的这部手机
+
+=== every sentence ===
+Settings, waits: studio 会询问一次有关这部手机的问题
+Below: 请先在这里回答，然后在 studio 上允许来自这部手机的批准。这样，你在这里的回答才会生效。
+Settings, not listed: 这部手机无法在 studio 上批准
+Below: studio 不接受来自这部手机的回答。请直接在 studio 上批准或还原此更改。
+Verify, waits: 请在 studio 上确认
+Below: studio 尚未允许来自这部手机的批准，因此在这里同意不会生效。
+Verify, not listed: 请在 studio 上确认
+Below: studio 不接受来自这部手机的批准，因此在这里同意不会生效。
+Computer's page: studio 不接受来自这部手机的批准
+Below: 请直接在 studio 上确认设置更改和“请验证身份”的请求。如果你再次询问，studio 会在下一次收到来自这部手机的批准后再询问一次。
+Link: studio 上的这部手机
+Button: 再次询问
+Refused: 操作未成功。studio 上没有任何更改。
+End unknown: 不清楚操作是否成功。
+
+=== a computer without a name ===
+Settings, waits: 那台电脑会询问一次有关这部手机的问题
+Below: 请先在这里回答，然后在那台电脑上允许来自这部手机的批准。这样，你在这里的回答才会生效。
+Settings, not listed: 这部手机无法在那台电脑上批准
+Below: 那台电脑不接受来自这部手机的回答。请直接在那台电脑上批准或还原此更改。
+Verify, waits: 请在那台电脑上确认
+Below: 那台电脑尚未允许来自这部手机的批准，因此在这里同意不会生效。
+Verify, not listed: 请在那台电脑上确认
+Below: 那台电脑不接受来自这部手机的批准，因此在这里同意不会生效。
+Computer's page: 那台电脑不接受来自这部手机的批准
+Below: 请直接在那台电脑上确认设置更改和“请验证身份”的请求。如果你再次询问，那台电脑会在下一次收到来自这部手机的批准后再询问一次。
+Link: 那台电脑上的这部手机
+Button: 再次询问
+Refused: 操作未成功。那台电脑上没有任何更改。
+End unknown: 不清楚操作是否成功。

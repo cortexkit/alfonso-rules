@@ -199,7 +199,7 @@ download_failed = Der Download wurde nicht fertig.
 download_missing = Die Einrichtung kann die App nicht prüfen, weil die heruntergeladene Datei nicht mehr da ist.
     .help = Öffne die App selbst.
 drain_press_r = Drücke R, um den Teil sofort neu zu starten.
-drain_restarting_now = „{ $module }“ startet jetzt neu. Der Fonso schreibt seine Antwort noch einmal von Anfang an.
+drain_restarting_now = „{ $module }“ startet jetzt neu. Nur was gerade geschrieben wird, wird noch einmal geschrieben.
 drain_time = { $unit ->
         [second] { $count ->
                 [one] 1 Sekunde
@@ -213,9 +213,9 @@ drain_time = { $unit ->
 drain_wait_general = „{ $module }“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch { $left }.
 drain_wait_legacy = „{ $module }“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens { $limit }.
 drain_wait_named = { $phase ->
-        [answer] „{ $module }“ schließt vor dem Neustart noch Folgendes ab: { $work }. Die Arbeit an der ältesten Antwort läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
-        [tool] „{ $module }“ schließt vor dem Neustart noch Folgendes ab: { $work }. Der älteste Werkzeugaufruf läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
-       *[other] „{ $module }“ schließt vor dem Neustart noch Folgendes ab: { $work }. Die Arbeit läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
+        [answer] „{ $module }“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: { $work }. Die Arbeit an der ältesten Antwort läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
+        [tool] „{ $module }“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: { $work }. Der älteste Werkzeugaufruf läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
+       *[other] „{ $module }“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: { $work }. Die Arbeit läuft schon { $age }. Bis zum Neustart sind es höchstens noch { $left }.
     }
 drain_work_count = { $kind ->
         [chat] { $count ->

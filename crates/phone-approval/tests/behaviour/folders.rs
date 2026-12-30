@@ -257,3 +257,77 @@ fn the_opt_in_is_the_same_for_all_calls_and_defaults_to_the_old_list() {
         }
     }
 }
+
+const RECORDED: &str = "folder-choice-v1-pretag/cards.json";
+const RECORDED_ANSWERS: &str = "folder-choice-v1-pretag/answers.json";
+
+#[test]
+fn every_recorded_folder_can_be_chosen_and_answered() {
+    for (case, count) in [
+        ("phone-with", 6),
+        ("paired_app-with", 6),
+        ("rtl-folder", 2),
+        ("windows-drive", 2),
+        ("windows-share", 2),
+    ] {
+        let card = sample_card(RECORDED, &format!("/{case}/get/reply/result"));
+        let options = card["options"].as_array().unwrap();
+        let folders: Vec<_> = (options.iter())
+            .filter_map(|it| Some((it["id"].as_str()?, it["folder"].as_str()?)))
+            .collect();
+        assert_eq!(folders.len(), count, "{case}");
+        let phone = Phone::with_draws(&card, DRAWS);
+        let suggested = card["pattern"].as_str().unwrap();
+        let suggested = &suggested[..suggested.len() - "/**".len()];
+        check_chosen(&phone, SUGGESTED, suggested);
+        for (id, folder) in folders {
+            let mut phone = Phone::with_draws(&card, DRAWS);
+            choose(&mut phone, id);
+            check_chosen(&phone, id, folder);
+            let (_, params) = answer_of(&phone.does(Event::Tap(shown_tap(&phone)))).unwrap();
+            assert_eq!(params["choiceId"], id, "{case}");
+        }
+    }
+}
+
+#[test]
+fn a_recorded_card_without_the_feature_has_its_three_answers() {
+    let card = sample_card(RECORDED, "/phone-without/get/reply/result");
+    for draws in [Draws::default(), DRAWS] {
+        for id in ["allow_once", SUGGESTED, "deny"] {
+            let mut phone = Phone::with_draws(&card, draws);
+            assert!(phone.page().folder_choice.is_none());
+            let (_, params) = answer_of(&phone.taps(id)).unwrap();
+            assert_eq!(params["choiceId"], id);
+        }
+    }
+}
+
+#[test]
+fn the_recorded_answers_end_the_card_with_the_folder_that_was_chosen() {
+    for case in ["narrower", "suggested", "wider"] {
+        let at = |pointer: &str| sample_card(RECORDED_ANSWERS, &format!("/{case}{pointer}"));
+        let request = at("/answer/request/params");
+        let reply = at("/answer/reply");
+        let settled = reply["result"]["elicitation"].clone();
+        let id = request["choiceId"].as_str().unwrap();
+
+        let mut card = sample_card(RECORDED, "/phone-with/get/reply/result");
+        card["elicitationId"] = settled["elicitationId"].clone();
+        let mut phone = Phone::with_draws(&card, DRAWS);
+        choose(&mut phone, id);
+        let (_, params) = answer_of(&phone.does(Event::Tap(shown_tap(&phone)))).unwrap();
+        for member in ["choiceId", "elicitationId"] {
+            assert_eq!(params[member], request[member], "{case}");
+        }
+        phone.hears(&settled);
+        let State::Settled(ended) = phone.state() else {
+            panic!("{case}: the card has ended")
+        };
+        let Ending::Allowed(Some(label)) = ended.how else {
+            panic!("{case}: the answer's label is shown")
+        };
+        let chosen = (card["options"].as_array().unwrap().iter()).find(|it| it["id"] == id);
+        assert_eq!(label.text, chosen.unwrap()["label"], "{case}");
+    }
+}

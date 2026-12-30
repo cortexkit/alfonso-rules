@@ -6,7 +6,7 @@ use std::{
     sync::Arc,
 };
 
-use phone_merge::{ComputerKey, FonsoId, Millis};
+use phone_merge::{ComputerKey, FonsoId, Millis, Now};
 use serde::Serialize;
 use service_answers::Why;
 
@@ -158,7 +158,10 @@ pub(crate) struct Lane {
     /// The shared permissions in it that count, so that nobody has to look through all rows for one.
     pub grants: HashSet<Grant>,
     version: Option<Arc<str>>,
+    /// Time of day for dates in notes and for the list saved on disk.
     pub checked_at: Option<Millis>,
+    /// The steady clock is only meaningful for readings made in this run of the app.
+    pub checked_at_steady: Option<Millis>,
     /// It has answered since the app was started.
     pub is_read: bool,
     pub trouble: Option<Trouble>,
@@ -441,8 +444,20 @@ impl Permissions {
         })
     }
 
-    /// How a reading has ended. `now` is the time of day, in Unix milliseconds.
+    /// How a reading has ended when the caller uses one clock for both elapsed time and dates.
     pub fn heard(&mut self, id: AskId, came: Came<'_>, now: Millis) -> Taken {
+        self.heard_at(
+            id,
+            came,
+            Now {
+                steady: now,
+                real: now,
+            },
+        )
+    }
+
+    /// How a reading has ended. Freshness uses the steady clock; calendar dates use Unix milliseconds.
+    pub fn heard_at(&mut self, id: AskId, came: Came<'_>, now: Now) -> Taken {
         let mut taken = Taken::default();
         let is_asked = |lane: &Lane| lane.open.iter().any(|open| open.id == id);
         let Some(index) = self.lanes.iter().position(is_asked) else {
@@ -717,6 +732,7 @@ impl Lane {
             grants: HashSet::new(),
             version: None,
             checked_at: None,
+            checked_at_steady: None,
             is_read: false,
             trouble: None,
             why: None,
@@ -729,8 +745,9 @@ impl Lane {
         }
     }
 
-    fn has_answered(&mut self, now: Millis) {
-        self.checked_at = Some(now);
+    fn has_answered(&mut self, now: Now) {
+        self.checked_at = Some(now.real);
+        self.checked_at_steady = Some(now.steady);
         self.is_read = true;
         self.trouble = None;
     }

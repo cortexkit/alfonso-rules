@@ -136,3 +136,7 @@ vault_locked
         help: studio bilgisayarında oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
     on one without a name: Kimlik Bilgileri Kasası kilitli, bu yüzden Model Kataloğu kataloğunu denetleyemiyor ve hiçbir model sunmuyor.
         help: O bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
+
+vault_not_answering
+    all: Model Kataloğu, Kimlik Bilgileri Kasası bölümünü bekliyor. Kasa yanıt verene kadar hiçbir model sunmuyor.
+        help: Sorun sürerse bilgisayarı yeniden başlatın.

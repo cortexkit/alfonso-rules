@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.41.0"
+version = "0.42.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/cortexkit/alfonso-rules"
@@ -11,6 +11,7 @@ publish = false
 
 [workspace.dependencies]
 approval-marks = { path = "crates/approval-marks" }
+approval-standing = { path = "crates/approval-standing" }
 phone-approval = { path = "crates/phone-approval" }
 phone-approval-fakes = { path = "crates/phone-approval-fakes" }
 sentences = { path = "crates/sentences" }
@@ -28,6 +29,7 @@ phone-signed-fakes = { path = "crates/phone-signed-fakes" }
 service-answers = { path = "crates/service-answers" }
 tick-list = { path = "crates/tick-list" }
 phone-merge = { path = "crates/phone-merge" }
+phone-catalog = { path = "crates/phone-catalog" }
 phone-permissions = { path = "crates/phone-permissions" }
 model-change = { path = "crates/model-change" }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }

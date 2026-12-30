@@ -178,7 +178,7 @@ install_runs_on = { $home ->
    *[other] 在 { $home } 上运行
 }
 install_says_itself = 它的自我说明
-install_text = 如果允许，就会安装这个版本的自动化，并授予列出的所有权限。卸载这项自动化或更改其版本后，这些权限就会失效。
+install_text = 如果允许，就会安装这个版本的自动化，并授予列出的所有权限。这项自动化被卸载或版本发生变化后，这些权限就会失效。
 install_title = 安装自动化“{ $flow }”吗？
 install_version = 版本 { $version }
 key_basic = 使用这个 token 以“{ $name }”的身份登录
@@ -294,42 +294,42 @@ wants_login_quoted_site = 使用已保存的登录信息“{ $login }”登录�
 wants_login_several = 使用已保存的登录信息“{ $login }”登录吗？
 wants_secret = { $asker ->
     [worker] { $fonso ->
-        [unnamed] 一个 Fonso 的辅助智能体想使用一个机密信息
-       *[other] { $fonso } 的一个辅助智能体想使用一个机密信息
+        [unnamed] 一个 Fonso 的辅助智能体想使用一项机密信息
+       *[other] { $fonso } 的一个辅助智能体想使用一项机密信息
     }
    *[other] { $fonso ->
-        [unnamed] 一个 Fonso 想使用一个机密信息
-       *[other] { $fonso } 想使用一个机密信息
+        [unnamed] 一个 Fonso 想使用一项机密信息
+       *[other] { $fonso } 想使用一项机密信息
     }
-    [unknown_worker] 一个辅助智能体想使用一个机密信息
-    [unknown_fonso] { WORDS($device, -this-device-cannot) }识别的一个 Fonso 想使用一个机密信息
+    [unknown_worker] 一个辅助智能体想使用一项机密信息
+    [unknown_fonso] { WORDS($device, -this-device-cannot) }识别的一个 Fonso 想使用一项机密信息
     [program_on_home] { $home ->
-        [unnamed] 电脑上的一个程序想使用一个机密信息
-       *[other] { $home } 上的一个程序想使用一个机密信息
+        [unnamed] 电脑上的一个程序想使用一项机密信息
+       *[other] { $home } 上的一个程序想使用一项机密信息
     }
     [something_on_home] { $home ->
-        [unnamed] 电脑上的未知来源想使用一个机密信息
-       *[other] { $home } 上的未知来源想使用一个机密信息
+        [unnamed] 电脑上的未知来源想使用一项机密信息
+       *[other] { $home } 上的未知来源想使用一项机密信息
     }
 }
 wants_secrets = { $asker ->
     [worker] { $fonso ->
-        [unnamed] 一个 Fonso 的辅助智能体想使用 { $count } 个机密信息
-       *[other] { $fonso } 的一个辅助智能体想使用 { $count } 个机密信息
+        [unnamed] 一个 Fonso 的辅助智能体想使用 { $count } 项机密信息
+       *[other] { $fonso } 的一个辅助智能体想使用 { $count } 项机密信息
     }
    *[other] { $fonso ->
-        [unnamed] 一个 Fonso 想使用 { $count } 个机密信息
-       *[other] { $fonso } 想使用 { $count } 个机密信息
+        [unnamed] 一个 Fonso 想使用 { $count } 项机密信息
+       *[other] { $fonso } 想使用 { $count } 项机密信息
     }
-    [unknown_worker] 一个辅助智能体想使用 { $count } 个机密信息
-    [unknown_fonso] { WORDS($device, -this-device-cannot) }识别的一个 Fonso 想使用 { $count } 个机密信息
+    [unknown_worker] 一个辅助智能体想使用 { $count } 项机密信息
+    [unknown_fonso] { WORDS($device, -this-device-cannot) }识别的一个 Fonso 想使用 { $count } 项机密信息
     [program_on_home] { $home ->
-        [unnamed] 电脑上的一个程序想使用 { $count } 个机密信息
-       *[other] { $home } 上的一个程序想使用 { $count } 个机密信息
+        [unnamed] 电脑上的一个程序想使用 { $count } 项机密信息
+       *[other] { $home } 上的一个程序想使用 { $count } 项机密信息
     }
     [something_on_home] { $home ->
-        [unnamed] 电脑上的未知来源想使用 { $count } 个机密信息
-       *[other] { $home } 上的未知来源想使用 { $count } 个机密信息
+        [unnamed] 电脑上的未知来源想使用 { $count } 项机密信息
+       *[other] { $home } 上的未知来源想使用 { $count } 项机密信息
     }
 }
 wants_ssh = { $asker ->

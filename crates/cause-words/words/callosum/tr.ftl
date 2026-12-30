@@ -186,16 +186,20 @@ identity_missing = { $computer ->
         [unnamed] O bilgisayarın kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
        *[other] { $computer } bilgisayarının kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
     }
-    .help = Kasanın önceki verilerini geri yükleyin.
+    .help = { $computer ->
+        [here] Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa bu bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı yeniden eşleştirmeniz gerekir.
+        [unnamed] Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa o bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+       *[other] Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa { $computer } bilgisayarı yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+    }
 identity_of_another_computer = { $computer ->
         [here] Bu bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
         [unnamed] O bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
        *[other] { $computer } bilgisayarındaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
     }
     .help = { $computer ->
-        [here] Bu bilgisayarın kendi kasa verilerini geri yükleyin.
-        [unnamed] O bilgisayarın kendi kasa verilerini geri yükleyin.
-       *[other] { $computer } bilgisayarının kendi kasa verilerini geri yükleyin.
+        [here] Bu bilgisayarın kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa bu bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı yeniden eşleştirmeniz gerekir.
+        [unnamed] O bilgisayarın kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa o bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+       *[other] { $computer } bilgisayarının kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa { $computer } bilgisayarı yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
     }
 identity_waiting = { -connected-devices }, { -credential-vault } bölümünü bekliyor. Yanıt gelene kadar hiçbir cihaz bağlanamaz.
 internal_fault = { -connected-devices } bölümünde bir hata oluştu.
@@ -608,9 +612,9 @@ allow_named_computer_to_add_devices = { $kinds ->
                *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni telefonlar, masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Telefonlar ve masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
             }
         [phones_and_desktops] { $computer ->
-                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
             }
         [phones_and_computers] { $computer ->
                 [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni telefonlar ve bilgisayarlar ekleyebilsin mi? Telefonlar bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
@@ -623,14 +627,14 @@ allow_named_computer_to_add_devices = { $kinds ->
                *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
             }
         [phones] { $computer ->
-                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir.
+                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
             }
         [desktops] { $computer ->
-                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+                [unnamed] “{ $target }” bilgisayarı (anahtarı: { $key }) bilgisayarlarınızdan birine yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+               *[other] “{ $target }” bilgisayarı (anahtarı: { $key }) { $computer } bilgisayarına yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
             }
        *[computers] { $computer ->
                 [here] “{ $target }” bilgisayarı (anahtarı: { $key }) bu bilgisayara yeni bilgisayarlar ekleyebilsin mi? Bunlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
@@ -658,38 +662,38 @@ allow_unnamed_computer_to_add_devices = { $devices ->
             }
         [phones] { $computers ->
                 [yes] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                     }
                *[no] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
                     }
             }
         [desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                     }
                *[no] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
                     }
             }
        *[phones_and_desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir. Anahtarı { $key } olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
                     }
                *[no] { $computer ->
-                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
+                        [here] Anahtarı { $key } olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+                        [unnamed] Anahtarı { $key } olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+                       *[other] Anahtarı { $key } olan bilgisayar, { $computer } bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra { $computer } bilgisayarındaki işlemleri onaylayabilir.
                     }
             }
     }
@@ -1001,20 +1005,20 @@ remove_account_device = “{ $device }” cihazı ({ $platform }) hesabınızdan
 restore_device_access = { $shows_count ->
         [yes] { $count ->
                 [missing] { $computer ->
-                        [here] “{ $device }” cihazı için burada kapatılan her şey yeniden açılsın mı?
-                        [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı?
-                       *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan her şey yeniden açılsın mı?
+                        [here] “{ $device }” cihazı için burada kapatılan tüm erişimler geri verilsin mi?
+                        [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi?
+                       *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan tüm erişimler geri verilsin mi?
                     }
                *[other] { $computer ->
-                        [here] “{ $device }” cihazı için burada kapatılan her şey yeniden açılsın mı ({ $count } işlem)?
-                        [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı ({ $count } işlem)?
-                       *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan her şey yeniden açılsın mı ({ $count } işlem)?
+                        [here] “{ $device }” cihazı için burada kapatılan tüm erişimler geri verilsin mi ({ $count } işlem)?
+                        [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi ({ $count } işlem)?
+                       *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan tüm erişimler geri verilsin mi ({ $count } işlem)?
                     }
             }
        *[no] { $computer ->
-                [here] “{ $device }” cihazı için burada kapatılan her şey yeniden açılsın mı?
-                [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı?
-               *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan her şey yeniden açılsın mı?
+                [here] “{ $device }” cihazı için burada kapatılan tüm erişimler geri verilsin mi?
+                [unnamed] “{ $device }” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi?
+               *[other] “{ $device }” cihazı için { $computer } bilgisayarında kapatılan tüm erişimler geri verilsin mi?
             }
     }
 review_pair_device_with_computers = { $class ->

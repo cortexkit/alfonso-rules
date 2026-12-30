@@ -255,11 +255,11 @@ ask_change_level (system_reason)
 
 ask_control_parts (system_reason)
     all: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。请求来自 Alfonso
-        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自 Alfonso。
+        alone: 要允许在最长 30 分钟的时间内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自 Alfonso。
     who program: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。请求来自程序“~/bin/alfonso-helper”
-        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自程序“~/bin/alfonso-helper”。
+        alone: 要允许在最长 30 分钟的时间内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？请求来自程序“~/bin/alfonso-helper”。
     who unknown: 允许最长 30 分钟：停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置。警告：请求来自未知程序
-        alone: 要允许最长 30 分钟内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？警告：请求来自未知程序。
+        alone: 要允许在最长 30 分钟的时间内停止、启动和替换 CortexKit 的各个部分，并应用更改后的设置吗？警告：请求来自未知程序。
 
 ask_delete_account (system_reason)
     all: 删除你的 CortexKit 账户。删除一旦开始，就无法撤销

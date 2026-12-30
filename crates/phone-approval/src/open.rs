@@ -2,6 +2,7 @@
 
 use std::collections::BTreeMap;
 
+use approval_standing::{Note as KeyNote, Standing};
 use service_answers::{ApprovalState, Json};
 
 use crate::calls::{self, Beside};
@@ -71,6 +72,8 @@ pub(crate) struct Sent {
     /// What was on the page for a sealed answer waiting to leave.
     pub sealed_reading: Option<u64>,
     pub transfer: Option<TransferSend>,
+    /// It's an answer to a change of settings.
+    pub is_for_settings: bool,
     pub dispatch_blocked: bool,
 }
 
@@ -187,6 +190,7 @@ struct Face {
     offers: Vec<Offer>,
     text: Option<ToRead>,
     signed: Option<SignedFace>,
+    key_note: Option<KeyNote>,
 }
 
 #[derive(Debug)]
@@ -211,6 +215,8 @@ pub(crate) struct OpenCard {
     pub id: String,
     pub names: Names,
     pub app_proof: crate::AppProof,
+    /// How this phone's key stands at the card's computer.
+    pub standing: Standing,
     /// A refusal can arrive before the list or a read reflects the stricter setting.
     presence_required_in: Option<u64>,
     pub own_device: Option<String>,
@@ -326,6 +332,7 @@ impl OpenCard {
             id: opening.id,
             names: opening.names,
             app_proof: crate::AppProof::NotKnown,
+            standing: Standing::NotKnown,
             presence_required_in: None,
             own_device: opening.own_device,
             held: None,
@@ -431,6 +438,7 @@ impl OpenCard {
         };
         let mut open = Self::new(opening, unfinished, turn);
         open.app_proof = self.app_proof;
+        open.standing = self.standing;
         open.newer = self.newer;
         open.newer.go_over(self.id, &id);
         open.siblings = self.siblings;
@@ -696,7 +704,7 @@ impl OpenCard {
 
     /// `with_ticks` is false for what in them belongs to the card alone, and not to what is ticked just now.
     fn offers_with(&self, with_ticks: bool) -> Vec<Offer> {
-        if self.transfer_rules() && !self.transfer_declines() {
+        if self.transfer_rules() && !self.transfer_declines() || self.key_is_not_listed() {
             return Vec::new();
         }
         let armed = self.armed.as_ref().map(|armed| armed.option.as_str());
@@ -874,6 +882,24 @@ impl OpenCard {
         {
             self.armed = None;
             self.end_prompt(turn);
+        }
+    }
+
+    /// Its computer has said how this phone's key stands there.
+    pub fn key_stands(&mut self, computer: &str, standing: Standing, turn: &mut Turn) {
+        if self.computer != computer || self.standing == standing {
+            return;
+        }
+        let last = self.key_note();
+        self.standing = standing;
+        if self.key_is_not_listed() {
+            // What was begun would come to nothing, and the page says why.
+            self.end_prompt(turn);
+            self.line = self.line.take().filter(is_about_the_request);
+        }
+        if self.key_note() != last {
+            // The first of two taps was made on a page that said something else.
+            self.armed = None;
         }
     }
 
@@ -1188,6 +1214,7 @@ impl OpenCard {
             is_repeat: false,
             sealed_reading: sealed.then_some(self.reading_number),
             transfer: None,
+            is_for_settings: self.held.as_ref()?.card.terms.what.kind == Kind::Settings,
             dispatch_blocked: false,
         };
         self.sent = Some(sent.clone());
@@ -1388,6 +1415,7 @@ impl OpenCard {
     /// didn't arrive, and less than why the computer didn't take it.
     pub fn open_with(&mut self, line: Option<Line>) {
         self.stage = Stage::Open;
+        let line = line.filter(|line| !self.key_is_not_listed() || is_about_the_request(line));
         let change = self.change_line.take();
         let gives_way = matches!(
             line,
@@ -2097,6 +2125,7 @@ impl OpenCard {
             offers,
             text: self.to_read_shown(),
             signed: self.signed_face(),
+            key_note: self.key_note(),
         };
         if self.face.as_ref() != Some(&face) {
             let is_first = self.face.is_none();
@@ -2270,4 +2299,16 @@ impl OpenCard {
             .max_by_key(|other| other.created)
             .map(|other| other.id.clone())
     }
+}
+
+/// Whether this says something about the request or the device, and not about a try to answer it, which could be made again.
+fn is_about_the_request(line: &Line) -> bool {
+    matches!(
+        line,
+        Line::Changed
+            | Line::ChoicesGone { .. }
+            | Line::Replaced
+            | Line::PhoneNotAccepted
+            | Line::Signed(SignedLine::NotVerified)
+    )
 }

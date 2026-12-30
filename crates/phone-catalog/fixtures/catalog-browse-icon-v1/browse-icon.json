@@ -1,0 +1,12 @@
+{
+  "complete": {
+    "path": "/v1/browse?q=logo-display-sample",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=0, s-maxage=60",
+      "content-type": "application/json",
+      "etag": "\"abbc6a3068765687d862f7db7661a548c1bf97f0e40cad1cbd404c77c4b3b204\""
+    },
+    "body": "{\"schema\":\"ck-catalog-browse/v1\",\"packages\":[{\"name\":\"@vendor/skill-logo-display-sample-art\",\"kind\":\"skill\",\"latest_version\":\"1.0.0\",\"summary\":\"A skill with its own picture.\",\"title\":\"Ink stamp\",\"icon\":{\"sha256\":\"f68d581ed440b1aae9ecccd7e7696c3d3157c81fae0e39e9eccd073af648c73e\",\"url\":\"https://catalog.cortexkit.io/v1/connectors/icons/f68d581ed440b1aae9ecccd7e7696c3d3157c81fae0e39e9eccd073af648c73e\"},\"first_party\":false,\"published_at\":\"2030-10-08T09:00:00Z\"},{\"name\":\"@vendor/skill-logo-display-sample-plain\",\"kind\":\"skill\",\"latest_version\":\"1.0.0\",\"summary\":\"A skill with no picture.\",\"title\":\"Plain label\",\"first_party\":false,\"published_at\":\"2030-10-08T09:00:00Z\"}]}"
+  }
+}

@@ -735,6 +735,26 @@ starts_failed = { -agent-coordination } birkaç kez başlatılamadı, bu yüzden
     .help = Daha yeni bir sürüm yükleyin veya { -cortexkit } kendini denetlesin.
 switch_check_stalled = Bu Fonso için bellek denetimi bir saat içinde bitmedi, bu yüzden hiçbir şey değişmedi.
     .help = Daha sonra yeniden deneyin.
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] Bu bilgisayarda geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+            [unnamed] O bilgisayarda geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+           *[other] { $computer } bilgisayarında geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] Bu bilgisayarda geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+                [unnamed] O bilgisayarda geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+               *[other] { $computer } bilgisayarında geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+            }
+           *[other] { $computer ->
+                [here] Geçiş için { $needed } boş disk alanı gerekiyor, bu bilgisayarda ise { $free } boş alan var. Hiçbir şey taşınmadı.
+                [unnamed] Geçiş için { $needed } boş disk alanı gerekiyor, o bilgisayarda ise { $free } boş alan var. Hiçbir şey taşınmadı.
+               *[other] Geçiş için { $needed } boş disk alanı gerekiyor, { $computer } bilgisayarında ise { $free } boş alan var. Hiçbir şey taşınmadı.
+            }
+        }
+    }
+    .help = Biraz yer açıp yeniden deneyin.
 switch_part_not_understood = { $module }, bu { -cortexkit } sürümünün okuyamadığı bir yanıt verdi.
     .help = { -cortexkit } yazılımını güncelleyip yeniden deneyin.
 switch_part_refused = { $module }, başka programa geçişin bir adımını reddetti.
@@ -889,6 +909,11 @@ change_not_possible = { $from } programından { $to } programına geçişten vaz
         [older_messages_differ] Eski mesajların listesi, son geçişteki listeyle uyuşmuyor. Bir güncelleme gelmeden yeniden denemek işe yaramaz.
         [older_messages_not_saved] { $from }, eski mesajları henüz { $to } için kaydedemiyor.
         [older_messages_not_read] { $to }, eski mesajları henüz okuyamıyor. { -cortexkit } yazılımını güncelleyip yeniden deneyin.
+        [not_enough_space] { $computer ->
+            [here] Bu bilgisayarda yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+            [unnamed] Bilgisayarlarınızdan birinde yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+           *[other] { $computer } bilgisayarında yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+        }
         [memory_left_behind] Fonsonun belleği { $to } programına ulaşmadı. Yeniden deneyin. Yine orada durursa { $from } için bir güncelleme gerekiyor.
         [spending_limit] Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Sınırı yükseltin veya sınır sıfırlandığında tekrar deneyin.
        *[other] Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.

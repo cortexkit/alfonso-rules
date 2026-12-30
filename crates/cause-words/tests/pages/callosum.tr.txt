@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: Bu bilgisayarın kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
-        help: Kasanın önceki verilerini geri yükleyin.
+        help: Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa bu bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
     on studio: studio bilgisayarının kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
-        help: Kasanın önceki verilerini geri yükleyin.
+        help: Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa studio bilgisayarı yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
     on one without a name: O bilgisayarın kimliği artık kasada yok, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
-        help: Kasanın önceki verilerini geri yükleyin.
+        help: Kasanın önceki verilerini geri yükleyin. Bu veriler sizde yoksa o bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
 
 identity_of_another_computer
     all: Bu bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
-        help: Bu bilgisayarın kendi kasa verilerini geri yükleyin.
+        help: Bu bilgisayarın kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa bu bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
     on studio: studio bilgisayarındaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
-        help: studio bilgisayarının kendi kasa verilerini geri yükleyin.
+        help: studio bilgisayarının kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa studio bilgisayarı yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
     on one without a name: O bilgisayardaki kasada başka bir bilgisayarın kimliği var, bu yüzden hiçbir cihaz bağlanamıyor.
-        help: O bilgisayarın kendi kasa verilerini geri yükleyin.
+        help: O bilgisayarın kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa o bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
+        command: ck callosum start-anew
 
 identity_waiting
     all: Bağlı Cihazlar, Kimlik Bilgileri Kasası bölümünü bekliyor. Yanıt gelene kadar hiçbir cihaz bağlanamaz.
@@ -649,21 +655,21 @@ allow_named_computer_to_add_devices (sentence)
     kinds all: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar, masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds all, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar, masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Telefonlar ve masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds all, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar, masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
-    kinds phones_and_desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    kinds phones_and_desktops, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    kinds phones_and_desktops, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    kinds phones_and_desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+    kinds phones_and_desktops, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    kinds phones_and_desktops, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar ve masaüstü uygulamaları ekleyebilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
     kinds phones_and_computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ve bilgisayarlar ekleyebilsin mi? Telefonlar bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds phones_and_computers, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar ve bilgisayarlar ekleyebilsin mi? Telefonlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds phones_and_computers, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar ve bilgisayarlar ekleyebilsin mi? Telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds desktops_and_computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds desktops_and_computers, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds desktops_and_computers, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni masaüstü uygulamaları ve bilgisayarlar ekleyebilsin mi? Masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Bilgisayarlar ise elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
-    kinds phones: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    kinds phones, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    kinds phones, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-    kinds desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    kinds desktops, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    kinds desktops, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni masaüstü uygulamaları ekleyebilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    kinds phones: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir.
+    kinds phones, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    kinds phones, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni telefonlar ekleyebilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    kinds desktops: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+    kinds desktops, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    kinds desktops, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni masaüstü uygulamaları ekleyebilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
     kinds computers: “studio” bilgisayarı (anahtarı: 4f7k) bu bilgisayara yeni bilgisayarlar ekleyebilsin mi? Bunlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds computers, on Laptop: “studio” bilgisayarı (anahtarı: 4f7k) Laptop bilgisayarına yeni bilgisayarlar ekleyebilsin mi? Bunlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     kinds computers, on one without a name: “studio” bilgisayarı (anahtarı: 4f7k) bilgisayarlarınızdan birine yeni bilgisayarlar ekleyebilsin mi? Bunlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
@@ -677,27 +683,27 @@ allow_sharing_switch (sentence)
     count 5, on one without a name: “studio” bilgisayarına (anahtarı: 4f7k) bilgisayarlarınızdan birinde şunun için izin verilsin mi: Files (5 işlem)?
 
 allow_unnamed_computer_to_add_devices (sentence)
-    computers no, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    computers no, devices phones, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    computers no, devices phones, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-    computers no, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    computers no, devices desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    computers no, devices desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
-    computers no, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir.
-    computers no, devices phones_and_desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
-    computers no, devices phones_and_desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    computers no, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices phones, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    computers no, devices phones, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    computers no, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    computers no, devices desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
+    computers no, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir.
+    computers no, devices phones_and_desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir.
+    computers no, devices phones_and_desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir.
     computers no, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi?
     computers no, devices none, on Laptop: Anahtarı 4f7k olan bilgisayar Laptop bilgisayarına başka bilgisayarlar ekleyebilsin mi?
     computers no, devices none, on one without a name: Anahtarı 4f7k olan bilgisayar bilgisayarlarınızdan birine başka bilgisayarlar ekleyebilsin mi?
-    computers yes, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices phones, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices phones, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices phones_and_desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
-    computers yes, devices phones_and_desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bunlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları onaylayabilsin mi? Bu telefonlar bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni masaüstü uygulamalarını onaylayabilsin mi? Bu masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones_and_desktops: Anahtarı 4f7k olan bilgisayar, bu bilgisayar için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra buradaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones_and_desktops, on Laptop: Anahtarı 4f7k olan bilgisayar, Laptop bilgisayarı için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra Laptop bilgisayarındaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
+    computers yes, devices phones_and_desktops, on one without a name: Anahtarı 4f7k olan bilgisayar, bilgisayarlarınızdan biri için yeni telefonları ve masaüstü uygulamalarını onaylayabilsin mi? Bu telefonlar ve masaüstü uygulamaları bundan sonra o bilgisayardaki işlemleri onaylayabilir. Anahtarı 4f7k olan bilgisayar başka bilgisayarlar da ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar. Tek bir onay ikisine de izin verir.
     computers yes, devices none: Anahtarı 4f7k olan bilgisayar buraya başka bilgisayarlar ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     computers yes, devices none, on Laptop: Anahtarı 4f7k olan bilgisayar Laptop bilgisayarına başka bilgisayarlar ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
     computers yes, devices none, on one without a name: Anahtarı 4f7k olan bilgisayar bilgisayarlarınızdan birine başka bilgisayarlar ekleyebilsin mi? Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
@@ -979,15 +985,15 @@ removed_allowed_again (value)
     target without a name: Bu arada başka bir bilgisayarda geri aldığınız izinler, o bilgisayar açılana kadar c2 bilgisayarında yeniden geçerli olacak
 
 restore_device_access (sentence)
-    shows_count no: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı?
-    shows_count no, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan her şey yeniden açılsın mı?
-    shows_count no, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı?
-    count 1, shows_count yes: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı (1 işlem)?
-    count 1, shows_count yes, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan her şey yeniden açılsın mı (1 işlem)?
-    count 1, shows_count yes, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı (1 işlem)?
-    count 5, shows_count yes: “Pixel 9” cihazı için burada kapatılan her şey yeniden açılsın mı (5 işlem)?
-    count 5, shows_count yes, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan her şey yeniden açılsın mı (5 işlem)?
-    count 5, shows_count yes, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan her şey yeniden açılsın mı (5 işlem)?
+    shows_count no: “Pixel 9” cihazı için burada kapatılan tüm erişimler geri verilsin mi?
+    shows_count no, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan tüm erişimler geri verilsin mi?
+    shows_count no, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi?
+    count 1, shows_count yes: “Pixel 9” cihazı için burada kapatılan tüm erişimler geri verilsin mi (1 işlem)?
+    count 1, shows_count yes, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan tüm erişimler geri verilsin mi (1 işlem)?
+    count 1, shows_count yes, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi (1 işlem)?
+    count 5, shows_count yes: “Pixel 9” cihazı için burada kapatılan tüm erişimler geri verilsin mi (5 işlem)?
+    count 5, shows_count yes, on Laptop: “Pixel 9” cihazı için Laptop bilgisayarında kapatılan tüm erişimler geri verilsin mi (5 işlem)?
+    count 5, shows_count yes, on one without a name: “Pixel 9” cihazı için bilgisayarlarınızdan birinde kapatılan tüm erişimler geri verilsin mi (5 işlem)?
 
 review_pair_device_with_computers (sentence)
     class phone, count 1: “Pixel 9” telefonuna (anahtarı: 4f7k) 1 bilgisayarda standart erişim verilsin mi? Oturumlar ve anahtarlar için her bilgisayarda ayrıca onay gerekir.

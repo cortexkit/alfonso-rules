@@ -1,6 +1,7 @@
 {
   "claude_ended": "open_sign_ins",
   "claude_ending": "open_sign_ins",
+  "key_name_not_current": "restart_module",
   "needs_sign_in": "open_sign_ins",
   "password_needed": "unlock_vault",
   "renewal_delayed": "restart_module",
@@ -11,6 +12,7 @@
   "store_newer": "open_updates",
   "sync_key_unverified": "open_updates",
   "sync_update_needed": "open_updates",
+  "transfer_reply_invalid": "open_updates",
   "vault_stalled": "restart_module",
   "writer_changed": "restart_module"
 }

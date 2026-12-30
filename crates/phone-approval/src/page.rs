@@ -2,6 +2,7 @@
 
 use std::sync::Arc;
 
+use approval_standing::Note as KeyNote;
 use phone_signed::{Named, PermissionLine};
 
 use crate::events::Millis;
@@ -124,6 +125,13 @@ pub struct Page {
     /// If it's there, nothing else on this page is from the card's own words: they aren't signed, and could say something
     /// else than what is.
     pub signed: Option<Signed>,
+    /// What the person has to know about this phone before they answer, on a card of changed settings. It stands above the buttons and is
+    /// there only while they are.
+    ///
+    /// With [`Waits`](KeyNote::Waits) the buttons are as ever. With [`NotListed`](KeyNote::NotListed) no answer from this phone counts on that
+    /// computer. Then the page offers none, neither here nor in [`signed`](Self::signed), and the app draws "Close" and the way to the
+    /// computer's page.
+    pub key_note: Option<KeyNote>,
     /// What just happened.
     pub line: Option<Line>,
 }
@@ -214,6 +222,8 @@ pub enum Without {
     OnlyInforms,
     /// This version can't even decline it. "Answer this on another device."
     Elsewhere,
+    /// The computer takes no answer from this phone to a change of its settings. [`Page::key_note`] says so, and the app draws only "Close".
+    KeyNotListed,
 }
 
 /// Why a request isn't here any more.

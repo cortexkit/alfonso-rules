@@ -2621,6 +2621,110 @@ signed/requester_label
   $asker=worker, $fonso=[unnamed] → Bir Fonsonun yardımcı ajanı
   $asker=worker, $fonso=Juniper → Juniper için çalışan bir yardımcı ajan
 
+standing/settings_waits
+  $device=android_phone, $home=[unnamed] → O bilgisayar, bu telefon hakkında bir kez soru soracak
+  $device=android_phone, $home=studio → studio bilgisayarı bu telefon hakkında bir kez soru soracak
+  $device=computer, $home=[unnamed] → O bilgisayar, bu bilgisayar hakkında bir kez soru soracak
+  $device=computer, $home=studio → studio bilgisayarı bu bilgisayar hakkında bir kez soru soracak
+  $device=ipad, $home=[unnamed] → O bilgisayar, bu iPad hakkında bir kez soru soracak
+  $device=ipad, $home=studio → studio bilgisayarı bu iPad hakkında bir kez soru soracak
+  $device=iphone, $home=[unnamed] → O bilgisayar, bu iPhone hakkında bir kez soru soracak
+  $device=iphone, $home=studio → studio bilgisayarı bu iPhone hakkında bir kez soru soracak
+
+standing/settings_waits_then
+  $device=android_phone, $home=[unnamed] → Burada cevaplayın, sonra o bilgisayarda bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=android_phone, $home=studio → Burada cevaplayın, sonra studio bilgisayarında bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=computer, $home=[unnamed] → Burada cevaplayın, sonra o bilgisayarda bu bilgisayara onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=computer, $home=studio → Burada cevaplayın, sonra studio bilgisayarında bu bilgisayara onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=ipad, $home=[unnamed] → Burada cevaplayın, sonra o bilgisayarda bu iPad’e onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=ipad, $home=studio → Burada cevaplayın, sonra studio bilgisayarında bu iPad’e onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=iphone, $home=[unnamed] → Burada cevaplayın, sonra o bilgisayarda bu iPhone’a onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+  $device=iphone, $home=studio → Burada cevaplayın, sonra studio bilgisayarında bu iPhone’a onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
+
+standing/settings_not_listed
+  $device=android_phone, $home=[unnamed] → Bu telefon o bilgisayarda onay veremiyor
+  $device=android_phone, $home=studio → Bu telefon studio bilgisayarında onay veremiyor
+  $device=computer, $home=[unnamed] → Bu bilgisayar o bilgisayarda onay veremiyor
+  $device=computer, $home=studio → Bu bilgisayar studio bilgisayarında onay veremiyor
+  $device=ipad, $home=[unnamed] → Bu iPad o bilgisayarda onay veremiyor
+  $device=ipad, $home=studio → Bu iPad studio bilgisayarında onay veremiyor
+  $device=iphone, $home=[unnamed] → Bu iPhone o bilgisayarda onay veremiyor
+  $device=iphone, $home=studio → Bu iPhone studio bilgisayarında onay veremiyor
+
+standing/settings_not_listed_there
+  $device=android_phone, $home=[unnamed] → O bilgisayar bu telefondan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan o bilgisayarda onaylayın veya geri alın.
+  $device=android_phone, $home=studio → studio bilgisayarı bu telefondan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+  $device=computer, $home=[unnamed] → O bilgisayar bu bilgisayardan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan o bilgisayarda onaylayın veya geri alın.
+  $device=computer, $home=studio → studio bilgisayarı bu bilgisayardan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+  $device=ipad, $home=[unnamed] → O bilgisayar bu iPad’den gelen cevapları kabul etmiyor. Bu değişikliği doğrudan o bilgisayarda onaylayın veya geri alın.
+  $device=ipad, $home=studio → studio bilgisayarı bu iPad’den gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+  $device=iphone, $home=[unnamed] → O bilgisayar bu iPhone’dan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan o bilgisayarda onaylayın veya geri alın.
+  $device=iphone, $home=studio → studio bilgisayarı bu iPhone’dan gelen cevapları kabul etmiyor. Bu değişikliği doğrudan studio bilgisayarında onaylayın veya geri alın.
+
+standing/settings_open_computer
+  $device=android_phone, $home=[unnamed] → O bilgisayarda bu telefon
+  $device=android_phone, $home=studio → studio bilgisayarında bu telefon
+  $device=computer, $home=[unnamed] → O bilgisayarda bu bilgisayar
+  $device=computer, $home=studio → studio bilgisayarında bu bilgisayar
+  $device=ipad, $home=[unnamed] → O bilgisayarda bu iPad
+  $device=ipad, $home=studio → studio bilgisayarında bu iPad
+  $device=iphone, $home=[unnamed] → O bilgisayarda bu iPhone
+  $device=iphone, $home=studio → studio bilgisayarında bu iPhone
+
+standing/verify_there
+  $home=[unnamed] → Bunu o bilgisayarda onaylayın
+  $home=studio → Bunu studio bilgisayarında onaylayın
+
+standing/verify_waits
+  $device=android_phone, $home=[unnamed] → O bilgisayar bu telefondan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=android_phone, $home=studio → studio bilgisayarı bu telefondan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=computer, $home=[unnamed] → O bilgisayar bu bilgisayardan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=computer, $home=studio → studio bilgisayarı bu bilgisayardan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=ipad, $home=[unnamed] → O bilgisayar bu iPad’den gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=ipad, $home=studio → studio bilgisayarı bu iPad’den gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=iphone, $home=[unnamed] → O bilgisayar bu iPhone’dan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=iphone, $home=studio → studio bilgisayarı bu iPhone’dan gelen onaylara henüz izin vermedi, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+
+standing/verify_not_listed
+  $device=android_phone, $home=[unnamed] → O bilgisayar bu telefondan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=android_phone, $home=studio → studio bilgisayarı bu telefondan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=computer, $home=[unnamed] → O bilgisayar bu bilgisayardan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=computer, $home=studio → studio bilgisayarı bu bilgisayardan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=ipad, $home=[unnamed] → O bilgisayar bu iPad’den gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=ipad, $home=studio → studio bilgisayarı bu iPad’den gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=iphone, $home=[unnamed] → O bilgisayar bu iPhone’dan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+  $device=iphone, $home=studio → studio bilgisayarı bu iPhone’dan gelen onayları kabul etmiyor, bu yüzden buradan verilen evet cevabı geçerli olmaz.
+
+standing/computer_not_listed
+  $device=android_phone, $home=[unnamed] → O bilgisayar bu telefondan gelen onayları kabul etmiyor
+  $device=android_phone, $home=studio → studio bilgisayarı bu telefondan gelen onayları kabul etmiyor
+  $device=computer, $home=[unnamed] → O bilgisayar bu bilgisayardan gelen onayları kabul etmiyor
+  $device=computer, $home=studio → studio bilgisayarı bu bilgisayardan gelen onayları kabul etmiyor
+  $device=ipad, $home=[unnamed] → O bilgisayar bu iPad’den gelen onayları kabul etmiyor
+  $device=ipad, $home=studio → studio bilgisayarı bu iPad’den gelen onayları kabul etmiyor
+  $device=iphone, $home=[unnamed] → O bilgisayar bu iPhone’dan gelen onayları kabul etmiyor
+  $device=iphone, $home=studio → studio bilgisayarı bu iPhone’dan gelen onayları kabul etmiyor
+
+standing/computer_not_listed_then
+  $device=android_phone, $home=[unnamed] → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan o bilgisayarda onaylayın. Yeniden sorarsanız o bilgisayar, bu telefonun bir sonraki onayından sonra bir kez daha sorar.
+  $device=android_phone, $home=studio → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan studio bilgisayarında onaylayın. Yeniden sorarsanız studio bilgisayarı bu telefonun bir sonraki onayından sonra bir kez daha sorar.
+  $device=computer, $home=[unnamed] → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan o bilgisayarda onaylayın. Yeniden sorarsanız o bilgisayar, bu bilgisayarın bir sonraki onayından sonra bir kez daha sorar.
+  $device=computer, $home=studio → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan studio bilgisayarında onaylayın. Yeniden sorarsanız studio bilgisayarı bu bilgisayarın bir sonraki onayından sonra bir kez daha sorar.
+  $device=ipad, $home=[unnamed] → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan o bilgisayarda onaylayın. Yeniden sorarsanız o bilgisayar, bu iPad’in bir sonraki onayından sonra bir kez daha sorar.
+  $device=ipad, $home=studio → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan studio bilgisayarında onaylayın. Yeniden sorarsanız studio bilgisayarı bu iPad’in bir sonraki onayından sonra bir kez daha sorar.
+  $device=iphone, $home=[unnamed] → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan o bilgisayarda onaylayın. Yeniden sorarsanız o bilgisayar, bu iPhone’un bir sonraki onayından sonra bir kez daha sorar.
+  $device=iphone, $home=studio → Ayar değişikliklerini ve “Siz olduğunuzu doğrulayın” isteklerini doğrudan studio bilgisayarında onaylayın. Yeniden sorarsanız studio bilgisayarı bu iPhone’un bir sonraki onayından sonra bir kez daha sorar.
+
+standing/ask_again
+  Yeniden sor
+
+standing/ask_again_refused
+  $home=[unnamed] → Bu işe yaramadı. O bilgisayarda hiçbir şey değişmedi.
+  $home=studio → Bu işe yaramadı. studio bilgisayarında hiçbir şey değişmedi.
+
+standing/ask_again_unknown
+  İşlemin başarılı olup olmadığı bilinmiyor.
+
 Terms not reached by a message
   -check-method[then_verify] → kimlik doğrulamasıyla
   -check-method-first[then_verify] → Kimlik doğrulamasıyla

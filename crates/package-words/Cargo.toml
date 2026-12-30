@@ -1,0 +1,25 @@
+[package]
+name = "package-words"
+description = "Words for the Catalog, for installing and updating packages, and for a project's page"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+approval-words = { path = "../approval-words" }
+cause-words.workspace = true
+phone-catalog.workspace = true
+phone-install = { path = "../phone-install" }
+phone-project = { path = "../phone-project" }
+sentences.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

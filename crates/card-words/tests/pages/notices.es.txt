@@ -771,6 +771,19 @@ Mara sigue en Claude Code
 Mara sigue en Claude Code
     Se abandonó el cambio de Claude Code a OpenCode. OpenCode aún no puede leer los mensajes antiguos del Fonso. Actualiza CortexKit y vuelve a intentarlo.
 
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara sigue en Claude Code
+    Se abandonó el cambio de Claude Code a OpenCode. Este equipo no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+
+--- on a phone, from Studio
+Mara sigue en Claude Code
+    Se abandonó el cambio de Claude Code a OpenCode. Studio no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+
+--- on a phone, from a computer without a name
+Mara sigue en Claude Code
+    Se abandonó el cambio de Claude Code a OpenCode. Uno de tus equipos no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara sigue en Claude Code

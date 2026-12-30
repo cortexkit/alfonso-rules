@@ -1,0 +1,46 @@
+ask_accept_program
+    accepter le programme local modifié « Files » (npx -y @acme/mcp-files /home/example/notes --allow-delete)
+ask_accept_program_and_tools
+    accepter le programme local modifié « Files » (npx -y @acme/mcp-files /home/example/notes --allow-delete) et approuver 1 outil
+ask_accept_program_for
+    accepter le programme local modifié « Files » (npx -y @acme/mcp-files /home/example/notes --allow-delete) pour Ada
+ask_add_server
+    ajouter le serveur MCP « Team docs » (https://Docs.Example.test:443/MCP). Aucun Fonso ne peut encore l’utiliser
+ask_add_server_for
+    ajouter le serveur MCP « Team docs » (https://Docs.Example.test:443/MCP) pour Ada et Bo
+ask_approve_tools
+    approuver l’outil « remove » dans « Demo Service »
+ask_let_all_read
+    autoriser tout Fonso utilisant Demo Service à s’en servir pour lire sans vous demander. Il vous demande encore avant de modifier
+ask_let_all_use_tool
+    autoriser tous les Fonsos qui utilisent Test Mail (work) à exécuter « Inspect » sans vous demander
+ask_let_email
+    autoriser agent-a à envoyer des e-mails à cedar@example.com avec Test Mail sans vous demander
+ask_let_use_plugin
+    autoriser Ada à utiliser Notion workspace
+ask_let_use_program
+    autoriser Ada à utiliser le programme local « Files » (npx -y @acme/mcp-files /home/example/notes)
+ask_let_use_tool
+    autoriser agent-a à utiliser l’outil « Send mail » dans Test Mail (work) sans vous demander
+ask_lift_deny
+    autoriser à nouveau agent-alf à utiliser l’outil « Draft » dans Test Mail. Vous l’aviez interdit
+ask_lift_deny_email
+    autoriser à nouveau agent-alf à envoyer des e-mails à cedar@example.test. Vous l’aviez interdit
+ask_mark_read
+    marquer « Search » dans Demo Service comme outil qui ne fait que lire. L’outil ne vous demande pas avant
+ask_remove_server
+    retirer le serveur MCP « Team docs » et toutes ses autorisations
+ask_remove_unreadable
+    retirer une autorisation que « Connexions aux services » n’a pas pu lire
+ask_stop_plugin
+    ne plus autoriser Ada à utiliser Notion workspace
+ask_take_back_email
+    révoquer l’autorisation donnée à agent-alf d’envoyer des e-mails à cedar@example.test sans vous demander
+ask_take_back_tool
+    révoquer l’autorisation donnée à agent-alf d’utiliser l’outil « Draft » dans Test Mail sans vous demander
+ask_turn_on_and_mark_read
+    réactiver l’outil « Search » dans Demo Service et le marquer comme un outil qui ne fait que lire
+ask_turn_on_tool
+    réactiver l’outil « Search » dans Demo Service
+ask_unblock_tool
+    ne plus bloquer « Send mail » dans Test Mail. L’outil vous demande d’abord votre accord, sauf avec « Toujours autoriser »

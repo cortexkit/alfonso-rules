@@ -203,7 +203,7 @@ ask_control_parts = 允许最长 30 分钟：停止、启动和替换 { -cortexk
            *[other] 请求来自程序“{ $program }”
         }
     }
-    .alone = 要允许最长 30 分钟内停止、启动和替换 { -cortexkit } 的各个部分，并应用更改后的设置吗？{ $who ->
+    .alone = 要允许在最长 30 分钟的时间内停止、启动和替换 { -cortexkit } 的各个部分，并应用更改后的设置吗？{ $who ->
         [alfonso] 请求来自 Alfonso。
         [unknown] 警告：请求来自未知程序。
        *[program] { $program ->

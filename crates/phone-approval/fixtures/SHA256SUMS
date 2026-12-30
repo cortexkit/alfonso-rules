@@ -169,6 +169,10 @@ fd8845f1cbf517a2f3e217a07e32c1a6e05dea38f9c76a0348b63fc874bcf326  flow-decision-
 c3f3a1e536e6d81fdad3d067e94a77a04e0149f2e72457a46efd08d45e3e2b41  flow-decision-phone-v1/list-pending.json
 9bf60b846638fab666eb360043eddb7a57d581bc566e1e2597f288e4fc9e21f2  folder-choice-v1-invented/README.md
 eff1e8f8937ffb7a31fea8367d3d16f8b8afed205a354957e2e068950f906f8a  folder-choice-v1-invented/phone-get-reply.json
+8cc05cba908fe9aaf6369cf4fc157e34ecd7566d425b64b6e0ded6ba678471b4  folder-choice-v1-pretag/README.md
+a674a62f58f96e920574eab04582ed60a4e6e9aa03d4d26f5f91f231b115735c  folder-choice-v1-pretag/answers.json
+404a8ee6bff6d7be768830818ea7be718e933a16ebd21ecc97d35d99fdad0d1b  folder-choice-v1-pretag/cards.json
+a3a373f37b1befcb8465e7385a1b1c5d48cf1aeaa235d0b1c03fd793401449b9  folder-choice-v1-pretag/refusals.json
 18d79c87a1ccb4e9e680398304351a3c75036b156fc9ad3fceb7c239f2ca54d5  gmail-send-card-served-v2/always-allow-phone-answer-send.json
 24fddf0cd64f114c7245bbd4f30617de08413694c9b4f78943253021a992a6fe  gmail-send-card-served-v2/always-allow-phone-answer-unverified.json
 0fa021efbabd11874b222c3234e5ad4301a9fc434c577b07c56d2266d02964f8  gmail-send-card-served-v2/always-allow-phone-answer.json

@@ -151,3 +151,62 @@ Always allow changes in
     [or�chard]
         Covers only the folder of this file.
         [ Always allow in or�chard ]
+
+=== recorded: phone-with
+
+Always allow changes in
+    ~
+    [Work]
+        Covers everything in Work.
+        [ Always allow in Work ]
+  * [orchard]
+        Covers this project (suggested).
+        [ Always allow in orchard ]
+    [plans]
+        Covers this folder of the project.
+        [ Always allow in plans ]
+    [2027]
+        Covers this folder of the project.
+        [ Always allow in 2027 ]
+    [may]
+        Covers this folder of the project.
+        [ Always allow in may ]
+    [week-two-inventory-archive]
+        Covers only the folder of this file.
+        [ Always allow in week-two-inventory-archive ]
+
+=== recorded: rtl-folder
+
+Always allow changes in
+    ~
+    Work
+    [⁨מסמכים⁩]
+        Covers everything in ⁨מסמכים⁩.
+        [ Always allow in ⁨מסמכים⁩ ]
+  * [notes]
+        Covers only the folder of this file (suggested).
+        [ Always allow in notes ]
+
+=== recorded: windows-drive
+
+Always allow changes in
+    C:\
+    Users
+    zoe
+    [garden]
+        Covers everything in garden.
+        [ Always allow in garden ]
+  * [notes]
+        Covers only the folder of this file (suggested).
+        [ Always allow in notes ]
+
+=== recorded: windows-share
+
+Always allow changes in
+    \\server\share
+    [garden]
+        Covers everything in garden.
+        [ Always allow in garden ]
+  * [notes]
+        Covers only the folder of this file (suggested).
+        [ Always allow in notes ]

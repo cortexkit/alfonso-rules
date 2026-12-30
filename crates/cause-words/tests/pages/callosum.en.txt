@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: This computer’s identity isn’t in the vault any more, so no device can connect to the computer.
-        help: Put the vault’s earlier data back.
+        help: Put the earlier data of the vault back. If you don’t have it, this computer can start as a new one; you then pair your devices again.
+        command: ck callosum start-anew
     on studio: The identity of studio isn’t in the vault any more, so no device can connect to the computer.
-        help: Put the vault’s earlier data back.
+        help: Put the earlier data of the vault back. If you don’t have it, studio can start as a new one; you then pair your devices with it again.
+        command: ck callosum start-anew
     on one without a name: That computer’s identity isn’t in the vault any more, so no device can connect to the computer.
-        help: Put the vault’s earlier data back.
+        help: Put the earlier data of the vault back. If you don’t have it, that computer can start as a new one; you then pair your devices with it again.
+        command: ck callosum start-anew
 
 identity_of_another_computer
     all: The vault on this computer holds the identity of another computer, so no device can connect.
-        help: Put back the vault data that belongs to this computer.
+        help: Put this computer’s own vault data back. If you don’t have it, this computer can start as a new one; you then pair your devices again.
+        command: ck callosum start-anew
     on studio: The vault on studio holds the identity of another computer, so no device can connect.
-        help: Put back the vault data that belongs to studio.
+        help: Put studio’s own vault data back. If you don’t have it, studio can start as a new one; you then pair your devices with it again.
+        command: ck callosum start-anew
     on one without a name: The vault on that computer holds the identity of another computer, so no device can connect.
-        help: Put back the vault data that belongs to that computer.
+        help: Put that computer’s own vault data back. If you don’t have it, that computer can start as a new one; you then pair your devices with it again.
+        command: ck callosum start-anew
 
 identity_waiting
     all: Connected Devices is waiting for the Credential Vault. Until it answers, no device can connect.

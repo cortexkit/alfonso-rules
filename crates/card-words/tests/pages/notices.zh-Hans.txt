@@ -771,6 +771,19 @@ Mara 继续使用 Claude Code
 Mara 继续使用 Claude Code
     已放弃从 Claude Code 更换到 OpenCode。OpenCode 还不能读取这个 Fonso 的旧消息。请更新 CortexKit，然后重试。
 
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。这台电脑没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+
+--- on a phone, from Studio
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。Studio 没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+
+--- on a phone, from a computer without a name
+Mara 继续使用 Claude Code
+    已放弃从 Claude Code 更换到 OpenCode。你的一台电脑没有足够的可用磁盘空间。请腾出一些空间，然后重试。
+
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara 继续使用 Claude Code

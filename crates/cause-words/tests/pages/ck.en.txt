@@ -408,8 +408,8 @@ drain_press_r
     all: Press R to restart it now.
 
 drain_restarting_now
-    all: Credential Vault is restarting now. The answer begins again from the start.
-    module without a name: newer-than-this is restarting now. The answer begins again from the start.
+    all: Credential Vault is restarting now. Only what it’s writing at the moment is written again.
+    module without a name: newer-than-this is restarting now. Only what it’s writing at the moment is written again.
 
 drain_time
     second 1: 1 second
@@ -437,18 +437,18 @@ drain_wait_legacy
     all, several: model.json finishes the work it’s doing before it restarts. This can take up to 8 minutes.
 
 drain_wait_named
-    all, one minute: Credential Vault finishes an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
-    all, a worker: Credential Vault finishes a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
-    all, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
-    module without a name, one minute: newer-than-this finishes an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
-    module without a name, a worker: newer-than-this finishes a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
-    module without a name, several: newer-than-this finishes 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
-    phase tool, one minute: Credential Vault finishes an answer before it restarts. The oldest tool call has been running for 1 minute. This can take up to 1 minute more.
-    phase tool, a worker: Credential Vault finishes a worker’s task before it restarts. The oldest tool call has been running for 30 seconds. This can take up to 30 seconds more.
-    phase tool, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. The oldest tool call has been running for 8 minutes. This can take up to 8 minutes more.
-    phase other, one minute: Credential Vault finishes an answer before it restarts. This has been running for 1 minute and can take up to 1 minute more.
-    phase other, a worker: Credential Vault finishes a worker’s task before it restarts. This has been running for 30 seconds and can take up to 30 seconds more.
-    phase other, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. This has been running for 8 minutes and can take up to 8 minutes more.
+    all, one minute: Credential Vault waits for the current step of an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
+    all, a worker: Credential Vault waits for the current step of a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
+    all, several: Credential Vault waits for the current step of 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
+    module without a name, one minute: newer-than-this waits for the current step of an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
+    module without a name, a worker: newer-than-this waits for the current step of a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
+    module without a name, several: newer-than-this waits for the current step of 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
+    phase tool, one minute: Credential Vault waits for the current step of an answer before it restarts. The oldest tool call has been running for 1 minute. This can take up to 1 minute more.
+    phase tool, a worker: Credential Vault waits for the current step of a worker’s task before it restarts. The oldest tool call has been running for 30 seconds. This can take up to 30 seconds more.
+    phase tool, several: Credential Vault waits for the current step of 2 answers, a summary, 3 more before it restarts. The oldest tool call has been running for 8 minutes. This can take up to 8 minutes more.
+    phase other, one minute: Credential Vault waits for the current step of an answer before it restarts. This has been running for 1 minute and can take up to 1 minute more.
+    phase other, a worker: Credential Vault waits for the current step of a worker’s task before it restarts. This has been running for 30 seconds and can take up to 30 seconds more.
+    phase other, several: Credential Vault waits for the current step of 2 answers, a summary, 3 more before it restarts. This has been running for 8 minutes and can take up to 8 minutes more.
 
 drain_work_count
     chat 1: an answer

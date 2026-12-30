@@ -70,3 +70,5 @@ vault_locked = Le service « { -credential-vault } » est verrouillé, donc 
         [unnamed] Ouvrez votre session sur l’autre ordinateur ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
        *[other] Ouvrez votre session sur { $computer } ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
     }
+vault_not_answering = « { -model-catalog } » attend « { -credential-vault } ». Tant que le coffre ne répond pas, le catalogue ne propose aucun modèle.
+    .help = Si cela continue, redémarrez l’ordinateur.

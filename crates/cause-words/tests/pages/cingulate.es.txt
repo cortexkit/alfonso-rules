@@ -165,7 +165,7 @@ always_allow_reading_everything_in (button)
     all: Permitir siempre leer todo lo que hay en model.json
 
 always_let_programs_run_outside (button)
-    all: Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto
+    all: Permitir siempre que estos programas se ejecuten en este proyecto fuera del entorno aislado
 
 always_programs (label)
     all: Programas permitidos siempre

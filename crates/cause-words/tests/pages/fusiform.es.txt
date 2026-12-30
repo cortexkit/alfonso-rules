@@ -136,3 +136,7 @@ vault_locked
         help: Inicia sesión en studio o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
     on one without a name: La «Bóveda de credenciales» está bloqueada, así que «Catálogo de modelos» no puede comprobar su catálogo y no ofrece ningún modelo.
         help: Inicia sesión en ese equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
+
+vault_not_answering
+    all: «Catálogo de modelos» espera a la «Bóveda de credenciales». Hasta que la bóveda responda, el catálogo no ofrece ningún modelo.
+        help: Si sigue así, reinicia el equipo.

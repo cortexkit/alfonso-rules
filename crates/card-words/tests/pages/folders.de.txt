@@ -151,3 +151,62 @@ Immer erlauben: Ändern von allem im gewählten Ordner
     [or�chard]
         Gilt für alles im Ordner dieser Datei, aber nur dort.
         [ Immer erlauben in or�chard ]
+
+=== recorded: phone-with
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    [Work]
+        Gilt für alles in Work.
+        [ Immer erlauben in Work ]
+  * [orchard]
+        Gilt für dieses Projekt (vorgeschlagen).
+        [ Immer erlauben in orchard ]
+    [plans]
+        Gilt für diesen Ordner des Projekts.
+        [ Immer erlauben in plans ]
+    [2027]
+        Gilt für diesen Ordner des Projekts.
+        [ Immer erlauben in 2027 ]
+    [may]
+        Gilt für diesen Ordner des Projekts.
+        [ Immer erlauben in may ]
+    [week-two-inventory-archive]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in week-two-inventory-archive ]
+
+=== recorded: rtl-folder
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    Work
+    [⁨מסמכים⁩]
+        Gilt für alles in ⁨מסמכים⁩.
+        [ Immer erlauben in ⁨מסמכים⁩ ]
+  * [notes]
+        Gilt für alles im Ordner dieser Datei (vorgeschlagener Ordner), aber nur dort.
+        [ Immer erlauben in notes ]
+
+=== recorded: windows-drive
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    C:\
+    Users
+    zoe
+    [garden]
+        Gilt für alles in garden.
+        [ Immer erlauben in garden ]
+  * [notes]
+        Gilt für alles im Ordner dieser Datei (vorgeschlagener Ordner), aber nur dort.
+        [ Immer erlauben in notes ]
+
+=== recorded: windows-share
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    \\server\share
+    [garden]
+        Gilt für alles in garden.
+        [ Immer erlauben in garden ]
+  * [notes]
+        Gilt für alles im Ordner dieser Datei (vorgeschlagener Ordner), aber nur dort.
+        [ Immer erlauben in notes ]

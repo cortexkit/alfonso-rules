@@ -229,6 +229,14 @@
 //! [`Introduced::Taken`] the second key signs the permission and the answer leaves. If that comes to nothing, nothing was allowed, and
 //! [`SignedLine::TapNotSetUp`] says so. All the time the page is in [`State::Signing`].
 //!
+//! # Changed settings and this phone's key
+//!
+//! A computer asks its owner once whether this phone may approve there. Until then, and after a no, an answer from it looks as if it had
+//! failed. So the page of changed settings, and no other, says it before anybody answers: [`Page::key_note`]. While the computer still has to
+//! ask, the answer is kept there and the buttons stay. When this phone isn't accepted, nothing is offered, a prompt is closed, and
+//! an answer that still waits to leave stays here. [`Approval::needs_standing`] says when the page needs to know it, and [`Event::Standing`] tells it.
+//! A change of the note is a new version of the page, so a tap on the old one does nothing.
+//!
 //! # What the caller has to do
 //!
 //! - **Send [`client_features`] with every call about approvals,** also with the list and its watch. Use the same [`Draws`] as the controller.
@@ -338,6 +346,8 @@ pub mod unseen;
 mod vault;
 mod yes;
 
+/// How this phone's key stands at a computer, and what the page of changed settings says about it.
+pub use approval_standing::{Note as KeyNote, Standing};
 pub use authors::{Author, ChangedBy, NoDoes};
 pub use calls::{CLIENT_FEATURES, Draws, client_features};
 pub use changes::{ChangeRow, ChangeWords, ChangedSettings, changed_settings};

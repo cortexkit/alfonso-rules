@@ -475,6 +475,9 @@ local_secret_undoable_unknown (value)
 local_secret_undoable_yes (value)
     all: Ja
 
+only_this_program_runs_outside (sentence)
+    all: Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin.
+
 permission_bash (sentence)
     all: Für diesen Befehl ist deine Erlaubnis nötig.
 
@@ -540,5 +543,35 @@ permission_write_file (sentence)
 permission_write_tree (sentence)
     all: Gilt für das Lesen und Ändern von allem in diesem Ordner und seinen Unterordnern. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
 
+program_door_can_change_whole_login (sentence)
+    all: „model.json“ kann alles ändern, was dein Benutzerkonto ändern kann.
+
+program_door_can_open_any_folder (sentence)
+    all: „model.json“ kann einem Befehl Zugriff auf jeden Ordner auf diesem Computer geben.
+
+program_door_pin_changed (sentence)
+    all: „model.json“ hat sich geändert, seit du es erlaubt hast.
+
+program_door_runs_project_code (sentence)
+    all: „model.json“ führt Dateien aus diesem Projekt aus. Mit „Immer erlauben“ kann ein Fonso darüber alles außerhalb der Sandbox ausführen.
+
+program_door_runs_project_files (sentence)
+    all: „model.json“ führt Dateien aus diesem Projekt aus.
+
 sandbox_escape_agent_writable (sentence)
     all: Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
+
+sudo_consent_dont_run (label)
+    all: Nicht ausführen
+
+sudo_consent_fingerprint (sentence)
+    all: Der Befehl bekommt vollen Zugriff auf den ganzen Computer. Nach deinem Ja fragt dein Mac dort nach deinem Fingerabdruck oder Passwort.
+
+sudo_consent_full_access (sentence)
+    all: Der Befehl bekommt vollen Zugriff auf den ganzen Computer.
+
+sudo_consent_run_once (label)
+    all: Einmal ausführen
+
+sudo_consent_title (title)
+    all: Einen Befehl auf model.json als Administrator ausführen?

@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: Se necesita aprobación
+Place: En studio
+Option: Conservar los ajustes aprobados
+Signed question: Se modificaron 2 ajustes en los archivos de CortexKit
+Explanation: No tienen efecto hasta que los apruebes.
+Module: Servicio sin nombre
+Old exact: desactivado
+New exact: activado
+Old source: Valor predeterminado
+New source: Tu ajuste
+Applies: Se aplica de inmediato
+Changed: Modificado por un Fonso
+Module: Servicio sin nombre
+Old exact: 1800
+New exact: 8100
+Old source: Valor predeterminado
+New source: Ajuste del proyecto
+Applies: Se aplica de inmediato
+Changed: Se modificó mientras se ejecutaba un comando de un agente auxiliar de un Fonso.
+Written: El agente auxiliar escribió: «Raise the wait for the long build»
+Others: También lo modificó una persona u otro programa.
+Projects: Proyectos
+If not: Si conservas los ajustes aprobados, el archivo se queda como está y sus valores nuevos no tienen efecto.
+Yes: Usar los ajustes nuevos con tu huella
+About this device: studio preguntará una vez por este teléfono
+Explanation: Responde aquí y luego permite que este teléfono pueda aprobar en studio. Solo entonces contará tu respuesta.
+
+=== changed settings, not_listed ===
+Who: Se necesita aprobación
+Place: En studio
+Signed question: Se modificaron 2 ajustes en los archivos de CortexKit
+Explanation: No tienen efecto hasta que los apruebes.
+Module: Servicio sin nombre
+Old exact: desactivado
+New exact: activado
+Old source: Valor predeterminado
+New source: Tu ajuste
+Applies: Se aplica de inmediato
+Changed: Modificado por un Fonso
+Module: Servicio sin nombre
+Old exact: 1800
+New exact: 8100
+Old source: Valor predeterminado
+New source: Ajuste del proyecto
+Applies: Se aplica de inmediato
+Changed: Se modificó mientras se ejecutaba un comando de un agente auxiliar de un Fonso.
+Written: El agente auxiliar escribió: «Raise the wait for the long build»
+Others: También lo modificó una persona u otro programa.
+Projects: Proyectos
+About this device: Este teléfono no puede aprobar en studio
+Explanation: studio no acepta respuestas de este teléfono. Aprueba o deshaz este cambio directamente en studio.
+Computer's page: Este teléfono en studio
+
+=== every sentence ===
+Settings, waits: studio preguntará una vez por este teléfono
+Below: Responde aquí y luego permite que este teléfono pueda aprobar en studio. Solo entonces contará tu respuesta.
+Settings, not listed: Este teléfono no puede aprobar en studio
+Below: studio no acepta respuestas de este teléfono. Aprueba o deshaz este cambio directamente en studio.
+Verify, waits: Confirma esto en studio
+Below: studio todavía no ha permitido aprobaciones de este teléfono, así que un sí desde aquí no cuenta.
+Verify, not listed: Confirma esto en studio
+Below: studio no acepta aprobaciones de este teléfono, así que un sí desde aquí no cuenta.
+Computer's page: studio no acepta aprobaciones de este teléfono
+Below: Confirma los cambios de ajustes y las solicitudes de «Verifica que eres tú» directamente en studio. Si vuelves a preguntar, studio preguntará una vez más después de la próxima aprobación de este teléfono.
+Link: Este teléfono en studio
+Button: Volver a preguntar
+Refused: No funcionó. No ha cambiado nada en studio.
+End unknown: No se sabe si funcionó.
+
+=== a computer without a name ===
+Settings, waits: El equipo preguntará una vez por este teléfono
+Below: Responde aquí y luego permite que este teléfono pueda aprobar en el equipo. Solo entonces contará tu respuesta.
+Settings, not listed: Este teléfono no puede aprobar en el equipo
+Below: El equipo no acepta respuestas de este teléfono. Aprueba o deshaz este cambio directamente en el equipo.
+Verify, waits: Confirma esto en el equipo
+Below: El equipo todavía no ha permitido aprobaciones de este teléfono, así que un sí desde aquí no cuenta.
+Verify, not listed: Confirma esto en el equipo
+Below: El equipo no acepta aprobaciones de este teléfono, así que un sí desde aquí no cuenta.
+Computer's page: El equipo no acepta aprobaciones de este teléfono
+Below: Confirma los cambios de ajustes y las solicitudes de «Verifica que eres tú» directamente en el equipo. Si vuelves a preguntar, el equipo preguntará una vez más después de la próxima aprobación de este teléfono.
+Link: Este teléfono en el equipo
+Button: Volver a preguntar
+Refused: No funcionó. No ha cambiado nada en el equipo.
+End unknown: No se sabe si funcionó.

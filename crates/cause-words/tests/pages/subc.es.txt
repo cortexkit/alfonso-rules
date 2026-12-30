@@ -254,12 +254,12 @@ ask_change_level (system_reason)
         alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Atención: programa desconocido.
 
 ask_control_parts (system_reason)
-    all: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. Lo pide Alfonso
-        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? Lo pide Alfonso.
-    who program: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes. ¡Programa desconocido!
-        alone: ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de CortexKit y aplicar ajustes? ¡Programa desconocido!
+    all: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. Lo pide Alfonso
+        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? Lo pide Alfonso.
+    who program: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. Programa: «~/bin/alfonso-helper»
+        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? Programa: «~/bin/alfonso-helper».
+    who unknown: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. ¡Programa desconocido!
+        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? ¡Programa desconocido!
 
 ask_delete_account (system_reason)
     all: eliminar tu cuenta de CortexKit. Una vez que empiece la eliminación, no se podrá deshacer
@@ -282,12 +282,12 @@ ask_prepare_update (system_reason)
         alone: ¿Preparar una actualización del servicio de CortexKit? Se comprueba antes de iniciarlo. Atención: programa desconocido.
 
 ask_protection_off (system_reason)
-    all: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Lo pide Alfonso
-        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Lo pide Alfonso.
-    who program: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Lo pide el programa «~/bin/alfonso-helper»
-        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Lo pide el programa «~/bin/alfonso-helper».
-    who unknown: desproteger los ajustes de CortexKit. Los programas que ejecutes podrán cambiarlos. Atención: programa desconocido
-        alone: ¿Desproteger los ajustes de CortexKit? Los programas que ejecutes podrán cambiarlos. Atención: programa desconocido.
+    all: desactivar la protección de ajustes de CortexKit. Todo programa que ejecutes podrá cambiarlos. Lo pide Alfonso
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Todo programa que ejecutes podrá cambiarlos. Lo pide Alfonso.
+    who program: desactivar la protección de ajustes de CortexKit. Todo programa que ejecutes podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper»
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Todo programa que ejecutes podrá cambiarlos. Lo pide el programa «~/bin/alfonso-helper».
+    who unknown: desactivar la protección de ajustes de CortexKit. Todo programa que ejecutes podrá cambiarlos. ¡Programa desconocido!
+        alone: ¿Desactivar la protección de ajustes de CortexKit? Todo programa que ejecutes podrá cambiarlos. ¡Programa desconocido!
 
 ask_protection_on (system_reason)
     all: activar la protección de los ajustes. Un cambio solo valdrá si lo apruebas. Lo pide Alfonso

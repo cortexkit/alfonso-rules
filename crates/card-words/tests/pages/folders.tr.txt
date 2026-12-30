@@ -151,3 +151,62 @@
     [or�chard]
         Yalnızca bu dosyanın bulunduğu klasör için geçerli.
         [ or�chard klasöründe her zaman izin ver ]
+
+=== recorded: phone-with
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    [Work]
+        Work içindeki her şey için geçerli.
+        [ Work klasöründe her zaman izin ver ]
+  * [orchard]
+        Bu proje için geçerli (önerilen).
+        [ orchard klasöründe her zaman izin ver ]
+    [plans]
+        Projenin bu klasörü için geçerli.
+        [ plans klasöründe her zaman izin ver ]
+    [2027]
+        Projenin bu klasörü için geçerli.
+        [ 2027 klasöründe her zaman izin ver ]
+    [may]
+        Projenin bu klasörü için geçerli.
+        [ may klasöründe her zaman izin ver ]
+    [week-two-inventory-archive]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ week-two-inventory-archive klasöründe her zaman izin ver ]
+
+=== recorded: rtl-folder
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    Work
+    [⁨מסמכים⁩]
+        ⁨מסמכים⁩ içindeki her şey için geçerli.
+        [ ⁨מסמכים⁩ klasöründe her zaman izin ver ]
+  * [notes]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
+        [ notes klasöründe her zaman izin ver ]
+
+=== recorded: windows-drive
+
+Şu klasörde değiştirmeye her zaman izin ver
+    C:\
+    Users
+    zoe
+    [garden]
+        garden içindeki her şey için geçerli.
+        [ garden klasöründe her zaman izin ver ]
+  * [notes]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
+        [ notes klasöründe her zaman izin ver ]
+
+=== recorded: windows-share
+
+Şu klasörde değiştirmeye her zaman izin ver
+    \\server\share
+    [garden]
+        garden içindeki her şey için geçerli.
+        [ garden klasöründe her zaman izin ver ]
+  * [notes]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
+        [ notes klasöründe her zaman izin ver ]

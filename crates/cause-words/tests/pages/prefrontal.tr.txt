@@ -1078,6 +1078,16 @@ switch_check_stalled
     all: Bu Fonso için bellek denetimi bir saat içinde bitmedi, bu yüzden hiçbir şey değişmedi.
         help: Daha sonra yeniden deneyin.
 
+switch_not_enough_space
+    all: Geçiş için 5 MB boş disk alanı gerekiyor, bu bilgisayarda ise 5 MB boş alan var. Hiçbir şey taşınmadı.
+        help: Biraz yer açıp yeniden deneyin.
+    on studio: Geçiş için 5 MB boş disk alanı gerekiyor, studio bilgisayarında ise 5 MB boş alan var. Hiçbir şey taşınmadı.
+        help: Biraz yer açıp yeniden deneyin.
+    on one without a name: Geçiş için 5 MB boş disk alanı gerekiyor, o bilgisayarda ise 5 MB boş alan var. Hiçbir şey taşınmadı.
+        help: Biraz yer açıp yeniden deneyin.
+    without free: Bu bilgisayarda geçiş için yeterli boş disk alanı yok. Hiçbir şey taşınmadı.
+        help: Biraz yer açıp yeniden deneyin.
+
 switch_part_not_understood
     all: Kimlik Bilgileri Kasası, bu CortexKit sürümünün okuyamadığı bir yanıt verdi.
         help: CortexKit yazılımını güncelleyip yeniden deneyin.
@@ -1359,6 +1369,7 @@ change_not_possible (sentence)
     why older_messages_differ: claude-code programından claude-code programına geçişten vazgeçildi. Eski mesajların listesi, son geçişteki listeyle uyuşmuyor. Bir güncelleme gelmeden yeniden denemek işe yaramaz.
     why older_messages_not_saved: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz claude-code için kaydedemiyor.
     why older_messages_not_read: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz okuyamıyor. CortexKit yazılımını güncelleyip yeniden deneyin.
+    why not_enough_space: claude-code programından claude-code programına geçişten vazgeçildi. Bu bilgisayarda yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
     why memory_left_behind: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği claude-code programına ulaşmadı. Yeniden deneyin. Yine orada durursa claude-code için bir güncelleme gerekiyor.
     why spending_limit: claude-code programından claude-code programına geçişten vazgeçildi. Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Sınırı yükseltin veya sınır sıfırlandığında tekrar deneyin.
     why other: claude-code programından claude-code programına geçişten vazgeçildi. Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.

@@ -448,14 +448,6 @@ public_mail_domain
 reading_fails
     all: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的拉取请求，因此没有相关提示。
-        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject builds: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的构建，因此没有相关提示。
-        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject releases: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的发布版本，因此没有相关提示。
-        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
-    subject something: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的某些内容，因此没有相关提示。
-        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 1 of 1: 无法在 GitHub 上读取 a.txt 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 2 of 2: 无法在 GitHub 上读取 a.txt 和 b.txt 的议题，因此没有相关提示。
@@ -465,6 +457,14 @@ reading_fails
     repositories 2 of 7: 无法在 GitHub 上读取 a.txt、b.txt以及另外 5 个 的议题，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
     repositories 2 of 1000002: 无法在 GitHub 上读取 a.txt、b.txt以及另外 1000000 个 的议题，因此没有相关提示。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject pull_requests: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的拉取请求，因此没有相关提示。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject builds: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的构建，因此没有相关提示。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject releases: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的发布版本，因此没有相关提示。
+        help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
+    subject something: 无法在 GitHub 上读取 a.txt、b.txt 和 c.txt 的某些内容，因此没有相关提示。
         help: 每小时会重试一次。如果一直这样，已保存的密钥可能缺少 GitHub 上的某项权限。
 
 relay_not_for_account
@@ -633,15 +633,15 @@ watching_stopped
 
 watching_through_app
     all: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 2 个。
-    watched 0: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 0 个。
-    watched 1: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1 个。
-    watched 5: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 5 个。
-    watched 1000000: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1000000 个。
-    without watched: 正在通过 CortexKit 的应用关注 GitHub 的动态。
     repositories 0: 正在通过 CortexKit 的 GitHub 应用关注 0 个代码仓库中的 2 个。
     repositories 1: 正在通过 CortexKit 的 GitHub 应用关注 1 个代码仓库中的 2 个。
     repositories 5: 正在通过 CortexKit 的 GitHub 应用关注 5 个代码仓库中的 2 个。
     repositories 1000000: 正在通过 CortexKit 的 GitHub 应用关注 1000000 个代码仓库中的 2 个。
+    without repositories: 正在通过 CortexKit 的应用关注 GitHub 的动态。
+    watched 0: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 0 个。
+    watched 1: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1 个。
+    watched 5: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 5 个。
+    watched 1000000: 正在通过 CortexKit 的 GitHub 应用关注 2 个代码仓库中的 1000000 个。
 
 Phrases
 
@@ -702,6 +702,162 @@ and_more (value)
     count 1: 以及另外 1 项
     count 5: 以及另外 5 项
     count 1000000: 以及另外 1000000 项
+
+ask_accept_program (system_reason)
+    all: 接受已更改的本地程序“model.json”（model.json）
+        alone: 接受已更改的本地程序“model.json”（model.json）吗？
+
+ask_accept_program_and_tools (system_reason)
+    all: 接受已更改的本地程序“model.json”（model.json），并批准 2 个工具
+        alone: 接受已更改的本地程序“model.json”（model.json），并批准 2 个工具吗？
+    count 0: 接受已更改的本地程序“model.json”（model.json），并批准 0 个工具
+        alone: 接受已更改的本地程序“model.json”（model.json），并批准 0 个工具吗？
+    count 1: 接受已更改的本地程序“model.json”（model.json），并批准 1 个工具
+        alone: 接受已更改的本地程序“model.json”（model.json），并批准 1 个工具吗？
+    count 5: 接受已更改的本地程序“model.json”（model.json），并批准 5 个工具
+        alone: 接受已更改的本地程序“model.json”（model.json），并批准 5 个工具吗？
+    count 1000000: 接受已更改的本地程序“model.json”（model.json），并批准 1000000 个工具
+        alone: 接受已更改的本地程序“model.json”（model.json），并批准 1000000 个工具吗？
+
+ask_accept_program_for (system_reason)
+    all: 为 a.txt、b.txt 和 c.txt 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt、b.txt 和 c.txt 接受已更改的本地程序“model.json”（model.json）吗？
+    fonsos 1 of 1: 为 a.txt 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt 接受已更改的本地程序“model.json”（model.json）吗？
+    fonsos 2 of 2: 为 a.txt 和 b.txt 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt 和 b.txt 接受已更改的本地程序“model.json”（model.json）吗？
+    fonsos 2 of 3: 为 a.txt、b.txt以及另外 1 个 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 1 个 接受已更改的本地程序“model.json”（model.json）吗？
+    fonsos 2 of 7: 为 a.txt、b.txt以及另外 5 个 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 5 个 接受已更改的本地程序“model.json”（model.json）吗？
+    fonsos 2 of 1000002: 为 a.txt、b.txt以及另外 1000000 个 接受已更改的本地程序“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 1000000 个 接受已更改的本地程序“model.json”（model.json）吗？
+
+ask_add_server (system_reason)
+    all: 添加 MCP 服务器“model.json”（model.json）。目前还没有 Fonso 可以使用它
+        alone: 添加 MCP 服务器“model.json”（model.json）吗？目前还没有 Fonso 可以使用它。
+
+ask_add_server_for (system_reason)
+    all: 为 a.txt、b.txt 和 c.txt 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt、b.txt 和 c.txt 添加 MCP 服务器“model.json”（model.json）吗？
+    fonsos 1 of 1: 为 a.txt 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt 添加 MCP 服务器“model.json”（model.json）吗？
+    fonsos 2 of 2: 为 a.txt 和 b.txt 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt 和 b.txt 添加 MCP 服务器“model.json”（model.json）吗？
+    fonsos 2 of 3: 为 a.txt、b.txt以及另外 1 个 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 1 个 添加 MCP 服务器“model.json”（model.json）吗？
+    fonsos 2 of 7: 为 a.txt、b.txt以及另外 5 个 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 5 个 添加 MCP 服务器“model.json”（model.json）吗？
+    fonsos 2 of 1000002: 为 a.txt、b.txt以及另外 1000000 个 添加 MCP 服务器“model.json”（model.json）
+        alone: 为 a.txt、b.txt以及另外 1000000 个 添加 MCP 服务器“model.json”（model.json）吗？
+
+ask_approve_tools (system_reason)
+    all: 批准“model.json”中的以下工具：a.txt、b.txt 和 c.txt
+        alone: 批准“model.json”中的以下工具（a.txt、b.txt 和 c.txt）吗？
+    tools 1 of 1: 批准“model.json”中的以下工具：a.txt
+        alone: 批准“model.json”中的以下工具（a.txt）吗？
+    tools 2 of 2: 批准“model.json”中的以下工具：a.txt 和 b.txt
+        alone: 批准“model.json”中的以下工具（a.txt 和 b.txt）吗？
+    tools 2 of 3: 批准“model.json”中的以下工具：a.txt、b.txt以及另外 1 个
+        alone: 批准“model.json”中的以下工具（a.txt、b.txt以及另外 1 个）吗？
+    tools 2 of 7: 批准“model.json”中的以下工具：a.txt、b.txt以及另外 5 个
+        alone: 批准“model.json”中的以下工具（a.txt、b.txt以及另外 5 个）吗？
+    tools 2 of 1000002: 批准“model.json”中的以下工具：a.txt、b.txt以及另外 1000000 个
+        alone: 批准“model.json”中的以下工具（a.txt、b.txt以及另外 1000000 个）吗？
+
+ask_let_all_read (system_reason)
+    all: 允许所有使用 Bike Rides 的 Fonso 用它读取数据，不用问你。Fonso 更改前仍会问你
+        alone: 允许所有使用 Bike Rides 的 Fonso 用它读取数据而不用问你吗？Fonso 更改前仍会问你。
+
+ask_let_all_use_tool (system_reason)
+    all: 允许所有使用 Bike Rides 的 Fonso 运行“model.json”，无需询问你
+        alone: 允许所有使用 Bike Rides 的 Fonso 运行“model.json”而无需询问你吗？
+
+ask_let_email (system_reason)
+    all: 允许 f1 用 Bike Rides 向 model.json 发送邮件，无需询问你
+        alone: 允许 f1 用 Bike Rides 向 model.json 发送邮件而无需询问你吗？
+    fonso without a name: 允许 f2 用 Bike Rides 向 model.json 发送邮件，无需询问你
+        alone: 允许 f2 用 Bike Rides 向 model.json 发送邮件而无需询问你吗？
+
+ask_let_use_plugin (system_reason)
+    all: 允许 f1 使用 Bike Rides
+        alone: 允许 f1 使用 Bike Rides 吗？
+    fonso without a name: 允许 f2 使用 Bike Rides
+        alone: 允许 f2 使用 Bike Rides 吗？
+
+ask_let_use_program (system_reason)
+    all: 允许 a.txt、b.txt 和 c.txt 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt、b.txt 和 c.txt 使用本地程序“model.json”（model.json）吗？
+    fonsos 1 of 1: 允许 a.txt 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt 使用本地程序“model.json”（model.json）吗？
+    fonsos 2 of 2: 允许 a.txt 和 b.txt 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt 和 b.txt 使用本地程序“model.json”（model.json）吗？
+    fonsos 2 of 3: 允许 a.txt、b.txt以及另外 1 个 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt、b.txt以及另外 1 个 使用本地程序“model.json”（model.json）吗？
+    fonsos 2 of 7: 允许 a.txt、b.txt以及另外 5 个 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt、b.txt以及另外 5 个 使用本地程序“model.json”（model.json）吗？
+    fonsos 2 of 1000002: 允许 a.txt、b.txt以及另外 1000000 个 使用本地程序“model.json”（model.json）
+        alone: 允许 a.txt、b.txt以及另外 1000000 个 使用本地程序“model.json”（model.json）吗？
+
+ask_let_use_tool (system_reason)
+    all: 允许 f1 使用 Bike Rides 中的工具“model.json”，无需询问你
+        alone: 允许 f1 使用 Bike Rides 中的工具“model.json”而无需询问你吗？
+    fonso without a name: 允许 f2 使用 Bike Rides 中的工具“model.json”，无需询问你
+        alone: 允许 f2 使用 Bike Rides 中的工具“model.json”而无需询问你吗？
+
+ask_lift_deny (system_reason)
+    all: 再次允许 f1 使用 Bike Rides 中的工具“model.json”。你之前禁止了这样做
+        alone: 再次允许 f1 使用 Bike Rides 中的工具“model.json”吗？你之前禁止了这样做。
+    fonso without a name: 再次允许 f2 使用 Bike Rides 中的工具“model.json”。你之前禁止了这样做
+        alone: 再次允许 f2 使用 Bike Rides 中的工具“model.json”吗？你之前禁止了这样做。
+
+ask_lift_deny_email (system_reason)
+    all: 再次允许 f1 向 model.json 发送邮件。你之前禁止了这样做
+        alone: 再次允许 f1 向 model.json 发送邮件吗？你之前禁止了这样做。
+    fonso without a name: 再次允许 f2 向 model.json 发送邮件。你之前禁止了这样做
+        alone: 再次允许 f2 向 model.json 发送邮件吗？你之前禁止了这样做。
+
+ask_mark_read (system_reason)
+    all: 将 Bike Rides 中的工具“model.json”标记为只读。工具不会先问你
+        alone: 将 Bike Rides 中的工具“model.json”标记为只读吗？工具不会先问你。
+
+ask_remove_server (system_reason)
+    all: 移除 MCP 服务器“model.json”及为其授予的所有权限
+        alone: 移除 MCP 服务器“model.json”及为其授予的所有权限吗？
+
+ask_remove_unreadable (system_reason)
+    all: 移除一项“服务连接”未能读取的权限
+        alone: 移除一项“服务连接”未能读取的权限吗？
+
+ask_stop_plugin (system_reason)
+    all: 不再允许 f1 使用 Bike Rides
+        alone: 不再允许 f1 使用 Bike Rides 吗？
+    fonso without a name: 不再允许 f2 使用 Bike Rides
+        alone: 不再允许 f2 使用 Bike Rides 吗？
+
+ask_take_back_email (system_reason)
+    all: 撤销 f1 无需询问你即可向 model.json 发送邮件的权限
+        alone: 撤销 f1 无需询问你即可向 model.json 发送邮件的权限吗？
+    fonso without a name: 撤销 f2 无需询问你即可向 model.json 发送邮件的权限
+        alone: 撤销 f2 无需询问你即可向 model.json 发送邮件的权限吗？
+
+ask_take_back_tool (system_reason)
+    all: 撤销 f1 无需询问你即可使用 Bike Rides 中的工具“model.json”的权限
+        alone: 撤销 f1 无需询问你即可使用 Bike Rides 中的工具“model.json”的权限吗？
+    fonso without a name: 撤销 f2 无需询问你即可使用 Bike Rides 中的工具“model.json”的权限
+        alone: 撤销 f2 无需询问你即可使用 Bike Rides 中的工具“model.json”的权限吗？
+
+ask_turn_on_and_mark_read (system_reason)
+    all: 重新启用 Bike Rides 中的工具“model.json”，并标记为只读
+        alone: 重新启用 Bike Rides 中的工具“model.json”，并标记为只读吗？
+
+ask_turn_on_tool (system_reason)
+    all: 重新启用 Bike Rides 中的工具“model.json”
+        alone: 重新启用 Bike Rides 中的工具“model.json”吗？
+
+ask_unblock_tool (system_reason)
+    all: 不再阻止 Bike Rides 中的“model.json”。工具会先问你，除非你已选“始终允许”
+        alone: 不再阻止 Bike Rides 中的“model.json”吗？工具会先问你，除非你已选“始终允许”。
 
 calls_service (label)
     all: 连接到 model.json
@@ -895,9 +1051,9 @@ row_label_use (sentence)
 
 row_may_do (sentence)
     all: f1 在目标为 model.json 时可以执行以下操作，无需询问你：“model.json”
-    who without a name: f2 在目标为 model.json 时可以执行以下操作，无需询问你：“model.json”
     place subdomains: f1 在目标为 model.json 或其任何子域名时可以执行以下操作，无需询问你：“model.json”
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时可以执行以下操作，无需询问你：“model.json”
+    who without a name: f2 在目标为 model.json 时可以执行以下操作，无需询问你：“model.json”
     without a place: f1 可以执行以下操作，无需询问你：“model.json”
 
 row_may_do_any (sentence)
@@ -914,17 +1070,17 @@ row_may_do_no_fonso (sentence)
 
 row_may_email (sentence)
     all: f1 可以从 model.json 向 model.json 发送邮件，无需询问你
-    who without a name: f2 可以从 model.json 向 model.json 发送邮件，无需询问你
-    place everyone_at: f1 可以从 model.json 向 model.json 的任何人发送邮件，无需询问你
     without address: f1 可以从 model.json 向一个此处未注明的地址发送邮件，无需询问你
+    place everyone_at: f1 可以从 model.json 向 model.json 的任何人发送邮件，无需询问你
+    who without a name: f2 可以从 model.json 向 model.json 发送邮件，无需询问你
     place everyone_at without an address: f1 可以从 model.json 向一个此处未注明的域名的任何人发送邮件，无需询问你
     place anyone without an address: f1 可以从 model.json 向任何人发送邮件，无需询问你
 
 row_may_not_do (sentence)
     all: f1 在目标为 model.json 时不能执行以下操作：“model.json”
-    who without a name: f2 在目标为 model.json 时不能执行以下操作：“model.json”
     place subdomains: f1 在目标为 model.json 或其任何子域名时不能执行以下操作：“model.json”
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时不能执行以下操作：“model.json”
+    who without a name: f2 在目标为 model.json 时不能执行以下操作：“model.json”
     without a place: f1 不能执行以下操作：“model.json”
 
 row_may_not_do_any (sentence)
@@ -941,9 +1097,9 @@ row_may_not_do_no_fonso (sentence)
 
 row_may_not_email (sentence)
     all: f1 不能从 model.json 向 model.json 发送邮件
-    who without a name: f2 不能从 model.json 向 model.json 发送邮件
-    place everyone_at: f1 不能从 model.json 向 model.json 的任何人发送邮件
     without address: f1 不能从 model.json 向一个此处未注明的地址发送邮件
+    place everyone_at: f1 不能从 model.json 向 model.json 的任何人发送邮件
+    who without a name: f2 不能从 model.json 向 model.json 发送邮件
     place everyone_at without an address: f1 不能从 model.json 向一个此处未注明的域名的任何人发送邮件
     place anyone without an address: f1 不能从 model.json 向任何人发送邮件
 
@@ -956,9 +1112,9 @@ row_may_not_use_all_any (sentence)
 
 row_may_not_use_all_for (sentence)
     all: f1 在目标为 model.json 时不能使用 Bike Rides 中的任何工具
-    who without a name: f2 在目标为 model.json 时不能使用 Bike Rides 中的任何工具
     place subdomains: f1 在目标为 model.json 或其任何子域名时不能使用 Bike Rides 中的任何工具
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时不能使用 Bike Rides 中的任何工具
+    who without a name: f2 在目标为 model.json 时不能使用 Bike Rides 中的任何工具
 
 row_may_not_use_all_for_any (sentence)
     all: 任何 Fonso 在目标为 model.json 时都不能使用 Bike Rides 中的任何工具
@@ -982,9 +1138,9 @@ row_may_not_use_tool_any (sentence)
 
 row_may_not_use_tool_for (sentence)
     all: f1 在目标为 model.json 时不能使用 Bike Rides 中的“model.json”
-    who without a name: f2 在目标为 model.json 时不能使用 Bike Rides 中的“model.json”
     place subdomains: f1 在目标为 model.json 或其任何子域名时不能使用 Bike Rides 中的“model.json”
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时不能使用 Bike Rides 中的“model.json”
+    who without a name: f2 在目标为 model.json 时不能使用 Bike Rides 中的“model.json”
 
 row_may_not_use_tool_for_any (sentence)
     all: 任何 Fonso 在目标为 model.json 时都不能使用 Bike Rides 中的“model.json”
@@ -1008,9 +1164,9 @@ row_may_use_all_any (sentence)
 
 row_may_use_all_for (sentence)
     all: f1 在目标为 model.json 时可以使用 Bike Rides 中的所有工具，无需询问你
-    who without a name: f2 在目标为 model.json 时可以使用 Bike Rides 中的所有工具，无需询问你
     place subdomains: f1 在目标为 model.json 或其任何子域名时可以使用 Bike Rides 中的所有工具，无需询问你
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时可以使用 Bike Rides 中的所有工具，无需询问你
+    who without a name: f2 在目标为 model.json 时可以使用 Bike Rides 中的所有工具，无需询问你
 
 row_may_use_all_for_any (sentence)
     all: 所有 Fonso 在目标为 model.json 时都可以使用 Bike Rides 中的所有工具，无需询问你
@@ -1034,9 +1190,9 @@ row_may_use_tool_any (sentence)
 
 row_may_use_tool_for (sentence)
     all: f1 在目标为 model.json 时可以使用 Bike Rides 中的“model.json”，无需询问你
-    who without a name: f2 在目标为 model.json 时可以使用 Bike Rides 中的“model.json”，无需询问你
     place subdomains: f1 在目标为 model.json 或其任何子域名时可以使用 Bike Rides 中的“model.json”，无需询问你
     place everyone_at: f1 在目标为 model.json 的任何邮箱地址时可以使用 Bike Rides 中的“model.json”，无需询问你
+    who without a name: f2 在目标为 model.json 时可以使用 Bike Rides 中的“model.json”，无需询问你
 
 row_may_use_tool_for_any (sentence)
     all: 所有 Fonso 在目标为 model.json 时都可以使用 Bike Rides 中的“model.json”，无需询问你
@@ -1146,11 +1302,11 @@ signed_in_without (sentence)
 
 signed_in_without_permissions (sentence)
     all: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”。
+    how allow: 你已登录 model.json，但那里还没有允许：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”。
     permissions from chat_spaces: 你已登录 model.json，但那里还没有勾选：“创建聊天和群组，并查看或更改它们的设置”、“查看你的聊天和群组”、“查看和更改你的聊天读到了哪里”、“查看和更改你的聊天群组设置”、“创建、编辑、整理和删除你的任务”、“查看你的任务”、“查看和下载你的通讯录”、“查看和下载你所在组织的目录”、“查看你的个人资料信息，包括公开的内容”、“读取你有权访问的 Canvas”、“以你的身份创建、编辑和删除 Canvas”、“读取你的公开频道中的消息”、“查看公开频道的详细信息”、“创建和管理你的公开频道”、“以你的身份发送消息”、“查看你工作区中的自定义表情符号”、“读取你的 Slack 对话中共享的文件”、“以你的身份上传、编辑和删除文件”、“读取你的私密频道中的消息”和“查看你的私密频道的详细信息”。
     permissions from groups_write: 你已登录 model.json，但那里还没有勾选：“创建和管理你的私密频道”、“读取你的私信”、“查看你的私信对话的详细信息”、“以你的身份发起私信对话”、“查看你有权访问的列表”、“以你的身份创建、编辑和删除列表”、“读取你的群组私信”、“查看你的群组私信对话的详细信息”、“以你的身份发起群组私信对话”、“查看你的对话中已置顶的内容”、“以你的身份置顶消息和文件，或取消置顶”、“查看你的对话中的表情回应”、“添加和更改你的表情回应”、“搜索你工作区中的文件”、“搜索你的私信”、“搜索你的群组私信”、“搜索你的私密频道”、“搜索你有权访问的公开频道”、“搜索你工作区中的成员”和“查看你的待办事项”。
     permissions from todos_write: 你已登录 model.json，但那里还没有勾选：“创建和更新你的待办事项”、“查看你工作区中的成员”和“查看你工作区中成员的邮箱地址”。
     permissions cut: 你已登录 model.json，但那里还没有勾选：“管理你的草稿并发送邮件”以及另外 1 个。
-    how allow: 你已登录 model.json，但那里还没有允许：“管理你的草稿并发送邮件”、“读取和更改你的邮件，并发送邮件”、“读取你的邮件”、“查看和更改你的邮件设置和过滤器”、“创建、查看、编辑和删除你通过此应用使用的文件”、“查看和下载你在 Google 云端硬盘中的所有文件”、“创建、查看、编辑和删除你的文档”、“读取你的文档”、“创建、查看、编辑和删除你的电子表格”、“读取你的电子表格”、“创建、查看、编辑和删除你的演示文稿”、“查看你的演示文稿”、“查看你的日历列表”、“查看你在有权访问的日历上何时有空或忙碌”、“查看你的日历活动”、“查看和编辑你的日历活动”、“查看和更改你的聊天和群组中有哪些人”、“查看你的聊天和群组中有哪些人”、“编写和发送聊天消息”和“读取你的聊天消息并查看回应”。
 
 skill_has_scripts (sentence)
     all: 技能“model.json”包含脚本文件。这些脚本不会自动运行，但 Fonso 可以运行它们。

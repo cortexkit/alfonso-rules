@@ -1,0 +1,12 @@
+{
+  "complete": {
+    "path": "/v1/browse?q=skill-sorted",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=0, s-maxage=60",
+      "content-type": "application/json",
+      "etag": "\"b9738c2ea929dcd9b17a4b2120a836ff854fece5593b841e5a0b3264be382988\""
+    },
+    "body": "{\"schema\":\"ck-catalog-browse/v1\",\"packages\":[{\"name\":\"@vendor/skill-sorted-first\",\"kind\":\"skill\",\"latest_version\":\"1.0.0\",\"summary\":\"A sorted skill.\",\"title\":\"Sorted\",\"category\":\"finance\",\"first_party\":false,\"published_at\":\"2030-10-08T09:00:00Z\"},{\"name\":\"@vendor/skill-sorted-second\",\"kind\":\"skill\",\"latest_version\":\"1.0.0\",\"summary\":\"A skill without a category.\",\"first_party\":false,\"published_at\":\"2030-10-08T09:00:00Z\"}]}"
+  }
+}

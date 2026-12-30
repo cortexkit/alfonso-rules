@@ -19,6 +19,7 @@ use serde_json::{Value, json};
 
 use super::{APP, no_naked_quotes, snapshot};
 
+mod key_standing;
 mod localized;
 
 #[test]

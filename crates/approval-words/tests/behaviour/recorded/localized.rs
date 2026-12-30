@@ -166,7 +166,7 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
 #[test]
 fn command_note_uses_the_filers_words_beside_the_approval_services_words() {
     let sample: Value = serde_json::from_str(include_str!("command-note.json")).unwrap();
-    for route in ["phone-get", "note-without-words-phone-get"] {
+    for (route, has_words) in [("phone-get", true), ("note-without-words-phone-get", false)] {
         let card = &sample[route]["reply"]["result"];
         let replay = Replay::new(card);
         let reading = replay.core.reading().unwrap();
@@ -185,7 +185,12 @@ fn command_note_uses_the_filers_words_beside_the_approval_services_words() {
         assert_eq!(note.text, card["commandNote"].as_str().unwrap());
         for language in Language::ALL {
             let shown = page(&reading, &App { language, ..APP });
-            assert!(shown.card.is_none(), "{route} {language:?}");
+            // A note without words keeps the whole card in English.
+            let translated = has_words && language != Language::English;
+            assert_eq!(shown.card.is_some(), translated, "{route} {language:?}");
+            if let Some(card) = &shown.card {
+                assert!(card.get("command_note").is_some(), "{route} {language:?}");
+            }
         }
     }
     let served: Value = serde_json::from_str(include_str!(
@@ -207,7 +212,14 @@ fn command_note_uses_the_filers_words_beside_the_approval_services_words() {
             page(&replay.core.reading().unwrap(), &app).card
         };
         // One unknown phrase makes the entire card fall back, including the options.
-        assert!(shown(combined).is_none(), "{language:?}");
+        let mut unknown = combined.clone();
+        unknown["words"]["command_note"]["of"][0]["code"] = json!("invented_phrase");
+        assert!(shown(&unknown).is_none(), "{language:?}");
+        assert_eq!(
+            shown(combined).is_some(),
+            language != Language::English,
+            "{language:?}"
+        );
         if language == Language::English {
             assert!(shown(&card).is_none(), "English uses the original text");
             continue;

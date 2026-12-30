@@ -1,8 +1,8 @@
 //! Words on a card whose yes is a signature. Only the signed facts describe what is allowed.
 
 use phone_approval::{
-    NoDoes, NoYes, NotHere, Page, Place, SignWords, Signed, SignedLine, State, StaysOff, Switch,
-    Yes,
+    KeyNote, NoDoes, NoYes, NotHere, Page, Place, SignWords, Signed, SignedLine, State, StaysOff,
+    Switch, Yes,
 };
 use phone_signed::{
     Asker, Choice, Computer, Decision, Destination, Effect, Facts, Holder, Install, InstallRequest,
@@ -290,8 +290,9 @@ pub(crate) fn show(
                 signed.no_does,
                 computer_name,
             );
-            if matches!(page.state, State::Settled(_)) {
-                // There's no button any more that it could explain.
+            if matches!(page.state, State::Settled(_)) || page.key_note == Some(KeyNote::NotListed)
+            {
+                // There's no button that it could explain.
                 its.no_note = None;
             }
             result.settings = Some(its);

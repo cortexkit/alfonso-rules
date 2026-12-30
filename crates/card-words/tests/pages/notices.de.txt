@@ -771,6 +771,19 @@ Mara bleibt bei Claude Code
 Mara bleibt bei Claude Code
     Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. OpenCode kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
 
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Auf diesem Computer ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+
+--- on a phone, from Studio
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Auf Studio ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+
+--- on a phone, from a computer without a name
+Mara bleibt bei Claude Code
+    Der Wechsel von Claude Code zu OpenCode wurde abgebrochen. Auf einem deiner Computer ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara bleibt bei Claude Code

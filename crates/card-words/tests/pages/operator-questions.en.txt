@@ -1,0 +1,46 @@
+ask_accept_program
+    accept the changed local program “Files” (npx -y @acme/mcp-files /home/example/notes --allow-delete)
+ask_accept_program_and_tools
+    accept the changed local program “Files” (npx -y @acme/mcp-files /home/example/notes --allow-delete) and approve 1 tool
+ask_accept_program_for
+    accept the changed local program “Files” (npx -y @acme/mcp-files /home/example/notes --allow-delete) for Ada
+ask_add_server
+    add the MCP server “Team docs” (https://Docs.Example.test:443/MCP). No Fonso may use it yet
+ask_add_server_for
+    add the MCP server “Team docs” (https://Docs.Example.test:443/MCP) for Ada and Bo
+ask_approve_tools
+    approve the tool remove in “Demo Service”
+ask_let_all_read
+    let every Fonso that uses Demo Service read with it without asking. Changes still ask you first
+ask_let_all_use_tool
+    let every Fonso that uses Test Mail (work) run Inspect without asking
+ask_let_email
+    let agent-a email cedar@example.com with Test Mail without asking
+ask_let_use_plugin
+    let Ada use Notion workspace
+ask_let_use_program
+    let Ada use the local program “Files” (npx -y @acme/mcp-files /home/example/notes)
+ask_let_use_tool
+    let agent-a use the tool Send mail in Test Mail (work) without asking
+ask_lift_deny
+    let agent-alf use the tool Draft in Test Mail again. You had forbidden it
+ask_lift_deny_email
+    let agent-alf email cedar@example.test again. You had forbidden it
+ask_mark_read
+    mark the tool Search in Demo Service as one that only reads. It doesn’t ask first then
+ask_remove_server
+    remove the MCP server “Team docs” and everything that was permitted for it
+ask_remove_unreadable
+    remove a permission that Service Connections couldn’t read
+ask_stop_plugin
+    stop Ada using Notion workspace
+ask_take_back_email
+    take back that agent-alf may email cedar@example.test without asking
+ask_take_back_tool
+    take back that agent-alf may use the tool Draft in Test Mail without asking
+ask_turn_on_and_mark_read
+    turn the tool Search in Demo Service on again and mark it as one that only reads
+ask_turn_on_tool
+    turn the tool Search in Demo Service on again
+ask_unblock_tool
+    stop blocking Send mail in Test Mail. It asks you first then, unless you always allowed it

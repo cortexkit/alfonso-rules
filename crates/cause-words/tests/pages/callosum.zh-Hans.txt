@@ -88,7 +88,7 @@ code_unknown
         help: 请扫描电脑上显示的配对码。
 
 codes_differ
-    all: 两台设备上显示的验证码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
+    all: 两台设备上显示的代码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
         help: 请在你信任的网络中重试。
 
 computer_away
@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: 这台电脑的身份已不在保险库中，因此没有设备能连接到该电脑。
-        help: 请恢复保险库之前的数据。
+        help: 请恢复保险库之前的数据。如果你没有这些数据，这台电脑可以作为一台新电脑从头开始，但你必须重新配对你的设备。
+        command: ck callosum start-anew
     on studio: studio 的身份已不在保险库中，因此没有设备能连接到该电脑。
-        help: 请恢复保险库之前的数据。
+        help: 请恢复保险库之前的数据。如果你没有这些数据，studio 可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+        command: ck callosum start-anew
     on one without a name: 那台电脑的身份已不在保险库中，因此没有设备能连接到该电脑。
-        help: 请恢复保险库之前的数据。
+        help: 请恢复保险库之前的数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+        command: ck callosum start-anew
 
 identity_of_another_computer
-    all: 这台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
-        help: 请恢复这台电脑自己的保险库数据。
-    on studio: studio 上的保险库存有另一台电脑的身份，因此没有设备能够连接。
-        help: 请恢复 studio 自己的保险库数据。
-    on one without a name: 那台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
-        help: 请恢复那台电脑自己的保险库数据。
+    all: 这台电脑的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复这台电脑自己的保险库数据。如果你没有这些数据，这台电脑可以作为一台新电脑从头开始，但你必须重新配对你的设备。
+        command: ck callosum start-anew
+    on studio: studio 的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复 studio 自己的保险库数据。如果你没有这些数据，studio 可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+        command: ck callosum start-anew
+    on one without a name: 那台电脑的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
+        help: 请恢复那台电脑自己的保险库数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+        command: ck callosum start-anew
 
 identity_waiting
     all: “已连接的设备”正在等待“凭据保险库”。在它回应之前，没有设备能够连接。
@@ -638,66 +644,66 @@ allow_device_actions (sentence)
     availability available, has_more yes, but no more, on one without a name: 要重新允许“Pixel 9”在你的一台电脑上执行以下操作吗：Read files, Send messages，以及其他操作？
 
 allow_device_sign_ins_and_keys (sentence)
-    identity named: 要允许“Pixel 9”（密钥 4f7k）在这台电脑上使用登录和密钥吗？
-    identity named, on Laptop: 要允许“Pixel 9”（密钥 4f7k）在 Laptop 上使用登录和密钥吗？
-    identity named, on one without a name: 要允许“Pixel 9”（密钥 4f7k）在你的一台电脑上使用登录和密钥吗？
-    identity key_only: 要允许密钥为 4f7k 的设备在这台电脑上使用登录和密钥吗？
-    identity key_only, on Laptop: 要允许密钥为 4f7k 的设备在 Laptop 上使用登录和密钥吗？
-    identity key_only, on one without a name: 要允许密钥为 4f7k 的设备在你的一台电脑上使用登录和密钥吗？
+    identity named: 要允许“Pixel 9”（密钥 4f7k）在这台电脑上使用登录凭据和密钥吗？
+    identity named, on Laptop: 要允许“Pixel 9”（密钥 4f7k）在 Laptop 上使用登录凭据和密钥吗？
+    identity named, on one without a name: 要允许“Pixel 9”（密钥 4f7k）在你的一台电脑上使用登录凭据和密钥吗？
+    identity key_only: 要允许密钥为 4f7k 的设备在这台电脑上使用登录凭据和密钥吗？
+    identity key_only, on Laptop: 要允许密钥为 4f7k 的设备在 Laptop 上使用登录凭据和密钥吗？
+    identity key_only, on one without a name: 要允许密钥为 4f7k 的设备在你的一台电脑上使用登录凭据和密钥吗？
 
 allow_named_computer_to_add_devices (sentence)
     kinds all: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
     kinds all, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在 Laptop 上进行确认。电脑的共享方式与你手动配对的电脑相同。
-    kinds all, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
-    kinds phones_and_desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机和桌面应用吗？之后，它们可以在这里进行确认。
-    kinds phones_and_desktops, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机和桌面应用吗？之后，它们可以在 Laptop 上进行确认。
-    kinds phones_and_desktops, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
+    kinds all, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds phones_and_desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。
+    kinds phones_and_desktops, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 Laptop 上进行确认。
+    kinds phones_and_desktops, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。
     kinds phones_and_computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机和电脑吗？之后，手机可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
     kinds phones_and_computers, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机和电脑吗？之后，手机可以在 Laptop 上进行确认。电脑的共享方式与你手动配对的电脑相同。
-    kinds phones_and_computers, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机和电脑吗？之后，手机可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds phones_and_computers, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机和电脑吗？之后，手机可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
     kinds desktops_and_computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
     kinds desktops_and_computers, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的桌面应用和电脑吗？之后，桌面应用可以在 Laptop 上进行确认。电脑的共享方式与你手动配对的电脑相同。
-    kinds desktops_and_computers, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
-    kinds phones: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机吗？之后，它们可以在这里进行确认。
-    kinds phones, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机吗？之后，它们可以在 Laptop 上进行确认。
-    kinds phones, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机吗？之后，它们可以在发出请求的电脑上进行确认。
-    kinds desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的桌面应用吗？之后，它们可以在这里进行确认。
-    kinds desktops, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的桌面应用吗？之后，它们可以在 Laptop 上进行确认。
-    kinds desktops, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
+    kinds desktops_and_computers, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+    kinds phones: 要允许“studio”（密钥 4f7k）向这台电脑添加新的手机吗？之后，这些手机可以在这里进行确认。
+    kinds phones, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的手机吗？之后，这些手机可以在 Laptop 上进行确认。
+    kinds phones, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的手机吗？之后，这些手机可以在那台电脑上进行确认。
+    kinds desktops: 要允许“studio”（密钥 4f7k）向这台电脑添加新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。
+    kinds desktops, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的桌面应用吗？之后，这些桌面应用可以在 Laptop 上进行确认。
+    kinds desktops, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。
     kinds computers: 要允许“studio”（密钥 4f7k）向这台电脑添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
     kinds computers, on Laptop: 要允许“studio”（密钥 4f7k）向 Laptop 添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
     kinds computers, on one without a name: 要允许“studio”（密钥 4f7k）向你的一台电脑添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
 
 allow_sharing_switch (sentence)
-    count 1: 要允许“studio”（密钥 4f7k）在这台电脑上使用以下内容吗：Files（1 项操作）？
-    count 1, on Laptop: 要允许“studio”（密钥 4f7k）在 Laptop 上使用以下内容吗：Files（1 项操作）？
-    count 1, on one without a name: 要允许“studio”（密钥 4f7k）在你的一台电脑上使用以下内容吗：Files（1 项操作）？
-    count 5: 要允许“studio”（密钥 4f7k）在这台电脑上使用以下内容吗：Files（5 项操作）？
-    count 5, on Laptop: 要允许“studio”（密钥 4f7k）在 Laptop 上使用以下内容吗：Files（5 项操作）？
-    count 5, on one without a name: 要允许“studio”（密钥 4f7k）在你的一台电脑上使用以下内容吗：Files（5 项操作）？
+    count 1: 要允许“studio”（密钥 4f7k）在这台电脑上执行“Files”中的操作（1 项）吗？
+    count 1, on Laptop: 要允许“studio”（密钥 4f7k）在 Laptop 上执行“Files”中的操作（1 项）吗？
+    count 1, on one without a name: 要允许“studio”（密钥 4f7k）在你的一台电脑上执行“Files”中的操作（1 项）吗？
+    count 5: 要允许“studio”（密钥 4f7k）在这台电脑上执行“Files”中的操作（5 项）吗？
+    count 5, on Laptop: 要允许“studio”（密钥 4f7k）在 Laptop 上执行“Files”中的操作（5 项）吗？
+    count 5, on one without a name: 要允许“studio”（密钥 4f7k）在你的一台电脑上执行“Files”中的操作（5 项）吗？
 
 allow_unnamed_computer_to_add_devices (sentence)
-    computers no, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。
-    computers no, devices phones, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机吗？之后，它们可以在 Laptop 上进行确认。
-    computers no, devices phones, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机吗？之后，它们可以在发出请求的电脑上进行确认。
-    computers no, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。
-    computers no, devices desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的桌面应用吗？之后，它们可以在 Laptop 上进行确认。
-    computers no, devices desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
-    computers no, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。
-    computers no, devices phones_and_desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机和桌面应用吗？之后，它们可以在 Laptop 上进行确认。
-    computers no, devices phones_and_desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
+    computers no, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，这些手机可以在这里进行确认。
+    computers no, devices phones, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机吗？之后，这些手机可以在 Laptop 上进行确认。
+    computers no, devices phones, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机吗？之后，这些手机可以在那台电脑上进行确认。
+    computers no, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。
+    computers no, devices desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的桌面应用吗？之后，这些桌面应用可以在 Laptop 上进行确认。
+    computers no, devices desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。
+    computers no, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。
+    computers no, devices phones_and_desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 Laptop 上进行确认。
+    computers no, devices phones_and_desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。
     computers no, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？
     computers no, devices none, on Laptop: 要允许密钥为 4f7k 的电脑在 Laptop 上添加其他电脑吗？
     computers no, devices none, on one without a name: 要允许密钥为 4f7k 的电脑在你的一台电脑上添加其他电脑吗？
-    computers yes, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices phones, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机吗？之后，它们可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices phones, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的桌面应用吗？之后，它们可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices phones_and_desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机和桌面应用吗？之后，它们可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-    computers yes, devices phones_and_desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机吗？之后，这些手机可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机吗？之后，这些手机可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机吗？之后，这些手机可以在那台电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的桌面应用吗？之后，这些桌面应用可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones_and_desktops: 要允许密钥为 4f7k 的电脑为这台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones_and_desktops, on Laptop: 要允许密钥为 4f7k 的电脑为 Laptop 确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 Laptop 上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+    computers yes, devices phones_and_desktops, on one without a name: 要允许密钥为 4f7k 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。还要允许密钥为 4f7k 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
     computers yes, devices none: 要允许密钥为 4f7k 的电脑在这里添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
     computers yes, devices none, on Laptop: 要允许密钥为 4f7k 的电脑在 Laptop 上添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
     computers yes, devices none, on one without a name: 要允许密钥为 4f7k 的电脑在你的一台电脑上添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。
@@ -728,18 +734,18 @@ choose_computer_hub (sentence)
     choice set, but no target: 要把一台电脑设为你所有电脑的中心吗？
 
 confirm_pairing_with_other_computer (sentence)
-    class phone, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class phone, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class phone, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class phone, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class phone, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class phone, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录和密钥，还需要在“studio”上确认。
-    class app, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
-    class app, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
-    class app, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
-    class app, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
-    class app, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
-    class app, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示验证码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“studio”上确认。
+    class phone, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class phone, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class phone, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class phone, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class phone, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class phone, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“studio”上确认。
+    class app, platform ios: 要把“Pixel 9”（iOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
+    class app, platform android: 要把“Pixel 9”（Android，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
+    class app, platform macos: 要把“Pixel 9”（macOS，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
+    class app, platform windows: 要把“Pixel 9”（Windows，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
+    class app, platform linux: 要把“Pixel 9”（Linux，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
+    class app, platform unknown: 要把“Pixel 9”（未知系统，密钥 4f7k）与“studio”配对吗？请仅在“Pixel 9”上显示代码 482913 时确认。该设备会在“studio”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“studio”上确认。
 
 could_not_reach (label)
     all: 无法连接
@@ -793,102 +799,102 @@ keep_account_device (sentence)
     request sign_in: 要让“Pixel 9”（Android）的登录保持不变吗？有人请求更换这个登录。
 
 keep_replaced_computer (sentence)
-    identity named: 要把这台电脑作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录会留在那里。
-    identity named, on Laptop: 要把 Laptop 作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录会留在那里。
-    identity named, on one without a name: 要把你的一台电脑作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录会留在那里。
-    identity unnamed: 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-    identity unnamed, on Laptop: 要把 Laptop 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-    identity unnamed, on one without a name: 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+    identity named: 要把这台电脑作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录凭据会留在那里。
+    identity named, on Laptop: 要把 Laptop 作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录凭据会留在那里。
+    identity named, on one without a name: 要把你的一台电脑作为一台新电脑保留下来吗？studio 接管的 Fonso 和登录凭据会留在那里。
+    identity unnamed: 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+    identity unnamed, on Laptop: 要把 Laptop 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+    identity unnamed, on one without a name: 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
 
 pair_computer (sentence)
-    access pair_only, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_devices_and_computers, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在发出请求的电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在发出请求的电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access add_computers, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在发出请求的电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso, answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access alfonso_and_add_computers, answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, but no others: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, but no others, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
-    access pair_only, introduces some, but no others, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 482913 时确认。
+    access pair_only, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices_and_computers, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso_and_add_computers, answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
 
 pair_device_with_computers (sentence)
     class phone, targets none: 要授予手机“Pixel 9”（密钥 4f7k）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
-    class phone, targets listed: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑的标准访问权限吗："studio" (key 7c1e), "attic" (key 09bd)？要使用登录和密钥，仍需在每台电脑上确认。
+    class phone, targets listed: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (key 7c1e), "attic" (key 09bd)）的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
     class app, targets none: 要授予桌面应用“Pixel 9”（密钥 4f7k）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
-    class app, targets listed: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑的标准访问权限吗："studio" (key 7c1e), "attic" (key 09bd)？要使用登录和密钥，可能仍需在每台电脑上确认。
-    class phone, targets listed, but no computers: 要授予手机“Pixel 9”（密钥 4f7k）对你的电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
+    class app, targets listed: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (key 7c1e), "attic" (key 09bd)）的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
+    class phone, targets listed, but no computers: 要授予手机“Pixel 9”（密钥 4f7k）对你的电脑的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
 
 pair_device_with_listed_computers (sentence)
-    class phone, computers 1: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-    class phone, computers 2: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-    class app, computers 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
-    class app, computers 2: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    class phone, computers 1: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+    class phone, computers 2: 要授予手机“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+    class app, computers 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio"）的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
+    class app, computers 2: 要授予桌面应用“Pixel 9”（密钥 4f7k）对以下电脑（"studio" (01234567)和"studio" (76543210)）的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
 
 pair_introduced_computer (sentence)
     here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
@@ -905,18 +911,18 @@ pair_qr_device (sentence)
     access group, approves no, class phone, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备会获得“Family”组的访问权限。
     access group, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。
     access group, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。
-    access group, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access group, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access group, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access group, approves yes, class phone, proof verified: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access group, approves yes, class phone, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access group, approves yes, class phone, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access group, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access group, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access group, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access group, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access group, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access group, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
+    access group, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class phone, proof verified: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class phone, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class phone, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access group, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得“Family”组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
     access none, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。
     access none, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。
     access none, approves no, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。
@@ -927,18 +933,18 @@ pair_qr_device (sentence)
     access none, approves no, class app, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。不会与该设备共享任何操作。
     access none, approves no, class app, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。不会与该设备共享任何操作。
     access none, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。
-    access none, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access none, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access none, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access none, approves yes, class app, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access none, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access none, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access none, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
+    access none, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof verified: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class app, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？已验证该应用是正式发布版本。不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access none, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
     access declared, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。
     access declared, approves no, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。
     access declared, approves no, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。
@@ -949,27 +955,27 @@ pair_qr_device (sentence)
     access declared, approves no, class sim, proof other_app: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？这不是我们的应用，因此该设备无法批准任何请求。该设备会获得标准访问权限。
     access declared, approves no, class sim, proof withdrawn: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备的密钥已被撤销，因此该设备无法批准任何请求。该设备会获得标准访问权限。
     access declared, approves no, class sim, proof not_proven: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？无法证明该应用是真实的，因此该设备无法批准任何请求。该设备会获得标准访问权限。
-    access declared, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access declared, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access declared, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access declared, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录和密钥，并进行确认。
-    access declared, approves yes, class sim, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
+    access declared, approves yes, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class phone, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class phone, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class app, proof none: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class app, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class app, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为应用配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof none: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof none, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof none, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof verified: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof verified, on Laptop: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    access declared, approves yes, class sim, proof verified, on one without a name: 要把“Pixel 9”（密钥 4f7k）作为模拟手机配对吗？已验证该应用是正式发布版本。该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
     access group, approves no, class phone, proof none, but no group: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得一个组的访问权限。
 
 record_phone_release_build (sentence)
-    verification waiting: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
-    verification waiting, on Laptop: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在 Laptop 上使用登录和密钥，并进行确认。
-    verification waiting, on one without a name: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在你的一台电脑上使用登录和密钥，并进行确认。
-    verification verified: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
-    verification verified, on Laptop: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在 Laptop 上使用登录和密钥，并进行确认。
-    verification verified, on one without a name: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在你的一台电脑上使用登录和密钥，并进行确认。
+    verification waiting: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录凭据和密钥，并进行确认。
+    verification waiting, on Laptop: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    verification waiting, on one without a name: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+    verification verified: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在这里使用登录凭据和密钥，并进行确认。
+    verification verified, on Laptop: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在 Laptop 上使用登录凭据和密钥，并进行确认。
+    verification verified, on one without a name: 要认定“Pixel 9”（密钥 4f7k）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
 
 remove_account_device (sentence)
     all: 要从你的账户中移除“Pixel 9”（Android）吗？
@@ -979,21 +985,21 @@ removed_allowed_again (value)
     target without a name: 如果现在重新使用权限，你这段时间在另一台电脑上撤销的权限会在 c2 上重新生效，直到撤销权限的那台电脑开机
 
 restore_device_access (sentence)
-    shows_count no: 要为“Pixel 9”重新开启在这里关闭的所有内容吗？
-    shows_count no, on Laptop: 要为“Pixel 9”重新开启在 Laptop 上关闭的所有内容吗？
-    shows_count no, on one without a name: 要为“Pixel 9”重新开启在你的一台电脑上关闭的所有内容吗？
-    count 1, shows_count yes: 要为“Pixel 9”重新开启在这里关闭的所有内容吗（1 项操作）？
-    count 1, shows_count yes, on Laptop: 要为“Pixel 9”重新开启在 Laptop 上关闭的所有内容吗（1 项操作）？
-    count 1, shows_count yes, on one without a name: 要为“Pixel 9”重新开启在你的一台电脑上关闭的所有内容吗（1 项操作）？
-    count 5, shows_count yes: 要为“Pixel 9”重新开启在这里关闭的所有内容吗（5 项操作）？
-    count 5, shows_count yes, on Laptop: 要为“Pixel 9”重新开启在 Laptop 上关闭的所有内容吗（5 项操作）？
-    count 5, shows_count yes, on one without a name: 要为“Pixel 9”重新开启在你的一台电脑上关闭的所有内容吗（5 项操作）？
+    shows_count no: 要为“Pixel 9”恢复在这里被关闭的所有权限吗？
+    shows_count no, on Laptop: 要为“Pixel 9”恢复在 Laptop 上被关闭的所有权限吗？
+    shows_count no, on one without a name: 要为“Pixel 9”恢复在你的一台电脑上被关闭的所有权限吗？
+    count 1, shows_count yes: 要为“Pixel 9”恢复在这里被关闭的所有权限（1 项操作）吗？
+    count 1, shows_count yes, on Laptop: 要为“Pixel 9”恢复在 Laptop 上被关闭的所有权限（1 项操作）吗？
+    count 1, shows_count yes, on one without a name: 要为“Pixel 9”恢复在你的一台电脑上被关闭的所有权限（1 项操作）吗？
+    count 5, shows_count yes: 要为“Pixel 9”恢复在这里被关闭的所有权限（5 项操作）吗？
+    count 5, shows_count yes, on Laptop: 要为“Pixel 9”恢复在 Laptop 上被关闭的所有权限（5 项操作）吗？
+    count 5, shows_count yes, on one without a name: 要为“Pixel 9”恢复在你的一台电脑上被关闭的所有权限（5 项操作）吗？
 
 review_pair_device_with_computers (sentence)
-    class phone, count 1: 要授予手机“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-    class phone, count 5: 要授予手机“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-    class app, count 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
-    class app, count 5: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+    class phone, count 1: 要授予手机“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+    class phone, count 5: 要授予手机“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+    class app, count 1: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 1 台电脑的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
+    class app, count 5: 要授予桌面应用“Pixel 9”（密钥 4f7k）对 5 台电脑的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
 
 set_device_class (sentence)
     class phone: 要把“Pixel 9”设为手机吗？

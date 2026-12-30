@@ -475,6 +475,9 @@ local_secret_undoable_unknown (value)
 local_secret_undoable_yes (value)
     all: Sí
 
+only_this_program_runs_outside (sentence)
+    all: Solo este programa se ejecuta fuera del entorno aislado. El resto del comando se queda dentro.
+
 permission_bash (sentence)
     all: Este comando necesita tu permiso.
 
@@ -485,7 +488,7 @@ permission_read_file (sentence)
     all: Solo se aplica a la lectura de este archivo.
 
 permission_read_tree (sentence)
-    all: Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    all: Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto las ubicaciones que siempre están bloqueadas, como los accesos guardados.
 
 permission_remote_read (sentence)
     all: model.json, en model.json, quiere leer archivos de model.json.
@@ -538,7 +541,37 @@ permission_write_file (sentence)
     all: Solo se aplica a la lectura y modificación de este archivo.
 
 permission_write_tree (sentence)
-    all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto las ubicaciones que siempre están bloqueadas, como los accesos guardados.
+
+program_door_can_change_whole_login (sentence)
+    all: «model.json» puede modificar todo lo que tu cuenta de usuario puede modificar.
+
+program_door_can_open_any_folder (sentence)
+    all: «model.json» puede dar a un comando acceso a cualquier carpeta de este equipo.
+
+program_door_pin_changed (sentence)
+    all: «model.json» ha cambiado desde que lo permitiste.
+
+program_door_runs_project_code (sentence)
+    all: «model.json» ejecuta archivos de este proyecto. Con «Permitir siempre», un Fonso puede ejecutar cualquier cosa fuera del entorno aislado a través de ese programa.
+
+program_door_runs_project_files (sentence)
+    all: «model.json» ejecuta archivos de este proyecto.
 
 sandbox_escape_agent_writable (sentence)
     all: Se te pide permiso cada vez porque un Fonso podría modificar un programa que este comando pueda iniciar.
+
+sudo_consent_dont_run (label)
+    all: No ejecutar
+
+sudo_consent_fingerprint (sentence)
+    all: El comando obtiene acceso completo a todo el equipo. Después de tu sí, tu Mac te pedirá en su propia pantalla la huella o la contraseña.
+
+sudo_consent_full_access (sentence)
+    all: El comando obtiene acceso completo a todo el equipo.
+
+sudo_consent_run_once (label)
+    all: Ejecutar una vez
+
+sudo_consent_title (title)
+    all: ¿Ejecutar un comando como administrador en model.json?

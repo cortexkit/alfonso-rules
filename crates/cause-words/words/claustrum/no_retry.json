@@ -1,7 +1,11 @@
 [
   "needs_recovery_key",
+  "recovery_key_changed",
+  "recovery_key_exists",
   "recovery_key_wrong",
   "shared_login_update_needed",
   "store_newer",
-  "sync_update_needed"
+  "sync_update_needed",
+  "transfer_version",
+  "vault_update_needed"
 ]

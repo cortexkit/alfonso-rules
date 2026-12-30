@@ -254,12 +254,12 @@ ask_change_level (system_reason)
         alone: Güvenlik düzeyi “Dikkatli” yerine “Açık” yapılsın mı? 2 ayar değişecek. Dikkat: Bilinmeyen bir program istiyor.
 
 ask_control_parts (system_reason)
-    all: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. İsteyen: Alfonso
-        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? İsteyen: Alfonso.
-    who program: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. İsteyen program: “~/bin/alfonso-helper”
-        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? İsteyen program: “~/bin/alfonso-helper”.
-    who unknown: en çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. Bilinmeyen program!
-        alone: En çok 30 dk CortexKit bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? Bilinmeyen program!
+    all: azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni vermek. İsteyen: Alfonso
+        alone: Azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni? İsteyen: Alfonso.
+    who program: azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni vermek. İsteyen program: “~/bin/alfonso-helper”
+        alone: Azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni? İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni vermek. Bilinmeyen program!
+        alone: Azami 30 dk CortexKit’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni? Bilinmeyen program!
 
 ask_delete_account (system_reason)
     all: CortexKit hesabınızı silmek. Silme işlemi başladıktan sonra geri alınamaz
@@ -274,12 +274,12 @@ ask_keep_level (system_reason)
         alone: Güvenlik düzeyi güncellemelerde de aynı kalsın mı? Şimdi hiçbir ayar değişmez. Dikkat: Bilinmeyen bir program istiyor.
 
 ask_prepare_update (system_reason)
-    all: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. İsteyen: Alfonso
-        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. İsteyen: Alfonso.
-    who program: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. İsteyen program: “~/bin/alfonso-helper”
-        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. İsteyen program: “~/bin/alfonso-helper”.
-    who unknown: CortexKit hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. Dikkat: Bilinmeyen bir program istiyor
-        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. Dikkat: Bilinmeyen bir program istiyor.
+    all: CortexKit hizmetinin güncellemesini hazırlamak. Güncelleme önce denetlenir. İsteyen: Alfonso
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Güncelleme önce denetlenir. İsteyen: Alfonso.
+    who program: CortexKit hizmetinin güncellemesini hazırlamak. Güncelleme önce denetlenir. İsteyen program: “~/bin/alfonso-helper”
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Güncelleme önce denetlenir. İsteyen program: “~/bin/alfonso-helper”.
+    who unknown: CortexKit hizmetinin güncellemesini hazırlamak. Güncelleme önce denetlenir. Dikkat: Bilinmeyen bir program istiyor
+        alone: CortexKit hizmetinin güncellemesi hazırlansın mı? Güncelleme önce denetlenir. Dikkat: Bilinmeyen bir program istiyor.
 
 ask_protection_off (system_reason)
     all: ayar korumasını kapatmak. Açtığınız her program CortexKit ayarlarını değiştirebilecek. İsteyen: Alfonso

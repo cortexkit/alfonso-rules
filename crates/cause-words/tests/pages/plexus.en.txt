@@ -448,14 +448,6 @@ public_mail_domain
 reading_fails
     all: The issues of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject pull_requests: The pull requests of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject builds: The builds of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject releases: The releases of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
-    subject something: Something of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about it.
-        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 1 of 1: The issues of a.txt can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 2 of 2: The issues of a.txt and b.txt can’t be read at GitHub, so there are no notices about them.
@@ -465,6 +457,14 @@ reading_fails
     repositories 2 of 7: The issues of a.txt, b.txt and 5 more can’t be read at GitHub, so there are no notices about them.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
     repositories 2 of 1000002: The issues of a.txt, b.txt and 1000000 more can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject pull_requests: The pull requests of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject builds: The builds of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject releases: The releases of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about them.
+        help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
+    subject something: Something of a.txt, b.txt and c.txt can’t be read at GitHub, so there are no notices about it.
         help: It’s tried again every hour. If it stays like this, the saved key may lack a permission at GitHub.
 
 relay_not_for_account
@@ -633,15 +633,15 @@ watching_stopped
 
 watching_through_app
     all: 2 of 2 repositories are watched through the GitHub app of CortexKit.
-    watched 0: 0 of 2 repositories are watched through the GitHub app of CortexKit.
-    watched 1: 1 of 2 repositories is watched through the GitHub app of CortexKit.
-    watched 5: 5 of 2 repositories are watched through the GitHub app of CortexKit.
-    watched 1000000: 1000000 of 2 repositories are watched through the GitHub app of CortexKit.
-    without watched: GitHub is watched through the app of CortexKit.
     repositories 0: 2 of 0 repositories are watched through the GitHub app of CortexKit.
     repositories 1: 2 of 1 repositories are watched through the GitHub app of CortexKit.
     repositories 5: 2 of 5 repositories are watched through the GitHub app of CortexKit.
     repositories 1000000: 2 of 1000000 repositories are watched through the GitHub app of CortexKit.
+    without repositories: GitHub is watched through the app of CortexKit.
+    watched 0: 0 of 2 repositories are watched through the GitHub app of CortexKit.
+    watched 1: 1 of 2 repositories is watched through the GitHub app of CortexKit.
+    watched 5: 5 of 2 repositories are watched through the GitHub app of CortexKit.
+    watched 1000000: 1000000 of 2 repositories are watched through the GitHub app of CortexKit.
 
 Phrases
 
@@ -702,6 +702,162 @@ and_more (value)
     count 1: and 1 more
     count 5: and 5 more
     count 1000000: and 1000000 more
+
+ask_accept_program (system_reason)
+    all: accept the changed local program “model.json” (model.json)
+        alone: Accept the changed local program “model.json” (model.json)?
+
+ask_accept_program_and_tools (system_reason)
+    all: accept the changed local program “model.json” (model.json) and approve 2 tools
+        alone: Accept the changed local program “model.json” (model.json) and approve 2 tools?
+    count 0: accept the changed local program “model.json” (model.json) and approve 0 tools
+        alone: Accept the changed local program “model.json” (model.json) and approve 0 tools?
+    count 1: accept the changed local program “model.json” (model.json) and approve 1 tool
+        alone: Accept the changed local program “model.json” (model.json) and approve 1 tool?
+    count 5: accept the changed local program “model.json” (model.json) and approve 5 tools
+        alone: Accept the changed local program “model.json” (model.json) and approve 5 tools?
+    count 1000000: accept the changed local program “model.json” (model.json) and approve 1000000 tools
+        alone: Accept the changed local program “model.json” (model.json) and approve 1000000 tools?
+
+ask_accept_program_for (system_reason)
+    all: accept the changed local program “model.json” (model.json) for a.txt, b.txt and c.txt
+        alone: Accept the changed local program “model.json” (model.json) for a.txt, b.txt and c.txt?
+    fonsos 1 of 1: accept the changed local program “model.json” (model.json) for a.txt
+        alone: Accept the changed local program “model.json” (model.json) for a.txt?
+    fonsos 2 of 2: accept the changed local program “model.json” (model.json) for a.txt and b.txt
+        alone: Accept the changed local program “model.json” (model.json) for a.txt and b.txt?
+    fonsos 2 of 3: accept the changed local program “model.json” (model.json) for a.txt, b.txt and 1 more
+        alone: Accept the changed local program “model.json” (model.json) for a.txt, b.txt and 1 more?
+    fonsos 2 of 7: accept the changed local program “model.json” (model.json) for a.txt, b.txt and 5 more
+        alone: Accept the changed local program “model.json” (model.json) for a.txt, b.txt and 5 more?
+    fonsos 2 of 1000002: accept the changed local program “model.json” (model.json) for a.txt, b.txt and 1000000 more
+        alone: Accept the changed local program “model.json” (model.json) for a.txt, b.txt and 1000000 more?
+
+ask_add_server (system_reason)
+    all: add the MCP server “model.json” (model.json). No Fonso may use it yet
+        alone: Add the MCP server “model.json” (model.json)? No Fonso may use it yet.
+
+ask_add_server_for (system_reason)
+    all: add the MCP server “model.json” (model.json) for a.txt, b.txt and c.txt
+        alone: Add the MCP server “model.json” (model.json) for a.txt, b.txt and c.txt?
+    fonsos 1 of 1: add the MCP server “model.json” (model.json) for a.txt
+        alone: Add the MCP server “model.json” (model.json) for a.txt?
+    fonsos 2 of 2: add the MCP server “model.json” (model.json) for a.txt and b.txt
+        alone: Add the MCP server “model.json” (model.json) for a.txt and b.txt?
+    fonsos 2 of 3: add the MCP server “model.json” (model.json) for a.txt, b.txt and 1 more
+        alone: Add the MCP server “model.json” (model.json) for a.txt, b.txt and 1 more?
+    fonsos 2 of 7: add the MCP server “model.json” (model.json) for a.txt, b.txt and 5 more
+        alone: Add the MCP server “model.json” (model.json) for a.txt, b.txt and 5 more?
+    fonsos 2 of 1000002: add the MCP server “model.json” (model.json) for a.txt, b.txt and 1000000 more
+        alone: Add the MCP server “model.json” (model.json) for a.txt, b.txt and 1000000 more?
+
+ask_approve_tools (system_reason)
+    all: approve the tools a.txt, b.txt and c.txt in “model.json”
+        alone: Approve the tools a.txt, b.txt and c.txt in “model.json”?
+    tools 1 of 1: approve the tool a.txt in “model.json”
+        alone: Approve the tool a.txt in “model.json”?
+    tools 2 of 2: approve the tools a.txt and b.txt in “model.json”
+        alone: Approve the tools a.txt and b.txt in “model.json”?
+    tools 2 of 3: approve the tools a.txt, b.txt and 1 more in “model.json”
+        alone: Approve the tools a.txt, b.txt and 1 more in “model.json”?
+    tools 2 of 7: approve the tools a.txt, b.txt and 5 more in “model.json”
+        alone: Approve the tools a.txt, b.txt and 5 more in “model.json”?
+    tools 2 of 1000002: approve the tools a.txt, b.txt and 1000000 more in “model.json”
+        alone: Approve the tools a.txt, b.txt and 1000000 more in “model.json”?
+
+ask_let_all_read (system_reason)
+    all: let every Fonso that uses Bike Rides read with it without asking. Changes still ask you first
+        alone: Let every Fonso that uses Bike Rides read with it without asking? Changes still ask you first.
+
+ask_let_all_use_tool (system_reason)
+    all: let every Fonso that uses Bike Rides run model.json without asking
+        alone: Let every Fonso that uses Bike Rides run model.json without asking?
+
+ask_let_email (system_reason)
+    all: let f1 email model.json with Bike Rides without asking
+        alone: Let f1 email model.json with Bike Rides without asking?
+    fonso without a name: let f2 email model.json with Bike Rides without asking
+        alone: Let f2 email model.json with Bike Rides without asking?
+
+ask_let_use_plugin (system_reason)
+    all: let f1 use Bike Rides
+        alone: Let f1 use Bike Rides?
+    fonso without a name: let f2 use Bike Rides
+        alone: Let f2 use Bike Rides?
+
+ask_let_use_program (system_reason)
+    all: let a.txt, b.txt and c.txt use the local program “model.json” (model.json)
+        alone: Let a.txt, b.txt and c.txt use the local program “model.json” (model.json)?
+    fonsos 1 of 1: let a.txt use the local program “model.json” (model.json)
+        alone: Let a.txt use the local program “model.json” (model.json)?
+    fonsos 2 of 2: let a.txt and b.txt use the local program “model.json” (model.json)
+        alone: Let a.txt and b.txt use the local program “model.json” (model.json)?
+    fonsos 2 of 3: let a.txt, b.txt and 1 more use the local program “model.json” (model.json)
+        alone: Let a.txt, b.txt and 1 more use the local program “model.json” (model.json)?
+    fonsos 2 of 7: let a.txt, b.txt and 5 more use the local program “model.json” (model.json)
+        alone: Let a.txt, b.txt and 5 more use the local program “model.json” (model.json)?
+    fonsos 2 of 1000002: let a.txt, b.txt and 1000000 more use the local program “model.json” (model.json)
+        alone: Let a.txt, b.txt and 1000000 more use the local program “model.json” (model.json)?
+
+ask_let_use_tool (system_reason)
+    all: let f1 use the tool model.json in Bike Rides without asking
+        alone: Let f1 use the tool model.json in Bike Rides without asking?
+    fonso without a name: let f2 use the tool model.json in Bike Rides without asking
+        alone: Let f2 use the tool model.json in Bike Rides without asking?
+
+ask_lift_deny (system_reason)
+    all: let f1 use the tool model.json in Bike Rides again. You had forbidden it
+        alone: Let f1 use the tool model.json in Bike Rides again? You had forbidden it.
+    fonso without a name: let f2 use the tool model.json in Bike Rides again. You had forbidden it
+        alone: Let f2 use the tool model.json in Bike Rides again? You had forbidden it.
+
+ask_lift_deny_email (system_reason)
+    all: let f1 email model.json again. You had forbidden it
+        alone: Let f1 email model.json again? You had forbidden it.
+    fonso without a name: let f2 email model.json again. You had forbidden it
+        alone: Let f2 email model.json again? You had forbidden it.
+
+ask_mark_read (system_reason)
+    all: mark the tool model.json in Bike Rides as one that only reads. It doesn’t ask first then
+        alone: Mark the tool model.json in Bike Rides as one that only reads? It doesn’t ask first then.
+
+ask_remove_server (system_reason)
+    all: remove the MCP server “model.json” and everything that was permitted for it
+        alone: Remove the MCP server “model.json” and everything that was permitted for it?
+
+ask_remove_unreadable (system_reason)
+    all: remove a permission that Service Connections couldn’t read
+        alone: Remove a permission that Service Connections couldn’t read?
+
+ask_stop_plugin (system_reason)
+    all: stop f1 using Bike Rides
+        alone: Stop f1 using Bike Rides?
+    fonso without a name: stop f2 using Bike Rides
+        alone: Stop f2 using Bike Rides?
+
+ask_take_back_email (system_reason)
+    all: take back that f1 may email model.json without asking
+        alone: Take back that f1 may email model.json without asking?
+    fonso without a name: take back that f2 may email model.json without asking
+        alone: Take back that f2 may email model.json without asking?
+
+ask_take_back_tool (system_reason)
+    all: take back that f1 may use the tool model.json in Bike Rides without asking
+        alone: Take back that f1 may use the tool model.json in Bike Rides without asking?
+    fonso without a name: take back that f2 may use the tool model.json in Bike Rides without asking
+        alone: Take back that f2 may use the tool model.json in Bike Rides without asking?
+
+ask_turn_on_and_mark_read (system_reason)
+    all: turn the tool model.json in Bike Rides on again and mark it as one that only reads
+        alone: Turn the tool model.json in Bike Rides on again and mark it as one that only reads?
+
+ask_turn_on_tool (system_reason)
+    all: turn the tool model.json in Bike Rides on again
+        alone: Turn the tool model.json in Bike Rides on again?
+
+ask_unblock_tool (system_reason)
+    all: stop blocking model.json in Bike Rides. It asks you first then, unless you always allowed it
+        alone: Stop blocking model.json in Bike Rides? It asks you first then, unless you always allowed it.
 
 calls_service (label)
     all: Connects to model.json
@@ -895,9 +1051,9 @@ row_label_use (sentence)
 
 row_may_do (sentence)
     all: f1 may model.json model.json without asking
-    who without a name: f2 may model.json model.json without asking
     place subdomains: f1 may model.json model.json and its subdomains without asking
     place everyone_at: f1 may model.json anyone at model.json without asking
+    who without a name: f2 may model.json model.json without asking
     without a place: f1 may model.json without asking
 
 row_may_do_any (sentence)
@@ -914,17 +1070,17 @@ row_may_do_no_fonso (sentence)
 
 row_may_email (sentence)
     all: f1 may send email from model.json to model.json without asking
-    who without a name: f2 may send email from model.json to model.json without asking
-    place everyone_at: f1 may send email from model.json to anyone at model.json without asking
     without address: f1 may send email from model.json to one address that isn’t shown here, without asking
+    place everyone_at: f1 may send email from model.json to anyone at model.json without asking
+    who without a name: f2 may send email from model.json to model.json without asking
     place everyone_at without an address: f1 may send email from model.json to anyone at one domain that isn’t shown here, without asking
     place anyone without an address: f1 may send email from model.json to anyone without asking
 
 row_may_not_do (sentence)
     all: f1 may not model.json model.json
-    who without a name: f2 may not model.json model.json
     place subdomains: f1 may not model.json model.json and its subdomains
     place everyone_at: f1 may not model.json anyone at model.json
+    who without a name: f2 may not model.json model.json
     without a place: f1 may not model.json
 
 row_may_not_do_any (sentence)
@@ -941,9 +1097,9 @@ row_may_not_do_no_fonso (sentence)
 
 row_may_not_email (sentence)
     all: f1 may not send email from model.json to model.json
-    who without a name: f2 may not send email from model.json to model.json
-    place everyone_at: f1 may not send email from model.json to anyone at model.json
     without address: f1 may not send email from model.json to one address that isn’t shown here
+    place everyone_at: f1 may not send email from model.json to anyone at model.json
+    who without a name: f2 may not send email from model.json to model.json
     place everyone_at without an address: f1 may not send email from model.json to anyone at one domain that isn’t shown here
     place anyone without an address: f1 may not send email from model.json to anyone
 
@@ -956,9 +1112,9 @@ row_may_not_use_all_any (sentence)
 
 row_may_not_use_all_for (sentence)
     all: f1 may not use any tool in Bike Rides when the destination is model.json
-    who without a name: f2 may not use any tool in Bike Rides when the destination is model.json
     place subdomains: f1 may not use any tool in Bike Rides when the destination is model.json or one of its subdomains
     place everyone_at: f1 may not use any tool in Bike Rides when the destination is anyone at model.json
+    who without a name: f2 may not use any tool in Bike Rides when the destination is model.json
 
 row_may_not_use_all_for_any (sentence)
     all: No Fonso may use any tool in Bike Rides when the destination is model.json
@@ -982,9 +1138,9 @@ row_may_not_use_tool_any (sentence)
 
 row_may_not_use_tool_for (sentence)
     all: f1 may not use “model.json” in Bike Rides when the destination is model.json
-    who without a name: f2 may not use “model.json” in Bike Rides when the destination is model.json
     place subdomains: f1 may not use “model.json” in Bike Rides when the destination is model.json or one of its subdomains
     place everyone_at: f1 may not use “model.json” in Bike Rides when the destination is anyone at model.json
+    who without a name: f2 may not use “model.json” in Bike Rides when the destination is model.json
 
 row_may_not_use_tool_for_any (sentence)
     all: No Fonso may use “model.json” in Bike Rides when the destination is model.json
@@ -1008,9 +1164,9 @@ row_may_use_all_any (sentence)
 
 row_may_use_all_for (sentence)
     all: f1 may use all tools in Bike Rides without asking when the destination is model.json
-    who without a name: f2 may use all tools in Bike Rides without asking when the destination is model.json
     place subdomains: f1 may use all tools in Bike Rides without asking when the destination is model.json or one of its subdomains
     place everyone_at: f1 may use all tools in Bike Rides without asking when the destination is anyone at model.json
+    who without a name: f2 may use all tools in Bike Rides without asking when the destination is model.json
 
 row_may_use_all_for_any (sentence)
     all: Any Fonso may use all tools in Bike Rides without asking when the destination is model.json
@@ -1034,9 +1190,9 @@ row_may_use_tool_any (sentence)
 
 row_may_use_tool_for (sentence)
     all: f1 may use “model.json” in Bike Rides without asking when the destination is model.json
-    who without a name: f2 may use “model.json” in Bike Rides without asking when the destination is model.json
     place subdomains: f1 may use “model.json” in Bike Rides without asking when the destination is model.json or one of its subdomains
     place everyone_at: f1 may use “model.json” in Bike Rides without asking when the destination is anyone at model.json
+    who without a name: f2 may use “model.json” in Bike Rides without asking when the destination is model.json
 
 row_may_use_tool_for_any (sentence)
     all: Any Fonso may use “model.json” in Bike Rides without asking when the destination is model.json
@@ -1146,11 +1302,11 @@ signed_in_without (sentence)
 
 signed_in_without_permissions (sentence)
     all: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
+    how allow: You signed in at model.json, but this isn’t allowed there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
     permissions from chat_spaces: You signed in at model.json, but this isn’t ticked there yet: “Create chats and groups, and see or change their settings”, “See your chats and groups”, “See and change where you left off reading your chats”, “See and change your chat group settings”, “Create, edit, organize, and delete your tasks”, “See your tasks”, “See and download your contacts”, “See and download your organization’s directory”, “See your personal and public profile information”, “Read canvases you can access”, “Create, edit, and delete canvases as you”, “Read messages in your public channels”, “See public channel details”, “Create and manage your public channels”, “Send messages as you”, “See custom emoji in your workspace”, “Read files shared in your Slack conversations”, “Upload, edit, and delete files as you”, “Read messages in your private channels” and “See details of your private channels”.
     permissions from groups_write: You signed in at model.json, but this isn’t ticked there yet: “Create and manage your private channels”, “Read your direct messages”, “See details of your direct conversations”, “Start direct conversations as you”, “See lists you can access”, “Create, edit, and delete lists as you”, “Read your group direct messages”, “See details of your group direct conversations”, “Start group direct conversations as you”, “See pinned items in your conversations”, “Pin and unpin messages and files as you”, “See emoji reactions in your conversations”, “Add and change your emoji reactions”, “Search files in your workspace”, “Search your direct messages”, “Search your group direct messages”, “Search your private channels”, “Search public channels you can access”, “Search for people in your workspace” and “See your to-dos”.
     permissions from todos_write: You signed in at model.json, but this isn’t ticked there yet: “Create and update your to-dos”, “See people in your workspace” and “See email addresses of people in your workspace”.
     permissions cut: You signed in at model.json, but this isn’t ticked there yet: “Manage your drafts and send email” and 1 more.
-    how allow: You signed in at model.json, but this isn’t allowed there yet: “Manage your drafts and send email”, “Read and change your email, and send email”, “Read your email”, “See and change your email settings and filters”, “Create, see, edit, and delete files you use with this app”, “See and download all your Google Drive files”, “Create, see, edit, and delete your documents”, “Read your documents”, “Create, see, edit, and delete your spreadsheets”, “Read your spreadsheets”, “Create, see, edit, and delete your presentations”, “See your presentations”, “See your list of calendars”, “See when you’re free or busy on calendars you can access”, “See your calendar events”, “See and edit your calendar events”, “See and change who is in your chats and groups”, “See who is in your chats and groups”, “Write and send chat messages” and “Read your chat messages and see reactions”.
 
 skill_has_scripts (sentence)
     all: The skill “model.json” includes script files. They don’t run by themselves, but a Fonso can run them.

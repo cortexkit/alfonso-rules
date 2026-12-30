@@ -6,6 +6,12 @@ account_device_requested = Un nouvel appareil veut rejoindre votre compte.
     .help = Si vous ne le reconnaissez pas, arrêtez la demande.
 account_link_requested = Quelqu’un a demandé à lier un autre compte au vôtre.
     .help = Si ce n’était pas vous, arrêtez la demande.
+account_password_missing = { $computer ->
+        [here] Votre compte utilisateur sur cet ordinateur n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+        [unnamed] Votre compte utilisateur sur l’ordinateur n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+       *[other] Votre compte utilisateur sur { $computer } n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+    }
+    .help = Donnez-lui un mot de passe, puis réessayez.
 account_removal_requested = Quelqu’un a demandé à retirer un appareil de votre compte.
     .help = Si ce n’était pas vous, arrêtez la demande.
 approval_declined = Vous avez refusé la confirmation.
@@ -39,6 +45,16 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
     }
     .help = Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
+key_name_not_current = L’information qui aide le coffre à retrouver sa propre clé n’est pas à jour.
+    .help = Redémarrez « { -credential-vault } ». Si cela continue, redémarrez l’ordinateur.
+key_name_unreadable = Le coffre ne peut pas vérifier l’information qui l’aide à retrouver sa propre clé.
+    .help = Ne la supprimez pas. Laissez CortexKit se vérifier lui-même pour savoir quoi faire.
+key_source_not_this_computer = { $computer ->
+        [here] L’information qui indique où la clé du coffre est conservée ne correspond pas à cet ordinateur.
+        [unnamed] L’information qui indique où la clé du coffre est conservée ne correspond pas à l’ordinateur.
+       *[other] L’information qui indique où la clé du coffre est conservée ne correspond pas à { $computer }.
+    }
+    .help = Ne la supprimez pas. Regardez l’état de la clé du coffre pour connaître l’étape suivante.
 key_source_unreadable = Le coffre ne peut pas lire l’information qui indique où sa clé est conservée.
     .help = Envoyez un rapport de diagnostic pour que cela puisse être réparé.
 key_store_unavailable = { $computer ->
@@ -63,12 +79,24 @@ recovery_input_invalid = Le coffre n’a pas pu ouvrir les données de récupér
     .help = Vérifiez vos mots de récupération, le mot de passe du fichier ou la clé d’accès. Le fichier a peut-être aussi été modifié.
 recovery_key_absent = Ce coffre n’a pas de clé de récupération.
     .help = Créez-en une avant d’avoir à restaurer le coffre.
+recovery_key_changed = { $computer ->
+        [here] La clé de récupération a changé sur cet ordinateur pendant que la demande était ouverte.
+        [unnamed] La clé de récupération a changé sur l’ordinateur pendant que la demande était ouverte.
+       *[other] La clé de récupération a changé sur { $computer } pendant que la demande était ouverte.
+    }
+    .help = Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
 recovery_key_elsewhere = Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
     .help = { $computer ->
         [here] Utilisez la même clé de récupération ici.
         [unnamed] Utilisez la même clé de récupération pour ce coffre.
        *[other] Utilisez la même clé de récupération sur { $computer }.
     }
+recovery_key_exists = { $computer ->
+        [here] Cet ordinateur a déjà une autre clé de récupération.
+        [unnamed] L’ordinateur a déjà une autre clé de récupération.
+       *[other] { $computer } a déjà une autre clé de récupération.
+    }
+    .help = Ne la remplacez que si vous le voulez vraiment. Vos sauvegardes dans le cloud en ont peut-être encore besoin.
 recovery_key_unreadable = Le coffre ne peut pas lire sa clé de récupération enregistrée.
     .help = Vérifiez la clé de récupération avant de compter dessus.
 recovery_key_wrong = Cette clé de récupération n’ouvre pas la sauvegarde.
@@ -162,6 +190,54 @@ sync_update_needed = Ce coffre ne peut pas lire une modification faite sur un au
         [unnamed] Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
        *[other] Mettez CortexKit à jour sur { $computer }.
     }
+transfer_approval_invalid = Le coffre de l’autre ordinateur n’a pas pu vérifier l’approbation.
+    .help = Vérifiez que l’appareil avec lequel vous approuvez y est toujours connecté, puis réessayez.
+transfer_approvals_unavailable = Le coffre de l’autre ordinateur n’a pas pu vérifier s’il peut y demander une approbation.
+    .help = Vérifiez Alfonso sur cet autre ordinateur, puis réessayez.
+transfer_binding_changed = La connexion avec l’autre ordinateur n’a plus pu être vérifiée.
+    .help = Vérifiez l’autre ordinateur dans « { -connected-devices } » avant de réessayer.
+transfer_capacity = Le coffre de l’autre ordinateur ne peut pas recevoir d’autre demande en ce moment.
+    .help = Réessayez quand ses demandes ouvertes seront terminées.
+transfer_clock = Les horloges des deux ordinateurs n’indiquent peut-être pas la même heure.
+    .help = Vérifiez la date et l’heure sur les deux ordinateurs, puis réessayez.
+transfer_computer_removed = { $computer ->
+        [here] Cet ordinateur a été retiré de votre compte.
+        [unnamed] L’ordinateur a été retiré de votre compte.
+       *[other] { $computer } a été retiré de votre compte.
+    }
+    .help = { $computer ->
+        [here] Reconnectez cet ordinateur à votre compte, puis réessayez.
+        [unnamed] Reconnectez l’ordinateur à votre compte, puis réessayez.
+       *[other] Reconnectez l’ordinateur à votre compte, puis réessayez.
+    }
+transfer_expired = Le délai pour approuver la demande est écoulé.
+    .help = Refaites la demande si vous avez encore besoin de la clé de récupération.
+transfer_key_unavailable = L’autre ordinateur ne peut pas partager la clé de récupération demandée.
+    .help = Vérifiez la clé de récupération sur cet autre ordinateur avant de réessayer.
+transfer_name_unusable = Le coffre n’a pas pu utiliser les noms d’ordinateur envoyés par l’autre ordinateur.
+    .help = Vérifiez les noms dans « { -connected-devices } », puis réessayez.
+transfer_no_reader = Personne ne peut approuver cela sur l’autre ordinateur en ce moment.
+    .help = Ouvrez-y Alfonso et mettez-le à jour si possible, puis réessayez.
+transfer_process_changed = Le coffre de l’autre ordinateur a redémarré pendant la demande.
+    .help = Réessayez quand il sera en marche.
+transfer_receiver_busy = { $computer ->
+        [here] Une demande envoyée depuis cet ordinateur est déjà ouverte sur l’autre ordinateur.
+        [unnamed] Une demande envoyée depuis le même ordinateur est déjà ouverte sur l’autre ordinateur.
+       *[other] Une demande envoyée depuis { $computer } est déjà ouverte sur l’autre ordinateur.
+    }
+    .help = Réessayez quand cette demande sera fermée, ou refusez-la sur l’autre ordinateur.
+transfer_reply_invalid = Le coffre n’a pas pu vérifier la réponse de l’autre ordinateur.
+    .help = Vérifiez qu’Alfonso est à jour sur les deux ordinateurs, puis réessayez.
+transfer_request_conflict = Le coffre de l’autre ordinateur a des informations différentes sur cette demande.
+    .help = Regardez l’état du coffre avant de réessayer.
+transfer_request_unknown = Le coffre de l’autre ordinateur n’a pas trouvé la demande.
+    .help = Regardez l’état du coffre avant de réessayer.
+transfer_sender_changed = Les informations sur l’autre ordinateur ont changé pendant la demande.
+    .help = Vérifiez l’autre ordinateur dans « { -connected-devices } » avant de réessayer.
+transfer_sender_unavailable = Le coffre de l’autre ordinateur n’a pas répondu.
+    .help = Vérifiez que cet autre ordinateur est en ligne et que son coffre est ouvert, puis réessayez.
+transfer_version = Sur l’autre ordinateur, « { -credential-vault } » ne prend pas en charge cette demande.
+    .help = Mettez « { -credential-vault } » à jour sur cet autre ordinateur.
 vault_folder_moved = La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
     .help = Remettez le dossier à son emplacement d’origine. Un raccourci ne suffit pas.
 vault_folder_moved_recoverable = La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
@@ -176,5 +252,7 @@ vault_locked = Le coffre est verrouillé.
     }
 vault_stalled = « { -credential-vault } » ne vérifie plus son propre état.
     .help = Redémarrez « { -credential-vault } ».
+vault_update_needed = Sur l’autre ordinateur, « { -credential-vault } » ne prend pas en charge cette demande.
+    .help = Mettez « { -credential-vault } » à jour sur cet autre ordinateur.
 writer_changed = Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.
     .help = Redémarrez « { -credential-vault } ».

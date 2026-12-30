@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: Approbation nécessaire
+Place: Sur studio
+Option: Garder les réglages approuvés
+Signed question: 2 réglages ont été modifiés dans les fichiers de CortexKit
+Explanation: Ils ne s’appliquent pas tant que vous ne les avez pas approuvés.
+Module: Service sans nom
+Old exact: désactivé
+New exact: activé
+Old source: Par défaut
+New source: Votre réglage
+Applies: Prend effet immédiatement
+Changed: Modifié par un Fonso
+Module: Service sans nom
+Old exact: 1800
+New exact: 8100
+Old source: Par défaut
+New source: Réglage du projet
+Applies: Prend effet immédiatement
+Changed: Modifié pendant l’exécution d’une commande d’un agent auxiliaire lancé par un Fonso.
+Written: L’agent auxiliaire a écrit : « Raise the wait for the long build »
+Others: Une personne ou un autre programme l’a aussi modifié.
+Projects: Projets
+If not: Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
+Yes: Utiliser les nouveaux réglages (avec votre empreinte)
+About this device: studio vous interrogera une fois sur ce téléphone
+Explanation: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
+
+=== changed settings, not_listed ===
+Who: Approbation nécessaire
+Place: Sur studio
+Signed question: 2 réglages ont été modifiés dans les fichiers de CortexKit
+Explanation: Ils ne s’appliquent pas tant que vous ne les avez pas approuvés.
+Module: Service sans nom
+Old exact: désactivé
+New exact: activé
+Old source: Par défaut
+New source: Votre réglage
+Applies: Prend effet immédiatement
+Changed: Modifié par un Fonso
+Module: Service sans nom
+Old exact: 1800
+New exact: 8100
+Old source: Par défaut
+New source: Réglage du projet
+Applies: Prend effet immédiatement
+Changed: Modifié pendant l’exécution d’une commande d’un agent auxiliaire lancé par un Fonso.
+Written: L’agent auxiliaire a écrit : « Raise the wait for the long build »
+Others: Une personne ou un autre programme l’a aussi modifié.
+Projects: Projets
+About this device: Ce téléphone ne permet pas d’approuver sur studio
+Explanation: studio n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur studio.
+Computer's page: Ce téléphone sur studio
+
+=== every sentence ===
+Settings, waits: studio vous interrogera une fois sur ce téléphone
+Below: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
+Settings, not listed: Ce téléphone ne permet pas d’approuver sur studio
+Below: studio n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur studio.
+Verify, waits: Confirmez cela sur studio
+Below: studio n’a pas encore autorisé les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+Verify, not listed: Confirmez cela sur studio
+Below: studio n’accepte pas les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+Computer's page: studio n’accepte pas les approbations de ce téléphone
+Below: Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur studio. Si vous redemandez, studio vous interrogera une fois de plus après la prochaine approbation de ce téléphone.
+Link: Ce téléphone sur studio
+Button: Redemander
+Refused: Cela n’a pas réussi. Rien n’a changé sur studio.
+End unknown: On ne sait pas si cela a réussi.
+
+=== a computer without a name ===
+Settings, waits: L’ordinateur vous interrogera une fois sur ce téléphone
+Below: Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse compte alors.
+Settings, not listed: Ce téléphone ne permet pas d’approuver sur l’ordinateur
+Below: L’ordinateur n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur l’ordinateur.
+Verify, waits: Confirmez cela sur l’ordinateur
+Below: L’ordinateur n’a pas encore autorisé les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+Verify, not listed: Confirmez cela sur l’ordinateur
+Below: L’ordinateur n’accepte pas les approbations de ce téléphone. Un oui donné ici ne compte donc pas.
+Computer's page: L’ordinateur n’accepte pas les approbations de ce téléphone
+Below: Confirmez les modifications de réglages et les demandes « Confirmez que c’est vous » directement sur l’ordinateur. Si vous redemandez, l’ordinateur vous interrogera une fois de plus après la prochaine approbation de ce téléphone.
+Link: Ce téléphone sur l’ordinateur
+Button: Redemander
+Refused: Cela n’a pas réussi. Rien n’a changé sur l’ordinateur.
+End unknown: On ne sait pas si cela a réussi.

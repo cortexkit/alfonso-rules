@@ -769,7 +769,7 @@ Shell-Befehl
 
 [ Einmal ausführen ]
 [ Nicht ausführen ]
-[ Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt ]
+[ Immer erlauben, dass diese Programme in diesem Projekt außerhalb der Sandbox laufen ]
 
 
 === card-words-v1.1 cards command-app reply result
@@ -919,7 +919,7 @@ Shell-Befehl
 
 [ Einmal ausführen ]
 [ Nicht ausführen ]
-[ Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt ]
+[ Immer erlauben, dass diese Programme in diesem Projekt außerhalb der Sandbox laufen ]
 
 
 === card-words-v1.1 cards sandbox-app reply result

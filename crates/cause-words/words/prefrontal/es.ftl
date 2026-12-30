@@ -737,6 +737,26 @@ starts_failed = «{ -agent-coordination }» no pudo iniciarse bien varias veces,
     .help = Instala una versión más reciente o deja que { -cortexkit } se revise a sí mismo.
 switch_check_stalled = La comprobación de la memoria de este Fonso no terminó en una hora, así que no ha cambiado nada.
     .help = Vuelve a intentarlo más tarde.
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] Este equipo no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+            [unnamed] Ese equipo no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+           *[other] { $computer } no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] Este equipo no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+                [unnamed] Ese equipo no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+               *[other] { $computer } no tiene suficiente espacio libre en el disco para el cambio. No se ha trasladado nada.
+            }
+           *[other] { $computer ->
+                [here] El cambio necesita { $needed } de espacio libre en el disco y este equipo tiene { $free }. No se ha trasladado nada.
+                [unnamed] El cambio necesita { $needed } de espacio libre en el disco y ese equipo tiene { $free }. No se ha trasladado nada.
+               *[other] El cambio necesita { $needed } de espacio libre en el disco y { $computer } tiene { $free }. No se ha trasladado nada.
+            }
+        }
+    }
+    .help = Libera espacio y vuelve a intentarlo.
 switch_part_not_understood = «{ $module }» dio una respuesta que la versión en uso de { -cortexkit } no puede leer.
     .help = Actualiza { -cortexkit } y vuelve a intentarlo.
 switch_part_refused = «{ $module }» rechazó un paso del cambio a otro programa.
@@ -895,6 +915,11 @@ change_not_possible = Se abandonó el cambio de { $from } a { $to }. { $why ->
         [older_messages_differ] La lista de mensajes antiguos del Fonso no coincide con la de su último cambio. Volver a intentarlo no servirá hasta que haya una actualización.
         [older_messages_not_saved] { $from } aún no puede guardar los mensajes antiguos del Fonso para { $to }.
         [older_messages_not_read] { $to } aún no puede leer los mensajes antiguos del Fonso. Actualiza { -cortexkit } y vuelve a intentarlo.
+        [not_enough_space] { $computer ->
+            [here] Este equipo no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+            [unnamed] Uno de tus equipos no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+           *[other] { $computer } no tiene suficiente espacio libre en el disco. Libera espacio y vuelve a intentarlo.
+        }
         [memory_left_behind] { $to } no recibió la memoria del Fonso. Vuelve a intentarlo. Si se detiene otra vez ahí, { $from } necesita una actualización.
         [spending_limit] Primero había que resumir el chat del Fonso, pero se ha alcanzado un límite de gasto. Aumenta el límite o vuelve a intentarlo cuando se renueve.
        *[other] No se trasladó nada. En la página del Fonso hay más información.

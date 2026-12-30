@@ -169,7 +169,7 @@ Cedar şunu okumak istiyor: /example/orchard
 
     İşlem | Dosyaları okumak
     Dosyalar ve klasörler | /example/orchard
-    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi her zaman erişime kapalı yerler hariçtir.
 
 [ Bir kez izin ver ]
 [ Her zaman okumaya izin ver: orchard içindeki her şey ]
@@ -214,7 +214,7 @@ Cedar şunu değiştirmek istiyor: /example/orchard
 
     İşlem | Dosyaları değiştirmek
     Dosyalar ve klasörler | /example/orchard
-    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi her zaman erişime kapalı yerler hariçtir.
 
 [ Bir kez izin ver ]
 [ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
@@ -263,6 +263,68 @@ Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: 
 
 
 
+=== invented-program-with-always-0.81
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Yalnızca bu program korumalı alanın dışında çalışır. Komutun geri kalanı içeride kalır. “terraform”, kullanıcı hesabınızın değiştirebildiği her şeyi değiştirebilir. “terraform”, bu projedeki dosyaları çalıştırır. “Her zaman izin ver” seçeneğiyle bir Fonso, bu program üzerinden korumalı alanın dışında her şeyi çalıştırabilir. “terraform”, siz izin verdikten sonra değişti.
+
+
+[ Bir kez çalıştır ]
+[ Her zaman bu programlara bu proje için izin ver ]
+[ Çalıştırma ]
+
+
+=== invented-program-asked-once-0.82
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Yalnızca bu program korumalı alanın dışında çalışır. Komutun geri kalanı içeride kalır. “docker”, bu bilgisayardaki herhangi bir klasörü bir komuta açabilir. “docker”, bu projedeki dosyaları çalıştırır.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== invented-administrator-command
+
+studio bilgisayarında yönetici olarak bir komut çalıştırılsın mı?
+
+Komut, bilgisayarın tamamına tam erişim elde eder.
+
+studio
+
+    Komut | sudo apt update
+    Klasör | /example/orchard
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== invented-administrator-command-on-a-mac
+
+studio bilgisayarında yönetici olarak bir komut çalıştırılsın mı?
+
+Komut, bilgisayarın tamamına tam erişim elde eder. Onay verdikten sonra Mac bilgisayarınız kendi ekranında parmak izinizi veya parolanızı ister.
+
+studio
+
+    Komut | sudo softwareupdate --install --all
+    Klasör | /example/orchard
+    Fonso şöyle açıklıyor | Install the updates of the system.
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
 === asked-each-time
 
 Bir komut korumalı alanın dışında çalıştırılsın mı?
@@ -272,6 +334,21 @@ Bir komut korumalı alanın dışında çalıştırılsın mı?
 Kabuk komutu
 
 Bir Fonso, bu komutun başlatabileceği bir programı değiştirebileceği için her seferinde onayınız istenir.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]
+
+
+=== one-program-asked-each-time
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Yalnızca bu program korumalı alanın dışında çalışır. Komutun geri kalanı içeride kalır. Bir Fonso, bu komutun başlatabileceği bir programı değiştirebileceği için her seferinde onayınız istenir.
 
 
 [ Bir kez çalıştır ]

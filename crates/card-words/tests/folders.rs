@@ -1,7 +1,6 @@
 //! The choice of a folder on a card about a file: what is offered on the path, what each answer covers, and when there's nothing to choose.
 //!
-//! `filings/folders.json` has invented cards in the form in which Approvals sends them. **The recordings of the service belong in
-//! `fixtures/folder-choice-v1/`.** Add each of its cards to [`cards`]; then they stand on the pages in all languages, too.
+//! `filings/folders.json` has invented cards in the form in which Approvals sends them. The recorded ones are those of `phone-approval`.
 
 mod whole_cards;
 
@@ -16,14 +15,23 @@ const EN: Language = Language::English;
 
 fn cards() -> Vec<(String, Value)> {
     let filed: Value = serde_json::from_str(include_str!("filings/folders.json")).unwrap();
-    (filed.as_array().unwrap().iter())
-        .map(|one| {
-            (
-                one["case"].as_str().unwrap().to_owned(),
-                one["card"].clone(),
-            )
-        })
-        .collect()
+    let recorded: Value = serde_json::from_str(include_str!(
+        "../../phone-approval/fixtures/folder-choice-v1-pretag/cards.json"
+    ))
+    .unwrap();
+    let invented = (filed.as_array().unwrap().iter()).map(|one| {
+        (
+            one["case"].as_str().unwrap().to_owned(),
+            one["card"].clone(),
+        )
+    });
+    let recorded = ["phone-with", "rtl-folder", "windows-drive", "windows-share"].map(|case| {
+        (
+            format!("recorded: {case}"),
+            recorded[case]["get"]["reply"]["result"].clone(),
+        )
+    });
+    invented.chain(recorded).collect()
 }
 
 fn read_card(card: &Value, language: Language) -> Option<Folders> {

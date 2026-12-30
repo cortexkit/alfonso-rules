@@ -199,7 +199,7 @@ download_failed = Le téléchargement ne s’est pas terminé.
 download_missing = La configuration initiale ne peut pas vérifier l’application, car le fichier téléchargé n’est plus là.
     .help = Ouvrez l’application vous-même.
 drain_press_r = Appuyez sur R pour redémarrer cette partie maintenant.
-drain_restarting_now = « { $module } » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
+drain_restarting_now = « { $module } » redémarre maintenant. Seul ce qui est en cours de rédaction sera rédigé à nouveau.
 drain_time = { $unit ->
         [second] { $count ->
                 [one] { $count } seconde
@@ -215,9 +215,9 @@ drain_time = { $unit ->
 drain_wait_general = « { $module } » termine le travail en cours avant de redémarrer. Cela peut durer encore { $left } au maximum.
 drain_wait_legacy = « { $module } » termine le travail en cours avant de redémarrer. Cela peut durer { $limit } au maximum.
 drain_wait_named = { $phase ->
-        [answer] « { $module } » termine le travail en cours avant de redémarrer : { $work }. La rédaction de la réponse la plus ancienne a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
-        [tool] « { $module } » termine le travail en cours avant de redémarrer : { $work }. L’appel d’outil le plus ancien est en cours depuis { $age }. Il reste au maximum { $left } d’attente.
-       *[other] « { $module } » termine le travail en cours avant de redémarrer : { $work }. Le travail a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
+        [answer] « { $module } » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : { $work }. La rédaction de la réponse la plus ancienne a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
+        [tool] « { $module } » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : { $work }. L’appel d’outil le plus ancien est en cours depuis { $age }. Il reste au maximum { $left } d’attente.
+       *[other] « { $module } » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : { $work }. Le travail a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
     }
 drain_work_count = { $kind ->
         [chat] { $count ->

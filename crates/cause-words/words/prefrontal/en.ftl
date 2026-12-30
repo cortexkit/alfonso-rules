@@ -1170,6 +1170,29 @@ starts_failed = { -agent-coordination } failed to start several times, so it onl
 switch_check_stalled = The check of this Fonso’s memory didn’t finish within an hour, so nothing changed.
     .help = Try again later.
 
+# The older messages have to be saved before a change of program, and the disk is too full for that. With both sizes the sentence says them.
+# With only one it says neither, because one alone explains nothing.
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] This computer doesn’t have enough free disk space for the change. Nothing moved.
+            [unnamed] That computer doesn’t have enough free disk space for the change. Nothing moved.
+           *[other] { $computer } doesn’t have enough free disk space for the change. Nothing moved.
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] This computer doesn’t have enough free disk space for the change. Nothing moved.
+                [unnamed] That computer doesn’t have enough free disk space for the change. Nothing moved.
+               *[other] { $computer } doesn’t have enough free disk space for the change. Nothing moved.
+            }
+           *[other] { $computer ->
+                [here] The change needs { $needed } of free disk space, and this computer has { $free }. Nothing moved.
+                [unnamed] The change needs { $needed } of free disk space, and that computer has { $free }. Nothing moved.
+               *[other] The change needs { $needed } of free disk space, and { $computer } has { $free }. Nothing moved.
+            }
+        }
+    }
+    .help = Free some space, then try again.
+
 # A part of CortexKit gave an answer that this version can't read.
 switch_part_not_understood = { $module } gave an answer that this version of { -cortexkit } can’t read.
     .help = Update { -cortexkit }, then try again.
@@ -1435,6 +1458,11 @@ change_not_possible = The change from { $from } to { $to } was given up. { $why 
         [older_messages_differ] The list of the Fonso’s older messages doesn’t match the one from its last change. Trying again won’t help before an update.
         [older_messages_not_saved] { $from } can’t save the Fonso’s older messages for { $to } yet.
         [older_messages_not_read] { $to } can’t read the Fonso’s older messages yet. Update { -cortexkit }, then try again.
+        [not_enough_space] { $computer ->
+            [here] This computer doesn’t have enough free disk space. Free some, then try again.
+            [unnamed] One of your computers doesn’t have enough free disk space. Free some, then try again.
+           *[other] { $computer } doesn’t have enough free disk space. Free some, then try again.
+        }
         [memory_left_behind] { $to } didn’t get the Fonso’s memory. Try again. If it stops there again, { $from } needs an update.
         [spending_limit] The Fonso’s chat needed a summary first, but a spending limit is reached. Raise the limit, or try again when it starts anew.
        *[other] Nothing moved. The Fonso’s page says more.

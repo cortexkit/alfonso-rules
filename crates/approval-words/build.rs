@@ -11,14 +11,16 @@ fn main() -> Result<(), Box<dyn Error>> {
     println!("cargo::rerun-if-changed={}", shared.display());
     let sources = Sources {
         terms: vec![shared, words.join("terms")],
-        folders: ["approval", "signed", "settings", "media", "glance"]
-            .into_iter()
-            .map(|name| Folder {
-                path: words.join(name),
-                name: name.to_owned(),
-                schema: Schema::FromEnglish,
-            })
-            .collect(),
+        folders: [
+            "approval", "signed", "settings", "media", "glance", "standing",
+        ]
+        .into_iter()
+        .map(|name| Folder {
+            path: words.join(name),
+            name: name.to_owned(),
+            schema: Schema::FromEnglish,
+        })
+        .collect(),
         names: Vec::new(),
     };
     let table = build(&sources).map_err(|problems| {

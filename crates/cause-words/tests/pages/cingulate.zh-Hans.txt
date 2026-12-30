@@ -165,7 +165,7 @@ always_allow_reading_everything_in (button)
     all: 始终允许读取 model.json 中的所有内容
 
 always_let_programs_run_outside (button)
-    all: 始终允许在此项目中于沙盒之外运行这些程序
+    all: 在此项目中，始终允许这些程序在沙盒之外运行
 
 always_programs (label)
     all: 始终允许的程序

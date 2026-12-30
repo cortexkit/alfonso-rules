@@ -475,6 +475,9 @@ local_secret_undoable_unknown (value)
 local_secret_undoable_yes (value)
     all: Evet
 
+only_this_program_runs_outside (sentence)
+    all: Yalnızca bu program korumalı alanın dışında çalışır. Komutun geri kalanı içeride kalır.
+
 permission_bash (sentence)
     all: Bu komutun çalıştırılması için izniniz gerekiyor.
 
@@ -485,7 +488,7 @@ permission_read_file (sentence)
     all: Yalnızca bu dosyayı okumak için geçerlidir.
 
 permission_read_tree (sentence)
-    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi her zaman erişime kapalı yerler hariçtir.
 
 permission_remote_read (sentence)
     all: model.json bilgisayarındaki model.json, model.json klasöründeki dosyaları okumak istiyor.
@@ -538,7 +541,37 @@ permission_write_file (sentence)
     all: Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
 
 permission_write_tree (sentence)
-    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi her zaman erişime kapalı yerler hariçtir.
+
+program_door_can_change_whole_login (sentence)
+    all: “model.json”, kullanıcı hesabınızın değiştirebildiği her şeyi değiştirebilir.
+
+program_door_can_open_any_folder (sentence)
+    all: “model.json”, bu bilgisayardaki herhangi bir klasörü bir komuta açabilir.
+
+program_door_pin_changed (sentence)
+    all: “model.json”, siz izin verdikten sonra değişti.
+
+program_door_runs_project_code (sentence)
+    all: “model.json”, bu projedeki dosyaları çalıştırır. “Her zaman izin ver” seçeneğiyle bir Fonso, bu program üzerinden korumalı alanın dışında her şeyi çalıştırabilir.
+
+program_door_runs_project_files (sentence)
+    all: “model.json”, bu projedeki dosyaları çalıştırır.
 
 sandbox_escape_agent_writable (sentence)
     all: Bir Fonso, bu komutun başlatabileceği bir programı değiştirebileceği için her seferinde onayınız istenir.
+
+sudo_consent_dont_run (label)
+    all: Çalıştırma
+
+sudo_consent_fingerprint (sentence)
+    all: Komut, bilgisayarın tamamına tam erişim elde eder. Onay verdikten sonra Mac bilgisayarınız kendi ekranında parmak izinizi veya parolanızı ister.
+
+sudo_consent_full_access (sentence)
+    all: Komut, bilgisayarın tamamına tam erişim elde eder.
+
+sudo_consent_run_once (label)
+    all: Bir kez çalıştır
+
+sudo_consent_title (title)
+    all: model.json bilgisayarında yönetici olarak bir komut çalıştırılsın mı?

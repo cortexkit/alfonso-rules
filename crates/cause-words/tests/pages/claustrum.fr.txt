@@ -14,6 +14,14 @@ account_link_requested
     all: Quelqu’un a demandé à lier un autre compte au vôtre.
         help: Si ce n’était pas vous, arrêtez la demande.
 
+account_password_missing
+    all: Votre compte utilisateur sur cet ordinateur n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+    on studio: Votre compte utilisateur sur studio n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+    on one without a name: Votre compte utilisateur sur l’ordinateur n’a pas de mot de passe, donc le coffre ne peut pas vérifier que c’est vous.
+        help: Donnez-lui un mot de passe, puis réessayez.
+
 account_removal_requested
     all: Quelqu’un a demandé à retirer un appareil de votre compte.
         help: Si ce n’était pas vous, arrêtez la demande.
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: Un ordinateur ne peut pas ouvrir le coffre, et il n’y a pas de clé de récupération.
         help: Sans la clé d’origine, il est impossible d’ouvrir ce qui y est enregistré.
 
+key_name_not_current
+    all: L’information qui aide le coffre à retrouver sa propre clé n’est pas à jour.
+        help: Redémarrez « Coffre d’identifiants ». Si cela continue, redémarrez l’ordinateur.
+
+key_name_unreadable
+    all: Le coffre ne peut pas vérifier l’information qui l’aide à retrouver sa propre clé.
+        help: Ne la supprimez pas. Laissez CortexKit se vérifier lui-même pour savoir quoi faire.
+        command: ck doctor
+
+key_source_not_this_computer
+    all: L’information qui indique où la clé du coffre est conservée ne correspond pas à cet ordinateur.
+        help: Ne la supprimez pas. Regardez l’état de la clé du coffre pour connaître l’étape suivante.
+        command: ck auth key status
+    on studio: L’information qui indique où la clé du coffre est conservée ne correspond pas à studio.
+        help: Ne la supprimez pas. Regardez l’état de la clé du coffre pour connaître l’étape suivante.
+        command: ck auth key status
+    on one without a name: L’information qui indique où la clé du coffre est conservée ne correspond pas à l’ordinateur.
+        help: Ne la supprimez pas. Regardez l’état de la clé du coffre pour connaître l’étape suivante.
+        command: ck auth key status
+
 key_source_unreadable
     all: Le coffre ne peut pas lire l’information qui indique où sa clé est conservée.
         help: Envoyez un rapport de diagnostic pour que cela puisse être réparé.
@@ -123,6 +151,17 @@ recovery_key_absent
         help: Créez-en une avant d’avoir à restaurer le coffre.
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: La clé de récupération a changé sur cet ordinateur pendant que la demande était ouverte.
+        help: Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
+        command: ck auth status
+    on studio: La clé de récupération a changé sur studio pendant que la demande était ouverte.
+        help: Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
+        command: ck auth status
+    on one without a name: La clé de récupération a changé sur l’ordinateur pendant que la demande était ouverte.
+        help: Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
+        command: ck auth status
+
 recovery_key_elsewhere
     all: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération ici.
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: Utilisez la même clé de récupération sur studio.
     on one without a name: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération pour ce coffre.
+
+recovery_key_exists
+    all: Cet ordinateur a déjà une autre clé de récupération.
+        help: Ne la remplacez que si vous le voulez vraiment. Vos sauvegardes dans le cloud en ont peut-être encore besoin.
+    on studio: studio a déjà une autre clé de récupération.
+        help: Ne la remplacez que si vous le voulez vraiment. Vos sauvegardes dans le cloud en ont peut-être encore besoin.
+    on one without a name: L’ordinateur a déjà une autre clé de récupération.
+        help: Ne la remplacez que si vous le voulez vraiment. Vos sauvegardes dans le cloud en ont peut-être encore besoin.
 
 recovery_key_unreadable
     all: Le coffre ne peut pas lire sa clé de récupération enregistrée.
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
         help: Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
 
+transfer_approval_invalid
+    all: Le coffre de l’autre ordinateur n’a pas pu vérifier l’approbation.
+        help: Vérifiez que l’appareil avec lequel vous approuvez y est toujours connecté, puis réessayez.
+
+transfer_approvals_unavailable
+    all: Le coffre de l’autre ordinateur n’a pas pu vérifier s’il peut y demander une approbation.
+        help: Vérifiez Alfonso sur cet autre ordinateur, puis réessayez.
+
+transfer_binding_changed
+    all: La connexion avec l’autre ordinateur n’a plus pu être vérifiée.
+        help: Vérifiez l’autre ordinateur dans « Appareils connectés » avant de réessayer.
+
+transfer_capacity
+    all: Le coffre de l’autre ordinateur ne peut pas recevoir d’autre demande en ce moment.
+        help: Réessayez quand ses demandes ouvertes seront terminées.
+
+transfer_clock
+    all: Les horloges des deux ordinateurs n’indiquent peut-être pas la même heure.
+        help: Vérifiez la date et l’heure sur les deux ordinateurs, puis réessayez.
+
+transfer_computer_removed
+    all: Cet ordinateur a été retiré de votre compte.
+        help: Reconnectez cet ordinateur à votre compte, puis réessayez.
+    on studio: studio a été retiré de votre compte.
+        help: Reconnectez l’ordinateur à votre compte, puis réessayez.
+    on one without a name: L’ordinateur a été retiré de votre compte.
+        help: Reconnectez l’ordinateur à votre compte, puis réessayez.
+
+transfer_expired
+    all: Le délai pour approuver la demande est écoulé.
+        help: Refaites la demande si vous avez encore besoin de la clé de récupération.
+
+transfer_key_unavailable
+    all: L’autre ordinateur ne peut pas partager la clé de récupération demandée.
+        help: Vérifiez la clé de récupération sur cet autre ordinateur avant de réessayer.
+
+transfer_name_unusable
+    all: Le coffre n’a pas pu utiliser les noms d’ordinateur envoyés par l’autre ordinateur.
+        help: Vérifiez les noms dans « Appareils connectés », puis réessayez.
+
+transfer_no_reader
+    all: Personne ne peut approuver cela sur l’autre ordinateur en ce moment.
+        help: Ouvrez-y Alfonso et mettez-le à jour si possible, puis réessayez.
+
+transfer_process_changed
+    all: Le coffre de l’autre ordinateur a redémarré pendant la demande.
+        help: Réessayez quand il sera en marche.
+
+transfer_receiver_busy
+    all: Une demande envoyée depuis cet ordinateur est déjà ouverte sur l’autre ordinateur.
+        help: Réessayez quand cette demande sera fermée, ou refusez-la sur l’autre ordinateur.
+    on studio: Une demande envoyée depuis studio est déjà ouverte sur l’autre ordinateur.
+        help: Réessayez quand cette demande sera fermée, ou refusez-la sur l’autre ordinateur.
+    on one without a name: Une demande envoyée depuis le même ordinateur est déjà ouverte sur l’autre ordinateur.
+        help: Réessayez quand cette demande sera fermée, ou refusez-la sur l’autre ordinateur.
+
+transfer_reply_invalid
+    all: Le coffre n’a pas pu vérifier la réponse de l’autre ordinateur.
+        help: Vérifiez qu’Alfonso est à jour sur les deux ordinateurs, puis réessayez.
+
+transfer_request_conflict
+    all: Le coffre de l’autre ordinateur a des informations différentes sur cette demande.
+        help: Regardez l’état du coffre avant de réessayer.
+        command: ck auth status
+
+transfer_request_unknown
+    all: Le coffre de l’autre ordinateur n’a pas trouvé la demande.
+        help: Regardez l’état du coffre avant de réessayer.
+        command: ck auth status
+
+transfer_sender_changed
+    all: Les informations sur l’autre ordinateur ont changé pendant la demande.
+        help: Vérifiez l’autre ordinateur dans « Appareils connectés » avant de réessayer.
+
+transfer_sender_unavailable
+    all: Le coffre de l’autre ordinateur n’a pas répondu.
+        help: Vérifiez que cet autre ordinateur est en ligne et que son coffre est ouvert, puis réessayez.
+
+transfer_version
+    all: Sur l’autre ordinateur, « Coffre d’identifiants » ne prend pas en charge cette demande.
+        help: Mettez « Coffre d’identifiants » à jour sur cet autre ordinateur.
+
 vault_folder_moved
     all: La clé du coffre ne fonctionne que si le dossier est à son emplacement d’origine.
         help: Remettez le dossier à son emplacement d’origine. Un raccourci ne suffit pas.
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: « Coffre d’identifiants » ne vérifie plus son propre état.
         help: Redémarrez « Coffre d’identifiants ».
+
+vault_update_needed
+    all: Sur l’autre ordinateur, « Coffre d’identifiants » ne prend pas en charge cette demande.
+        help: Mettez « Coffre d’identifiants » à jour sur cet autre ordinateur.
 
 writer_changed
     all: Un autre programme a pris en charge les données du coffre. Ce coffre n’enregistre plus les modifications.

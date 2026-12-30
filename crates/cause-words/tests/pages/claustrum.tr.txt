@@ -14,6 +14,14 @@ account_link_requested
     all: Biri hesabınıza başka bir hesap bağlamak istedi.
         help: Bu siz değilseniz isteği durdurun.
 
+account_password_missing
+    all: Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+    on studio: studio bilgisayarındaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+    on one without a name: O bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden kasa siz olduğunuzu doğrulayamıyor.
+        help: Kullanıcı hesabı için bir parola belirleyin, sonra yeniden deneyin.
+
 account_removal_requested
     all: Biri hesabınızdan bir cihazı kaldırmak istedi.
         help: Bu siz değilseniz isteği durdurun.
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: Bir bilgisayar kasayı açamıyor ve kurtarma anahtarı da yok.
         help: Asıl anahtar olmadan kayıtlı öğeler açılamaz.
 
+key_name_not_current
+    all: Kasanın kendi anahtarını yeniden bulmasına yardımcı olan kayıt güncel değil.
+        help: Kimlik Bilgileri Kasası bölümünü yeniden başlatın. Sorun sürerse bilgisayarı yeniden başlatın.
+
+key_name_unreadable
+    all: Kasa, kendi anahtarını yeniden bulmasına yardımcı olan kaydı kontrol edemiyor.
+        help: Kaydı silmeyin. Ne yapmanız gerektiğini görmek için CortexKit kendini denetlesin.
+        command: ck doctor
+
+key_source_not_this_computer
+    all: Kasanın anahtarının nerede saklandığını gösteren kayıt bu bilgisayara ait değil.
+        help: Kaydı silmeyin. Sonraki adımı görmek için kasa anahtarının durumuna bakın.
+        command: ck auth key status
+    on studio: Kasanın anahtarının nerede saklandığını gösteren kayıt studio bilgisayarına ait değil.
+        help: Kaydı silmeyin. Sonraki adımı görmek için kasa anahtarının durumuna bakın.
+        command: ck auth key status
+    on one without a name: Kasanın anahtarının nerede saklandığını gösteren kayıt o bilgisayara ait değil.
+        help: Kaydı silmeyin. Sonraki adımı görmek için kasa anahtarının durumuna bakın.
+        command: ck auth key status
+
 key_source_unreadable
     all: Kasa, anahtarının nerede saklandığını gösteren kaydı okuyamıyor.
         help: Kaydın onarılabilmesi için bir tanılama raporu gönderin.
@@ -123,6 +151,17 @@ recovery_key_absent
         help: Kasayı geri yüklemeniz gerekmeden bir tane oluşturun.
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: Bu bilgisayardaki kurtarma anahtarı istek açıkken değişti.
+        help: Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
+        command: ck auth status
+    on studio: studio bilgisayarındaki kurtarma anahtarı istek açıkken değişti.
+        help: Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
+        command: ck auth status
+    on one without a name: O bilgisayardaki kurtarma anahtarı istek açıkken değişti.
+        help: Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
+        command: ck auth status
+
 recovery_key_elsewhere
     all: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını burada da kullanın.
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: Aynı kurtarma anahtarını studio bilgisayarında da kullanın.
     on one without a name: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını bu kasa için de kullanın.
+
+recovery_key_exists
+    all: Bu bilgisayarda zaten farklı bir kurtarma anahtarı var.
+        help: Bu anahtarı yalnızca gerçekten istiyorsanız değiştirin. Buluttaki yedekleriniz için ona hâlâ ihtiyaç olabilir.
+    on studio: studio bilgisayarında zaten farklı bir kurtarma anahtarı var.
+        help: Bu anahtarı yalnızca gerçekten istiyorsanız değiştirin. Buluttaki yedekleriniz için ona hâlâ ihtiyaç olabilir.
+    on one without a name: O bilgisayarda zaten farklı bir kurtarma anahtarı var.
+        help: Bu anahtarı yalnızca gerçekten istiyorsanız değiştirin. Buluttaki yedekleriniz için ona hâlâ ihtiyaç olabilir.
 
 recovery_key_unreadable
     all: Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
         help: Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
 
+transfer_approval_invalid
+    all: Diğer bilgisayardaki kasa onayı doğrulayamadı.
+        help: Onay verdiğiniz cihazın orada hâlâ bağlı olduğunu kontrol edin, ardından yeniden deneyin.
+
+transfer_approvals_unavailable
+    all: Diğer bilgisayardaki kasa, orada onay isteyip isteyemeyeceğini kontrol edemedi.
+        help: O bilgisayardaki Alfonso uygulamasını kontrol edin, ardından yeniden deneyin.
+
+transfer_binding_changed
+    all: Diğer bilgisayarla olan bağlantı artık doğrulanamıyor.
+        help: Yeniden denemeden önce Bağlı Cihazlar bölümünde diğer bilgisayara bakın.
+
+transfer_capacity
+    all: Diğer bilgisayardaki kasa şu anda başka istek alamıyor.
+        help: Açık istekler bitince yeniden deneyin.
+
+transfer_clock
+    all: İki bilgisayarın saati aynı zamanı göstermiyor olabilir.
+        help: Her iki bilgisayarda da tarihi ve saati kontrol edin, ardından yeniden deneyin.
+
+transfer_computer_removed
+    all: Bu bilgisayar hesabınızdan kaldırıldı.
+        help: Bu bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+    on studio: studio bilgisayarı hesabınızdan kaldırıldı.
+        help: O bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+    on one without a name: O bilgisayar hesabınızdan kaldırıldı.
+        help: O bilgisayarda hesabınızla yeniden oturum açın, ardından yeniden deneyin.
+
+transfer_expired
+    all: İsteği onaylama süresi doldu.
+        help: Kurtarma anahtarına hâlâ ihtiyacınız varsa yeniden isteyin.
+
+transfer_key_unavailable
+    all: Diğer bilgisayar, istenen kurtarma anahtarını paylaşamıyor.
+        help: Yeniden denemeden önce o bilgisayardaki kurtarma anahtarını kontrol edin.
+
+transfer_name_unusable
+    all: Kasa, diğer bilgisayarın gönderdiği bilgisayar adlarını kullanamadı.
+        help: Bağlı Cihazlar bölümündeki adları kontrol edin, ardından yeniden deneyin.
+
+transfer_no_reader
+    all: Şu anda diğer bilgisayarda bunu onaylayabilecek kimse yok.
+        help: Orada Alfonso uygulamasını açın ve mümkünse güncelleyin, ardından yeniden deneyin.
+
+transfer_process_changed
+    all: Diğer bilgisayardaki kasa istek sırasında yeniden başladı.
+        help: Kasa çalışmaya başlayınca yeniden deneyin.
+
+transfer_receiver_busy
+    all: Diğer bilgisayarda bu bilgisayardan gelen açık bir istek zaten var.
+        help: O istek kapanınca yeniden deneyin veya isteği orada reddedin.
+    on studio: Diğer bilgisayarda studio bilgisayarından gelen açık bir istek zaten var.
+        help: O istek kapanınca yeniden deneyin veya isteği orada reddedin.
+    on one without a name: Diğer bilgisayarda aynı bilgisayardan gelen açık bir istek zaten var.
+        help: O istek kapanınca yeniden deneyin veya isteği orada reddedin.
+
+transfer_reply_invalid
+    all: Kasa, diğer bilgisayardan gelen yanıtı doğrulayamadı.
+        help: Alfonso uygulamasının her iki bilgisayarda da güncel olduğunu kontrol edin, ardından yeniden deneyin.
+
+transfer_request_conflict
+    all: Diğer bilgisayardaki kasada bu istek için farklı bilgiler var.
+        help: Yeniden denemeden önce kasanın durumuna bakın.
+        command: ck auth status
+
+transfer_request_unknown
+    all: Diğer bilgisayardaki kasa isteği bulamadı.
+        help: Yeniden denemeden önce kasanın durumuna bakın.
+        command: ck auth status
+
+transfer_sender_changed
+    all: Diğer bilgisayarla ilgili bilgiler istek sırasında değişti.
+        help: Yeniden denemeden önce Bağlı Cihazlar bölümünde diğer bilgisayara bakın.
+
+transfer_sender_unavailable
+    all: Diğer bilgisayardaki kasa yanıt vermedi.
+        help: O bilgisayarın çevrimiçi olduğundan ve kasasının açık olduğundan emin olun, ardından yeniden deneyin.
+
+transfer_version
+    all: Diğer bilgisayardaki Kimlik Bilgileri Kasası bu isteği desteklemiyor.
+        help: Kimlik Bilgileri Kasası bölümünü o bilgisayarda güncelleyin.
+
 vault_folder_moved
     all: Kasanın anahtarı yalnızca klasör ilk yerindeyken çalışır.
         help: Klasörü ilk yerine geri taşıyın. Kısayol işe yaramaz.
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: Kimlik Bilgileri Kasası kendi durumunu kontrol etmeyi bıraktı.
         help: Kimlik Bilgileri Kasası bölümünü yeniden başlatın.
+
+vault_update_needed
+    all: Diğer bilgisayardaki Kimlik Bilgileri Kasası bu isteği desteklemiyor.
+        help: Kimlik Bilgileri Kasası bölümünü o bilgisayarda güncelleyin.
 
 writer_changed
     all: Kasanın verilerini başka bir program devraldı. Bu kasa artık değişiklikleri kaydetmiyor.

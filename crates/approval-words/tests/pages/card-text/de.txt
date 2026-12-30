@@ -377,7 +377,7 @@ Danger: Gefahrenbereich
 Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
 Option: Einmal ausführen
 Hint: Zum Genehmigen bestätigen, dass du es bist
-Option: Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt
+Option: Immer erlauben, dass diese Programme in diesem Projekt außerhalb der Sandbox laufen
 Hint: Zum Genehmigen bestätigen, dass du es bist
 Option: Nicht ausführen
 
@@ -684,43 +684,43 @@ Whose reason: Warum, in den Worten von ALF
 Reason: Show the inventory report in the example folder.
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-desktop-get/reply/result ===
-Card texts: English
+Card texts: de
 Who: Lark fragt
 Place: Auf studio
 Question: Einen Befehl außerhalb der Sandbox ausführen?
 Explanation: Läuft außerhalb der Sandbox, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
-Target: Shell command
+Target: Shell-Befehl
 Command: AWS_PROFILE=staging aws s3 ls
 Folder: /example/orchard
 Shell: /example/bin/sh
-Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Service's note: Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin. Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
 Continues: Läuft im Hintergrund weiter, wenn du es erlaubst.
 Whose reason: Warum, in den Worten von Lark
 Reason: Show the inventory report in the example folder.
 End: Noch <left until 5600000> zum Antworten
-Without an answer: Wenn du nicht antwortest: „Don't run“
-Option: Run once
+Without an answer: Wenn du nicht antwortest: „Nicht ausführen“
+Option: Einmal ausführen
 Hint: Zum Genehmigen bestätigen, dass du es bist
-Option: Don't run
+Option: Nicht ausführen
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-phone-get/reply/result ===
-Card texts: English
+Card texts: de
 Who: Lark fragt
 Place: Auf studio
 Question: Einen Befehl außerhalb der Sandbox ausführen?
 Explanation: Läuft außerhalb der Sandbox, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
-Target: Shell command
+Target: Shell-Befehl
 Command: AWS_PROFILE=staging aws s3 ls
 Folder: /example/orchard
 Shell: /example/bin/sh
-Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Service's note: Nur dieses Programm läuft außerhalb der Sandbox. Der Rest des Befehls bleibt darin. Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
 Continues: Läuft im Hintergrund weiter, wenn du es erlaubst.
 Whose reason: Warum, in den Worten von Lark
 Reason: Show the inventory report in the example folder.
 End: Noch <left until 5600000> zum Antworten
-Without an answer: Wenn du nicht antwortest: „Don't run“
-Option: Run once
-Option: Don't run
+Without an answer: Wenn du nicht antwortest: „Nicht ausführen“
+Option: Einmal ausführen
+Option: Nicht ausführen
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/desktop-get/reply/result ===
 Card texts: de
@@ -840,6 +840,149 @@ Shell: /example/bin/sh
 Continues: Läuft im Hintergrund weiter, wenn du es erlaubst.
 Whose reason: Warum, in den Worten des Fonsos
 Reason: Show the inventory report in the example folder.
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/watch/items/1/card ===
+Card texts: de
+List: ALF möchte ändern: inventory.txt
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: inventory.txt
+Ordner: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Immer erlauben: Ändern von allem in ~/Work/orchard
+Option: Nicht erlauben
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/old_app/reply/result ===
+Card texts: de
+List: ALF möchte ändern: inventory.txt
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+State: Schon beantwortet: „Always allow changes to everything in ~/Work/…/week-two-inventory-archive“
+Explanation: Wartet darauf, dass der Fonso damit weitermacht.
+Ended: <at 10000>
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: inventory.txt
+Ordner: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Gilt für: ~/Work/orchard/plans/2027/may/week-two-inventory-archive und alles darin
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/not-offered/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/watch/items/1/card ===
+Card texts: de
+List: ALF möchte ändern: inventory.txt
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: inventory.txt
+Ordner: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Immer erlauben: Ändern von allem in ~/Work/…/week-two-inventory-archive
+Option: Immer erlauben: Ändern von allem in ~/Work/orchard/plans/2027/may
+Option: Immer erlauben: Ändern von allem in ~/Work/orchard/plans/2027
+Option: Immer erlauben: Ändern von allem in ~/Work/orchard/plans
+Option: Immer erlauben: Ändern von allem in ~/Work/orchard
+Option: Immer erlauben: Ändern von allem in ~/Work
+Option: Nicht erlauben
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/old_app/reply/result ===
+Card texts: de
+List: ALF möchte ändern: inventory.txt
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+State: Schon beantwortet: „Always allow changes to everything in ~/Work/orchard“
+Explanation: Wartet darauf, dass der Fonso damit weitermacht.
+Ended: <at 10000>
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: inventory.txt
+Unnamed pattern: /Users/alice/Work/orchard/**
+Ordner: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/old_app/reply/result ===
+Card texts: de
+List: ALF möchte ändern: inventory.txt
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+State: Schon beantwortet: „Always allow changes to everything in ~/Work“
+Explanation: Wartet darauf, dass der Fonso damit weitermacht.
+Ended: <at 10000>
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: inventory.txt
+Ordner: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/rtl-folder/get/reply/result ===
+Card texts: de
+List: ALF möchte ändern: plan.md
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: plan.md
+Ordner: ~/Work/מסמכים/notes
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Immer erlauben: Ändern von allem in ⁨~/Work/מסמכים/notes⁩
+Option: Immer erlauben: Ändern von allem in ⁨~/Work/מסמכים⁩
+Option: Nicht erlauben
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/windows-drive/get/reply/result ===
+Card texts: de
+List: ALF möchte ändern: plan.md
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: plan.md
+Ordner: C:\Users\zoe\garden\notes
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Immer erlauben: Ändern von allem in C:\Users\zoe\garden\notes
+Option: Immer erlauben: Ändern von allem in C:\Users\zoe\garden
+Option: Nicht erlauben
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/windows-share/get/reply/result ===
+Card texts: de
+List: ALF möchte ändern: plan.md
+Who: ALF fragt
+Place: Auf studio
+Filed by: Gesendet über: Agent Foundational Toolkit
+Card title: Berechtigung für einen Fonso
+Card question: ALF möchte ändern: plan.md
+Ordner: \\server\share\garden\notes
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Immer erlauben: Ändern von allem in \\server\share\garden\notes
+Option: Immer erlauben: Ändern von allem in \\server\share\garden
+Option: Nicht erlauben
 
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===

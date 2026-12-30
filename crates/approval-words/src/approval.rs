@@ -2,9 +2,9 @@
 
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
-    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, Offer, OnlyDecline, Outcome, Page,
-    PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs,
-    Thing, Ticked, TicksAllow, ToRead, Who, Without,
+    FieldState, Fonso, ForGood, Gone, KeyNote, Kind, Line, Media, Offer, OnlyDecline, Outcome,
+    Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State,
+    TextIs, Thing, Ticked, TicksAllow, ToRead, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
@@ -14,7 +14,7 @@ use crate::{
         FillSentence, Filling, Requester, address, home_name, marked, name, quoted, render,
         render1, unnamed,
     },
-    said, signed, w,
+    said, signed, standing, w,
 };
 use sentences::{Language, Of, Sentence};
 
@@ -69,6 +69,8 @@ pub struct Shown {
     pub danger: Option<Heading>,
     /// The signed part of the card, if there is one.
     pub signed: Option<signed::SignedWords>,
+    /// What the person has to know about this device before they answer a change of settings. It stands above the buttons.
+    pub key_note: Option<standing::NoteWords>,
     /// What to put on a button to read the card again, when there's such a button.
     pub try_again: Option<Sentence>,
     /// What to put on a button that brings a yes to the card's computer again, after the vault has allowed it and that computer
@@ -401,6 +403,9 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
             .signed
             .as_ref()
             .map(|one| signed::show(one, page, description, app)),
+        key_note: page
+            .key_note
+            .map(|note| standing::settings(note, computer_of(&page.place), app.device, lang)),
         try_again: (matches!(page.state, State::Away | State::NotKnown)
             || page
                 .text
@@ -565,7 +570,8 @@ fn state(lang: Language, page: &Page, device: Device) -> Option<Heading> {
             Some(w::approval::approval_away(lang, inside())),
         )),
         State::Open { without } => match without {
-            None => None,
+            // The note above the buttons says it.
+            None | Some(Without::KeyNotListed) => None,
             Some(Without::OnlyInforms) => single(w::approval::approval_informs),
             Some(Without::Elsewhere) => single(w::approval::approval_elsewhere),
         },
@@ -817,6 +823,10 @@ fn end(lang: Language, end: End, device: Device) -> Option<Sentence> {
 
 fn only_decline(lang: Language, why: OnlyDecline, page: &Page, device: Device) -> Option<Sentence> {
     let who = page.who.as_ref();
+    if page.key_note == Some(KeyNote::NotListed) {
+        // Nothing can be answered here, whatever the card itself would allow, and the note has said so.
+        return None;
+    }
     if page.state
         == (State::Open {
             without: Some(Without::Elsewhere),
@@ -1075,15 +1085,17 @@ pub(crate) fn source(lang: Language, source: &phone_approval::Source) -> Sentenc
 }
 
 fn limit(lang: Language, section: &Section) -> Sentence {
+    choose(lang, section.min, section.max, section.options.len() as u64)
+}
+
+pub(crate) fn choose(lang: Language, least: u64, most: u64, options: u64) -> Sentence {
     let number = Filling::count;
-    match (section.min, section.max) {
+    match (least, most) {
         (0, 0) => w::approval::pick_none(lang),
         (0, max) => w::approval::pick_up_to(lang, number(max)),
         (min, max) if min == max => w::approval::pick_exactly(lang, number(min)),
         (1, 2) => w::approval::pick_one_or_two(lang),
-        (min, max) if max == section.options.len() as u64 => {
-            w::approval::pick_at_least(lang, number(min))
-        }
+        (min, max) if max == options => w::approval::pick_at_least(lang, number(min)),
         (min, max) => w::approval::pick_between(lang, number(max), number(min)),
     }
 }
@@ -1164,7 +1176,7 @@ fn row_words(
     }
 }
 
-fn ticks(lang: Language, ticks: &TicksAllow, device: Device) -> TicksWords {
+pub(crate) fn ticks(lang: Language, ticks: &TicksAllow, device: Device) -> TicksWords {
     let reason = |reason| TicksWords {
         title: None,
         reason: Some(reason),
@@ -1296,12 +1308,7 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
         None
     };
     let name = Some(computer_of(&page.place));
-    let pale = offer.pale.as_ref().map(|pale| match pale {
-        Pale::CannotBeSigned(_) => w::approval::choice_unreadable(lang),
-        Pale::ComputerTooOld => w::approval::no_too_old(lang, home_name(name, None)),
-        Pale::NotReadYet => w::approval::no_not_read_yet(lang, home_name(name, None)),
-        Pale::NotHere(why) => signed::not_here(lang, why, name, vault_of(page), device),
-    });
+    let pale = (offer.pale.as_ref()).map(|why| pale(lang, why, name, vault_of(page), device));
     OptionWords {
         in_folder_choice: false,
         title,
@@ -1312,6 +1319,22 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
             .then(|| w::approval::choice_then_a_tap(lang)),
         waits: waits(lang, offer, page),
         permission: lasting.map(|value| permission(lang, value)),
+    }
+}
+
+/// Why something that needs a signature can't be tapped here.
+pub(crate) fn pale(
+    lang: Language,
+    why: &Pale,
+    home: Option<&str>,
+    vault: (Option<&str>, Option<&str>),
+    device: Device,
+) -> Sentence {
+    match why {
+        Pale::CannotBeSigned(_) => w::approval::choice_unreadable(lang),
+        Pale::ComputerTooOld => w::approval::no_too_old(lang, home_name(home, None)),
+        Pale::NotReadYet => w::approval::no_not_read_yet(lang, home_name(home, None)),
+        Pale::NotHere(why) => signed::not_here(lang, why, home, vault, device),
     }
 }
 

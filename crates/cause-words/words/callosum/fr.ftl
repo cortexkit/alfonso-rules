@@ -186,16 +186,20 @@ identity_missing = { $computer ->
         [unnamed] L’identité de l’ordinateur n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
        *[other] L’identité de { $computer } n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
     }
-    .help = Remettez en place les données précédentes du coffre.
+    .help = { $computer ->
+        [here] Remettez en place les données précédentes du coffre. Si vous ne les avez pas, cet ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors associer à nouveau vos appareils.
+        [unnamed] Remettez en place les données précédentes du coffre. Si vous ne les avez pas, l’ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+       *[other] Remettez en place les données précédentes du coffre. Si vous ne les avez pas, { $computer } peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+    }
 identity_of_another_computer = { $computer ->
         [here] Le coffre de cet ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
         [unnamed] Le coffre de l’ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
        *[other] Le coffre de { $computer } contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
     }
     .help = { $computer ->
-        [here] Remettez en place les données du coffre qui appartiennent à cet ordinateur.
-        [unnamed] Remettez en place les données du coffre qui appartiennent à l’ordinateur.
-       *[other] Remettez en place les données du coffre qui appartiennent à { $computer }.
+        [here] Remettez en place les données du coffre qui appartiennent à cet ordinateur. Si vous ne les avez pas, cet ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors associer à nouveau vos appareils.
+        [unnamed] Remettez en place les données du coffre qui appartiennent à l’ordinateur. Si vous ne les avez pas, l’ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+       *[other] Remettez en place les données du coffre qui appartiennent à { $computer }. Si vous ne les avez pas, { $computer } peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
     }
 identity_waiting = « { -connected-devices } » attend « { -credential-vault } ». Tant que le coffre ne répond pas, aucun appareil ne peut se connecter.
 internal_fault = Une erreur s’est produite dans « { -connected-devices } ».

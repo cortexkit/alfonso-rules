@@ -475,6 +475,9 @@ local_secret_undoable_unknown (value)
 local_secret_undoable_yes (value)
     all: Oui
 
+only_this_program_runs_outside (sentence)
+    all: Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable.
+
 permission_bash (sentence)
     all: Cette commande nécessite votre autorisation.
 
@@ -485,7 +488,7 @@ permission_read_file (sentence)
     all: S’applique uniquement à la lecture de ce fichier.
 
 permission_read_tree (sentence)
-    all: S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    all: S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours inaccessibles, comme les identifiants enregistrés.
 
 permission_remote_read (sentence)
     all: model.json sur model.json veut lire des fichiers dans model.json.
@@ -538,7 +541,37 @@ permission_write_file (sentence)
     all: S’applique uniquement à la lecture et à la modification de ce fichier.
 
 permission_write_tree (sentence)
-    all: S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    all: S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours inaccessibles, comme les identifiants enregistrés.
+
+program_door_can_change_whole_login (sentence)
+    all: « model.json » peut modifier tout ce que votre compte utilisateur peut modifier.
+
+program_door_can_open_any_folder (sentence)
+    all: « model.json » peut donner à une commande accès à n’importe quel dossier de cet ordinateur.
+
+program_door_pin_changed (sentence)
+    all: « model.json » a changé depuis que vous l’avez autorisé.
+
+program_door_runs_project_code (sentence)
+    all: « model.json » exécute des fichiers de ce projet. Avec « Toujours autoriser », un Fonso peut exécuter n’importe quoi hors du bac à sable par l’intermédiaire de ce programme.
+
+program_door_runs_project_files (sentence)
+    all: « model.json » exécute des fichiers de ce projet.
 
 sandbox_escape_agent_writable (sentence)
     all: Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
+
+sudo_consent_dont_run (label)
+    all: Ne pas exécuter
+
+sudo_consent_fingerprint (sentence)
+    all: La commande obtient un accès complet à tout l’ordinateur. Après votre accord, votre Mac vous demandera, sur son propre écran, votre empreinte ou votre mot de passe.
+
+sudo_consent_full_access (sentence)
+    all: La commande obtient un accès complet à tout l’ordinateur.
+
+sudo_consent_run_once (label)
+    all: Exécuter une fois
+
+sudo_consent_title (title)
+    all: Exécuter une commande en tant qu’administrateur sur model.json ?

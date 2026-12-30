@@ -735,6 +735,26 @@ starts_failed = „{ -agent-coordination }“ konnte mehrmals nicht richtig star
     .help = Installiere eine neuere Version oder lass { -cortexkit } sich selbst prüfen.
 switch_check_stalled = Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
     .help = Versuch es später noch einmal.
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] Auf diesem Computer ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+            [unnamed] Auf dem Computer ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+           *[other] Auf { $computer } ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] Auf diesem Computer ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+                [unnamed] Auf dem Computer ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+               *[other] Auf { $computer } ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+            }
+           *[other] { $computer ->
+                [here] Für den Wechsel müssen { $needed } Speicherplatz frei sein, auf diesem Computer sind es { $free }. Nichts wurde verschoben.
+                [unnamed] Für den Wechsel müssen { $needed } Speicherplatz frei sein, auf dem Computer sind es { $free }. Nichts wurde verschoben.
+               *[other] Für den Wechsel müssen { $needed } Speicherplatz frei sein, auf { $computer } sind es { $free }. Nichts wurde verschoben.
+            }
+        }
+    }
+    .help = Gib etwas Speicherplatz frei und versuch es dann noch einmal.
 switch_part_not_understood = Die laufende Version von { -cortexkit } kann die Antwort von „{ $module }“ nicht lesen.
     .help = Aktualisiere { -cortexkit } und versuch es dann noch einmal.
 switch_part_refused = „{ $module }“ hat einen Schritt des Wechsels in ein anderes Programm abgelehnt.
@@ -889,6 +909,11 @@ change_not_possible = Der Wechsel von { $from } zu { $to } wurde abgebrochen. { 
         [older_messages_differ] Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
         [older_messages_not_saved] { $from } kann die älteren Nachrichten des Fonsos noch nicht für { $to } speichern.
         [older_messages_not_read] { $to } kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere { -cortexkit } und versuch es dann noch einmal.
+        [not_enough_space] { $computer ->
+            [here] Auf diesem Computer ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+            [unnamed] Auf einem deiner Computer ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+           *[other] Auf { $computer } ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+        }
         [memory_left_behind] { $to } hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht { $from } ein Update.
         [spending_limit] Für den Wechsel musste zuerst der Chat des Fonsos zusammengefasst werden, aber ein Ausgabenlimit ist erreicht. Erhöhe das Limit oder versuche es nach dem Zurücksetzen erneut.
        *[other] Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.

@@ -7,6 +7,13 @@ account_device_requested = A new device wants to join your account.
     .help = If you don’t recognize it, stop the request.
 account_link_requested = Someone asked to link another account to yours.
     .help = If that wasn’t you, stop the request.
+# The vault wanted to ask “Verify it’s you” on its own computer. The account is the person’s user account there, not the one of CortexKit.
+account_password_missing = { $computer ->
+        [here] Your account on this computer has no password, so the vault can’t check that it’s you.
+        [unnamed] Your account on that computer has no password, so the vault can’t check that it’s you.
+       *[other] Your account on { $computer } has no password, so the vault can’t check that it’s you.
+    }
+    .help = Give the account a password, then try again.
 account_removal_requested = Someone asked to remove a device from your account.
     .help = If that wasn’t you, stop the request.
 # The person was asked to confirm a change and said no.
@@ -45,6 +52,21 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } can’t open the vault, and there’s no recovery key.
     }
     .help = Without the original key, the saved items can’t be opened.
+# The vault keeps a small record from which it knows its own key if its folder is ever lost. The record is missing or no longer fits this computer. The vault may work all the same. Restarting the computer also restarts the CortexKit service, which helps if the computer’s own id couldn’t be read.
+key_name_not_current = The record that helps the vault find its own key again isn’t up to date.
+    .help = Restart the { -credential-vault }. If this continues, restart the computer.
+# The same record can’t be read or checked. The check of CortexKit names the step for each reason. Without the record the vault may later look for its key under an old name, so it must not be deleted.
+key_name_unreadable = The vault can’t check the record that helps it find its own key again.
+    .help = Don’t delete the record. Let CortexKit check itself to see what to do.
+    .command = ck doctor
+# The record that says where the vault’s key is kept doesn’t fit this computer, for example after a folder was copied. What helps depends on whether anything was ever saved in this vault, and the command shows it.
+key_source_not_this_computer = { $computer ->
+        [here] The record of where the vault’s key is kept doesn’t belong to this computer.
+        [unnamed] The record of where the vault’s key is kept doesn’t belong to that computer.
+       *[other] The record of where the vault’s key is kept doesn’t belong to { $computer }.
+    }
+    .help = Don’t delete the record. Look at the state of the vault’s key to see the next step.
+    .command = ck auth key status
 key_source_unreadable = The vault can’t read the record of where its key is kept.
     .help = Send a diagnostic report so the record can be repaired.
 # Where the system itself keeps passwords, such as the keychain of macOS.
@@ -74,12 +96,27 @@ recovery_input_invalid = The vault couldn’t open the recovery data.
 recovery_key_absent = This vault doesn’t have a recovery key.
     .help = Create one before you need to restore the vault.
     .command = ck auth recovery-key create
+# While somebody was creating, saving, importing or requesting a recovery key, the vault got another one. Never suggest creating a new key: one is kept, and the command shows which.
+recovery_key_changed = { $computer ->
+        [here] The recovery key on this computer changed while the request was open.
+        [unnamed] The recovery key on that computer changed while the request was open.
+       *[other] The recovery key on { $computer } changed while the request was open.
+    }
+    .help = Look at the vault’s status to see which recovery key is kept now.
+    .command = ck auth status
 recovery_key_elsewhere = Another computer has a recovery key this vault doesn’t use yet.
     .help = { $computer ->
         [here] Use the same recovery key here.
         [unnamed] Use the same recovery key for this vault.
        *[other] Use the same recovery key on { $computer }.
     }
+# Another recovery key was to be created or brought in, and nobody had asked to replace the one that is there. The old one can be the only key to older backups, so the sentence must not push anybody to replace it.
+recovery_key_exists = { $computer ->
+        [here] This computer already has a different recovery key.
+        [unnamed] That computer already has a different recovery key.
+       *[other] { $computer } already has a different recovery key.
+    }
+    .help = Replace it only if you really want to. Your backups in the cloud may still need it.
 recovery_key_unreadable = The vault can’t read its saved recovery key.
     .help = Check the recovery key before relying on it.
 recovery_key_wrong = This recovery key doesn’t open the backup.
@@ -172,6 +209,70 @@ sync_update_needed = This vault can’t read a change made on another computer.
         [unnamed] Update CortexKit on the computer with this vault.
        *[other] Update CortexKit on { $computer }.
     }
+# In each transfer_… cause, a computer asked another one of the same person for its recovery key. “The other computer” is the one that has the key. None of them says that the key was sent, and none that it is lost.
+transfer_approval_invalid = The vault on the other computer couldn’t verify the approval.
+    .help = Check that the device you approve with is still connected there. Then try again.
+# The other computer couldn’t find out whether there is an app on which somebody can answer. So nobody has said no.
+transfer_approvals_unavailable = The vault on the other computer couldn’t check whether it can ask for approval there.
+    .help = Check Alfonso on that computer, then try again.
+# What the two computers know of each other no longer fitted together during the request, for example after they were paired anew.
+transfer_binding_changed = The connection to the other computer could no longer be verified.
+    .help = Look at the other computer in { -connected-devices } before you try again.
+# The other computer has as many open requests as it takes at once.
+transfer_capacity = The vault on the other computer can’t take another request at the moment.
+    .help = Try again when its open requests are finished.
+# Nobody knows which of the two clocks is wrong, or whether it is the clock at all.
+transfer_clock = The clocks of the two computers may not show the same time.
+    .help = Check the date and time on both computers, then try again.
+# The account no longer has the computer that asked. That is more than a lost connection: it has to sign in again.
+transfer_computer_removed = { $computer ->
+        [here] This computer was removed from your account.
+        [unnamed] That computer was removed from your account.
+       *[other] { $computer } was removed from your account.
+    }
+    .help = Sign it in to the account again and then try again.
+# Nobody answered in time. That isn’t a no, and it says nothing about the key itself.
+transfer_expired = The time to approve the request ran out.
+    .help = Ask again if you still need the recovery key.
+# The other computer can’t give exactly the key that was asked for. It may have another one by now. Nobody knows whether the key itself is gone, so the sentence doesn’t say so.
+transfer_key_unavailable = The other computer can’t share the recovery key that was asked for.
+    .help = Check the recovery key on that computer before you try again.
+# The question to the person would have contained the name, but it can’t be used for that.
+transfer_name_unusable = The vault couldn’t use the computer names that the other computer sent.
+    .help = Check the names in { -connected-devices }, then try again.
+# No app is there that can show the question on the other computer, or the one that is there is too old for it.
+transfer_no_reader = Nobody can approve this on the other computer at the moment.
+    .help = Open Alfonso there and update it if you can. Then try again.
+# The other vault no longer knows the request, because it started anew in between.
+transfer_process_changed = The vault on the other computer restarted during the request.
+    .help = Try again when it’s running.
+# The computer that asks has asked before, and that question is still open on the other computer. It closes with an answer or when its time is over.
+transfer_receiver_busy = { $computer ->
+        [here] The other computer already has an open request from this computer.
+        [unnamed] The other computer already has an open request from the same computer.
+       *[other] The other computer already has an open request from { $computer }.
+    }
+    .help = Try again when that request is closed, or decline it there.
+# The answer didn’t fit the question, or its signature wasn’t right. That’s no proof of an attack, and none that a version is too old.
+transfer_reply_invalid = The vault couldn’t verify the answer from the other computer.
+    .help = Check that Alfonso is up to date on both computers, then try again.
+# Both computers have a request with the same number, but not with the same content. Look first: a request may still be going on.
+transfer_request_conflict = The vault on the other computer has different details for this request.
+    .help = Look at the vault’s status before you try again.
+    .command = ck auth status
+# The other computer has no such request, or no longer. Whether it was answered before isn’t known.
+transfer_request_unknown = The vault on the other computer couldn’t find the request.
+    .help = Look at the vault’s status before you try again.
+    .command = ck auth status
+# What this vault knows of the other computer, such as its key, isn’t what it was at the beginning of the request.
+transfer_sender_changed = The information about the other computer changed during the request.
+    .help = Look at the other computer in { -connected-devices } before you try again.
+# No answer came in time. The computer may be off or without a network, or its vault may still be closed.
+transfer_sender_unavailable = The vault on the other computer didn’t answer.
+    .help = Make sure that computer is online and its vault is open. Then try again.
+# The other vault doesn’t know the version of the request.
+transfer_version = The { -credential-vault } on the other computer doesn’t support this request.
+    .help = Update it on that computer.
 vault_folder_moved = The vault’s key only works at the folder’s original location.
     .help = Put the folder back at its original path. A shortcut won’t work.
 vault_folder_moved_recoverable = The vault’s key only works at the folder’s original location.
@@ -187,5 +288,8 @@ vault_locked = The vault is locked.
     }
 vault_stalled = The { -credential-vault } stopped checking its own status.
     .help = Restart the { -credential-vault }.
+# The other vault doesn’t know what it was asked for: to give its recovery key, but also to hand over a sign-in or to use a saved secret. So the sentence names none of them.
+vault_update_needed = The { -credential-vault } on the other computer doesn’t support this request.
+    .help = Update it on that computer.
 writer_changed = Another program took over the vault’s data. This vault is no longer saving changes.
     .help = Restart the { -credential-vault }.

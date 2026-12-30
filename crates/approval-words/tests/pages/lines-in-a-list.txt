@@ -260,6 +260,16 @@ Above: Automations asks
 Card's line: basal disabled host-flow at 2026-05-01 00:00 UTC: it reached its limit of 1 call per 60-second window in 1 window in a row.
 Place: On studio
 
+=== folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to change inventory.txt
+Place: On studio
+
+=== folder-choice-v1-pretag/cards.json/rtl-folder/get/reply/result ===
+Above: ALF asks
+Card's line: ALF wants to change plan.md
+Place: On studio
+
 === gmail-send-card-served-v2/always-allow-phone-answer-send.json/reply/result/elicitation ===
 Above: Cedar asks
 Card's line: Send this email with Gmail?

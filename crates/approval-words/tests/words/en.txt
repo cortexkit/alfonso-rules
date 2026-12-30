@@ -2621,5 +2621,109 @@ signed/requester_label
   $asker=worker, $fonso=[unnamed] → One of a Fonso’s workers
   $asker=worker, $fonso=Juniper → One of Juniper’s workers
 
+standing/settings_waits
+  $device=android_phone, $home=[unnamed] → The computer asks once about this phone
+  $device=android_phone, $home=studio → studio asks once about this phone
+  $device=computer, $home=[unnamed] → The computer asks once about this computer
+  $device=computer, $home=studio → studio asks once about this computer
+  $device=ipad, $home=[unnamed] → The computer asks once about this iPad
+  $device=ipad, $home=studio → studio asks once about this iPad
+  $device=iphone, $home=[unnamed] → The computer asks once about this iPhone
+  $device=iphone, $home=studio → studio asks once about this iPhone
+
+standing/settings_waits_then
+  $device=android_phone, $home=[unnamed] → Answer here, then say yes to this phone on the computer. After that, your answer counts.
+  $device=android_phone, $home=studio → Answer here, then say yes to this phone on studio. After that, your answer counts.
+  $device=computer, $home=[unnamed] → Answer here, then say yes to this computer on the computer. After that, your answer counts.
+  $device=computer, $home=studio → Answer here, then say yes to this computer on studio. After that, your answer counts.
+  $device=ipad, $home=[unnamed] → Answer here, then say yes to this iPad on the computer. After that, your answer counts.
+  $device=ipad, $home=studio → Answer here, then say yes to this iPad on studio. After that, your answer counts.
+  $device=iphone, $home=[unnamed] → Answer here, then say yes to this iPhone on the computer. After that, your answer counts.
+  $device=iphone, $home=studio → Answer here, then say yes to this iPhone on studio. After that, your answer counts.
+
+standing/settings_not_listed
+  $device=android_phone, $home=[unnamed] → This phone can’t approve on the computer
+  $device=android_phone, $home=studio → This phone can’t approve on studio
+  $device=computer, $home=[unnamed] → This computer can’t approve on the computer
+  $device=computer, $home=studio → This computer can’t approve on studio
+  $device=ipad, $home=[unnamed] → This iPad can’t approve on the computer
+  $device=ipad, $home=studio → This iPad can’t approve on studio
+  $device=iphone, $home=[unnamed] → This iPhone can’t approve on the computer
+  $device=iphone, $home=studio → This iPhone can’t approve on studio
+
+standing/settings_not_listed_there
+  $device=android_phone, $home=[unnamed] → The computer doesn’t accept answers from this phone. Approve or undo this change on the computer itself.
+  $device=android_phone, $home=studio → studio doesn’t accept answers from this phone. Approve or undo this change on studio itself.
+  $device=computer, $home=[unnamed] → The computer doesn’t accept answers from this computer. Approve or undo this change on the computer itself.
+  $device=computer, $home=studio → studio doesn’t accept answers from this computer. Approve or undo this change on studio itself.
+  $device=ipad, $home=[unnamed] → The computer doesn’t accept answers from this iPad. Approve or undo this change on the computer itself.
+  $device=ipad, $home=studio → studio doesn’t accept answers from this iPad. Approve or undo this change on studio itself.
+  $device=iphone, $home=[unnamed] → The computer doesn’t accept answers from this iPhone. Approve or undo this change on the computer itself.
+  $device=iphone, $home=studio → studio doesn’t accept answers from this iPhone. Approve or undo this change on studio itself.
+
+standing/settings_open_computer
+  $device=android_phone, $home=[unnamed] → This phone on the computer
+  $device=android_phone, $home=studio → This phone on studio
+  $device=computer, $home=[unnamed] → This computer on the computer
+  $device=computer, $home=studio → This computer on studio
+  $device=ipad, $home=[unnamed] → This iPad on the computer
+  $device=ipad, $home=studio → This iPad on studio
+  $device=iphone, $home=[unnamed] → This iPhone on the computer
+  $device=iphone, $home=studio → This iPhone on studio
+
+standing/verify_there
+  $home=[unnamed] → Confirm this on the computer
+  $home=studio → Confirm this on studio
+
+standing/verify_waits
+  $device=android_phone, $home=[unnamed] → The computer hasn’t allowed approvals from this phone yet, so a yes from here doesn’t count.
+  $device=android_phone, $home=studio → studio hasn’t allowed approvals from this phone yet, so a yes from here doesn’t count.
+  $device=computer, $home=[unnamed] → The computer hasn’t allowed approvals from this computer yet, so a yes from here doesn’t count.
+  $device=computer, $home=studio → studio hasn’t allowed approvals from this computer yet, so a yes from here doesn’t count.
+  $device=ipad, $home=[unnamed] → The computer hasn’t allowed approvals from this iPad yet, so a yes from here doesn’t count.
+  $device=ipad, $home=studio → studio hasn’t allowed approvals from this iPad yet, so a yes from here doesn’t count.
+  $device=iphone, $home=[unnamed] → The computer hasn’t allowed approvals from this iPhone yet, so a yes from here doesn’t count.
+  $device=iphone, $home=studio → studio hasn’t allowed approvals from this iPhone yet, so a yes from here doesn’t count.
+
+standing/verify_not_listed
+  $device=android_phone, $home=[unnamed] → The computer doesn’t accept approvals from this phone, so a yes from here doesn’t count.
+  $device=android_phone, $home=studio → studio doesn’t accept approvals from this phone, so a yes from here doesn’t count.
+  $device=computer, $home=[unnamed] → The computer doesn’t accept approvals from this computer, so a yes from here doesn’t count.
+  $device=computer, $home=studio → studio doesn’t accept approvals from this computer, so a yes from here doesn’t count.
+  $device=ipad, $home=[unnamed] → The computer doesn’t accept approvals from this iPad, so a yes from here doesn’t count.
+  $device=ipad, $home=studio → studio doesn’t accept approvals from this iPad, so a yes from here doesn’t count.
+  $device=iphone, $home=[unnamed] → The computer doesn’t accept approvals from this iPhone, so a yes from here doesn’t count.
+  $device=iphone, $home=studio → studio doesn’t accept approvals from this iPhone, so a yes from here doesn’t count.
+
+standing/computer_not_listed
+  $device=android_phone, $home=[unnamed] → The computer doesn’t accept approvals from this phone
+  $device=android_phone, $home=studio → studio doesn’t accept approvals from this phone
+  $device=computer, $home=[unnamed] → The computer doesn’t accept approvals from this computer
+  $device=computer, $home=studio → studio doesn’t accept approvals from this computer
+  $device=ipad, $home=[unnamed] → The computer doesn’t accept approvals from this iPad
+  $device=ipad, $home=studio → studio doesn’t accept approvals from this iPad
+  $device=iphone, $home=[unnamed] → The computer doesn’t accept approvals from this iPhone
+  $device=iphone, $home=studio → studio doesn’t accept approvals from this iPhone
+
+standing/computer_not_listed_then
+  $device=android_phone, $home=[unnamed] → Confirm changes to settings and “Verify it’s you” on the computer itself. If you ask again, the computer asks once more after the next approval from this phone.
+  $device=android_phone, $home=studio → Confirm changes to settings and “Verify it’s you” on studio itself. If you ask again, studio asks once more after the next approval from this phone.
+  $device=computer, $home=[unnamed] → Confirm changes to settings and “Verify it’s you” on the computer itself. If you ask again, the computer asks once more after the next approval from this computer.
+  $device=computer, $home=studio → Confirm changes to settings and “Verify it’s you” on studio itself. If you ask again, studio asks once more after the next approval from this computer.
+  $device=ipad, $home=[unnamed] → Confirm changes to settings and “Verify it’s you” on the computer itself. If you ask again, the computer asks once more after the next approval from this iPad.
+  $device=ipad, $home=studio → Confirm changes to settings and “Verify it’s you” on studio itself. If you ask again, studio asks once more after the next approval from this iPad.
+  $device=iphone, $home=[unnamed] → Confirm changes to settings and “Verify it’s you” on the computer itself. If you ask again, the computer asks once more after the next approval from this iPhone.
+  $device=iphone, $home=studio → Confirm changes to settings and “Verify it’s you” on studio itself. If you ask again, studio asks once more after the next approval from this iPhone.
+
+standing/ask_again
+  Ask again
+
+standing/ask_again_refused
+  $home=[unnamed] → That didn’t work. Nothing has changed on the computer.
+  $home=studio → That didn’t work. Nothing has changed on studio.
+
+standing/ask_again_unknown
+  It isn’t known whether this worked.
+
 Terms not reached by a message
   -check-method[then_verify] → the system check

@@ -33,6 +33,13 @@ fn each_state_has_its_heading_or_deliberate_silence() {
             },
             Some("Answer this on another device."),
         ),
+        // The note above the buttons says it, see `Page::key_note`.
+        (
+            State::Open {
+                without: Some(Without::KeyNotListed),
+            },
+            None,
+        ),
         (
             State::Checking {
                 option: "yes".into(),

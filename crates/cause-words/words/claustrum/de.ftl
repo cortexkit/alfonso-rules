@@ -6,6 +6,12 @@ account_device_requested = Ein neues Gerät möchte deinem Konto beitreten.
     .help = Wenn du es nicht kennst, stopp die Anfrage.
 account_link_requested = Jemand hat beantragt, ein weiteres Konto mit deinem zu verknüpfen.
     .help = Wenn du das nicht warst, stopp die Anfrage.
+account_password_missing = { $computer ->
+        [here] Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+        [unnamed] Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+       *[other] Dein Benutzerkonto auf { $computer } hat kein Passwort, deshalb kann der Tresor nicht prüfen, ob du es bist.
+    }
+    .help = Leg für das Benutzerkonto ein Passwort fest und versuch es dann noch einmal.
 account_removal_requested = Jemand hat beantragt, ein Gerät aus deinem Konto zu entfernen.
     .help = Wenn du das nicht warst, stopp die Anfrage.
 approval_declined = Du hast die Bestätigung abgelehnt.
@@ -39,6 +45,16 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } kann den Tresor nicht öffnen, und es gibt keinen Wiederherstellungsschlüssel.
     }
     .help = Ohne den ursprünglichen Schlüssel lässt sich nichts öffnen, was darin gespeichert ist.
+key_name_not_current = Der Eintrag, der dem Tresor hilft, seinen eigenen Schlüssel wiederzufinden, ist nicht auf dem neuesten Stand.
+    .help = Starte den „{ -credential-vault }“ neu. Falls das so bleibt, starte den Computer neu.
+key_name_unreadable = Der Tresor kann den Eintrag nicht prüfen, der ihm hilft, seinen eigenen Schlüssel wiederzufinden.
+    .help = Lösch den Eintrag nicht. Lass CortexKit sich selbst prüfen, dann siehst du, was zu tun ist.
+key_source_not_this_computer = { $computer ->
+        [here] Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu diesem Computer.
+        [unnamed] Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu dem Computer.
+       *[other] Der Eintrag darüber, wo der Schlüssel des Tresors aufbewahrt wird, gehört nicht zu { $computer }.
+    }
+    .help = Lösch den Eintrag nicht. Sieh dir den Zustand des Tresorschlüssels an. Dort steht der nächste Schritt.
 key_source_unreadable = Der Tresor kann nicht lesen, wo sein Schlüssel aufbewahrt wird.
     .help = Schick einen Diagnosebericht, damit sich das reparieren lässt.
 key_store_unavailable = { $computer ->
@@ -63,12 +79,24 @@ recovery_input_invalid = Der Tresor konnte die Wiederherstellungsdaten nicht öf
     .help = Prüfe deine Wiederherstellungswörter, das Passwort der Datei oder den Passkey. Vielleicht wurde auch die Datei verändert.
 recovery_key_absent = Dieser Tresor hat keinen Wiederherstellungsschlüssel.
     .help = Erstell einen, bevor du den Tresor einmal wiederherstellen musst.
+recovery_key_changed = { $computer ->
+        [here] Der Wiederherstellungsschlüssel auf diesem Computer hat sich geändert, während die Anfrage offen war.
+        [unnamed] Der Wiederherstellungsschlüssel auf dem Computer hat sich geändert, während die Anfrage offen war.
+       *[other] Der Wiederherstellungsschlüssel auf { $computer } hat sich geändert, während die Anfrage offen war.
+    }
+    .help = Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
 recovery_key_elsewhere = Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
     .help = { $computer ->
         [here] Verwende hier denselben Wiederherstellungsschlüssel.
         [unnamed] Verwende für diesen Tresor denselben Wiederherstellungsschlüssel.
        *[other] Verwende auf { $computer } denselben Wiederherstellungsschlüssel.
     }
+recovery_key_exists = { $computer ->
+        [here] Dieser Computer hat schon einen anderen Wiederherstellungsschlüssel.
+        [unnamed] Der Computer hat schon einen anderen Wiederherstellungsschlüssel.
+       *[other] { $computer } hat schon einen anderen Wiederherstellungsschlüssel.
+    }
+    .help = Ersetze ihn nur, wenn du das wirklich willst. Deine Sicherungen in der Cloud brauchen ihn vielleicht noch.
 recovery_key_unreadable = Der Tresor kann seinen gespeicherten Wiederherstellungsschlüssel nicht lesen.
     .help = Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
 recovery_key_wrong = Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
@@ -155,6 +183,50 @@ sync_update_needed = Dieser Tresor kann eine Änderung von einem anderen Compute
         [unnamed] Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
        *[other] Aktualisiere CortexKit auf { $computer }.
     }
+transfer_approval_invalid = Der Tresor auf dem anderen Computer konnte die Genehmigung nicht überprüfen.
+    .help = Prüfe, ob das Gerät, mit dem du genehmigst, dort noch verbunden ist. Versuch es dann noch einmal.
+transfer_approvals_unavailable = Der Tresor auf dem anderen Computer konnte nicht prüfen, ob er dort um eine Genehmigung bitten kann.
+    .help = Sieh auf dem anderen Computer in Alfonso nach. Versuch es dann noch einmal.
+transfer_binding_changed = Die Verbindung mit dem anderen Computer ließ sich nicht mehr überprüfen.
+    .help = Sieh dir den anderen Computer unter „{ -connected-devices }“ an, bevor du es noch einmal versuchst.
+transfer_capacity = Der Tresor auf dem anderen Computer kann im Moment keine weitere Anfrage annehmen.
+    .help = Versuch es noch einmal, wenn seine offenen Anfragen abgeschlossen sind.
+transfer_clock = Die Uhren der beiden Computer zeigen vielleicht nicht dieselbe Zeit.
+    .help = Prüfe auf beiden Computern Datum und Uhrzeit. Versuch es dann noch einmal.
+transfer_computer_removed = { $computer ->
+        [here] Dieser Computer wurde aus deinem Konto entfernt.
+        [unnamed] Der Computer wurde aus deinem Konto entfernt.
+       *[other] { $computer } wurde aus deinem Konto entfernt.
+    }
+    .help = Melde den Computer wieder bei deinem Konto an und versuch es dann noch einmal.
+transfer_expired = Die Zeit, um die Anfrage zu genehmigen, ist abgelaufen.
+    .help = Frag noch einmal an, wenn du den Wiederherstellungsschlüssel noch brauchst.
+transfer_key_unavailable = Der andere Computer kann den angefragten Wiederherstellungsschlüssel nicht weitergeben.
+    .help = Prüfe den Wiederherstellungsschlüssel auf dem anderen Computer, bevor du es noch einmal versuchst.
+transfer_name_unusable = Der Tresor konnte die Computernamen nicht verwenden, die der andere Computer geschickt hat.
+    .help = Prüfe die Namen unter „{ -connected-devices }“. Versuch es dann noch einmal.
+transfer_no_reader = Im Moment kann das auf dem anderen Computer niemand genehmigen.
+    .help = Öffne dort Alfonso und aktualisiere es, wenn das möglich ist. Versuch es dann noch einmal.
+transfer_process_changed = Der Tresor auf dem anderen Computer ist während der Anfrage neu gestartet.
+    .help = Versuch es noch einmal, wenn er läuft.
+transfer_receiver_busy = { $computer ->
+        [here] Auf dem anderen Computer ist schon eine Anfrage von diesem Computer offen.
+        [unnamed] Auf dem anderen Computer ist schon eine Anfrage vom selben Computer offen.
+       *[other] Auf dem anderen Computer ist schon eine Anfrage von { $computer } offen.
+    }
+    .help = Versuch es noch einmal, wenn diese Anfrage abgeschlossen ist, oder lehn sie dort ab.
+transfer_reply_invalid = Der Tresor konnte die Antwort des anderen Computers nicht überprüfen.
+    .help = Prüfe, ob Alfonso auf beiden Computern auf dem neuesten Stand ist. Versuch es dann noch einmal.
+transfer_request_conflict = Der Tresor auf dem anderen Computer hat zu dieser Anfrage andere Angaben.
+    .help = Sieh dir den Zustand des Tresors an, bevor du es noch einmal versuchst.
+transfer_request_unknown = Der Tresor auf dem anderen Computer konnte die Anfrage nicht finden.
+    .help = Sieh dir den Zustand des Tresors an, bevor du es noch einmal versuchst.
+transfer_sender_changed = Die Angaben zum anderen Computer haben sich während der Anfrage geändert.
+    .help = Sieh dir den anderen Computer unter „{ -connected-devices }“ an, bevor du es noch einmal versuchst.
+transfer_sender_unavailable = Der Tresor auf dem anderen Computer hat nicht geantwortet.
+    .help = Sorg dafür, dass der andere Computer online ist und sein Tresor offen ist. Versuch es dann noch einmal.
+transfer_version = Der „{ -credential-vault }“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+    .help = Aktualisiere ihn dort.
 vault_folder_moved = Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
     .help = Leg den Ordner wieder an seinen ursprünglichen Ort. Eine Verknüpfung reicht nicht.
 vault_folder_moved_recoverable = Der Schlüssel des Tresors funktioniert nur, wenn der Ordner an seinem ursprünglichen Ort liegt.
@@ -169,5 +241,7 @@ vault_locked = Der Tresor ist gesperrt.
     }
 vault_stalled = Der „{ -credential-vault }“ prüft seinen eigenen Zustand nicht mehr.
     .help = Starte den „{ -credential-vault }“ neu.
+vault_update_needed = Der „{ -credential-vault }“ auf dem anderen Computer unterstützt diese Anfrage nicht.
+    .help = Aktualisiere ihn dort.
 writer_changed = Ein anderes Programm hat die Daten des Tresors übernommen. Dieser Tresor speichert keine Änderungen mehr.
     .help = Starte den „{ -credential-vault }“ neu.

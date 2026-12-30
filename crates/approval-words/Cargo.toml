@@ -8,6 +8,7 @@ edition.workspace = true
 publish.workspace = true
 
 [dependencies]
+approval-standing.workspace = true
 card-words.workspace = true
 cause-words.workspace = true
 phone-approval.workspace = true

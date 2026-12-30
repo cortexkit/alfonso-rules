@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: Genehmigung nötig
+Place: Auf studio
+Option: Bisher genehmigte Einstellungen behalten
+Signed question: In den Dateien von CortexKit wurden 2 Einstellungen geändert
+Explanation: Die Änderungen gelten erst, wenn du sie genehmigst.
+Module: Unbenannter Dienst
+Old exact: aus
+New exact: an
+Old source: Standard
+New source: Deine Einstellung
+Applies: Gilt sofort nach deiner Genehmigung
+Changed: Geändert von einem Fonso
+Module: Unbenannter Dienst
+Old exact: 1800
+New exact: 8100
+Old source: Standard
+New source: Aus dem Projekt
+Applies: Gilt sofort nach deiner Genehmigung
+Changed: Geändert, während ein Befehl von einem Hilfsagenten eines Fonsos lief.
+Written: Der Hilfsagent hat geschrieben: „Raise the wait for the long build“
+Others: Auch eine Person oder ein anderes Programm hat das geändert.
+Projects: Projekte
+If not: Wenn du die bisher genehmigten Einstellungen behältst, bleibt die Datei, wie sie ist, aber ihre neuen Werte gelten nicht.
+Yes: Neue Einstellungen mit deinem Fingerabdruck übernehmen
+About this device: studio stellt einmal eine Frage zu diesem Telefon
+Explanation: Antworte hier und erlaube dann auf studio Genehmigungen von diesem Telefon. Erst dann gilt deine Antwort.
+
+=== changed settings, not_listed ===
+Who: Genehmigung nötig
+Place: Auf studio
+Signed question: In den Dateien von CortexKit wurden 2 Einstellungen geändert
+Explanation: Die Änderungen gelten erst, wenn du sie genehmigst.
+Module: Unbenannter Dienst
+Old exact: aus
+New exact: an
+Old source: Standard
+New source: Deine Einstellung
+Applies: Gilt sofort nach deiner Genehmigung
+Changed: Geändert von einem Fonso
+Module: Unbenannter Dienst
+Old exact: 1800
+New exact: 8100
+Old source: Standard
+New source: Aus dem Projekt
+Applies: Gilt sofort nach deiner Genehmigung
+Changed: Geändert, während ein Befehl von einem Hilfsagenten eines Fonsos lief.
+Written: Der Hilfsagent hat geschrieben: „Raise the wait for the long build“
+Others: Auch eine Person oder ein anderes Programm hat das geändert.
+Projects: Projekte
+About this device: Mit diesem Telefon kannst du auf studio nicht genehmigen
+Explanation: studio nimmt keine Antworten von diesem Telefon an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+Computer's page: Dieses Telefon auf studio
+
+=== every sentence ===
+Settings, waits: studio stellt einmal eine Frage zu diesem Telefon
+Below: Antworte hier und erlaube dann auf studio Genehmigungen von diesem Telefon. Erst dann gilt deine Antwort.
+Settings, not listed: Mit diesem Telefon kannst du auf studio nicht genehmigen
+Below: studio nimmt keine Antworten von diesem Telefon an. Genehmige diese Änderung direkt auf studio oder nimm sie dort zurück.
+Verify, waits: Bestätige das auf studio
+Below: studio hat Genehmigungen von diesem Telefon noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+Verify, not listed: Bestätige das auf studio
+Below: studio nimmt keine Genehmigungen von diesem Telefon an. Deshalb gilt ein Ja von hier nicht.
+Computer's page: studio nimmt keine Genehmigungen von diesem Telefon an
+Below: Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf studio. Wenn du erneut fragst, stellt studio die Frage noch einmal, sobald dieses Telefon das nächste Mal etwas genehmigt hat.
+Link: Dieses Telefon auf studio
+Button: Erneut fragen
+Refused: Das hat nicht geklappt. Auf studio hat sich nichts geändert.
+End unknown: Ob es geklappt hat, ist nicht bekannt.
+
+=== a computer without a name ===
+Settings, waits: Der Computer stellt einmal eine Frage zu diesem Telefon
+Below: Antworte hier und erlaube dann auf dem Computer Genehmigungen von diesem Telefon. Erst dann gilt deine Antwort.
+Settings, not listed: Mit diesem Telefon kannst du auf dem Computer nicht genehmigen
+Below: Der Computer nimmt keine Antworten von diesem Telefon an. Genehmige diese Änderung direkt auf dem Computer oder nimm sie dort zurück.
+Verify, waits: Bestätige das auf dem Computer
+Below: Der Computer hat Genehmigungen von diesem Telefon noch nicht erlaubt. Deshalb gilt ein Ja von hier nicht.
+Verify, not listed: Bestätige das auf dem Computer
+Below: Der Computer nimmt keine Genehmigungen von diesem Telefon an. Deshalb gilt ein Ja von hier nicht.
+Computer's page: Der Computer nimmt keine Genehmigungen von diesem Telefon an
+Below: Änderungen an Einstellungen und Anfragen mit „Bestätige, dass du es bist“ bestätigst du direkt auf dem Computer. Wenn du erneut fragst, stellt der Computer die Frage noch einmal, sobald dieses Telefon das nächste Mal etwas genehmigt hat.
+Link: Dieses Telefon auf dem Computer
+Button: Erneut fragen
+Refused: Das hat nicht geklappt. Auf dem Computer hat sich nichts geändert.
+End unknown: Ob es geklappt hat, ist nicht bekannt.

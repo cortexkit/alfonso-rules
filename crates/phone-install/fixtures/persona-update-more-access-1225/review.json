@@ -1,0 +1,1270 @@
+{
+  "result": {
+    "change": {
+      "update": {
+        "name": "@cortexkit/persona-swe-head",
+        "version": "1.2.5"
+      }
+    },
+    "complete": true,
+    "expires_at_ms": 1798195146259,
+    "packages": [
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-board-tidy",
+        "parents": [
+          "@cortexkit/persona-base"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Reminds this Fonso about overdue and inactive work, ended waits, completed lanes, and deliveries that need review.",
+        "version": "9.0.4"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-docs-proposals",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a project's own Fonso when Magic Context proposes changes to the project's ARCHITECTURE.md or STRUCTURE.md.",
+        "version": "1.0.2"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-github-ci-watch",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Tells a Fonso about failed GitHub CI jobs in the repositories and branches it chose.",
+        "version": "3.0.1"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-github-commit-ci",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso once when a GitHub workflow finishes for one commit, with the result, and closes its board wait on that run.",
+        "version": "2.0.1"
+      },
+      {
+        "from_version": "3.0.2",
+        "kind": "flow",
+        "name": "@cortexkit/flow-github-repo-events",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "updated",
+        "summary": "Wakes a Fonso when an issue or pull request opens in one GitHub repository, or when a person comments.",
+        "version": "5.2.0"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-memory-keeper-list",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso when its project's daily memory review is ready.",
+        "version": "2.1.0"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-remind-at",
+        "parents": [
+          "@cortexkit/persona-base"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso once at the time it asked for, with its own note.",
+        "version": "6.0.1"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-review-findings",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso when review feedback arrives on pull requests in one GitHub repository.",
+        "version": "2.0.2"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-watch-file",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso once when a file appears, contains a given text, or doesn't contain it.",
+        "version": "5.1.0"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-watch-git",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso once when a branch or tag appears in a Git repository, or when a matching new commit lands.",
+        "version": "5.1.0"
+      },
+      {
+        "kind": "flow",
+        "name": "@cortexkit/flow-watch-github",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "Wakes a Fonso once when a GitHub pull request, issue or release changes in the way it asked for.",
+        "version": "7.0.1"
+      },
+      {
+        "kind": "persona",
+        "name": "@cortexkit/persona-base",
+        "parents": [
+          "@cortexkit/persona-assistant",
+          "@cortexkit/persona-chief",
+          "@cortexkit/persona-cto",
+          "@cortexkit/persona-ops",
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "The shared Fonso persona: identity, replies, working habits, and coordination with the user and other agents.",
+        "version": "1.3.4"
+      },
+      {
+        "from_version": "1.2.4",
+        "kind": "persona",
+        "name": "@cortexkit/persona-swe-head",
+        "parents": [],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "updated",
+        "summary": "The software-engineering Fonso: design, delegation, verification, and review for a shared codebase.",
+        "version": "1.2.5"
+      },
+      {
+        "kind": "skill",
+        "name": "@cortexkit/skill-athena-consults",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "added",
+        "summary": "How to ask Athena well: evidence, reviewing a change, limits, and reading the verdict.",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "skill",
+        "name": "@cortexkit/skill-spec-campaigns",
+        "parents": [
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "How to run a spec campaign: the draft, rulings, refires, and settling the slices.",
+        "version": "1.2.0"
+      },
+      {
+        "kind": "skill",
+        "name": "@cortexkit/skill-work-tool",
+        "parents": [
+          "@cortexkit/persona-base",
+          "@cortexkit/persona-swe-head"
+        ],
+        "publisher": {
+          "fingerprint": "89f4a3473b719bf25fa863de2c0c4c0027cbdf80676566203bc382911f53a795",
+          "first_party": true,
+          "scope": "@cortexkit"
+        },
+        "status": "present",
+        "summary": "The exact rules of the work tool: retries, continuation, reviews, settling and restamps.",
+        "version": "1.2.0"
+      }
+    ],
+    "review_digest": "39557c920e5862388e11a7dce753237fcc4d941afd1d3a5f184a4de6c9570898",
+    "review_id": "review-b67e1ff201a205b5f6cc6b1903f2d8f7",
+    "sections": [
+      {
+        "facts": [
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "How busy this Fonso is: its status, model and chat, and counts of its work, questions and messages. It can't see what they say.",
+                "What's on this Fonso's board"
+              ],
+              "explanation": "Reminds this Fonso about overdue and inactive work, ended waits, completed lanes, and deliveries that need review. A lane gets a reminder after three days without a status change, then at most once a day. This also applies when every item is waiting. The Fonso gets a reminder every two hours after a wait ends. A question the Fonso cannot open counts as an ended wait. An open question for you keeps its own timing, even when another Fonso is waiting on the answer. Planned work without a due date gets a reminder after six hours without a text change, then daily. If another Fonso depends on an undated item, its owner gets a reminder after six hours, then every two hours. Both Fonsos get a reminder about a late or undated dependency at most once a day. A dependency that waits on running work, an automation or an open question needs no date. After three date extensions, a daily reminder asks the owner to finish the item, name what it needs, or remove it. Only this Fonso receives the reminders. The flow does not change any board.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes a Fonso in its audience"
+                }
+              ],
+              "purpose": "Keep this Fonso's forgotten work and dependencies visible without changing its board.",
+              "runs": "Every 5 minutes",
+              "source": {
+                "bytes": 57811,
+                "language": "javascript",
+                "sha256": "43b057f682f58d38258b7dfd7668b68bbdd711a91f816efac9d26d06483f067c",
+                "source_ref": "src-8df611a9d7d9d439aef258a0dbfd2cdb"
+              },
+              "title": "Board reminders",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-board-tidy",
+            "status": "present",
+            "version": "9.0.4"
+          },
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "Context and Memory Manager: Memory lists and documentation proposals addressed to this Fonso",
+                "Context and Memory Manager: Whether a documentation proposal addressed to this Fonso is still pending"
+              ],
+              "explanation": "Each Fonso has its own copy of this flow. Magic Context proposes edits to a project's ARCHITECTURE.md and STRUCTURE.md without writing them. The flow wakes the Fonso only for proposals Magic Context addresses to it for its home project. It skips proposals that are no longer pending and sends a digest so the Fonso can decide what to apply. A newer proposal for the same project replaces an older digest that has not been delivered yet. The flow writes no files.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                }
+              ],
+              "purpose": "Wake a Fonso when Magic Context proposes edits to its home project's ARCHITECTURE.md or STRUCTURE.md.",
+              "runs": "When Magic Context suggests changes to a project's documents",
+              "source": {
+                "bytes": 4404,
+                "language": "javascript",
+                "sha256": "9efbf5d37ec9ae9e36ac1a1e531d3fe3ced939e23cc15c91cb11ff6511b1fb14",
+                "source_ref": "src-6cb9032fb8ca16330f147281f538e212"
+              },
+              "title": "Documentation proposals",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-docs-proposals",
+            "status": "present",
+            "version": "1.0.2"
+          },
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "Service Connections: Read a visible connector event by key and name."
+              ],
+              "explanation": "Tells a Fonso about failed GitHub CI jobs in the repositories and branches it chose. Each failed job is reported at once, gathered into one digest item per run attempt with the Fonso's note and links to the jobs and the run. A failure on the main branch wakes the Fonso; failures on other branches wait for its next wake. When a reported run later turns green, the item says so without waking it. It reads GitHub CI events from Service Connections and keeps a short record of reported jobs so none is reported twice. It writes nothing to GitHub or to any board, and runs until it expires or the Fonso ends it.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Branches: Text up to 256 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Main branch: Text up to 256 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 1024 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repositories: Text up to 200 bytes"
+                }
+              ],
+              "purpose": "Watch GitHub CI failures for one Fonso, updating one digest item per run attempt.",
+              "runs": "When a GitHub test job fails or a GitHub test run finishes",
+              "source": {
+                "bytes": 9518,
+                "language": "javascript",
+                "sha256": "60f7457478b212020518bd291f314b477b913c25ec83cbe8812f755964e5f3ea",
+                "source_ref": "src-dd45048c62de3c14a98e18f4fd05a434"
+              },
+              "title": "GitHub CI failures",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-github-ci-watch",
+            "status": "present",
+            "version": "3.0.1"
+          },
+          {
+            "flow": {
+              "can_change": [
+                "Resolves board waits"
+              ],
+              "can_read": [
+                "Service Connections: Read a visible connector event by key and name."
+              ],
+              "explanation": "This flow waits for one GitHub workflow to finish on one commit, both chosen when the flow is set up. When the workflow finishes, it wakes the Fonso that created it once with the result, closes the board wait that pointed at that run, and then ends itself. If the commit given at setup isn't valid, it closes that wait as failed and tells the Fonso instead. It reads the workflow's completion event and changes nothing outside the board. It exists so that a Fonso can stop watching CI and still learn the result as soon as it is known.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Commit: Text up to 40 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 1024 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repository: Text up to 200 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Workflow: Text up to 200 bytes"
+                }
+              ],
+              "purpose": "Wake a Fonso once when one GitHub workflow finishes for one commit, and resolve a board wait on that run.",
+              "runs": "When a GitHub test run finishes",
+              "source": {
+                "bytes": 5629,
+                "language": "javascript",
+                "sha256": "2718e2300a8667e9befdb0c962d577ca1f8992ed0ab86565ef6d468cda94d098",
+                "source_ref": "src-992f3ebf19dcee20b826994360c6ae20"
+              },
+              "title": "CI result for one commit",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-github-commit-ci",
+            "status": "present",
+            "version": "2.0.1"
+          },
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "Service Connections: Read GitHub issues, comments, search results, PR review threads, a finished Actions job's log tail, or a named file's tail from an Actions artifact using the calling module's grants.",
+                "Service Connections: Read a visible connector event by key and name."
+              ],
+              "explanation": "Wakes a Fonso when an issue or pull request opens in one GitHub repository, or when a person comments. Pushes, bot comments and releases go into its digest without waking it. The repository must belong to one of the Fonso's projects, or to its GitHub bot. When it starts, it checks whether notices for the repository will reach the Fonso, and says so if they won't. The watch reads event details from Service Connections and makes no changes on GitHub.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repository: Text up to 200 bytes"
+                }
+              ],
+              "purpose": "Send one Fonso a standing digest of issues, pull requests and releases in one GitHub repository.",
+              "runs": "When a new version is released on GitHub, a pull request changes in a GitHub repository or an issue changes in a GitHub repository; When a Fonso creates an instance with settings: Repository",
+              "source": {
+                "bytes": 13853,
+                "language": "javascript",
+                "sha256": "0d99bbcd210198fd8c2b152c6e2f87b5d7d8b4b5d3bd2eae1063df82b6e101af",
+                "source_ref": "src-40f6168727f02a23feffbb139a0604ff"
+              },
+              "title": "GitHub activity",
+              "update": {
+                "access": {
+                  "clears_values": false,
+                  "growth": [
+                    {
+                      "item": "plexus.github_read",
+                      "kind": "op_added"
+                    }
+                  ],
+                  "wider": true
+                },
+                "changes": "If no notices come because CortexKit's GitHub app wasn't given the repository, the message now says so and what the person can do. Nothing else changes.",
+                "from_version": 5,
+                "rows": [
+                  {
+                    "after": "github_read on plexus",
+                    "before": null,
+                    "change": "added",
+                    "label": "Can read"
+                  },
+                  {
+                    "after": "New version. The source view shows it.",
+                    "before": null,
+                    "change": "changed",
+                    "label": "Script"
+                  }
+                ]
+              },
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-github-repo-events",
+            "status": "added",
+            "version": "5.2.0"
+          },
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "Context and Memory Manager: Memory lists and documentation proposals addressed to this Fonso"
+              ],
+              "explanation": "Suggested changes, changes the Fonso can undo, and memories that still need a decision. A new copy replaces any undelivered list for the same project and day.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                }
+              ],
+              "purpose": "Wakes a Fonso when its project's daily memory review is ready.",
+              "runs": "When the daily list of memory suggestions is ready",
+              "source": {
+                "bytes": 9512,
+                "language": "javascript",
+                "sha256": "5f619a4f3c0c406e9a0a41ca5644a561517f350e2e1d36b80f06b4ac268d8803",
+                "source_ref": "src-e051e29c59177d10a555820574738dfa"
+              },
+              "title": "Magic Context memory keeper list",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-memory-keeper-list",
+            "status": "present",
+            "version": "2.1.0"
+          },
+          {
+            "flow": {
+              "can_change": [
+                "Resolves board waits"
+              ],
+              "can_read": [],
+              "explanation": "Wakes a Fonso once at the time it asked for, with its own note. If Automations was stopped at that time, it wakes the Fonso once when Automations is back. It also marks that Fonso's board wait on this reminder as met, then ends. It reads nothing and changes nothing else on any board or repository.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "When: A time at most 365 days ahead"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 4096 bytes"
+                }
+              ],
+              "purpose": "Wake a Fonso once at a requested time, including one catch-up after downtime.",
+              "runs": "once, at a time each Fonso sets",
+              "source": {
+                "bytes": 3979,
+                "language": "javascript",
+                "sha256": "7a4aaaffe935f7362aff3d5a74b94a3c69659c0355fed2e67f86a706e606aee5",
+                "source_ref": "src-98a1e22e91d58538724fd16893e3550f"
+              },
+              "title": "Reminder",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-remind-at",
+            "status": "present",
+            "version": "6.0.1"
+          },
+          {
+            "flow": {
+              "can_change": [],
+              "can_read": [
+                "Service Connections: Read GitHub issues, comments, search results, PR review threads, a finished Actions job's log tail, or a named file's tail from an Actions artifact using the calling module's grants.",
+                "Service Connections: Read a visible connector event by key and name."
+              ],
+              "explanation": "Wakes a Fonso when review feedback arrives on pull requests in one GitHub repository. It sends each inline review comment, with the pull request, file, line and comment text, and each review a person submits. A bot's review wakes the Fonso only when it requests changes. Feedback from the repository's own bot is skipped; to tell which bot that is, the watch reads the repository's GitHub app bindings from Service Connections. It reads only Service Connections events and those bindings, and writes nothing to GitHub or to any board.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repository: Text up to 200 bytes"
+                }
+              ],
+              "purpose": "Wake a Fonso for actionable pull request review feedback in one repository.",
+              "runs": "When somebody comments on the code of a pull request on GitHub or somebody reviews a pull request on GitHub",
+              "source": {
+                "bytes": 4930,
+                "language": "javascript",
+                "sha256": "d35787537833ed31dbf6199b0384a0d3055fd89113140221410550858dce3329",
+                "source_ref": "src-1d603cb07abb7bc4881fdc099f4139a2"
+              },
+              "title": "Pull request review feedback",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-review-findings",
+            "status": "present",
+            "version": "2.0.2"
+          },
+          {
+            "flow": {
+              "can_change": [
+                "Resolves board waits"
+              ],
+              "can_read": [
+                "Files under the path it is set up with"
+              ],
+              "explanation": "Wakes a Fonso once when a file appears, contains a given text, or doesn't contain it. It checks one file in one of your projects on this computer at the interval the Fonso chose, using only file status and file reads. When the condition is met, it sends the Fonso its note, marks its board wait on this watch as met, and ends. If the file can no longer be read under its approved path, its folder no longer belongs to a project, or the condition can never be met, it wakes the Fonso to say the watch stopped, and ends. It writes no files and changes nothing else on any board or repository.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Wake when the file: One of: exists, contains, lacks"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Check every: A duration from 5 minutes to 1 day"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 4096 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "File: A file in one of your projects on this computer"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Text: Text up to 1024 bytes"
+                }
+              ],
+              "purpose": "Wake a Fonso once when a file exists, contains text, or lacks text.",
+              "runs": "on an interval each Fonso sets",
+              "source": {
+                "bytes": 5363,
+                "language": "javascript",
+                "sha256": "989e52a97b1f1ddbf42844fc6bba218468d429533a3e76bc983fbb586d4bd605",
+                "source_ref": "src-f85bc65358ffce3d1e3f674b71f97f5f"
+              },
+              "title": "Watch a file",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-watch-file",
+            "status": "present",
+            "version": "5.1.0"
+          },
+          {
+            "flow": {
+              "can_change": [
+                "Resolves board waits"
+              ],
+              "can_read": [
+                "Git repository at the repo it is set up with"
+              ],
+              "explanation": "Wakes a Fonso once when a branch or tag appears in a Git repository, or when a matching new commit lands. It checks one repository in one of your projects on this computer at the interval the Fonso chose, using only Git reads. The first check records the current commit, so older history never counts. When the condition is met, it sends the Fonso its note, marks its board wait on this watch as met, and ends. If the history is rewritten, can't be read, or grows by 500 commits or more between checks, or if the repository no longer belongs to a project, it wakes the Fonso to say the watch stopped, and ends. It changes nothing in the repository and nothing else on any board.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Wake when: One of: ref_exists, commit_matching"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Check every: A duration from 5 minutes to 1 day"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 4096 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Commit subject contains: Text up to 256 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Ref: Text up to 256 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repository: A Git repository in one of your projects on this computer"
+                }
+              ],
+              "purpose": "Wake a Fonso once when a Git ref exists or a new commit subject matches text.",
+              "runs": "on an interval each Fonso sets",
+              "source": {
+                "bytes": 5995,
+                "language": "javascript",
+                "sha256": "809a8e47a103ca0cb51959350af9e0bce98c17fe35aaec44bea8e3a3311727e0",
+                "source_ref": "src-f67a1c0b87bbde84073afc437ad8c3f1"
+              },
+              "title": "Watch a Git repository",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-watch-git",
+            "status": "present",
+            "version": "5.1.0"
+          },
+          {
+            "flow": {
+              "can_change": [
+                "Resolves board waits",
+                "Service Connections: Ensure or end this flow's watch on a GitHub issue, pull request or latest release."
+              ],
+              "can_read": [
+                "Service Connections: Read a visible connector event by key and name."
+              ],
+              "explanation": "Wakes a Fonso once when a GitHub pull request, issue or release changes in the way it asked for. Service Connections watches the item. For public repositories that aren't connected, it checks the item regularly for up to 30 days. When the condition is met, or the watch can't start, only that Fonso is woken, its board wait is resolved, and the watch ends. It writes nothing to GitHub.",
+              "extra": [
+                {
+                  "label": "Notifies",
+                  "value": "Wakes this Fonso"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Kind: One of: pr, issue, release"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Note: Text up to 4096 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Number: A whole number from 1 to 10000000"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Repository: Text up to 200 bytes"
+                },
+                {
+                  "label": "Settings",
+                  "value": "Wake when: One of: merged, closed, any_change"
+                }
+              ],
+              "purpose": "Wake a Fonso once for a matching GitHub pull request, issue, or published release event.",
+              "runs": "When a new version is released on GitHub, a pull request changes in a GitHub repository or an issue changes in a GitHub repository; When a Fonso creates an instance with settings: Kind, Note, Number, Repository, Wake when",
+              "source": {
+                "bytes": 8468,
+                "language": "javascript",
+                "sha256": "5b16d30e4906f9ce84c4e8cd54bc660505afb7989810f851ff68c11333b0ee30",
+                "source_ref": "src-b3ea3e48a964b69f07fd8b231cd0a73b"
+              },
+              "title": "Watch a pull request, issue or release",
+              "warnings": []
+            },
+            "package": "@cortexkit/flow-watch-github",
+            "status": "present",
+            "version": "7.0.1"
+          }
+        ],
+        "label": "Flows (Automations)",
+        "module_id": "basal"
+      },
+      {
+        "label": "Personas, Skills (Agent Coordination)",
+        "module_id": "prefrontal",
+        "packages": [
+          {
+            "package": "@cortexkit/persona-swe-head",
+            "version": "1.2.5"
+          },
+          {
+            "package": "@cortexkit/skill-athena-consults",
+            "version": "1.0.0"
+          }
+        ],
+        "text": "Persona @cortexkit/persona-swe-head 1.2.5: The software-engineering Fonso: design, delegation, verification, and review for a shared codebase.\nSkill @cortexkit/skill-athena-consults 1.0.0: How to ask Athena well: evidence, reviewing a change, limits, and reading the verdict."
+      }
+    ],
+    "sources": [
+      {
+        "bytes": 13853,
+        "language": "javascript",
+        "package": "@cortexkit/flow-github-repo-events",
+        "sha256": "0d99bbcd210198fd8c2b152c6e2f87b5d7d8b4b5d3bd2eae1063df82b6e101af",
+        "source_ref": "src-40f6168727f02a23feffbb139a0604ff",
+        "version": "5.2.0"
+      },
+      {
+        "bytes": 4404,
+        "language": "javascript",
+        "package": "@cortexkit/flow-docs-proposals",
+        "sha256": "9efbf5d37ec9ae9e36ac1a1e531d3fe3ced939e23cc15c91cb11ff6511b1fb14",
+        "source_ref": "src-6cb9032fb8ca16330f147281f538e212",
+        "version": "1.0.2"
+      },
+      {
+        "bytes": 57811,
+        "language": "javascript",
+        "package": "@cortexkit/flow-board-tidy",
+        "sha256": "43b057f682f58d38258b7dfd7668b68bbdd711a91f816efac9d26d06483f067c",
+        "source_ref": "src-8df611a9d7d9d439aef258a0dbfd2cdb",
+        "version": "9.0.4"
+      },
+      {
+        "bytes": 5995,
+        "language": "javascript",
+        "package": "@cortexkit/flow-watch-git",
+        "sha256": "809a8e47a103ca0cb51959350af9e0bce98c17fe35aaec44bea8e3a3311727e0",
+        "source_ref": "src-f67a1c0b87bbde84073afc437ad8c3f1",
+        "version": "5.1.0"
+      },
+      {
+        "bytes": 5363,
+        "language": "javascript",
+        "package": "@cortexkit/flow-watch-file",
+        "sha256": "989e52a97b1f1ddbf42844fc6bba218468d429533a3e76bc983fbb586d4bd605",
+        "source_ref": "src-f85bc65358ffce3d1e3f674b71f97f5f",
+        "version": "5.1.0"
+      },
+      {
+        "bytes": 8468,
+        "language": "javascript",
+        "package": "@cortexkit/flow-watch-github",
+        "sha256": "5b16d30e4906f9ce84c4e8cd54bc660505afb7989810f851ff68c11333b0ee30",
+        "source_ref": "src-b3ea3e48a964b69f07fd8b231cd0a73b",
+        "version": "7.0.1"
+      },
+      {
+        "bytes": 9512,
+        "language": "javascript",
+        "package": "@cortexkit/flow-memory-keeper-list",
+        "sha256": "5f619a4f3c0c406e9a0a41ca5644a561517f350e2e1d36b80f06b4ac268d8803",
+        "source_ref": "src-e051e29c59177d10a555820574738dfa",
+        "version": "2.1.0"
+      },
+      {
+        "bytes": 4930,
+        "language": "javascript",
+        "package": "@cortexkit/flow-review-findings",
+        "sha256": "d35787537833ed31dbf6199b0384a0d3055fd89113140221410550858dce3329",
+        "source_ref": "src-1d603cb07abb7bc4881fdc099f4139a2",
+        "version": "2.0.2"
+      },
+      {
+        "bytes": 9518,
+        "language": "javascript",
+        "package": "@cortexkit/flow-github-ci-watch",
+        "sha256": "60f7457478b212020518bd291f314b477b913c25ec83cbe8812f755964e5f3ea",
+        "source_ref": "src-dd45048c62de3c14a98e18f4fd05a434",
+        "version": "3.0.1"
+      },
+      {
+        "bytes": 3979,
+        "language": "javascript",
+        "package": "@cortexkit/flow-remind-at",
+        "sha256": "7a4aaaffe935f7362aff3d5a74b94a3c69659c0355fed2e67f86a706e606aee5",
+        "source_ref": "src-98a1e22e91d58538724fd16893e3550f",
+        "version": "6.0.1"
+      },
+      {
+        "bytes": 5629,
+        "language": "javascript",
+        "package": "@cortexkit/flow-github-commit-ci",
+        "sha256": "2718e2300a8667e9befdb0c962d577ca1f8992ed0ab86565ef6d468cda94d098",
+        "source_ref": "src-992f3ebf19dcee20b826994360c6ae20",
+        "version": "2.0.1"
+      }
+    ],
+    "state": "review",
+    "subject": {
+      "kind": "persona",
+      "name": "@cortexkit/persona-swe-head",
+      "summary": "The software-engineering Fonso: design, delegation, verification, and review for a shared codebase.",
+      "title": "Software Head",
+      "version": "1.2.5"
+    },
+    "update": {
+      "package": "@cortexkit/persona-swe-head",
+      "rows": [
+        {
+          "from": {
+            "archive_sha256": "529496064866bb6fd7d2e8d98737d36be461e7eb4b9d79c1e36a4e23d7d3a808",
+            "version": "3.0.2"
+          },
+          "package": "@cortexkit/flow-github-repo-events",
+          "to": {
+            "archive_sha256": "c6cca201a727d89258433c167c10716743432702a2266caea47a663ecfda9034",
+            "version": "5.2.0"
+          }
+        },
+        {
+          "from": {
+            "archive_sha256": "7e5320a84afec5271b68026f8dd47584688560107c68bd057e51572d76ab4737",
+            "version": "1.2.4"
+          },
+          "package": "@cortexkit/persona-swe-head",
+          "to": {
+            "archive_sha256": "9b392fa327701b2a5acadf2f51b5ef6a94fedd279ad7f16e08d02d9709991c17",
+            "version": "1.2.5"
+          }
+        }
+      ],
+      "truncated": false,
+      "used_by": [
+        {
+          "detach": "auto",
+          "owner": "basal",
+          "package": "@cortexkit/flow-github-repo-events",
+          "user": {
+            "id": "agent_5a3e000000000005",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000001",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000002",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000003",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000004",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000005",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000006",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000007",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000008",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000009",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000a",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000b",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000c",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000d",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000e",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000000f",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000010",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000011",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000012",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000013",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000014",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000015",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000016",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000017",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000018",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000019",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001a",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001b",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001c",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001d",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001e",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000001f",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000020",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000021",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000022",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000023",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000024",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000025",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000026",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000027",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000028",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e000000000029",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000002a",
+            "kind": "agent"
+          }
+        },
+        {
+          "detach": "auto",
+          "owner": "prefrontal",
+          "package": "@cortexkit/persona-swe-head",
+          "user": {
+            "id": "agent_5a3e00000000002b",
+            "kind": "agent"
+          }
+        }
+      ],
+      "used_by_total": 44
+    }
+  }
+}

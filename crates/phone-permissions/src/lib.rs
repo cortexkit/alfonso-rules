@@ -96,7 +96,7 @@
 //!    [`Permissions::set_fonsos`]. Then [`Permissions::restore`] what is on the disk.
 //! 2. [Ask](Permissions::ask) each computer when the page opens, when the app comes to the front with it, for a new session,
 //!    after a yes on an approval while the page is there, and every 30 seconds while it's shown.
-//! 3. Bring every [`Ask`] back exactly once with [`Permissions::heard`], also when nothing has come. A computer without a
+//! 3. Bring every [`Ask`] back exactly once with [`Permissions::heard_at`], also when nothing has come. A computer without a
 //!    session is waited for like for every tap: 30 seconds. With a refusal goes its reason, if [`Why::of_detail`] finds one in the
 //!    `detail`. The answers themselves are read here.
 //! 4. Write [`Permissions::to_keep`] to the disk when [`Taken::list_changed`] says so.

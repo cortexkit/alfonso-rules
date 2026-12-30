@@ -70,3 +70,5 @@ vault_locked = { -credential-vault } kilitli, bu yüzden { -model-catalog } kata
         [unnamed] O bilgisayarda oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
        *[other] { $computer } bilgisayarında oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
     }
+vault_not_answering = { -model-catalog }, { -credential-vault } bölümünü bekliyor. Kasa yanıt verene kadar hiçbir model sunmuyor.
+    .help = Sorun sürerse bilgisayarı yeniden başlatın.

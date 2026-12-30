@@ -1,0 +1,46 @@
+ask_accept_program
+    yerel “Files” programının değişmiş hâlini (npx -y @acme/mcp-files /home/example/notes --allow-delete) kabul etmek
+ask_accept_program_and_tools
+    yerel “Files” programının değişmiş hâlini (npx -y @acme/mcp-files /home/example/notes --allow-delete) kabul etmek ve 1 aracı onaylamak
+ask_accept_program_for
+    yerel “Files” programının değişmiş hâlini (npx -y @acme/mcp-files /home/example/notes --allow-delete) Ada için kabul etmek
+ask_add_server
+    “Team docs” MCP sunucusunu (https://Docs.Example.test:443/MCP) eklemek. Henüz hiçbir Fonso onu kullanamaz
+ask_add_server_for
+    “Team docs” MCP sunucusunu (https://Docs.Example.test:443/MCP) Ada ve Bo için eklemek
+ask_approve_tools
+    “Demo Service” içindeki “remove” aracını onaylamak
+ask_let_all_read
+    Demo Service eklentisini kullanan tüm Fonsolara onunla size sormadan okuma izni vermek. Değişiklikler yine önce size sorulur
+ask_let_all_use_tool
+    Test Mail (work) eklentisini kullanan tüm Fonsolara “Inspect” aracını size sormadan çalıştırma izni vermek
+ask_let_email
+    agent-a için Test Mail ile cedar@example.com adresine size sormadan e-posta gönderme izni vermek
+ask_let_use_plugin
+    Ada için Notion workspace eklentisini kullanma izni vermek
+ask_let_use_program
+    Ada için yerel “Files” programını (npx -y @acme/mcp-files /home/example/notes) kullanma izni vermek
+ask_let_use_tool
+    agent-a için Test Mail (work) içindeki “Send mail” aracını size sormadan kullanma izni vermek
+ask_lift_deny
+    agent-alf için Test Mail içindeki “Draft” aracını kullanmaya yeniden izin vermek. Bunu yasaklamıştınız
+ask_lift_deny_email
+    agent-alf için cedar@example.test adresine e-posta göndermeye yeniden izin vermek. Bunu yasaklamıştınız
+ask_mark_read
+    Demo Service içindeki “Search” aracını yalnızca okuyan bir araç olarak işaretlemek. Bundan sonra önce size sormaz
+ask_remove_server
+    “Team docs” MCP sunucusunu ve onun için verilen tüm izinleri kaldırmak
+ask_remove_unreadable
+    Hizmet Bağlantıları tarafından okunamayan bir izni kaldırmak
+ask_stop_plugin
+    Ada için Notion workspace eklentisinin kullanımına son vermek
+ask_take_back_email
+    agent-alf için cedar@example.test adresine size sormadan e-posta gönderme iznini geri almak
+ask_take_back_tool
+    agent-alf için Test Mail içindeki “Draft” aracını size sormadan kullanma iznini geri almak
+ask_turn_on_and_mark_read
+    Demo Service içindeki “Search” aracını yeniden açmak ve yalnızca okuyan bir araç olarak işaretlemek
+ask_turn_on_tool
+    Demo Service içindeki “Search” aracını yeniden açmak
+ask_unblock_tool
+    Test Mail içindeki “Send mail” aracının engelini kaldırmak. Ona her zaman izin vermeyi seçmediyseniz önce size sorar

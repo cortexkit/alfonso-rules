@@ -151,3 +151,62 @@ Permitir siempre modificar todo lo que hay en la carpeta elegida
     [or�chard]
         Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
         [ Permitir siempre en or�chard ]
+
+=== recorded: phone-with
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    [Work]
+        Se aplica a todo lo que hay en Work.
+        [ Permitir siempre en Work ]
+  * [orchard]
+        Se aplica a este proyecto (sugerido).
+        [ Permitir siempre en orchard ]
+    [plans]
+        Se aplica a esta carpeta del proyecto.
+        [ Permitir siempre en plans ]
+    [2027]
+        Se aplica a esta carpeta del proyecto.
+        [ Permitir siempre en 2027 ]
+    [may]
+        Se aplica a esta carpeta del proyecto.
+        [ Permitir siempre en may ]
+    [week-two-inventory-archive]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en week-two-inventory-archive ]
+
+=== recorded: rtl-folder
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    Work
+    [⁨מסמכים⁩]
+        Se aplica a todo lo que hay en ⁨מסמכים⁩.
+        [ Permitir siempre en ⁨מסמכים⁩ ]
+  * [notes]
+        Se aplica a todo lo que hay en la carpeta de este archivo (sugerida) y a nada fuera de ella.
+        [ Permitir siempre en notes ]
+
+=== recorded: windows-drive
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    C:\
+    Users
+    zoe
+    [garden]
+        Se aplica a todo lo que hay en garden.
+        [ Permitir siempre en garden ]
+  * [notes]
+        Se aplica a todo lo que hay en la carpeta de este archivo (sugerida) y a nada fuera de ella.
+        [ Permitir siempre en notes ]
+
+=== recorded: windows-share
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    \\server\share
+    [garden]
+        Se aplica a todo lo que hay en garden.
+        [ Permitir siempre en garden ]
+  * [notes]
+        Se aplica a todo lo que hay en la carpeta de este archivo (sugerida) y a nada fuera de ella.
+        [ Permitir siempre en notes ]

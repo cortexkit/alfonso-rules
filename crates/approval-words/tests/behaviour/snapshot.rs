@@ -229,6 +229,10 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
     if let Some(signed) = &shown.signed {
         out.signed(signed, source.signed.as_ref().unwrap());
     }
+    if let Some(key) = &shown.key_note {
+        out.head("About this device", &key.note);
+        out.maybe("Computer's page", &key.open_computer);
+    }
     out.maybe("Try again", &shown.try_again);
     out.maybe("Send again", &shown.send_again);
     out.maybe("Permissions", &shown.open_permissions);

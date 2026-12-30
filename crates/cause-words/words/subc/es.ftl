@@ -199,20 +199,20 @@ ask_change_level = { $from ->
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_control_parts = permitir hasta 30 min: detener, iniciar y sustituir partes de { -cortexkit } y aplicar ajustes. { $who ->
+ask_control_parts = permitir 30 min máx.: parar, iniciar, sustituir partes de { -cortexkit }, aplicar ajustes cambiados. { $who ->
         [alfonso] Lo pide Alfonso
         [unknown] ¡Programa desconocido!
        *[program] { $program ->
             [missing] ¡Programa desconocido!
-           *[other] Lo pide el programa «{ $program }»
+           *[other] Programa: «{ $program }»
         }
     }
-    .alone = ¿Permitir hasta 30 min: detener, iniciar y sustituir partes de { -cortexkit } y aplicar ajustes? { $who ->
+    .alone = ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de { -cortexkit }, aplicar ajustes cambiados? { $who ->
         [alfonso] Lo pide Alfonso.
         [unknown] ¡Programa desconocido!
        *[program] { $program ->
             [missing] ¡Programa desconocido!
-           *[other] Lo pide el programa «{ $program }».
+           *[other] Programa: «{ $program }».
         }
     }
 ask_delete_account = eliminar tu cuenta de { -cortexkit }. Una vez que empiece la eliminación, no se podrá deshacer
@@ -249,19 +249,19 @@ ask_prepare_update = preparar una actualización del servicio de { -cortexkit }.
            *[other] Lo pide el programa «{ $program }».
         }
     }
-ask_protection_off = desproteger los ajustes de { -cortexkit }. Los programas que ejecutes podrán cambiarlos. { $who ->
+ask_protection_off = desactivar la protección de ajustes de { -cortexkit }. Todo programa que ejecutes podrá cambiarlos. { $who ->
         [alfonso] Lo pide Alfonso
-        [unknown] Atención: programa desconocido
+        [unknown] ¡Programa desconocido!
        *[program] { $program ->
-            [missing] Atención: programa desconocido
+            [missing] ¡Programa desconocido!
            *[other] Lo pide el programa «{ $program }»
         }
     }
-    .alone = ¿Desproteger los ajustes de { -cortexkit }? Los programas que ejecutes podrán cambiarlos. { $who ->
+    .alone = ¿Desactivar la protección de ajustes de { -cortexkit }? Todo programa que ejecutes podrá cambiarlos. { $who ->
         [alfonso] Lo pide Alfonso.
-        [unknown] Atención: programa desconocido.
+        [unknown] ¡Programa desconocido!
        *[program] { $program ->
-            [missing] Atención: programa desconocido.
+            [missing] ¡Programa desconocido!
            *[other] Lo pide el programa «{ $program }».
         }
     }

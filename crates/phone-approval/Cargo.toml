@@ -9,6 +9,7 @@ publish.workspace = true
 
 [dependencies]
 approval-marks.workspace = true
+approval-standing.workspace = true
 card-words.workspace = true
 phone-signed.workspace = true
 serde.workspace = true

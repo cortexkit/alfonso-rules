@@ -771,6 +771,19 @@ Mara stays on Claude Code.
 Mara stays on Claude Code.
     The change from Claude Code to OpenCode was given up. OpenCode can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
 
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. This computer doesn’t have enough free disk space. Free some, then try again.
+
+--- on a phone, from Studio
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. Studio doesn’t have enough free disk space. Free some, then try again.
+
+--- on a phone, from a computer without a name
+Mara stays on Claude Code.
+    The change from Claude Code to OpenCode was given up. One of your computers doesn’t have enough free disk space. Free some, then try again.
+
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara stays on Claude Code.

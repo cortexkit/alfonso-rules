@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: L’identité de cet ordinateur n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
-        help: Remettez en place les données précédentes du coffre.
+        help: Remettez en place les données précédentes du coffre. Si vous ne les avez pas, cet ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors associer à nouveau vos appareils.
+        command: ck callosum start-anew
     on studio: L’identité de studio n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
-        help: Remettez en place les données précédentes du coffre.
+        help: Remettez en place les données précédentes du coffre. Si vous ne les avez pas, studio peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+        command: ck callosum start-anew
     on one without a name: L’identité de l’ordinateur n’est plus dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
-        help: Remettez en place les données précédentes du coffre.
+        help: Remettez en place les données précédentes du coffre. Si vous ne les avez pas, l’ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+        command: ck callosum start-anew
 
 identity_of_another_computer
     all: Le coffre de cet ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
-        help: Remettez en place les données du coffre qui appartiennent à cet ordinateur.
+        help: Remettez en place les données du coffre qui appartiennent à cet ordinateur. Si vous ne les avez pas, cet ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors associer à nouveau vos appareils.
+        command: ck callosum start-anew
     on studio: Le coffre de studio contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
-        help: Remettez en place les données du coffre qui appartiennent à studio.
+        help: Remettez en place les données du coffre qui appartiennent à studio. Si vous ne les avez pas, studio peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+        command: ck callosum start-anew
     on one without a name: Le coffre de l’ordinateur contient l’identité d’un autre ordinateur, donc aucun appareil ne peut se connecter.
-        help: Remettez en place les données du coffre qui appartiennent à l’ordinateur.
+        help: Remettez en place les données du coffre qui appartiennent à l’ordinateur. Si vous ne les avez pas, l’ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
+        command: ck callosum start-anew
 
 identity_waiting
     all: « Appareils connectés » attend « Coffre d’identifiants ». Tant que le coffre ne répond pas, aucun appareil ne peut se connecter.

@@ -41,7 +41,7 @@ impl Permissions {
             nothing: self.holders.is_empty()
                 && !self.lanes.is_empty()
                 && self.lanes.iter().all(is_complete),
-            checked_at: self.checked_at(),
+            checked_at: self.checked_at_steady(),
             notes: self.notes(),
             said: self.said.clone(),
             went_back: self
@@ -72,7 +72,7 @@ impl Permissions {
             confirm_all: self.confirm_all(groups),
             holder: holder.map_or_else(|| self.without_any(key), |holder| holder.row.clone()),
             rows: self.rows(key, groups.iter(), now),
-            checked_at: self.checked_at(),
+            checked_at: self.answering().filter_map(|lane| lane.checked_at).min(),
             notes: self.notes(),
             said: self.said.clone(),
             changes_at: ends.filter(|at| *at > now).min(),
@@ -179,10 +179,15 @@ impl Permissions {
         self.fonsos.iter().find(|fonso| fonso.id == *id)
     }
 
-    /// The oldest moment of those that answer. The others have a note with their own.
-    fn checked_at(&self) -> Option<Millis> {
-        let answering = self.lanes.iter().filter(|lane| lane.trouble.is_none());
-        answering.filter_map(|lane| lane.checked_at).min()
+    fn answering(&self) -> impl Iterator<Item = &Lane> {
+        self.lanes.iter().filter(|lane| lane.trouble.is_none())
+    }
+
+    /// The oldest reading of the computers that answer in this run. Restored lists have a note instead.
+    fn checked_at_steady(&self) -> Option<Millis> {
+        self.answering()
+            .filter_map(|lane| lane.checked_at_steady)
+            .min()
     }
 
     fn notes(&self) -> Arc<[Note]> {

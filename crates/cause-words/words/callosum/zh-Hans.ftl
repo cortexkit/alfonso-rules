@@ -73,7 +73,7 @@ code_too_new = 这个配对码来自较新版本的 CortexKit。
     .help = 请更新 Alfonso。
 code_unknown = 这不是配对码。
     .help = 请扫描电脑上显示的配对码。
-codes_differ = 两台设备上显示的验证码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
+codes_differ = 两台设备上显示的代码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
     .help = 请在你信任的网络中重试。
 computer_away = { $target ->
         [unnamed] { $since ->
@@ -186,16 +186,20 @@ identity_missing = { $computer ->
         [unnamed] 那台电脑的身份已不在保险库中，因此没有设备能连接到该电脑。
        *[other] { $computer } 的身份已不在保险库中，因此没有设备能连接到该电脑。
     }
-    .help = 请恢复保险库之前的数据。
+    .help = { $computer ->
+        [here] 请恢复保险库之前的数据。如果你没有这些数据，这台电脑可以作为一台新电脑从头开始，但你必须重新配对你的设备。
+        [unnamed] 请恢复保险库之前的数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+       *[other] 请恢复保险库之前的数据。如果你没有这些数据，{ $computer } 可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+    }
 identity_of_another_computer = { $computer ->
-        [here] 这台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
-        [unnamed] 那台电脑上的保险库存有另一台电脑的身份，因此没有设备能够连接。
-       *[other] { $computer } 上的保险库存有另一台电脑的身份，因此没有设备能够连接。
+        [here] 这台电脑的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
+        [unnamed] 那台电脑的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
+       *[other] { $computer } 的保险库里存的是另一台电脑的身份，因此没有设备能够连接。
     }
     .help = { $computer ->
-        [here] 请恢复这台电脑自己的保险库数据。
-        [unnamed] 请恢复那台电脑自己的保险库数据。
-       *[other] 请恢复 { $computer } 自己的保险库数据。
+        [here] 请恢复这台电脑自己的保险库数据。如果你没有这些数据，这台电脑可以作为一台新电脑从头开始，但你必须重新配对你的设备。
+        [unnamed] 请恢复那台电脑自己的保险库数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
+       *[other] 请恢复 { $computer } 自己的保险库数据。如果你没有这些数据，{ $computer } 可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
     }
 identity_waiting = “{ -connected-devices }”正在等待“{ -credential-vault }”。在它回应之前，没有设备能够连接。
 internal_fault = “{ -connected-devices }”出了错。
@@ -576,52 +580,52 @@ allow_device_actions = { $availability ->
 allow_device_sign_ins_and_keys = { $identity ->
         [named] { $device ->
                 [missing] { $computer ->
-                        [here] 要允许密钥为 { $key } 的设备在这台电脑上使用登录和密钥吗？
-                        [unnamed] 要允许密钥为 { $key } 的设备在你的一台电脑上使用登录和密钥吗？
-                       *[other] 要允许密钥为 { $key } 的设备在 { $computer } 上使用登录和密钥吗？
+                        [here] 要允许密钥为 { $key } 的设备在这台电脑上使用登录凭据和密钥吗？
+                        [unnamed] 要允许密钥为 { $key } 的设备在你的一台电脑上使用登录凭据和密钥吗？
+                       *[other] 要允许密钥为 { $key } 的设备在 { $computer } 上使用登录凭据和密钥吗？
                     }
                *[other] { $computer ->
-                        [here] 要允许“{ $device }”（密钥 { $key }）在这台电脑上使用登录和密钥吗？
-                        [unnamed] 要允许“{ $device }”（密钥 { $key }）在你的一台电脑上使用登录和密钥吗？
-                       *[other] 要允许“{ $device }”（密钥 { $key }）在 { $computer } 上使用登录和密钥吗？
+                        [here] 要允许“{ $device }”（密钥 { $key }）在这台电脑上使用登录凭据和密钥吗？
+                        [unnamed] 要允许“{ $device }”（密钥 { $key }）在你的一台电脑上使用登录凭据和密钥吗？
+                       *[other] 要允许“{ $device }”（密钥 { $key }）在 { $computer } 上使用登录凭据和密钥吗？
                     }
             }
        *[key_only] { $computer ->
-                [here] 要允许密钥为 { $key } 的设备在这台电脑上使用登录和密钥吗？
-                [unnamed] 要允许密钥为 { $key } 的设备在你的一台电脑上使用登录和密钥吗？
-               *[other] 要允许密钥为 { $key } 的设备在 { $computer } 上使用登录和密钥吗？
+                [here] 要允许密钥为 { $key } 的设备在这台电脑上使用登录凭据和密钥吗？
+                [unnamed] 要允许密钥为 { $key } 的设备在你的一台电脑上使用登录凭据和密钥吗？
+               *[other] 要允许密钥为 { $key } 的设备在 { $computer } 上使用登录凭据和密钥吗？
             }
     }
 allow_named_computer_to_add_devices = { $kinds ->
         [all] { $computer ->
                 [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
                *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机、桌面应用和电脑吗？之后，手机和桌面应用可以在 { $computer } 上进行确认。电脑的共享方式与你手动配对的电脑相同。
             }
         [phones_and_desktops] { $computer ->
-                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机和桌面应用吗？之后，它们可以在这里进行确认。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
-               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机和桌面应用吗？之后，它们可以在 { $computer } 上进行确认。
+                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。
+               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 { $computer } 上进行确认。
             }
         [phones_and_computers] { $computer ->
                 [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机和电脑吗？之后，手机可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机和电脑吗？之后，手机可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机和电脑吗？之后，手机可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
                *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机和电脑吗？之后，手机可以在 { $computer } 上进行确认。电脑的共享方式与你手动配对的电脑相同。
             }
         [desktops_and_computers] { $computer ->
                 [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在这里进行确认。电脑的共享方式与你手动配对的电脑相同。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在发出请求的电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的桌面应用和电脑吗？之后，桌面应用可以在那台电脑上进行确认。电脑的共享方式与你手动配对的电脑相同。
                *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的桌面应用和电脑吗？之后，桌面应用可以在 { $computer } 上进行确认。电脑的共享方式与你手动配对的电脑相同。
             }
         [phones] { $computer ->
-                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机吗？之后，它们可以在这里进行确认。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机吗？之后，它们可以在发出请求的电脑上进行确认。
-               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机吗？之后，它们可以在 { $computer } 上进行确认。
+                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的手机吗？之后，这些手机可以在这里进行确认。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的手机吗？之后，这些手机可以在那台电脑上进行确认。
+               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的手机吗？之后，这些手机可以在 { $computer } 上进行确认。
             }
         [desktops] { $computer ->
-                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的桌面应用吗？之后，它们可以在这里进行确认。
-                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
-               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的桌面应用吗？之后，它们可以在 { $computer } 上进行确认。
+                [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。
+                [unnamed] 要允许“{ $target }”（密钥 { $key }）向你的一台电脑添加新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。
+               *[other] 要允许“{ $target }”（密钥 { $key }）向 { $computer } 添加新的桌面应用吗？之后，这些桌面应用可以在 { $computer } 上进行确认。
             }
        *[computers] { $computer ->
                 [here] 要允许“{ $target }”（密钥 { $key }）向这台电脑添加新的电脑吗？这些电脑的共享方式与你手动配对的电脑相同。
@@ -630,9 +634,9 @@ allow_named_computer_to_add_devices = { $kinds ->
             }
     }
 allow_sharing_switch = { $computer ->
-        [here] 要允许“{ $target }”（密钥 { $key }）在这台电脑上使用以下内容吗：{ $switch }（{ $count } 项操作）？
-        [unnamed] 要允许“{ $target }”（密钥 { $key }）在你的一台电脑上使用以下内容吗：{ $switch }（{ $count } 项操作）？
-       *[other] 要允许“{ $target }”（密钥 { $key }）在 { $computer } 上使用以下内容吗：{ $switch }（{ $count } 项操作）？
+        [here] 要允许“{ $target }”（密钥 { $key }）在这台电脑上执行“{ $switch }”中的操作（{ $count } 项）吗？
+        [unnamed] 要允许“{ $target }”（密钥 { $key }）在你的一台电脑上执行“{ $switch }”中的操作（{ $count } 项）吗？
+       *[other] 要允许“{ $target }”（密钥 { $key }）在 { $computer } 上执行“{ $switch }”中的操作（{ $count } 项）吗？
     }
 allow_unnamed_computer_to_add_devices = { $devices ->
         [none] { $computers ->
@@ -649,38 +653,38 @@ allow_unnamed_computer_to_add_devices = { $devices ->
             }
         [phones] { $computers ->
                 [yes] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机吗？之后，它们可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，这些手机可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机吗？之后，这些手机可以在那台电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机吗？之后，这些手机可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
                     }
                *[no] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，它们可以在这里进行确认。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机吗？之后，它们可以在发出请求的电脑上进行确认。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机吗？之后，它们可以在 { $computer } 上进行确认。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机吗？之后，这些手机可以在这里进行确认。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机吗？之后，这些手机可以在那台电脑上进行确认。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机吗？之后，这些手机可以在 { $computer } 上进行确认。
                     }
             }
         [desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的桌面应用吗？之后，它们可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的桌面应用吗？之后，这些桌面应用可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
                     }
                *[no] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，它们可以在这里进行确认。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的桌面应用吗？之后，它们可以在 { $computer } 上进行确认。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的桌面应用吗？之后，这些桌面应用可以在这里进行确认。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的桌面应用吗？之后，这些桌面应用可以在那台电脑上进行确认。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的桌面应用吗？之后，这些桌面应用可以在 { $computer } 上进行确认。
                     }
             }
        *[phones_and_desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机和桌面应用吗？之后，它们可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 { $computer } 上进行确认。还要允许密钥为 { $key } 的电脑添加其他电脑吗？所添加电脑的共享方式与你手动配对的电脑相同。一次同意即允许这两项。
                     }
                *[no] { $computer ->
-                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，它们可以在这里进行确认。
-                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，它们可以在发出请求的电脑上进行确认。
-                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机和桌面应用吗？之后，它们可以在 { $computer } 上进行确认。
+                        [here] 要允许密钥为 { $key } 的电脑为这台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在这里进行确认。
+                        [unnamed] 要允许密钥为 { $key } 的电脑为你的一台电脑确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在那台电脑上进行确认。
+                       *[other] 要允许密钥为 { $key } 的电脑为 { $computer } 确认新的手机和桌面应用吗？之后，这些手机和桌面应用可以在 { $computer } 上进行确认。
                     }
             }
     }
@@ -732,9 +736,9 @@ confirm_pairing_with_other_computer = 要把“{ $device }”（{ $platform ->
         [windows] Windows
         [linux] Linux
        *[unknown] 未知系统
-    }，密钥 { $key }）与“{ $target }”配对吗？请仅在“{ $device }”上显示验证码 { $digits } 时确认。{ $class ->
-        [phone] 该设备会在“{ $target }”上获得手机的标准访问权限。要使用登录和密钥，还需要在“{ $target }”上确认。
-       *[app] 该设备会在“{ $target }”上获得桌面应用的标准访问权限。要使用登录和密钥，可能还需要在“{ $target }”上确认。
+    }，密钥 { $key }）与“{ $target }”配对吗？请仅在“{ $device }”上显示代码 { $digits } 时确认。{ $class ->
+        [phone] 该设备会在“{ $target }”上获得手机的标准访问权限。要使用登录凭据和密钥，还需要在“{ $target }”上确认。
+       *[app] 该设备会在“{ $target }”上获得桌面应用的标准访问权限。要使用登录凭据和密钥，可能还需要在“{ $target }”上确认。
     }
 give_device_more_operations = 要让“{ $device }”再多使用 { $count } 项操作吗？
 give_future_devices_more_operations = { $class ->
@@ -783,52 +787,52 @@ keep_account_device = { $request ->
 keep_replaced_computer = { $identity ->
         [named] { $target ->
                 [missing] { $computer ->
-                        [here] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-                        [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-                       *[other] 要把 { $computer } 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+                        [here] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+                        [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+                       *[other] 要把 { $computer } 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
                     }
                *[other] { $computer ->
-                        [here] 要把这台电脑作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录会留在那里。
-                        [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录会留在那里。
-                       *[other] 要把 { $computer } 作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录会留在那里。
+                        [here] 要把这台电脑作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录凭据会留在那里。
+                        [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录凭据会留在那里。
+                       *[other] 要把 { $computer } 作为一台新电脑保留下来吗？{ $target } 接管的 Fonso 和登录凭据会留在那里。
                     }
             }
        *[unnamed] { $computer ->
-                [here] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-                [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
-               *[other] 要把 { $computer } 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录会留在那里。
+                [here] 要把这台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+                [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
+               *[other] 要把 { $computer } 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
             }
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->
-                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。
-                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。
-               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录和密钥，并进行确认。
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
             }
         [add_devices_and_computers] { $computer ->
-                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录和密钥，并进行确认。
-                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在发出请求的电脑上使用登录和密钥，并进行确认。
-               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录和密钥，并进行确认。
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
             }
         [add_computers] { $computer ->
                 [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
-                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以在发出请求的电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
                *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以在 { $computer } 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
             }
         [alfonso_and_add_computers] { $answers ->
                 [missing] { $computer ->
                         [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
-                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                        *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在 { $computer } 上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                     }
                 [yes] { $computer ->
                         [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
-                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                        *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在 { $computer } 上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                     }
                *[no] { $computer ->
                         [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
-                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在发出请求的电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                        *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在 { $computer } 上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
                     }
             }
@@ -856,25 +860,25 @@ pair_computer = { $access ->
             }
     }{ $introduces ->
         [some] { $others ->
-                [missing] 这样，“{ $target }”也会与你的其他电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
-                [1] 这样，“{ $target }”也会与你的另一台电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
-               *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。请仅在两台电脑都显示验证码 { $digits } 时确认。
+                [missing] 这样，“{ $target }”也会与你的其他电脑配对。请仅在两台电脑都显示代码 { $digits } 时确认。
+                [1] 这样，“{ $target }”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 { $digits } 时确认。
+               *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。请仅在两台电脑都显示代码 { $digits } 时确认。
             }
-       *[none] 请仅在两台电脑都显示验证码 { $digits } 时确认。
+       *[none] 请仅在两台电脑都显示代码 { $digits } 时确认。
     }
 pair_device_with_computers = { $class ->
         [phone] { $targets ->
                 [none] 要授予手机“{ $device }”（密钥 { $key }）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
                *[listed] { $computers ->
-                        [missing] 要授予手机“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-                       *[other] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑的标准访问权限吗：{ $computers }？要使用登录和密钥，仍需在每台电脑上确认。
+                        [missing] 要授予手机“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+                       *[other] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
                     }
             }
        *[app] { $targets ->
                 [none] 要授予桌面应用“{ $device }”（密钥 { $key }）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。
                *[listed] { $computers ->
-                        [missing] 要授予桌面应用“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
-                       *[other] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑的标准访问权限吗：{ $computers }？要使用登录和密钥，可能仍需在每台电脑上确认。
+                        [missing] 要授予桌面应用“{ $device }”（密钥 { $key }）对你的电脑的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
+                       *[other] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
                     }
             }
     }
@@ -882,8 +886,8 @@ pair_device_with_computers = { $class ->
 # $class: phone or desktop app. $key: its short fingerprint. $computers: every name in straight quotes; if two computers have the same name,
 # each has its short key in brackets after it.
 pair_device_with_listed_computers = { $class ->
-        [phone] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+        [phone] 要授予手机“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对以下电脑（{ $computers }）的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
     }
 
 pair_introduced_computer = { $here ->
@@ -938,73 +942,73 @@ pair_qr_device = { $proof ->
         [group] { $group ->
                 [missing] { $approves ->
                         [yes] { $computer ->
-                                [here] 该设备会获得一个组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-                                [unnamed] 该设备会获得一个组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-                               *[other] 该设备会获得一个组的访问权限。之后，该设备可以在 { $computer } 上使用登录和密钥，并进行确认。
+                                [here] 该设备会获得一个组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+                                [unnamed] 该设备会获得一个组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+                               *[other] 该设备会获得一个组的访问权限。之后，该设备可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
                             }
                        *[no] 该设备会获得一个组的访问权限。
                     }
                *[other] { $approves ->
                         [yes] { $computer ->
-                                [here] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-                                [unnamed] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-                               *[other] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在 { $computer } 上使用登录和密钥，并进行确认。
+                                [here] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+                                [unnamed] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+                               *[other] 该设备会获得“{ $group }”组的访问权限。之后，该设备可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
                             }
                        *[no] 该设备会获得“{ $group }”组的访问权限。
                     }
             }
         [none] { $approves ->
                 [yes] { $computer ->
-                        [here] 不会与该设备共享任何操作。之后，该设备可以在这里使用登录和密钥，并进行确认。
-                        [unnamed] 不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-                       *[other] 不会与该设备共享任何操作。之后，该设备可以在 { $computer } 上使用登录和密钥，并进行确认。
+                        [here] 不会与该设备共享任何操作。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+                        [unnamed] 不会与该设备共享任何操作。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+                       *[other] 不会与该设备共享任何操作。之后，该设备可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
                     }
                *[no] 不会与该设备共享任何操作。
             }
        *[declared] { $approves ->
                 [yes] { $computer ->
-                        [here] 该设备会获得标准访问权限。之后，该设备可以在这里使用登录和密钥，并进行确认。
-                        [unnamed] 该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录和密钥，并进行确认。
-                       *[other] 该设备会获得标准访问权限。之后，该设备可以在 { $computer } 上使用登录和密钥，并进行确认。
+                        [here] 该设备会获得标准访问权限。之后，该设备可以在这里使用登录凭据和密钥，并进行确认。
+                        [unnamed] 该设备会获得标准访问权限。之后，该设备可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+                       *[other] 该设备会获得标准访问权限。之后，该设备可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
                     }
                *[no] 该设备会获得标准访问权限。
             }
     }
 record_phone_release_build = { $verification ->
         [waiting] { $computer ->
-                [here] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录和密钥，并进行确认。
-                [unnamed] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在你的一台电脑上使用登录和密钥，并进行确认。
-               *[other] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在 { $computer } 上使用登录和密钥，并进行确认。
+                [here] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在这里使用登录凭据和密钥，并进行确认。
+                [unnamed] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+               *[other] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 的正式发布版本吗？只有在 Google 的已撤销密钥列表加载完成后，该手机才可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
             }
        *[verified] { $computer ->
-                [here] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在这里使用登录和密钥，并进行确认。
-                [unnamed] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在你的一台电脑上使用登录和密钥，并进行确认。
-               *[other] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在 { $computer } 上使用登录和密钥，并进行确认。
+                [here] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在这里使用登录凭据和密钥，并进行确认。
+                [unnamed] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在你的一台电脑上使用登录凭据和密钥，并进行确认。
+               *[other] 要认定“{ $phone }”（密钥 { $key }）运行的是 Alfonso 已验证的正式发布版本吗？之后，该手机可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
             }
     }
 remove_account_device = 要从你的账户中移除“{ $device }”（{ $platform }）吗？
 restore_device_access = { $shows_count ->
         [yes] { $count ->
                 [missing] { $computer ->
-                        [here] 要为“{ $device }”重新开启在这里关闭的所有内容吗？
-                        [unnamed] 要为“{ $device }”重新开启在你的一台电脑上关闭的所有内容吗？
-                       *[other] 要为“{ $device }”重新开启在 { $computer } 上关闭的所有内容吗？
+                        [here] 要为“{ $device }”恢复在这里被关闭的所有权限吗？
+                        [unnamed] 要为“{ $device }”恢复在你的一台电脑上被关闭的所有权限吗？
+                       *[other] 要为“{ $device }”恢复在 { $computer } 上被关闭的所有权限吗？
                     }
                *[other] { $computer ->
-                        [here] 要为“{ $device }”重新开启在这里关闭的所有内容吗（{ $count } 项操作）？
-                        [unnamed] 要为“{ $device }”重新开启在你的一台电脑上关闭的所有内容吗（{ $count } 项操作）？
-                       *[other] 要为“{ $device }”重新开启在 { $computer } 上关闭的所有内容吗（{ $count } 项操作）？
+                        [here] 要为“{ $device }”恢复在这里被关闭的所有权限（{ $count } 项操作）吗？
+                        [unnamed] 要为“{ $device }”恢复在你的一台电脑上被关闭的所有权限（{ $count } 项操作）吗？
+                       *[other] 要为“{ $device }”恢复在 { $computer } 上被关闭的所有权限（{ $count } 项操作）吗？
                     }
             }
        *[no] { $computer ->
-                [here] 要为“{ $device }”重新开启在这里关闭的所有内容吗？
-                [unnamed] 要为“{ $device }”重新开启在你的一台电脑上关闭的所有内容吗？
-               *[other] 要为“{ $device }”重新开启在 { $computer } 上关闭的所有内容吗？
+                [here] 要为“{ $device }”恢复在这里被关闭的所有权限吗？
+                [unnamed] 要为“{ $device }”恢复在你的一台电脑上被关闭的所有权限吗？
+               *[other] 要为“{ $device }”恢复在 { $computer } 上被关闭的所有权限吗？
             }
     }
 review_pair_device_with_computers = { $class ->
-        [phone] 要授予手机“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录和密钥，仍需在每台电脑上确认。
-       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录和密钥，可能仍需在每台电脑上确认。
+        [phone] 要授予手机“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录凭据和密钥，仍需在每台电脑上确认。
+       *[app] 要授予桌面应用“{ $device }”（密钥 { $key }）对 { $count } 台电脑的标准访问权限吗？要使用登录凭据和密钥，可能仍需在每台电脑上确认。
     }
 set_device_class = { $class ->
         [phone] 要把“{ $device }”设为手机吗？

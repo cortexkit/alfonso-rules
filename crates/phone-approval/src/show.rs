@@ -1,5 +1,6 @@
 //! Makes the page out of what the machine knows.
 
+use approval_standing::{Note as KeyNote, Standing};
 use phone_signed::{Pairing, PermissionLine, TransferEnd};
 use service_answers::ApprovalState;
 
@@ -36,21 +37,7 @@ impl OpenCard {
             .map(|held| &held.card)
             .filter(|_| !self.transfer_replaced_while_locked());
         let terms = card.map(|card| &card.terms);
-        let waits = matches!(
-            self.stage,
-            Stage::Open
-                | Stage::Checking { .. }
-                | Stage::Signing(_)
-                | Stage::GivingWay {
-                    had_buttons: true,
-                    ..
-                }
-                | Stage::Sending {
-                    is_overdue: false,
-                    ..
-                }
-        );
-        let open = card.filter(|card| waits && card.is_pending());
+        let open = card.filter(|card| self.has_buttons() && card.is_pending());
         let options = open.map_or_else(Vec::new, |_| self.offers());
         let state = self.state();
         let folder_choice = if open.is_some() {
@@ -109,6 +96,7 @@ impl OpenCard {
                 .and_then(|card| self.only_decline(card))
                 .filter(|why| !is_signed || *why == crate::OnlyDecline::Input),
             signed: card.and_then(|_| self.signed_page(open.is_some())),
+            key_note: self.key_note(),
             line: if self.transfer.lock.is_some() {
                 None
             } else if self.is_refused {
@@ -117,6 +105,46 @@ impl OpenCard {
                 self.line.clone()
             },
         }
+    }
+
+    /// Whether the answers stand on the page now, also when none of them can be tapped.
+    fn has_buttons(&self) -> bool {
+        matches!(
+            self.stage,
+            Stage::Open
+                | Stage::Checking { .. }
+                | Stage::Signing(_)
+                | Stage::GivingWay {
+                    had_buttons: true,
+                    ..
+                }
+                | Stage::Sending {
+                    is_overdue: false,
+                    ..
+                }
+        )
+    }
+
+    /// What stands above the answers about this phone's key.
+    pub fn key_note(&self) -> Option<KeyNote> {
+        let is_it = self.settings_wait() && self.has_buttons();
+        match self.standing.note().filter(|_| is_it)? {
+            // "Answer here" would be wrong where nothing can be answered.
+            KeyNote::Waits if self.offers().is_empty() && !self.offers_a_yes() => None,
+            note => Some(note),
+        }
+    }
+
+    /// Whether the card is one that this phone's key can't answer on its computer, whatever the person taps.
+    pub fn key_is_not_listed(&self) -> bool {
+        self.standing == Standing::NotListed && self.settings_wait()
+    }
+
+    /// Whether the card is a change of settings that waits. Only such a page says anything about this phone's key.
+    pub fn settings_wait(&self) -> bool {
+        (self.held.as_ref()).is_some_and(|held| {
+            held.card.terms.what.kind == Kind::Settings && held.card.is_pending()
+        })
     }
 
     pub fn state(&self) -> State {
@@ -195,6 +223,9 @@ impl OpenCard {
         if held.card.transfer().is_some() {
             // The signed part of the page tells why neither button is shown.
             return None;
+        }
+        if self.key_is_not_listed() {
+            return Some(Without::KeyNotListed);
         }
         if !self.offers().is_empty() || self.offers_a_yes() {
             return None;

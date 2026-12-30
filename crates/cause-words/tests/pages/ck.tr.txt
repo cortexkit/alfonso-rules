@@ -408,8 +408,8 @@ drain_press_r
     all: Beklemeden yeniden başlatmak için R tuşuna basın.
 
 drain_restarting_now
-    all: Kimlik Bilgileri Kasası şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
-    module without a name: newer-than-this şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
+    all: Kimlik Bilgileri Kasası şimdi yeniden başlatılıyor. Yalnızca o anda yazılan kısım yeniden yazılır.
+    module without a name: newer-than-this şimdi yeniden başlatılıyor. Yalnızca o anda yazılan kısım yeniden yazılır.
 
 drain_time
     second 1: 1 saniye
@@ -437,18 +437,18 @@ drain_wait_legacy
     all, several: model.json yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 8 dakika sürebilir.
 
 drain_wait_named
-    all, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
-    all, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
-    all, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
-    module without a name, one minute: newer-than-this yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
-    module without a name, a worker: newer-than-this yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
-    module without a name, several: newer-than-this yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
-    phase tool, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski araç çağrısı 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
-    phase tool, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski araç çağrısı 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
-    phase tool, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski araç çağrısı 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
-    phase other, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. Bu iş 1 dakika önce başladı ve en fazla 1 dakika daha sürebilir.
-    phase other, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. Bu iş 30 saniye önce başladı ve en fazla 30 saniye daha sürebilir.
-    phase other, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. Bu iş 8 dakika önce başladı ve en fazla 8 dakika daha sürebilir.
+    all, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    all, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    all, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    module without a name, one minute: newer-than-this yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    module without a name, a worker: newer-than-this yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    module without a name, several: newer-than-this yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    phase tool, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yanıt. En eski araç çağrısı 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    phase tool, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yardımcı ajan. En eski araç çağrısı 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    phase tool, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: 2 yanıt, bir özet, 3 tane daha. En eski araç çağrısı 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    phase other, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yanıt. Çalışma 1 dakika önce başladı ve en fazla 1 dakika daha sürebilir.
+    phase other, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: bir yardımcı ajan. Çalışma 30 saniye önce başladı ve en fazla 30 saniye daha sürebilir.
+    phase other, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: 2 yanıt, bir özet, 3 tane daha. Çalışma 8 dakika önce başladı ve en fazla 8 dakika daha sürebilir.
 
 drain_work_count
     chat 1: bir yanıt

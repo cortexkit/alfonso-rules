@@ -695,3 +695,56 @@ fonso_not_made_here = { $computer ->
     .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
 mail_limits_unknown = { -service-connections } yeni başladı ve bu Fonso’nun hangi e-postaları kullanabileceğini henüz bilmiyor.
     .help = Biraz sonra yeniden deneyin.
+
+ask_let_use_plugin = { $fonso } için { $plugin } eklentisini kullanma izni vermek
+    .alone = { $fonso }, { $plugin } eklentisini kullanabilsin mi?
+ask_stop_plugin = { $fonso } için { $plugin } eklentisinin kullanımına son vermek
+    .alone = { $fonso } için { $plugin } eklentisinin kullanımına son verilsin mi?
+ask_let_use_tool = { $fonso } için { $plugin } içindeki “{ $tool }” aracını size sormadan kullanma izni vermek
+    .alone = { $fonso }, { $plugin } içindeki “{ $tool }” aracını size sormadan kullanabilsin mi?
+ask_let_email = { $fonso } için { $plugin } ile { $address } adresine size sormadan e-posta gönderme izni vermek
+    .alone = { $fonso }, { $plugin } ile { $address } adresine size sormadan e-posta gönderebilsin mi?
+ask_let_all_use_tool = { $plugin } eklentisini kullanan tüm Fonsolara “{ $tool }” aracını size sormadan çalıştırma izni vermek
+    .alone = { $plugin } eklentisini kullanan tüm Fonsolar “{ $tool }” aracını size sormadan çalıştırabilsin mi?
+ask_let_all_read = { $plugin } eklentisini kullanan tüm Fonsolara onunla size sormadan okuma izni vermek. Değişiklikler yine önce size sorulur
+    .alone = { $plugin } eklentisini kullanan tüm Fonsolar onunla size sormadan okuma yapabilsin mi? Değişiklikler yine önce size sorulur.
+ask_unblock_tool = { $plugin } içindeki “{ $tool }” aracının engelini kaldırmak. Ona her zaman izin vermeyi seçmediyseniz önce size sorar
+    .alone = { $plugin } içindeki “{ $tool }” aracının engeli kaldırılsın mı? Ona her zaman izin vermeyi seçmediyseniz önce size sorar.
+ask_add_server = “{ $plugin }” MCP sunucusunu ({ $place }) eklemek. Henüz hiçbir Fonso onu kullanamaz
+    .alone = “{ $plugin }” MCP sunucusu ({ $place }) eklensin mi? Henüz hiçbir Fonso onu kullanamaz.
+ask_add_server_for = “{ $plugin }” MCP sunucusunu ({ $place }) { $fonsos } için eklemek
+    .alone = “{ $plugin }” MCP sunucusu ({ $place }) { $fonsos } için eklensin mi?
+ask_let_use_program = { $fonsos } için yerel “{ $plugin }” programını ({ $command }) kullanma izni vermek
+    .alone = { $fonsos } için yerel “{ $plugin }” programını ({ $command }) kullanma izni verilsin mi?
+ask_accept_program = yerel “{ $plugin }” programının değişmiş hâlini ({ $command }) kabul etmek
+    .alone = Yerel “{ $plugin }” programının değişmiş hâli ({ $command }) kabul edilsin mi?
+ask_accept_program_for = yerel “{ $plugin }” programının değişmiş hâlini ({ $command }) { $fonsos } için kabul etmek
+    .alone = Yerel “{ $plugin }” programının değişmiş hâli ({ $command }) { $fonsos } için kabul edilsin mi?
+ask_accept_program_and_tools = yerel “{ $plugin }” programının değişmiş hâlini ({ $command }) kabul etmek ve { $count } aracı onaylamak
+    .alone = Yerel “{ $plugin }” programının değişmiş hâli ({ $command }) kabul edilsin ve { $count } araç onaylansın mı?
+ask_approve_tools = { $tools ->
+        [one] “{ $plugin }” içindeki “{ $tools }” aracını onaylamak
+       *[other] “{ $plugin }” içindeki şu araçları onaylamak: { $tools }
+    }
+    .alone = { $tools ->
+        [one] “{ $plugin }” içindeki “{ $tools }” aracı onaylansın mı?
+       *[other] “{ $plugin }” içindeki şu araçlar onaylansın mı: { $tools }?
+    }
+ask_turn_on_tool = { $plugin } içindeki “{ $tool }” aracını yeniden açmak
+    .alone = { $plugin } içindeki “{ $tool }” aracı yeniden açılsın mı?
+ask_mark_read = { $plugin } içindeki “{ $tool }” aracını yalnızca okuyan bir araç olarak işaretlemek. Bundan sonra önce size sormaz
+    .alone = { $plugin } içindeki “{ $tool }” aracı yalnızca okuyan bir araç olarak işaretlensin mi? Bundan sonra önce size sormaz.
+ask_turn_on_and_mark_read = { $plugin } içindeki “{ $tool }” aracını yeniden açmak ve yalnızca okuyan bir araç olarak işaretlemek
+    .alone = { $plugin } içindeki “{ $tool }” aracı yeniden açılsın ve yalnızca okuyan bir araç olarak işaretlensin mi?
+ask_remove_server = “{ $plugin }” MCP sunucusunu ve onun için verilen tüm izinleri kaldırmak
+    .alone = “{ $plugin }” MCP sunucusu ve onun için verilen tüm izinler kaldırılsın mı?
+ask_take_back_tool = { $fonso } için { $plugin } içindeki “{ $tool }” aracını size sormadan kullanma iznini geri almak
+    .alone = { $fonso } için { $plugin } içindeki “{ $tool }” aracını size sormadan kullanma izni geri alınsın mı?
+ask_take_back_email = { $fonso } için { $address } adresine size sormadan e-posta gönderme iznini geri almak
+    .alone = { $fonso } için { $address } adresine size sormadan e-posta gönderme izni geri alınsın mı?
+ask_lift_deny = { $fonso } için { $plugin } içindeki “{ $tool }” aracını kullanmaya yeniden izin vermek. Bunu yasaklamıştınız
+    .alone = { $fonso }, { $plugin } içindeki “{ $tool }” aracını yeniden kullanabilsin mi? Bunu yasaklamıştınız.
+ask_lift_deny_email = { $fonso } için { $address } adresine e-posta göndermeye yeniden izin vermek. Bunu yasaklamıştınız
+    .alone = { $fonso }, { $address } adresine yeniden e-posta gönderebilsin mi? Bunu yasaklamıştınız.
+ask_remove_unreadable = { -service-connections } tarafından okunamayan bir izni kaldırmak
+    .alone = { -service-connections } tarafından okunamayan bir izin kaldırılsın mı?

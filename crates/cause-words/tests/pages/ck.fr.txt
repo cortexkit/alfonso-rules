@@ -408,8 +408,8 @@ drain_press_r
     all: Appuyez sur R pour redémarrer cette partie maintenant.
 
 drain_restarting_now
-    all: « Coffre d’identifiants » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
-    module without a name: « newer-than-this » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
+    all: « Coffre d’identifiants » redémarre maintenant. Seul ce qui est en cours de rédaction sera rédigé à nouveau.
+    module without a name: « newer-than-this » redémarre maintenant. Seul ce qui est en cours de rédaction sera rédigé à nouveau.
 
 drain_time
     second 1: 1 seconde
@@ -437,18 +437,18 @@ drain_wait_legacy
     all, several: « model.json » termine le travail en cours avant de redémarrer. Cela peut durer 8 minutes au maximum.
 
 drain_wait_named
-    all, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
-    all, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
-    all, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
-    module without a name, one minute: « newer-than-this » termine le travail en cours avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
-    module without a name, a worker: « newer-than-this » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
-    module without a name, several: « newer-than-this » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
-    phase tool, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. L’appel d’outil le plus ancien est en cours depuis 1 minute. Il reste au maximum 1 minute d’attente.
-    phase tool, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. L’appel d’outil le plus ancien est en cours depuis 30 secondes. Il reste au maximum 30 secondes d’attente.
-    phase tool, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. L’appel d’outil le plus ancien est en cours depuis 8 minutes. Il reste au maximum 8 minutes d’attente.
-    phase other, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. Le travail a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
-    phase other, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. Le travail a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
-    phase other, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. Le travail a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+    all, one minute: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    all, a worker: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    all, several: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+    module without a name, one minute: « newer-than-this » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    module without a name, a worker: « newer-than-this » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    module without a name, several: « newer-than-this » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+    phase tool, one minute: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une réponse. L’appel d’outil le plus ancien est en cours depuis 1 minute. Il reste au maximum 1 minute d’attente.
+    phase tool, a worker: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une tâche d’un agent auxiliaire. L’appel d’outil le plus ancien est en cours depuis 30 secondes. Il reste au maximum 30 secondes d’attente.
+    phase tool, several: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. L’appel d’outil le plus ancien est en cours depuis 8 minutes. Il reste au maximum 8 minutes d’attente.
+    phase other, one minute: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une réponse. Le travail a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    phase other, a worker: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : une tâche d’un agent auxiliaire. Le travail a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    phase other, several: « Coffre d’identifiants » attend seulement la fin de l’étape en cours pour chaque tâche avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. Le travail a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
 
 drain_work_count
     chat 1: une réponse

@@ -30,8 +30,13 @@
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
 | [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
 | [`presence-results`](crates/presence-results) | Whether a computer accepted a signed answer to “Verify it’s you”, and what to say if it didn’t | iPhone, Android |
+| [`approval-standing`](crates/approval-standing) | Whether a computer counts approvals from this phone, so that a page can say it before the person answers: when to ask, which answer counts, and "Ask again". Its sentences are in `approval-words` | iPhone, Android |
 | [`review-news`](crates/review-news) | Whether a Fonso answered the person’s notes on a question’s document, or replaced it, since this device showed it last, and the line that says so | iPhone and Android |
 | [`permission-words`](crates/permission-words) | The words for permissions, the history of answers, and folder approvals | iPhone, Android, computers |
+| [`phone-catalog`](crates/phone-catalog) | The Catalog of plugins, personas, skills and automations: the list, its search and filters, the page of a package, and the switch for automatic updates | Android; the iPhone and computers next |
+| [`phone-install`](crates/phone-install) | What a package may do, before a person installs, updates or approves it, and what became of the request | Android; the iPhone and computers next |
+| [`phone-project`](crates/phone-project) | The page of a project on one computer: its folders, Fonsos, kind and memory pack, and changing the last two | Android; the iPhone and computers next |
+| [`package-words`](crates/package-words) | The words for these three, in six languages. It decides nothing | iPhone, Android, computers |
 | [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
 | [`alfonso-chat-rows`](crates/chat-rows) | The rows a chat has and the words they show, from its messages and calls | `alfonso-chat` |
 | [`alfonso-chat-facts`](crates/chat-facts) | What a chat's records say: messages, calls, activity, limits and time | `alfonso-chat`, `alfonso-chat-rows` |
@@ -139,6 +144,60 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.42.0
+
+**The age of the permissions page counts by the steady clock.** Somebody can set the phone's clock, and then "Checked 1 day ago" stood above a list
+from a moment ago. Give `Permissions::heard_at` both clocks, and `permission_words::permissions::checked` the steady one. `Page::checked_at` is a
+moment of the steady clock now and is missing for a list from the last run of the app, whose note names the day. `HolderPage::checked_at` stays in
+Unix milliseconds. With `heard`, both are the same number, as before.
+
+**The Catalog.** Its rules live here now: `phone-catalog` for the lists, `phone-install` for reviewing, installing and updating a package, and `phone-project` for the page of a project. Their words come from `package-words` now, in place of the ones that the app has.
+
+- `package_words::catalog` has the list (`page`), a row (`row`), the page of a package (`package`), one computer on it (`computer`) and the switch (`switch`). For a page that shows only plugins, `Category::of` sorts a row into one of 18 categories, and `examples` names the first plugins of one. **A category only helps to find something.** It isn’t signed by the publisher, so don’t draw it beside what a package may do.
+- `package_words::install` has the sheet in two parts. `page` is what changes while the person looks at it: the state, the yes, what an automation could do in addition. `review` is what a computer has found out, and changes only with the review itself.
+- `package_words::project` has the page of a project (`page`), the two lists to choose from (`kinds`, `packs`) and the sheet of a change (`sheet`).
+
+**Draw every member.** An empty one is `None` or an empty list. These must never be left out:
+
+- `YesSays::asks_once_more`, below the button: the computer asks a second time, and the button doesn’t say so.
+- `RightSays::exact`, below the right: the exact name of an operation, or the whole of a long value. Two operations can have the same title.
+- `NotesSays::by`, beside the heading of the release notes: they’re the publisher’s word, and no computer has checked them.
+- `ScopesSays::note`, below the permissions at the person’s account: installing a package doesn’t grant them.
+
+**Whose words a line has** is in its type. `Line::Ours` is a sentence of the app. `Line::Own` is a name or an address from outside, and `Line::Prose` the paragraphs of an author: draw both as plain text, never as Markdown.
+
+**Names.** `install::Around::computer` and `project::Around::computer` take the `phone_catalog::ComputerName` with its mark, so that two computers called “studio” stay apart. Without it, `install` puts the beginning of the id behind a name that two share, and `project` has only the bare name.
+
+**No sentence says “installed” after a yes.** `PageSays::state` says which version is selected, and `PageSays::computers` how it stands on each computer, by that computer’s own word.
+
+**Changes in the rules.** If you build `phone_catalog::Row` or `phone_catalog::List` yourself, for example in a test:
+
+- `Row` has the new members `category`, the registry’s word for a plugin, and `tools_from_server`.
+- `List` has the new member `can_count_plugins`. Show a number of plugins only when it’s true.
+- `phone_install` now forgets what a computer had installed when it’s no longer in `Event::Computers`. After pairing it again, its packages are unknown until its first new list. `Event::Connected(computer, false)` keeps the list. Send `Event::Computers` before `Event::Installed`: a list from a computer that isn’t paired is dropped.
+
+**For a page outside the approval cards,** `approval_words::outside` has new functions: `ticks`, `pale`, `signed_line`, `nothing_approved`, `expires_in`, `scroll_to_the_end` and `choose`. No sentence of `approval-words` has changed.
+
+**A phone says beforehand when its approval wouldn't count yet.** A computer asks its owner once whether this phone may approve there. Until their
+yes, and after a no, an approval looked as if it had failed. From Connected Devices 0.1.13 on, `callosum.approval_key_standing` says how the key
+stands. It concerns only changed settings and "Verify it's you"; never show any of it with another request.
+
+- **When to ask.** Keep one `approval_standing::PhoneKey` for each paired computer and give it every change of the session, with what its catalog
+  offers, the pairing, the account and the fingerprint of the phone's present approval key. Say with `Event::Front` when one of three pages comes to the
+  front, and `None` when it goes or the app does: the card of changed settings (`Approval::needs_standing` is `Some`), "Verify it's you", and the
+  computer's page. Do each `Action` once on its session, ask `may_leave` right before, and give it one end. The app adds no timer and no second try.
+- **Which event.** Whenever `PhoneKey::view().standing` changes, give it to `phone-approval` as `Event::Standing` with the card's computer, also when it
+  becomes `NotKnown`. An app that doesn't send it has the same pages as before.
+- **What to draw.** On a card of changed settings, `Page::key_note` stands above the buttons, with the words of `Shown::key_note`. For `Waits`, the
+  buttons stay. For `NotListed`, the page offers neither yes nor no (`Without::KeyNotListed`): draw the link to the computer's page and "Close". For "Verify it's you",
+  `approval_standing::verify` gives the note and whether the phone may offer its yes; without it, close a check that is open and draw only "Close".
+  `approval_words::standing::verify` has the words. On the computer's page, `View::ask_again` is a card with the words of
+  `approval_words::standing::on_its_page`.
+- **"Ask again"** is `Event::AskAgain`, only for a person's tap. Register the same key once more with `callosum.consent_key_register`, never a new one, and
+  report the end: `Sent` for `already_registered`. The crate then reads the standing again, and the card goes when it's `Waits`.
+
+If an app builds a `phone_approval::Page` by hand, for example in a test, it names the new member `key_note`.
 
 ### Moving to 0.41.0
 

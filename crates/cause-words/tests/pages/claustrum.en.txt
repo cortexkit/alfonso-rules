@@ -14,6 +14,14 @@ account_link_requested
     all: Someone asked to link another account to yours.
         help: If that wasn’t you, stop the request.
 
+account_password_missing
+    all: Your account on this computer has no password, so the vault can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on studio: Your account on studio has no password, so the vault can’t check that it’s you.
+        help: Give the account a password, then try again.
+    on one without a name: Your account on that computer has no password, so the vault can’t check that it’s you.
+        help: Give the account a password, then try again.
+
 account_removal_requested
     all: Someone asked to remove a device from your account.
         help: If that wasn’t you, stop the request.
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: A computer can’t open the vault, and there’s no recovery key.
         help: Without the original key, the saved items can’t be opened.
 
+key_name_not_current
+    all: The record that helps the vault find its own key again isn’t up to date.
+        help: Restart the Credential Vault. If this continues, restart the computer.
+
+key_name_unreadable
+    all: The vault can’t check the record that helps it find its own key again.
+        help: Don’t delete the record. Let CortexKit check itself to see what to do.
+        command: ck doctor
+
+key_source_not_this_computer
+    all: The record of where the vault’s key is kept doesn’t belong to this computer.
+        help: Don’t delete the record. Look at the state of the vault’s key to see the next step.
+        command: ck auth key status
+    on studio: The record of where the vault’s key is kept doesn’t belong to studio.
+        help: Don’t delete the record. Look at the state of the vault’s key to see the next step.
+        command: ck auth key status
+    on one without a name: The record of where the vault’s key is kept doesn’t belong to that computer.
+        help: Don’t delete the record. Look at the state of the vault’s key to see the next step.
+        command: ck auth key status
+
 key_source_unreadable
     all: The vault can’t read the record of where its key is kept.
         help: Send a diagnostic report so the record can be repaired.
@@ -123,6 +151,17 @@ recovery_key_absent
         help: Create one before you need to restore the vault.
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: The recovery key on this computer changed while the request was open.
+        help: Look at the vault’s status to see which recovery key is kept now.
+        command: ck auth status
+    on studio: The recovery key on studio changed while the request was open.
+        help: Look at the vault’s status to see which recovery key is kept now.
+        command: ck auth status
+    on one without a name: The recovery key on that computer changed while the request was open.
+        help: Look at the vault’s status to see which recovery key is kept now.
+        command: ck auth status
+
 recovery_key_elsewhere
     all: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key here.
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: Use the same recovery key on studio.
     on one without a name: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key for this vault.
+
+recovery_key_exists
+    all: This computer already has a different recovery key.
+        help: Replace it only if you really want to. Your backups in the cloud may still need it.
+    on studio: studio already has a different recovery key.
+        help: Replace it only if you really want to. Your backups in the cloud may still need it.
+    on one without a name: That computer already has a different recovery key.
+        help: Replace it only if you really want to. Your backups in the cloud may still need it.
 
 recovery_key_unreadable
     all: The vault can’t read its saved recovery key.
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: This vault can’t read a change made on another computer.
         help: Update CortexKit on the computer with this vault.
 
+transfer_approval_invalid
+    all: The vault on the other computer couldn’t verify the approval.
+        help: Check that the device you approve with is still connected there. Then try again.
+
+transfer_approvals_unavailable
+    all: The vault on the other computer couldn’t check whether it can ask for approval there.
+        help: Check Alfonso on that computer, then try again.
+
+transfer_binding_changed
+    all: The connection to the other computer could no longer be verified.
+        help: Look at the other computer in Connected Devices before you try again.
+
+transfer_capacity
+    all: The vault on the other computer can’t take another request at the moment.
+        help: Try again when its open requests are finished.
+
+transfer_clock
+    all: The clocks of the two computers may not show the same time.
+        help: Check the date and time on both computers, then try again.
+
+transfer_computer_removed
+    all: This computer was removed from your account.
+        help: Sign it in to the account again and then try again.
+    on studio: studio was removed from your account.
+        help: Sign it in to the account again and then try again.
+    on one without a name: That computer was removed from your account.
+        help: Sign it in to the account again and then try again.
+
+transfer_expired
+    all: The time to approve the request ran out.
+        help: Ask again if you still need the recovery key.
+
+transfer_key_unavailable
+    all: The other computer can’t share the recovery key that was asked for.
+        help: Check the recovery key on that computer before you try again.
+
+transfer_name_unusable
+    all: The vault couldn’t use the computer names that the other computer sent.
+        help: Check the names in Connected Devices, then try again.
+
+transfer_no_reader
+    all: Nobody can approve this on the other computer at the moment.
+        help: Open Alfonso there and update it if you can. Then try again.
+
+transfer_process_changed
+    all: The vault on the other computer restarted during the request.
+        help: Try again when it’s running.
+
+transfer_receiver_busy
+    all: The other computer already has an open request from this computer.
+        help: Try again when that request is closed, or decline it there.
+    on studio: The other computer already has an open request from studio.
+        help: Try again when that request is closed, or decline it there.
+    on one without a name: The other computer already has an open request from the same computer.
+        help: Try again when that request is closed, or decline it there.
+
+transfer_reply_invalid
+    all: The vault couldn’t verify the answer from the other computer.
+        help: Check that Alfonso is up to date on both computers, then try again.
+
+transfer_request_conflict
+    all: The vault on the other computer has different details for this request.
+        help: Look at the vault’s status before you try again.
+        command: ck auth status
+
+transfer_request_unknown
+    all: The vault on the other computer couldn’t find the request.
+        help: Look at the vault’s status before you try again.
+        command: ck auth status
+
+transfer_sender_changed
+    all: The information about the other computer changed during the request.
+        help: Look at the other computer in Connected Devices before you try again.
+
+transfer_sender_unavailable
+    all: The vault on the other computer didn’t answer.
+        help: Make sure that computer is online and its vault is open. Then try again.
+
+transfer_version
+    all: The Credential Vault on the other computer doesn’t support this request.
+        help: Update it on that computer.
+
 vault_folder_moved
     all: The vault’s key only works at the folder’s original location.
         help: Put the folder back at its original path. A shortcut won’t work.
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: The Credential Vault stopped checking its own status.
         help: Restart the Credential Vault.
+
+vault_update_needed
+    all: The Credential Vault on the other computer doesn’t support this request.
+        help: Update it on that computer.
 
 writer_changed
     all: Another program took over the vault’s data. This vault is no longer saving changes.

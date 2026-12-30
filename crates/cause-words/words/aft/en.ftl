@@ -516,3 +516,36 @@ permission_row_write_file = read and change the file { $file }
 
 # Line below the path of a read-and-write folder grant on the Permissions page.
 permission_row_write_tree = read and change files in { $folder }
+
+# First line of the note under the command on a sandbox escape card for one program.
+only_this_program_runs_outside = Only this program runs outside the sandbox. The rest of the command stays inside.
+
+# Warning in the note under the command, for a program with all of the person’s own rights, such as one for a cloud. “Login” is the person’s user account.
+program_door_can_change_whole_login = “{ $program }” can change everything that your login can change.
+
+# Warning in the note under the command, for a program that gives other commands access to folders, such as one that runs containers.
+program_door_can_open_any_folder = “{ $program }” can open any folder on this computer for a command.
+
+# Last line of the note when a program that the person allowed before isn’t the same file any more. Whether it was an update isn’t known.
+program_door_pin_changed = “{ $program }” has changed since you allowed it.
+
+# Warning in the note under the command, for a program that runs code from the project. The words between the marks are the beginning of the lasting answer below.
+program_door_runs_project_code = “{ $program }” runs files from this project. With “Always allow”, a Fonso can run anything outside the sandbox through it.
+
+# The same warning on a card that has no lasting answer.
+program_door_runs_project_files = “{ $program }” runs files from this project.
+
+# Button: the no to a command as the administrator. The same words as for a command outside the sandbox.
+sudo_consent_dont_run = Don’t run
+
+# Question of the card on a Mac. The yes can come from a phone, but the Mac then asks on its own screen, so “there” has to be clear.
+sudo_consent_fingerprint = The command gets full access to the whole computer. After your yes, your Mac asks for your fingerprint or password there.
+
+# Question of the card where nothing more is asked after the yes.
+sudo_consent_full_access = The command gets full access to the whole computer.
+
+# Button: the yes to exactly one command as the administrator.
+sudo_consent_run_once = Run once
+
+# Title of a card that asks to run one command as the administrator.
+sudo_consent_title = Run a command as the administrator on { $computer }?

@@ -169,7 +169,7 @@ Cedar quiere leer /example/orchard
 
     Acción | Leer archivos
     Archivos y carpetas | /example/orchard
-    Motivo | Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    Motivo | Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto las ubicaciones que siempre están bloqueadas, como los accesos guardados.
 
 [ Permitir una vez ]
 [ Permitir siempre leer todo lo que hay en orchard ]
@@ -214,7 +214,7 @@ Cedar quiere modificar /example/orchard
 
     Acción | Modificar archivos
     Archivos y carpetas | /example/orchard
-    Motivo | Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    Motivo | Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto las ubicaciones que siempre están bloqueadas, como los accesos guardados.
 
 [ Permitir una vez ]
 [ Permitir siempre modificar todo lo que hay en orchard ]
@@ -263,6 +263,68 @@ Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
 
 
 
+=== invented-program-with-always-0.81
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+Solo este programa se ejecuta fuera del entorno aislado. El resto del comando se queda dentro. «terraform» puede modificar todo lo que tu cuenta de usuario puede modificar. «terraform» ejecuta archivos de este proyecto. Con «Permitir siempre», un Fonso puede ejecutar cualquier cosa fuera del entorno aislado a través de ese programa. «terraform» ha cambiado desde que lo permitiste.
+
+
+[ Ejecutar una vez ]
+[ Permitir siempre estos programas para este proyecto ]
+[ No ejecutar ]
+
+
+=== invented-program-asked-once-0.82
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+Solo este programa se ejecuta fuera del entorno aislado. El resto del comando se queda dentro. «docker» puede dar a un comando acceso a cualquier carpeta de este equipo. «docker» ejecuta archivos de este proyecto.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== invented-administrator-command
+
+¿Ejecutar un comando como administrador en studio?
+
+El comando obtiene acceso completo a todo el equipo.
+
+studio
+
+    Comando | sudo apt update
+    Carpeta | /example/orchard
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== invented-administrator-command-on-a-mac
+
+¿Ejecutar un comando como administrador en studio?
+
+El comando obtiene acceso completo a todo el equipo. Después de tu sí, tu Mac te pedirá en su propia pantalla la huella o la contraseña.
+
+studio
+
+    Comando | sudo softwareupdate --install --all
+    Carpeta | /example/orchard
+    El Fonso dice | Install the updates of the system.
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
 === asked-each-time
 
 ¿Ejecutar un comando fuera del entorno aislado?
@@ -272,6 +334,21 @@ Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus cr
 Comando de shell
 
 Se te pide permiso cada vez porque un Fonso podría modificar un programa que este comando pueda iniciar.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== one-program-asked-each-time
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+Solo este programa se ejecuta fuera del entorno aislado. El resto del comando se queda dentro. Se te pide permiso cada vez porque un Fonso podría modificar un programa que este comando pueda iniciar.
 
 
 [ Ejecutar una vez ]

@@ -199,7 +199,7 @@ download_failed = İndirme tamamlanmadı.
 download_missing = İndirilen dosya artık yerinde değil, bu yüzden kurulum, uygulamayı denetleyemiyor.
     .help = Uygulamayı kendiniz açın.
 drain_press_r = Beklemeden yeniden başlatmak için R tuşuna basın.
-drain_restarting_now = { $module } şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
+drain_restarting_now = { $module } şimdi yeniden başlatılıyor. Yalnızca o anda yazılan kısım yeniden yazılır.
 drain_time = { $unit ->
         [second] { $count } saniye
        *[other] { $count } dakika
@@ -207,9 +207,9 @@ drain_time = { $unit ->
 drain_wait_general = { $module } yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla { $left } daha sürebilir.
 drain_wait_legacy = { $module } yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla { $limit } sürebilir.
 drain_wait_named = { $phase ->
-        [answer] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. En eski yanıt { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
-        [tool] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. En eski araç çağrısı { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
-       *[other] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. Bu iş { $age } önce başladı ve en fazla { $left } daha sürebilir.
+        [answer] { $module } yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: { $work }. En eski yanıt { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
+        [tool] { $module } yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: { $work }. En eski araç çağrısı { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
+       *[other] { $module } yeniden başlamadan önce şu işlerin her birinde yalnızca o anki adımın bitmesini bekliyor: { $work }. Çalışma { $age } önce başladı ve en fazla { $left } daha sürebilir.
     }
 drain_work_count = { $kind ->
         [chat] { $count ->

@@ -626,6 +626,38 @@
   }
  },
  {
+  "case": "change-not-possible-not-enough-space",
+  "words": {
+   "title": {
+    "code": "change_given_up",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     }
+    }
+   },
+   "body": {
+    "code": "change_not_possible",
+    "values": {
+     "why": "not_enough_space",
+     "from": {
+      "id": "claude-code",
+      "name": "Claude Code"
+     },
+     "to": {
+      "id": "opencode",
+      "name": "OpenCode"
+     }
+    }
+   }
+  }
+ },
+ {
   "case": "change-not-possible-memory-left-behind",
   "words": {
    "title": {

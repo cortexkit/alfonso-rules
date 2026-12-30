@@ -254,24 +254,24 @@ ask_change_level (system_reason)
         alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Attention : programme inconnu.
 
 ask_control_parts (system_reason)
-    all: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Demande d’Alfonso
-        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Demande d’Alfonso.
-    who program: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Programme : « ~/bin/alfonso-helper »
-        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Programme : « ~/bin/alfonso-helper ».
-    who unknown: autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages. Programme inconnu !
-        alone: Autoriser 30 min max : arrêter, lancer, remplacer des parties de CortexKit, appliquer des réglages ? Programme inconnu !
+    all: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Demande d’Alfonso
+        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Demande d’Alfonso.
+    who program: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Programme : « ~/bin/alfonso-helper »
+        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Programme : « ~/bin/alfonso-helper ».
+    who unknown: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Programme inconnu !
+        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Programme inconnu !
 
 ask_delete_account (system_reason)
     all: supprimer votre compte CortexKit. Une fois commencée, la suppression ne peut plus être annulée
         alone: Supprimer votre compte CortexKit ? Une fois commencée, la suppression ne peut plus être annulée.
 
 ask_keep_level (system_reason)
-    all: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Demandé par Alfonso
-        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Demandé par Alfonso.
-    who program: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper »
-        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper ».
-    who unknown: garder ce niveau de sécurité après mise à jour. Aucun réglage ne change maintenant. Attention : programme inconnu
-        alone: Garder ce niveau de sécurité après mise à jour ? Aucun réglage ne change maintenant. Attention : programme inconnu.
+    all: garder ce niveau de sécurité même après mise à jour. Aucun réglage ne change maintenant. Demandé par Alfonso
+        alone: Garder ce niveau de sécurité même après mise à jour ? Aucun réglage ne change maintenant. Demandé par Alfonso.
+    who program: garder ce niveau de sécurité même après mise à jour. Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper »
+        alone: Garder ce niveau de sécurité même après mise à jour ? Aucun réglage ne change maintenant. Demandé par le programme « ~/bin/alfonso-helper ».
+    who unknown: garder ce niveau de sécurité même après mise à jour. Aucun réglage ne change maintenant. Attention : programme inconnu
+        alone: Garder ce niveau de sécurité même après mise à jour ? Aucun réglage ne change maintenant. Attention : programme inconnu.
 
 ask_prepare_update (system_reason)
     all: préparer une mise à jour du service CortexKit, vérifiée avant de démarrer. Demandé par Alfonso
@@ -282,12 +282,12 @@ ask_prepare_update (system_reason)
         alone: Préparer une mise à jour du service CortexKit, vérifiée avant de démarrer ? Attention : un programme inconnu le demande.
 
 ask_protection_off (system_reason)
-    all: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Demandé par Alfonso
-        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Demandé par Alfonso.
-    who program: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Programme : « ~/bin/alfonso-helper »
-        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Programme : « ~/bin/alfonso-helper ».
-    who unknown: ne plus protéger les réglages CortexKit. Tout programme que vous lancez pourra les modifier. Programme inconnu !
-        alone: Ne plus protéger les réglages CortexKit ? Tout programme que vous lancez pourra les modifier. Programme inconnu !
+    all: désactiver la protection des réglages CortexKit. Tout programme que vous lancez pourra les changer. Demande d’Alfonso
+        alone: Désactiver la protection des réglages CortexKit ? Tout programme que vous lancez pourra les changer. Demande d’Alfonso.
+    who program: désactiver la protection des réglages CortexKit. Tout programme que vous lancez pourra les changer. Programme : « ~/bin/alfonso-helper »
+        alone: Désactiver la protection des réglages CortexKit ? Tout programme que vous lancez pourra les changer. Programme : « ~/bin/alfonso-helper ».
+    who unknown: désactiver la protection des réglages CortexKit. Tout programme que vous lancez pourra les changer. Programme inconnu !
+        alone: Désactiver la protection des réglages CortexKit ? Tout programme que vous lancez pourra les changer. Programme inconnu !
 
 ask_protection_on (system_reason)
     all: activer la protection des réglages. Tout changement attendra votre accord. Demandé par Alfonso

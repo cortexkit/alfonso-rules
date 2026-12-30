@@ -806,3 +806,94 @@ fonso_not_made_here = { $computer ->
 # Only in the first seconds after a start.
 mail_limits_unknown = { -service-connections } has just started and doesn’t know yet which mail this Fonso may use.
     .help = Try again in a moment.
+
+# --- The questions of “Verify it’s you”
+
+# The first form continues “CortexKit is trying to …”, and an app shows it on a phone. `.alone` is the question for Windows and Linux.
+# The service sends the first form in English, and it’s compared letter for letter. Changing a word here makes the question stay in English.
+
+ask_let_use_plugin = let { $fonso } use { $plugin }
+    .alone = Let { $fonso } use { $plugin }?
+
+ask_stop_plugin = stop { $fonso } using { $plugin }
+    .alone = Stop { $fonso } using { $plugin }?
+
+ask_let_use_tool = let { $fonso } use the tool { $tool } in { $plugin } without asking
+    .alone = Let { $fonso } use the tool { $tool } in { $plugin } without asking?
+
+ask_let_email = let { $fonso } email { $address } with { $plugin } without asking
+    .alone = Let { $fonso } email { $address } with { $plugin } without asking?
+
+ask_let_all_use_tool = let every Fonso that uses { $plugin } run { $tool } without asking
+    .alone = Let every Fonso that uses { $plugin } run { $tool } without asking?
+
+ask_let_all_read = let every Fonso that uses { $plugin } read with it without asking. Changes still ask you first
+    .alone = Let every Fonso that uses { $plugin } read with it without asking? Changes still ask you first.
+
+ask_unblock_tool = stop blocking { $tool } in { $plugin }. It asks you first then, unless you always allowed it
+    .alone = Stop blocking { $tool } in { $plugin }? It asks you first then, unless you always allowed it.
+
+# { $plugin } is the name that the person gave it, { $place } its web address.
+ask_add_server = add the MCP server “{ $plugin }” ({ $place }). No Fonso may use it yet
+    .alone = Add the MCP server “{ $plugin }” ({ $place })? No Fonso may use it yet.
+
+ask_add_server_for = add the MCP server “{ $plugin }” ({ $place }) for { $fonsos }
+    .alone = Add the MCP server “{ $plugin }” ({ $place }) for { $fonsos }?
+
+# { $command } is its command line, as it runs.
+ask_let_use_program = let { $fonsos } use the local program “{ $plugin }” ({ $command })
+    .alone = Let { $fonsos } use the local program “{ $plugin }” ({ $command })?
+
+ask_accept_program = accept the changed local program “{ $plugin }” ({ $command })
+    .alone = Accept the changed local program “{ $plugin }” ({ $command })?
+
+ask_accept_program_for = accept the changed local program “{ $plugin }” ({ $command }) for { $fonsos }
+    .alone = Accept the changed local program “{ $plugin }” ({ $command }) for { $fonsos }?
+
+ask_accept_program_and_tools = accept the changed local program “{ $plugin }” ({ $command }) and approve { $count ->
+        [one] { $count } tool
+       *[other] { $count } tools
+    }
+    .alone = Accept the changed local program “{ $plugin }” ({ $command }) and approve { $count ->
+        [one] { $count } tool
+       *[other] { $count } tools
+    }?
+
+# “tool” or “tools” by how many names { $tools } has.
+ask_approve_tools = approve { $tools ->
+        [one] the tool { $tools }
+       *[other] the tools { $tools }
+    } in “{ $plugin }”
+    .alone = Approve { $tools ->
+        [one] the tool { $tools }
+       *[other] the tools { $tools }
+    } in “{ $plugin }”?
+
+ask_turn_on_tool = turn the tool { $tool } in { $plugin } on again
+    .alone = Turn the tool { $tool } in { $plugin } on again?
+
+ask_mark_read = mark the tool { $tool } in { $plugin } as one that only reads. It doesn’t ask first then
+    .alone = Mark the tool { $tool } in { $plugin } as one that only reads? It doesn’t ask first then.
+
+ask_turn_on_and_mark_read = turn the tool { $tool } in { $plugin } on again and mark it as one that only reads
+    .alone = Turn the tool { $tool } in { $plugin } on again and mark it as one that only reads?
+
+ask_remove_server = remove the MCP server “{ $plugin }” and everything that was permitted for it
+    .alone = Remove the MCP server “{ $plugin }” and everything that was permitted for it?
+
+# An “Always allow” ends. The Fonso asks first again.
+ask_take_back_tool = take back that { $fonso } may use the tool { $tool } in { $plugin } without asking
+    .alone = Take back that { $fonso } may use the tool { $tool } in { $plugin } without asking?
+
+ask_take_back_email = take back that { $fonso } may email { $address } without asking
+    .alone = Take back that { $fonso } may email { $address } without asking?
+
+# A “Don’t allow” ends. Don’t say whether the Fonso asks first then: that depends on other settings.
+ask_lift_deny = let { $fonso } use the tool { $tool } in { $plugin } again. You had forbidden it
+    .alone = Let { $fonso } use the tool { $tool } in { $plugin } again? You had forbidden it.
+
+ask_lift_deny_email = let { $fonso } email { $address } again. You had forbidden it
+    .alone = Let { $fonso } email { $address } again? You had forbidden it.
+
+ask_remove_unreadable = remove a permission that { -service-connections } couldn’t read
+    .alone = Remove a permission that { -service-connections } couldn’t read?

@@ -70,3 +70,5 @@ vault_locked = La «{ -credential-vault }» está bloqueada, así que «{ -model
         [unnamed] Inicia sesión en ese equipo o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
        *[other] Inicia sesión en { $computer } o desbloquea la bóveda. Después, los modelos vuelven por sí solos.
     }
+vault_not_answering = «{ -model-catalog }» espera a la «{ -credential-vault }». Hasta que la bóveda responda, el catálogo no ofrece ningún modelo.
+    .help = Si sigue así, reinicia el equipo.

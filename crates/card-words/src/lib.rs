@@ -303,7 +303,9 @@ impl Words {
     }
 
     /// Each text that differs from its filed English in a result from [`explain`], [`explain_notice`], [`explain_row`] or [`explain_entry`] in English.
-    /// Straight and curly English apostrophes and quotation marks count as the same character.
+    /// Straight and curly English apostrophes and quotation marks count as the same character. Around a name, a filed text may also have a
+    /// pair of backticks where our English has quotation marks, because Agent Foundational Toolkit 0.81.0 wrote the names of programs so.
+    /// Inside a name or another value, a backtick stays a backtick.
     /// In a zone without an offset, " UTC" may follow a filed moment: whoever files a card doesn't know the reader's zone,
     /// so the English has to name its own. The apps never write it, because they know the zone.
     /// Stand-alone preview notes and texts shown as written are not compared.
@@ -320,9 +322,12 @@ impl Words {
                 .map(|p| {
                     p.lines
                         .iter()
-                        .map(|line| match is_utc {
-                            true => english(&with_marked_moments(line), zone),
-                            false => english(line, zone),
+                        .map(|line| {
+                            let line = with_marked_quotes(line);
+                            match is_utc {
+                                true => english(&with_marked_moments(&line), zone),
+                                false => english(&line, zone),
+                            }
                         })
                         .collect::<Vec<_>>()
                         .join("\n")
@@ -333,7 +338,9 @@ impl Words {
             Some(Difference {
                 path: &at.path,
                 filed,
-                rendered: marked.replace(AFTER_A_MOMENT, ""),
+                rendered: (marked.replace(AFTER_A_MOMENT, ""))
+                    .replace(OUR_OPENING, "“")
+                    .replace(OUR_CLOSING, "”"),
                 index,
             })
         })
@@ -375,6 +382,21 @@ fn with_marked_moments(sentence: &Sentence) -> Sentence {
     marked
 }
 
+/// Our own quotation marks while two texts are compared, so that they can be told from the marks inside a value. Like [`AFTER_A_MOMENT`], they're
+/// no characters of any language.
+const OUR_OPENING: char = '\u{FDD1}';
+const OUR_CLOSING: char = '\u{FDD2}';
+
+fn with_marked_quotes(sentence: &Sentence) -> Sentence {
+    let mut marked = sentence.clone();
+    for piece in &mut marked.pieces {
+        if let Piece::Words(words) = piece {
+            *words = words.replace('“', "\u{FDD1}").replace('”', "\u{FDD2}");
+        }
+    }
+    marked
+}
+
 fn mark(ch: char) -> char {
     match ch {
         '’' => '\'',
@@ -387,6 +409,8 @@ fn different_at(filed: &str, rendered: &str) -> Option<usize> {
     let mut filed = filed.chars();
     let mut rendered = rendered.chars();
     let mut at = 0;
+    // Whether the quotation that is open now began with a backtick in the filed text. It then has to end with one, too.
+    let mut in_backticks = false;
     loop {
         let mut next = rendered.next();
         if next == Some(AFTER_A_MOMENT) {
@@ -398,6 +422,16 @@ fn different_at(filed: &str, rendered: &str) -> Option<usize> {
         }
         match (filed.next(), next) {
             (None, None) => return None,
+            (Some(one), Some(OUR_OPENING)) if one == '`' || mark(one) == '"' => {
+                in_backticks = one == '`';
+                at += 1;
+            }
+            (Some(one), Some(OUR_CLOSING))
+                if (one == '`' || mark(one) == '"') && in_backticks == (one == '`') =>
+            {
+                in_backticks = false;
+                at += 1;
+            }
             (Some(one), Some(two)) if mark(one) == mark(two) => at += 1,
             _ => return Some(at),
         }

@@ -1,0 +1,12 @@
+=== cards.json/windows-share/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.md
+Folder: \\server\share\garden\notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in \\server\share\garden\notes
+Option: Always allow changes to everything in \\server\share\garden
+Option: Don't allow

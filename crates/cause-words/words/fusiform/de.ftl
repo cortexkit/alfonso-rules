@@ -70,3 +70,5 @@ vault_locked = „{ -credential-vault }“ ist gesperrt, deshalb kann „{ -mode
         [unnamed] Melde dich an dem anderen Computer an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
        *[other] Melde dich an { $computer } an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
     }
+vault_not_answering = „{ -model-catalog }“ wartet auf „{ -credential-vault }“. Bis der Tresor antwortet, bietet der Katalog keine Modelle an.
+    .help = Falls das so bleibt, starte den Computer neu.

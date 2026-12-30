@@ -14,6 +14,14 @@ account_link_requested
     all: Alguien ha pedido vincular otra cuenta a la tuya.
         help: Si no fuiste tú, detén la solicitud.
 
+account_password_missing
+    all: Tu cuenta de usuario en este equipo no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+    on studio: Tu cuenta de usuario en studio no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+    on one without a name: Tu cuenta de usuario en ese equipo no tiene contraseña, así que la bóveda no puede comprobar que eres tú.
+        help: Ponle una contraseña y vuelve a intentarlo.
+
 account_removal_requested
     all: Alguien ha pedido quitar un dispositivo de tu cuenta.
         help: Si no fuiste tú, detén la solicitud.
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: Un equipo no puede abrir la bóveda y no hay clave de recuperación.
         help: Sin la clave original, no se puede abrir lo que hay guardado en ella.
 
+key_name_not_current
+    all: El registro que ayuda a la bóveda a volver a encontrar su propia clave no está al día.
+        help: Reinicia «Bóveda de credenciales». Si sigue así, reinicia el equipo.
+
+key_name_unreadable
+    all: La bóveda no puede comprobar el registro que la ayuda a volver a encontrar su propia clave.
+        help: No elimines el registro. Deja que CortexKit se revise a sí mismo para saber qué hacer.
+        command: ck doctor
+
+key_source_not_this_computer
+    all: El registro que indica dónde se guarda la clave de la bóveda no pertenece a este equipo.
+        help: No elimines el registro. Mira el estado de la clave de la bóveda para ver el siguiente paso.
+        command: ck auth key status
+    on studio: El registro que indica dónde se guarda la clave de la bóveda no pertenece a studio.
+        help: No elimines el registro. Mira el estado de la clave de la bóveda para ver el siguiente paso.
+        command: ck auth key status
+    on one without a name: El registro que indica dónde se guarda la clave de la bóveda no pertenece a ese equipo.
+        help: No elimines el registro. Mira el estado de la clave de la bóveda para ver el siguiente paso.
+        command: ck auth key status
+
 key_source_unreadable
     all: La bóveda no puede leer el registro que indica dónde se guarda su clave.
         help: Envía un informe de diagnóstico para que se pueda reparar ese registro.
@@ -123,6 +151,17 @@ recovery_key_absent
         help: Crea una antes de que necesites restaurar la bóveda.
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: La clave de recuperación de este equipo cambió mientras la solicitud estaba abierta.
+        help: Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
+        command: ck auth status
+    on studio: La clave de recuperación de studio cambió mientras la solicitud estaba abierta.
+        help: Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
+        command: ck auth status
+    on one without a name: La clave de recuperación de ese equipo cambió mientras la solicitud estaba abierta.
+        help: Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
+        command: ck auth status
+
 recovery_key_elsewhere
     all: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
         help: Usa aquí la misma clave de recuperación.
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: Usa en studio la misma clave de recuperación.
     on one without a name: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
         help: Usa la misma clave de recuperación para esta bóveda.
+
+recovery_key_exists
+    all: Este equipo ya tiene otra clave de recuperación.
+        help: Reemplázala solo si de verdad quieres hacerlo. Es posible que tus copias de seguridad en la nube aún la necesiten.
+    on studio: studio ya tiene otra clave de recuperación.
+        help: Reemplázala solo si de verdad quieres hacerlo. Es posible que tus copias de seguridad en la nube aún la necesiten.
+    on one without a name: Ese equipo ya tiene otra clave de recuperación.
+        help: Reemplázala solo si de verdad quieres hacerlo. Es posible que tus copias de seguridad en la nube aún la necesiten.
 
 recovery_key_unreadable
     all: La bóveda no puede leer la clave de recuperación que tiene guardada.
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: Esta bóveda no puede leer un cambio hecho en otro equipo.
         help: Actualiza CortexKit en el equipo donde está esta bóveda.
 
+transfer_approval_invalid
+    all: La bóveda del otro equipo no pudo verificar la aprobación.
+        help: Comprueba que el dispositivo con el que apruebas siga conectado allí y vuelve a intentarlo.
+
+transfer_approvals_unavailable
+    all: La bóveda del otro equipo no pudo comprobar si puede pedir una aprobación allí.
+        help: Revisa Alfonso en ese equipo y vuelve a intentarlo.
+
+transfer_binding_changed
+    all: Ya no se pudo verificar la conexión con el otro equipo.
+        help: Revisa el otro equipo en «Dispositivos conectados» antes de volver a intentarlo.
+
+transfer_capacity
+    all: La bóveda del otro equipo no puede recibir más solicitudes en este momento.
+        help: Vuelve a intentarlo cuando terminen las que tiene abiertas.
+
+transfer_clock
+    all: Es posible que los relojes de los dos equipos no marquen la misma hora.
+        help: Comprueba la fecha y la hora en los dos equipos y vuelve a intentarlo.
+
+transfer_computer_removed
+    all: Se ha quitado este equipo de tu cuenta.
+        help: Vuelve a iniciar sesión en tu cuenta desde este equipo y después inténtalo de nuevo.
+    on studio: Se ha quitado el equipo studio de tu cuenta.
+        help: Vuelve a iniciar sesión en tu cuenta desde ese equipo y después inténtalo de nuevo.
+    on one without a name: Se ha quitado ese equipo de tu cuenta.
+        help: Vuelve a iniciar sesión en tu cuenta desde ese equipo y después inténtalo de nuevo.
+
+transfer_expired
+    all: Se acabó el tiempo para aprobar la solicitud.
+        help: Vuelve a pedir la clave de recuperación si aún la necesitas.
+
+transfer_key_unavailable
+    all: El otro equipo no puede compartir la clave de recuperación solicitada.
+        help: Comprueba la clave de recuperación de ese equipo antes de volver a intentarlo.
+
+transfer_name_unusable
+    all: La bóveda no pudo usar los nombres de los equipos que envió el otro equipo.
+        help: Revisa los nombres en «Dispositivos conectados» y vuelve a intentarlo.
+
+transfer_no_reader
+    all: En este momento, nadie puede aprobar esto en el otro equipo.
+        help: Abre Alfonso allí y actualízalo si puedes. Después, vuelve a intentarlo.
+
+transfer_process_changed
+    all: La bóveda del otro equipo se reinició durante la solicitud.
+        help: Vuelve a intentarlo cuando esté en marcha.
+
+transfer_receiver_busy
+    all: El otro equipo ya tiene abierta una solicitud de este equipo.
+        help: Vuelve a intentarlo cuando esa solicitud se cierre o recházala allí.
+    on studio: El otro equipo ya tiene abierta una solicitud de studio.
+        help: Vuelve a intentarlo cuando esa solicitud se cierre o recházala allí.
+    on one without a name: El otro equipo ya tiene abierta una solicitud del mismo equipo.
+        help: Vuelve a intentarlo cuando esa solicitud se cierre o recházala allí.
+
+transfer_reply_invalid
+    all: La bóveda no pudo verificar la respuesta del otro equipo.
+        help: Comprueba que Alfonso esté al día en los dos equipos y vuelve a intentarlo.
+
+transfer_request_conflict
+    all: La bóveda del otro equipo tiene información diferente sobre esta solicitud.
+        help: Mira el estado de la bóveda antes de volver a intentarlo.
+        command: ck auth status
+
+transfer_request_unknown
+    all: La bóveda del otro equipo no encontró la solicitud.
+        help: Mira el estado de la bóveda antes de volver a intentarlo.
+        command: ck auth status
+
+transfer_sender_changed
+    all: La información sobre el otro equipo cambió durante la solicitud.
+        help: Revisa el otro equipo en «Dispositivos conectados» antes de volver a intentarlo.
+
+transfer_sender_unavailable
+    all: La bóveda del otro equipo no respondió.
+        help: Asegúrate de que ese equipo esté en línea y su bóveda esté abierta. Después, vuelve a intentarlo.
+
+transfer_version
+    all: La «Bóveda de credenciales» del otro equipo no admite esta solicitud.
+        help: Actualízala en ese equipo.
+
 vault_folder_moved
     all: La clave de la bóveda solo funciona si la carpeta está en su ubicación original.
         help: Devuelve la carpeta a su ubicación original. Un acceso directo no sirve.
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: «Bóveda de credenciales» ha dejado de comprobar su propio estado.
         help: Reinicia «Bóveda de credenciales».
+
+vault_update_needed
+    all: La «Bóveda de credenciales» del otro equipo no admite esta solicitud.
+        help: Actualízala en ese equipo.
 
 writer_changed
     all: Otro programa se ha hecho cargo de los datos de la bóveda. Esta bóveda ya no guarda los cambios.

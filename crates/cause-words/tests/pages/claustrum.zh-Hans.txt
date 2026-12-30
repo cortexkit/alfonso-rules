@@ -14,6 +14,14 @@ account_link_requested
     all: 有人请求把另一个账户关联到你的账户。
         help: 如果不是你本人，请取消这个请求。
 
+account_password_missing
+    all: 你在这台电脑上的用户账户没有密码，因此保险库无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+    on studio: 你在 studio 上的用户账户没有密码，因此保险库无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+    on one without a name: 你在那台电脑上的用户账户没有密码，因此保险库无法确认是不是你本人。
+        help: 请为这个用户账户设置密码，然后重试。
+
 account_removal_requested
     all: 有人请求从你的账户中移除一台设备。
         help: 如果不是你本人，请取消这个请求。
@@ -78,6 +86,26 @@ key_missing_without_recovery
     on one without a name: 那台电脑打不开保险库，而且没有恢复密钥。
         help: 没有原来的密钥，就无法打开已保存的内容。
 
+key_name_not_current
+    all: 帮助保险库重新找到自身密钥的记录不是最新的。
+        help: 请重新启动“凭据保险库”。如果一直这样，请重新启动电脑。
+
+key_name_unreadable
+    all: 保险库无法检查用来重新找到自身密钥的记录。
+        help: 请不要删除这条记录。请让 CortexKit 自行检查，看看该怎么做。
+        command: ck doctor
+
+key_source_not_this_computer
+    all: 标明保险库密钥保存在哪里的记录不属于这台电脑。
+        help: 请不要删除这条记录。请查看保险库密钥的状态，了解下一步。
+        command: ck auth key status
+    on studio: 标明保险库密钥保存在哪里的记录不属于 studio。
+        help: 请不要删除这条记录。请查看保险库密钥的状态，了解下一步。
+        command: ck auth key status
+    on one without a name: 标明保险库密钥保存在哪里的记录不属于那台电脑。
+        help: 请不要删除这条记录。请查看保险库密钥的状态，了解下一步。
+        command: ck auth key status
+
 key_source_unreadable
     all: 保险库读不出它的密钥保存在哪里。
         help: 请发送一份诊断报告，以便修复。
@@ -123,6 +151,17 @@ recovery_key_absent
         help: 请先创建一个，以备将来恢复保险库时使用。
         command: ck auth recovery-key create
 
+recovery_key_changed
+    all: 这台电脑上的恢复密钥在请求尚未结束时发生了变化。
+        help: 请查看保险库的状态，了解现在保存的是哪个恢复密钥。
+        command: ck auth status
+    on studio: studio 上的恢复密钥在请求尚未结束时发生了变化。
+        help: 请查看保险库的状态，了解现在保存的是哪个恢复密钥。
+        command: ck auth status
+    on one without a name: 那台电脑上的恢复密钥在请求尚未结束时发生了变化。
+        help: 请查看保险库的状态，了解现在保存的是哪个恢复密钥。
+        command: ck auth status
+
 recovery_key_elsewhere
     all: 另一台电脑有一个恢复密钥，这个保险库还没有使用。
         help: 请在这里也使用同一个恢复密钥。
@@ -130,6 +169,14 @@ recovery_key_elsewhere
         help: 请在 studio 上也使用同一个恢复密钥。
     on one without a name: 另一台电脑有一个恢复密钥，这个保险库还没有使用。
         help: 请在这个保险库中也使用同一个恢复密钥。
+
+recovery_key_exists
+    all: 这台电脑已经有另一个恢复密钥。
+        help: 只有在确实想替换时才替换它。你在云端的备份可能仍然需要它。
+    on studio: studio 已经有另一个恢复密钥。
+        help: 只有在确实想替换时才替换它。你在云端的备份可能仍然需要它。
+    on one without a name: 那台电脑已经有另一个恢复密钥。
+        help: 只有在确实想替换时才替换它。你在云端的备份可能仍然需要它。
 
 recovery_key_unreadable
     all: 保险库读不出它保存的恢复密钥。
@@ -297,6 +344,88 @@ sync_update_needed
     on one without a name: 这个保险库读不了在另一台电脑上做的一项更改。
         help: 请更新这个保险库所在电脑上的 CortexKit。
 
+transfer_approval_invalid
+    all: 另一台电脑上的保险库无法验证这次批准。
+        help: 请确认你用来批准的设备仍与那台电脑连接，然后重试。
+
+transfer_approvals_unavailable
+    all: 另一台电脑上的保险库无法确定能否在那里请求批准。
+        help: 请在那台电脑上检查 Alfonso，然后重试。
+
+transfer_binding_changed
+    all: 与另一台电脑的连接已无法验证。
+        help: 重试之前，请先在“已连接的设备”中查看另一台电脑。
+
+transfer_capacity
+    all: 另一台电脑上的保险库目前无法再接收请求。
+        help: 请等它尚未结束的请求结束后再试。
+
+transfer_clock
+    all: 两台电脑的时钟可能不一致。
+        help: 请检查两台电脑的日期和时间，然后重试。
+
+transfer_computer_removed
+    all: 这台电脑已从你的账户中移除。
+        help: 请在这台电脑上重新登录你的账户，然后重试。
+    on studio: studio 已从你的账户中移除。
+        help: 请在那台电脑上重新登录你的账户，然后重试。
+    on one without a name: 那台电脑已从你的账户中移除。
+        help: 请在那台电脑上重新登录你的账户，然后重试。
+
+transfer_expired
+    all: 批准这个请求的时间已过。
+        help: 如果你仍然需要恢复密钥，请重新请求。
+
+transfer_key_unavailable
+    all: 另一台电脑无法提供所请求的恢复密钥。
+        help: 重试之前，请先检查那台电脑上的恢复密钥。
+
+transfer_name_unusable
+    all: 保险库无法使用另一台电脑发来的电脑名称。
+        help: 请检查“已连接的设备”中的名称，然后重试。
+
+transfer_no_reader
+    all: 目前没有人能在另一台电脑上批准这个请求。
+        help: 请在那里打开 Alfonso，可以的话更新它，然后重试。
+
+transfer_process_changed
+    all: 另一台电脑上的保险库在请求期间重新启动了。
+        help: 请等它运行后再试。
+
+transfer_receiver_busy
+    all: 另一台电脑上已经有一个来自这台电脑的请求，尚未结束。
+        help: 请等那个请求结束后再试，或在那里拒绝它。
+    on studio: 另一台电脑上已经有一个来自 studio 的请求，尚未结束。
+        help: 请等那个请求结束后再试，或在那里拒绝它。
+    on one without a name: 另一台电脑上已经有一个来自同一台电脑的请求，尚未结束。
+        help: 请等那个请求结束后再试，或在那里拒绝它。
+
+transfer_reply_invalid
+    all: 保险库无法验证另一台电脑的回应。
+        help: 请确认两台电脑上的 Alfonso 都是最新版本，然后重试。
+
+transfer_request_conflict
+    all: 关于这个请求，另一台电脑上的保险库记录的信息不同。
+        help: 重试之前，请先查看保险库的状态。
+        command: ck auth status
+
+transfer_request_unknown
+    all: 另一台电脑上的保险库没有找到这个请求。
+        help: 重试之前，请先查看保险库的状态。
+        command: ck auth status
+
+transfer_sender_changed
+    all: 另一台电脑的信息在请求期间发生了变化。
+        help: 重试之前，请先在“已连接的设备”中查看另一台电脑。
+
+transfer_sender_unavailable
+    all: 另一台电脑上的保险库没有回应。
+        help: 请确认那台电脑在线，并且它的保险库已打开，然后重试。
+
+transfer_version
+    all: 另一台电脑上的“凭据保险库”不支持这个请求。
+        help: 请在那台电脑上更新它。
+
 vault_folder_moved
     all: 只有文件夹在原来的位置时，保险库的密钥才有效。
         help: 请把文件夹放回原来的位置。快捷方式不起作用。
@@ -320,6 +449,10 @@ vault_locked
 vault_stalled
     all: “凭据保险库”不再检查自己的状态。
         help: 请重新启动“凭据保险库”。
+
+vault_update_needed
+    all: 另一台电脑上的“凭据保险库”不支持这个请求。
+        help: 请在那台电脑上更新它。
 
 writer_changed
     all: 另一个程序接管了保险库的数据。这个保险库不再保存更改。

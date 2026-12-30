@@ -34,6 +34,13 @@
     [ipad] bu iPad’den
    *[computer] bu bilgisayardan
 }
+# “to this phone”: “say yes to this phone”
+-this-device-to = { $word ->
+    [android_phone] bu telefona
+    [iphone] bu iPhone’a
+    [ipad] bu iPad’e
+   *[computer] bu bilgisayara
+}
 # “this phone” as the object: “confirm this phone”
 -this-device-object = { $word ->
     [android_phone] bu telefonu

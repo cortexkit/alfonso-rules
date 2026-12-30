@@ -201,7 +201,7 @@ ask_change_level = { $from ->
            *[other] İsteyen program: “{ $program }”.
         }
     }
-ask_control_parts = en çok 30 dk { -cortexkit } bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni vermek. { $who ->
+ask_control_parts = azami 30 dk { -cortexkit }’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni vermek. { $who ->
         [alfonso] İsteyen: Alfonso
         [unknown] Bilinmeyen program!
        *[program] { $program ->
@@ -209,7 +209,7 @@ ask_control_parts = en çok 30 dk { -cortexkit } bölümlerini durdurma, başlat
            *[other] İsteyen program: “{ $program }”
         }
     }
-    .alone = En çok 30 dk { -cortexkit } bölümlerini durdurma, başlatma, değiştirme, ayar uygulama izni verilsin mi? { $who ->
+    .alone = Azami 30 dk { -cortexkit }’te bölüm durdurma/başlatma/değiştirme, değişen ayarları uygulama izni? { $who ->
         [alfonso] İsteyen: Alfonso.
         [unknown] Bilinmeyen program!
        *[program] { $program ->
@@ -235,7 +235,7 @@ ask_keep_level = güvenlik düzeyini güncellemelerde de aynı tutmak. Şimdi hi
            *[other] İsteyen program: “{ $program }”.
         }
     }
-ask_prepare_update = { -cortexkit } hizmetinin güncellemesini hazırlamak. Başlamadan önce denetlenir. { $who ->
+ask_prepare_update = { -cortexkit } hizmetinin güncellemesini hazırlamak. Güncelleme önce denetlenir. { $who ->
         [alfonso] İsteyen: Alfonso
         [unknown] Dikkat: Bilinmeyen bir program istiyor
        *[program] { $program ->
@@ -243,7 +243,7 @@ ask_prepare_update = { -cortexkit } hizmetinin güncellemesini hazırlamak. Baş
            *[other] İsteyen program: “{ $program }”
         }
     }
-    .alone = { -cortexkit } hizmetinin güncellemesi hazırlansın mı? Başlamadan önce denetlenir. { $who ->
+    .alone = { -cortexkit } hizmetinin güncellemesi hazırlansın mı? Güncelleme önce denetlenir. { $who ->
         [alfonso] İsteyen: Alfonso.
         [unknown] Dikkat: Bilinmeyen bir program istiyor.
        *[program] { $program ->

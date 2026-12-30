@@ -1,0 +1,40 @@
+=== answers.json/missing-feature/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change inventory.txt
+Folder: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in ~/Work/orchard
+Option: Don't allow
+
+=== answers.json/narrower/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Always allow changes to everything in ~/Work/…/week-two-inventory-archive”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Fonso permission
+Card question: ALF wants to change inventory.txt
+Folder: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Covers: ~/Work/orchard/plans/2027/may/week-two-inventory-archive and everything in it
+
+=== answers.json/not-offered/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change inventory.txt
+Folder: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in ~/Work/…/week-two-inventory-archive
+Option: Always allow changes to everything in ~/Work/orchard/plans/2027/may
+Option: Always allow changes to everything in ~/Work/orchard/plans/2027
+Option: Always allow changes to everything in ~/Work/orchard/plans
+Option: Always allow changes to everything in ~/Work/orchard
+Option: Always allow changes to everything in ~/Work
+Option: Don't allow

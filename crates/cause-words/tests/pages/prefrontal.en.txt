@@ -1078,6 +1078,16 @@ switch_check_stalled
     all: The check of this Fonso’s memory didn’t finish within an hour, so nothing changed.
         help: Try again later.
 
+switch_not_enough_space
+    all: The change needs 5 MB of free disk space, and this computer has 5 MB. Nothing moved.
+        help: Free some space, then try again.
+    on studio: The change needs 5 MB of free disk space, and studio has 5 MB. Nothing moved.
+        help: Free some space, then try again.
+    on one without a name: The change needs 5 MB of free disk space, and that computer has 5 MB. Nothing moved.
+        help: Free some space, then try again.
+    without free: This computer doesn’t have enough free disk space for the change. Nothing moved.
+        help: Free some space, then try again.
+
 switch_part_not_understood
     all: Credential Vault gave an answer that this version of CortexKit can’t read.
         help: Update CortexKit, then try again.
@@ -1359,6 +1369,7 @@ change_not_possible (sentence)
     why older_messages_differ: The change from claude-code to claude-code was given up. The list of the Fonso’s older messages doesn’t match the one from its last change. Trying again won’t help before an update.
     why older_messages_not_saved: The change from claude-code to claude-code was given up. claude-code can’t save the Fonso’s older messages for claude-code yet.
     why older_messages_not_read: The change from claude-code to claude-code was given up. claude-code can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
+    why not_enough_space: The change from claude-code to claude-code was given up. This computer doesn’t have enough free disk space. Free some, then try again.
     why memory_left_behind: The change from claude-code to claude-code was given up. claude-code didn’t get the Fonso’s memory. Try again. If it stops there again, claude-code needs an update.
     why spending_limit: The change from claude-code to claude-code was given up. The Fonso’s chat needed a summary first, but a spending limit is reached. Raise the limit, or try again when it starts anew.
     why other: The change from claude-code to claude-code was given up. Nothing moved. The Fonso’s page says more.

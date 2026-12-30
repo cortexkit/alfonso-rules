@@ -186,16 +186,20 @@ identity_missing = { $computer ->
         [unnamed] La identidad de ese equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
        *[other] La identidad de { $computer } ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
     }
-    .help = Recupera los datos anteriores de la bóveda.
+    .help = { $computer ->
+        [here] Recupera los datos anteriores de la bóveda. Si no los tienes, este equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos.
+        [unnamed] Recupera los datos anteriores de la bóveda. Si no los tienes, ese equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+       *[other] Recupera los datos anteriores de la bóveda. Si no los tienes, { $computer } puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+    }
 identity_of_another_computer = { $computer ->
         [here] La bóveda de este equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
         [unnamed] La bóveda de ese equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
        *[other] La bóveda de { $computer } contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
     }
     .help = { $computer ->
-        [here] Recupera los datos de la bóveda propios de este equipo.
-        [unnamed] Recupera los datos de la bóveda propios de ese equipo.
-       *[other] Recupera los datos de la bóveda propios de { $computer }.
+        [here] Recupera los datos de la bóveda propios de este equipo. Si no los tienes, este equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos.
+        [unnamed] Recupera los datos de la bóveda propios de ese equipo. Si no los tienes, ese equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+       *[other] Recupera los datos de la bóveda propios de { $computer }. Si no los tienes, { $computer } puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
     }
 identity_waiting = «{ -connected-devices }» espera a la «{ -credential-vault }». Hasta que responda, ningún dispositivo puede conectarse.
 internal_fault = Se produjo un error en «{ -connected-devices }».
@@ -510,9 +514,9 @@ accept_new_account_key = { $computer ->
        *[other] ¿Aceptar en { $computer } la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
     }
 allow_alfonso_to_answer_approvals = { $computer ->
-        [here] ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «{ $target }»?
-        [unnamed] ¿Permitir que Alfonso en uno de tus equipos responda a las solicitudes de aprobación de «{ $target }»?
-       *[other] ¿Permitir que Alfonso en { $computer } responda a las solicitudes de aprobación de «{ $target }»?
+        [here] ¿Permitir que el Alfonso de este equipo responda a las solicitudes de aprobación de «{ $target }»?
+        [unnamed] ¿Permitir que el Alfonso de uno de tus equipos responda a las solicitudes de aprobación de «{ $target }»?
+       *[other] ¿Permitir que el Alfonso de { $computer } responda a las solicitudes de aprobación de «{ $target }»?
     }
 allow_device_actions = { $availability ->
         [future_unlisted] { $computer ->

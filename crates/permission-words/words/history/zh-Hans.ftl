@@ -97,7 +97,7 @@ history_not_whole = 列表不完整。
 
 history_nothing = 这里还没有内容。你回答请求后，请求就会显示在这里。
 
-history_older = 正在读取较早的答复…
+history_older = 正在读取较早的回答…
 
 history_on_the_page = 在“权限”页面上
 

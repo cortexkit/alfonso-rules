@@ -186,16 +186,20 @@ identity_missing = { $computer ->
         [unnamed] Die Identität des Computers ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
        *[other] Die Identität von { $computer } ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
     }
-    .help = Stell die früheren Daten des Tresors wieder her.
+    .help = { $computer ->
+        [here] Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann dieser Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu koppeln.
+        [unnamed] Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann der Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+       *[other] Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann { $computer } als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+    }
 identity_of_another_computer = { $computer ->
         [here] Im Tresor auf diesem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
         [unnamed] Im Tresor auf dem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
        *[other] Im Tresor auf { $computer } liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
     }
     .help = { $computer ->
-        [here] Stell die eigenen Tresordaten dieses Computers wieder her.
-        [unnamed] Stell die eigenen Tresordaten des Computers wieder her.
-       *[other] Stell die eigenen Tresordaten von { $computer } wieder her.
+        [here] Stell die eigenen Tresordaten dieses Computers wieder her. Wenn du sie nicht hast, kann dieser Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu koppeln.
+        [unnamed] Stell die eigenen Tresordaten des Computers wieder her. Wenn du sie nicht hast, kann der Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+       *[other] Stell die eigenen Tresordaten von { $computer } wieder her. Wenn du sie nicht hast, kann { $computer } als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
     }
 identity_waiting = „{ -connected-devices }“ wartet auf „{ -credential-vault }“. Bis der Tresor antwortet, kann sich kein Gerät verbinden.
 internal_fault = In „{ -connected-devices }“ ist ein Fehler aufgetreten.
@@ -492,11 +496,11 @@ back_in_account = { $target }, seit dem { DAY($since) } wieder in deinem Konto
 could_not_reach = Nicht erreichbar
 go_on_asking = Fonsos auf { $target } fragen dich weiter jedes Mal, bis ein anderer deiner Computer eingeschaltet ist.
 removed_allowed_again = Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden auf { $target } wieder gelten, bis der andere Computer eingeschaltet ist
-stop_asking = Fonsos auf { $target } fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
+stop_asking = Fonsos auf { $target } fragen nicht mehr um Erlaubnis für das, was du für alle deine Computer erlaubt hast
 this_computer = Dieser Computer
 unreached_computers = { $computers }
 use_permissions_again = Die Berechtigungen für alle deine Computer wieder nutzen?
-use_permissions_here = Dürfen Fonsos auf { $target } die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
+use_permissions_here = Dürfen Fonsos auf { $target } die Berechtigungen nutzen, die du für alle deine Computer erteilt hast?
 use_them_now = Jetzt nutzen
 wait_for_others = Auf die anderen warten
 what_can_happen = Was passieren kann
@@ -604,33 +608,33 @@ allow_device_sign_ins_and_keys = { $identity ->
 allow_named_computer_to_add_devices = { $kinds ->
         [all] { $computer ->
                 [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Telefone und Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Telefone und Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
                *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone, Desktop-Apps und Computer zu { $computer } hinzufügen? Die Telefone und Desktop-Apps können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
             }
         [phones_and_desktops] { $computer ->
-                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu einem deiner Computer hinzufügen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Desktop-Apps zu { $computer } hinzufügen? Diese Telefone und Desktop-Apps können dann auf { $computer } Bestätigungen geben.
             }
         [phones_and_computers] { $computer ->
                 [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu diesem Computer hinzufügen? Die Telefone können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu einem deiner Computer hinzufügen? Die Telefone können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu einem deiner Computer hinzufügen? Die Telefone können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
                *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone und Computer zu { $computer } hinzufügen? Die Telefone können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
             }
         [desktops_and_computers] { $computer ->
                 [here] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
                *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps und Computer zu { $computer } hinzufügen? Die Desktop-Apps können dann auf { $computer } Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
             }
         [phones] { $computer ->
-                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu diesem Computer hinzufügen? Diese Telefone können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu einem deiner Computer hinzufügen? Diese Telefone können dann auf diesem Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Telefone zu { $computer } hinzufügen? Diese Telefone können dann auf { $computer } Bestätigungen geben.
             }
         [desktops] { $computer ->
-                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu { $computer } hinzufügen? Sie können dann auf { $computer } Bestätigungen geben.
+                [here] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu diesem Computer hinzufügen? Diese Desktop-Apps können dann hier Bestätigungen geben.
+                [unnamed] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu einem deiner Computer hinzufügen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
+               *[other] Darf „{ $target }“ (Schlüssel { $key }) neue Desktop-Apps zu { $computer } hinzufügen? Diese Desktop-Apps können dann auf { $computer } Bestätigungen geben.
             }
        *[computers] { $computer ->
                 [here] Darf „{ $target }“ (Schlüssel { $key }) neue Computer zu diesem Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
@@ -665,38 +669,38 @@ allow_unnamed_computer_to_add_devices = { $devices ->
             }
         [phones] { $computers ->
                 [yes] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Diese Telefone können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Diese Telefone können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Diese Telefone können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                     }
                *[no] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone für diesen Computer bestätigen? Diese Telefone können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone für einen deiner Computer bestätigen? Diese Telefone können dann auf diesem Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone für { $computer } bestätigen? Diese Telefone können dann auf { $computer } Bestätigungen geben.
                     }
             }
         [desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Diese Desktop-Apps können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Diese Desktop-Apps können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                     }
                *[no] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für diesen Computer bestätigen? Diese Desktop-Apps können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für einen deiner Computer bestätigen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Desktop-Apps für { $computer } bestätigen? Diese Desktop-Apps können dann auf { $computer } Bestätigungen geben.
                     }
             }
        *[phones_and_desktops] { $computers ->
                 [yes] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Diese Telefone und Desktop-Apps können dann auf { $computer } Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
                     }
                *[no] { $computer ->
-                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Sie können dann auf { $computer } Bestätigungen geben.
+                        [here] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für diesen Computer bestätigen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben.
+                        [unnamed] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
+                       *[other] Darf der Computer mit dem Schlüssel { $key } neue Telefone und Desktop-Apps für { $computer } bestätigen? Diese Telefone und Desktop-Apps können dann auf { $computer } Bestätigungen geben.
                     }
             }
     }

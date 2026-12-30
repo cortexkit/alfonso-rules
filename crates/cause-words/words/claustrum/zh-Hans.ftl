@@ -6,6 +6,12 @@ account_device_requested = 有一台新设备想加入你的账户。
     .help = 如果你不认识它，请取消这个请求。
 account_link_requested = 有人请求把另一个账户关联到你的账户。
     .help = 如果不是你本人，请取消这个请求。
+account_password_missing = { $computer ->
+        [here] 你在这台电脑上的用户账户没有密码，因此保险库无法确认是不是你本人。
+        [unnamed] 你在那台电脑上的用户账户没有密码，因此保险库无法确认是不是你本人。
+       *[other] 你在 { $computer } 上的用户账户没有密码，因此保险库无法确认是不是你本人。
+    }
+    .help = 请为这个用户账户设置密码，然后重试。
 account_removal_requested = 有人请求从你的账户中移除一台设备。
     .help = 如果不是你本人，请取消这个请求。
 approval_declined = 你拒绝了确认。
@@ -39,6 +45,16 @@ key_missing_without_recovery = { $computer ->
        *[other] { $computer } 打不开保险库，而且没有恢复密钥。
     }
     .help = 没有原来的密钥，就无法打开已保存的内容。
+key_name_not_current = 帮助保险库重新找到自身密钥的记录不是最新的。
+    .help = 请重新启动“{ -credential-vault }”。如果一直这样，请重新启动电脑。
+key_name_unreadable = 保险库无法检查用来重新找到自身密钥的记录。
+    .help = 请不要删除这条记录。请让 CortexKit 自行检查，看看该怎么做。
+key_source_not_this_computer = { $computer ->
+        [here] 标明保险库密钥保存在哪里的记录不属于这台电脑。
+        [unnamed] 标明保险库密钥保存在哪里的记录不属于那台电脑。
+       *[other] 标明保险库密钥保存在哪里的记录不属于 { $computer }。
+    }
+    .help = 请不要删除这条记录。请查看保险库密钥的状态，了解下一步。
 key_source_unreadable = 保险库读不出它的密钥保存在哪里。
     .help = 请发送一份诊断报告，以便修复。
 key_store_unavailable = { $computer ->
@@ -63,12 +79,24 @@ recovery_input_invalid = 保险库未能打开恢复数据。
     .help = 请检查你的恢复词、文件密码或通行密钥。文件也可能已被改动。
 recovery_key_absent = 这个保险库没有恢复密钥。
     .help = 请先创建一个，以备将来恢复保险库时使用。
+recovery_key_changed = { $computer ->
+        [here] 这台电脑上的恢复密钥在请求尚未结束时发生了变化。
+        [unnamed] 那台电脑上的恢复密钥在请求尚未结束时发生了变化。
+       *[other] { $computer } 上的恢复密钥在请求尚未结束时发生了变化。
+    }
+    .help = 请查看保险库的状态，了解现在保存的是哪个恢复密钥。
 recovery_key_elsewhere = 另一台电脑有一个恢复密钥，这个保险库还没有使用。
     .help = { $computer ->
         [here] 请在这里也使用同一个恢复密钥。
         [unnamed] 请在这个保险库中也使用同一个恢复密钥。
        *[other] 请在 { $computer } 上也使用同一个恢复密钥。
     }
+recovery_key_exists = { $computer ->
+        [here] 这台电脑已经有另一个恢复密钥。
+        [unnamed] 那台电脑已经有另一个恢复密钥。
+       *[other] { $computer } 已经有另一个恢复密钥。
+    }
+    .help = 只有在确实想替换时才替换它。你在云端的备份可能仍然需要它。
 recovery_key_unreadable = 保险库读不出它保存的恢复密钥。
     .help = 在依靠恢复密钥之前，请先检查它。
 recovery_key_wrong = 这个恢复密钥打不开这份备份。
@@ -143,6 +171,54 @@ sync_update_needed = 这个保险库读不了在另一台电脑上做的一项�
         [unnamed] 请更新这个保险库所在电脑上的 CortexKit。
        *[other] 请更新 { $computer } 上的 CortexKit。
     }
+transfer_approval_invalid = 另一台电脑上的保险库无法验证这次批准。
+    .help = 请确认你用来批准的设备仍与那台电脑连接，然后重试。
+transfer_approvals_unavailable = 另一台电脑上的保险库无法确定能否在那里请求批准。
+    .help = 请在那台电脑上检查 Alfonso，然后重试。
+transfer_binding_changed = 与另一台电脑的连接已无法验证。
+    .help = 重试之前，请先在“{ -connected-devices }”中查看另一台电脑。
+transfer_capacity = 另一台电脑上的保险库目前无法再接收请求。
+    .help = 请等它尚未结束的请求结束后再试。
+transfer_clock = 两台电脑的时钟可能不一致。
+    .help = 请检查两台电脑的日期和时间，然后重试。
+transfer_computer_removed = { $computer ->
+        [here] 这台电脑已从你的账户中移除。
+        [unnamed] 那台电脑已从你的账户中移除。
+       *[other] { $computer } 已从你的账户中移除。
+    }
+    .help = { $computer ->
+        [here] 请在这台电脑上重新登录你的账户，然后重试。
+        [unnamed] 请在那台电脑上重新登录你的账户，然后重试。
+       *[other] 请在那台电脑上重新登录你的账户，然后重试。
+    }
+transfer_expired = 批准这个请求的时间已过。
+    .help = 如果你仍然需要恢复密钥，请重新请求。
+transfer_key_unavailable = 另一台电脑无法提供所请求的恢复密钥。
+    .help = 重试之前，请先检查那台电脑上的恢复密钥。
+transfer_name_unusable = 保险库无法使用另一台电脑发来的电脑名称。
+    .help = 请检查“{ -connected-devices }”中的名称，然后重试。
+transfer_no_reader = 目前没有人能在另一台电脑上批准这个请求。
+    .help = 请在那里打开 Alfonso，可以的话更新它，然后重试。
+transfer_process_changed = 另一台电脑上的保险库在请求期间重新启动了。
+    .help = 请等它运行后再试。
+transfer_receiver_busy = { $computer ->
+        [here] 另一台电脑上已经有一个来自这台电脑的请求，尚未结束。
+        [unnamed] 另一台电脑上已经有一个来自同一台电脑的请求，尚未结束。
+       *[other] 另一台电脑上已经有一个来自 { $computer } 的请求，尚未结束。
+    }
+    .help = 请等那个请求结束后再试，或在那里拒绝它。
+transfer_reply_invalid = 保险库无法验证另一台电脑的回应。
+    .help = 请确认两台电脑上的 Alfonso 都是最新版本，然后重试。
+transfer_request_conflict = 关于这个请求，另一台电脑上的保险库记录的信息不同。
+    .help = 重试之前，请先查看保险库的状态。
+transfer_request_unknown = 另一台电脑上的保险库没有找到这个请求。
+    .help = 重试之前，请先查看保险库的状态。
+transfer_sender_changed = 另一台电脑的信息在请求期间发生了变化。
+    .help = 重试之前，请先在“{ -connected-devices }”中查看另一台电脑。
+transfer_sender_unavailable = 另一台电脑上的保险库没有回应。
+    .help = 请确认那台电脑在线，并且它的保险库已打开，然后重试。
+transfer_version = 另一台电脑上的“{ -credential-vault }”不支持这个请求。
+    .help = 请在那台电脑上更新它。
 vault_folder_moved = 只有文件夹在原来的位置时，保险库的密钥才有效。
     .help = 请把文件夹放回原来的位置。快捷方式不起作用。
 vault_folder_moved_recoverable = 只有文件夹在原来的位置时，保险库的密钥才有效。
@@ -157,5 +233,7 @@ vault_locked = 保险库已锁定。
     }
 vault_stalled = “{ -credential-vault }”不再检查自己的状态。
     .help = 请重新启动“{ -credential-vault }”。
+vault_update_needed = 另一台电脑上的“{ -credential-vault }”不支持这个请求。
+    .help = 请在那台电脑上更新它。
 writer_changed = 另一个程序接管了保险库的数据。这个保险库不再保存更改。
     .help = 请重新启动“{ -credential-vault }”。

@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: Die Identität dieses Computers ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
-        help: Stell die früheren Daten des Tresors wieder her.
+        help: Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann dieser Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu koppeln.
+        command: ck callosum start-anew
     on studio: Die Identität von studio ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
-        help: Stell die früheren Daten des Tresors wieder her.
+        help: Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann studio als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+        command: ck callosum start-anew
     on one without a name: Die Identität des Computers ist nicht mehr im Tresor, deshalb kann sich kein Gerät mit dem Computer verbinden.
-        help: Stell die früheren Daten des Tresors wieder her.
+        help: Stell die früheren Daten des Tresors wieder her. Wenn du sie nicht hast, kann der Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+        command: ck callosum start-anew
 
 identity_of_another_computer
     all: Im Tresor auf diesem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
-        help: Stell die eigenen Tresordaten dieses Computers wieder her.
+        help: Stell die eigenen Tresordaten dieses Computers wieder her. Wenn du sie nicht hast, kann dieser Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu koppeln.
+        command: ck callosum start-anew
     on studio: Im Tresor auf studio liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
-        help: Stell die eigenen Tresordaten von studio wieder her.
+        help: Stell die eigenen Tresordaten von studio wieder her. Wenn du sie nicht hast, kann studio als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+        command: ck callosum start-anew
     on one without a name: Im Tresor auf dem Computer liegt die Identität eines anderen Computers, deshalb kann sich kein Gerät verbinden.
-        help: Stell die eigenen Tresordaten des Computers wieder her.
+        help: Stell die eigenen Tresordaten des Computers wieder her. Wenn du sie nicht hast, kann der Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
+        command: ck callosum start-anew
 
 identity_waiting
     all: „Verbundene Geräte“ wartet auf „Zugangsdaten-Tresor“. Bis der Tresor antwortet, kann sich kein Gerät verbinden.
@@ -648,22 +654,22 @@ allow_device_sign_ins_and_keys (sentence)
 allow_named_computer_to_add_devices (sentence)
     kinds all: Darf „studio“ (Schlüssel 4f7k) neue Telefone, Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Telefone und Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds all, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone, Desktop-Apps und Computer zu Laptop hinzufügen? Die Telefone und Desktop-Apps können dann auf Laptop Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    kinds all, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone, Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Telefone und Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    kinds phones_and_desktops: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-    kinds phones_and_desktops, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu Laptop hinzufügen? Sie können dann auf Laptop Bestätigungen geben.
-    kinds phones_and_desktops, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+    kinds all, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone, Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds phones_and_desktops: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu diesem Computer hinzufügen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben.
+    kinds phones_and_desktops, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu Laptop hinzufügen? Diese Telefone und Desktop-Apps können dann auf Laptop Bestätigungen geben.
+    kinds phones_and_desktops, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Desktop-Apps zu einem deiner Computer hinzufügen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
     kinds phones_and_computers: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Computer zu diesem Computer hinzufügen? Die Telefone können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds phones_and_computers, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Computer zu Laptop hinzufügen? Die Telefone können dann auf Laptop Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    kinds phones_and_computers, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Computer zu einem deiner Computer hinzufügen? Die Telefone können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds phones_and_computers, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone und Computer zu einem deiner Computer hinzufügen? Die Telefone können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds desktops_and_computers: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps und Computer zu diesem Computer hinzufügen? Die Desktop-Apps können dann hier Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds desktops_and_computers, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps und Computer zu Laptop hinzufügen? Die Desktop-Apps können dann auf Laptop Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    kinds desktops_and_computers, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Desktop-Apps können dann auf dem anfragenden Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
-    kinds phones: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-    kinds phones, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu Laptop hinzufügen? Sie können dann auf Laptop Bestätigungen geben.
-    kinds phones, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-    kinds desktops: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu diesem Computer hinzufügen? Sie können dann hier Bestätigungen geben.
-    kinds desktops, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu Laptop hinzufügen? Sie können dann auf Laptop Bestätigungen geben.
-    kinds desktops, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu einem deiner Computer hinzufügen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+    kinds desktops_and_computers, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps und Computer zu einem deiner Computer hinzufügen? Die Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Die Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+    kinds phones: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu diesem Computer hinzufügen? Diese Telefone können dann hier Bestätigungen geben.
+    kinds phones, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu Laptop hinzufügen? Diese Telefone können dann auf Laptop Bestätigungen geben.
+    kinds phones, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Telefone zu einem deiner Computer hinzufügen? Diese Telefone können dann auf diesem Computer Bestätigungen geben.
+    kinds desktops: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu diesem Computer hinzufügen? Diese Desktop-Apps können dann hier Bestätigungen geben.
+    kinds desktops, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu Laptop hinzufügen? Diese Desktop-Apps können dann auf Laptop Bestätigungen geben.
+    kinds desktops, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Desktop-Apps zu einem deiner Computer hinzufügen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
     kinds computers: Darf „studio“ (Schlüssel 4f7k) neue Computer zu diesem Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds computers, on Laptop: Darf „studio“ (Schlüssel 4f7k) neue Computer zu Laptop hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
     kinds computers, on one without a name: Darf „studio“ (Schlüssel 4f7k) neue Computer zu einem deiner Computer hinzufügen? Sie teilen dann genauso viel wie Computer, die du von Hand koppelst.
@@ -677,27 +683,27 @@ allow_sharing_switch (sentence)
     count 5, on one without a name: Für „studio“ (Schlüssel 4f7k) auf einem deiner Computer erlauben: Files (5 Aktionen)?
 
 allow_unnamed_computer_to_add_devices (sentence)
-    computers no, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-    computers no, devices phones, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben.
-    computers no, devices phones, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-    computers no, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-    computers no, devices desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben.
-    computers no, devices desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
-    computers no, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben.
-    computers no, devices phones_and_desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben.
-    computers no, devices phones_and_desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben.
+    computers no, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Diese Telefone können dann hier Bestätigungen geben.
+    computers no, devices phones, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für Laptop bestätigen? Diese Telefone können dann auf Laptop Bestätigungen geben.
+    computers no, devices phones, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für einen deiner Computer bestätigen? Diese Telefone können dann auf diesem Computer Bestätigungen geben.
+    computers no, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Diese Desktop-Apps können dann hier Bestätigungen geben.
+    computers no, devices desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für Laptop bestätigen? Diese Desktop-Apps können dann auf Laptop Bestätigungen geben.
+    computers no, devices desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für einen deiner Computer bestätigen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
+    computers no, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben.
+    computers no, devices phones_and_desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für Laptop bestätigen? Diese Telefone und Desktop-Apps können dann auf Laptop Bestätigungen geben.
+    computers no, devices phones_and_desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben.
     computers no, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen?
     computers no, devices none, on Laptop: Darf der Computer mit dem Schlüssel 4f7k auf Laptop andere Computer hinzufügen?
     computers no, devices none, on one without a name: Darf der Computer mit dem Schlüssel 4f7k auf einem deiner Computer andere Computer hinzufügen?
-    computers yes, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices phones, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices phones, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Sie können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices phones_and_desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für Laptop bestätigen? Sie können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
-    computers yes, devices phones_and_desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Sie können dann auf dem anfragenden Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für diesen Computer bestätigen? Diese Telefone können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für Laptop bestätigen? Diese Telefone können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone für einen deiner Computer bestätigen? Diese Telefone können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices desktops: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für diesen Computer bestätigen? Diese Desktop-Apps können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für Laptop bestätigen? Diese Desktop-Apps können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Desktop-Apps für einen deiner Computer bestätigen? Diese Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones_and_desktops: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für diesen Computer bestätigen? Diese Telefone und Desktop-Apps können dann hier Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones_and_desktops, on Laptop: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für Laptop bestätigen? Diese Telefone und Desktop-Apps können dann auf Laptop Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
+    computers yes, devices phones_and_desktops, on one without a name: Darf der Computer mit dem Schlüssel 4f7k neue Telefone und Desktop-Apps für einen deiner Computer bestätigen? Diese Telefone und Desktop-Apps können dann auf diesem Computer Bestätigungen geben. Und darf er auch andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst. Ein Ja erlaubt beides.
     computers yes, devices none: Darf der Computer mit dem Schlüssel 4f7k hier andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     computers yes, devices none, on Laptop: Darf der Computer mit dem Schlüssel 4f7k auf Laptop andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
     computers yes, devices none, on one without a name: Darf der Computer mit dem Schlüssel 4f7k auf einem deiner Computer andere Computer hinzufügen? Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
@@ -1010,8 +1016,8 @@ set_local_approval_key (sentence)
     change replace, on one without a name: Den Genehmigungsschlüssel ersetzen, mit dem Alfonso Anfragen von einem deiner Computer genehmigt?
 
 stop_asking (sentence)
-    all: Fonsos auf c1 fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
-    target without a name: Fonsos auf c2 fragen nicht mehr um Erlaubnis für das, was du auf allen Computern erlaubt hast
+    all: Fonsos auf c1 fragen nicht mehr um Erlaubnis für das, was du für alle deine Computer erlaubt hast
+    target without a name: Fonsos auf c2 fragen nicht mehr um Erlaubnis für das, was du für alle deine Computer erlaubt hast
 
 this_computer (label)
     all: Dieser Computer
@@ -1028,8 +1034,8 @@ use_permissions_again (title)
     all: Die Berechtigungen für alle deine Computer wieder nutzen?
 
 use_permissions_here (sentence)
-    all: Dürfen Fonsos auf c1 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
-    target without a name: Dürfen Fonsos auf c2 die Berechtigungen nutzen, die du auf allen Computern erteilt hast?
+    all: Dürfen Fonsos auf c1 die Berechtigungen nutzen, die du für alle deine Computer erteilt hast?
+    target without a name: Dürfen Fonsos auf c2 die Berechtigungen nutzen, die du für alle deine Computer erteilt hast?
 
 use_shared_permissions_before_sync (sentence)
     all: Die Berechtigungen für alle deine Computer hier wieder nutzen? Berechtigungen, die du inzwischen auf einem anderen Computer widerrufen hast, würden hier wieder gelten, bis der andere Computer eingeschaltet ist.

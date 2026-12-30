@@ -173,7 +173,7 @@ impl OpenCard {
         if self.transfer_rules() && !self.transfer_may_sign() {
             return None;
         }
-        if self.no_yes().is_some() {
+        if self.no_yes().is_some() || self.key_is_not_listed() {
             return None;
         }
         self.own.as_ref()?.choice()
@@ -721,7 +721,8 @@ impl OpenCard {
                 .filter(|_| !transfer)
                 .map(|choice| choice.id.clone()),
             yes,
-            no_yes: self.no_yes().filter(|_| is_open),
+            // Where the phone's key isn't listed, the page's note is the reason, and none of these.
+            no_yes: (self.no_yes()).filter(|_| is_open && !self.key_is_not_listed()),
             vault: self.vault_place(),
         })
     }

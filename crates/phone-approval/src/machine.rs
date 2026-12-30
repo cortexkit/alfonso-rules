@@ -2,6 +2,8 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
+use approval_standing::Standing;
+
 use crate::card::Card;
 use crate::events::{Action, AnswerId, AppProof, Event, Millis, Now};
 use crate::open::{OpenCard, Sent, TransferSend};
@@ -32,6 +34,8 @@ pub struct Approval {
     take_no_tap: BTreeSet<(String, String)>,
     /// What each computer thinks of this app. It's said when it becomes known, which is mostly before a card is opened.
     proofs: BTreeMap<String, AppProof>,
+    /// How this phone's key stands at each computer, as far as it was said.
+    standings: BTreeMap<String, Standing>,
 }
 
 impl Approval {
@@ -54,6 +58,7 @@ impl Approval {
             is_in_back: false,
             take_no_tap: BTreeSet::new(),
             proofs: BTreeMap::new(),
+            standings: BTreeMap::new(),
         }
     }
 
@@ -243,6 +248,14 @@ impl Approval {
         self.open.as_ref()?.signs_for()
     }
 
+    /// On which computer the page needs to know how this phone's approval key stands. `None` unless the open card is a change of settings that
+    /// waits: no other card says anything about it. The answer is [`Event::Standing`], and
+    /// [`Front::Settings`](approval_standing::Front::Settings) is what `approval-standing` asks for it with.
+    pub fn needs_standing(&self) -> Option<&str> {
+        let open = self.open.as_ref().filter(|open| open.settings_wait())?;
+        Some(&open.computer)
+    }
+
     /// Whether something on the open card would take only a tap if its computer knew the device's second key. Then it's worth having one:
     /// the device can make it before the person presses. It's a fact of the card, whether or not there is such a key already.
     pub fn could_take_a_tap(&self) -> bool {
@@ -276,6 +289,7 @@ impl Approval {
                 let proof = self.proofs.get(&opening.computer).copied();
                 let mut open = OpenCard::new(opening, unfinished, turn);
                 open.app_proof = proof.unwrap_or(AppProof::NotKnown);
+                open.standing = (self.standings.get(&open.computer).copied()).unwrap_or_default();
                 open.is_in_back = self.is_in_back;
                 open.takes_no_tap = has_refused(&self.take_no_tap, &open);
                 if let Some(news) = known {
@@ -319,6 +333,20 @@ impl Approval {
                     open.proof_from(&computer, proof, turn);
                 }
                 self.proofs.insert(computer, proof);
+                return;
+            }
+            Event::Standing { computer, standing } => {
+                if let Some(open) = &mut self.open {
+                    open.key_stands(&computer, standing, turn);
+                }
+                if standing == Standing::NotListed {
+                    // They were tapped before anybody knew it, and they may still wait for the computer. None of them would count.
+                    let sent = self.sent.iter_mut();
+                    for sent in sent.filter(|it| it.is_for_settings && it.computer == computer) {
+                        sent.dispatch_blocked = true;
+                    }
+                }
+                self.standings.insert(computer, standing);
                 return;
             }
             Event::Handed(number, end) => return self.was_handed(number, end),
@@ -463,6 +491,7 @@ impl Approval {
             | Event::Vault(_)
             | Event::InFront(_)
             | Event::AppProof { .. }
+            | Event::Standing { .. }
             | Event::Handed(..) => {}
         }
     }

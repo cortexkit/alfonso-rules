@@ -2,13 +2,16 @@
 //! cards about files, folders and commands. `toolkit-cards.json` keeps the displayed text and its `words` from synthetic request samples.
 //!
 //! `git-push-numbered-hours`, `sudo-undoable-yes`, `sudo-undoable-no`, `read-from-another-computer`, and `write-from-another-computer`
-//! are invented cases that cover phrases not used by those samples.
+//! are invented cases that cover phrases not used by those samples. So are all cases that begin with `invented-`: a program that a command
+//! starts outside the sandbox, and a command as the administrator. Version 0.81.0 writes the name of a program between backticks and version
+//! 0.82.0 between straight quotation marks, so there is one of each.
 
 mod whole_cards;
 
 use std::{collections::BTreeSet, path::Path};
 
-use sentences::EnglishZone;
+use card_words::{Reader, Text, explain, read};
+use sentences::{EnglishZone, Language, text};
 use serde_json::{Value, json};
 
 const OWNER: &str = "aft";
@@ -36,6 +39,8 @@ fn cards() -> Vec<(String, Value)> {
     assert_eq!(card["options"][0]["id"], "run_once");
     assert_eq!(card["options"][1]["id"], "decline");
     cards.push(("asked-each-time".to_owned(), card.clone()));
+    let both = &served["both-sentences-phone-get"]["reply"]["result"];
+    cards.push(("one-program-asked-each-time".to_owned(), both.clone()));
     cards
 }
 
@@ -52,6 +57,117 @@ fn the_cards_of_the_toolkit_read_whole_in_every_language() {
     let cards = cards();
     whole_cards::prove(OWNER, &cards, zone());
     whole_cards::pages("toolkit-cards", OWNER, &cards, zone());
+}
+
+/// The text at this place of the card, in one line.
+fn said(card: &Value, at: &str, language: Language) -> String {
+    let reader = Reader {
+        language,
+        names: &(),
+    };
+    let words = read(card, OWNER, &reader).unwrap_or_else(|| panic!("{language:?}"));
+    let Some(Text::Ours(paragraphs)) = words.get(at) else {
+        panic!("{at} in {language:?}")
+    };
+    (paragraphs.iter().flat_map(|paragraph| &paragraph.lines))
+        .map(text)
+        .collect()
+}
+
+/// A card with one sentence, in which a program has changed since it was allowed.
+fn changed(filed: &str, program: &str) -> Value {
+    json!({"kind": "consent", "title": filed, "words": {"title": {
+        "code": "program_door_pin_changed", "values": {"program": program}
+    }}})
+}
+
+fn first_difference(card: &Value) -> Option<(usize, String)> {
+    let reader = Reader {
+        language: Language::English,
+        names: &(),
+    };
+    let words = explain(card, OWNER, &reader).unwrap();
+    let different = words.first_difference(zone())?;
+    Some((different.index, different.rendered))
+}
+
+#[test]
+fn a_program_is_named_between_backticks_or_quotation_marks() {
+    for filed in [
+        "`terraform` has changed since you allowed it.",
+        "\"terraform\" has changed since you allowed it.",
+        "“terraform” has changed since you allowed it.",
+    ] {
+        let card = changed(filed, "terraform");
+        assert_eq!(first_difference(&card), None, "{filed}");
+        assert_eq!(
+            said(&card, "title", Language::German),
+            "„terraform“ hat sich geändert, seit du es erlaubt hast."
+        );
+    }
+}
+
+#[test]
+fn one_backtick_alone_is_no_quotation_mark() {
+    let ours = "“terraform” has changed since you allowed it.";
+    for (filed, at) in [
+        ("`terraform\" has changed since you allowed it.", 10),
+        ("\"terraform` has changed since you allowed it.", 10),
+        ("`terraform has changed since you allowed it.", 10),
+        ("terraform` has changed since you allowed it.", 0),
+    ] {
+        let card = changed(filed, "terraform");
+        assert_eq!(first_difference(&card), Some((at, ours.to_owned())));
+    }
+    // Only our quotation marks can stand for backticks, not our apostrophe.
+    let card = json!({"kind": "consent", "title": "Don`t run",
+        "words": {"title": {"code": "sudo_consent_dont_run"}}});
+    assert_eq!(first_difference(&card), Some((3, "Don’t run".to_owned())));
+}
+
+#[test]
+fn a_backtick_in_the_name_of_a_program_stays_one() {
+    let name = "odd`name";
+    for filed in [
+        "`odd`name` has changed since you allowed it.",
+        "\"odd`name\" has changed since you allowed it.",
+    ] {
+        let card = changed(filed, name);
+        assert_eq!(first_difference(&card), None, "{filed}");
+        assert_eq!(
+            said(&card, "title", Language::German),
+            "„odd`name“ hat sich geändert, seit du es erlaubt hast."
+        );
+    }
+    // In a name the two marks are different characters, so these are different programs.
+    for (filed, name) in [
+        ("`odd\"name` has changed since you allowed it.", "odd`name"),
+        ("`odd`name` has changed since you allowed it.", "odd\"name"),
+    ] {
+        let different = first_difference(&changed(filed, name));
+        assert_eq!(different.unwrap().0, 4, "{filed}");
+    }
+}
+
+/// The two answers mean the same as those for a command outside the sandbox. The words of those come from another part of CortexKit, Approvals
+/// (`cingulate`), so nothing else keeps them alike.
+#[test]
+fn an_administrator_command_has_the_answers_of_any_other_command() {
+    let cards = cards();
+    let card = |name| &cards.iter().find(|(case, _)| case == name).unwrap().1;
+    let program = card("invented-program-asked-once-0.82");
+    let administrator = card("invented-administrator-command");
+    for language in Language::ALL {
+        if language == Language::English {
+            continue;
+        }
+        for (ours, theirs) in [("allow_once", "run_once"), ("deny", "decline")] {
+            assert_eq!(
+                said(administrator, &format!("options/{ours}/label"), language),
+                said(program, &format!("options/{theirs}/label"), language),
+            );
+        }
+    }
 }
 
 #[test]
@@ -112,6 +228,6 @@ fn each_phrase_of_the_toolkit_stands_on_a_card_or_in_a_row() {
     for row in rows["grants"].as_array().unwrap() {
         walk(&row["words"], &mut codes);
     }
-    assert_eq!(listed.len(), 47);
+    assert_eq!(listed.len(), 58);
     assert_eq!(codes, listed);
 }

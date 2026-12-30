@@ -21,8 +21,8 @@ The contract is in the Approvals [requester](https://github.com/cortexkit/cingul
 `approvals-cards-v1/` has 12 whole cards that Approvals writes itself, as an app gets them: a file, a folder or a command that somebody asks for, a folder that macOS keeps closed, and a command outside the sandbox. They come from the same generator as `card-words-v1/cards.json`, in its later version for Approvals 0.89.0. The reason and the text for no answer belong to the module that asks and are `"as_written"` here. The words are in `cause-words/words/cingulate`, and `tests/pages/approvals-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/approvals-cards.json`.
 
 `sandbox-escape-v1.8/asked-each-time.json` matches `test-vectors/sandbox-escape-v1/asked-each-time.json` in `cingulate` v0.95.0 (`f2daef80`).
-It shows why a command can be allowed only once. The longer example joins this note to a sentence with an invented code,
-so the whole card must stay in English.
+It shows why a command can be allowed only once. The longer example joins this note to the sentence that only one program runs outside the sandbox. The code of that sentence was invented for this
+file. Agent Foundational Toolkit has the same sentence now, so this card is translated, too.
 
 `sandbox-escape-v1.5/` has two files of the folder `test-vectors/sandbox-escape-v1` of the Approvals repository, as they were before the tag `sandbox-escape-v1.5`: `always.json` with the answer that lasts for some programs, and `partly-read.json` with a command that couldn't be read in full.
 
@@ -54,3 +54,5 @@ In `card-words-v1.1` the asking module has filed its reasons with phrases that w
 `deny-words-v1/samples.json` is from the library of Approvals for permissions, for its version 0.6.7 and before that was released: 24 refusals that count on all computers, each with its English line and the phrase that says it.
 
 `folder-choice-v1/` isn't here yet. It's the recording of Approvals 0.98.0 for cards on which the person chooses for which folder a lasting yes counts. Copy it unchanged, add its lines to `SHA256SUMS`, and add its cards to `cards` in `tests/folders.rs`. Until then that test reads the invented cards in `tests/filings/folders.json`, and `tests/pages/folders.*.txt` has each of them as a person reads it.
+
+`operator-questions-v1/` has the 23 questions of “Verify it’s you” that Service Connections 0.1.23 asks with `words`, one request for each, recorded before the release tag for them. Their own checksums are kept unchanged. `tests/beside.rs` reads each one as a phone does, and `tests/pages/operator-questions.*.txt` has them as a person reads them. The words are in `cause-words/words/plexus`. A question with a name that had to be cut comes without `words` and stays in English.

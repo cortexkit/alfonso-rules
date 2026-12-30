@@ -1,0 +1,85 @@
+=== changed settings, waits ===
+Who: Approval needed
+Place: On studio
+Option: Keep the approved ones
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Module: Unnamed service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
+Projects: Projects
+If not: If you keep the approved ones, the file stays as it is and its new values have no effect.
+Yes: Use the new settings with your fingerprint
+About this device: studio asks once about this phone
+Explanation: Answer here, then say yes to this phone on studio. After that, your answer counts.
+
+=== changed settings, not_listed ===
+Who: Approval needed
+Place: On studio
+Signed question: 2 settings were changed in CortexKit’s files
+Explanation: They don’t count until you approve them.
+Module: Unnamed service
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Module: Unnamed service
+Old exact: 1800
+New exact: 8100
+Old source: Default
+New source: Project setting
+Applies: Applies right away
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Raise the wait for the long build”
+Others: A person or another program changed it, too.
+Projects: Projects
+About this device: This phone can’t approve on studio
+Explanation: studio doesn’t accept answers from this phone. Approve or undo this change on studio itself.
+Computer's page: This phone on studio
+
+=== every sentence ===
+Settings, waits: studio asks once about this phone
+Below: Answer here, then say yes to this phone on studio. After that, your answer counts.
+Settings, not listed: This phone can’t approve on studio
+Below: studio doesn’t accept answers from this phone. Approve or undo this change on studio itself.
+Verify, waits: Confirm this on studio
+Below: studio hasn’t allowed approvals from this phone yet, so a yes from here doesn’t count.
+Verify, not listed: Confirm this on studio
+Below: studio doesn’t accept approvals from this phone, so a yes from here doesn’t count.
+Computer's page: studio doesn’t accept approvals from this phone
+Below: Confirm changes to settings and “Verify it’s you” on studio itself. If you ask again, studio asks once more after the next approval from this phone.
+Link: This phone on studio
+Button: Ask again
+Refused: That didn’t work. Nothing has changed on studio.
+End unknown: It isn’t known whether this worked.
+
+=== a computer without a name ===
+Settings, waits: The computer asks once about this phone
+Below: Answer here, then say yes to this phone on the computer. After that, your answer counts.
+Settings, not listed: This phone can’t approve on the computer
+Below: The computer doesn’t accept answers from this phone. Approve or undo this change on the computer itself.
+Verify, waits: Confirm this on the computer
+Below: The computer hasn’t allowed approvals from this phone yet, so a yes from here doesn’t count.
+Verify, not listed: Confirm this on the computer
+Below: The computer doesn’t accept approvals from this phone, so a yes from here doesn’t count.
+Computer's page: The computer doesn’t accept approvals from this phone
+Below: Confirm changes to settings and “Verify it’s you” on the computer itself. If you ask again, the computer asks once more after the next approval from this phone.
+Link: This phone on the computer
+Button: Ask again
+Refused: That didn’t work. Nothing has changed on the computer.
+End unknown: It isn’t known whether this worked.

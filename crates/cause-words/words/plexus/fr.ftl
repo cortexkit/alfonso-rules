@@ -683,3 +683,64 @@ fonso_not_made_here = { $computer ->
     .help = Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.
 mail_limits_unknown = « { -service-connections } » vient de démarrer et ne sait pas encore quels e-mails ce Fonso peut utiliser.
     .help = Réessayez dans un instant.
+
+ask_let_use_plugin = autoriser { $fonso } à utiliser { $plugin }
+    .alone = Autoriser { $fonso } à utiliser { $plugin } ?
+ask_stop_plugin = ne plus autoriser { $fonso } à utiliser { $plugin }
+    .alone = Ne plus autoriser { $fonso } à utiliser { $plugin } ?
+ask_let_use_tool = autoriser { $fonso } à utiliser l’outil « { $tool } » dans { $plugin } sans vous demander
+    .alone = Autoriser { $fonso } à utiliser l’outil « { $tool } » dans { $plugin } sans vous demander ?
+ask_let_email = autoriser { $fonso } à envoyer des e-mails à { $address } avec { $plugin } sans vous demander
+    .alone = Autoriser { $fonso } à envoyer des e-mails à { $address } avec { $plugin } sans vous demander ?
+ask_let_all_use_tool = autoriser tous les Fonsos qui utilisent { $plugin } à exécuter « { $tool } » sans vous demander
+    .alone = Autoriser tous les Fonsos qui utilisent { $plugin } à exécuter « { $tool } » sans vous demander ?
+ask_let_all_read = autoriser tout Fonso utilisant { $plugin } à s’en servir pour lire sans vous demander. Il vous demande encore avant de modifier
+    .alone = Autoriser tout Fonso utilisant { $plugin } à s’en servir pour lire sans vous demander ? Il vous demande encore avant de modifier.
+ask_unblock_tool = ne plus bloquer « { $tool } » dans { $plugin }. L’outil vous demande d’abord votre accord, sauf avec « Toujours autoriser »
+    .alone = Ne plus bloquer « { $tool } » dans { $plugin } ? L’outil vous demande d’abord votre accord, sauf avec « Toujours autoriser ».
+ask_add_server = ajouter le serveur MCP « { $plugin } » ({ $place }). Aucun Fonso ne peut encore l’utiliser
+    .alone = Ajouter le serveur MCP « { $plugin } » ({ $place }) ? Aucun Fonso ne peut encore l’utiliser.
+ask_add_server_for = ajouter le serveur MCP « { $plugin } » ({ $place }) pour { $fonsos }
+    .alone = Ajouter le serveur MCP « { $plugin } » ({ $place }) pour { $fonsos } ?
+ask_let_use_program = autoriser { $fonsos } à utiliser le programme local « { $plugin } » ({ $command })
+    .alone = Autoriser { $fonsos } à utiliser le programme local « { $plugin } » ({ $command }) ?
+ask_accept_program = accepter le programme local modifié « { $plugin } » ({ $command })
+    .alone = Accepter le programme local modifié « { $plugin } » ({ $command }) ?
+ask_accept_program_for = accepter le programme local modifié « { $plugin } » ({ $command }) pour { $fonsos }
+    .alone = Accepter le programme local modifié « { $plugin } » ({ $command }) pour { $fonsos } ?
+ask_accept_program_and_tools = accepter le programme local modifié « { $plugin } » ({ $command }) et approuver { $count ->
+        [one] { $count } outil
+        [many] { $count } d’outils
+       *[other] { $count } outils
+    }
+    .alone = Accepter le programme local modifié « { $plugin } » ({ $command }) et approuver { $count ->
+        [one] { $count } outil
+        [many] { $count } d’outils
+       *[other] { $count } outils
+    } ?
+ask_approve_tools = approuver { $tools ->
+        [one] l’outil « { $tools } »
+       *[other] les outils { $tools }
+    } dans « { $plugin } »
+    .alone = Approuver { $tools ->
+        [one] l’outil « { $tools } »
+       *[other] les outils { $tools }
+    } dans « { $plugin } » ?
+ask_turn_on_tool = réactiver l’outil « { $tool } » dans { $plugin }
+    .alone = Réactiver l’outil « { $tool } » dans { $plugin } ?
+ask_mark_read = marquer « { $tool } » dans { $plugin } comme outil qui ne fait que lire. L’outil ne vous demande pas avant
+    .alone = Marquer « { $tool } » dans { $plugin } comme outil qui ne fait que lire ? L’outil ne vous demande pas avant.
+ask_turn_on_and_mark_read = réactiver l’outil « { $tool } » dans { $plugin } et le marquer comme un outil qui ne fait que lire
+    .alone = Réactiver l’outil « { $tool } » dans { $plugin } et le marquer comme un outil qui ne fait que lire ?
+ask_remove_server = retirer le serveur MCP « { $plugin } » et toutes ses autorisations
+    .alone = Retirer le serveur MCP « { $plugin } » et toutes ses autorisations ?
+ask_take_back_tool = révoquer l’autorisation donnée à { $fonso } d’utiliser l’outil « { $tool } » dans { $plugin } sans vous demander
+    .alone = Révoquer l’autorisation donnée à { $fonso } d’utiliser l’outil « { $tool } » dans { $plugin } sans vous demander ?
+ask_take_back_email = révoquer l’autorisation donnée à { $fonso } d’envoyer des e-mails à { $address } sans vous demander
+    .alone = Révoquer l’autorisation donnée à { $fonso } d’envoyer des e-mails à { $address } sans vous demander ?
+ask_lift_deny = autoriser à nouveau { $fonso } à utiliser l’outil « { $tool } » dans { $plugin }. Vous l’aviez interdit
+    .alone = Autoriser à nouveau { $fonso } à utiliser l’outil « { $tool } » dans { $plugin } ? Vous l’aviez interdit.
+ask_lift_deny_email = autoriser à nouveau { $fonso } à envoyer des e-mails à { $address }. Vous l’aviez interdit
+    .alone = Autoriser à nouveau { $fonso } à envoyer des e-mails à { $address } ? Vous l’aviez interdit.
+ask_remove_unreadable = retirer une autorisation que « { -service-connections } » n’a pas pu lire
+    .alone = Retirer une autorisation que « { -service-connections } » n’a pas pu lire ?

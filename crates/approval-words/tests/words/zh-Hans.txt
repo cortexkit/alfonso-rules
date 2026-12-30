@@ -549,10 +549,10 @@ approval/pick_up_to
   $maximum=5 → 最多选择 5 项
 
 approval/programs_ask
-  始终允许在此项目中于沙盒之外运行这些程序吗？
+  在此项目中，始终允许这些程序在沙盒之外运行吗？
 
 approval/programs_ask_worktrees
-  始终允许在此项目及它的其他工作树中于沙盒之外运行这些程序吗？
+  在此项目及它的其他工作树中，始终允许这些程序在沙盒之外运行吗？
 
 approval/programs_from_now_on
   从现在起
@@ -573,7 +573,7 @@ approval/programs_project
   项目
 
 approval/programs_warning
-  Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+  这个 Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
 
 approval/programs_worktrees
   也适用于此项目的其他工作树
@@ -1876,7 +1876,7 @@ signed/install_says_itself
   它的自我说明
 
 signed/install_text
-  如果允许，就会安装这个版本的自动化，并授予列出的所有权限。卸载这项自动化或更改其版本后，这些权限就会失效。
+  如果允许，就会安装这个版本的自动化，并授予列出的所有权限。这项自动化被卸载或版本发生变化后，这些权限就会失效。
 
 signed/install_title
   $flow=Daily Briefing → 安装自动化“Daily Briefing”吗？
@@ -2192,103 +2192,103 @@ signed/wants_login_several
   $login=Harbour → 使用已保存的登录信息“Harbour”登录吗？
 
 signed/wants_secret
-  $asker=fonso, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
-  $asker=fonso, $fonso=Juniper → Juniper 想使用一个机密信息
-  $asker=nobody, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
-  $asker=nobody, $fonso=Juniper → Juniper 想使用一个机密信息
-  $asker=program, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
-  $asker=program, $fonso=Juniper → Juniper 想使用一个机密信息
-  $asker=program_on_home, $home=[unnamed] → 电脑上的一个程序想使用一个机密信息
-  $asker=program_on_home, $home=studio → studio 上的一个程序想使用一个机密信息
-  $asker=quick, $fonso=[unnamed] → 一个 Fonso 想使用一个机密信息
-  $asker=quick, $fonso=Juniper → Juniper 想使用一个机密信息
-  $asker=something_on_home, $home=[unnamed] → 电脑上的未知来源想使用一个机密信息
-  $asker=something_on_home, $home=studio → studio 上的未知来源想使用一个机密信息
-  $asker=unknown_fonso, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用一个机密信息
-  $asker=unknown_fonso, $device=computer → 这台电脑无法识别的一个 Fonso 想使用一个机密信息
-  $asker=unknown_fonso, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用一个机密信息
-  $asker=unknown_fonso, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用一个机密信息
-  $asker=unknown_worker → 一个辅助智能体想使用一个机密信息
-  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用一个机密信息
-  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体想使用一个机密信息
+  $asker=fonso, $fonso=[unnamed] → 一个 Fonso 想使用一项机密信息
+  $asker=fonso, $fonso=Juniper → Juniper 想使用一项机密信息
+  $asker=nobody, $fonso=[unnamed] → 一个 Fonso 想使用一项机密信息
+  $asker=nobody, $fonso=Juniper → Juniper 想使用一项机密信息
+  $asker=program, $fonso=[unnamed] → 一个 Fonso 想使用一项机密信息
+  $asker=program, $fonso=Juniper → Juniper 想使用一项机密信息
+  $asker=program_on_home, $home=[unnamed] → 电脑上的一个程序想使用一项机密信息
+  $asker=program_on_home, $home=studio → studio 上的一个程序想使用一项机密信息
+  $asker=quick, $fonso=[unnamed] → 一个 Fonso 想使用一项机密信息
+  $asker=quick, $fonso=Juniper → Juniper 想使用一项机密信息
+  $asker=something_on_home, $home=[unnamed] → 电脑上的未知来源想使用一项机密信息
+  $asker=something_on_home, $home=studio → studio 上的未知来源想使用一项机密信息
+  $asker=unknown_fonso, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用一项机密信息
+  $asker=unknown_fonso, $device=computer → 这台电脑无法识别的一个 Fonso 想使用一项机密信息
+  $asker=unknown_fonso, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用一项机密信息
+  $asker=unknown_fonso, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用一项机密信息
+  $asker=unknown_worker → 一个辅助智能体想使用一项机密信息
+  $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用一项机密信息
+  $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体想使用一项机密信息
 
 signed/wants_secrets
-  $asker=fonso, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
-  $asker=fonso, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
-  $asker=fonso, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
-  $asker=fonso, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
-  $asker=fonso, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
-  $asker=fonso, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
-  $asker=fonso, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
-  $asker=fonso, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
-  $asker=nobody, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
-  $asker=nobody, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
-  $asker=nobody, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
-  $asker=nobody, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
-  $asker=nobody, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
-  $asker=nobody, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
-  $asker=nobody, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
-  $asker=nobody, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
-  $asker=program, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
-  $asker=program, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
-  $asker=program, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
-  $asker=program, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
-  $asker=program, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
-  $asker=program, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
-  $asker=program, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
-  $asker=program, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
-  $asker=program_on_home, $count=0, $home=[unnamed] → 电脑上的一个程序想使用 0 个机密信息
-  $asker=program_on_home, $count=0, $home=studio → studio 上的一个程序想使用 0 个机密信息
-  $asker=program_on_home, $count=1, $home=[unnamed] → 电脑上的一个程序想使用 1 个机密信息
-  $asker=program_on_home, $count=1, $home=studio → studio 上的一个程序想使用 1 个机密信息
-  $asker=program_on_home, $count=2, $home=[unnamed] → 电脑上的一个程序想使用 2 个机密信息
-  $asker=program_on_home, $count=2, $home=studio → studio 上的一个程序想使用 2 个机密信息
-  $asker=program_on_home, $count=5, $home=[unnamed] → 电脑上的一个程序想使用 5 个机密信息
-  $asker=program_on_home, $count=5, $home=studio → studio 上的一个程序想使用 5 个机密信息
-  $asker=quick, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 个机密信息
-  $asker=quick, $count=0, $fonso=Juniper → Juniper 想使用 0 个机密信息
-  $asker=quick, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 个机密信息
-  $asker=quick, $count=1, $fonso=Juniper → Juniper 想使用 1 个机密信息
-  $asker=quick, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 个机密信息
-  $asker=quick, $count=2, $fonso=Juniper → Juniper 想使用 2 个机密信息
-  $asker=quick, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 个机密信息
-  $asker=quick, $count=5, $fonso=Juniper → Juniper 想使用 5 个机密信息
-  $asker=something_on_home, $count=0, $home=[unnamed] → 电脑上的未知来源想使用 0 个机密信息
-  $asker=something_on_home, $count=0, $home=studio → studio 上的未知来源想使用 0 个机密信息
-  $asker=something_on_home, $count=1, $home=[unnamed] → 电脑上的未知来源想使用 1 个机密信息
-  $asker=something_on_home, $count=1, $home=studio → studio 上的未知来源想使用 1 个机密信息
-  $asker=something_on_home, $count=2, $home=[unnamed] → 电脑上的未知来源想使用 2 个机密信息
-  $asker=something_on_home, $count=2, $home=studio → studio 上的未知来源想使用 2 个机密信息
-  $asker=something_on_home, $count=5, $home=[unnamed] → 电脑上的未知来源想使用 5 个机密信息
-  $asker=something_on_home, $count=5, $home=studio → studio 上的未知来源想使用 5 个机密信息
-  $asker=unknown_fonso, $count=0, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 0 个机密信息
-  $asker=unknown_fonso, $count=0, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 0 个机密信息
-  $asker=unknown_fonso, $count=0, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 0 个机密信息
-  $asker=unknown_fonso, $count=0, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 0 个机密信息
-  $asker=unknown_fonso, $count=1, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 1 个机密信息
-  $asker=unknown_fonso, $count=1, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 1 个机密信息
-  $asker=unknown_fonso, $count=1, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 1 个机密信息
-  $asker=unknown_fonso, $count=1, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 1 个机密信息
-  $asker=unknown_fonso, $count=2, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 2 个机密信息
-  $asker=unknown_fonso, $count=2, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 2 个机密信息
-  $asker=unknown_fonso, $count=2, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 2 个机密信息
-  $asker=unknown_fonso, $count=2, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 2 个机密信息
-  $asker=unknown_fonso, $count=5, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 5 个机密信息
-  $asker=unknown_fonso, $count=5, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 5 个机密信息
-  $asker=unknown_fonso, $count=5, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 5 个机密信息
-  $asker=unknown_fonso, $count=5, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 5 个机密信息
-  $asker=unknown_worker, $count=0 → 一个辅助智能体想使用 0 个机密信息
-  $asker=unknown_worker, $count=1 → 一个辅助智能体想使用 1 个机密信息
-  $asker=unknown_worker, $count=2 → 一个辅助智能体想使用 2 个机密信息
-  $asker=unknown_worker, $count=5 → 一个辅助智能体想使用 5 个机密信息
-  $asker=worker, $count=0, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 0 个机密信息
-  $asker=worker, $count=0, $fonso=Juniper → Juniper 的一个辅助智能体想使用 0 个机密信息
-  $asker=worker, $count=1, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 1 个机密信息
-  $asker=worker, $count=1, $fonso=Juniper → Juniper 的一个辅助智能体想使用 1 个机密信息
-  $asker=worker, $count=2, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 2 个机密信息
-  $asker=worker, $count=2, $fonso=Juniper → Juniper 的一个辅助智能体想使用 2 个机密信息
-  $asker=worker, $count=5, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 5 个机密信息
-  $asker=worker, $count=5, $fonso=Juniper → Juniper 的一个辅助智能体想使用 5 个机密信息
+  $asker=fonso, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 项机密信息
+  $asker=fonso, $count=0, $fonso=Juniper → Juniper 想使用 0 项机密信息
+  $asker=fonso, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 项机密信息
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper 想使用 1 项机密信息
+  $asker=fonso, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 项机密信息
+  $asker=fonso, $count=2, $fonso=Juniper → Juniper 想使用 2 项机密信息
+  $asker=fonso, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 项机密信息
+  $asker=fonso, $count=5, $fonso=Juniper → Juniper 想使用 5 项机密信息
+  $asker=nobody, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 项机密信息
+  $asker=nobody, $count=0, $fonso=Juniper → Juniper 想使用 0 项机密信息
+  $asker=nobody, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 项机密信息
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper 想使用 1 项机密信息
+  $asker=nobody, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 项机密信息
+  $asker=nobody, $count=2, $fonso=Juniper → Juniper 想使用 2 项机密信息
+  $asker=nobody, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 项机密信息
+  $asker=nobody, $count=5, $fonso=Juniper → Juniper 想使用 5 项机密信息
+  $asker=program, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 项机密信息
+  $asker=program, $count=0, $fonso=Juniper → Juniper 想使用 0 项机密信息
+  $asker=program, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 项机密信息
+  $asker=program, $count=1, $fonso=Juniper → Juniper 想使用 1 项机密信息
+  $asker=program, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 项机密信息
+  $asker=program, $count=2, $fonso=Juniper → Juniper 想使用 2 项机密信息
+  $asker=program, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 项机密信息
+  $asker=program, $count=5, $fonso=Juniper → Juniper 想使用 5 项机密信息
+  $asker=program_on_home, $count=0, $home=[unnamed] → 电脑上的一个程序想使用 0 项机密信息
+  $asker=program_on_home, $count=0, $home=studio → studio 上的一个程序想使用 0 项机密信息
+  $asker=program_on_home, $count=1, $home=[unnamed] → 电脑上的一个程序想使用 1 项机密信息
+  $asker=program_on_home, $count=1, $home=studio → studio 上的一个程序想使用 1 项机密信息
+  $asker=program_on_home, $count=2, $home=[unnamed] → 电脑上的一个程序想使用 2 项机密信息
+  $asker=program_on_home, $count=2, $home=studio → studio 上的一个程序想使用 2 项机密信息
+  $asker=program_on_home, $count=5, $home=[unnamed] → 电脑上的一个程序想使用 5 项机密信息
+  $asker=program_on_home, $count=5, $home=studio → studio 上的一个程序想使用 5 项机密信息
+  $asker=quick, $count=0, $fonso=[unnamed] → 一个 Fonso 想使用 0 项机密信息
+  $asker=quick, $count=0, $fonso=Juniper → Juniper 想使用 0 项机密信息
+  $asker=quick, $count=1, $fonso=[unnamed] → 一个 Fonso 想使用 1 项机密信息
+  $asker=quick, $count=1, $fonso=Juniper → Juniper 想使用 1 项机密信息
+  $asker=quick, $count=2, $fonso=[unnamed] → 一个 Fonso 想使用 2 项机密信息
+  $asker=quick, $count=2, $fonso=Juniper → Juniper 想使用 2 项机密信息
+  $asker=quick, $count=5, $fonso=[unnamed] → 一个 Fonso 想使用 5 项机密信息
+  $asker=quick, $count=5, $fonso=Juniper → Juniper 想使用 5 项机密信息
+  $asker=something_on_home, $count=0, $home=[unnamed] → 电脑上的未知来源想使用 0 项机密信息
+  $asker=something_on_home, $count=0, $home=studio → studio 上的未知来源想使用 0 项机密信息
+  $asker=something_on_home, $count=1, $home=[unnamed] → 电脑上的未知来源想使用 1 项机密信息
+  $asker=something_on_home, $count=1, $home=studio → studio 上的未知来源想使用 1 项机密信息
+  $asker=something_on_home, $count=2, $home=[unnamed] → 电脑上的未知来源想使用 2 项机密信息
+  $asker=something_on_home, $count=2, $home=studio → studio 上的未知来源想使用 2 项机密信息
+  $asker=something_on_home, $count=5, $home=[unnamed] → 电脑上的未知来源想使用 5 项机密信息
+  $asker=something_on_home, $count=5, $home=studio → studio 上的未知来源想使用 5 项机密信息
+  $asker=unknown_fonso, $count=0, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 0 项机密信息
+  $asker=unknown_fonso, $count=0, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 0 项机密信息
+  $asker=unknown_fonso, $count=0, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 0 项机密信息
+  $asker=unknown_fonso, $count=0, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 0 项机密信息
+  $asker=unknown_fonso, $count=1, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 1 项机密信息
+  $asker=unknown_fonso, $count=1, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 1 项机密信息
+  $asker=unknown_fonso, $count=1, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 1 项机密信息
+  $asker=unknown_fonso, $count=1, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 1 项机密信息
+  $asker=unknown_fonso, $count=2, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 2 项机密信息
+  $asker=unknown_fonso, $count=2, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 2 项机密信息
+  $asker=unknown_fonso, $count=2, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 2 项机密信息
+  $asker=unknown_fonso, $count=2, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 2 项机密信息
+  $asker=unknown_fonso, $count=5, $device=android_phone → 这部手机无法识别的一个 Fonso 想使用 5 项机密信息
+  $asker=unknown_fonso, $count=5, $device=computer → 这台电脑无法识别的一个 Fonso 想使用 5 项机密信息
+  $asker=unknown_fonso, $count=5, $device=ipad → 这台 iPad 无法识别的一个 Fonso 想使用 5 项机密信息
+  $asker=unknown_fonso, $count=5, $device=iphone → 这部 iPhone 无法识别的一个 Fonso 想使用 5 项机密信息
+  $asker=unknown_worker, $count=0 → 一个辅助智能体想使用 0 项机密信息
+  $asker=unknown_worker, $count=1 → 一个辅助智能体想使用 1 项机密信息
+  $asker=unknown_worker, $count=2 → 一个辅助智能体想使用 2 项机密信息
+  $asker=unknown_worker, $count=5 → 一个辅助智能体想使用 5 项机密信息
+  $asker=worker, $count=0, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 0 项机密信息
+  $asker=worker, $count=0, $fonso=Juniper → Juniper 的一个辅助智能体想使用 0 项机密信息
+  $asker=worker, $count=1, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 1 项机密信息
+  $asker=worker, $count=1, $fonso=Juniper → Juniper 的一个辅助智能体想使用 1 项机密信息
+  $asker=worker, $count=2, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 2 项机密信息
+  $asker=worker, $count=2, $fonso=Juniper → Juniper 的一个辅助智能体想使用 2 项机密信息
+  $asker=worker, $count=5, $fonso=[unnamed] → 一个 Fonso 的辅助智能体想使用 5 项机密信息
+  $asker=worker, $count=5, $fonso=Juniper → Juniper 的一个辅助智能体想使用 5 项机密信息
 
 signed/wants_ssh
   $asker=fonso, $fonso=[unnamed], $host=build.example → 一个 Fonso 想登录“build.example”
@@ -2614,3 +2614,107 @@ signed/requester_label
   $asker=unknown_worker → 一个辅助智能体
   $asker=worker, $fonso=[unnamed] → 一个 Fonso 的辅助智能体
   $asker=worker, $fonso=Juniper → Juniper 的一个辅助智能体
+
+standing/settings_waits
+  $device=android_phone, $home=[unnamed] → 那台电脑会询问一次有关这部手机的问题
+  $device=android_phone, $home=studio → studio 会询问一次有关这部手机的问题
+  $device=computer, $home=[unnamed] → 那台电脑会询问一次有关这台电脑的问题
+  $device=computer, $home=studio → studio 会询问一次有关这台电脑的问题
+  $device=ipad, $home=[unnamed] → 那台电脑会询问一次有关这台 iPad 的问题
+  $device=ipad, $home=studio → studio 会询问一次有关这台 iPad 的问题
+  $device=iphone, $home=[unnamed] → 那台电脑会询问一次有关这部 iPhone 的问题
+  $device=iphone, $home=studio → studio 会询问一次有关这部 iPhone 的问题
+
+standing/settings_waits_then
+  $device=android_phone, $home=[unnamed] → 请先在这里回答，然后在那台电脑上允许来自这部手机的批准。这样，你在这里的回答才会生效。
+  $device=android_phone, $home=studio → 请先在这里回答，然后在 studio 上允许来自这部手机的批准。这样，你在这里的回答才会生效。
+  $device=computer, $home=[unnamed] → 请先在这里回答，然后在那台电脑上允许来自这台电脑的批准。这样，你在这里的回答才会生效。
+  $device=computer, $home=studio → 请先在这里回答，然后在 studio 上允许来自这台电脑的批准。这样，你在这里的回答才会生效。
+  $device=ipad, $home=[unnamed] → 请先在这里回答，然后在那台电脑上允许来自这台 iPad 的批准。这样，你在这里的回答才会生效。
+  $device=ipad, $home=studio → 请先在这里回答，然后在 studio 上允许来自这台 iPad 的批准。这样，你在这里的回答才会生效。
+  $device=iphone, $home=[unnamed] → 请先在这里回答，然后在那台电脑上允许来自这部 iPhone 的批准。这样，你在这里的回答才会生效。
+  $device=iphone, $home=studio → 请先在这里回答，然后在 studio 上允许来自这部 iPhone 的批准。这样，你在这里的回答才会生效。
+
+standing/settings_not_listed
+  $device=android_phone, $home=[unnamed] → 这部手机无法在那台电脑上批准
+  $device=android_phone, $home=studio → 这部手机无法在 studio 上批准
+  $device=computer, $home=[unnamed] → 这台电脑无法在那台电脑上批准
+  $device=computer, $home=studio → 这台电脑无法在 studio 上批准
+  $device=ipad, $home=[unnamed] → 这台 iPad 无法在那台电脑上批准
+  $device=ipad, $home=studio → 这台 iPad 无法在 studio 上批准
+  $device=iphone, $home=[unnamed] → 这部 iPhone 无法在那台电脑上批准
+  $device=iphone, $home=studio → 这部 iPhone 无法在 studio 上批准
+
+standing/settings_not_listed_there
+  $device=android_phone, $home=[unnamed] → 那台电脑不接受来自这部手机的回答。请直接在那台电脑上批准或还原此更改。
+  $device=android_phone, $home=studio → studio 不接受来自这部手机的回答。请直接在 studio 上批准或还原此更改。
+  $device=computer, $home=[unnamed] → 那台电脑不接受来自这台电脑的回答。请直接在那台电脑上批准或还原此更改。
+  $device=computer, $home=studio → studio 不接受来自这台电脑的回答。请直接在 studio 上批准或还原此更改。
+  $device=ipad, $home=[unnamed] → 那台电脑不接受来自这台 iPad 的回答。请直接在那台电脑上批准或还原此更改。
+  $device=ipad, $home=studio → studio 不接受来自这台 iPad 的回答。请直接在 studio 上批准或还原此更改。
+  $device=iphone, $home=[unnamed] → 那台电脑不接受来自这部 iPhone 的回答。请直接在那台电脑上批准或还原此更改。
+  $device=iphone, $home=studio → studio 不接受来自这部 iPhone 的回答。请直接在 studio 上批准或还原此更改。
+
+standing/settings_open_computer
+  $device=android_phone, $home=[unnamed] → 那台电脑上的这部手机
+  $device=android_phone, $home=studio → studio 上的这部手机
+  $device=computer, $home=[unnamed] → 那台电脑上的这台电脑
+  $device=computer, $home=studio → studio 上的这台电脑
+  $device=ipad, $home=[unnamed] → 那台电脑上的这台 iPad
+  $device=ipad, $home=studio → studio 上的这台 iPad
+  $device=iphone, $home=[unnamed] → 那台电脑上的这部 iPhone
+  $device=iphone, $home=studio → studio 上的这部 iPhone
+
+standing/verify_there
+  $home=[unnamed] → 请在那台电脑上确认
+  $home=studio → 请在 studio 上确认
+
+standing/verify_waits
+  $device=android_phone, $home=[unnamed] → 那台电脑尚未允许来自这部手机的批准，因此在这里同意不会生效。
+  $device=android_phone, $home=studio → studio 尚未允许来自这部手机的批准，因此在这里同意不会生效。
+  $device=computer, $home=[unnamed] → 那台电脑尚未允许来自这台电脑的批准，因此在这里同意不会生效。
+  $device=computer, $home=studio → studio 尚未允许来自这台电脑的批准，因此在这里同意不会生效。
+  $device=ipad, $home=[unnamed] → 那台电脑尚未允许来自这台 iPad 的批准，因此在这里同意不会生效。
+  $device=ipad, $home=studio → studio 尚未允许来自这台 iPad 的批准，因此在这里同意不会生效。
+  $device=iphone, $home=[unnamed] → 那台电脑尚未允许来自这部 iPhone 的批准，因此在这里同意不会生效。
+  $device=iphone, $home=studio → studio 尚未允许来自这部 iPhone 的批准，因此在这里同意不会生效。
+
+standing/verify_not_listed
+  $device=android_phone, $home=[unnamed] → 那台电脑不接受来自这部手机的批准，因此在这里同意不会生效。
+  $device=android_phone, $home=studio → studio 不接受来自这部手机的批准，因此在这里同意不会生效。
+  $device=computer, $home=[unnamed] → 那台电脑不接受来自这台电脑的批准，因此在这里同意不会生效。
+  $device=computer, $home=studio → studio 不接受来自这台电脑的批准，因此在这里同意不会生效。
+  $device=ipad, $home=[unnamed] → 那台电脑不接受来自这台 iPad 的批准，因此在这里同意不会生效。
+  $device=ipad, $home=studio → studio 不接受来自这台 iPad 的批准，因此在这里同意不会生效。
+  $device=iphone, $home=[unnamed] → 那台电脑不接受来自这部 iPhone 的批准，因此在这里同意不会生效。
+  $device=iphone, $home=studio → studio 不接受来自这部 iPhone 的批准，因此在这里同意不会生效。
+
+standing/computer_not_listed
+  $device=android_phone, $home=[unnamed] → 那台电脑不接受来自这部手机的批准
+  $device=android_phone, $home=studio → studio 不接受来自这部手机的批准
+  $device=computer, $home=[unnamed] → 那台电脑不接受来自这台电脑的批准
+  $device=computer, $home=studio → studio 不接受来自这台电脑的批准
+  $device=ipad, $home=[unnamed] → 那台电脑不接受来自这台 iPad 的批准
+  $device=ipad, $home=studio → studio 不接受来自这台 iPad 的批准
+  $device=iphone, $home=[unnamed] → 那台电脑不接受来自这部 iPhone 的批准
+  $device=iphone, $home=studio → studio 不接受来自这部 iPhone 的批准
+
+standing/computer_not_listed_then
+  $device=android_phone, $home=[unnamed] → 请直接在那台电脑上确认设置更改和“请验证身份”的请求。如果你再次询问，那台电脑会在下一次收到来自这部手机的批准后再询问一次。
+  $device=android_phone, $home=studio → 请直接在 studio 上确认设置更改和“请验证身份”的请求。如果你再次询问，studio 会在下一次收到来自这部手机的批准后再询问一次。
+  $device=computer, $home=[unnamed] → 请直接在那台电脑上确认设置更改和“请验证身份”的请求。如果你再次询问，那台电脑会在下一次收到来自这台电脑的批准后再询问一次。
+  $device=computer, $home=studio → 请直接在 studio 上确认设置更改和“请验证身份”的请求。如果你再次询问，studio 会在下一次收到来自这台电脑的批准后再询问一次。
+  $device=ipad, $home=[unnamed] → 请直接在那台电脑上确认设置更改和“请验证身份”的请求。如果你再次询问，那台电脑会在下一次收到来自这台 iPad 的批准后再询问一次。
+  $device=ipad, $home=studio → 请直接在 studio 上确认设置更改和“请验证身份”的请求。如果你再次询问，studio 会在下一次收到来自这台 iPad 的批准后再询问一次。
+  $device=iphone, $home=[unnamed] → 请直接在那台电脑上确认设置更改和“请验证身份”的请求。如果你再次询问，那台电脑会在下一次收到来自这部 iPhone 的批准后再询问一次。
+  $device=iphone, $home=studio → 请直接在 studio 上确认设置更改和“请验证身份”的请求。如果你再次询问，studio 会在下一次收到来自这部 iPhone 的批准后再询问一次。
+
+standing/ask_again
+  再次询问
+
+standing/ask_again_refused
+  $home=[unnamed] → 操作未成功。那台电脑上没有任何更改。
+  $home=studio → 操作未成功。studio 上没有任何更改。
+
+standing/ask_again_unknown
+  不清楚操作是否成功。

@@ -1,0 +1,12 @@
+=== cards.json/rtl-folder/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.md
+Folder: ~/Work/מסמכים/notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in ~/Work/מסמכים/notes
+Option: Always allow changes to everything in ~/Work/מסמכים
+Option: Don't allow

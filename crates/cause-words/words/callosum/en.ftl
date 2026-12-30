@@ -236,24 +236,34 @@ identity_in_two_places = { $computer ->
        *[other] Another computer uses the same CortexKit identity as { $computer }, for example after a home folder was copied. As long as that’s so, your devices sometimes reach one and sometimes the other.
     }
     .help = Remove CortexKit from the one that you don’t want to keep. Its settings and data stay.
-# The vault doesn't have this computer's key any more, so no paired device can connect. Put the vault's earlier data back.
+# The vault doesn’t have this computer’s identity any more, so no paired device can connect. Put the vault’s earlier data back. If you don’t
+# have it, the command makes this computer a new one, and then every device has to be paired again. That’s a real loss, so no translation may
+# make it sound smaller.
 identity_missing = { $computer ->
         [here] This computer’s identity isn’t in the vault any more, so no device can connect to the computer.
         [unnamed] That computer’s identity isn’t in the vault any more, so no device can connect to the computer.
        *[other] The identity of { $computer } isn’t in the vault any more, so no device can connect to the computer.
     }
-    .help = Put the vault’s earlier data back.
-# The vault's data is from another computer, so no paired device can connect. Put this computer's own vault data back.
+    .help = { $computer ->
+        [here] Put the earlier data of the vault back. If you don’t have it, this computer can start as a new one; you then pair your devices again.
+        [unnamed] Put the earlier data of the vault back. If you don’t have it, that computer can start as a new one; you then pair your devices with it again.
+       *[other] Put the earlier data of the vault back. If you don’t have it, { $computer } can start as a new one; you then pair your devices with it again.
+    }
+    .command = ck callosum start-anew
+# The vault’s data is from another computer, so no paired device can connect. Put this computer’s own vault data back. If you don’t have it,
+# the command makes this computer a new one, and then every device has to be paired again. That’s a real loss, so no translation may make it
+# sound smaller.
 identity_of_another_computer = { $computer ->
         [here] The vault on this computer holds the identity of another computer, so no device can connect.
         [unnamed] The vault on that computer holds the identity of another computer, so no device can connect.
        *[other] The vault on { $computer } holds the identity of another computer, so no device can connect.
     }
     .help = { $computer ->
-        [here] Put back the vault data that belongs to this computer.
-        [unnamed] Put back the vault data that belongs to that computer.
-       *[other] Put back the vault data that belongs to { $computer }.
+        [here] Put this computer’s own vault data back. If you don’t have it, this computer can start as a new one; you then pair your devices again.
+        [unnamed] Put that computer’s own vault data back. If you don’t have it, that computer can start as a new one; you then pair your devices with it again.
+       *[other] Put { $computer }’s own vault data back. If you don’t have it, { $computer } can start as a new one; you then pair your devices with it again.
     }
+    .command = ck callosum start-anew
 # The vault hasn't answered yet, so this computer's key isn't loaded and no device can connect.
 identity_waiting = { -connected-devices } is waiting for the { -credential-vault }. Until it answers, no device can connect.
 # A fault of Connected Devices that the person can't solve.

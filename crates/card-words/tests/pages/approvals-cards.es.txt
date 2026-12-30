@@ -769,7 +769,7 @@ Comando de shell
 
 [ Ejecutar una vez ]
 [ No ejecutar ]
-[ Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto ]
+[ Permitir siempre que estos programas se ejecuten en este proyecto fuera del entorno aislado ]
 
 
 === card-words-v1.1 cards command-app reply result
@@ -919,7 +919,7 @@ Comando de shell
 
 [ Ejecutar una vez ]
 [ No ejecutar ]
-[ Permitir siempre ejecutar estos programas fuera del entorno aislado en este proyecto ]
+[ Permitir siempre que estos programas se ejecuten en este proyecto fuera del entorno aislado ]
 
 
 === card-words-v1.1 cards sandbox-app reply result

@@ -165,7 +165,7 @@ always_allow_reading_everything_in (button)
     all: Immer erlauben: Lesen von allem in model.json
 
 always_let_programs_run_outside (button)
-    all: Immer erlauben: Ausführen dieser Programme außerhalb der Sandbox in diesem Projekt
+    all: Immer erlauben, dass diese Programme in diesem Projekt außerhalb der Sandbox laufen
 
 always_programs (label)
     all: Immer erlaubte Programme

@@ -737,6 +737,26 @@ starts_failed = « { -agent-coordination } » n’a pas réussi à démarrer
     .help = Installez une version plus récente ou laissez { -cortexkit } se vérifier lui-même.
 switch_check_stalled = La vérification de la mémoire de ce Fonso n’était pas terminée après une heure, donc rien n’a changé.
     .help = Réessayez plus tard.
+switch_not_enough_space = { $needed ->
+        [missing] { $computer ->
+            [here] Cet ordinateur n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+            [unnamed] L’ordinateur n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+           *[other] { $computer } n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+        }
+       *[other] { $free ->
+            [missing] { $computer ->
+                [here] Cet ordinateur n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+                [unnamed] L’ordinateur n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+               *[other] { $computer } n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+            }
+           *[other] { $computer ->
+                [here] Le changement nécessite { $needed } d’espace libre sur le disque, et cet ordinateur en a { $free }. Rien n’a été déplacé.
+                [unnamed] Le changement nécessite { $needed } d’espace libre sur le disque, et l’ordinateur en a { $free }. Rien n’a été déplacé.
+               *[other] Le changement nécessite { $needed } d’espace libre sur le disque, et { $computer } en a { $free }. Rien n’a été déplacé.
+            }
+        }
+    }
+    .help = Libérez de l’espace, puis réessayez.
 switch_part_not_understood = « { $module } » a donné une réponse que cette version de { -cortexkit } ne peut pas lire.
     .help = Mettez { -cortexkit } à jour, puis réessayez.
 switch_part_refused = « { $module } » a refusé une étape du passage à un autre programme.
@@ -880,7 +900,7 @@ allow = Autoriser
 allow_module = Autoriser « { $module } » dans vos discussions sur { $on } ?
 allow_module_more = Autoriser « { $module } » à faire plus dans vos discussions sur { $on } ?
 change_given_up = { $fonso } reste sur { $from }
-change_not_possible = { $from } reste en place, car le passage à { $to } a été abandonné. { $why ->
+change_not_possible = Le changement de programme ({ $from } → { $to }) a été abandonné. { $why ->
         [unknown_chat] « { -context-and-memory-manager } » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
         [memory_moving] La mémoire du Fonso est déjà en cours de transfert.
         [memory_moved] La mémoire du Fonso a déjà été transférée ailleurs.
@@ -896,6 +916,11 @@ change_not_possible = { $from } reste en place, car le passage à { $to } a ét�
         [older_messages_differ] La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
         [older_messages_not_saved] { $from } ne peut pas encore enregistrer les anciens messages du Fonso pour { $to }.
         [older_messages_not_read] { $to } ne peut pas encore lire les anciens messages du Fonso. Mettez { -cortexkit } à jour, puis réessayez.
+        [not_enough_space] { $computer ->
+            [here] Cet ordinateur n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+            [unnamed] L’un de vos ordinateurs n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+           *[other] { $computer } n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+        }
         [memory_left_behind] { $to } n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, { $from } a besoin d’une mise à jour.
         [spending_limit] Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Augmentez la limite ou réessayez après sa réinitialisation.
        *[other] Rien n’a été transféré. La page du Fonso en dit plus.

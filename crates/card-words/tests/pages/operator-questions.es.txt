@@ -1,0 +1,46 @@
+ask_accept_program
+    aceptar el programa local modificado «Files» (npx -y @acme/mcp-files /home/example/notes --allow-delete)
+ask_accept_program_and_tools
+    aceptar el programa local modificado «Files» (npx -y @acme/mcp-files /home/example/notes --allow-delete) y aprobar 1 herramienta
+ask_accept_program_for
+    aceptar el programa local modificado «Files» (npx -y @acme/mcp-files /home/example/notes --allow-delete) para Ada
+ask_add_server
+    añadir el servidor MCP «Team docs» (https://Docs.Example.test:443/MCP). Ningún Fonso puede usarlo todavía
+ask_add_server_for
+    añadir el servidor MCP «Team docs» (https://Docs.Example.test:443/MCP) para Ada y Bo
+ask_approve_tools
+    aprobar la herramienta «remove» de «Demo Service»
+ask_let_all_read
+    permitir a todo Fonso que use Demo Service leer con el complemento sin preguntarte. El Fonso aún te pregunta antes de modificar
+ask_let_all_use_tool
+    permitir que cualquier Fonso que use Test Mail (work) ejecute «Inspect» sin preguntarte
+ask_let_email
+    permitir que agent-a envíe correos a cedar@example.com con Test Mail sin preguntarte
+ask_let_use_plugin
+    permitir que Ada use Notion workspace
+ask_let_use_program
+    permitir que Ada use el programa local «Files» (npx -y @acme/mcp-files /home/example/notes)
+ask_let_use_tool
+    permitir que agent-a use la herramienta «Send mail» de Test Mail (work) sin preguntarte
+ask_lift_deny
+    volver a permitir que agent-alf use la herramienta «Draft» de Test Mail. Lo habías prohibido
+ask_lift_deny_email
+    volver a permitir que agent-alf envíe correos a cedar@example.test. Lo habías prohibido
+ask_mark_read
+    marcar «Search» de Demo Service como de solo lectura. La herramienta no te preguntará antes
+ask_remove_server
+    quitar el servidor MCP «Team docs» y todos sus permisos
+ask_remove_unreadable
+    quitar un permiso que «Conexiones con servicios» no pudo leer
+ask_stop_plugin
+    impedir que Ada siga usando Notion workspace
+ask_take_back_email
+    revocar el permiso de agent-alf para enviar correos a cedar@example.test sin preguntarte
+ask_take_back_tool
+    revocar el permiso de agent-alf para usar la herramienta «Draft» de Test Mail sin preguntarte
+ask_turn_on_and_mark_read
+    volver a activar la herramienta «Search» de Demo Service y marcarla como de solo lectura
+ask_turn_on_tool
+    volver a activar la herramienta «Search» de Demo Service
+ask_unblock_tool
+    dejar de bloquear «Send mail» en Test Mail. La herramienta te preguntará antes, salvo si elegiste «Permitir siempre»

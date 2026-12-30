@@ -771,6 +771,19 @@ Mara, Claude Code programında kalıyor
 Mara, Claude Code programında kalıyor
     Claude Code programından OpenCode programına geçişten vazgeçildi. OpenCode, eski mesajları henüz okuyamıyor. CortexKit yazılımını güncelleyip yeniden deneyin.
 
+=== change-not-possible-not-enough-space
+--- on that computer
+Mara, Claude Code programında kalıyor
+    Claude Code programından OpenCode programına geçişten vazgeçildi. Bu bilgisayarda yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+
+--- on a phone, from Studio
+Mara, Claude Code programında kalıyor
+    Claude Code programından OpenCode programına geçişten vazgeçildi. Studio bilgisayarında yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+
+--- on a phone, from a computer without a name
+Mara, Claude Code programında kalıyor
+    Claude Code programından OpenCode programına geçişten vazgeçildi. Bilgisayarlarınızdan birinde yeterli boş disk alanı yok. Biraz yer açıp yeniden deneyin.
+
 === change-not-possible-memory-left-behind
 --- on that computer
 Mara, Claude Code programında kalıyor

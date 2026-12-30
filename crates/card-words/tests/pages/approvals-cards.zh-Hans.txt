@@ -769,7 +769,7 @@ Shell 命令
 
 [ 运行一次 ]
 [ 不运行 ]
-[ 始终允许在此项目中于沙盒之外运行这些程序 ]
+[ 在此项目中，始终允许这些程序在沙盒之外运行 ]
 
 
 === card-words-v1.1 cards command-app reply result
@@ -919,7 +919,7 @@ Shell 命令
 
 [ 运行一次 ]
 [ 不运行 ]
-[ 始终允许在此项目中于沙盒之外运行这些程序 ]
+[ 在此项目中，始终允许这些程序在沙盒之外运行 ]
 
 
 === card-words-v1.1 cards sandbox-app reply result

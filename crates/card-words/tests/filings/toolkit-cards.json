@@ -1753,5 +1753,364 @@
     "options": {}
    }
   }
+ },
+ {
+  "case": "invented-program-with-always-0.81",
+  "card": {
+   "kind": "sandbox_escape",
+   "title": "Run one command outside the sandbox?",
+   "prompt": "Runs outside the “Standard” sandbox, with full access to your logins and files.",
+   "commandNote": "Only this program runs outside the sandbox. The rest of the command stays inside. `terraform` can change everything that your login can change. `terraform` runs files from this project. With \"Always allow\", a Fonso can run anything outside the sandbox through it. `terraform` has changed since you allowed it.",
+   "target": {
+    "kind": "sandbox_escape",
+    "label": "Shell command"
+   },
+   "sandboxEscape": {
+    "command": "terraform apply",
+    "cwd": "/example/orchard",
+    "shell": "/bin/zsh",
+    "escapes_level": "standard",
+    "background": false,
+    "reason": "",
+    "call_key": "invented-program-with-always-0.81",
+    "expires_in_ms": 600000,
+    "always_programs": {
+     "project_root": "/example/orchard",
+     "programs": [
+      "/example/bin/terraform"
+     ]
+    }
+   },
+   "facts": [],
+   "options": [
+    {
+     "id": "run_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "always_programs",
+     "label": "Always allow these programs for this project",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "run_one_command_outside_sandbox",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "runs_outside_sandbox_level",
+     "values": {
+      "level": "standard"
+     },
+     "module": "cingulate"
+    },
+    "command_note": {
+     "join": "sentences",
+     "of": [
+      {
+       "code": "only_this_program_runs_outside"
+      },
+      {
+       "code": "program_door_can_change_whole_login",
+       "values": {
+        "program": "terraform"
+       }
+      },
+      {
+       "code": "program_door_runs_project_code",
+       "values": {
+        "program": "terraform"
+       }
+      },
+      {
+       "code": "program_door_pin_changed",
+       "values": {
+        "program": "terraform"
+       }
+      }
+     ]
+    },
+    "target": {
+     "label": {
+      "code": "shell_command",
+      "module": "cingulate"
+     }
+    },
+    "options": {
+     "run_once": {
+      "label": {
+       "code": "run_once",
+       "module": "cingulate"
+      }
+     },
+     "always_programs": {
+      "label": {
+       "code": "always_allow_programs",
+       "module": "cingulate"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "do_not_run",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "invented-program-asked-once-0.82",
+  "card": {
+   "kind": "sandbox_escape",
+   "title": "Run one command outside the sandbox?",
+   "prompt": "Runs outside the “Standard” sandbox, with full access to your logins and files.",
+   "commandNote": "Only this program runs outside the sandbox. The rest of the command stays inside. \"docker\" can open any folder on this computer for a command. \"docker\" runs files from this project.",
+   "target": {
+    "kind": "sandbox_escape",
+    "label": "Shell command"
+   },
+   "sandboxEscape": {
+    "command": "docker compose up",
+    "cwd": "/example/orchard",
+    "shell": "/bin/zsh",
+    "escapes_level": "standard",
+    "background": false,
+    "reason": "",
+    "call_key": "invented-program-asked-once-0.82",
+    "expires_in_ms": 600000
+   },
+   "facts": [],
+   "options": [
+    {
+     "id": "run_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "decline",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "run_one_command_outside_sandbox",
+     "module": "cingulate"
+    },
+    "prompt": {
+     "code": "runs_outside_sandbox_level",
+     "values": {
+      "level": "standard"
+     },
+     "module": "cingulate"
+    },
+    "command_note": {
+     "join": "sentences",
+     "of": [
+      {
+       "code": "only_this_program_runs_outside"
+      },
+      {
+       "code": "program_door_can_open_any_folder",
+       "values": {
+        "program": "docker"
+       }
+      },
+      {
+       "code": "program_door_runs_project_files",
+       "values": {
+        "program": "docker"
+       }
+      }
+     ]
+    },
+    "target": {
+     "label": {
+      "code": "shell_command",
+      "module": "cingulate"
+     }
+    },
+    "options": {
+     "run_once": {
+      "label": {
+       "code": "run_once",
+       "module": "cingulate"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "do_not_run",
+       "module": "cingulate"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "invented-administrator-command",
+  "card": {
+   "kind": "consent",
+   "title": "Run a command as the administrator on studio?",
+   "prompt": "The command gets full access to the whole computer.",
+   "target": {
+    "kind": "computer",
+    "label": "studio"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "sudo apt update"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "sudo_consent_title",
+     "values": {
+      "computer": "studio"
+     }
+    },
+    "prompt": {
+     "code": "sudo_consent_full_access"
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "sudo_consent_run_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "sudo_consent_dont_run"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "invented-administrator-command-on-a-mac",
+  "card": {
+   "kind": "consent",
+   "title": "Run a command as the administrator on studio?",
+   "prompt": "The command gets full access to the whole computer. After your yes, your Mac asks for your fingerprint or password there.",
+   "target": {
+    "kind": "computer",
+    "label": "studio"
+   },
+   "facts": [
+    {
+     "label": "Command",
+     "value": "sudo softwareupdate --install --all"
+    },
+    {
+     "label": "Folder",
+     "value": "/example/orchard"
+    },
+    {
+     "label": "The Fonso says",
+     "value": "Install the updates of the system."
+    }
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Run once",
+     "effect": "grant"
+    },
+    {
+     "id": "deny",
+     "label": "Don't run",
+     "effect": "decline"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "sudo_consent_title",
+     "values": {
+      "computer": "studio"
+     }
+    },
+    "prompt": {
+     "code": "sudo_consent_fingerprint"
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "facts": [
+     {
+      "label": {
+       "code": "local_secret_command"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_folder"
+      },
+      "value": "as_written"
+     },
+     {
+      "label": {
+       "code": "local_secret_purpose"
+      },
+      "value": "as_written"
+     }
+    ],
+    "options": {
+     "allow_once": {
+      "label": {
+       "code": "sudo_consent_run_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "sudo_consent_dont_run"
+      }
+     }
+    }
+   }
+  }
  }
 ]

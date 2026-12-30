@@ -1078,6 +1078,16 @@ switch_check_stalled
     all: Die Prüfung des Gedächtnisses dieses Fonsos war nach einer Stunde nicht fertig, deshalb hat sich nichts geändert.
         help: Versuch es später noch einmal.
 
+switch_not_enough_space
+    all: Für den Wechsel müssen 5 MB Speicherplatz frei sein, auf diesem Computer sind es 5 MB. Nichts wurde verschoben.
+        help: Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+    on studio: Für den Wechsel müssen 5 MB Speicherplatz frei sein, auf studio sind es 5 MB. Nichts wurde verschoben.
+        help: Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+    on one without a name: Für den Wechsel müssen 5 MB Speicherplatz frei sein, auf dem Computer sind es 5 MB. Nichts wurde verschoben.
+        help: Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+    without free: Auf diesem Computer ist für den Wechsel nicht genug Speicherplatz frei. Nichts wurde verschoben.
+        help: Gib etwas Speicherplatz frei und versuch es dann noch einmal.
+
 switch_part_not_understood
     all: Die laufende Version von CortexKit kann die Antwort von „Zugangsdaten-Tresor“ nicht lesen.
         help: Aktualisiere CortexKit und versuch es dann noch einmal.
@@ -1359,6 +1369,7 @@ change_not_possible (sentence)
     why older_messages_differ: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Die Liste der älteren Nachrichten des Fonsos passt nicht zu der vom letzten Wechsel. Vor einem Update hilft kein neuer Versuch.
     why older_messages_not_saved: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonsos noch nicht für claude-code speichern.
     why older_messages_not_read: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code kann die älteren Nachrichten des Fonsos noch nicht lesen. Aktualisiere CortexKit und versuch es dann noch einmal.
+    why not_enough_space: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Auf diesem Computer ist nicht genug Speicherplatz frei. Gib etwas Speicherplatz frei und versuch es dann noch einmal.
     why memory_left_behind: Der Wechsel von claude-code zu claude-code wurde abgebrochen. claude-code hat das Gedächtnis des Fonsos nicht bekommen. Versuch es noch einmal. Falls es wieder dort stehen bleibt, braucht claude-code ein Update.
     why spending_limit: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Für den Wechsel musste zuerst der Chat des Fonsos zusammengefasst werden, aber ein Ausgabenlimit ist erreicht. Erhöhe das Limit oder versuche es nach dem Zurücksetzen erneut.
     why other: Der Wechsel von claude-code zu claude-code wurde abgebrochen. Es wurde nichts übertragen. Auf der Seite des Fonsos steht mehr dazu.

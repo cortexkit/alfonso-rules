@@ -1,0 +1,2468 @@
+
+Catalog · What names the device · AndroidPhone
+  studio · a12f 不向这部手机提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这部手机安装。
+
+Catalog · What names the device · IPhone
+  studio · a12f 不向这部 iPhone提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这部 iPhone安装。
+
+Catalog · What names the device · IPad
+  studio · a12f 不向这台 iPad提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这台 iPad安装。
+
+Catalog · What names the device · Computer
+  studio · a12f 不向这台电脑提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这台电脑安装。
+
+Catalog · Filters and kinds
+  全部
+  插件
+  技能
+  自动化
+  角色设定
+  记忆包
+  能力
+  插件
+  技能
+  自动化
+  角色设定
+  记忆包
+  能力
+  软件包
+
+Catalog · Categories of plugins
+  使用中
+  查找插件
+  AI 模型
+  浏览器和桌面
+  日历
+  代码
+  消息和电子邮件
+  数据
+  设计
+  文档和文件
+  财务
+  服务器和云
+  日常生活
+  照片、视频和音乐
+  会议
+  监控
+  销售和营销
+  搜索和研究
+  任务和项目
+  其他
+
+Catalog · Examples below a category
+  ‹Alder›
+  Birch、Alder
+
+Catalog · Nothing to show
+  目录
+  搜索“目录”
+  没有可显示的软件包。
+
+Catalog · Nothing matches the search
+  目录
+  搜索“目录”
+  “目录”中没有与“pear ‘trees’”匹配的内容。
+
+Catalog · Reading the public list
+  目录
+  搜索“目录”
+  正在读取“目录”…
+
+Catalog · The public list, NoAnswer, never read
+  目前无法连接“目录”。
+
+Catalog · The public list, NoAnswer, read before
+  无法刷新“目录”。显示的是之前的结果。
+  显示的是 <at 1800000000000> 时的情况
+
+Catalog · The public list, Refused { status: 500 }, never read
+  目前无法连接“目录”。
+
+Catalog · The public list, Refused { status: 500 }, read before
+  无法刷新“目录”。显示的是之前的结果。
+  显示的是 <at 1800000000000> 时的情况
+
+Catalog · The public list, Unreadable, never read
+  目前无法连接“目录”。
+
+Catalog · The public list, Unreadable, read before
+  无法刷新“目录”。显示的是之前的结果。
+  显示的是 <at 1800000000000> 时的情况
+
+Catalog · The public list, Endless, never read
+  目前无法连接“目录”。
+
+Catalog · The public list, Endless, read before
+  无法刷新“目录”。显示的是之前的结果。
+  显示的是 <at 1800000000000> 时的情况
+
+Catalog · Some packages are missing
+  目录
+  搜索“目录”
+  “目录”中的结果不完整。
+  [ 再试一次 ]
+
+Catalog · How the computers stand
+  目录
+  搜索“目录”
+  studio · a12f 尚未响应。
+  studio · a12f 没有响应。
+  studio · a12f 不向这部 iPhone提供已安装内容的信息。
+  部分电脑的结果仍是上次的。
+  studio · a12f 没有响应。显示的是 <at 1800000000000> 时的情况。
+  那台电脑尚未响应。
+  那台电脑没有响应。
+  那台电脑不向这部 iPhone提供已安装内容的信息。
+  那台电脑没有响应。显示的是 <at 1800000000000> 时的情况。
+  部分电脑尚未返回结果。
+  [ 再试一次 ]
+
+Catalog · The switch for automatic updates
+  自动更新软件包
+  适用于所有电脑。更新发布 24 小时后，才可以安装。
+  CortexKit 发布的更新可以增加访问权限。其他发布者的更新必须先在那台电脑上获得批准，且不能增加访问权限。
+  设置不可用
+  设置不可用
+  正在检查设置…
+  未更改。另一台设备先更改了这项设置。
+  无法确认这项更改。
+  未更改。
+  这项设置没有更改。电脑之间尚未建立连接，请稍后再试一次。
+  未更改。身份验证没有完成。
+
+Row · Where a package is used
+  技能 · 未安装
+  技能 · 已安装 · 未使用
+  技能 · 使用情况未知
+  技能 · 使用者：1 个 Fonso
+  技能 · 使用者：4 个 Fonso
+  技能 · 使用者：1 个项目
+  技能 · 使用者：3 个项目
+  技能 · 使用者：1 个 Fonso 和 1 个项目
+  技能 · 使用者：1 个 Fonso 和 3 个项目
+  技能 · 使用者：4 个 Fonso 和 1 个项目
+  技能 · 使用者：4 个 Fonso 和 3 个项目
+  技能 · 在 studio · a12f 上供个人使用 · 在一台电脑上供个人使用
+  技能 · 已安装 · 未使用
+  技能 · 使用者：至少 1 个 Fonso
+  技能 · 使用者：至少 4 个 Fonso
+  技能 · 使用者：至少 1 个项目
+  技能 · 使用者：至少 3 个项目
+  技能 · 使用者：至少 1 个 Fonso 和 1 个项目
+  技能 · 使用者：至少 1 个 Fonso 和 3 个项目
+  技能 · 使用者：至少 4 个 Fonso 和 1 个项目
+  技能 · 使用者：至少 4 个 Fonso 和 3 个项目
+  技能 · 在 studio · a12f 上供个人使用 · 在一台电脑上供个人使用
+  技能 · 使用情况未知
+
+Row · The only Fonso has a name
+  技能 · 使用者：Cedar
+  技能 · 使用者：至少有 Cedar
+  技能 · 使用者：Cedar 和 1 个项目
+  技能 · 使用者：Cedar 和 2 个项目
+  技能 · 使用者：至少有 Cedar 和 2 个项目
+
+Row · A plugin in List, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  插件 · 日历 · 未安装 · 读取操作 2 项 · 更改操作 0 项
+  有可用更新
+
+Row · A plugin in List, actions from its server
+  ‹Orchard›
+  CortexKit ✓ 已验证的官方版本
+  ‹Looks after an orchard.›
+  插件 · 未安装
+
+Row · A plugin in List, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  插件 · 任务和项目 · 使用者：2 个 Fonso
+
+Row · A plugin in InUse, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  插件 · 未安装 · 读取操作 2 项 · 更改操作 0 项
+  有可用更新
+
+Row · A plugin in InUse, actions from its server
+  ‹Orchard›
+  CortexKit ✓ 已验证的官方版本
+  ‹Looks after an orchard.›
+  插件 · 未安装
+
+Row · A plugin in InUse, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  使用者：2 个 Fonso
+
+Row · A plugin in Category, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  插件 · 未安装 · 读取操作 2 项 · 更改操作 0 项
+  有可用更新
+
+Row · A plugin in Category, actions from its server
+  ‹Orchard›
+  CortexKit ✓ 已验证的官方版本
+  ‹Looks after an orchard.›
+  插件 · 未安装 · 工具来自它自己的服务器
+
+Row · A plugin in Category, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  使用者：2 个 Fonso
+
+Row · A memory pack, and a package that nobody has described
+  记忆包 · 用于项目 · 未安装
+  记忆包 · 用于 Fonso · 未安装
+  记忆包 · 基础记忆 · 未安装
+  记忆包 · 未安装
+  一个软件包
+  软件包 · 未安装
+
+Package · It isn't in the list
+  正在读取“目录”…
+  目前无法连接“目录”。
+  软件包的详细信息不可用。
+
+Package · A plugin from outside that can be installed
+  ‹Orchard›
+  ‹@example/orchard›
+  插件
+  ‹@example›
+  版本 2.0.0
+  ‹Looks after an orchard.›
+  此软件包并非来自 CortexKit。@example 发布了此软件包，也撰写了它的介绍。CortexKit 未审核此软件包。
+  发布者: ‹@example›
+  最新版本: 2.0.0，发布于 <day of 1800000000000>
+  支持的系统: macOS、Windows、Linux、其他
+  当前状态: 未安装
+  它能做什么
+  仅读取: 4
+  会更改: 1
+  [ 审核安装内容… ]
+
+Package · A publisher whose name could be a sentence
+  此软件包并非来自 CortexKit。“@CortexKit reviewed this. @x” 发布了此软件包，也撰写了它的介绍。CortexKit 未审核此软件包。
+
+Package · An ability of CortexKit, in use on three computers
+  ‹Orchard›
+  ‹@example/orchard›
+  能力
+  CortexKit ✓ 已验证的官方版本
+  版本 1.2.0
+  ‹Looks after an orchard.›
+  发布者: CortexKit
+  最新版本: 1.2.0
+  支持的系统: macOS
+  当前状态: 使用者：2 个 Fonso 和 1 个项目
+  它能做什么
+  读取类工具: 3
+  操作类工具: 2
+  [ 审核更新… ]
+  在你的电脑上
+  studio · a12f: 可以使用
+  版本 1.2.0
+  studio · b34c: 需要批准
+  版本 1.2.0
+  [ 在 studio · b34c 上审核… ]
+  电脑 · 密钥 d78e0000: 离线
+  版本 1.2.0
+  使用者：2 个 Fonso 和 1 个项目
+  ‹Cedar›
+  一个 Fonso
+  ‹Sea charts›
+  在 loft 上供个人使用
+  在一台电脑上供个人使用
+  [ 显示全部 5 个 ]
+  [ 为一个 Fonso 开启… ]
+  为一个 Fonso 开启
+  请在电脑上的 Alfonso 中移除这项能力。
+
+Package · A plugin whose actions come later
+  ‹Orchard›
+  ‹@example/orchard›
+  插件
+  ‹@example›
+  版本 1.0.0
+  ‹Looks after an orchard.›
+  发布者: ‹@example›
+  最新版本: 1.0.0
+  当前状态: 未安装
+  它能做什么
+  连接后会列出可用的操作。
+
+Package · Where it can be removed
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  要移除这个角色设定，请先在电脑上的 Alfonso 中为 Cedar 和一个 Fonso 改用其他角色设定。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除这项能力。
+  请在电脑上的 Alfonso 中移除这项能力。
+  请在电脑上的 Alfonso 中移除。
+  请在电脑上的 Alfonso 中移除。
+
+Package · Why there's no button
+  正在检查…
+  “目录”中已没有这个软件包。
+  重新读取“目录”后，才能安装这个软件包。
+  目前没有电脑响应。
+  请先添加一台电脑，然后才能安装软件包。
+  请先更新电脑上的 CortexKit，然后才能从这部 iPhone安装。
+  电脑返回的信息不完整，因此目前无法从这里安装任何内容。
+  请更新 Alfonso，然后才能在这里安装。
+
+Package on a computer · How it stands
+  可以使用
+  可以使用 · 等待移除
+  需要批准
+  尚未就绪
+  尚未就绪 · 正在等待自动化
+  尚未就绪 · 正在等待 另一个服务
+  尚未就绪 · 正在等待自动化、服务连接、Weather 和另一个服务
+  不可用
+  未安装
+  状态未知
+  离线
+
+Package on a computer · What is in the way
+  “服务连接”没有回应关于这个软件包的询问。电脑会自动重试。
+  一项服务没有回应关于这个软件包的询问。电脑会自动重试。
+  一项服务没有回应关于这个软件包的询问。电脑会自动重试。
+  “服务连接”没有接受这个软件包。电脑会自动重试。
+  一项服务没有接受这个软件包。电脑会自动重试。
+  一项服务没有接受这个软件包。电脑会自动重试。
+  “服务连接”返回的内容无法使用。电脑会自动重试。
+  一项服务返回的内容无法使用。电脑会自动重试。
+  一项服务返回的内容无法使用。电脑会自动重试。
+  软件包来源没有及时响应。电脑会自动重试。
+  软件包来源没有及时响应。电脑会自动重试。
+  软件包来源没有及时响应。电脑会自动重试。
+  发布者尚未在那台电脑上获得批准。
+  发布者尚未在那台电脑上获得批准。
+  发布者尚未在那台电脑上获得批准。
+  在此期间，那台电脑选用的版本已变更。下次会按新的版本重试。
+  在此期间，那台电脑选用的版本已变更。下次会按新的版本重试。
+  在此期间，那台电脑选用的版本已变更。下次会按新的版本重试。
+  这个软件包在那台电脑上尚未就绪。电脑会自动重试。
+  这个软件包在那台电脑上尚未就绪。电脑会自动重试。
+  这个软件包在那台电脑上尚未就绪。电脑会自动重试。
+
+Package on a computer · Which version is chosen, and how old that is
+  电脑 · 密钥 d78e0000: 状态未知
+  版本 1.2.0
+  电脑 · 密钥 d78e0000: 状态未知
+  显示的是电脑之前返回的结果。
+  未选择
+  电脑 · 密钥 d78e0000: 状态未知
+  不清楚选择了哪个版本
+
+Package on a computer · The last look for updates
+  studio · a12f: 可以使用
+  版本 1.2.0
+  上次检查更新时，没有检查到所有软件包。
+  无法连接一个软件包来源。
+  ‹@example›
+  无法验证来自一个软件包来源的更新列表。
+  ‹@example›
+  一个软件包来源的版本过多，电脑无法全部检查。
+  ‹@example›
+  一个发布者没有设置软件包来源。
+  ‹@example›
+  无法读取一个软件包来源。
+  ‹@example›
+
+Version · Why an update doesn't come by itself
+  不清楚是否有较新的版本
+  有可用更新 · 1.3.0
+  可自动更新
+  需要批准
+  有可用更新 · 1.3.0
+  有可用更新 · 1.3.0
+  主版本变更
+  有可用更新 · 1.3.0
+  <at 1800000000000> 之后可自动更新
+  有可用更新 · 1.3.0
+  需要由人决定
+  有可用更新 · 1.3.0
+  需要先批准发布者
+  有可用更新 · 1.3.0
+  新增访问权限需要你同意
+  有可用更新 · 1.3.0
+  需要作出选择
+  有可用更新 · 1.3.0
+  需要建立新连接
+  有可用更新 · 1.3.0
+  会移除一个软件包
+  有可用更新 · 1.3.0
+  已尝试过
+  有可用更新 · 1.3.0
+  审核不完整
+  有可用更新 · 1.3.0
+  需要由人决定
+
+Version · Two at once, one from GitHub, one that came by itself
+  studio · b34c: 尚未就绪
+  ‹1.2.0›
+  ‹@example›
+  已选择
+  可以使用
+  已于 <day of 1800000000000> 自动更新
+  只因其他软件包需要它才安装
+  ‹@example/grove›
+  使用者：2 个 Fonso 和 1 个项目
+  ‹Cedar›
+  一个 Fonso
+  ‹Sea charts›
+  在 loft 上供个人使用
+  在一台电脑上供个人使用
+  [ 显示全部 5 个 ]
+  ‹0f1e2d›
+  ‹Old orchard›
+  ‹@example›
+  已选择：1.2.0
+  可以使用
+  用于 Fonso
+  ‹Remembers trees.›
+  代码仓库: ‹example/skills› | ‹trees›
+  校验值: ‹abababababababababababababababababababababababababababababababab›
+  ‹1.2.0›
+  ‹@example›
+  未说明是否选用
+  可以使用
+
+Installing · The yes, with each way to check who is there
+  [ 安装，用指纹验证 ]
+  [ 安装，用面容验证 ]
+  [ 安装，用锁屏密码验证 ]
+  [ 安装，用 Face ID 验证 ]
+  [ 安装，用 Touch ID 验证 ]
+  [ 安装，用 Windows Hello 验证 ]
+  [ 安装，用密码验证 ]
+  [ 安装，随后请验证身份 ]
+  部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 更新，用指纹验证 ]
+  [ 更新，用面容验证 ]
+  [ 更新，用锁屏密码验证 ]
+  [ 更新，用 Face ID 验证 ]
+  [ 更新，用 Touch ID 验证 ]
+  [ 更新，用 Windows Hello 验证 ]
+  [ 更新，用密码验证 ]
+  [ 更新，随后请验证身份 ]
+  部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 批准 studio · a12f 使用，用指纹验证 ]
+  [ 批准 studio · a12f 使用，用面容验证 ]
+  [ 批准 studio · a12f 使用，用锁屏密码验证 ]
+  [ 批准 studio · a12f 使用，用 Face ID 验证 ]
+  [ 批准 studio · a12f 使用，用 Touch ID 验证 ]
+  [ 批准 studio · a12f 使用，用 Windows Hello 验证 ]
+  [ 批准 studio · a12f 使用，用密码验证 ]
+  [ 批准 studio · a12f 使用，随后请验证身份 ]
+  部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 批准那台电脑使用，用指纹验证 ]
+  [ 批准那台电脑使用，用面容验证 ]
+  [ 批准那台电脑使用，用锁屏密码验证 ]
+  [ 批准那台电脑使用，用 Face ID 验证 ]
+  [ 批准那台电脑使用，用 Touch ID 验证 ]
+  [ 批准那台电脑使用，用 Windows Hello 验证 ]
+  [ 批准那台电脑使用，用密码验证 ]
+  [ 批准那台电脑使用，随后请验证身份 ]
+  部分软件包并非来自 CortexKit，那台电脑之后还会请你再次验证身份。
+
+Installing · Nothing is signed here, so the computer may ask
+  [ 安装，随后请验证身份 ]
+  [ 更新，随后请验证身份 ]
+  [ 批准 studio · a12f 使用，随后请验证身份 ]
+
+Installing · What names the device · AndroidPhone
+  未发送：这部手机没能先把请求记录下来。没有安装任何内容。
+  这部手机无权在 studio · a12f 上执行此操作。
+  请更新这部手机上的 Alfonso，以查看这项审核。
+  这部手机不知道涉及的是哪台电脑，因此无法在这里安装。
+
+Installing · What names the device · IPhone
+  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  这部 iPhone无权在 studio · a12f 上执行此操作。
+  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+
+Installing · What names the device · IPad
+  未发送：这台 iPad没能先把请求记录下来。没有安装任何内容。
+  这台 iPad无权在 studio · a12f 上执行此操作。
+  请更新这台 iPad上的 Alfonso，以查看这项审核。
+  这台 iPad不知道涉及的是哪台电脑，因此无法在这里安装。
+
+Installing · What names the device · Computer
+  未发送：这台电脑没能先把请求记录下来。没有安装任何内容。
+  这台电脑无权在 studio · a12f 上执行此操作。
+  请更新这台电脑上的 Alfonso，以查看这项审核。
+  这台电脑不知道涉及的是哪台电脑，因此无法在这里安装。
+
+Installing · Every state of the sheet
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在检查软件包及其要求…
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在等待你验证身份…
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在保存选择…
+  现在可以关闭此页面。
+  [ 关闭 ]
+  ·
+  审核更新
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在保存选择…
+  现在可以关闭此页面。
+  [ 关闭 ]
+  ·
+  审核批准请求
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在记录批准结果…
+  现在可以关闭此页面。
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在检查状态…
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  还没收到响应。请先检查状态，再试一次。
+  [ 检查状态 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f 上没有这次请求的记录。请先重新检查，再安装。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  已为你的电脑选定版本 1.2.0。
+  没有聘用任何 Fonso。
+  studio · a12f: 可以使用
+  studio · b34c: 尚未就绪
+  loft: 尚未就绪 · 正在等待自动化和另一个服务
+  电脑 · 密钥 d78e0000: 需要批准
+  studio · a12f: 不可用
+  studio · b34c: 状态未知
+  loft: 离线
+  [ 关闭 ]
+  ·
+  审核更新
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  已为你的电脑选定版本 1.2.0。
+  studio · a12f: 可以使用
+  studio · b34c: 尚未就绪
+  loft: 尚未就绪 · 正在等待自动化和另一个服务
+  电脑 · 密钥 d78e0000: 需要批准
+  studio · a12f: 不可用
+  studio · b34c: 状态未知
+  loft: 离线
+  [ 关闭 ]
+  ·
+  审核批准请求
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  批准已保存。
+  studio · a12f: 可以使用
+  studio · b34c: 尚未就绪
+  loft: 尚未就绪 · 正在等待自动化和另一个服务
+  电脑 · 密钥 d78e0000: 需要批准
+  studio · a12f: 不可用
+  studio · b34c: 状态未知
+  loft: 离线
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  无法在 studio · a12f 上检查。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  无法检查。应用无法识别电脑返回的审核信息。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f 发来的审核内容不是最新的。请重新检查。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个文件与审核内容不符。请重新检查软件包。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容已更改。请重新检查软件包。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容已更改。请重新检查软件包。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核已过期。请重新检查软件包。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  电脑上已没有这份审核。请重新检查。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有些软件包无法检查。
+  “自动化”在 studio · a12f 上已关闭，因此无法检查 @example/orchard 1.2.0。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这份审核对应的是一项提议。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  身份验证没有完成。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  电脑目前无法验证你的身份。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个版本在 studio · a12f 上已不再需要批准。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  所选内容不在电脑提供的选项中。请检查你的选择。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  在此期间，所勾选的权限有更改。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  针对这份审核的另一个请求仍在处理中。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个请求之前已经发送过。如要继续，请重新检查。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容过多。请少选几个软件包。
+  @example/orchard · 1.2.0
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这部 iPhone无权在 studio · a12f 上执行此操作。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个请求被拒绝了。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，“服务连接”没有响应。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  “服务连接”没有接受这些软件包。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  “服务连接”返回的内容无法使用。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，有一项服务没有响应。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务没有接受这些软件包。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务返回的内容无法使用。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，有一项服务没有响应。
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务没有接受这些软件包。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务返回的内容无法使用。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容已更改。请重新检查软件包。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容已更改。请重新检查软件包。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核已过期。请重新检查软件包。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  电脑上已没有这份审核。请重新检查。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有些软件包无法检查。
+  没有安装任何内容。
+  “自动化”在 studio · a12f 上已关闭，因此无法检查 @example/orchard 1.2.0。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这份审核对应的是一项提议。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  身份验证没有完成。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  电脑目前无法验证你的身份。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个版本在 studio · a12f 上已不再需要批准。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  所选内容不在电脑提供的选项中。请检查你的选择。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  在此期间，所勾选的权限有更改。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  针对这份审核的另一个请求仍在处理中。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个请求之前已经发送过。如要继续，请重新检查。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容过多。请少选几个软件包。
+  没有安装任何内容。
+  @example/orchard · 1.2.0
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这部 iPhone无权在 studio · a12f 上执行此操作。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个请求被拒绝了。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，“服务连接”没有响应。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  “服务连接”没有接受这些软件包。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  “服务连接”返回的内容无法使用。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，有一项服务没有响应。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务没有接受这些软件包。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务返回的内容无法使用。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  检查这个软件包时，有一项服务没有响应。
+  没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务没有接受这些软件包。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  有一项服务返回的内容无法使用。
+  没有安装任何内容。
+  ‹@example/orchard›
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  未发送：无法连接 studio · a12f。没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  未发送：这份审核已不再有效。没有安装任何内容。
+  [ 重新检查 ]
+  [ 关闭 ]
+
+Installing · A computer without a name
+  正在检查软件包及其要求…
+  正在等待你验证身份…
+  正在保存选择… 现在可以关闭此页面。
+  正在检查状态…
+  还没收到响应。请先检查状态，再试一次。
+  那台电脑上没有这次请求的记录。请先重新检查，再安装。
+  已为你的电脑选定版本 1.2.0。
+  无法在那台电脑上检查。
+  无法检查。应用无法识别电脑返回的审核信息。
+  那台电脑发来的审核内容不是最新的。请重新检查。
+  这个文件与审核内容不符。请重新检查软件包。
+  审核内容已更改。请重新检查软件包。
+  审核内容已更改。请重新检查软件包。
+  审核已过期。请重新检查软件包。
+  电脑上已没有这份审核。请重新检查。
+  有些软件包无法检查。
+  这份审核对应的是一项提议。
+  身份验证没有完成。
+  电脑目前无法验证你的身份。
+  这个版本在那台电脑上已不再需要批准。
+  所选内容不在电脑提供的选项中。请检查你的选择。
+  在此期间，所勾选的权限有更改。
+  针对这份审核的另一个请求仍在处理中。
+  这个请求之前已经发送过。如要继续，请重新检查。
+  审核内容过多。请少选几个软件包。
+  这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。
+  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  这部 iPhone无权在那台电脑上执行此操作。
+  这个请求被拒绝了。
+  检查这个软件包时，“服务连接”没有响应。
+  “服务连接”没有接受这些软件包。
+  “服务连接”返回的内容无法使用。
+  检查这个软件包时，有一项服务没有响应。
+  有一项服务没有接受这些软件包。
+  有一项服务返回的内容无法使用。
+  检查这个软件包时，有一项服务没有响应。
+  有一项服务没有接受这些软件包。
+  有一项服务返回的内容无法使用。
+  审核内容已更改。请重新检查软件包。 没有安装任何内容。
+  审核内容已更改。请重新检查软件包。 没有安装任何内容。
+  审核已过期。请重新检查软件包。 没有安装任何内容。
+  电脑上已没有这份审核。请重新检查。 没有安装任何内容。
+  有些软件包无法检查。 没有安装任何内容。
+  这份审核对应的是一项提议。 没有安装任何内容。
+  身份验证没有完成。 没有安装任何内容。
+  电脑目前无法验证你的身份。 没有安装任何内容。
+  这个版本在那台电脑上已不再需要批准。
+  所选内容不在电脑提供的选项中。请检查你的选择。 没有安装任何内容。
+  在此期间，所勾选的权限有更改。 没有安装任何内容。
+  针对这份审核的另一个请求仍在处理中。
+  这个请求之前已经发送过。如要继续，请重新检查。
+  审核内容过多。请少选几个软件包。 没有安装任何内容。
+  这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。 没有安装任何内容。
+  请更新这部 iPhone上的 Alfonso，以查看这项审核。 没有安装任何内容。
+  这部 iPhone无权在那台电脑上执行此操作。 没有安装任何内容。
+  这个请求被拒绝了。
+  检查这个软件包时，“服务连接”没有响应。 没有安装任何内容。
+  “服务连接”没有接受这些软件包。 没有安装任何内容。
+  “服务连接”返回的内容无法使用。 没有安装任何内容。
+  检查这个软件包时，有一项服务没有响应。 没有安装任何内容。
+  有一项服务没有接受这些软件包。 没有安装任何内容。
+  有一项服务返回的内容无法使用。 没有安装任何内容。
+  检查这个软件包时，有一项服务没有响应。 没有安装任何内容。
+  有一项服务没有接受这些软件包。 没有安装任何内容。
+  有一项服务返回的内容无法使用。 没有安装任何内容。
+  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：无法连接那台电脑。没有安装任何内容。
+  未发送：这份审核已不再有效。没有安装任何内容。
+
+Installing · A request on the page of its package
+  审核安装内容
+  正在保存选择…
+
+Installing · Why nobody can say yes, on a known computer
+  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+  审核内容与所选的软件包版本不符。
+  这份审核对应的是一项提议。
+  审核中有这个版本的 Alfonso 无法显示的内容。请更新 Alfonso，然后重新检查。
+  审核中的部分内容前后不符，因此无法在这里批准。请重新检查。
+  审核中有肉眼看不见的字符，已标出。
+  studio · a12f 没能检查全部内容：缺少 1 个软件包。
+  studio · a12f 没能检查全部内容：缺少 3 个软件包。
+  请先允许上面列出的新增访问权限。
+  审核已过期。请重新检查软件包。
+  无法读取所选项目会授予哪些权限。请再试一次。
+  勾选的权限过多，超出了大小上限。请减少勾选。
+  选择 1 至 3 项
+  studio · a12f 无法比较更新前后这项自动化能做的事。请在电脑上的 Alfonso 中批准。
+  这次更新会删除这项自动化已保存的数据。请在电脑上的 Alfonso 中批准。
+  这个版本的 Alfonso 无法读取这个选项。
+  要在这里批准，请先更新 studio · a12f 上的 CortexKit。
+  正在 studio · a12f 上检查这个请求…
+  正在进行设置，以便在这部 iPhone 上批准来自 studio · a12f 的请求…
+  要批准这个请求，请先在这部 iPhone 上设定锁屏密码。
+  要批准这个请求，请在“设置”中添加指纹或面容。在这部 iPhone 上，只有锁屏密码还不够。
+  这部 iPhone 无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  要能批准 studio · a12f 上的请求，还需先设置这部 iPhone。
+  这部 iPhone 无法批准 studio · a12f 上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  studio · a12f 上的保险库已关闭手机访问。
+  这部 iPhone 无法为这个保险库批准请求。请使用电脑。
+  请先在 studio · a12f 上确认这部 iPhone。在此之前，这部 iPhone 无法使用 studio · a12f 上的机密信息。请在 studio · a12f 上打开“电脑”页面，允许在这部 iPhone 上使用保险库，或运行下面的命令。
+  这个请求涉及的电脑没有与这部 iPhone 配对。请在电脑上回答。
+  无法连接 studio · a12f。
+
+Installing · What has just happened, on a known computer
+  审核内容已更改。请先查看新的列表，再重新决定。
+  studio · a12f 没有响应。
+  在此期间，权限有更改。没有安装任何内容。
+  没有批准任何内容。身份验证没有完成。
+  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：无法连接 studio · a12f。没有安装任何内容。
+  未发送：这份审核已不再有效。没有安装任何内容。
+  这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
+  在这部 iPhone 上验证身份需要指纹或面容，只有锁屏密码还不够。请在“设置”中添加。
+  这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  这部 iPhone 无法再使用自己的批准密钥。请重新设置批准功能。
+  这部 iPhone 无法验证你的身份。请再试一次。
+  请求已更改。没有发送任何内容。
+  签名没有成功。没有发送任何内容。
+  无法在这部 iPhone 上批准这个请求。
+  无法验证这次批准。没有更改任何内容。
+  无法在 studio · a12f 上完成这项设置。请再试一次。
+  未能及时连接保险库。没有允许任何内容。
+
+Installing · Why nobody can say yes, on a computer without a name
+  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+  审核内容与所选的软件包版本不符。
+  这份审核对应的是一项提议。
+  审核中有这个版本的 Alfonso 无法显示的内容。请更新 Alfonso，然后重新检查。
+  审核中的部分内容前后不符，因此无法在这里批准。请重新检查。
+  审核中有肉眼看不见的字符，已标出。
+  那台电脑没能检查全部内容：缺少 1 个软件包。
+  那台电脑没能检查全部内容：缺少 3 个软件包。
+  请先允许上面列出的新增访问权限。
+  审核已过期。请重新检查软件包。
+  无法读取所选项目会授予哪些权限。请再试一次。
+  勾选的权限过多，超出了大小上限。请减少勾选。
+  选择 1 至 3 项
+  那台电脑无法比较更新前后这项自动化能做的事。请在电脑上的 Alfonso 中批准。
+  这次更新会删除这项自动化已保存的数据。请在电脑上的 Alfonso 中批准。
+  这个版本的 Alfonso 无法读取这个选项。
+  要在这里批准，请先更新电脑上的 CortexKit。
+  正在电脑上检查这个请求…
+  正在进行设置，以便在这部 iPhone 上批准来自那台电脑的请求…
+  要批准这个请求，请先在这部 iPhone 上设定锁屏密码。
+  要批准这个请求，请在“设置”中添加指纹或面容。在这部 iPhone 上，只有锁屏密码还不够。
+  这部 iPhone 无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  要能批准那台电脑上的请求，还需先设置这部 iPhone。
+  这部 iPhone 无法批准那台电脑上的请求，因为还没有为此完成设置。你仍可以拒绝。
+  电脑上的保险库已关闭手机访问。
+  这部 iPhone 无法为这个保险库批准请求。请使用电脑。
+  请先在保险库所在的电脑上确认这部 iPhone。在此之前，这部 iPhone 无法使用那台电脑上的机密信息。请在那台电脑上打开“电脑”页面，允许在这部 iPhone 上使用保险库，或运行下面的命令。
+  这个请求涉及的电脑没有与这部 iPhone 配对。请在电脑上回答。
+  无法连接电脑。
+
+Installing · What has just happened, on a computer without a name
+  审核内容已更改。请先查看新的列表，再重新决定。
+  那台电脑没有响应。
+  在此期间，权限有更改。没有安装任何内容。
+  没有批准任何内容。身份验证没有完成。
+  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：无法连接那台电脑。没有安装任何内容。
+  未发送：这份审核已不再有效。没有安装任何内容。
+  这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
+  在这部 iPhone 上验证身份需要指纹或面容，只有锁屏密码还不够。请在“设置”中添加。
+  这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  这部 iPhone 无法再使用自己的批准密钥。请重新设置批准功能。
+  这部 iPhone 无法验证你的身份。请再试一次。
+  请求已更改。没有发送任何内容。
+  签名没有成功。没有发送任何内容。
+  无法在这部 iPhone 上批准这个请求。
+  无法验证这次批准。没有更改任何内容。
+  无法在电脑上完成这项设置。请再试一次。
+  未能及时连接保险库。没有允许任何内容。
+
+Installing · How much has to be chosen
+  不要在“Which Fonsos may use Linear?”中选择任何项
+  不能选择任何项
+  请在“Which Fonsos may use Linear?”中选择最多 1 项
+  最多选择 1 项
+  请在“Which Fonsos may use Linear?”中选择 1 项
+  选择 1 项
+  请在“Which Fonsos may use Linear?”中选择 1 或 2 项
+  选择 1 或 2 项
+  请在“Which Fonsos may use Linear?”中选择 1 到 3 项
+  选择 1 至 3 项
+  请在“Which Fonsos may use Linear?”中选择至少 2 项
+  至少选择 2 项
+  请在“Which Fonsos may use Linear?”中选择 2 到 3 项
+  选择 2 至 3 项
+
+Installing · A choice that counts on one computer only
+  仅在 studio · a12f 上
+
+Installing · What the ticks allow
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  正在读取所选项目会授予哪些权限…
+  1 项权限
+  请滚动到底部，查看你将允许的内容。
+  [ 安装，用 Face ID 验证 ]
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  你将允许的内容
+  适用的电脑：studio · a12f 和 studio · b34c
+  取代以前的 1 项权限
+  1 项权限
+  请滚动到底部，查看你将允许的内容。
+  [ 安装，用 Face ID 验证 ]
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  无法读取所选项目会授予哪些权限。请再试一次。
+  1 项权限
+  请滚动到底部，查看你将允许的内容。
+  [ 安装，用 Face ID 验证 ]
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+  ·
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这个请求没有说明是哪个 Fonso 在询问，因此不能允许。
+  1 项权限
+  请滚动到底部，查看你将允许的内容。
+  [ 安装，用 Face ID 验证 ]
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+
+Installing · Too many permissions
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  你将允许的内容
+  适用的电脑：studio · a12f 和 studio · b34c
+  取代以前的 1 项权限
+  50 项权限
+  共 50 项权限，但一次批准最多只能签署 40 项。
+  占用 <70000 bytes>
+  [ 安装，用 Face ID 验证 ]
+  勾选的权限过多，超出了大小上限。请减少勾选。
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+
+Installing · When the review runs out
+  <left until 90000> 后过期
+  不清楚这份审核何时过期。
+
+Installing · The review changed
+  审核安装内容
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  审核内容已更改。请先查看新的列表，再重新决定。
+  更改内容
+  ‹@example/orchard›
+  软件包
+  版本
+  发布者
+  访问权限
+  警告
+  文件
+  附带的技能
+  登录
+  选项
+  使用者
+  检查项目
+  名称和简介
+  [ 安装，随后请验证身份 ]
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+
+Installing · What an automation could do after an update
+  审核更新
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  这次更新后，“Tend the orchard”可以做更多事情
+  可以调用模型并产生费用。
+  可以通过 “Short answers” 调用模型并产生费用
+  可以对更多看板执行操作。
+  可以读取更多看板。
+  可以查看更多 Fonso 的状态。
+  现在每次运行最多可以对 2 个 Fonso 执行操作。
+  现在每次运行最多可以对 20 个 Fonso 执行操作。
+  可以面向另一个 Fonso。
+  可以面向另一个工作区里的 Fonso。
+  可以面向所有工作区的 Fonso。
+  可以多向一个接收方发送摘要。
+  可以在另一个聊天室中发布消息。
+  可以结束看板上条目的等待状态。
+  可以唤醒 Fonso，把摘要发给它。
+  可以把摘要附在另一条消息里，不必唤醒 Fonso。
+  可以静默保存摘要。
+  可以向所有者发送提示。
+  可以把提示标为需要留意。
+  可以读取有关 Fonso 的信息记录。
+  可以读取信息记录中的私密文字。
+  可以使用另一个密钥。
+  可以将一个密钥用于更多类型的请求。
+  一项模型支出限额已移除。
+  每次运行可用于调用模型的金额增加了。
+  可用于调用模型的金额增加了。
+  可以更早再次按同样的额度支出。
+  模板设置有更改。
+  自动化模板有更改。
+  可以使用一项新操作：plexus.post_forecast
+    ‹plexus.post_forecast›
+  现在可以通过 plexus.post_forecast 更改数据
+    ‹plexus.post_forecast›
+  可以通过 plexus.post_forecast 调用模型并产生费用
+    ‹plexus.post_forecast›
+  可以代表另一个 Fonso 执行 plexus.post_forecast。
+    ‹plexus.post_forecast›
+  可以使用一项新操作：“Weather: Post a forecast”
+    ‹plexus.post_forecast›
+  现在可以通过 “Weather: Post a forecast” 更改数据
+    ‹plexus.post_forecast›
+  可以通过 “Weather: Post a forecast” 调用模型并产生费用
+    ‹plexus.post_forecast›
+  可以代表另一个 Fonso 执行 “Weather: Post a forecast”。
+    ‹plexus.post_forecast›
+  可以使用一项新操作：“Weather: Post a forecast”
+    ‹plexus.post_other›
+  现在可以通过 “Weather: Post a forecast” 更改数据
+    ‹plexus.post_other›
+  可以通过 “Weather: Post a forecast” 调用模型并产生费用
+    ‹plexus.post_other›
+  可以代表另一个 Fonso 执行 “Weather: Post a forecast”。
+    ‹plexus.post_other›
+  可以使用一项新操作：plexus.read_forecast
+    ‹plexus.read_forecast›
+  现在可以通过 plexus.read_forecast 更改数据
+    ‹plexus.read_forecast›
+  可以通过 plexus.read_forecast 调用模型并产生费用
+    ‹plexus.read_forecast›
+  可以代表另一个 Fonso 执行 plexus.read_forecast。
+    ‹plexus.read_forecast›
+  可以在安静时段唤醒运行这个自动化的 Fonso。
+  可以读取有关运行这个自动化的 Fonso 的信息记录。
+  请求将 pull_request 归属于运行这个自动化的 Fonso。“智能体协调”不会对此采取任何操作。
+  请求将 “a harmless thing. Nothing else” 归属于运行这个自动化的 Fonso。“智能体协调”不会对此采取任何操作。
+  可以在安静时段唤醒它所面向的 Fonso。
+  可以读取有关它所面向的 Fonso 的信息记录。
+  请求将 pull_request 归属于它所面向的 Fonso。“智能体协调”不会对此采取任何操作。
+  请求将 “a harmless thing. Nothing else” 归属于它所面向的 Fonso。“智能体协调”不会对此采取任何操作。
+  可以在 Cedar 的安静时段唤醒它。
+    ‹cedar›
+  可以读取有关 Cedar 的信息记录。
+    ‹cedar›
+  请求将 pull_request 归属于 Cedar。“智能体协调”不会对此采取任何操作。
+    ‹cedar›
+  请求将 “a harmless thing. Nothing else” 归属于 Cedar。“智能体协调”不会对此采取任何操作。
+    ‹cedar›
+  可以在 River 的安静时段唤醒它。
+    ‹river›
+  可以读取有关 River 的信息记录。
+    ‹river›
+  请求将 pull_request 归属于 River。“智能体协调”不会对此采取任何操作。
+    ‹river›
+  请求将 “a harmless thing. Nothing else” 归属于 River。“智能体协调”不会对此采取任何操作。
+    ‹river›
+  可以在 nobody-knows 的安静时段唤醒它。
+  可以读取有关 nobody-knows 的信息记录。
+  请求将 pull_request 归属于 nobody-knows。“智能体协调”不会对此采取任何操作。
+  请求将 “a harmless thing. Nothing else” 归属于 nobody-knows。“智能体协调”不会对此采取任何操作。
+  可以在 example 中提及更多 Fonso。
+  可以访问另一个文件夹：example
+  对这个文件夹有更多访问权限：example
+  现在可以写入这个文件夹：example
+  可以连接另一个网站：example
+  可以将私密内容发送给另一个模型提供商：example
+  可以在 example 报告事件时启动。
+  现在可以对 example 使用 POST
+  现在可以对 example 使用 DELETE
+  可以在 example.com 中提及更多 Fonso。
+  可以访问另一个文件夹：example.com
+  对这个文件夹有更多访问权限：example.com
+  现在可以写入这个文件夹：example.com
+  可以连接另一个网站：example.com
+  可以将私密内容发送给另一个模型提供商：example.com
+  可以在 example.com 报告事件时启动。
+  现在可以对 example.com 使用 POST
+  现在可以对 example.com 使用 DELETE
+  可以在 “/example/my ‘own’ folder” 中提及更多 Fonso。
+  可以访问另一个文件夹：“/example/my ‘own’ folder”
+  对这个文件夹有更多访问权限：“/example/my ‘own’ folder”
+  现在可以写入这个文件夹：“/example/my ‘own’ folder”
+  可以连接另一个网站：“/example/my ‘own’ folder”
+  可以将私密内容发送给另一个模型提供商：“/example/my ‘own’ folder”
+  可以在 “/example/my ‘own’ folder” 报告事件时启动。
+  现在可以对 “/example/my ‘own’ folder” 使用 POST
+  现在可以对 “/example/my ‘own’ folder” 使用 DELETE
+  可以在 “exаmple.com” 中提及更多 Fonso。
+  可以访问另一个文件夹：“exаmple.com”
+  对这个文件夹有更多访问权限：“exаmple.com”
+  现在可以写入这个文件夹：“exаmple.com”
+  可以连接另一个网站：“exаmple.com”
+  可以将私密内容发送给另一个模型提供商：“exаmple.com”
+  可以在 “exаmple.com” 报告事件时启动。
+  现在可以对 “exаmple.com” 使用 POST
+  现在可以对 “exаmple.com” 使用 DELETE
+  可以在 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 中提及更多 Fonso。
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  可以访问另一个文件夹：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  对这个文件夹有更多访问权限：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  现在可以写入这个文件夹：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  可以连接另一个网站：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  可以将私密内容发送给另一个模型提供商：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  可以在 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 报告事件时启动。
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  现在可以对 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 使用 POST
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  现在可以对 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 使用 DELETE
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  可以在 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 中提及更多 Fonso。
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  可以访问另一个文件夹：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  对这个文件夹有更多访问权限：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  现在可以写入这个文件夹：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  可以连接另一个网站：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  可以将私密内容发送给另一个模型提供商：“/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…”
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  可以在 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 报告事件时启动。
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  现在可以对 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 使用 POST
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  现在可以对 “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” 使用 DELETE
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  ☐ 允许“Tend the orchard”获得更多访问权限
+  [ 更新，随后请验证身份 ]
+  请先允许上面列出的新增访问权限。
+  <left until 600000> 后过期
+  [ 重新检查 ]
+  [ 取消 ]
+
+Installing · An automation without a title could do more
+  这次更新后，“@example/orchard”可以做更多事情
+  允许“@example/orchard”获得更多访问权限
+
+Review · Who asks, and what an installation doesn't do
+  由 Cedar 请求
+  属于一个请求
+  会安装到你的电脑上。聘用 Fonso 需另行操作。
+  由一个 Fonso 请求
+  属于一个请求
+  会安装到你的电脑上。聘用 Fonso 需另行操作。
+  属于一个请求
+  会安装到你的电脑上。聘用 Fonso 需另行操作。
+
+Review · Packages that couldn't be checked on a known computer
+  studio · a12f 上的“自动化”版本太旧，无法检查 @example/orchard 1.2.0。请更新“自动化”，然后重新审核。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  向“自动化”查询 @example/orchard 1.2.0 时没有收到响应。请稍后重新审核。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  “自动化”在 studio · a12f 上已关闭，因此无法检查 @example/orchard 1.2.0。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  无法在 studio · a12f 上检查 @example/orchard 1.2.0。
+  studio · a12f 上没有可以运行 @example/orchard 1.2.0 的服务。
+  studio · a12f 上没有可以运行 @example/orchard 1.2.0 的服务。
+  studio · a12f 上没有可以运行 @example/orchard 1.2.0 的服务。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  studio · a12f 上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  studio · a12f 上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  studio · a12f 上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  无法检查 @example/orchard 1.2.0。
+  无法检查 @example/orchard 1.2.0。
+  无法检查 @example/orchard 1.2.0。
+  有些软件包无法检查。
+  还有 4 项
+
+Review · Packages that couldn't be checked on a computer without a name
+  那台电脑上的“自动化”版本太旧，无法检查 @example/orchard 1.2.0。请更新“自动化”，然后重新审核。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  向“自动化”查询 @example/orchard 1.2.0 时没有收到响应。请稍后重新审核。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  “自动化”在那台电脑上已关闭，因此无法检查 @example/orchard 1.2.0。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  无法在那台电脑上检查 @example/orchard 1.2.0。
+  那台电脑上没有可以运行 @example/orchard 1.2.0 的服务。
+  那台电脑上没有可以运行 @example/orchard 1.2.0 的服务。
+  那台电脑上没有可以运行 @example/orchard 1.2.0 的服务。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  @example/orchard 1.2.0 依赖的一个软件包无法检查，因此没有检查 @example/orchard 1.2.0。
+  那台电脑上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  那台电脑上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  那台电脑上没有服务能提供 @example/orchard 1.2.0 所需的功能。
+  无法检查 @example/orchard 1.2.0。
+  无法检查 @example/orchard 1.2.0。
+  无法检查 @example/orchard 1.2.0。
+  有些软件包无法检查。
+  还有 4 项
+
+Review · What is wrong with it
+  其中有些内容需要更新版本的 Alfonso 才能显示。
+  审核中的部分内容无法读取。
+  审核中有两处内容互相矛盾。
+  其中有肉眼看不见的字符。
+
+Review · What happens to a package, and who has published it
+  概览 / 详细信息
+  ‹Test-vector skill that says hello›
+  这些软件包来自外部发布者。
+  ‹@example/orchard-1›
+  ‹@example/orchard-2›
+  ‹@example/orchard-4›
+  ‹@example/orchard-5›
+  其中有些内容需要更新版本的 Alfonso 才能显示。
+  审核中的部分内容无法读取。
+  审核中有两处内容互相矛盾。
+  其中有肉眼看不见的字符。
+  ·
+  ‹@example/orchard-0›
+  ‹@example/orchard-0›
+  技能
+  CortexKit ✓ 已验证的官方版本
+  版本 1.0.0
+  将安装
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  1.0.0 版更新内容 — 由 CortexKit 撰写
+  1.2.0
+  ‹Finds ripe pears.›
+  可能缺少更早的更改。
+  ·
+  ‹@example/orchard-1›
+  ‹@example/orchard-1›
+  角色设定
+  ‹@cortexkit›
+  版本 1.0.0
+  已安装
+  需要批准
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  ·
+  ‹@example/orchard-2›
+  ‹@example/orchard-2›
+  能力
+  ‹GitHub›
+  版本 1.0.0 → 1.0.0
+  将更新
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  校验值: ‹abababababababababababababababababababababababababababababababab›
+  更新内容 — 由其发布者撰写
+  1.2.0
+  ‹Finds ripe pears.›
+  可能缺少更早的更改。
+  ·
+  ‹@example/orchard-3›
+  ‹@example/orchard-3›
+  自动化
+  CortexKit ✓ 已验证的官方版本
+  版本 1.0.0
+  将移除
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  ·
+  ‹@example/orchard-4›
+  ‹@example/orchard-4›
+  插件
+  ‹@cortexkit›
+  版本 1.0.0
+  状态未知
+  需要批准
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  ·
+  ‹@example/orchard-5›
+  ‹@example/orchard-5›
+  记忆包
+  ‹GitHub›
+  版本 1.0.0
+  将安装
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  校验值: ‹abababababababababababababababababababababababababababababababab›
+  ·
+  ‹@example/orchard-6›
+  ‹@example/orchard-6›
+  软件包
+  CortexKit ✓ 已验证的官方版本
+  版本 1.0.0
+  已安装
+  上级软件包：@example/orchard-0
+  ‹Test-vector skill that says hello›
+  附带的技能: ‹pruning›
+  ‹Skills (Agent Coordination)›
+  @example/hello-skill · 1.0.0
+  ‹Adds @example/hello-skill to this computer's Fonsos.›
+
+Review · What an action of a plugin does
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  读取: 4
+  写入: 1
+  登录方式: ‹Weather›
+  更新内容
+  ‹action_0› — 新增
+  更改后: 读取 · 每次都先询问
+  ‹action_1› — 已移除
+  更改后: 更改 · 每次都先询问
+  ‹action_2› — 已更改
+  更改后: 破坏性操作 · 每次都先询问
+  ‹action_3› — 其他更改
+  更改后: 风险未知 · 每次都先询问
+  ‹action_4› — 新增
+  更改后: 更改 · 不会先询问
+  ‹action_5› — 已移除
+  更改后: 更改 · 每次都先询问 | 目标：邮箱地址
+  ‹action_6› — 已更改
+  更改后: 更改 · 每次都先询问 | 目标：邮箱地址、网站、其他目标
+  ‹action_7› — 其他更改
+  更改后: 更改 | 会发送邮件。需要选择“发送一次”，或有相符的邮件规则。
+  ‹action_8› — 新增
+  更改后: 更改 · 每次都先询问 · 已阻止 | 在这个版本中不可用。
+  ‹action_9› — 已移除
+  更改后: 更改 · 每次都先询问 · 已阻止 | 已阻止，因为它能返回登录凭据，例如密码或密钥。
+  ‹action_10› — 已更改
+  更改后: 更改 · 每次都先询问 | 这个插件会设定或限制部分输入内容。
+  ‹Fell a tree› — 已更改
+  ‹tree›
+  更改前: ‹Read a tree› | 读取 · 每次都先询问
+  更改后: ‹Fell a tree› | 破坏性操作 · 每次都先询问
+  输入要求有更改。
+  用来确定接收方的字段变了。
+  请求批准时的措辞有更改。
+  批准前的预览有更改。
+  提供风险评级的一方变了。
+  其他详细信息有更改。
+  服务连接 — 新增
+  更改后: ‹Weather› | ‹https://mcp.example.com›
+  移除的连接 — 已移除
+  更改前: ‹Weather› | ‹https://mcp.example.com›
+  网址 — 已更改
+  更改前: ‹https://old.example.com›
+  更改后: ‹https://mcp.example.com›
+  工具 — 已更改
+  更改前: 已审核
+  更改后: 工具列表由服务器提供。
+  工具 — 已更改
+  更改前: 已审核
+  更改后: 不清楚它的工具来自哪里。
+  登录方式 — 已更改
+  更改前: ‹Slack›
+  更改后: ‹Google Workspace›
+  登录方式 — 登录方式有更改。
+  更改前: ‹Weather›
+  登录方式 — 新增
+  更改后: ‹https://mcp.example.com›
+  登录方式 — 已移除
+  更改前: ‹Weather›
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+
+Review · Where the actions of a plugin come from
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  读取: 0
+  写入: 1
+  登录方式: ‹Weather›
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  工具列表由服务器提供。
+  登录方式: ‹Weather›
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  不清楚它的工具来自哪里。
+  登录方式: ‹Weather›
+
+Review · What a plugin asks for at an account, and what an update does with it
+  登录权限的更改
+  这次更新不会授予或撤销你的 Google 账户中的权限。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Google 登录及其权限会保留。
+  不会添加服务连接。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  更新插件并不会授予它新的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Google 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的访问权限减少了。这次更新不会撤销你的 Google 账户中的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Google 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的权限与之前相同。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Google 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  读取: 4
+  写入: 1
+  登录方式: ‹Google Workspace›
+  请求的登录权限
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  这是插件请求的权限。仅安装插件，不会授予这些权限。
+  登录权限的更改
+  这次更新不会授予或撤销你的 Slack 账户中的权限。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Slack 登录及其权限会保留。
+  不会添加服务连接。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  更新插件并不会授予它新的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Slack 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的访问权限减少了。这次更新不会撤销你的 Slack 账户中的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Slack 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的权限与之前相同。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的 Slack 登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  读取: 4
+  写入: 1
+  登录方式: ‹Slack›
+  请求的登录权限
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  这是插件请求的权限。仅安装插件，不会授予这些权限。
+  登录权限的更改
+  这次更新不会授予或撤销你账户中的权限。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  这个版本会移除这个连接。你的登录及其权限会保留。
+  不会添加服务连接。
+  现在可以使用这个插件的 Fonso，更新后仍可使用。
+  登录权限的更改
+  更新插件并不会授予它新的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的访问权限减少了。这次更新不会撤销你账户中的权限。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  登录权限的更改
+  这个插件请求的权限与之前相同。
+  更新后，Fonso 需要重新获得权限才能使用这个插件。
+  登录权限的更改
+  这个版本会移除这个连接。你的登录及其权限会保留。
+  不会添加服务连接。
+  Fonso 将无法再通过这个插件访问这项服务。
+  服务连接
+  ‹Weather›
+  网址: ‹https://mcp.example.com›
+  读取: 4
+  写入: 1
+  登录方式: ‹Weather›
+  请求的登录权限
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  这是插件请求的权限。仅安装插件，不会授予这些权限。
+
+Review · Who uses the packages of an update
+  没有新增访问权限。
+  使用者
+  未说明使用情况。
+  使用者
+  未说明使用情况。
+  没有新增访问权限。
+  使用者
+  没有 Fonso 使用
+  使用者
+  没有 Fonso 使用
+  没有新增访问权限。
+  使用者：1 个 Fonso
+  ‹Cedar›
+  使用者：1 个 Fonso
+  ‹Cedar›
+  没有新增访问权限。
+  使用者：3 个 Fonso
+  ‹Cedar›
+  ‹River›
+  一个 Fonso
+  使用者：3 个 Fonso
+  ‹Cedar›
+  ‹River›
+  一个 Fonso
+  没有新增访问权限。
+  使用者
+  ‹Cedar›
+  还有 1 处使用未列出。
+  使用者
+  ‹Cedar›
+  还有 1 处使用未列出。
+  没有新增访问权限。
+  使用者
+  ‹Cedar›
+  还有 8 处使用未列出。
+  使用者
+  ‹Cedar›
+  还有 8 处使用未列出。
+
+Text · Source { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  源代码
+  ‹@example/orchard›
+  正在加载源代码…
+
+Text · Source { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  源代码
+  ‹@example/orchard›
+  正在加载源代码…
+  <1000 bytes>，共 <5000 bytes>
+
+Text · Source { package: "@example/orchard" }, Ready
+  源代码
+  ‹@example/orchard›
+  ‹javascript›
+
+Text · Source { package: "@example/orchard" }, Failed
+  源代码
+  ‹@example/orchard›
+  无法加载这个版本的源代码。
+  [ 再试一次 ]
+
+Text · Files { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  比较文件
+  ‹@example/orchard›
+  正在比较文件…
+
+Text · Files { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  比较文件
+  ‹@example/orchard›
+  正在比较文件…
+  <1000 bytes>，共 <5000 bytes>
+
+Text · Files { package: "@example/orchard" }, Ready
+  比较文件
+  ‹@example/orchard›
+  比较不完整。只显示了部分文件更改。
+  文件更改
+  ‹README.md› — 已更改
+  更改前: <100 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  更改后: <120 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  一个文件 — 新增
+  更改后: <1 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  这里不显示有更改的行。请在电脑上比较。
+  使用者
+  没有 Fonso 使用
+
+Text · Files { package: "@example/orchard" }, Failed
+  比较文件
+  ‹@example/orchard›
+  无法比较这两个版本。
+  [ 再试一次 ]
+
+Project · Everything is known
+  ‹Sea charts›
+  类型: ‹Gardening›
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  [ 更改… ]
+  文件夹
+  Fonso
+  项目负责人
+
+Project · It's gone from a known computer
+  ‹Sea charts›
+  studio · a12f 上已经没有这个项目。
+
+Project · It's gone from a computer without a name
+  ‹Sea charts›
+  那台电脑上已经没有这个项目。
+
+Project · Its folders
+  正在读取文件夹…
+  这个项目没有文件夹。
+  studio · a12f 上没有这个项目的文件夹。
+  那台电脑上没有这个项目的文件夹。
+  无法读取文件夹。
+  无法读取文件夹。
+  无法重新读取文件夹。显示的是上次读取的文件夹。
+
+Project · Its Fonsos
+  正在读取…
+  没有 Fonso 在这个项目中工作。
+  无法读取有哪些 Fonso 在这里工作。
+  无法读取有哪些 Fonso 在这里工作。
+  无法重新读取有哪些 Fonso 在这里工作。显示的是上次读取的名单。
+
+Project · Its kind
+  正在读取…
+  未设置
+  ‹gardening›
+  无法读取类型
+  未设置
+  无法重新读取，因此这项内容可能已有变化。
+  ‹Gardening›
+  无法重新读取，因此这项内容可能已有变化。
+
+Project · Its memory pack
+  记忆包: 正在读取…
+  记忆包: 无法读取记忆包
+  记忆包: ‹@example/memory-trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  记忆包: ‹@example/memory-trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  在 studio · a12f 上不可用
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  在 studio · a12f 上不可用
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  在 studio · a12f 上不可用
+  记忆包: ‹@example/memory-trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  未安装在 studio · a12f 上
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  未安装在 studio · a12f 上
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  未安装在 studio · a12f 上
+  记忆包: ‹@example/memory-trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  状态未知
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  状态未知
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  状态未知
+  记忆包: 正在读取…
+  记忆包: 无法读取记忆包
+  记忆包: ‹Trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  为这个项目选定
+  记忆包: ‹Trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  此类型的默认记忆包
+  记忆包: ‹Trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  内置的默认记忆包
+  记忆包: 未设置
+  这个项目没有默认记忆包，因此不会保存新的记忆。
+  记忆包: ‹Trees›
+  CortexKit ✓ 已验证的官方版本
+  版本 1.4.0
+  内置的默认记忆包
+  无法重新读取，因此这项内容可能已有变化。
+  记忆包: 未设置
+  这个项目没有默认记忆包，因此不会保存新的记忆。
+  无法重新读取，因此这项内容可能已有变化。
+
+Project · Its memory pack on a computer without a name
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  在那台电脑上不可用
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  未安装在那台电脑上
+
+Project · Only the computer can change it, and the way back from a change
+  [ 恢复为无类型… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+  [ 恢复为“Gardening”… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+  [ 恢复为“gardening”… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+  [ 恢复为“Trees”… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+  [ 恢复为“@example/memory-trees”… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+  [ 恢复为此类型的默认记忆包… ]
+  请在电脑上的 Alfonso 中更改类型或记忆包。
+
+Project · Choosing a kind
+  类型
+  选择一项，先查看更改，再验证身份。
+  未设置
+  ‹Gardening›
+  ‹Work on trees and beds›
+  ‹gardening›
+  ‹Work on trees and beds›
+  [ 取消 ]
+
+Project · Choosing a memory pack
+  记忆包
+  选择一项，先查看更改，再验证身份。
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  使用默认记忆包
+  始终使用此类型的默认记忆包
+  [ 取消 ]
+
+Project · The memory pack that is in use
+  记忆包
+  选择一项，先查看更改，再验证身份。
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  使用中
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  使用中
+  使用默认记忆包
+  随项目类型使用默认记忆包
+  使用中
+  [ 取消 ]
+
+Project · The question before a change to no kind
+  要清除项目类型吗？
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 清除类型，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  新记忆将使用这个记忆包。
+  新记忆将使用此类型的默认记忆包。
+  新记忆将使用这个记忆包。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · The question before a change to another kind
+  要将类型更改为“Gardening”吗？
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 更改类型，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  新记忆将使用这个记忆包。
+  新记忆将使用此类型的默认记忆包。
+  新记忆将使用这个记忆包。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · The question before a change to a kind without a title
+  要将类型更改为“gardening”吗？
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 更改类型，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  新记忆将使用这个记忆包。
+  新记忆将使用此类型的默认记忆包。
+  新记忆将使用这个记忆包。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用此类型的默认记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  新记忆将使用这个记忆包。 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · The question before a change to another memory pack
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 使用“Trees”，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · The question before a change to a pack without a title
+  要使用这个记忆包吗？
+  记忆包: ‹@example/memory-trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 使用“@example/memory-trees”，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包涵盖了项目现有记忆的全部类别。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · The question before a change to the default
+  要使用默认记忆包吗？
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 使用默认记忆包，随后请验证身份 ]
+  [ 取消 ]
+  记忆包保持不变。
+  记忆包保持不变。 在 studio · a12f 上不可用
+  记忆包保持不变。 未安装在 studio · a12f 上
+  记忆包保持不变。 状态未知
+  为这个项目选定 这个记忆包涵盖了项目现有记忆的全部类别。
+  此类型的默认记忆包 这个记忆包涵盖了项目现有记忆的全部类别。
+  内置的默认记忆包 这个记忆包涵盖了项目现有记忆的全部类别。
+  为这个项目选定 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  此类型的默认记忆包 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  内置的默认记忆包 这个记忆包不包含项目中 1 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  为这个项目选定 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  此类型的默认记忆包 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  内置的默认记忆包 这个记忆包不包含项目中 12 条记忆所属的类别。这些记忆仍会保存，但夜间整理会跳过它们。
+  为这个项目选定 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  此类型的默认记忆包 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  内置的默认记忆包 目前无法确定会跳过多少条记忆。所属类别不在这个记忆包中的记忆仍会保存，但夜间整理会跳过它们。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 1 条记忆。
+  这个项目将不再保存新的记忆。现有记忆仍会保存。要继续保存新的记忆，请选择一个记忆包，或将类型改回来。 夜间整理会跳过 7 条记忆。
+  无法确认这个项目今后是否还会保存新记忆。
+
+Project · What became of a change on a known computer
+  正在向电脑查询…
+  无法检查这项更改。
+  电脑无法告知这个项目会改用哪个记忆包。
+  正在等待 studio · a12f…
+  正在检查电脑是否已保存更改…
+  没有收到电脑的响应。目前还不知道更改是否已保存。
+  已保存
+  之前的选择保持不变。身份验证没有完成。
+  项目已在电脑上更改。此页面显示项目的当前状态。如果仍想更改，请重新选择。
+  更改没有发送。
+  studio · a12f 上已经没有这个项目。
+  studio · a12f 上已经没有这个记忆包。请在那里安装，或选择其他记忆包。
+  这个版本无法在 studio · a12f 上使用。请选择其他记忆包。
+  这个软件包不是用于项目的记忆包。
+  studio · a12f 不信任这个记忆包的发布者。
+  studio · a12f 未能请你验证身份，因此没有任何更改。
+  studio · a12f 正在请你完成另一次身份验证。请在那次验证完成后再试一次。
+  这部 iPhone不能更改 studio · a12f 上的项目。请在那台电脑上的 Alfonso 中更改。
+  电脑拒绝了这项更改。
+
+Project · What became of a change on a computer without a name
+  正在向电脑查询…
+  无法检查这项更改。
+  电脑无法告知这个项目会改用哪个记忆包。
+  正在等待那台电脑…
+  正在检查电脑是否已保存更改…
+  没有收到电脑的响应。目前还不知道更改是否已保存。
+  已保存
+  之前的选择保持不变。身份验证没有完成。
+  项目已在电脑上更改。此页面显示项目的当前状态。如果仍想更改，请重新选择。
+  更改没有发送。
+  那台电脑上已经没有这个项目。
+  那台电脑上已经没有这个记忆包。请在那里安装，或选择其他记忆包。
+  这个版本无法在那台电脑上使用。请选择其他记忆包。
+  这个软件包不是用于项目的记忆包。
+  那台电脑不信任这个记忆包的发布者。
+  那台电脑未能请你验证身份，因此没有任何更改。
+  那台电脑正在请你完成另一次身份验证。请在那次验证完成后再试一次。
+  这部 iPhone不能更改那台电脑上的项目。请在那台电脑上的 Alfonso 中更改。
+  电脑拒绝了这项更改。
+
+Project · The sheet and the page while a change isn't over
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  正在向电脑查询…
+  [ 取消 ]
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  [ 使用“Trees”，随后请验证身份 ]
+  [ 取消 ]
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法检查这项更改。
+  [ 重新检查 ]
+  [ 关闭 ]
+  上次更改需要你处理。
+  要使用默认记忆包吗？
+  电脑无法告知这个项目会改用哪个记忆包。
+  [ 关闭 ]
+  上次更改需要你处理。
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  正在等待 studio · a12f…
+  [ 使用“Trees”，随后请验证身份 ]
+  [ 关闭 ]
+  正在等待电脑检查一项更改。
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  正在检查电脑是否已保存更改…
+  [ 检查状态 ]
+  [ 关闭 ]
+  正在等待电脑检查一项更改。
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  无法确认这个项目今后是否还会保存新记忆。
+  没有收到电脑的响应。目前还不知道更改是否已保存。
+  [ 检查状态 ]
+  [ 关闭 ]
+  上次更改需要你处理。
+  要使用这个记忆包吗？
+  记忆包: ‹Trees›
+  ‹@example›
+  版本 1.4.0
+  ‹@example/memory-trees›
+  已保存
+  [ 关闭 ]
+
+Project · Another reading
+  [ 再试一次 ]

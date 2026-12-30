@@ -220,8 +220,8 @@ perm_sheet_on = En { $computers }
 permission_install = ¿Instalar esto?
 permission_install_use = ¿Instalar y permitir este acceso?
 permission_keep = ¿Conservar este permiso?
-permission_many = ¿Permitir estos { $count } permisos?
-permission_many_install = ¿Instalar esto y permitir { $count } permisos?
+permission_many = ¿Conceder estos { $count } permisos?
+permission_many_install = ¿Instalar esto y conceder { $count } permisos?
 permission_many_keep = ¿Conservar estos { $count } permisos?
 permission_replaces = { $count ->
     [one] Reemplaza un permiso anterior
@@ -443,12 +443,12 @@ confirm_action = { $action ->
        *[other] Permitir { NUMBER($selected) } de { NUMBER($total) } con { WORDS($check_by, -check-method) }
     }
     [allow_both] { $check_by ->
-        [then_verify] Permitir todo (2) y verificar que eres tú
-       *[other] Permitir todo (2) con { WORDS($check_by, -check-method) }
+        [then_verify] Permitir las 2 solicitudes y verificar que eres tú
+       *[other] Permitir las 2 solicitudes con { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
-        [then_verify] Permitir todo ({ $total }) y verificar que eres tú
-       *[other] Permitir todo ({ $total }) con { WORDS($check_by, -check-method) }
+        [then_verify] Permitir las { $total } solicitudes y verificar que eres tú
+       *[other] Permitir las { $total } solicitudes con { WORDS($check_by, -check-method) }
     }
     [allow_once] { $check_by ->
         [then_verify] Permitir una vez y verificar que eres tú

@@ -1,0 +1,2468 @@
+
+Catalog · What names the device · AndroidPhone
+  Dieses Telefon erfährt von studio · a12f nicht, was dort installiert ist.
+  Aktualisiere CortexKit auf deinem Computer, damit dieses Telefon Pakete installieren kann.
+
+Catalog · What names the device · IPhone
+  Dieses iPhone erfährt von studio · a12f nicht, was dort installiert ist.
+  Aktualisiere CortexKit auf deinem Computer, damit dieses iPhone Pakete installieren kann.
+
+Catalog · What names the device · IPad
+  Dieses iPad erfährt von studio · a12f nicht, was dort installiert ist.
+  Aktualisiere CortexKit auf deinem Computer, damit dieses iPad Pakete installieren kann.
+
+Catalog · What names the device · Computer
+  Dieser Computer erfährt von studio · a12f nicht, was dort installiert ist.
+  Aktualisiere CortexKit auf deinem Computer, damit dieser Computer Pakete installieren kann.
+
+Catalog · Filters and kinds
+  Alle
+  Plugins
+  Skills
+  Automatisierungen
+  Personas
+  Gedächtnispakete
+  Fähigkeiten
+  Plugin
+  Skill
+  Automatisierung
+  Persona
+  Gedächtnispaket
+  Fähigkeit
+  Paket
+
+Catalog · Categories of plugins
+  Wird verwendet
+  Plugin finden
+  KI-Modelle
+  Browser und Desktop
+  Kalender
+  Code
+  Nachrichten und E-Mail
+  Daten
+  Design
+  Dokumente und Dateien
+  Geld
+  Server und Cloud
+  Alltag
+  Fotos, Videos und Musik
+  Besprechungen
+  Überwachung
+  Vertrieb und Marketing
+  Suche und Recherche
+  Aufgaben und Projekte
+  Andere
+
+Catalog · Examples below a category
+  ‹Alder›
+  Birch, Alder
+
+Catalog · Nothing to show
+  Katalog
+  Katalog durchsuchen
+  Keine Pakete in dieser Ansicht.
+
+Catalog · Nothing matches the search
+  Katalog
+  Katalog durchsuchen
+  Im Katalog passt nichts zu „pear ‘trees”“.
+
+Catalog · Reading the public list
+  Katalog
+  Katalog durchsuchen
+  Katalog wird geladen…
+
+Catalog · The public list, NoAnswer, never read
+  Der Katalog ist im Moment nicht erreichbar.
+
+Catalog · The public list, NoAnswer, read before
+  Der Katalog konnte nicht neu geladen werden. Du siehst frühere Ergebnisse.
+  Du siehst, was da war. Stand: <at 1800000000000>
+
+Catalog · The public list, Refused { status: 500 }, never read
+  Der Katalog ist im Moment nicht erreichbar.
+
+Catalog · The public list, Refused { status: 500 }, read before
+  Der Katalog konnte nicht neu geladen werden. Du siehst frühere Ergebnisse.
+  Du siehst, was da war. Stand: <at 1800000000000>
+
+Catalog · The public list, Unreadable, never read
+  Der Katalog ist im Moment nicht erreichbar.
+
+Catalog · The public list, Unreadable, read before
+  Der Katalog konnte nicht neu geladen werden. Du siehst frühere Ergebnisse.
+  Du siehst, was da war. Stand: <at 1800000000000>
+
+Catalog · The public list, Endless, never read
+  Der Katalog ist im Moment nicht erreichbar.
+
+Catalog · The public list, Endless, read before
+  Der Katalog konnte nicht neu geladen werden. Du siehst frühere Ergebnisse.
+  Du siehst, was da war. Stand: <at 1800000000000>
+
+Catalog · Some packages are missing
+  Katalog
+  Katalog durchsuchen
+  Die Ergebnisse aus dem Katalog sind unvollständig.
+  [ Erneut versuchen ]
+
+Catalog · How the computers stand
+  Katalog
+  Katalog durchsuchen
+  studio · a12f hat noch nicht geantwortet.
+  studio · a12f antwortet nicht.
+  Dieses iPhone erfährt von studio · a12f nicht, was dort installiert ist.
+  Für einige Computer siehst du ältere Ergebnisse.
+  studio · a12f antwortet nicht. Du siehst, was da war. Stand: <at 1800000000000>.
+  Der Computer hat noch nicht geantwortet.
+  Der Computer antwortet nicht.
+  Dieses iPhone erfährt vom Computer nicht, was dort installiert ist.
+  Der Computer antwortet nicht. Du siehst, was da war. Stand: <at 1800000000000>.
+  Die Ergebnisse von den Computern sind unvollständig.
+  [ Erneut versuchen ]
+
+Catalog · The switch for automatic updates
+  Automatische Paket-Updates
+  Gilt für alle Computer. Updates können 24 Stunden nach der Veröffentlichung installiert werden.
+  Updates von CortexKit können den Zugriff erweitern. Andere Updates brauchen vorher eine Genehmigung auf dem jeweiligen Computer und erweitern den Zugriff nicht.
+  Einstellung nicht verfügbar
+  Einstellung nicht verfügbar
+  Einstellung wird geprüft…
+  Nicht geändert. Diese Einstellung wurde zuerst auf einem anderen Gerät geändert.
+  Es ist nicht sicher, ob die Einstellung geändert wurde.
+  Nicht geändert.
+  Nicht geändert. Die Computer sind noch nicht miteinander verbunden. Versuch es gleich noch einmal.
+  Nicht geändert. Es wurde nicht bestätigt, dass du es bist.
+
+Row · Where a package is used
+  Skill · Nicht installiert
+  Skill · Installiert · Nicht verwendet
+  Skill · Verwendung unbekannt
+  Skill · Verwendet von 1 Fonso
+  Skill · Verwendet von 4 Fonsos
+  Skill · Verwendet in 1 Projekt
+  Skill · Verwendet in 3 Projekten
+  Skill · Verwendet von 1 Fonso und in 1 Projekt
+  Skill · Verwendet von 1 Fonso und in 3 Projekten
+  Skill · Verwendet von 4 Fonsos und in 1 Projekt
+  Skill · Verwendet von 4 Fonsos und in 3 Projekten
+  Skill · Von dir verwendet · auf studio · a12f · Von dir verwendet · auf einem Computer
+  Skill · Installiert · Nicht verwendet
+  Skill · Mindestens von 1 Fonso verwendet
+  Skill · Mindestens von 4 Fonsos verwendet
+  Skill · Mindestens in 1 Projekt verwendet
+  Skill · Mindestens in 3 Projekten verwendet
+  Skill · Mindestens von 1 Fonso und in 1 Projekt verwendet
+  Skill · Mindestens von 1 Fonso und in 3 Projekten verwendet
+  Skill · Mindestens von 4 Fonsos und in 1 Projekt verwendet
+  Skill · Mindestens von 4 Fonsos und in 3 Projekten verwendet
+  Skill · Von dir verwendet · auf studio · a12f · Von dir verwendet · auf einem Computer
+  Skill · Verwendung unbekannt
+
+Row · The only Fonso has a name
+  Skill · Verwendet von Cedar
+  Skill · Verwendet von Cedar und eventuell weiteren
+  Skill · Verwendet von Cedar und in 1 Projekt
+  Skill · Verwendet von Cedar und in 2 Projekten
+  Skill · Verwendet von Cedar und in 2 Projekten (soweit bekannt)
+
+Row · A plugin in List, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Plugin · Kalender · Nicht installiert · 2 zum Lesen · 0 zum Ändern
+  Update verfügbar
+
+Row · A plugin in List, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Nachweislich von CortexKit
+  ‹Looks after an orchard.›
+  Plugin · Nicht installiert
+
+Row · A plugin in List, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Plugin · Aufgaben und Projekte · Verwendet von 2 Fonsos
+
+Row · A plugin in InUse, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Plugin · Nicht installiert · 2 zum Lesen · 0 zum Ändern
+  Update verfügbar
+
+Row · A plugin in InUse, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Nachweislich von CortexKit
+  ‹Looks after an orchard.›
+  Plugin · Nicht installiert
+
+Row · A plugin in InUse, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Verwendet von 2 Fonsos
+
+Row · A plugin in Category, counted actions
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Plugin · Nicht installiert · 2 zum Lesen · 0 zum Ändern
+  Update verfügbar
+
+Row · A plugin in Category, actions from its server
+  ‹Orchard›
+  CortexKit ✓ Nachweislich von CortexKit
+  ‹Looks after an orchard.›
+  Plugin · Nicht installiert · Werkzeuge kommen von seinem Server
+
+Row · A plugin in Category, in use
+  ‹Orchard›
+  ‹@example›
+  ‹Looks after an orchard.›
+  Verwendet von 2 Fonsos
+
+Row · A memory pack, and a package that nobody has described
+  Gedächtnispaket · Für Projekte · Nicht installiert
+  Gedächtnispaket · Für Fonsos · Nicht installiert
+  Gedächtnispaket · Grundgedächtnis · Nicht installiert
+  Gedächtnispaket · Nicht installiert
+  Ein Paket
+  Paket · Nicht installiert
+
+Package · It isn't in the list
+  Katalog wird geladen…
+  Der Katalog ist im Moment nicht erreichbar.
+  Die Details zu diesem Paket sind nicht verfügbar.
+
+Package · A plugin from outside that can be installed
+  ‹Orchard›
+  ‹@example/orchard›
+  Plugin
+  ‹@example›
+  Version 2.0.0
+  ‹Looks after an orchard.›
+  Nicht von CortexKit. @example hat dieses Paket veröffentlicht und die Angaben dazu selbst geschrieben. CortexKit hat es nicht geprüft.
+  Herausgeber: ‹@example›
+  Neueste Version: 2.0.0, veröffentlicht am <day of 1800000000000>
+  Läuft auf: macOS, Windows, Linux, Anderes System
+  Hier: Nicht installiert
+  Was damit möglich ist
+  Liest: 4
+  Ändert: 1
+  [ Installation prüfen… ]
+
+Package · A publisher whose name could be a sentence
+  Nicht von CortexKit. „@CortexKit reviewed this. @x“ hat dieses Paket veröffentlicht und die Angaben dazu selbst geschrieben. CortexKit hat es nicht geprüft.
+
+Package · An ability of CortexKit, in use on three computers
+  ‹Orchard›
+  ‹@example/orchard›
+  Fähigkeit
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.2.0
+  ‹Looks after an orchard.›
+  Herausgeber: CortexKit
+  Neueste Version: 1.2.0
+  Läuft auf: macOS
+  Hier: Verwendet von 2 Fonsos und in 1 Projekt
+  Was damit möglich ist
+  Werkzeuge zum Lesen: 3
+  Werkzeuge zum Ändern: 2
+  [ Update prüfen… ]
+  Auf deinen Computern
+  studio · a12f: Einsatzbereit
+  Version 1.2.0
+  studio · b34c: Genehmigung nötig
+  Version 1.2.0
+  [ Auf studio · b34c prüfen… ]
+  Computer · Schlüssel d78e0000: Offline
+  Version 1.2.0
+  Verwendet von 2 Fonsos und in 1 Projekt
+  ‹Cedar›
+  Ein Fonso
+  ‹Sea charts›
+  Von dir verwendet · auf loft
+  Von dir verwendet · auf einem Computer
+  [ Alle 5 anzeigen ]
+  [ Für einen Fonso einschalten… ]
+  Für einen Fonso einschalten
+  Entferne diese Fähigkeit in Alfonso auf einem Computer.
+
+Package · A plugin whose actions come later
+  ‹Orchard›
+  ‹@example/orchard›
+  Plugin
+  ‹@example›
+  Version 1.0.0
+  ‹Looks after an orchard.›
+  Herausgeber: ‹@example›
+  Neueste Version: 1.0.0
+  Hier: Nicht installiert
+  Was damit möglich ist
+  Die Aktionen siehst du, wenn du die Verbindung herstellst.
+
+Package · Where it can be removed
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Weise in Alfonso auf einem Computer zuerst diesen Fonsos eine andere Persona zu: Cedar und ein Fonso. Dann kannst du diese Persona entfernen.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne diese Fähigkeit in Alfonso auf einem Computer.
+  Entferne diese Fähigkeit in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+  Entferne es in Alfonso auf einem Computer.
+
+Package · Why there's no button
+  Wird geprüft…
+  Dieses Paket ist nicht mehr im Katalog.
+  Dieses Paket kann installiert werden, sobald der Katalog neu geladen ist.
+  Gerade antwortet kein Computer.
+  Füge einen Computer hinzu, um Pakete zu installieren.
+  Aktualisiere CortexKit auf deinem Computer, damit dieses iPhone Pakete installieren kann.
+  Die Antwort des Computers ist unvollständig, deshalb kann von hier aus gerade nichts installiert werden.
+  Aktualisiere Alfonso, um das hier zu installieren.
+
+Package on a computer · How it stands
+  Einsatzbereit
+  Einsatzbereit · Zum Entfernen vorgemerkt
+  Genehmigung nötig
+  Noch nicht bereit
+  Noch nicht bereit · Wartet auf Automatisierungen
+  Noch nicht bereit · Wartet auf einen anderen Dienst
+  Noch nicht bereit · Wartet auf Automatisierungen, Dienstverbindungen, Weather und einen anderen Dienst
+  Nicht verfügbar
+  Nicht installiert
+  Status unbekannt
+  Offline
+
+Package on a computer · What is in the way
+  „Dienstverbindungen“ hat zu diesem Paket nicht geantwortet. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat zu diesem Paket nicht geantwortet. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat zu diesem Paket nicht geantwortet. Es wird automatisch noch einmal versucht.
+  „Dienstverbindungen“ hat dieses Paket nicht angenommen. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat dieses Paket nicht angenommen. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat dieses Paket nicht angenommen. Es wird automatisch noch einmal versucht.
+  „Dienstverbindungen“ hat etwas geantwortet, das nicht verwendet werden konnte. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat etwas geantwortet, das nicht verwendet werden konnte. Es wird automatisch noch einmal versucht.
+  Ein Dienst hat etwas geantwortet, das nicht verwendet werden konnte. Es wird automatisch noch einmal versucht.
+  Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
+  Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
+  Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
+  Der Herausgeber ist dort noch nicht genehmigt.
+  Der Herausgeber ist dort noch nicht genehmigt.
+  Der Herausgeber ist dort noch nicht genehmigt.
+  Die gewählte Version hat sich dort inzwischen geändert. Der nächste Versuch gilt der neu gewählten Version.
+  Die gewählte Version hat sich dort inzwischen geändert. Der nächste Versuch gilt der neu gewählten Version.
+  Die gewählte Version hat sich dort inzwischen geändert. Der nächste Versuch gilt der neu gewählten Version.
+  Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+
+Package on a computer · Which version is chosen, and how old that is
+  Computer · Schlüssel d78e0000: Status unbekannt
+  Version 1.2.0
+  Computer · Schlüssel d78e0000: Status unbekannt
+  Du siehst frühere Ergebnisse von den Computern.
+  Nicht ausgewählt
+  Computer · Schlüssel d78e0000: Status unbekannt
+  Es ist nicht bekannt, welche Version ausgewählt ist
+
+Package on a computer · The last look for updates
+  studio · a12f: Einsatzbereit
+  Version 1.2.0
+  Bei der letzten Suche nach Updates wurden nicht alle Pakete geprüft.
+  Eine Paketquelle war nicht erreichbar.
+  ‹@example›
+  Die Update-Liste einer Paketquelle konnte nicht überprüft werden.
+  ‹@example›
+  Eine Paketquelle hat mehr Versionen, als der Computer durchsehen kann.
+  ‹@example›
+  Für einen Herausgeber ist keine Paketquelle eingerichtet.
+  ‹@example›
+  Eine Paketquelle konnte nicht gelesen werden.
+  ‹@example›
+
+Version · Why an update doesn't come by itself
+  Es ist nicht bekannt, ob es eine neuere Version gibt
+  Update verfügbar · 1.3.0
+  Automatisches Update möglich
+  Genehmigung nötig
+  Update verfügbar · 1.3.0
+  Update verfügbar · 1.3.0
+  Neue Hauptversion
+  Update verfügbar · 1.3.0
+  Automatisches Update möglich ab <at 1800000000000>
+  Update verfügbar · 1.3.0
+  Jemand muss entscheiden
+  Update verfügbar · 1.3.0
+  Herausgeber muss erst genehmigt werden
+  Update verfügbar · 1.3.0
+  Genehmigung für neuen Zugriff nötig
+  Update verfügbar · 1.3.0
+  Auswahl nötig
+  Update verfügbar · 1.3.0
+  Neue Verbindung nötig
+  Update verfügbar · 1.3.0
+  Entfernt ein Paket
+  Update verfügbar · 1.3.0
+  Schon versucht
+  Update verfügbar · 1.3.0
+  Prüfung unvollständig
+  Update verfügbar · 1.3.0
+  Jemand muss entscheiden
+
+Version · Two at once, one from GitHub, one that came by itself
+  studio · b34c: Noch nicht bereit
+  ‹1.2.0›
+  ‹@example›
+  Ausgewählt
+  Einsatzbereit
+  Automatisch aktualisiert: <day of 1800000000000>
+  Nur hier, weil andere Pakete es brauchen
+  ‹@example/grove›
+  Verwendet von 2 Fonsos und in 1 Projekt
+  ‹Cedar›
+  Ein Fonso
+  ‹Sea charts›
+  Von dir verwendet · auf loft
+  Von dir verwendet · auf einem Computer
+  [ Alle 5 anzeigen ]
+  ‹0f1e2d›
+  ‹Old orchard›
+  ‹@example›
+  Ausgewählt: 1.2.0
+  Einsatzbereit
+  Für Fonsos
+  ‹Remembers trees.›
+  Repository: ‹example/skills› | ‹trees›
+  Prüfsumme: ‹abababababababababababababababababababababababababababababababab›
+  ‹1.2.0›
+  ‹@example›
+  Auswahl nicht bekannt
+  Einsatzbereit
+
+Installing · The yes, with each way to check who is there
+  [ Mit deinem Fingerabdruck installieren ]
+  [ Mit deinem Gesicht installieren ]
+  [ Mit deiner Bildschirmsperre installieren ]
+  [ Mit Face ID installieren ]
+  [ Mit Touch ID installieren ]
+  [ Mit Windows Hello installieren ]
+  [ Mit deinem Passwort installieren ]
+  [ Installieren, dann bestätigen, dass du es bist ]
+  studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Mit deinem Fingerabdruck aktualisieren ]
+  [ Mit deinem Gesicht aktualisieren ]
+  [ Mit deiner Bildschirmsperre aktualisieren ]
+  [ Mit Face ID aktualisieren ]
+  [ Mit Touch ID aktualisieren ]
+  [ Mit Windows Hello aktualisieren ]
+  [ Mit deinem Passwort aktualisieren ]
+  [ Aktualisieren, dann bestätigen, dass du es bist ]
+  studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Mit deinem Fingerabdruck für studio · a12f genehmigen ]
+  [ Mit deinem Gesicht für studio · a12f genehmigen ]
+  [ Mit deiner Bildschirmsperre für studio · a12f genehmigen ]
+  [ Mit Face ID für studio · a12f genehmigen ]
+  [ Mit Touch ID für studio · a12f genehmigen ]
+  [ Mit Windows Hello für studio · a12f genehmigen ]
+  [ Mit deinem Passwort für studio · a12f genehmigen ]
+  [ Für studio · a12f genehmigen, dann bestätigen, dass du es bist ]
+  studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Mit deinem Fingerabdruck für den Computer genehmigen ]
+  [ Mit deinem Gesicht für den Computer genehmigen ]
+  [ Mit deiner Bildschirmsperre für den Computer genehmigen ]
+  [ Mit Face ID für den Computer genehmigen ]
+  [ Mit Touch ID für den Computer genehmigen ]
+  [ Mit Windows Hello für den Computer genehmigen ]
+  [ Mit deinem Passwort für den Computer genehmigen ]
+  [ Für den Computer genehmigen, dann bestätigen, dass du es bist ]
+  Der Computer fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+
+Installing · Nothing is signed here, so the computer may ask
+  [ Installieren, dann bestätigen, dass du es bist ]
+  [ Aktualisieren, dann bestätigen, dass du es bist ]
+  [ Für studio · a12f genehmigen, dann bestätigen, dass du es bist ]
+
+Installing · What names the device · AndroidPhone
+  Nicht gesendet: Dieses Telefon konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Dieses Telefon darf das auf studio · a12f nicht tun.
+  Dieses Telefon braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Dieses Telefon weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+
+Installing · What names the device · IPhone
+  Nicht gesendet: Dieses iPhone konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Dieses iPhone darf das auf studio · a12f nicht tun.
+  Dieses iPhone braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Dieses iPhone weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+
+Installing · What names the device · IPad
+  Nicht gesendet: Dieses iPad konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Dieses iPad darf das auf studio · a12f nicht tun.
+  Dieses iPad braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Dieses iPad weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+
+Installing · What names the device · Computer
+  Nicht gesendet: Dieser Computer konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Dieser Computer darf das auf studio · a12f nicht tun.
+  Dieser Computer braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Dieser Computer weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+
+Installing · Every state of the sheet
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Dieses Paket und alles, was es braucht, werden geprüft…
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Wartet auf deine Bestätigung, dass du es bist…
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Auswahl wird gespeichert…
+  Du kannst das jetzt schließen.
+  [ Schließen ]
+  ·
+  Update prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Auswahl wird gespeichert…
+  Du kannst das jetzt schließen.
+  [ Schließen ]
+  ·
+  Genehmigung prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Wird gespeichert…
+  Du kannst das jetzt schließen.
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Status wird geprüft…
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Es ist noch keine Antwort da. Prüfe den Status, bevor du es noch einmal versuchst.
+  [ Status prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f hat keinen Eintrag zu dieser Anfrage. Prüfe erneut, bevor du es installierst.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Version 1.2.0 ist für deine Computer ausgewählt.
+  Es wurde kein Fonso eingestellt.
+  studio · a12f: Einsatzbereit
+  studio · b34c: Noch nicht bereit
+  loft: Noch nicht bereit · Wartet auf Automatisierungen und einen anderen Dienst
+  Computer · Schlüssel d78e0000: Genehmigung nötig
+  studio · a12f: Nicht verfügbar
+  studio · b34c: Status unbekannt
+  loft: Offline
+  [ Schließen ]
+  ·
+  Update prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Version 1.2.0 ist für deine Computer ausgewählt.
+  studio · a12f: Einsatzbereit
+  studio · b34c: Noch nicht bereit
+  loft: Noch nicht bereit · Wartet auf Automatisierungen und einen anderen Dienst
+  Computer · Schlüssel d78e0000: Genehmigung nötig
+  studio · a12f: Nicht verfügbar
+  studio · b34c: Status unbekannt
+  loft: Offline
+  [ Schließen ]
+  ·
+  Genehmigung prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Genehmigung wurde gespeichert.
+  studio · a12f: Einsatzbereit
+  studio · b34c: Noch nicht bereit
+  loft: Noch nicht bereit · Wartet auf Automatisierungen und einen anderen Dienst
+  Computer · Schlüssel d78e0000: Genehmigung nötig
+  studio · a12f: Nicht verfügbar
+  studio · b34c: Status unbekannt
+  loft: Offline
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung auf studio · a12f war nicht möglich.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Konnte nicht geprüft werden. Der Computer hat Angaben geschickt, die diese App nicht verwenden kann.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  studio · a12f hat eine ältere Prüfung gesendet. Prüfe noch einmal.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Datei passt nicht zur Prüfung. Prüfe die Pakete noch einmal.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Der Computer hat diese Prüfung nicht mehr. Prüfe noch einmal.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Einige Pakete konnten nicht geprüft werden.
+  „Automatisierungen“ ist auf studio · a12f ausgeschaltet, deshalb konnte @example/orchard 1.2.0 nicht geprüft werden.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Prüfung gehört zu einem Vorschlag.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Es wurde nicht bestätigt, dass du es bist.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Der Computer kann gerade nicht prüfen, ob du es bist.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Version braucht auf studio · a12f keine Genehmigung mehr.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Deine Auswahl enthält etwas, das der Computer nicht anbietet. Prüfe die Auswahl.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Seit deiner Auswahl haben sich die Berechtigungen hinter den Optionen geändert.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Eine andere Anfrage zu dieser Prüfung läuft noch.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Anfrage wurde schon einmal gesendet. Prüfe noch einmal, um fortzufahren.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Prüfung ist zu groß. Wähle weniger Pakete.
+  @example/orchard · 1.2.0
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein anderes installiertes Paket ist auf die jetzige Version dieses Pakets angewiesen. Ändere zuerst das andere Paket auf dem Computer.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Dieses iPhone braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Dieses iPhone darf das auf studio · a12f nicht tun.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Anfrage wurde abgelehnt.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  „Dienstverbindungen“ hat bei der Prüfung dieses Pakets nicht geantwortet.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  „Dienstverbindungen“ hat die Pakete nicht angenommen.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort von „Dienstverbindungen“ ist nicht brauchbar.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat die Pakete nicht angenommen.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat die Pakete nicht angenommen.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Der Computer hat diese Prüfung nicht mehr. Prüfe noch einmal.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Einige Pakete konnten nicht geprüft werden.
+  Es wurde nichts installiert.
+  „Automatisierungen“ ist auf studio · a12f ausgeschaltet, deshalb konnte @example/orchard 1.2.0 nicht geprüft werden.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Prüfung gehört zu einem Vorschlag.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Es wurde nicht bestätigt, dass du es bist.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Der Computer kann gerade nicht prüfen, ob du es bist.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Version braucht auf studio · a12f keine Genehmigung mehr.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Deine Auswahl enthält etwas, das der Computer nicht anbietet. Prüfe die Auswahl.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Seit deiner Auswahl haben sich die Berechtigungen hinter den Optionen geändert.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Eine andere Anfrage zu dieser Prüfung läuft noch.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Anfrage wurde schon einmal gesendet. Prüfe noch einmal, um fortzufahren.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Prüfung ist zu groß. Wähle weniger Pakete.
+  Es wurde nichts installiert.
+  @example/orchard · 1.2.0
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein anderes installiertes Paket ist auf die jetzige Version dieses Pakets angewiesen. Ändere zuerst das andere Paket auf dem Computer.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Dieses iPhone braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Dieses iPhone darf das auf studio · a12f nicht tun.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Diese Anfrage wurde abgelehnt.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  „Dienstverbindungen“ hat bei der Prüfung dieses Pakets nicht geantwortet.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  „Dienstverbindungen“ hat die Pakete nicht angenommen.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort von „Dienstverbindungen“ ist nicht brauchbar.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat die Pakete nicht angenommen.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Ein Dienst hat die Pakete nicht angenommen.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  Es wurde nichts installiert.
+  ‹@example/orchard›
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Nicht gesendet: Dieses iPhone konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Nicht gesendet: studio · a12f war nicht erreichbar. Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Nicht gesendet: Die Prüfung war abgelaufen. Es wurde nichts installiert.
+  [ Erneut prüfen ]
+  [ Schließen ]
+
+Installing · A computer without a name
+  Dieses Paket und alles, was es braucht, werden geprüft…
+  Wartet auf deine Bestätigung, dass du es bist…
+  Auswahl wird gespeichert… Du kannst das jetzt schließen.
+  Status wird geprüft…
+  Es ist noch keine Antwort da. Prüfe den Status, bevor du es noch einmal versuchst.
+  Der Computer hat keinen Eintrag zu dieser Anfrage. Prüfe erneut, bevor du es installierst.
+  Version 1.2.0 ist für deine Computer ausgewählt.
+  Die Prüfung auf dem Computer war nicht möglich.
+  Konnte nicht geprüft werden. Der Computer hat Angaben geschickt, die diese App nicht verwenden kann.
+  Der Computer hat eine ältere Prüfung gesendet. Prüfe noch einmal.
+  Diese Datei passt nicht zur Prüfung. Prüfe die Pakete noch einmal.
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal.
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal.
+  Der Computer hat diese Prüfung nicht mehr. Prüfe noch einmal.
+  Einige Pakete konnten nicht geprüft werden.
+  Diese Prüfung gehört zu einem Vorschlag.
+  Es wurde nicht bestätigt, dass du es bist.
+  Der Computer kann gerade nicht prüfen, ob du es bist.
+  Diese Version braucht auf dem Computer keine Genehmigung mehr.
+  Deine Auswahl enthält etwas, das der Computer nicht anbietet. Prüfe die Auswahl.
+  Seit deiner Auswahl haben sich die Berechtigungen hinter den Optionen geändert.
+  Eine andere Anfrage zu dieser Prüfung läuft noch.
+  Diese Anfrage wurde schon einmal gesendet. Prüfe noch einmal, um fortzufahren.
+  Diese Prüfung ist zu groß. Wähle weniger Pakete.
+  Ein anderes installiertes Paket ist auf die jetzige Version dieses Pakets angewiesen. Ändere zuerst das andere Paket auf dem Computer.
+  Dieses iPhone braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen.
+  Dieses iPhone darf das auf dem Computer nicht tun.
+  Diese Anfrage wurde abgelehnt.
+  „Dienstverbindungen“ hat bei der Prüfung dieses Pakets nicht geantwortet.
+  „Dienstverbindungen“ hat die Pakete nicht angenommen.
+  Die Antwort von „Dienstverbindungen“ ist nicht brauchbar.
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  Ein Dienst hat die Pakete nicht angenommen.
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet.
+  Ein Dienst hat die Pakete nicht angenommen.
+  Die Antwort eines Dienstes ist nicht brauchbar.
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal. Es wurde nichts installiert.
+  Die Prüfung hat sich geändert. Prüfe die Pakete noch einmal. Es wurde nichts installiert.
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal. Es wurde nichts installiert.
+  Der Computer hat diese Prüfung nicht mehr. Prüfe noch einmal. Es wurde nichts installiert.
+  Einige Pakete konnten nicht geprüft werden. Es wurde nichts installiert.
+  Diese Prüfung gehört zu einem Vorschlag. Es wurde nichts installiert.
+  Es wurde nicht bestätigt, dass du es bist. Es wurde nichts installiert.
+  Der Computer kann gerade nicht prüfen, ob du es bist. Es wurde nichts installiert.
+  Diese Version braucht auf dem Computer keine Genehmigung mehr.
+  Deine Auswahl enthält etwas, das der Computer nicht anbietet. Prüfe die Auswahl. Es wurde nichts installiert.
+  Seit deiner Auswahl haben sich die Berechtigungen hinter den Optionen geändert. Es wurde nichts installiert.
+  Eine andere Anfrage zu dieser Prüfung läuft noch.
+  Diese Anfrage wurde schon einmal gesendet. Prüfe noch einmal, um fortzufahren.
+  Diese Prüfung ist zu groß. Wähle weniger Pakete. Es wurde nichts installiert.
+  Ein anderes installiertes Paket ist auf die jetzige Version dieses Pakets angewiesen. Ändere zuerst das andere Paket auf dem Computer. Es wurde nichts installiert.
+  Dieses iPhone braucht eine neuere Version von Alfonso, um diese Prüfung zu zeigen. Es wurde nichts installiert.
+  Dieses iPhone darf das auf dem Computer nicht tun. Es wurde nichts installiert.
+  Diese Anfrage wurde abgelehnt.
+  „Dienstverbindungen“ hat bei der Prüfung dieses Pakets nicht geantwortet. Es wurde nichts installiert.
+  „Dienstverbindungen“ hat die Pakete nicht angenommen. Es wurde nichts installiert.
+  Die Antwort von „Dienstverbindungen“ ist nicht brauchbar. Es wurde nichts installiert.
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet. Es wurde nichts installiert.
+  Ein Dienst hat die Pakete nicht angenommen. Es wurde nichts installiert.
+  Die Antwort eines Dienstes ist nicht brauchbar. Es wurde nichts installiert.
+  Ein Dienst hat bei der Prüfung dieses Pakets nicht geantwortet. Es wurde nichts installiert.
+  Ein Dienst hat die Pakete nicht angenommen. Es wurde nichts installiert.
+  Die Antwort eines Dienstes ist nicht brauchbar. Es wurde nichts installiert.
+  Nicht gesendet: Dieses iPhone konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Nicht gesendet: Der Computer war nicht erreichbar. Es wurde nichts installiert.
+  Nicht gesendet: Die Prüfung war abgelaufen. Es wurde nichts installiert.
+
+Installing · A request on the page of its package
+  Installation prüfen
+  Auswahl wird gespeichert…
+
+Installing · Why nobody can say yes, on a known computer
+  Dieses iPhone weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+  Die Prüfung passt nicht zu den ausgewählten Paketversionen.
+  Diese Prüfung gehört zu einem Vorschlag.
+  Diese Prüfung enthält etwas, das diese Version von Alfonso nicht anzeigen kann. Aktualisiere Alfonso und prüfe dann noch einmal.
+  Teile dieser Prüfung passen nicht zusammen, deshalb kannst du sie hier nicht genehmigen. Prüfe noch einmal.
+  Diese Prüfung enthält Zeichen, die niemand sehen kann. Sie sind markiert.
+  studio · a12f konnte nicht alles prüfen: 1 Paket fehlt.
+  studio · a12f konnte nicht alles prüfen: 3 Pakete fehlen.
+  Erlaube den neuen Zugriff zuerst oben.
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal.
+  Es konnte nicht gelesen werden, was das erlaubt. Versuch es noch einmal.
+  Die Berechtigungen brauchen mehr Platz, als da ist. Wähle weniger aus.
+  Wähle 1 bis 3
+  studio · a12f konnte nicht vergleichen, was dieses Update darf. Genehmige es in Alfonso auf einem Computer.
+  Dieses Update löscht, was die Automatisierung gespeichert hat. Genehmige es in Alfonso auf einem Computer.
+  Diese Version von Alfonso kann diese Option nicht lesen.
+  Aktualisiere CortexKit auf studio · a12f, um das hier zu genehmigen.
+  Die Anfrage wird auf studio · a12f geprüft…
+  Genehmigungen von diesem iPhone aus werden für studio · a12f eingerichtet…
+  Um das zu genehmigen, richte auf diesem iPhone einen Code ein.
+  Um das zu genehmigen, richte in „Einstellungen“ deinen Fingerabdruck oder dein Gesicht ein. Ein Code allein reicht auf diesem iPhone nicht.
+  Dieses iPhone kann das nicht genehmigen. Zur Bestätigung, dass du es bist, ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+  Dieses iPhone ist noch nicht für Genehmigungen auf studio · a12f eingerichtet.
+  Dieses iPhone ist noch nicht für Genehmigungen auf studio · a12f eingerichtet. Ablehnen kannst du trotzdem.
+  Auf studio · a12f ist der Zugriff auf den Tresor vom Telefon aus ausgeschaltet.
+  Dieses iPhone kann für diesen Tresor nichts genehmigen. Verwende einen Computer.
+  Bestätige dieses iPhone zuerst auf studio · a12f. Bis dahin können die Geheimnisse dort nicht von diesem iPhone aus verwendet werden. Öffne auf studio · a12f die Seite „Computer“ und erlaube diesem iPhone, den Tresor zu verwenden, oder führe den Befehl unten aus.
+  Das liegt auf einem Computer, mit dem dieses iPhone nicht gekoppelt ist. Antworte auf einem Computer.
+  studio · a12f ist nicht erreichbar.
+
+Installing · What has just happened, on a known computer
+  Die Prüfung hat sich geändert. Sieh dir die neue Liste an, bevor du noch einmal entscheidest.
+  studio · a12f hat nicht geantwortet.
+  Die Berechtigungen haben sich inzwischen geändert. Es wurde nichts installiert.
+  Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
+  Nicht gesendet: Dieses iPhone konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Nicht gesendet: studio · a12f war nicht erreichbar. Es wurde nichts installiert.
+  Nicht gesendet: Die Prüfung war abgelaufen. Es wurde nichts installiert.
+  Dieses iPhone hat keinen Code und kann deshalb nicht bestätigen, dass du es bist. Richte in „Einstellungen“ einen Code ein.
+  Dieses iPhone braucht deinen Fingerabdruck oder dein Gesicht, um zu bestätigen, dass du es bist. Ein Code allein reicht nicht. Richte Fingerabdruck oder Gesicht in „Einstellungen“ ein.
+  Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+  Dieses iPhone kann seinen Genehmigungsschlüssel nicht mehr verwenden. Richte Genehmigungen neu ein.
+  Dieses iPhone konnte nicht bestätigen, dass du es bist. Versuch es noch einmal.
+  Die Anfrage hat sich geändert. Es wurde nichts gesendet.
+  Die Signatur hat nicht funktioniert. Es wurde nichts gesendet.
+  Das kann auf diesem iPhone nicht genehmigt werden.
+  Die Genehmigung konnte nicht überprüft werden. Es wurde nichts geändert.
+  Das konnte auf studio · a12f nicht eingerichtet werden. Versuch es noch einmal.
+  Der Tresor war nicht rechtzeitig erreichbar. Es wurde nichts erlaubt.
+
+Installing · Why nobody can say yes, on a computer without a name
+  Dieses iPhone weiß nicht, um welchen Computer es hier geht. Deshalb kannst du hier nichts installieren.
+  Die Prüfung passt nicht zu den ausgewählten Paketversionen.
+  Diese Prüfung gehört zu einem Vorschlag.
+  Diese Prüfung enthält etwas, das diese Version von Alfonso nicht anzeigen kann. Aktualisiere Alfonso und prüfe dann noch einmal.
+  Teile dieser Prüfung passen nicht zusammen, deshalb kannst du sie hier nicht genehmigen. Prüfe noch einmal.
+  Diese Prüfung enthält Zeichen, die niemand sehen kann. Sie sind markiert.
+  Der Computer konnte nicht alles prüfen: 1 Paket fehlt.
+  Der Computer konnte nicht alles prüfen: 3 Pakete fehlen.
+  Erlaube den neuen Zugriff zuerst oben.
+  Die Prüfung ist abgelaufen. Prüfe die Pakete noch einmal.
+  Es konnte nicht gelesen werden, was das erlaubt. Versuch es noch einmal.
+  Die Berechtigungen brauchen mehr Platz, als da ist. Wähle weniger aus.
+  Wähle 1 bis 3
+  Der Computer konnte nicht vergleichen, was dieses Update darf. Genehmige es in Alfonso auf einem Computer.
+  Dieses Update löscht, was die Automatisierung gespeichert hat. Genehmige es in Alfonso auf einem Computer.
+  Diese Version von Alfonso kann diese Option nicht lesen.
+  Aktualisiere CortexKit auf dem Computer, um das hier zu genehmigen.
+  Die Anfrage wird auf dem Computer geprüft…
+  Genehmigungen von diesem iPhone aus werden für den Computer eingerichtet…
+  Um das zu genehmigen, richte auf diesem iPhone einen Code ein.
+  Um das zu genehmigen, richte in „Einstellungen“ deinen Fingerabdruck oder dein Gesicht ein. Ein Code allein reicht auf diesem iPhone nicht.
+  Dieses iPhone kann das nicht genehmigen. Zur Bestätigung, dass du es bist, ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+  Dieses iPhone ist noch nicht für Genehmigungen auf dem Computer eingerichtet.
+  Dieses iPhone ist noch nicht für Genehmigungen auf dem Computer eingerichtet. Ablehnen kannst du trotzdem.
+  Auf dem Computer ist der Zugriff auf den Tresor vom Telefon aus ausgeschaltet.
+  Dieses iPhone kann für diesen Tresor nichts genehmigen. Verwende einen Computer.
+  Bestätige dieses iPhone zuerst auf dem Computer. Bis dahin können die Geheimnisse dort nicht von diesem iPhone aus verwendet werden. Öffne auf dem Computer die Seite „Computer“ und erlaube diesem iPhone, den Tresor zu verwenden, oder führe den Befehl unten aus.
+  Das liegt auf einem Computer, mit dem dieses iPhone nicht gekoppelt ist. Antworte auf einem Computer.
+  Der Computer ist nicht erreichbar.
+
+Installing · What has just happened, on a computer without a name
+  Die Prüfung hat sich geändert. Sieh dir die neue Liste an, bevor du noch einmal entscheidest.
+  Der Computer hat nicht geantwortet.
+  Die Berechtigungen haben sich inzwischen geändert. Es wurde nichts installiert.
+  Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
+  Nicht gesendet: Dieses iPhone konnte die Anfrage vorher nicht speichern. Es wurde nichts installiert.
+  Nicht gesendet: Der Computer war nicht erreichbar. Es wurde nichts installiert.
+  Nicht gesendet: Die Prüfung war abgelaufen. Es wurde nichts installiert.
+  Dieses iPhone hat keinen Code und kann deshalb nicht bestätigen, dass du es bist. Richte in „Einstellungen“ einen Code ein.
+  Dieses iPhone braucht deinen Fingerabdruck oder dein Gesicht, um zu bestätigen, dass du es bist. Ein Code allein reicht nicht. Richte Fingerabdruck oder Gesicht in „Einstellungen“ ein.
+  Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+  Dieses iPhone kann seinen Genehmigungsschlüssel nicht mehr verwenden. Richte Genehmigungen neu ein.
+  Dieses iPhone konnte nicht bestätigen, dass du es bist. Versuch es noch einmal.
+  Die Anfrage hat sich geändert. Es wurde nichts gesendet.
+  Die Signatur hat nicht funktioniert. Es wurde nichts gesendet.
+  Das kann auf diesem iPhone nicht genehmigt werden.
+  Die Genehmigung konnte nicht überprüft werden. Es wurde nichts geändert.
+  Das konnte auf dem Computer nicht eingerichtet werden. Versuch es noch einmal.
+  Der Tresor war nicht rechtzeitig erreichbar. Es wurde nichts erlaubt.
+
+Installing · How much has to be chosen
+  Wähle unter „Which Fonsos may use Linear?“ nichts aus
+  Wähle nichts aus
+  Wähle unter „Which Fonsos may use Linear?“ höchstens 1 aus
+  Wähle höchstens 1
+  Wähle unter „Which Fonsos may use Linear?“ 1 aus
+  Wähle 1
+  Wähle unter „Which Fonsos may use Linear?“ 1 oder 2 aus
+  Wähle 1 oder 2
+  Wähle unter „Which Fonsos may use Linear?“ 1 bis 3 aus
+  Wähle 1 bis 3
+  Wähle unter „Which Fonsos may use Linear?“ mindestens 2 aus
+  Wähle mindestens 2
+  Wähle unter „Which Fonsos may use Linear?“ 2 bis 3 aus
+  Wähle 2 bis 3
+
+Installing · A choice that counts on one computer only
+  Nur auf studio · a12f
+
+Installing · What the ticks allow
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Es wird gelesen, was das erlaubt…
+  1 Berechtigung
+  Scrolle bis ans Ende, um zu sehen, was du erlaubst.
+  [ Mit Face ID installieren ]
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Was du erlaubst
+  Auf studio · a12f und studio · b34c
+  Ersetzt eine frühere Berechtigung
+  1 Berechtigung
+  Scrolle bis ans Ende, um zu sehen, was du erlaubst.
+  [ Mit Face ID installieren ]
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Es konnte nicht gelesen werden, was das erlaubt. Versuch es noch einmal.
+  1 Berechtigung
+  Scrolle bis ans Ende, um zu sehen, was du erlaubst.
+  [ Mit Face ID installieren ]
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+  ·
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  In dieser Anfrage steht nicht, welcher Fonso fragt. Deshalb kannst du sie nicht erlauben.
+  1 Berechtigung
+  Scrolle bis ans Ende, um zu sehen, was du erlaubst.
+  [ Mit Face ID installieren ]
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+
+Installing · Too many permissions
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Was du erlaubst
+  Auf studio · a12f und studio · b34c
+  Ersetzt eine frühere Berechtigung
+  50 Berechtigungen
+  50 Berechtigungen. Auf einmal kannst du höchstens 40 genehmigen.
+  Sie brauchen <70000 bytes>
+  [ Mit Face ID installieren ]
+  Die Berechtigungen brauchen mehr Platz, als da ist. Wähle weniger aus.
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+
+Installing · When the review runs out
+  Noch <left until 90000> zum Antworten
+  Es ist nicht bekannt, wann diese Prüfung abläuft.
+
+Installing · The review changed
+  Installation prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  Die Prüfung hat sich geändert. Sieh dir die neue Liste an, bevor du noch einmal entscheidest.
+  Was sich geändert hat
+  ‹@example/orchard›
+  Paket
+  Version
+  Herausgeber
+  Zugriff
+  Warnungen
+  Dateien
+  Enthaltene Skills
+  Anmeldungen
+  Auswahl
+  Verwendet von
+  Prüfungen
+  Titel und Zusammenfassung
+  [ Installieren, dann bestätigen, dass du es bist ]
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+
+Installing · What an automation could do after an update
+  Update prüfen
+  ‹@example/hello-skill›
+  ‹@example/hello-skill›
+  „Tend the orchard“ kann nach diesem Update mehr
+  Kann Geld für Modellaufrufe ausgeben.
+  Kann mit „Short answers“ Geld für Modellaufrufe ausgeben
+  Kann Aktionen auf weiteren Boards ausführen.
+  Kann weitere Boards lesen.
+  Kann den Status weiterer Fonsos abfragen.
+  Kann jetzt pro Lauf Aktionen für bis zu 2 Fonsos ausführen.
+  Kann jetzt pro Lauf Aktionen für bis zu 20 Fonsos ausführen.
+  Kann für einen anderen Fonso laufen.
+  Kann für Fonsos in einem neuen Arbeitsbereich laufen.
+  Kann für Fonsos in allen Arbeitsbereichen laufen.
+  Kann Zusammenfassungen an einen weiteren Empfänger senden.
+  Kann in einen weiteren Raum schreiben.
+  Kann auf einem Board das Warten von Einträgen beenden.
+  Kann einen Fonso aufwecken, um eine Zusammenfassung zuzustellen.
+  Kann eine Zusammenfassung mit einer anderen Nachricht mitsenden, ohne den Fonso aufzuwecken.
+  Kann eine Zusammenfassung ohne Hinweis speichern.
+  Kann Hinweise an den Besitzer senden.
+  Kann Hinweise kennzeichnen, damit du sie beachtest.
+  Kann Fakten über Fonsos lesen.
+  Kann den privaten Inhalt von Fakten lesen.
+  Kann einen weiteren Schlüssel verwenden.
+  Kann einen Schlüssel für mehr Arten von Anfragen verwenden.
+  Ein Ausgabenlimit für Modelle wurde entfernt.
+  Kann pro Lauf mehr für Modellaufrufe ausgeben.
+  Kann mehr für Modellaufrufe ausgeben.
+  Kann den erlaubten Betrag schon früher noch einmal ausgeben.
+  Die Einstellungen der Vorlage haben sich geändert.
+  Die Vorlage der Automatisierung hat sich geändert.
+  Kann eine neue Funktion verwenden: plexus.post_forecast
+    ‹plexus.post_forecast›
+  Kann jetzt mit plexus.post_forecast Daten ändern
+    ‹plexus.post_forecast›
+  Kann mit plexus.post_forecast Geld für Modellaufrufe ausgeben
+    ‹plexus.post_forecast›
+  Kann plexus.post_forecast im Namen eines anderen Fonsos verwenden.
+    ‹plexus.post_forecast›
+  Kann eine neue Funktion verwenden: „Weather: Post a forecast“
+    ‹plexus.post_forecast›
+  Kann jetzt mit „Weather: Post a forecast“ Daten ändern
+    ‹plexus.post_forecast›
+  Kann mit „Weather: Post a forecast“ Geld für Modellaufrufe ausgeben
+    ‹plexus.post_forecast›
+  Kann „Weather: Post a forecast“ im Namen eines anderen Fonsos verwenden.
+    ‹plexus.post_forecast›
+  Kann eine neue Funktion verwenden: „Weather: Post a forecast“
+    ‹plexus.post_other›
+  Kann jetzt mit „Weather: Post a forecast“ Daten ändern
+    ‹plexus.post_other›
+  Kann mit „Weather: Post a forecast“ Geld für Modellaufrufe ausgeben
+    ‹plexus.post_other›
+  Kann „Weather: Post a forecast“ im Namen eines anderen Fonsos verwenden.
+    ‹plexus.post_other›
+  Kann eine neue Funktion verwenden: plexus.read_forecast
+    ‹plexus.read_forecast›
+  Kann jetzt mit plexus.read_forecast Daten ändern
+    ‹plexus.read_forecast›
+  Kann mit plexus.read_forecast Geld für Modellaufrufe ausgeben
+    ‹plexus.read_forecast›
+  Kann plexus.read_forecast im Namen eines anderen Fonsos verwenden.
+    ‹plexus.read_forecast›
+  Kann den Fonso, der sie ausführt, auch während seiner Ruhezeiten aufwecken.
+  Kann Fakten über den Fonso lesen, der sie ausführt.
+  Meldet für den Fonso, der sie ausführt, einen Anspruch auf pull_request an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Meldet für den Fonso, der sie ausführt, einen Anspruch auf „a harmless thing. Nothing else“ an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Kann die Fonsos, für die sie bestimmt ist, auch während ihrer Ruhezeiten aufwecken.
+  Kann Fakten über die Fonsos lesen, für die sie bestimmt ist.
+  Meldet für die Fonsos, für die sie bestimmt ist, einen Anspruch auf pull_request an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Meldet für die Fonsos, für die sie bestimmt ist, einen Anspruch auf „a harmless thing. Nothing else“ an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Kann Cedar auch während der Ruhezeiten aufwecken.
+    ‹cedar›
+  Kann Fakten über Cedar lesen.
+    ‹cedar›
+  Meldet für Cedar einen Anspruch auf pull_request an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+    ‹cedar›
+  Meldet für Cedar einen Anspruch auf „a harmless thing. Nothing else“ an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+    ‹cedar›
+  Kann River auch während der Ruhezeiten aufwecken.
+    ‹river›
+  Kann Fakten über River lesen.
+    ‹river›
+  Meldet für River einen Anspruch auf pull_request an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+    ‹river›
+  Meldet für River einen Anspruch auf „a harmless thing. Nothing else“ an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+    ‹river›
+  Kann nobody-knows auch während der Ruhezeiten aufwecken.
+  Kann Fakten über nobody-knows lesen.
+  Meldet für nobody-knows einen Anspruch auf pull_request an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Meldet für nobody-knows einen Anspruch auf „a harmless thing. Nothing else“ an. „Agentenkoordination“ beachtet diesen Anspruch nicht.
+  Kann in example weitere Fonsos erwähnen.
+  Kann auf einen weiteren Ordner zugreifen: example
+  Hat mehr Zugriff auf diesen Ordner: example
+  Kann jetzt in diesen Ordner schreiben: example
+  Kann eine weitere Website kontaktieren: example
+  Kann private Inhalte an einen weiteren Modellanbieter senden: example
+  Kann starten, wenn example ein Ereignis meldet.
+  Kann jetzt POST auf example verwenden
+  Kann jetzt DELETE auf example verwenden
+  Kann in example.com weitere Fonsos erwähnen.
+  Kann auf einen weiteren Ordner zugreifen: example.com
+  Hat mehr Zugriff auf diesen Ordner: example.com
+  Kann jetzt in diesen Ordner schreiben: example.com
+  Kann eine weitere Website kontaktieren: example.com
+  Kann private Inhalte an einen weiteren Modellanbieter senden: example.com
+  Kann starten, wenn example.com ein Ereignis meldet.
+  Kann jetzt POST auf example.com verwenden
+  Kann jetzt DELETE auf example.com verwenden
+  Kann in „/example/my ‘own” folder“ weitere Fonsos erwähnen.
+  Kann auf einen weiteren Ordner zugreifen: „/example/my ‘own” folder“
+  Hat mehr Zugriff auf diesen Ordner: „/example/my ‘own” folder“
+  Kann jetzt in diesen Ordner schreiben: „/example/my ‘own” folder“
+  Kann eine weitere Website kontaktieren: „/example/my ‘own” folder“
+  Kann private Inhalte an einen weiteren Modellanbieter senden: „/example/my ‘own” folder“
+  Kann starten, wenn „/example/my ‘own” folder“ ein Ereignis meldet.
+  Kann jetzt POST auf „/example/my ‘own” folder“ verwenden
+  Kann jetzt DELETE auf „/example/my ‘own” folder“ verwenden
+  Kann in „exаmple.com“ weitere Fonsos erwähnen.
+  Kann auf einen weiteren Ordner zugreifen: „exаmple.com“
+  Hat mehr Zugriff auf diesen Ordner: „exаmple.com“
+  Kann jetzt in diesen Ordner schreiben: „exаmple.com“
+  Kann eine weitere Website kontaktieren: „exаmple.com“
+  Kann private Inhalte an einen weiteren Modellanbieter senden: „exаmple.com“
+  Kann starten, wenn „exаmple.com“ ein Ereignis meldet.
+  Kann jetzt POST auf „exаmple.com“ verwenden
+  Kann jetzt DELETE auf „exаmple.com“ verwenden
+  Kann in „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ weitere Fonsos erwähnen.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann auf einen weiteren Ordner zugreifen: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Hat mehr Zugriff auf diesen Ordner: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann jetzt in diesen Ordner schreiben: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann eine weitere Website kontaktieren: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann private Inhalte an einen weiteren Modellanbieter senden: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann starten, wenn „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ ein Ereignis meldet.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann jetzt POST auf „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ verwenden
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann jetzt DELETE auf „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ verwenden
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/›
+  Kann in „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ weitere Fonsos erwähnen.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann auf einen weiteren Ordner zugreifen: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Hat mehr Zugriff auf diesen Ordner: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann jetzt in diesen Ordner schreiben: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann eine weitere Website kontaktieren: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann private Inhalte an einen weiteren Modellanbieter senden: „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann starten, wenn „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ ein Ereignis meldet.
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann jetzt POST auf „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ verwenden
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  Kann jetzt DELETE auf „/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…“ verwenden
+    ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
+  ☐ Mehr Zugriff für „Tend the orchard“ erlauben
+  [ Aktualisieren, dann bestätigen, dass du es bist ]
+  Erlaube den neuen Zugriff zuerst oben.
+  Noch <left until 600000> zum Antworten
+  [ Erneut prüfen ]
+  [ Abbrechen ]
+
+Installing · An automation without a title could do more
+  „@example/orchard“ kann nach diesem Update mehr
+  Mehr Zugriff für „@example/orchard“ erlauben
+
+Review · Who asks, and what an installation doesn't do
+  Angefragt von Cedar
+  Das gehört zu einer Anfrage
+  Wird auf deinen Computern installiert. Einen Fonso stellst du separat ein.
+  Angefragt von einem Fonso
+  Das gehört zu einer Anfrage
+  Wird auf deinen Computern installiert. Einen Fonso stellst du separat ein.
+  Das gehört zu einer Anfrage
+  Wird auf deinen Computern installiert. Einen Fonso stellst du separat ein.
+
+Review · Packages that couldn't be checked on a known computer
+  „Automatisierungen“ auf studio · a12f ist zu alt, um @example/orchard 1.2.0 zu prüfen. Aktualisiere „Automatisierungen“ und prüfe es dann noch einmal.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  „Automatisierungen“ hat zu @example/orchard 1.2.0 nicht geantwortet. Prüfe es gleich noch einmal.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  „Automatisierungen“ ist auf studio · a12f ausgeschaltet, deshalb konnte @example/orchard 1.2.0 nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf studio · a12f nicht geprüft werden.
+  Kein Dienst auf studio · a12f kann @example/orchard 1.2.0 ausführen.
+  Kein Dienst auf studio · a12f kann @example/orchard 1.2.0 ausführen.
+  Kein Dienst auf studio · a12f kann @example/orchard 1.2.0 ausführen.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  Kein Dienst auf studio · a12f bietet, was @example/orchard 1.2.0 braucht.
+  Kein Dienst auf studio · a12f bietet, was @example/orchard 1.2.0 braucht.
+  Kein Dienst auf studio · a12f bietet, was @example/orchard 1.2.0 braucht.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  Einige Pakete konnten nicht geprüft werden.
+  und 4 weitere
+
+Review · Packages that couldn't be checked on a computer without a name
+  „Automatisierungen“ auf dem Computer ist zu alt, um @example/orchard 1.2.0 zu prüfen. Aktualisiere „Automatisierungen“ und prüfe es dann noch einmal.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  „Automatisierungen“ hat zu @example/orchard 1.2.0 nicht geantwortet. Prüfe es gleich noch einmal.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  „Automatisierungen“ ist auf dem Computer ausgeschaltet, deshalb konnte @example/orchard 1.2.0 nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  @example/orchard 1.2.0 konnte auf dem Computer nicht geprüft werden.
+  Kein Dienst auf dem Computer kann @example/orchard 1.2.0 ausführen.
+  Kein Dienst auf dem Computer kann @example/orchard 1.2.0 ausführen.
+  Kein Dienst auf dem Computer kann @example/orchard 1.2.0 ausführen.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  @example/orchard 1.2.0 wurde nicht geprüft, weil ein dafür nötiges Paket nicht geprüft werden konnte.
+  Kein Dienst auf dem Computer bietet, was @example/orchard 1.2.0 braucht.
+  Kein Dienst auf dem Computer bietet, was @example/orchard 1.2.0 braucht.
+  Kein Dienst auf dem Computer bietet, was @example/orchard 1.2.0 braucht.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  @example/orchard 1.2.0 konnte nicht geprüft werden.
+  Einige Pakete konnten nicht geprüft werden.
+  und 4 weitere
+
+Review · What is wrong with it
+  Etwas hier ist neuer als diese Version von Alfonso.
+  Ein Teil der Prüfung kann nicht gelesen werden.
+  Zwei Teile der Prüfung widersprechen sich.
+  Etwas hier enthält Zeichen, die niemand sehen kann.
+
+Review · What happens to a package, and who has published it
+  Übersicht / Details
+  ‹Test-vector skill that says hello›
+  Diese Pakete stammen von externen Herausgebern.
+  ‹@example/orchard-1›
+  ‹@example/orchard-2›
+  ‹@example/orchard-4›
+  ‹@example/orchard-5›
+  Etwas hier ist neuer als diese Version von Alfonso.
+  Ein Teil der Prüfung kann nicht gelesen werden.
+  Zwei Teile der Prüfung widersprechen sich.
+  Etwas hier enthält Zeichen, die niemand sehen kann.
+  ·
+  ‹@example/orchard-0›
+  ‹@example/orchard-0›
+  Skill
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.0.0
+  Wird installiert
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  Neu in 1.0.0 — Verfasst von CortexKit
+  1.2.0
+  ‹Finds ripe pears.›
+  Frühere Änderungen fehlen vielleicht.
+  ·
+  ‹@example/orchard-1›
+  ‹@example/orchard-1›
+  Persona
+  ‹@cortexkit›
+  Version 1.0.0
+  Schon installiert
+  Genehmigung nötig
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  ·
+  ‹@example/orchard-2›
+  ‹@example/orchard-2›
+  Fähigkeit
+  ‹GitHub›
+  Version 1.0.0 → 1.0.0
+  Wird aktualisiert
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  Prüfsumme: ‹abababababababababababababababababababababababababababababababab›
+  Was ist neu? — Vom Herausgeber geschrieben
+  1.2.0
+  ‹Finds ripe pears.›
+  Frühere Änderungen fehlen vielleicht.
+  ·
+  ‹@example/orchard-3›
+  ‹@example/orchard-3›
+  Automatisierung
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.0.0
+  Wird entfernt
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  ·
+  ‹@example/orchard-4›
+  ‹@example/orchard-4›
+  Plugin
+  ‹@cortexkit›
+  Version 1.0.0
+  Status unbekannt
+  Genehmigung nötig
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  ·
+  ‹@example/orchard-5›
+  ‹@example/orchard-5›
+  Gedächtnispaket
+  ‹GitHub›
+  Version 1.0.0
+  Wird installiert
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  Prüfsumme: ‹abababababababababababababababababababababababababababababababab›
+  ·
+  ‹@example/orchard-6›
+  ‹@example/orchard-6›
+  Paket
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.0.0
+  Schon installiert
+  Gebraucht von: @example/orchard-0
+  ‹Test-vector skill that says hello›
+  Enthaltene Skills: ‹pruning›
+  ‹Skills (Agent Coordination)›
+  @example/hello-skill · 1.0.0
+  ‹Adds @example/hello-skill to this computer's Fonsos.›
+
+Review · What an action of a plugin does
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lesen: 4
+  Ändern: 1
+  Anmeldung: ‹Weather›
+  Änderungen
+  ‹action_0› — Neu
+  Nachher: Lesen · Fragt jedes Mal zuerst
+  ‹action_1› — Entfernt
+  Nachher: Ändern · Fragt jedes Mal zuerst
+  ‹action_2› — Geändert
+  Nachher: Endgültig löschen · Fragt jedes Mal zuerst
+  ‹action_3› — Andere Änderung
+  Nachher: Risiko nicht bekannt · Fragt jedes Mal zuerst
+  ‹action_4› — Neu
+  Nachher: Ändern · Fragt nicht vorher
+  ‹action_5› — Entfernt
+  Nachher: Ändern · Fragt jedes Mal zuerst | Ziel: E-Mail-Adresse
+  ‹action_6› — Geändert
+  Nachher: Ändern · Fragt jedes Mal zuerst | Ziele: E-Mail-Adresse, Website, Anderes Ziel
+  ‹action_7› — Andere Änderung
+  Nachher: Ändern | Sendet E-Mails. Dafür ist „Einmal senden“ oder eine passende E-Mail-Regel nötig.
+  ‹action_8› — Neu
+  Nachher: Ändern · Fragt jedes Mal zuerst · Blockiert | In dieser Version nicht verfügbar.
+  ‹action_9› — Entfernt
+  Nachher: Ändern · Fragt jedes Mal zuerst · Blockiert | Blockiert, weil diese Aktion Zugangsdaten zurückgeben kann.
+  ‹action_10› — Geändert
+  Nachher: Ändern · Fragt jedes Mal zuerst | Das Plugin legt einige Eingaben fest oder schränkt sie ein.
+  ‹Fell a tree› — Geändert
+  ‹tree›
+  Vorher: ‹Read a tree› | Lesen · Fragt jedes Mal zuerst
+  Nachher: ‹Fell a tree› | Endgültig löschen · Fragt jedes Mal zuerst
+  Die nötigen Eingaben haben sich geändert.
+  Die Felder, die das Ziel angeben, haben sich geändert.
+  Der Text der Anfrage hat sich geändert.
+  Die Vorschau vor der Genehmigung hat sich geändert.
+  Die Quelle der Risikoeinstufung hat sich geändert.
+  Andere Details haben sich geändert.
+  Verbindung zu einem Dienst — Neu
+  Nachher: ‹Weather› | ‹https://mcp.example.com›
+  Entfernte Verbindung — Entfernt
+  Vorher: ‹Weather› | ‹https://mcp.example.com›
+  URL — Geändert
+  Vorher: ‹https://old.example.com›
+  Nachher: ‹https://mcp.example.com›
+  Werkzeuge — Geändert
+  Vorher: Geprüft
+  Nachher: Die Liste der Werkzeuge kommt vom Server.
+  Werkzeuge — Geändert
+  Vorher: Geprüft
+  Nachher: Es ist nicht bekannt, woher die Werkzeuge stammen.
+  Anmeldung — Geändert
+  Vorher: ‹Slack›
+  Nachher: ‹Google Workspace›
+  Anmeldung — Die Anmeldemethode hat sich geändert.
+  Vorher: ‹Weather›
+  Anmeldung — Neu
+  Nachher: ‹https://mcp.example.com›
+  Anmeldung — Entfernt
+  Vorher: ‹Weather›
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+
+Review · Where the actions of a plugin come from
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lesen: 0
+  Ändern: 1
+  Anmeldung: ‹Weather›
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Die Liste der Werkzeuge kommt vom Server.
+  Anmeldung: ‹Weather›
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Es ist nicht bekannt, woher die Werkzeuge stammen.
+  Anmeldung: ‹Weather›
+
+Review · What a plugin asks for at an account, and what an update does with it
+  Änderungen am Kontozugriff
+  Dieses Update erteilt keine Berechtigungen in deinem Konto bei Google und widerruft auch keine.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Google und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Das Plugin bekommt die neue Berechtigung nicht durch das Update.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Google und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt weniger Zugriff. Dieses Update widerruft keine Berechtigungen in deinem Konto bei Google.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Google und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt dieselben Berechtigungen wie bisher.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Google und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lesen: 4
+  Ändern: 1
+  Anmeldung: ‹Google Workspace›
+  Angeforderter Kontozugriff
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Das Plugin fragt nach diesen Berechtigungen. Die Installation erteilt sie nicht.
+  Änderungen am Kontozugriff
+  Dieses Update erteilt keine Berechtigungen in deinem Konto bei Slack und widerruft auch keine.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Slack und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Das Plugin bekommt die neue Berechtigung nicht durch das Update.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Slack und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt weniger Zugriff. Dieses Update widerruft keine Berechtigungen in deinem Konto bei Slack.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Slack und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt dieselben Berechtigungen wie bisher.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung bei Slack und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lesen: 4
+  Ändern: 1
+  Anmeldung: ‹Slack›
+  Angeforderter Kontozugriff
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Das Plugin fragt nach diesen Berechtigungen. Die Installation erteilt sie nicht.
+  Änderungen am Kontozugriff
+  Dieses Update erteilt keine Berechtigungen in deinem Konto und widerruft auch keine.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos, die dieses Plugin jetzt verwenden können, behalten den Zugriff nach dem Update.
+  Änderungen am Kontozugriff
+  Das Plugin bekommt die neue Berechtigung nicht durch das Update.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt weniger Zugriff. Dieses Update widerruft keine Berechtigungen in deinem Konto.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Änderungen am Kontozugriff
+  Das Plugin verlangt dieselben Berechtigungen wie bisher.
+  Nach dem Update brauchen Fonsos erneut eine Berechtigung, um dieses Plugin zu verwenden.
+  Änderungen am Kontozugriff
+  Diese Version entfernt die Verbindung. Deine Anmeldung und ihre Berechtigungen bleiben bestehen.
+  Fügt keine Verbindung zu einem Dienst hinzu.
+  Fonsos verlieren den Zugriff auf diesen Dienst über das Plugin.
+  Verbindung zu einem Dienst
+  ‹Weather›
+  URL: ‹https://mcp.example.com›
+  Lesen: 4
+  Ändern: 1
+  Anmeldung: ‹Weather›
+  Angeforderter Kontozugriff
+  ‹See your trees› ‹trees.0›
+  ‹See your trees› ‹trees.1›
+  ‹trees.2› ‹trees.2›
+  Das Plugin fragt nach diesen Berechtigungen. Die Installation erteilt sie nicht.
+
+Review · Who uses the packages of an update
+  Kein zusätzlicher Zugriff.
+  Verwendet von
+  Keine Meldung zur Verwendung.
+  Verwendet von
+  Keine Meldung zur Verwendung.
+  Kein zusätzlicher Zugriff.
+  Verwendet von
+  Keine Fonsos
+  Verwendet von
+  Keine Fonsos
+  Kein zusätzlicher Zugriff.
+  Verwendet von 1 Fonso
+  ‹Cedar›
+  Verwendet von 1 Fonso
+  ‹Cedar›
+  Kein zusätzlicher Zugriff.
+  Verwendet von 3 Fonsos
+  ‹Cedar›
+  ‹River›
+  Ein Fonso
+  Verwendet von 3 Fonsos
+  ‹Cedar›
+  ‹River›
+  Ein Fonso
+  Kein zusätzlicher Zugriff.
+  Verwendet von
+  ‹Cedar›
+  1 weitere Verwendung steht nicht in der Liste.
+  Verwendet von
+  ‹Cedar›
+  1 weitere Verwendung steht nicht in der Liste.
+  Kein zusätzlicher Zugriff.
+  Verwendet von
+  ‹Cedar›
+  8 weitere Verwendungen stehen nicht in der Liste.
+  Verwendet von
+  ‹Cedar›
+  8 weitere Verwendungen stehen nicht in der Liste.
+
+Text · Source { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  Quellcode
+  ‹@example/orchard›
+  Quellcode wird geladen…
+
+Text · Source { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  Quellcode
+  ‹@example/orchard›
+  Quellcode wird geladen…
+  <1000 bytes> von <5000 bytes>
+
+Text · Source { package: "@example/orchard" }, Ready
+  Quellcode
+  ‹@example/orchard›
+  ‹javascript›
+
+Text · Source { package: "@example/orchard" }, Failed
+  Quellcode
+  ‹@example/orchard›
+  Der Quellcode dieser Version konnte nicht geladen werden.
+  [ Erneut versuchen ]
+
+Text · Files { package: "@example/orchard" }, Loading { here: 0, of: 0 }
+  Dateien vergleichen
+  ‹@example/orchard›
+  Dateien werden verglichen…
+
+Text · Files { package: "@example/orchard" }, Loading { here: 1000, of: 5000 }
+  Dateien vergleichen
+  ‹@example/orchard›
+  Dateien werden verglichen…
+  <1000 bytes> von <5000 bytes>
+
+Text · Files { package: "@example/orchard" }, Ready
+  Dateien vergleichen
+  ‹@example/orchard›
+  Vergleich unvollständig. Nur ein Teil der Änderungen an Dateien ist zu sehen.
+  Änderungen an Dateien
+  ‹README.md› — Geändert
+  Vorher: <100 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Nachher: <120 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Eine Datei — Neu
+  Nachher: <1 bytes> | ‹cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd›
+  Die geänderten Zeilen werden hier nicht angezeigt. Vergleiche sie auf einem Computer.
+  Verwendet von
+  Keine Fonsos
+
+Text · Files { package: "@example/orchard" }, Failed
+  Dateien vergleichen
+  ‹@example/orchard›
+  Diese Versionen konnten nicht verglichen werden.
+  [ Erneut versuchen ]
+
+Project · Everything is known
+  ‹Sea charts›
+  Art: ‹Gardening›
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  [ Ändern… ]
+  Ordner
+  Fonsos
+  Projektleitung
+
+Project · It's gone from a known computer
+  ‹Sea charts›
+  Dieses Projekt gibt es auf studio · a12f nicht mehr.
+
+Project · It's gone from a computer without a name
+  ‹Sea charts›
+  Dieses Projekt gibt es auf dem Computer nicht mehr.
+
+Project · Its folders
+  Ordner werden geladen…
+  Keine Ordner für dieses Projekt.
+  Kein Ordner dieses Projekts ist auf studio · a12f.
+  Kein Ordner dieses Projekts ist auf dem Computer.
+  Die Ordner konnten nicht gelesen werden.
+  Die Ordner konnten nicht gelesen werden.
+  Die Ordner konnten nicht neu geladen werden. Du siehst den letzten bekannten Stand.
+
+Project · Its Fonsos
+  Wird gelesen…
+  In diesem Projekt arbeitet kein Fonso.
+  Die Fonsos dieses Projekts konnten nicht gelesen werden.
+  Die Fonsos dieses Projekts konnten nicht gelesen werden.
+  Die Fonsos dieses Projekts konnten nicht neu geladen werden. Du siehst den letzten bekannten Stand.
+
+Project · Its kind
+  Wird gelesen…
+  Nicht festgelegt
+  ‹gardening›
+  Art konnte nicht gelesen werden
+  Nicht festgelegt
+  Das konnte nicht neu geladen werden und hat sich vielleicht geändert.
+  ‹Gardening›
+  Das konnte nicht neu geladen werden und hat sich vielleicht geändert.
+
+Project · Its memory pack
+  Gedächtnispaket: Wird gelesen…
+  Gedächtnispaket: Gedächtnispaket konnte nicht gelesen werden
+  Gedächtnispaket: ‹@example/memory-trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Gedächtnispaket: ‹@example/memory-trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Auf studio · a12f nicht verfügbar
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Auf studio · a12f nicht verfügbar
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Auf studio · a12f nicht verfügbar
+  Gedächtnispaket: ‹@example/memory-trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Nicht auf studio · a12f
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Nicht auf studio · a12f
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Nicht auf studio · a12f
+  Gedächtnispaket: ‹@example/memory-trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Status unbekannt
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Status unbekannt
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Status unbekannt
+  Gedächtnispaket: Wird gelesen…
+  Gedächtnispaket: Gedächtnispaket konnte nicht gelesen werden
+  Gedächtnispaket: ‹Trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Für dieses Projekt gewählt
+  Gedächtnispaket: ‹Trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Der Standard für diese Art
+  Gedächtnispaket: ‹Trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Der mitgelieferte Standard
+  Gedächtnispaket: Nicht festgelegt
+  Für dieses Projekt gibt es kein Standardpaket, deshalb speichert es keine neuen Gedächtniseinträge.
+  Gedächtnispaket: ‹Trees›
+  CortexKit ✓ Nachweislich von CortexKit
+  Version 1.4.0
+  Der mitgelieferte Standard
+  Das konnte nicht neu geladen werden und hat sich vielleicht geändert.
+  Gedächtnispaket: Nicht festgelegt
+  Für dieses Projekt gibt es kein Standardpaket, deshalb speichert es keine neuen Gedächtniseinträge.
+  Das konnte nicht neu geladen werden und hat sich vielleicht geändert.
+
+Project · Its memory pack on a computer without a name
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Auf dem Computer nicht verfügbar
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Nicht auf dem Computer
+
+Project · Only the computer can change it, and the way back from a change
+  [ Art wieder entfernen… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+  [ Zurück zu „Gardening“… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+  [ Zurück zu „gardening“… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+  [ Zurück zu „Trees“… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+  [ Zurück zu „@example/memory-trees“… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+  [ Zurück zum Standard der Art… ]
+  Ändere die Art oder das Gedächtnispaket in Alfonso auf einem Computer.
+
+Project · Choosing a kind
+  Art
+  Wähle eine Option und prüfe die Änderung, bevor du bestätigst, dass du es bist.
+  Nicht festgelegt
+  ‹Gardening›
+  ‹Work on trees and beds›
+  ‹gardening›
+  ‹Work on trees and beds›
+  [ Abbrechen ]
+
+Project · Choosing a memory pack
+  Gedächtnispakete
+  Wähle eine Option und prüfe die Änderung, bevor du bestätigst, dass du es bist.
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Standard verwenden
+  Immer das Standardpaket für diese Projektart verwenden
+  [ Abbrechen ]
+
+Project · The memory pack that is in use
+  Gedächtnispakete
+  Wähle eine Option und prüfe die Änderung, bevor du bestätigst, dass du es bist.
+  ‹Trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Wird verwendet
+  ‹@example/memory-trees›
+  ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  Wird verwendet
+  Standard verwenden
+  Verwendet immer das Standardpaket für diese Projektart
+  Wird verwendet
+  [ Abbrechen ]
+
+Project · The question before a change to no kind
+  Art des Projekts entfernen?
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ Art entfernen, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · The question before a change to another kind
+  Art zu „Gardening“ ändern?
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ Art ändern, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · The question before a change to a kind without a title
+  Art zu „gardening“ ändern?
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ Art ändern, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach dem Standardpaket für diese Projektart. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Neue Gedächtniseinträge richten sich dann nach diesem Paket. Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · The question before a change to another memory pack
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ „Trees“ verwenden, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · The question before a change to a pack without a title
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹@example/memory-trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ „@example/memory-trees“ verwenden, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · The question before a change to the default
+  Standard-Gedächtnispaket verwenden?
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ Standard verwenden, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Das Gedächtnispaket bleibt dasselbe.
+  Das Gedächtnispaket bleibt dasselbe. Auf studio · a12f nicht verfügbar
+  Das Gedächtnispaket bleibt dasselbe. Nicht auf studio · a12f
+  Das Gedächtnispaket bleibt dasselbe. Status unbekannt
+  Für dieses Projekt gewählt Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Der Standard für diese Art Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Der mitgelieferte Standard Alle Gedächtniseinträge dieses Projekts stehen in Kategorien, die es auch in diesem Paket gibt.
+  Für dieses Projekt gewählt 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Der Standard für diese Art 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Der mitgelieferte Standard 1 Gedächtniseintrag dieses Projekts steht in einer Kategorie, die es in diesem Paket nicht gibt. Er bleibt gespeichert, wird aber bei der nächtlichen Pflege übersprungen.
+  Für dieses Projekt gewählt 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Der Standard für diese Art 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Der mitgelieferte Standard 12 Gedächtniseinträge dieses Projekts stehen in Kategorien, die es in diesem Paket nicht gibt. Sie bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Für dieses Projekt gewählt Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Der Standard für diese Art Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Der mitgelieferte Standard Es ist gerade nicht bekannt, wie viele Gedächtniseinträge davon betroffen sind. Einträge in Kategorien, die es in diesem Paket nicht gibt, bleiben gespeichert, werden aber bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 1 Gedächtniseintrag wird bei der nächtlichen Pflege übersprungen.
+  Dieses Projekt speichert dann keine neuen Gedächtniseinträge mehr. Vorhandene bleiben gespeichert. Damit es wieder speichert, wähle ein Gedächtnispaket oder ändere die Art zurück. 7 Gedächtniseinträge werden bei der nächtlichen Pflege übersprungen.
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+
+Project · What became of a change on a known computer
+  Der Computer wird gefragt…
+  Diese Änderung konnte nicht geprüft werden.
+  Der Computer konnte nicht angeben, welches Gedächtnispaket dieses Projekt stattdessen verwenden würde.
+  Warten auf studio · a12f…
+  Es wird geprüft, ob der Computer die Änderung gespeichert hat…
+  Die Antwort des Computers ging verloren. Es ist noch nicht bekannt, ob die Änderung gespeichert wurde.
+  Gespeichert
+  Die bisherige Auswahl bleibt. Es wurde nicht bestätigt, dass du es bist.
+  Das Projekt wurde auf dem Computer geändert. Du siehst hier den aktuellen Stand. Wähle noch einmal, wenn du diese Änderung noch möchtest.
+  Die Änderung wurde nicht gesendet.
+  Dieses Projekt gibt es auf studio · a12f nicht mehr.
+  Dieses Paket ist nicht mehr auf studio · a12f. Installiere es dort oder wähle ein anderes.
+  Diese Version kann auf studio · a12f nicht verwendet werden. Wähle ein anderes Gedächtnispaket.
+  Dieses Paket ist kein Gedächtnispaket für Projekte.
+  studio · a12f vertraut dem Herausgeber dieses Pakets nicht.
+  studio · a12f konnte dich nicht bitten zu bestätigen, dass du es bist. Deshalb wurde nichts geändert.
+  Auf studio · a12f wartet gerade eine andere Bestätigung. Versuch es danach noch einmal.
+  Dieses iPhone kann Projekte auf studio · a12f nicht ändern. Mach die Änderung dort in Alfonso.
+  Der Computer hat diese Änderung abgelehnt.
+
+Project · What became of a change on a computer without a name
+  Der Computer wird gefragt…
+  Diese Änderung konnte nicht geprüft werden.
+  Der Computer konnte nicht angeben, welches Gedächtnispaket dieses Projekt stattdessen verwenden würde.
+  Warten auf den Computer…
+  Es wird geprüft, ob der Computer die Änderung gespeichert hat…
+  Die Antwort des Computers ging verloren. Es ist noch nicht bekannt, ob die Änderung gespeichert wurde.
+  Gespeichert
+  Die bisherige Auswahl bleibt. Es wurde nicht bestätigt, dass du es bist.
+  Das Projekt wurde auf dem Computer geändert. Du siehst hier den aktuellen Stand. Wähle noch einmal, wenn du diese Änderung noch möchtest.
+  Die Änderung wurde nicht gesendet.
+  Dieses Projekt gibt es auf dem Computer nicht mehr.
+  Dieses Paket ist nicht mehr auf dem Computer. Installiere es dort oder wähle ein anderes.
+  Diese Version kann auf dem Computer nicht verwendet werden. Wähle ein anderes Gedächtnispaket.
+  Dieses Paket ist kein Gedächtnispaket für Projekte.
+  Der Computer vertraut dem Herausgeber dieses Pakets nicht.
+  Der Computer konnte dich nicht bitten zu bestätigen, dass du es bist. Deshalb wurde nichts geändert.
+  Auf dem Computer wartet gerade eine andere Bestätigung. Versuch es danach noch einmal.
+  Dieses iPhone kann Projekte auf dem Computer nicht ändern. Mach die Änderung dort in Alfonso.
+  Der Computer hat diese Änderung abgelehnt.
+
+Project · The sheet and the page while a change isn't over
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Der Computer wird gefragt…
+  [ Abbrechen ]
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  [ „Trees“ verwenden, dann bestätigen, dass du es bist ]
+  [ Abbrechen ]
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Diese Änderung konnte nicht geprüft werden.
+  [ Erneut prüfen ]
+  [ Schließen ]
+  Sieh dir die letzte Änderung an.
+  Standard-Gedächtnispaket verwenden?
+  Der Computer konnte nicht angeben, welches Gedächtnispaket dieses Projekt stattdessen verwenden würde.
+  [ Schließen ]
+  Sieh dir die letzte Änderung an.
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  Warten auf studio · a12f…
+  [ „Trees“ verwenden, dann bestätigen, dass du es bist ]
+  [ Schließen ]
+  Wartet darauf, dass der Computer eine Änderung prüft.
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  Es wird geprüft, ob der Computer die Änderung gespeichert hat…
+  [ Status prüfen ]
+  [ Schließen ]
+  Wartet darauf, dass der Computer eine Änderung prüft.
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Es konnte nicht geprüft werden, ob dieses Projekt weiter Gedächtniseinträge speichert.
+  Die Antwort des Computers ging verloren. Es ist noch nicht bekannt, ob die Änderung gespeichert wurde.
+  [ Status prüfen ]
+  [ Schließen ]
+  Sieh dir die letzte Änderung an.
+  Dieses Gedächtnispaket verwenden?
+  Gedächtnispaket: ‹Trees›
+  ‹@example›
+  Version 1.4.0
+  ‹@example/memory-trees›
+  Gespeichert
+  [ Schließen ]
+
+Project · Another reading
+  [ Erneut versuchen ]

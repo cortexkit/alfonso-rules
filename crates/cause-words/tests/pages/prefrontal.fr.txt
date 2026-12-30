@@ -1078,6 +1078,16 @@ switch_check_stalled
     all: La vérification de la mémoire de ce Fonso n’était pas terminée après une heure, donc rien n’a changé.
         help: Réessayez plus tard.
 
+switch_not_enough_space
+    all: Le changement nécessite 5 MB d’espace libre sur le disque, et cet ordinateur en a 5 MB. Rien n’a été déplacé.
+        help: Libérez de l’espace, puis réessayez.
+    on studio: Le changement nécessite 5 MB d’espace libre sur le disque, et studio en a 5 MB. Rien n’a été déplacé.
+        help: Libérez de l’espace, puis réessayez.
+    on one without a name: Le changement nécessite 5 MB d’espace libre sur le disque, et l’ordinateur en a 5 MB. Rien n’a été déplacé.
+        help: Libérez de l’espace, puis réessayez.
+    without free: Cet ordinateur n’a pas assez d’espace libre sur le disque pour le changement. Rien n’a été déplacé.
+        help: Libérez de l’espace, puis réessayez.
+
 switch_part_not_understood
     all: « Coffre d’identifiants » a donné une réponse que cette version de CortexKit ne peut pas lire.
         help: Mettez CortexKit à jour, puis réessayez.
@@ -1342,26 +1352,27 @@ change_given_up (title)
     from without a name: f1 reste sur newer-than-this
 
 change_not_possible (sentence)
-    all: claude-code reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
-    from without a name: newer-than-this reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
-    to without a name: claude-code reste en place, car le passage à newer-than-this a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
-    why memory_moving: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
-    why memory_moved: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
-    why busy: claude-code reste en place, car le passage à claude-code a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
-    why needs_an_answer: claude-code reste en place, car le passage à claude-code a été abandonné. Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
-    why memory_behind: claude-code reste en place, car le passage à claude-code a été abandonné. Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
-    why summaries_off: claude-code reste en place, car le passage à claude-code a été abandonné. Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
-    why other_change_open: claude-code reste en place, car le passage à claude-code a été abandonné. Un autre changement est déjà ouvert pour la discussion du Fonso.
-    why no_cut: claude-code reste en place, car le passage à claude-code a été abandonné. Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
-    why no_history: claude-code reste en place, car le passage à claude-code a été abandonné. La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
-    why memory_not_ready: claude-code reste en place, car le passage à claude-code a été abandonné. La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
-    why memory_refused: claude-code reste en place, car le passage à claude-code a été abandonné. « Gestionnaire de contexte et de mémoire » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
-    why older_messages_differ: claude-code reste en place, car le passage à claude-code a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
-    why older_messages_not_saved: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code ne peut pas encore enregistrer les anciens messages du Fonso pour claude-code.
-    why older_messages_not_read: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
-    why memory_left_behind: claude-code reste en place, car le passage à claude-code a été abandonné. claude-code n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, claude-code a besoin d’une mise à jour.
-    why spending_limit: claude-code reste en place, car le passage à claude-code a été abandonné. Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Augmentez la limite ou réessayez après sa réinitialisation.
-    why other: claude-code reste en place, car le passage à claude-code a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
+    all: Le changement de programme (claude-code → claude-code) a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    from without a name: Le changement de programme (newer-than-this → claude-code) a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    to without a name: Le changement de programme (claude-code → newer-than-this) a été abandonné. « Gestionnaire de contexte et de mémoire » ne connaît pas la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    why memory_moving: Le changement de programme (claude-code → claude-code) a été abandonné. La mémoire du Fonso est déjà en cours de transfert.
+    why memory_moved: Le changement de programme (claude-code → claude-code) a été abandonné. La mémoire du Fonso a déjà été transférée ailleurs.
+    why busy: Le changement de programme (claude-code → claude-code) a été abandonné. La discussion du Fonso était occupée par un autre travail. Réessayez plus tard.
+    why needs_an_answer: Le changement de programme (claude-code → claude-code) a été abandonné. Le Fonso doit répondre une fois dans sa discussion avant que sa mémoire puisse suivre. Envoyez-lui un message, puis réessayez.
+    why memory_behind: Le changement de programme (claude-code → claude-code) a été abandonné. Les messages les plus récents du Fonso ne sont pas encore dans sa mémoire. Réessayez dans quelques minutes.
+    why summaries_off: Le changement de programme (claude-code → claude-code) a été abandonné. Les résumés sont désactivés pour la discussion du Fonso, donc sa mémoire ne peut pas suivre.
+    why other_change_open: Le changement de programme (claude-code → claude-code) a été abandonné. Un autre changement est déjà ouvert pour la discussion du Fonso.
+    why no_cut: Le changement de programme (claude-code → claude-code) a été abandonné. Pour l’instant, l’historique du Fonso ne peut pas être divisé sans risque. Réessayez après sa prochaine réponse.
+    why no_history: Le changement de programme (claude-code → claude-code) a été abandonné. La discussion du Fonso n’a pas encore d’historique, donc il n’y a rien à transférer.
+    why memory_not_ready: Le changement de programme (claude-code → claude-code) a été abandonné. La mémoire du Fonso n’était pas prête au bout de 15 minutes. Réessayez plus tard.
+    why memory_refused: Le changement de programme (claude-code → claude-code) a été abandonné. « Gestionnaire de contexte et de mémoire » a trouvé dans la mémoire du Fonso quelque chose qui ne peut pas encore suivre.
+    why older_messages_differ: Le changement de programme (claude-code → claude-code) a été abandonné. La liste des anciens messages du Fonso ne correspond pas à celle de son dernier changement. Réessayer ne servira à rien avant une mise à jour.
+    why older_messages_not_saved: Le changement de programme (claude-code → claude-code) a été abandonné. claude-code ne peut pas encore enregistrer les anciens messages du Fonso pour claude-code.
+    why older_messages_not_read: Le changement de programme (claude-code → claude-code) a été abandonné. claude-code ne peut pas encore lire les anciens messages du Fonso. Mettez CortexKit à jour, puis réessayez.
+    why not_enough_space: Le changement de programme (claude-code → claude-code) a été abandonné. Cet ordinateur n’a pas assez d’espace libre sur le disque. Libérez de l’espace, puis réessayez.
+    why memory_left_behind: Le changement de programme (claude-code → claude-code) a été abandonné. claude-code n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, claude-code a besoin d’une mise à jour.
+    why spending_limit: Le changement de programme (claude-code → claude-code) a été abandonné. Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Augmentez la limite ou réessayez après sa réinitialisation.
+    why other: Le changement de programme (claude-code → claude-code) a été abandonné. Rien n’a été transféré. La page du Fonso en dit plus.
 
 change_part_failed (sentence)
     all: « claustrum » a refusé une étape du passage à claude-code, donc rien n’a été transféré.

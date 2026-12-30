@@ -136,3 +136,7 @@ vault_locked
         help: Ouvrez votre session sur studio ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
     on one without a name: Le service « Coffre d’identifiants » est verrouillé, donc « Catalogue de modèles » ne peut pas vérifier son catalogue et ne propose aucun modèle.
         help: Ouvrez votre session sur l’autre ordinateur ou déverrouillez le coffre. Les modèles reviennent ensuite d’eux-mêmes.
+
+vault_not_answering
+    all: « Catalogue de modèles » attend « Coffre d’identifiants ». Tant que le coffre ne répond pas, le catalogue ne propose aucun modèle.
+        help: Si cela continue, redémarrez l’ordinateur.

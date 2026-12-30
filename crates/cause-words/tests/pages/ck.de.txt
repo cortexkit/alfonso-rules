@@ -408,8 +408,8 @@ drain_press_r
     all: Drücke R, um den Teil sofort neu zu starten.
 
 drain_restarting_now
-    all: „Zugangsdaten-Tresor“ startet jetzt neu. Der Fonso schreibt seine Antwort noch einmal von Anfang an.
-    module without a name: „newer-than-this“ startet jetzt neu. Der Fonso schreibt seine Antwort noch einmal von Anfang an.
+    all: „Zugangsdaten-Tresor“ startet jetzt neu. Nur was gerade geschrieben wird, wird noch einmal geschrieben.
+    module without a name: „newer-than-this“ startet jetzt neu. Nur was gerade geschrieben wird, wird noch einmal geschrieben.
 
 drain_time
     second 1: 1 Sekunde
@@ -437,18 +437,18 @@ drain_wait_legacy
     all, several: „model.json“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens 8 Minuten.
 
 drain_wait_named
-    all, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
-    all, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
-    all, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
-    module without a name, one minute: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
-    module without a name, a worker: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
-    module without a name, several: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
-    phase tool, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Der älteste Werkzeugaufruf läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
-    phase tool, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Der älteste Werkzeugaufruf läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
-    phase tool, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Der älteste Werkzeugaufruf läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
-    phase other, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
-    phase other, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
-    phase other, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    all, one minute: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    all, a worker: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    all, several: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    module without a name, one minute: „newer-than-this“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    module without a name, a worker: „newer-than-this“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    module without a name, several: „newer-than-this“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    phase tool, one minute: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Antwort. Der älteste Werkzeugaufruf läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    phase tool, a worker: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Aufgabe eines Hilfsagenten. Der älteste Werkzeugaufruf läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    phase tool, several: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Der älteste Werkzeugaufruf läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    phase other, one minute: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Antwort. Die Arbeit läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    phase other, a worker: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: eine Aufgabe eines Hilfsagenten. Die Arbeit läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    phase other, several: „Zugangsdaten-Tresor“ wartet vor dem Neustart bei jeder dieser Arbeiten nur auf das Ende des laufenden Schritts: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
 
 drain_work_count
     chat 1: eine Antwort

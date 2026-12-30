@@ -684,43 +684,43 @@ Whose reason: Pourquoi, selon ALF
 Reason: Show the inventory report in the example folder.
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-desktop-get/reply/result ===
-Card texts: English
+Card texts: fr
 Who: Demande présentée par Lark
 Place: Sur studio
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
-Target: Shell command
+Target: Commande shell
 Command: AWS_PROFILE=staging aws s3 ls
 Folder: /example/orchard
 Shell: /example/bin/sh
-Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Service's note: Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable. Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
 Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
 Whose reason: Pourquoi, selon Lark
 Reason: Show the inventory report in the example folder.
 End: Expire dans <left until 5600000>
-Without an answer: Si vous ne répondez pas : « Don't run »
-Option: Run once
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Option: Exécuter une fois
 Hint: Pour approuver, confirmez que c’est vous
-Option: Don't run
+Option: Ne pas exécuter
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-phone-get/reply/result ===
-Card texts: English
+Card texts: fr
 Who: Demande présentée par Lark
 Place: Sur studio
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
-Target: Shell command
+Target: Commande shell
 Command: AWS_PROFILE=staging aws s3 ls
 Folder: /example/orchard
 Shell: /example/bin/sh
-Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Service's note: Seul ce programme s’exécute hors du bac à sable. Le reste de la commande reste dans le bac à sable. Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
 Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
 Whose reason: Pourquoi, selon Lark
 Reason: Show the inventory report in the example folder.
 End: Expire dans <left until 5600000>
-Without an answer: Si vous ne répondez pas : « Don't run »
-Option: Run once
-Option: Don't run
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Option: Exécuter une fois
+Option: Ne pas exécuter
 
 === card-words/sandbox-escape-v1.8/asked-each-time.json/desktop-get/reply/result ===
 Card texts: fr
@@ -840,6 +840,149 @@ Shell: /example/bin/sh
 Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
 Whose reason: Pourquoi, selon le Fonso
 Reason: Show the inventory report in the example folder.
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-without/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-without/watch/items/1/card ===
+Card texts: fr
+List: ALF veut modifier inventory.txt
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier inventory.txt
+Dossier: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/orchard
+Option: Ne pas autoriser
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/narrower/old_app/reply/result ===
+Card texts: fr
+List: ALF veut modifier inventory.txt
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+State: Réponse déjà donnée : « Always allow changes to everything in ~/Work/…/week-two-inventory-archive »
+Explanation: Le Fonso doit encore y donner suite.
+Ended: <at 10000>
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier inventory.txt
+Dossier: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+S’applique à: ~/Work/orchard/plans/2027/may/week-two-inventory-archive et tout ce qui s’y trouve
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/not-offered/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/desktop-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/paired_app-with/watch/items/1/card ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/get/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/list/reply/result/records/0 ===
+=== phone-approval/folder-choice-v1-pretag/cards.json/phone-with/watch/items/1/card ===
+Card texts: fr
+List: ALF veut modifier inventory.txt
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier inventory.txt
+Dossier: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/…/week-two-inventory-archive
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/orchard/plans/2027/may
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/orchard/plans/2027
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/orchard/plans
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work/orchard
+Option: Toujours autoriser : modifier tout ce qui est dans ~/Work
+Option: Ne pas autoriser
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/suggested/old_app/reply/result ===
+Card texts: fr
+List: ALF veut modifier inventory.txt
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+State: Réponse déjà donnée : « Always allow changes to everything in ~/Work/orchard »
+Explanation: Le Fonso doit encore y donner suite.
+Ended: <at 10000>
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier inventory.txt
+Unnamed pattern: /Users/alice/Work/orchard/**
+Dossier: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/answer/reply/result/elicitation ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/app/reply/result ===
+=== phone-approval/folder-choice-v1-pretag/answers.json/wider/old_app/reply/result ===
+Card texts: fr
+List: ALF veut modifier inventory.txt
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+State: Réponse déjà donnée : « Always allow changes to everything in ~/Work »
+Explanation: Le Fonso doit encore y donner suite.
+Ended: <at 10000>
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier inventory.txt
+Dossier: ~/Work/orchard/plans/2027/may/week-two-inventory-archive
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/rtl-folder/get/reply/result ===
+Card texts: fr
+List: ALF veut modifier plan.md
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier plan.md
+Dossier: ~/Work/מסמכים/notes
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Toujours autoriser : modifier tout ce qui est dans ⁨~/Work/מסמכים/notes⁩
+Option: Toujours autoriser : modifier tout ce qui est dans ⁨~/Work/מסמכים⁩
+Option: Ne pas autoriser
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/windows-drive/get/reply/result ===
+Card texts: fr
+List: ALF veut modifier plan.md
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier plan.md
+Dossier: C:\Users\zoe\garden\notes
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Toujours autoriser : modifier tout ce qui est dans C:\Users\zoe\garden\notes
+Option: Toujours autoriser : modifier tout ce qui est dans C:\Users\zoe\garden
+Option: Ne pas autoriser
+
+=== phone-approval/folder-choice-v1-pretag/cards.json/windows-share/get/reply/result ===
+Card texts: fr
+List: ALF veut modifier plan.md
+Who: Demande présentée par ALF
+Place: Sur studio
+Filed by: Via « Agent Foundational Toolkit »
+Card title: Autorisation pour un Fonso
+Card question: ALF veut modifier plan.md
+Dossier: \\server\share\garden\notes
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Toujours autoriser : modifier tout ce qui est dans \\server\share\garden\notes
+Option: Toujours autoriser : modifier tout ce qui est dans \\server\share\garden
+Option: Ne pas autoriser
 
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===

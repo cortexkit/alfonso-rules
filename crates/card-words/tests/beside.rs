@@ -1,8 +1,13 @@
 //! Words beside a single text: the question that somebody says yes to stays the one that was checked.
 
+use std::{collections::BTreeSet, fs, path::Path};
+
 use card_words::{Paragraph, Reader, Where, on_computer, read_beside};
 use sentences::{EnglishZone, Language, english};
 use serde_json::{Value, json};
+
+#[path = "whole_cards/mod.rs"]
+mod whole_cards;
 
 const ASKS: &str = "prefrontal";
 const TEXT: &str = "Messages in shared rooms don’t leave this computer.";
@@ -141,5 +146,119 @@ fn words_that_say_something_else_are_not_shown() {
         json!({"join": "sentences", "of": [words(), words()]}),
     ] {
         assert!(!is_read(TEXT, &wrong), "{wrong}");
+    }
+}
+
+/// The recorded questions of Service Connections by their code: what the person says yes to, and its words.
+fn recorded_questions() -> Vec<(String, String, Value)> {
+    let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/operator-questions-v1");
+    let mut files: Vec<_> = fs::read_dir(folder)
+        .unwrap()
+        .map(|file| file.unwrap().path())
+        .filter(|path| path.extension().is_some_and(|end| end == "json"))
+        .collect();
+    files.sort();
+    let read = |path| {
+        let request: Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
+        let code = request["words"]["code"].as_str().unwrap().to_owned();
+        let summary = request["summary"].as_str().unwrap().to_owned();
+        (code, summary, request["words"].clone())
+    };
+    files.iter().map(read).collect()
+}
+
+/// The names in the values, as they came.
+fn names(words: &Value) -> Vec<String> {
+    let Some(values) = words["values"].as_object() else {
+        return Vec::new();
+    };
+    let name = |name: &Value| name.as_str().unwrap().to_owned();
+    values
+        .values()
+        .filter(|value| !value.is_number())
+        .flat_map(|value| match value.get("names") {
+            Some(names) => names.as_array().unwrap().iter().map(name).collect(),
+            None => vec![name(value.get("name").unwrap_or(value))],
+        })
+        .collect()
+}
+
+#[test]
+fn every_question_of_service_connections_has_a_recorded_request() {
+    let list = include_str!("../../cause-words/words/plexus/causes.json");
+    let list: Value = serde_json::from_str(list).unwrap();
+    let phrases = list["phrases"].as_array().unwrap().iter();
+    let listed: BTreeSet<_> = phrases
+        .filter(|phrase| phrase["as"] == "system_reason")
+        .map(|phrase| phrase["code"].as_str().unwrap().to_owned())
+        .collect();
+    let recorded = recorded_questions();
+    assert_eq!(recorded.len(), 23);
+    assert_eq!(
+        recorded
+            .into_iter()
+            .map(|one| one.0)
+            .collect::<BTreeSet<_>>(),
+        listed
+    );
+}
+
+#[test]
+fn the_recorded_questions_of_service_connections_are_said_in_each_language() {
+    for language in Language::ALL {
+        let mut page = String::new();
+        for (code, filed, words) in recorded_questions() {
+            let read = |text: &str, on: &Where| read_from(text, &words, "plexus", on, language);
+            let on_a_phone = read(&filed, &on_computer("Studio", Some("c1"), language))
+                .unwrap_or_else(|| panic!("{code} isn’t read in {language:?}"));
+            assert_eq!(
+                on_a_phone == filed,
+                language == Language::English,
+                "{on_a_phone}"
+            );
+            // On the computer itself the English is there already.
+            let here = read(&filed, &Where::Here);
+            let translated = (language != Language::English).then_some(on_a_phone.clone());
+            assert_eq!(here, translated, "{code}");
+            for name in names(&words) {
+                assert!(on_a_phone.contains(&name), "{on_a_phone} has no {name}");
+            }
+            page.push_str(&format!("{code}\n    {on_a_phone}\n"));
+        }
+        whole_cards::compare("operator-questions", language, &page);
+    }
+}
+
+/// A straight apostrophe or quotation mark may stand in place of a curly one. Any other change makes it another question.
+#[test]
+fn a_question_of_service_connections_with_another_letter_stays_as_it_came() {
+    let on = on_computer("Studio", Some("c1"), Language::German);
+    for (code, filed, words) in recorded_questions() {
+        let is_read =
+            |text: &str| read_from(text, &words, "plexus", &on, Language::German).is_some();
+        let plain = filed.replace('’', "'").replace(['“', '”'], "\"");
+        assert!(is_read(&filed) && is_read(&plain), "{code}");
+        for at in 0..filed.chars().count() {
+            let mut other: Vec<char> = filed.chars().collect();
+            other[at] = if other[at] == '#' { '%' } else { '#' };
+            let other: String = other.into_iter().collect();
+            assert!(!is_read(&other), "{code}: {other}");
+        }
+        assert!(!is_read(&format!("{filed}.")), "{code}");
+    }
+}
+
+#[test]
+fn a_name_from_right_to_left_keeps_its_direction_to_itself_in_a_question() {
+    let words = json!({"code": "ask_let_use_tool", "module": "plexus", "values": {
+        "fonso": {"id": "a1", "name": "ليلى"}, "plugin": {"id": "p1", "name": "بريد"}, "tool": "إرسال"
+    }});
+    let filed = "let ليلى use the tool إرسال in بريد without asking";
+    for language in Language::ALL {
+        let on = on_computer("Studio", Some("c1"), language);
+        let line = read_from(filed, &words, "plexus", &on, language).unwrap();
+        for name in ["ليلى", "إرسال", "بريد"] {
+            assert!(line.contains(&format!("\u{2068}{name}\u{2069}")), "{line}");
+        }
     }
 }

@@ -222,19 +222,25 @@ identity_in_two_places
 
 identity_missing
     all: La identidad de este equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
-        help: Recupera los datos anteriores de la bóveda.
+        help: Recupera los datos anteriores de la bóveda. Si no los tienes, este equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos.
+        command: ck callosum start-anew
     on studio: La identidad de studio ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
-        help: Recupera los datos anteriores de la bóveda.
+        help: Recupera los datos anteriores de la bóveda. Si no los tienes, studio puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+        command: ck callosum start-anew
     on one without a name: La identidad de ese equipo ya no está en la bóveda, así que ningún dispositivo puede conectarse al equipo.
-        help: Recupera los datos anteriores de la bóveda.
+        help: Recupera los datos anteriores de la bóveda. Si no los tienes, ese equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+        command: ck callosum start-anew
 
 identity_of_another_computer
     all: La bóveda de este equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
-        help: Recupera los datos de la bóveda propios de este equipo.
+        help: Recupera los datos de la bóveda propios de este equipo. Si no los tienes, este equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos.
+        command: ck callosum start-anew
     on studio: La bóveda de studio contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
-        help: Recupera los datos de la bóveda propios de studio.
+        help: Recupera los datos de la bóveda propios de studio. Si no los tienes, studio puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+        command: ck callosum start-anew
     on one without a name: La bóveda de ese equipo contiene la identidad de otro equipo, así que ningún dispositivo puede conectarse.
-        help: Recupera los datos de la bóveda propios de ese equipo.
+        help: Recupera los datos de la bóveda propios de ese equipo. Si no los tienes, ese equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
+        command: ck callosum start-anew
 
 identity_waiting
     all: «Dispositivos conectados» espera a la «Bóveda de credenciales». Hasta que responda, ningún dispositivo puede conectarse.
@@ -604,9 +610,9 @@ accept_new_account_key (sentence)
     all, on one without a name: ¿Aceptar en uno de tus equipos la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
 
 allow_alfonso_to_answer_approvals (sentence)
-    all: ¿Permitir que Alfonso en este equipo responda a las solicitudes de aprobación de «studio»?
-    all, on Laptop: ¿Permitir que Alfonso en Laptop responda a las solicitudes de aprobación de «studio»?
-    all, on one without a name: ¿Permitir que Alfonso en uno de tus equipos responda a las solicitudes de aprobación de «studio»?
+    all: ¿Permitir que el Alfonso de este equipo responda a las solicitudes de aprobación de «studio»?
+    all, on Laptop: ¿Permitir que el Alfonso de Laptop responda a las solicitudes de aprobación de «studio»?
+    all, on one without a name: ¿Permitir que el Alfonso de uno de tus equipos responda a las solicitudes de aprobación de «studio»?
 
 allow_device_actions (sentence)
     availability available, has_more no: ¿Permitir que «Pixel 9» vuelva a poder hacer esto en este equipo: Read files, Send messages?

@@ -342,7 +342,7 @@ sync_update_needed
     on studio: This vault can’t read a change made on another computer.
         help: Update CortexKit on studio.
     on one without a name: This vault can’t read a change made on another computer.
-        help: Update CortexKit on the computer with this vault.
+        help: Update CortexKit on that computer.
 
 transfer_approval_invalid
     all: The vault on the other computer couldn’t verify the approval.

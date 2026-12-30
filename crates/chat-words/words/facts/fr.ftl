@@ -143,6 +143,10 @@ run_account_limit = { $time ->
     [missing] En pause : la limite d’utilisation du compte a été atteinte.
    *[other] En pause : la limite d’utilisation du compte a été atteinte. Prochain essai : { $time }.
 }
+fonso_paused = { $time ->
+    [missing] En pause
+   *[other] En pause, prochain essai : { $time }
+}
 run_sending_again_after = Pas encore de réponse. Renvoi possible au plus tôt : { $time }.
 run_wait_approval = En attente de votre approbation.
 run_wait_answer = En attente de votre réponse.

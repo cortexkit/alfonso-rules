@@ -808,28 +808,19 @@ fn replay_answers(pages: &mut Snapshots) {
         );
     }
 
-    let quick = fixture("session-cards-v1/access-phone-get-reply.json")["result"].clone();
-    for (set, file) in [
-        ("session-cards-v1", "access-answer-lasting-reply.json"),
-        ("tool-permission-v1.1", "phone-head-leg-reply.json"),
-        ("consent-phone-v1", "answer-not-found.json"),
+    for (quick_set, tool_set, other_set) in [
+        (
+            "session-cards-v1",
+            "tool-permission-v1.1",
+            Some("consent-phone-v1"),
+        ),
+        (
+            "session-cards-v1-pretag",
+            "tool-permission-v1.1-pretag",
+            None,
+        ),
     ] {
-        let mut phone = Replay::new(&quick);
-        let (answer, prompts) = phone.sends("allow_once");
-        let reply = fixture(&format!("{set}/{file}"));
-        let age = phone.age();
-        phone.event(Event::Answered(
-            answer,
-            Answered::Answered(reply.to_string().into_bytes(), age),
-        ));
-        assert!(!matches!(phone.page().state, State::Sending { .. }));
-        add(
-            pages,
-            set,
-            quick["elicitationId"].as_str().unwrap(),
-            file,
-            format!("{prompts}--- after refusal ---\n{}", phone.snapshot()),
-        );
+        replay_quick_refusals(pages, quick_set, tool_set, other_set);
     }
 
     let card = &sandbox["phone-get"]["reply"]["result"];
@@ -921,6 +912,39 @@ fn replay_answers(pages: &mut Snapshots) {
         "accepted selection",
         format!("{prompts}--- after answer ---\n{}", phone.snapshot()),
     );
+}
+
+fn replay_quick_refusals(
+    pages: &mut Snapshots,
+    quick_set: &str,
+    tool_set: &str,
+    other_set: Option<&str>,
+) {
+    let quick = fixture(&format!("{quick_set}/access-phone-get-reply.json"))["result"].clone();
+    for (set, file) in [
+        (quick_set, "access-answer-lasting-reply.json"),
+        (tool_set, "phone-head-leg-reply.json"),
+    ]
+    .into_iter()
+    .chain(other_set.map(|set| (set, "answer-not-found.json")))
+    {
+        let mut phone = Replay::new(&quick);
+        let (answer, prompts) = phone.sends("allow_once");
+        let reply = fixture(&format!("{set}/{file}"));
+        let age = phone.age();
+        phone.event(Event::Answered(
+            answer,
+            Answered::Answered(reply.to_string().into_bytes(), age),
+        ));
+        assert!(!matches!(phone.page().state, State::Sending { .. }));
+        add(
+            pages,
+            set,
+            quick["elicitationId"].as_str().unwrap(),
+            file,
+            format!("{prompts}--- after refusal ---\n{}", phone.snapshot()),
+        );
+    }
 }
 
 fn replay_text_answers(pages: &mut Snapshots) {

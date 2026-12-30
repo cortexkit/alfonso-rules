@@ -1,0 +1,225 @@
+[saved key]
+Editar private-example
+Editar…
+Sitios web
+  private.example
+Añadir un sitio web…
+Guardar sitios web: Some(NothingChanged); None
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[wrong address]
+Editar private-example
+Editar…
+Sitios web
+  http://api.example
+    Usa una dirección HTTPS.
+Añadir un sitio web…
+Guardar sitios web: Some(SomethingWrong); None
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[add and remove]
+Editar private-example
+Editar…
+Sitios web
+  api.example/reports  [Quitar]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Quitar]
+Añadir un sitio web…
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Añade menos sitios web a la vez.
+Guardar sitios web: None; None
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[saving]
+Editar private-example
+Editar…
+Sitios web
+  api.example/reports  [Quitar]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Quitar]
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Añade menos sitios web a la vez.
+Guardar sitios web: Some(UnderWay); None
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+
+[not reached]
+Editar private-example
+Editar…
+Sitios web
+  api.example/reports  [Quitar]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Quitar]
+Añadir un sitio web…
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Añade menos sitios web a la vez.
+Guardar sitios web: None; NotReached
+  La solicitud no llegó a la bóveda.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[no answer]
+Editar private-example
+Editar…
+Sitios web
+  api.example/reports  [Quitar]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Quitar]
+Añadir un sitio web…
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Añade menos sitios web a la vez.
+Guardar sitios web: None; Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[retry refused before checking the first send]
+Editar private-example
+Editar…
+Sitios web
+  api.example/reports  [Quitar]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Quitar]
+Añadir un sitio web…
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado. En los demás equipos se aplica cuando reciben el cambio.
+Añade menos sitios web a la vez.
+Guardar sitios web: None; Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+  La bóveda no pudo verificar la vinculación de este teléfono.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar…
+
+[key replacement]
+Editar private-example
+Editar…
+Sitios web
+  private.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+  La bóveda no pudo verificar la vinculación de este teléfono.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Nueva clave para private-example
+Nueva clave: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+3 permisos y 1 automatización se mantienen y usan la nueva clave.
+Cancelar
+Reemplazar clave: None; None
+
+[changed elsewhere]
+Editar private-example
+Editar…
+Sitios web
+  current.example
+Añadir un sitio web…
+Sitios web guardados actualmente: current.example
+Guardar sitios web: Some(NotOpen); Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+  La bóveda no pudo verificar la vinculación de este teléfono.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Nueva clave para private-example
+Nueva clave: ••••••••
+Reemplaza a la anterior en Studio.
+Al menos 3 permisos y 1 automatización se mantienen y usan la nueva clave.
+Cancelar
+Reemplazar clave: None; Changed
+  Esta clave cambió. Revísala antes de guardar.
+  El valor nuevo sigue en el campo.
+
+[update needed]
+Editar private-example
+Editar…
+Sitios web
+  current.example
+Añadir un sitio web…
+Sitios web guardados actualmente: current.example
+Guardar sitios web: Some(NotOpen); Unclear
+  No está claro si se guardó el cambio. Compruébalo antes de volver a intentarlo.
+  La bóveda no pudo verificar la vinculación de este teléfono.
+Solo en api.example/reports
+Clave: Guardada. La clave nunca se muestra.
+Nueva clave para private-example
+Nueva clave: ••••••••
+Reemplaza a la anterior en Studio.
+Al menos 3 permisos y 1 automatización se mantienen y usan la nueva clave.
+Cancelar
+Reemplazar clave: None; Refused
+  Esta bóveda no puede leer un cambio hecho en otro equipo.
+  Actualiza CortexKit en Studio.
+
+[waiting for replacement]
+Editar private-example
+Cambiando… En espera de Laptop.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(WaitsForAnotherComputer); None
+  Cambiando… En espera de Laptop.
+Clave: Guardada. La clave nunca se muestra.
+
+[password and two behind]
+Editar private-example
+Editar…
+Laptop y otro equipo aún tienen la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Clave: Guardada. La clave nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+Cancelar
+Reemplazar clave: None; None
+
+[three behind]
+Editar private-example
+Editar…
+3 equipos aún tienen la anterior.
+Sitios web
+  accounts.example
+Añadir un sitio web…
+Guardar sitios web: Some(NotOpen); None
+Clave: Guardada. La clave nunca se muestra.
+Nueva contraseña para private-example
+Nueva contraseña: ••••••••
+Reemplaza a la anterior en todos tus equipos.
+Cancelar
+Reemplazar clave: None; None
+
+[left while saving]
+Editar private-example
+Sitios web
+Guardar sitios web: Some(Ended); None
+Clave: Guardada. La clave nunca se muestra.
+Reemplazar clave: Some(Ended); LeftUnclear
+  No está claro si el cambio se guardó antes de salir.
+
+[named computer]
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado.
+Reemplaza a la anterior en Studio.
+Studio aún no está listo para cambiar claves de API guardadas.
+Studio no puede compartir en este momento los cambios en las claves de API guardadas.
+Esta bóveda no puede leer un cambio hecho en otro equipo.
+Actualiza CortexKit en Studio.
+
+[unnamed computer]
+Los Fonsos piden permiso antes de usar la clave en un sitio nuevo.
+Los Fonsos ya no pueden usar la clave en los sitios que has quitado.
+Reemplaza a la anterior en ese equipo.
+Ese equipo aún no está listo para cambiar claves de API guardadas.
+Ese equipo no puede compartir en este momento los cambios en las claves de API guardadas.
+Esta bóveda no puede leer un cambio hecho en otro equipo.
+Actualiza CortexKit en el equipo donde está la bóveda.

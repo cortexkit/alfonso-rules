@@ -187,7 +187,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
     .help = { $computer ->
         [here] Mettez CortexKit à jour sur cet ordinateur.
-        [unnamed] Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
+        [unnamed] Mettez CortexKit à jour sur l’ordinateur où se trouve le coffre.
        *[other] Mettez CortexKit à jour sur { $computer }.
     }
 transfer_approval_invalid = Le coffre de l’autre ordinateur n’a pas pu vérifier l’approbation.

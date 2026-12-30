@@ -148,6 +148,10 @@ run_account_limit = { $time ->
     [missing] Pausiert: Das Nutzungslimit des Kontos wurde erreicht.
    *[other] Pausiert: Das Nutzungslimit des Kontos wurde erreicht. Nächster Versuch: { $time }.
 }
+fonso_paused = { $time ->
+    [missing] Pausiert
+   *[other] Pausiert, nächster Versuch: { $time }
+}
 run_sending_again_after = Noch keine Antwort. Du kannst ab { $time } noch einmal senden.
 run_wait_approval = Wartet auf deine Genehmigung.
 run_wait_answer = Wartet auf deine Antwort.

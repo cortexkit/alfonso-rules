@@ -559,6 +559,9 @@ pkg_used_by_fonsos = { $count ->
 
 pkg_used_by_nobody = 没有 Fonso 使用
 
+pkg_detach_auto = 自动
+pkg_detach_other = 其他
+
 pkg_uses_unlisted = { $count ->
    *[other] 还有 { NUMBER($count) } 处使用未列出。
 }

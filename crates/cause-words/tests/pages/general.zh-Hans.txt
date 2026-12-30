@@ -108,3 +108,6 @@ github_disconnected
 
 github_ended
     CortexKit 的 GitHub 应用已不再连接到 acme。
+
+unnamed_device
+    无名称的设备

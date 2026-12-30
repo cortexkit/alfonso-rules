@@ -1,0 +1,225 @@
+[saved key]
+Edit private-example
+Edit…
+Websites
+  private.example
+Add a website…
+Save websites: Some(NothingChanged); None
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[wrong address]
+Edit private-example
+Edit…
+Websites
+  http://api.example
+    Use an HTTPS address.
+Add a website…
+Save websites: Some(SomethingWrong); None
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[add and remove]
+Edit private-example
+Edit…
+Websites
+  api.example/reports  [Remove]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Remove]
+Add a website…
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more. Other computers stop when they receive this change.
+Add fewer websites at once.
+Save websites: None; None
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[saving]
+Edit private-example
+Edit…
+Websites
+  api.example/reports  [Remove]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Remove]
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more. Other computers stop when they receive this change.
+Add fewer websites at once.
+Save websites: Some(UnderWay); None
+Only on api.example/reports
+Key: Saved. It’s never shown.
+
+[not reached]
+Edit private-example
+Edit…
+Websites
+  api.example/reports  [Remove]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Remove]
+Add a website…
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more. Other computers stop when they receive this change.
+Add fewer websites at once.
+Save websites: None; NotReached
+  The request didn’t reach the vault.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[no answer]
+Edit private-example
+Edit…
+Websites
+  api.example/reports  [Remove]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Remove]
+Add a website…
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more. Other computers stop when they receive this change.
+Add fewer websites at once.
+Save websites: None; Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[retry refused before checking the first send]
+Edit private-example
+Edit…
+Websites
+  api.example/reports  [Remove]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Remove]
+Add a website…
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more. Other computers stop when they receive this change.
+Add fewer websites at once.
+Save websites: None; Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+  The vault couldn’t check this phone’s pairing.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+Replace…
+
+[key replacement]
+Edit private-example
+Edit…
+Websites
+  private.example
+Add a website…
+Save websites: Some(NotOpen); Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+  The vault couldn’t check this phone’s pairing.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+New key for private-example
+New key: ••••••••
+It takes the place of the old one on all your computers.
+3 permissions and 1 automation stay and use the new key.
+Cancel
+Replace key: None; None
+
+[changed elsewhere]
+Edit private-example
+Edit…
+Websites
+  current.example
+Add a website…
+Saved websites now: current.example
+Save websites: Some(NotOpen); Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+  The vault couldn’t check this phone’s pairing.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+New key for private-example
+New key: ••••••••
+It takes the place of the old one on Studio.
+At least 3 permissions and 1 automation stay and use the new key.
+Cancel
+Replace key: None; Changed
+  This key was changed. Check it before you save.
+  Your new value is still in the field.
+
+[update needed]
+Edit private-example
+Edit…
+Websites
+  current.example
+Add a website…
+Saved websites now: current.example
+Save websites: Some(NotOpen); Unclear
+  It isn’t clear whether this was saved. Check it before you try again.
+  The vault couldn’t check this phone’s pairing.
+Only on api.example/reports
+Key: Saved. It’s never shown.
+New key for private-example
+New key: ••••••••
+It takes the place of the old one on Studio.
+At least 3 permissions and 1 automation stay and use the new key.
+Cancel
+Replace key: None; Refused
+  This vault can’t read a change made on another computer.
+  Update CortexKit on Studio.
+
+[waiting for replacement]
+Edit private-example
+Changing… Waiting for Laptop.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(WaitsForAnotherComputer); None
+  Changing… Waiting for Laptop.
+Key: Saved. It’s never shown.
+
+[password and two behind]
+Edit private-example
+Edit…
+Laptop and another computer still have the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Key: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+Cancel
+Replace key: None; None
+
+[three behind]
+Edit private-example
+Edit…
+3 computers still have the old one.
+Websites
+  accounts.example
+Add a website…
+Save websites: Some(NotOpen); None
+Key: Saved. It’s never shown.
+New password for private-example
+New password: ••••••••
+It takes the place of the old one on all your computers.
+Cancel
+Replace key: None; None
+
+[left while saving]
+Edit private-example
+Websites
+Save websites: Some(Ended); None
+Key: Saved. It’s never shown.
+Replace key: Some(Ended); LeftUnclear
+  It isn’t clear whether this was saved before you left.
+
+[named computer]
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more.
+It takes the place of the old one on Studio.
+Studio isn’t ready to change saved keys.
+Studio can’t share changes to saved keys right now.
+This vault can’t read a change made on another computer.
+Update CortexKit on Studio.
+
+[unnamed computer]
+Fonsos ask before they use the key on a new website.
+Fonsos can’t use the key there any more.
+It takes the place of the old one on that computer.
+That computer isn’t ready to change saved keys.
+That computer can’t share changes to saved keys right now.
+This vault can’t read a change made on another computer.
+Update CortexKit on that computer.

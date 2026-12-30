@@ -16,6 +16,7 @@ pub mod countdown;
 mod effort_unavailable;
 mod ending;
 pub mod fallback;
+mod fonso_paused;
 mod model_gone;
 mod model_list;
 mod older_unavailable;
@@ -32,6 +33,7 @@ pub use ending::{
     Ending, NOT_CHECKED, Tone, VAULT_UNAVAILABLE, account_search_line, media_limit, was_stopped,
 };
 pub use fallback::{FallbackRound, RoundEnd};
+pub use fonso_paused::FonsoPaused;
 pub use model_gone::{ModelEnd, ModelGone, Naming, Whose, choose_model};
 pub use model_list::WITHDRAWN as MODEL_LIST_WITHDRAWN;
 pub use model_list::{ModelList, computer_label, computer_where, computer_within};

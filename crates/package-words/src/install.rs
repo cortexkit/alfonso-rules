@@ -26,7 +26,7 @@ use crate::{
 pub use review::{
     ChangeSays, ChoicesSays, FlowSays, NotCheckedSays, NotesSays, OptionSays, OutsideSays,
     PackageSays, PluginSays, ReviewSays, ScopeSays, ScopesSays, SectionSays, ServiceSays,
-    SignInsSays, UsedBySays, review,
+    SignInsSays, UsedBySays, review, way_of_use,
 };
 pub use rights::{RightSays, right};
 pub use texts::{FileSays, TextSays, text};

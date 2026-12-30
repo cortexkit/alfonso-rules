@@ -342,7 +342,7 @@ sync_update_needed
     on studio: Esta bóveda no puede leer un cambio hecho en otro equipo.
         help: Actualiza CortexKit en studio.
     on one without a name: Esta bóveda no puede leer un cambio hecho en otro equipo.
-        help: Actualiza CortexKit en el equipo donde está esta bóveda.
+        help: Actualiza CortexKit en el equipo donde está la bóveda.
 
 transfer_approval_invalid
     all: La bóveda del otro equipo no pudo verificar la aprobación.

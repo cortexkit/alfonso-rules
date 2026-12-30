@@ -598,6 +598,17 @@ words_wrong
     all: The words that were typed don’t match the ones on the phone.
         help: Start again with a new code.
 
+work_not_confirmed
+    all: This computer is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it.
+        help: Nothing was deleted. After you allow it, this computer’s work goes on. Then pair the devices from the former account again.
+        command: ck callosum use-shared-permissions
+    on studio: studio is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it there.
+        help: Nothing was deleted. After you allow it on studio, the work there goes on. Then pair the devices from the former account with it again.
+        command: ck callosum use-shared-permissions
+    on one without a name: That computer is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it there.
+        help: Nothing was deleted. After you allow it there, that computer’s work goes on. Then pair the devices from the former account with it again.
+        command: ck callosum use-shared-permissions
+
 wrong_kind_of_device
     all: The device is of another kind than you chose.
         help: Choose the right kind and start again.
@@ -805,6 +816,11 @@ keep_replaced_computer (sentence)
     identity unnamed: Keep this computer as a new one? The Fonsos and sign-ins that your other computer took over stay there.
     identity unnamed, on Laptop: Keep Laptop as a new one? The Fonsos and sign-ins that your other computer took over stay there.
     identity unnamed, on one without a name: Keep one of your computers as a new one? The Fonsos and sign-ins that your other computer took over stay there.
+
+keep_work_in_new_account (sentence)
+    all: This computer was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on here?
+    all, on Laptop: Laptop was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
+    all, on one without a name: The computer asking for approval was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
 
 pair_computer (sentence)
     access pair_only, introduces none: Pair this computer with “studio” (key 4f7k)? Only if both computers show the code 482913.

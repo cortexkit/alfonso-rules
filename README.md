@@ -44,6 +44,7 @@
 | [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
 | [`phone-merge`](crates/phone-merge) | One list out of what several computers say: where each Fonso is, what waits and which computer gets the answer, which computer serves a room, and the order of the dock | Android; the iPhone next |
 | [`phone-permissions`](crates/phone-permissions) | What Fonsos and programs may do without asking, on all computers of a person, and how that ends: the rows, the question before a revoke, what became of it, and what has to be signed | Android; the iPhone next |
+| [`key-edit`](crates/key-edit) | Editing the websites or replacing the value of one saved key, with the same rules and words on both phones | iPhone and Android |
 | [`phone-history`](crates/phone-history) | Who allowed what, when, and from where: the answers of all computers in one list, and deleting them | Android; the iPhone next |
 | [`phone-folders`](crates/phone-folders) | Which folders of a computer Fonsos may work in, and approving one | Android; the iPhone next |
 | [`model-change`](crates/model-change) | What a model change costs, when the person can apply it, and the words for the sheet and the waiting row | iPhone, Android, computers |
@@ -144,6 +145,44 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.44.0
+
+**Editing a saved key on a phone.** Open one `key_edit::KeyEdit` for a key at the vault that listed it. Give it the computer’s display name, the connection and whether that vault takes changes from this phone and offers `secret-edit/v1`. Tell it when you start each read, and give it the row from `secret.list` with that read’s id. Tell it separately if the list did not answer or if the key is gone. Draw `page(language)`; the app still draws and answers the vault’s “Verify it’s you” prompt.
+
+Keep the replacement field in the app. Give the crate only the result of `look` each time the field changes. On a press, supply the time and ten fresh random bytes. Send `Websites` as-is. `Action::Key` gives the fields to seal and the associated data. Use `DEPOSIT_INFO` as the encryption library’s `info` input. Add `replaces` and the sealed fields to the request. When replacing a login, seal empty fields for the user name and codes’ address so the vault keeps them. Keep the sealed fields by request id and reuse them only for `TheSameBytes`. If no seal could be prepared, report `NotPrepared`; if a send might have reached the vault, report `Lost`, not `NotSent`. Give the crate the end of each send with its attempt number.
+
+Check `may_dispatch` immediately before sending, including after preparing a seal. Do not send on a read, a reconnect or a changed field. Follow `ReadAgain` to refresh the list (even if the page has closed). A refusal on a retry may say nothing about the first send; leave the saved request and seal alone until the page tells you to forget them. Close the part after a successful save. Report closure and the end of the pairing even while a save is in progress. An old page cannot be used with a new pairing.
+
+For new keys and logins, the same crate exposes the address checks in `key_edit::address` and the value judgment in `key_edit::look`. The app still handles any other fields on its new-key page.
+
+**A list of Fonsos says when a turn is paused.** An account or a spending limit can keep a Fonso's turn standing still for days, and the lists showed it as
+working all that time. Agent Coordination now sends the member `paused` with such a Fonso, in `fleet.status` and its watch; in `agent.details` the same
+object is called `turn_paused`. No public enum has grown, and an app compiles after a plain update.
+
+- **Read it** with `transcript::FonsoPaused::read`, from `alfonso-chat` or `alfonso-chat-facts`. For a patch of the watch, use `FonsoPaused::after_patch`:
+  `null` ends the pause, and a patch without the member changes nothing. A member in a form that can't be read is no pause, and a time that can't be right
+  is left out.
+- **What to draw.** `line` is for the row: "Paused, next try 23:15", with the day when that isn't today, or only "Paused". `sentence` is for the row's tip,
+  its spoken label and the Fonso's page: the chat has the same one under its last message. For a reason that this version doesn't know, both say "Paused".
+- **When to draw it again.** `next_wake` has the time at which the words change by themselves: at midnight and at the next try. The next try is only the
+  next look, so don't promise that the turn goes on then, and don't take the pause away when the time has passed.
+- **While the member is there, the Fonso doesn't count as working.** Show no clock and no moving creature, and don't count the Fonso among those at work.
+- **What needs the person stays first:** a question, an approval or a sign-in goes before the pause. How the list is sorted and its badges stay as they are.
+
+**A computer in another account.** Connected Devices has the new cause `work_not_confirmed` and the new question `keep_work_in_new_account`. On a phone, the
+question names the computer that asks. In the answer of `callosum.shared_permissions_use`, `cause_words::device_to_pair_again` gives each name in `pair_again`,
+also for a device without one. A refusal there has no causes: show `verify_declined` of `subc` for the reason `declined`, `verify_failed` for `unavailable`,
+and the general sentence of the group `other` for any other.
+
+**What becomes of a use when a package goes** has its word in `package_words::install::way_of_use`, for the rows of an update whose use differs from most.
+
+**A message whose end nobody knows after a restore.** When a chat was replaced by the one of a backup, its computer can answer a message with
+`runner_refused` and the runner's code `outcome_unknown`. The outbox now stops it as `MayHaveArrived`, with "Delete" as the only button, instead of
+saying that the program refused it. That the restored chat has never seen the message changes nothing. No app has to do anything for it.
+
+**A whole drive isn't left out any more.** `card_words::said::left_out` named `C:\**` or `/**` as missing although the card showed `C:\` or `/`. A folder
+written with its closing separator counts as the same folder now, too.
 
 ### Moving to 0.43.0
 

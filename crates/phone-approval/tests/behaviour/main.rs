@@ -41,3 +41,21 @@ mod words_beside;
 use phone_approval_fakes::{
     ordinary_choices as choice_support, phone as support, signed_cards as signed_support,
 };
+
+fn recording(path: &str, pretag: bool) -> String {
+    let (set, file) = path.split_once('/').unwrap();
+    if pretag
+        && matches!(
+            set,
+            "phone-ordinary-cards-v1"
+                | "served-time-v1"
+                | "session-cards-v1"
+                | "tool-permission-v1.1"
+                | "windows-paths-v1"
+        )
+    {
+        format!("{set}-pretag/{file}")
+    } else {
+        path.to_owned()
+    }
+}

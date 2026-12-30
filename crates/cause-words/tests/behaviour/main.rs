@@ -1,5 +1,6 @@
 //! What the crate promises, one file for each part.
 
+mod account_move;
 mod details;
 mod goes_on;
 mod history;

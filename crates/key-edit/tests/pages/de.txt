@@ -1,0 +1,225 @@
+[saved key]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  private.example
+Website hinzufügen…
+Websites speichern: Some(NothingChanged); None
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[wrong address]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  http://api.example
+    Verwende eine HTTPS-Adresse.
+Website hinzufügen…
+Websites speichern: Some(SomethingWrong); None
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[add and remove]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  api.example/reports  [Entfernen]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Entfernen]
+Website hinzufügen…
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Füge weniger Websites auf einmal hinzu.
+Websites speichern: None; None
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[saving]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  api.example/reports  [Entfernen]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Entfernen]
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Füge weniger Websites auf einmal hinzu.
+Websites speichern: Some(UnderWay); None
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+
+[not reached]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  api.example/reports  [Entfernen]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Entfernen]
+Website hinzufügen…
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Füge weniger Websites auf einmal hinzu.
+Websites speichern: None; NotReached
+  Die Anfrage hat den Tresor nicht erreicht.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[no answer]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  api.example/reports  [Entfernen]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Entfernen]
+Website hinzufügen…
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Füge weniger Websites auf einmal hinzu.
+Websites speichern: None; Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[retry refused before checking the first send]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  api.example/reports  [Entfernen]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Entfernen]
+Website hinzufügen…
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden. Das gilt auch auf deinen anderen Computern, sobald die Änderung dort ankommt.
+Füge weniger Websites auf einmal hinzu.
+Websites speichern: None; Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+  Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Ersetzen…
+
+[key replacement]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  private.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+  Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Neuer Schlüssel für private-example
+Neuer Schlüssel: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+3 Berechtigungen und 1 Automatisierung bleiben bestehen und nutzen den neuen Schlüssel.
+Abbrechen
+Schlüssel ersetzen: None; None
+
+[changed elsewhere]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  current.example
+Website hinzufügen…
+Aktuell gespeicherte Websites: current.example
+Websites speichern: Some(NotOpen); Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+  Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Neuer Schlüssel für private-example
+Neuer Schlüssel: ••••••••
+Ersetzt den alten Wert auf Studio.
+Mindestens 3 Berechtigungen und 1 Automatisierung bleiben bestehen und nutzen den neuen Schlüssel.
+Abbrechen
+Schlüssel ersetzen: None; Changed
+  Dieser Schlüssel wurde geändert. Prüfe ihn vor dem Speichern.
+  Der neue Wert steht noch im Feld.
+
+[update needed]
+private-example bearbeiten
+Bearbeiten…
+Websites
+  current.example
+Website hinzufügen…
+Aktuell gespeicherte Websites: current.example
+Websites speichern: Some(NotOpen); Unclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde. Sieh nach, bevor du es noch einmal versuchst.
+  Der Tresor konnte die Kopplung dieses Telefons nicht prüfen.
+Nur auf api.example/reports
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Neuer Schlüssel für private-example
+Neuer Schlüssel: ••••••••
+Ersetzt den alten Wert auf Studio.
+Mindestens 3 Berechtigungen und 1 Automatisierung bleiben bestehen und nutzen den neuen Schlüssel.
+Abbrechen
+Schlüssel ersetzen: None; Refused
+  Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+  Aktualisiere CortexKit auf Studio.
+
+[waiting for replacement]
+private-example bearbeiten
+Wird geändert… Warte auf Laptop.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(WaitsForAnotherComputer); None
+  Wird geändert… Warte auf Laptop.
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+
+[password and two behind]
+private-example bearbeiten
+Bearbeiten…
+Laptop und ein anderer Computer haben noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+Abbrechen
+Schlüssel ersetzen: None; None
+
+[three behind]
+private-example bearbeiten
+Bearbeiten…
+3 Computer haben noch den alten Wert.
+Websites
+  accounts.example
+Website hinzufügen…
+Websites speichern: Some(NotOpen); None
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Neues Passwort für private-example
+Neues Passwort: ••••••••
+Ersetzt den alten Wert auf all deinen Computern.
+Abbrechen
+Schlüssel ersetzen: None; None
+
+[left while saving]
+private-example bearbeiten
+Websites
+Websites speichern: Some(Ended); None
+Schlüssel: Gespeichert. Der Schlüssel wird nie angezeigt.
+Schlüssel ersetzen: Some(Ended); LeftUnclear
+  Es ist nicht klar, ob die Änderung gespeichert wurde, bevor du die Seite verlassen hast.
+
+[named computer]
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden.
+Ersetzt den alten Wert auf Studio.
+Studio ist noch nicht bereit, gespeicherte Schlüssel zu ändern.
+Studio kann Änderungen an gespeicherten Schlüsseln gerade nicht teilen.
+Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+Aktualisiere CortexKit auf Studio.
+
+[unnamed computer]
+Fonsos fragen nach, bevor sie den Schlüssel auf einer neuen Website verwenden.
+Fonsos können den Schlüssel auf den Websites, die du entfernt hast, nicht mehr verwenden.
+Ersetzt den alten Wert auf dem Computer.
+Der Computer ist noch nicht bereit, gespeicherte Schlüssel zu ändern.
+Der Computer kann Änderungen an gespeicherten Schlüsseln gerade nicht teilen.
+Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
+Aktualisiere CortexKit auf dem Computer mit dem Tresor.

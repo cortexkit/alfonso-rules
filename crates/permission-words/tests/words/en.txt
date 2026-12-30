@@ -6487,6 +6487,511 @@ Recorded history · answer-history-v1-0.92.0/removed.json
   From
   Zoe's phone
 
+Recorded history · answer-history-v1-pretag/deleted.json
+  History
+  <day of 1800028800000>
+  <at 1800028800000>
+  History deleted
+  Deleted
+  Zoe's phone
+  Answered request
+  History deleted
+  On studio
+  Your answer
+  Deleted
+  When
+  <at 1800028800000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-v1-pretag/empty.json
+  History
+  Nothing here yet. When you answer a request, it appears here.
+
+Recorded history · answer-history-v1-pretag/given.json
+  History
+  <day of 1799827205000>
+  <at 1799827205000>
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On the Permissions page
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On studio
+  Your answer
+  Allowed again
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  Gmail: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827204000>
+  <at 1799827204000>
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827204000>
+  From
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827203000>
+  From
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  mail-1: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827202000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 permissions for 2 Fonsos, on Studio.
+  Cedar and Marble
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  2 permissions for 2 Fonsos, on Studio.
+  On studio
+  For Cedar and Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  Cedar’s permissions
+  Marble’s permissions
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: read. For Cedar, on Studio.
+  Cedar
+  Always allowed
+  Alfonso on studio
+  Answered request
+  Gmail: read. For Cedar, on Studio.
+  On studio
+  For Cedar
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+
+Recorded history · answer-history-v1-pretag/members.json
+  History
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 permissions for 2 Fonsos, on 2 computers.
+  [As written] Credential Vault
+  For Cedar and Marble
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar and Marble
+  Your answer
+  Not allowed
+  When
+  <at 1799845200000>
+  From
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Send an email
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Send an email
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799841600000>
+  From
+  Zoe's phone
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Install Garden Planner
+  Cedar
+  [As written] Allowed
+  Zoe's phone
+  Answered request
+  [As written] Install Garden Planner
+  Cedar asked, on studio
+  [As written] Garden beds
+  [As written] Garden Club
+  Your answer
+  [As written] Allowed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Publish the garden plan?
+  Cedar
+  [As written] Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Publish the garden plan?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799834400000>
+  From
+  Alfonso on studio
+  Shortened when it was saved.
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open the weather page?
+  Cedar
+  [As written] Allowed once
+  Zoe's old phone, no longer paired
+  Answered request
+  [As written] Open the weather page?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799830800000>
+  From
+  Zoe's old phone, no longer paired
+
+Recorded history · answer-history-v1-pretag/members.json
+  History
+  <day of 1799845200000>
+  <at 1799845200000>
+  2 permissions for 2 Fonsos, on 2 computers.
+  [As written] Credential Vault
+  For Cedar and Marble
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar and Marble
+  Your answer
+  Not allowed
+  When
+  <at 1799845200000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-v1-pretag/pages.json
+  History
+  <day of 1800010800000>
+  <at 1800010800000>
+  Secret weather-key, sent only to api.weather.example/v1. For Cedar, on 2 computers.
+  [As written] Credential Vault
+  For Cedar
+  Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Allow this access?
+  [As written] Credential Vault
+  On studio
+  For Cedar
+  Your answer
+  Not allowed
+  When
+  <at 1800010800000>
+  From
+  Zoe's phone
+  <day of 1800007200000>
+  <at 1800007200000>
+  [As written] Run: rm -r old-plans
+  [As written] Quick session
+  [As written] Not allowed
+  Zoe's phone
+  Answered request
+  [As written] Session permission
+  [As written] Quick session
+  On studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1800007200000>
+  From
+  Zoe's phone
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Marble asked, on studio
+  Your answer
+  [As written] Always allowed
+  When
+  <at 1800003600000>
+  From
+  Alfonso on studio
+  Marble’s permissions
+  <day of 1799928000000>
+  <at 1799928000000>
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  [As written] Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Change the planting board
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799928000000>
+  From
+  Alfonso on studio
+
+Recorded history · answer-history-v1-pretag/pages.json
+  History
+  <day of 1799924400000>
+  <at 1799924400000>
+  Use 2 saved secrets
+  Cedar
+  Allowed in part
+  Zoe's phone
+  Answered request
+  [As written] Secret use approval
+  Cedar asked, on studio
+  Allowed
+  Not allowed
+  Your answer
+  Allowed in part
+  When
+  <at 1799924400000>
+  From
+  Zoe's phone
+  Cedar’s permissions
+  <day of 1799917200000>
+  <at 1799917200000>
+  [As written] Send email with Gmail
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Send email with Gmail
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799917200000>
+  From
+  Zoe's phone
+  <day of 1799841600000>
+  <at 1799841600000>
+  [As written] Open the garden forum?
+  Birch
+  [As written] Not allowed
+  Alfonso on studio
+  Answered request
+  [As written] Open the garden forum?
+  Birch asked, on studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1799841600000>
+  From
+  Alfonso on studio
+  <day of 1799838000000>
+  <at 1799838000000>
+  Run a command outside the sandbox
+  Cedar’s worker
+  Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Run one command outside the sandbox?
+  One of Cedar’s workers asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-v1-pretag/pages.json
+  History
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Open your seed orders?
+  Cedar
+  [As written] Allowed once
+  Zoe's phone
+  Answered request
+  [As written] Open your seed orders?
+  Cedar asked, on studio
+  Your answer
+  [As written] Allowed once
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-v1-pretag/pages.json
+  History
+  <day of 1799920800000>
+  <at 1799920800000>
+  [As written] Change /Users/zoe/taxes
+  Cedar’s worker
+  [As written] Not allowed
+  by Cedar
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Cedar’s answer
+  [As written] Not allowed
+  When
+  <at 1799920800000>
+  From
+  Cedar
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Read /Users/zoe/garden/beds.csv
+  Cedar’s worker
+  [As written] Allowed once
+  by Cedar
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Cedar’s answer
+  [As written] Allowed once
+  When
+  <at 1799834400000>
+  From
+  Cedar
+
+Recorded history · answer-history-v1-pretag/pages.json
+  History
+  <day of 1800003600000>
+  <at 1800003600000>
+  [As written] Change /Users/zoe/garden/plan.md
+  Marble
+  [As written] Always allowed
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Marble asked, on studio
+  Your answer
+  [As written] Always allowed
+  When
+  <at 1800003600000>
+  From
+  Alfonso on studio
+  Marble’s permissions
+
+Recorded history · answer-history-v1-pretag/removed.json
+  History
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Answered request
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799834400000>
+  From
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · Send email from this account
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
+
 Recorded history · answer-history-words-v1/deleted.json
   History
   <day of 1799827200000>
@@ -6991,6 +7496,800 @@ Recorded history · answer-history-words-v1/reported.json
   Zoe's phone
 
 Recorded history · answer-history-words-v1/saved-answers.json
+  History
+  <day of 1799827200016>
+  <at 1799827200016>
+  Secret orchard, sent only to example.com. For Cedar, on Studio.
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Secret orchard, sent only to example.com. For Cedar, on Studio.
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200016>
+  From
+  A device this app doesn’t know
+  <day of 1799827200015>
+  <at 1799827200015>
+  5 permissions, on Studio.
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  5 permissions, on Studio.
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200015>
+  From
+  A device this app doesn’t know
+  <day of 1799827200014>
+  <at 1799827200014>
+  Change settings of Orchard, Garden
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of Orchard, Garden
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200014>
+  From
+  A device this app doesn’t know
+  <day of 1799827200013>
+  <at 1799827200013>
+  Change settings of the CortexKit service
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of the CortexKit service
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200013>
+  From
+  A device this app doesn’t know
+  <day of 1799827200012>
+  <at 1799827200012>
+  Change settings of Orchard
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Change settings of Orchard
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200012>
+  From
+  A device this app doesn’t know
+  <day of 1799827200011>
+  <at 1799827200011>
+  Use 2 saved secrets
+  It isn’t known who asked
+  Allowed in part
+  a device this app doesn’t know
+  Answered request
+  Use 2 saved secrets
+  On studio
+  Allowed
+  Not allowed
+  Your answer
+  Allowed in part
+  When
+  <at 1799827200011>
+  From
+  A device this app doesn’t know
+  <day of 1799827200010>
+  <at 1799827200010>
+  Use “orchard” for SSH to cedar@example.com
+  It isn’t known who asked
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for SSH to cedar@example.com
+  On studio
+  Your answer
+  Always allowed
+  When
+  <at 1799827200010>
+  From
+  A device this app doesn’t know
+  <day of 1799827200009>
+  <at 1799827200009>
+  Use “orchard” for sudo
+  It isn’t known who asked
+  Allowed for a day
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for sudo
+  On studio
+  Your answer
+  Allowed for a day
+  When
+  <at 1799827200009>
+  From
+  A device this app doesn’t know
+  <day of 1799827200008>
+  <at 1799827200008>
+  Sign in to example.com with “orchard”
+  It isn’t known who asked
+  Allowed for an hour
+  a device this app doesn’t know
+  Answered request
+  Sign in to example.com with “orchard”
+  On studio
+  Your answer
+  Allowed for an hour
+  When
+  <at 1799827200008>
+  From
+  A device this app doesn’t know
+  <day of 1799827200007>
+  <at 1799827200007>
+  Use “orchard” for example.com
+  It isn’t known who asked
+  Allowed once
+  a device this app doesn’t know
+  Answered request
+  Use “orchard” for example.com
+  On studio
+  Your answer
+  Allowed once
+  When
+  <at 1799827200007>
+  From
+  A device this app doesn’t know
+  <day of 1799827200006>
+  <at 1799827200006>
+  [As written] Let Garden access /orchard
+  It isn’t known who asked
+  [As written] Not allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] macOS permission
+  On studio
+  Your answer
+  [As written] Not allowed
+  When
+  <at 1799827200006>
+  From
+  A device this app doesn’t know
+  <day of 1799827200005>
+  <at 1799827200005>
+  Make a recovery passkey file for Studio
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Make a recovery passkey file for Studio
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200005>
+  From
+  A device this app doesn’t know
+  <day of 1799827200004>
+  <at 1799827200004>
+  Give orchard more access to the vault
+  It isn’t known who asked
+  Not allowed
+  a device this app doesn’t know
+  Answered request
+  Give orchard more access to the vault
+  On studio
+  Your answer
+  Not allowed
+  When
+  <at 1799827200004>
+  From
+  A device this app doesn’t know
+  <day of 1799827200003>
+  <at 1799827200003>
+  Let the new program orchard use the vault
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  Let the new program orchard use the vault
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200003>
+  From
+  A device this app doesn’t know
+  <day of 1799827200002>
+  <at 1799827200002>
+  Install the automation “garden v2”
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] Install Garden?
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200002>
+  From
+  A device this app doesn’t know
+  <day of 1799827200001>
+  <at 1799827200001>
+  Install orchard v2
+  It isn’t known who asked
+  Allowed
+  a device this app doesn’t know
+  Answered request
+  [As written] Install Orchard?
+  On studio
+  Your answer
+  Allowed
+  When
+  <at 1799827200001>
+  From
+  A device this app doesn’t know
+  <day of 1799827200000>
+  <at 1799827200000>
+  Run a command outside the sandbox
+  It isn’t known who asked
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  Run a command outside the sandbox
+  On studio
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  A device this app doesn’t know
+
+Recorded history · answer-history-words-v1-pretag/deleted.json
+  History
+  <day of 1799827200000>
+  <at 1799827200000>
+  History deleted
+  Deleted
+  Zoe's phone
+  Answered request
+  History deleted
+  On studio
+  Your answer
+  Deleted
+  When
+  <at 1799827200000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+
+Recorded history · answer-history-words-v1-pretag/lifted.json
+  History
+  <day of 1799827205000>
+  <at 1799827205000>
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On the Permissions page
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Every Fonso · Garden Mail
+  On studio
+  Your answer
+  Allowed again
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  <day of 1799827205000>
+  <at 1799827205000>
+  Gmail: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  Gmail: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827205000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827204000>
+  <at 1799827204000>
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back 2 “Don’t allow” rules on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827204000>
+  From
+  Zoe's phone
+  <day of 1799827203000>
+  <at 1799827203000>
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  Cedar
+  Allowed again
+  Zoe's phone
+  Answered request
+  Took back a “Don’t allow” on all computers · Cedar · Gmail
+  On studio
+  For Cedar
+  Your answer
+  Allowed again
+  When
+  <at 1799827203000>
+  From
+  Zoe's phone
+  <day of 1799827202000>
+  <at 1799827202000>
+  mail-1: read. For Marble, on Studio.
+  Marble
+  Always allowed
+  Zoe's phone
+  Answered request
+  mail-1: read. For Marble, on Studio.
+  On studio
+  For Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827202000>
+  From
+  Zoe's phone
+  Marble’s permissions
+  <day of 1799827201000>
+  <at 1799827201000>
+  2 permissions for 2 Fonsos, on Studio.
+  Cedar and Marble
+  Always allowed
+  a device this app doesn’t know
+  Answered request
+  2 permissions for 2 Fonsos, on Studio.
+  On studio
+  For Cedar and Marble
+  Your answer
+  Always allowed
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  Cedar’s permissions
+  Marble’s permissions
+  <day of 1799827200000>
+  <at 1799827200000>
+  Gmail: read. For Cedar, on Studio.
+  Cedar
+  Always allowed
+  Alfonso on studio
+  Answered request
+  Gmail: read. For Cedar, on Studio.
+  On studio
+  For Cedar
+  Your answer
+  Always allowed
+  When
+  <at 1799827200000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+
+Recorded history · answer-history-words-v1-pretag/permission-requests.json
+  History
+  <day of 1799874000000>
+  <at 1799874000000>
+  [As written] Water the garden
+  Cedar
+  Allowed for this task
+  Alfonso on studio
+  Answered request
+  [As written] Water the garden
+  Cedar asked, on studio
+  Your answer
+  Allowed for this task
+  When
+  <at 1799874000000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+  <day of 1799870400000>
+  <at 1799870400000>
+  [As written] Water the garden
+  Cedar
+  Allowed for this run
+  Alfonso on studio
+  Answered request
+  [As written] Water the garden
+  Cedar asked, on studio
+  Your answer
+  Allowed for this run
+  When
+  <at 1799870400000>
+  From
+  Alfonso on studio
+  <day of 1799866800000>
+  <at 1799866800000>
+  Read /orchard/inventory
+  Cedar’s worker
+  Allowed for this worker
+  Alfonso on studio
+  Answered request
+  [As written] Worker permission
+  One of Cedar’s workers asked, on studio
+  Your answer
+  Allowed for this worker
+  When
+  <at 1799866800000>
+  From
+  Alfonso on studio
+  Cedar’s permissions
+  <day of 1799863200000>
+  <at 1799863200000>
+  Run: printf 'Orchard\n'…
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799863200000>
+  From
+  Alfonso on studio
+  <day of 1799859600000>
+  <at 1799859600000>
+  Run: printf 'Orchard\n'
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799859600000>
+  From
+  Alfonso on studio
+  <day of 1799856000000>
+  <at 1799856000000>
+  Change a file
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799856000000>
+  From
+  Alfonso on studio
+  <day of 1799852400000>
+  <at 1799852400000>
+  Change 2 files or folders
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799852400000>
+  From
+  Alfonso on studio
+  <day of 1799848800000>
+  <at 1799848800000>
+  Change 2 files or folders in /orchard
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799848800000>
+  From
+  Alfonso on studio
+  <day of 1799845200000>
+  <at 1799845200000>
+  Change /orchard/inventory
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799845200000>
+  From
+  Alfonso on studio
+  <day of 1799841600000>
+  <at 1799841600000>
+  Read a file
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799841600000>
+  From
+  Alfonso on studio
+  <day of 1799838000000>
+  <at 1799838000000>
+  Read 2 files or folders
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799838000000>
+  From
+  Alfonso on studio
+  <day of 1799834400000>
+  <at 1799834400000>
+  Read 2 files or folders in /orchard
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799834400000>
+  From
+  Alfonso on studio
+  <day of 1799830800000>
+  <at 1799830800000>
+  Read /orchard/inventory
+  Cedar
+  Allowed once
+  Alfonso on studio
+  Answered request
+  [As written] Fonso permission
+  Cedar asked, on studio
+  Your answer
+  Allowed once
+  When
+  <at 1799830800000>
+  From
+  Alfonso on studio
+
+Recorded history · answer-history-words-v1-pretag/removed.json
+  History
+  <day of 1799838000000>
+  <at 1799838000000>
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  [As written] Removed
+  Zoe's phone
+  Answered request
+  [As written] Removed a "Don't allow" · Sending email to example.test
+  [As written] Laptop · Marble
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799838000000>
+  From
+  Zoe's phone
+  Verify it’s you
+  Confirmed
+  <day of 1799834400000>
+  <at 1799834400000>
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · use weather-key on api.weather.example/v1
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799834400000>
+  From
+  Zoe's phone
+  <day of 1799830800000>
+  <at 1799830800000>
+  [As written] Revoked · Send email from this account
+  Cedar
+  [As written] Revoked
+  Zoe's phone
+  Answered request
+  [As written] Revoked · Send email from this account
+  For Cedar, on studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799830800000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-pretag/reported.json
+  History
+  <day of 1799827208000>
+  <at 1799827208000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  It isn’t known who asked
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, gard… · and 3 more
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827208000>
+  From
+  A device this app doesn’t know
+  <day of 1799827207000>
+  <at 1799827207000>
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes in garden-01, garden-02, garden-03, garden-04, garden-05, garden-06, garden-07, garden…
+  [As written] You
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827207000>
+  From
+  A device this app doesn’t know
+  <day of 1799827206000>
+  <at 1799827206000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  it isn’t known by whom
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Answer
+  [As written] Removed
+  When
+  <at 1799827206000>
+  From
+  It isn’t known
+  <day of 1799827205000>
+  <at 1799827205000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827205000>
+  From
+  A device this app doesn’t know
+  <day of 1799827204000>
+  <at 1799827204000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  a device this app doesn’t know
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799827204000>
+  From
+  A device this app doesn’t know
+  <day of 1799827203000>
+  <at 1799827203000>
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  It isn’t known who asked
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes. · and 3 more
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827203000>
+  From
+  A device this app doesn’t know
+  <day of 1799827202000>
+  <at 1799827202000>
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  [As written] Removed
+  a device this app doesn’t know
+  Answered request
+  [As written] Removed a "Don't allow" · Send the orchard notes.
+  [As written] You
+  On studio
+  Your answer
+  [As written] Removed
+  When
+  <at 1799827202000>
+  From
+  A device this app doesn’t know
+  <day of 1799827201000>
+  <at 1799827201000>
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  [As written] Revoked
+  a device this app doesn’t know
+  Answered request
+  [As written] Revoked · Read the orchard notes.
+  [As written] Everyone in garden
+  On studio
+  Your answer
+  [As written] Revoked
+  When
+  <at 1799827201000>
+  From
+  A device this app doesn’t know
+  <day of 1799827200000>
+  <at 1799827200000>
+  Revoked · a permission in Service Connections
+  You
+  Revoked
+  Zoe's phone
+  Answered request
+  Revoked · a permission in Service Connections
+  You
+  On studio
+  Your answer
+  Revoked
+  When
+  <at 1799827200000>
+  From
+  Zoe's phone
+
+Recorded history · answer-history-words-v1-pretag/saved-answers.json
   History
   <day of 1799827200016>
   <at 1799827200016>

@@ -99,7 +99,10 @@ pub fn left_out<'a>(allowed: &Allowed<'a>, shown: &Shown<'_>) -> LeftOut<'a> {
             .collect(),
         pattern: allowed.pattern.filter(|pattern| {
             // The question can name the folder without a word about everything in it. A row or a button names it for what a lasting yes covers.
-            let folder = whole_folder(pattern).is_some_and(|folder| name(&beside, folder));
+            let folder = whole_folder(pattern).is_some_and(|folder| {
+                // A card can write the same folder with its closing separator.
+                name(&beside, folder) || name(&beside, pattern.trim_end_matches('*'))
+            });
             let everything =
                 matches!(*pattern, "*" | "**") && shown.rows.contains(&Text::Everything);
             !folder && !everything && !name(&all, pattern)
@@ -176,8 +179,12 @@ fn folder_and_name(path: &str) -> Option<(&str, &str)> {
 }
 
 fn whole_folder(pattern: &str) -> Option<&str> {
-    (pattern
-        .strip_suffix("/**")
-        .or_else(|| pattern.strip_suffix("\\**")))
-    .filter(|folder| !folder.is_empty())
+    let with_separator = pattern.strip_suffix("**")?;
+    let folder = with_separator.strip_suffix(['/', '\\'])?;
+    // The separator is part of `/` and `C:\`, not an extra separator before the wildcard.
+    if is_root(with_separator) && !is_root(folder) {
+        Some(with_separator)
+    } else {
+        (!folder.is_empty()).then_some(folder)
+    }
 }

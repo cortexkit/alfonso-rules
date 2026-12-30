@@ -180,7 +180,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
     .help = { $computer ->
         [here] Aktualisiere CortexKit auf diesem Computer.
-        [unnamed] Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
+        [unnamed] Aktualisiere CortexKit auf dem Computer mit dem Tresor.
        *[other] Aktualisiere CortexKit auf { $computer }.
     }
 transfer_approval_invalid = Der Tresor auf dem anderen Computer konnte die Genehmigung nicht überprüfen.

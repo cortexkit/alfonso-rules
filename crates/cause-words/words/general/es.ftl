@@ -34,6 +34,7 @@ a_computer = un equipo
 a_computer_first = Un equipo
 a_project = un proyecto
 a_project_first = Un proyecto
+unnamed_device = Dispositivo sin nombre
 
 github_admin_left = La aplicación de GitHub de CortexKit ya no está conectada a { $account } porque ya no tienes permisos de administración allí. Quien administre { $account } puede conectarla.
 github_app_removed = Se eliminó la aplicación de GitHub de CortexKit de { $account } en GitHub. Vuelve a instalarla allí para recibir avisos sobre sus repositorios.

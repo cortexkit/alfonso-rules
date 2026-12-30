@@ -337,6 +337,10 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
         }
         "runner_refused" => {
             let runner_code = runner_code.unwrap_or_default();
+            // Not a refusal: the Fonso may have had these words before its chat was replaced.
+            if runner_code == OUTCOME_UNKNOWN {
+                return stop(Why::MayHaveArrived, Some(OUTCOME_UNKNOWN), Again::No);
+            }
             if let Some((why, again)) = final_account(
                 &runner_code,
                 detail.get("cause").and_then(Value::as_str),
@@ -464,6 +468,8 @@ const NOT_BACKED_UP: &str = "session_not_backed_up";
 const RUN_PAUSED: &str = "run_paused";
 /// A module that has to see each message before the Fonso gets it wasn't there, took too long or gave no usable answer.
 pub(crate) const NOT_CHECKED: &str = "pre_user_unavailable";
+/// The runner itself can't say whether a message has run, for example after its chat was replaced by the one of a backup.
+pub(crate) const OUTCOME_UNKNOWN: &str = "outcome_unknown";
 
 /// Whether spending couldn't be checked, or earlier spending wasn't added up in time to do it. For the message it's the same: it waits and
 /// goes again, and no limit was reached.

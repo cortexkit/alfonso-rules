@@ -7,12 +7,212 @@ use std::{
     path::{Path, PathBuf},
 };
 
-use approval_words::{App, CardWording, CheckTitle, Headline, check, glance, page};
+use approval_words::{App, CardWording, CheckTitle, Headline, LeftOut, check, glance, page};
+use card_words::said::{self, Allowed, Text};
 use phone_approval::{At, CardText, Check, CheckAbout, CheckId, Place, Who};
 use sentences::Language;
 use serde_json::{Value, json, value::to_raw_value};
 
 use super::{APP, Replay, cards, directories, manifest, names, read, snapshot, text};
+
+const SHORTER_CARDS: [(&str, &str, &[&str]); 6] = [
+    (
+        "card-words",
+        "card-words-v1-pretag",
+        &["card-words/fixtures/card-words-v1.1"],
+    ),
+    (
+        "phone-approval",
+        "phone-ordinary-cards-v1-pretag",
+        &["phone-approval/fixtures/phone-ordinary-cards-v1.7"],
+    ),
+    (
+        "phone-approval",
+        "served-time-v1-pretag",
+        &["phone-approval/fixtures/served-time-v1"],
+    ),
+    (
+        "phone-approval",
+        "session-cards-v1-pretag",
+        &[
+            "card-words/fixtures/session-cards-v1.5",
+            "phone-approval/fixtures/session-cards-v1",
+        ],
+    ),
+    (
+        "phone-approval",
+        "tool-permission-v1.1-pretag",
+        &[
+            "phone-approval/fixtures/tool-permission-v1.5",
+            "phone-approval/fixtures/tool-permission-v1.1",
+        ],
+    ),
+    (
+        "phone-approval",
+        "windows-paths-v1-pretag",
+        &["phone-approval/fixtures/windows-paths-v1"],
+    ),
+];
+
+#[test]
+fn shorter_cards_keep_the_choice_ids_of_their_predecessors() {
+    fn choices(card: &Value) -> Vec<String> {
+        Replay::new(card)
+            .page()
+            .options
+            .into_iter()
+            .map(|one| one.id)
+            .collect()
+    }
+    let mut matched = 0;
+    let mut differences = Vec::new();
+    for (owner, pretag, previous) in SHORTER_CARDS {
+        let fixtures = manifest().join("..").join(owner).join("fixtures");
+        for file in files(&fixtures.join(pretag)) {
+            let filename = file.file_name().unwrap().to_str().unwrap();
+            // Some newer sets only supplied a subset of the files. Use the newest copy of each file.
+            let Some(before) = previous
+                .iter()
+                .map(|dir| manifest().join("..").join(dir).join(filename))
+                .find(|path| path.is_file())
+            else {
+                continue;
+            };
+            let (before, after) = (read(&before), read(&file));
+            let (mut predecessors, mut successors) = (Vec::new(), Vec::new());
+            cards(&before, filename, &mut predecessors);
+            cards(&after, filename, &mut successors);
+            let successors: BTreeMap<_, _> = successors.into_iter().collect();
+            for (at, old) in predecessors {
+                let expected = choices(old);
+                if expected.is_empty() {
+                    continue;
+                }
+                matched += 1;
+                let Some(new) = successors.get(&at) else {
+                    differences.push(format!("{pretag}/{at}: no card at the recorded location"));
+                    continue;
+                };
+                let mut expected = expected;
+                if pretag == "windows-paths-v1-pretag" && filename == "tool-exec.json" {
+                    // This command now asks about this run only, not future runs.
+                    expected.retain(|id| id != "allow_scope");
+                }
+                let actual = choices(new);
+                if actual != expected {
+                    differences.push(format!(
+                        "{pretag}/{at}: {}: {actual:?}, expected {expected:?}",
+                        new["prompt"]
+                    ));
+                }
+            }
+        }
+    }
+    assert!(matched > 40, "only {matched} paired answerable cards");
+    assert!(differences.is_empty(), "{}", differences.join("\n"));
+}
+
+#[test]
+fn shorter_cards_name_everything_a_yes_allows() {
+    let mut seen = 0;
+    let mut with_home = 0;
+    let mut missing = BTreeSet::new();
+    for (owner, pretag, _) in SHORTER_CARDS {
+        let dir = manifest()
+            .join("..")
+            .join(owner)
+            .join("fixtures")
+            .join(pretag);
+        for file in files(&dir) {
+            let sample = read(&file);
+            let mut found = Vec::new();
+            cards(
+                &sample,
+                file.file_name().unwrap().to_str().unwrap(),
+                &mut found,
+            );
+            for (at, card) in found {
+                let replay = Replay::new(card);
+                let reading = replay.core.reading().unwrap();
+                let page_read = reading.page();
+                if !page_read.options.iter().any(|one| one.allows) {
+                    continue;
+                }
+                seen += 1;
+                let allowed = Allowed {
+                    command: card["command"]
+                        .as_str()
+                        .or_else(|| card["sandboxEscape"]["command"].as_str()),
+                    paths: card["paths"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .filter_map(Value::as_str)
+                        .collect(),
+                    pattern: page_read
+                        .options
+                        .iter()
+                        .any(|one| one.id == "allow_scope")
+                        .then(|| card["pattern"].as_str())
+                        .flatten(),
+                    home: card["home"].as_str(),
+                };
+                with_home += usize::from(allowed.home.is_some());
+                let filed = said::Shown {
+                    question: [&card["title"], &card["prompt"]]
+                        .into_iter()
+                        .filter_map(Value::as_str)
+                        .map(Text::Filed)
+                        .collect(),
+                    rows: card["facts"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .filter_map(|row| {
+                            if row["label"] == "Covers" && row["value"] == "Everything" {
+                                Some(Text::Everything)
+                            } else {
+                                row["value"].as_str().map(Text::Filed)
+                            }
+                        })
+                        .chain(card["sandboxEscape"]["command"].as_str().map(Text::Filed))
+                        .collect(),
+                    buttons: card["options"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .flat_map(|one| [&one["label"], &one["detail"]])
+                        .filter_map(Value::as_str)
+                        .map(Text::Filed)
+                        .collect(),
+                };
+                let left = said::left_out(&allowed, &filed);
+                if left != said::LeftOut::default() {
+                    missing.insert(format!(
+                        "{pretag}/{at}: filed {} leaves out {left:?}",
+                        card["prompt"]
+                    ));
+                }
+                for language in Language::ALL {
+                    let shown = page(&reading, &App { language, ..APP });
+                    if shown.left_out != LeftOut::default() {
+                        missing.insert(format!(
+                            "{pretag}/{at}: {language:?} leaves out {:?}",
+                            shown.left_out
+                        ));
+                    }
+                }
+            }
+        }
+    }
+    assert!(seen > 40, "only {seen} answerable cards");
+    assert!(with_home > 0, "no answerable card supplied a home for ~");
+    assert!(
+        missing.is_empty(),
+        "{}",
+        missing.into_iter().collect::<Vec<_>>().join("\n")
+    );
+}
 
 fn files(root: &Path) -> Vec<PathBuf> {
     let mut files_seen = Vec::new();
@@ -62,6 +262,9 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
         for file in files(&root) {
             let sample = read(&file);
             let name = file.strip_prefix(&root).unwrap().to_string_lossy();
+            let shorter = SHORTER_CARDS.iter().any(|(owner, set, _)| {
+                *owner == which && Path::new(name.as_ref()).starts_with(set)
+            });
             let mut found = Vec::new();
             cards(&sample, &name, &mut found);
             for (at, card) in found {
@@ -82,9 +285,12 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
                     );
                     assert!(glance(&row, &app(Language::French)).card.is_none(), "{at}");
                     without.insert(format!("{at}: English\n"));
-                    continue;
+                    if !shorter {
+                        continue;
+                    }
+                } else {
+                    with_words += 1;
                 }
-                with_words += 1;
                 for language in Language::ALL {
                     let shown = page(&reading, &app(language));
                     let list = glance(&row, &app(language));

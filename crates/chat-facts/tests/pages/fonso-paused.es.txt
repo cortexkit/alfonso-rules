@@ -1,0 +1,44 @@
+account_limit, the day before
+    En pausa, próximo intento: 2 ene, 23:15
+    En pausa: se alcanzó el límite de uso de la cuenta. Próximo intento: 2 ene, 23:15.
+
+account_limit, on the day
+    En pausa, próximo intento: 23:15
+    En pausa: se alcanzó el límite de uso de la cuenta. Próximo intento: 23:15.
+
+account_limit, later
+    En pausa
+    En pausa: se alcanzó el límite de uso de la cuenta.
+
+account_limit, without a time
+    En pausa
+    En pausa: se alcanzó el límite de uso de la cuenta.
+
+spend_limit, the day before
+    En pausa, próximo intento: 2 ene, 23:15
+    En pausa: se alcanzó un límite de gasto.
+
+spend_limit, on the day
+    En pausa, próximo intento: 23:15
+    En pausa: se alcanzó un límite de gasto.
+
+spend_limit, later
+    En pausa
+    En pausa: se alcanzó un límite de gasto.
+
+spend_limit, without a time
+    En pausa
+    En pausa: se alcanzó un límite de gasto.
+
+a_newer_reason, the day before
+    En pausa
+    En pausa
+
+a_newer_reason, on the day
+    En pausa
+    En pausa
+
+a_newer_reason, later
+    En pausa
+    En pausa
+

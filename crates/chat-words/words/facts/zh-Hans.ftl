@@ -143,6 +143,10 @@ run_account_limit = { $time ->
     [missing] 已暂停：账户已达使用上限。
    *[other] 已暂停：账户已达使用上限。下次尝试：{ $time }。
 }
+fonso_paused = { $time ->
+    [missing] 已暂停
+   *[other] 已暂停，下次尝试：{ $time }
+}
 run_sending_again_after = 还没有回复。{ $time } 起可以再次发送。
 run_wait_approval = 等待你批准。
 run_wait_answer = 等待你回答。

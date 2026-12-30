@@ -1,0 +1,44 @@
+account_limit, the day before
+    Duraklatıldı, sonraki deneme: 2 Oca 23:15
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı. Sonraki deneme: 2 Oca 23:15.
+
+account_limit, on the day
+    Duraklatıldı, sonraki deneme: 23:15
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı. Sonraki deneme: 23:15.
+
+account_limit, later
+    Duraklatıldı
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı.
+
+account_limit, without a time
+    Duraklatıldı
+    Duraklatıldı: hesapta kullanım sınırına ulaşıldı.
+
+spend_limit, the day before
+    Duraklatıldı, sonraki deneme: 2 Oca 23:15
+    Duraklatıldı: bir harcama sınırına ulaşıldı.
+
+spend_limit, on the day
+    Duraklatıldı, sonraki deneme: 23:15
+    Duraklatıldı: bir harcama sınırına ulaşıldı.
+
+spend_limit, later
+    Duraklatıldı
+    Duraklatıldı: bir harcama sınırına ulaşıldı.
+
+spend_limit, without a time
+    Duraklatıldı
+    Duraklatıldı: bir harcama sınırına ulaşıldı.
+
+a_newer_reason, the day before
+    Duraklatıldı
+    Duraklatıldı
+
+a_newer_reason, on the day
+    Duraklatıldı
+    Duraklatıldı
+
+a_newer_reason, later
+    Duraklatıldı
+    Duraklatıldı
+

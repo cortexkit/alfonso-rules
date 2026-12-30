@@ -577,6 +577,12 @@ pkg_used_by_fonsos = { $count ->
 
 pkg_used_by_nobody = No Fonsos
 
+# At the end of a Fonso’s row in an update: what becomes of this Fonso’s use when the package goes. Automatic: it ends by itself.
+pkg_detach_auto = Automatic
+
+# The same place, for a way that this version doesn’t know.
+pkg_detach_other = Other
+
 pkg_uses_unlisted = { $count ->
     [one] { NUMBER($count) } more use isn’t listed.
    *[other] { NUMBER($count) } more uses aren’t listed.

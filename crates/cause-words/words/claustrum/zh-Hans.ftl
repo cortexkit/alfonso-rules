@@ -168,7 +168,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = 这个保险库读不了在另一台电脑上做的一项更改。
     .help = { $computer ->
         [here] 请更新这台电脑上的 CortexKit。
-        [unnamed] 请更新这个保险库所在电脑上的 CortexKit。
+        [unnamed] 请更新保险库所在电脑上的 CortexKit。
        *[other] 请更新 { $computer } 上的 CortexKit。
     }
 transfer_approval_invalid = 另一台电脑上的保险库无法验证这次批准。

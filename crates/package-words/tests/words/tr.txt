@@ -1952,6 +1952,8 @@ Review · Who uses the packages of an update
   Kullananlar
   ‹Cedar›
   Listede olmayan 8 kullanım daha var.
+  Otomatik
+  Diğer
 
 Text · Source { package: "@example/orchard" }, Loading { here: 0, of: 0 }
   Kaynak kodu

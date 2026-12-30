@@ -342,7 +342,7 @@ sync_update_needed
     on studio: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
         help: Aktualisiere CortexKit auf studio.
     on one without a name: Dieser Tresor kann eine Änderung von einem anderen Computer nicht lesen.
-        help: Aktualisiere CortexKit auf dem Computer mit diesem Tresor.
+        help: Aktualisiere CortexKit auf dem Computer mit dem Tresor.
 
 transfer_approval_invalid
     all: Der Tresor auf dem anderen Computer konnte die Genehmigung nicht überprüfen.

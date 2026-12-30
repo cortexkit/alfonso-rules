@@ -342,7 +342,7 @@ sync_update_needed
     on studio: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
         help: studio bilgisayarında CortexKit yazılımını güncelleyin.
     on one without a name: Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
-        help: Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
+        help: Kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
 
 transfer_approval_invalid
     all: Diğer bilgisayardaki kasa onayı doğrulayamadı.

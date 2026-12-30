@@ -108,6 +108,7 @@
 //! | | "Send again" | "Edit" | "Delete" |
 //! |---|---|---|---|
 //! | [`MayHaveArrived`](Why::MayHaveArrived), until the computer says that it has [never seen](Shows::NeverSeen) it | no | no | yes |
+//! | `MayHaveArrived` with the code `outcome_unknown`: the runner itself doesn't know, so nothing changes it but its arrival | no | no | yes |
 //! | `Refused`, `NoAccount`, `NoFolder`, `NotRestored`, `WasMoving` or `NotDelivered` by the chat's list or a `terminal` answer | with a new id, for an account after its pause | yes | yes |
 //! | `NotChecked` | only after a direct final refusal with no earlier uncertainty, under the same id | yes | yes |
 //! | `SpendingPlacementChanged` | with a new id | yes | yes |

@@ -598,6 +598,17 @@ words_wrong
     all: Yazılan kelimeler telefondakilerle aynı değil.
         help: Yeni bir kodla baştan başlayın.
 
+work_not_confirmed
+    all: Bu bilgisayar artık farklı bir hesapta. Siz izin verene kadar bu bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+        help: Hiçbir şey silinmedi. İzin verdikten sonra bu bilgisayardaki işler devam eder. Ardından önceki hesaptaki cihazları yeniden eşleştirin.
+        command: ck callosum use-shared-permissions
+    on studio: studio bilgisayarı artık farklı bir hesapta. Siz orada izin verene kadar o bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+        help: Hiçbir şey silinmedi. studio bilgisayarında izin verdikten sonra oradaki işler devam eder. Ardından önceki hesaptaki cihazları onunla yeniden eşleştirin.
+        command: ck callosum use-shared-permissions
+    on one without a name: O bilgisayar artık farklı bir hesapta. Siz orada izin verene kadar o bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+        help: Hiçbir şey silinmedi. O bilgisayarda izin verdikten sonra oradaki işler devam eder. Ardından önceki hesaptaki cihazları onunla yeniden eşleştirin.
+        command: ck callosum use-shared-permissions
+
 wrong_kind_of_device
     all: Cihaz, seçtiğiniz türden değil.
         help: Doğru türü seçip baştan başlayın.
@@ -805,6 +816,11 @@ keep_replaced_computer (sentence)
     identity unnamed: Bu bilgisayar yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
     identity unnamed, on Laptop: Laptop bilgisayarı yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
     identity unnamed, on one without a name: Bilgisayarlarınızdan biri yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
+
+keep_work_in_new_account (sentence)
+    all: Bu bilgisayar daha önce başka bir CortexKit hesabındaydı. Bu bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve burada yeni hesapla devam edilsin mi?
+    all, on Laptop: Laptop bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
+    all, on one without a name: Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
 
 pair_computer (sentence)
     access pair_only, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.

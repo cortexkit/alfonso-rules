@@ -206,7 +206,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = This vault can’t read a change made on another computer.
     .help = { $computer ->
         [here] Update CortexKit here.
-        [unnamed] Update CortexKit on the computer with this vault.
+        [unnamed] Update CortexKit on that computer.
        *[other] Update CortexKit on { $computer }.
     }
 # In each transfer_… cause, a computer asked another one of the same person for its recovery key. “The other computer” is the one that has the key. None of them says that the key was sent, and none that it is lost.

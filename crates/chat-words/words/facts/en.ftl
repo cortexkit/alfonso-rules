@@ -244,6 +244,14 @@ run_account_limit = { $time ->
    *[other] Paused: the account’s usage limit was reached. Next try: { $time }.
 }
 
+# The short line in a row of the list of Fonsos, below or beside the name: this Fonso’s reply is paused, because an account or a spending limit was
+# reached. The row is narrow. The whole reason is in the tip, so it isn’t here. $time: when it is looked at again, without a promise that the
+# reply goes on then. It’s a time of day, or a date with a time.
+fonso_paused = { $time ->
+    [missing] Paused
+   *[other] Paused, next try { $time }
+}
+
 # The reply stopped without answering. The person can send again, but not before the displayed time.
 run_sending_again_after = No answer yet. You can send again from { $time }.
 

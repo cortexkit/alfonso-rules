@@ -1,0 +1,44 @@
+account_limit, the day before
+    Pausiert, nächster Versuch: 2. Jan. 23:15
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht. Nächster Versuch: 2. Jan. 23:15.
+
+account_limit, on the day
+    Pausiert, nächster Versuch: 23:15
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht. Nächster Versuch: 23:15.
+
+account_limit, later
+    Pausiert
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht.
+
+account_limit, without a time
+    Pausiert
+    Pausiert: Das Nutzungslimit des Kontos wurde erreicht.
+
+spend_limit, the day before
+    Pausiert, nächster Versuch: 2. Jan. 23:15
+    Pausiert: Ein Ausgabenlimit wurde erreicht.
+
+spend_limit, on the day
+    Pausiert, nächster Versuch: 23:15
+    Pausiert: Ein Ausgabenlimit wurde erreicht.
+
+spend_limit, later
+    Pausiert
+    Pausiert: Ein Ausgabenlimit wurde erreicht.
+
+spend_limit, without a time
+    Pausiert
+    Pausiert: Ein Ausgabenlimit wurde erreicht.
+
+a_newer_reason, the day before
+    Pausiert
+    Pausiert
+
+a_newer_reason, on the day
+    Pausiert
+    Pausiert
+
+a_newer_reason, later
+    Pausiert
+    Pausiert
+

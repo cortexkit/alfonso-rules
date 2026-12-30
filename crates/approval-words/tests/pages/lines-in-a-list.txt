@@ -426,6 +426,137 @@ Above: Cedar asks
 Card's line: Cedar wants to write 1 path: /example/orchard/irrigation.conf
 Place: On studio
 
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/1/reply/result/records/0 ===
+Above: Cedar asks
+Card's line: Let Cedar open the orchard notes page in Cedar Browser?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/6/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Let Cedar share your orchard shopping list?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/9/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to change the watering schedule?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/15/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to read the orchard weather log?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/19/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to download the soil report?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/23/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to rename the orchard notes file?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/25/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Allow Cedar to export the orchard calendar?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/30/reply/result ===
+Above: Cedar asks
+Card's line: Let Cedar open the spring orchard notes in Cedar Browser?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/35/reply/result ===
+Above: Cedar asks
+Card's line: Let Cedar export the autumn orchard list?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/39/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to keep the orchard dashboard open?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/41/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to sync orchard settings on all paired computers?
+Place: On every computer
+Asked on: Asked on studio
+
+=== phone-ordinary-cards-v1-pretag/consent.json/steps/47/reply/result ===
+Above: Cedar asks
+Card's line: Ring the orchard bell for Cedar?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/macos-permission.json/steps/1/reply/result/records/0 ===
+Above: Cedar asks
+Card's line: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/refusals.json/steps/7/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to open the orchard ledger?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/refusals.json/steps/8/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to read ledger.csv
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/refusals.json/steps/17/reply/result ===
+Above: Cedar asks
+Card's line: Allow Cedar to open the winter orchard ledger?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/1/reply/result ===
+Above: Cedar asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/target-id.json/steps/1/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to send the harvest list to the orchard club.
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/1/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to read plan.md
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/5/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to change notes.md
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/9/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to run: ls -la /example/cedar-orchard
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/14/reply/result ===
+Above: One of Cedar’s workers asks
+Card's line: River wants to read seeds.csv
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/22/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Cedar wants to read repeat.md
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/26/reply/result/elicitation ===
+Above: Cedar asks
+Card's line: Cedar wants to read withdrawn.md
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/28/reply/result ===
+Above: A quick session asks
+Card's line: A quick session wants to read summary.txt
+Place: On studio
+
+=== phone-ordinary-cards-v1-pretag/tool-permission.json/steps/32/reply/result ===
+Above: Cedar asks
+Card's line: Cedar wants to change irrigation.conf
+Place: On studio
+
 === phone-ordinary-cards-v1.7/consent.json/steps/1/reply/result/records/0 ===
 Above: Cedar asks
 Card's line: Let Cedar open the orchard notes page in Cedar Browser?
@@ -597,12 +728,32 @@ Above: ALF asks
 Card's line: ALF wants to read 1 path: /example/orchard/inventory.txt
 Place: On studio
 
+=== served-time-v1-pretag/phone-consent.json/already_answered/reply/result/elicitation ===
+Above: ALF asks
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== served-time-v1-pretag/phone-tool-permission.json/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to read inventory.txt
+Place: On studio
+
 === session-cards-v1/access-answer-lasting-reply.json/result/elicitation ===
 Above: A quick session asks
 Card's line: A quick session wants to read 1 path: /example/orchard/inventory.txt
 Place: On studio
 
 === session-cards-v1/sandbox-answer-once-reply.json/result/elicitation ===
+Above: A quick session asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== session-cards-v1-pretag/access-answer-lasting-reply.json/result/elicitation ===
+Above: A quick session asks
+Card's line: A quick session wants to read inventory.txt
+Place: On studio
+
+=== session-cards-v1-pretag/desktop-list-reply.json/result/records/1 ===
 Above: A quick session asks
 Line: Run one command outside the sandbox?
 Place: On studio
@@ -635,6 +786,36 @@ Place: On studio
 === tool-permission-v1.1/phone-macos-reply.json/result ===
 Above: A Fonso asks
 Card's line: Terminal needs macOS permission to access /protected
+Place: On studio
+
+=== tool-permission-v1.1-pretag/access-escalated-phone-answer-reply.json/result/elicitation ===
+Above: A worker asks
+Card's line: A Fonso wants to read y
+Place: On studio
+
+=== tool-permission-v1.1-pretag/access-escalated-phone-get-after-head-deny-reply.json/result ===
+Above: A worker asks
+Card's line: A Fonso wants to read alternative
+Place: On studio
+
+=== tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/0 ===
+Above: A Fonso asks
+Card's line: Terminal needs macOS permission to access /protected
+Place: On studio
+
+=== tool-permission-v1.1-pretag/named-head-phone-get-reply.json/result ===
+Above: Navigator asks
+Card's line: Navigator wants to read notes
+Place: On studio
+
+=== tool-permission-v1.1-pretag/operator-app-answer-reply.json/result/elicitation ===
+Above: A Fonso asks
+Card's line: A Fonso wants to run: pwd
+Place: On studio
+
+=== tool-permission-v1.1-pretag/phone-get-escalated-reply.json/result ===
+Above: A worker asks
+Card's line: A Fonso wants to read file
 Place: On studio
 
 === tool-permission-v1.5/access-escalated-phone-get-after-answer-reply.json/result ===
@@ -690,6 +871,31 @@ Place: On studio
 === windows-paths-v1/tool-write.json/local_desktop/answer/reply/result/elicitation ===
 Above: ALF asks
 Card's line: ALF wants to write 2 paths under \\server\share\folder
+Place: On studio
+
+=== windows-paths-v1-pretag/covered-folders.json/folder/get/reply/result ===
+Above: ALF asks
+Card's line: ALF wants to change plan.txt
+Place: On studio
+
+=== windows-paths-v1-pretag/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== windows-paths-v1-pretag/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to run: wc -l report.txt
+Place: On studio
+
+=== windows-paths-v1-pretag/tool-read.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to read report.txt
+Place: On studio
+
+=== windows-paths-v1-pretag/tool-write.json/local_desktop/answer/reply/result/elicitation ===
+Above: ALF asks
+Card's line: ALF wants to change 2 files or folders in \\server\share\folder
 Place: On studio
 
 === grant-card-alternatives-v1/cases.json/answers/0/answer/reply/result/elicitation ===

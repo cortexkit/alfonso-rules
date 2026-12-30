@@ -21,6 +21,7 @@ The ordinary send replies are covered by `tests/behaviour/answers.rs`.
 | `chat-list-kept-ends-v2` | `occipital` | `b1e30ac83b7aa730c1de4ea928487379084e129a` | the same |
 | `chat-list-queued-refusals-v1` | `occipital` | `409c889befc17916b7a690e1d54df9320c7eee84` | the same |
 | `chat-list-restoring-v1` | `occipital` | `147eb3d8df657b8bcd6702e7718113887d305986` | the same |
+| `chat-restore-outcomes-v1`: `sends.json` | `occipital` | `ee2fbfe6`, before its release | made by its replay of the runner's restores: a direct answer, a queued and a held message for each |
 | `chat-list-spending-placement-v1` | `occipital` | `2cbb56f63a7035ac24c2dc5f01ed0efbfb3c6d93` | the same |
 | `phone-chat-take-back-v1` | `occipital` | `b2745111bf275a133cabfe422c646ef86e6a2cd0` | the same |
 | `desktop-operator-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/desktop-operator-v1` |

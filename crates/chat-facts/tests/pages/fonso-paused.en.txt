@@ -1,0 +1,44 @@
+account_limit, the day before
+    Paused, next try 2 Jan 23:15
+    Paused: the account’s usage limit was reached. Next try: 2 Jan 23:15.
+
+account_limit, on the day
+    Paused, next try 23:15
+    Paused: the account’s usage limit was reached. Next try: 23:15.
+
+account_limit, later
+    Paused
+    Paused: the account’s usage limit was reached.
+
+account_limit, without a time
+    Paused
+    Paused: the account’s usage limit was reached.
+
+spend_limit, the day before
+    Paused, next try 2 Jan 23:15
+    Paused: a spending limit was reached.
+
+spend_limit, on the day
+    Paused, next try 23:15
+    Paused: a spending limit was reached.
+
+spend_limit, later
+    Paused
+    Paused: a spending limit was reached.
+
+spend_limit, without a time
+    Paused
+    Paused: a spending limit was reached.
+
+a_newer_reason, the day before
+    Paused
+    Paused
+
+a_newer_reason, on the day
+    Paused
+    Paused
+
+a_newer_reason, later
+    Paused
+    Paused
+

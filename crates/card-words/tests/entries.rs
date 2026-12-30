@@ -303,9 +303,21 @@ fn only_a_verified_command_identifies_a_person() {
 #[test]
 fn the_recorded_entries_say_exactly_what_their_words_say() {
     let mut named = Vec::new();
-    for (recording, with_words) in [("answer-history-words-v1", 44), ("answer-history-v1.5", 13)] {
+    for (recording, with_words) in [
+        ("answer-history-words-v1", 44),
+        ("answer-history-v1.5", 13),
+        ("../../phone-history/fixtures/answer-history-v1-pretag", 13),
+        (
+            "../../phone-history/fixtures/answer-history-words-v1-pretag",
+            44,
+        ),
+    ] {
         let mut read = 0;
         for (name, mut entry) in recorded(recording) {
+            // The long reports have their own character-by-character check below.
+            if long_report_ending(&entry).is_some() {
+                continue;
+            }
             let Some(words) = entry.get_mut("words") else {
                 assert_eq!(german(&entry), None, "{name}");
                 continue;
@@ -330,17 +342,28 @@ fn the_recorded_entries_say_exactly_what_their_words_say() {
         }
         assert_eq!(read, with_words, "{recording}");
     }
-    assert_eq!(named, ["saved-answers \"el_orchard_15\""]);
+    assert_eq!(named, ["saved-answers \"el_orchard_15\""; 2]);
 }
 
-/// This fixture holds the two invented entries added to the recorded Approvals history reply
-/// `reported.json` in `answer-history-words-v1.1-pretag` (the SHA-256 of `SHA256SUMS` starts with `78c66eee`).
+const PRETAG_WORDS: &str = "../../phone-history/fixtures/answer-history-words-v1-pretag";
+
+fn long_report_ending(entry: &Value) -> Option<&'static str> {
+    match entry["id"].as_str() {
+        Some("rm_report_orchard-tools:long-1") => Some(" · and 3 more"),
+        Some("rm_report_orchard-tools:long-0") => Some(""),
+        _ => None,
+    }
+}
+
 #[test]
 fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
-    let entries: [Value; 2] =
-        serde_json::from_str(include_str!("filings/answer-history-cut-summaries.json")).unwrap();
+    let entries: Vec<_> = recorded(PRETAG_WORDS)
+        .into_iter()
+        .filter_map(|(_, entry)| Some((long_report_ending(&entry)?, entry)))
+        .collect();
+    assert_eq!(entries.len(), 2);
     let english = reader(Language::English);
-    for (mut entry, ending) in entries.into_iter().zip([" · and 3 more", ""]) {
+    for (ending, mut entry) in entries {
         let name = entry["id"].as_str().unwrap().to_owned();
         assert_eq!(
             explain_entry(&entry, KEEPER, &Where::Here, &english).unwrap_err(),
@@ -350,6 +373,12 @@ fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
             },
             "{name}: the invented provider's words are unknown without the test substitution"
         );
+        for language in Language::ALL {
+            assert!(
+                read_entry(&entry, KEEPER, &Where::Here, &reader(language)).is_none(),
+                "{name}: {language:?}"
+            );
+        }
         as_the_maker_wrote_it(&mut entry["words"], false);
         let words = explain_entry(&entry, KEEPER, &Where::Here, &english).unwrap();
         let filed = entry["summary"].as_str().unwrap();
@@ -382,7 +411,13 @@ fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
 /// "This computer" in a removal is the one that keeps the history, and a phone says its name.
 #[test]
 fn a_phone_says_on_which_computer_a_permission_was_revoked() {
-    let all = recorded("answer-history-words-v1");
+    for recording in ["answer-history-words-v1", PRETAG_WORDS] {
+        revoked_on_computer(recording);
+    }
+}
+
+fn revoked_on_computer(recording: &str) {
+    let all = recorded(recording);
     let (_, entry) = all
         .iter()
         .find(|(name, _)| name.ends_with("\"rm_1799827200000_1\""))

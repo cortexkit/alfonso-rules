@@ -34,6 +34,7 @@ a_computer = 一台电脑
 a_computer_first = 一台电脑
 a_project = 一个项目
 a_project_first = 一个项目
+unnamed_device = 无名称的设备
 
 github_admin_left = 你已不再是 { $account } 的管理员，因此 CortexKit 的 GitHub 应用已与该账户断开连接。{ $account } 的管理员可以重新连接。
 github_app_removed = CortexKit 的 GitHub 应用已从 GitHub 上的 { $account } 移除。请在那里重新安装应用，以接收该账户的仓库通知。

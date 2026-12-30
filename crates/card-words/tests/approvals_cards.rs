@@ -70,9 +70,18 @@ const NEWER: [&str; 6] = [
     "session-cards-v1.5",
 ];
 
+const PRETAG: [&str; 6] = [
+    "card-words-v1-pretag",
+    "../../phone-approval/fixtures/phone-ordinary-cards-v1-pretag",
+    "../../phone-approval/fixtures/served-time-v1-pretag",
+    "../../phone-approval/fixtures/session-cards-v1-pretag",
+    "../../phone-approval/fixtures/tool-permission-v1.1-pretag",
+    "../../phone-approval/fixtures/windows-paths-v1-pretag",
+];
+
 /// All cards with words that Approvals wrote itself in those recordings, each called by its place. The same recording has cards of other
 /// modules, too.
-fn recorded_newer() -> Vec<(String, Value)> {
+fn recorded_newer(folders: &[&str]) -> Vec<(String, Value)> {
     fn cards(value: &Value, place: &str, found: &mut Vec<(String, Value)>) {
         let is_ours = ["tool_permission", "macos_permission", "sandbox_escape"]
             .iter()
@@ -100,16 +109,18 @@ fn recorded_newer() -> Vec<(String, Value)> {
     }
     let fixtures = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures");
     let mut found = Vec::new();
-    for folder in NEWER {
+    for folder in folders {
         let mut files: Vec<String> = fs::read_dir(fixtures.join(folder))
             .unwrap()
             .map(|file| file.unwrap().file_name().into_string().unwrap())
+            .filter(|file| file.ends_with(".json"))
             .collect();
         files.sort();
+        let set = Path::new(folder).file_name().unwrap().to_str().unwrap();
         for file in files {
             let recording = json_at(&format!("fixtures/{folder}/{file}"));
             let name = file.strip_suffix(".json").unwrap();
-            cards(&recording, &format!("{folder} {name}"), &mut found);
+            cards(&recording, &format!("{set} {name}"), &mut found);
         }
     }
     found
@@ -131,9 +142,9 @@ fn as_written_by_the_asker(words: &mut Value) {
 }
 
 /// The first of all newer cards that read alike: the same card is recorded for several readers, and again after its answer.
-fn different_newer() -> Vec<(String, Value)> {
+fn different_newer(folders: &[&str]) -> Vec<(String, Value)> {
     let mut before = BTreeSet::new();
-    let mut cards = recorded_newer();
+    let mut cards = recorded_newer(folders);
     cards.retain(|(_, card)| {
         let texts = [
             "title",
@@ -191,7 +202,7 @@ fn the_cards_of_approvals_say_exactly_what_their_words_say() {
     let texts = whole_cards::prove(FILED_BY, &cards, zone());
     assert_eq!((cards.len(), texts), (14, 133));
     whole_cards::prove(FILED_BY, &own(), zone());
-    let newer = recorded_newer();
+    let newer = recorded_newer(&NEWER);
     let texts = whole_cards::prove(FILED_BY, &newer, zone());
     assert_eq!((newer.len(), texts), (54, 378));
 
@@ -202,14 +213,24 @@ fn the_cards_of_approvals_say_exactly_what_their_words_say() {
     };
     assert_eq!(prompt.path, "prompt");
     assert_eq!(prompt.filed.replace(", D:", " and D:"), prompt.rendered);
+
+    let pretag = recorded_newer(&PRETAG);
+    assert!(!pretag.is_empty());
+    whole_cards::prove(FILED_BY, &pretag, zone());
 }
 
 #[test]
 fn the_cards_of_approvals_read_whole_in_every_language() {
     let mut cards = recorded();
     cards.extend(own());
-    cards.extend(different_newer());
+    cards.extend(different_newer(&NEWER));
     whole_cards::pages("approvals-cards", FILED_BY, &cards, zone());
+    whole_cards::pages(
+        "approvals-cards-pretag",
+        FILED_BY,
+        &different_newer(&PRETAG),
+        zone(),
+    );
 }
 
 /// The recorded replies whose entries have words, as paths below this crate's `Cargo.toml`.
@@ -229,6 +250,14 @@ fn history_replies() -> Vec<String> {
     [
         of("answer-history-words-v1", &words),
         of("answer-history-v1.5", &newer),
+        of(
+            "../../phone-history/fixtures/answer-history-words-v1-pretag",
+            &words,
+        ),
+        of(
+            "../../phone-history/fixtures/answer-history-v1-pretag",
+            &newer,
+        ),
         vec!["tests/filings/program-entries.json".to_owned()],
         of(
             "history-given-v1.2",
@@ -286,7 +315,11 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
         .map(|one| one["code"].as_str().unwrap().to_owned())
         .collect();
     let (mut codes, mut levels) = (BTreeSet::new(), BTreeSet::new());
-    let cards = recorded().into_iter().chain(own()).chain(recorded_newer());
+    let cards = recorded()
+        .into_iter()
+        .chain(own())
+        .chain(recorded_newer(&NEWER))
+        .chain(recorded_newer(&PRETAG));
     for (_, card) in cards {
         walk(&card["words"], &mut codes, &mut levels);
     }
@@ -295,7 +328,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     for reply in history_replies() {
         words_in(&json_at(&reply), "answeredAtMs", &mut history);
     }
-    assert_eq!(history.len(), 57 + 11 + 2);
+    assert_eq!(history.len(), 57 + 59 + 11 + 2);
     for words in &history {
         walk(words, &mut codes, &mut levels);
     }

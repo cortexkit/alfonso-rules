@@ -1952,6 +1952,8 @@ Review · Who uses the packages of an update
   Utilisé par
   ‹Cedar›
   8 autres utilisations ne sont pas affichées.
+  Automatique
+  Autre
 
 Text · Source { package: "@example/orchard" }, Loading { here: 0, of: 0 }
   Code source

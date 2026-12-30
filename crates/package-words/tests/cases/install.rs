@@ -936,6 +936,10 @@ fn review(page: &mut Reads, around: &words::Around<'_>) {
             page.used_by(&says.used_by.unwrap());
         }
     }
+    // The second one is a value from a newer computer.
+    for detach in ["auto", "never-seen"] {
+        page.words(&words::way_of_use(detach, l));
+    }
     assert_eq!(page.language, l);
 }
 

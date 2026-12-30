@@ -1,0 +1,25 @@
+[package]
+name = "key-edit"
+description = "Rules and words for editing a saved key from a phone"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+aft-secret-rules = "0.74.1"
+cause-words.workspace = true
+idna = "1"
+sentences.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
+
+[dev-dependencies]
+base64 = "0.22"
+
+[lints]
+workspace = true

@@ -147,6 +147,7 @@ Hint: Verify it’s you to approve
 Option: Don't run
 
 === card-words/approvals-cards-v1/sandbox.json ===
+=== card-words/card-words-v1-pretag/cards.json/sandbox-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/sandbox-app/reply/result ===
 Card texts: English
 Who: ALF asks
@@ -200,6 +201,438 @@ Note: Please review this read.
 Without an answer: If you don’t answer: “Don't allow”
 Option: Allow once
 Option: Allow reading inventory.txt until this worker ends
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/command-app/reply/result ===
+Card texts: English
+List: A Fonso wants to run: ls
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to run: ls
+Folder: /example/orchard
+Command: ls
+Reason: List the orchard folder.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/common-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders in /example/orchard
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Files and folders: /example/orchard/inventory.txt
+/example/orchard/plan.md
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in /example/orchard
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/file-app-after-name/reply/result ===
+Card texts: English
+List: Cedar wants to read inventory.txt
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read inventory.txt
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Card without an answer: Skip the orchard� report.
+Option: Allow once
+Option: Always allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read orchard
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read orchard
+Folder: /example
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in /example/orchard
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/hidden-path-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a�.txt
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read a�.txt
+Unnamed path: /example/orchard/a‮.txt
+Unnamed pattern: /example/orchard/a‮.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Don't allow
+Only decline: This request has characters this phone can’t show, so it can’t be allowed from here. You can still decline it.
+
+=== card-words/card-words-v1-pretag/cards.json/home-common-folder-app/reply/result ===
+Card texts: English
+List: ALF wants to read 2 files or folders in ~/Work
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read 2 files or folders in ~/Work
+Files and folders: ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+~/Work/plan.md
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in ~/Work
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/home-file-app/reply/result ===
+Card texts: English
+List: ALF wants to read inventory.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Folder: ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+Reason: Read the inventory.
+Covers: ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading ~/Work/…/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/home-folder-app/reply/result ===
+Card texts: English
+List: ALF wants to read inventory.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Folder: ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in ~/Work
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/home-itself-app/reply/result ===
+Card texts: English
+List: ALF wants to read alice
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read alice
+Folder: /Users
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in /Users/alice
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/home-long-folder-app/reply/result ===
+Card texts: English
+List: ALF wants to read inventory.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Folder: ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+Reason: Read the inventory.
+Covers: ~/Work/Projects/Tools/orchard-with-the-long-folder-name and everything in it
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in ~/Work/…/orchard-with-the-long-folder-name
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/home-neighbor-app/reply/result ===
+Card texts: English
+List: ALF wants to read notes.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read notes.txt
+Folder: /Users/alice-work
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in /Users/alice-work
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/line-break-path-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a
+b.txt
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read a
+b.txt
+Unnamed path: /example/orchard/a
+b.txt
+Unnamed pattern: /example/orchard/a
+b.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Don't allow
+Only decline: This request has characters this phone can’t show, so it can’t be allowed from here. You can still decline it.
+
+=== card-words/card-words-v1-pretag/cards.json/macos-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /example/orchard
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Nothing to answer here. The details below say what to do.
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /example/orchard
+Folder: /example/orchard
+Reason: Open System Settings.
+
+=== card-words/card-words-v1-pretag/cards.json/quick-session-app/reply/result ===
+Card texts: English
+List: A quick session wants to read inventory.txt
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Session permission
+Card question: A quick session wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/sandbox-always-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
+Card texts: English
+Who: A Fonso asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Why, in the Fonso’s words
+Reason: List the orchard folder
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/orchard
+Programs: /usr/bin/ls
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Always allow these programs for this project
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== card-words/card-words-v1-pretag/cards.json/sandbox-always-label-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
+Card texts: English
+Who: A Fonso asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Why, in the Fonso’s words
+Reason: List the orchard folder
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/orchard
+Programs: /usr/bin/ls
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Always let these programs run outside the sandbox in this project
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== card-words/card-words-v1-pretag/cards.json/sandbox-without-note-app/reply/result ===
+=== card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
+Card texts: English
+Who: A Fonso asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls /example/orchard
+Folder: /example/orchard
+Shell: /bin/sh
+Whose reason: Why, in the Fonso’s words
+Reason: List the orchard folder
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== card-words/card-words-v1-pretag/cards.json/separate-folders-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read 2 files or folders: C:\orchard\plan.md and D:\inventory.txt
+Files and folders: C:\orchard\plan.md
+D:\inventory.txt
+Reason: Read the inventory.
+Covers: Everything
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything under “Covers”
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/unnamed-file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read a file, but didn't say which one. Only allow it if you expected this.
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/unworded-file-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read inventory.txt
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: A Fonso wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/windows-file-app/reply/result ===
+Card texts: English
+List: ALF wants to read plan.md
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read plan.md
+Folder: C:\Users\zoe\garden
+Reason: Read the inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading everything in C:\Users\zoe\garden
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/worker-app-after-name/reply/result ===
+Card texts: English
+List: One of Cedar's workers wants to read inventory.txt
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: One of Cedar's workers wants to read inventory.txt
+Folder: /example/orchard
+Reason: I want to compare this with my notes.
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/worker-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read inventory.txt
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read inventory.txt
+Folder: /example/orchard
+Reason: I want to compare this with my notes.
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/worker-folder-app-after-name/reply/result ===
+Card texts: English
+List: One of Cedar's workers wants to read inventory.txt
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: One of Cedar's workers wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in /example/orchard
+Option: Don't allow
+
+=== card-words/card-words-v1-pretag/cards.json/worker-folder-app/reply/result ===
+Card texts: English
+List: A Fonso wants to read inventory.txt
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the inventory.
+Fonso's note: Please review this read.
+Note: Please review this read.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading everything in /example/orchard
 Option: Don't allow
 
 === card-words/card-words-v1.1/cards.json/command-app/reply/result ===
@@ -303,18 +736,6 @@ Without an answer: If you don’t answer: “Don't allow”
 Option: Don't allow
 Only decline: This request has characters this phone can’t show, so it can’t be allowed from here. You can still decline it.
 
-=== card-words/card-words-v1.1/cards.json/macos-app/reply/result ===
-Card texts: English
-List: Cedar Sync needs macOS permission to access /example/orchard
-Who: A Fonso asks
-Place: On studio
-Filed by: From Agent Foundational Toolkit
-State: Nothing to answer here. The details below say what to do.
-Card title: macOS permission
-Card question: Cedar Sync needs macOS permission to access /example/orchard
-Folder: /example/orchard
-Reason: Open System Settings.
-
 === card-words/card-words-v1.1/cards.json/quick-session-app/reply/result ===
 Card texts: English
 List: A quick session wants to read /example/orchard/inventory.txt
@@ -329,76 +750,6 @@ Reason: Read the inventory.
 Without an answer: If you don’t answer: “Don't allow”
 Option: Allow once
 Option: Don't allow
-
-=== card-words/card-words-v1.1/cards.json/sandbox-always-app/reply/result ===
-Card texts: English
-Who: A Fonso asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command: ls /example/orchard
-Folder: /example/orchard
-Shell: /bin/sh
-Whose reason: Why, in the Fonso’s words
-Reason: List the orchard folder
-End: Expires in <left until 5300000>
-Without an answer: If you don’t answer: “Don't run”
-Programs section: From now on
-Project: /example/orchard
-Programs: /usr/bin/ls
-Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
-Danger: Danger zone
-Explanation: These allow much more than this request asks for.
-Option: Run once
-Hint: Verify it’s you to approve
-Option: Always allow these programs for this project
-Hint: Verify it’s you to approve
-Option: Don't run
-
-=== card-words/card-words-v1.1/cards.json/sandbox-always-label-app/reply/result ===
-Card texts: English
-Who: A Fonso asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command: ls /example/orchard
-Folder: /example/orchard
-Shell: /bin/sh
-Whose reason: Why, in the Fonso’s words
-Reason: List the orchard folder
-End: Expires in <left until 5300000>
-Without an answer: If you don’t answer: “Don't run”
-Programs section: From now on
-Project: /example/orchard
-Programs: /usr/bin/ls
-Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
-Danger: Danger zone
-Explanation: These allow much more than this request asks for.
-Option: Run once
-Hint: Verify it’s you to approve
-Option: Always let these programs run outside the sandbox in this project
-Hint: Verify it’s you to approve
-Option: Don't run
-
-=== card-words/card-words-v1.1/cards.json/sandbox-without-note-app/reply/result ===
-Card texts: English
-Who: A Fonso asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command: ls /example/orchard
-Folder: /example/orchard
-Shell: /bin/sh
-Whose reason: Why, in the Fonso’s words
-Reason: List the orchard folder
-End: Expires in <left until 5300000>
-Without an answer: If you don’t answer: “Don't run”
-Option: Run once
-Hint: Verify it’s you to approve
-Option: Don't run
 
 === card-words/card-words-v1.1/cards.json/separate-folders-app/reply/result ===
 Card texts: English
@@ -510,6 +861,8 @@ Option: Don't allow
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/0 ===
 === card-words/card-words-v1/cards.json/plugin-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/0 ===
+=== card-words/card-words-v1-pretag/cards.json/plugin-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/0 ===
 === card-words/card-words-v1.1/cards.json/plugin-app/reply/result ===
 Card texts: English
@@ -532,6 +885,8 @@ Option: Don't send
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/1 ===
 === card-words/card-words-v1/cards.json/picks-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/1 ===
+=== card-words/card-words-v1-pretag/cards.json/picks-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/1 ===
 === card-words/card-words-v1.1/cards.json/picks-app/reply/result ===
 Card texts: English
@@ -554,6 +909,8 @@ Option: Not now
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/2 ===
 === card-words/card-words-v1/cards.json/automation-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/2 ===
+=== card-words/card-words-v1-pretag/cards.json/automation-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/2 ===
 === card-words/card-words-v1.1/cards.json/automation-app/reply/result ===
 Card texts: English
@@ -579,6 +936,8 @@ Option: Not now
 
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/3 ===
 === card-words/card-words-v1/cards.json/password-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/3 ===
+=== card-words/card-words-v1-pretag/cards.json/password-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/3 ===
 === card-words/card-words-v1.1/cards.json/password-app/reply/result ===
 Card texts: English
@@ -600,6 +959,9 @@ Option: Not now
 === card-words/card-words-v1/cards.json/app-list/reply/result/records/4 ===
 === card-words/card-words-v1/cards.json/spending-app/reply/result ===
 === card-words/card-words-v1/cards.json/spending-refiled-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/app-list/reply/result/records/4 ===
+=== card-words/card-words-v1-pretag/cards.json/spending-app/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/spending-refiled-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/app-list/reply/result/records/4 ===
 === card-words/card-words-v1.1/cards.json/spending-app/reply/result ===
 === card-words/card-words-v1.1/cards.json/spending-refiled-app/reply/result ===
@@ -618,6 +980,7 @@ Option: Allow $2.50 over the limit
 Option: Not now
 
 === card-words/card-words-v1/cards.json/plugin-app-without-signing/reply/result ===
+=== card-words/card-words-v1-pretag/cards.json/plugin-app-without-signing/reply/result ===
 === card-words/card-words-v1.1/cards.json/plugin-app-without-signing/reply/result ===
 Card texts: English
 List: Cedar wants to send an email with Gmail.
@@ -782,66 +1145,6 @@ Without an answer: If you don’t answer: “Don't run”
 Option: Run once
 Option: Don't run
 
-=== card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
-=== card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
-=== card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
-Card texts: English
-Who: A quick session asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: If allowed, it keeps running in the background.
-Whose reason: Why, in the Fonso’s words
-Reason: Show the inventory report in the example folder.
-End: Expires in <left until 5600000>
-Without an answer: If you don’t answer: “Don't run”
-Option: Run once
-Hint: Verify it’s you to approve
-Option: Don't run
-
-=== card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
-=== card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
-Card texts: English
-Who: A quick session asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: If allowed, it keeps running in the background.
-Whose reason: Why, in the Fonso’s words
-Reason: Show the inventory report in the example folder.
-End: Expires in <left until 5600000>
-Without an answer: If you don’t answer: “Don't run”
-Option: Run once
-Option: Don't run
-
-=== card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
-Card texts: English
-Who: A quick session asks
-Place: On studio
-State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
-Ended: <at 10000>
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: If allowed, it keeps running in the background.
-Whose reason: Why, in the Fonso’s words
-Reason: Show the inventory report in the example folder.
-
 === phone-approval/folder-choice-v1-pretag/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1-pretag/cards.json/desktop-without/list/reply/result/records/0 ===
@@ -985,6 +1288,339 @@ Option: Always allow changes to everything in \\server\share\garden\notes
 Option: Always allow changes to everything in \\server\share\garden
 Option: Don't allow
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/1/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/2/reply/result ===
+Card texts: English
+List: Let Cedar open the orchard notes page in Cedar Browser?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the orchard notes in Cedar Browser?
+Card question: Let Cedar open the orchard notes page in Cedar Browser?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/11/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to change the watering schedule?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Change the orchard watering schedule?
+Card question: Allow Cedar to change the watering schedule?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/13/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to change the watering schedule?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Don't allow”
+Ended: <at 1800000000000>
+Card title: Change the orchard watering schedule?
+Card question: Allow Cedar to change the watering schedule?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/15/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/16/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/17/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to read the orchard weather log?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Read the orchard weather log?
+Card question: Allow Cedar to read the orchard weather log?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/19/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/20/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to download the soil report?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: Answered on another device: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Download the orchard soil report?
+Card question: Allow Cedar to download the soil report?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/23/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to rename the orchard notes file?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: Rename the orchard notes file?
+Card question: Allow Cedar to rename the orchard notes file?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/25/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/26/reply/result ===
+Card texts: English
+List: Allow Cedar to export the orchard calendar?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: Expired without an answer
+Ended: <at 1800000030000>
+Card title: Export the orchard calendar?
+Card question: Allow Cedar to export the orchard calendar?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/3/reply/result/elicitation ===
+Card texts: English
+List: Let Cedar open the orchard notes page in Cedar Browser?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Open the orchard notes in Cedar Browser?
+Card question: Let Cedar open the orchard notes page in Cedar Browser?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/30/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/32/reply/result/elicitation ===
+Card texts: English
+List: Let Cedar open the spring orchard notes in Cedar Browser?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: Withdrawn before you answered
+Ended: <at 1800000030000>
+Card title: Open the spring orchard notes
+Card question: Let Cedar open the spring orchard notes in Cedar Browser?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/31/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/33/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/0 ===
+Card texts: English
+List: Let Cedar open the spring orchard notes in Cedar Browser?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the updated spring orchard notes
+Card question: Let Cedar open the spring orchard notes in Cedar Browser?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/35/reply/result ===
+Card texts: English
+List: Let Cedar export the autumn orchard list?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Export the autumn orchard list
+Card question: Let Cedar export the autumn orchard list?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/37/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/1 ===
+Card texts: English
+List: Let Cedar export the autumn orchard list?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Export the autumn orchard list
+Card question: Let Cedar export the autumn orchard list?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5180000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/39/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/2 ===
+Card texts: English
+List: Allow Cedar to keep the orchard dashboard open?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Keep the orchard dashboard open?
+Card question: Allow Cedar to keep the orchard dashboard open?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Card without an answer: If you don't answer, the dashboard stays closed.
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/41/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/42/reply/result/records/3 ===
+Card texts: English
+List: Allow Cedar to sync orchard settings on all paired computers?
+Who: Cedar asks
+Place: On every computer
+Asked on: Asked on studio
+Filed by: From Browser and Computer Use
+Card title: Sync orchard settings on every computer?
+Card question: Allow Cedar to sync orchard settings on all paired computers?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/47/reply/result ===
+Card texts: English
+List: Ring the orchard bell for Cedar?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Allow Cedar to ring the orchard bell?
+Card question: Ring the orchard bell for Cedar?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/6/reply/result/elicitation ===
+Card texts: English
+List: Let Cedar share your orchard shopping list?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Don't allow”
+Ended: <at 1800000000000>
+Card title: Share the orchard list with Cedar?
+Card question: Let Cedar share your orchard shopping list?
+Target: Cedar Browser
+Site: orchard.example
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/consent.json/steps/10/reply/result/elicitation ===
+Card texts: English
+List: Allow Cedar to change the watering schedule?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Change the orchard watering schedule?
+Card question: Allow Cedar to change the watering schedule?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/1/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/2/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/3/reply/result/elicitation ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Nothing to answer here. The details below say what to do.
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Folder: /protected/cedar-vault
+Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/macos-permission.json/steps/5/reply/result ===
+Card texts: English
+List: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: macOS permission
+Card question: Cedar Sync needs macOS permission to access /protected/cedar-vault
+Folder: /protected/cedar-vault
+Reason: Open System Settings, Privacy & Security, Files and Folders, then enable Cedar Sync.
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/17/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/2 ===
+Card texts: English
+List: Allow Cedar to open the winter orchard ledger?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the winter orchard ledger?
+Card question: Allow Cedar to open the winter orchard ledger?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/7/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/1 ===
+Card texts: English
+List: Allow Cedar to open the orchard ledger?
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the orchard ledger?
+Card question: Allow Cedar to open the orchard ledger?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/8/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/refusals.json/steps/18/reply/result/records/0 ===
+Card texts: English
+List: Cedar wants to read ledger.csv
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to read ledger.csv
+Folder: /example/orchard
+Reason: Read the orchard ledger
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/orchard/ledger.csv
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/9/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/21/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/1/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/9/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/21/reply/result ===
@@ -1007,6 +1643,7 @@ Without an answer: If you don’t answer: “Don't run”
 Option: Run once
 Option: Don't run
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/10/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/10/reply/result/elicitation ===
 Card texts: English
@@ -1028,6 +1665,8 @@ Project: /example/cedar-orchard
 Programs: /example/bin/cedar-inventory
 Programs: /example/bin/cedar-report
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/13/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/14/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/14/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/13/reply/result ===
@@ -1049,6 +1688,8 @@ Option: Run once
 Hint: Verify it’s you to approve
 Option: Don't run
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/2/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/15/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/15/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/2/reply/result/elicitation ===
@@ -1068,6 +1709,7 @@ Shell: /example/bin/sh
 Whose reason: Why, in Cedar’s words
 Reason: List the orchard folder outside the sandbox
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/26/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/26/reply/result ===
 Card texts: English
@@ -1084,6 +1726,8 @@ Shell: /example/bin/sh
 Whose reason: Why, in Cedar’s words
 Reason: List the orchard folder outside the sandbox
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/28/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/29/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/29/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/28/reply/result/elicitation ===
@@ -1103,6 +1747,8 @@ Shell: /example/bin/sh
 Whose reason: Why, in Cedar’s words
 Reason: List the orchard folder outside the sandbox
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/5/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/22/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/22/reply/result/elicitation ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/5/reply/result/elicitation ===
@@ -1121,6 +1767,7 @@ Shell: /example/bin/sh
 Whose reason: Why, in Cedar’s words
 Reason: List the orchard folder outside the sandbox
 
+=== phone-approval/phone-ordinary-cards-v1-pretag/sandbox-escape.json/steps/8/reply/result ===
 === phone-approval/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
 === card-words/phone-ordinary-cards-v1.7/sandbox-escape.json/steps/8/reply/result ===
 Card texts: English
@@ -1146,6 +1793,236 @@ Explanation: These allow much more than this request asks for.
 Option: Run once
 Option: Always allow these programs for this project
 Option: Don't run
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/1/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/3/reply/result/records/0 ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/target-id.json/steps/4/reply/result ===
+Card texts: English
+List: Cedar wants to send the harvest list to the orchard club.
+Who: Cedar asks
+Place: On studio
+Filed by: From Service Connections
+Card title: Send an email
+Card question: Cedar wants to send the harvest list to the orchard club.
+Target: Mail
+Subject: Harvest list
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/1/reply/result ===
+Card texts: English
+List: Cedar wants to read plan.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to read plan.md
+Folder: /example/orchard
+Reason: Read the watering plan
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/orchard/plan.md
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/10/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to run: ls -la /example/cedar-orchard
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Don't allow”
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to run: ls -la /example/cedar-orchard
+Command: ls -la /example/cedar-orchard
+Reason: Prune the orchard branches
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/14/reply/result ===
+Card texts: English
+List: River wants to read seeds.csv
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: River wants to read seeds.csv
+Folder: /example/orchard
+Reason: Read the seed inventory
+Fonso's note: River needs the seed inventory for the spring plan
+Note: River needs the seed inventory for the spring plan
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /example/orchard/seeds.csv
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/15/reply/result/elicitation ===
+Card texts: English
+List: River wants to read seeds.csv
+Who: One of Cedar’s workers asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Worker permission
+Card question: River wants to read seeds.csv
+Unnamed pattern: /example/orchard/seeds.csv
+Folder: /example/orchard
+Reason: Read the seed inventory
+Fonso's note: River needs the seed inventory for the spring plan
+Note: River needs the seed inventory for the spring plan
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/2/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to read plan.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read plan.md
+Unnamed pattern: /example/orchard/plan.md
+Folder: /example/orchard
+Reason: Read the watering plan
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/22/reply/result/elicitation ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/23/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to read repeat.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read repeat.md
+Unnamed pattern: /example/orchard/repeat.md
+Folder: /example/orchard
+Reason: Read the pruning notes
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/26/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to read withdrawn.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to read withdrawn.md
+Unnamed pattern: /example/orchard/withdrawn.md
+Folder: /example/orchard
+Reason: Read the compost log
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/28/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/29/reply/result/elicitation ===
+Card texts: English
+List: A quick session wants to read summary.txt
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Session permission
+Card question: A quick session wants to read summary.txt
+Folder: /example/orchard
+Reason: Read today's orchard summary
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/30/reply/result/elicitation ===
+Card texts: English
+List: A quick session wants to read summary.txt
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Session permission
+Card question: A quick session wants to read summary.txt
+Folder: /example/orchard
+Reason: Read today's orchard summary
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/32/reply/result ===
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/33/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to change irrigation.conf
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to change irrigation.conf
+Folder: /example/orchard
+Reason: Change the irrigation configuration
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Always allow changes to /example/orchard/irrigation.conf
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/34/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to change irrigation.conf
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to change irrigation.conf
+Unnamed pattern: /example/orchard/irrigation.conf
+Folder: /example/orchard
+Reason: Change the irrigation configuration
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/5/reply/result ===
+Card texts: English
+List: Cedar wants to change notes.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to change notes.md
+Folder: /example/orchard
+Reason: Update the harvest notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to /example/orchard/notes.md
+Option: Don't allow
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/6/reply/result/elicitation ===
+Card texts: English
+List: Cedar wants to change notes.md
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Always allow changes to /example/orchard/notes.md”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Fonso permission
+Card question: Cedar wants to change notes.md
+Unnamed pattern: /example/orchard/notes.md
+Folder: /example/orchard
+Reason: Update the harvest notes
+
+=== phone-approval/phone-ordinary-cards-v1-pretag/tool-permission.json/steps/9/reply/result ===
+Card texts: English
+List: Cedar wants to run: ls -la /example/cedar-orchard
+Who: Cedar asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Cedar wants to run: ls -la /example/cedar-orchard
+Command: ls -la /example/cedar-orchard
+Reason: Prune the orchard branches
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
 
 === phone-approval/sandbox-escape-v1.6/always.json/always-with-checkbox/reply/result/elicitation ===
 === card-words/sandbox-escape-v1.5/always.json/always-with-checkbox/reply/result/elicitation ===
@@ -1373,6 +2250,579 @@ End: Expires in <left until 5600000>
 Without an answer: If you don’t answer: “Don't run”
 Option: Run once
 Option: Don't run
+
+=== phone-approval/served-time-v1-pretag/phone-consent.json/already_answered/reply/result/elicitation ===
+=== phone-approval/served-time-v1-pretag/phone-consent.json/answer/reply/result/elicitation ===
+=== phone-approval/served-time-v1-pretag/phone-consent.json/conflict/reply/result/elicitation ===
+Card texts: English
+List: Allow interaction with this app?
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 30000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== phone-approval/served-time-v1-pretag/phone-consent.json/get/reply/result ===
+Card texts: English
+List: Allow interaction with this app?
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5590000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== phone-approval/served-time-v1-pretag/phone-consent.json/get_without_feature/reply/result ===
+=== phone-approval/served-time-v1-pretag/phone-consent.json/watch_item/card ===
+Card texts: English
+List: Allow interaction with this app?
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== phone-approval/served-time-v1-pretag/phone-consent.json/list/reply/result/records/0 ===
+Card texts: English
+List: Allow interaction with this app?
+Who: ALF asks
+Place: On studio
+Filed by: From Service Connections
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5595000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/answer/reply/result/elicitation ===
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/conflict/reply/result/elicitation ===
+Card texts: English
+List: ALF wants to read inventory.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 30000>
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Unnamed pattern: /example/orchard/inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/get/reply/result ===
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/get_without_feature/reply/result ===
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/list/reply/result/records/0 ===
+=== phone-approval/served-time-v1-pretag/phone-tool-permission.json/watch_item/card ===
+Card texts: English
+List: ALF wants to read inventory.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/orchard/inventory.txt
+Option: Don't allow
+
+=== phone-approval/session-cards-v1-pretag/access-answer-lasting-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-pretag/access-desktop-get-reply.json/result ===
+=== phone-approval/session-cards-v1-pretag/access-phone-get-reply.json/result ===
+=== phone-approval/session-cards-v1-pretag/access-watch-created.json/card ===
+=== phone-approval/session-cards-v1-pretag/desktop-list-reply.json/result/records/0 ===
+Card texts: English
+List: A quick session wants to read inventory.txt
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Session permission
+Card question: A quick session wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/session-cards-v1-pretag/access-answer-once-reply.json/result/elicitation ===
+Card texts: English
+List: A quick session wants to read inventory.txt
+Who: A quick session asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Session permission
+Card question: A quick session wants to read inventory.txt
+Folder: /example/orchard
+Reason: Read the garden inventory.
+
+=== phone-approval/session-cards-v1-pretag/desktop-list-reply.json/result/records/1 ===
+=== phone-approval/session-cards-v1-pretag/sandbox-desktop-get-reply.json/result ===
+=== phone-approval/session-cards-v1-pretag/sandbox-watch-created.json/card ===
+=== card-words/session-cards-v1.5/desktop-list-reply.json/result/records/1 ===
+=== card-words/session-cards-v1.5/sandbox-desktop-get-reply.json/result ===
+=== card-words/session-cards-v1.5/sandbox-watch-created.json/card ===
+Card texts: English
+Who: A quick session asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== phone-approval/session-cards-v1-pretag/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== phone-approval/session-cards-v1-pretag/sandbox-phone-get-reply.json/result ===
+=== card-words/session-cards-v1.5/sandbox-answer-lasting-reply.json/result/elicitation ===
+=== card-words/session-cards-v1.5/sandbox-phone-get-reply.json/result ===
+Card texts: English
+Who: A quick session asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== phone-approval/session-cards-v1-pretag/sandbox-answer-once-reply.json/result/elicitation ===
+=== card-words/session-cards-v1.5/sandbox-answer-once-reply.json/result/elicitation ===
+Card texts: English
+Who: A quick session asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-answer-reply.json/result/elicitation ===
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-answer-reply.json/result ===
+Card texts: English
+List: A Fonso wants to read y
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read y
+Unnamed pattern: /x/y
+Folder: /x
+Reason: Inspect the requested path
+Fonso's note: Please approve this read
+Note: Please approve this read
+
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-head-deny-reply.json/result ===
+Card texts: English
+List: A Fonso wants to read alternative
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: A Fonso declined it
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read alternative
+Unnamed pattern: /tmp/alternative
+Folder: /tmp
+Reason: Inspect file
+Fonso's note: Please decide
+Note: Please decide
+
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-after-worker-withdraw-reply.json/result ===
+Card texts: English
+List: A Fonso wants to read y
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Withdrawn before you answered
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read y
+Unnamed pattern: /x/y
+Folder: /x
+Reason: Inspect the requested path
+
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-get-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/1 ===
+Card texts: English
+List: A Fonso wants to read y
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read y
+Folder: /x
+Reason: Inspect the requested path
+Fonso's note: Please approve this read
+Note: Please approve this read
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /x/y
+Option: Don't allow
+
+=== phone-approval/tool-permission-v1.1-pretag/access-escalated-phone-list-reply.json/result/records/0 ===
+=== phone-approval/tool-permission-v1.1-pretag/escalator-phone-pending-reply.json/result/records/0 ===
+=== phone-approval/tool-permission-v1.1-pretag/phone-macos-reply.json/result ===
+Card texts: English
+List: Terminal needs macOS permission to access /protected
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Nothing to answer here. The details below say what to do.
+Card title: macOS permission
+Card question: Terminal needs macOS permission to access /protected
+Folder: /protected
+Reason: Open System Settings, Privacy & Security, Files and Folders
+
+=== phone-approval/tool-permission-v1.1-pretag/named-head-phone-get-reply.json/result ===
+Card texts: English
+List: Navigator wants to read notes
+Who: Navigator asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Navigator wants to read notes
+Folder: /example
+Reason: Inspect notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/notes
+Option: Don't allow
+
+=== phone-approval/tool-permission-v1.1-pretag/operator-app-answer-reply.json/result/elicitation ===
+Card texts: English
+List: A Fonso wants to run: pwd
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Fonso permission
+Card question: A Fonso wants to run: pwd
+Command: pwd
+Reason: Inspect directory
+
+=== phone-approval/tool-permission-v1.1-pretag/phone-get-escalated-reply.json/result ===
+=== phone-approval/tool-permission-v1.1-pretag/phone-list-reply.json/result/records/0 ===
+Card texts: English
+List: A Fonso wants to read file
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read file
+Folder: /tmp
+Reason: Inspect file
+Fonso's note: Please decide
+Note: Please decide
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /tmp/file
+Option: Don't allow
+
+=== phone-approval/tool-permission-v1.1-pretag/phone-settled-reply.json/result/elicitation ===
+Card texts: English
+List: A Fonso wants to read file
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Until this worker ends, allow reading /tmp/file”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read file
+Unnamed pattern: /tmp/file
+Folder: /tmp
+Reason: Inspect file
+Fonso's note: Please decide
+Note: Please decide
+
+=== phone-approval/windows-paths-v1-pretag/covered-folders.json/folder/get/reply/result ===
+Card texts: English
+List: ALF wants to change plan.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.txt
+Folder: C:\Users\zoe\garden
+Reason: Bring the garden report up to date.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in C:\Users\zoe\garden
+Option: Don't allow
+
+=== phone-approval/windows-paths-v1-pretag/covered-folders.json/mixed_form/get/reply/result ===
+Card texts: English
+List: ALF wants to change plan.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.txt
+Folder: C:\Users\zoe\garden
+Reason: Bring the garden report up to date.
+Covers: C:\Users\zoe\garden/**
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything under “Covers”
+Option: Don't allow
+
+=== phone-approval/windows-paths-v1-pretag/covered-folders.json/whole_drive/get/reply/result ===
+Card texts: English
+List: ALF wants to change plan.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.txt
+Folder: C:\Users\zoe\garden
+Reason: Bring the garden report up to date.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in C:\
+Option: Don't allow
+
+=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/local_desktop/answer/reply/result/elicitation ===
+Card texts: English
+Who: ALF asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+
+=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/local_desktop/get/reply/result ===
+Card texts: English
+Who: ALF asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: C:\Users\zoe\garden
+Programs: C:\Program Files\Git\usr\bin\make.exe
+Worktrees: Also in this project’s other worktrees
+[ ]: C:\Users\zoe\garden-spring
+[ ]: \\server\share\garden
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Always allow these programs for this project
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/phone/answer/reply/result/elicitation ===
+Card texts: English
+Who: ALF asks
+Place: On studio
+State: You chose: “Always allow these programs for this project”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+Programs section: From now on
+Project: C:\Users\zoe\garden
+Programs: C:\Program Files\Git\usr\bin\make.exe
+Worktrees: Also in this project’s other worktrees
+[x]: C:\Users\zoe\garden-spring
+[x]: \\server\share\garden
+
+=== phone-approval/windows-paths-v1-pretag/sandbox-escape.json/phone/get/reply/result ===
+Card texts: English
+Who: ALF asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: make report
+Folder: C:\Users\zoe\garden
+Shell: C:\Program Files\Git\bin\bash.exe
+Whose reason: Why, in ALF’s words
+Reason: Build the garden report.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: C:\Users\zoe\garden
+Programs: C:\Program Files\Git\usr\bin\make.exe
+Worktrees: Also in this project’s other worktrees
+[ ]: C:\Users\zoe\garden-spring
+[ ]: \\server\share\garden
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
+Option: Don't run
+
+=== phone-approval/windows-paths-v1-pretag/tool-exec.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-pretag/tool-exec.json/phone/answer/reply/result/elicitation ===
+Card texts: English
+List: ALF wants to run: wc -l report.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Fonso permission
+Card question: ALF wants to run: wc -l report.txt
+Folder: C:\Users\zoe\garden
+Command: wc -l report.txt
+Reason: Bring the garden report up to date.
+
+=== phone-approval/windows-paths-v1-pretag/tool-exec.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-pretag/tool-exec.json/phone/get/reply/result ===
+Card texts: English
+List: ALF wants to run: wc -l report.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to run: wc -l report.txt
+Folder: C:\Users\zoe\garden
+Command: wc -l report.txt
+Reason: Bring the garden report up to date.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== phone-approval/windows-paths-v1-pretag/tool-read.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-pretag/tool-read.json/phone/answer/reply/result/elicitation ===
+Card texts: English
+List: ALF wants to read report.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Fonso permission
+Card question: ALF wants to read report.txt
+Unnamed pattern: C:\Users\zoe\report.txt
+Folder: C:\Users\zoe
+Reason: Bring the garden report up to date.
+
+=== phone-approval/windows-paths-v1-pretag/tool-read.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-pretag/tool-read.json/phone/get/reply/result ===
+Card texts: English
+List: ALF wants to read report.txt
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to read report.txt
+Folder: C:\Users\zoe
+Reason: Bring the garden report up to date.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading C:\Users\zoe\report.txt
+Option: Don't allow
+
+=== phone-approval/windows-paths-v1-pretag/tool-write.json/local_desktop/answer/reply/result/elicitation ===
+=== phone-approval/windows-paths-v1-pretag/tool-write.json/phone/answer/reply/result/elicitation ===
+Card texts: English
+List: ALF wants to change 2 files or folders in \\server\share\folder
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 11000>
+Card title: Fonso permission
+Card question: ALF wants to change 2 files or folders in \\server\share\folder
+Files and folders: \\server\share\folder\a.txt
+\\server\share\folder\b.txt
+Reason: Bring the garden report up to date.
+Covers: \\server\share\folder\*.txt
+
+=== phone-approval/windows-paths-v1-pretag/tool-write.json/local_desktop/get/reply/result ===
+=== phone-approval/windows-paths-v1-pretag/tool-write.json/phone/get/reply/result ===
+Card texts: English
+List: ALF wants to change 2 files or folders in \\server\share\folder
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change 2 files or folders in \\server\share\folder
+Files and folders: \\server\share\folder\a.txt
+\\server\share\folder\b.txt
+Reason: Bring the garden report up to date.
+Covers: \\server\share\folder\*.txt
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything under “Covers”
+Option: Don't allow
 
 === phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/1/reply/result ===
 Card texts: Signed transfer facts

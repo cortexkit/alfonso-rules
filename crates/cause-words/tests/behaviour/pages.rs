@@ -602,6 +602,8 @@ fn general(language: Language) -> String {
         let line = cause_words::github_ended(language, "acme", Some(reason)).unwrap();
         let _ = writeln!(page, "\ngithub_{reason}\n    {}", shown(&line));
     }
+    let unnamed = cause_words::device_to_pair_again("", language);
+    let _ = writeln!(page, "\nunnamed_device\n    {unnamed}");
     page
 }
 

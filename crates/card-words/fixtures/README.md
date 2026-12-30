@@ -39,6 +39,10 @@ These six folders are recordings of Approvals 0.90.0, copied before the Approval
 
 In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.
 
+`card-words-v1-pretag/cards.json` is the unchanged recording from `cingulate/test-vectors/card-words-v1` for Approvals 0.98.0, before its release tag.
+The SHA-256 of the source set's `SHA256SUMS` is `2b116bd5518dec5e86f6439f1993058e575eb1e67acff9091776ad12db496e85`.
+The other pretag cards are shared from `phone-approval/fixtures`; the pretag history replies are shared from `phone-history/fixtures`.
+
 `permission-rows/` contains example replies for the Permissions page. `aft.json` comes from Agent Foundational Toolkit after 0.76.0 and `prefrontal.json` from Agent Coordination after 0.1.3. `plexus.json` is the `list.json` recording that Service Connections 0.1.12 published under the tag `permission-words-v1.1`. Three of its 95 rows intentionally omit `words` and stay in English: a shortened name, an unnamed bot and a row with too many repositories. `tests/rows.rs` reads each row in every language.
 
 `browser-cards-v1/` has 80 cards of Browser and Computer Use as Approvals sends them, for its version after 0.2.0, built from its commit `b53af3958` before that was public. 79 have `words`. `websites-too-many.json` has none on purpose: it names more than 20 sites, and an app would say “and 3 more” where the person has to see what they allow. The words are in `cause-words/words/cerebellum`, and `tests/pages/browser-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/browser-cards.json`.

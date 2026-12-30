@@ -1,0 +1,29 @@
+=== access-escalated-phone-answer-reply.json/result/elicitation ===
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Already answered: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1000>
+Card title: Worker permission
+Card question: A Fonso wants to read y
+Unnamed pattern: /x/y
+Folder: /x
+Reason: Inspect the requested path
+Fonso's note: Please approve this read
+Note: Please approve this read
+
+=== access-escalated-phone-get-reply.json/result ===
+Who: A worker asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Worker permission
+Card question: A Fonso wants to read y
+Folder: /x
+Reason: Inspect the requested path
+Fonso's note: Please approve this read
+Note: Please approve this read
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Until this worker ends, allow reading /x/y
+Option: Don't allow

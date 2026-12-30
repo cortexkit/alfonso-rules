@@ -355,6 +355,7 @@ fn another_devices_quota_refusal_follows_the_live_retry_offer() {
             "host_refused",
             "unknown",
             "send_id_reuse",
+            "outcome_unknown",
             "replaced_send_unproven",
             "session_not_backed_up",
             "",

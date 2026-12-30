@@ -384,6 +384,22 @@ pub fn github_ended(language: Language, account: &str, reason: Option<&str>) -> 
     known::general(id, language, &[Some(name)]).map(|said| said.says)
 }
 
+/// The name of one device in `pair_again`, the list in the answer of `callosum.shared_permissions_use`, for a line of its own. The service
+/// writes "Unnamed device" for one that has no name, and only that isn't a name.
+///
+/// ```
+/// use cause_words::device_to_pair_again;
+/// use sentences::Language;
+///
+/// assert_eq!(device_to_pair_again("Pocket", Language::German), "Pocket");
+/// assert_eq!(device_to_pair_again("Unnamed device", Language::German), "Gerät ohne Namen");
+/// ```
+pub fn device_to_pair_again(name: &str, language: Language) -> String {
+    outside(name)
+        .filter(|name| name != "Unnamed device")
+        .unwrap_or_else(|| sentences::text(&title("unnamed_device", language, &[])))
+}
+
 /// One of the general sentences by itself. The build has checked that it's there.
 fn title(id: &str, language: Language, values: &[Option<Filling>]) -> Sentence {
     known::general(id, language, values).map_or(

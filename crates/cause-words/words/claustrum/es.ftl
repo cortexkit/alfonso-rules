@@ -183,7 +183,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = Esta bóveda no puede leer un cambio hecho en otro equipo.
     .help = { $computer ->
         [here] Actualiza CortexKit en este equipo.
-        [unnamed] Actualiza CortexKit en el equipo donde está esta bóveda.
+        [unnamed] Actualiza CortexKit en el equipo donde está la bóveda.
        *[other] Actualiza CortexKit en { $computer }.
     }
 transfer_approval_invalid = La bóveda del otro equipo no pudo verificar la aprobación.

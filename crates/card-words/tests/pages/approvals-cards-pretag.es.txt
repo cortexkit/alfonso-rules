@@ -1,0 +1,369 @@
+=== card-words-v1-pretag cards command-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere ejecutar: ls
+
+    Carpeta | /example/orchard
+    Comando | ls
+    Motivo | List the orchard folder.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards common-folder-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer 2 archivos o carpetas en /example/orchard
+
+    Archivos y carpetas | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en /example/orchard ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards file-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer /example/orchard/inventory.txt ]
+[ No permitir ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1-pretag cards file-app-after-name reply result
+
+Permiso para un Fonso
+
+Cedar quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer /example/orchard/inventory.txt ]
+[ No permitir ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1-pretag cards folder-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer orchard
+
+    Carpeta | /example
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en /example/orchard ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards hidden-path-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer a�.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer /example/orchard/a�.txt ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-common-folder-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer 2 archivos o carpetas en ~/Work
+
+    Archivos y carpetas | ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+        ~/Work/plan.md
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en ~/Work ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-file-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer inventory.txt
+
+    Carpeta | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+    Motivo | Read the inventory.
+    Se aplica a | ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+
+[ Permitir una vez ]
+[ Permitir siempre leer ~/Work/…/inventory.txt ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-folder-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer inventory.txt
+
+    Carpeta | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en ~/Work ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-itself-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer alice
+
+    Carpeta | /Users
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en /Users/alice ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-long-folder-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer inventory.txt
+
+    Carpeta | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+    Motivo | Read the inventory.
+    Se aplica a | ~/Work/Projects/Tools/orchard-with-the-long-folder-name y todo lo que hay dentro
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en ~/Work/…/orchard-with-the-long-folder-name ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards home-neighbor-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer notes.txt
+
+    Carpeta | /Users/alice-work
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en /Users/alice-work ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards macos-app reply result
+
+Permiso de macOS
+
+Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
+
+    Carpeta | /example/orchard
+    Motivo | Open System Settings.
+
+
+
+=== card-words-v1-pretag cards quick-session-app reply result
+
+Permiso para un chat rápido
+
+Un chat rápido quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards sandbox-always-app reply result
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Solo credenciales», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+[ Permitir siempre estos programas para este proyecto ]
+
+
+=== card-words-v1-pretag cards sandbox-always-label-app reply result
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Solo credenciales», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+[ Permitir siempre que estos programas se ejecuten en este proyecto fuera del entorno aislado ]
+
+
+=== card-words-v1-pretag cards sandbox-app reply result
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+«Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== card-words-v1-pretag cards sandbox-without-note-app reply result
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+
+
+=== card-words-v1-pretag cards separate-folders-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer 2 archivos o carpetas: C:\orchard\plan.md y D:\inventory.txt
+
+    Archivos y carpetas | C:\orchard\plan.md
+        D:\inventory.txt
+    Motivo | Read the inventory.
+    Se aplica a | Todo
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que figura en «Se aplica a» ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards unnamed-file-app reply result
+
+Permiso para un Fonso
+
+Un Fonso quiere leer un archivo, pero no dijo cuál. Permite esta solicitud solo si la esperabas.
+
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards windows-file-app reply result
+
+Permiso para un Fonso
+
+ALF quiere leer plan.md
+
+    Carpeta | C:\Users\zoe\garden
+    Motivo | Read the inventory.
+
+[ Permitir una vez ]
+[ Permitir siempre leer todo lo que hay en C:\Users\zoe\garden ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards worker-app reply result
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | I want to compare this with my notes.
+    Nota del Fonso | Please review this read.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer /example/orchard/inventory.txt ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards worker-app-after-name reply result
+
+Permiso para un agente auxiliar
+
+Un agente auxiliar de Cedar quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | I want to compare this with my notes.
+    Nota del Fonso | Please review this read.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer /example/orchard/inventory.txt ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards worker-folder-app reply result
+
+Permiso para un agente auxiliar
+
+Un Fonso quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+    Nota del Fonso | Please review this read.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que hay en /example/orchard ]
+[ No permitir ]
+
+
+=== card-words-v1-pretag cards worker-folder-app-after-name reply result
+
+Permiso para un agente auxiliar
+
+Un agente auxiliar de Cedar quiere leer inventory.txt
+
+    Carpeta | /example/orchard
+    Motivo | Read the inventory.
+    Nota del Fonso | Please review this read.
+
+[ Permitir una vez ]
+[ Hasta que termine este agente auxiliar, permitir leer todo lo que hay en /example/orchard ]
+[ No permitir ]
+
+
+=== phone-ordinary-cards-v1-pretag sandbox-escape steps 8 reply result
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]
+[ Permitir siempre estos programas para este proyecto ]

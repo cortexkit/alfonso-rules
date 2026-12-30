@@ -1,0 +1,53 @@
+=== desktop-list-reply.json/result/records/1 ===
+Who: A quick session asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Hint: Verify it’s you to approve
+Option: Don't run
+
+=== sandbox-answer-lasting-reply.json/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== sandbox-answer-once-reply.json/result/elicitation ===
+Who: A quick session asks
+Place: On studio
+State: Answered on another device: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in the Fonso’s words
+Reason: Show the inventory report in the example folder.

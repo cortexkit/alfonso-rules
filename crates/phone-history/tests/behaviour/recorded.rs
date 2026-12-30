@@ -11,8 +11,9 @@ const ZOES_PHONE: &str = "11111111111111111111111111111111";
 const V086: &str = "answer-history-v1-0.86.0";
 const V090: &str = "answer-history-v1-0.90.0";
 const V092: &str = "answer-history-v1-0.92.0";
-const HISTORY_SETS: [&str; 3] = [V086, V090, V092];
-const WORDS: &str = "answer-history-words-v1";
+const PRETAG: &str = "answer-history-v1-pretag";
+const HISTORY_SETS: [&str; 4] = [V086, V090, V092, PRETAG];
+const WORD_SETS: [&str; 2] = ["answer-history-words-v1", "answer-history-words-v1-pretag"];
 
 fn folder(set: &str) -> std::path::PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
@@ -42,9 +43,15 @@ fn displayed(wording: &EntryWording, path: &str) -> Option<String> {
 
 #[test]
 fn recorded_history_words_show_the_computer_and_change_language_without_changing_the_answer() {
+    for set in WORD_SETS {
+        history_words_in_each_language(set);
+    }
+}
+
+fn history_words_in_each_language(set: &str) {
     use sentences::Language::{English, German};
 
-    let reply = recorded_in(WORDS, "saved-answers.json", "saved answers");
+    let reply = recorded_in(set, "saved-answers.json", "saved answers");
     let mut phone = Phone::paired(1);
     let mut keeper = computer(0, Some(true));
     keeper.machine = Some("10000000000000000000000000000000".into());
@@ -132,14 +139,14 @@ fn recorded_history_without_words_or_with_an_unknown_phrase_keeps_each_entry_as_
         let answer = phone.history.answer().unwrap();
         assert!(!answer.is_incomplete, "{set}");
         assert!(answer.wording.is_none(), "{set}");
-        let command = &answer.facts[2];
+        let command = &answer.facts[if set == PRETAG { 1 } else { 2 }];
         assert_eq!(command.label.as_ref().unwrap().text, "Command");
         assert_eq!(text(&command.text), "rm -r old-plans");
         assert!(command.is_command, "{set}");
 
         let grant = rows.iter().find(|row| id_of(row) == "el_11").unwrap();
         match set {
-            V092 => assert_eq!(
+            V092 | PRETAG => assert_eq!(
                 displayed(grant.wording.as_ref().unwrap(), "choice/answer").as_deref(),
                 Some("Nicht erlaubt")
             ),
@@ -147,7 +154,13 @@ fn recorded_history_without_words_or_with_an_unknown_phrase_keeps_each_entry_as_
         }
     }
 
-    let mut named = recorded_in(WORDS, "saved-answers.json", "saved answers");
+    for set in WORD_SETS {
+        with_an_unknown_phrase(set);
+    }
+}
+
+fn with_an_unknown_phrase(set: &str) {
+    let mut named = recorded_in(set, "saved-answers.json", "saved answers");
     let entries = named["result"]["entries"].as_array_mut().unwrap();
     let broken = entries
         .iter_mut()
@@ -173,6 +186,12 @@ fn recorded_history_without_words_or_with_an_unknown_phrase_keeps_each_entry_as_
 
 #[test]
 fn the_recorded_words_pages_keep_all_rows_and_open_their_answers() {
+    for (set, reports) in [(WORD_SETS[0], 7), (WORD_SETS[1], 9)] {
+        history_words_pages(set, reports);
+    }
+}
+
+fn history_words_pages(set: &str, reports: usize) {
     for (file, story, count, translated) in [
         ("deleted.json", "after deletion", 1, 1),
         (
@@ -183,17 +202,17 @@ fn the_recorded_words_pages_keep_all_rows_and_open_their_answers() {
         ),
         ("permission-requests.json", "permission requests", 13, 13),
         ("removed.json", "the removals", 3, 0),
-        ("reported.json", "the ended permissions", 7, 1),
+        ("reported.json", "the ended permissions", reports, 1),
         ("saved-answers.json", "saved answers", 17, 16),
     ] {
-        let mut phone = answered(recorded_in(WORDS, file, story));
+        let mut phone = answered(recorded_in(set, file, story));
         phone.history.set_language(sentences::Language::German);
         let rows = phone.page().rows;
-        assert_eq!(rows.len(), count, "{file}");
+        assert_eq!(rows.len(), count, "{set}/{file}");
         assert_eq!(
             rows.iter().filter(|row| row.wording.is_some()).count(),
             translated,
-            "{file}"
+            "{set}/{file}"
         );
         for row in rows.iter() {
             assert!(phone.history.open_answer(&row.key));
@@ -211,14 +230,21 @@ fn the_recorded_words_pages_keep_all_rows_and_open_their_answers() {
 
 #[test]
 fn the_recorded_reports_keep_their_effect_even_when_their_words_are_unknown() {
-    let mut phone = answered(recorded_in(WORDS, "reported.json", "the ended permissions"));
+    for (set, long_reports) in [(WORD_SETS[0], 0), (WORD_SETS[1], 2)] {
+        recorded_reports(set, long_reports);
+    }
+}
+
+fn recorded_reports(set: &str, long_reports: usize) {
+    let mut phone = answered(recorded_in(set, "reported.json", "the ended permissions"));
     phone.history.set_language(sentences::Language::German);
     let rows = phone.page().rows;
     let revoked = ("Revoked", Effect::Revoked);
     let removed = ("Removed", Effect::Removed);
-    let expected = [
+    let mut expected = vec![revoked; long_reports];
+    expected.extend([
         removed, revoked, removed, revoked, removed, revoked, revoked,
-    ];
+    ]);
     assert_eq!(rows.len(), expected.len());
     for (row, (label, effect)) in rows.iter().zip(expected) {
         assert_eq!(row.what, What::PermissionRemoved);
@@ -226,9 +252,9 @@ fn the_recorded_reports_keep_their_effect_even_when_their_words_are_unknown() {
         assert_eq!(row.given.answer.as_ref().unwrap().text, label);
     }
 
-    // The module in the first six reports was invented for the recording, so its phrases have no translation.
-    assert!(rows[..6].iter().all(|row| row.wording.is_none()));
-    let row = &rows[6];
+    // The invented module's phrases have no translation. Only the last report names a real service.
+    let (row, invented) = rows.split_last().unwrap();
+    assert!(invented.iter().all(|row| row.wording.is_none()));
     assert_eq!(
         displayed(row.wording.as_ref().unwrap(), "choice/answer").as_deref(),
         Some("Widerrufen")
@@ -261,6 +287,7 @@ fn recorded_removals_only_say_revoked_when_an_allow_was_ended() {
         (V086, [removed, removed, removed]),
         (V090, [removed, revoked, revoked]),
         (V092, [removed, revoked, revoked]),
+        (PRETAG, [removed, revoked, revoked]),
     ] {
         let mut phone = answered(recorded_in(set, "removed.json", "the removals"));
         phone.history.set_language(sentences::Language::German);
@@ -502,14 +529,20 @@ fn every_recorded_step_shows_its_page() {
 /// The three pages after each other are one list, and each row says what the table in the README says about its entry.
 #[test]
 fn the_three_pages_are_one_list_with_the_rows_of_the_table() {
+    for set in [V092, PRETAG] {
+        the_three_pages(set);
+    }
+}
+
+fn the_three_pages(set: &str) {
     let mut phone = zoes();
     let ask = phone.asks().remove(0);
-    hears(&mut phone, &ask, &step(V092, "pages.json", "first page"));
+    hears(&mut phone, &ask, &step(set, "pages.json", "first page"));
     for story in ["next page", "last page"] {
         assert_eq!(phone.page().more, More::Can);
         phone.history.more(phone.now);
         let ask = phone.asks().remove(0);
-        let step = step(V092, "pages.json", story);
+        let step = step(set, "pages.json", story);
         let params: Value = serde_json::from_str(&ask.params).expect("JSON");
         assert_eq!(params["before"], step["request"]["params"]["before"]);
         hears(&mut phone, &ask, &step);
@@ -594,7 +627,13 @@ fn the_three_pages_are_one_list_with_the_rows_of_the_table() {
 /// The page of Marble has the vault's request, although Marble hasn't asked itself.
 #[test]
 fn a_fonso_finds_what_was_asked_for_it() {
-    let recorded = step(V092, "members.json", "found by a Fonso it was for");
+    for set in [V092, PRETAG] {
+        history_found_by_fonso(set);
+    }
+}
+
+fn history_found_by_fonso(set: &str) {
+    let recorded = step(set, "members.json", "found by a Fonso it was for");
     let mut phone = zoes();
     phone.history.choose_fonso(Some("agent-marble".into()), 0);
     let ask = phone.asks().remove(0);
@@ -615,12 +654,18 @@ fn a_fonso_finds_what_was_asked_for_it() {
 /// Each of these entries is there for one member, as the second table of the README says.
 #[test]
 fn the_rarer_members_are_read() {
+    for set in [V092, PRETAG] {
+        rarer_members(set);
+    }
+}
+
+fn rarer_members(set: &str) {
     let mut phone = zoes();
     let ask = phone.asks().remove(0);
     hears(
         &mut phone,
         &ask,
-        &step(V092, "members.json", "rarer members"),
+        &step(set, "members.json", "rarer members"),
     );
     let rows = phone.page().rows;
     let mut open = |at: usize| {
@@ -647,10 +692,16 @@ fn the_rarer_members_are_read() {
 /// The computer's clock stood still for this recording, so the entry that remains has the very moment of the yes.
 #[test]
 fn a_recorded_delete_is_found_after_a_lost_answer() {
-    let (mut phone, id) = deleting(V092);
+    for set in [V092, PRETAG] {
+        recorded_delete(set);
+    }
+}
+
+fn recorded_delete(set: &str) {
+    let (mut phone, id) = deleting(set);
     assert_eq!(phone.history.ended(id, End::NotKnown, phone.now), None);
     let ask = phone.asks().remove(0);
-    let after = step(V092, "deleted.json", "the list after deleting");
+    let after = step(set, "deleted.json", "the list after deleting");
     hears(&mut phone, &ask, &after);
     assert_eq!(phone.page().deletions[0].state, Deleting::Done);
     let ask = phone.asks().remove(0);

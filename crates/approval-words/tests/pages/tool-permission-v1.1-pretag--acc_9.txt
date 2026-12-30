@@ -1,0 +1,12 @@
+=== named-head-phone-get-reply.json/result ===
+Who: Navigator asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: Navigator wants to read notes
+Folder: /example
+Reason: Inspect notes
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow reading /example/notes
+Option: Don't allow

@@ -12,6 +12,7 @@ mod others;
 mod random;
 mod refusals;
 mod restarts;
+mod restored;
 mod retry;
 mod sending;
 mod spend_check;

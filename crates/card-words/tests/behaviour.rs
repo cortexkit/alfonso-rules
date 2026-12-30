@@ -487,13 +487,26 @@ fn plain(text: &Text) -> String {
     }
 }
 
-fn recording() -> Value {
-    serde_json::from_str(include_str!("../fixtures/card-words-v1/cards.json")).unwrap()
+fn recordings() -> impl Iterator<Item = (bool, Value)> {
+    [
+        (false, include_str!("../fixtures/card-words-v1/cards.json")),
+        (
+            true,
+            include_str!("../fixtures/card-words-v1-pretag/cards.json"),
+        ),
+    ]
+    .into_iter()
+    .map(|(pretag, recording)| (pretag, serde_json::from_str(recording).unwrap()))
 }
 
 #[test]
 fn served_recording_reads_whole_in_all_six_languages() {
-    let recording = recording();
+    for (pretag, recording) in recordings() {
+        served_recording_reads_whole(&recording, pretag);
+    }
+}
+
+fn served_recording_reads_whole(recording: &Value, pretag: bool) {
     let recorded = |name| &recording[name]["reply"]["result"];
     for language in Language::ALL {
         let reader = reader(language);
@@ -503,24 +516,49 @@ fn served_recording_reads_whole_in_all_six_languages() {
             "plugin-app",
             "plugin-app-without-signing",
             "picks-app",
-            "picks-requester-get",
             "automation-app",
             "password-app",
         ] {
             let card = recorded(label);
+            if pretag && label == "spending-refiled-app" {
+                assert_refiled_stays_in_english(card, &reader);
+                continue;
+            }
             let words = explain(card, "example", &reader)
                 .unwrap_or_else(|why| panic!("{label}, {language:?}: {why:?}"));
             assert!(!words.all().collect::<Vec<_>>().is_empty());
         }
-        for card in recorded("app-list")["records"].as_array().unwrap() {
-            explain(card, "example", &reader).unwrap();
+        let requester = recorded("picks-requester-get");
+        if pretag {
+            assert_eq!(
+                explain(requester, "example", &reader).unwrap_err().reason,
+                Why::MissingWords
+            );
+        } else {
+            assert!(
+                !explain(requester, "example", &reader)
+                    .unwrap()
+                    .all()
+                    .collect::<Vec<_>>()
+                    .is_empty()
+            );
         }
-        assert_eq!(
-            explain(recorded("sandbox-app"), "example", &reader)
-                .unwrap_err()
-                .reason,
-            Why::MissingWords
-        );
+        for card in recorded("app-list")["records"].as_array().unwrap() {
+            if pretag && card["elicitationId"] == recorded("spending-refiled-app")["elicitationId"]
+            {
+                assert_refiled_stays_in_english(card, &reader);
+            } else {
+                explain(card, "example", &reader).unwrap();
+            }
+        }
+        let sandbox = explain(recorded("sandbox-app"), "example", &reader);
+        if pretag {
+            let words = sandbox.unwrap();
+            assert!(matches!(words.command_note(), Some(Text::Ours(_))));
+            assert!(words.option("run_once", OfOption::Label).is_some());
+        } else {
+            assert_eq!(sandbox.unwrap_err().reason, Why::MissingWords);
+        }
         for label in [
             "refused-extra-fact",
             "refused-fixed-kind",
@@ -532,7 +570,12 @@ fn served_recording_reads_whole_in_all_six_languages() {
             assert!(read(recorded(label), "example", &reader).is_none());
         }
         let initial = explain(recorded("spending-app"), "example", &reader).unwrap();
-        let refiled = explain(recorded("spending-refiled-app"), "example", &reader).unwrap();
+        let refiled = recorded("spending-refiled-app");
+        if pretag {
+            assert_eq!(initial.filed("title"), refiled["title"].as_str());
+            continue;
+        }
+        let refiled = explain(refiled, "example", &reader).unwrap();
         let different: Vec<_> = initial
             .all()
             .zip(refiled.all())
@@ -546,9 +589,23 @@ fn served_recording_reads_whole_in_all_six_languages() {
     }
 }
 
+fn assert_refiled_stays_in_english(card: &Value, reader: &Reader<'_>) {
+    assert_eq!(card["words"]["title"]["code"], "over_limit");
+    let why = explain(card, "example", reader).unwrap_err();
+    assert_eq!(why.path, "title");
+    assert_eq!(why.reason, Why::Phrase(PhraseProblem::Unknown));
+    assert_eq!(card["title"], "Go over the daily limit by $2.50?");
+    assert!(read(card, "example", reader).is_none());
+}
+
 #[test]
 fn the_local_label_from_a_served_card_has_only_its_own_scope() {
-    let cards = recording();
+    for (_, cards) in recordings() {
+        local_label_has_only_its_own_scope(&cards);
+    }
+}
+
+fn local_label_has_only_its_own_scope(cards: &Value) {
     let signed = &cards["plugin-app"]["reply"]["result"];
     let local = &cards["plugin-app-without-signing"]["reply"]["result"];
     let signed = french(signed).unwrap();

@@ -1,0 +1,97 @@
+=== consent.json/steps/9/reply/result ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Change the orchard watering schedule?
+Card question: Allow Cedar to change the watering schedule?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== consent.json/steps/11/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Change the orchard watering schedule?
+Card question: Allow Cedar to change the watering schedule?
+Target: Cedar Browser
+Site: orchard.example
+
+=== refusals.json/steps/17/reply/result ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the winter orchard ledger?
+Card question: Allow Cedar to open the winter orchard ledger?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== sandbox-escape.json/steps/8/reply/result ===
+Who: Cedar asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/cedar-orchard
+Programs: /example/bin/cedar-inventory
+Programs: /example/bin/cedar-report
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
+Option: Don't run
+
+=== sandbox-escape.json/steps/9/reply/result ===
+Who: Cedar asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== sandbox-escape.json/steps/10/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: You chose: “Always allow these programs for this project”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox
+Programs section: From now on
+Project: /example/cedar-orchard
+Programs: /example/bin/cedar-inventory
+Programs: /example/bin/cedar-report

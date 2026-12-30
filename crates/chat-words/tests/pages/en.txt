@@ -244,6 +244,10 @@ facts/file_text
 facts/file_unknown
     File
 
+facts/fonso_paused
+    Paused, next try ‹time›
+    Paused
+
 facts/full_call_missing
     The host did not return the full call.
 

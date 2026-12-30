@@ -16,6 +16,7 @@ pub fn allows_listed_retry(
                 && !matches!(
                     code,
                     "unknown"
+                        | "outcome_unknown"
                         | "replaced_send_unproven"
                         | "send_id_reuse"
                         | "host_refused"

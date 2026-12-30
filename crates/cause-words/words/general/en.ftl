@@ -57,6 +57,8 @@ a_computer = a computer
 a_computer_first = A computer
 a_project = a project
 a_project_first = A project
+# A line in a list of devices that the person has to pair again, in the place of the name of one that has none. It stands by itself.
+unnamed_device = Device without a name
 
 github_admin_left = CortexKit’s GitHub app is no longer connected to { $account }, because you are no longer an administrator there. An administrator of { $account } can connect it.
 github_app_removed = CortexKit’s GitHub app was removed from { $account } on GitHub. Install it there again to hear about its repositories.

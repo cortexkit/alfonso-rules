@@ -111,8 +111,17 @@ fn what(kind: Kind, title: &str, prompt: &str) -> What {
 
 #[test]
 fn a_permission_that_a_fonso_has_passed_on() {
+    for pretag in [false, true] {
+        passed_on_permission(pretag);
+    }
+}
+
+fn passed_on_permission(pretag: bool) {
     let page = page(&sample_card(
-        "tool-permission-v1.1/phone-get-escalated-reply.json",
+        &crate::recording(
+            "tool-permission-v1.1/phone-get-escalated-reply.json",
+            pretag,
+        ),
         "",
     ));
     let who = Who::Worker {
@@ -135,21 +144,41 @@ fn a_permission_that_a_fonso_has_passed_on() {
             has_lasting_yes: true,
         }),
         note: Some(text("Please decide")),
-        facts: vec![
-            fact(0, "Action", "Reads files"),
-            fact(1, "Paths", "/tmp/file"),
-            fact(2, "Reason", "Inspect file"),
-            fact(3, "Fonso's note", "Please decide"),
-        ],
+        facts: if pretag {
+            vec![
+                fact(0, "Folder", "/tmp"),
+                fact(1, "Reason", "Inspect file"),
+                fact(2, "Fonso's note", "Please decide"),
+            ]
+        } else {
+            vec![
+                fact(0, "Action", "Reads files"),
+                fact(1, "Paths", "/tmp/file"),
+                fact(2, "Reason", "Inspect file"),
+                fact(3, "Fonso's note", "Please decide"),
+            ]
+        },
         ..what(
             Kind::ToolPermission,
             "Worker permission",
-            "A Fonso wants to read 1 path: /tmp/file",
+            if pretag {
+                "A Fonso wants to read file"
+            } else {
+                "A Fonso wants to read 1 path: /tmp/file"
+            },
         )
     };
     let options = vec![
         offer("allow_once", "Allow once", true),
-        offer("allow_scope", "Allow for this task", true),
+        offer(
+            "allow_scope",
+            if pretag {
+                "Until this worker ends, allow reading /tmp/file"
+            } else {
+                "Allow for this task"
+            },
+            true,
+        ),
         offer("deny", "Don't allow", false),
     ];
     let expected = Page {
@@ -473,8 +502,14 @@ fn an_ordinary_request_with_a_preview() {
 
 #[test]
 fn a_card_that_only_informs() {
+    for pretag in [false, true] {
+        informing_card(pretag);
+    }
+}
+
+fn informing_card(pretag: bool) {
     let page = page(&sample_card(
-        "tool-permission-v1.1/phone-macos-reply.json",
+        &crate::recording("tool-permission-v1.1/phone-macos-reply.json", pretag),
         "",
     ));
     let who = Who::Fonso(Fonso {
@@ -564,7 +599,13 @@ fn who_asks() {
         ),
     ];
     for (path, pointer, who) in rows {
-        assert_eq!(opened(path, pointer).page().who, Some(who), "{path}");
+        for path in recordings(path) {
+            assert_eq!(
+                opened(&path, pointer).page().who.as_ref(),
+                Some(&who),
+                "{path}"
+            );
+        }
     }
 }
 
@@ -572,10 +613,13 @@ fn who_asks() {
 #[test]
 fn the_part_that_filed_a_request_is_named_beside_a_fonso() {
     let filed_by = |path: &str, pointer: &str| opened(path, pointer).page().filed_by;
-    assert_eq!(
-        filed_by("tool-permission-v1.1/named-head-phone-get-reply.json", ""),
-        Some(text("Agent Foundational Toolkit"))
-    );
+    for path in recordings("tool-permission-v1.1/named-head-phone-get-reply.json") {
+        assert_eq!(
+            filed_by(&path, ""),
+            Some(text("Agent Foundational Toolkit")),
+            "{path}"
+        );
+    }
     // The page says it already, or only one part files such a card.
     for (path, pointer) in [
         (
@@ -595,7 +639,12 @@ fn the_part_that_filed_a_request_is_named_beside_a_fonso() {
 /// The label beside an id comes from the computer that has sent the card, and somebody can have taken it over.
 #[test]
 fn a_fonso_that_asks_is_named_by_this_phone_or_with_its_id() {
-    let mut card = sample_card("tool-permission-v1.1/named-head-phone-get-reply.json", "");
+    for path in recordings("tool-permission-v1.1/named-head-phone-get-reply.json") {
+        name_of_asker(sample_card(&path, ""));
+    }
+}
+
+fn name_of_asker(mut card: Value) {
     let who = |card: &Value, fonsos: &[(&str, &str)]| {
         let mut phone = Phone::with(card);
         let mut names = names();
@@ -784,9 +833,11 @@ fn what_is_offered() {
         ),
     ];
     for (path, pointer, options, only_decline) in rows {
-        let phone = opened(path, pointer);
-        assert_eq!(of(&phone), options, "{path}");
-        assert_eq!(phone.page().only_decline, only_decline, "{path}");
+        for path in recordings(path) {
+            let phone = opened(&path, pointer);
+            assert_eq!(of(&phone), options, "{path}");
+            assert_eq!(phone.page().only_decline, only_decline, "{path}");
+        }
     }
 }
 
@@ -837,8 +888,14 @@ fn a_question_about_an_automation_can_be_answered() {
 /// nobody here asks how a path has to look.
 #[test]
 fn a_path_of_a_windows_computer_is_shown_as_it_is() {
+    for set in ["windows-paths-v1", "windows-paths-v1-pretag"] {
+        windows_paths(set);
+    }
+}
+
+fn windows_paths(set: &str) {
     for file in ["tool-read", "tool-write", "tool-exec"] {
-        let path = format!("windows-paths-v1/{file}.json");
+        let path = format!("{set}/{file}.json");
         let card = sample(&path)["phone"]["get"]["reply"]["result"].clone();
         let page = page(&card);
         let filed = card["paths"].as_array().unwrap().iter();
@@ -846,9 +903,22 @@ fn a_path_of_a_windows_computer_is_shown_as_it_is() {
         let what = page.what.expect(file);
         assert_eq!(what.tool.as_ref().expect(file).paths, filed, "{file}");
         assert_eq!(page.only_decline, None, "{file}");
+        assert_eq!(
+            page.options
+                .iter()
+                .map(|one| one.id.as_str())
+                .collect::<Vec<_>>(),
+            card["options"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .map(|one| one["id"].as_str().unwrap())
+                .collect::<Vec<_>>(),
+            "{path}"
+        );
     }
-    let path = "windows-paths-v1/sandbox-escape.json";
-    let card = sample(path)["phone"]["get"]["reply"]["result"].clone();
+    let card =
+        sample(&format!("{set}/sandbox-escape.json"))["phone"]["get"]["reply"]["result"].clone();
     let page = page(&card);
     let what = page.what.expect("it can be read");
     let command = what.command.as_ref().expect("it says what would run");
@@ -940,16 +1010,18 @@ fn how_it_ended() {
         ),
     ];
     for (path, pointer, (how, by, outcome)) in rows {
-        let card = sample_card(path, pointer);
-        let State::Settled(settled) = page(&card).state else {
-            panic!("{path} has ended");
-        };
-        assert_eq!(
-            (settled.how, settled.by, settled.outcome),
-            (how, by, outcome),
-            "{path}"
-        );
-        assert_eq!(settled.at, card["answeredAtMs"].as_i64(), "{path}");
+        for path in recordings(path) {
+            let card = sample_card(&path, pointer);
+            let State::Settled(settled) = page(&card).state else {
+                panic!("{path} has ended");
+            };
+            assert_eq!(
+                (&settled.how, &settled.by, &settled.outcome),
+                (&how, &by, &outcome),
+                "{path}"
+            );
+            assert_eq!(settled.at, card["answeredAtMs"].as_i64(), "{path}");
+        }
     }
 }
 
@@ -1234,7 +1306,17 @@ fn recorded_refusals_of_other_answers() {
     }
 
     // A reply that is a refusal, with the card beside it or without.
-    let quick = sample_card("session-cards-v1/access-phone-get-reply.json", "");
+    for pretag in [false, true] {
+        refusals_with_or_without_card(pretag);
+    }
+}
+
+fn refusals_with_or_without_card(pretag: bool) {
+    use phone_approval::Line;
+    let quick = sample_card(
+        &crate::recording("session-cards-v1/access-phone-get-reply.json", pretag),
+        "",
+    );
     for (path, state, line) in [
         (
             "session-cards-v1/access-answer-lasting-reply.json",
@@ -1254,7 +1336,7 @@ fn recorded_refusals_of_other_answers() {
     ] {
         let mut phone = Phone::with(&quick);
         let (number, _) = answer_of(&phone.taps("allow_once")).unwrap();
-        phone.is_answered(number, bytes(&sample(path)));
+        phone.is_answered(number, bytes(&sample(&crate::recording(path, pretag))));
         assert_eq!((phone.state(), phone.page().line), (state, line), "{path}");
     }
 }
@@ -1262,7 +1344,12 @@ fn recorded_refusals_of_other_answers() {
 /// A quick session that works in a project says so. Every other label without a Fonso can be the raw id of a program.
 #[test]
 fn a_quick_session_has_its_project() {
-    let recorded = sample_card("session-cards-v1/sandbox-phone-get-reply.json", "");
+    for path in recordings("session-cards-v1/sandbox-phone-get-reply.json") {
+        project_of_quick_session(sample_card(&path, ""));
+    }
+}
+
+fn project_of_quick_session(recorded: Value) {
     let asks = |label: &str| {
         let card = with(recorded.clone(), |card| {
             card["subject"]["label"] = json!(label)
@@ -1283,7 +1370,12 @@ fn a_quick_session_has_its_project() {
 /// The name of a plugin's package comes along, for its picture. A broken one takes nothing else away.
 #[test]
 fn a_target_has_the_name_of_its_package() {
-    let recorded = sample("phone-ordinary-cards-v1/target-id.json");
+    for path in recordings("phone-ordinary-cards-v1/target-id.json") {
+        name_of_target_package(&sample(&path));
+    }
+}
+
+fn name_of_target_package(recorded: &Value) {
     let mut cards = recorded["steps"]
         .as_array()
         .unwrap()
@@ -1303,6 +1395,13 @@ fn a_target_has_the_name_of_its_package() {
     };
     assert_eq!(target(Some(json!(7))), mail(None));
     assert_eq!(target(None), mail(Some("@example/plugin-mail")));
+}
+
+fn recordings(path: &str) -> impl Iterator<Item = String> {
+    let newer = crate::recording(path, true);
+    [Some(path.to_owned()), (newer != path).then_some(newer)]
+        .into_iter()
+        .flatten()
 }
 
 #[test]

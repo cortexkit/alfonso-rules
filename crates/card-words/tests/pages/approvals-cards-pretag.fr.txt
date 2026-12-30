@@ -1,0 +1,369 @@
+=== card-words-v1-pretag cards command-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut exécuter cette commande : ls
+
+    Dossier | /example/orchard
+    Commande | ls
+    Raison | List the orchard folder.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards common-folder-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire 2 fichiers ou dossiers dans /example/orchard
+
+    Fichiers et dossiers | /example/orchard/inventory.txt
+        /example/orchard/plan.md
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans /example/orchard ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards file-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire /example/orchard/inventory.txt ]
+[ Ne pas autoriser ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1-pretag cards file-app-after-name reply result
+
+Autorisation pour un Fonso
+
+Cedar veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire /example/orchard/inventory.txt ]
+[ Ne pas autoriser ]
+
+Skip the orchard� report.
+
+
+=== card-words-v1-pretag cards folder-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire orchard
+
+    Dossier | /example
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans /example/orchard ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards hidden-path-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire a�.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire /example/orchard/a�.txt ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-common-folder-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire 2 fichiers ou dossiers dans ~/Work
+
+    Fichiers et dossiers | ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+        ~/Work/plan.md
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans ~/Work ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-file-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire inventory.txt
+
+    Dossier | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+    Raison | Read the inventory.
+    S’applique à | ~/Work/Projects/Tools/orchard-with-the-long-folder-name/inventory.txt
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire ~/Work/…/inventory.txt ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-folder-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire inventory.txt
+
+    Dossier | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans ~/Work ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-itself-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire alice
+
+    Dossier | /Users
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans /Users/alice ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-long-folder-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire inventory.txt
+
+    Dossier | ~/Work/Projects/Tools/orchard-with-the-long-folder-name
+    Raison | Read the inventory.
+    S’applique à | ~/Work/Projects/Tools/orchard-with-the-long-folder-name et tout ce qui s’y trouve
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans ~/Work/…/orchard-with-the-long-folder-name ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards home-neighbor-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire notes.txt
+
+    Dossier | /Users/alice-work
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans /Users/alice-work ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards macos-app reply result
+
+Autorisation macOS
+
+Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orchard
+
+    Dossier | /example/orchard
+    Raison | Open System Settings.
+
+
+
+=== card-words-v1-pretag cards quick-session-app reply result
+
+Autorisation pour une discussion rapide
+
+Une discussion rapide veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards sandbox-always-app reply result
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+[ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]
+
+
+=== card-words-v1-pretag cards sandbox-always-label-app reply result
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Identifiants seulement », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+[ Toujours autoriser : exécuter ces programmes hors du bac à sable dans ce projet ]
+
+
+=== card-words-v1-pretag cards sandbox-app reply result
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+« Outils de base des agents » n’a pas pu lire toutes les parties de cette commande, donc elle utilise peut-être des fichiers qui ne sont pas affichés ici.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== card-words-v1-pretag cards sandbox-without-note-app reply result
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+
+
+=== card-words-v1-pretag cards separate-folders-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire 2 fichiers ou dossiers : C:\orchard\plan.md et D:\inventory.txt
+
+    Fichiers et dossiers | C:\orchard\plan.md
+        D:\inventory.txt
+    Raison | Read the inventory.
+    S’applique à | Tout
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui figure sous « S’applique à » ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards unnamed-file-app reply result
+
+Autorisation pour un Fonso
+
+Un Fonso veut lire un fichier, mais n’a pas dit lequel. N’autorisez cette demande que si vous vous y attendiez.
+
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards windows-file-app reply result
+
+Autorisation pour un Fonso
+
+ALF veut lire plan.md
+
+    Dossier | C:\Users\zoe\garden
+    Raison | Read the inventory.
+
+[ Autoriser une fois ]
+[ Toujours autoriser : lire tout ce qui est dans C:\Users\zoe\garden ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards worker-app reply result
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | I want to compare this with my notes.
+    Note du Fonso | Please review this read.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire /example/orchard/inventory.txt ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards worker-app-after-name reply result
+
+Autorisation pour un agent auxiliaire
+
+Un agent auxiliaire lancé par Cedar veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | I want to compare this with my notes.
+    Note du Fonso | Please review this read.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire /example/orchard/inventory.txt ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards worker-folder-app reply result
+
+Autorisation pour un agent auxiliaire
+
+Un Fonso veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+    Note du Fonso | Please review this read.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans /example/orchard ]
+[ Ne pas autoriser ]
+
+
+=== card-words-v1-pretag cards worker-folder-app-after-name reply result
+
+Autorisation pour un agent auxiliaire
+
+Un agent auxiliaire lancé par Cedar veut lire inventory.txt
+
+    Dossier | /example/orchard
+    Raison | Read the inventory.
+    Note du Fonso | Please review this read.
+
+[ Autoriser une fois ]
+[ Jusqu’à ce que cet agent auxiliaire ait terminé, autoriser : lire tout ce qui est dans /example/orchard ]
+[ Ne pas autoriser ]
+
+
+=== phone-ordinary-cards-v1-pretag sandbox-escape steps 8 reply result
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]
+[ Toujours autoriser ces programmes hors du bac à sable pour ce projet ]

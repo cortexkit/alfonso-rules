@@ -486,6 +486,16 @@ vault_too_old = „{ -connected-devices }“ kann nicht starten, weil „{ -cred
     .help = Aktualisiere „{ -credential-vault }“.
 words_wrong = Die eingegebenen Wörter stimmen nicht mit denen auf dem Telefon überein.
     .help = Fang noch einmal mit einem neuen Code an.
+work_not_confirmed = { $computer ->
+        [here] Dieser Computer ist jetzt in einem anderen Konto als vorher. Bis du es erlaubst, können die Fonsos auf diesem Computer weder gespeicherte Schlüssel noch die Berechtigungen nutzen, die du ihnen gegeben hast.
+        [unnamed] Der Computer ist jetzt in einem anderen Konto als vorher. Bis du es dort erlaubst, können die Fonsos auf dem Computer weder gespeicherte Schlüssel noch die Berechtigungen nutzen, die du ihnen gegeben hast.
+       *[other] { $computer } ist jetzt in einem anderen Konto als vorher. Bis du es dort erlaubst, können die Fonsos auf dem Computer weder gespeicherte Schlüssel noch die Berechtigungen nutzen, die du ihnen gegeben hast.
+    }
+    .help = { $computer ->
+        [here] Es wurde nichts gelöscht. Wenn du es erlaubt hast, geht die Arbeit auf diesem Computer weiter. Kopple danach die Geräte aus dem früheren Konto neu.
+        [unnamed] Es wurde nichts gelöscht. Wenn du es dort erlaubt hast, geht die Arbeit auf dem Computer weiter. Kopple danach die Geräte aus dem früheren Konto neu mit dem Computer.
+       *[other] Es wurde nichts gelöscht. Wenn du es auf { $computer } erlaubt hast, geht die Arbeit dort weiter. Kopple danach die Geräte aus dem früheren Konto neu mit dem Computer.
+    }
 wrong_kind_of_device = Das Gerät gehört nicht zur ausgewählten Geräteart.
     .help = Wähle die richtige Art und fang neu an.
 
@@ -829,6 +839,11 @@ keep_replaced_computer = { $identity ->
                 [unnamed] Einen deiner Computer als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
                *[other] { $computer } als neuen Computer behalten? Die Fonsos und Anmeldungen, die dein anderer Computer übernommen hat, bleiben dort.
             }
+    }
+keep_work_in_new_account = { $computer ->
+        [here] Dieser Computer war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und hier mit dem neuen Konto weitermachen?
+        [unnamed] Der anfragende Computer war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
+       *[other] { $computer } war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->

@@ -342,7 +342,7 @@ sync_update_needed
     on studio: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
         help: Mettez CortexKit à jour sur studio.
     on one without a name: Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
-        help: Mettez CortexKit à jour sur l’ordinateur où se trouve ce coffre.
+        help: Mettez CortexKit à jour sur l’ordinateur où se trouve le coffre.
 
 transfer_approval_invalid
     all: Le coffre de l’autre ordinateur n’a pas pu vérifier l’approbation.

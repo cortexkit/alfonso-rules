@@ -1,4 +1,4 @@
-//! Every recorded story of `phone-ordinary-cards-v1`, played through the machine by its name.
+//! Replay every recorded ordinary-card story through the phone approval state machine.
 //!
 //! What the phone got as a list or as a card goes in, a recorded answer is the end of a tap, and after each step the page has
 //! to say what the README of the set says about it. Each story is played four times: with its refusals as they were recorded,
@@ -14,6 +14,9 @@ use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{OTHER, OWN, Phone, SECOND, answer_of, bytes, card, check_of, with};
+
+pub(super) const ORDINARY_SETS: [&str; 2] =
+    ["phone-ordinary-cards-v1", "phone-ordinary-cards-v1-pretag"];
 
 const FILES: [&str; 5] = [
     "consent",
@@ -36,8 +39,8 @@ enum Form {
 }
 
 /// The steps of a story, in their order.
-fn story(file: &str, name: &str) -> Vec<Value> {
-    let recorded = sample(&format!("phone-ordinary-cards-v1/{file}.json"));
+fn story(set: &str, file: &str, name: &str) -> Vec<Value> {
+    let recorded = sample(&format!("{set}/{file}.json"));
     let steps = recorded["steps"]
         .as_array()
         .expect("a story has steps")
@@ -50,7 +53,7 @@ fn story(file: &str, name: &str) -> Vec<Value> {
 
 /// The card with this id as it was while it waited. Some stories have it only with its end, which is then taken off, and a
 /// card that this phone never got is an invented one.
-fn waiting(file: &str, id: &str) -> Value {
+fn waiting(set: &str, file: &str, id: &str) -> Value {
     fn find(value: &Value, id: &str, found: &mut Vec<Value>) {
         match value {
             Value::Object(members) => {
@@ -66,11 +69,7 @@ fn waiting(file: &str, id: &str) -> Value {
         }
     }
     let mut found = Vec::new();
-    find(
-        &sample(&format!("phone-ordinary-cards-v1/{file}.json")),
-        id,
-        &mut found,
-    );
+    find(&sample(&format!("{set}/{file}.json")), id, &mut found);
     let place = found
         .iter()
         .position(|card| card["state"] == "pending")
@@ -130,6 +129,7 @@ fn words(page: &Page) -> String {
 }
 
 struct Player {
+    set: &'static str,
     file: &'static str,
     form: Form,
     phone: Phone,
@@ -140,8 +140,9 @@ struct Player {
 }
 
 impl Player {
-    fn new(file: &'static str, form: Form, clock: i64) -> Self {
+    fn new(set: &'static str, file: &'static str, form: Form, clock: i64) -> Self {
         let mut player = Self {
+            set,
             file,
             form,
             phone: Phone::new(),
@@ -244,7 +245,7 @@ impl Player {
 
     /// The person taps, and the recorded answer comes back.
     fn answers(&mut self, id: &str, params: &Value, reply: &Value, clock: i64) {
-        let waiting = waiting(self.file, id);
+        let waiting = waiting(self.set, self.file, id);
         let choice = params["choiceId"].as_str().expect("a choice");
         if !self.is_open(id) || !matches!(self.phone.state(), State::Open { .. }) {
             // The card has ended or isn't here. So this is a phone that hasn't heard of it.
@@ -336,13 +337,21 @@ impl Player {
 }
 
 /// What the page says after each step of the phone.
-fn expected() -> BTreeMap<(&'static str, &'static str), Vec<&'static str>> {
+fn expected(set: &str) -> BTreeMap<(&'static str, &'static str), Vec<&'static str>> {
     const OPEN: &str = "open [allow_once deny]";
     const CHECKED: &str = "open [allow_once! deny]";
     const COMMAND: &str = "open [run_once decline]";
     const PERMISSION: &str = "open [allow_once allow_scope deny]";
     const YES: &str = "allowed 'Allow once' by ThisPhone";
     const RUN: &str = "allowed 'Run once' by ThisPhone";
+    let (lasting, before_denial) = if set.ends_with("-pretag") {
+        (
+            "allowed 'Always allow changes to /example/orchard/notes.md' by ThisPhone",
+            OPEN,
+        )
+    } else {
+        ("allowed 'Allow for this task' by ThisPhone", PERMISSION)
+    };
     let rows: [(&str, &str, &[&str]); 29] = [
         ("consent", "allowed and read back", &[OPEN, OPEN, YES]),
         (
@@ -414,8 +423,8 @@ fn expected() -> BTreeMap<(&'static str, &'static str), Vec<&'static str>> {
                 PERMISSION,
                 YES,
                 PERMISSION,
-                "allowed 'Allow for this task' by ThisPhone",
-                PERMISSION,
+                lasting,
+                before_denial,
                 "declined 'Don't allow' by ThisPhone",
             ],
         ),
@@ -544,10 +553,18 @@ fn expected() -> BTreeMap<(&'static str, &'static str), Vec<&'static str>> {
 
 #[test]
 fn every_story() {
-    let expected = expected();
+    let wrong = ORDINARY_SETS
+        .into_iter()
+        .flat_map(replay_stories)
+        .collect::<Vec<_>>();
+    assert!(wrong.is_empty(), "{}", wrong.join("\n"));
+}
+
+fn replay_stories(set: &'static str) -> Vec<String> {
+    let expected = expected(set);
     let mut recorded = BTreeSet::new();
     for file in FILES {
-        for step in sample(&format!("phone-ordinary-cards-v1/{file}.json"))["steps"]
+        for step in sample(&format!("{set}/{file}.json"))["steps"]
             .as_array()
             .unwrap()
         {
@@ -560,7 +577,7 @@ fn every_story() {
         .collect();
     assert_eq!(
         recorded, known,
-        "a story without a line, or a line without a story"
+        "{set}: a story without a line, or a line without a story"
     );
 
     let mut wrong = Vec::new();
@@ -571,24 +588,24 @@ fn every_story() {
         Form::Error,
     ] {
         for ((file, name), told) in &expected {
-            let steps = story(file, name);
+            let steps = story(set, file, name);
             let clock = steps[0]["clockMs"].as_i64().unwrap();
-            let mut player = Player::new(file, form, clock);
+            let mut player = Player::new(set, file, form, clock);
             steps.iter().for_each(|step| player.plays(step));
             if player.told != *told {
                 wrong.push(format!(
-                    "{file}: {name} ({form:?})\n  {:#?}\n  and not {told:#?}",
+                    "{set}/{file}: {name} ({form:?})\n  {:#?}\n  and not {told:#?}",
                     player.told
                 ));
             }
         }
     }
-    assert!(wrong.is_empty(), "{}", wrong.join("\n"));
+    wrong
 }
 
 /// The card of a step in a story.
-fn of(file: &str, name: &str, method: &str, count: usize) -> Value {
-    let steps = story(file, name).into_iter();
+fn of(set: &str, file: &str, name: &str, method: &str, count: usize) -> Value {
+    let steps = story(set, file, name).into_iter();
     let mut found =
         steps.filter(|step| step["route"] == "phone" && step["request"]["method"] == method);
     found.nth(count).expect("there is such a step")["reply"]["result"].clone()
@@ -597,13 +614,25 @@ fn of(file: &str, name: &str, method: &str, count: usize) -> Value {
 /// The other device was first, and it chose the same. The computer says `ok` to ours, too.
 #[test]
 fn the_same_choice_from_another_device_first() {
-    let reply = of("consent", "answered by another device", "consent.answer", 0);
+    for set in ORDINARY_SETS {
+        same_choice_from_another_device(set);
+    }
+}
+
+fn same_choice_from_another_device(set: &str) {
+    let reply = of(
+        set,
+        "consent",
+        "answered by another device",
+        "consent.answer",
+        0,
+    );
     let theirs = reply["elicitation"].clone();
     assert_eq!(
         (&theirs["answeredDevice"], &theirs["answeredChoiceId"]),
         (&json!(OTHER), &json!("allow_once"))
     );
-    let mut phone = Phone::with(&waiting("consent", "el_6"));
+    let mut phone = Phone::with(&waiting(set, "consent", "el_6"));
     let (number, _) = answer_of(&phone.taps("allow_once")).unwrap();
     phone.is_answered(
         number,
@@ -618,10 +647,16 @@ fn the_same_choice_from_another_device_first() {
 
 #[test]
 fn an_end_that_moves() {
+    for set in ORDINARY_SETS {
+        end_that_moves(set);
+    }
+}
+
+fn end_that_moves(set: &str) {
     let name = "same content refreshes expiry";
     let (first, second) = (
-        of("consent", name, "consent.get", 0),
-        of("consent", name, "consent.get", 1),
+        of(set, "consent", name, "consent.get", 0),
+        of(set, "consent", name, "consent.get", 1),
     );
     let end = |card: &Value| card["expiresAtMs"].as_i64().unwrap();
     let mut phone = Phone::with(&first);
@@ -641,10 +676,16 @@ fn an_end_that_moves() {
 
 #[test]
 fn a_card_and_the_one_that_replaces_it() {
+    for set in ORDINARY_SETS {
+        card_and_replacement(set);
+    }
+}
+
+fn card_and_replacement(set: &str) {
     let name = "changed content replaces the card";
-    let old = of("consent", name, "consent.get", 0);
-    let list = of("consent", name, "consent.list_pending", 0);
-    let mut phone = Phone::with(&waiting("consent", "el_9"));
+    let old = of(set, "consent", name, "consent.get", 0);
+    let list = of(set, "consent", name, "consent.list_pending", 0);
+    let mut phone = Phone::with(&waiting(set, "consent", "el_9"));
     phone.lists(list["records"].as_array().unwrap());
     phone.reads(&old);
     let State::Settled(settled) = phone.state() else {
@@ -659,15 +700,21 @@ fn a_card_and_the_one_that_replaces_it() {
 
 #[test]
 fn what_the_cards_say() {
+    for set in ORDINARY_SETS {
+        cards_texts(set);
+    }
+}
+
+fn cards_texts(set: &str) {
     let name = "no-answer and every-computer text";
     let words = CardText {
         text: "If you don't answer, the dashboard stays closed.".to_owned(),
         at: phone_approval::At::Card("no_answer".into()),
     };
-    let page = Phone::with(&of("consent", name, "consent.get", 0)).page();
+    let page = Phone::with(&of(set, "consent", name, "consent.get", 0)).page();
     assert_eq!(page.silence, Silence::Words(words));
     assert_eq!(page.place, Place::On("studio".to_owned()));
-    let page = Phone::with(&of("consent", name, "consent.get", 1)).page();
+    let page = Phone::with(&of(set, "consent", name, "consent.get", 1)).page();
     let everywhere = Place::EveryComputer {
         asked_on: "studio".to_owned(),
     };
@@ -681,6 +728,7 @@ fn what_the_cards_say() {
     );
 
     let page = Phone::with(&of(
+        set,
         "tool-permission",
         "escalated by head with note",
         "consent.get",
@@ -702,6 +750,7 @@ fn what_the_cards_say() {
 
     // It ends by itself, and nothing on it can be tapped before.
     let mut phone = Phone::with(&of(
+        set,
         "macos-permission",
         "informational card lifecycle",
         "consent.get",

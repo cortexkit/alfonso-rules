@@ -180,7 +180,7 @@ sync_too_many_keys = { $computer ->
 sync_update_needed = Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
     .help = { $computer ->
         [here] Bu bilgisayarda CortexKit yazılımını güncelleyin.
-        [unnamed] Bu kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
+        [unnamed] Kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.
        *[other] { $computer } bilgisayarında CortexKit yazılımını güncelleyin.
     }
 transfer_approval_invalid = Diğer bilgisayardaki kasa onayı doğrulayamadı.

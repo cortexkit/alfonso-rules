@@ -1,0 +1,9 @@
+=== access-escalated-phone-list-reply.json/result/records/0 ===
+Who: A Fonso asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: Nothing to answer here. The details below say what to do.
+Card title: macOS permission
+Card question: Terminal needs macOS permission to access /protected
+Folder: /protected
+Reason: Open System Settings, Privacy & Security, Files and Folders

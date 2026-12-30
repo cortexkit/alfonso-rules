@@ -1,0 +1,12 @@
+=== covered-folders.json/whole_drive/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.txt
+Folder: C:\Users\zoe\garden
+Reason: Bring the garden report up to date.
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything in C:\
+Option: Don't allow

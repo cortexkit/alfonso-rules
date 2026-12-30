@@ -1,0 +1,44 @@
+account_limit, the day before
+    已暂停，下次尝试：1月2日 23:15
+    已暂停：账户已达使用上限。下次尝试：1月2日 23:15。
+
+account_limit, on the day
+    已暂停，下次尝试：23:15
+    已暂停：账户已达使用上限。下次尝试：23:15。
+
+account_limit, later
+    已暂停
+    已暂停：账户已达使用上限。
+
+account_limit, without a time
+    已暂停
+    已暂停：账户已达使用上限。
+
+spend_limit, the day before
+    已暂停，下次尝试：1月2日 23:15
+    已暂停：已达到支出限额。
+
+spend_limit, on the day
+    已暂停，下次尝试：23:15
+    已暂停：已达到支出限额。
+
+spend_limit, later
+    已暂停
+    已暂停：已达到支出限额。
+
+spend_limit, without a time
+    已暂停
+    已暂停：已达到支出限额。
+
+a_newer_reason, the day before
+    已暂停
+    已暂停
+
+a_newer_reason, on the day
+    已暂停
+    已暂停
+
+a_newer_reason, later
+    已暂停
+    已暂停
+

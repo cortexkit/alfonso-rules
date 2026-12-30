@@ -1,0 +1,41 @@
+=== consent.json/steps/15/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000000000>
+Card title: Read the orchard weather log?
+Card question: Allow Cedar to read the orchard weather log?
+Target: Cedar Browser
+Site: orchard.example
+
+=== sandbox-escape.json/steps/21/reply/result ===
+Who: Cedar asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== sandbox-escape.json/steps/22/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: You chose: “Don't run”
+Ended: <at 1800000000000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox

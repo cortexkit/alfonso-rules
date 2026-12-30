@@ -129,6 +129,52 @@ fn pairing_names_the_asking_computer_without_changing_the_target() {
     }
 }
 
+/// On a phone, “this computer” and “here” would be the phone, so the question about another account names the computer that asks.
+#[test]
+fn the_question_about_another_account_never_takes_the_phone_for_the_computer() {
+    const FILED: &str = "This computer was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on here?";
+    let words = json!({"module": "callosum", "code": "keep_work_in_new_account"});
+    for (language, on_the_computer) in [
+        (Language::English, ["this computer", "here?"]),
+        (Language::Turkish, ["bu bilgisayar", "burada"]),
+        (Language::Spanish, ["este equipo", "aquí"]),
+        (Language::German, ["dieser computer", "hier"]),
+        (Language::French, ["cet ordinateur", "ici"]),
+        (Language::SimplifiedChinese, ["这台电脑", "这里"]),
+    ] {
+        let read = |text: &str, on: &Where| read_from(text, &words, "callosum", on, language);
+        let here = read(FILED, &Where::Here);
+        assert_eq!(here.is_none(), language == Language::English);
+        let here = here.unwrap_or_else(|| FILED.to_owned());
+        // A window of the system shows no more than 200 characters.
+        assert!(here.chars().count() <= 200, "{here}");
+        let named = read(FILED, &on_computer("Studio", Some("c1"), language)).unwrap();
+        let unnamed = read(FILED, &on_computer("", None, language)).unwrap();
+        assert!(named.contains("Studio") && !unnamed.contains("Studio"));
+        for word in on_the_computer {
+            assert!(here.to_lowercase().contains(word), "{here}");
+            for there in [&named, &unnamed] {
+                // “where” and “there” have “here” in them, so a word has to begin with it.
+                let there = format!(" {}", there.to_lowercase());
+                let is_said = if language == Language::SimplifiedChinese {
+                    there.contains(word)
+                } else {
+                    there.contains(&format!(" {word}"))
+                };
+                assert!(!is_said, "{there}");
+            }
+        }
+        // Another text than the one that the computer has filed isn’t this question.
+        for other in [
+            FILED.replace("saved keys", "keys"),
+            FILED.replace("This computer", "Studio"),
+            format!("{FILED} "),
+        ] {
+            assert_eq!(read(&other, &Where::Here), None);
+        }
+    }
+}
+
 /// The words come from the same computer as the text, but only the text is what the person is asked about.
 #[test]
 fn words_that_say_something_else_are_not_shown() {

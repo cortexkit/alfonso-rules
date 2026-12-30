@@ -1,0 +1,12 @@
+=== consent.json/steps/31/reply/result/records/0 ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Open the updated spring orchard notes
+Card question: Let Cedar open the spring orchard notes in Cedar Browser?
+Target: Cedar Browser
+Site: orchard.example
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow

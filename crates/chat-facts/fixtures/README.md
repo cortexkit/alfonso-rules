@@ -12,6 +12,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-restoring-v1-pretag` | Chat Views | `chat-list-restoring-v1` (before tagging, [recording commit `147eb3d8`](https://github.com/cortexkit/occipital/commit/147eb3d8)) |
 | `chat-list-spending-placement-v1` | Chat Views | `chat-list-spending-placement-v1` |
 | `ck-setup-stream-v1` | CortexKit Setup | `ck-setup-stream-v1-v1.18` |
+| `fleet-paused-0115` | Agent Coordination | `response.paused.json` of its fleet status samples: a Fonso whose turn is paused at an account limit |
 | `mc-app-read` | Magic Context | `mc-app-read-samples-v2` |
 | `mc-app-read-samples-v18` | Magic Context | `mc-app-read-samples-v18` |
 | `mc-app-read-samples-v26` | Magic Context | `mc-app-read-samples-v26` |

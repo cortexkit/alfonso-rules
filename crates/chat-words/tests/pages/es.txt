@@ -484,6 +484,14 @@ facts/file_unknown
     Archivo
 
 
+facts/fonso_paused
+    Paused, next try ‹time›
+    En pausa, próximo intento: ‹time›
+
+    Paused
+    En pausa
+
+
 facts/full_call_missing
     The host did not return the full call.
     El programa anfitrión no devolvió la llamada completa a la herramienta.

@@ -251,14 +251,21 @@ fn the_check_says_what_is_allowed() {
 
 #[test]
 fn programs_of_a_windows_computer() {
-    let recorded = sample("windows-paths-v1/sandbox-escape.json")["phone"].clone();
-    let get = &recorded["get"]["reply"]["result"];
-    let mut phone = open(get);
-    assert_eq!(programs(&phone).are, ProgramsAre::Offered);
-    ticks(&mut phone, true);
-    let sent = allows(&mut phone);
-    let expected = &recorded["answer"]["params"];
-    assert_eq!(without_features(&sent), without_features(expected));
+    for pretag in [false, true] {
+        let path = crate::recording("windows-paths-v1/sandbox-escape.json", pretag);
+        let recorded = &sample(&path)["phone"];
+        let get = &recorded["get"]["reply"]["result"];
+        let mut phone = open(get);
+        assert_eq!(programs(&phone).are, ProgramsAre::Offered, "{path}");
+        ticks(&mut phone, true);
+        let sent = allows(&mut phone);
+        let expected = &recorded["answer"]["params"];
+        assert_eq!(
+            without_features(&sent),
+            without_features(expected),
+            "{path}"
+        );
+    }
 }
 
 /// The button that says "Tap again" is a new one, and the box says what the second tap would allow.

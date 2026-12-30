@@ -567,6 +567,9 @@ pkg_used_by_fonsos = { $count ->
 
 pkg_used_by_nobody = Kullanan Fonso yok
 
+pkg_detach_auto = Otomatik
+pkg_detach_other = Diğer
+
 pkg_uses_unlisted = { $count ->
     [one] Listede olmayan { NUMBER($count) } kullanım daha var.
    *[other] Listede olmayan { NUMBER($count) } kullanım daha var.

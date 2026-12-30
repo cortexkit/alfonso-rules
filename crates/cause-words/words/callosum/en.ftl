@@ -626,6 +626,20 @@ vault_too_old = { -connected-devices } can’t start, because the { -credential-
 # The four words that were typed don't match the ones on the phone. Nothing was paired.
 words_wrong = The words that were typed don’t match the ones on the phone.
     .help = Start again with a new code.
+# This computer was signed in to another account than the one that it was in before. Until the person says yes to the question
+# keep_work_in_new_account below, its Fonsos can't use the keys that are saved on it, or what the person allowed them before. “Its” is always the
+# computer. The help says what comes after the yes: the devices that were paired in the former account have to be paired again.
+work_not_confirmed = { $computer ->
+        [here] This computer is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it.
+        [unnamed] That computer is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it there.
+       *[other] { $computer } is in another account than before. Its Fonsos can’t use saved keys and permissions until you allow it there.
+    }
+    .help = { $computer ->
+        [here] Nothing was deleted. After you allow it, this computer’s work goes on. Then pair the devices from the former account again.
+        [unnamed] Nothing was deleted. After you allow it there, that computer’s work goes on. Then pair the devices from the former account with it again.
+       *[other] Nothing was deleted. After you allow it on { $computer }, the work there goes on. Then pair the devices from the former account with it again.
+    }
+    .command = ck callosum use-shared-permissions
 # The device isn't of the kind that was chosen, for example a computer and not a phone.
 wrong_kind_of_device = The device is of another kind than you chose.
     .help = Choose the right kind and start again.
@@ -1029,6 +1043,15 @@ keep_replaced_computer = { $identity ->
                 [unnamed] Keep one of your computers as a new one? The Fonsos and sign-ins that your other computer took over stay there.
                *[other] Keep { $computer } as a new one? The Fonsos and sign-ins that your other computer took over stay there.
             }
+    }
+
+# A question of "Verify it's you", asked before or after a computer moves to another account. Yes keeps everything that is on the computer, also the
+# permissions that the person gave its Fonsos, for the new account; without it, they can't use it. “Its” is the computer. In the first form, “here”
+# is that same computer. The other two are read on a phone, so they never say “this computer” or “here”.
+keep_work_in_new_account = { $computer ->
+        [here] This computer was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on here?
+        [unnamed] The computer asking for approval was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
+       *[other] { $computer } was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
     }
 
 # Asked before two computers pair. Yes pairs with the named target computer and short fingerprint key, only if the digits shown match. Access says what else the pairing allows; answers says whether Alfonso can answer confirmations there. Introduces says whether others, the number of the person's other computers paired along with this one, is shown.

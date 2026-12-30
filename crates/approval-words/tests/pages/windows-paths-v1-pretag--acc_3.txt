@@ -1,0 +1,13 @@
+=== covered-folders.json/mixed_form/get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+Card title: Fonso permission
+Card question: ALF wants to change plan.txt
+Folder: C:\Users\zoe\garden
+Reason: Bring the garden report up to date.
+Covers: C:\Users\zoe\garden/**
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Always allow changes to everything under “Covers”
+Option: Don't allow

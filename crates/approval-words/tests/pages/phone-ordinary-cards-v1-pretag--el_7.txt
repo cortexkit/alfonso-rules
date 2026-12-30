@@ -1,0 +1,25 @@
+=== consent.json/steps/23/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: Withdrawn before you answered
+Ended: <at 1800000000000>
+Card title: Rename the orchard notes file?
+Card question: Allow Cedar to rename the orchard notes file?
+Target: Cedar Browser
+Site: orchard.example
+
+=== sandbox-escape.json/steps/28/reply/result/elicitation ===
+Who: Cedar asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 1800000060000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command: ls -la /example/cedar-orchard
+Folder: /example/cedar-orchard
+Shell: /example/bin/sh
+Whose reason: Why, in Cedar’s words
+Reason: List the orchard folder outside the sandbox

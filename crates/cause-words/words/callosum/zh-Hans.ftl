@@ -477,6 +477,16 @@ vault_too_old = “{ -connected-devices }”无法启动，因为“{ -credentia
     .help = 请更新“{ -credential-vault }”。
 words_wrong = 输入的词与手机上显示的不一致。
     .help = 请用新的配对码重新开始。
+work_not_confirmed = { $computer ->
+        [here] 这台电脑现在所在的账户与之前不同。在你同意之前，这台电脑上的 Fonso 无法使用已保存的密钥和你之前授予的权限。
+        [unnamed] 那台电脑现在所在的账户与之前不同。你在那台电脑上同意之前，那里的 Fonso 无法使用已保存的密钥和你之前授予的权限。
+       *[other] { $computer } 现在所在的账户与之前不同。你在那里同意之前，那里的 Fonso 无法使用已保存的密钥和你之前授予的权限。
+    }
+    .help = { $computer ->
+        [here] 没有删除任何内容。你同意后，这台电脑上的工作会继续。然后请重新配对之前账户中的设备。
+        [unnamed] 没有删除任何内容。你在那台电脑上同意后，那里的工作会继续。然后请让之前账户中的设备重新与它配对。
+       *[other] 没有删除任何内容。你在 { $computer } 上同意后，那里的工作会继续。然后请让之前账户中的设备重新与它配对。
+    }
 wrong_kind_of_device = 该设备与你选择的类型不同。
     .help = 请选择正确的类型，然后重新开始。
 
@@ -802,6 +812,11 @@ keep_replaced_computer = { $identity ->
                 [unnamed] 要把你的一台电脑作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
                *[other] 要把 { $computer } 作为一台新电脑保留下来吗？你的另一台电脑接管的 Fonso 和登录凭据会留在那里。
             }
+    }
+keep_work_in_new_account = { $computer ->
+        [here] 这台电脑之前在另一个 CortexKit 账户中。要保留这台电脑上的聊天、项目、已保存的密钥和权限，并在这里用新账户继续吗？
+        [unnamed] 请求批准的电脑之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
+       *[other] { $computer } 之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->

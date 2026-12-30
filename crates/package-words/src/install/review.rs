@@ -997,6 +997,15 @@ fn choices(list: &Choices, lang: Language) -> ChoicesSays {
     }
 }
 
+/// The word at the end of a row that names one use: what becomes of it when the package goes, from the `detach` of
+/// [`User`](phone_install::User). An app draws such rows only for the uses that differ from most.
+pub fn way_of_use(detach: &str, language: Language) -> Sentence {
+    match detach {
+        "auto" => w::pkg_detach_auto(language),
+        _ => w::pkg_detach_other(language),
+    }
+}
+
 pub(super) fn used_by(used_by: Option<&UsedBy>, around: &Around<'_>) -> UsedBySays {
     let l = around.app.language;
     let mut fonsos: Vec<(String, Line)> = Vec::new();

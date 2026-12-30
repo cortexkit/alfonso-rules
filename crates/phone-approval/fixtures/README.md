@@ -80,5 +80,16 @@ Only the phone `get` replies and the `allowance-exhausted` and `rule-ask` phone 
 
 Only the files that the tests read are here. `SHA256SUMS` has their checksums: `shasum -a 256 -c SHA256SUMS` in this folder.
 
+These are unchanged files from Approvals 0.98.0 (`cingulate/test-vectors`), recorded before the release tag.
+They sit beside the earlier sets so the tests still cover open cards filed before the update.
+
+| Folder | SHA-256 of the source set's `SHA256SUMS` |
+| --- | --- |
+| `phone-ordinary-cards-v1-pretag` | `cecf0eb2be548afa50c8b11c4a6dd0cc175fbac603b94b9324c8f19a094f7f5b` |
+| `tool-permission-v1.1-pretag` | `ab81bf6940544e72d9f18acda3699822ad195fa4f597f6494587af0eb82541e7` |
+| `session-cards-v1-pretag` | `c044d759abdcfb8319b07e5bb113556413d8c9bf1a03002d1449d00784bbf83b` |
+| `served-time-v1-pretag` | `852f02ab35aa7ac96e6ad7877624d2833bc8e72a8342d8030ca898e163d68ea0` |
+| `windows-paths-v1-pretag` | `5f0158c8624139689b810bf9fd39d66f1c8a518111aa9f140e94a5c6ed795ef7` |
+
 When the service records new ones, copy the files anew and make `SHA256SUMS` anew. `tests/behaviour/recorded.rs` has the
 page of each important card as a whole, and looks at every card in this folder for texts that got lost.

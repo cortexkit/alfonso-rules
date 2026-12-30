@@ -1,0 +1,44 @@
+account_limit, the day before
+    En pause, prochain essai : 2 janv. 23:15
+    En pause : la limite d’utilisation du compte a été atteinte. Prochain essai : 2 janv. 23:15.
+
+account_limit, on the day
+    En pause, prochain essai : 23:15
+    En pause : la limite d’utilisation du compte a été atteinte. Prochain essai : 23:15.
+
+account_limit, later
+    En pause
+    En pause : la limite d’utilisation du compte a été atteinte.
+
+account_limit, without a time
+    En pause
+    En pause : la limite d’utilisation du compte a été atteinte.
+
+spend_limit, the day before
+    En pause, prochain essai : 2 janv. 23:15
+    En pause : une limite de dépenses a été atteinte.
+
+spend_limit, on the day
+    En pause, prochain essai : 23:15
+    En pause : une limite de dépenses a été atteinte.
+
+spend_limit, later
+    En pause
+    En pause : une limite de dépenses a été atteinte.
+
+spend_limit, without a time
+    En pause
+    En pause : une limite de dépenses a été atteinte.
+
+a_newer_reason, the day before
+    En pause
+    En pause
+
+a_newer_reason, on the day
+    En pause
+    En pause
+
+a_newer_reason, later
+    En pause
+    En pause
+

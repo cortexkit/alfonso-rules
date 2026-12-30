@@ -484,6 +484,14 @@ facts/file_unknown
     Fichier
 
 
+facts/fonso_paused
+    Paused, next try ‹time›
+    En pause, prochain essai : ‹time›
+
+    Paused
+    En pause
+
+
 facts/full_call_missing
     The host did not return the full call.
     Le programme hôte n’a pas renvoyé l’appel d’outil complet.

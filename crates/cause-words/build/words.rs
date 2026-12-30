@@ -275,6 +275,7 @@ fn general(path: &Path) -> Folder {
         "a_computer_first",
         "a_project",
         "a_project_first",
+        "unnamed_device",
     ] {
         all.push(listed(id, Vec::new()));
     }

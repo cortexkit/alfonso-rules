@@ -486,6 +486,16 @@ vault_too_old = { -credential-vault } çok eski olduğu için { -connected-devic
     .help = { -credential-vault } bölümünü güncelleyin.
 words_wrong = Yazılan kelimeler telefondakilerle aynı değil.
     .help = Yeni bir kodla baştan başlayın.
+work_not_confirmed = { $computer ->
+        [here] Bu bilgisayar artık farklı bir hesapta. Siz izin verene kadar bu bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+        [unnamed] O bilgisayar artık farklı bir hesapta. Siz orada izin verene kadar o bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+       *[other] { $computer } bilgisayarı artık farklı bir hesapta. Siz orada izin verene kadar o bilgisayardaki Fonsolar kayıtlı anahtarları ve daha önce verdiğiniz izinleri kullanamaz.
+    }
+    .help = { $computer ->
+        [here] Hiçbir şey silinmedi. İzin verdikten sonra bu bilgisayardaki işler devam eder. Ardından önceki hesaptaki cihazları yeniden eşleştirin.
+        [unnamed] Hiçbir şey silinmedi. O bilgisayarda izin verdikten sonra oradaki işler devam eder. Ardından önceki hesaptaki cihazları onunla yeniden eşleştirin.
+       *[other] Hiçbir şey silinmedi. { $computer } bilgisayarında izin verdikten sonra oradaki işler devam eder. Ardından önceki hesaptaki cihazları onunla yeniden eşleştirin.
+    }
 wrong_kind_of_device = Cihaz, seçtiğiniz türden değil.
     .help = Doğru türü seçip baştan başlayın.
 
@@ -811,6 +821,11 @@ keep_replaced_computer = { $identity ->
                 [unnamed] Bilgisayarlarınızdan biri yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
                *[other] { $computer } bilgisayarı yeni bir bilgisayar olarak kalsın mı? Diğer bilgisayarınızın devraldığı Fonsolar ve oturumlar orada kalır.
             }
+    }
+keep_work_in_new_account = { $computer ->
+        [here] Bu bilgisayar daha önce başka bir CortexKit hesabındaydı. Bu bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve burada yeni hesapla devam edilsin mi?
+        [unnamed] Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
+       *[other] { $computer } bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->

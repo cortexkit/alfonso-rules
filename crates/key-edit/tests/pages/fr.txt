@@ -1,0 +1,225 @@
+[saved key]
+Modifier private-example
+Modifier…
+Sites web
+  private.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NothingChanged); None
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[wrong address]
+Modifier private-example
+Modifier…
+Sites web
+  http://api.example
+    Utilisez une adresse HTTPS.
+Ajouter un site web…
+Enregistrer les sites web: Some(SomethingWrong); None
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[add and remove]
+Modifier private-example
+Modifier…
+Sites web
+  api.example/reports  [Retirer]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Retirer]
+Ajouter un site web…
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Ajoutez moins de sites à la fois.
+Enregistrer les sites web: None; None
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[saving]
+Modifier private-example
+Modifier…
+Sites web
+  api.example/reports  [Retirer]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Retirer]
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Ajoutez moins de sites à la fois.
+Enregistrer les sites web: Some(UnderWay); None
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+
+[not reached]
+Modifier private-example
+Modifier…
+Sites web
+  api.example/reports  [Retirer]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Retirer]
+Ajouter un site web…
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Ajoutez moins de sites à la fois.
+Enregistrer les sites web: None; NotReached
+  La demande n’est pas arrivée au coffre.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[no answer]
+Modifier private-example
+Modifier…
+Sites web
+  api.example/reports  [Retirer]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Retirer]
+Ajouter un site web…
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Ajoutez moins de sites à la fois.
+Enregistrer les sites web: None; Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[retry refused before checking the first send]
+Modifier private-example
+Modifier…
+Sites web
+  api.example/reports  [Retirer]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Retirer]
+Ajouter un site web…
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés. Cela s’applique aux autres ordinateurs dès qu’ils reçoivent la modification.
+Ajoutez moins de sites à la fois.
+Enregistrer les sites web: None; Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+  Le coffre n’a pas pu vérifier l’association de ce téléphone.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer…
+
+[key replacement]
+Modifier private-example
+Modifier…
+Sites web
+  private.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+  Le coffre n’a pas pu vérifier l’association de ce téléphone.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Nouvelle clé pour private-example
+Nouvelle clé: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+3 autorisations et 1 automatisation restent en place et utilisent la nouvelle clé.
+Annuler
+Remplacer la clé: None; None
+
+[changed elsewhere]
+Modifier private-example
+Modifier…
+Sites web
+  current.example
+Ajouter un site web…
+Sites web actuellement enregistrés: current.example
+Enregistrer les sites web: Some(NotOpen); Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+  Le coffre n’a pas pu vérifier l’association de ce téléphone.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Nouvelle clé pour private-example
+Nouvelle clé: ••••••••
+Remplace l’ancienne valeur sur Studio.
+Au moins 3 autorisations et 1 automatisation restent en place et utilisent la nouvelle clé.
+Annuler
+Remplacer la clé: None; Changed
+  Cette clé a changé. Vérifiez-la avant d’enregistrer.
+  La nouvelle valeur est toujours dans le champ.
+
+[update needed]
+Modifier private-example
+Modifier…
+Sites web
+  current.example
+Ajouter un site web…
+Sites web actuellement enregistrés: current.example
+Enregistrer les sites web: Some(NotOpen); Unclear
+  On ne sait pas si la modification a été enregistrée. Vérifiez avant de réessayer.
+  Le coffre n’a pas pu vérifier l’association de ce téléphone.
+Uniquement sur api.example/reports
+Clé: Enregistrée. La clé n’est jamais affichée.
+Nouvelle clé pour private-example
+Nouvelle clé: ••••••••
+Remplace l’ancienne valeur sur Studio.
+Au moins 3 autorisations et 1 automatisation restent en place et utilisent la nouvelle clé.
+Annuler
+Remplacer la clé: None; Refused
+  Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+  Mettez CortexKit à jour sur Studio.
+
+[waiting for replacement]
+Modifier private-example
+Modification en cours… En attente de Laptop.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(WaitsForAnotherComputer); None
+  Modification en cours… En attente de Laptop.
+Clé: Enregistrée. La clé n’est jamais affichée.
+
+[password and two behind]
+Modifier private-example
+Modifier…
+Laptop et un autre ordinateur ont encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Clé: Enregistrée. La clé n’est jamais affichée.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+Annuler
+Remplacer la clé: None; None
+
+[three behind]
+Modifier private-example
+Modifier…
+3 ordinateurs ont encore l’ancienne valeur.
+Sites web
+  accounts.example
+Ajouter un site web…
+Enregistrer les sites web: Some(NotOpen); None
+Clé: Enregistrée. La clé n’est jamais affichée.
+Nouveau mot de passe pour private-example
+Nouveau mot de passe: ••••••••
+Remplace l’ancienne valeur sur tous vos ordinateurs.
+Annuler
+Remplacer la clé: None; None
+
+[left while saving]
+Modifier private-example
+Sites web
+Enregistrer les sites web: Some(Ended); None
+Clé: Enregistrée. La clé n’est jamais affichée.
+Remplacer la clé: Some(Ended); LeftUnclear
+  On ne sait pas si la modification a été enregistrée avant que vous quittiez la page.
+
+[named computer]
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés.
+Remplace l’ancienne valeur sur Studio.
+Studio n’est pas prêt à modifier les clés enregistrées.
+Studio ne peut pas partager les modifications des clés enregistrées pour le moment.
+Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+Mettez CortexKit à jour sur Studio.
+
+[unnamed computer]
+Les Fonsos demandent votre accord avant d’utiliser la clé sur un nouveau site.
+Les Fonsos ne peuvent plus utiliser la clé sur les sites retirés.
+Remplace l’ancienne valeur sur l’ordinateur associé.
+L’ordinateur associé n’est pas prêt à modifier les clés enregistrées.
+L’ordinateur associé ne peut pas partager les modifications des clés enregistrées pour le moment.
+Ce coffre ne peut pas lire une modification faite sur un autre ordinateur.
+Mettez CortexKit à jour sur l’ordinateur où se trouve le coffre.

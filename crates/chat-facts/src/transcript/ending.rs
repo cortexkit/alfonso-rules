@@ -641,7 +641,7 @@ fn next_check(next: Option<i64>, now: i64, zone: Zone, language: Language) -> Op
 /// words on its own: on its account's limit (with the time the
 /// runner tries again, when one is ahead), on the person signing in, or on
 /// its runner restarting. None for any other reason.
-fn pause_words(
+pub(super) fn pause_words(
     reason: &str,
     next: Option<i64>,
     now: i64,

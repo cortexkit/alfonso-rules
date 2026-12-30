@@ -443,7 +443,10 @@ fn was_never_seen(held: &mut Held, door: &Door, now: Now) {
     match &live.step {
         Step::Taken(taken) if taken.door == *door => arrives(held, now),
         Step::Stopped(stopped)
-            if stopped.why == Why::MayHaveArrived && stopped.left.as_ref() == Some(door) =>
+            if stopped.why == Why::MayHaveArrived
+                && stopped.left.as_ref() == Some(door)
+                // The chat of a backup has never seen what ran in the one that it replaced.
+                && stopped.code.as_deref() != Some(answer::OUTCOME_UNKNOWN) =>
         {
             // After a call for the words, the computer can keep the old id as one that was taken back.
             let again = if stopped.is_wanted_back {

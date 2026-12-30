@@ -598,6 +598,17 @@ words_wrong
     all: Les mots saisis ne correspondent pas à ceux du téléphone.
         help: Recommencez avec un nouveau code.
 
+work_not_confirmed
+    all: Cet ordinateur est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord, les Fonsos de cet ordinateur ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+        help: Rien n’a été supprimé. Une fois votre accord donné, le travail reprend sur cet ordinateur. Associez ensuite à nouveau les appareils de l’ancien compte.
+        command: ck callosum use-shared-permissions
+    on studio: studio est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord sur l’ordinateur, les Fonsos qui s’y trouvent ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+        help: Rien n’a été supprimé. Une fois votre accord donné sur studio, le travail y reprend. Associez ensuite à nouveau les appareils de l’ancien compte à l’ordinateur.
+        command: ck callosum use-shared-permissions
+    on one without a name: L’ordinateur est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord sur l’ordinateur, les Fonsos qui s’y trouvent ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+        help: Rien n’a été supprimé. Une fois votre accord donné sur l’ordinateur, le travail y reprend. Associez-lui ensuite à nouveau les appareils de l’ancien compte.
+        command: ck callosum use-shared-permissions
+
 wrong_kind_of_device
     all: L’appareil n’est pas du type que vous avez choisi.
         help: Choisissez le bon type et recommencez.
@@ -821,6 +832,11 @@ keep_replaced_computer (sentence)
     identity unnamed: Garder cet ordinateur comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
     identity unnamed, on Laptop: Garder Laptop comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
     identity unnamed, on one without a name: Garder l’un de vos ordinateurs comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
+
+keep_work_in_new_account (sentence)
+    all: Cet ordinateur était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de cet ordinateur, et continuer ici avec le nouveau compte ?
+    all, on Laptop: Laptop était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
+    all, on one without a name: L’ordinateur qui demande votre accord était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
 
 pair_computer (sentence)
     access pair_only, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? Confirmez seulement si les deux ordinateurs affichent le code 482913.

@@ -1,0 +1,225 @@
+[saved key]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  private.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NothingChanged); None
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[wrong address]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  http://api.example
+    HTTPS adresi kullanın.
+Web sitesi ekle…
+Web sitelerini kaydet: Some(SomethingWrong); None
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[add and remove]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  api.example/reports  [Kaldır]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Kaldır]
+Web sitesi ekle…
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Bir seferde daha az site ekleyin.
+Web sitelerini kaydet: None; None
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[saving]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  api.example/reports  [Kaldır]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Kaldır]
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Bir seferde daha az site ekleyin.
+Web sitelerini kaydet: Some(UnderWay); None
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+
+[not reached]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  api.example/reports  [Kaldır]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Kaldır]
+Web sitesi ekle…
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Bir seferde daha az site ekleyin.
+Web sitelerini kaydet: None; NotReached
+  İstek kasaya ulaşmadı.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[no answer]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  api.example/reports  [Kaldır]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Kaldır]
+Web sitesi ekle…
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Bir seferde daha az site ekleyin.
+Web sitelerini kaydet: None; Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[retry refused before checking the first send]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  api.example/reports  [Kaldır]
+  x.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  [Kaldır]
+Web sitesi ekle…
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz. Değişiklik diğer bilgisayarlara ulaştığında aynı kural orada da geçerli olur.
+Bir seferde daha az site ekleyin.
+Web sitelerini kaydet: None; Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+  Kasa, telefonun eşleştirmesini doğrulayamadı.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Değiştir…
+
+[key replacement]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  private.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+  Kasa, telefonun eşleştirmesini doğrulayamadı.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+private-example için yeni anahtar
+Yeni anahtar: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+3 izin ve 1 otomasyon korunur ve yeni anahtarı kullanır.
+Vazgeç
+Anahtarı değiştir: None; None
+
+[changed elsewhere]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  current.example
+Web sitesi ekle…
+Şu anda kayıtlı web siteleri: current.example
+Web sitelerini kaydet: Some(NotOpen); Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+  Kasa, telefonun eşleştirmesini doğrulayamadı.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+private-example için yeni anahtar
+Yeni anahtar: ••••••••
+Yeni değer, Studio bilgisayarında eskisinin yerini alır.
+En az 3 izin ve 1 otomasyon korunur ve yeni anahtarı kullanır.
+Vazgeç
+Anahtarı değiştir: None; Changed
+  Bu anahtar değişti. Kaydetmeden önce kontrol edin.
+  Girdiğiniz yeni değer kutuda duruyor.
+
+[update needed]
+private-example kaydını düzenle
+Düzenle…
+Web siteleri
+  current.example
+Web sitesi ekle…
+Şu anda kayıtlı web siteleri: current.example
+Web sitelerini kaydet: Some(NotOpen); Unclear
+  Değişikliğin kaydedilip kaydedilmediği belli değil. Yeniden denemeden önce kontrol edin.
+  Kasa, telefonun eşleştirmesini doğrulayamadı.
+Yalnızca şurada: api.example/reports
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+private-example için yeni anahtar
+Yeni anahtar: ••••••••
+Yeni değer, Studio bilgisayarında eskisinin yerini alır.
+En az 3 izin ve 1 otomasyon korunur ve yeni anahtarı kullanır.
+Vazgeç
+Anahtarı değiştir: None; Refused
+  Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+  Studio bilgisayarında CortexKit yazılımını güncelleyin.
+
+[waiting for replacement]
+private-example kaydını düzenle
+Değiştiriliyor… İşlemin tamamlanması için Laptop bekleniyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(WaitsForAnotherComputer); None
+  Değiştiriliyor… İşlemin tamamlanması için Laptop bekleniyor.
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+
+[password and two behind]
+private-example kaydını düzenle
+Düzenle…
+Laptop ve başka bir bilgisayar hâlâ eski değeri saklıyor.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+Vazgeç
+Anahtarı değiştir: None; None
+
+[three behind]
+private-example kaydını düzenle
+Düzenle…
+Eski değer hâlâ 3 bilgisayarda.
+Web siteleri
+  accounts.example
+Web sitesi ekle…
+Web sitelerini kaydet: Some(NotOpen); None
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+private-example için yeni parola
+Yeni parola: ••••••••
+Yeni değer, tüm bilgisayarlarınızda eskisinin yerini alır.
+Vazgeç
+Anahtarı değiştir: None; None
+
+[left while saving]
+private-example kaydını düzenle
+Web siteleri
+Web sitelerini kaydet: Some(Ended); None
+Anahtar: Kayıtlı. Anahtar hiçbir zaman gösterilmez.
+Anahtarı değiştir: Some(Ended); LeftUnclear
+  Değişikliğin, siz sayfadan çıkmadan önce kaydedilip kaydedilmediği belli değil.
+
+[named computer]
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz.
+Yeni değer, Studio bilgisayarında eskisinin yerini alır.
+Studio bilgisayarı, kayıtlı anahtarları değiştirmeye henüz hazır değil.
+Studio bilgisayarı şu anda kayıtlı anahtarlardaki değişiklikleri paylaşamıyor.
+Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+Studio bilgisayarında CortexKit yazılımını güncelleyin.
+
+[unnamed computer]
+Fonsolar, anahtarı yeni bir sitede kullanmadan önce izin ister.
+Fonsolar, kaldırdığınız sitelerde artık anahtarı kullanamaz.
+Yeni değer, o bilgisayarda eskisinin yerini alır.
+O bilgisayar, kayıtlı anahtarları değiştirmeye henüz hazır değil.
+O bilgisayar şu anda kayıtlı anahtarlardaki değişiklikleri paylaşamıyor.
+Bu kasa, başka bir bilgisayarda yapılan bir değişikliği okuyamıyor.
+Kasanın bulunduğu bilgisayarda CortexKit yazılımını güncelleyin.

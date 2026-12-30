@@ -56,6 +56,7 @@ bd72901c985520078d2ec7df708b6834405137169a47929c83138b8e2209a506  chat-list-rest
 1f9538008e0f39f8d633b8e8ff169cc2b916b6353da0c42ba24b60c4e553696e  chat-list-spending-placement-v1/direct.json
 b88fb8adf9db708187bb2b3bb99898399fb098d0e779d8c88a2a9b39918ca011  chat-list-spending-placement-v1/queued.json
 e416f5c89e4bc5a0ae87f46b686f9886c2a22ea3734a7133fd9df86220eee40a  chat-list-spending-placement-v1/resumed.json
+824b6600d7b2249606031c892b938c3efe4c6efb8da42fac44458bbce552b360  chat-restore-outcomes-v1/sends.json
 e83e7600ed1de611295b9c4ac03ff955efd81c3d3b64b82620dd0d83f29f0d8e  desktop-operator-v1/refused-module-principal-rooms-post.json
 ea785bcb30f63da2f01f824dc3c369d3d8e7dadf93edf758a82dfcbca754d9a1  desktop-operator-v1/rooms-post-as-person-stored-name.json
 44031d60487caff8439052a568615ca1e51c0b6ca68b26858fc586e7bdc6e3cb  desktop-operator-v1/rooms-post-as-person.json

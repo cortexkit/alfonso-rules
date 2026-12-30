@@ -34,6 +34,7 @@ a_computer = bir bilgisayar
 a_computer_first = Bir bilgisayar
 a_project = bir proje
 a_project_first = Bir proje
+unnamed_device = Adsız cihaz
 
 github_admin_left = Artık { $account } yöneticisi olmadığınız için CortexKit’in GitHub uygulamasının bu hesapla bağlantısı kesildi. Bir { $account } yöneticisi bağlantıyı kurabilir.
 github_app_removed = CortexKit’in GitHub uygulaması GitHub’da { $account } hesabından kaldırıldı. Bu hesabın depolarıyla ilgili bildirim almak için uygulamayı oraya yeniden yükleyin.

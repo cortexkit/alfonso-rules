@@ -342,7 +342,7 @@ sync_update_needed
     on studio: 这个保险库读不了在另一台电脑上做的一项更改。
         help: 请更新 studio 上的 CortexKit。
     on one without a name: 这个保险库读不了在另一台电脑上做的一项更改。
-        help: 请更新这个保险库所在电脑上的 CortexKit。
+        help: 请更新保险库所在电脑上的 CortexKit。
 
 transfer_approval_invalid
     all: 另一台电脑上的保险库无法验证这次批准。

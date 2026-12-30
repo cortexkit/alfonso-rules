@@ -487,6 +487,16 @@ vault_too_old = «{ -connected-devices }» no puede iniciarse, porque la «{ -cr
     .help = Actualiza la «{ -credential-vault }».
 words_wrong = Las palabras escritas no coinciden con las del teléfono.
     .help = Empieza de nuevo con otro código.
+work_not_confirmed = { $computer ->
+        [here] Este equipo está ahora en otra cuenta. Hasta que lo permitas, los Fonsos de este equipo no pueden usar las claves guardadas ni los permisos que les diste.
+        [unnamed] Ese equipo está ahora en otra cuenta. Hasta que lo permitas allí, los Fonsos de ese equipo no pueden usar las claves guardadas ni los permisos que les diste.
+       *[other] { $computer } está ahora en otra cuenta. Hasta que lo permitas allí, los Fonsos de ese equipo no pueden usar las claves guardadas ni los permisos que les diste.
+    }
+    .help = { $computer ->
+        [here] No se ha borrado nada. Cuando lo permitas, continuará el trabajo de este equipo. Después, vuelve a vincular los dispositivos de la cuenta anterior.
+        [unnamed] No se ha borrado nada. Cuando lo permitas allí, continuará el trabajo de ese equipo. Después, vuelve a vincular con él los dispositivos de la cuenta anterior.
+       *[other] No se ha borrado nada. Cuando lo permitas en { $computer }, continuará allí el trabajo. Después, vuelve a vincular con ese equipo los dispositivos de la cuenta anterior.
+    }
 wrong_kind_of_device = El tipo de dispositivo no coincide con el que elegiste.
     .help = Elige el tipo correcto y empieza de nuevo.
 
@@ -840,6 +850,11 @@ keep_replaced_computer = { $identity ->
                 [unnamed] ¿Conservar uno de tus equipos como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
                *[other] ¿Conservar { $computer } como un equipo nuevo? Los Fonsos y las sesiones que pasaron a tu otro equipo se quedan allí.
             }
+    }
+keep_work_in_new_account = { $computer ->
+        [here] Este equipo estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de este equipo, y seguir aquí con la cuenta nueva?
+        [unnamed] El equipo que pide la confirmación estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
+       *[other] { $computer } estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->

@@ -214,6 +214,35 @@ fn everything_in_a_folder_is_said_by_a_row_or_a_button_only() {
 }
 
 #[test]
+fn a_root_names_its_own_whole_contents() {
+    for (folder, pattern, names_contents) in [
+        (r"C:\", r"C:\**", true),
+        ("C:/", "C:/**", true),
+        ("/", "/**", true),
+        (r"\\server\share", r"\\server\share\**", true),
+        (r"\\server\share\", r"\\server\share\**", true),
+        (r"C:\", r"D:\**", false),
+        ("C:", r"C:\**", false),
+        (r"C:\Users", r"C:\**", false),
+    ] {
+        let allowed = Allowed {
+            pattern: Some(pattern),
+            ..Allowed::default()
+        };
+        let button = format!("Always allow changes to everything in {folder}");
+        let shown = Shown {
+            buttons: vec![Text::Filed(&button)],
+            ..Shown::default()
+        };
+        assert_eq!(
+            left_out(&allowed, &shown).pattern,
+            (!names_contents).then_some(pattern),
+            "{folder:?} naming {pattern:?}"
+        );
+    }
+}
+
+#[test]
 fn the_everything_phrase_in_a_row_names_only_wildcard_patterns() {
     use Text::{Everything, Filed};
 

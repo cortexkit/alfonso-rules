@@ -143,6 +143,10 @@ run_account_limit = { $time ->
     [missing] Duraklatıldı: hesapta kullanım sınırına ulaşıldı.
    *[other] Duraklatıldı: hesapta kullanım sınırına ulaşıldı. Sonraki deneme: { $time }.
 }
+fonso_paused = { $time ->
+    [missing] Duraklatıldı
+   *[other] Duraklatıldı, sonraki deneme: { $time }
+}
 run_sending_again_after = Henüz yanıt yok. Yeniden gönderebileceğiniz en erken zaman: { $time }.
 run_wait_approval = Onayınız bekleniyor.
 run_wait_answer = Cevabınız bekleniyor.

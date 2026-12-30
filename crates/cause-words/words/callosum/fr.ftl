@@ -492,6 +492,16 @@ vault_too_old = « { -connected-devices } » ne peut pas démarrer, car la v
     .help = Mettez « { -credential-vault } » à jour.
 words_wrong = Les mots saisis ne correspondent pas à ceux du téléphone.
     .help = Recommencez avec un nouveau code.
+work_not_confirmed = { $computer ->
+        [here] Cet ordinateur est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord, les Fonsos de cet ordinateur ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+        [unnamed] L’ordinateur est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord sur l’ordinateur, les Fonsos qui s’y trouvent ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+       *[other] { $computer } est maintenant dans un autre compte. Tant que vous n’avez pas donné votre accord sur l’ordinateur, les Fonsos qui s’y trouvent ne peuvent utiliser ni les clés enregistrées ni les autorisations que vous leur avez données.
+    }
+    .help = { $computer ->
+        [here] Rien n’a été supprimé. Une fois votre accord donné, le travail reprend sur cet ordinateur. Associez ensuite à nouveau les appareils de l’ancien compte.
+        [unnamed] Rien n’a été supprimé. Une fois votre accord donné sur l’ordinateur, le travail y reprend. Associez-lui ensuite à nouveau les appareils de l’ancien compte.
+       *[other] Rien n’a été supprimé. Une fois votre accord donné sur { $computer }, le travail y reprend. Associez ensuite à nouveau les appareils de l’ancien compte à l’ordinateur.
+    }
 wrong_kind_of_device = L’appareil n’est pas du type que vous avez choisi.
     .help = Choisissez le bon type et recommencez.
 
@@ -865,6 +875,11 @@ keep_replaced_computer = { $identity ->
                 [unnamed] Garder l’un de vos ordinateurs comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
                *[other] Garder { $computer } comme un nouvel ordinateur ? Les Fonsos et les sessions repris par votre autre ordinateur restent là-bas.
             }
+    }
+keep_work_in_new_account = { $computer ->
+        [here] Cet ordinateur était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de cet ordinateur, et continuer ici avec le nouveau compte ?
+        [unnamed] L’ordinateur qui demande votre accord était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
+       *[other] { $computer } était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
     }
 pair_computer = { $access ->
         [add_devices] { $computer ->

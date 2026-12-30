@@ -108,3 +108,6 @@ github_disconnected
 
 github_ended
     CortexKit’s GitHub app is no longer connected to acme.
+
+unnamed_device
+    Device without a name

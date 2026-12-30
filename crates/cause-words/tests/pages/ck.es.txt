@@ -1687,6 +1687,10 @@ proxy_terminal_only
         help: Vuelve a ejecutar la configuración inicial si también deben usarlo.
         command: ck setup
 
+recovery_incomplete
+    all: A la copia de recuperación de tu cuenta le falta una clave. Usar otra clave de recuperación no ayuda.
+        short: A la copia de recuperación de tu cuenta le falta una clave
+
 recovery_key_wrong
     all: Esa clave de recuperación no ha abierto la copia de seguridad de tu cuenta.
         help: Comprueba la clave de recuperación y vuelve a introducirla.
@@ -1696,6 +1700,11 @@ recovery_not_set_up
         short: Esta copia de seguridad no tiene clave de recuperación
         help: Si el equipo antiguo todavía funciona, configura allí una clave de recuperación y haz una copia de seguridad nueva. Después, restaura esa.
 
+recovery_other_key
+    all: Esta clave de recuperación es válida, pero pertenece a otra cosa, no a las copias de seguridad de tu cuenta.
+        short: Conserva esta clave de recuperación: es de otra cosa
+        help: No te deshagas de esta clave de recuperación.
+
 recovery_unavailable
     all: La bóveda no ha podido comprobar la clave de recuperación.
         help: Vuelve a intentarlo.
@@ -1704,6 +1713,11 @@ recovery_unreachable
     all: No se ha podido acceder a tu cuenta de CortexKit, así que la clave de recuperación no se ha comprobado.
         short: Clave de recuperación sin comprobar
         help: Comprueba la conexión a internet y vuelve a intentarlo.
+
+recovery_uses_old_code
+    all: Las copias de seguridad de tu cuenta todavía se abren con el código de recuperación anterior, no con las 24 palabras de recuperación.
+        short: Hace falta el código de recuperación anterior
+        help: Introduce el código de recuperación anterior para continuar la restauración.
 
 release_list_too_old
     all: La lista de versiones nuevas está anticuada, así que en este momento no se puede actualizar nada.

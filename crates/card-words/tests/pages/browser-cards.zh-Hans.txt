@@ -1629,3 +1629,23 @@ http://localhost:3000、example.com、example.org 和 10.0.0.5
     始终允许（仅限在这台电脑上），以下网站（包括所有子域名）：example.com 和 example.org；仅限以下网站（不包括子域名）：http://localhost:3000 和 10.0.0.5
     编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。对于包括子域名的网站：仅限通过标准端口（443）的加密连接（HTTPS）。
 [ 不允许 ]
+
+
+=== ability-that-exports-from-photoshop
+
+允许 Cedar 使用能力“Test exporter”吗？
+
+@acme · 版本 1.0.0
+未经 CortexKit 审查。
+将打开的 Photoshop 文档以图片形式保存到“图片 › Alfonso”。
+macOS 会询问一次是否允许“浏览器与电脑使用”控制 Photoshop。
+
+Test exporter
+
+
+    Photoshop 命令
+        ( ) 查看在 Photoshop 中打开的文档名称
+        ( ) 将打开的 Photoshop 文档导出到“图片 › Alfonso”
+
+[ 允许 ]
+[ 拒绝 ]

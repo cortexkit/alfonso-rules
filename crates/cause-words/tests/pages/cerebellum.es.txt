@@ -457,6 +457,17 @@ reader_unverified
     store reminders: No se pueden leer tus recordatorios, porque uno de los programas de «Uso del navegador y del equipo» no corresponde a la versión en uso.
         help: Actualiza «Uso del navegador y del equipo» o repite su instalación.
 
+records_not_moved
+    all: No se puede leer ni mover el registro de las acciones recientes en este equipo. Por eso no se recupera nada de una copia de seguridad y todo queda como está.
+        help: Comprueba que el disco no esté lleno, reinicia «Uso del navegador y del equipo» e inténtalo de nuevo.
+        command: ck module restart cerebellum
+    on studio: No se puede leer ni mover el registro de las acciones recientes en studio. Por eso no se recupera nada de una copia de seguridad y todo queda como está.
+        help: Comprueba que el disco no esté lleno, reinicia «Uso del navegador y del equipo» e inténtalo de nuevo.
+        command: ck module restart cerebellum
+    on one without a name: No se puede leer ni mover el registro de las acciones recientes en uno de tus equipos. Por eso no se recupera nada de una copia de seguridad y todo queda como está.
+        help: Comprueba que el disco no esté lleno, reinicia «Uso del navegador y del equipo» e inténtalo de nuevo.
+        command: ck module restart cerebellum
+
 reminders_missing
     all: En este equipo no hay ninguna lista de tareas que se pueda leer.
         help: Instala Evolution y añade una lista de tareas. Después, vuelve a intentarlo.
@@ -1033,6 +1044,9 @@ email_sender_not_proven (sentence)
 ends_early_after_a_restart (sentence)
     all: Termina antes si se reinicia «Uso del navegador y del equipo».
 
+export_photoshop_document (label)
+    all: Exportar un documento abierto de Photoshop a Imágenes › Alfonso
+
 fix_the_fonso_browser (title)
     all: Reparar el navegador del Fonso
 
@@ -1128,6 +1142,9 @@ noun_calendar (value)
 noun_chat (value)
     all: chat
 
+noun_command (value)
+    all: comando
+
 noun_contact_group (value)
     all: grupo de contactos
 
@@ -1171,6 +1188,15 @@ other_programs_can_change_it (sentence)
 permission_catching_up (sentence)
     all: Este permiso está en pausa mientras este equipo comprueba si hay cambios.
 
+photoshop_commands (label)
+    all: Comandos de Photoshop
+
+photoshop_export_location (sentence)
+    all: Guarda un documento abierto de Photoshop como imagen en Imágenes › Alfonso.
+
+photoshop_permission_prompt (sentence)
+    all: macOS pregunta una vez si «Uso del navegador y del equipo» puede controlar Photoshop.
+
 privacy (label)
     all: Privacidad
 
@@ -1200,6 +1226,9 @@ reply_to_this_email (title)
 
 save_a_login (title)
     all: Guardar un acceso
+
+see_photoshop_documents (label)
+    all: Ver los nombres de los documentos abiertos en Photoshop
 
 send (button)
     all: Enviar

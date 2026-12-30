@@ -545,7 +545,10 @@ sign_in_needed = { $computer ->
     .command = ck account login --pair
 # Some paired devices can't be used until something changes. A device that sleeps or is off doesn't count.
 some_devices_cannot_connect = { $count ->
-        [one] One of { $total } paired devices can’t connect.
+        [one] { $total ->
+                [1] The paired device can’t connect.
+               *[other] One of { $total } paired devices can’t connect.
+            }
        *[other] { $count } of { $total } paired devices can’t connect.
     }
     .help = Look at the devices to see the reason for each.
@@ -1270,8 +1273,14 @@ restore_device_access = { $shows_count ->
 
 # The question above the full list of computers when pairing to more than a short prompt can show. Yes gives the named device standard access to count computers. Key is its short fingerprint; class says phone or desktop app and how it can gain access to sign-ins and keys.
 review_pair_device_with_computers = { $class ->
-        [phone] Give phone “{ $device }” (key { $key }) standard access to { $count } computers? Each still has to confirm sign-ins and keys.
-       *[app] Give desktop app “{ $device }” (key { $key }) standard access to { $count } computers? Each may still have to confirm sign-ins and keys.
+        [phone] { $count ->
+                [one] Give phone “{ $device }” (key { $key }) standard access to { $count } computer? It still has to confirm sign-ins and keys.
+               *[other] Give phone “{ $device }” (key { $key }) standard access to { $count } computers? Each still has to confirm sign-ins and keys.
+            }
+       *[app] { $count ->
+                [one] Give desktop app “{ $device }” (key { $key }) standard access to { $count } computer? It may still have to confirm sign-ins and keys.
+               *[other] Give desktop app “{ $device }” (key { $key }) standard access to { $count } computers? Each may still have to confirm sign-ins and keys.
+            }
     }
 
 # Asked when declaring the kind of a paired device for the first time. Yes sets class, the kind, for the named device.

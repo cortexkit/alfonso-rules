@@ -1687,6 +1687,10 @@ proxy_terminal_only
         help: Run the setup again if they should use it, too.
         command: ck setup
 
+recovery_incomplete
+    all: The recovery copy of your account is missing a key. Another recovery key doesn’t help.
+        short: The account’s recovery copy is missing a key
+
 recovery_key_wrong
     all: That recovery key didn’t open your account’s backup.
         help: Check the recovery key, then enter it again.
@@ -1696,6 +1700,11 @@ recovery_not_set_up
         short: No recovery key was set up for this backup
         help: If the old computer still works, set up a recovery key there and make a new backup. Then restore that one.
 
+recovery_other_key
+    all: This recovery key is valid, but it belongs to something else, not to your account’s backups.
+        short: Keep this recovery key: it belongs to something else
+        help: Be sure to keep this recovery key.
+
 recovery_unavailable
     all: The vault couldn’t check the recovery key.
         help: Try again.
@@ -1704,6 +1713,11 @@ recovery_unreachable
     all: Your CortexKit account couldn’t be reached, so the recovery key wasn’t checked.
         short: Couldn’t check the recovery key
         help: Check the internet connection, then try again.
+
+recovery_uses_old_code
+    all: Your account’s backups still open with the older recovery code, not with the 24 recovery words.
+        short: The older recovery code is needed
+        help: Enter the older recovery code to continue the restore.
 
 release_list_too_old
     all: The list of new versions is out of date, so nothing can be updated at the moment.

@@ -68,6 +68,10 @@ part_not_installed
     module without a name: La parte «newer-than-this» no está instalada en este equipo.
         help: Instala esa parte si quieres usarla.
 
+part_not_working
+    all: «Bóveda de credenciales» no puede funcionar en este momento.
+    module without a name: «newer-than-this» no puede funcionar en este momento.
+
 part_settings_unreadable
     all: CortexKit no puede leer los ajustes que aprobaste, así que «Bóveda de credenciales» no puede iniciarse.
         help: Vuelve a aprobar los ajustes o deja que CortexKit se revise a sí mismo.
@@ -406,3 +410,6 @@ ask_update_service (system_reason)
         alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Lo pide el programa «~/bin/alfonso-helper».
     who unknown: actualizar el servicio de CortexKit sin reiniciarlo. Atención: lo pide un programa desconocido
         alone: ¿Actualizar el servicio de CortexKit sin reiniciarlo? Atención: lo pide un programa desconocido.
+
+note_approvers_start_anew (sentence)
+    all: Tus dispositivos no podrán aprobar nada aquí hasta que vuelvas a permitírselo.

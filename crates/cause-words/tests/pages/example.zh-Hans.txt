@@ -1,7 +1,7 @@
 answered_slowly
     all: Lark 在 garden 中的回答用了 1:30。garden 很大。
     fonso without a name: 一个 Fonso 在 garden 中的回答用了 1:30。garden 很大。
-    project without a name: Lark 在 一个项目 中的回答用了 1:30。一个项目 很大。
+    project without a name: Lark 在一个项目中的回答用了 1:30。一个项目很大。
 
 backup_away
     all: studio 连接不上。
@@ -15,9 +15,9 @@ files_changed
     all: a.txt、b.txt 和 c.txt 已更改。
     files 1 of 1: a.txt 已更改。
     files 2 of 2: a.txt 和 b.txt 已更改。
-    files 2 of 3: a.txt、b.txt以及另外 1 个 已更改。
-    files 2 of 7: a.txt、b.txt以及另外 5 个 已更改。
-    files 2 of 1000002: a.txt、b.txt以及另外 1000000 个 已更改。
+    files 2 of 3: a.txt、b.txt 以及另外 1 个已更改。
+    files 2 of 7: a.txt、b.txt 以及另外 5 个已更改。
+    files 2 of 1000002: a.txt、b.txt 以及另外 1000000 个已更改。
 
 no_space
     all: 磁盘还剩 5 MB，而需要 5 MB。
@@ -124,9 +124,9 @@ card_names (value)
     all: a.txt、b.txt 和 c.txt
     names 1 of 1: a.txt
     names 2 of 2: a.txt 和 b.txt
-    names 2 of 3: a.txt、b.txt以及另外 1 个
-    names 2 of 7: a.txt、b.txt以及另外 5 个
-    names 2 of 1000002: a.txt、b.txt以及另外 1000000 个
+    names 2 of 3: a.txt、b.txt 以及另外 1 个
+    names 2 of 7: a.txt、b.txt 以及另外 5 个
+    names 2 of 1000002: a.txt、b.txt 以及另外 1000000 个
 
 card_optional (sentence)
     all: 在 model.json 中继续。

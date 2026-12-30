@@ -36,6 +36,7 @@ part_not_installed = { $computer ->
        *[other] { $computer } 上没有安装“{ $module }”。
     }
     .help = 如果你想使用它，请先安装。
+part_not_working = “{ $module }”目前无法工作。
 part_settings_unreadable = { -cortexkit } 无法读取你已批准的设置，因此“{ $module }”无法启动。
     .help = 请重新批准这些设置，或让 { -cortexkit } 自行检查。
 part_starting = “{ $module }”还在启动。
@@ -457,3 +458,4 @@ replaced_computer = { $computer ->
             [unnamed] 请继续使用另一台电脑。如果重新使用旧电脑，其中的 Fonso 及其聊天可能会被永久删除。
            *[other] 请继续使用另一台电脑。如果重新使用 { $computer }，其中的 Fonso 及其聊天可能会被永久删除。
         }
+note_approvers_start_anew = 在你再次允许之前，你的设备无法在这里批准请求。

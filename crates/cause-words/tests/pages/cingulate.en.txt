@@ -74,14 +74,14 @@ a_worker_wants_to_change (sentence)
 a_worker_wants_to_change_in (sentence)
     all: One of model.json’s workers wants to change 2 files or folders in model.json
     count 0: One of model.json’s workers wants to change 0 files or folders in model.json
-    count 1: One of model.json’s workers wants to change 1 files or folders in model.json
+    count 1: One of model.json’s workers wants to change 1 file or folder in model.json
     count 5: One of model.json’s workers wants to change 5 files or folders in model.json
     count 1000000: One of model.json’s workers wants to change 1000000 files or folders in model.json
 
 a_worker_wants_to_change_these (sentence)
     all: One of model.json’s workers wants to change 2 files or folders: a.txt, b.txt and c.txt
     count 0: One of model.json’s workers wants to change 0 files or folders: a.txt, b.txt and c.txt
-    count 1: One of model.json’s workers wants to change 1 files or folders: a.txt, b.txt and c.txt
+    count 1: One of model.json’s workers wants to change 1 file or folder: a.txt, b.txt and c.txt
     count 5: One of model.json’s workers wants to change 5 files or folders: a.txt, b.txt and c.txt
     count 1000000: One of model.json’s workers wants to change 1000000 files or folders: a.txt, b.txt and c.txt
     paths 1 of 1: One of model.json’s workers wants to change 2 files or folders: a.txt
@@ -99,14 +99,14 @@ a_worker_wants_to_read (sentence)
 a_worker_wants_to_read_in (sentence)
     all: One of model.json’s workers wants to read 2 files or folders in model.json
     count 0: One of model.json’s workers wants to read 0 files or folders in model.json
-    count 1: One of model.json’s workers wants to read 1 files or folders in model.json
+    count 1: One of model.json’s workers wants to read 1 file or folder in model.json
     count 5: One of model.json’s workers wants to read 5 files or folders in model.json
     count 1000000: One of model.json’s workers wants to read 1000000 files or folders in model.json
 
 a_worker_wants_to_read_these (sentence)
     all: One of model.json’s workers wants to read 2 files or folders: a.txt, b.txt and c.txt
     count 0: One of model.json’s workers wants to read 0 files or folders: a.txt, b.txt and c.txt
-    count 1: One of model.json’s workers wants to read 1 files or folders: a.txt, b.txt and c.txt
+    count 1: One of model.json’s workers wants to read 1 file or folder: a.txt, b.txt and c.txt
     count 5: One of model.json’s workers wants to read 5 files or folders: a.txt, b.txt and c.txt
     count 1000000: One of model.json’s workers wants to read 1000000 files or folders: a.txt, b.txt and c.txt
     paths 1 of 1: One of model.json’s workers wants to read 2 files or folders: a.txt
@@ -367,14 +367,14 @@ history_allowed (title)
 history_change_files (title)
     all: Change 2 files or folders
     count 0: Change 0 files or folders
-    count 1: Change 1 files or folders
+    count 1: Change 1 file or folder
     count 5: Change 5 files or folders
     count 1000000: Change 1000000 files or folders
 
 history_change_files_in (title)
     all: Change 2 files or folders in /Users/zoe/garden
     count 0: Change 0 files or folders in /Users/zoe/garden
-    count 1: Change 1 files or folders in /Users/zoe/garden
+    count 1: Change 1 file or folder in /Users/zoe/garden
     count 5: Change 5 files or folders in /Users/zoe/garden
     count 1000000: Change 1000000 files or folders in /Users/zoe/garden
 
@@ -488,27 +488,27 @@ history_permissions (title)
     count 5, computers 1: 5 permissions, on Studio.
     count 3, automations 1, computers 1: 3 permissions for 1 automation, on Studio.
     count 4, fonsos 1, automations 2, computers 2: 4 permissions for 1 Fonso and 2 automations, on 2 computers.
-    count 1, computers 1: 1 permissions, on studio.
+    count 1, computers 1: 1 permission, on studio.
     count 5, computers 5: 5 permissions, on 5 computers.
-    count 1, fonsos 1, computers 1: 1 permissions for 1 Fonso, on studio.
+    count 1, fonsos 1, computers 1: 1 permission for 1 Fonso, on studio.
     count 5, fonsos 5, computers 5: 5 permissions for 5 Fonsos, on 5 computers.
-    count 1, automations 1, computers 1: 1 permissions for 1 automation, on studio.
+    count 1, automations 1, computers 1: 1 permission for 1 automation, on studio.
     count 5, automations 5, computers 5: 5 permissions for 5 automations, on 5 computers.
-    count 1, fonsos 1, automations 1, computers 1: 1 permissions for 1 Fonso and 1 automation, on studio.
+    count 1, fonsos 1, automations 1, computers 1: 1 permission for 1 Fonso and 1 automation, on studio.
     count 5, fonsos 5, automations 5, computers 5: 5 permissions for 5 Fonsos and 5 automations, on 5 computers.
     count 5, computers 1, but no computer: 5 permissions, on a computer.
 
 history_read_files (title)
     all: Read 2 files or folders
     count 0: Read 0 files or folders
-    count 1: Read 1 files or folders
+    count 1: Read 1 file or folder
     count 5: Read 5 files or folders
     count 1000000: Read 1000000 files or folders
 
 history_read_files_in (title)
     all: Read 2 files or folders in /Users/zoe/garden
     count 0: Read 0 files or folders in /Users/zoe/garden
-    count 1: Read 1 files or folders in /Users/zoe/garden
+    count 1: Read 1 file or folder in /Users/zoe/garden
     count 5: Read 5 files or folders in /Users/zoe/garden
     count 1000000: Read 1000000 files or folders in /Users/zoe/garden
 
@@ -552,7 +552,7 @@ history_use_secret_for_sudo (title)
 history_use_secrets (title)
     all: Use 2 saved secrets
     count 0: Use 0 saved secrets
-    count 1: Use 1 saved secrets
+    count 1: Use 1 saved secret
     count 5: Use 5 saved secrets
     count 1000000: Use 1000000 saved secrets
 
@@ -798,7 +798,7 @@ wants_to_change_in (sentence)
     all: model.json wants to change 2 files or folders in model.json
     without asker: A Fonso wants to change 2 files or folders in model.json
     count 0: model.json wants to change 0 files or folders in model.json
-    count 1: model.json wants to change 1 files or folders in model.json
+    count 1: model.json wants to change 1 file or folder in model.json
     count 5: model.json wants to change 5 files or folders in model.json
     count 1000000: model.json wants to change 1000000 files or folders in model.json
     who session: A quick session wants to change 2 files or folders in model.json
@@ -807,7 +807,7 @@ wants_to_change_these (sentence)
     all: model.json wants to change 2 files or folders: a.txt, b.txt and c.txt
     without asker: A Fonso wants to change 2 files or folders: a.txt, b.txt and c.txt
     count 0: model.json wants to change 0 files or folders: a.txt, b.txt and c.txt
-    count 1: model.json wants to change 1 files or folders: a.txt, b.txt and c.txt
+    count 1: model.json wants to change 1 file or folder: a.txt, b.txt and c.txt
     count 5: model.json wants to change 5 files or folders: a.txt, b.txt and c.txt
     count 1000000: model.json wants to change 1000000 files or folders: a.txt, b.txt and c.txt
     paths 1 of 1: model.json wants to change 2 files or folders: a.txt
@@ -831,7 +831,7 @@ wants_to_read_in (sentence)
     all: model.json wants to read 2 files or folders in model.json
     without asker: A Fonso wants to read 2 files or folders in model.json
     count 0: model.json wants to read 0 files or folders in model.json
-    count 1: model.json wants to read 1 files or folders in model.json
+    count 1: model.json wants to read 1 file or folder in model.json
     count 5: model.json wants to read 5 files or folders in model.json
     count 1000000: model.json wants to read 1000000 files or folders in model.json
     who session: A quick session wants to read 2 files or folders in model.json
@@ -840,7 +840,7 @@ wants_to_read_these (sentence)
     all: model.json wants to read 2 files or folders: a.txt, b.txt and c.txt
     without asker: A Fonso wants to read 2 files or folders: a.txt, b.txt and c.txt
     count 0: model.json wants to read 0 files or folders: a.txt, b.txt and c.txt
-    count 1: model.json wants to read 1 files or folders: a.txt, b.txt and c.txt
+    count 1: model.json wants to read 1 file or folder: a.txt, b.txt and c.txt
     count 5: model.json wants to read 5 files or folders: a.txt, b.txt and c.txt
     count 1000000: model.json wants to read 1000000 files or folders: a.txt, b.txt and c.txt
     paths 1 of 1: model.json wants to read 2 files or folders: a.txt

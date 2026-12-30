@@ -68,6 +68,10 @@ part_not_installed
     module without a name: newer-than-this isn’t installed on this computer.
         help: Install it if you want to use it.
 
+part_not_working
+    all: Credential Vault can’t work right now.
+    module without a name: newer-than-this can’t work right now.
+
 part_settings_unreadable
     all: CortexKit can’t read your approved settings, so Credential Vault can’t start.
         help: Approve the settings again, or let CortexKit check itself.
@@ -406,3 +410,6 @@ ask_update_service (system_reason)
         alone: Update the CortexKit service without restarting it? Requested by the program “~/bin/alfonso-helper”.
     who unknown: update the CortexKit service without restarting it. Warning: an unknown program wants this
         alone: Update the CortexKit service without restarting it? Warning: an unknown program wants this.
+
+note_approvers_start_anew (sentence)
+    all: Your devices can’t approve here until you allow them again.

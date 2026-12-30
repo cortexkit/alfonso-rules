@@ -1673,7 +1673,10 @@ fonso_needs_spending_check_more = The approval from before doesn’t fit this wo
 fonso_runs_again = { $fonso } runs again, and its waiting messages are going out.
 
 # Three or more turns of a Fonso in a row ended with an error. The last one's own cause follows if it gave one.
-fonso_turns_fail = { $fonso } can’t answer: its last { $count } turns ended with an error.
+fonso_turns_fail = { $count ->
+        [1] { $fonso } can’t answer: its last turn ended with an error.
+       *[other] { $fonso } can’t answer: its last { $count } turns ended with an error.
+    }
 
 # The text below the title of `fonso_turns_fail`.
 fonso_turns_fail_more = This began at { $since }. Its messages wait until a turn works again.
@@ -1767,7 +1770,10 @@ hook_message_read = Can read your messages.
 hook_new = New:
 
 # The same with more than five tools; their names stand in a fact of the card.
-hook_only_count = Only for { $count } tools.
+hook_only_count = { $count ->
+        [one] Only for { $count } tool.
+       *[other] Only for { $count } tools.
+    }
 
 # After one of the lines about tool calls or results: it holds for these tools only, at most five.
 hook_only_tools = Only for { $tools }.
@@ -1836,7 +1842,10 @@ import_finished = { $computer ->
     }
 
 # An import ended, and some of its chats didn't come over.
-import_finished_in_part = { $ready } of { $chats } chats came over.
+import_finished_in_part = { $chats ->
+        [one] { $ready } of { $chats } chat came over.
+       *[other] { $ready } of { $chats } chats came over.
+    }
 
 # The text below the title of `import_finished_in_part`.
 import_finished_in_part_more = { $again ->
@@ -1856,7 +1865,10 @@ import_projects_failed = { $projects ->
     }
 
 # An import of nothing but memories and notes ended, and only some projects' came over.
-import_projects_in_part = The memories and notes of { $ready } of { $projects } projects came over.
+import_projects_in_part = { $projects ->
+        [one] The memories and notes of { $ready } of { $projects } project came over.
+       *[other] The memories and notes of { $ready } of { $projects } projects came over.
+    }
 
 # An import ended. All chats came over, but the memories and notes of some projects didn't.
 import_projects_missing = { $computer ->
@@ -2172,7 +2184,10 @@ spend_limit_used_up_more = { $covers ->
     } { $used } is used or held for running work. Paid work is refused until you raise the limit or it resets ({ $resets }).
 
 # The last error below `fonso_turns_fail` when the chat had grown too long for the model.
-turn_too_long = The last request was about { $requested } tokens, more than the { $window } that the model takes.
+turn_too_long = { $requested ->
+        [one] The last request was about { $requested } token, more than the { $window } that the model takes.
+       *[other] The last request was about { $requested } tokens, more than the { $window } that the model takes.
+    }
 
 # The same without the numbers.
 turn_too_long_unknown = The last request was longer than the model takes.

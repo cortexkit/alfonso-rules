@@ -250,6 +250,30 @@ impl Language {
             && (is_han(left) && is_latin_like(right) || is_latin_like(left) && is_han(right))
     }
 
+    /// Puts some of the app's own words behind others. In Chinese, what a value stands for can end in a Chinese sign or in a Latin letter:
+    /// "这部手机" and "这部 iPhone", "一个项目" in place of a name, "a.txt 以及另外 1 个" for a list that was cut. The words beside it can't
+    /// know that, so the space between the two is set here. Only that one space changes, and nothing inside of either.
+    pub(crate) fn join_words(self, before: &mut String, words: &str) {
+        if self != Self::SimplifiedChinese {
+            before.push_str(words);
+            return;
+        }
+        let ends_in_han = |text: &str| text.chars().next_back().is_some_and(is_han);
+        let begins_in_han = |text: &str| text.chars().next().is_some_and(is_han);
+        let mut words = words;
+        if let Some(rest) = words.strip_prefix(' ')
+            && ends_in_han(before)
+            && begins_in_han(rest)
+        {
+            words = rest;
+        } else if before.strip_suffix(' ').is_some_and(ends_in_han) && begins_in_han(words) {
+            before.pop();
+        } else if self.wants_a_space(before, words) && !is_inside_a_date(before, words) {
+            before.push(' ');
+        }
+        before.push_str(words);
+    }
+
     /// Takes out the space beside a name that is written in Chinese itself. The word files have one there, because most names aren't:
     /// "在 studio 上", but "在书房电脑上".
     pub(crate) fn close_up(self, pieces: &mut [Piece]) {
@@ -334,6 +358,15 @@ fn is_latin_like(ch: char) -> bool {
     (ch.is_alphanumeric() || matches!(ch, '/' | '~' | '.' | '@' | '\\'))
         && !is_han(ch)
         && !matches!(ch, '\u{3040}'..='\u{30ff}' | '\u{ac00}'..='\u{d7af}')
+}
+
+/// A date is written without spaces, "2027年1月2日", also where its month comes as a value.
+fn is_inside_a_date(left: &str, right: &str) -> bool {
+    let (Some(left), Some(right)) = (left.chars().next_back(), right.chars().next()) else {
+        return false;
+    };
+    matches!(left, '年' | '月') && right.is_ascii_digit()
+        || left.is_ascii_digit() && matches!(right, '年' | '月' | '日')
 }
 
 /// Spanish says "e" instead of "y" before the sound of an i: "Ana e Inés", "madre e hija". Before "hielo" or "Iowa" the i is only

@@ -301,6 +301,12 @@ reach_unenforceable = { $computer ->
     }
     .help = Utilisez cette capacité sur un autre ordinateur.
 mail_may_still_finish = Ce que vous avez désactivé ou révoqué ne compte plus. Tout au plus, un e-mail qu’Apple Mail avait déjà reçu sera encore envoyé ou enregistré comme brouillon.
+records_not_moved = { $computer ->
+        [here] Le journal des actions récentes sur cet ordinateur ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+        [unnamed] Le journal des actions récentes sur l’un de vos ordinateurs ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+       *[other] Le journal des actions récentes sur { $computer } ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+    }
+    .help = Vérifiez que le disque n’est pas plein, redémarrez « { -browser-and-computer-use } » et réessayez.
 store_setup_needed = { $store ->
         [calendar] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos calendriers.
         [contacts] « { -browser-and-computer-use } » n’a pas encore le droit de lire vos contacts.
@@ -783,6 +789,7 @@ email_looks_automatic = Cela ressemble à un e-mail automatique. Il se peut que 
 email_not_checked = Alfonso n’a pas pu vérifier cet e-mail. Il est peut-être falsifié ou a peut-être déjà reçu une réponse.
 email_sender_not_proven = Alfonso ne peut pas savoir si cet e-mail vient vraiment de cette adresse.
 ends_early_after_a_restart = Se termine plus tôt si « { -browser-and-computer-use } » redémarre.
+export_photoshop_document = Exporter un document Photoshop ouvert vers Images › Alfonso
 fix_the_fonso_browser = Réparer le navigateur du Fonso
 from = Copié depuis
 front_and_pointer_in_any_app = Mettre des applications au premier plan, y saisir du texte et déplacer votre vrai pointeur, dans n’importe quelle application à l’écran.
@@ -829,6 +836,7 @@ note = Remarque
 noun_app = application
 noun_calendar = calendrier
 noun_chat = discussion
+noun_command = commande
 noun_contact_group = groupe de contacts
 noun_mail_command = commande
 noun_mailbox = boîte mail
@@ -842,6 +850,9 @@ original_email = E-mail d’origine
 other_browsers = Autres navigateurs
 other_programs_can_change_it = D’autres programmes peuvent modifier les fichiers de cette application.
 permission_catching_up = Cette autorisation est temporairement suspendue pendant que cet ordinateur vérifie si des changements ont eu lieu.
+photoshop_commands = Commandes Photoshop
+photoshop_export_location = Enregistre un document Photoshop ouvert comme image dans Images › Alfonso.
+photoshop_permission_prompt = macOS demande une seule fois si « { -browser-and-computer-use } » peut contrôler Photoshop.
 privacy = Confidentialité
 profiles_affected = Profils concernés
 public_sites_ask_again = Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
@@ -852,6 +863,7 @@ reminder_lists_it_may_read = Listes de rappels qui peuvent être lues
 reply = Envoyer la réponse
 reply_to_this_email = Répondre à cet e-mail ?
 save_a_login = Enregistrer un identifiant
+see_photoshop_documents = Voir les noms des documents ouverts dans Photoshop
 send = Envoyer
 send_email = Envoyer des e-mails
 send_email_from_this_account = Envoyer des e-mails depuis ce compte

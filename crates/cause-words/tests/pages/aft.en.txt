@@ -111,6 +111,18 @@ data_format_needs_update
     all: The stored data needs a newer version of Agent Foundational Toolkit.
         help: Update Agent Foundational Toolkit.
 
+database_damaged
+    all: Agent Foundational Toolkit can’t edit files or run commands, because its database is damaged.
+        short: Can’t edit files or run commands
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
+database_part_damaged
+    all: Part of the database of Agent Foundational Toolkit is damaged, so some edits or commands may be refused.
+        short: Some edits or commands may be refused
+        help: Let CortexKit check itself. It says what to do.
+        command: ck doctor
+
 disk_almost_full
     all: Only 5 MB is free on the disk that holds the data of Agent Foundational Toolkit.
         help: Free some space.

@@ -1687,6 +1687,10 @@ proxy_terminal_only
         help: Onların da kullanmasını istiyorsanız kurulumu yeniden çalıştırın.
         command: ck setup
 
+recovery_incomplete
+    all: Hesabınızın kurtarma kopyasında bir anahtar eksik. Başka bir kurtarma anahtarı işe yaramaz.
+        short: Hesabınızın kurtarma kopyasında bir anahtar eksik
+
 recovery_key_wrong
     all: Girilen kurtarma anahtarı hesabınızın yedeğini açmadı.
         help: Kurtarma anahtarını kontrol edin, sonra yeniden girin.
@@ -1696,6 +1700,11 @@ recovery_not_set_up
         short: Bu yedek için kurtarma anahtarı yok
         help: Eski bilgisayar hâlâ çalışıyorsa orada bir kurtarma anahtarı oluşturun ve yeni bir yedek alın. Ardından o yedeği geri yükleyin.
 
+recovery_other_key
+    all: Bu kurtarma anahtarı geçerli, ancak hesabınızın yedeklerine değil, başka bir şeye ait.
+        short: Bu kurtarma anahtarını saklayın: Başka bir şeye ait
+        help: Bu kurtarma anahtarını mutlaka saklayın.
+
 recovery_unavailable
     all: Kasa, kurtarma anahtarını kontrol edemedi.
         help: Yeniden deneyin.
@@ -1704,6 +1713,11 @@ recovery_unreachable
     all: CortexKit hesabınıza ulaşılamadı, bu yüzden kurtarma anahtarı kontrol edilmedi.
         short: Kurtarma anahtarı kontrol edilemedi
         help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+recovery_uses_old_code
+    all: Hesabınızın yedekleri hâlâ eski kurtarma koduyla açılıyor, 24 kurtarma kelimesiyle değil.
+        short: Eski kurtarma kodu gerekiyor
+        help: Geri yüklemeye devam etmek için eski kurtarma kodunu girin.
 
 release_list_too_old
     all: Yeni sürümlerin listesi güncel değil, bu yüzden şu anda hiçbir şey güncellenemiyor.

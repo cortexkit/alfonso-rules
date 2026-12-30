@@ -36,6 +36,7 @@ part_not_installed = { $computer ->
        *[other] La parte «{ $module }» no está instalada en { $computer }.
     }
     .help = Instala esa parte si quieres usarla.
+part_not_working = «{ $module }» no puede funcionar en este momento.
 part_settings_unreadable = { -cortexkit } no puede leer los ajustes que aprobaste, así que «{ $module }» no puede iniciarse.
     .help = Vuelve a aprobar los ajustes o deja que { -cortexkit } se revise a sí mismo.
 part_starting = «{ $module }» todavía se está iniciando.
@@ -461,3 +462,4 @@ replaced_computer = { $computer ->
             [unnamed] Sigue con el otro equipo. Si vuelves a usar el antiguo, sus Fonsos y los chats de estos pueden eliminarse para siempre.
            *[other] Sigue con el otro equipo. Si vuelves a usar { $computer }, sus Fonsos y los chats de estos pueden eliminarse para siempre.
         }
+note_approvers_start_anew = Tus dispositivos no podrán aprobar nada aquí hasta que vuelvas a permitírselo.

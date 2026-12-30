@@ -4,12 +4,12 @@ Catalog · What names the device · AndroidPhone
   请先更新电脑上的 CortexKit，然后才能从这部手机安装。
 
 Catalog · What names the device · IPhone
-  studio · a12f 不向这部 iPhone提供已安装内容的信息。
-  请先更新电脑上的 CortexKit，然后才能从这部 iPhone安装。
+  studio · a12f 不向这部 iPhone 提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这部 iPhone 安装。
 
 Catalog · What names the device · IPad
-  studio · a12f 不向这台 iPad提供已安装内容的信息。
-  请先更新电脑上的 CortexKit，然后才能从这台 iPad安装。
+  studio · a12f 不向这台 iPad 提供已安装内容的信息。
+  请先更新电脑上的 CortexKit，然后才能从这台 iPad 安装。
 
 Catalog · What names the device · Computer
   studio · a12f 不向这台电脑提供已安装内容的信息。
@@ -111,12 +111,12 @@ Catalog · How the computers stand
   搜索“目录”
   studio · a12f 尚未响应。
   studio · a12f 没有响应。
-  studio · a12f 不向这部 iPhone提供已安装内容的信息。
+  studio · a12f 不向这部 iPhone 提供已安装内容的信息。
   部分电脑的结果仍是上次的。
   studio · a12f 没有响应。显示的是 <at 1800000000000> 时的情况。
   那台电脑尚未响应。
   那台电脑没有响应。
-  那台电脑不向这部 iPhone提供已安装内容的信息。
+  那台电脑不向这部 iPhone 提供已安装内容的信息。
   那台电脑没有响应。显示的是 <at 1800000000000> 时的情况。
   部分电脑尚未返回结果。
   [ 再试一次 ]
@@ -325,7 +325,7 @@ Package · Why there's no button
   重新读取“目录”后，才能安装这个软件包。
   目前没有电脑响应。
   请先添加一台电脑，然后才能安装软件包。
-  请先更新电脑上的 CortexKit，然后才能从这部 iPhone安装。
+  请先更新电脑上的 CortexKit，然后才能从这部 iPhone 安装。
   电脑返回的信息不完整，因此目前无法从这里安装任何内容。
   请更新 Alfonso，然后才能在这里安装。
 
@@ -335,7 +335,7 @@ Package on a computer · How it stands
   需要批准
   尚未就绪
   尚未就绪 · 正在等待自动化
-  尚未就绪 · 正在等待 另一个服务
+  尚未就绪 · 正在等待另一个服务
   尚未就绪 · 正在等待自动化、服务连接、Weather 和另一个服务
   不可用
   未安装
@@ -498,16 +498,16 @@ Installing · What names the device · AndroidPhone
   这部手机不知道涉及的是哪台电脑，因此无法在这里安装。
 
 Installing · What names the device · IPhone
-  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
-  这部 iPhone无权在 studio · a12f 上执行此操作。
-  请更新这部 iPhone上的 Alfonso，以查看这项审核。
-  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+  未发送：这部 iPhone 没能先把请求记录下来。没有安装任何内容。
+  这部 iPhone 无权在 studio · a12f 上执行此操作。
+  请更新这部 iPhone 上的 Alfonso，以查看这项审核。
+  这部 iPhone 不知道涉及的是哪台电脑，因此无法在这里安装。
 
 Installing · What names the device · IPad
-  未发送：这台 iPad没能先把请求记录下来。没有安装任何内容。
-  这台 iPad无权在 studio · a12f 上执行此操作。
-  请更新这台 iPad上的 Alfonso，以查看这项审核。
-  这台 iPad不知道涉及的是哪台电脑，因此无法在这里安装。
+  未发送：这台 iPad 没能先把请求记录下来。没有安装任何内容。
+  这台 iPad 无权在 studio · a12f 上执行此操作。
+  请更新这台 iPad 上的 Alfonso，以查看这项审核。
+  这台 iPad 不知道涉及的是哪台电脑，因此无法在这里安装。
 
 Installing · What names the device · Computer
   未发送：这台电脑没能先把请求记录下来。没有安装任何内容。
@@ -756,14 +756,14 @@ Installing · Every state of the sheet
   审核安装内容
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  请更新这部 iPhone 上的 Alfonso，以查看这项审核。
   [ 重新检查 ]
   [ 取消 ]
   ·
   审核安装内容
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  这部 iPhone无权在 studio · a12f 上执行此操作。
+  这部 iPhone 无权在 studio · a12f 上执行此操作。
   [ 重新检查 ]
   [ 取消 ]
   ·
@@ -966,7 +966,7 @@ Installing · Every state of the sheet
   审核安装内容
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  请更新这部 iPhone上的 Alfonso，以查看这项审核。
+  请更新这部 iPhone 上的 Alfonso，以查看这项审核。
   没有安装任何内容。
   [ 重新检查 ]
   [ 关闭 ]
@@ -974,7 +974,7 @@ Installing · Every state of the sheet
   审核安装内容
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  这部 iPhone无权在 studio · a12f 上执行此操作。
+  这部 iPhone 无权在 studio · a12f 上执行此操作。
   没有安装任何内容。
   [ 重新检查 ]
   [ 关闭 ]
@@ -1067,7 +1067,7 @@ Installing · Every state of the sheet
   审核安装内容
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：这部 iPhone 没能先把请求记录下来。没有安装任何内容。
   [ 重新检查 ]
   [ 关闭 ]
   ·
@@ -1112,8 +1112,8 @@ Installing · A computer without a name
   这个请求之前已经发送过。如要继续，请重新检查。
   审核内容过多。请少选几个软件包。
   这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。
-  请更新这部 iPhone上的 Alfonso，以查看这项审核。
-  这部 iPhone无权在那台电脑上执行此操作。
+  请更新这部 iPhone 上的 Alfonso，以查看这项审核。
+  这部 iPhone 无权在那台电脑上执行此操作。
   这个请求被拒绝了。
   检查这个软件包时，“服务连接”没有响应。
   “服务连接”没有接受这些软件包。
@@ -1139,8 +1139,8 @@ Installing · A computer without a name
   这个请求之前已经发送过。如要继续，请重新检查。
   审核内容过多。请少选几个软件包。 没有安装任何内容。
   这个软件包必须保持当前版本，因为另一个已安装的软件包需要它。请先在电脑上更改另一个软件包。 没有安装任何内容。
-  请更新这部 iPhone上的 Alfonso，以查看这项审核。 没有安装任何内容。
-  这部 iPhone无权在那台电脑上执行此操作。 没有安装任何内容。
+  请更新这部 iPhone 上的 Alfonso，以查看这项审核。 没有安装任何内容。
+  这部 iPhone 无权在那台电脑上执行此操作。 没有安装任何内容。
   这个请求被拒绝了。
   检查这个软件包时，“服务连接”没有响应。 没有安装任何内容。
   “服务连接”没有接受这些软件包。 没有安装任何内容。
@@ -1151,7 +1151,7 @@ Installing · A computer without a name
   检查这个软件包时，有一项服务没有响应。 没有安装任何内容。
   有一项服务没有接受这些软件包。 没有安装任何内容。
   有一项服务返回的内容无法使用。 没有安装任何内容。
-  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：这部 iPhone 没能先把请求记录下来。没有安装任何内容。
   未发送：无法连接那台电脑。没有安装任何内容。
   未发送：这份审核已不再有效。没有安装任何内容。
 
@@ -1160,7 +1160,7 @@ Installing · A request on the page of its package
   正在保存选择…
 
 Installing · Why nobody can say yes, on a known computer
-  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+  这部 iPhone 不知道涉及的是哪台电脑，因此无法在这里安装。
   审核内容与所选的软件包版本不符。
   这份审核对应的是一项提议。
   审核中有这个版本的 Alfonso 无法显示的内容。请更新 Alfonso，然后重新检查。
@@ -1195,7 +1195,7 @@ Installing · What has just happened, on a known computer
   studio · a12f 没有响应。
   在此期间，权限有更改。没有安装任何内容。
   没有批准任何内容。身份验证没有完成。
-  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：这部 iPhone 没能先把请求记录下来。没有安装任何内容。
   未发送：无法连接 studio · a12f。没有安装任何内容。
   未发送：这份审核已不再有效。没有安装任何内容。
   这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
@@ -1211,7 +1211,7 @@ Installing · What has just happened, on a known computer
   未能及时连接保险库。没有允许任何内容。
 
 Installing · Why nobody can say yes, on a computer without a name
-  这部 iPhone不知道涉及的是哪台电脑，因此无法在这里安装。
+  这部 iPhone 不知道涉及的是哪台电脑，因此无法在这里安装。
   审核内容与所选的软件包版本不符。
   这份审核对应的是一项提议。
   审核中有这个版本的 Alfonso 无法显示的内容。请更新 Alfonso，然后重新检查。
@@ -1246,7 +1246,7 @@ Installing · What has just happened, on a computer without a name
   那台电脑没有响应。
   在此期间，权限有更改。没有安装任何内容。
   没有批准任何内容。身份验证没有完成。
-  未发送：这部 iPhone没能先把请求记录下来。没有安装任何内容。
+  未发送：这部 iPhone 没能先把请求记录下来。没有安装任何内容。
   未发送：无法连接那台电脑。没有安装任何内容。
   未发送：这份审核已不再有效。没有安装任何内容。
   这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
@@ -2375,7 +2375,7 @@ Project · What became of a change on a known computer
   studio · a12f 不信任这个记忆包的发布者。
   studio · a12f 未能请你验证身份，因此没有任何更改。
   studio · a12f 正在请你完成另一次身份验证。请在那次验证完成后再试一次。
-  这部 iPhone不能更改 studio · a12f 上的项目。请在那台电脑上的 Alfonso 中更改。
+  这部 iPhone 不能更改 studio · a12f 上的项目。请在那台电脑上的 Alfonso 中更改。
   电脑拒绝了这项更改。
 
 Project · What became of a change on a computer without a name
@@ -2396,7 +2396,7 @@ Project · What became of a change on a computer without a name
   那台电脑不信任这个记忆包的发布者。
   那台电脑未能请你验证身份，因此没有任何更改。
   那台电脑正在请你完成另一次身份验证。请在那次验证完成后再试一次。
-  这部 iPhone不能更改那台电脑上的项目。请在那台电脑上的 Alfonso 中更改。
+  这部 iPhone 不能更改那台电脑上的项目。请在那台电脑上的 Alfonso 中更改。
   电脑拒绝了这项更改。
 
 Project · The sheet and the page while a change isn't over

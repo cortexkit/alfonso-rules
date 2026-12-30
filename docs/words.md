@@ -167,7 +167,7 @@ in_project = { $project ->
 }
 ```
 
-A choice over a computer always has this form, in every language. "Update CortexKit on a computer." can be any computer. And in most languages "a computer" doesn't even fit everywhere where a name does: "studio bilgisayarında" but "bir bilgisayarda", "auf studio" but "auf einem Computer", "de studio" but "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words, "在那台电脑上". Say "a computer" where the sentence mentions it for the first time, and "that computer" or "the computer" afterwards, or where it's the one that the page is about.
+A choice over a computer always has this form, in every language. "Update CortexKit on a computer." can be any computer. And in most languages "a computer" doesn't even fit everywhere where a name does: "studio bilgisayarında" but "bir bilgisayarda", "auf studio" but "auf einem Computer", "de studio" but "d’un ordinateur". Chinese puts spaces around a foreign name, "在 studio 上", and none around its own words, "在那台电脑上". Where a name or other words of the app stand in the place of a value, such as “这部 iPhone” or a list that was cut, that space is set by itself, so write it as for a foreign name. A test reads all recorded Chinese pages for spaces that are missing or too many. Say "a computer" where the sentence mentions it for the first time, and "that computer" or "the computer" afterwards, or where it's the one that the page is about.
 
 ```
 start_there = { $computer ->
@@ -273,7 +273,7 @@ You get all messages at once, each with its file and line. Only a list that brea
 - a link in another file than `en.ftl`, one without `https://` or without a `.help`, and one with a value, a space, or a character that isn't ASCII or that nobody sees
 - a choice without `*[other]`, unless it’s a shared or listed choice with a form for each word, or with the plural word of another language
 - a sentence inside of a sentence, or anything else of Fluent that isn't on this page
-- quotation marks of another language, words from outside without them, or a mark without its partner
+- quotation marks of another language, words from outside without them, or a mark without its partner (`›` with a space on both sides is no mark: it leads through folders, as in "Pictures › Alfonso")
 - a space at an end, two spaces, a line break or a character that nobody sees
 - a step or a part of CortexKit that doesn't exist
 

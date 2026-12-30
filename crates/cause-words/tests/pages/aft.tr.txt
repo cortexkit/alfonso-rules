@@ -111,6 +111,18 @@ data_format_needs_update
     all: Saklanan veriler Temel Ajan Araçları için daha yeni bir sürüm gerektiriyor.
         help: Temel Ajan Araçları için güncellemeyi yükleyin.
 
+database_damaged
+    all: Temel Ajan Araçları, veritabanı bozulduğu için dosya düzenleyemiyor ve komut çalıştıramıyor.
+        short: Dosya düzenleyemiyor ve komut çalıştıramıyor
+        help: CortexKit’in kendini denetlemesini sağlayın. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+
+database_part_damaged
+    all: Temel Ajan Araçları veritabanının bir kısmı bozulmuş, bu yüzden bazı düzenlemeler veya komutlar reddedilebilir.
+        short: Bazı düzenlemeler veya komutlar reddedilebilir
+        help: CortexKit’in kendini denetlemesini sağlayın. Ne yapmanız gerektiğini size söyler.
+        command: ck doctor
+
 disk_almost_full
     all: Temel Ajan Araçları verilerinin bulunduğu diskte yalnızca 5 MB boş yer kaldı.
         help: Diskte biraz yer açın.

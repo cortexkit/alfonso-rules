@@ -1146,7 +1146,10 @@ import_finished = { $computer ->
            *[other] Alle { $chats } Chats sind jetzt auf { $computer }
         }
     }
-import_finished_in_part = { $ready } von { $chats } Chats übernommen
+import_finished_in_part = { $chats ->
+        [one] { $ready } von { $chats } Chat übernommen
+       *[other] { $ready } von { $chats } Chats übernommen
+    }
 import_finished_in_part_more = { $again ->
         [yes] Sieh im Import nach, woran es bei den anderen lag, und versuch es mit ihnen noch einmal.
        *[no] Sieh im Import nach, woran es bei den anderen lag.
@@ -1157,7 +1160,10 @@ import_projects_failed = { $projects ->
         [1] Das Gedächtnis und die Notizen eines Projekts konnten nicht übernommen werden.
        *[other] Das Gedächtnis und die Notizen von { $projects } Projekten konnten nicht übernommen werden.
     }
-import_projects_in_part = Gedächtnis und Notizen übernommen: { $ready } von { $projects } Projekten
+import_projects_in_part = { $projects ->
+        [one] Gedächtnis und Notizen übernommen: { $ready } von { $projects } Projekt
+       *[other] Gedächtnis und Notizen übernommen: { $ready } von { $projects } Projekten
+    }
 import_projects_missing = { $computer ->
         [here] { $chats ->
             [1] Der Chat ist jetzt hier, aber nicht alles kam mit
@@ -1269,7 +1275,10 @@ room_partly_rebuilt = { $computer ->
     }
 room_partly_rebuilt_more = { $before ->
         [missing] Anzahl der Nachrichten, die wieder da sind: { $back }.
-       *[other] Wieder da: { $back } von { $before } Nachrichten.
+       *[other] { $before ->
+                [one] Wieder da: { $back } von { $before } Nachricht.
+               *[other] Wieder da: { $back } von { $before } Nachrichten.
+            }
     } { $computer ->
         [here] Die übrigen sind auf diesem Computer nicht mehr lesbar.
         [unnamed] Die übrigen sind auf dem Computer nicht mehr lesbar.

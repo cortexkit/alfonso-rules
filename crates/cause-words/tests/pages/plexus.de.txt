@@ -634,7 +634,7 @@ watching_stopped
 watching_through_app
     all: 2 von 2 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     repositories 0: 2 von 0 Repositorys werden über die GitHub-App von CortexKit beobachtet.
-    repositories 1: 2 von 1 Repositorys werden über die GitHub-App von CortexKit beobachtet.
+    repositories 1: 2 von 1 Repository wird über die GitHub-App von CortexKit beobachtet.
     repositories 5: 2 von 5 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     repositories 1000000: 2 von 1000000 Repositorys werden über die GitHub-App von CortexKit beobachtet.
     without repositories: GitHub wird über die App von CortexKit beobachtet.

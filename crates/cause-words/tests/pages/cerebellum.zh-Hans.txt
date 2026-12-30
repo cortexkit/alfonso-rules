@@ -457,6 +457,17 @@ reader_unverified
     store reminders: 无法读取你的提醒，因为“浏览器与电脑使用”附带的一个程序与正在运行的版本不配套。
         help: 请更新“浏览器与电脑使用”，或重新安装它。
 
+records_not_moved
+    all: 这台电脑上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+        help: 请检查磁盘是否已满，重新启动“浏览器与电脑使用”，然后重试。
+        command: ck module restart cerebellum
+    on studio: studio 上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+        help: 请检查磁盘是否已满，重新启动“浏览器与电脑使用”，然后重试。
+        command: ck module restart cerebellum
+    on one without a name: 你的一台电脑上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+        help: 请检查磁盘是否已满，重新启动“浏览器与电脑使用”，然后重试。
+        command: ck module restart cerebellum
+
 reminders_missing
     all: 这台电脑上没有可以读取的任务列表。
         help: 请安装 Evolution，添加一个任务列表，然后重试。
@@ -777,9 +788,9 @@ allow_on_sites_for_a_while (button)
     all: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
     sites 1 of 1: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt
     sites 2 of 2: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt 和 b.txt
-    sites 2 of 3: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1 个
-    sites 2 of 7: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1000000 个
+    sites 2 of 3: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 1 个
+    sites 2 of 7: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 5 个
+    sites 2 of 1000002: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 1000000 个
 
 allow_this_call_once (button)
     all: 允许一次，仅限这一个操作
@@ -815,15 +826,15 @@ always_allow_on_sites (button)
     all: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
     domains 1 of 1: 始终允许，以下网站（包括所有子域名）：a.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
     domains 2 of 2: 始终允许，以下网站（包括所有子域名）：a.txt 和 b.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
-    domains 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 1 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
-    domains 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 5 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
-    domains 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 1000000 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 以及另外 1 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 以及另外 5 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 以及另外 1000000 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
     without domains: 始终允许，仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
     sites 1 of 1: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt
     sites 2 of 2: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt 和 b.txt
-    sites 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1 个
-    sites 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1000000 个
+    sites 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 1 个
+    sites 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 5 个
+    sites 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 1000000 个
     without sites: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt
     where this_computer: 始终允许（仅限在这台电脑上），以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
 
@@ -1002,9 +1013,9 @@ domains_are (sentence)
     all: 网站（包括所有子域名）：a.txt、b.txt 和 c.txt
     domains 1 of 1: 网站（包括所有子域名）：a.txt
     domains 2 of 2: 网站（包括所有子域名）：a.txt 和 b.txt
-    domains 2 of 3: 网站（包括所有子域名）：a.txt、b.txt以及另外 1 个
-    domains 2 of 7: 网站（包括所有子域名）：a.txt、b.txt以及另外 5 个
-    domains 2 of 1000002: 网站（包括所有子域名）：a.txt、b.txt以及另外 1000000 个
+    domains 2 of 3: 网站（包括所有子域名）：a.txt、b.txt 以及另外 1 个
+    domains 2 of 7: 网站（包括所有子域名）：a.txt、b.txt 以及另外 5 个
+    domains 2 of 1000002: 网站（包括所有子域名）：a.txt、b.txt 以及另外 1000000 个
 
 dont_allow (button)
     all: 不允许
@@ -1032,6 +1043,9 @@ email_sender_not_proven (sentence)
 
 ends_early_after_a_restart (sentence)
     all: 如果“浏览器与电脑使用”重新启动，会提前结束。
+
+export_photoshop_document (label)
+    all: 将打开的 Photoshop 文档导出到“图片 › Alfonso”
 
 fix_the_fonso_browser (title)
     all: 修复 Fonso 的浏览器
@@ -1128,6 +1142,9 @@ noun_calendar (value)
 noun_chat (value)
     all: 聊天
 
+noun_command (value)
+    all: 命令
+
 noun_contact_group (value)
     all: 联系人群组
 
@@ -1171,6 +1188,15 @@ other_programs_can_change_it (sentence)
 permission_catching_up (sentence)
     all: 这台电脑正在检查是否有变化，在此期间此权限暂停生效。
 
+photoshop_commands (label)
+    all: Photoshop 命令
+
+photoshop_export_location (sentence)
+    all: 将打开的 Photoshop 文档以图片形式保存到“图片 › Alfonso”。
+
+photoshop_permission_prompt (sentence)
+    all: macOS 会询问一次是否允许“浏览器与电脑使用”控制 Photoshop。
+
 privacy (label)
     all: 隐私
 
@@ -1200,6 +1226,9 @@ reply_to_this_email (title)
 
 save_a_login (title)
     all: 保存登录信息
+
+see_photoshop_documents (label)
+    all: 查看在 Photoshop 中打开的文档名称
 
 send (button)
     all: 发送
@@ -1252,9 +1281,9 @@ sites_are (sentence)
     all: 网站（不包括子域名）：a.txt、b.txt 和 c.txt
     sites 1 of 1: 网站（不包括子域名）：a.txt
     sites 2 of 2: 网站（不包括子域名）：a.txt 和 b.txt
-    sites 2 of 3: 网站（不包括子域名）：a.txt、b.txt以及另外 1 个
-    sites 2 of 7: 网站（不包括子域名）：a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: 网站（不包括子域名）：a.txt、b.txt以及另外 1000000 个
+    sites 2 of 3: 网站（不包括子域名）：a.txt、b.txt 以及另外 1 个
+    sites 2 of 7: 网站（不包括子域名）：a.txt、b.txt 以及另外 5 个
+    sites 2 of 1000002: 网站（不包括子域名）：a.txt、b.txt 以及另外 1000000 个
 
 sites_it_may_open (label)
     all: 可以打开的网站
@@ -1286,9 +1315,9 @@ these_sites (value)
     all: a.txt、b.txt 和 c.txt
     sites 1 of 1: a.txt
     sites 2 of 2: a.txt 和 b.txt
-    sites 2 of 3: a.txt、b.txt以及另外 1 个
-    sites 2 of 7: a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: a.txt、b.txt以及另外 1000000 个
+    sites 2 of 3: a.txt、b.txt 以及另外 1 个
+    sites 2 of 7: a.txt、b.txt 以及另外 5 个
+    sites 2 of 1000002: a.txt、b.txt 以及另外 1000000 个
 
 time_not_recorded (value)
     all: 时间没有记录

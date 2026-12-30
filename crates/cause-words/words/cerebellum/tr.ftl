@@ -301,6 +301,12 @@ reach_unenforceable = { $computer ->
     }
     .help = Bu yeteneği başka bir bilgisayarda kullanın.
 mail_may_still_finish = Kapattığınız veya geri aldığınız şey artık geçerli değil. En fazla, Apple Mail uygulamasının zaten aldığı bir e-posta gönderilir veya taslak olarak kaydedilir.
+records_not_moved = { $computer ->
+        [here] Bu bilgisayardaki son işlemlerin kaydı okunamıyor veya taşınamıyor. Bu yüzden yedekten hiçbir şey geri getirilmiyor ve her şey olduğu gibi kalıyor.
+        [unnamed] Bilgisayarlarınızdan birindeki son işlemlerin kaydı okunamıyor veya taşınamıyor. Bu yüzden yedekten hiçbir şey geri getirilmiyor ve her şey olduğu gibi kalıyor.
+       *[other] { $computer } bilgisayarındaki son işlemlerin kaydı okunamıyor veya taşınamıyor. Bu yüzden yedekten hiçbir şey geri getirilmiyor ve her şey olduğu gibi kalıyor.
+    }
+    .help = Diskin dolu olmadığını kontrol edin, { -browser-and-computer-use } bölümünü yeniden başlatın ve yeniden deneyin.
 store_setup_needed = { $store ->
         [calendar] { -browser-and-computer-use } için takvimlerinizi okuma izni henüz verilmedi.
         [contacts] { -browser-and-computer-use } için kişilerinizi okuma izni henüz verilmedi.
@@ -783,6 +789,7 @@ email_looks_automatic = Bu, otomatik bir e-postaya benziyor. Yanıtı belki kims
 email_not_checked = Alfonso bu e-postayı denetleyemedi. Sahte olabilir veya zaten yanıtlanmış olabilir.
 email_sender_not_proven = Alfonso, bu e-postanın gerçekten bu adresten gelip gelmediğini anlayamıyor.
 ends_early_after_a_restart = { -browser-and-computer-use } bölümü yeniden başlarsa daha erken biter.
+export_photoshop_document = Açık bir Photoshop belgesini Resimler › Alfonso klasörüne dışa aktarmak
 fix_the_fonso_browser = Fonso tarayıcısını onarmak
 from = Kopyalama kaynağı
 front_and_pointer_in_any_app = Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
@@ -827,6 +834,7 @@ note = Not
 noun_app = uygulama
 noun_calendar = takvim
 noun_chat = sohbet
+noun_command = komut
 noun_contact_group = kişi grubu
 noun_mail_command = komut
 noun_mailbox = posta kutusu
@@ -840,6 +848,9 @@ original_email = Asıl e-posta
 other_browsers = Diğer tarayıcılar
 other_programs_can_change_it = Başka programlar bu uygulamanın dosyalarını değiştirebilir.
 permission_catching_up = Bu bilgisayar değişiklik olup olmadığını kontrol ederken bu izin geçici olarak askıda.
+photoshop_commands = Photoshop komutları
+photoshop_export_location = Açık bir Photoshop belgesini Resimler › Alfonso klasörüne resim olarak kaydeder.
+photoshop_permission_prompt = macOS, { -browser-and-computer-use } bölümünün Photoshop’u denetlemesine izin verip vermediğinizi bir kez sorar.
 privacy = Gizlilik
 profiles_affected = Etkilenen profiller
 public_sites_ask_again = Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
@@ -850,6 +861,7 @@ reminder_lists_it_may_read = Okunabilecek hatırlatma listeleri
 reply = Yanıtı gönder
 reply_to_this_email = Bu e-posta yanıtlansın mı?
 save_a_login = Giriş bilgisi kaydetmek
+see_photoshop_documents = Photoshop’ta açık olan belgelerin adlarını görmek
 send = Gönder
 send_email = E-posta göndermek
 send_email_from_this_account = Bu hesaptan e-posta göndermek

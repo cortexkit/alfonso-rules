@@ -1629,3 +1629,23 @@ http://localhost:3000, example.com, example.org and 10.0.0.5
     Always allow, on this computer only: example.com and example.org and their subdomains, and http://localhost:3000 and 10.0.0.5 without subdomains
     Edit: Browse, type and change form fields. Entries that include subdomains: only over HTTPS on the standard port (443).
 [ Don’t allow ]
+
+
+=== ability-that-exports-from-photoshop
+
+Let Cedar use Test exporter?
+
+@acme · version 1.0.0
+Not audited by CortexKit.
+Saves an open Photoshop document as a picture in Pictures › Alfonso.
+macOS asks once whether Browser and Computer Use may control Photoshop.
+
+Test exporter
+
+
+    Photoshop commands
+        ( ) See the names of documents open in Photoshop
+        ( ) Export an open Photoshop document to Pictures › Alfonso
+
+[ Allow ]
+[ Decline ]

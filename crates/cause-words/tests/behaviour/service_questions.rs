@@ -4,7 +4,7 @@
 //! so with very long names it may not fit although the English does. Then an app shows the filed English, whole. The numbers below say how
 //! much room each language leaves for the names, so that a longer translation is noticed.
 
-use cause_words::{Phrase, Reader, system_question, system_reason};
+use cause_words::{Phrase, Reader, Where, phrase, system_question, system_reason};
 use cortexkit_causes::{CauseList, PhraseDefinition, Text, ValueType};
 use sentences::{Language, text};
 use serde_json::{Map, Value, json};
@@ -216,5 +216,28 @@ fn one_tool_and_several_have_the_right_words() {
             assert!(reason.contains(words), "{reason} has no {words}");
             assert!(!ends || reason.ends_with(words), "{reason}");
         }
+    }
+}
+
+/// The CortexKit service puts its own sentence behind a question of Connected Devices when the yes also empties the list of approving devices.
+#[test]
+fn a_new_identity_and_what_it_does_to_the_approving_devices_fit_into_one_window() {
+    for language in Language::ALL {
+        let reader = Reader {
+            language,
+            names: &(),
+        };
+        let [question, note] = [
+            ("start_as_new_computer", "callosum"),
+            ("note_approvers_start_anew", "subc"),
+        ]
+        .map(|(code, module)| {
+            let said = phrase(&Phrase::new(code), module, Some(&Where::Here), &reader).unwrap();
+            assert_eq!(said.language, language, "{code}");
+            text(&said)
+        });
+        let both = format!("{question} {note}");
+        let length = both.chars().count();
+        assert!(length <= WINDOW, "{length} characters: {both}");
     }
 }

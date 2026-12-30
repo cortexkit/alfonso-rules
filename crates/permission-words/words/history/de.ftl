@@ -10,7 +10,10 @@ history_allowed = Erlaubt
 
 history_allowed_again = Wieder erlaubt
 
-history_and_others = { $name } und { NUMBER($count) } weitere
+history_and_others = { $count ->
+    [one] { $name } und { NUMBER($count) } weiterer
+   *[other] { $name } und { NUMBER($count) } weitere
+}
 
 history_answer = Antwort
 

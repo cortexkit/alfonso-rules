@@ -49,10 +49,16 @@ too_many_permissions = These are too many permissions to confirm at once.
 a_worker_wants_to_change = One of { $lead }’s workers wants to change { $path }
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
-a_worker_wants_to_change_in = One of { $lead }’s workers wants to change { $count } files or folders in { $folder }
+a_worker_wants_to_change_in = { $count ->
+    [one] One of { $lead }’s workers wants to change { $count } file or folder in { $folder }
+   *[other] One of { $lead }’s workers wants to change { $count } files or folders in { $folder }
+}
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
-a_worker_wants_to_change_these = One of { $lead }’s workers wants to change { $count } files or folders: { $paths }
+a_worker_wants_to_change_these = { $count ->
+    [one] One of { $lead }’s workers wants to change { $count } file or folder: { $paths }
+   *[other] One of { $lead }’s workers wants to change { $count } files or folders: { $paths }
+}
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
 a_worker_wants_to_change_unnamed_file = One of { $lead }’s workers wants to change a file, but didn’t say which one. Only allow it if you expected this.
@@ -61,10 +67,16 @@ a_worker_wants_to_change_unnamed_file = One of { $lead }’s workers wants to ch
 a_worker_wants_to_read = One of { $lead }’s workers wants to read { $path }
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
-a_worker_wants_to_read_in = One of { $lead }’s workers wants to read { $count } files or folders in { $folder }
+a_worker_wants_to_read_in = { $count ->
+    [one] One of { $lead }’s workers wants to read { $count } file or folder in { $folder }
+   *[other] One of { $lead }’s workers wants to read { $count } files or folders in { $folder }
+}
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
-a_worker_wants_to_read_these = One of { $lead }’s workers wants to read { $count } files or folders: { $paths }
+a_worker_wants_to_read_these = { $count ->
+    [one] One of { $lead }’s workers wants to read { $count } file or folder: { $paths }
+   *[other] One of { $lead }’s workers wants to read { $count } files or folders: { $paths }
+}
 
 # Sentence. The same question when a worker asks. $lead is the name of the Fonso whose worker it is.
 a_worker_wants_to_read_unnamed_file = One of { $lead }’s workers wants to read a file, but didn’t say which one. Only allow it if you expected this.
@@ -200,21 +212,45 @@ wants_to_change = { $who ->
 # Sentence. The question when several files or folders in one folder are to be changed. count is 2 or more. With who = named, asker is its name.
 wants_to_change_in = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to change { $count } files or folders in { $folder }
-       *[other] { $asker } wants to change { $count } files or folders in { $folder }
+        [missing] { $count ->
+            [one] A Fonso wants to change { $count } file or folder in { $folder }
+           *[other] A Fonso wants to change { $count } files or folders in { $folder }
+        }
+       *[other] { $count ->
+            [one] { $asker } wants to change { $count } file or folder in { $folder }
+           *[other] { $asker } wants to change { $count } files or folders in { $folder }
+        }
     }
-    [session] A quick session wants to change { $count } files or folders in { $folder }
-   *[unnamed] A Fonso wants to change { $count } files or folders in { $folder }
+    [session] { $count ->
+        [one] A quick session wants to change { $count } file or folder in { $folder }
+       *[other] A quick session wants to change { $count } files or folders in { $folder }
+    }
+   *[unnamed] { $count ->
+        [one] A Fonso wants to change { $count } file or folder in { $folder }
+       *[other] A Fonso wants to change { $count } files or folders in { $folder }
+    }
 }
 
 # Sentence. The question when the files or folders are in different places. paths has all of them, count is how many. With who = named, asker is its name.
 wants_to_change_these = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to change { $count } files or folders: { $paths }
-       *[other] { $asker } wants to change { $count } files or folders: { $paths }
+        [missing] { $count ->
+            [one] A Fonso wants to change { $count } file or folder: { $paths }
+           *[other] A Fonso wants to change { $count } files or folders: { $paths }
+        }
+       *[other] { $count ->
+            [one] { $asker } wants to change { $count } file or folder: { $paths }
+           *[other] { $asker } wants to change { $count } files or folders: { $paths }
+        }
     }
-    [session] A quick session wants to change { $count } files or folders: { $paths }
-   *[unnamed] A Fonso wants to change { $count } files or folders: { $paths }
+    [session] { $count ->
+        [one] A quick session wants to change { $count } file or folder: { $paths }
+       *[other] A quick session wants to change { $count } files or folders: { $paths }
+    }
+   *[unnamed] { $count ->
+        [one] A Fonso wants to change { $count } file or folder: { $paths }
+       *[other] A Fonso wants to change { $count } files or folders: { $paths }
+    }
 }
 
 # Sentence. The question when the request names no file. The second sentence is a warning. With who = named, asker is its name.
@@ -240,21 +276,45 @@ wants_to_read = { $who ->
 # Sentence. The question when several files or folders in one folder are to be read. count is 2 or more. With who = named, asker is its name.
 wants_to_read_in = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to read { $count } files or folders in { $folder }
-       *[other] { $asker } wants to read { $count } files or folders in { $folder }
+        [missing] { $count ->
+            [one] A Fonso wants to read { $count } file or folder in { $folder }
+           *[other] A Fonso wants to read { $count } files or folders in { $folder }
+        }
+       *[other] { $count ->
+            [one] { $asker } wants to read { $count } file or folder in { $folder }
+           *[other] { $asker } wants to read { $count } files or folders in { $folder }
+        }
     }
-    [session] A quick session wants to read { $count } files or folders in { $folder }
-   *[unnamed] A Fonso wants to read { $count } files or folders in { $folder }
+    [session] { $count ->
+        [one] A quick session wants to read { $count } file or folder in { $folder }
+       *[other] A quick session wants to read { $count } files or folders in { $folder }
+    }
+   *[unnamed] { $count ->
+        [one] A Fonso wants to read { $count } file or folder in { $folder }
+       *[other] A Fonso wants to read { $count } files or folders in { $folder }
+    }
 }
 
 # Sentence. The question when the files or folders are in different places. paths has all of them, count is how many. With who = named, asker is its name.
 wants_to_read_these = { $who ->
     [named] { $asker ->
-        [missing] A Fonso wants to read { $count } files or folders: { $paths }
-       *[other] { $asker } wants to read { $count } files or folders: { $paths }
+        [missing] { $count ->
+            [one] A Fonso wants to read { $count } file or folder: { $paths }
+           *[other] A Fonso wants to read { $count } files or folders: { $paths }
+        }
+       *[other] { $count ->
+            [one] { $asker } wants to read { $count } file or folder: { $paths }
+           *[other] { $asker } wants to read { $count } files or folders: { $paths }
+        }
     }
-    [session] A quick session wants to read { $count } files or folders: { $paths }
-   *[unnamed] A Fonso wants to read { $count } files or folders: { $paths }
+    [session] { $count ->
+        [one] A quick session wants to read { $count } file or folder: { $paths }
+       *[other] A quick session wants to read { $count } files or folders: { $paths }
+    }
+   *[unnamed] { $count ->
+        [one] A Fonso wants to read { $count } file or folder: { $paths }
+       *[other] A Fonso wants to read { $count } files or folders: { $paths }
+    }
 }
 
 # Sentence. The question when the request names no file. The second sentence is a warning. With who = named, asker is its name.
@@ -368,10 +428,16 @@ for_a_day = For a day
 for_an_hour = For an hour
 
 # Title. A request to change files or folders in different places. count is how many.
-history_change_files = Change { $count } files or folders
+history_change_files = { $count ->
+    [one] Change { $count } file or folder
+   *[other] Change { $count } files or folders
+}
 
 # Title. A request to change several files or folders in one folder. count is how many, and folder is the parent folder they share.
-history_change_files_in = Change { $count } files or folders in { $folder }
+history_change_files_in = { $count ->
+    [one] Change { $count } file or folder in { $folder }
+   *[other] Change { $count } files or folders in { $folder }
+}
 
 # Title. A request to change one file or folder. path is its full path.
 history_change_path = Change { $path }
@@ -487,7 +553,10 @@ history_permission = { $place ->
 # Title. Several permissions. count is how many permissions. fonsos and automations count the distinct Fonsos and automations they are for, where those are the only holders. computers counts where they apply; computer names the single computer when the count is one.
 history_permissions = { $fonsos ->
     [missing] { $automations ->
-        [missing] { $count } permissions, { $computers ->
+        [missing] { $count ->
+            [one] { $count } permission
+           *[other] { $count } permissions
+        }, { $computers ->
             [1] { $computer ->
                 [missing] on a computer
                 [unnamed] on a computer
@@ -495,7 +564,10 @@ history_permissions = { $fonsos ->
             }
            *[other] on { $computers } computers
         }.
-       *[other] { $count } permissions for { $automations ->
+       *[other] { $count ->
+            [one] { $count } permission
+           *[other] { $count } permissions
+        } for { $automations ->
             [1] 1 automation
            *[other] { $automations } automations
         }, { $computers ->
@@ -508,7 +580,10 @@ history_permissions = { $fonsos ->
         }.
     }
    *[other] { $automations ->
-        [missing] { $count } permissions for { $fonsos ->
+        [missing] { $count ->
+            [one] { $count } permission
+           *[other] { $count } permissions
+        } for { $fonsos ->
             [1] 1 Fonso
            *[other] { $fonsos } Fonsos
         }, { $computers ->
@@ -519,7 +594,10 @@ history_permissions = { $fonsos ->
             }
            *[other] on { $computers } computers
         }.
-       *[other] { $count } permissions for { $fonsos ->
+       *[other] { $count ->
+            [one] { $count } permission
+           *[other] { $count } permissions
+        } for { $fonsos ->
             [1] 1 Fonso
            *[other] { $fonsos } Fonsos
         } and { $automations ->
@@ -537,10 +615,16 @@ history_permissions = { $fonsos ->
 }
 
 # Title. A request to read files or folders in different places. count is how many.
-history_read_files = Read { $count } files or folders
+history_read_files = { $count ->
+    [one] Read { $count } file or folder
+   *[other] Read { $count } files or folders
+}
 
 # Title. A request to read several files or folders in one folder. count is how many, and folder is the parent folder they share.
-history_read_files_in = Read { $count } files or folders in { $folder }
+history_read_files_in = { $count ->
+    [one] Read { $count } file or folder in { $folder }
+   *[other] Read { $count } files or folders in { $folder }
+}
 
 # Title. A request to read one file or folder. path is its full path.
 history_read_path = Read { $path }
@@ -573,7 +657,10 @@ history_use_secret_for_ssh = Use “{ $secret }” for SSH to { $user }@{ $host 
 history_use_secret_for_sudo = Use “{ $secret }” for sudo
 
 # Title. A request to use several saved secrets at once. count is how many.
-history_use_secrets = Use { $count } saved secrets
+history_use_secrets = { $count ->
+    [one] Use { $count } saved secret
+   *[other] Use { $count } saved secrets
+}
 
 # Label. The permission is for a whole computer rather than for a Fonso or an automation. $computer is named when a phone shows the history of another computer.
 holder_computer = { $computer ->

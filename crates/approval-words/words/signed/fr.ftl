@@ -207,7 +207,10 @@ no_newer = Cette demande nécessite une version plus récente d’Alfonso. Mette
 no_other_computer = Cette automatisation est prévue pour un autre ordinateur. Elle ne peut donc pas être autorisée ici.
 no_other_vault = Cette demande concerne le coffre d’un autre ordinateur. Vous pouvez donc seulement la refuser.
 no_request_over = Cette demande a expiré. Le Fonso doit demander à nouveau.
-no_too_many = Cette demande nécessite { $count } signatures. Répondez sur un ordinateur.
+no_too_many = { $count ->
+    [one] Cette demande nécessite { $count } signature. Répondez sur un ordinateur.
+   *[other] Cette demande nécessite { $count } signatures. Répondez sur un ordinateur.
+}
 no_unreadable = Cette demande est illisible ici. Elle ne peut donc pas être autorisée.
 no_words_unreadable = Impossible de lire ce que cette automatisation dit d’elle-même. Elle ne peut donc pas être autorisée ici.
 nothing_allowed = Rien n’a été autorisé. { $reason }
@@ -220,9 +223,18 @@ perm_sheet_on = Sur { $computers }
 permission_install = Installer cette automatisation ?
 permission_install_use = Installer l’automatisation et autoriser cet accès ?
 permission_keep = Garder cette autorisation déjà accordée ?
-permission_many = Accorder ces { $count } autorisations ?
-permission_many_install = Installer l’automatisation et accorder { $count } autorisations ?
-permission_many_keep = Garder ces { $count } autorisations déjà accordées ?
+permission_many = { $count ->
+    [1] Accorder cette autorisation ?
+   *[other] Accorder ces { $count } autorisations ?
+}
+permission_many_install = { $count ->
+    [one] Installer l’automatisation et accorder { $count } autorisation ?
+   *[other] Installer l’automatisation et accorder { $count } autorisations ?
+}
+permission_many_keep = { $count ->
+    [1] Garder cette autorisation déjà accordée ?
+   *[other] Garder ces { $count } autorisations déjà accordées ?
+}
 permission_replaces = { $count ->
     [1] Remplace une autorisation précédente
     [one] Remplace { $count } autorisation précédente
@@ -333,22 +345,52 @@ wants_secret = { $asker ->
 }
 wants_secrets = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Un agent auxiliaire lancé par un Fonso veut utiliser { $count } secrets
-       *[other] Un agent auxiliaire lancé par { $fonso } veut utiliser { $count } secrets
+        [unnamed] { $count ->
+            [one] Un agent auxiliaire lancé par un Fonso veut utiliser { $count } secret
+           *[other] Un agent auxiliaire lancé par un Fonso veut utiliser { $count } secrets
+        }
+       *[other] { $count ->
+            [one] Un agent auxiliaire lancé par { $fonso } veut utiliser { $count } secret
+           *[other] Un agent auxiliaire lancé par { $fonso } veut utiliser { $count } secrets
+        }
     }
    *[other] { $fonso ->
-        [unnamed] Un Fonso veut utiliser { $count } secrets
-       *[other] { $fonso } veut utiliser { $count } secrets
+        [unnamed] { $count ->
+            [one] Un Fonso veut utiliser { $count } secret
+           *[other] Un Fonso veut utiliser { $count } secrets
+        }
+       *[other] { $count ->
+            [one] { $fonso } veut utiliser { $count } secret
+           *[other] { $fonso } veut utiliser { $count } secrets
+        }
     }
-    [unknown_worker] Un agent auxiliaire veut utiliser { $count } secrets
-    [unknown_fonso] Un Fonso que { WORDS($device, -this-device) } ne connaît pas veut utiliser { $count } secrets
+    [unknown_worker] { $count ->
+        [one] Un agent auxiliaire veut utiliser { $count } secret
+       *[other] Un agent auxiliaire veut utiliser { $count } secrets
+    }
+    [unknown_fonso] { $count ->
+        [one] Un Fonso que { WORDS($device, -this-device) } ne connaît pas veut utiliser { $count } secret
+       *[other] Un Fonso que { WORDS($device, -this-device) } ne connaît pas veut utiliser { $count } secrets
+    }
     [program_on_home] { $home ->
-        [unnamed] Un programme sur l’ordinateur veut utiliser { $count } secrets
-       *[other] Un programme sur { $home } veut utiliser { $count } secrets
+        [unnamed] { $count ->
+            [one] Un programme sur l’ordinateur veut utiliser { $count } secret
+           *[other] Un programme sur l’ordinateur veut utiliser { $count } secrets
+        }
+       *[other] { $count ->
+            [one] Un programme sur { $home } veut utiliser { $count } secret
+           *[other] Un programme sur { $home } veut utiliser { $count } secrets
+        }
     }
     [something_on_home] { $home ->
-        [unnamed] Quelque chose sur l’ordinateur veut utiliser { $count } secrets
-       *[other] Quelque chose sur { $home } veut utiliser { $count } secrets
+        [unnamed] { $count ->
+            [one] Quelque chose sur l’ordinateur veut utiliser { $count } secret
+           *[other] Quelque chose sur l’ordinateur veut utiliser { $count } secrets
+        }
+       *[other] { $count ->
+            [one] Quelque chose sur { $home } veut utiliser { $count } secret
+           *[other] Quelque chose sur { $home } veut utiliser { $count } secrets
+        }
     }
 }
 wants_ssh = { $asker ->
@@ -451,8 +493,14 @@ confirm_action = { $action ->
        *[other] Autoriser les deux avec { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
-        [then_verify] Autoriser les { $total } demandes, puis confirmer que c’est vous
-       *[other] Autoriser les { $total } demandes avec { WORDS($check_by, -check-method) }
+        [then_verify] { $total ->
+            [1] Autoriser la demande, puis confirmer que c’est vous
+           *[other] Autoriser les { $total } demandes, puis confirmer que c’est vous
+        }
+       *[other] { $total ->
+            [1] Autoriser la demande avec { WORDS($check_by, -check-method) }
+           *[other] Autoriser les { $total } demandes avec { WORDS($check_by, -check-method) }
+        }
     }
     [allow_once] { $check_by ->
         [then_verify] Autoriser une fois, puis confirmer que c’est vous

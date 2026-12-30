@@ -1012,9 +1012,9 @@ restore_device_access (sentence)
     count 5, shows_count yes, on one without a name: Give “Pixel 9” back everything that was switched off on one of your computers (5 actions)?
 
 review_pair_device_with_computers (sentence)
-    class phone, count 1: Give phone “Pixel 9” (key 4f7k) standard access to 1 computers? Each still has to confirm sign-ins and keys.
+    class phone, count 1: Give phone “Pixel 9” (key 4f7k) standard access to 1 computer? It still has to confirm sign-ins and keys.
     class phone, count 5: Give phone “Pixel 9” (key 4f7k) standard access to 5 computers? Each still has to confirm sign-ins and keys.
-    class app, count 1: Give desktop app “Pixel 9” (key 4f7k) standard access to 1 computers? Each may still have to confirm sign-ins and keys.
+    class app, count 1: Give desktop app “Pixel 9” (key 4f7k) standard access to 1 computer? It may still have to confirm sign-ins and keys.
     class app, count 5: Give desktop app “Pixel 9” (key 4f7k) standard access to 5 computers? Each may still have to confirm sign-ins and keys.
 
 set_device_class (sentence)

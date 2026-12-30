@@ -111,6 +111,18 @@ data_format_needs_update
     all: Die gespeicherten Daten brauchen eine neuere Version von „Grundwerkzeuge für Agenten“.
         help: Aktualisiere „Grundwerkzeuge für Agenten“.
 
+database_damaged
+    all: „Grundwerkzeuge für Agenten“ können keine Dateien bearbeiten und keine Befehle ausführen, weil ihre Datenbank beschädigt ist.
+        short: Dateien bearbeiten und Befehle ausführen geht nicht
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+
+database_part_damaged
+    all: Ein Teil der Datenbank von „Grundwerkzeuge für Agenten“ ist beschädigt, deshalb werden manche Änderungen oder Befehle vielleicht abgelehnt.
+        short: Manche Änderungen oder Befehle können abgelehnt werden
+        help: Lass CortexKit sich selbst prüfen. Es sagt dir, was zu tun ist.
+        command: ck doctor
+
 disk_almost_full
     all: Auf dem Laufwerk mit den Daten von „Grundwerkzeuge für Agenten“ sind nur noch 5 MB frei.
         help: Mach etwas Platz frei.

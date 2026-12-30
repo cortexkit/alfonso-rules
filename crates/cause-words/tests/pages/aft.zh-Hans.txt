@@ -111,6 +111,18 @@ data_format_needs_update
     all: 已保存的数据需要更新版本的“智能体基础工具”才能使用。
         help: 更新“智能体基础工具”。
 
+database_damaged
+    all: “智能体基础工具”的数据库已损坏，因此它无法编辑文件或运行命令。
+        short: 无法编辑文件或运行命令
+        help: 让 CortexKit 自检。它会告诉你该怎么做。
+        command: ck doctor
+
+database_part_damaged
+    all: “智能体基础工具”的数据库有一部分已损坏，因此有些编辑或命令可能会被拒绝。
+        short: 有些编辑或命令可能会被拒绝
+        help: 让 CortexKit 自检。它会告诉你该怎么做。
+        command: ck doctor
+
 disk_almost_full
     all: 存放“智能体基础工具”数据的磁盘只剩 5 MB 空间。
         help: 释放一些空间。
@@ -500,22 +512,22 @@ permission_row_programs (label)
     all: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt
     programs 1 of 1: 可以在沙盒之外运行：a.txt
     programs 2 of 2: 可以在沙盒之外运行：a.txt 和 b.txt
-    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt以及另外 1 个
-    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt以及另外 5 个
-    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt以及另外 1000000 个
+    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt 以及另外 1 个
+    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt 以及另外 5 个
+    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt 以及另外 1000000 个
 
 permission_row_programs_with_checkouts (label)
     all: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
     checkouts 1 of 1: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt
     checkouts 2 of 2: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt 和 b.txt
-    checkouts 2 of 3: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 1 个
-    checkouts 2 of 7: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 5 个
-    checkouts 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt以及另外 1000000 个
+    checkouts 2 of 3: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt 以及另外 1 个
+    checkouts 2 of 7: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt 以及另外 5 个
+    checkouts 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt 和 c.txt。在这些工作树中也可以：a.txt、b.txt 以及另外 1000000 个
     programs 1 of 1: 可以在沙盒之外运行：a.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
     programs 2 of 2: 可以在沙盒之外运行：a.txt 和 b.txt。在这些工作树中也可以：a.txt、b.txt 和 c.txt
-    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt以及另外 1 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
-    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt以及另外 5 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
-    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt以及另外 1000000 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 3: 可以在沙盒之外运行：a.txt、b.txt 以及另外 1 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 7: 可以在沙盒之外运行：a.txt、b.txt 以及另外 5 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
+    programs 2 of 1000002: 可以在沙盒之外运行：a.txt、b.txt 以及另外 1000000 个。在这些工作树中也可以：a.txt、b.txt 和 c.txt
 
 permission_row_read_file (label)
     all: 读取文件 model.json

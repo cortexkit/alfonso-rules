@@ -84,6 +84,14 @@ data_format_file_unreadable = { $path ->
 data_format_needs_update = Saklanan veriler { -agent-foundational-toolkit } için daha yeni bir sürüm gerektiriyor.
     .help = { -agent-foundational-toolkit } için güncellemeyi yükleyin.
 
+database_damaged = { -agent-foundational-toolkit }, veritabanı bozulduğu için dosya düzenleyemiyor ve komut çalıştıramıyor.
+    .short = Dosya düzenleyemiyor ve komut çalıştıramıyor
+    .help = CortexKit’in kendini denetlemesini sağlayın. Ne yapmanız gerektiğini size söyler.
+
+database_part_damaged = { -agent-foundational-toolkit } veritabanının bir kısmı bozulmuş, bu yüzden bazı düzenlemeler veya komutlar reddedilebilir.
+    .short = Bazı düzenlemeler veya komutlar reddedilebilir
+    .help = CortexKit’in kendini denetlemesini sağlayın. Ne yapmanız gerektiğini size söyler.
+
 disk_almost_full = { -agent-foundational-toolkit } verilerinin bulunduğu diskte yalnızca { $free } boş yer kaldı.
     .help = Diskte biraz yer açın.
 

@@ -356,6 +356,15 @@ reach_unenforceable = { $computer ->
 # Good news: the person switched off an ability or revoked a permission for sending email, and that has worked. Only what Apple Mail
 # already had may still go out or be saved as a draft. It must not sound like an error.
 mail_may_still_finish = What you switched off or revoked no longer counts. At most, one email that Apple Mail already had is still sent or saved as a draft.
+# While a backup is being brought back, before anything has changed.
+records_not_moved = { $computer ->
+        [here] The record of recent actions on this computer can’t be read or moved. So nothing is brought back from a backup, and everything stays as it is.
+        [unnamed] The record of recent actions on one of your computers can’t be read or moved. So nothing is brought back from a backup, and everything stays as it is.
+       *[other] The record of recent actions on { $computer } can’t be read or moved. So nothing is brought back from a backup, and everything stays as it is.
+    }
+    .help = Check that the disk isn’t full, restart { -browser-and-computer-use } and try again.
+    .command = ck module restart cerebellum
+
 # --- Reading what is on the person’s computer. { $store } says what: calendars, contacts, mail, chats of Apple’s app Messages, or reminders.
 # Messages has its own name in each language on a Mac.
 
@@ -891,6 +900,8 @@ email_looks_automatic = This looks like an automatic email. Maybe nobody reads t
 email_not_checked = Alfonso couldn’t check this email. It may be faked or already answered.
 email_sender_not_proven = Alfonso can’t tell whether this email really comes from this address.
 ends_early_after_a_restart = Ends early if Browser and Computer Use restarts.
+# Label. One of the commands. Pictures › Alfonso is the folder Alfonso in the Pictures folder of macOS, which has a name of its own in each language.
+export_photoshop_document = Export an open Photoshop document to Pictures › Alfonso
 fix_the_fonso_browser = Fix the Fonso browser
 from = Copied from
 front_and_pointer_in_any_app = Bringing apps to the front, typing into them and moving your real pointer, in any app on the screen.
@@ -935,6 +946,8 @@ note = Note
 noun_app = app
 noun_calendar = calendar
 noun_chat = chat
+# One command for another app, as it stands in a sentence such as “Choose at least one command first”.
+noun_command = command
 noun_contact_group = contact group
 noun_mail_command = command
 noun_mailbox = mailbox
@@ -948,6 +961,11 @@ original_email = Original email
 other_browsers = Other browsers
 other_programs_can_change_it = Other programs can change this app’s files.
 permission_catching_up = This permission is on hold while this computer checks for changes.
+# Label. Above the commands that the person may allow a Fonso to send to Photoshop, only on macOS. Photoshop is the app of Adobe, here and in the five below.
+photoshop_commands = Photoshop commands
+photoshop_export_location = Saves an open Photoshop document as a picture in Pictures › Alfonso.
+# The question that macOS itself shows the first time a command reaches Photoshop.
+photoshop_permission_prompt = macOS asks once whether { -browser-and-computer-use } may control Photoshop.
 privacy = Privacy
 profiles_affected = Profiles affected
 public_sites_ask_again = The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.
@@ -958,6 +976,8 @@ reminder_lists_it_may_read = Reminder lists it may read
 reply = Send the reply
 reply_to_this_email = Reply to this email?
 save_a_login = Save a login
+# Label. One of the commands. It gives only the names, not what’s in the documents.
+see_photoshop_documents = See the names of documents open in Photoshop
 send = Send
 send_email = Send email
 send_email_from_this_account = Send email from this account

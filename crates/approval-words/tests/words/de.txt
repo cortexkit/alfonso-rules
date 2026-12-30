@@ -1982,7 +1982,7 @@ signed/no_request_over
 
 signed/no_too_many
   $count=0 → Dafür sind 0 Signaturen nötig. Antworte auf einem Computer.
-  $count=1 → Dafür sind 1 Signaturen nötig. Antworte auf einem Computer.
+  $count=1 → Dafür ist 1 Signatur nötig. Antworte auf einem Computer.
   $count=2 → Dafür sind 2 Signaturen nötig. Antworte auf einem Computer.
   $count=5 → Dafür sind 5 Signaturen nötig. Antworte auf einem Computer.
 
@@ -2024,19 +2024,19 @@ signed/permission_keep
 
 signed/permission_many
   $count=0 → Diese 0 Berechtigungen erlauben?
-  $count=1 → Diese 1 Berechtigungen erlauben?
+  $count=1 → Diese Berechtigung erlauben?
   $count=2 → Diese 2 Berechtigungen erlauben?
   $count=5 → Diese 5 Berechtigungen erlauben?
 
 signed/permission_many_install
   $count=0 → Automatisierung installieren und 0 Berechtigungen erlauben?
-  $count=1 → Automatisierung installieren und 1 Berechtigungen erlauben?
+  $count=1 → Automatisierung installieren und 1 Berechtigung erlauben?
   $count=2 → Automatisierung installieren und 2 Berechtigungen erlauben?
   $count=5 → Automatisierung installieren und 5 Berechtigungen erlauben?
 
 signed/permission_many_keep
   $count=0 → Diese 0 Berechtigungen behalten?
-  $count=1 → Diese 1 Berechtigungen behalten?
+  $count=1 → Diese Berechtigung behalten?
   $count=2 → Diese 2 Berechtigungen behalten?
   $count=5 → Diese 5 Berechtigungen behalten?
 
@@ -2233,48 +2233,48 @@ signed/wants_secret
 signed/wants_secrets
   $asker=fonso, $count=0, $fonso=[unnamed] → Ein Fonso möchte 0 Geheimnisse verwenden
   $asker=fonso, $count=0, $fonso=Juniper → Juniper möchte 0 Geheimnisse verwenden
-  $asker=fonso, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnisse verwenden
-  $asker=fonso, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnisse verwenden
+  $asker=fonso, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnis verwenden
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnis verwenden
   $asker=fonso, $count=2, $fonso=[unnamed] → Ein Fonso möchte 2 Geheimnisse verwenden
   $asker=fonso, $count=2, $fonso=Juniper → Juniper möchte 2 Geheimnisse verwenden
   $asker=fonso, $count=5, $fonso=[unnamed] → Ein Fonso möchte 5 Geheimnisse verwenden
   $asker=fonso, $count=5, $fonso=Juniper → Juniper möchte 5 Geheimnisse verwenden
   $asker=nobody, $count=0, $fonso=[unnamed] → Ein Fonso möchte 0 Geheimnisse verwenden
   $asker=nobody, $count=0, $fonso=Juniper → Juniper möchte 0 Geheimnisse verwenden
-  $asker=nobody, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnisse verwenden
-  $asker=nobody, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnisse verwenden
+  $asker=nobody, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnis verwenden
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnis verwenden
   $asker=nobody, $count=2, $fonso=[unnamed] → Ein Fonso möchte 2 Geheimnisse verwenden
   $asker=nobody, $count=2, $fonso=Juniper → Juniper möchte 2 Geheimnisse verwenden
   $asker=nobody, $count=5, $fonso=[unnamed] → Ein Fonso möchte 5 Geheimnisse verwenden
   $asker=nobody, $count=5, $fonso=Juniper → Juniper möchte 5 Geheimnisse verwenden
   $asker=program, $count=0, $fonso=[unnamed] → Ein Fonso möchte 0 Geheimnisse verwenden
   $asker=program, $count=0, $fonso=Juniper → Juniper möchte 0 Geheimnisse verwenden
-  $asker=program, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnisse verwenden
-  $asker=program, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnisse verwenden
+  $asker=program, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnis verwenden
+  $asker=program, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnis verwenden
   $asker=program, $count=2, $fonso=[unnamed] → Ein Fonso möchte 2 Geheimnisse verwenden
   $asker=program, $count=2, $fonso=Juniper → Juniper möchte 2 Geheimnisse verwenden
   $asker=program, $count=5, $fonso=[unnamed] → Ein Fonso möchte 5 Geheimnisse verwenden
   $asker=program, $count=5, $fonso=Juniper → Juniper möchte 5 Geheimnisse verwenden
   $asker=program_on_home, $count=0, $home=[unnamed] → Ein Programm auf dem Computer möchte 0 Geheimnisse verwenden
   $asker=program_on_home, $count=0, $home=studio → Ein Programm auf studio möchte 0 Geheimnisse verwenden
-  $asker=program_on_home, $count=1, $home=[unnamed] → Ein Programm auf dem Computer möchte 1 Geheimnisse verwenden
-  $asker=program_on_home, $count=1, $home=studio → Ein Programm auf studio möchte 1 Geheimnisse verwenden
+  $asker=program_on_home, $count=1, $home=[unnamed] → Ein Programm auf dem Computer möchte 1 Geheimnis verwenden
+  $asker=program_on_home, $count=1, $home=studio → Ein Programm auf studio möchte 1 Geheimnis verwenden
   $asker=program_on_home, $count=2, $home=[unnamed] → Ein Programm auf dem Computer möchte 2 Geheimnisse verwenden
   $asker=program_on_home, $count=2, $home=studio → Ein Programm auf studio möchte 2 Geheimnisse verwenden
   $asker=program_on_home, $count=5, $home=[unnamed] → Ein Programm auf dem Computer möchte 5 Geheimnisse verwenden
   $asker=program_on_home, $count=5, $home=studio → Ein Programm auf studio möchte 5 Geheimnisse verwenden
   $asker=quick, $count=0, $fonso=[unnamed] → Ein Fonso möchte 0 Geheimnisse verwenden
   $asker=quick, $count=0, $fonso=Juniper → Juniper möchte 0 Geheimnisse verwenden
-  $asker=quick, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnisse verwenden
-  $asker=quick, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnisse verwenden
+  $asker=quick, $count=1, $fonso=[unnamed] → Ein Fonso möchte 1 Geheimnis verwenden
+  $asker=quick, $count=1, $fonso=Juniper → Juniper möchte 1 Geheimnis verwenden
   $asker=quick, $count=2, $fonso=[unnamed] → Ein Fonso möchte 2 Geheimnisse verwenden
   $asker=quick, $count=2, $fonso=Juniper → Juniper möchte 2 Geheimnisse verwenden
   $asker=quick, $count=5, $fonso=[unnamed] → Ein Fonso möchte 5 Geheimnisse verwenden
   $asker=quick, $count=5, $fonso=Juniper → Juniper möchte 5 Geheimnisse verwenden
   $asker=something_on_home, $count=0, $home=[unnamed] → Etwas auf dem Computer möchte 0 Geheimnisse verwenden
   $asker=something_on_home, $count=0, $home=studio → Etwas auf studio möchte 0 Geheimnisse verwenden
-  $asker=something_on_home, $count=1, $home=[unnamed] → Etwas auf dem Computer möchte 1 Geheimnisse verwenden
-  $asker=something_on_home, $count=1, $home=studio → Etwas auf studio möchte 1 Geheimnisse verwenden
+  $asker=something_on_home, $count=1, $home=[unnamed] → Etwas auf dem Computer möchte 1 Geheimnis verwenden
+  $asker=something_on_home, $count=1, $home=studio → Etwas auf studio möchte 1 Geheimnis verwenden
   $asker=something_on_home, $count=2, $home=[unnamed] → Etwas auf dem Computer möchte 2 Geheimnisse verwenden
   $asker=something_on_home, $count=2, $home=studio → Etwas auf studio möchte 2 Geheimnisse verwenden
   $asker=something_on_home, $count=5, $home=[unnamed] → Etwas auf dem Computer möchte 5 Geheimnisse verwenden
@@ -2283,10 +2283,10 @@ signed/wants_secrets
   $asker=unknown_fonso, $count=0, $device=computer → Ein Fonso, den dieser Computer nicht kennt, möchte 0 Geheimnisse verwenden
   $asker=unknown_fonso, $count=0, $device=ipad → Ein Fonso, den dieses iPad nicht kennt, möchte 0 Geheimnisse verwenden
   $asker=unknown_fonso, $count=0, $device=iphone → Ein Fonso, den dieses iPhone nicht kennt, möchte 0 Geheimnisse verwenden
-  $asker=unknown_fonso, $count=1, $device=android_phone → Ein Fonso, den dieses Telefon nicht kennt, möchte 1 Geheimnisse verwenden
-  $asker=unknown_fonso, $count=1, $device=computer → Ein Fonso, den dieser Computer nicht kennt, möchte 1 Geheimnisse verwenden
-  $asker=unknown_fonso, $count=1, $device=ipad → Ein Fonso, den dieses iPad nicht kennt, möchte 1 Geheimnisse verwenden
-  $asker=unknown_fonso, $count=1, $device=iphone → Ein Fonso, den dieses iPhone nicht kennt, möchte 1 Geheimnisse verwenden
+  $asker=unknown_fonso, $count=1, $device=android_phone → Ein Fonso, den dieses Telefon nicht kennt, möchte 1 Geheimnis verwenden
+  $asker=unknown_fonso, $count=1, $device=computer → Ein Fonso, den dieser Computer nicht kennt, möchte 1 Geheimnis verwenden
+  $asker=unknown_fonso, $count=1, $device=ipad → Ein Fonso, den dieses iPad nicht kennt, möchte 1 Geheimnis verwenden
+  $asker=unknown_fonso, $count=1, $device=iphone → Ein Fonso, den dieses iPhone nicht kennt, möchte 1 Geheimnis verwenden
   $asker=unknown_fonso, $count=2, $device=android_phone → Ein Fonso, den dieses Telefon nicht kennt, möchte 2 Geheimnisse verwenden
   $asker=unknown_fonso, $count=2, $device=computer → Ein Fonso, den dieser Computer nicht kennt, möchte 2 Geheimnisse verwenden
   $asker=unknown_fonso, $count=2, $device=ipad → Ein Fonso, den dieses iPad nicht kennt, möchte 2 Geheimnisse verwenden
@@ -2296,13 +2296,13 @@ signed/wants_secrets
   $asker=unknown_fonso, $count=5, $device=ipad → Ein Fonso, den dieses iPad nicht kennt, möchte 5 Geheimnisse verwenden
   $asker=unknown_fonso, $count=5, $device=iphone → Ein Fonso, den dieses iPhone nicht kennt, möchte 5 Geheimnisse verwenden
   $asker=unknown_worker, $count=0 → Ein Hilfsagent möchte 0 Geheimnisse verwenden
-  $asker=unknown_worker, $count=1 → Ein Hilfsagent möchte 1 Geheimnisse verwenden
+  $asker=unknown_worker, $count=1 → Ein Hilfsagent möchte 1 Geheimnis verwenden
   $asker=unknown_worker, $count=2 → Ein Hilfsagent möchte 2 Geheimnisse verwenden
   $asker=unknown_worker, $count=5 → Ein Hilfsagent möchte 5 Geheimnisse verwenden
   $asker=worker, $count=0, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos möchte 0 Geheimnisse verwenden
   $asker=worker, $count=0, $fonso=Juniper → Ein Hilfsagent von Juniper möchte 0 Geheimnisse verwenden
-  $asker=worker, $count=1, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos möchte 1 Geheimnisse verwenden
-  $asker=worker, $count=1, $fonso=Juniper → Ein Hilfsagent von Juniper möchte 1 Geheimnisse verwenden
+  $asker=worker, $count=1, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos möchte 1 Geheimnis verwenden
+  $asker=worker, $count=1, $fonso=Juniper → Ein Hilfsagent von Juniper möchte 1 Geheimnis verwenden
   $asker=worker, $count=2, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos möchte 2 Geheimnisse verwenden
   $asker=worker, $count=2, $fonso=Juniper → Ein Hilfsagent von Juniper möchte 2 Geheimnisse verwenden
   $asker=worker, $count=5, $fonso=[unnamed] → Ein Hilfsagent eines Fonsos möchte 5 Geheimnisse verwenden
@@ -2420,35 +2420,35 @@ signed/confirm_action
   $action=allow, $check_by=touch_id → Mit Touch ID erlauben
   $action=allow, $check_by=windows_hello → Mit Windows Hello erlauben
   $action=allow_all, $check_by=face, $total=0 → Alle 0 mit deinem Gesicht erlauben
-  $action=allow_all, $check_by=face, $total=1 → Alle 1 mit deinem Gesicht erlauben
+  $action=allow_all, $check_by=face, $total=1 → Mit deinem Gesicht erlauben
   $action=allow_all, $check_by=face, $total=2 → Alle 2 mit deinem Gesicht erlauben
   $action=allow_all, $check_by=face, $total=5 → Alle 5 mit deinem Gesicht erlauben
   $action=allow_all, $check_by=face_id, $total=0 → Alle 0 mit Face ID erlauben
-  $action=allow_all, $check_by=face_id, $total=1 → Alle 1 mit Face ID erlauben
+  $action=allow_all, $check_by=face_id, $total=1 → Mit Face ID erlauben
   $action=allow_all, $check_by=face_id, $total=2 → Alle 2 mit Face ID erlauben
   $action=allow_all, $check_by=face_id, $total=5 → Alle 5 mit Face ID erlauben
   $action=allow_all, $check_by=fingerprint, $total=0 → Alle 0 mit deinem Fingerabdruck erlauben
-  $action=allow_all, $check_by=fingerprint, $total=1 → Alle 1 mit deinem Fingerabdruck erlauben
+  $action=allow_all, $check_by=fingerprint, $total=1 → Mit deinem Fingerabdruck erlauben
   $action=allow_all, $check_by=fingerprint, $total=2 → Alle 2 mit deinem Fingerabdruck erlauben
   $action=allow_all, $check_by=fingerprint, $total=5 → Alle 5 mit deinem Fingerabdruck erlauben
   $action=allow_all, $check_by=password, $total=0 → Alle 0 mit deinem Passwort erlauben
-  $action=allow_all, $check_by=password, $total=1 → Alle 1 mit deinem Passwort erlauben
+  $action=allow_all, $check_by=password, $total=1 → Mit deinem Passwort erlauben
   $action=allow_all, $check_by=password, $total=2 → Alle 2 mit deinem Passwort erlauben
   $action=allow_all, $check_by=password, $total=5 → Alle 5 mit deinem Passwort erlauben
   $action=allow_all, $check_by=screen_lock, $total=0 → Alle 0 mit deiner Bildschirmsperre erlauben
-  $action=allow_all, $check_by=screen_lock, $total=1 → Alle 1 mit deiner Bildschirmsperre erlauben
+  $action=allow_all, $check_by=screen_lock, $total=1 → Mit deiner Bildschirmsperre erlauben
   $action=allow_all, $check_by=screen_lock, $total=2 → Alle 2 mit deiner Bildschirmsperre erlauben
   $action=allow_all, $check_by=screen_lock, $total=5 → Alle 5 mit deiner Bildschirmsperre erlauben
   $action=allow_all, $check_by=then_verify, $total=0 → Alle 0 erlauben, dann bestätigen, dass du es bist
-  $action=allow_all, $check_by=then_verify, $total=1 → Alle 1 erlauben, dann bestätigen, dass du es bist
+  $action=allow_all, $check_by=then_verify, $total=1 → Erlauben, dann bestätigen, dass du es bist
   $action=allow_all, $check_by=then_verify, $total=2 → Alle 2 erlauben, dann bestätigen, dass du es bist
   $action=allow_all, $check_by=then_verify, $total=5 → Alle 5 erlauben, dann bestätigen, dass du es bist
   $action=allow_all, $check_by=touch_id, $total=0 → Alle 0 mit Touch ID erlauben
-  $action=allow_all, $check_by=touch_id, $total=1 → Alle 1 mit Touch ID erlauben
+  $action=allow_all, $check_by=touch_id, $total=1 → Mit Touch ID erlauben
   $action=allow_all, $check_by=touch_id, $total=2 → Alle 2 mit Touch ID erlauben
   $action=allow_all, $check_by=touch_id, $total=5 → Alle 5 mit Touch ID erlauben
   $action=allow_all, $check_by=windows_hello, $total=0 → Alle 0 mit Windows Hello erlauben
-  $action=allow_all, $check_by=windows_hello, $total=1 → Alle 1 mit Windows Hello erlauben
+  $action=allow_all, $check_by=windows_hello, $total=1 → Mit Windows Hello erlauben
   $action=allow_all, $check_by=windows_hello, $total=2 → Alle 2 mit Windows Hello erlauben
   $action=allow_all, $check_by=windows_hello, $total=5 → Alle 5 mit Windows Hello erlauben
   $action=allow_both, $check_by=face → Beide mit deinem Gesicht erlauben

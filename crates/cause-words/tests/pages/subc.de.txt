@@ -68,6 +68,10 @@ part_not_installed
     module without a name: „newer-than-this“ ist auf diesem Computer nicht installiert.
         help: Installiere diesen Teil, wenn du ihn verwenden willst.
 
+part_not_working
+    all: „Zugangsdaten-Tresor“ funktioniert gerade nicht.
+    module without a name: „newer-than-this“ funktioniert gerade nicht.
+
 part_settings_unreadable
     all: CortexKit kann deine genehmigten Einstellungen nicht lesen, deshalb kann „Zugangsdaten-Tresor“ nicht starten.
         help: Genehmige die Einstellungen noch einmal oder lass CortexKit sich selbst prüfen.
@@ -406,3 +410,6 @@ ask_update_service (system_reason)
         alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Angefordert vom Programm „~/bin/alfonso-helper“.
     who unknown: den CortexKit-Dienst ohne Neustart aktualisieren. Achtung: Das will ein unbekanntes Programm
         alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Achtung: Das will ein unbekanntes Programm.
+
+note_approvers_start_anew (sentence)
+    all: Deine Geräte können hier nichts genehmigen, bis du es ihnen wieder erlaubst.

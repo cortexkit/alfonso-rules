@@ -301,6 +301,12 @@ reach_unenforceable = { $computer ->
     }
     .help = Verwende diese Fähigkeit auf einem anderen Computer.
 mail_may_still_finish = Was du ausgeschaltet oder widerrufen hast, gilt nicht mehr. Höchstens eine E-Mail, die Apple Mail schon hatte, wird noch gesendet oder als Entwurf gespeichert.
+records_not_moved = { $computer ->
+        [here] Die Aufzeichnung der letzten Aktionen auf diesem Computer kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+        [unnamed] Die Aufzeichnung der letzten Aktionen auf einem deiner Computer kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+       *[other] Die Aufzeichnung der letzten Aktionen auf { $computer } kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+    }
+    .help = Sieh nach, ob der Datenträger voll ist, starte „{ -browser-and-computer-use }“ neu und versuche es noch einmal.
 store_setup_needed = { $store ->
         [calendar] „{ -browser-and-computer-use }“ darf deine Kalender noch nicht lesen.
         [contacts] „{ -browser-and-computer-use }“ darf deine Kontakte noch nicht lesen.
@@ -783,6 +789,7 @@ email_looks_automatic = Das sieht nach einer automatischen E-Mail aus. Vielleich
 email_not_checked = Alfonso konnte diese E-Mail nicht prüfen. Vielleicht ist sie gefälscht oder schon beantwortet.
 email_sender_not_proven = Alfonso kann nicht feststellen, ob diese E-Mail wirklich von dieser Adresse kommt.
 ends_early_after_a_restart = Endet früher, falls „{ -browser-and-computer-use }“ neu startet.
+export_photoshop_document = Ein geöffnetes Photoshop-Dokument nach Bilder › Alfonso exportieren
 fix_the_fonso_browser = Fonso-Browser reparieren
 from = Kopiert aus
 front_and_pointer_in_any_app = Apps in den Vordergrund holen, darin tippen und deinen echten Mauszeiger bewegen, und zwar in jeder App auf dem Bildschirm.
@@ -827,6 +834,7 @@ note = Hinweis
 noun_app = App
 noun_calendar = Kalender
 noun_chat = Chat
+noun_command = Befehl
 noun_contact_group = Kontaktgruppe
 noun_mail_command = Befehl
 noun_mailbox = Postfach
@@ -840,6 +848,9 @@ original_email = Ursprüngliche E-Mail
 other_browsers = Andere Browser
 other_programs_can_change_it = Andere Programme können die Dateien dieser App ändern.
 permission_catching_up = Diese Berechtigung ruht, während dieser Computer nach Änderungen sucht.
+photoshop_commands = Photoshop-Befehle
+photoshop_export_location = Speichert ein geöffnetes Photoshop-Dokument als Bild unter Bilder › Alfonso.
+photoshop_permission_prompt = macOS fragt einmal, ob „{ -browser-and-computer-use }“ Photoshop steuern darf.
 privacy = Datenschutz
 profiles_affected = Betroffene Profile
 public_sites_ask_again = Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
@@ -850,6 +861,7 @@ reminder_lists_it_may_read = Erinnerungslisten, die gelesen werden dürfen
 reply = Antwort senden
 reply_to_this_email = Diese E-Mail beantworten?
 save_a_login = Login speichern
+see_photoshop_documents = Die Namen der in Photoshop geöffneten Dokumente sehen
 send = Senden
 send_email = E-Mails senden
 send_email_from_this_account = E-Mails von diesem Konto senden

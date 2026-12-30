@@ -1575,6 +1575,9 @@ plan_not_confirmed = { -cortexkit } n’a pas pu vérifier pour le moment la sau
     .short = Impossible de vérifier la sauvegarde ou les ordinateurs
     .help = Vérifiez la connexion internet, puis réessayez.
 
+recovery_incomplete = Il manque une clé dans la copie de récupération de votre compte. Une autre clé de récupération n’y changera rien.
+    .short = Il manque une clé dans la copie de récupération de votre compte
+
 recovery_key_wrong = Cette clé de récupération n’a pas ouvert la sauvegarde de votre compte.
     .help = Vérifiez la clé de récupération, puis saisissez-la de nouveau.
 
@@ -1582,12 +1585,20 @@ recovery_not_set_up = Cette sauvegarde ne peut pas être ouverte avec une clé d
     .short = Aucune clé de récupération pour cette sauvegarde
     .help = Si l’ancien ordinateur fonctionne encore, configurez-y une clé de récupération et faites une nouvelle sauvegarde. Restaurez ensuite celle-ci.
 
+recovery_other_key = Cette clé de récupération est valide, mais elle appartient à autre chose, pas aux sauvegardes de votre compte.
+    .short = Gardez cette clé de récupération : elle sert à autre chose
+    .help = Gardez bien cette clé de récupération.
+
 recovery_unavailable = Le coffre n’a pas pu vérifier la clé de récupération.
     .help = Réessayez.
 
 recovery_unreachable = Impossible d’accéder à votre compte { -cortexkit }. La clé de récupération n’a donc pas été vérifiée.
     .short = Clé de récupération non vérifiée
     .help = Vérifiez la connexion internet, puis réessayez.
+
+recovery_uses_old_code = Les sauvegardes de votre compte s’ouvrent encore avec l’ancien code de récupération, pas avec les 24 mots de récupération.
+    .short = Ancien code de récupération nécessaire
+    .help = Saisissez l’ancien code de récupération pour continuer la restauration.
 
 restore_data_moved = Le réglage du dossier de données de « { $module } » a changé depuis la restauration. Rien n’a donc été déplacé.
     .short = Le réglage d’un dossier de données a changé

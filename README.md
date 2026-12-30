@@ -146,6 +146,10 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.48.0
+
+Only words changed: seven new causes, six phrases about exporting pictures from Photoshop, one sentence that follows a question of Connected Devices, a form of their own for counts of one, and the spaces in Chinese. An app has nothing to do.
+
 ### Moving to 0.47.0
 
 **The pages of permissions, of the history and of the folders say more about what didn’t work.** They now say whether something was done or that nobody knows it, and on which

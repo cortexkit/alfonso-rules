@@ -1982,7 +1982,7 @@ signed/no_request_over
 
 signed/no_too_many
   $count=0 → This needs 0 signatures. Answer it on a computer.
-  $count=1 → This needs 1 signatures. Answer it on a computer.
+  $count=1 → This needs 1 signature. Answer it on a computer.
   $count=2 → This needs 2 signatures. Answer it on a computer.
   $count=5 → This needs 5 signatures. Answer it on a computer.
 
@@ -2024,19 +2024,19 @@ signed/permission_keep
 
 signed/permission_many
   $count=0 → Allow these 0 permissions?
-  $count=1 → Allow these 1 permissions?
+  $count=1 → Allow this permission?
   $count=2 → Allow these 2 permissions?
   $count=5 → Allow these 5 permissions?
 
 signed/permission_many_install
   $count=0 → Install this and allow 0 permissions?
-  $count=1 → Install this and allow 1 permissions?
+  $count=1 → Install this and allow 1 permission?
   $count=2 → Install this and allow 2 permissions?
   $count=5 → Install this and allow 5 permissions?
 
 signed/permission_many_keep
   $count=0 → Keep these 0 permissions?
-  $count=1 → Keep these 1 permissions?
+  $count=1 → Keep this permission?
   $count=2 → Keep these 2 permissions?
   $count=5 → Keep these 5 permissions?
 
@@ -2233,48 +2233,48 @@ signed/wants_secret
 signed/wants_secrets
   $asker=fonso, $count=0, $fonso=[unnamed] → A Fonso wants to use 0 secrets
   $asker=fonso, $count=0, $fonso=Juniper → Juniper wants to use 0 secrets
-  $asker=fonso, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secrets
-  $asker=fonso, $count=1, $fonso=Juniper → Juniper wants to use 1 secrets
+  $asker=fonso, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secret
+  $asker=fonso, $count=1, $fonso=Juniper → Juniper wants to use 1 secret
   $asker=fonso, $count=2, $fonso=[unnamed] → A Fonso wants to use 2 secrets
   $asker=fonso, $count=2, $fonso=Juniper → Juniper wants to use 2 secrets
   $asker=fonso, $count=5, $fonso=[unnamed] → A Fonso wants to use 5 secrets
   $asker=fonso, $count=5, $fonso=Juniper → Juniper wants to use 5 secrets
   $asker=nobody, $count=0, $fonso=[unnamed] → A Fonso wants to use 0 secrets
   $asker=nobody, $count=0, $fonso=Juniper → Juniper wants to use 0 secrets
-  $asker=nobody, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secrets
-  $asker=nobody, $count=1, $fonso=Juniper → Juniper wants to use 1 secrets
+  $asker=nobody, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secret
+  $asker=nobody, $count=1, $fonso=Juniper → Juniper wants to use 1 secret
   $asker=nobody, $count=2, $fonso=[unnamed] → A Fonso wants to use 2 secrets
   $asker=nobody, $count=2, $fonso=Juniper → Juniper wants to use 2 secrets
   $asker=nobody, $count=5, $fonso=[unnamed] → A Fonso wants to use 5 secrets
   $asker=nobody, $count=5, $fonso=Juniper → Juniper wants to use 5 secrets
   $asker=program, $count=0, $fonso=[unnamed] → A Fonso wants to use 0 secrets
   $asker=program, $count=0, $fonso=Juniper → Juniper wants to use 0 secrets
-  $asker=program, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secrets
-  $asker=program, $count=1, $fonso=Juniper → Juniper wants to use 1 secrets
+  $asker=program, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secret
+  $asker=program, $count=1, $fonso=Juniper → Juniper wants to use 1 secret
   $asker=program, $count=2, $fonso=[unnamed] → A Fonso wants to use 2 secrets
   $asker=program, $count=2, $fonso=Juniper → Juniper wants to use 2 secrets
   $asker=program, $count=5, $fonso=[unnamed] → A Fonso wants to use 5 secrets
   $asker=program, $count=5, $fonso=Juniper → Juniper wants to use 5 secrets
   $asker=program_on_home, $count=0, $home=[unnamed] → A program on the computer wants to use 0 secrets
   $asker=program_on_home, $count=0, $home=studio → A program on studio wants to use 0 secrets
-  $asker=program_on_home, $count=1, $home=[unnamed] → A program on the computer wants to use 1 secrets
-  $asker=program_on_home, $count=1, $home=studio → A program on studio wants to use 1 secrets
+  $asker=program_on_home, $count=1, $home=[unnamed] → A program on the computer wants to use 1 secret
+  $asker=program_on_home, $count=1, $home=studio → A program on studio wants to use 1 secret
   $asker=program_on_home, $count=2, $home=[unnamed] → A program on the computer wants to use 2 secrets
   $asker=program_on_home, $count=2, $home=studio → A program on studio wants to use 2 secrets
   $asker=program_on_home, $count=5, $home=[unnamed] → A program on the computer wants to use 5 secrets
   $asker=program_on_home, $count=5, $home=studio → A program on studio wants to use 5 secrets
   $asker=quick, $count=0, $fonso=[unnamed] → A Fonso wants to use 0 secrets
   $asker=quick, $count=0, $fonso=Juniper → Juniper wants to use 0 secrets
-  $asker=quick, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secrets
-  $asker=quick, $count=1, $fonso=Juniper → Juniper wants to use 1 secrets
+  $asker=quick, $count=1, $fonso=[unnamed] → A Fonso wants to use 1 secret
+  $asker=quick, $count=1, $fonso=Juniper → Juniper wants to use 1 secret
   $asker=quick, $count=2, $fonso=[unnamed] → A Fonso wants to use 2 secrets
   $asker=quick, $count=2, $fonso=Juniper → Juniper wants to use 2 secrets
   $asker=quick, $count=5, $fonso=[unnamed] → A Fonso wants to use 5 secrets
   $asker=quick, $count=5, $fonso=Juniper → Juniper wants to use 5 secrets
   $asker=something_on_home, $count=0, $home=[unnamed] → Something on the computer wants to use 0 secrets
   $asker=something_on_home, $count=0, $home=studio → Something on studio wants to use 0 secrets
-  $asker=something_on_home, $count=1, $home=[unnamed] → Something on the computer wants to use 1 secrets
-  $asker=something_on_home, $count=1, $home=studio → Something on studio wants to use 1 secrets
+  $asker=something_on_home, $count=1, $home=[unnamed] → Something on the computer wants to use 1 secret
+  $asker=something_on_home, $count=1, $home=studio → Something on studio wants to use 1 secret
   $asker=something_on_home, $count=2, $home=[unnamed] → Something on the computer wants to use 2 secrets
   $asker=something_on_home, $count=2, $home=studio → Something on studio wants to use 2 secrets
   $asker=something_on_home, $count=5, $home=[unnamed] → Something on the computer wants to use 5 secrets
@@ -2283,10 +2283,10 @@ signed/wants_secrets
   $asker=unknown_fonso, $count=0, $device=computer → A Fonso this computer doesn’t know wants to use 0 secrets
   $asker=unknown_fonso, $count=0, $device=ipad → A Fonso this iPad doesn’t know wants to use 0 secrets
   $asker=unknown_fonso, $count=0, $device=iphone → A Fonso this iPhone doesn’t know wants to use 0 secrets
-  $asker=unknown_fonso, $count=1, $device=android_phone → A Fonso this phone doesn’t know wants to use 1 secrets
-  $asker=unknown_fonso, $count=1, $device=computer → A Fonso this computer doesn’t know wants to use 1 secrets
-  $asker=unknown_fonso, $count=1, $device=ipad → A Fonso this iPad doesn’t know wants to use 1 secrets
-  $asker=unknown_fonso, $count=1, $device=iphone → A Fonso this iPhone doesn’t know wants to use 1 secrets
+  $asker=unknown_fonso, $count=1, $device=android_phone → A Fonso this phone doesn’t know wants to use 1 secret
+  $asker=unknown_fonso, $count=1, $device=computer → A Fonso this computer doesn’t know wants to use 1 secret
+  $asker=unknown_fonso, $count=1, $device=ipad → A Fonso this iPad doesn’t know wants to use 1 secret
+  $asker=unknown_fonso, $count=1, $device=iphone → A Fonso this iPhone doesn’t know wants to use 1 secret
   $asker=unknown_fonso, $count=2, $device=android_phone → A Fonso this phone doesn’t know wants to use 2 secrets
   $asker=unknown_fonso, $count=2, $device=computer → A Fonso this computer doesn’t know wants to use 2 secrets
   $asker=unknown_fonso, $count=2, $device=ipad → A Fonso this iPad doesn’t know wants to use 2 secrets
@@ -2296,13 +2296,13 @@ signed/wants_secrets
   $asker=unknown_fonso, $count=5, $device=ipad → A Fonso this iPad doesn’t know wants to use 5 secrets
   $asker=unknown_fonso, $count=5, $device=iphone → A Fonso this iPhone doesn’t know wants to use 5 secrets
   $asker=unknown_worker, $count=0 → A worker wants to use 0 secrets
-  $asker=unknown_worker, $count=1 → A worker wants to use 1 secrets
+  $asker=unknown_worker, $count=1 → A worker wants to use 1 secret
   $asker=unknown_worker, $count=2 → A worker wants to use 2 secrets
   $asker=unknown_worker, $count=5 → A worker wants to use 5 secrets
   $asker=worker, $count=0, $fonso=[unnamed] → One of a Fonso’s workers wants to use 0 secrets
   $asker=worker, $count=0, $fonso=Juniper → One of Juniper’s workers wants to use 0 secrets
-  $asker=worker, $count=1, $fonso=[unnamed] → One of a Fonso’s workers wants to use 1 secrets
-  $asker=worker, $count=1, $fonso=Juniper → One of Juniper’s workers wants to use 1 secrets
+  $asker=worker, $count=1, $fonso=[unnamed] → One of a Fonso’s workers wants to use 1 secret
+  $asker=worker, $count=1, $fonso=Juniper → One of Juniper’s workers wants to use 1 secret
   $asker=worker, $count=2, $fonso=[unnamed] → One of a Fonso’s workers wants to use 2 secrets
   $asker=worker, $count=2, $fonso=Juniper → One of Juniper’s workers wants to use 2 secrets
   $asker=worker, $count=5, $fonso=[unnamed] → One of a Fonso’s workers wants to use 5 secrets
@@ -2420,35 +2420,35 @@ signed/confirm_action
   $action=allow, $check_by=touch_id → Allow with Touch ID
   $action=allow, $check_by=windows_hello → Allow with Windows Hello
   $action=allow_all, $check_by=face, $total=0 → Allow all 0 with your face
-  $action=allow_all, $check_by=face, $total=1 → Allow all 1 with your face
+  $action=allow_all, $check_by=face, $total=1 → Allow with your face
   $action=allow_all, $check_by=face, $total=2 → Allow all 2 with your face
   $action=allow_all, $check_by=face, $total=5 → Allow all 5 with your face
   $action=allow_all, $check_by=face_id, $total=0 → Allow all 0 with Face ID
-  $action=allow_all, $check_by=face_id, $total=1 → Allow all 1 with Face ID
+  $action=allow_all, $check_by=face_id, $total=1 → Allow with Face ID
   $action=allow_all, $check_by=face_id, $total=2 → Allow all 2 with Face ID
   $action=allow_all, $check_by=face_id, $total=5 → Allow all 5 with Face ID
   $action=allow_all, $check_by=fingerprint, $total=0 → Allow all 0 with your fingerprint
-  $action=allow_all, $check_by=fingerprint, $total=1 → Allow all 1 with your fingerprint
+  $action=allow_all, $check_by=fingerprint, $total=1 → Allow with your fingerprint
   $action=allow_all, $check_by=fingerprint, $total=2 → Allow all 2 with your fingerprint
   $action=allow_all, $check_by=fingerprint, $total=5 → Allow all 5 with your fingerprint
   $action=allow_all, $check_by=password, $total=0 → Allow all 0 with your password
-  $action=allow_all, $check_by=password, $total=1 → Allow all 1 with your password
+  $action=allow_all, $check_by=password, $total=1 → Allow with your password
   $action=allow_all, $check_by=password, $total=2 → Allow all 2 with your password
   $action=allow_all, $check_by=password, $total=5 → Allow all 5 with your password
   $action=allow_all, $check_by=screen_lock, $total=0 → Allow all 0 with your screen lock
-  $action=allow_all, $check_by=screen_lock, $total=1 → Allow all 1 with your screen lock
+  $action=allow_all, $check_by=screen_lock, $total=1 → Allow with your screen lock
   $action=allow_all, $check_by=screen_lock, $total=2 → Allow all 2 with your screen lock
   $action=allow_all, $check_by=screen_lock, $total=5 → Allow all 5 with your screen lock
   $action=allow_all, $check_by=then_verify, $total=0 → Allow all 0, then verify it’s you
-  $action=allow_all, $check_by=then_verify, $total=1 → Allow all 1, then verify it’s you
+  $action=allow_all, $check_by=then_verify, $total=1 → Allow, then verify it’s you
   $action=allow_all, $check_by=then_verify, $total=2 → Allow all 2, then verify it’s you
   $action=allow_all, $check_by=then_verify, $total=5 → Allow all 5, then verify it’s you
   $action=allow_all, $check_by=touch_id, $total=0 → Allow all 0 with Touch ID
-  $action=allow_all, $check_by=touch_id, $total=1 → Allow all 1 with Touch ID
+  $action=allow_all, $check_by=touch_id, $total=1 → Allow with Touch ID
   $action=allow_all, $check_by=touch_id, $total=2 → Allow all 2 with Touch ID
   $action=allow_all, $check_by=touch_id, $total=5 → Allow all 5 with Touch ID
   $action=allow_all, $check_by=windows_hello, $total=0 → Allow all 0 with Windows Hello
-  $action=allow_all, $check_by=windows_hello, $total=1 → Allow all 1 with Windows Hello
+  $action=allow_all, $check_by=windows_hello, $total=1 → Allow with Windows Hello
   $action=allow_all, $check_by=windows_hello, $total=2 → Allow all 2 with Windows Hello
   $action=allow_all, $check_by=windows_hello, $total=5 → Allow all 5 with Windows Hello
   $action=allow_both, $check_by=face → Allow both with your face

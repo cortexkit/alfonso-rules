@@ -197,7 +197,7 @@ fn all_sentences_read_as_they_did() {
 #[test]
 fn aft_pages_keep_the_released_causes_phrases_and_commands() {
     let list = CauseList::parse(include_str!("../../words/aft/causes.json")).unwrap();
-    assert_eq!(list.causes.len(), 68);
+    assert_eq!(list.causes.len(), 70);
     assert_eq!(list.phrases.len(), 58);
     let commands = [
         ("bubblewrap_install_apt", "sudo apt install bubblewrap"),
@@ -207,6 +207,8 @@ fn aft_pages_keep_the_released_causes_phrases_and_commands() {
             r#"sudo sh -c "apt install bubblewrap apparmor-profiles && cd /etc/apparmor.d && cp /usr/share/apparmor/extra-profiles/bwrap-userns-restrict . && apparmor_parser -r bwrap-userns-restrict""#,
         ),
         ("data_format_file_unreadable", "ck doctor --issue"),
+        ("database_damaged", "ck doctor"),
+        ("database_part_damaged", "ck doctor"),
         (
             "plugin_needs_update",
             "npx @cortexkit/aft@latest doctor --fix",
@@ -252,7 +254,7 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 376);
+        assert_eq!(list.causes.len(), 379);
         assert!(
             list.causes
                 .iter()

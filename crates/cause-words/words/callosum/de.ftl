@@ -422,7 +422,10 @@ sign_in_needed = { $computer ->
        *[other] Melde dich dort neu an.
     }
 some_devices_cannot_connect = { $count ->
-        [one] Eines von { $total } gekoppelten Geräten kann sich nicht verbinden.
+        [one] { $total ->
+                [1] Das gekoppelte Gerät kann sich nicht verbinden.
+               *[other] Eines von { $total } gekoppelten Geräten kann sich nicht verbinden.
+            }
        *[other] { $count } von { $total } gekoppelten Geräten können sich nicht verbinden.
     }
     .help = Sieh dir die Geräte an. Dort steht jeweils, warum.

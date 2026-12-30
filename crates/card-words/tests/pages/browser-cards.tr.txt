@@ -1629,3 +1629,23 @@ http://localhost:3000, example.com, example.org ve 10.0.0.5
     Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): example.com ve example.org; yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ve 10.0.0.5
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
 [ İzin verme ]
+
+
+=== ability-that-exports-from-photoshop
+
+Cedar “Test exporter” yeteneğini kullanabilsin mi?
+
+@acme · sürüm 1.0.0
+CortexKit tarafından incelenmedi.
+Açık bir Photoshop belgesini Resimler › Alfonso klasörüne resim olarak kaydeder.
+macOS, Tarayıcı ve Bilgisayar Kullanımı bölümünün Photoshop’u denetlemesine izin verip vermediğinizi bir kez sorar.
+
+Test exporter
+
+
+    Photoshop komutları
+        ( ) Photoshop’ta açık olan belgelerin adlarını görmek
+        ( ) Açık bir Photoshop belgesini Resimler › Alfonso klasörüne dışa aktarmak
+
+[ İzin ver ]
+[ Reddet ]

@@ -197,6 +197,57 @@ fn a_list_with_a_neutral_word_takes_the_form_without_a_name() {
     }
 }
 
+/// What stands in the place of a value can end in a Chinese sign or in a Latin letter, and the words beside it can't know which.
+#[test]
+fn chinese_sets_the_space_beside_the_apps_own_words_and_changes_nothing_in_a_name() {
+    let chinese = Language::SimplifiedChinese;
+    let say = |name: &str, words: &str, value: Filling| {
+        let built = made(
+            name,
+            &[("en", "sample = { $who }\n"), ("zh-Hans", words)],
+            vec![wanted("who", Kind::Any, false)],
+        );
+        says(&built, chinese, &[Some(value)]).unwrap()
+    };
+    let apart = "sample = 请在 { $who } 中查看\n";
+    let close = "sample = 请在{ $who }中查看\n";
+    let own = |words: &str| Filling::unnamed(words, words);
+    for words in [apart, close] {
+        assert_eq!(say("own", words, own("一个项目")), "请在一个项目中查看");
+        assert_eq!(
+            say("own", words, own("这部 iPhone")),
+            "请在这部 iPhone 中查看"
+        );
+    }
+
+    let name = |name| Filling::name(name, Of::Other, None).unwrap();
+    let cut = |first| Filling::named_list(chinese, vec![name(first)], 1).unwrap();
+    assert_eq!(
+        say("cut", apart, cut("a.txt")),
+        "请在 a.txt 以及另外 1 个中查看"
+    );
+    assert_eq!(
+        say("cut", apart, cut("书房")),
+        "请在书房以及另外 1 个中查看"
+    );
+
+    // A name keeps each of its own characters, however they stand.
+    assert_eq!(say("name", apart, name("书 房B 中")), "请在书 房B 中中查看");
+    assert_eq!(say("name", apart, name("B书房2")), "请在 B书房2 中查看");
+
+    // A date has no spaces, also where a part of it comes as words.
+    let date = "sample = 2027年{ $who }2日\n";
+    assert_eq!(say("date", date, own("1月")), "2027年1月2日");
+    // And no other language is touched.
+    let built = made(
+        "other",
+        &[("en", "sample = in { $who } 中\n")],
+        vec![wanted("who", Kind::Any, false)],
+    );
+    let said = says(&built, Language::English, &[Some(own("一个项目"))]);
+    assert_eq!(said.unwrap(), "in 一个项目 中");
+}
+
 #[test]
 fn fluents_own_signs_in_a_value_are_only_letters() {
     let english = "sample = “{ $said }” by { $who }.\n";

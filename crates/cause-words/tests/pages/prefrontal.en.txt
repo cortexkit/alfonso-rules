@@ -1612,7 +1612,7 @@ fonso_runs_again (title)
 fonso_turns_fail (title)
     all: f1 can’t answer: its last 2 turns ended with an error.
     count 0: f1 can’t answer: its last 0 turns ended with an error.
-    count 1: f1 can’t answer: its last 1 turns ended with an error.
+    count 1: f1 can’t answer: its last turn ended with an error.
     count 5: f1 can’t answer: its last 5 turns ended with an error.
     count 1000000: f1 can’t answer: its last 1000000 turns ended with an error.
     fonso without a name: f2 can’t answer: its last 2 turns ended with an error.
@@ -1721,7 +1721,7 @@ hook_new (sentence)
 hook_only_count (sentence)
     all: Only for 2 tools.
     count 0: Only for 0 tools.
-    count 1: Only for 1 tools.
+    count 1: Only for 1 tool.
     count 5: Only for 5 tools.
     count 1000000: Only for 1000000 tools.
 
@@ -1795,7 +1795,7 @@ import_finished (title)
 import_finished_in_part (title)
     all: 2 of 2 chats came over.
     chats 0: 2 of 0 chats came over.
-    chats 1: 2 of 1 chats came over.
+    chats 1: 2 of 1 chat came over.
     chats 5: 2 of 5 chats came over.
     chats 1000000: 2 of 1000000 chats came over.
     ready 0: 0 of 2 chats came over.
@@ -1823,7 +1823,7 @@ import_projects_failed (sentence)
 import_projects_in_part (title)
     all: The memories and notes of 2 of 2 projects came over.
     projects 0: The memories and notes of 2 of 0 projects came over.
-    projects 1: The memories and notes of 2 of 1 projects came over.
+    projects 1: The memories and notes of 2 of 1 project came over.
     projects 5: The memories and notes of 2 of 5 projects came over.
     projects 1000000: The memories and notes of 2 of 1000000 projects came over.
     ready 0: The memories and notes of 0 of 2 projects came over.
@@ -2129,7 +2129,7 @@ spend_limit_used_up_more (sentence)
 turn_too_long (sentence)
     all: The last request was about 2 tokens, more than the 2 that the model takes.
     requested 0: The last request was about 0 tokens, more than the 2 that the model takes.
-    requested 1: The last request was about 1 tokens, more than the 2 that the model takes.
+    requested 1: The last request was about 1 token, more than the 2 that the model takes.
     requested 5: The last request was about 5 tokens, more than the 2 that the model takes.
     requested 1000000: The last request was about 1000000 tokens, more than the 2 that the model takes.
     window 0: The last request was about 2 tokens, more than the 0 that the model takes.

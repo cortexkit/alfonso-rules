@@ -68,6 +68,10 @@ part_not_installed
     module without a name: newer-than-this bu bilgisayarda yüklü değil.
         help: Kullanmak istiyorsanız yükleyin.
 
+part_not_working
+    all: Kimlik Bilgileri Kasası şu anda çalışamıyor.
+    module without a name: newer-than-this şu anda çalışamıyor.
+
 part_settings_unreadable
     all: CortexKit onayladığınız ayarları okuyamıyor, bu yüzden Kimlik Bilgileri Kasası başlatılamıyor.
         help: Ayarları yeniden onaylayın veya CortexKit kendini denetlesin.
@@ -406,3 +410,6 @@ ask_update_service (system_reason)
         alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? İsteyen program: “~/bin/alfonso-helper”.
     who unknown: CortexKit hizmetini yeniden başlatmadan güncellemek. Dikkat: Bilinmeyen bir program istiyor
         alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? Dikkat: Bilinmeyen bir program istiyor.
+
+note_approvers_start_anew (sentence)
+    all: Cihazlarınız, siz yeniden izin verene kadar burada onay veremez.

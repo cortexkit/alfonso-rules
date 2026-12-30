@@ -112,7 +112,7 @@ calendar_noun (label)
 card_count (value)
     all: 2 calendars
     count 0: 0 calendars
-    count 1: 1 calendars
+    count 1: 1 calendar
     count 5: 5 calendars
     count 1000000: 1000000 calendars
 

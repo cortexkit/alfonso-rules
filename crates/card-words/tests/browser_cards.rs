@@ -173,7 +173,7 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
     for row in rows["grants"].as_array().unwrap() {
         walk(&row["words"], &mut codes);
     }
-    assert_eq!(listed.len(), 180);
+    assert_eq!(listed.len(), 186);
     assert_eq!(codes, listed);
 }
 

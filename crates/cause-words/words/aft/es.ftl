@@ -84,6 +84,14 @@ data_format_file_unreadable = { $path ->
 data_format_needs_update = Los datos guardados necesitan una versión más reciente de «{ -agent-foundational-toolkit }».
     .help = Actualiza «{ -agent-foundational-toolkit }».
 
+database_damaged = «{ -agent-foundational-toolkit }» no puede editar archivos ni ejecutar comandos porque su base de datos está dañada.
+    .short = No puede editar archivos ni ejecutar comandos
+    .help = Deja que CortexKit compruebe su estado. Te dirá qué hacer.
+
+database_part_damaged = Una parte de la base de datos de «{ -agent-foundational-toolkit }» está dañada, así que es posible que se rechacen algunos cambios o comandos.
+    .short = Es posible que se rechacen algunos cambios o comandos
+    .help = Deja que CortexKit compruebe su estado. Te dirá qué hacer.
+
 disk_almost_full = Solo quedan { $free } libres en el disco que guarda los datos de «{ -agent-foundational-toolkit }».
     .help = Libera algo de espacio.
 

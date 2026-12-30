@@ -36,6 +36,7 @@ part_not_installed = { $computer ->
        *[other] „{ $module }“ ist auf { $computer } nicht installiert.
     }
     .help = Installiere diesen Teil, wenn du ihn verwenden willst.
+part_not_working = „{ $module }“ funktioniert gerade nicht.
 part_settings_unreadable = { -cortexkit } kann deine genehmigten Einstellungen nicht lesen, deshalb kann „{ $module }“ nicht starten.
     .help = Genehmige die Einstellungen noch einmal oder lass { -cortexkit } sich selbst prüfen.
 part_starting = „{ $module }“ startet noch.
@@ -459,3 +460,4 @@ replaced_computer = { $computer ->
             [unnamed] Mach mit dem anderen Computer weiter. Wenn du den alten wieder verwendest, können seine Fonsos und ihre Chats endgültig gelöscht werden.
            *[other] Mach mit dem anderen Computer weiter. Wenn du { $computer } wieder verwendest, können die Fonsos dort und ihre Chats endgültig gelöscht werden.
         }
+note_approvers_start_anew = Deine Geräte können hier nichts genehmigen, bis du es ihnen wieder erlaubst.

@@ -77,8 +77,8 @@ history/history_alfonso_on
   $computer=marked → Alfonso auf a12 (Computer ohne Namen)
 
 history/history_and_others
-  $count=1 $name=named → Cedar und 1 weitere
-  $count=1 $name=unnamed → Ein Fonso und 1 weitere
+  $count=1 $name=named → Cedar und 1 weiterer
+  $count=1 $name=unnamed → Ein Fonso und 1 weiterer
   $count=2 $name=named → Cedar und 2 weitere
   $count=2 $name=unnamed → Ein Fonso und 2 weitere
 

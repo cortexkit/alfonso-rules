@@ -653,5 +653,132 @@
     }
    }
   }
+ },
+ {
+  "case": "ability-that-exports-from-photoshop",
+  "card": {
+   "kind": "consent",
+   "title": "Let Cedar use Test exporter?",
+   "prompt": "@acme · version 1.0.0\nNot audited by CortexKit.\nSaves an open Photoshop document as a picture in Pictures › Alfonso.\nmacOS asks once whether Browser and Computer Use may control Photoshop.",
+   "target": {
+    "kind": "ability",
+    "label": "Test exporter"
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "allow",
+     "label": "Allow"
+    },
+    {
+     "effect": "decline",
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "card_picks": {
+    "sections": [
+     {
+      "item_noun": "command",
+      "key": "app_commands",
+      "kind": "ability.app_commands",
+      "label": "Photoshop commands",
+      "max": 2,
+      "min": 1,
+      "options": [
+       {
+        "id": "documents",
+        "label": "See the names of documents open in Photoshop"
+       },
+       {
+        "id": "export",
+        "label": "Export an open Photoshop document to Pictures › Alfonso"
+       }
+      ]
+     }
+    ]
+   },
+   "words": {
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "decline"
+      }
+     }
+    },
+    "picks": {
+     "app_commands": {
+      "item_noun": {
+       "code": "noun_command"
+      },
+      "label": {
+       "code": "photoshop_commands"
+      },
+      "rows": {
+       "documents": {
+        "label": {
+         "code": "see_photoshop_documents"
+        }
+       },
+       "export": {
+        "label": {
+         "code": "export_photoshop_document"
+        }
+       }
+      }
+     }
+    },
+    "prompt": {
+     "join": "lines",
+     "of": [
+      {
+       "code": "publisher_and_version",
+       "values": {
+        "publisher": "@acme",
+        "version": "1.0.0"
+       }
+      },
+      {
+       "code": "not_audited"
+      },
+      {
+       "code": "photoshop_export_location"
+      },
+      {
+       "code": "photoshop_permission_prompt"
+      }
+     ]
+    },
+    "target": {
+     "label": {
+      "code": "the_ability",
+      "values": {
+       "ability": {
+        "id": "@acme/ability-export",
+        "name": "Test exporter"
+       }
+      }
+     }
+    },
+    "title": {
+     "code": "let_fonso_use_ability",
+     "values": {
+      "ability": {
+       "id": "@acme/ability-export",
+       "name": "Test exporter"
+      },
+      "fonso": {
+       "id": "agent-cedar",
+       "name": "Cedar"
+      }
+     }
+    }
+   }
+  }
  }
 ]

@@ -220,9 +220,18 @@ perm_sheet_on = En { $computers }
 permission_install = ¿Instalar esto?
 permission_install_use = ¿Instalar y permitir este acceso?
 permission_keep = ¿Conservar este permiso?
-permission_many = ¿Conceder estos { $count } permisos?
-permission_many_install = ¿Instalar esto y conceder { $count } permisos?
-permission_many_keep = ¿Conservar estos { $count } permisos?
+permission_many = { $count ->
+    [1] ¿Conceder este permiso?
+   *[other] ¿Conceder estos { $count } permisos?
+}
+permission_many_install = { $count ->
+    [one] ¿Instalar esto y conceder { $count } permiso?
+   *[other] ¿Instalar esto y conceder { $count } permisos?
+}
+permission_many_keep = { $count ->
+    [1] ¿Conservar este permiso?
+   *[other] ¿Conservar estos { $count } permisos?
+}
 permission_replaces = { $count ->
     [one] Reemplaza un permiso anterior
     [many] Reemplaza { $count } de permisos anteriores
@@ -329,22 +338,52 @@ wants_secret = { $asker ->
 }
 wants_secrets = { $asker ->
     [worker] { $fonso ->
-        [unnamed] Un agente auxiliar de un Fonso quiere usar { $count } secretos
-       *[other] Un agente auxiliar de { $fonso } quiere usar { $count } secretos
+        [unnamed] { $count ->
+            [one] Un agente auxiliar de un Fonso quiere usar { $count } secreto
+           *[other] Un agente auxiliar de un Fonso quiere usar { $count } secretos
+        }
+       *[other] { $count ->
+            [one] Un agente auxiliar de { $fonso } quiere usar { $count } secreto
+           *[other] Un agente auxiliar de { $fonso } quiere usar { $count } secretos
+        }
     }
    *[other] { $fonso ->
-        [unnamed] Un Fonso quiere usar { $count } secretos
-       *[other] { $fonso } quiere usar { $count } secretos
+        [unnamed] { $count ->
+            [one] Un Fonso quiere usar { $count } secreto
+           *[other] Un Fonso quiere usar { $count } secretos
+        }
+       *[other] { $count ->
+            [one] { $fonso } quiere usar { $count } secreto
+           *[other] { $fonso } quiere usar { $count } secretos
+        }
     }
-    [unknown_worker] Un agente auxiliar quiere usar { $count } secretos
-    [unknown_fonso] Un Fonso que { WORDS($device, -this-device) } no conoce quiere usar { $count } secretos
+    [unknown_worker] { $count ->
+        [one] Un agente auxiliar quiere usar { $count } secreto
+       *[other] Un agente auxiliar quiere usar { $count } secretos
+    }
+    [unknown_fonso] { $count ->
+        [one] Un Fonso que { WORDS($device, -this-device) } no conoce quiere usar { $count } secreto
+       *[other] Un Fonso que { WORDS($device, -this-device) } no conoce quiere usar { $count } secretos
+    }
     [program_on_home] { $home ->
-        [unnamed] Un programa en el equipo quiere usar { $count } secretos
-       *[other] Un programa en { $home } quiere usar { $count } secretos
+        [unnamed] { $count ->
+            [one] Un programa en el equipo quiere usar { $count } secreto
+           *[other] Un programa en el equipo quiere usar { $count } secretos
+        }
+       *[other] { $count ->
+            [one] Un programa en { $home } quiere usar { $count } secreto
+           *[other] Un programa en { $home } quiere usar { $count } secretos
+        }
     }
     [something_on_home] { $home ->
-        [unnamed] Algo en el equipo quiere usar { $count } secretos
-       *[other] Algo en { $home } quiere usar { $count } secretos
+        [unnamed] { $count ->
+            [one] Algo en el equipo quiere usar { $count } secreto
+           *[other] Algo en el equipo quiere usar { $count } secretos
+        }
+       *[other] { $count ->
+            [one] Algo en { $home } quiere usar { $count } secreto
+           *[other] Algo en { $home } quiere usar { $count } secretos
+        }
     }
 }
 wants_ssh = { $asker ->
@@ -447,8 +486,14 @@ confirm_action = { $action ->
        *[other] Permitir las 2 solicitudes con { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
-        [then_verify] Permitir las { $total } solicitudes y verificar que eres tú
-       *[other] Permitir las { $total } solicitudes con { WORDS($check_by, -check-method) }
+        [then_verify] { $total ->
+            [1] Permitir la solicitud y verificar que eres tú
+           *[other] Permitir las { $total } solicitudes y verificar que eres tú
+        }
+       *[other] { $total ->
+            [1] Permitir la solicitud con { WORDS($check_by, -check-method) }
+           *[other] Permitir las { $total } solicitudes con { WORDS($check_by, -check-method) }
+        }
     }
     [allow_once] { $check_by ->
         [then_verify] Permitir una vez y verificar que eres tú

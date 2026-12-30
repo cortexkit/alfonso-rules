@@ -301,6 +301,12 @@ reach_unenforceable = { $computer ->
     }
     .help = 请在另一台电脑上使用这项能力。
 mail_may_still_finish = 你关闭或撤销的内容已不再有效。Apple Mail 最多还会发送一封之前已收到的邮件，或把它存为草稿。
+records_not_moved = { $computer ->
+        [here] 这台电脑上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+        [unnamed] 你的一台电脑上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+       *[other] { $computer } 上的近期操作记录无法读取或移动。因此不会从备份中恢复任何内容，一切保持原样。
+    }
+    .help = 请检查磁盘是否已满，重新启动“{ -browser-and-computer-use }”，然后重试。
 store_setup_needed = { $store ->
         [calendar] “{ -browser-and-computer-use }”还没有获准读取你的日历。
         [contacts] “{ -browser-and-computer-use }”还没有获准读取你的联系人。
@@ -783,6 +789,7 @@ email_looks_automatic = 这看起来是一封自动邮件。回复可能没有�
 email_not_checked = Alfonso 未能检查这封邮件。它可能是伪造的，也可能已经有人回复过。
 email_sender_not_proven = Alfonso 无法判断这封邮件是否真的来自这个地址。
 ends_early_after_a_restart = 如果“{ -browser-and-computer-use }”重新启动，会提前结束。
+export_photoshop_document = 将打开的 Photoshop 文档导出到“图片 › Alfonso”
 fix_the_fonso_browser = 修复 Fonso 的浏览器
 from = 复制来源
 front_and_pointer_in_any_app = 在屏幕上的任何应用中：把应用切换到最前面，在其中输入文字，并移动你真正的鼠标指针。
@@ -824,6 +831,7 @@ note = 注意
 noun_app = 应用
 noun_calendar = 日历
 noun_chat = 聊天
+noun_command = 命令
 noun_contact_group = 联系人群组
 noun_mail_command = 命令
 noun_mailbox = 邮箱
@@ -837,6 +845,9 @@ original_email = 原邮件
 other_browsers = 其他浏览器
 other_programs_can_change_it = 其他程序可以更改这个应用的文件。
 permission_catching_up = 这台电脑正在检查是否有变化，在此期间此权限暂停生效。
+photoshop_commands = Photoshop 命令
+photoshop_export_location = 将打开的 Photoshop 文档以图片形式保存到“图片 › Alfonso”。
+photoshop_permission_prompt = macOS 会询问一次是否允许“{ -browser-and-computer-use }”控制 Photoshop。
 privacy = 隐私
 profiles_affected = 受影响的配置文件
 public_sites_ask_again = 对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。
@@ -847,6 +858,7 @@ reminder_lists_it_may_read = 可以读取的提醒列表
 reply = 发送回复
 reply_to_this_email = 回复这封邮件吗？
 save_a_login = 保存登录信息
+see_photoshop_documents = 查看在 Photoshop 中打开的文档名称
 send = 发送
 send_email = 发送邮件
 send_email_from_this_account = 从这个账户发送邮件

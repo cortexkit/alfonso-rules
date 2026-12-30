@@ -46,6 +46,8 @@ part_not_installed = { $computer ->
        *[other] { $module } isn’t installed on { $computer }.
     }
     .help = Install it if you want to use it.
+# Only that the part can’t work is known, not why. So there’s nothing to advise.
+part_not_working = { $module } can’t work right now.
 # The service keeps a record of the settings that the person has approved. It can't read that any more, so it starts no part.
 part_settings_unreadable = { -cortexkit } can’t read your approved settings, so { $module } can’t start.
     .help = Approve the settings again, or let { -cortexkit } check itself.
@@ -524,3 +526,7 @@ replaced_computer = { $computer ->
             [unnamed] Go on with the other computer. If you use the old one again, its Fonsos and their chats can be deleted for good.
            *[other] Go on with the other computer. If you use { $computer } again, its Fonsos and their chats can be deleted for good.
         }
+
+# Stands behind the question `start_as_new_computer` of Connected Devices, in the same window. The two together, with a space between them, have
+# room for 200 characters, and `service_questions.rs` checks that. Leave out neither what stops nor until when.
+note_approvers_start_anew = Your devices can’t approve here until you allow them again.

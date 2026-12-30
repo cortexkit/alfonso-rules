@@ -1687,6 +1687,10 @@ proxy_terminal_only
         help: Relancez la configuration initiale si elles doivent l’utiliser aussi.
         command: ck setup
 
+recovery_incomplete
+    all: Il manque une clé dans la copie de récupération de votre compte. Une autre clé de récupération n’y changera rien.
+        short: Il manque une clé dans la copie de récupération de votre compte
+
 recovery_key_wrong
     all: Cette clé de récupération n’a pas ouvert la sauvegarde de votre compte.
         help: Vérifiez la clé de récupération, puis saisissez-la de nouveau.
@@ -1696,6 +1700,11 @@ recovery_not_set_up
         short: Aucune clé de récupération pour cette sauvegarde
         help: Si l’ancien ordinateur fonctionne encore, configurez-y une clé de récupération et faites une nouvelle sauvegarde. Restaurez ensuite celle-ci.
 
+recovery_other_key
+    all: Cette clé de récupération est valide, mais elle appartient à autre chose, pas aux sauvegardes de votre compte.
+        short: Gardez cette clé de récupération : elle sert à autre chose
+        help: Gardez bien cette clé de récupération.
+
 recovery_unavailable
     all: Le coffre n’a pas pu vérifier la clé de récupération.
         help: Réessayez.
@@ -1704,6 +1713,11 @@ recovery_unreachable
     all: Impossible d’accéder à votre compte CortexKit. La clé de récupération n’a donc pas été vérifiée.
         short: Clé de récupération non vérifiée
         help: Vérifiez la connexion internet, puis réessayez.
+
+recovery_uses_old_code
+    all: Les sauvegardes de votre compte s’ouvrent encore avec l’ancien code de récupération, pas avec les 24 mots de récupération.
+        short: Ancien code de récupération nécessaire
+        help: Saisissez l’ancien code de récupération pour continuer la restauration.
 
 release_list_too_old
     all: La liste des nouvelles versions n’est pas à jour, donc aucune mise à jour n’est possible en ce moment.

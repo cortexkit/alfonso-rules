@@ -36,6 +36,7 @@ part_not_installed = { $computer ->
        *[other] { $module }, { $computer } bilgisayarında yüklü değil.
     }
     .help = Kullanmak istiyorsanız yükleyin.
+part_not_working = { $module } şu anda çalışamıyor.
 part_settings_unreadable = { -cortexkit } onayladığınız ayarları okuyamıyor, bu yüzden { $module } başlatılamıyor.
     .help = Ayarları yeniden onaylayın veya { -cortexkit } kendini denetlesin.
 part_starting = { $module } hâlâ başlatılıyor.
@@ -475,3 +476,4 @@ replaced_computer = { $computer ->
             [unnamed] Diğer bilgisayarla devam edin. Eski bilgisayarı yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
            *[other] Diğer bilgisayarla devam edin. { $computer } bilgisayarını yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
         }
+note_approvers_start_anew = Cihazlarınız, siz yeniden izin verene kadar burada onay veremez.

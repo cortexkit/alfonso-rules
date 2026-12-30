@@ -321,11 +321,17 @@ watching_through_app = { $watched ->
         [missing] GitHub wird über die App von { -cortexkit } beobachtet.
         [one] { $repositories ->
                 [missing] GitHub wird über die App von { -cortexkit } beobachtet.
-               *[other] { $watched } von { $repositories } Repositorys wird über die GitHub-App von { -cortexkit } beobachtet.
+               *[other] { $repositories ->
+                        [one] { $watched } von { $repositories } Repository wird über die GitHub-App von { -cortexkit } beobachtet.
+                       *[other] { $watched } von { $repositories } Repositorys wird über die GitHub-App von { -cortexkit } beobachtet.
+                    }
             }
        *[other] { $repositories ->
                 [missing] GitHub wird über die App von { -cortexkit } beobachtet.
-               *[other] { $watched } von { $repositories } Repositorys werden über die GitHub-App von { -cortexkit } beobachtet.
+               *[other] { $repositories ->
+                        [one] { $watched } von { $repositories } Repository wird über die GitHub-App von { -cortexkit } beobachtet.
+                       *[other] { $watched } von { $repositories } Repositorys werden über die GitHub-App von { -cortexkit } beobachtet.
+                    }
             }
     }
 

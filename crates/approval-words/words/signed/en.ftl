@@ -444,7 +444,10 @@ no_request_over = This request has expired. The Fonso has to ask again.
 
 # Decline-only here when the request needs more signatures than this device can handle.
 # $count: required signatures, e.g. 5, not a count of people. Direct the person to a computer.
-no_too_many = This needs { $count } signatures. Answer it on a computer.
+no_too_many = { $count ->
+    [one] This needs { $count } signature. Answer it on a computer.
+   *[other] This needs { $count } signatures. Answer it on a computer.
+}
 
 # Reason beside a signed choice or request that cannot be read here. It cannot be allowed, not necessarily impossible to decline.
 no_unreadable = This request can’t be read here, so it can’t be allowed.
@@ -491,13 +494,22 @@ permission_keep = Keep this permission?
 
 # Question on the card and in the system check to grant the listed permissions.
 # $count: number of permissions, e.g. 2. Unlike “Keep…”, they are being allowed, not merely retained.
-permission_many = Allow these { $count } permissions?
+permission_many = { $count ->
+    [1] Allow this permission?
+   *[other] Allow these { $count } permissions?
+}
 
 # Adds installation to the yes on the stated permissions. $count: number of permissions, e.g. 2, not number of flows.
-permission_many_install = Install this and allow { $count } permissions?
+permission_many_install = { $count ->
+    [one] Install this and allow { $count } permission?
+   *[other] Install this and allow { $count } permissions?
+}
 
 # Same scope as the list, but retain existing grants. $count: number retained, e.g. 2. Not “give more access”.
-permission_many_keep = Keep these { $count } permissions?
+permission_many_keep = { $count ->
+    [1] Keep this permission?
+   *[other] Keep these { $count } permissions?
+}
 
 # Detail beside a permission that supersedes earlier grants if allowed.
 # $count: number of earlier permissions it replaces, e.g. 2. Do not describe them as additional access that stays in force.
@@ -701,22 +713,52 @@ wants_secret = { $asker ->
 # $asker, $fonso, $home and $device have the same meanings as in the one-secret title above.
 wants_secrets = { $asker ->
     [worker] { $fonso ->
-        [unnamed] One of a Fonso’s workers wants to use { $count } secrets
-       *[other] One of { $fonso }’s workers wants to use { $count } secrets
+        [unnamed] { $count ->
+            [one] One of a Fonso’s workers wants to use { $count } secret
+           *[other] One of a Fonso’s workers wants to use { $count } secrets
+        }
+       *[other] { $count ->
+            [one] One of { $fonso }’s workers wants to use { $count } secret
+           *[other] One of { $fonso }’s workers wants to use { $count } secrets
+        }
     }
    *[other] { $fonso ->
-        [unnamed] A Fonso wants to use { $count } secrets
-       *[other] { $fonso } wants to use { $count } secrets
+        [unnamed] { $count ->
+            [one] A Fonso wants to use { $count } secret
+           *[other] A Fonso wants to use { $count } secrets
+        }
+       *[other] { $count ->
+            [one] { $fonso } wants to use { $count } secret
+           *[other] { $fonso } wants to use { $count } secrets
+        }
     }
-    [unknown_worker] A worker wants to use { $count } secrets
-    [unknown_fonso] A Fonso { WORDS($device, -this-device) } doesn’t know wants to use { $count } secrets
+    [unknown_worker] { $count ->
+        [one] A worker wants to use { $count } secret
+       *[other] A worker wants to use { $count } secrets
+    }
+    [unknown_fonso] { $count ->
+        [one] A Fonso { WORDS($device, -this-device) } doesn’t know wants to use { $count } secret
+       *[other] A Fonso { WORDS($device, -this-device) } doesn’t know wants to use { $count } secrets
+    }
     [program_on_home] { $home ->
-        [unnamed] A program on the computer wants to use { $count } secrets
-       *[other] A program on { $home } wants to use { $count } secrets
+        [unnamed] { $count ->
+            [one] A program on the computer wants to use { $count } secret
+           *[other] A program on the computer wants to use { $count } secrets
+        }
+       *[other] { $count ->
+            [one] A program on { $home } wants to use { $count } secret
+           *[other] A program on { $home } wants to use { $count } secrets
+        }
     }
     [something_on_home] { $home ->
-        [unnamed] Something on the computer wants to use { $count } secrets
-       *[other] Something on { $home } wants to use { $count } secrets
+        [unnamed] { $count ->
+            [one] Something on the computer wants to use { $count } secret
+           *[other] Something on the computer wants to use { $count } secrets
+        }
+       *[other] { $count ->
+            [one] Something on { $home } wants to use { $count } secret
+           *[other] Something on { $home } wants to use { $count } secrets
+        }
     }
 }
 
@@ -839,8 +881,14 @@ confirm_action = { $action ->
        *[other] Allow both with { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
-        [then_verify] Allow all { $total }, then verify it’s you
-       *[other] Allow all { $total } with { WORDS($check_by, -check-method) }
+        [then_verify] { $total ->
+            [1] Allow, then verify it’s you
+           *[other] Allow all { $total }, then verify it’s you
+        }
+       *[other] { $total ->
+            [1] Allow with { WORDS($check_by, -check-method) }
+           *[other] Allow all { $total } with { WORDS($check_by, -check-method) }
+        }
     }
     [allow_once] { $check_by ->
         [then_verify] Allow once, then verify it’s you

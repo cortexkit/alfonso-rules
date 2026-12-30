@@ -436,7 +436,7 @@ Birch 想使用 Cedar 中的“Read events”。目前的登录还不允许这�
     适用于 | 所有可以使用 Cedar 的 Fonso
     在那个页面上 | 请勾选缺少的权限；Cedar 可能不会替你勾选
     也在等待 | 3 个 Fonso
-    也在等待 | Ada、Fir以及另外 3 个
+    也在等待 | Ada、Fir 以及另外 3 个
 
 [ 添加访问权限… ]
 [ 暂不 ]

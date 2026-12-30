@@ -96,6 +96,18 @@
       ]
     },
     {
+      "code": "part_not_working",
+      "group": "other",
+      "about": "{name} can't work right now.",
+      "values": [
+        {
+          "name": "module",
+          "type": "thing",
+          "of": "module"
+        }
+      ]
+    },
+    {
       "code": "part_settings_unreadable",
       "group": "settings",
       "about": "The service cannot read its record of approved settings, so it starts no part. The person can approve the settings again or let CortexKit check itself.",
@@ -158,7 +170,7 @@
     {
       "code": "replaced_computer",
       "group": "other",
-      "about": "Another computer took this one's place. Say what should happen here: ck machine"
+      "about": "Another computer took this one's place. Go on with the other computer."
     },
     {
       "code": "update_cut_off",
@@ -315,23 +327,9 @@
       "as": "system_reason",
       "about": "A device wants to approve on this computer.",
       "values": [
-        {
-          "name": "device",
-          "type": "quote"
-        },
-        {
-          "name": "kind",
-          "type": "choice",
-          "options": [
-            "phone",
-            "paired_computer",
-            "this_computer"
-          ]
-        },
-        {
-          "name": "fingerprint",
-          "type": "name"
-        }
+        {"name": "device", "type": "quote"},
+        {"name": "kind", "type": "choice", "options": ["phone", "paired_computer", "this_computer"]},
+        {"name": "fingerprint", "type": "name"}
       ]
     },
     {
@@ -339,18 +337,9 @@
       "as": "system_reason",
       "about": "A device wants to approve on this computer. Services up to 0.82.1 send this with the kind in English; newer ones send ask_approver_device.",
       "values": [
-        {
-          "name": "device",
-          "type": "quote"
-        },
-        {
-          "name": "kind",
-          "type": "name"
-        },
-        {
-          "name": "fingerprint",
-          "type": "name"
-        }
+        {"name": "device", "type": "quote"},
+        {"name": "kind", "type": "name"},
+        {"name": "fingerprint", "type": "name"}
       ]
     },
     {
@@ -824,6 +813,11 @@
           "optional": true
         }
       ]
+    },
+    {
+      "code": "note_approvers_start_anew",
+      "as": "sentence",
+      "about": "The service adds this to the question of Connected Devices whose yes also empties the list of approving devices on this computer. One whole sentence, which follows the question in the same window."
     }
   ]
 }

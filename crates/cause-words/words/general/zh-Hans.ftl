@@ -13,7 +13,7 @@ not_found = “{ $module }”找不到某项内容。它可能已被删除。
 defect = “{ $module }”出了错。这是我们的问题，不是你的问题。
 other = “{ $module }”出了问题。
 
-names_and_more = { $names }以及另外 { $count } 个
+names_and_more = { $names } 以及另外 { $count } 个
 doubt = 这个请求可能已经处理成功。请先确认结果，再决定是否重试。
 doubt_same_again = 这个请求可能已经处理成功。你可以放心重试同一个请求：不会执行两次。
 command_title = { $computer ->

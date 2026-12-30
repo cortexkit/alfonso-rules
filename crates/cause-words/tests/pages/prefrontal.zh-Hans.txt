@@ -34,9 +34,9 @@ automation_conflict
     all: a.txt、b.txt 和 c.txt 已暂停，因为有两个版本互相矛盾。
     automations 1 of 1: a.txt 已暂停，因为有两个版本互相矛盾。
     automations 2 of 2: a.txt 和 b.txt 已暂停，因为有两个版本互相矛盾。
-    automations 2 of 3: a.txt、b.txt以及另外 1 个 已暂停，因为有两个版本互相矛盾。
-    automations 2 of 7: a.txt、b.txt以及另外 5 个 已暂停，因为有两个版本互相矛盾。
-    automations 2 of 1000002: a.txt、b.txt以及另外 1000000 个 已暂停，因为有两个版本互相矛盾。
+    automations 2 of 3: a.txt、b.txt 以及另外 1 个已暂停，因为有两个版本互相矛盾。
+    automations 2 of 7: a.txt、b.txt 以及另外 5 个已暂停，因为有两个版本互相矛盾。
+    automations 2 of 1000002: a.txt、b.txt 以及另外 1000000 个已暂停，因为有两个版本互相矛盾。
     without automations: 有一个自动化已暂停，因为它的两个版本互相矛盾。
 
 automation_needs_own_change
@@ -238,11 +238,11 @@ fonso_not_made_here
         help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
     fonsos 2 of 2: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt 和 b.txt。
         help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
-    fonsos 2 of 3: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 1 个。
+    fonsos 2 of 3: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 以及另外 1 个。
         help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
-    fonsos 2 of 7: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 5 个。
+    fonsos 2 of 7: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 以及另外 5 个。
         help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
-    fonsos 2 of 1000002: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt以及另外 1000000 个。
+    fonsos 2 of 1000002: 以下 Fonso 现在在这台电脑上，如果恢复这个备份，会丢失较新的数据，因此未作任何更改：a.txt、b.txt 以及另外 1000000 个。
         help: 请在另一台电脑上恢复这个备份，或先把这些 Fonso 迁移到另一台电脑。
     without fonsos: 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
         help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。
@@ -635,11 +635,11 @@ persona_in_move
         help: 请在迁移完成后重试。
     fonsos 2 of 2: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt 和 b.txt。
         help: 请在迁移完成后重试。
-    fonsos 2 of 3: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt以及另外 1 个。
+    fonsos 2 of 3: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt 以及另外 1 个。
         help: 请在迁移完成后重试。
-    fonsos 2 of 7: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt以及另外 5 个。
+    fonsos 2 of 7: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt 以及另外 5 个。
         help: 请在迁移完成后重试。
-    fonsos 2 of 1000002: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt以及另外 1000000 个。
+    fonsos 2 of 1000002: 使用这个角色设定的以下 Fonso 正在迁移到另一台电脑：a.txt、b.txt 以及另外 1000000 个。
         help: 请在迁移完成后重试。
     without fonsos: 使用这个角色设定的 Fonso 正在迁移到另一台电脑。
         help: 请在迁移完成后重试。
@@ -651,11 +651,11 @@ persona_in_use
         help: 请先让 Fonso 换用另一个角色设定。
     fonsos 2 of 2: 以下 Fonso 仍在使用这个角色设定：a.txt 和 b.txt。
         help: 请先让 Fonso 换用另一个角色设定。
-    fonsos 2 of 3: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt以及另外 1 个。
+    fonsos 2 of 3: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt 以及另外 1 个。
         help: 请先让 Fonso 换用另一个角色设定。
-    fonsos 2 of 7: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt以及另外 5 个。
+    fonsos 2 of 7: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt 以及另外 5 个。
         help: 请先让 Fonso 换用另一个角色设定。
-    fonsos 2 of 1000002: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt以及另外 1000000 个。
+    fonsos 2 of 1000002: 以下 Fonso 仍在使用这个角色设定：a.txt、b.txt 以及另外 1000000 个。
         help: 请先让 Fonso 换用另一个角色设定。
     without fonsos: 这个角色设定仍在使用中。
         help: 请先在使用它的地方选择另一个角色设定。
@@ -1089,9 +1089,9 @@ switch_not_enough_space
         help: 请腾出一些空间，然后重试。
 
 switch_part_not_understood
-    all: “凭据保险库”的回应，当前运行的 CortexKit 版本 读不了。
+    all: “凭据保险库”的回应，当前运行的 CortexKit 版本读不了。
         help: 请更新 CortexKit，然后重试。
-    module without a name: “newer-than-this”的回应，当前运行的 CortexKit 版本 读不了。
+    module without a name: “newer-than-this”的回应，当前运行的 CortexKit 版本读不了。
         help: 请更新 CortexKit，然后重试。
 
 switch_part_refused
@@ -1377,7 +1377,7 @@ change_not_possible (sentence)
 change_part_failed (sentence)
     all: “claustrum”拒绝了更换到 claude-code 过程中的一个步骤，因此没有迁移任何内容。
     how silent: “claustrum”十分钟没有回应，因此放弃了更换到 claude-code，没有迁移任何内容。
-    how not_understood: “claustrum”的回应，当前运行的 CortexKit 版本 读不了，因此放弃了更换到 claude-code，没有迁移任何内容。
+    how not_understood: “claustrum”的回应，当前运行的 CortexKit 版本读不了，因此放弃了更换到 claude-code，没有迁移任何内容。
     module without a name: “newer-than-this”拒绝了更换到 claude-code 过程中的一个步骤，因此没有迁移任何内容。
     to without a name: “claustrum”拒绝了更换到 newer-than-this 过程中的一个步骤，因此没有迁移任何内容。
 
@@ -1436,9 +1436,9 @@ chat_module_gone_needed_more (sentence)
     all: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt 和 c.txt。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 1 of 1: a.txt 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
     fonsos 2 of 2: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt 和 b.txt。你的其他聊天会在没有这个程序的情况下继续。
-    fonsos 2 of 3: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1 个。你的其他聊天会在没有这个程序的情况下继续。
-    fonsos 2 of 7: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 5 个。你的其他聊天会在没有这个程序的情况下继续。
-    fonsos 2 of 1000002: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt以及另外 1000000 个。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 3: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt 以及另外 1 个。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 7: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt 以及另外 5 个。你的其他聊天会在没有这个程序的情况下继续。
+    fonsos 2 of 1000002: 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：a.txt、b.txt 以及另外 1000000 个。你的其他聊天会在没有这个程序的情况下继续。
     without fonsos: 有一个 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具。你的其他聊天会在没有这个程序的情况下继续。
 
 do_not_allow (button)
@@ -1450,9 +1450,9 @@ fonso_admission_wait_notice (title)
     on one without a name: 以下 Fonso 目前无法在你的其中一台电脑上接收消息：a.txt、b.txt 和 c.txt
     fonsos 1 of 1: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt
     fonsos 2 of 2: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt 和 b.txt
-    fonsos 2 of 3: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt以及另外 1 个
-    fonsos 2 of 7: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt以及另外 5 个
-    fonsos 2 of 1000002: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt以及另外 1000000 个
+    fonsos 2 of 3: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt 以及另外 1 个
+    fonsos 2 of 7: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt 以及另外 5 个
+    fonsos 2 of 1000002: 以下 Fonso 目前无法在这台电脑上接收消息：a.txt、b.txt 以及另外 1000000 个
 
 fonso_admission_wait_notice_more (sentence)
     all: 该电脑已被另一台电脑取代。现在消息会在另一台电脑上得到回复。
@@ -1652,9 +1652,9 @@ fonsos_without_chat (sentence)
     all: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt 和 c.txt。请让它们退休，然后重新聘用。
     fonsos 1 of 1: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt。请让它们退休，然后重新聘用。
     fonsos 2 of 2: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt 和 b.txt。请让它们退休，然后重新聘用。
-    fonsos 2 of 3: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 1 个。请让它们退休，然后重新聘用。
-    fonsos 2 of 7: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 5 个。请让它们退休，然后重新聘用。
-    fonsos 2 of 1000002: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt以及另外 1000000 个。请让它们退休，然后重新聘用。
+    fonsos 2 of 3: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt 以及另外 1 个。请让它们退休，然后重新聘用。
+    fonsos 2 of 7: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt 以及另外 5 个。请让它们退休，然后重新聘用。
+    fonsos 2 of 1000002: 以下 Fonso 无法回复，因为它们是在那之后加入的：a.txt、b.txt 以及另外 1000000 个。请让它们退休，然后重新聘用。
 
 hire_again_approve (title)
     all: 角色设定要安装的内容已更改，仍要聘用 model.json 吗？
@@ -1729,9 +1729,9 @@ hook_only_tools (sentence)
     all: 仅限 a.txt、b.txt 和 c.txt。
     tools 1 of 1: 仅限 a.txt。
     tools 2 of 2: 仅限 a.txt 和 b.txt。
-    tools 2 of 3: 仅限 a.txt、b.txt以及另外 1 个。
-    tools 2 of 7: 仅限 a.txt、b.txt以及另外 5 个。
-    tools 2 of 1000002: 仅限 a.txt、b.txt以及另外 1000000 个。
+    tools 2 of 3: 仅限 a.txt、b.txt 以及另外 1 个。
+    tools 2 of 7: 仅限 a.txt、b.txt 以及另外 5 个。
+    tools 2 of 1000002: 仅限 a.txt、b.txt 以及另外 1000000 个。
 
 hook_removed_both (sentence)
     all: 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查，看到的消息和工具结果也不再经过它的更改。
@@ -1966,9 +1966,9 @@ program_takes_no_messages_more (sentence)
     all: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt 和 c.txt。这些消息正在等待，恢复正常后就会送达。
     fonsos 1 of 1: 以下 Fonso 已有 1:30 没有收到消息：a.txt。这些消息正在等待，恢复正常后就会送达。
     fonsos 2 of 2: 以下 Fonso 已有 1:30 没有收到消息：a.txt 和 b.txt。这些消息正在等待，恢复正常后就会送达。
-    fonsos 2 of 3: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 1 个。这些消息正在等待，恢复正常后就会送达。
-    fonsos 2 of 7: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 5 个。这些消息正在等待，恢复正常后就会送达。
-    fonsos 2 of 1000002: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt以及另外 1000000 个。这些消息正在等待，恢复正常后就会送达。
+    fonsos 2 of 3: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt 以及另外 1 个。这些消息正在等待，恢复正常后就会送达。
+    fonsos 2 of 7: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt 以及另外 5 个。这些消息正在等待，恢复正常后就会送达。
+    fonsos 2 of 1000002: 以下 Fonso 已有 1:30 没有收到消息：a.txt、b.txt 以及另外 1000000 个。这些消息正在等待，恢复正常后就会送达。
 
 project_folder_gone (title)
     all: 部分聊天失去了所属项目的文件夹
@@ -2100,9 +2100,9 @@ runs_scripts (sentence)
     all: 可以运行这些脚本：a.txt、b.txt 和 c.txt
     scripts 1 of 1: 可以运行这些脚本：a.txt
     scripts 2 of 2: 可以运行这些脚本：a.txt 和 b.txt
-    scripts 2 of 3: 可以运行这些脚本：a.txt、b.txt以及另外 1 个
-    scripts 2 of 7: 可以运行这些脚本：a.txt、b.txt以及另外 5 个
-    scripts 2 of 1000002: 可以运行这些脚本：a.txt、b.txt以及另外 1000000 个
+    scripts 2 of 3: 可以运行这些脚本：a.txt、b.txt 以及另外 1 个
+    scripts 2 of 7: 可以运行这些脚本：a.txt、b.txt 以及另外 5 个
+    scripts 2 of 1000002: 可以运行这些脚本：a.txt、b.txt 以及另外 1000000 个
 
 spend_limit_too_little_left (title)
     all: 每日支出限额为 20 USD，剩余额度可能不够支付下一步

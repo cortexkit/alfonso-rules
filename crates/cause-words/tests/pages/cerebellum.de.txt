@@ -457,6 +457,17 @@ reader_unverified
     store reminders: Deine Erinnerungen können nicht gelesen werden, weil ein Teil von „Browser- und Computernutzung“ nicht zu dieser Version gehört.
         help: Aktualisiere „Browser- und Computernutzung“ oder installiere es noch einmal.
 
+records_not_moved
+    all: Die Aufzeichnung der letzten Aktionen auf diesem Computer kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+        help: Sieh nach, ob der Datenträger voll ist, starte „Browser- und Computernutzung“ neu und versuche es noch einmal.
+        command: ck module restart cerebellum
+    on studio: Die Aufzeichnung der letzten Aktionen auf studio kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+        help: Sieh nach, ob der Datenträger voll ist, starte „Browser- und Computernutzung“ neu und versuche es noch einmal.
+        command: ck module restart cerebellum
+    on one without a name: Die Aufzeichnung der letzten Aktionen auf einem deiner Computer kann nicht gelesen oder verschoben werden. Deshalb wird nichts aus einer Sicherung zurückgeholt, und alles bleibt, wie es ist.
+        help: Sieh nach, ob der Datenträger voll ist, starte „Browser- und Computernutzung“ neu und versuche es noch einmal.
+        command: ck module restart cerebellum
+
 reminders_missing
     all: Auf diesem Computer gibt es keine Aufgabenliste, die gelesen werden kann.
         help: Installiere Evolution und füg eine Aufgabenliste hinzu. Versuch es dann noch einmal.
@@ -1033,6 +1044,9 @@ email_sender_not_proven (sentence)
 ends_early_after_a_restart (sentence)
     all: Endet früher, falls „Browser- und Computernutzung“ neu startet.
 
+export_photoshop_document (label)
+    all: Ein geöffnetes Photoshop-Dokument nach Bilder › Alfonso exportieren
+
 fix_the_fonso_browser (title)
     all: Fonso-Browser reparieren
 
@@ -1128,6 +1142,9 @@ noun_calendar (value)
 noun_chat (value)
     all: Chat
 
+noun_command (value)
+    all: Befehl
+
 noun_contact_group (value)
     all: Kontaktgruppe
 
@@ -1171,6 +1188,15 @@ other_programs_can_change_it (sentence)
 permission_catching_up (sentence)
     all: Diese Berechtigung ruht, während dieser Computer nach Änderungen sucht.
 
+photoshop_commands (label)
+    all: Photoshop-Befehle
+
+photoshop_export_location (sentence)
+    all: Speichert ein geöffnetes Photoshop-Dokument als Bild unter Bilder › Alfonso.
+
+photoshop_permission_prompt (sentence)
+    all: macOS fragt einmal, ob „Browser- und Computernutzung“ Photoshop steuern darf.
+
 privacy (label)
     all: Datenschutz
 
@@ -1200,6 +1226,9 @@ reply_to_this_email (title)
 
 save_a_login (title)
     all: Login speichern
+
+see_photoshop_documents (label)
+    all: Die Namen der in Photoshop geöffneten Dokumente sehen
 
 send (button)
     all: Senden

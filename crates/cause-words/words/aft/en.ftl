@@ -112,6 +112,18 @@ data_format_file_unreadable = { $path ->
 data_format_needs_update = The stored data needs a newer version of { -agent-foundational-toolkit }.
     .help = Update { -agent-foundational-toolkit }.
 
+# Nothing works while the database is damaged. The check is the same as in `tools_not_ready`.
+database_damaged = { -agent-foundational-toolkit } can’t edit files or run commands, because its database is damaged.
+    .short = Can’t edit files or run commands
+    .help = Let CortexKit check itself. It says what to do.
+    .command = ck doctor
+
+# Only a part is damaged. “May” and “some”: other edits and commands still work.
+database_part_damaged = Part of the database of { -agent-foundational-toolkit } is damaged, so some edits or commands may be refused.
+    .short = Some edits or commands may be refused
+    .help = Let CortexKit check itself. It says what to do.
+    .command = ck doctor
+
 # The value is space available on the disk that holds the toolkit’s data.
 disk_almost_full = Only { $free } is free on the disk that holds the data of { -agent-foundational-toolkit }.
     .help = Free some space.

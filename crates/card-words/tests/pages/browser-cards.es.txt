@@ -1629,3 +1629,23 @@ http://localhost:3000, example.com, example.org y 10.0.0.5
     Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): example.com y example.org; solo en estos sitios (sin subdominios): http://localhost:3000 y 10.0.0.5
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Para los sitios web con subdominios: solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
+
+
+=== ability-that-exports-from-photoshop
+
+¿Permitir que Cedar use la capacidad «Test exporter»?
+
+@acme · versión 1.0.0
+CortexKit no la ha revisado.
+Guarda un documento abierto de Photoshop como imagen en Imágenes › Alfonso.
+macOS pregunta una vez si «Uso del navegador y del equipo» puede controlar Photoshop.
+
+Test exporter
+
+
+    Comandos de Photoshop
+        ( ) Ver los nombres de los documentos abiertos en Photoshop
+        ( ) Exportar un documento abierto de Photoshop a Imágenes › Alfonso
+
+[ Permitir ]
+[ Rechazar ]

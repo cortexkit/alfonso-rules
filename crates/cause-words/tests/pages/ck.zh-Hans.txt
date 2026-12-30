@@ -284,11 +284,11 @@ core_update_incomplete
         help: 请重新开始更新，完成余下的步骤。
     not_updated 2 of 2: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt 和 b.txt。
         help: 请重新开始更新，完成余下的步骤。
-    not_updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
+    not_updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 1 个。
         help: 请重新开始更新，完成余下的步骤。
-    not_updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
+    not_updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 5 个。
         help: 请重新开始更新，完成余下的步骤。
-    not_updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
+    not_updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 1000000 个。
         help: 请重新开始更新，完成余下的步骤。
     without not_updated: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
@@ -296,11 +296,11 @@ core_update_incomplete
         help: 请重新开始更新，完成余下的步骤。
     updated 2 of 2: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt 和 b.txt。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
-    updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
-    updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
-    updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
     without updated: CortexKit 服务已更新，但程序“ck”仍是旧版本。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，完成余下的步骤。
@@ -345,7 +345,7 @@ delete_last_backup
 destination_unreadable
     all: CortexKit 无法检查这台电脑上的数据文件夹。没有任何更改。
         short: 无法检查数据文件夹。没有任何更改。
-    on studio: CortexKit 无法检查studio 上的数据文件夹。没有任何更改。
+    on studio: CortexKit 无法检查 studio 上的数据文件夹。没有任何更改。
         short: 无法检查数据文件夹。没有任何更改。
     on one without a name: CortexKit 无法检查那台电脑上的数据文件夹。没有任何更改。
         short: 无法检查数据文件夹。没有任何更改。
@@ -732,9 +732,9 @@ intel_packages_pending
     all: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt 和 c.txt。
     parts 1 of 1: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt。
     parts 2 of 2: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt 和 b.txt。
-    parts 2 of 3: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 1 个。
-    parts 2 of 7: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 5 个。
-    parts 2 of 1000002: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 1000000 个。
+    parts 2 of 3: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt 以及另外 1 个。
+    parts 2 of 7: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt 以及另外 5 个。
+    parts 2 of 1000002: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt 以及另外 1000000 个。
 
 interrupted
     all: 恢复在放置其中一个部分的数据时中断了。
@@ -872,7 +872,7 @@ machine_needs_person
 machine_not_waiting
     all: 这台电脑并未在等待你选择继续使用哪台电脑。
         short: 无需作出选择
-    on studio: studio并未在等待你选择继续使用哪台电脑。
+    on studio: studio 并未在等待你选择继续使用哪台电脑。
         short: 无需作出选择
     on one without a name: 那台电脑并未在等待你选择继续使用哪台电脑。
         short: 无需作出选择
@@ -1316,7 +1316,7 @@ not_approved
 not_in_account
     all: 这台电脑还没有加入你的 CortexKit 账户。
         help: 请先在那台电脑上加入你的账户，再恢复备份。
-    on studio: studio还没有加入你的 CortexKit 账户。
+    on studio: studio 还没有加入你的 CortexKit 账户。
         help: 请先在那台电脑上加入你的账户，再恢复备份。
     on one without a name: 那台电脑还没有加入你的 CortexKit 账户。
         help: 请先在那台电脑上加入你的账户，再恢复备份。
@@ -1433,11 +1433,11 @@ parts_are_needed
         help: 请选中缺少的部分。
     parts 2 of 2: CortexKit 还需要：a.txt 和 b.txt。
         help: 请选中缺少的部分。
-    parts 2 of 3: CortexKit 还需要：a.txt、b.txt以及另外 1 个。
+    parts 2 of 3: CortexKit 还需要：a.txt、b.txt 以及另外 1 个。
         help: 请选中缺少的部分。
-    parts 2 of 7: CortexKit 还需要：a.txt、b.txt以及另外 5 个。
+    parts 2 of 7: CortexKit 还需要：a.txt、b.txt 以及另外 5 个。
         help: 请选中缺少的部分。
-    parts 2 of 1000002: CortexKit 还需要：a.txt、b.txt以及另外 1000000 个。
+    parts 2 of 1000002: CortexKit 还需要：a.txt、b.txt 以及另外 1000000 个。
         help: 请选中缺少的部分。
 
 parts_cannot_be_chosen
@@ -1447,11 +1447,11 @@ parts_cannot_be_chosen
         help: 请取消选择。
     parts 2 of 2: 这个初始设置不提供：a.txt 和 b.txt。
         help: 请取消选择。
-    parts 2 of 3: 这个初始设置不提供：a.txt、b.txt以及另外 1 个。
+    parts 2 of 3: 这个初始设置不提供：a.txt、b.txt 以及另外 1 个。
         help: 请取消选择。
-    parts 2 of 7: 这个初始设置不提供：a.txt、b.txt以及另外 5 个。
+    parts 2 of 7: 这个初始设置不提供：a.txt、b.txt 以及另外 5 个。
         help: 请取消选择。
-    parts 2 of 1000002: 这个初始设置不提供：a.txt、b.txt以及另外 1000000 个。
+    parts 2 of 1000002: 这个初始设置不提供：a.txt、b.txt 以及另外 1000000 个。
         help: 请取消选择。
 
 pending_writes
@@ -1687,6 +1687,10 @@ proxy_terminal_only
         help: 如果它们也应该使用代理服务器，请再次运行初始设置。
         command: ck setup
 
+recovery_incomplete
+    all: 你账户的恢复副本中缺少一个密钥。换用其他恢复密钥也没有用。
+        short: 你账户的恢复副本中缺少一个密钥
+
 recovery_key_wrong
     all: 这个恢复密钥没能打开你账户的备份。
         help: 请检查恢复密钥，然后重新输入。
@@ -1696,6 +1700,11 @@ recovery_not_set_up
         short: 这份备份没有对应的恢复密钥
         help: 如果旧电脑还能使用，请在那里设置恢复密钥并创建新的备份，然后恢复那份新备份。
 
+recovery_other_key
+    all: 这个恢复密钥有效，但它属于别的内容，不属于你账户的备份。
+        short: 请保留这个恢复密钥：它属于别的内容
+        help: 请务必保留这个恢复密钥。
+
 recovery_unavailable
     all: 保险库无法检查恢复密钥。
         help: 请重试。
@@ -1704,6 +1713,11 @@ recovery_unreachable
     all: 无法连接你的 CortexKit 账户，因此没有检查恢复密钥。
         short: 无法检查恢复密钥
         help: 请检查互联网连接，然后重试。
+
+recovery_uses_old_code
+    all: 你账户的备份仍需用旧的恢复码打开，不能用 24 个恢复词打开。
+        short: 需要旧的恢复码
+        help: 请输入旧的恢复码，然后继续恢复。
 
 release_list_too_old
     all: 新版本的列表已过时，因此目前无法更新任何内容。
@@ -2220,13 +2234,13 @@ update_first
     parts 2 of 2: 需要先更新以下部分，才能继续恢复：a.txt 和 b.txt。
         short: 更新后才能继续恢复
         help: 请先更新 CortexKit。
-    parts 2 of 3: 需要先更新以下部分，才能继续恢复：a.txt、b.txt以及另外 1 个。
+    parts 2 of 3: 需要先更新以下部分，才能继续恢复：a.txt、b.txt 以及另外 1 个。
         short: 更新后才能继续恢复
         help: 请先更新 CortexKit。
-    parts 2 of 7: 需要先更新以下部分，才能继续恢复：a.txt、b.txt以及另外 5 个。
+    parts 2 of 7: 需要先更新以下部分，才能继续恢复：a.txt、b.txt 以及另外 5 个。
         short: 更新后才能继续恢复
         help: 请先更新 CortexKit。
-    parts 2 of 1000002: 需要先更新以下部分，才能继续恢复：a.txt、b.txt以及另外 1000000 个。
+    parts 2 of 1000002: 需要先更新以下部分，才能继续恢复：a.txt、b.txt 以及另外 1000000 个。
         short: 更新后才能继续恢复
         help: 请先更新 CortexKit。
     without parts: 继续恢复需要更新 CortexKit。
@@ -2301,11 +2315,11 @@ update_not_finished
         help: 请重新开始更新，以便将它完成。
     not_updated 2 of 2: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt 和 b.txt。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
+    not_updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 1 个。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
+    not_updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 5 个。
         help: 请重新开始更新，以便将它完成。
-    not_updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
+    not_updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 以及另外 1000000 个。
         help: 请重新开始更新，以便将它完成。
     without not_updated: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
@@ -2313,11 +2327,11 @@ update_not_finished
         help: 请重新开始更新，以便将它完成。
     updated 2 of 2: 更新没有完成。已更新：a.txt 和 b.txt。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 3: 更新没有完成。已更新：a.txt、b.txt 以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 7: 更新没有完成。已更新：a.txt、b.txt 以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
-    updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
+    updated 2 of 1000002: 更新没有完成。已更新：a.txt、b.txt 以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。
     without updated: 更新没有完成。尚未更新：a.txt、b.txt 和 c.txt。
         help: 请重新开始更新，以便将它完成。

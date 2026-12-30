@@ -408,7 +408,6 @@ impl Message<'_> {
             values,
             shows,
             pieces: Vec::new(),
-            is_beside_unnamed: false,
             exact_shows,
         };
         laid.lay(pattern, 0)?;
@@ -459,9 +458,6 @@ struct Laid<'a> {
     values: &'a [Option<Filling>],
     shows: &'a mut [bool],
     pieces: Vec<Piece>,
-    /// The next words stand beside the app's own words for something without a name. In Chinese some of these end in Latin letters and
-    /// some don't: "这个 Fonso", "这段聊天". So a sentence leaves out the space beside them, and it's put in where it belongs.
-    is_beside_unnamed: bool,
     exact_shows: bool,
 }
 
@@ -598,7 +594,6 @@ impl Laid<'_> {
         if let Some(shows) = self.shows.get_mut(which) {
             *shows = true;
         }
-        self.is_beside_unnamed = value.is_unnamed();
         let mut pieces = value.pieces.as_slice();
         if let Picks::Unnamed {
             at_start: Some(at_start),
@@ -621,18 +616,13 @@ impl Laid<'_> {
                 _ => self.pieces.push(piece.clone()),
             }
         }
-        self.is_beside_unnamed = value.is_unnamed();
         Some(())
     }
 
     /// Words beside words are one piece.
     fn add_words(&mut self, words: &str) {
-        let is_beside_unnamed = std::mem::take(&mut self.is_beside_unnamed);
         if let Some(Piece::Words(before)) = self.pieces.last_mut() {
-            if is_beside_unnamed && self.language.wants_a_space(before, words) {
-                before.push(' ');
-            }
-            before.push_str(words);
+            self.language.join_words(before, words);
         } else {
             self.pieces.push(Piece::Words(words.to_owned()));
         }

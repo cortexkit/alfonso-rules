@@ -1573,6 +1573,9 @@ plan_not_confirmed = { -cortexkit } no ha podido comprobar en este momento la co
     .short = Copia de seguridad o equipos sin comprobar
     .help = Comprueba la conexión a internet y vuelve a intentarlo.
 
+recovery_incomplete = A la copia de recuperación de tu cuenta le falta una clave. Usar otra clave de recuperación no ayuda.
+    .short = A la copia de recuperación de tu cuenta le falta una clave
+
 recovery_key_wrong = Esa clave de recuperación no ha abierto la copia de seguridad de tu cuenta.
     .help = Comprueba la clave de recuperación y vuelve a introducirla.
 
@@ -1580,12 +1583,20 @@ recovery_not_set_up = Esta copia de seguridad no se puede abrir con una clave de
     .short = Esta copia de seguridad no tiene clave de recuperación
     .help = Si el equipo antiguo todavía funciona, configura allí una clave de recuperación y haz una copia de seguridad nueva. Después, restaura esa.
 
+recovery_other_key = Esta clave de recuperación es válida, pero pertenece a otra cosa, no a las copias de seguridad de tu cuenta.
+    .short = Conserva esta clave de recuperación: es de otra cosa
+    .help = No te deshagas de esta clave de recuperación.
+
 recovery_unavailable = La bóveda no ha podido comprobar la clave de recuperación.
     .help = Vuelve a intentarlo.
 
 recovery_unreachable = No se ha podido acceder a tu cuenta de { -cortexkit }, así que la clave de recuperación no se ha comprobado.
     .short = Clave de recuperación sin comprobar
     .help = Comprueba la conexión a internet y vuelve a intentarlo.
+
+recovery_uses_old_code = Las copias de seguridad de tu cuenta todavía se abren con el código de recuperación anterior, no con las 24 palabras de recuperación.
+    .short = Hace falta el código de recuperación anterior
+    .help = Introduce el código de recuperación anterior para continuar la restauración.
 
 restore_data_moved = El ajuste de la carpeta de datos de «{ $module }» ha cambiado desde la restauración, así que no se ha movido nada.
     .short = El ajuste de una carpeta de datos ha cambiado

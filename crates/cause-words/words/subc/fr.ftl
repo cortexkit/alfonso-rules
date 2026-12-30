@@ -36,6 +36,7 @@ part_not_installed = { $computer ->
        *[other] La fonction « { $module } » n’est pas installée sur { $computer }.
     }
     .help = Installez-la si vous voulez l’utiliser.
+part_not_working = « { $module } » ne peut pas fonctionner pour le moment.
 part_settings_unreadable = { -cortexkit } n’arrive pas à lire les réglages que vous avez approuvés, donc « { $module } » ne peut pas démarrer.
     .help = Approuvez à nouveau les réglages, ou laissez { -cortexkit } se vérifier lui-même.
 part_starting = « { $module } » est encore en train de démarrer.
@@ -461,3 +462,4 @@ replaced_computer = { $computer ->
             [unnamed] Continuez avec l’autre ordinateur. Si vous réutilisez l’ancien, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
            *[other] Continuez avec l’autre ordinateur. Si vous réutilisez { $computer }, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
         }
+note_approvers_start_anew = Vos appareils ne peuvent pas approuver ici avant que vous les autorisiez à nouveau.

@@ -111,6 +111,18 @@ data_format_needs_update
     all: Les données enregistrées nécessitent une version plus récente des « Outils de base des agents ».
         help: Mettez à jour les « Outils de base des agents ».
 
+database_damaged
+    all: « Outils de base des agents » ne peuvent pas modifier de fichiers ni exécuter de commandes, car leur base de données est endommagée.
+        short: Impossible de modifier des fichiers ou d’exécuter des commandes
+        help: Laissez CortexKit vérifier son état. Il vous dira quoi faire.
+        command: ck doctor
+
+database_part_damaged
+    all: Une partie de la base de données des « Outils de base des agents » est endommagée. Certaines modifications ou commandes risquent donc d’être refusées.
+        short: Certaines modifications ou commandes risquent d’être refusées
+        help: Laissez CortexKit vérifier son état. Il vous dira quoi faire.
+        command: ck doctor
+
 disk_almost_full
     all: Il ne reste que 5 MB d’espace libre sur le disque qui contient les données des « Outils de base des agents ».
         help: Libérez un peu d’espace.

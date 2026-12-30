@@ -84,6 +84,14 @@ data_format_file_unreadable = { $path ->
 data_format_needs_update = 已保存的数据需要更新版本的“{ -agent-foundational-toolkit }”才能使用。
     .help = 更新“{ -agent-foundational-toolkit }”。
 
+database_damaged = “{ -agent-foundational-toolkit }”的数据库已损坏，因此它无法编辑文件或运行命令。
+    .short = 无法编辑文件或运行命令
+    .help = 让 CortexKit 自检。它会告诉你该怎么做。
+
+database_part_damaged = “{ -agent-foundational-toolkit }”的数据库有一部分已损坏，因此有些编辑或命令可能会被拒绝。
+    .short = 有些编辑或命令可能会被拒绝
+    .help = 让 CortexKit 自检。它会告诉你该怎么做。
+
 disk_almost_full = 存放“{ -agent-foundational-toolkit }”数据的磁盘只剩 { $free } 空间。
     .help = 释放一些空间。
 

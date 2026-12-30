@@ -57,7 +57,10 @@ always_allow_recipient = { $where ->
 amount = { $amount }
 calendar_heading = Calendars
 calendar_noun = calendars
-card_count = { $count } calendars
+card_count = { $count ->
+    [one] { $count } calendar
+   *[other] { $count } calendars
+}
 card_ignored_optional = Continue.
 card_names = { $names }
 card_optional = { $folder ->

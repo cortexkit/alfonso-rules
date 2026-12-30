@@ -49,6 +49,8 @@ fn marks(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
             Sign::Letter('\'') => {
                 wrong.push("`'` is a mark for programs; an apostrophe is `’`".to_owned());
             }
+            // With a space on both sides it leads from a folder to the one inside of it, as in "Pictures › Alfonso".
+            Sign::Letter('›') if stands_free(signs, at) => {}
             // The English approval page uses single angle quotes around the title of a worker's task.
             Sign::Letter('‹') if language == Language::English => {
                 if open.replace(('‹', '›')).is_some() {
@@ -99,6 +101,11 @@ fn marks(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {
     if wrong.is_empty() {
         wrong.append(&mut partners);
     }
+}
+
+fn stands_free(signs: &[Sign], at: usize) -> bool {
+    let is_space = |at: usize| signs.get(at) == Some(&Sign::Letter(' '));
+    at.checked_sub(1).is_some_and(is_space) && is_space(at + 1)
 }
 
 fn spaces(language: Language, signs: &[Sign], wrong: &mut Vec<String>) {

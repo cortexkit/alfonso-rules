@@ -457,6 +457,17 @@ reader_unverified
     store reminders: Vos rappels ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
 
+records_not_moved
+    all: Le journal des actions récentes sur cet ordinateur ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+        help: Vérifiez que le disque n’est pas plein, redémarrez « Utilisation du navigateur et de l’ordinateur » et réessayez.
+        command: ck module restart cerebellum
+    on studio: Le journal des actions récentes sur studio ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+        help: Vérifiez que le disque n’est pas plein, redémarrez « Utilisation du navigateur et de l’ordinateur » et réessayez.
+        command: ck module restart cerebellum
+    on one without a name: Le journal des actions récentes sur l’un de vos ordinateurs ne peut être ni lu ni déplacé. Rien n’est donc restauré depuis une sauvegarde, et tout reste en l’état.
+        help: Vérifiez que le disque n’est pas plein, redémarrez « Utilisation du navigateur et de l’ordinateur » et réessayez.
+        command: ck module restart cerebellum
+
 reminders_missing
     all: Il n’y a sur cet ordinateur aucune liste de tâches qui puisse être lue.
         help: Installez Evolution et ajoutez une liste de tâches. Puis réessayez.
@@ -1033,6 +1044,9 @@ email_sender_not_proven (sentence)
 ends_early_after_a_restart (sentence)
     all: Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
 
+export_photoshop_document (label)
+    all: Exporter un document Photoshop ouvert vers Images › Alfonso
+
 fix_the_fonso_browser (title)
     all: Réparer le navigateur du Fonso
 
@@ -1128,6 +1142,9 @@ noun_calendar (value)
 noun_chat (value)
     all: discussion
 
+noun_command (value)
+    all: commande
+
 noun_contact_group (value)
     all: groupe de contacts
 
@@ -1171,6 +1188,15 @@ other_programs_can_change_it (sentence)
 permission_catching_up (sentence)
     all: Cette autorisation est temporairement suspendue pendant que cet ordinateur vérifie si des changements ont eu lieu.
 
+photoshop_commands (label)
+    all: Commandes Photoshop
+
+photoshop_export_location (sentence)
+    all: Enregistre un document Photoshop ouvert comme image dans Images › Alfonso.
+
+photoshop_permission_prompt (sentence)
+    all: macOS demande une seule fois si « Utilisation du navigateur et de l’ordinateur » peut contrôler Photoshop.
+
 privacy (label)
     all: Confidentialité
 
@@ -1200,6 +1226,9 @@ reply_to_this_email (title)
 
 save_a_login (title)
     all: Enregistrer un identifiant
+
+see_photoshop_documents (label)
+    all: Voir les noms des documents ouverts dans Photoshop
 
 send (button)
     all: Envoyer

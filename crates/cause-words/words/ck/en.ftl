@@ -1802,6 +1802,10 @@ plan_not_confirmed = { -cortexkit } couldn’t check the backup or the computers
     .short = Couldn’t check the backup or the computers
     .help = Check the internet connection, then try again.
 
+# The missing key is one inside the account’s own recovery copy, not the recovery key that the person has.
+recovery_incomplete = The recovery copy of your account is missing a key. Another recovery key doesn’t help.
+    .short = The account’s recovery copy is missing a key
+
 # The key that was typed doesn’t fit. The backup is all right.
 recovery_key_wrong = That recovery key didn’t open your account’s backup.
     .help = Check the recovery key, then enter it again.
@@ -1812,6 +1816,12 @@ recovery_not_set_up = This backup can’t be opened with a recovery key, because
     .short = No recovery key was set up for this backup
     .help = If the old computer still works, set up a recovery key there and make a new backup. Then restore that one.
 
+# The key isn’t wrong, and somebody who throws it away loses something else. So say that it’s valid, and that it has to be kept, in the short
+# form, too. What it belongs to isn’t known.
+recovery_other_key = This recovery key is valid, but it belongs to something else, not to your account’s backups.
+    .short = Keep this recovery key: it belongs to something else
+    .help = Be sure to keep this recovery key.
+
 # The vault itself failed at the check. That says nothing about the key.
 recovery_unavailable = The vault couldn’t check the recovery key.
     .help = Try again.
@@ -1820,6 +1830,12 @@ recovery_unavailable = The vault couldn’t check the recovery key.
 recovery_unreachable = Your { -cortexkit } account couldn’t be reached, so the recovery key wasn’t checked.
     .short = Couldn’t check the recovery key
     .help = Check the internet connection, then try again.
+
+# There are two ways to open the backups of an account, and this account still has the older one, a recovery code. The recovery words are the
+# newer one. Keep the two apart in every language.
+recovery_uses_old_code = Your account’s backups still open with the older recovery code, not with the 24 recovery words.
+    .short = The older recovery code is needed
+    .help = Enter the older recovery code to continue the restore.
 
 # Undoing would put the old data back, but the setting for the folder names another place now. $module: the part whose folder it is.
 restore_data_moved = The setting for the data folder of { $module } has changed since the restore, so nothing was moved.

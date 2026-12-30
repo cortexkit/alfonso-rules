@@ -1795,7 +1795,7 @@ import_finished (title)
 import_finished_in_part (title)
     all: 2 von 2 Chats übernommen
     chats 0: 2 von 0 Chats übernommen
-    chats 1: 2 von 1 Chats übernommen
+    chats 1: 2 von 1 Chat übernommen
     chats 5: 2 von 5 Chats übernommen
     chats 1000000: 2 von 1000000 Chats übernommen
     ready 0: 0 von 2 Chats übernommen
@@ -1823,7 +1823,7 @@ import_projects_failed (sentence)
 import_projects_in_part (title)
     all: Gedächtnis und Notizen übernommen: 2 von 2 Projekten
     projects 0: Gedächtnis und Notizen übernommen: 2 von 0 Projekten
-    projects 1: Gedächtnis und Notizen übernommen: 2 von 1 Projekten
+    projects 1: Gedächtnis und Notizen übernommen: 2 von 1 Projekt
     projects 5: Gedächtnis und Notizen übernommen: 2 von 5 Projekten
     projects 1000000: Gedächtnis und Notizen übernommen: 2 von 1000000 Projekten
     ready 0: Gedächtnis und Notizen übernommen: 0 von 2 Projekten
@@ -2030,7 +2030,7 @@ room_partly_rebuilt_more (sentence)
     back 5: Wieder da: 5 von 2 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
     back 1000000: Wieder da: 1000000 von 2 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
     before 0: Wieder da: 2 von 0 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
-    before 1: Wieder da: 2 von 1 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
+    before 1: Wieder da: 2 von 1 Nachricht. Die übrigen sind auf diesem Computer nicht mehr lesbar.
     before 5: Wieder da: 2 von 5 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
     before 1000000: Wieder da: 2 von 1000000 Nachrichten. Die übrigen sind auf diesem Computer nicht mehr lesbar.
     without before: Anzahl der Nachrichten, die wieder da sind: 2. Die übrigen sind auf diesem Computer nicht mehr lesbar.

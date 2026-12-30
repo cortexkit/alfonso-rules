@@ -65,10 +65,6 @@ pub(crate) fn plain_address_or_marked(language: Language, text: &str) -> Filling
         .unwrap_or_else(|| w::approval::quoted(language, marked(language, Some(text))).fill())
 }
 
-pub(crate) fn number(value: usize) -> Filling {
-    Filling::count(value as u64)
-}
-
 pub(crate) fn money(nanos: u64) -> Filling {
     Filling::money(nanos, "USD").unwrap_or_else(|| Filling::count(nanos))
 }

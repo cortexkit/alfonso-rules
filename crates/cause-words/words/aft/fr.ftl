@@ -84,6 +84,14 @@ data_format_file_unreadable = { $path ->
 data_format_needs_update = Les données enregistrées nécessitent une version plus récente des « { -agent-foundational-toolkit } ».
     .help = Mettez à jour les « { -agent-foundational-toolkit } ».
 
+database_damaged = « { -agent-foundational-toolkit } » ne peuvent pas modifier de fichiers ni exécuter de commandes, car leur base de données est endommagée.
+    .short = Impossible de modifier des fichiers ou d’exécuter des commandes
+    .help = Laissez CortexKit vérifier son état. Il vous dira quoi faire.
+
+database_part_damaged = Une partie de la base de données des « { -agent-foundational-toolkit } » est endommagée. Certaines modifications ou commandes risquent donc d’être refusées.
+    .short = Certaines modifications ou commandes risquent d’être refusées
+    .help = Laissez CortexKit vérifier son état. Il vous dira quoi faire.
+
 disk_almost_full = Il ne reste que { $free } d’espace libre sur le disque qui contient les données des « { -agent-foundational-toolkit } ».
     .help = Libérez un peu d’espace.
 

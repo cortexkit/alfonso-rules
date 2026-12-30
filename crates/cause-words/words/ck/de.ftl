@@ -1556,6 +1556,9 @@ plan_not_confirmed = { -cortexkit } konnte die Sicherung oder die Computer in de
     .short = Sicherung oder Computer nicht geprüft
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
 
+recovery_incomplete = In der Wiederherstellungskopie deines Kontos fehlt ein Schlüssel. Ein anderer Wiederherstellungsschlüssel hilft nicht.
+    .short = In der Wiederherstellungskopie deines Kontos fehlt ein Schlüssel
+
 recovery_key_wrong = Dieser Wiederherstellungsschlüssel hat die Sicherung deines Kontos nicht geöffnet.
     .help = Prüfe den Wiederherstellungsschlüssel und gib ihn dann noch einmal ein.
 
@@ -1563,12 +1566,20 @@ recovery_not_set_up = Diese Sicherung lässt sich nicht mit einem Wiederherstell
     .short = Kein Wiederherstellungsschlüssel für diese Sicherung
     .help = Wenn der alte Computer noch läuft, richte dort einen Wiederherstellungsschlüssel ein und mach eine neue Sicherung. Stell dann diese wieder her.
 
+recovery_other_key = Dieser Wiederherstellungsschlüssel ist gültig, gehört aber zu etwas anderem und nicht zu den Sicherungen deines Kontos.
+    .short = Bewahre diesen Wiederherstellungsschlüssel auf: Er gehört zu etwas anderem
+    .help = Bewahre diesen Wiederherstellungsschlüssel unbedingt auf.
+
 recovery_unavailable = Der Tresor konnte den Wiederherstellungsschlüssel nicht prüfen.
     .help = Versuch es noch einmal.
 
 recovery_unreachable = Dein { -cortexkit }-Konto war nicht erreichbar. Deshalb wurde der Wiederherstellungsschlüssel nicht geprüft.
     .short = Wiederherstellungsschlüssel nicht geprüft
     .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+recovery_uses_old_code = Die Sicherungen deines Kontos lassen sich noch mit dem älteren Wiederherstellungscode öffnen, nicht mit den 24 Wiederherstellungswörtern.
+    .short = Älterer Wiederherstellungscode nötig
+    .help = Gib den älteren Wiederherstellungscode ein, um die Wiederherstellung fortzusetzen.
 
 restore_data_moved = Seit der Wiederherstellung hat sich die Einstellung für den Datenordner von „{ $module }“ geändert. Deshalb wurde nichts verschoben.
     .short = Die Einstellung für einen Datenordner hat sich geändert

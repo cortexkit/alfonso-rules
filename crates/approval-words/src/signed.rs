@@ -16,7 +16,7 @@ use crate::{
     App, CheckBy, Device,
     approval::{CheckTitle, CheckWords, ComparisonWords, Heading, compared, computer_of, source},
     parts::{
-        FillSentence, Filling, Requester, address, home_name, marked, name, number, quoted, render,
+        FillSentence, Filling, Requester, address, home_name, marked, name, quoted, render,
         render1, unnamed,
     },
     settings, transfer, w,
@@ -479,7 +479,7 @@ pub(crate) fn permission_title(lang: Language, decision: Decision, count: usize)
         Decision::KeepExisting => w::signed::permission_many_keep,
         Decision::Install | Decision::InstallAndUse => w::signed::permission_many_install,
     };
-    key(lang, number(count))
+    key(lang, count as u64)
 }
 
 fn named_fonso(fonso: &Named) -> Option<Filling> {
@@ -661,7 +661,7 @@ pub(crate) fn secrets_title(
         w::signed::wants_secrets(
             lang,
             who.kind,
-            number(count),
+            count as u64,
             device.into(),
             who.fonso,
             who.home,
@@ -1464,7 +1464,7 @@ pub(crate) fn only_no(lang: Language, why: OnlyNo, device: Device) -> Sentence {
         OnlyNo::UnknownWord(_) | OnlyNo::NewerVersion => w::signed::no_newer(lang),
         OnlyNo::MoreThanShown => w::signed::no_more_than_shown(lang),
         OnlyNo::NeedsMore => w::signed::no_needs_more(lang),
-        OnlyNo::TooManyThings(number_) => w::signed::no_too_many(lang, number(number_)),
+        OnlyNo::TooManyThings(number_) => w::signed::no_too_many(lang, number_ as u64),
         OnlyNo::OtherComputer => w::signed::no_other_computer(lang),
         OnlyNo::OtherVault => w::signed::no_other_vault(lang),
         OnlyNo::NoFonso => w::signed::no_fonso(lang),

@@ -1282,7 +1282,7 @@ delete_last_backup = { $computer ->
 destination_unreadable = { $computer ->
         [here] { -cortexkit } 无法检查这台电脑上的数据文件夹。没有任何更改。
         [unnamed] { -cortexkit } 无法检查那台电脑上的数据文件夹。没有任何更改。
-       *[other] { -cortexkit } 无法检查{ $computer } 上的数据文件夹。没有任何更改。
+       *[other] { -cortexkit } 无法检查 { $computer } 上的数据文件夹。没有任何更改。
     }
     .short = 无法检查数据文件夹。没有任何更改。
 
@@ -1340,7 +1340,7 @@ machine_needs_person = 保险库需要你的恢复密钥或密码，但没能向
 machine_not_waiting = { $computer ->
         [here] 这台电脑并未在等待你选择继续使用哪台电脑。
         [unnamed] 那台电脑并未在等待你选择继续使用哪台电脑。
-       *[other] { $computer }并未在等待你选择继续使用哪台电脑。
+       *[other] { $computer } 并未在等待你选择继续使用哪台电脑。
     }
     .short = 无需作出选择
 
@@ -1424,7 +1424,7 @@ no_room = 没有足够的空间恢复这些数据。可用空间：{ $free_bytes
 not_in_account = { $computer ->
         [here] 这台电脑还没有加入你的 { -cortexkit } 账户。
         [unnamed] 那台电脑还没有加入你的 { -cortexkit } 账户。
-       *[other] { $computer }还没有加入你的 { -cortexkit } 账户。
+       *[other] { $computer } 还没有加入你的 { -cortexkit } 账户。
     }
     .help = 请先在那台电脑上加入你的账户，再恢复备份。
 
@@ -1534,6 +1534,9 @@ plan_not_confirmed = { -cortexkit } 暂时无法检查这份备份或你账户�
     .short = 无法检查备份或电脑
     .help = 请检查互联网连接，然后重试。
 
+recovery_incomplete = 你账户的恢复副本中缺少一个密钥。换用其他恢复密钥也没有用。
+    .short = 你账户的恢复副本中缺少一个密钥
+
 recovery_key_wrong = 这个恢复密钥没能打开你账户的备份。
     .help = 请检查恢复密钥，然后重新输入。
 
@@ -1541,12 +1544,20 @@ recovery_not_set_up = 这份备份无法用恢复密钥打开，因为备份时�
     .short = 这份备份没有对应的恢复密钥
     .help = 如果旧电脑还能使用，请在那里设置恢复密钥并创建新的备份，然后恢复那份新备份。
 
+recovery_other_key = 这个恢复密钥有效，但它属于别的内容，不属于你账户的备份。
+    .short = 请保留这个恢复密钥：它属于别的内容
+    .help = 请务必保留这个恢复密钥。
+
 recovery_unavailable = 保险库无法检查恢复密钥。
     .help = 请重试。
 
 recovery_unreachable = 无法连接你的 { -cortexkit } 账户，因此没有检查恢复密钥。
     .short = 无法检查恢复密钥
     .help = 请检查互联网连接，然后重试。
+
+recovery_uses_old_code = 你账户的备份仍需用旧的恢复码打开，不能用 24 个恢复词打开。
+    .short = 需要旧的恢复码
+    .help = 请输入旧的恢复码，然后继续恢复。
 
 restore_data_moved = 恢复之后，“{ $module }”的数据文件夹设置已更改，因此没有移动任何内容。
     .short = 有数据文件夹的设置发生了变化

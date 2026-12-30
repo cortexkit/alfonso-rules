@@ -1539,6 +1539,9 @@ plan_not_confirmed = { -cortexkit }, yedeği veya hesabınızdaki bilgisayarlar�
     .short = Yedek veya bilgisayarlar kontrol edilemedi
     .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
 
+recovery_incomplete = Hesabınızın kurtarma kopyasında bir anahtar eksik. Başka bir kurtarma anahtarı işe yaramaz.
+    .short = Hesabınızın kurtarma kopyasında bir anahtar eksik
+
 recovery_key_wrong = Girilen kurtarma anahtarı hesabınızın yedeğini açmadı.
     .help = Kurtarma anahtarını kontrol edin, sonra yeniden girin.
 
@@ -1546,12 +1549,20 @@ recovery_not_set_up = Bu yedek bir kurtarma anahtarıyla açılamaz, çünkü ye
     .short = Bu yedek için kurtarma anahtarı yok
     .help = Eski bilgisayar hâlâ çalışıyorsa orada bir kurtarma anahtarı oluşturun ve yeni bir yedek alın. Ardından o yedeği geri yükleyin.
 
+recovery_other_key = Bu kurtarma anahtarı geçerli, ancak hesabınızın yedeklerine değil, başka bir şeye ait.
+    .short = Bu kurtarma anahtarını saklayın: Başka bir şeye ait
+    .help = Bu kurtarma anahtarını mutlaka saklayın.
+
 recovery_unavailable = Kasa, kurtarma anahtarını kontrol edemedi.
     .help = Yeniden deneyin.
 
 recovery_unreachable = { -cortexkit } hesabınıza ulaşılamadı, bu yüzden kurtarma anahtarı kontrol edilmedi.
     .short = Kurtarma anahtarı kontrol edilemedi
     .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+recovery_uses_old_code = Hesabınızın yedekleri hâlâ eski kurtarma koduyla açılıyor, 24 kurtarma kelimesiyle değil.
+    .short = Eski kurtarma kodu gerekiyor
+    .help = Geri yüklemeye devam etmek için eski kurtarma kodunu girin.
 
 restore_data_moved = “{ $module }” için veri klasörü ayarı geri yüklemeden sonra değişmiş, bu yüzden hiçbir şey taşınmadı.
     .short = Bir veri klasörünün ayarı değişmiş

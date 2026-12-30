@@ -68,6 +68,10 @@ part_not_installed
     module without a name: La fonction « newer-than-this » n’est pas installée sur cet ordinateur.
         help: Installez-la si vous voulez l’utiliser.
 
+part_not_working
+    all: « Coffre d’identifiants » ne peut pas fonctionner pour le moment.
+    module without a name: « newer-than-this » ne peut pas fonctionner pour le moment.
+
 part_settings_unreadable
     all: CortexKit n’arrive pas à lire les réglages que vous avez approuvés, donc « Coffre d’identifiants » ne peut pas démarrer.
         help: Approuvez à nouveau les réglages, ou laissez CortexKit se vérifier lui-même.
@@ -406,3 +410,6 @@ ask_update_service (system_reason)
         alone: Mettre à jour le service CortexKit sans le redémarrer ? Demandé par le programme « ~/bin/alfonso-helper ».
     who unknown: mettre à jour le service CortexKit sans le redémarrer. Attention : un programme inconnu le demande
         alone: Mettre à jour le service CortexKit sans le redémarrer ? Attention : un programme inconnu le demande.
+
+note_approvers_start_anew (sentence)
+    all: Vos appareils ne peuvent pas approuver ici avant que vous les autorisiez à nouveau.

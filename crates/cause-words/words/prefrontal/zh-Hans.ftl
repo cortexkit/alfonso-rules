@@ -741,7 +741,7 @@ switch_not_enough_space = { $needed ->
         }
     }
     .help = 请腾出一些空间，然后重试。
-switch_part_not_understood = “{ $module }”的回应，当前运行的 { -cortexkit } 版本 读不了。
+switch_part_not_understood = “{ $module }”的回应，当前运行的 { -cortexkit } 版本读不了。
     .help = 请更新 { -cortexkit }，然后重试。
 switch_part_refused = “{ $module }”拒绝了更换程序过程中的一个步骤。
 switch_part_silent = “{ $module }”十分钟没有回应，因此更换程序的过程停止了。
@@ -897,7 +897,7 @@ change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
 change_part_failed = { $how ->
         [refused] “{ $module }”拒绝了更换到 { $to } 过程中的一个步骤，因此没有迁移任何内容。
         [silent] “{ $module }”十分钟没有回应，因此放弃了更换到 { $to }，没有迁移任何内容。
-       *[not_understood] “{ $module }”的回应，当前运行的 { -cortexkit } 版本 读不了，因此放弃了更换到 { $to }，没有迁移任何内容。
+       *[not_understood] “{ $module }”的回应，当前运行的 { -cortexkit } 版本读不了，因此放弃了更换到 { $to }，没有迁移任何内容。
     }
 change_stalled = { $step ->
         [summary] 总结历史记录时，一小时没有进展，因此放弃了更换到 { $to }。

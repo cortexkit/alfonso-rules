@@ -86,9 +86,9 @@ a_worker_wants_to_change_these (sentence)
     count 1000000: model.json 的一个辅助智能体想更改 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt
     paths 2 of 2: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt 和 b.txt
-    paths 2 of 3: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
-    paths 2 of 7: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
-    paths 2 of 1000002: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个
+    paths 2 of 3: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 1 个
+    paths 2 of 7: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 5 个
+    paths 2 of 1000002: model.json 的一个辅助智能体想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 1000000 个
 
 a_worker_wants_to_change_unnamed_file (sentence)
     all: model.json 的一个辅助智能体想更改一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
@@ -111,9 +111,9 @@ a_worker_wants_to_read_these (sentence)
     count 1000000: model.json 的一个辅助智能体想读取 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt
     paths 2 of 2: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt 和 b.txt
-    paths 2 of 3: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
-    paths 2 of 7: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
-    paths 2 of 1000002: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个
+    paths 2 of 3: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 1 个
+    paths 2 of 7: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 5 个
+    paths 2 of 1000002: model.json 的一个辅助智能体想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 1000000 个
 
 a_worker_wants_to_read_unnamed_file (sentence)
     all: model.json 的一个辅助智能体想读取一个文件，但没有说明是哪一个。请仅在你预料到这个请求时才允许。
@@ -812,9 +812,9 @@ wants_to_change_these (sentence)
     count 1000000: model.json 想更改 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 想更改 2 个文件或文件夹：a.txt
     paths 2 of 2: model.json 想更改 2 个文件或文件夹：a.txt 和 b.txt
-    paths 2 of 3: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
-    paths 2 of 7: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
-    paths 2 of 1000002: model.json 想更改 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个
+    paths 2 of 3: model.json 想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 1 个
+    paths 2 of 7: model.json 想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 5 个
+    paths 2 of 1000002: model.json 想更改 2 个文件或文件夹：a.txt、b.txt 以及另外 1000000 个
     who session: 一个快速聊天想更改 2 个文件或文件夹：a.txt、b.txt 和 c.txt
 
 wants_to_change_unnamed_file (sentence)
@@ -845,9 +845,9 @@ wants_to_read_these (sentence)
     count 1000000: model.json 想读取 1000000 个文件或文件夹：a.txt、b.txt 和 c.txt
     paths 1 of 1: model.json 想读取 2 个文件或文件夹：a.txt
     paths 2 of 2: model.json 想读取 2 个文件或文件夹：a.txt 和 b.txt
-    paths 2 of 3: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1 个
-    paths 2 of 7: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 5 个
-    paths 2 of 1000002: model.json 想读取 2 个文件或文件夹：a.txt、b.txt以及另外 1000000 个
+    paths 2 of 3: model.json 想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 1 个
+    paths 2 of 7: model.json 想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 5 个
+    paths 2 of 1000002: model.json 想读取 2 个文件或文件夹：a.txt、b.txt 以及另外 1000000 个
     who session: 一个快速聊天想读取 2 个文件或文件夹：a.txt、b.txt 和 c.txt
 
 wants_to_read_unnamed_file (sentence)

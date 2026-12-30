@@ -111,6 +111,18 @@ data_format_needs_update
     all: Los datos guardados necesitan una versión más reciente de «Herramientas básicas de agentes».
         help: Actualiza «Herramientas básicas de agentes».
 
+database_damaged
+    all: «Herramientas básicas de agentes» no puede editar archivos ni ejecutar comandos porque su base de datos está dañada.
+        short: No puede editar archivos ni ejecutar comandos
+        help: Deja que CortexKit compruebe su estado. Te dirá qué hacer.
+        command: ck doctor
+
+database_part_damaged
+    all: Una parte de la base de datos de «Herramientas básicas de agentes» está dañada, así que es posible que se rechacen algunos cambios o comandos.
+        short: Es posible que se rechacen algunos cambios o comandos
+        help: Deja que CortexKit compruebe su estado. Te dirá qué hacer.
+        command: ck doctor
+
 disk_almost_full
     all: Solo quedan 5 MB libres en el disco que guarda los datos de «Herramientas básicas de agentes».
         help: Libera algo de espacio.

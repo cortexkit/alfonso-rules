@@ -86,6 +86,12 @@ spending_history_here = { $computer ->
     .help = Restaura los de la copia de seguridad en un equipo que aún no tenga gastos registrados.
 step_position_expired = La posición guardada ya no está en el historial en directo.
     .help = Vuelve a cargar los pasos.
+store_damaged = { $computer ->
+        [here] Los registros de gastos de este equipo están dañados.
+        [unnamed] Los registros de gastos de ese equipo están dañados.
+       *[other] Los registros de gastos de { $computer } están dañados.
+    }
+    .help = Detén «{ -spending-tracker }», mueve la carpeta «{ $folder }» a otro lugar y vuelve a iniciar la restauración. La carpeta anterior queda como está.
 unknown_time_zone = «{ -spending-tracker }» no reconoce esta zona horaria.
     .help = Elige otra zona horaria.
 

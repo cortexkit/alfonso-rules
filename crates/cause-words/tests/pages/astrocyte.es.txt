@@ -127,6 +127,14 @@ step_position_expired
     all: La posición guardada ya no está en el historial en directo.
         help: Vuelve a cargar los pasos.
 
+store_damaged
+    all: Los registros de gastos de este equipo están dañados.
+        help: Detén «Control de gastos», mueve la carpeta «model.json» a otro lugar y vuelve a iniciar la restauración. La carpeta anterior queda como está.
+    on studio: Los registros de gastos de studio están dañados.
+        help: Detén «Control de gastos», mueve la carpeta «model.json» a otro lugar y vuelve a iniciar la restauración. La carpeta anterior queda como está.
+    on one without a name: Los registros de gastos de ese equipo están dañados.
+        help: Detén «Control de gastos», mueve la carpeta «model.json» a otro lugar y vuelve a iniciar la restauración. La carpeta anterior queda como está.
+
 unknown_time_zone
     all: «Control de gastos» no reconoce esta zona horaria.
         help: Elige otra zona horaria.

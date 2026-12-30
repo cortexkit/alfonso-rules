@@ -86,6 +86,12 @@ spending_history_here = { $computer ->
     .help = 请把备份中的记录恢复到一台还没有支出记录的电脑上。
 step_position_expired = 已保存的位置已不在实时历史记录中。
     .help = 请重新加载步骤。
+store_damaged = { $computer ->
+        [here] 这台电脑上的支出记录已损坏。
+        [unnamed] 那台电脑上的支出记录已损坏。
+       *[other] { $computer } 上的支出记录已损坏。
+    }
+    .help = 请停止“{ -spending-tracker }”，把文件夹“{ $folder }”移到别处，然后重新开始恢复。旧文件夹会保持原样。
 unknown_time_zone = “{ -spending-tracker }”不认识这个时区。
     .help = 请选择另一个时区。
 

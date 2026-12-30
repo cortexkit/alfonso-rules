@@ -91,6 +91,13 @@ spending_history_here = { $computer ->
     .help = Bring them back on a computer that has none yet.
 step_position_expired = The saved position is no longer available in the live history.
     .help = Reload the steps.
+# Only while a backup is being restored. $folder is the whole path of the folder with the damaged records.
+store_damaged = { $computer ->
+        [here] The spending records on this computer are damaged.
+        [unnamed] The spending records on that computer are damaged.
+       *[other] The spending records on { $computer } are damaged.
+    }
+    .help = Stop { -spending-tracker }, move the folder “{ $folder }” aside, then start the restore again. The old folder stays as it is.
 unknown_time_zone = { -spending-tracker } doesn’t recognize this time zone.
     .help = Choose another time zone.
 

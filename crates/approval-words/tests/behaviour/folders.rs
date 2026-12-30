@@ -10,6 +10,7 @@ use super::{APP, snapshot, text};
 
 const GROUP: Draws = Draws {
     folder_choice: true,
+    program_input: false,
 };
 const FILE: &str = "/home/ada/Work/orchard/plans/plan.md";
 const PATTERN: &str = "/home/ada/Work/orchard/**";

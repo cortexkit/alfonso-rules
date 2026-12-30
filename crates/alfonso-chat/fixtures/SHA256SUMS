@@ -91,6 +91,7 @@ f0ba66a578cd64517e62005ad44a1195d95387f875976d05af51d768590ff0b2  chat-list-swit
 d968ca92655c8fb3eda521a1b7ad0928369a17865dc18ad34886ac1c1b6d62f6  chat-list-vault-wait-v1/vault-wait.json
 d3d4eae4cb4502931ca357e665131ead08e81405c2659a98440aba3966fe0892  chat-list-voice-call-v2/full.json
 c11250f9e7284a02b0003d5f9741f8fcb9f9760cd4587cb122b78042e49e5dac  chat-list-voice-call-v2/simple.json
+d7bad8e927474bc90704e5326e58afe26b0651bf582cc6747a1aba7ac252a93b  chat-restore-waiters-v1.2/thal-waiters-v1.2-468628ae.json
 f41c9a2dc2f902021cbdc9b97de798f2e49ddd21844e6a7cb584bfa66a693f2e  host-refusal-hint-v1.1-pretag/host-refusal-hint.jsonl
 c50fa1978482ddde7633ffcd97adaaf25ef28e74a99c77532ac84a7fd01fa118  phone-chat-take-back-v2/01-chat.json
 de4d4ef1d4e21bdf3eff7bb994f501bab1a6e62c90844256ab580d22bbf71888  phone-chat-take-back-v2/02-gone.json

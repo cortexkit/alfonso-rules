@@ -8,6 +8,7 @@ use crate::texts::opening_of;
 
 pub(super) const DRAWS: Draws = Draws {
     folder_choice: true,
+    program_input: false,
 };
 const NARROW: &str = "allow_scope_1";
 const SUGGESTED: &str = "allow_scope";
@@ -220,11 +221,17 @@ fn a_folder_tag_does_not_replace_a_permission_button() {
 
 #[test]
 fn the_opt_in_is_the_same_for_all_calls_and_defaults_to_the_old_list() {
-    for draws in [Draws::default(), DRAWS] {
+    let program = Draws {
+        program_input: true,
+        ..Draws::default()
+    };
+    for (draws, more) in [
+        (Draws::default(), &[][..]),
+        (DRAWS, &["folder-choice"]),
+        (program, &["secret-program-input"]),
+    ] {
         let mut expected = Vec::from(phone_approval::CLIENT_FEATURES);
-        if draws.folder_choice {
-            expected.push("folder-choice");
-        }
+        expected.extend(more);
         // The host builds the list and watch calls. It supplies the controller's same drawing options.
         let list = json!({ "clientFeatures": client_features(draws), "cursor": "next" });
         let watch = json!({ "clientFeatures": client_features(draws) });

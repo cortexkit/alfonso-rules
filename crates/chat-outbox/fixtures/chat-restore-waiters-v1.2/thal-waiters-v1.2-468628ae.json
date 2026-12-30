@@ -1,0 +1,912 @@
+{
+  "held": {
+    "restore": {
+      "full": {
+        "asOf": 1798665812764463,
+        "atMs": 1798665812765,
+        "entries": [
+          {
+            "atMs": 15,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample held: before-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample held: before-backup"
+            },
+            "id": "m0015",
+            "kind": "arrival",
+            "message": "m0015",
+            "ordinal": 1,
+            "place": "0000000001.00000",
+            "rev": 1798665812764461,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "atMs": 16,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 16
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0016#k0",
+            "kind": "passage",
+            "message": "m0016",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812764462,
+            "simple": true,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_f1b3b95e83b54cedab8461ce24c7a52f",
+              "lastRun": {
+                "reason": "runner_crash",
+                "runId": "run_16f51d86f6b7a282cc68272e",
+                "state": "interrupted"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 1,
+                    "unreported_steps": 1
+                  }
+                ],
+                "since": "run_aea148e3432c1bb5c59b79fd",
+                "steps": 1,
+                "unreported_steps": 1
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812764463,
+            "simple": true
+          }
+        ],
+        "log": "inc_f1b3b95e83b54cedab8461ce24c7a52f:r2:59",
+        "stretches": [
+          {}
+        ],
+        "view": "full"
+      },
+      "simple": {
+        "asOf": 1798665812764463,
+        "atMs": 1798665812765,
+        "entries": [
+          {
+            "atMs": 16,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 16
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0016#k0",
+            "kind": "passage",
+            "message": "m0016",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812764462,
+            "simple": true,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_f1b3b95e83b54cedab8461ce24c7a52f",
+              "lastRun": {
+                "reason": "runner_crash",
+                "runId": "run_16f51d86f6b7a282cc68272e",
+                "state": "interrupted"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 1,
+                    "unreported_steps": 1
+                  }
+                ],
+                "since": "run_aea148e3432c1bb5c59b79fd",
+                "steps": 1,
+                "unreported_steps": 1
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812764463,
+            "simple": true
+          }
+        ],
+        "log": "inc_f1b3b95e83b54cedab8461ce24c7a52f:r2:59",
+        "stretches": [
+          {}
+        ],
+        "view": "simple"
+      }
+    },
+    "undo": {
+      "full": {
+        "asOf": 1798665812768495,
+        "atMs": 1798665812769,
+        "entries": [
+          {
+            "atMs": 15,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample held: before-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample held: before-backup"
+            },
+            "id": "m0015",
+            "kind": "arrival",
+            "message": "m0015",
+            "ordinal": 1,
+            "place": "0000000001.00000",
+            "rev": 1798665812768489,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "atMs": 16,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 16
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0016#k0",
+            "kind": "passage",
+            "message": "m0016",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812768490,
+            "simple": true,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "atMs": 30,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample held: waiting-at-backup",
+                  "type": "text"
+                }
+              ],
+              "text": "Sample held: waiting-at-backup"
+            },
+            "id": "app-held-waiting-at-backup",
+            "kind": "person",
+            "message": "m0030",
+            "ordinal": 3,
+            "place": "0000000003.00000",
+            "rev": 1798665812768491,
+            "simple": true,
+            "turn": "run_16f51d86f6b7a282cc68272e"
+          },
+          {
+            "atMs": 31,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 31
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0031#k0",
+            "kind": "passage",
+            "message": "m0031",
+            "ordinal": 4,
+            "part": "0",
+            "place": "0000000004.00001",
+            "rev": 1798665812768492,
+            "simple": true,
+            "turn": "run_16f51d86f6b7a282cc68272e"
+          },
+          {
+            "atMs": 33,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample held: after-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample held: after-backup"
+            },
+            "id": "m0033",
+            "kind": "arrival",
+            "message": "m0033",
+            "ordinal": 5,
+            "place": "0000000005.00000",
+            "rev": 1798665812768493,
+            "turn": "run_40f07733d1412ffa3156deef"
+          },
+          {
+            "atMs": 34,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 34
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0034#k0",
+            "kind": "passage",
+            "message": "m0034",
+            "ordinal": 6,
+            "part": "0",
+            "place": "0000000006.00001",
+            "rev": 1798665812768494,
+            "simple": true,
+            "turn": "run_40f07733d1412ffa3156deef"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_f1b3b95e83b54cedab8461ce24c7a52f",
+              "lastRun": {
+                "runId": "run_40f07733d1412ffa3156deef",
+                "state": "completed"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 3,
+                    "unreported_steps": 3
+                  }
+                ],
+                "since": "run_aea148e3432c1bb5c59b79fd",
+                "steps": 3,
+                "unreported_steps": 3
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812768495,
+            "simple": true
+          }
+        ],
+        "log": "inc_f1b3b95e83b54cedab8461ce24c7a52f:r2:122",
+        "stretches": [
+          {}
+        ],
+        "view": "full"
+      },
+      "simple": {
+        "asOf": 1798665812768495,
+        "atMs": 1798665812769,
+        "entries": [
+          {
+            "atMs": 16,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 16
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0016#k0",
+            "kind": "passage",
+            "message": "m0016",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812768490,
+            "simple": true,
+            "turn": "run_aea148e3432c1bb5c59b79fd"
+          },
+          {
+            "atMs": 30,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample held: waiting-at-backup",
+                  "type": "text"
+                }
+              ],
+              "text": "Sample held: waiting-at-backup"
+            },
+            "id": "app-held-waiting-at-backup",
+            "kind": "person",
+            "message": "m0030",
+            "ordinal": 3,
+            "place": "0000000003.00000",
+            "rev": 1798665812768491,
+            "simple": true,
+            "turn": "run_16f51d86f6b7a282cc68272e"
+          },
+          {
+            "atMs": 31,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 31
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0031#k0",
+            "kind": "passage",
+            "message": "m0031",
+            "ordinal": 4,
+            "part": "0",
+            "place": "0000000004.00001",
+            "rev": 1798665812768492,
+            "simple": true,
+            "turn": "run_16f51d86f6b7a282cc68272e"
+          },
+          {
+            "atMs": 34,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 34
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0034#k0",
+            "kind": "passage",
+            "message": "m0034",
+            "ordinal": 6,
+            "part": "0",
+            "place": "0000000006.00001",
+            "rev": 1798665812768494,
+            "simple": true,
+            "turn": "run_40f07733d1412ffa3156deef"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_f1b3b95e83b54cedab8461ce24c7a52f",
+              "lastRun": {
+                "runId": "run_40f07733d1412ffa3156deef",
+                "state": "completed"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 3,
+                    "unreported_steps": 3
+                  }
+                ],
+                "since": "run_aea148e3432c1bb5c59b79fd",
+                "steps": 3,
+                "unreported_steps": 3
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812768495,
+            "simple": true
+          }
+        ],
+        "log": "inc_f1b3b95e83b54cedab8461ce24c7a52f:r2:122",
+        "stretches": [
+          {}
+        ],
+        "view": "simple"
+      }
+    }
+  },
+  "queued": {
+    "restore": {
+      "full": {
+        "asOf": 1798665812771551,
+        "atMs": 1798665812772,
+        "entries": [
+          {
+            "atMs": 19,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample queued: before-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample queued: before-backup"
+            },
+            "id": "m0019",
+            "kind": "arrival",
+            "message": "m0019",
+            "ordinal": 1,
+            "place": "0000000001.00000",
+            "rev": 1798665812771550,
+            "turn": "run_5e9d7ff4f0a65efb9530c338"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_60382026fdde45919d9e6e12f82b2e7a",
+              "lastRun": {
+                "reason": "runner_crash",
+                "runId": "run_5e9d7ff4f0a65efb9530c338",
+                "state": "interrupted"
+              },
+              "serviceTier": "standard"
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812771551,
+            "simple": true
+          }
+        ],
+        "log": "inc_60382026fdde45919d9e6e12f82b2e7a:r2:59",
+        "stretches": [
+          {}
+        ],
+        "view": "full"
+      },
+      "simple": {
+        "asOf": 1798665812771551,
+        "atMs": 1798665812772,
+        "entries": [
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_60382026fdde45919d9e6e12f82b2e7a",
+              "lastRun": {
+                "reason": "runner_crash",
+                "runId": "run_5e9d7ff4f0a65efb9530c338",
+                "state": "interrupted"
+              },
+              "serviceTier": "standard"
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812771551,
+            "simple": true
+          }
+        ],
+        "log": "inc_60382026fdde45919d9e6e12f82b2e7a:r2:59",
+        "stretches": [
+          {}
+        ],
+        "view": "simple"
+      }
+    },
+    "undo": {
+      "full": {
+        "asOf": 1798665812774720,
+        "atMs": 1798665812775,
+        "entries": [
+          {
+            "atMs": 19,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample queued: before-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample queued: before-backup"
+            },
+            "id": "m0019",
+            "kind": "arrival",
+            "message": "m0019",
+            "ordinal": 1,
+            "place": "0000000001.00000",
+            "rev": 1798665812774714,
+            "turn": "run_5e9d7ff4f0a65efb9530c338"
+          },
+          {
+            "atMs": 35,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 35
+              },
+              "text": "A synthetic answer to the running turn"
+            },
+            "id": "m0035#k0",
+            "kind": "passage",
+            "message": "m0035",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812774715,
+            "simple": true,
+            "turn": "run_5e9d7ff4f0a65efb9530c338"
+          },
+          {
+            "atMs": 37,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample queued: waiting-at-backup",
+                  "type": "text"
+                }
+              ],
+              "text": "Sample queued: waiting-at-backup"
+            },
+            "id": "app-queued-waiting-at-backup",
+            "kind": "person",
+            "message": "m0037",
+            "ordinal": 3,
+            "place": "0000000003.00000",
+            "rev": 1798665812774716,
+            "simple": true,
+            "turn": "run_9c34d3537ece7ee10e700eee"
+          },
+          {
+            "atMs": 38,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 38
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0038#k0",
+            "kind": "passage",
+            "message": "m0038",
+            "ordinal": 4,
+            "part": "0",
+            "place": "0000000004.00001",
+            "rev": 1798665812774717,
+            "simple": true,
+            "turn": "run_9c34d3537ece7ee10e700eee"
+          },
+          {
+            "atMs": 40,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample queued: after-backup",
+                  "type": "text"
+                }
+              ],
+              "sentBy": {
+                "module": "prefrontal-core"
+              },
+              "text": "Sample queued: after-backup"
+            },
+            "id": "m0040",
+            "kind": "arrival",
+            "message": "m0040",
+            "ordinal": 5,
+            "place": "0000000005.00000",
+            "rev": 1798665812774718,
+            "turn": "run_751c9f54de130bb9137f94b8"
+          },
+          {
+            "atMs": 41,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 41
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0041#k0",
+            "kind": "passage",
+            "message": "m0041",
+            "ordinal": 6,
+            "part": "0",
+            "place": "0000000006.00001",
+            "rev": 1798665812774719,
+            "simple": true,
+            "turn": "run_751c9f54de130bb9137f94b8"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_60382026fdde45919d9e6e12f82b2e7a",
+              "lastRun": {
+                "runId": "run_751c9f54de130bb9137f94b8",
+                "state": "completed"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 3,
+                    "unreported_steps": 3
+                  }
+                ],
+                "since": "run_5e9d7ff4f0a65efb9530c338",
+                "steps": 3,
+                "unreported_steps": 3
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812774720,
+            "simple": true
+          }
+        ],
+        "log": "inc_60382026fdde45919d9e6e12f82b2e7a:r2:122",
+        "stretches": [
+          {}
+        ],
+        "view": "full"
+      },
+      "simple": {
+        "asOf": 1798665812774720,
+        "atMs": 1798665812775,
+        "entries": [
+          {
+            "atMs": 35,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 35
+              },
+              "text": "A synthetic answer to the running turn"
+            },
+            "id": "m0035#k0",
+            "kind": "passage",
+            "message": "m0035",
+            "ordinal": 2,
+            "part": "0",
+            "place": "0000000002.00001",
+            "rev": 1798665812774715,
+            "simple": true,
+            "turn": "run_5e9d7ff4f0a65efb9530c338"
+          },
+          {
+            "atMs": 37,
+            "content": {
+              "network": "unknown",
+              "parts": [
+                {
+                  "partIndex": 0,
+                  "partKey": "0",
+                  "text": "Sample queued: waiting-at-backup",
+                  "type": "text"
+                }
+              ],
+              "text": "Sample queued: waiting-at-backup"
+            },
+            "id": "app-queued-waiting-at-backup",
+            "kind": "person",
+            "message": "m0037",
+            "ordinal": 3,
+            "place": "0000000003.00000",
+            "rev": 1798665812774716,
+            "simple": true,
+            "turn": "run_9c34d3537ece7ee10e700eee"
+          },
+          {
+            "atMs": 38,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 38
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0038#k0",
+            "kind": "passage",
+            "message": "m0038",
+            "ordinal": 4,
+            "part": "0",
+            "place": "0000000004.00001",
+            "rev": 1798665812774717,
+            "simple": true,
+            "turn": "run_9c34d3537ece7ee10e700eee"
+          },
+          {
+            "atMs": 41,
+            "content": {
+              "final": true,
+              "network": "unknown",
+              "partIndex": 0,
+              "step": {
+                "completedAtMs": 41
+              },
+              "text": "A synthetic answer to the message"
+            },
+            "id": "m0041#k0",
+            "kind": "passage",
+            "message": "m0041",
+            "ordinal": 6,
+            "part": "0",
+            "place": "0000000006.00001",
+            "rev": 1798665812774719,
+            "simple": true,
+            "turn": "run_751c9f54de130bb9137f94b8"
+          },
+          {
+            "content": {
+              "activity": {
+                "atMs": 1798665374720,
+                "state": "idle"
+              },
+              "attachments": {
+                "maxFiles": 4,
+                "maxImages": 4
+              },
+              "harness": "opencode2",
+              "incarnation": "inc_60382026fdde45919d9e6e12f82b2e7a",
+              "lastRun": {
+                "runId": "run_751c9f54de130bb9137f94b8",
+                "state": "completed"
+              },
+              "serviceTier": "standard",
+              "usage": {
+                "by_model": [
+                  {
+                    "model": "",
+                    "provider": "",
+                    "steps": 3,
+                    "unreported_steps": 3
+                  }
+                ],
+                "since": "run_5e9d7ff4f0a65efb9530c338",
+                "steps": 3,
+                "unreported_steps": 3
+              }
+            },
+            "id": "chat",
+            "kind": "chat",
+            "place": "~~",
+            "rev": 1798665812774720,
+            "simple": true
+          }
+        ],
+        "log": "inc_60382026fdde45919d9e6e12f82b2e7a:r2:122",
+        "stretches": [
+          {}
+        ],
+        "view": "simple"
+      }
+    }
+  }
+}

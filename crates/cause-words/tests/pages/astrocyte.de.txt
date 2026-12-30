@@ -127,6 +127,14 @@ step_position_expired
     all: Die gespeicherte Stelle gibt es im Live-Verlauf nicht mehr.
         help: Lade die Schritte neu.
 
+store_damaged
+    all: Die Aufzeichnungen über die Ausgaben auf diesem Computer sind beschädigt.
+        help: Beende „Ausgabenübersicht“, verschiebe den Ordner „model.json“ an eine andere Stelle und starte die Wiederherstellung noch einmal. Der alte Ordner bleibt, wie er ist.
+    on studio: Die Aufzeichnungen über die Ausgaben auf studio sind beschädigt.
+        help: Beende „Ausgabenübersicht“, verschiebe den Ordner „model.json“ an eine andere Stelle und starte die Wiederherstellung noch einmal. Der alte Ordner bleibt, wie er ist.
+    on one without a name: Die Aufzeichnungen über die Ausgaben auf dem Computer sind beschädigt.
+        help: Beende „Ausgabenübersicht“, verschiebe den Ordner „model.json“ an eine andere Stelle und starte die Wiederherstellung noch einmal. Der alte Ordner bleibt, wie er ist.
+
 unknown_time_zone
     all: „Ausgabenübersicht“ kennt diese Zeitzone nicht.
         help: Wähle eine andere Zeitzone.

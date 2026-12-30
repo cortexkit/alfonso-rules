@@ -127,6 +127,14 @@ step_position_expired
     all: La position enregistrée n’est plus disponible dans l’historique en direct.
         help: Rechargez les étapes.
 
+store_damaged
+    all: Les données de dépenses de cet ordinateur sont endommagées.
+        help: Arrêtez « Suivi des dépenses », déplacez le dossier « model.json » ailleurs, puis relancez la restauration. L’ancien dossier reste tel quel.
+    on studio: Les données de dépenses sur studio sont endommagées.
+        help: Arrêtez « Suivi des dépenses », déplacez le dossier « model.json » ailleurs, puis relancez la restauration. L’ancien dossier reste tel quel.
+    on one without a name: Les données de dépenses de l’ordinateur sont endommagées.
+        help: Arrêtez « Suivi des dépenses », déplacez le dossier « model.json » ailleurs, puis relancez la restauration. L’ancien dossier reste tel quel.
+
 unknown_time_zone
     all: « Suivi des dépenses » ne reconnaît pas ce fuseau horaire.
         help: Choisissez un autre fuseau horaire.

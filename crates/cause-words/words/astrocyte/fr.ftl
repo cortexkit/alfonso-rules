@@ -86,6 +86,12 @@ spending_history_here = { $computer ->
     .help = Restaurez celles de la sauvegarde sur un ordinateur où aucune dépense n’est encore enregistrée.
 step_position_expired = La position enregistrée n’est plus disponible dans l’historique en direct.
     .help = Rechargez les étapes.
+store_damaged = { $computer ->
+        [here] Les données de dépenses de cet ordinateur sont endommagées.
+        [unnamed] Les données de dépenses de l’ordinateur sont endommagées.
+       *[other] Les données de dépenses sur { $computer } sont endommagées.
+    }
+    .help = Arrêtez « { -spending-tracker } », déplacez le dossier « { $folder } » ailleurs, puis relancez la restauration. L’ancien dossier reste tel quel.
 unknown_time_zone = « { -spending-tracker } » ne reconnaît pas ce fuseau horaire.
     .help = Choisissez un autre fuseau horaire.
 

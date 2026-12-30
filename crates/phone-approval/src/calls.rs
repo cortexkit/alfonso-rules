@@ -66,6 +66,9 @@ pub const CLIENT_FEATURES: [&str; 27] = [
 pub struct Draws {
     /// The folder group and its separate confirmation button, not just ordinary options.
     pub folder_choice: bool,
+    /// The card on which a saved password goes to a program for one run: the whole warning, the program's file, every argument by itself
+    /// and the purpose, all of it before a yes can be pressed. Without this, a computer files no such card for this app.
+    pub program_input: bool,
 }
 
 /// The features to declare on host-owned calls such as list and watch. Use the same `draws` as the approval controller.
@@ -80,6 +83,9 @@ pub(crate) fn feature_names(draws: Draws) -> Vec<&'static str> {
     let mut features = Vec::from(CLIENT_FEATURES);
     if draws.folder_choice {
         features.push("folder-choice");
+    }
+    if draws.program_input {
+        features.push("secret-program-input");
     }
     features
 }

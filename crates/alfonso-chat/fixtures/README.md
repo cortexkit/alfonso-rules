@@ -26,6 +26,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-switched-v2` | Chat Views | `chat-list-switched-v2` (recording version) |
 | `chat-list-vault-wait-v1` | Chat Views | `chat-list-vault-wait-v1` |
 | `chat-list-voice-call-v2` | Chat Views | `chat-list-voice-call-v2` |
+| `chat-restore-waiters-v1.2` | Chat Views | Recording v1.2: full and simple pages after restoring and undoing a restore for chats with held or queued messages |
 | `host-refusal-hint-v1.1-pretag` | Connected Devices | `host-refusal-hint-v1.1` (before tagging) |
 | `phone-chat-take-back-v2` | Chat Views | `phone-chat-take-back-v2` (recording version) |
 | `phone-reader-aft-read-side-v1` | Chat Views | `phone-reader-aft-read-side-v1` |

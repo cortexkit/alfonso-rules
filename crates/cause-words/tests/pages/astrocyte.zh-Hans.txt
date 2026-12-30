@@ -127,6 +127,14 @@ step_position_expired
     all: 已保存的位置已不在实时历史记录中。
         help: 请重新加载步骤。
 
+store_damaged
+    all: 这台电脑上的支出记录已损坏。
+        help: 请停止“支出跟踪”，把文件夹“model.json”移到别处，然后重新开始恢复。旧文件夹会保持原样。
+    on studio: studio 上的支出记录已损坏。
+        help: 请停止“支出跟踪”，把文件夹“model.json”移到别处，然后重新开始恢复。旧文件夹会保持原样。
+    on one without a name: 那台电脑上的支出记录已损坏。
+        help: 请停止“支出跟踪”，把文件夹“model.json”移到别处，然后重新开始恢复。旧文件夹会保持原样。
+
 unknown_time_zone
     all: “支出跟踪”不认识这个时区。
         help: 请选择另一个时区。

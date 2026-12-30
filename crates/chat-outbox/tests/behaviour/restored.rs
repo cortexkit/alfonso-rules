@@ -1,12 +1,14 @@
 //! What a computer says of messages that were on their way when their chat was replaced by the one of a backup. Whether the
 //! Fonso had them is lost, so nobody may be led to send them a second time.
 
-use chat_outbox::{Shows, Why};
+use chat_outbox::{Command, Event, Shows, State, To, Why};
 use serde_json::Value;
 
-use crate::support::{App, DAY, SECOND};
+use crate::support::{App, DAY, OK, SECOND, at, done, replied, sent};
 
 const SENDS: &str = include_str!("../../fixtures/chat-restore-outcomes-v1/sends.json");
+const WAITERS: &str =
+    include_str!("../../fixtures/chat-restore-waiters-v1.2/thal-waiters-v1.2-468628ae.json");
 
 /// Each recorded case, with its name.
 fn cases() -> Vec<(String, Value)> {
@@ -30,7 +32,7 @@ fn can_only_be_deleted(app: &App, id: &str, name: &str) {
     let offers = app.offers(id);
     assert!(offers.delete, "{name}: {offers:?}");
     assert!(
-        !offers.send_again && !offers.edit && !offers.try_now,
+        !offers.send_again && !offers.edit && !offers.try_now && !offers.agree,
         "{name}: {offers:?}"
     );
 }
@@ -80,6 +82,103 @@ fn what_the_list_calls_unknown_is_never_sent_again() {
             assert_eq!(app.waits(DAY), [], "{name} {way}");
             if app.is_there(way) {
                 assert!(!app.offers(way).send_again, "{name} {way}");
+            }
+        }
+    }
+}
+
+fn person_entries(page: &Value) -> impl Iterator<Item = &Value> {
+    page["entries"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter(|entry| entry["kind"] == "person")
+}
+
+fn report(entry: &Value) -> (&str, Shows) {
+    let id = entry["id"].as_str().unwrap();
+    let state = entry["state"].as_str().unwrap_or_default();
+    (
+        id,
+        Shows::read(state, entry["content"].as_object().unwrap()),
+    )
+}
+
+#[test]
+fn a_waiter_in_the_replaced_chat_settles_when_the_undo_shows_it() {
+    let pages: Value = serde_json::from_str(WAITERS).unwrap();
+    let outcomes: Value = serde_json::from_str(SENDS).unwrap();
+    for kind in ["held", "queued"] {
+        for view in ["full", "simple"] {
+            let restore = &pages[kind]["restore"][view];
+            let undo = &pages[kind]["undo"][view];
+            assert_ne!(restore["log"], undo["log"], "{kind} {view}");
+            let restored: Vec<_> = person_entries(restore).map(report).collect();
+            let undone: Vec<_> = person_entries(undo).map(report).collect();
+            let [(id, Shows::Arrived)] = undone.as_slice() else {
+                panic!("{kind} {view}: expected one delivered message, got {undone:?}");
+            };
+            assert!(!restored.iter().any(|(other, _)| other == id));
+            let text = person_entries(undo).next().unwrap()["content"]["text"]
+                .as_str()
+                .unwrap();
+
+            // The replacement page is not an exact-id answer. Use the recorded
+            // outcome of a separate exact read, changing only the entry's id.
+            let mut outcome = outcomes["restore"][kind][kind]["entries"][0].clone();
+            outcome["id"] = (*id).into();
+            let unknown = [report(&outcome)];
+            assert_eq!(unknown, [(*id, Shows::Unknown)]);
+
+            for (sees_restore, reads_id) in [(true, true), (true, false), (false, false)] {
+                let name = format!("{kind} {view}, restore={sees_restore}, exact read={reads_id}");
+                let chat = at("test-computer", "opencode2", "test-chat");
+                let mut app = App::new();
+                assert_eq!(app.is_here("test-computer"), [], "{name}");
+                let to = To::Chat {
+                    chat: chat.clone(),
+                    mode: None,
+                };
+                let line = to.line();
+                let mut letter = app.letter(id, to);
+                letter.text = text.into();
+                let actions = app.does(Event::Send(letter));
+                assert_eq!(actions[0], replied(id, Command::Send, done(id)), "{name}");
+                let request = sent(&actions[1..]);
+                let mut receipt: Value = serde_json::from_str(OK).unwrap();
+                receipt["clientMessageId"] = (*id).into();
+                assert_eq!(app.answers(&request, &receipt.to_string()), [], "{name}");
+                let waiting = State::Taken { awaits: None };
+                assert_eq!(app.state(id), waiting, "{name}");
+
+                if sees_restore {
+                    for _ in 0..2 {
+                        assert_eq!(app.is_shown_by(chat.clone(), &restored), [], "{name}");
+                        assert_eq!(app.state(id), waiting, "{name}");
+                    }
+                }
+                if reads_id {
+                    assert_eq!(app.is_shown_by(chat.clone(), &unknown), [], "{name}");
+                    can_only_be_deleted(&app, id, &name);
+                    assert_eq!(app.starts_again(SECOND), [], "{name}");
+                    assert_eq!(app.is_here("test-computer"), [], "{name}");
+                    assert_eq!(app.does(Event::Opened), [], "{name}");
+                }
+                assert_eq!(app.waits(DAY), [], "{name}");
+                let local = app.outbox.messages(&line);
+                assert_eq!(local.as_slice(), [app.message(id)], "{name}");
+                assert_eq!(&*local[0].text, text, "{name}");
+                if reads_id {
+                    can_only_be_deleted(&app, id, &name);
+                } else {
+                    assert_eq!(app.state(id), waiting, "{name}");
+                }
+
+                for _ in 0..2 {
+                    assert_eq!(app.is_shown_by(chat.clone(), &undone), [], "{name}");
+                    assert!(app.outbox.messages(&line).is_empty(), "{name}");
+                    assert!(!app.is_there(id), "{name}");
+                }
             }
         }
     }

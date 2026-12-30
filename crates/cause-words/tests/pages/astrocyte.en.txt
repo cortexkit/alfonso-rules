@@ -127,6 +127,14 @@ step_position_expired
     all: The saved position is no longer available in the live history.
         help: Reload the steps.
 
+store_damaged
+    all: The spending records on this computer are damaged.
+        help: Stop Spending Tracker, move the folder “model.json” aside, then start the restore again. The old folder stays as it is.
+    on studio: The spending records on studio are damaged.
+        help: Stop Spending Tracker, move the folder “model.json” aside, then start the restore again. The old folder stays as it is.
+    on one without a name: The spending records on that computer are damaged.
+        help: Stop Spending Tracker, move the folder “model.json” aside, then start the restore again. The old folder stays as it is.
+
 unknown_time_zone
     all: Spending Tracker doesn’t recognize this time zone.
         help: Choose another time zone.

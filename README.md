@@ -146,6 +146,14 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.49.0
+
+- **An app that draws the card for a saved password that goes to a program** says so with `phone_approval::Draws { program_input: true, .. }`, in `Approval::with_draws` and in
+  `client_features`. Both have to get the same `Draws`. Then `secret-program-input` goes along with every call, and computers file such cards for this app. Set it only once the
+  page shows the whole warning, the program's file, each argument by itself and the purpose before the yes can be pressed. An app that builds `Draws` with all its members by
+  name has one more to give; `false` is always safe.
+- The new cause for damaged spending records needs nothing.
+
 ### Moving to 0.48.0
 
 Only words changed: seven new causes, six phrases about exporting pictures from Photoshop, one sentence that follows a question of Connected Devices, a form of their own for counts of one, and the spaces in Chinese. An app has nothing to do.

@@ -86,6 +86,12 @@ spending_history_here = { $computer ->
     .help = Stell die Ausgaben aus der Sicherung auf einem Computer wieder her, auf dem noch keine erfasst sind.
 step_position_expired = Die gespeicherte Stelle gibt es im Live-Verlauf nicht mehr.
     .help = Lade die Schritte neu.
+store_damaged = { $computer ->
+        [here] Die Aufzeichnungen über die Ausgaben auf diesem Computer sind beschädigt.
+        [unnamed] Die Aufzeichnungen über die Ausgaben auf dem Computer sind beschädigt.
+       *[other] Die Aufzeichnungen über die Ausgaben auf { $computer } sind beschädigt.
+    }
+    .help = Beende „{ -spending-tracker }“, verschiebe den Ordner „{ $folder }“ an eine andere Stelle und starte die Wiederherstellung noch einmal. Der alte Ordner bleibt, wie er ist.
 unknown_time_zone = „{ -spending-tracker }“ kennt diese Zeitzone nicht.
     .help = Wähle eine andere Zeitzone.
 

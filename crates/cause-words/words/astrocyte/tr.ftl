@@ -86,6 +86,12 @@ spending_history_here = { $computer ->
     .help = Yedektekileri, henüz harcama kaydı olmayan bir bilgisayara geri yükleyin.
 step_position_expired = Kayıtlı konum artık canlı geçmişte yok.
     .help = Adımları yeniden yükleyin.
+store_damaged = { $computer ->
+        [here] Bu bilgisayardaki harcama kayıtları bozulmuş.
+        [unnamed] O bilgisayardaki harcama kayıtları bozulmuş.
+       *[other] { $computer } bilgisayarındaki harcama kayıtları bozulmuş.
+    }
+    .help = { -spending-tracker } bölümünü durdurun, “{ $folder }” klasörünü başka bir yere taşıyın ve geri yüklemeyi yeniden başlatın. Eski klasör olduğu gibi kalır.
 unknown_time_zone = { -spending-tracker } bu saat dilimini tanımıyor.
     .help = Başka bir saat dilimi seçin.
 

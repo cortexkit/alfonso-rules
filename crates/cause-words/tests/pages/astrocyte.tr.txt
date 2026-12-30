@@ -127,6 +127,14 @@ step_position_expired
     all: Kayıtlı konum artık canlı geçmişte yok.
         help: Adımları yeniden yükleyin.
 
+store_damaged
+    all: Bu bilgisayardaki harcama kayıtları bozulmuş.
+        help: Harcama Takibi bölümünü durdurun, “model.json” klasörünü başka bir yere taşıyın ve geri yüklemeyi yeniden başlatın. Eski klasör olduğu gibi kalır.
+    on studio: studio bilgisayarındaki harcama kayıtları bozulmuş.
+        help: Harcama Takibi bölümünü durdurun, “model.json” klasörünü başka bir yere taşıyın ve geri yüklemeyi yeniden başlatın. Eski klasör olduğu gibi kalır.
+    on one without a name: O bilgisayardaki harcama kayıtları bozulmuş.
+        help: Harcama Takibi bölümünü durdurun, “model.json” klasörünü başka bir yere taşıyın ve geri yüklemeyi yeniden başlatın. Eski klasör olduğu gibi kalır.
+
 unknown_time_zone
     all: Harcama Takibi bu saat dilimini tanımıyor.
         help: Başka bir saat dilimi seçin.

@@ -12,6 +12,7 @@ mod made_up;
 mod older;
 mod places;
 pub(in crate::list) mod recorded;
+mod restored;
 mod rules;
 mod unsent;
 

@@ -16,6 +16,14 @@ account_key_mismatch
         help: 这种情况绝不会自行发生。请不要在那台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: 这台电脑无法确认收到的回应是否真的来自 CortexKit。
+        help: 请重试。公司网络可能会造成这种情况。如果再次出现，请换一个网络。
+    on studio: studio 无法确认收到的回应是否真的来自 CortexKit。
+        help: 请重试。公司网络可能会造成这种情况。如果再次出现，请换一个网络。
+    on one without a name: 那台电脑无法确认收到的回应是否真的来自 CortexKit。
+        help: 请重试。公司网络可能会造成这种情况。如果再次出现，请换一个网络。
+
 account_mismatch
     all: 这次登录与预期的账户不符。
         help: 请检查账户，然后重新登录。
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: 与 GitHub 的连接仍在确认中。
         help: 请一分钟后再查看。
+
+connected_devices_refused
+    all: “已连接的设备”拒绝添加这台电脑。
+        help: 请在终端中重新登录，以查看原因。
+        command: ck account login --pair
+    on studio: “已连接的设备”拒绝添加 studio。
+        help: 请在 studio 的终端中重新登录，以查看原因。
+        command: ck account login --pair
+    on one without a name: “已连接的设备”拒绝添加那台电脑。
+        help: 请在那台电脑的终端中重新登录，以查看原因。
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: “已连接的设备”尚未就绪，或没有回应。
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: 账户服务收到的请求过多。
         help: 请稍等一会儿再继续。
+
+shared_permissions_declined
+    all: 这台电脑没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+        help: 没有删除任何内容。如要将电脑添加到账户，请重新登录。
+    on studio: studio 没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+        help: 没有删除任何内容。如要将电脑添加到账户，请重新登录。
+    on one without a name: 那台电脑没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+        help: 没有删除任何内容。如要将电脑添加到账户，请重新登录。
 
 signin_context_required
     all: 这次登录距今太久，或不能用来添加电脑。

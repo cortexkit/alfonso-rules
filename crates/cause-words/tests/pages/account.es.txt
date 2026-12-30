@@ -16,6 +16,14 @@ account_key_mismatch
         help: Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: Este equipo no pudo comprobar si una respuesta venía realmente de CortexKit.
+        help: Vuelve a intentarlo. Puede deberse a la red de una empresa. Si vuelve a ocurrir, usa otra red.
+    on studio: studio no pudo comprobar si una respuesta venía realmente de CortexKit.
+        help: Vuelve a intentarlo. Puede deberse a la red de una empresa. Si vuelve a ocurrir, usa otra red.
+    on one without a name: Ese equipo no pudo comprobar si una respuesta venía realmente de CortexKit.
+        help: Vuelve a intentarlo. Puede deberse a la red de una empresa. Si vuelve a ocurrir, usa otra red.
+
 account_mismatch
     all: La sesión no es de la cuenta esperada.
         help: Comprueba la cuenta y vuelve a iniciar sesión.
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: La conexión con GitHub aún se está confirmando.
         help: Vuelve a mirar en un minuto.
+
+connected_devices_refused
+    all: «Dispositivos conectados» no permitió añadir este equipo.
+        help: Para ver el motivo, vuelve a iniciar sesión en un terminal.
+        command: ck account login --pair
+    on studio: «Dispositivos conectados» no permitió añadir studio.
+        help: Para ver el motivo, vuelve a iniciar sesión en un terminal de studio.
+        command: ck account login --pair
+    on one without a name: «Dispositivos conectados» no permitió añadir ese equipo.
+        help: Para ver el motivo, vuelve a iniciar sesión en un terminal de ese equipo.
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: «Dispositivos conectados» no está listo o no respondió.
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: El servicio de cuentas está recibiendo demasiadas solicitudes.
         help: Espera un poco antes de continuar.
+
+shared_permissions_declined
+    all: Este equipo no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+        help: No se ha eliminado nada. Para conectar el equipo, vuelve a iniciar sesión.
+    on studio: studio no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+        help: No se ha eliminado nada. Para conectar el equipo, vuelve a iniciar sesión.
+    on one without a name: Ese equipo no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+        help: No se ha eliminado nada. Para conectar el equipo, vuelve a iniciar sesión.
 
 signin_context_required
     all: Esta sesión es demasiado antigua o no sirve para añadir un equipo.

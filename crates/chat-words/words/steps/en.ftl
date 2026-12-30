@@ -555,3 +555,81 @@ answer_review_now = Answering a note
 
 # In a tool heading, an unnamed Fonso would otherwise appear as an internal ID.
 name_missing = a Fonso
+
+# The line at the chat’s end while the Fonso sends a message to another Fonso. $recipient: the other Fonso’s name, e.g. Clio, if the app knows it.
+write_fonso_now = { $recipient ->
+    [missing] Writing to another Fonso
+   *[other] Writing to { $recipient }
+}
+
+# The same line when the message goes to a chat that belongs to none of the person’s Fonsos. The app doesn’t know its name.
+write_session_now = Writing in another chat
+
+# The same line while the Fonso writes a message to the person using the app.
+write_person_now = Writing to you
+
+# The same line while the Fonso asks a question and the app doesn’t know yet whether it goes to the person or to another Fonso.
+ask_question_now = Asking a question
+
+# The same line when the question went to another Fonso whose name the app doesn’t know. ask_fonso_now is used when it does.
+ask_another_fonso_now = Asking another Fonso
+
+# From here on: the line at the chat’s end while a tool runs whose call doesn’t say what it is about. This one is a command in a terminal.
+run_command_now = Running a command
+
+# Reads a file or looks at its outline. The app doesn’t know which file.
+read_some_file_now = Reading a file
+
+# Changes a file. The app doesn’t know which one.
+edit_some_file_now = Editing a file
+
+# Writes a whole file. The app doesn’t know which one.
+write_some_file_now = Writing a file
+
+# Searches the contents of files, mostly code.
+search_files_now = Searching in files
+
+# Looks for files by their names.
+find_files_now = Looking for files
+
+# Searches the chat’s earlier history and what the Fonso saved from it.
+search_history_now = Searching older history
+
+# Searches the code of public projects on the web.
+search_public_code_now = Searching public code
+
+# Finds out which parts of the code use each other.
+trace_code_now = Tracing connections in the code
+
+# Replaces a pattern of code everywhere it occurs.
+replace_code_now = Replacing code
+
+# Deletes files or folders.
+delete_files_now = Deleting files
+
+# Moves or renames a file.
+move_file_now = Moving a file
+
+# Saves, lists or brings back earlier versions of files that the Fonso changed.
+saved_edits_now = Managing saved versions of files
+
+# Types something into a program that is already running in a terminal.
+write_program_now = Writing to a running program
+
+# Proposes a new Fonso to the person, proposes to let one go, or lists earlier proposals.
+team_now = Managing the team of Fonsos
+
+# Decides which parts of a long chat the model should go on seeing. The rest stays in the archive, so nothing is deleted.
+keep_context_now = Choosing what to keep in mind
+
+# Reads an issue, a pull request or the like. “GitHub” is a name and stays as it is.
+github_read_now = Reading on GitHub
+
+# Comments, reacts or changes something there.
+github_now = Working on GitHub
+
+# Opens or runs a meeting of several Fonsos.
+meeting_now = Managing a meeting
+
+# Waits for what is said next in such a meeting.
+meeting_follow_now = Following a meeting

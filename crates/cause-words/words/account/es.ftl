@@ -11,6 +11,12 @@ account_key_mismatch = { $computer ->
         [unnamed] Esto nunca ocurre por sí solo. No inicies sesión en ese equipo y pide ayuda en cortexkit.io/support.
        *[other] Esto nunca ocurre por sí solo. No inicies sesión en { $computer } y pide ayuda en cortexkit.io/support.
     }
+account_key_unproven = { $computer ->
+        [here] Este equipo no pudo comprobar si una respuesta venía realmente de CortexKit.
+        [unnamed] Ese equipo no pudo comprobar si una respuesta venía realmente de CortexKit.
+       *[other] { $computer } no pudo comprobar si una respuesta venía realmente de CortexKit.
+    }
+    .help = Vuelve a intentarlo. Puede deberse a la red de una empresa. Si vuelve a ocurrir, usa otra red.
 account_mismatch = La sesión no es de la cuenta esperada.
     .help = Comprueba la cuenta y vuelve a iniciar sesión.
 address_has_account = Esta dirección ya tiene una cuenta de CortexKit.
@@ -23,6 +29,16 @@ already_waiting = { $computer ->
     .help = Revísala antes de empezar una nueva.
 binding_pending = La conexión con GitHub aún se está confirmando.
     .help = Vuelve a mirar en un minuto.
+connected_devices_refused = { $computer ->
+        [here] «{ -connected-devices }» no permitió añadir este equipo.
+        [unnamed] «{ -connected-devices }» no permitió añadir ese equipo.
+       *[other] «{ -connected-devices }» no permitió añadir { $computer }.
+    }
+    .help = { $computer ->
+        [here] Para ver el motivo, vuelve a iniciar sesión en un terminal.
+        [unnamed] Para ver el motivo, vuelve a iniciar sesión en un terminal de ese equipo.
+       *[other] Para ver el motivo, vuelve a iniciar sesión en un terminal de { $computer }.
+    }
 connected_devices_unavailable = «{ -connected-devices }» no está listo o no respondió.
     .help = Espera un momento y vuelve a comprobar la conexión. Si sigue así, deja que CortexKit se revise a sí mismo.
 credential_limit = Esta cuenta ha llegado a su límite de conexiones con GitHub.
@@ -91,6 +107,12 @@ pair_request_held = { $computer ->
     .help = Revisa la solicitud antes de continuar con ella. Es posible que ya se haya tramitado.
 rate_limited = El servicio de cuentas está recibiendo demasiadas solicitudes.
     .help = Espera un poco antes de continuar.
+shared_permissions_declined = { $computer ->
+        [here] Este equipo no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+        [unnamed] Ese equipo no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+       *[other] { $computer } no se conectó a tu cuenta porque nadie confirmó que se debían conservar sus chats, proyectos, claves guardadas y permisos.
+    }
+    .help = No se ha eliminado nada. Para conectar el equipo, vuelve a iniciar sesión.
 signin_context_required = Esta sesión es demasiado antigua o no sirve para añadir un equipo.
     .help = Vuelve a iniciar sesión.
 too_many_waiting = Hay demasiados dispositivos esperando para unirse a tu cuenta.

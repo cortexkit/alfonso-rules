@@ -11,6 +11,12 @@ account_key_mismatch = { $computer ->
         [unnamed] 这种情况绝不会自行发生。请不要在那台电脑上登录，并前往 cortexkit.io/support 寻求帮助。
        *[other] 这种情况绝不会自行发生。请不要在 { $computer } 上登录，并前往 cortexkit.io/support 寻求帮助。
     }
+account_key_unproven = { $computer ->
+        [here] 这台电脑无法确认收到的回应是否真的来自 CortexKit。
+        [unnamed] 那台电脑无法确认收到的回应是否真的来自 CortexKit。
+       *[other] { $computer } 无法确认收到的回应是否真的来自 CortexKit。
+    }
+    .help = 请重试。公司网络可能会造成这种情况。如果再次出现，请换一个网络。
 account_mismatch = 这次登录与预期的账户不符。
     .help = 请检查账户，然后重新登录。
 address_has_account = 这个邮箱地址已有 CortexKit 账户。
@@ -23,6 +29,16 @@ already_waiting = { $computer ->
     .help = 请先查看那个请求，再发起新的请求。
 binding_pending = 与 GitHub 的连接仍在确认中。
     .help = 请一分钟后再查看。
+connected_devices_refused = { $computer ->
+        [here] “{ -connected-devices }”拒绝添加这台电脑。
+        [unnamed] “{ -connected-devices }”拒绝添加那台电脑。
+       *[other] “{ -connected-devices }”拒绝添加 { $computer }。
+    }
+    .help = { $computer ->
+        [here] 请在终端中重新登录，以查看原因。
+        [unnamed] 请在那台电脑的终端中重新登录，以查看原因。
+       *[other] 请在 { $computer } 的终端中重新登录，以查看原因。
+    }
 connected_devices_unavailable = “{ -connected-devices }”尚未就绪，或没有回应。
     .help = 请稍等片刻，再检查一次连接。如果一直这样，请让 CortexKit 自行检查。
 credential_limit = 这个账户的 GitHub 连接数已达到上限。
@@ -91,6 +107,12 @@ pair_request_held = { $computer ->
     .help = 继续之前，请先查看这个请求。它可能已经成功。
 rate_limited = 账户服务收到的请求过多。
     .help = 请稍等一会儿再继续。
+shared_permissions_declined = { $computer ->
+        [here] 这台电脑没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+        [unnamed] 那台电脑没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+       *[other] { $computer } 没有连接到你的账户，因为没有人确认要保留电脑上的聊天、项目、已保存的密钥和权限。
+    }
+    .help = 没有删除任何内容。如要将电脑添加到账户，请重新登录。
 signin_context_required = 这次登录距今太久，或不能用来添加电脑。
     .help = 请重新登录。
 too_many_waiting = 等待加入你账户的设备太多。

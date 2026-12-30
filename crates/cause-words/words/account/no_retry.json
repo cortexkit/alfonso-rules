@@ -1,5 +1,7 @@
 [
   "account_deleted",
   "account_key_mismatch",
-  "installation_not_authorized"
+  "connected_devices_refused",
+  "installation_not_authorized",
+  "shared_permissions_declined"
 ]

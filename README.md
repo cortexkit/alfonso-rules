@@ -146,6 +146,28 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.45.0
+
+**The line at the chat's end keeps the last step.** Most of a turn is thinking, so the line said "Thinking…" nearly all the time. Now that stands only until
+the first call of a turn begins. From then on the line names the newest call, also while the model thinks again or writes, until the next one begins or the
+turn ends. A chat opened in the middle of a turn takes the last call that the chat names (`lastCall`, from the next version of Chat Views on), or else the
+newest call among its rows. An app compiles after a plain update, but the line changes only with these two steps:
+
+- **Computers:** in the code that words the line, take `Now::newest_step` in place of `Now::running`: where it is decided whether there is a call to name, and
+  as the first argument of `transcript::moving_words`. Keep `Now::doing` before it. `doing` and `Now::call_facts` answer for the newest step by themselves.
+- **Android:** ask `Now::doing` first. The words of `moving_words`, with `Now::newest_step` as the first argument, are for when it has none. Without `doing`
+  the line can't name a file or the Fonso that a message goes to.
+- **iPhone:** the same as Android once it takes the open chat from here.
+- **`Now::running` still means a call that really runs.** Use it for whether something runs, not for the line. Where the app counts the time, nothing changes:
+  don't count from `started_at_ms` of the newest step, because it can be over.
+- **Draw the line when `Now::take` returns true,** as before. That includes a record that came after the call had ended and says more about it.
+- What a paused, stopped, ended or idle turn shows stays as it is.
+
+**Our own tools in words.** The line no longer says "Using peer_send", but "Writing to" and the other Fonso's name. The same holds for `say`, `ask`, `ctx_keep`
+and for every other tool of ours whose call doesn't say yet what it is about: "Reading a file" in place of "Using read". A tool of somebody else is still
+named. No app has to do anything for it beyond the steps above. Give `Now::doing` an `Outside` that knows the names of the Fonsos. Otherwise a message or a
+question that names a Fonso only by its id goes to "another Fonso".
+
 ### Moving to 0.44.0
 
 **Editing a saved key on a phone.** Open one `key_edit::KeyEdit` for a key at the vault that listed it. Give it the computer’s display name, the connection and whether that vault takes changes from this phone and offers `secret-edit/v1`. Tell it when you start each read, and give it the row from `secret.list` with that read’s id. Tell it separately if the list did not answer or if the key is gone. Draw `page(language)`; the app still draws and answers the vault’s “Verify it’s you” prompt.

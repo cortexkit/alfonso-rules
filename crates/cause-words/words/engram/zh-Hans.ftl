@@ -6,6 +6,9 @@ account_gone = { $computer ->
     .short = 备份账户和云端副本已删除
     .help = 请勿删除原始文件。请重新设置备份，保护新的更改。
 
+account_removal_unclear = 这份备份中有不止一台电脑与从你账户中移除的那台电脑匹配。
+    .help = 请核对你的电脑，确认后从备份中移除对应的那台。
+
 archive_cleanup_pending = 一项归档任务中途停止，电脑还没完成清理。
     .short = 归档清理尚未完成
     .help = 电脑会重试。请勿删除或移动归档文件。
@@ -330,6 +333,12 @@ publish_storage_ceiling_exceeded = 这次上传会超出你的云端存储上限
         [unnamed] 请提高上限或释放云端存储空间。请勿删除那台电脑上的文件。
        *[other] 请提高上限或释放云端存储空间。请勿删除电脑 { $computer } 上的文件。
     }
+
+quota_above_account_limit = { $maximum ->
+        [missing] 新的存储上限超过了目前每个账户可用的最大存储空间。
+       *[other] 目前每个账户可用的存储空间最多为 { $maximum }。新的存储上限超过了这个容量。
+    }
+    .help = 请选择较低的上限。如果需要更多空间，请写信至 help@cortexkit.io。
 
 quota_below_used = 新的存储上限低于已用空间。
 

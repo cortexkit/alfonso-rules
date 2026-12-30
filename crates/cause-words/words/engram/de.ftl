@@ -6,6 +6,9 @@ account_gone = { $computer ->
     .short = Sicherungskonto und Cloud-Kopien gelöscht
     .help = Lösche deine Originaldateien nicht. Richte die Sicherung neu ein, um neue Änderungen zu schützen.
 
+account_removal_unclear = In dieser Sicherung passen mehrere Einträge zu dem Computer, der aus deinem Konto entfernt wurde.
+    .help = Sieh dir deine Computer an und entferne den richtigen aus der Sicherung.
+
 archive_cleanup_pending = Eine Aufgabe mit einem Archiv wurde unterbrochen. Der Computer ist mit dem Aufräumen noch nicht fertig.
     .short = Aufräumen nach Archivaufgabe nicht fertig
     .help = Der Computer versucht es erneut. Lass die Archivdateien an ihrem Platz und lösche sie nicht.
@@ -328,6 +331,12 @@ publish_storage_ceiling_exceeded = Der Upload würde dein Cloud-Speicherlimit ü
         [unnamed] Erhöhe das Limit oder gib Platz im Cloud-Speicher frei. Lösche die Dateien auf dem betreffenden Computer nicht.
        *[other] Erhöhe das Limit oder gib Platz im Cloud-Speicher frei. Lösche die Dateien auf { $computer } nicht.
     }
+
+quota_above_account_limit = { $maximum ->
+        [missing] Das neue Speicherlimit liegt über dem aktuellen Höchstwert pro Konto.
+       *[other] Pro Konto sind derzeit höchstens { $maximum } Speicherplatz erlaubt. Das neue Speicherlimit liegt darüber.
+    }
+    .help = Wähle ein niedrigeres Limit. Wenn du mehr brauchst, schreib an help@cortexkit.io.
 
 quota_below_used = Das neue Speicherlimit liegt unter dem bereits belegten Speicherplatz.
 

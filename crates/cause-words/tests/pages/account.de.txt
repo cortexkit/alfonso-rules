@@ -16,6 +16,14 @@ account_key_mismatch
         help: Das passiert nie von allein. Melde dich auf dem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: Dieser Computer konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+        help: Versuch es noch einmal. In Firmennetzwerken kommt das vor. Falls es wieder passiert, verwende ein anderes Netzwerk.
+    on studio: studio konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+        help: Versuch es noch einmal. In Firmennetzwerken kommt das vor. Falls es wieder passiert, verwende ein anderes Netzwerk.
+    on one without a name: Der Computer konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+        help: Versuch es noch einmal. In Firmennetzwerken kommt das vor. Falls es wieder passiert, verwende ein anderes Netzwerk.
+
 account_mismatch
     all: Die Anmeldung passt nicht zum erwarteten Konto.
         help: Prüfe das Konto und melde dich neu an.
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: Die Verbindung mit GitHub wird noch bestätigt.
         help: Sieh in einer Minute noch einmal nach.
+
+connected_devices_refused
+    all: „Verbundene Geräte“ hat es abgelehnt, diesen Computer hinzuzufügen.
+        help: Melde dich in einem Terminal neu an, um den Grund zu sehen.
+        command: ck account login --pair
+    on studio: „Verbundene Geräte“ hat es abgelehnt, studio hinzuzufügen.
+        help: Melde dich auf studio in einem Terminal neu an, um den Grund zu sehen.
+        command: ck account login --pair
+    on one without a name: „Verbundene Geräte“ hat es abgelehnt, den Computer hinzuzufügen.
+        help: Melde dich auf dem Computer in einem Terminal neu an, um den Grund zu sehen.
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: „Verbundene Geräte“ ist nicht bereit oder hat nicht geantwortet.
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: Der Kontodienst bekommt gerade zu viele Anfragen.
         help: Warte etwas, bevor du weitermachst.
+
+shared_permissions_declined
+    all: Dieser Computer wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+        help: Es wurde nichts gelöscht. Um den Computer zu verbinden, melde dich neu an.
+    on studio: studio wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+        help: Es wurde nichts gelöscht. Um den Computer zu verbinden, melde dich neu an.
+    on one without a name: Der Computer wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+        help: Es wurde nichts gelöscht. Um den Computer zu verbinden, melde dich neu an.
 
 signin_context_required
     all: Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.

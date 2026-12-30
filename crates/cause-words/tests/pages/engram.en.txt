@@ -9,6 +9,10 @@ account_gone
         short: Backup account and cloud copies deleted
         help: Keep your original files. Set up backup again to protect new changes.
 
+account_removal_unclear
+    here: More than one computer in this backup matches a computer that was removed from your account.
+        help: Check your computers and remove the right one from the backup.
+
 archive_cleanup_pending
     here: The computer hasn’t finished cleaning up after an archive task was interrupted.
         short: Archive cleanup isn’t finished
@@ -455,6 +459,12 @@ publish_storage_ceiling_exceeded
     on one without a name: The upload would exceed your cloud storage limit. The cloud doesn’t have this new backup.
         short: Cloud storage limit kept this backup from uploading
         help: Raise the limit or free space in cloud storage. Keep the files on that computer.
+
+quota_above_account_limit
+    here, maximum: One account can store at most 5 MB for now. The new storage limit is above that.
+        help: Choose a lower limit. Write to help@cortexkit.io if you need more.
+    here, without maximum: The new storage limit is above what one account can store for now.
+        help: Choose a lower limit. Write to help@cortexkit.io if you need more.
 
 quota_below_used
     here: The new storage limit is below the amount already in use.

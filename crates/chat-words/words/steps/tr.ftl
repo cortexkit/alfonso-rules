@@ -235,3 +235,31 @@ trace_symbol_now = Kod bağlantılarını izliyor: { $symbol }
 search_pattern_now = Kodda arıyor: { $pattern }
 answer_review_now = Bir notu yanıtlıyor
 name_missing = bir Fonso
+write_fonso_now = { $recipient ->
+    [missing] Başka bir Fonsoya yazıyor
+   *[other] { $recipient } adlı Fonsoya yazıyor
+}
+write_session_now = Başka bir sohbete yazıyor
+write_person_now = Size yazıyor
+ask_question_now = Soru soruyor
+ask_another_fonso_now = Başka bir Fonsoya soru soruyor
+run_command_now = Komut çalıştırıyor
+read_some_file_now = Dosya okuyor
+edit_some_file_now = Dosya düzenliyor
+write_some_file_now = Dosya yazıyor
+search_files_now = Dosyalarda arıyor
+find_files_now = Dosya arıyor
+search_history_now = Sohbet geçmişinin eski bölümlerinde arıyor
+search_public_code_now = Herkese açık kodlarda arıyor
+trace_code_now = Kod bağlantılarını izliyor
+replace_code_now = Kod parçalarını yenileriyle değiştiriyor
+delete_files_now = Dosya siliyor
+move_file_now = Dosya taşıyor
+saved_edits_now = Dosyaların kayıtlı sürümlerini yönetiyor
+write_program_now = Çalışan bir programa metin giriyor
+team_now = Fonso ekibini yönetiyor
+keep_context_now = Aklında neleri tutacağını seçiyor
+github_read_now = GitHub üzerinde içerik okuyor
+github_now = GitHub üzerinde çalışıyor
+meeting_now = Toplantı yönetiyor
+meeting_follow_now = Toplantıyı takip ediyor

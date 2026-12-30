@@ -9,6 +9,10 @@ account_gone
         short: Compte et copies dans le cloud supprimés
         help: Ne supprimez pas vos fichiers d’origine. Configurez de nouveau les sauvegardes pour protéger les nouvelles modifications.
 
+account_removal_unclear
+    here: Plusieurs ordinateurs de cette sauvegarde correspondent à un ordinateur retiré de votre compte.
+        help: Vérifiez vos ordinateurs et retirez le bon de la sauvegarde.
+
 archive_cleanup_pending
     here: Une tâche sur une archive a été interrompue. L’ordinateur n’a pas fini le nettoyage.
         short: Nettoyage de l’archive non terminé
@@ -455,6 +459,12 @@ publish_storage_ceiling_exceeded
     on one without a name: L’envoi dépasserait votre limite de stockage dans le cloud. Cette nouvelle sauvegarde n’est pas dans le cloud.
         short: Sauvegarde non envoyée à cause de la limite de stockage
         help: Relevez la limite ou libérez de l’espace dans le cloud. Ne supprimez pas les fichiers de l’ordinateur concerné.
+
+quota_above_account_limit
+    here, maximum: Pour le moment, le maximum par compte est de 5 MB. La nouvelle limite de stockage est plus élevée.
+        help: Choisissez une limite plus basse. S’il vous faut plus d’espace, écrivez à help@cortexkit.io.
+    here, without maximum: La nouvelle limite de stockage dépasse le maximum actuellement autorisé par compte.
+        help: Choisissez une limite plus basse. S’il vous faut plus d’espace, écrivez à help@cortexkit.io.
 
 quota_below_used
     here: La nouvelle limite de stockage est inférieure à l’espace déjà utilisé.

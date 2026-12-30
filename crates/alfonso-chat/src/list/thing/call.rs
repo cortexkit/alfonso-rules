@@ -1,5 +1,9 @@
 //! A call of a tool: a row of the Fonso's work, or the card of what it did.
 
+use std::borrow::Cow;
+
+use chat_words::{Filling, steps};
+
 use super::super::commands;
 use super::*;
 use crate::ask_calls::{self, Closing, Ended, Recipient};
@@ -13,6 +17,7 @@ use crate::rows::items::{
     ThreadPlace, Tone, Trailing,
 };
 use crate::rows::tools::{self, Input};
+use crate::tool_label::unqualified;
 use crate::words::{self, Words};
 
 impl One<'_> {
@@ -21,17 +26,10 @@ impl One<'_> {
         if tool.is_empty() {
             return self.unsupported();
         }
-        let read;
-        let input: Option<&Input> = match self.content().get("input").and_then(Value::as_object) {
-            Some(input) => Some(input),
-            None => {
-                read = serde_json::from_str::<Input>(self.word("arguments")).ok();
-                read.as_ref()
-            }
-        };
+        let input = self.given();
         let ended = !matches!(self.entry.state, State::Writing | State::Running);
         let failed = self.entry.state == State::Failed;
-        let Some(input) = input else {
+        let Some(input) = input.as_deref() else {
             // A call without its input may still turn out to be a card. It
             // shows once that is known, and never as a row of work first.
             if !ended && (self.asks(tool, "") || tool == "peer_send") {
@@ -39,11 +37,7 @@ impl One<'_> {
             }
             return self.work(tool, &Input::default(), false);
         };
-        // The record says it of a call whose input was cut short.
-        let action = match word(input, "action") {
-            "" => self.in_record("action"),
-            action => action,
-        };
+        let action = self.action(input);
         if self.setting.ask_cards && tool == "ask" && action == "append" && !failed {
             return self.added(tool, input);
         }
@@ -56,6 +50,89 @@ impl One<'_> {
             return self.sent(input);
         }
         self.work(tool, input, false)
+    }
+
+    /// What the tool was given. None before it has come.
+    fn given(&self) -> Option<Cow<'_, Input>> {
+        match self.content().get("input").and_then(Value::as_object) {
+            Some(input) => Some(Cow::Borrowed(input)),
+            None => serde_json::from_str(self.word("arguments"))
+                .ok()
+                .map(Cow::Owned),
+        }
+    }
+
+    /// What the tool is asked to do. The record says it of a call whose input was
+    /// cut short.
+    fn action<'a>(&'a self, input: &'a Input) -> &'a str {
+        match word(input, "action") {
+            "" => self.in_record("action"),
+            action => action,
+        }
+    }
+
+    /// What the call does, for the one line at the chat's end. A call that stands
+    /// in the chat as a card has words for this, too. None when all that is known
+    /// is the tool's name.
+    pub(super) fn doing(&self) -> Option<String> {
+        let tool = unqualified(self.word("tool"));
+        let language = self.setting.language;
+        let input = self.given().unwrap_or_default();
+        match tool {
+            "peer_send" => return Some(self.writes_to(&input)),
+            "say" => return Some(text(&steps::write_person_now(language))),
+            "ask" if matches!(self.action(&input), "" | "create") => {
+                return Some(self.asks_whom(&input));
+            }
+            _ => {}
+        }
+        // It takes the same input as the other shell.
+        let tool = if tool == "powershell" { "bash" } else { tool };
+        let name_of = |id: &str| self.outside.name(id);
+        let row = tools::row(tool, &input, &self.setting.ask_to, &name_of, language);
+        let sum = tools::sum(tool, &input);
+        (!tools::only_names(&row, &sum)).then(|| tools::doing(tool, &row, &sum, language))
+    }
+
+    /// To whom the Fonso writes a message. The call can name another Fonso by its
+    /// id, or only the message it answers. Then its record has the id.
+    fn writes_to(&self, input: &Input) -> String {
+        let language = self.setting.language;
+        let agent = word(input, "agent");
+        let ids = [agent, word(input, "agent_id"), self.in_record("toAgent")];
+        let known = || ids.into_iter().find_map(|id| self.outside.name(id));
+        let is_id = agent
+            .strip_prefix("agent_")
+            .is_some_and(|rest| rest.bytes().all(|byte| byte.is_ascii_hexdigit()));
+        let named = !agent.trim().is_empty() && !is_id;
+        let name = named.then(|| agent.to_owned()).or_else(known);
+        if name.is_none() && input.contains_key("external") {
+            return text(&steps::write_session_now(language));
+        }
+        let name = name.and_then(|name| Filling::name(&name, Of::Fonso, None));
+        text(&steps::write_fonso_now(language, name))
+    }
+
+    /// Whom the Fonso asks. The call doesn't say it: the questions of a Fonso that
+    /// reports to another one go there first. So until the record is here, nobody
+    /// is named.
+    fn asks_whom(&self, input: &Input) -> String {
+        let language = self.setting.language;
+        let fonso = self.in_record("recipientAgent");
+        if !fonso.is_empty() {
+            let name = self.outside.name(fonso);
+            let name = name.and_then(|name| Filling::name(&name, Of::Fonso, None));
+            return text(&match name {
+                Some(name) => steps::ask_fonso_now(language, Some(name)),
+                None => steps::ask_another_fonso_now(language),
+            });
+        }
+        if self.setting.ask_to == AskTo::Person && self.in_record("askId").is_empty() {
+            return text(&steps::ask_question_now(language));
+        }
+        let name_of = |id: &str| self.outside.name(id);
+        let row = tools::row("ask", input, &self.setting.ask_to, &name_of, language);
+        tools::doing("ask", &row, &tools::sum("ask", input), language)
     }
 
     fn call_key(&self) -> Option<&str> {

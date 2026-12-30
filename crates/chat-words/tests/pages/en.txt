@@ -1561,6 +1561,9 @@ served/wait_command_now
 steps/answer_review_now
     Answering a note
 
+steps/ask_another_fonso_now
+    Asking another Fonso
+
 steps/ask_closed_now
     Closing the ask
 
@@ -1606,6 +1609,9 @@ steps/ask_person_replied_title
 
 steps/ask_person_title
     Asked you
+
+steps/ask_question_now
+    Asking a question
 
 steps/ask_read_now
     Reading an ask
@@ -1733,6 +1739,9 @@ steps/computer_type_title
 steps/computer_wait_title
     Wait
 
+steps/delete_files_now
+    Deleting files
+
 steps/edit_file_now
     Editing ‹file›
 
@@ -1744,6 +1753,12 @@ steps/edit_files_did
     Edited 1 file
     Edited 2 files
     Edited 5 files
+
+steps/edit_some_file_now
+    Editing a file
+
+steps/find_files_now
+    Looking for files
 
 steps/fonsos_list_now
     Listing Fonsos
@@ -1757,11 +1772,26 @@ steps/generic_calls_did
     Made 2 calls
     Made 5 calls
 
+steps/github_now
+    Working on GitHub
+
+steps/github_read_now
+    Reading on GitHub
+
 steps/how_to_now
     Looking up a how-to
 
 steps/how_to_title
     Look up a how-to
+
+steps/keep_context_now
+    Choosing what to keep in mind
+
+steps/meeting_follow_now
+    Following a meeting
+
+steps/meeting_now
+    Managing a meeting
 
 steps/memory_accept_did
     Accepted 3 memory changes
@@ -1861,6 +1891,9 @@ steps/messages_read_now
 
 steps/messages_read_title
     Read messages
+
+steps/move_file_now
+    Moving a file
 
 steps/name_missing
     a Fonso
@@ -2040,6 +2073,9 @@ steps/read_lines
     lines 5–5
     lines 5–
 
+steps/read_some_file_now
+    Reading a file
+
 steps/read_symbol_now
     Reading a symbol
 
@@ -2057,6 +2093,9 @@ steps/reminder_now
 
 steps/reminder_title
     Set a reminder
+
+steps/replace_code_now
+    Replacing code
 
 steps/research_now
     Asking sidekick
@@ -2151,11 +2190,17 @@ steps/room_urgent_title
 steps/rooms_manage_did
     Managed rooms
 
+steps/run_command_now
+    Running a command
+
 steps/run_commands_did
     Ran 3 commands
     Ran 1 command
     Ran 2 commands
     Ran 5 commands
+
+steps/saved_edits_now
+    Managing saved versions of files
 
 steps/search_did
     Searched 3 times
@@ -2163,11 +2208,20 @@ steps/search_did
     Searched 2 times
     Searched 5 times
 
+steps/search_files_now
+    Searching in files
+
+steps/search_history_now
+    Searching older history
+
 steps/search_now
     Searching ‹query›
 
 steps/search_pattern_now
     Searching ‹pattern›
+
+steps/search_public_code_now
+    Searching public code
 
 steps/search_web_did
     Searched the web 3 times
@@ -2180,6 +2234,12 @@ steps/sidekick_did
     Asked sidekick
     Asked sidekick 2 times
     Asked sidekick 5 times
+
+steps/team_now
+    Managing the team of Fonsos
+
+steps/trace_code_now
+    Tracing connections in the code
 
 steps/trace_symbol_now
     Tracing ‹symbol›
@@ -2288,6 +2348,22 @@ steps/write_files_did
     Wrote 1 file
     Wrote 2 files
     Wrote 5 files
+
+steps/write_fonso_now
+    Writing to ‹recipient›
+    Writing to another Fonso
+
+steps/write_person_now
+    Writing to you
+
+steps/write_program_now
+    Writing to a running program
+
+steps/write_session_now
+    Writing in another chat
+
+steps/write_some_file_now
+    Writing a file
 
 times/call_dated_clock
     ‹date›, ‹clock›

@@ -329,6 +329,20 @@ pub fn thing(entry: &Entry, words: Option<&str>, setting: &Setting, outside: &dy
     thing_with_clock(entry, words, setting, outside, None)
 }
 
+/// What the call that `entry` holds does, for the one line at the chat's end. None
+/// when only its tool's name is known.
+pub(super) fn doing(entry: &Entry, setting: &Setting, outside: &dyn Outside) -> Option<String> {
+    let one = One {
+        entry,
+        words: None,
+        setting,
+        outside,
+        key: String::new(),
+        clock: None,
+    };
+    one.doing()
+}
+
 /// A live reply that still has the same timestamp can keep its clock label.
 pub(super) fn thing_with_clock(
     entry: &Entry,

@@ -11,6 +11,12 @@ account_key_mismatch = { $computer ->
         [unnamed] Das passiert nie von allein. Melde dich auf dem Computer nicht an und hol dir Hilfe auf cortexkit.io/support.
        *[other] Das passiert nie von allein. Melde dich auf { $computer } nicht an und hol dir Hilfe auf cortexkit.io/support.
     }
+account_key_unproven = { $computer ->
+        [here] Dieser Computer konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+        [unnamed] Der Computer konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+       *[other] { $computer } konnte nicht prüfen, ob eine Antwort wirklich von CortexKit kam.
+    }
+    .help = Versuch es noch einmal. In Firmennetzwerken kommt das vor. Falls es wieder passiert, verwende ein anderes Netzwerk.
 account_mismatch = Die Anmeldung passt nicht zum erwarteten Konto.
     .help = Prüfe das Konto und melde dich neu an.
 address_has_account = Zu dieser E-Mail-Adresse gibt es schon ein CortexKit-Konto.
@@ -23,6 +29,16 @@ already_waiting = { $computer ->
     .help = Sieh sie dir an, bevor du eine neue stellst.
 binding_pending = Die Verbindung mit GitHub wird noch bestätigt.
     .help = Sieh in einer Minute noch einmal nach.
+connected_devices_refused = { $computer ->
+        [here] „{ -connected-devices }“ hat es abgelehnt, diesen Computer hinzuzufügen.
+        [unnamed] „{ -connected-devices }“ hat es abgelehnt, den Computer hinzuzufügen.
+       *[other] „{ -connected-devices }“ hat es abgelehnt, { $computer } hinzuzufügen.
+    }
+    .help = { $computer ->
+        [here] Melde dich in einem Terminal neu an, um den Grund zu sehen.
+        [unnamed] Melde dich auf dem Computer in einem Terminal neu an, um den Grund zu sehen.
+       *[other] Melde dich auf { $computer } in einem Terminal neu an, um den Grund zu sehen.
+    }
 connected_devices_unavailable = „{ -connected-devices }“ ist nicht bereit oder hat nicht geantwortet.
     .help = Warte kurz und prüfe die Verbindung noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
 credential_limit = Dieses Konto hat das Limit für GitHub-Verbindungen erreicht.
@@ -91,6 +107,12 @@ pair_request_held = { $computer ->
     .help = Sieh dir die Anfrage an, bevor du damit weitermachst. Vielleicht wurde sie trotzdem schon bearbeitet.
 rate_limited = Der Kontodienst bekommt gerade zu viele Anfragen.
     .help = Warte etwas, bevor du weitermachst.
+shared_permissions_declined = { $computer ->
+        [here] Dieser Computer wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+        [unnamed] Der Computer wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+       *[other] { $computer } wurde nicht mit deinem Konto verbunden, weil niemand bestätigt hat, dass die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer bleiben sollen.
+    }
+    .help = Es wurde nichts gelöscht. Um den Computer zu verbinden, melde dich neu an.
 signin_context_required = Diese Anmeldung ist zu alt oder reicht nicht, um einen Computer hinzuzufügen.
     .help = Melde dich neu an.
 too_many_waiting = Zu viele Geräte warten darauf, deinem Konto beizutreten.

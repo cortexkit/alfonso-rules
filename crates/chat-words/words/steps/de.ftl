@@ -328,3 +328,31 @@ trace_symbol_now = Untersucht Bezüge von { $symbol }
 search_pattern_now = Sucht nach { $pattern }
 answer_review_now = Antwortet auf eine Notiz
 name_missing = ein Fonso
+write_fonso_now = { $recipient ->
+    [missing] Schreibt an einen anderen Fonso
+   *[other] Schreibt an { $recipient }
+}
+write_session_now = Schreibt in einen anderen Chat
+write_person_now = Schreibt dir
+ask_question_now = Stellt eine Frage
+ask_another_fonso_now = Fragt einen anderen Fonso
+run_command_now = Führt einen Befehl aus
+read_some_file_now = Liest eine Datei
+edit_some_file_now = Bearbeitet eine Datei
+write_some_file_now = Schreibt eine Datei
+search_files_now = Durchsucht Dateien
+find_files_now = Sucht Dateien
+search_history_now = Durchsucht den älteren Verlauf
+search_public_code_now = Durchsucht öffentlichen Code
+trace_code_now = Untersucht Bezüge im Code
+replace_code_now = Ersetzt Codestellen
+delete_files_now = Löscht Dateien
+move_file_now = Verschiebt eine Datei
+saved_edits_now = Verwaltet gesicherte Dateiversionen
+write_program_now = Gibt Text in ein laufendes Programm ein
+team_now = Kümmert sich um das Team der Fonsos
+keep_context_now = Wählt aus, welche Teile des Chats im Blick bleiben
+github_read_now = Liest auf GitHub
+github_now = Arbeitet auf GitHub
+meeting_now = Kümmert sich um ein Meeting
+meeting_follow_now = Verfolgt ein Meeting

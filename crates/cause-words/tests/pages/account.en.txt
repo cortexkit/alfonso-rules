@@ -16,6 +16,14 @@ account_key_mismatch
         help: This never happens by itself. Don’t sign in on that computer, and ask for help at cortexkit.io/support.
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: This computer couldn’t check whether an answer really came from CortexKit.
+        help: Try again. Company networks can cause this. If it happens again, use another network.
+    on studio: studio couldn’t check whether an answer really came from CortexKit.
+        help: Try again. Company networks can cause this. If it happens again, use another network.
+    on one without a name: That computer couldn’t check whether an answer really came from CortexKit.
+        help: Try again. Company networks can cause this. If it happens again, use another network.
+
 account_mismatch
     all: The sign-in doesn’t match the expected account.
         help: Check the account and sign in again.
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: The GitHub connection is still being confirmed.
         help: Check again in a minute.
+
+connected_devices_refused
+    all: Connected Devices refused to add this computer.
+        help: To see why, sign in again in a terminal.
+        command: ck account login --pair
+    on studio: Connected Devices refused to add studio.
+        help: To see why, sign in again in a terminal on studio.
+        command: ck account login --pair
+    on one without a name: Connected Devices refused to add that computer.
+        help: To see why, sign in again in a terminal on that computer.
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: Connected Devices isn’t ready or didn’t answer.
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: The account service is getting too many requests.
         help: Wait a little before continuing.
+
+shared_permissions_declined
+    all: This computer wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+        help: Nothing was deleted. To connect the computer, start a new sign-in.
+    on studio: studio wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+        help: Nothing was deleted. To connect the computer, start a new sign-in.
+    on one without a name: That computer wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+        help: Nothing was deleted. To connect the computer, start a new sign-in.
 
 signin_context_required
     all: This sign-in is too old or can’t add a computer.

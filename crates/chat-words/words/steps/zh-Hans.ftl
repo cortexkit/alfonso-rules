@@ -235,3 +235,31 @@ trace_symbol_now = 正在追踪 { $symbol }
 search_pattern_now = 正在搜索 { $pattern }
 answer_review_now = 正在回复批注
 name_missing = 一个 Fonso
+write_fonso_now = { $recipient ->
+    [missing] 正在给另一个 Fonso 写消息
+   *[other] 正在给 { $recipient } 写消息
+}
+write_session_now = 正在另一个聊天中写消息
+write_person_now = 正在给你写消息
+ask_question_now = 正在提问
+ask_another_fonso_now = 正在向另一个 Fonso 提问
+run_command_now = 正在运行命令
+read_some_file_now = 正在读取文件
+edit_some_file_now = 正在编辑文件
+write_some_file_now = 正在写入文件
+search_files_now = 正在文件中搜索
+find_files_now = 正在查找文件
+search_history_now = 正在搜索较早的历史记录
+search_public_code_now = 正在搜索公开代码
+trace_code_now = 正在追踪代码关联
+replace_code_now = 正在替换代码
+delete_files_now = 正在删除文件
+move_file_now = 正在移动文件
+saved_edits_now = 正在管理已保存的文件版本
+write_program_now = 正在向运行中的程序输入内容
+team_now = 正在管理 Fonso 团队
+keep_context_now = 正在选择接下来要记住的聊天内容
+github_read_now = 正在查看 GitHub 上的内容
+github_now = 正在 GitHub 上工作
+meeting_now = 正在管理会议
+meeting_follow_now = 正在关注会议进展

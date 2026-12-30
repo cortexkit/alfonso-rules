@@ -14,6 +14,14 @@ account_key_mismatch = { $computer ->
        *[other] This never happens by itself. Don’t sign in on { $computer }, and ask for help at cortexkit.io/support.
     }
     .link = https://cortexkit.io/support
+# The check whether an answer really came from CortexKit failed, for example because a company network changes answers on their way. Unlike
+# `account_key_mismatch`, it alone doesn't point to an attack, and another try can help.
+account_key_unproven = { $computer ->
+        [here] This computer couldn’t check whether an answer really came from CortexKit.
+        [unnamed] That computer couldn’t check whether an answer really came from CortexKit.
+       *[other] { $computer } couldn’t check whether an answer really came from CortexKit.
+    }
+    .help = Try again. Company networks can cause this. If it happens again, use another network.
 account_mismatch = The sign-in doesn’t match the expected account.
     .help = Check the account and sign in again.
 # The email address that the person has typed.
@@ -27,6 +35,18 @@ already_waiting = { $computer ->
     .help = Check that request before starting another one.
 binding_pending = The GitHub connection is still being confirmed.
     .help = Check again in a minute.
+# Connected Devices said no when this computer was to be added to the account. The sign-in in a terminal says the reason.
+connected_devices_refused = { $computer ->
+        [here] { -connected-devices } refused to add this computer.
+        [unnamed] { -connected-devices } refused to add that computer.
+       *[other] { -connected-devices } refused to add { $computer }.
+    }
+    .help = { $computer ->
+        [here] To see why, sign in again in a terminal.
+        [unnamed] To see why, sign in again in a terminal on that computer.
+       *[other] To see why, sign in again in a terminal on { $computer }.
+    }
+    .command = ck account login --pair
 connected_devices_unavailable = { -connected-devices } isn’t ready or didn’t answer.
     .help = Wait a moment and check the connection again. If this continues, let CortexKit check itself.
     .command = ck doctor
@@ -97,6 +117,14 @@ pair_request_held = { $computer ->
     .help = Check the request before you continue it. It may have been carried out already.
 rate_limited = The account service is getting too many requests.
     .help = Wait a little before continuing.
+# The computer was in another account before. Somebody was asked whether it keeps its chats, projects, saved keys and permissions, and said no
+# (`keep_work_in_new_account` in the list of Connected Devices). So it wasn't connected. All of that is still on the computer.
+shared_permissions_declined = { $computer ->
+        [here] This computer wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+        [unnamed] That computer wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+       *[other] { $computer } wasn’t connected to your account, because nobody confirmed keeping its chats, projects, saved keys and permissions.
+    }
+    .help = Nothing was deleted. To connect the computer, start a new sign-in.
 signin_context_required = This sign-in is too old or can’t add a computer.
     .help = Sign in again.
 too_many_waiting = Too many devices are waiting to join your account.

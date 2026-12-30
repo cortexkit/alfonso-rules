@@ -9,6 +9,10 @@ account_gone
         short: Yedekleme hesabı ve buluttaki kopyalar silindi
         help: Asıl dosyalarınızı silmeyin. Yeni değişiklikleri korumak için yedeklemeyi yeniden kurun.
 
+account_removal_unclear
+    here: Bu yedekteki birden fazla bilgisayar, hesabınızdan kaldırılan bir bilgisayarla eşleşiyor.
+        help: Bilgisayarlarınıza bakın ve doğru olanı yedekten kaldırın.
+
 archive_cleanup_pending
     here: Arşivle ilgili bir iş yarıda kaldı. Bilgisayar sonrasındaki temizliği henüz bitirmedi.
         short: Arşiv temizliği bitmedi
@@ -455,6 +459,12 @@ publish_storage_ceiling_exceeded
     on one without a name: Bu yükleme bulut depolama sınırını aşar. Bu yeni yedek bulutta yok.
         short: Bulut depolama sınırı bu yedeğin yüklenmesini engelledi
         help: Sınırı yükseltin veya bulut depolama alanında yer açın. O bilgisayardaki dosyaları silmeyin.
+
+quota_above_account_limit
+    here, maximum: Bir hesap şu anda en fazla 5 MB depolama alanı kullanabilir. Yeni depolama sınırı bunun üzerinde.
+        help: Daha düşük bir sınır seçin. Daha fazlasına ihtiyacınız varsa help@cortexkit.io adresine yazın.
+    here, without maximum: Yeni depolama sınırı, şu anda hesap başına izin verilen en yüksek sınırı aşıyor.
+        help: Daha düşük bir sınır seçin. Daha fazlasına ihtiyacınız varsa help@cortexkit.io adresine yazın.
 
 quota_below_used
     here: Yeni depolama sınırı, hâlihazırda kullanılan alanın altında.

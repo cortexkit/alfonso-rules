@@ -55,6 +55,14 @@ c98cce842ee44dc2e1a54f647e34c6258f77e776750fdeeb5d6cd011376f7fe6  chat-list-play
 13e4c5d0feee0c24908e5854250057f265821e11b6c39e1c9c07e334c3309653  chat-list-played-draft-6/openai-responses.json
 1c2b2c35f75659707199eee0680d0c913f90baed262a6be12452312d874863d3  chat-list-played-draft-6/opencode2.json
 87655b64eda47e97abda984551bb18999f1d3c04badda9a4882bf3d64cf7ba39  chat-list-played-draft-6/pi.json
+38e9948ed6bf0e138d2e09eb7079040fea1bde05b4ae1d9e502c158ff5350e21  chat-list-played-draft-7/anthropic.json
+dd7f2fd9dac8d9ab69d7137b47c90a404a971b17fd2671f9ef5dfee9f6a252a6  chat-list-played-draft-7/antigravity.json
+ce7ac88e0f3d2552e403a43c22827cba3d50b124264f7f32d98579c830175608  chat-list-played-draft-7/gemini.json
+a14ff36dc563b9d5084dac8b1a46e8bb7f218e6e630c3d1d7c2048ccc6c07958  chat-list-played-draft-7/openai-chat.json
+f6b34bc8b8bc919418471441aef9c60264662b1efb4d559d38bb685a34e8bdd2  chat-list-played-draft-7/openai-responses-no-summary.json
+57a1445f0d8995a7c8eada926f9a45fdd7a96567bfd23b9e1f8907a1fa4b1865  chat-list-played-draft-7/openai-responses.json
+dfc93eef7a4c86f80bb644e72c32f343c94be8ab425287666d353943c9bf8500  chat-list-played-draft-7/opencode2.json
+fa94827deb0857087ddd971c781821057c1dae4002cc618e5ca0ff7e35364109  chat-list-played-draft-7/pi.json
 234334a573125f5a8186cf0b22de85ff19e626ce05f6ad9749bf819af418a01c  chat-list-queued-refusals-v1-pretag/model-unknown.json
 76ad96e4a152eca6868210b2f404f6de04eae1dc604ee080348bf1182b53a2c2  chat-list-queued-refusals-v1-pretag/off.json
 3294ec373d38fd3b7c743706fad55b661ca0a35b05feaaac9f47632d122e8a97  chat-list-queued-refusals-v1-pretag/provider-not-signed-in.json
@@ -73,6 +81,8 @@ c9f84a91444edc35f4b6ee68914802241ae316ac087daec2fbf369ee48ef9c7b  chat-list-stop
 f12d0dc0bd3d65b04691bb62940b3b15dcf003f86856617e1b0080525f8bd23a  chat-list-stop-all-v1-pretag/offered.json
 bfd2381e7c5da1be3dcd2adc3071c49304533b98fad1f58386b1795240c24ec2  chat-list-stopped-call-v2/claude-code.json
 1a3d6b7281d7c7e6e80649daa54fc3f9f2f1bffd860a483a826e2ef13c7358d4  chat-list-stopped-call-v2/model-runner.json
+07abb369b4e3b38edb589129d76bafa4b43f46f0e44e76e430a65abd32178392  chat-list-stopped-call-v3/claude-code.json
+2769b3c21206dbd3417b23fb096d032e9a806de3897b98ee194026aafce574b8  chat-list-stopped-call-v3/model-runner.json
 e5c61b76b248f78651f759f47e798b6a3dde6b5589f1025c6ea9682e835b5007  chat-list-stopped-v2/say.json
 0d2b65f3695f46f5b50b16ef8c4b18c0631ccc75c7510c090c5d96ccf8083fa7  chat-list-stopped-v2/stopped.json
 b524ad667c0f1f80adc23702e4c295f84f821112f46933a7fabb694a9d0b5708  chat-list-switched-v2/1-before.json

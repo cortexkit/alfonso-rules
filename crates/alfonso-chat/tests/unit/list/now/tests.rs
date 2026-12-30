@@ -1,6 +1,9 @@
 //! The entry `chat` as Chat Views recorded it. The few members that aren't
 //! recorded yet have the names and the form they have on a transcript page.
 
+mod step;
+mod words;
+
 use super::*;
 use crate::clock::Zone;
 use crate::log::capture;
@@ -628,11 +631,11 @@ fn a_running_call_is_worded_from_its_own_records() {
     );
     assert_eq!(facts.summary("tp1:bash:a:1"), Some(&json!("beside")));
     let words = moving_words(
-        desk.now.running(),
+        desk.now.newest_step(),
         &desk.now.call_facts(&NoFacts),
         alfonso_chat_facts::Language::English,
     );
-    assert_eq!(words, "Using bash");
+    assert_eq!(words, "Running a command");
 }
 
 /// The words of the call's own row, though the Simple view holds none of it.
@@ -651,7 +654,8 @@ fn a_running_call_says_what_it_does_without_a_row() {
     assert_eq!(desk.now.doing(&setting(), &App::default()), None);
 
     // Until its command or its file comes, a call's row is titled with the
-    // tool's name, and "Reading read" says nothing.
+    // tool's name, and "Reading read" says nothing. The tool's view may say more,
+    // and else `moving_words` has words for it.
     for tool in ["bash", "read", "edit", "grep"] {
         let call = json!({"callKey": "ck", "tool": tool});
         desk.tell(&with(state("working"), "running", call), &[], None);

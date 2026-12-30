@@ -11,6 +11,12 @@ account_key_mismatch = { $computer ->
         [unnamed] Bu hiçbir zaman kendi kendine olmaz. O bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
        *[other] Bu hiçbir zaman kendi kendine olmaz. { $computer } bilgisayarında oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
     }
+account_key_unproven = { $computer ->
+        [here] Bu bilgisayar, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+        [unnamed] O bilgisayar, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+       *[other] { $computer } bilgisayarı, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+    }
+    .help = Yeniden deneyin. Bunun nedeni bir şirket ağı olabilir. Yine olursa başka bir ağ kullanın.
 account_mismatch = Açılan oturum, beklenen hesaba ait değil.
     .help = Hesabı kontrol edip yeniden oturum açın.
 address_has_account = Bu adresin zaten bir CortexKit hesabı var.
@@ -23,6 +29,16 @@ already_waiting = { $computer ->
     .help = Yeni bir istek başlatmadan önce ona bakın.
 binding_pending = GitHub bağlantısı henüz onaylanmadı.
     .help = Bir dakika sonra yeniden bakın.
+connected_devices_refused = { $computer ->
+        [here] { -connected-devices } bu bilgisayarı eklemeyi reddetti.
+        [unnamed] { -connected-devices } o bilgisayarı eklemeyi reddetti.
+       *[other] { -connected-devices }, { $computer } bilgisayarını eklemeyi reddetti.
+    }
+    .help = { $computer ->
+        [here] Nedenini görmek için bir terminalde yeniden oturum açın.
+        [unnamed] Nedenini görmek için o bilgisayardaki bir terminalde yeniden oturum açın.
+       *[other] Nedenini görmek için { $computer } bilgisayarındaki bir terminalde yeniden oturum açın.
+    }
 connected_devices_unavailable = { -connected-devices } hazır değil veya yanıt vermedi.
     .help = Biraz bekleyin ve bağlantıyı yeniden kontrol edin. Sorun sürerse CortexKit kendini denetlesin.
 credential_limit = Bu hesap GitHub bağlantısı sınırına ulaştı.
@@ -91,6 +107,12 @@ pair_request_held = { $computer ->
     .help = Devam etmeden önce isteğe bakın. İstek çoktan yerine getirilmiş olabilir.
 rate_limited = Hesap hizmetine çok fazla istek geliyor.
     .help = Devam etmeden önce biraz bekleyin.
+shared_permissions_declined = { $computer ->
+        [here] Bu bilgisayardaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+        [unnamed] O bilgisayardaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+       *[other] { $computer } bilgisayarındaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+    }
+    .help = Hiçbir şey silinmedi. Bilgisayarı bağlamak için yeniden oturum açın.
 signin_context_required = Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.
     .help = Yeniden oturum açın.
 too_many_waiting = Hesabınıza katılmayı bekleyen çok fazla cihaz var.

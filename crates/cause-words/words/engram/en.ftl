@@ -8,6 +8,11 @@ account_gone = { $computer ->
     .short = Backup account and cloud copies deleted
     .help = Keep your original files. Set up backup again to protect new changes.
 
+# A computer was removed from the account. Several computers in the backup match it, so the backup can’t tell which one is meant. “The right one” is the
+# computer that the person removed.
+account_removal_unclear = More than one computer in this backup matches a computer that was removed from your account.
+    .help = Check your computers and remove the right one from the backup.
+
 # Cleanup after an interrupted archive task has not finished and will be tried again; the person must not move or delete archive files.
 archive_cleanup_pending = The computer hasn’t finished cleaning up after an archive task was interrupted.
     .short = Archive cleanup isn’t finished
@@ -400,6 +405,13 @@ publish_storage_ceiling_exceeded = The upload would exceed your cloud storage li
         [unnamed] Raise the limit or free space in cloud storage. Keep the files on that computer.
        *[other] Raise the limit or free space in cloud storage. Keep the files on { $computer }.
     }
+
+# The person chose a storage limit for the cloud that is higher than any account can have. $maximum: that highest limit, a size such as “2 TB”.
+quota_above_account_limit = { $maximum ->
+        [missing] The new storage limit is above what one account can store for now.
+       *[other] One account can store at most { $maximum } for now. The new storage limit is above that.
+    }
+    .help = Choose a lower limit. Write to help@cortexkit.io if you need more.
 
 # The proposed limit is lower than the amount already used. This does not say that the limit was applied or any data was removed.
 quota_below_used = The new storage limit is below the amount already in use.

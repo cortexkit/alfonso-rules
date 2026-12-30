@@ -6,6 +6,9 @@ account_gone = { $computer ->
     .short = Yedekleme hesabı ve buluttaki kopyalar silindi
     .help = Asıl dosyalarınızı silmeyin. Yeni değişiklikleri korumak için yedeklemeyi yeniden kurun.
 
+account_removal_unclear = Bu yedekteki birden fazla bilgisayar, hesabınızdan kaldırılan bir bilgisayarla eşleşiyor.
+    .help = Bilgisayarlarınıza bakın ve doğru olanı yedekten kaldırın.
+
 archive_cleanup_pending = Arşivle ilgili bir iş yarıda kaldı. Bilgisayar sonrasındaki temizliği henüz bitirmedi.
     .short = Arşiv temizliği bitmedi
     .help = Bilgisayar yeniden deneyecek. Arşiv dosyalarını silmeyin, yerlerini değiştirmeyin.
@@ -330,6 +333,12 @@ publish_storage_ceiling_exceeded = Bu yükleme bulut depolama sınırını aşar
         [unnamed] Sınırı yükseltin veya bulut depolama alanında yer açın. O bilgisayardaki dosyaları silmeyin.
        *[other] Sınırı yükseltin veya bulut depolama alanında yer açın. { $computer } bilgisayarındaki dosyaları silmeyin.
     }
+
+quota_above_account_limit = { $maximum ->
+        [missing] Yeni depolama sınırı, şu anda hesap başına izin verilen en yüksek sınırı aşıyor.
+       *[other] Bir hesap şu anda en fazla { $maximum } depolama alanı kullanabilir. Yeni depolama sınırı bunun üzerinde.
+    }
+    .help = Daha düşük bir sınır seçin. Daha fazlasına ihtiyacınız varsa help@cortexkit.io adresine yazın.
 
 quota_below_used = Yeni depolama sınırı, hâlihazırda kullanılan alanın altında.
 

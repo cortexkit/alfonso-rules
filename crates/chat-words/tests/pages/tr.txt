@@ -3051,6 +3051,11 @@ steps/answer_review_now
     Bir notu yanıtlıyor
 
 
+steps/ask_another_fonso_now
+    Asking another Fonso
+    Başka bir Fonsoya soru soruyor
+
+
 steps/ask_closed_now
     Closing the ask
     Soruyu kapatıyor
@@ -3135,6 +3140,11 @@ steps/ask_person_replied_title
 steps/ask_person_title
     Asked you
     Size soru sorma
+
+
+steps/ask_question_now
+    Asking a question
+    Soru soruyor
 
 
 steps/ask_read_now
@@ -3371,6 +3381,11 @@ steps/computer_wait_title
     Bekleme
 
 
+steps/delete_files_now
+    Deleting files
+    Dosya siliyor
+
+
 steps/edit_file_now
     Editing ‹file›
     ‹file› dosyasını düzenliyor
@@ -3393,6 +3408,16 @@ steps/edit_files_did
 
     Edited 5 files
     5 dosyayı düzenledi
+
+
+steps/edit_some_file_now
+    Editing a file
+    Dosya düzenliyor
+
+
+steps/find_files_now
+    Looking for files
+    Dosya arıyor
 
 
 steps/fonsos_list_now
@@ -3419,6 +3444,16 @@ steps/generic_calls_did
     5 araç çağrısı yaptı
 
 
+steps/github_now
+    Working on GitHub
+    GitHub üzerinde çalışıyor
+
+
+steps/github_read_now
+    Reading on GitHub
+    GitHub üzerinde içerik okuyor
+
+
 steps/how_to_now
     Looking up a how-to
     Kılavuza bakıyor
@@ -3427,6 +3462,21 @@ steps/how_to_now
 steps/how_to_title
     Look up a how-to
     Kılavuza bakma
+
+
+steps/keep_context_now
+    Choosing what to keep in mind
+    Aklında neleri tutacağını seçiyor
+
+
+steps/meeting_follow_now
+    Following a meeting
+    Toplantıyı takip ediyor
+
+
+steps/meeting_now
+    Managing a meeting
+    Toplantı yönetiyor
 
 
 steps/memory_accept_did
@@ -3612,6 +3662,11 @@ steps/messages_read_now
 steps/messages_read_title
     Read messages
     Gelen mesajları okuma
+
+
+steps/move_file_now
+    Moving a file
+    Dosya taşıyor
 
 
 steps/name_missing
@@ -3968,6 +4023,11 @@ steps/read_lines
     satır 5–
 
 
+steps/read_some_file_now
+    Reading a file
+    Dosya okuyor
+
+
 steps/read_symbol_now
     Reading a symbol
     Kod sembolü okuyor
@@ -4000,6 +4060,11 @@ steps/reminder_now
 steps/reminder_title
     Set a reminder
     Hatırlatma kurma
+
+
+steps/replace_code_now
+    Replacing code
+    Kod parçalarını yenileriyle değiştiriyor
 
 
 steps/research_now
@@ -4169,6 +4234,11 @@ steps/rooms_manage_did
     Odaları yönetti
 
 
+steps/run_command_now
+    Running a command
+    Komut çalıştırıyor
+
+
 steps/run_commands_did
     Ran 3 commands
     3 komut çalıştırdı
@@ -4181,6 +4251,11 @@ steps/run_commands_did
 
     Ran 5 commands
     5 komut çalıştırdı
+
+
+steps/saved_edits_now
+    Managing saved versions of files
+    Dosyaların kayıtlı sürümlerini yönetiyor
 
 
 steps/search_did
@@ -4197,6 +4272,16 @@ steps/search_did
     5 kez arama yaptı
 
 
+steps/search_files_now
+    Searching in files
+    Dosyalarda arıyor
+
+
+steps/search_history_now
+    Searching older history
+    Sohbet geçmişinin eski bölümlerinde arıyor
+
+
 steps/search_now
     Searching ‹query›
     Arıyor: ‹query›
@@ -4205,6 +4290,11 @@ steps/search_now
 steps/search_pattern_now
     Searching ‹pattern›
     Kodda arıyor: ‹pattern›
+
+
+steps/search_public_code_now
+    Searching public code
+    Herkese açık kodlarda arıyor
 
 
 steps/search_web_did
@@ -4233,6 +4323,16 @@ steps/sidekick_did
 
     Asked sidekick 5 times
     Sidekick ajanına 5 kez sordu
+
+
+steps/team_now
+    Managing the team of Fonsos
+    Fonso ekibini yönetiyor
+
+
+steps/trace_code_now
+    Tracing connections in the code
+    Kod bağlantılarını izliyor
 
 
 steps/trace_symbol_now
@@ -4433,6 +4533,34 @@ steps/write_files_did
 
     Wrote 5 files
     5 dosya yazdı
+
+
+steps/write_fonso_now
+    Writing to ‹recipient›
+    ‹recipient› adlı Fonsoya yazıyor
+
+    Writing to another Fonso
+    Başka bir Fonsoya yazıyor
+
+
+steps/write_person_now
+    Writing to you
+    Size yazıyor
+
+
+steps/write_program_now
+    Writing to a running program
+    Çalışan bir programa metin giriyor
+
+
+steps/write_session_now
+    Writing in another chat
+    Başka bir sohbete yazıyor
+
+
+steps/write_some_file_now
+    Writing a file
+    Dosya yazıyor
 
 
 times/call_dated_clock

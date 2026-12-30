@@ -3051,6 +3051,11 @@ steps/answer_review_now
     正在回复批注
 
 
+steps/ask_another_fonso_now
+    Asking another Fonso
+    正在向另一个 Fonso 提问
+
+
 steps/ask_closed_now
     Closing the ask
     正在关闭问题
@@ -3135,6 +3140,11 @@ steps/ask_person_replied_title
 steps/ask_person_title
     Asked you
     向你提问
+
+
+steps/ask_question_now
+    Asking a question
+    正在提问
 
 
 steps/ask_read_now
@@ -3371,6 +3381,11 @@ steps/computer_wait_title
     等待
 
 
+steps/delete_files_now
+    Deleting files
+    正在删除文件
+
+
 steps/edit_file_now
     Editing ‹file›
     正在编辑 ‹file›
@@ -3393,6 +3408,16 @@ steps/edit_files_did
 
     Edited 5 files
     编辑了 5 个文件
+
+
+steps/edit_some_file_now
+    Editing a file
+    正在编辑文件
+
+
+steps/find_files_now
+    Looking for files
+    正在查找文件
 
 
 steps/fonsos_list_now
@@ -3419,6 +3444,16 @@ steps/generic_calls_did
     进行了 5 次工具调用
 
 
+steps/github_now
+    Working on GitHub
+    正在 GitHub 上工作
+
+
+steps/github_read_now
+    Reading on GitHub
+    正在查看 GitHub 上的内容
+
+
 steps/how_to_now
     Looking up a how-to
     正在查找操作指南
@@ -3427,6 +3462,21 @@ steps/how_to_now
 steps/how_to_title
     Look up a how-to
     查找操作指南
+
+
+steps/keep_context_now
+    Choosing what to keep in mind
+    正在选择接下来要记住的聊天内容
+
+
+steps/meeting_follow_now
+    Following a meeting
+    正在关注会议进展
+
+
+steps/meeting_now
+    Managing a meeting
+    正在管理会议
 
 
 steps/memory_accept_did
@@ -3612,6 +3662,11 @@ steps/messages_read_now
 steps/messages_read_title
     Read messages
     读取消息
+
+
+steps/move_file_now
+    Moving a file
+    正在移动文件
 
 
 steps/name_missing
@@ -3968,6 +4023,11 @@ steps/read_lines
     第 5 行起
 
 
+steps/read_some_file_now
+    Reading a file
+    正在读取文件
+
+
 steps/read_symbol_now
     Reading a symbol
     正在读取代码符号
@@ -4000,6 +4060,11 @@ steps/reminder_now
 steps/reminder_title
     Set a reminder
     设置提醒
+
+
+steps/replace_code_now
+    Replacing code
+    正在替换代码
 
 
 steps/research_now
@@ -4169,6 +4234,11 @@ steps/rooms_manage_did
     管理了聊天室
 
 
+steps/run_command_now
+    Running a command
+    正在运行命令
+
+
 steps/run_commands_did
     Ran 3 commands
     运行了 3 条命令
@@ -4181,6 +4251,11 @@ steps/run_commands_did
 
     Ran 5 commands
     运行了 5 条命令
+
+
+steps/saved_edits_now
+    Managing saved versions of files
+    正在管理已保存的文件版本
 
 
 steps/search_did
@@ -4197,6 +4272,16 @@ steps/search_did
     搜索了 5 次
 
 
+steps/search_files_now
+    Searching in files
+    正在文件中搜索
+
+
+steps/search_history_now
+    Searching older history
+    正在搜索较早的历史记录
+
+
 steps/search_now
     Searching ‹query›
     正在搜索 ‹query›
@@ -4205,6 +4290,11 @@ steps/search_now
 steps/search_pattern_now
     Searching ‹pattern›
     正在搜索 ‹pattern›
+
+
+steps/search_public_code_now
+    Searching public code
+    正在搜索公开代码
 
 
 steps/search_web_did
@@ -4233,6 +4323,16 @@ steps/sidekick_did
 
     Asked sidekick 5 times
     询问了 5 次 Sidekick
+
+
+steps/team_now
+    Managing the team of Fonsos
+    正在管理 Fonso 团队
+
+
+steps/trace_code_now
+    Tracing connections in the code
+    正在追踪代码关联
 
 
 steps/trace_symbol_now
@@ -4433,6 +4533,34 @@ steps/write_files_did
 
     Wrote 5 files
     写入了 5 个文件
+
+
+steps/write_fonso_now
+    Writing to ‹recipient›
+    正在给 ‹recipient› 写消息
+
+    Writing to another Fonso
+    正在给另一个 Fonso 写消息
+
+
+steps/write_person_now
+    Writing to you
+    正在给你写消息
+
+
+steps/write_program_now
+    Writing to a running program
+    正在向运行中的程序输入内容
+
+
+steps/write_session_now
+    Writing in another chat
+    正在另一个聊天中写消息
+
+
+steps/write_some_file_now
+    Writing a file
+    正在写入文件
 
 
 times/call_dated_clock

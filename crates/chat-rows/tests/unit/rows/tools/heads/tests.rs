@@ -564,6 +564,31 @@ fn a_tool_nobody_has_words_for_shows_by_its_name() {
     assert!(only_names(&row, &sum));
 }
 
+/// The line at the chat's end takes a row's words, or else those that go by the
+/// tool's name. So each tool with a page needs one of the two, also before its
+/// input is there.
+#[test]
+fn a_tool_with_a_page_never_shows_its_name_at_the_chats_end() {
+    use alfonso_chat_facts::transcript::{NoFacts, Running, moving_words};
+    let language = crate::Language::English;
+    for tool in occipital_call_view::tools() {
+        let given = Input::default();
+        let row = tools::row(tool, &given, &AskTo::Person, &|_| None, language);
+        let is_card = MESSAGES.contains(&tool);
+        if !is_card && !only_names(&row, &sum(tool, &given)) {
+            continue;
+        }
+        let call = Running {
+            call_key: "ck".into(),
+            tool: tool.into(),
+            pin: None,
+            started_at_ms: None,
+        };
+        let words = moving_words(Some(&call), &NoFacts, language);
+        assert_ne!(words, format!("Using {tool}"));
+    }
+}
+
 /// The input arrives piece by piece, and the words come with the piece that
 /// says what the call is about.
 #[test]

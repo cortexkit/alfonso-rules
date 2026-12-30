@@ -16,6 +16,14 @@ account_key_mismatch
         help: Cela n’arrive jamais tout seul. Ne vous connectez pas sur l’ordinateur et demandez de l’aide sur cortexkit.io/support.
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: Cet ordinateur n’a pas pu vérifier si une réponse venait bien de CortexKit.
+        help: Réessayez. Un réseau d’entreprise peut en être la cause. Si cela se reproduit, utilisez un autre réseau.
+    on studio: studio n’a pas pu vérifier si une réponse venait bien de CortexKit.
+        help: Réessayez. Un réseau d’entreprise peut en être la cause. Si cela se reproduit, utilisez un autre réseau.
+    on one without a name: L’ordinateur n’a pas pu vérifier si une réponse venait bien de CortexKit.
+        help: Réessayez. Un réseau d’entreprise peut en être la cause. Si cela se reproduit, utilisez un autre réseau.
+
 account_mismatch
     all: La session ne correspond pas au compte attendu.
         help: Vérifiez le compte et reconnectez-vous.
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: La connexion à GitHub est encore en cours de confirmation.
         help: Regardez à nouveau dans une minute.
+
+connected_devices_refused
+    all: La fonction « Appareils connectés » a refusé d’ajouter cet ordinateur.
+        help: Pour voir pourquoi, reconnectez-vous dans un terminal.
+        command: ck account login --pair
+    on studio: La fonction « Appareils connectés » a refusé d’ajouter studio.
+        help: Pour voir pourquoi, reconnectez-vous dans un terminal sur studio.
+        command: ck account login --pair
+    on one without a name: La fonction « Appareils connectés » a refusé d’ajouter l’ordinateur.
+        help: Pour voir pourquoi, reconnectez-vous dans un terminal sur l’ordinateur.
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: La fonction « Appareils connectés » n’est pas prête ou n’a pas répondu.
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: Le service des comptes reçoit trop de demandes.
         help: Attendez un peu avant de continuer.
+
+shared_permissions_declined
+    all: Cet ordinateur n’a pas été connecté à votre compte, car personne n’a confirmé qu’il devait garder ses discussions, ses projets, ses clés enregistrées et ses autorisations.
+        help: Rien n’a été supprimé. Pour ajouter l’ordinateur à votre compte, reconnectez-vous.
+    on studio: studio n’a pas été connecté à votre compte, car personne n’a confirmé que l’ordinateur devait garder ses discussions, ses projets, ses clés enregistrées et ses autorisations.
+        help: Rien n’a été supprimé. Pour ajouter l’ordinateur à votre compte, reconnectez-vous.
+    on one without a name: L’ordinateur n’a pas été connecté à votre compte, car personne n’a confirmé qu’il devait garder ses discussions, ses projets, ses clés enregistrées et ses autorisations.
+        help: Rien n’a été supprimé. Pour ajouter l’ordinateur à votre compte, reconnectez-vous.
 
 signin_context_required
     all: Cette session est trop ancienne ou ne permet pas d’ajouter un ordinateur.

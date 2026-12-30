@@ -24,20 +24,25 @@
 //! 4. **The waits are counted by the app's clock,** from when it first heard of
 //!    them, because it need not agree with the clock of the chat's computer.
 //!    The same wait told again doesn't begin anew.
+//! 5. **The line that says what the Fonso does keeps the last step.** A turn is
+//!    mostly thinking, so "Thinking" stands only until its first call begins.
+//!    From then on [`Now::newest_step`] is that call, also after it has ended,
+//!    until the next one begins or the run is over. [`Now::running`] stays the
+//!    call that really runs.
 
 use std::collections::BTreeSet;
+use std::fmt;
 use std::ops::Deref;
+use std::sync::Arc;
 
 use model_change::{ModelChange, Turn};
-use occipital_chat_list::{Entry, Held, Kind, Run, State};
+use occipital_chat_list::{Entry, Held, Kind, Run, State, View};
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
 use serde_json::{Map, Value};
 
-use super::thing::{Outside, Setting, thing};
+use super::thing::{self, Outside, Setting};
 use crate::activity::Activity;
-use crate::rows::items::Entry as RowEntry;
-use crate::rows::steps::Thing;
 use crate::transcript::{
     self, AttachmentLimits, CallFacts, FallbackRound, LastRun, NextModel, OlderUnavailable,
     Running, Sender, countdown, fallback, turn,
@@ -77,38 +82,102 @@ pub struct Facts {
     /// row of its own ([`super::making::OLDER_UNAVAILABLE`]), once nothing older
     /// is left to load.
     pub older_unavailable: Option<OlderUnavailable>,
-    runs: Option<Runs>,
+    /// The call that runs, the lowest one in the list if there are more.
+    runs: Option<Arc<Step>>,
 }
 
-/// The call that runs, the lowest one in the list if there are more.
+/// The members of a call that its words are made from, by the names they have
+/// in `running` and on the call's own entry alike.
+const WORDED: [&str; 8] = [
+    "callKey",
+    "tool",
+    "schemaPin",
+    "startedAtMs",
+    "input",
+    "arguments",
+    "start",
+    "record",
+];
+
+/// A call, with everything that its words are made from.
 #[derive(Clone, Debug, PartialEq)]
-struct Runs {
+struct Step {
     /// Its own entry in the list.
     id: Option<String>,
     call: Running,
-    /// What its provider knew when it started, and what it said in the end.
-    /// Views word a call from these.
-    start: Option<Value>,
-    record: Option<Value>,
+    /// Those of its members that are [`WORDED`], as they came.
+    given: Map<String, Value>,
 }
 
-impl Runs {
-    /// The one place where the member `running` is read. It says what the call's
-    /// own entry says, so the view goes by the name it has there.
-    fn of(value: &Value) -> Result<Self, String> {
-        let call = Running::with_pin(value, "schemaPin").ok_or("it has no key or no tool")?;
-        let object = |name: &str| value.get(name).filter(|value| value.is_object()).cloned();
-        Ok(Self {
-            id: value.get("id").and_then(Value::as_str).map(str::to_owned),
+impl Step {
+    fn read(id: Option<&str>, mut given: Map<String, Value>) -> Option<Self> {
+        // The arguments are the input as text, for a call without one.
+        if given.get("input").is_some_and(Value::is_object) {
+            given.remove("arguments");
+        }
+        let value = Value::Object(given);
+        let call = Running::with_pin(&value, "schemaPin")?;
+        let Value::Object(given) = value else {
+            return None;
+        };
+        Some(Self {
+            id: id.map(str::to_owned),
             call,
-            start: object("start"),
-            record: object("record"),
+            given,
         })
     }
 
-    /// Whether the call's row in the list has ended. Without a row, such as in
-    /// the Simple view, nothing contradicts it.
-    fn has_ended<'a>(&self, mut rows: impl Iterator<Item = &'a Entry>) -> bool {
+    /// The call that the member `running` names. It says what the call's own
+    /// entry says, so the view goes by the name it has there.
+    fn of_running(value: &Value) -> Result<Self, String> {
+        let content = value.as_object().ok_or("it is no object")?;
+        let id = content.get("id").and_then(Value::as_str);
+        Self::read(id, worded(content)).ok_or_else(|| "it has no key or no tool".to_owned())
+    }
+
+    /// The call that the member `lastCall` names: the last one of the open turn, told
+    /// while none runs. It is read as `running` is, but comes without the input.
+    /// None when the chat doesn't know its tool, because then it has no words.
+    fn of_last(value: &Value) -> Result<Option<Self>, String> {
+        let is_known = |value: &Value| value.get("tool").is_some_and(|tool| !tool.is_null());
+        if value.is_object() && !is_known(value) {
+            return Ok(None);
+        }
+        Self::of_running(value).map(Some)
+    }
+
+    /// The call of a row. One without a key goes by the row's name, because its
+    /// words don't need the key.
+    fn of_row(row: &Entry) -> Option<Self> {
+        let mut given = worded(&row.content);
+        let has_key = given.get("callKey").is_some_and(Value::is_string);
+        if !has_key {
+            given.insert("callKey".into(), row.id.clone().into());
+        }
+        Self::read(Some(&row.id), given)
+    }
+
+    /// The same call with what the chat says of it by now, such as its record.
+    /// What it no longer says stays.
+    fn with(&self, news: Map<String, Value>) -> Option<Self> {
+        let mut given = self.given.clone();
+        given.extend(news);
+        Self::read(self.id.as_deref(), given)
+    }
+
+    fn is_same_call(&self, other: &Self) -> bool {
+        self.call.call_key == other.call.call_key
+    }
+
+    /// What its provider knew when it started (`start`), or what it said in the
+    /// end (`record`).
+    fn object(&self, name: &str) -> Option<&Value> {
+        self.given.get(name).filter(|value| value.is_object())
+    }
+
+    /// Its row in the list. None in the Simple view, which has none of most
+    /// calls.
+    fn row<'a>(&self, mut rows: impl Iterator<Item = &'a Entry>) -> Option<&'a Entry> {
         let is_it = |row: &&Entry| match &self.id {
             Some(id) => row.id == *id,
             None => {
@@ -117,7 +186,54 @@ impl Runs {
             }
         };
         rows.find(|row| row.kind == Kind::Call && is_it(row))
+    }
+
+    /// Whether the call's row in the list has ended. Without a row nothing
+    /// contradicts that it runs.
+    fn has_ended<'a>(&self, rows: impl Iterator<Item = &'a Entry>) -> bool {
+        self.row(rows)
             .is_some_and(|row| !matches!(row.state, State::Writing | State::Running | State::Other))
+    }
+}
+
+fn worded(content: &Map<String, Value>) -> Map<String, Value> {
+    let members = WORDED.iter().filter_map(|name| {
+        let value = content.get(*name).filter(|value| !value.is_null())?;
+        Some(((*name).to_owned(), value.clone()))
+    });
+    members.collect()
+}
+
+/// The newest step of a run, kept beyond its end for the line at the chat's end.
+#[derive(Clone, Debug)]
+struct Last {
+    /// The run it belongs to. None while the chat works and doesn't say yet
+    /// which run it is in.
+    run: Option<String>,
+    step: Arc<Step>,
+    /// The chat itself said that this is the last one (`lastCall`), and nothing
+    /// of it was seen here before. Then the chat can also name a newer one.
+    is_told: bool,
+    /// The place of the lowest call that had begun by then. Only one below it is
+    /// a newer step: of several calls at once, the one that was named last
+    /// stays, wherever it stands among them.
+    lowest: String,
+}
+
+/// Up to where the list's calls were looked at. That is nothing of how the chat
+/// stands, so it doesn't show where a [`Now`] is printed: two that took a chat in
+/// different steps read the same.
+#[derive(Clone, Default, PartialEq)]
+struct Looked {
+    /// The number of the last change that was seen ([`Held::changes`]).
+    changes: u64,
+    /// How many rows there were at the chat's end.
+    rows: usize,
+}
+
+impl fmt::Debug for Looked {
+    fn fmt(&self, to: &mut fmt::Formatter<'_>) -> fmt::Result {
+        to.write_str("Looked")
     }
 }
 
@@ -133,6 +249,11 @@ pub struct Now {
     rows_go_on: bool,
     /// The row of the call that is said to run has ended.
     call_ended: bool,
+    /// The last call of the open turn, as the chat says it.
+    told_last: Option<Arc<Step>>,
+    /// The step that the line at the chat's end names when no call runs.
+    last: Option<Last>,
+    looked: Looked,
     /// What the facts were read from, so that they are read only when it
     /// changed.
     content: Map<String, Value>,
@@ -154,14 +275,16 @@ impl Now {
     }
 
     /// Takes how the chat stands after something changed in `held`, and says
-    /// whether anything is different. `runs` is what [`Held::runs`] gives, in
+    /// whether anything is different, the line that names the newest step
+    /// included. `runs` is what [`Held::runs`] gives, in
     /// either view. `received` is when the change came, in Unix milliseconds by
     /// the app's clock: `None` when it came from a kept copy or nothing did.
     pub fn take(&mut self, held: &Held, runs: &[Run<'_>], received: Option<i64>) -> bool {
         let nothing = Map::new();
         let content = held.chat().map_or(&nothing, |chat| &chat.content);
+        let is_other = *content != self.content;
         let mut changed = false;
-        if *content != self.content {
+        if is_other {
             let facts = self.read(content);
             self.retry_received_at = countdown::received_at(
                 self.facts.last_run.as_ref(),
@@ -171,6 +294,7 @@ impl Now {
             );
             changed = facts != self.facts;
             self.facts = facts;
+            self.told_last = self.read_last(content);
             self.content = content.clone();
         }
         self.hears(received);
@@ -180,10 +304,108 @@ impl Now {
         let rows_go_on = is_over
             && newest_turn(runs).any(|row| matches!(row.state, State::Writing | State::Running));
         let named = self.runs.as_ref();
-        let call_ended = named.is_some_and(|call| call.has_ended(from_the_end(runs)));
+        let call_ended = named.is_some_and(|step| step.has_ended(from_the_end(runs)));
         changed |= (rows_go_on, call_ended) != (self.rows_go_on, self.call_ended);
         (self.rows_go_on, self.call_ended) = (rows_go_on, call_ended);
+        // A notice that carries only more words changes no call.
+        if self.calls_changed(held, runs) || is_other {
+            changed |= self.keep_step(held, runs);
+        }
         changed
+    }
+
+    /// Whether a call came, went or looks different since this was asked last, or
+    /// the list has other rows at its end.
+    fn calls_changed(&mut self, held: &Held, runs: &[Run<'_>]) -> bool {
+        let now = Looked {
+            changes: held.changes(),
+            rows: runs.last().map_or(0, |run| run.entries.len()),
+        };
+        if self.looked == now {
+            return false;
+        }
+        let before = std::mem::replace(&mut self.looked, now);
+        let is_call = |id: &&str| {
+            let entry = held.entry(id);
+            entry.is_none_or(|entry| entry.kind == Kind::Call)
+        };
+        let changed = held.changed_since(before.changes);
+        self.looked.rows != before.rows || changed.is_none_or(|names| names.iter().any(is_call))
+    }
+
+    /// Keeps the newest step of the open run, and says whether the line at the
+    /// chat's end can look different by that.
+    fn keep_step(&mut self, held: &Held, runs: &[Run<'_>]) -> bool {
+        let runs_now = self.facts.runs.clone();
+        let told_last = self.told_last.clone();
+        let open = self.open_run().map(str::to_owned);
+        let was = self.last.take();
+        let before = was.as_ref().map(|last| last.step.clone());
+        // A new run and the end of a run forget it. But a chat can still name a
+        // call of the run before, and that one mustn't pass for a step of the new
+        // run. So it stays, with the run that it belongs to.
+        let still_named = |step: &Step| {
+            let mut named = runs_now.iter().chain(&told_last);
+            named.any(|named| named.is_same_call(step))
+        };
+        let mut last = was.filter(|last| match (&last.run, &open) {
+            (Some(run), Some(open)) if run == open => true,
+            (None, Some(_)) => true,
+            (None, None) => self.in_turn(),
+            _ => still_named(&last.step),
+        });
+        if let Some(last) = &mut last
+            && last.run.is_none()
+        {
+            last.run.clone_from(&open);
+        }
+        // The Simple view leaves out most calls, so the newest one that it has
+        // needn't be the newest step.
+        let has_rows = held.resume(View::Full).is_some();
+        let run = open.as_deref().filter(|_| has_rows);
+        let newest = run.and_then(|run| newest_call(runs, run));
+        let place = newest.map(|row| row.place.clone());
+        self.last = if let Some(step) = runs_now.filter(|_| !self.call_ended) {
+            let same = last.as_ref().filter(|last| step.is_same_call(&last.step));
+            let run = same.map_or(open, |last| last.run.clone());
+            let lowest = place.or(last.map(|last| last.lowest));
+            Some(Last {
+                run,
+                step,
+                is_told: false,
+                lowest: lowest.unwrap_or_default(),
+            })
+        } else if let Some(step) = told_last.clone().filter(|step| {
+            let other = last.as_ref();
+            other.is_none_or(|last| last.is_told && !step.is_same_call(&last.step))
+        }) {
+            Some(Last {
+                run: open,
+                step,
+                is_told: true,
+                lowest: place.unwrap_or_default(),
+            })
+        } else {
+            let is_newer = |row: &&Entry| last.as_ref().is_none_or(|it| row.place > it.lowest);
+            let begun = newest.filter(is_newer);
+            let begun = begun.and_then(|row| Some((Step::of_row(row)?, row.place.clone())));
+            match begun {
+                Some((step, lowest)) => Some(Last {
+                    run: open,
+                    step: Arc::new(step),
+                    is_told: false,
+                    lowest,
+                }),
+                None => last,
+            }
+        };
+        if let Some(last) = &mut self.last
+            && (self.call_ended || self.facts.runs.is_none())
+        {
+            last.hears(told_last.as_deref(), held, runs);
+        }
+        let after = self.last.as_ref().map(|last| &last.step);
+        before.as_ref() != after && self.running().is_none() && self.works()
     }
 
     /// The chat told something at `received`, and nothing else is different than
@@ -192,6 +414,15 @@ impl Now {
         if received.is_some() && self.activity == Some(Activity::Idle) && !self.in_turn() {
             self.idle_observed_at = received;
         }
+    }
+
+    /// It is no fact of its own: it only stands in for what wasn't seen here.
+    fn read_last(&mut self, content: &Map<String, Value>) -> Option<Arc<Step>> {
+        let mut read = Members {
+            content,
+            unread: &mut self.unread,
+        };
+        read.by("lastCall", Step::of_last).flatten().map(Arc::new)
     }
 
     fn read(&mut self, content: &Map<String, Value>) -> Facts {
@@ -229,7 +460,7 @@ impl Now {
             host_unknown: read.sent("host").is_some(),
             // Any form of it says at least that there are such messages.
             older_unavailable: OlderUnavailable::of_chat(content),
-            runs: read.by("running", Runs::of),
+            runs: read.by("running", Step::of_running).map(Arc::new),
         }
     }
 
@@ -350,47 +581,81 @@ impl Now {
         self.message_tool.as_deref() == Some("say")
     }
 
+    fn open_run(&self) -> Option<&str> {
+        let run = self.last_run.as_ref().filter(|run| run.is_open())?;
+        Some(&run.run_id)
+    }
+
+    fn runs_now(&self) -> Option<&Arc<Step>> {
+        self.runs.as_ref().filter(|_| !self.call_ended)
+    }
+
     /// The call that runs now. `None` when none is known to, which doesn't mean
     /// that the chat is idle.
+    ///
+    /// The line at the chat's end isn't worded from it, but from
+    /// [`Self::newest_step`].
     pub fn running(&self) -> Option<&Running> {
-        let runs = self.runs.as_ref().filter(|_| !self.call_ended)?;
-        Some(&runs.call)
+        self.runs_now().map(|step| &step.call)
     }
 
-    /// What the running call does, in the words of its own row and without an
-    /// ellipsis at the end. None while no call is known to run, and for a tool
-    /// that its row can only name: the tool's view may say more
-    /// ([`Self::call_facts`]). It needs no row, because the Simple view has none
-    /// of a call.
+    fn step(&self) -> Option<&Step> {
+        let last = || {
+            let last = self.last.as_ref().filter(|_| self.works())?;
+            (last.run.as_deref() == self.open_run()).then_some(&last.step)
+        };
+        self.runs_now().or_else(last).map(|step| &**step)
+    }
+
+    /// The call that the line at the chat's end names: the one that runs, or else
+    /// the last one of this run, also while the Fonso thinks again or writes.
+    /// `None` until the first call of a run begins, and for a run that is over or
+    /// waits: the line then says "Thinking", or there is none.
+    ///
+    /// This is the call to hand to [`transcript::moving_words`]. Whether a call
+    /// goes on, and since when, only [`Self::running`] says.
+    pub fn newest_step(&self) -> Option<&Running> {
+        self.step().map(|step| &step.call)
+    }
+
+    /// What the newest step ([`Self::newest_step`]) does, without an ellipsis at
+    /// the end, and in the running form also once it has ended. None while there
+    /// is none, and for a call that names nothing but its tool: the tool's view
+    /// may say more, and else there are words for our own tools
+    /// ([`transcript::moving_words`] with [`Self::call_facts`]). It needs no row,
+    /// because the Simple view has none of most calls.
     pub fn doing(&self, setting: &Setting, outside: &dyn Outside) -> Option<String> {
-        self.running()?;
-        let runs = self.content.get("running")?.as_object()?;
+        let step = self.step()?;
         let mut entry = Entry::new("running", Kind::Call);
         entry.state = State::Running;
-        entry.content = runs.clone();
-        let made = thing(&entry, None, setting, outside);
-        let doing = made.things.iter().find_map(|thing| match thing {
-            Thing::Entry(entry) => match &**entry {
-                RowEntry::Call(call) => call.doing.as_ref(),
-                _ => None,
-            },
-            Thing::Item(_) => None,
-        });
-        let doing = doing.filter(|doing| !doing.only_names)?;
-        Some(
-            doing
-                .words
-                .trim_end_matches('\u{2026}')
-                .trim_end()
-                .to_owned(),
-        )
+        entry.content = step.given.clone();
+        let words = thing::doing(&entry, setting, outside)?;
+        Some(words.trim_end_matches('\u{2026}').trim_end().to_owned())
     }
 
-    /// What words the running call ([`transcript::moving_words`]): its records
+    /// What words the newest step ([`transcript::moving_words`]): its records
     /// as the chat says them, and everything else from `beside`, which is what
     /// the app holds beside the chat.
     pub fn call_facts<'a>(&'a self, beside: &'a dyn CallFacts) -> impl CallFacts + 'a {
         Told { now: self, beside }
+    }
+}
+
+impl Last {
+    /// Takes what is said of the call by now. It has ended, and its record may name
+    /// what it was about.
+    fn hears(&mut self, told: Option<&Step>, held: &Held, runs: &[Run<'_>]) {
+        let row = match &self.step.id {
+            Some(id) => held.entry(id).filter(|row| row.kind == Kind::Call),
+            None => self.step.row(from_the_end(runs)),
+        };
+        let told = told.filter(|told| told.is_same_call(&self.step));
+        let told = told.map(|told| told.given.clone());
+        let mut news = told.unwrap_or_default();
+        news.extend(row.map(|row| worded(&row.content)).unwrap_or_default());
+        if let Some(step) = self.step.with(news) {
+            self.step = Arc::new(step);
+        }
     }
 }
 
@@ -400,9 +665,12 @@ struct Told<'a> {
 }
 
 impl Told<'_> {
-    fn runs(&self, call_key: &str) -> Option<&Runs> {
-        let runs = self.now.runs.as_ref();
-        runs.filter(|runs| runs.call.call_key == call_key)
+    fn object(&self, call_key: &str, name: &str) -> Option<&Value> {
+        let named = self.now.runs.as_deref();
+        let mut steps = self.now.step().into_iter().chain(named);
+        steps
+            .find(|step| step.call.call_key == call_key)?
+            .object(name)
     }
 }
 
@@ -412,12 +680,12 @@ impl CallFacts for Told<'_> {
     }
 
     fn record(&self, call_key: &str) -> Option<&Value> {
-        let own = self.runs(call_key).and_then(|runs| runs.record.as_ref());
+        let own = self.object(call_key, "record");
         own.or_else(|| self.beside.record(call_key))
     }
 
     fn start(&self, call_key: &str) -> Option<&Value> {
-        let own = self.runs(call_key).and_then(|runs| runs.start.as_ref());
+        let own = self.object(call_key, "start");
         own.or_else(|| self.beside.start(call_key))
     }
 }
@@ -468,6 +736,34 @@ fn from_the_end<'r, 'a>(runs: &'r [Run<'a>]) -> impl Iterator<Item = &'a Entry> 
 fn newest_turn<'r, 'a>(runs: &'r [Run<'a>]) -> impl Iterator<Item = &'a Entry> + use<'r, 'a> {
     let newest = from_the_end(runs).find_map(|row| row.turn.as_deref());
     from_the_end(runs).take_while(move |row| row.turn.is_none() || row.turn.as_deref() == newest)
+}
+
+/// The newest call of `run` that has begun, among the rows right above the chat's
+/// end. A row needn't name its turn. Then the turn begins below what the Fonso was
+/// given last.
+fn newest_call<'a>(runs: &[Run<'a>], run: &str) -> Option<&'a Entry> {
+    let waits = |row: &&Entry| {
+        matches!(
+            row.state,
+            State::Waiting | State::Unknown | State::Refused | State::Withdrawn
+        )
+    };
+    let is_given = |row: &Entry| {
+        matches!(
+            row.kind,
+            Kind::Person | Kind::HandOff | Kind::VoiceCall | Kind::AskAnswer | Kind::Arrival
+        )
+    };
+    let has_begun = |row: &&Entry| {
+        row.kind == Kind::Call && !matches!(row.state, State::Writing | State::Other)
+    };
+    from_the_end(runs)
+        .filter(|row| !waits(row))
+        .take_while(|row| match &row.turn {
+            Some(turn) => turn == run,
+            None => !is_given(row),
+        })
+        .find(has_begun)
 }
 
 #[cfg(test)]

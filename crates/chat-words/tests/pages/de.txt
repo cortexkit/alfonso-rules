@@ -3051,6 +3051,11 @@ steps/answer_review_now
     Antwortet auf eine Notiz
 
 
+steps/ask_another_fonso_now
+    Asking another Fonso
+    Fragt einen anderen Fonso
+
+
 steps/ask_closed_now
     Closing the ask
     Schließt die Frage
@@ -3135,6 +3140,11 @@ steps/ask_person_replied_title
 steps/ask_person_title
     Asked you
     Dir eine Frage stellen
+
+
+steps/ask_question_now
+    Asking a question
+    Stellt eine Frage
 
 
 steps/ask_read_now
@@ -3371,6 +3381,11 @@ steps/computer_wait_title
     Warten
 
 
+steps/delete_files_now
+    Deleting files
+    Löscht Dateien
+
+
 steps/edit_file_now
     Editing ‹file›
     Bearbeitet ‹file›
@@ -3393,6 +3408,16 @@ steps/edit_files_did
 
     Edited 5 files
     5 Dateien bearbeitet
+
+
+steps/edit_some_file_now
+    Editing a file
+    Bearbeitet eine Datei
+
+
+steps/find_files_now
+    Looking for files
+    Sucht Dateien
 
 
 steps/fonsos_list_now
@@ -3419,6 +3444,16 @@ steps/generic_calls_did
     5 Werkzeugaufrufe
 
 
+steps/github_now
+    Working on GitHub
+    Arbeitet auf GitHub
+
+
+steps/github_read_now
+    Reading on GitHub
+    Liest auf GitHub
+
+
 steps/how_to_now
     Looking up a how-to
     Schlägt eine Anleitung nach
@@ -3427,6 +3462,21 @@ steps/how_to_now
 steps/how_to_title
     Look up a how-to
     Anleitung nachschlagen
+
+
+steps/keep_context_now
+    Choosing what to keep in mind
+    Wählt aus, welche Teile des Chats im Blick bleiben
+
+
+steps/meeting_follow_now
+    Following a meeting
+    Verfolgt ein Meeting
+
+
+steps/meeting_now
+    Managing a meeting
+    Kümmert sich um ein Meeting
 
 
 steps/memory_accept_did
@@ -3612,6 +3662,11 @@ steps/messages_read_now
 steps/messages_read_title
     Read messages
     Nachrichten lesen
+
+
+steps/move_file_now
+    Moving a file
+    Verschiebt eine Datei
 
 
 steps/name_missing
@@ -3968,6 +4023,11 @@ steps/read_lines
     ab Zeile 5
 
 
+steps/read_some_file_now
+    Reading a file
+    Liest eine Datei
+
+
 steps/read_symbol_now
     Reading a symbol
     Liest einen Codeabschnitt
@@ -4000,6 +4060,11 @@ steps/reminder_now
 steps/reminder_title
     Set a reminder
     Erinnerung einrichten
+
+
+steps/replace_code_now
+    Replacing code
+    Ersetzt Codestellen
 
 
 steps/research_now
@@ -4169,6 +4234,11 @@ steps/rooms_manage_did
     Räume verwaltet
 
 
+steps/run_command_now
+    Running a command
+    Führt einen Befehl aus
+
+
 steps/run_commands_did
     Ran 3 commands
     3 Befehle ausgeführt
@@ -4181,6 +4251,11 @@ steps/run_commands_did
 
     Ran 5 commands
     5 Befehle ausgeführt
+
+
+steps/saved_edits_now
+    Managing saved versions of files
+    Verwaltet gesicherte Dateiversionen
 
 
 steps/search_did
@@ -4197,6 +4272,16 @@ steps/search_did
     5-mal gesucht
 
 
+steps/search_files_now
+    Searching in files
+    Durchsucht Dateien
+
+
+steps/search_history_now
+    Searching older history
+    Durchsucht den älteren Verlauf
+
+
 steps/search_now
     Searching ‹query›
     Sucht nach ‹query›
@@ -4205,6 +4290,11 @@ steps/search_now
 steps/search_pattern_now
     Searching ‹pattern›
     Sucht nach ‹pattern›
+
+
+steps/search_public_code_now
+    Searching public code
+    Durchsucht öffentlichen Code
 
 
 steps/search_web_did
@@ -4233,6 +4323,16 @@ steps/sidekick_did
 
     Asked sidekick 5 times
     Sidekick 5-mal gefragt
+
+
+steps/team_now
+    Managing the team of Fonsos
+    Kümmert sich um das Team der Fonsos
+
+
+steps/trace_code_now
+    Tracing connections in the code
+    Untersucht Bezüge im Code
 
 
 steps/trace_symbol_now
@@ -4433,6 +4533,34 @@ steps/write_files_did
 
     Wrote 5 files
     5 Dateien geschrieben
+
+
+steps/write_fonso_now
+    Writing to ‹recipient›
+    Schreibt an ‹recipient›
+
+    Writing to another Fonso
+    Schreibt an einen anderen Fonso
+
+
+steps/write_person_now
+    Writing to you
+    Schreibt dir
+
+
+steps/write_program_now
+    Writing to a running program
+    Gibt Text in ein laufendes Programm ein
+
+
+steps/write_session_now
+    Writing in another chat
+    Schreibt in einen anderen Chat
+
+
+steps/write_some_file_now
+    Writing a file
+    Schreibt eine Datei
 
 
 times/call_dated_clock

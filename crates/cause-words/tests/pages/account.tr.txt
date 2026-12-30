@@ -16,6 +16,14 @@ account_key_mismatch
         help: Bu hiçbir zaman kendi kendine olmaz. O bilgisayarda oturum açmayın ve cortexkit.io/support adresinden yardım isteyin.
         link: https://cortexkit.io/support
 
+account_key_unproven
+    all: Bu bilgisayar, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+        help: Yeniden deneyin. Bunun nedeni bir şirket ağı olabilir. Yine olursa başka bir ağ kullanın.
+    on studio: studio bilgisayarı, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+        help: Yeniden deneyin. Bunun nedeni bir şirket ağı olabilir. Yine olursa başka bir ağ kullanın.
+    on one without a name: O bilgisayar, bir yanıtın gerçekten CortexKit’ten geldiğini doğrulayamadı.
+        help: Yeniden deneyin. Bunun nedeni bir şirket ağı olabilir. Yine olursa başka bir ağ kullanın.
+
 account_mismatch
     all: Açılan oturum, beklenen hesaba ait değil.
         help: Hesabı kontrol edip yeniden oturum açın.
@@ -35,6 +43,17 @@ already_waiting
 binding_pending
     all: GitHub bağlantısı henüz onaylanmadı.
         help: Bir dakika sonra yeniden bakın.
+
+connected_devices_refused
+    all: Bağlı Cihazlar bu bilgisayarı eklemeyi reddetti.
+        help: Nedenini görmek için bir terminalde yeniden oturum açın.
+        command: ck account login --pair
+    on studio: Bağlı Cihazlar, studio bilgisayarını eklemeyi reddetti.
+        help: Nedenini görmek için studio bilgisayarındaki bir terminalde yeniden oturum açın.
+        command: ck account login --pair
+    on one without a name: Bağlı Cihazlar o bilgisayarı eklemeyi reddetti.
+        help: Nedenini görmek için o bilgisayardaki bir terminalde yeniden oturum açın.
+        command: ck account login --pair
 
 connected_devices_unavailable
     all: Bağlı Cihazlar hazır değil veya yanıt vermedi.
@@ -140,6 +159,14 @@ pair_request_held
 rate_limited
     all: Hesap hizmetine çok fazla istek geliyor.
         help: Devam etmeden önce biraz bekleyin.
+
+shared_permissions_declined
+    all: Bu bilgisayardaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+        help: Hiçbir şey silinmedi. Bilgisayarı bağlamak için yeniden oturum açın.
+    on studio: studio bilgisayarındaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+        help: Hiçbir şey silinmedi. Bilgisayarı bağlamak için yeniden oturum açın.
+    on one without a name: O bilgisayardaki sohbetlerin, projelerin, kayıtlı anahtarların ve izinlerin korunması onaylanmadığı için bilgisayar hesabınıza bağlanmadı.
+        help: Hiçbir şey silinmedi. Bilgisayarı bağlamak için yeniden oturum açın.
 
 signin_context_required
     all: Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.

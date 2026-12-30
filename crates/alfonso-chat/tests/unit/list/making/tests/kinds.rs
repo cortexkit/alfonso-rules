@@ -10,6 +10,7 @@ use crate::ask_calls::{Closing, Ended, Recipient};
 const CANT_SHOW: &str = "This version of Alfonso can’t show this.";
 use crate::opens::Opens;
 use crate::rows::items::{Delivery, Mark, Sending, SendingKind, Trailing};
+use crate::transcript::{LastRun, Naming};
 
 /// The one thing that an entry becomes.
 fn alone(entry: Entry) -> Item {
@@ -436,6 +437,57 @@ fn spend_check_in_the_chat_distinguishes_waiting_refused_and_delivered_words() {
     assert_eq!(line.tone, LineTone::Stopped);
     assert_eq!(line.text, "Stopped: your spending couldn’t be checked.");
     assert!(line.actions.is_empty());
+}
+
+/// The app makes the line at the chat's end. When it has the name later than the
+/// chat, the line that stands there says it from then on.
+#[test]
+fn a_chat_paused_at_the_limit_of_a_sign_in_names_it_once_the_app_has_the_name() {
+    let run: LastRun = serde_json::from_value(json!({
+        "runId": "r1", "state": "paused", "reason": "spend_limit",
+        "spendLimit": {
+            "scope": "sign_in", "id": "apikey:openai:second", "period": "day",
+            "limitNanos": 1_000_000_000, "spentNanos": 1_000_000_000, "heldNanos": 0,
+            "resetsAtMs": NOON + 60 * 60_000,
+        },
+    }))
+    .unwrap();
+    let mut bench = Bench::of(vec![person("p", 1, "Hello")]);
+    let mut shows = |name: Option<&str>| {
+        let line = crate::rows::ending::run_ending_saved(
+            &run,
+            bench.setting.now,
+            bench.setting.zone,
+            "this computer",
+            Naming::default(),
+            &|id| {
+                name.filter(|_| id == "apikey:openai:second")
+                    .map(str::to_owned)
+            },
+            bench.setting.language,
+        );
+        bench.ending = line.map(|line| Arc::new(Item::Line(line)));
+        bench.draw();
+        match bench.item("run-ending:r1") {
+            Item::Line(line) => {
+                assert_eq!(line.tone, LineTone::Waiting);
+                line.text
+            }
+            item => panic!("{item:?}"),
+        }
+    };
+    let rest = " $1.00 counted today. It resumes when there’s room under the limit. \
+                The limit resets in 1 h, at 13:00.";
+    let unnamed = shows(None);
+    assert_eq!(
+        unnamed,
+        format!("Paused: the Fonso’s sign-in reached its $1.00 daily spending limit.{rest}")
+    );
+    assert_eq!(
+        shows(Some("Second key")),
+        format!("Paused: the sign-in “Second key” reached its $1.00 daily spending limit.{rest}")
+    );
+    assert_eq!(shows(Some("  ")), unnamed);
 }
 
 /// The message `c-1` of a recorded chat, as its row shows how it stands.

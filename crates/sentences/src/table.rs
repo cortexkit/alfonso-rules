@@ -598,31 +598,30 @@ impl Laid<'_> {
         if let Some(shows) = self.shows.get_mut(which) {
             *shows = true;
         }
-        let unnamed = match &value.picks {
-            Picks::Unnamed { at_start } => Some(at_start),
-            _ => None,
-        };
-        self.is_beside_unnamed = unnamed.is_some();
-        if let Some(at_start) = unnamed
+        self.is_beside_unnamed = value.is_unnamed();
+        let mut pieces = value.pieces.as_slice();
+        if let Picks::Unnamed {
+            at_start: Some(at_start),
+        } = &value.picks
             && self.is_at_start()
         {
             self.add_words(at_start);
-        } else {
-            for piece in &value.pieces {
-                match piece {
-                    Piece::Words(words) => self.add_words(words),
-                    Piece::Time { at, .. } if form != 0 => self.pieces.push(Piece::Time {
-                        at: *at,
-                        form: match form {
-                            1 => TimeForm::Day,
-                            _ => TimeForm::Left,
-                        },
-                    }),
-                    _ => self.pieces.push(piece.clone()),
-                }
+            pieces = pieces.get(1..).unwrap_or_default();
+        }
+        for piece in pieces {
+            match piece {
+                Piece::Words(words) => self.add_words(words),
+                Piece::Time { at, .. } if form != 0 => self.pieces.push(Piece::Time {
+                    at: *at,
+                    form: match form {
+                        1 => TimeForm::Day,
+                        _ => TimeForm::Left,
+                    },
+                }),
+                _ => self.pieces.push(piece.clone()),
             }
         }
-        self.is_beside_unnamed = unnamed.is_some();
+        self.is_beside_unnamed = value.is_unnamed();
         Some(())
     }
 

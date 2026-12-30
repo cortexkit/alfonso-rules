@@ -285,3 +285,36 @@ fn an_unpaired_computer_takes_its_rows_with_it() {
     all.set_computers(vec![computer(0), computer(1)]);
     assert_eq!(subjects(&all), ["key b"], "paired again, it's a new one");
 }
+
+/// Whether something is missing or old depends on what stands on the page itself.
+#[test]
+fn an_unread_module_says_whether_its_older_rows_stand_on_the_page() {
+    let older = |notes: &[Note]| match notes {
+        [Note::ModuleUnread { has_older_rows, .. }] => *has_older_rows,
+        other => panic!("{other:?}"),
+    };
+    let bo = HolderKey::Fonso("bo".into());
+    let ada = HolderKey::Fonso("ada".into());
+    for unread in [vec![status("vault", "unsupported")], Vec::new()] {
+        let mut all = one_with(&[row("a")]);
+        hears(&mut all, 0, &answer("v2", &unread), NOW + 1);
+        assert!(older(&all.page().notes));
+        assert!(older(&all.holder(&ada, NOW).notes));
+        assert!(!older(&all.holder(&bo, NOW).notes), "it's Ada's row");
+    }
+
+    let mut all = paired(1);
+    let unread = answer("v1", &[status("vault", "unsupported")]);
+    hears(&mut all, 0, &unread, NOW);
+    assert!(!older(&all.page().notes), "it was never read");
+    assert!(!older(&all.holder(&ada, NOW).notes));
+
+    // Neither another module of the computer nor the same module of another computer is what couldn't be read.
+    let mut all = paired(2);
+    let other = module("other", &[with(row("b"), json!({"module": "other"}))]);
+    let body = answer("v1", &[status("vault", "unsupported"), other]);
+    hears(&mut all, 0, &body, NOW);
+    hears(&mut all, 1, &vault("v1", &[row("a")]), NOW);
+    assert_eq!(all_rows(&all).len(), 2);
+    assert!(!older(&all.page().notes));
+}

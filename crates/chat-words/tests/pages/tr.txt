@@ -1427,6 +1427,26 @@ facts/spend_dictation_unknown
     Dikte durdu: bir harcama sınırı şimdilik buna izin vermiyor.
 
 
+facts/spend_named_sign_in_daily_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› daily spending limit.
+    Duraklatıldı: “‹name›” oturumu, ‹limit› tutarındaki günlük harcama sınırına ulaştı.
+
+
+facts/spend_named_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the sign-in “‹name›” has left.
+    Duraklatıldı: sonraki adımın maliyeti, “‹name›” oturumunun ‹limit› tutarındaki günlük harcama sınırından kalan tutarı aşabilir.
+
+
+facts/spend_named_sign_in_monthly_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› monthly spending limit.
+    Duraklatıldı: “‹name›” oturumu, ‹limit› tutarındaki aylık harcama sınırına ulaştı.
+
+
+facts/spend_named_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the sign-in “‹name›” has left.
+    Duraklatıldı: sonraki adımın maliyeti, “‹name›” oturumunun ‹limit› tutarındaki aylık harcama sınırından kalan tutarı aşabilir.
+
+
 facts/spend_overall_daily_reached
     Paused: your ‹limit› daily spending limit is reached.
     Duraklatıldı: ‹limit› tutarındaki günlük harcama sınırınıza ulaşıldı.

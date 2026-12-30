@@ -1,0 +1,574 @@
+
+folders/folders_cant_verify
+  $computer=named → Bu klasör doğrulanamıyor, bu yüzden studio bilgisayarında onaylı olup olmadığı bilinmiyor.
+  $computer=unnamed → Bu klasör doğrulanamıyor, bu yüzden o bilgisayarda onaylı olup olmadığı bilinmiyor.
+  $computer=marked → Bu klasör doğrulanamıyor, bu yüzden a12 (adsız) bilgisayarında onaylı olup olmadığı bilinmiyor.
+
+folders/folders_no_check
+  $computer=named → studio bilgisayarı sizden doğrulama isteyemedi, bu yüzden klasör orada onaylanmadı.
+  $computer=unnamed → O bilgisayar sizden doğrulama isteyemedi, bu yüzden klasör orada onaylanmadı.
+  $computer=marked → a12 (adsız) bilgisayarı sizden doğrulama isteyemedi, bu yüzden klasör orada onaylanmadı.
+
+folders/folders_not_approved
+  $computer=named → Klasör studio bilgisayarında onaylı değil.
+  $computer=unnamed → Klasör o bilgisayarda onaylı değil.
+  $computer=marked → Klasör a12 (adsız) bilgisayarında onaylı değil.
+
+folders/folders_not_confirmed
+  $computer=named → Klasörün studio bilgisayarında onaylı olup olmadığı bilinmiyor.
+  $computer=unnamed → Klasörün o bilgisayarda onaylı olup olmadığı bilinmiyor.
+  $computer=marked → Klasörün a12 (adsız) bilgisayarında onaylı olup olmadığı bilinmiyor.
+
+folders/folders_not_read
+  $computer=named → studio bilgisayarındaki klasörler okunamadı.
+  $computer=unnamed → O bilgisayardaki klasörler okunamadı.
+  $computer=marked → a12 (adsız) bilgisayarındaki klasörler okunamadı.
+
+folders/folders_not_read_any
+  $computer=named → studio bilgisayarındaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
+  $computer=unnamed → O bilgisayardaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
+  $computer=marked → a12 (adsız) bilgisayarındaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
+
+folders/folders_not_read_older
+  $computer=named → studio bilgisayarındaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+  $computer=unnamed → O bilgisayardaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+  $computer=marked → a12 (adsız) bilgisayarındaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+
+folders/folders_not_read_this
+  $computer=named → studio bilgisayarındaki klasörler okunamadı, bu yüzden bu klasörün şu anda onaylı olup olmadığı bilinmiyor.
+  $computer=unnamed → O bilgisayardaki klasörler okunamadı, bu yüzden bu klasörün şu anda onaylı olup olmadığı bilinmiyor.
+  $computer=marked → a12 (adsız) bilgisayarındaki klasörler okunamadı, bu yüzden bu klasörün şu anda onaylı olup olmadığı bilinmiyor.
+
+folders/folders_not_sent
+  $computer=named → Bu istek studio bilgisayarına ulaşmadı. Tekrar deneyin.
+  $computer=unnamed → Bu istek o bilgisayara ulaşmadı. Tekrar deneyin.
+  $computer=marked → Bu istek a12 (adsız) bilgisayarına ulaşmadı. Tekrar deneyin.
+
+folders/folders_not_shown
+  $computer=named → studio bilgisayarı klasörlerini göstermeyi reddetti.
+  $computer=unnamed → O bilgisayar klasörlerini göstermeyi reddetti.
+  $computer=marked → a12 (adsız) bilgisayarı klasörlerini göstermeyi reddetti.
+
+folders/folders_on_computer
+  $computer=named → studio bilgisayarında onaylayın.
+  $computer=unnamed → O bilgisayarda onaylayın.
+  $computer=marked → a12 (adsız) bilgisayarında onaylayın.
+
+folders/folders_refused
+  $computer=named → studio bilgisayarı bunu reddetti, bu yüzden klasör orada onaylanmadı.
+  $computer=unnamed → O bilgisayar bunu reddetti, bu yüzden klasör orada onaylanmadı.
+  $computer=marked → a12 (adsız) bilgisayarı bunu reddetti, bu yüzden klasör orada onaylanmadı.
+
+folders/folders_too_old
+  $computer=named → studio bilgisayarı klasörlerini burada henüz gösteremiyor. Orada CortexKit’i güncelleyin.
+  $computer=unnamed → O bilgisayar klasörlerini burada henüz gösteremiyor. Orada CortexKit’i güncelleyin.
+  $computer=marked → a12 (adsız) bilgisayarı klasörlerini burada henüz gösteremiyor. Orada CortexKit’i güncelleyin.
+
+folders/folders_unreadable
+  $computer=named $count=1 → 1 klasör burada gösterilemiyor. studio bilgisayarında bakın.
+  $computer=named $count=2 → 2 klasör burada gösterilemiyor. studio bilgisayarında bakın.
+  $computer=unnamed $count=1 → 1 klasör burada gösterilemiyor. O bilgisayarda bakın.
+  $computer=unnamed $count=2 → 2 klasör burada gösterilemiyor. O bilgisayarda bakın.
+  $computer=marked $count=1 → 1 klasör burada gösterilemiyor. a12 (adsız) bilgisayarında bakın.
+  $computer=marked $count=2 → 2 klasör burada gösterilemiyor. a12 (adsız) bilgisayarında bakın.
+
+history/history_alfonso_on
+  $computer=named → studio bilgisayarındaki Alfonso
+  $computer=marked → a12 (adsız) bilgisayarındaki Alfonso
+
+history/history_and_others
+  $count=1 $name=named → Cedar ve 1 Fonso daha
+  $count=1 $name=unnamed → Bir Fonso ve 1 Fonso daha
+  $count=2 $name=named → Cedar ve 2 Fonso daha
+  $count=2 $name=unnamed → Bir Fonso ve 2 Fonso daha
+
+history/history_asked_on
+  $computer=named $name=named → Cedar, studio bilgisayarında sordu
+  $computer=named $name=unnamed → Bir Fonso, studio bilgisayarında sordu
+  $computer=unnamed $name=named → Cedar, o bilgisayarda sordu
+  $computer=unnamed $name=unnamed → Bir Fonso, o bilgisayarda sordu
+  $computer=marked $name=named → Cedar, a12 (adsız) bilgisayarında sordu
+  $computer=marked $name=unnamed → Bir Fonso, a12 (adsız) bilgisayarında sordu
+
+history/history_by
+  $fonso=named → Cedar tarafından
+  $fonso=unnamed → Bir Fonso tarafından
+
+history/history_checking
+  $computer=named → studio bilgisayarının yanıtı ulaşmadı. Geçmişin silinip silinmediği kontrol ediliyor…
+  $computer=unnamed → O bilgisayarın yanıtı ulaşmadı. Geçmişin silinip silinmediği kontrol ediliyor…
+  $computer=marked → a12 (adsız) bilgisayarının yanıtı ulaşmadı. Geçmişin silinip silinmediği kontrol ediliyor…
+
+history/history_delete_ask
+  $computer=named → studio bilgisayarındaki geçmiş silinsin mi?
+  $computer=unnamed → O bilgisayardaki geçmiş silinsin mi?
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmiş silinsin mi?
+
+history/history_delete_on
+  $computer=named → studio bilgisayarındaki geçmişi silmek…
+  $computer=unnamed → O bilgisayardaki geçmişi silmek…
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmişi silmek…
+
+history/history_delete_reason
+  $computer=named → studio bilgisayarındaki cevap geçmişinizi silmek için
+  $computer=unnamed → O bilgisayardaki cevap geçmişinizi silmek için
+  $computer=marked → a12 (adsız) bilgisayarındaki cevap geçmişinizi silmek için
+
+history/history_delete_what
+  $computer=named → studio bilgisayarında saklanan cevap listeniz silinir.
+  $computer=unnamed → O bilgisayarda saklanan cevap listeniz silinir.
+  $computer=marked → a12 (adsız) bilgisayarında saklanan cevap listeniz silinir.
+
+history/history_deleting
+  $computer=named → studio bilgisayarındaki geçmiş siliniyor…
+  $computer=unnamed → O bilgisayardaki geçmiş siliniyor…
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmiş siliniyor…
+
+history/history_done
+  $computer=named → studio bilgisayarındaki geçmiş silindi.
+  $computer=unnamed → O bilgisayardaki geçmiş silindi.
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmiş silindi.
+
+history/history_for
+  $fonsos=named → Cedar ve Pine için
+  $fonsos=unnamed → Bir Fonso için
+  $fonsos=first → Bir Fonso ve Pine için
+  $fonsos=last → Cedar ve bir Fonso için
+  $fonsos=several → Bir Fonso, bir Fonso ve bir Fonso için
+
+history/history_for_on
+  $computer=named $name=named → studio bilgisayarında, Cedar için
+  $computer=named $name=unnamed → studio bilgisayarında, bir Fonso için
+  $computer=unnamed $name=named → O bilgisayarda, Cedar için
+  $computer=unnamed $name=unnamed → O bilgisayarda, bir Fonso için
+  $computer=marked $name=named → a12 (adsız) bilgisayarında, Cedar için
+  $computer=marked $name=unnamed → a12 (adsız) bilgisayarında, bir Fonso için
+
+history/history_for_worker_on
+  $computer=named $fonso=named → studio bilgisayarında, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=named $fonso=unnamed → studio bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  $computer=unnamed $fonso=named → O bilgisayarda, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=unnamed $fonso=unnamed → O bilgisayarda, bir Fonsonun yardımcı ajanlarından biri için
+  $computer=marked $fonso=named → a12 (adsız) bilgisayarında, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=marked $fonso=unnamed → a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+
+history/history_its_answer
+  $fonso=named → Cedar adlı Fonsonun cevabı
+  $fonso=unnamed → Bir Fonsonun cevabı
+
+history/history_needs_update
+  $computer=named → studio bilgisayarının geçmiş tutması için güncellenmesi gerekiyor.
+  $computer=unnamed → O bilgisayarın geçmiş tutması için güncellenmesi gerekiyor.
+  $computer=marked → a12 (adsız) bilgisayarının geçmiş tutması için güncellenmesi gerekiyor.
+
+history/history_not_known
+  $computer=named → studio bilgisayarının geçmişi silip silmediği bilinmiyor. Yeniden yanıt verdiğinde kontrol edin.
+  $computer=unnamed → O bilgisayarın geçmişi silip silmediği bilinmiyor. Yeniden yanıt verdiğinde kontrol edin.
+  $computer=marked → a12 (adsız) bilgisayarının geçmişi silip silmediği bilinmiyor. Yeniden yanıt verdiğinde kontrol edin.
+
+history/history_not_reached
+  $computer=named → Silinmedi. studio bilgisayarına ulaşılamadı.
+  $computer=unnamed → Silinmedi. O bilgisayara ulaşılamadı.
+  $computer=marked → Silinmedi. a12 (adsız) bilgisayarına ulaşılamadı.
+
+history/history_not_read
+  $computer=named → studio bilgisayarının geçmişi şu anda okunamadı.
+  $computer=unnamed → O bilgisayarın geçmişi şu anda okunamadı.
+  $computer=marked → a12 (adsız) bilgisayarının geçmişi şu anda okunamadı.
+
+history/history_not_shown
+  $computer=named → studio bilgisayarının cevapları şu anda gösterilemiyor.
+  $computer=unnamed → O bilgisayarın cevapları şu anda gösterilemiyor.
+  $computer=marked → a12 (adsız) bilgisayarının cevapları şu anda gösterilemiyor.
+
+history/history_not_verified
+  $computer=named → studio bilgisayarındaki geçmiş silinmedi. Kimlik doğrulaması tamamlanmadı.
+  $computer=unnamed → O bilgisayardaki geçmiş silinmedi. Kimlik doğrulaması tamamlanmadı.
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmiş silinmedi. Kimlik doğrulaması tamamlanmadı.
+
+history/history_permissions
+  $fonso=named → Cedar adlı Fonsonun izinleri
+  $fonso=unnamed → Bir Fonsonun izinleri
+
+history/history_refused
+  $computer=named → studio isteği reddetti, bu yüzden oradaki geçmiş silinmedi.
+  $computer=unnamed → O bilgisayar isteği reddetti, bu yüzden oradaki geçmiş silinmedi.
+  $computer=marked → a12 (adsız) isteği reddetti, bu yüzden oradaki geçmiş silinmedi.
+
+history/history_still_reading
+  $computer=named → studio bilgisayarının cevapları hâlâ okunuyor…
+  $computer=unnamed → O bilgisayarın cevapları hâlâ okunuyor…
+  $computer=marked → a12 (adsız) bilgisayarının cevapları hâlâ okunuyor…
+
+history/history_still_there
+  $computer=named → studio bilgisayarındaki geçmiş hâlâ duruyor.
+  $computer=unnamed → O bilgisayardaki geçmiş hâlâ duruyor.
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmiş hâlâ duruyor.
+
+history/history_unpaired_alfonso_on
+  $computer=named → studio bilgisayarındaki Alfonso, artık eşleştirilmiş değil
+  $computer=marked → a12 (adsız) bilgisayarındaki Alfonso, artık eşleştirilmiş değil
+
+history/history_unreadable
+  $computer=named $count=1 → studio bilgisayarındaki 1 cevap bu sürümde gösterilemiyor.
+  $computer=named $count=2 → studio bilgisayarındaki 2 cevap bu sürümde gösterilemiyor.
+  $computer=unnamed $count=1 → O bilgisayardaki 1 cevap bu sürümde gösterilemiyor.
+  $computer=unnamed $count=2 → O bilgisayardaki 2 cevap bu sürümde gösterilemiyor.
+  $computer=marked $count=1 → a12 (adsız) bilgisayarındaki 1 cevap bu sürümde gösterilemiyor.
+  $computer=marked $count=2 → a12 (adsız) bilgisayarındaki 2 cevap bu sürümde gösterilemiyor.
+
+history/history_worker
+  $fonso=named → Cedar için çalışan yardımcı ajan
+  $fonso=unnamed → Bilinmeyen bir Fonsonun yardımcı ajanı
+
+history/history_worker_asked_on
+  $computer=named $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  $computer=named $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri studio bilgisayarında sordu
+  $computer=unnamed $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri o bilgisayarda sordu
+  $computer=unnamed $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri o bilgisayarda sordu
+  $computer=marked $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri a12 (adsız) bilgisayarında sordu
+  $computer=marked $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri a12 (adsız) bilgisayarında sordu
+
+permissions/holder_with_workers
+  $name=named → Cedar ve yardımcı ajanları
+
+permissions/one_worker
+  $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri
+  $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri
+
+permissions/perm_again_not_reached
+  $computer=named → studio bilgisayarına ulaşılamadı. Orada buna hâlâ izin verilmiyor. Bilgisayar geri gelince yeniden deneyin.
+  $computer=unnamed → O bilgisayara ulaşılamadı. Orada buna hâlâ izin verilmiyor. Bilgisayar geri gelince yeniden deneyin.
+  $computer=marked → a12 (adsız) bilgisayarına ulaşılamadı. Orada buna hâlâ izin verilmiyor. Bilgisayar geri gelince yeniden deneyin.
+
+permissions/perm_again_pending
+  $computer=named → studio bu yasağı henüz kaldırmadı. O zamana kadar buna hâlâ izin verilmiyor.
+  $computer=unnamed → O bilgisayar bu yasağı henüz kaldırmadı. O zamana kadar buna hâlâ izin verilmiyor.
+  $computer=marked → a12 (adsız) bu yasağı henüz kaldırmadı. O zamana kadar buna hâlâ izin verilmiyor.
+
+permissions/perm_ask_for
+  $holder=named → Kimin için: Cedar
+  $holder=unnamed → Kimin için: bir Fonso
+
+permissions/perm_ask_module_away
+  $computer=named $service=named → Example, studio bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+  $computer=named $service=unnamed → Adsız bir hizmet, studio bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+  $computer=unnamed $service=named → Example, o bilgisayarda yanıt vermiyor. Biraz sonra tekrar deneyin.
+  $computer=unnamed $service=unnamed → Adsız bir hizmet, o bilgisayarda yanıt vermiyor. Biraz sonra tekrar deneyin.
+  $computer=marked $service=named → Example, a12 (adsız) bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+  $computer=marked $service=unnamed → Adsız bir hizmet, a12 (adsız) bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+
+permissions/perm_ask_must_ask
+  $fonso=named → Cedar yeniden izin istemek zorunda kalacak.
+
+permissions/perm_ask_must_ask_with_workers
+  $fonso=named → Cedar ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
+
+permissions/perm_ask_no_answer
+  $computer=named → studio bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
+  $computer=unnamed → O bilgisayara ulaşılamadı. Hiçbir şey değiştirilmedi.
+  $computer=marked → a12 (adsız) bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
+
+permissions/perm_ask_will_ask
+  $fonso=named → Cedar bir dahaki sefere size soracak.
+
+permissions/perm_here_not_accepted
+  $computer=named → Bu telefon henüz studio bilgisayarındaki izinleri onaylamak için ayarlanmadı.
+  $computer=unnamed → Bu telefon henüz o bilgisayardaki izinleri onaylamak için ayarlanmadı.
+  $computer=marked → Bu telefon henüz a12 (adsız) bilgisayarındaki izinleri onaylamak için ayarlanmadı.
+
+permissions/perm_keeps
+  $computers=named → Bu izin şu bilgisayarlarda kalır: studio ve loft.
+  $computers=unnamed → Bu izin şu bilgisayarlarda kalır: bir bilgisayar.
+  $computers=first → Bu izin şu bilgisayarlarda kalır: bir bilgisayar ve loft.
+  $computers=last → Bu izin şu bilgisayarlarda kalır: studio ve bir bilgisayar.
+  $computers=marked → Bu izin şu bilgisayarlarda kalır: studio ve a12 (adsız).
+  $computers=unpaired → Bu izin şu bilgisayarlarda kalır: studio ve ef5 (başka bilgisayar).
+  $computers=both → Bu izin şu bilgisayarlarda kalır: studio, bir bilgisayar ve başka bir bilgisayar.
+
+permissions/perm_left
+  $computer=named $fonso=named $other_computer=named → studio bilgisayarında kaldı. Cedar artık loft bilgisayarında çalışıyor.
+  $computer=named $fonso=named $other_computer=unnamed → studio bilgisayarında kaldı. Cedar artık başka bir bilgisayarda çalışıyor.
+  $computer=named $fonso=unnamed $other_computer=named → studio bilgisayarında kaldı. Bir Fonso artık loft bilgisayarında çalışıyor.
+  $computer=named $fonso=unnamed $other_computer=unnamed → studio bilgisayarında kaldı. Bir Fonso artık başka bir bilgisayarda çalışıyor.
+  $computer=unnamed $fonso=named $other_computer=named → O bilgisayarda kaldı. Cedar artık loft bilgisayarında çalışıyor.
+  $computer=unnamed $fonso=named $other_computer=unnamed → O bilgisayarda kaldı. Cedar artık başka bir bilgisayarda çalışıyor.
+  $computer=unnamed $fonso=unnamed $other_computer=named → O bilgisayarda kaldı. Bir Fonso artık loft bilgisayarında çalışıyor.
+  $computer=unnamed $fonso=unnamed $other_computer=unnamed → O bilgisayarda kaldı. Bir Fonso artık başka bir bilgisayarda çalışıyor.
+  $computer=marked $fonso=named $other_computer=named → a12 (adsız) bilgisayarında kaldı. Cedar artık loft bilgisayarında çalışıyor.
+  $computer=marked $fonso=named $other_computer=unnamed → a12 (adsız) bilgisayarında kaldı. Cedar artık başka bir bilgisayarda çalışıyor.
+  $computer=marked $fonso=unnamed $other_computer=named → a12 (adsız) bilgisayarında kaldı. Bir Fonso artık loft bilgisayarında çalışıyor.
+  $computer=marked $fonso=unnamed $other_computer=unnamed → a12 (adsız) bilgisayarında kaldı. Bir Fonso artık başka bir bilgisayarda çalışıyor.
+
+permissions/perm_mail_sent_from
+  $computer=named → studio bilgisayarından gönderilir
+  $computer=unnamed → O bilgisayardan gönderilir
+  $computer=marked → a12 (adsız) bilgisayarından gönderilir
+
+permissions/perm_needs_confirm
+  $computer=named → studio bilgisayarı için onayınız gerekiyor
+  $computer=unnamed → O bilgisayar için onayınız gerekiyor
+  $computer=marked → a12 (adsız) bilgisayarı için onayınız gerekiyor
+
+permissions/perm_not_counting_yet
+  $computer=named → studio bilgisayarında henüz geçerli değil
+  $computer=unnamed → O bilgisayarda henüz geçerli değil
+  $computer=marked → a12 (adsız) bilgisayarında henüz geçerli değil
+
+permissions/perm_not_reached
+  $computer=named → studio bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
+  $computer=unnamed → O bilgisayara ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
+  $computer=marked → a12 (adsız) bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
+
+permissions/perm_note_incomplete
+  $computer=named $service=named → studio bilgisayarındaki Example hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  $computer=named $service=unnamed → studio bilgisayarındaki adsız bir hizmetin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  $computer=unnamed $service=named → O bilgisayardaki Example hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  $computer=unnamed $service=unnamed → O bilgisayardaki adsız bir hizmetin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  $computer=marked $service=named → a12 (adsız) bilgisayarındaki Example hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  $computer=marked $service=unnamed → a12 (adsız) bilgisayarındaki adsız bir hizmetin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+
+permissions/perm_note_not_allowed
+  $computer=named → Bu telefon için studio bilgisayarındaki izinleri görme izni yok.
+  $computer=unnamed → Bu telefon için o bilgisayardaki izinleri görme izni yok.
+  $computer=marked → Bu telefon için a12 (adsız) bilgisayarındaki izinleri görme izni yok.
+
+permissions/perm_note_not_kept
+  $computer=named $count=1 → studio yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
+  $computer=named $count=2 → studio yanıt verene kadar burada e-postayla ilgili 2 kural eksik.
+  $computer=unnamed $count=1 → O bilgisayar yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
+  $computer=unnamed $count=2 → O bilgisayar yanıt verene kadar burada e-postayla ilgili 2 kural eksik.
+  $computer=marked $count=1 → a12 (adsız) yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
+  $computer=marked $count=2 → a12 (adsız) yanıt verene kadar burada e-postayla ilgili 2 kural eksik.
+
+permissions/perm_note_not_yet
+  $computer=named → studio henüz yanıt vermedi
+  $computer=unnamed → O bilgisayar henüz yanıt vermedi
+  $computer=marked → a12 (adsız) henüz yanıt vermedi
+
+permissions/perm_note_off
+  $computer=named $service=named → Example, studio bilgisayarında kapalı
+  $computer=named $service=unnamed → Adsız bir hizmet, studio bilgisayarında kapalı
+  $computer=unnamed $service=named → Example, o bilgisayarda kapalı
+  $computer=unnamed $service=unnamed → Adsız bir hizmet, o bilgisayarda kapalı
+  $computer=marked $service=named → Example, a12 (adsız) bilgisayarında kapalı
+  $computer=marked $service=unnamed → Adsız bir hizmet, a12 (adsız) bilgisayarında kapalı
+
+permissions/perm_note_quiet
+  $computer=named → studio bilgisayarı yanıt vermiyor
+  $computer=unnamed → O bilgisayar yanıt vermiyor
+  $computer=marked → a12 (adsız) bilgisayarı yanıt vermiyor
+
+permissions/perm_note_rows
+  $computer=named $count=1 → 1 izin gösterilemiyor. Bu izne studio bilgisayarında bakın.
+  $computer=named $count=2 → 2 izin gösterilemiyor. Bu izinlere studio bilgisayarında bakın.
+  $computer=unnamed $count=1 → 1 izin gösterilemiyor. Bu izne o bilgisayarda bakın.
+  $computer=unnamed $count=2 → 2 izin gösterilemiyor. Bu izinlere o bilgisayarda bakın.
+  $computer=marked $count=1 → 1 izin gösterilemiyor. Bu izne a12 (adsız) bilgisayarında bakın.
+  $computer=marked $count=2 → 2 izin gösterilemiyor. Bu izinlere a12 (adsız) bilgisayarında bakın.
+
+permissions/perm_note_silent
+  $computer=named → studio yanıt vermiyor, bu yüzden izinleri burada listelenmiyor.
+  $computer=unnamed → O bilgisayar yanıt vermiyor, bu yüzden izinleri burada listelenmiyor.
+  $computer=marked → a12 (adsız) yanıt vermiyor, bu yüzden izinleri burada listelenmiyor.
+
+permissions/perm_note_silent_many
+  $computers=named → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio ve loft.
+  $computers=unnamed → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: bir bilgisayar.
+  $computers=first → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: bir bilgisayar ve loft.
+  $computers=last → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio ve bir bilgisayar.
+  $computers=marked → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio ve a12 (adsız).
+  $computers=unpaired → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio ve ef5 (başka bilgisayar).
+  $computers=both → Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: studio, bir bilgisayar ve başka bir bilgisayar.
+
+permissions/perm_note_starting
+  $computer=named → studio hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  $computer=unnamed → O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  $computer=marked → a12 (adsız) hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+permissions/perm_note_starting_long
+  $computer=named → studio henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  $computer=unnamed → O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  $computer=marked → a12 (adsız) henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+permissions/perm_note_unread
+  $computer=named $service=named → studio bilgisayarında Example hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  $computer=named $service=unnamed → studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  $computer=unnamed $service=named → O bilgisayarda Example hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  $computer=unnamed $service=unnamed → O bilgisayarda adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  $computer=marked $service=named → a12 (adsız) bilgisayarında Example hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  $computer=marked $service=unnamed → a12 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+
+permissions/perm_note_unread_older
+  $computer=named $service=named → studio bilgisayarında Example hizmetinin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  $computer=named $service=unnamed → studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  $computer=unnamed $service=named → O bilgisayarda Example hizmetinin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  $computer=unnamed $service=unnamed → O bilgisayarda adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  $computer=marked $service=named → a12 (adsız) bilgisayarında Example hizmetinin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  $computer=marked $service=unnamed → a12 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+
+permissions/perm_only_on
+  $computer=named → Yalnızca studio üzerinde
+  $computer=unnamed → Yalnızca o bilgisayar üzerinde
+  $computer=marked → Yalnızca a12 (adsız) üzerinde
+
+permissions/perm_removed_failed
+  $computer=named → studio bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+  $computer=unnamed → O bilgisayarda kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+  $computer=marked → a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+
+permissions/perm_removed_here
+  $computer=named → studio bilgisayarında kaldırıldı.
+  $computer=unnamed → O bilgisayarda kaldırıldı.
+  $computer=marked → a12 (adsız) bilgisayarında kaldırıldı.
+
+permissions/perm_removed_not_confirmed
+  $computer=named → studio bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  $computer=unnamed → O bilgisayarda kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  $computer=marked → a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+
+permissions/perm_removed_only_here
+  $computer=named → Yalnızca studio bilgisayarında kaldırıldı.
+  $computer=unnamed → Yalnızca o bilgisayarda kaldırıldı.
+  $computer=marked → Yalnızca a12 (adsız) bilgisayarında kaldırıldı.
+
+permissions/perm_removing
+  $computer=named → studio bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
+  $computer=unnamed → O bilgisayarda kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
+  $computer=marked → a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
+
+permissions/perm_revoked_failed
+  $computer=named → studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
+  $computer=unnamed → O bilgisayarda geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
+  $computer=marked → a12 (adsız) bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
+
+permissions/perm_revoked_here
+  $computer=named → studio bilgisayarında geri alındı.
+  $computer=unnamed → O bilgisayarda geri alındı.
+  $computer=marked → a12 (adsız) bilgisayarında geri alındı.
+
+permissions/perm_revoked_not_confirmed
+  $computer=named → studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  $computer=unnamed → O bilgisayarda geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  $computer=marked → a12 (adsız) bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+
+permissions/perm_revoked_only_here
+  $computer=named → Yalnızca studio bilgisayarında geri alındı.
+  $computer=unnamed → Yalnızca o bilgisayarda geri alındı.
+  $computer=marked → Yalnızca a12 (adsız) bilgisayarında geri alındı.
+
+permissions/perm_revoked_stopping_on
+  $computer=named → studio bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+  $computer=unnamed → O bilgisayarda geri alındı. Bu izni kullanan işler durduruluyor.
+  $computer=marked → a12 (adsız) bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+
+permissions/perm_revoked_stopping_only_on
+  $computer=named → Yalnızca studio bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+  $computer=unnamed → Yalnızca o bilgisayarda geri alındı. Bu izni kullanan işler durduruluyor.
+  $computer=marked → Yalnızca a12 (adsız) bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+
+permissions/perm_revoking_elsewhere
+  $computer=named → studio bilgisayarında geri alındı. Diğer bilgisayarlarda geri alınıyor…
+  $computer=unnamed → O bilgisayarda geri alındı. Diğer bilgisayarlarda geri alınıyor…
+  $computer=marked → a12 (adsız) bilgisayarında geri alındı. Diğer bilgisayarlarda geri alınıyor…
+
+permissions/perm_says
+  $computer=named → studio:
+  $computer=unnamed → O bilgisayar:
+  $computer=marked → a12 (adsız):
+
+permissions/perm_sheet_again
+  $fonso=named → Cedar yeniden izin isteyebilsin mi?
+
+permissions/perm_sheet_goes_away_on
+  $computers=named → Bu yasak şu bilgisayarlarda kalkar: studio ve loft.
+  $computers=unnamed → Bu yasak şu bilgisayarlarda kalkar: başka bir bilgisayar.
+  $computers=first → Bu yasak şu bilgisayarlarda kalkar: başka bir bilgisayar ve loft.
+  $computers=last → Bu yasak şu bilgisayarlarda kalkar: studio ve başka bir bilgisayar.
+
+permissions/perm_sheet_older
+  $fonso=named → Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
+
+permissions/perm_signed_confirmed
+  $computer=named → Onaylandı. studio bilgisayarında uygulanması bekleniyor.
+  $computer=unnamed → Onaylandı. O bilgisayarda uygulanması bekleniyor.
+  $computer=marked → Onaylandı. a12 (adsız) bilgisayarında uygulanması bekleniyor.
+
+permissions/perm_signed_not_confirmed
+  $computer=named → Bu izin onaylanamadı. studio bilgisayarında hâlâ geçerli değil.
+  $computer=unnamed → Bu izin onaylanamadı. O bilgisayarda hâlâ geçerli değil.
+  $computer=marked → Bu izin onaylanamadı. a12 (adsız) bilgisayarında hâlâ geçerli değil.
+
+permissions/perm_state_on
+  $computer=named → studio: x
+  $computer=unnamed → O bilgisayar: x
+  $computer=marked → a12 (adsız): x
+
+permissions/perm_still_allowed
+  $computers=named → Ulaşılamayan studio ve loft üzerinde hâlâ izin veriliyor.
+  $computers=unnamed → Ulaşılamayan bir bilgisayar üzerinde hâlâ izin veriliyor.
+  $computers=first → Ulaşılamayan bir bilgisayar ve loft üzerinde hâlâ izin veriliyor.
+  $computers=last → Ulaşılamayan studio ve bir bilgisayar üzerinde hâlâ izin veriliyor.
+  $computers=marked → Ulaşılamayan studio ve a12 (adsız) üzerinde hâlâ izin veriliyor.
+  $computers=unpaired → Ulaşılamayan studio ve ef5 (başka bilgisayar) üzerinde hâlâ izin veriliyor.
+  $computers=both → Ulaşılamayan studio, bir bilgisayar ve başka bir bilgisayar üzerinde hâlâ izin veriliyor.
+
+permissions/perm_still_counts
+  $computers=named → Bu kural studio ve loft üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=unnamed → Bu kural bir bilgisayar üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=first → Bu kural bir bilgisayar ve loft üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=last → Bu kural studio ve bir bilgisayar üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=marked → Bu kural studio ve a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=unpaired → Bu kural studio ve ef5 (başka bilgisayar) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  $computers=both → Bu kural studio, bir bilgisayar ve başka bir bilgisayar üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+permissions/perm_still_counts_and_another
+  $computers=named → Bu kural studio ve loft ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
+  $computers=marked → Bu kural studio ve a12 (adsız) ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
+  $computers=unpaired → Bu kural studio ve ef5 (başka bilgisayar) ve bir başka bilgisayar üzerinde, değişiklik bu bilgisayarlarda onaylanana kadar geçerli kalır.
+
+permissions/perm_still_not
+  $computers=named → studio ve loft üzerinde hâlâ izin verilmiyor.
+  $computers=unnamed → Orada hâlâ izin verilmiyor: bir bilgisayar.
+  $computers=first → Orada hâlâ izin verilmiyor: bir bilgisayar ve loft.
+  $computers=last → Orada hâlâ izin verilmiyor: studio ve bir bilgisayar.
+  $computers=marked → studio ve a12 (adsız) üzerinde hâlâ izin verilmiyor.
+  $computers=unpaired → studio ve ef5 (başka bilgisayar) üzerinde hâlâ izin verilmiyor.
+  $computers=both → Orada hâlâ izin verilmiyor: studio, bir bilgisayar ve başka bir bilgisayar.
+
+permissions/perm_still_refused
+  $computers=named → Ulaşılamayan studio ve loft üzerinde hâlâ izin verilmiyor.
+  $computers=unnamed → Ulaşılamayan bir bilgisayar üzerinde hâlâ izin verilmiyor.
+  $computers=first → Ulaşılamayan bir bilgisayar ve loft üzerinde hâlâ izin verilmiyor.
+  $computers=last → Ulaşılamayan studio ve bir bilgisayar üzerinde hâlâ izin verilmiyor.
+  $computers=marked → Ulaşılamayan studio ve a12 (adsız) üzerinde hâlâ izin verilmiyor.
+  $computers=unpaired → Ulaşılamayan studio ve ef5 (başka bilgisayar) üzerinde hâlâ izin verilmiyor.
+  $computers=both → Ulaşılamayan studio, bir bilgisayar ve başka bir bilgisayar üzerinde hâlâ izin verilmiyor.
+
+permissions/perm_unavailable
+  $computer=named → studio bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+  $computer=unnamed → O bilgisayar bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+  $computer=marked → a12 (adsız) bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+
+permissions/perm_unread
+  $computer=named $service=named → studio bilgisayarında Example hizmetinin nelere izin verdiği okunamadı.
+  $computer=named $service=unnamed → studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı.
+  $computer=unnamed $service=named → O bilgisayarda Example hizmetinin nelere izin verdiği okunamadı.
+  $computer=unnamed $service=unnamed → O bilgisayarda adsız bir hizmetin nelere izin verdiği okunamadı.
+  $computer=marked $service=named → a12 (adsız) bilgisayarında Example hizmetinin nelere izin verdiği okunamadı.
+  $computer=marked $service=unnamed → a12 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı.
+
+permissions/perm_went_back
+  $computer=named → studio bilgisayarındaki izinler <day of 0> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
+  $computer=unnamed → O bilgisayardaki izinler <day of 0> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
+  $computer=marked → a12 (adsız) bilgisayarındaki izinler <day of 0> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
+
+permissions/perm_yes_again_on
+  $computer=named → studio bilgisayarında yeniden izin vermek
+  $computer=unnamed → O bilgisayarda yeniden izin vermek
+  $computer=marked → a12 (adsız) bilgisayarında yeniden izin vermek
+
+permissions/perm_yes_on
+  $computer=named → studio bilgisayarında geri almak
+  $computer=unnamed → O bilgisayarda geri almak
+  $computer=marked → a12 (adsız) bilgisayarında geri almak

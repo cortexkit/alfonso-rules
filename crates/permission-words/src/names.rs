@@ -13,11 +13,9 @@ impl FillSentence for Sentence {
     }
 }
 
+/// A name or a list of names on a line of its own.
 pub(crate) fn alone(lang: Language, value: Filling) -> Sentence {
-    Sentence {
-        language: lang,
-        pieces: value.pieces().to_vec(),
-    }
+    w::alone(lang, value)
 }
 
 pub(crate) fn join(lang: Language, left: Sentence, right: Sentence) -> Sentence {
@@ -50,16 +48,37 @@ pub(crate) fn computer_name(
     id: Option<&str>,
 ) -> Filling {
     name.and_then(|name| Filling::name_with_mark(name, mark.unwrap_or_default(), Of::Computer, id))
-        .unwrap_or_else(|| match mark {
-            Some(mark) => Filling::name_with_mark(
-                &sentences::text(&w::a_computer(lang)),
-                mark,
-                Of::Computer,
-                id,
-            )
-            .unwrap_or_else(|| unnamed_computer(lang)),
-            None => unnamed_computer(lang),
-        })
+        .or_else(|| only_marked(lang, w::a_computer_marked, mark?, id))
+        .unwrap_or_else(|| unnamed_computer(lang))
+}
+
+/// A computer that has a mark but no name. The mark is all that tells it apart, so it's drawn as a name.
+fn only_marked(
+    lang: Language,
+    words: fn(Language, Filling) -> Sentence,
+    mark: &str,
+    id: Option<&str>,
+) -> Option<Filling> {
+    let mark = Filling::name(mark, Of::Address, None)?;
+    Filling::name(&sentences::text(&words(lang, mark)), Of::Computer, id)
+}
+
+/// The same as [`computer`] for a line of its own, alone or in a list. Give it to [`alone`].
+pub(crate) fn computer_alone(lang: Language, one: &ComputerName) -> Filling {
+    let name = computer(lang, one);
+    if !name.is_unnamed() {
+        return name;
+    }
+    Filling::unnamed(
+        &sentences::text(&w::a_computer(lang)),
+        &sentences::text(&w::computer_unnamed(lang)),
+    )
+}
+
+/// The computer's name and its mark as a text, or `None` if it has neither.
+pub(crate) fn computer_text(lang: Language, one: &ComputerName) -> Option<String> {
+    let name = computer(lang, one);
+    (!name.is_unnamed()).then(|| sentences::text(&alone(lang, name)))
 }
 
 fn unnamed_computer(lang: Language) -> Filling {
@@ -79,6 +98,7 @@ pub(crate) fn known(lang: Language, one: &WhichComputer, asked: bool) -> Option<
     Filling::name_with_mark(one.name.as_deref()?, mark, Of::Computer, None)
 }
 
+/// The computer at the beginning of a line that is about it.
 pub(crate) fn which(lang: Language, one: &WhichComputer, asked: bool) -> Filling {
     known(lang, one, asked).unwrap_or_else(|| {
         let another = w::another_computer(lang);
@@ -96,9 +116,36 @@ pub(crate) fn which(lang: Language, one: &WhichComputer, asked: bool) -> Filling
     })
 }
 
+/// The computer in a list of those that a question is about. Its id stands beside it if the app isn't paired with it.
+pub(crate) fn which_listed(lang: Language, one: &WhichComputer) -> Filling {
+    known(lang, one, true)
+        .or_else(|| only_marked(lang, w::another_computer_marked, &one.short_id, None))
+        .unwrap_or_else(|| another_computer(lang))
+}
+
+/// "Another computer" in a list of names.
+pub(crate) fn another_computer(lang: Language) -> Filling {
+    Filling::unnamed(
+        &sentences::text(&w::another_computer_inside(lang)),
+        &sentences::text(&w::another_computer(lang)),
+    )
+}
+
 pub(crate) fn fonso(lang: Language, name: Option<&str>, id: Option<&str>) -> Filling {
     name.and_then(|name| Filling::name(name, Of::Fonso, id))
-        .unwrap_or_else(|| w::a_fonso(lang).fill())
+        .unwrap_or_else(|| {
+            Filling::unnamed(
+                &sentences::text(&w::a_fonso(lang)),
+                &sentences::text(&w::a_fonso_first(lang)),
+            )
+        })
+}
+
+/// The Fonso where nothing stands around it, such as a title or a line of its own. There "a Fonso" would read like the beginning of a
+/// sentence.
+pub(crate) fn fonso_alone(lang: Language, name: Option<&str>, id: &str) -> Sentence {
+    name.and_then(|name| Filling::name(name, Of::Fonso, Some(id)))
+        .map_or_else(|| w::holder_unknown(lang), |name| alone(lang, name))
 }
 
 pub(crate) fn service(lang: Language, part: &Module) -> Filling {
@@ -107,5 +154,14 @@ pub(crate) fn service(lang: Language, part: &Module) -> Filling {
         .as_deref()
         .or_else(|| (part.name != part.id).then_some(part.name.as_ref()));
     name.and_then(|name| Filling::name(name, Of::Module, Some(&part.id)))
-        .unwrap_or_else(|| w::a_service(lang).fill())
+        .unwrap_or_else(|| {
+            Filling::unnamed(
+                &sentences::text(&w::a_service(lang)),
+                &sentences::text(&w::a_service_first(lang)),
+            )
+        })
 }
+
+#[cfg(test)]
+#[path = "../tests/unit/unnamed.rs"]
+mod unnamed;

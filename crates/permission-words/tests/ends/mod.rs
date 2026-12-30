@@ -1,6 +1,9 @@
 //! What became of a change: what is so now, on which computer, and what the person can do. Each part of a sentence stands there only
 //! in the cases in which it's true.
 
+mod folders;
+mod unknown;
+
 use permission_words::{CheckBy, Device, Language, history, permissions};
 use phone_history as h;
 use phone_permissions::{

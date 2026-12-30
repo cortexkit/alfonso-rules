@@ -178,7 +178,7 @@ pub fn row(row: &Row, around: &Around<'_>) -> RowSays {
         .places
         .iter()
         .filter(|p| alike || is_plain(p))
-        .map(|p| names::computer(l, &p.computer));
+        .map(|p| names::computer_alone(l, &p.computer));
     let where_ = if around.several_computers
         && row.everywhere
         && row.elsewhere.is_empty()
@@ -513,10 +513,22 @@ fn shared_status(row: &Row, around: &Around<'_>) -> Option<Sentence> {
 fn is_still_allowed(place: &Place, row: &Row, now: Millis) -> bool {
     row.effect == Effect::Allowed
         && place.seen == Seen::WithTheList
-        && place.stopped_by.is_none()
-        && place.waiting.is_none()
-        && !row.ends.over
-        && row.ends.at.is_none_or(|at| at > now)
+        && !is_held_back(place)
+        && !is_over(row, now)
+}
+
+/// Whether the permission can still let something happen on this computer, unless it was revoked. What held it back in an old list needn't
+/// do so any more.
+fn may_be_allowed(place: &Place, row: &Row, now: Millis) -> bool {
+    !(place.seen == Seen::WithTheList && is_held_back(place)) && !is_over(row, now)
+}
+
+fn is_held_back(place: &Place) -> bool {
+    place.stopped_by.is_some() || place.waiting.is_some()
+}
+
+fn is_over(row: &Row, now: Millis) -> bool {
+    row.ends.over || row.ends.at.is_some_and(|at| at <= now)
 }
 
 fn status(place: &Place, row: &Row, around: &Around<'_>) -> Option<(Sentence, bool)> {
@@ -565,7 +577,8 @@ fn status(place: &Place, row: &Row, around: &Around<'_>) -> Option<(Sentence, bo
         }
         PlaceState::Pending { .. } => w::perm_pending(l),
         PlaceState::NotKnown if refusal => w::perm_again_not_known(l),
-        PlaceState::NotKnown => w::perm_not_known(l),
+        PlaceState::NotKnown if may_be_allowed(place, row, around.now) => w::perm_not_known(l),
+        PlaceState::NotKnown => w::perm_not_known_only(l),
         PlaceState::NotReached => {
             return Some((
                 if refusal {
@@ -801,20 +814,18 @@ fn still_counts(row: &Row, lang: Language) -> Option<Sentence> {
     let mut list = Vec::new();
     let mut another = false;
     for place in &row.places {
-        // A pending refusal says this itself; don't repeat it in the summary.
+        // A pending refusal says this itself; don't repeat it in the summary. Where nobody knows whether the change has arrived, nobody
+        // knows either that it still counts.
         if is_plain(place)
             && match place.state {
-                PlaceState::Revoking { .. } | PlaceState::NotKnown => true,
+                PlaceState::Revoking { .. } => true,
                 PlaceState::Pending { .. } => row.effect != Effect::Refused,
                 PlaceState::Signed {
                     change: SignedChange::AllowAgain,
                     state,
                 } => matches!(
                     state,
-                    SignedState::UnderWay
-                        | SignedState::Telling
-                        | SignedState::Unsure
-                        | SignedState::NotKnown
+                    SignedState::UnderWay | SignedState::Telling | SignedState::Unsure
                 ),
                 _ => false,
             }
@@ -832,6 +843,10 @@ fn still_counts(row: &Row, lang: Language) -> Option<Sentence> {
                 }
             }
         }
+    }
+    if another && list.iter().any(Filling::is_unnamed) {
+        list.push(names::another_computer(lang));
+        another = false;
     }
     if another {
         Some(names::commas(lang, list).map_or_else(

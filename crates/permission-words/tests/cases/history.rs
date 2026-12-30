@@ -1,4 +1,4 @@
-use super::{NOW, Page, app, computer};
+use super::{NOW, Page, app, called, computer};
 use permission_words::{CheckBy, Device, history as words};
 use phone_history as h;
 
@@ -6,7 +6,7 @@ pub(crate) fn history(page: &mut Page) {
     let app = app(page.language, Device::IPhone, CheckBy::FaceId);
     let fonso = h::Named {
         id: "example-fonso".into(),
-        name: Some("Cedar".into()),
+        name: called("Cedar").map(Into::into),
     };
     let worker = h::Who::Worker {
         of: fonso.clone(),
@@ -50,7 +50,7 @@ pub(crate) fn history(page: &mut Page) {
             worker.clone(),
             row.what.clone(),
             h::By::You(h::Device::Other {
-                name: "studio".into(),
+                name: called("studio").unwrap_or_default().into(),
                 kind: h::DeviceKind::Computer,
             }),
         ),
@@ -74,7 +74,7 @@ pub(crate) fn history(page: &mut Page) {
             h::Who::NotNamed,
             h::What::DenialLifted,
             h::By::You(h::Device::Other {
-                name: "Handset".into(),
+                name: called("Handset").unwrap_or_default().into(),
                 kind: h::DeviceKind::NotKnown,
             }),
         ),
@@ -95,7 +95,7 @@ pub(crate) fn history(page: &mut Page) {
             worker.clone(),
             row.what.clone(),
             h::By::You(h::Device::NoLongerPaired {
-                name: Some("loft".into()),
+                name: called("loft").map(Into::into),
                 kind: h::DeviceKind::Computer,
             }),
         ),
@@ -104,7 +104,7 @@ pub(crate) fn history(page: &mut Page) {
             other.clone(),
             row.what.clone(),
             h::By::You(h::Device::NoLongerPaired {
-                name: Some("Handset".into()),
+                name: called("Handset").map(Into::into),
                 kind: h::DeviceKind::Phone,
             }),
         ),
@@ -113,7 +113,7 @@ pub(crate) fn history(page: &mut Page) {
             h::Who::NotNamed,
             row.what.clone(),
             h::By::You(h::Device::Other {
-                name: "Handset".into(),
+                name: called("Handset").unwrap_or_default().into(),
                 kind: h::DeviceKind::Phone,
             }),
         ),
@@ -121,7 +121,9 @@ pub(crate) fn history(page: &mut Page) {
             "Alfonso on the computer itself",
             other,
             row.what.clone(),
-            h::By::You(h::Device::AlfonsoOn("loft".into())),
+            h::By::You(h::Device::AlfonsoOn(
+                called("loft").unwrap_or_default().into(),
+            )),
         ),
     ] {
         page.case(name);
@@ -130,13 +132,37 @@ pub(crate) fn history(page: &mut Page) {
         row.by = by;
         page.entry(words::row(&row, &app));
     }
+    let nameless = h::Named {
+        id: "agent-nameless".into(),
+        name: None,
+    };
+    for (name, by) in [
+        (
+            "A Fonso without a name asked",
+            h::By::You(h::Device::ThisPhone),
+        ),
+        (
+            "A Fonso without a name asked and answered",
+            h::By::Fonso(nameless.clone()),
+        ),
+    ] {
+        page.case(name);
+        row.who = h::Who::Fonso(nameless.clone());
+        row.by = by;
+        page.entry(words::row(&row, &app));
+    }
+    page.case("A permission given to a Fonso without a name");
     row.what = h::What::PermissionGiven;
+    row.for_whom = vec![nameless.clone()];
+    page.entry(words::row(&row, &app));
     for n in 1..=4 {
         page.case(&format!("A permission given to {n} Fonsos"));
         row.for_whom = (0..n)
             .map(|i| h::Named {
                 id: format!("agent-{i}").as_str().into(),
-                name: (i != 1).then(|| ["Cedar", "", "Marble", "Pine"][i].into()),
+                name: (["Cedar", "", "Marble", "Pine"].get(i).filter(|_| i != 1))
+                    .and_then(|name| called(name))
+                    .map(Into::into),
             })
             .collect();
         page.entry(words::row(&row, &app));
@@ -168,6 +194,10 @@ pub(crate) fn history(page: &mut Page) {
     for (heading, by) in [
         ("Your whole answer", h::By::You(h::Device::ThisPhone)),
         ("A Fonso's whole answer", h::By::Fonso(fonso.clone())),
+        (
+            "The whole answer of a Fonso without a name",
+            h::By::Fonso(nameless),
+        ),
         (
             "An answer from an old device",
             h::By::You(h::Device::NoLongerPaired {

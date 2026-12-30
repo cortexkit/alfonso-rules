@@ -373,7 +373,8 @@ impl Permissions {
         let notes = self.lanes.iter().filter(is_for).flat_map(|lane| {
             // What a computer that is still starting has already named is said by the list, or by a note of its own.
             let is_named = (signs.pressed.iter()).all(|one| lane.module(&one.key.module).is_some());
-            let mut notes = lane.notes();
+            // No row stands on the sheet, only what is signed.
+            let mut notes = lane.notes(&|_| false);
             notes.retain(|note| !(is_named && matches!(note, Note::StillStarting { .. })));
             notes
         });

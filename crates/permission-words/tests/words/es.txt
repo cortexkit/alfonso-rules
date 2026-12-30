@@ -35,13 +35,12 @@ Permission · Waiting for the change
 Permission · Nobody knows if the change arrived
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: No se sabe si esto se revocó.
-  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+  studio · a12: No se sabe si esto se revocó. Puede que siga permitido.
 
 Permission · The change couldn't reach the computer
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12 todavía no ha confirmado el cambio. Puede que el permiso siga siendo válido allí.
+  No se pudo conectar con studio · a12, así que allí no se revocó nada.
 
 Permission · Identity check did not finish
   [As written] Use a saved key
@@ -184,8 +183,7 @@ Refusal · Nobody knows if the change arrived
   [As written] Use a saved key
   No permitido
   studio · a12, studio · b34
-  studio · a12: No se sabe si esto vuelve a estar permitido. La lista lo mostrará.
-  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+  studio · a12: No se sabe si esto vuelve a estar permitido. Puede que ya lo esté. La lista lo mostrará.
 
 Refusal · The change couldn't reach the computer
   [As written] Use a saved key
@@ -348,14 +346,13 @@ Unknown effect · Nobody knows if the change arrived
   [As written] Use a saved key
   Esta aplicación no puede saber qué permite esta regla
   studio · a12, studio · b34
-  studio · a12: No se sabe si esto se revocó.
-  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+  studio · a12: No se sabe si esto se revocó. Puede que siga permitido.
 
 Unknown effect · The change couldn't reach the computer
   [As written] Use a saved key
   Esta aplicación no puede saber qué permite esta regla
   studio · a12, studio · b34
-  studio · a12 todavía no ha confirmado el cambio. Puede que el permiso siga siendo válido allí.
+  No se pudo conectar con studio · a12, así que allí no se revocó nada.
 
 Unknown effect · Identity check did not finish
   [As written] Use a saved key
@@ -501,7 +498,7 @@ Signed Confirm · It never reached the computer
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
   studio · a12
-  studio · a12: Todavía no se sabe si esto llegó.
+  studio · a12: No se sabe si esto llegó. Alfonso no lo volverá a enviar por sí solo.
 
 Signed AllowAgain · On its way
   [As written] Use a saved key
@@ -540,8 +537,7 @@ Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
   No permitido
   studio · a12
-  studio · a12: Todavía no se sabe si esto llegó.
-  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+  studio · a12: No se sabe si esto llegó. Alfonso no lo volverá a enviar por sí solo.
 
 Permission on 1 computer(s), with limits and an end
   [As written] Use a saved key
@@ -716,7 +712,8 @@ What the permissions list doesn't know
   studio · a12 todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
   El servicio «Conexiones con servicios» está desactivado en studio · b34
   Última lectura: <at 1800000000000>.
-  No se pudo leer lo que «Conexiones con servicios» permite en studio · a12.
+  No se pudo leer lo que «Conexiones con servicios» permite en studio · a12, así que puede que falte aquí.
+  No se pudo leer lo que «Conexiones con servicios» permite en studio · b34, así que lo que se muestra aquí de este servicio puede estar desactualizado.
   Aquí falta 1 regla sobre el correo hasta que studio · b34 responda.
   No se pudieron leer algunos permisos de «Conexiones con servicios» en studio · a12. No se aplican hasta que se puedan leer.
   2 permisos no se pueden mostrar. Míralos en loft.
@@ -1604,13 +1601,37 @@ Alfonso on the computer itself
   No se sabe qué se respondió
   Alfonso en loft · En studio · a12
 
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No se sabe qué se respondió
+  este iPhone · En studio · a12
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No se sabe qué se respondió
+  por un Fonso · En studio · a12
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Fonso desconocido
+  No se sabe qué se respondió
+  por un Fonso · En studio · a12
+
 A permission given to 1 Fonsos
   <day of 1800000000000>
   <at 1800000000000>
   Un permiso
   Cedar
   No se sabe qué se respondió
-  Alfonso en loft · En studio · a12
+  por un Fonso · En studio · a12
 
 A permission given to 2 Fonsos
   <day of 1800000000000>
@@ -1618,7 +1639,7 @@ A permission given to 2 Fonsos
   Un permiso
   Cedar y un Fonso
   No se sabe qué se respondió
-  Alfonso en loft · En studio · a12
+  por un Fonso · En studio · a12
 
 A permission given to 3 Fonsos
   <day of 1800000000000>
@@ -1626,7 +1647,7 @@ A permission given to 3 Fonsos
   Un permiso
   Cedar y otros 2
   No se sabe qué se respondió
-  Alfonso en loft · En studio · a12
+  por un Fonso · En studio · a12
 
 A permission given to 4 Fonsos
   <day of 1800000000000>
@@ -1634,7 +1655,7 @@ A permission given to 4 Fonsos
   Un permiso
   Cedar y otros 3
   No se sabe qué se respondió
-  Alfonso en loft · En studio · a12
+  por un Fonso · En studio · a12
 
 Your whole answer
   Solicitud respondida
@@ -1664,6 +1685,23 @@ A Fonso's whole answer
   <at 1800000000000>
   Desde
   Cedar
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+The whole answer of a Fonso without a name
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Respuesta de un Fonso
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Fonso desconocido
   Verificación de que eres tú
   Confirmado
   Se acortó al guardarse.
@@ -1827,7 +1865,7 @@ History deleted
   El historial en studio · a12 se eliminó.
 
 Identity verification did not finish
-  No se eliminó. La verificación de que eres tú no se completó.
+  El historial en studio · a12 no se eliminó. La verificación de que eres tú no se completó.
 
 Couldn't reach the computer
   No se eliminó. No se pudo conectar con studio · a12.
@@ -1839,7 +1877,7 @@ We don't know if it was deleted
   No se sabe si studio · a12 lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
 
 The deletion was refused
-  No se eliminó. studio · a12 lo rechazó.
+  studio · a12 lo rechazó, así que el historial de ese equipo no se eliminó.
 
 History delete · verification unavailable · NoScreenLock
   Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
@@ -1851,7 +1889,7 @@ History delete · verification unavailable · NoFinger
 
 History delete · verification unavailable · NoSensor
   Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
-  Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
+  Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
 
 History delete · verification unavailable · KeyGone
   Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
@@ -1884,7 +1922,7 @@ Project folder · Checking
 Project folder · Cannot verify the folder
   Carpeta del proyecto
   Garden · /example/garden
-  No se puede verificar esta carpeta.
+  No se puede verificar esta carpeta, así que no se sabe si está aprobada en studio · a12.
 
 Project folder · Computer away
   Carpeta del proyecto
@@ -1899,7 +1937,31 @@ Project folder · Approval isn't offered
 Project folder · The folder wasn't read
   Carpeta del proyecto
   Garden · /example/garden
-  No se pudieron leer las carpetas.
+  No se pudieron leer las carpetas de studio · a12.
+
+The approval was not confirmed · It can be approved again
+  Carpeta del proyecto
+  Garden · /example/garden
+  La carpeta no está aprobada en studio · a12.
+  Aprobar…
+
+The approval was not confirmed · Computer away
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede conectar con studio · a12
+  No se sabe si la carpeta está aprobada en studio · a12.
+
+The approval was not confirmed · Approval isn't offered
+  Carpeta del proyecto
+  Garden · /example/garden
+  Apruébala en studio · a12.
+  La carpeta no está aprobada en studio · a12.
+
+The approval was not confirmed · The folder wasn't read
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se pudieron leer las carpetas de studio · a12.
+  No se sabe si la carpeta está aprobada en studio · a12.
 
 Folder disappeared from the list · Changed
   Carpeta del espacio de trabajo
@@ -1914,12 +1976,12 @@ Folder disappeared from the list · Declined
 Folder disappeared from the list · No identity check
   Carpeta del espacio de trabajo
   Garden · /example/garden
-  La confirmación no está disponible en este momento.
+  studio · a12 no pudo pedirte que lo confirmaras, así que la carpeta no se aprobó allí.
 
 Folder disappeared from the list · Refused on the computer
   Carpeta del espacio de trabajo
   Garden · /example/garden
-  studio · a12 rechazó la aprobación.
+  studio · a12 rechazó la aprobación, así que la carpeta no se aprobó allí.
 
 Folder disappeared from the list · Didn't reach the computer
   Carpeta del espacio de trabajo
@@ -1929,7 +1991,7 @@ Folder disappeared from the list · Didn't reach the computer
 Folder disappeared from the list · Not confirmed
   Carpeta del espacio de trabajo
   Garden · /example/garden
-  studio · a12 todavía no lo ha confirmado.
+  No se sabe si la carpeta está aprobada en studio · a12.
 
 Folder has no row · Waiting for confirmation
   Carpeta del proyecto
@@ -1954,7 +2016,7 @@ Workspace approval sheet · Ready to approve
 Workspace approval sheet · Not read
   Carpeta del espacio de trabajo · En studio · a12
   Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
-  No se pudieron leer las carpetas.
+  No se pudieron leer las carpetas de studio · a12, así que no se sabe si esta ya está aprobada.
 
 Workspace approval sheet · Away
   Carpeta del espacio de trabajo · En studio · a12
@@ -1974,7 +2036,7 @@ Workspace approval sheet · Changed
 Workspace approval sheet · Cannot verify
   Carpeta del espacio de trabajo · En studio · a12
   Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
-  No se puede verificar esta carpeta.
+  No se puede verificar esta carpeta, así que no se sabe si está aprobada en studio · a12.
 
 Folder page · reading the list
   Aprobaciones de carpetas
@@ -1992,7 +2054,7 @@ Folder page · Not offered
   Reintentar
 
 Folder page · No reply
-  No se pudieron leer las carpetas.
+  No se pudieron leer las carpetas de studio · a12, así que no se sabe cuáles están aprobadas.
   Reintentar
 
 Folder page · Refused
@@ -2000,8 +2062,15 @@ Folder page · Refused
   Reintentar
 
 Folder page · Unreadable
-  No se pudieron leer las carpetas.
+  No se pudieron leer las carpetas de studio · a12, así que no se sabe cuáles están aprobadas.
   Reintentar
+
+Folder page · no reply, with the folders from the last list
+  No se pudieron leer las carpetas de studio · a12, así que lo que se muestra aquí puede estar desactualizado.
+
+Folder page · no reply, and the last list had no folders
+  No se pudieron leer las carpetas de studio · a12, así que lo que se muestra aquí puede estar desactualizado.
+  No hay carpetas.
 
 The computer is starting and might still offer approval
 

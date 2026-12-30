@@ -95,6 +95,12 @@ recovery_key_changed = { $computer ->
        *[other] La clave de recuperación de { $computer } cambió mientras la solicitud estaba abierta.
     }
     .help = Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
+recovery_key_differs_from_fleet = { $computer ->
+        [here] La clave de recuperación de este equipo es distinta de la de tus otros equipos.
+        [unnamed] La clave de recuperación de uno de tus equipos es distinta de la de los demás.
+       *[other] La clave de recuperación de { $computer } es distinta de la de tus otros equipos.
+    }
+    .help = Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
 recovery_key_elsewhere = Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
     .help = { $computer ->
         [here] Usa aquí la misma clave de recuperación.

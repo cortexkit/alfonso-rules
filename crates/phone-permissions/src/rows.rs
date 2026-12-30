@@ -667,6 +667,9 @@ pub enum Note {
         computer: Arc<ComputerName>,
         /// The module.
         module: Arc<Module>,
+        /// Rows from an earlier reading of this module stand on the same page. They can be out of date. Without them, everything that the
+        /// module allows may be missing. On the page of one holder only the rows of that holder count.
+        has_older_rows: bool,
         /// As in [`ModuleOff`](Self::ModuleOff).
         why: Option<Why>,
     },
@@ -755,7 +758,8 @@ pub struct HolderPage {
     /// The oldest known reading in Unix milliseconds from the computers that answer, including readings restored from
     /// disk. Its presence says whether any of them has a list, even if it gives this holder nothing.
     pub checked_at: Option<Millis>,
-    /// As in [`Page::notes`]. What isn't known may belong to this holder, too.
+    /// As in [`Page::notes`]. What isn't known may belong to this holder, too. Only [`Note::ModuleUnread`] can differ, because it says
+    /// whether this very page has older rows.
     pub notes: Arc<[Note]>,
     /// As in [`Page::said`].
     pub said: Vec<Said>,

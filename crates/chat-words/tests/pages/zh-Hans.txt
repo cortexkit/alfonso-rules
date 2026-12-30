@@ -1427,6 +1427,26 @@ facts/spend_dictation_unknown
     听写已停止：目前受支出限额限制。
 
 
+facts/spend_named_sign_in_daily_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› daily spending limit.
+    已暂停：名为“‹name›”的登录已达到 ‹limit› 的每日支出限额。
+
+
+facts/spend_named_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the sign-in “‹name›” has left.
+    已暂停：下一步费用可能超过剩余额度。名为“‹name›”的登录，其每日支出限额为 ‹limit›。
+
+
+facts/spend_named_sign_in_monthly_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› monthly spending limit.
+    已暂停：名为“‹name›”的登录已达到 ‹limit› 的每月支出限额。
+
+
+facts/spend_named_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the sign-in “‹name›” has left.
+    已暂停：下一步费用可能超过剩余额度。名为“‹name›”的登录，其每月支出限额为 ‹limit›。
+
+
 facts/spend_overall_daily_reached
     Paused: your ‹limit› daily spending limit is reached.
     已暂停：总支出已达到你设置的每日支出限额 ‹limit›。

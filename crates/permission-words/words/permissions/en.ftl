@@ -1,14 +1,36 @@
+# These words stand in a sentence for a name that nobody knows. In most languages a word like this changes with its place, so a sentence in which it
+# would be wrong has a form of its own, `[unnamed]`. `the_computer` and each `_first` are the same at the beginning of a sentence.
 a_computer = a computer
+
+# Two computers without a name have a mark that tells them apart. It stands where a name stands in every sentence, so it has to fit there as a
+# name does and can’t have an article.
+a_computer_marked = a computer · { $mark }
 
 a_fonso = a Fonso
 
+a_fonso_first = A Fonso
+
 a_service = Unnamed service
 
+a_service_first = Unnamed service
+
+# A name or a list of names on a line of its own.
+alone = { $name }
+
+# The beginning of a line about a computer that this device isn’t paired with, and that has no name.
 another_computer = Another computer
+
+another_computer_inside = another computer
+
+# The same computer in a list of names, inside of any sentence. As with `a_computer_marked`, it has to fit there as a name does.
+another_computer_marked = Another computer · { $mark }
 
 beside = { $left } · { $right }
 
 comma = { $left }, { $right }
+
+# The computer on a line of its own.
+computer_unnamed = Unnamed computer
 
 holder_project = Everyone in “{ $project }”
 
@@ -27,7 +49,7 @@ perm_again = Allow again…
 
 perm_again_not = Couldn’t allow this again. It’s still not allowed.
 
-perm_again_not_known = It isn’t known whether this is allowed again. The list will show it.
+perm_again_not_known = It isn’t known whether this is allowed again. It may be allowed already. The list will show it.
 
 perm_again_not_reached = { $computer } couldn’t be reached. It’s still not allowed there. Try again when it’s back.
 
@@ -187,9 +209,14 @@ perm_not_checked = Not checked yet
 
 perm_not_counting_yet = Doesn’t count on { $computer } yet
 
-perm_not_known = It isn’t known whether this was revoked.
+# Nobody knows whether the revoke has arrived, and nothing else surely stops the permission.
+perm_not_known = It isn’t known whether this was revoked. It may still be allowed.
 
-perm_not_reached = { $computer } hasn’t confirmed this yet. The permission may still count there.
+# The same when it surely allows nothing now: something else stops it, or its time is over.
+perm_not_known_only = It isn’t known whether this was revoked.
+
+# Surely nothing was sent, and nothing is on its way. The button to revoke it stands beside this if it can be tried from here.
+perm_not_reached = { $computer } couldn’t be reached, so nothing was revoked there.
 
 # The computer said no, and its newest list still has the permission.
 perm_not_revoked = Couldn’t revoke this. It’s still allowed.
@@ -235,7 +262,11 @@ perm_note_starting = { $computer } is still starting, so some of its permissions
 # The same after five minutes. Maybe one part never starts, so don’t say that the computer is starting.
 perm_note_starting_long = { $computer } hasn’t started everything yet, so some of its permissions may be missing here.
 
-perm_note_unread = Couldn’t read what { $service } allows on { $computer }.
+# Nothing of this service stands on the page.
+perm_note_unread = Couldn’t read what { $service } allows on { $computer }, so it may be missing here.
+
+# The same while the page still shows what was read earlier. That can be gone by now, and something new can be missing.
+perm_note_unread_older = Couldn’t read what { $service } allows on { $computer }, so what’s shown of it here may be out of date.
 
 perm_nothing = Nothing is allowed without asking.
 
@@ -357,7 +388,8 @@ perm_signed_confirmed = Confirmed. Waiting for { $computer } to apply it.
 
 perm_signed_not_confirmed = Couldn’t confirm this. It still doesn’t count on { $computer }.
 
-perm_signed_not_known = It isn’t known yet whether this has arrived.
+# The app has given up sending it, and it may have arrived before that. The person can still do it once more with the button.
+perm_signed_not_known = It isn’t known whether this has arrived. Alfonso won’t send it again by itself.
 
 perm_signed_unsure = It isn’t known yet whether this has arrived. Alfonso keeps trying.
 
@@ -414,6 +446,9 @@ perm_title = Permissions
 perm_unavailable = { $computer } can’t do that right now, so nothing was changed. Try again later.
 
 perm_until_worker = Until this worker ends
+
+# In place of a question, and on the sheet that lifts a “Don’t allow”. No list stands there, so nothing can be missing in it.
+perm_unread = Couldn’t read what { $service } allows on { $computer }.
 
 perm_went_back = The permissions on { $computer } were restored from { DAY($date) }. Some that you revoked since then may be back.
 

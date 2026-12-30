@@ -35,13 +35,12 @@ Permission · Waiting for the change
 Permission · Nobody knows if the change arrived
   [As written] Use a saved key
   studio · a12、studio · b34
-  studio · a12：不清楚这项权限是否已撤销。
-  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+  studio · a12：不清楚这项权限是否已撤销。目前可能仍然允许。
 
 Permission · The change couldn't reach the computer
   [As written] Use a saved key
   studio · a12、studio · b34
-  studio · a12 尚未确认。这项权限在那台电脑上可能仍然有效。
+  无法连接 studio · a12，因此那里没有撤销任何权限。
 
 Permission · Identity check did not finish
   [As written] Use a saved key
@@ -184,8 +183,7 @@ Refusal · Nobody knows if the change arrived
   [As written] Use a saved key
   不允许
   studio · a12、studio · b34
-  studio · a12：不清楚是否已再次允许。结果会显示在列表中。
-  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+  studio · a12：不清楚是否已再次允许。目前可能已经允许。结果会显示在列表中。
 
 Refusal · The change couldn't reach the computer
   [As written] Use a saved key
@@ -348,14 +346,13 @@ Unknown effect · Nobody knows if the change arrived
   [As written] Use a saved key
   这个版本的应用无法判断这条规则允许什么
   studio · a12、studio · b34
-  studio · a12：不清楚这项权限是否已撤销。
-  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+  studio · a12：不清楚这项权限是否已撤销。目前可能仍然允许。
 
 Unknown effect · The change couldn't reach the computer
   [As written] Use a saved key
   这个版本的应用无法判断这条规则允许什么
   studio · a12、studio · b34
-  studio · a12 尚未确认。这项权限在那台电脑上可能仍然有效。
+  无法连接 studio · a12，因此那里没有撤销任何权限。
 
 Unknown effect · Identity check did not finish
   [As written] Use a saved key
@@ -501,7 +498,7 @@ Signed Confirm · It never reached the computer
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
   studio · a12
-  studio · a12：目前还不知道是否已送达。
+  studio · a12：不清楚是否已送达。Alfonso 不会自动再次发送。
 
 Signed AllowAgain · On its way
   [As written] Use a saved key
@@ -540,8 +537,7 @@ Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
   不允许
   studio · a12
-  studio · a12：目前还不知道是否已送达。
-  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+  studio · a12：不清楚是否已送达。Alfonso 不会自动再次发送。
 
 Permission on 1 computer(s), with limits and an end
   [As written] Use a saved key
@@ -716,7 +712,8 @@ What the permissions list doesn't know
   studio · a12 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
   “服务连接”在 studio · b34 上已关闭
   这些信息截至 <at 1800000000000>。
-  无法读取“服务连接”在 studio · a12 上允许了什么。
+  无法读取“服务连接”在 studio · a12 上允许了什么，因此这里可能缺少这些内容。
+  无法读取“服务连接”在 studio · b34 上允许了什么，因此这里显示的相关内容可能不是最新的。
   studio · b34 响应之前，这里会缺少 1 条邮件规则。
   studio · a12 上“服务连接”的部分权限无法读取。在能够读取之前，这些权限不会生效。
   有 2 项权限无法显示。请在 loft 上查看。
@@ -734,16 +731,16 @@ One computer still starting, for long · a Fonso without permissions
   loft 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
 
 A computer without a name still starting · the empty list
-  这台电脑 仍在启动，因此这里可能缺少它的部分权限。
+  那台电脑仍在启动，因此这里可能缺少它的部分权限。
 
 A computer without a name still starting · a Fonso without permissions
-  这台电脑 仍在启动，因此这里可能缺少它的部分权限。
+  那台电脑仍在启动，因此这里可能缺少它的部分权限。
 
 A computer without a name still starting, for long · the empty list
-  这台电脑 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
+  那台电脑上的 CortexKit 还有部分功能未启动，因此这里可能缺少它的部分权限。
 
 A computer without a name still starting, for long · a Fonso without permissions
-  这台电脑 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
+  那台电脑上的 CortexKit 还有部分功能未启动，因此这里可能缺少它的部分权限。
 
 Two computers still starting · the empty list
   loft 仍在启动，因此这里可能缺少它的部分权限。
@@ -1604,13 +1601,37 @@ Alfonso on the computer itself
   不清楚回答了什么
   loft 上的 Alfonso · 在 studio · a12 上
 
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  未知 Fonso
+  不清楚回答了什么
+  这部 iPhone · 在 studio · a12 上
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  未知 Fonso
+  不清楚回答了什么
+  由一个 Fonso 回答 · 在 studio · a12 上
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  未知 Fonso
+  不清楚回答了什么
+  由一个 Fonso 回答 · 在 studio · a12 上
+
 A permission given to 1 Fonsos
   <day of 1800000000000>
   <at 1800000000000>
   一项权限
   Cedar
   不清楚回答了什么
-  loft 上的 Alfonso · 在 studio · a12 上
+  由一个 Fonso 回答 · 在 studio · a12 上
 
 A permission given to 2 Fonsos
   <day of 1800000000000>
@@ -1618,7 +1639,7 @@ A permission given to 2 Fonsos
   一项权限
   Cedar 和一个 Fonso
   不清楚回答了什么
-  loft 上的 Alfonso · 在 studio · a12 上
+  由一个 Fonso 回答 · 在 studio · a12 上
 
 A permission given to 3 Fonsos
   <day of 1800000000000>
@@ -1626,7 +1647,7 @@ A permission given to 3 Fonsos
   一项权限
   Cedar 和另外 2 个 Fonso
   不清楚回答了什么
-  loft 上的 Alfonso · 在 studio · a12 上
+  由一个 Fonso 回答 · 在 studio · a12 上
 
 A permission given to 4 Fonsos
   <day of 1800000000000>
@@ -1634,7 +1655,7 @@ A permission given to 4 Fonsos
   一项权限
   Cedar 和另外 3 个 Fonso
   不清楚回答了什么
-  loft 上的 Alfonso · 在 studio · a12 上
+  由一个 Fonso 回答 · 在 studio · a12 上
 
 Your whole answer
   已回答的请求
@@ -1664,6 +1685,23 @@ A Fonso's whole answer
   <at 1800000000000>
   来自
   Cedar
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+The whole answer of a Fonso without a name
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  一个 Fonso 的回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  未知 Fonso
   验证身份
   已确认
   保存时已缩短。
@@ -1827,7 +1865,7 @@ History deleted
   studio · a12 上的历史记录已删除。
 
 Identity verification did not finish
-  未删除。身份验证没有完成。
+  studio · a12 上的历史记录没有删除。身份验证没有完成。
 
 Couldn't reach the computer
   没有删除。无法连接 studio · a12。
@@ -1839,7 +1877,7 @@ We don't know if it was deleted
   不清楚 studio · a12 是否已删除历史记录。请等它恢复连接后再查看。
 
 The deletion was refused
-  没有删除。studio · a12 拒绝了。
+  studio · a12 拒绝了，因此那里的历史记录没有删除。
 
 History delete · verification unavailable · NoScreenLock
   这部 iPhone 目前无法验证你的身份。没有删除任何内容。
@@ -1851,7 +1889,7 @@ History delete · verification unavailable · NoFinger
 
 History delete · verification unavailable · NoSensor
   这部 iPhone 目前无法验证你的身份。没有删除任何内容。
-  这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+  这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
 
 History delete · verification unavailable · KeyGone
   这部 iPhone 目前无法验证你的身份。没有删除任何内容。
@@ -1884,7 +1922,7 @@ Project folder · Checking
 Project folder · Cannot verify the folder
   项目文件夹
   Garden · /example/garden
-  无法核实这个文件夹。
+  无法核实这个文件夹，因此不清楚它在 studio · a12 上是否已批准。
 
 Project folder · Computer away
   项目文件夹
@@ -1899,7 +1937,31 @@ Project folder · Approval isn't offered
 Project folder · The folder wasn't read
   项目文件夹
   Garden · /example/garden
-  无法读取文件夹。
+  无法读取 studio · a12 上的文件夹。
+
+The approval was not confirmed · It can be approved again
+  项目文件夹
+  Garden · /example/garden
+  这个文件夹在 studio · a12 上没有获得批准。
+  批准…
+
+The approval was not confirmed · Computer away
+  项目文件夹
+  Garden · /example/garden
+  无法连接 studio · a12
+  不清楚这个文件夹在 studio · a12 上是否已批准。
+
+The approval was not confirmed · Approval isn't offered
+  项目文件夹
+  Garden · /example/garden
+  请在 studio · a12 上批准它。
+  这个文件夹在 studio · a12 上没有获得批准。
+
+The approval was not confirmed · The folder wasn't read
+  项目文件夹
+  Garden · /example/garden
+  无法读取 studio · a12 上的文件夹。
+  不清楚这个文件夹在 studio · a12 上是否已批准。
 
 Folder disappeared from the list · Changed
   工作区文件夹
@@ -1914,12 +1976,12 @@ Folder disappeared from the list · Declined
 Folder disappeared from the list · No identity check
   工作区文件夹
   Garden · /example/garden
-  目前无法确认。
+  studio · a12 未能请你确认，因此这个文件夹在那里没有获得批准。
 
 Folder disappeared from the list · Refused on the computer
   工作区文件夹
   Garden · /example/garden
-  studio · a12 拒绝了这次批准。
+  studio · a12 拒绝了这次批准，因此这个文件夹在那里没有获得批准。
 
 Folder disappeared from the list · Didn't reach the computer
   工作区文件夹
@@ -1929,7 +1991,7 @@ Folder disappeared from the list · Didn't reach the computer
 Folder disappeared from the list · Not confirmed
   工作区文件夹
   Garden · /example/garden
-  studio · a12 还没有确认这次批准。
+  不清楚这个文件夹在 studio · a12 上是否已批准。
 
 Folder has no row · Waiting for confirmation
   项目文件夹
@@ -1954,7 +2016,7 @@ Workspace approval sheet · Ready to approve
 Workspace approval sheet · Not read
   工作区文件夹 · 在 studio · a12 上
   请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
-  无法读取文件夹。
+  无法读取 studio · a12 上的文件夹，因此不清楚这个文件夹目前是否已批准。
 
 Workspace approval sheet · Away
   工作区文件夹 · 在 studio · a12 上
@@ -1974,7 +2036,7 @@ Workspace approval sheet · Changed
 Workspace approval sheet · Cannot verify
   工作区文件夹 · 在 studio · a12 上
   请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
-  无法核实这个文件夹。
+  无法核实这个文件夹，因此不清楚它在 studio · a12 上是否已批准。
 
 Folder page · reading the list
   文件夹批准
@@ -1992,7 +2054,7 @@ Folder page · Not offered
   再试一次
 
 Folder page · No reply
-  无法读取文件夹。
+  无法读取 studio · a12 上的文件夹，因此不清楚哪些已批准。
   再试一次
 
 Folder page · Refused
@@ -2000,8 +2062,15 @@ Folder page · Refused
   再试一次
 
 Folder page · Unreadable
-  无法读取文件夹。
+  无法读取 studio · a12 上的文件夹，因此不清楚哪些已批准。
   再试一次
+
+Folder page · no reply, with the folders from the last list
+  无法读取 studio · a12 上的文件夹，因此这里显示的内容可能不是最新的。
+
+Folder page · no reply, and the last list had no folders
+  无法读取 studio · a12 上的文件夹，因此这里显示的内容可能不是最新的。
+  没有文件夹。
 
 The computer is starting and might still offer approval
 

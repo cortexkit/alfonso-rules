@@ -9,7 +9,7 @@ use crate::{
     held::{HeldKept, Holder, Kind, Removal, Stop, Told},
     join::{Copy, Group, HolderGroup, name_is_unclear, place_of},
     limits,
-    list::Standing,
+    list::{HeldModule, Standing},
     mail::MailScope,
     permissions::{Ids, Lane, Permissions, Tap, Trouble},
     rows::{
@@ -45,7 +45,7 @@ impl Permissions {
                 && !self.lanes.is_empty()
                 && self.lanes.iter().all(is_complete),
             checked_at: self.checked_at_steady(),
-            notes: self.notes(),
+            notes: self.notes(self.holders.iter().flat_map(|holder| &holder.groups)),
             said: self.said.clone(),
             went_back: self
                 .lanes
@@ -76,7 +76,7 @@ impl Permissions {
             holder: holder.map_or_else(|| self.without_any(key), |holder| holder.row.clone()),
             rows: self.rows(key, groups.iter(), now),
             checked_at: self.answering().filter_map(|lane| lane.checked_at).min(),
-            notes: self.notes(),
+            notes: self.notes(groups.iter()),
             said: self.said.clone(),
             changes_at: ends.filter(|at| *at > now).min(),
         }
@@ -193,8 +193,15 @@ impl Permissions {
             .min()
     }
 
-    fn notes(&self) -> Arc<[Note]> {
-        self.lanes.iter().flat_map(Lane::notes).collect()
+    /// What has to be known about a page with these groups.
+    fn notes<'a>(&self, groups: impl Iterator<Item = &'a Group> + Clone) -> Arc<[Note]> {
+        let has_rows = |lane: usize, module: &str| {
+            let mut copies = groups.clone().flat_map(|group| &group.copies);
+            copies.any(|copy| copy.lane == lane && *copy.module.id == *module)
+        };
+        (self.lanes.iter().enumerate())
+            .flat_map(|(at, lane)| lane.notes(&|module| has_rows(at, &module.id)))
+            .collect()
     }
 
     fn rows<'a>(
@@ -783,15 +790,16 @@ fn line(group: &Group) -> Option<&crate::rows::TheirWords> {
 }
 
 impl Lane {
-    /// What the person has to know about this computer's part of the list.
-    pub(crate) fn notes(&self) -> Vec<Note> {
+    /// What the person has to know about this computer's part of the list. `has_rows` says whether rows of a module stand beside it.
+    pub(crate) fn notes(&self, has_rows: &dyn Fn(&HeldModule) -> bool) -> Vec<Note> {
         let lane = self;
         let mut notes = Vec::new();
         let computer = || lane.name.clone();
         let modules = lane.modules.as_deref().unwrap_or_default();
         // The moment is only worth something beside rows.
-        let has_rows = (modules.iter()).any(|one| !one.rows.is_empty() || !one.carried.is_empty());
-        let since = lane.checked_at.filter(|_| has_rows);
+        let has_any_rows =
+            (modules.iter()).any(|one| !one.rows.is_empty() || !one.carried.is_empty());
+        let since = lane.checked_at.filter(|_| has_any_rows);
         match lane.trouble {
             Some(Trouble::NotAllowed) => notes.push(Note::NotAllowed {
                 computer: computer(),
@@ -827,6 +835,8 @@ impl Lane {
                 Standing::Unread | Standing::Unnamed => notes.push(Note::ModuleUnread {
                     computer: computer(),
                     module: module.clone(),
+                    // All its rows are from an earlier reading, because this one has brought none.
+                    has_older_rows: has_rows(held),
                     why: held.why.clone(),
                 }),
             }

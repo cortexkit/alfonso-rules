@@ -122,6 +122,8 @@ line_no_check = { WORDS($device, -this-device-first) } no pudo verificar que ere
 line_no_finger = { WORDS($device, -this-device-first) } necesita una huella o tu rostro para verificar que eres tú; con { WORDS($device, -screen-lock) } no basta. Añade una huella o tu rostro en { WORDS($device, -device-settings) }.
 line_no_screen_lock = { WORDS($device, -this-device-first) } no tiene { WORDS($device, -screen-lock) }, así que no puede verificar que eres tú. Configura { WORDS($device, -screen-lock) } en { WORDS($device, -device-settings) }.
 line_no_sensor = { WORDS($device, -this-device-first) } no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
+
+line_no_sensor_delete = { WORDS($device, -this-device-first) } no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
 line_not_answered = No se respondió a la solicitud. Inténtalo de nuevo.
 line_not_offered = Esta opción ya no está disponible. Vuelve a abrir la tarjeta.
 line_not_sent = { $home ->

@@ -170,6 +170,14 @@ recovery_key_changed
         help: Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
         command: ck auth status
 
+recovery_key_differs_from_fleet
+    all: Der Wiederherstellungsschlüssel auf diesem Computer ist ein anderer als auf deinen anderen Computern.
+        help: Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
+    on studio: Der Wiederherstellungsschlüssel auf studio ist ein anderer als auf deinen anderen Computern.
+        help: Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
+    on one without a name: Der Wiederherstellungsschlüssel auf einem deiner Computer ist ein anderer als auf den übrigen.
+        help: Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
+
 recovery_key_elsewhere
     all: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende hier denselben Wiederherstellungsschlüssel.

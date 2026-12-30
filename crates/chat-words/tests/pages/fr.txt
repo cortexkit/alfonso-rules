@@ -1427,6 +1427,26 @@ facts/spend_dictation_unknown
     Dictée arrêtée : une limite de dépenses la bloque pour le moment.
 
 
+facts/spend_named_sign_in_daily_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› daily spending limit.
+    En pause : la session « ‹name› » a atteint sa limite de dépenses quotidienne de ‹limit›.
+
+
+facts/spend_named_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the sign-in “‹name›” has left.
+    En pause : la prochaine étape pourrait coûter plus que ce qui reste de la limite de dépenses quotidienne de la session « ‹name› », fixée à ‹limit›.
+
+
+facts/spend_named_sign_in_monthly_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› monthly spending limit.
+    En pause : la session « ‹name› » a atteint sa limite de dépenses mensuelle de ‹limit›.
+
+
+facts/spend_named_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the sign-in “‹name›” has left.
+    En pause : la prochaine étape pourrait coûter plus que ce qui reste de la limite de dépenses mensuelle de la session « ‹name› », fixée à ‹limit›.
+
+
 facts/spend_overall_daily_reached
     Paused: your ‹limit› daily spending limit is reached.
     En pause : votre limite de dépenses quotidienne de ‹limit› est atteinte.

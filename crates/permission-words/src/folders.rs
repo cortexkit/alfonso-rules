@@ -75,7 +75,12 @@ pub fn notes(page: &Page, around: &Around<'_>) -> NotesSays {
         // A service still coming up can offer approval once it starts.
         Trouble::NotOffered if around.is_starting => None,
         Trouble::NotOffered => Some(w::folders_too_old(l, around.computer())),
-        Trouble::NoAnswer | Trouble::Unreadable => Some(w::folders_not_read(l)),
+        Trouble::NoAnswer | Trouble::Unreadable if shows_a_list(page) => {
+            Some(w::folders_not_read_older(l, around.computer()))
+        }
+        Trouble::NoAnswer | Trouble::Unreadable => {
+            Some(w::folders_not_read_any(l, around.computer()))
+        }
         Trouble::Refused => Some(w::folders_not_shown(l, around.computer())),
     });
     let retry = trouble.as_ref().map(|_| outside::try_again(l));
@@ -105,6 +110,11 @@ pub fn notes(page: &Page, around: &Around<'_>) -> NotesSays {
         retry,
         causes: page.causes.clone(),
     }
+}
+
+/// Whether the page still says something from the last list. That there are no folders is from that list, too.
+fn shows_a_list(page: &Page) -> bool {
+    !page.workspaces.is_empty() || !page.projects.is_empty() || page.nothing || page.unreadable > 0
 }
 
 /// The visible name, path, status and action on a folder row.
@@ -139,15 +149,21 @@ pub fn row(row: &Row, kind: Kind, around: &Around<'_>) -> RowSays {
             State::ToApprove => None,
             State::Waiting => Some(w::folders_waiting(l)),
             State::Reading => Some(w::folders_checking(l)),
-            State::CannotVerify => Some(w::folders_cant_verify(l)),
+            State::CannotVerify => Some(w::folders_cant_verify(l, around.computer())),
             State::NotNow(not_now) => match not_now {
                 NotNow::Away => Some(outside::cannot_reach(l, around.computer())),
                 NotNow::NotOffered if around.is_starting => None,
                 NotNow::NotOffered => Some(w::folders_on_computer(l, around.computer())),
-                NotNow::NotRead => Some(w::folders_not_read(l)),
+                NotNow::NotRead => Some(w::folders_not_read(l, around.computer())),
             },
         },
-        why: row.why.map(|why| reason(why, around)),
+        why: row.why.map(|why| match (why, row.state) {
+            // Only a list that was read after the approval leads to these states, and it says that the folder isn't approved.
+            (Why::NotConfirmed, State::ToApprove | State::NotNow(NotNow::NotOffered)) => {
+                w::folders_not_approved(l, around.computer())
+            }
+            _ => reason(why, around),
+        }),
         button: (row.state == State::ToApprove).then(|| w::folders_approve(l)),
     }
 }
@@ -175,7 +191,7 @@ fn reason(why: Why, around: &Around<'_>) -> Sentence {
     match why {
         Why::Changed => w::folders_changed(l),
         Why::Declined => w::folders_declined(l),
-        Why::NoCheck => w::folders_no_check(l),
+        Why::NoCheck => w::folders_no_check(l, around.computer()),
         Why::Refused => w::folders_refused(l, around.computer()),
         Why::NotSent => w::folders_not_sent(l, around.computer()),
         Why::NotConfirmed => w::folders_not_confirmed(l, around.computer()),
@@ -221,12 +237,12 @@ pub fn sheet(sheet: &Sheet, around: &Around<'_>) -> SheetSays {
         status: match sheet.state {
             SheetState::Reading => Some(w::folders_checking_one(l)),
             SheetState::Ready => None,
-            SheetState::NotRead => Some(w::folders_not_read(l)),
+            SheetState::NotRead => Some(w::folders_not_read_this(l, around.computer())),
             SheetState::Away => Some(outside::cannot_reach(l, around.computer())),
             SheetState::NotOffered if around.is_starting => None,
             SheetState::NotOffered => Some(w::folders_on_computer(l, around.computer())),
             SheetState::Changed => Some(w::folders_changed(l)),
-            SheetState::CannotVerify => Some(w::folders_cant_verify(l)),
+            SheetState::CannotVerify => Some(w::folders_cant_verify(l, around.computer())),
         },
         approve: (sheet.state == SheetState::Ready).then(|| w::folders_yes(l)),
     }

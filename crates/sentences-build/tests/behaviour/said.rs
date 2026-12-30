@@ -155,6 +155,48 @@ fn a_neutral_word_is_large_only_at_the_beginning() {
     );
 }
 
+/// A list says who is in it in the form for something without a name, too, because "ein Computer" doesn't fit behind "auf".
+#[test]
+fn a_list_with_a_neutral_word_takes_the_form_without_a_name() {
+    let english = "sample = { $c ->\n    [unnamed] { $c }: off.\n   *[other] Off on { $c }.\n}\n";
+    let built = made(
+        "list",
+        &[("en", english)],
+        vec![wanted("c", Kind::Any, false)],
+    );
+    let name = |name| Filling::name(name, Of::Computer, None).unwrap();
+    let unnamed = || Filling::unnamed("a computer", "A computer");
+    for (names, is_unnamed, expected) in [
+        (
+            vec![name("studio"), name("loft")],
+            false,
+            "Off on studio and loft.",
+        ),
+        (
+            vec![unnamed(), name("loft")],
+            true,
+            "A computer and loft: off.",
+        ),
+        (
+            vec![name("studio"), unnamed()],
+            true,
+            "studio and a computer: off.",
+        ),
+        (
+            vec![unnamed(), unnamed()],
+            true,
+            "A computer and a computer: off.",
+        ),
+    ] {
+        let list = Filling::named_list(Language::English, names, 0).unwrap();
+        assert_eq!(list.is_unnamed(), is_unnamed);
+        assert_eq!(
+            says(&built, Language::English, &[Some(list)]).unwrap(),
+            expected
+        );
+    }
+}
+
 #[test]
 fn fluents_own_signs_in_a_value_are_only_letters() {
     let english = "sample = “{ $said }” by { $who }.\n";

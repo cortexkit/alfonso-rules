@@ -1,0 +1,2086 @@
+
+Permission · In force
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+
+Permission · Checking the person
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: Waiting for you to verify it’s you…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: Revoking…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12.
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12. Stopping work that was using it.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: Revoke pending. Access may still be allowed.
+  [As written] Waiting for the sign-in to close.
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: It isn’t known whether this was revoked. It may still be allowed.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12 couldn’t be reached, so nothing was revoked there.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: Nothing was changed. Verifying it’s you didn’t complete.
+
+Permission · The row changed
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: This changed meanwhile, so nothing was done. Look at it again.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12 can’t do that right now, so nothing was changed. Try again later.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  a computer · a12, a computer · b34
+  a computer · a12: Couldn’t revoke this. It’s still allowed.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12.
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  a computer · b34
+  a computer · a12: How far the revocation is can’t be read.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12. Revoking on other computers…
+  a computer · b34: Revoked
+  Another computer: Not confirmed
+  Another computer: Being revoked
+  Another computer: Waits for the computer
+  Another computer: Status unavailable
+  It still counts on another computer until the change is confirmed there.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12.
+  Another computer: Revoked
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  a computer · b34
+  Revoked on a computer · a12. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
+  Another computer: Active
+  Another computer: Revoked
+  Another computer: Expired
+  Another computer: Replaced
+  Another computer: Waits for the computer
+  Another computer: Being revoked
+  Another computer: Not confirmed
+  Another computer: Refused
+  Another computer: Status unavailable
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Revoked on all computers.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  Unnamed computer
+  Revoked on a computer only.
+  [As written] Use a saved key
+  Unnamed computer
+  Revoked on a computer only. Stopping work that was using it.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
+  Revoked
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Revoked on all computers.
+  Another computer: Revoked
+  Another computer: Revoked
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Revoked on all computers. Stopping work that was using it.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Revoked on a computer. It couldn’t be confirmed elsewhere.
+  Another computer: Revoked
+  Another computer: Expired
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  Unnamed computer
+  The computer: Couldn’t revoke this.
+  Stopped by another rule
+
+Refusal · In force
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: Waiting for you to verify it’s you…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: Sending your answer…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12.
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12.
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12 hasn’t removed this yet. Until then it’s still not allowed.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: It isn’t known whether this is allowed again. It may be allowed already. The list will show it.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12 couldn’t be reached. It’s still not allowed there. Try again when it’s back.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: Nothing was changed. Verifying it’s you didn’t complete.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: This changed meanwhile, so nothing was done. Look at it again.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12 can’t do that right now, so nothing was changed. Try again later.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer · b34
+  a computer · a12: Couldn’t allow this again. It’s still not allowed.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12.
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  a computer · a12: How far the removal is can’t be read.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12. Removing on other computers…
+  a computer · b34: Removed
+  Another computer: Not confirmed
+  Another computer: Being removed
+  Another computer: Waits for the computer
+  Another computer: Status unavailable
+  It still counts on another computer until the change is confirmed there.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12.
+  Another computer: Removed
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Not allowed
+  a computer · b34
+  Removed on a computer · a12. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+  Another computer: Active
+  Another computer: Removed
+  Another computer: Expired
+  Another computer: Replaced
+  Another computer: Waits for the computer
+  Another computer: Being changed
+  Another computer: Not confirmed
+  Another computer: Refused
+  Another computer: Status unavailable
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Removed on all computers.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  Not allowed
+  Unnamed computer
+  Removed on a computer only.
+  [As written] Use a saved key
+  Not allowed
+  Unnamed computer
+  Removed on a computer only.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
+  Removed
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Removed on all computers.
+  Another computer: Removed
+  Another computer: Removed
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Removed on all computers.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Not allowed
+  Removed on a computer. It couldn’t be confirmed elsewhere.
+  Another computer: Removed
+  Another computer: Expired
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  Not allowed
+  Unnamed computer
+  The computer: Couldn’t allow this again. It’s still not allowed.
+  Stopped by another rule
+
+Unknown effect · In force
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: Waiting for you to verify it’s you…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: Revoking…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12.
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12.
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: Revoke pending. Access may still be allowed.
+  [As written] Waiting for the sign-in to close.
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: It isn’t known whether this was revoked. It may still be allowed.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12 couldn’t be reached, so nothing was revoked there.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: Nothing was changed. Verifying it’s you didn’t complete.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: This changed meanwhile, so nothing was done. Look at it again.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12 can’t do that right now, so nothing was changed. Try again later.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · a12, a computer · b34
+  a computer · a12: Couldn’t revoke this.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12.
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  a computer · a12: How far the revocation is can’t be read.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12. Removing on other computers…
+  a computer · b34: Removed
+  Another computer: Not confirmed
+  Another computer: Being removed
+  Another computer: Waits for the computer
+  Another computer: Status unavailable
+  It still counts on another computer until the change is confirmed there.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12.
+  Another computer: Removed
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  a computer · b34
+  Removed on a computer · a12. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+  Another computer: Active
+  Another computer: Removed
+  Another computer: Expired
+  Another computer: Replaced
+  Another computer: Waits for the computer
+  Another computer: Being changed
+  Another computer: Not confirmed
+  Another computer: Refused
+  Another computer: Status unavailable
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on all computers.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Unnamed computer
+  Removed on a computer only.
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Unnamed computer
+  Removed on a computer only.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on all computers.
+  Another computer: Removed
+  Another computer: Removed
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on all computers.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Removed on a computer. It couldn’t be confirmed elsewhere.
+  Another computer: Removed
+  Another computer: Expired
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  This app can’t tell what this allows
+  Unnamed computer
+  The computer: Couldn’t revoke this.
+  Stopped by another rule
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  a computer · a12
+  a computer · a12: Sending your answer…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  a computer · a12
+  a computer · a12: It isn’t known yet whether this has arrived. Alfonso keeps trying.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  a computer · a12
+  Confirmed. Waiting for a computer · a12 to apply it.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  a computer · a12
+  Couldn’t confirm this. It still doesn’t count on a computer · a12.
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  a computer · a12
+  a computer · a12 couldn’t be reached. Nothing was changed.
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  a computer · a12
+  a computer · a12: It isn’t known whether this has arrived. Alfonso won’t send it again by itself.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12: Sending your answer…
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12: It isn’t known yet whether this has arrived. Alfonso keeps trying.
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12: Sent. Waiting for the computers to apply it.
+  It still counts on a computer · a12 until the change is confirmed there.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12: Couldn’t allow this again. It’s still not allowed.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12 couldn’t be reached. Nothing was changed.
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12
+  a computer · a12: It isn’t known whether this has arrived. Alfonso won’t send it again by itself.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Broad access
+  One of a Fonso’s workers
+  Only GET and HEAD requests
+  On all computers
+  Until <at 1800000001000>
+  Revoke
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Broad access
+  One of a Fonso’s workers
+  Only GET and HEAD requests
+  On all computers
+  Until this worker ends · <at 1800000001000> at the latest
+  Revoke
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Broad access
+  One of a Fonso’s workers
+  Only GET and HEAD requests
+  On all computers
+  As long as this version is installed · <at 1800000001000> at the latest
+  Revoke
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  Not allowed
+  a computer · a12, a computer
+  Ends by itself
+  a computer · a12: Not checked since <at 1799999999999>
+  The computer: Not checked yet
+  Another computer: Also not allowed, as far as the other computers know · That computer isn’t paired with this iPhone. Change it there.
+  a computer · b34: Also not allowed, as far as the other computers know · This iPhone can’t check that computer right now.
+  Another computer: Also not allowed, as far as the other computers know · This iPhone doesn’t know whether it’s one of the computers shown here.
+  a computer · b34: Not there yet
+  Allow again…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  Left on a computer · a12. A Fonso now runs on a computer.
+  Doesn’t count at the moment
+  Doesn’t count on a computer yet
+  Change this on a computer.
+  a computer · a12: Stopped by “Don't send to ‘press’”
+  a computer · b34: Stopped by another rule
+  The computer:
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  Needs your confirmation for a computer · b34
+  Confirm…
+
+Who has permissions · Fonso
+  Unknown Fonso
+  example
+  3 permissions
+
+Who has permissions · Fonso
+  Unknown Fonso
+  example
+  3 permissions
+
+Who has permissions · Fonso and workers
+  Unknown Fonso and its workers
+  example
+  3 permissions
+
+Who has permissions · Fonso and workers
+  Unknown Fonso and its workers
+  example
+  3 permissions
+
+Who has permissions · Any Fonso
+  Any Fonso
+  3 permissions
+
+Who has permissions · Any Fonso
+  Any Fonso
+  3 permissions
+
+Who has permissions · Project
+  Everyone in a project
+  /example
+  3 permissions
+
+Who has permissions · Project
+  Everyone in a project
+  /example
+  3 permissions
+
+Who has permissions · Services
+  Services of CortexKit
+  3 permissions
+
+Who has permissions · Services
+  Services of CortexKit
+  3 permissions
+
+Who has permissions · Installed plugin
+  Installed plugin
+  example-plugin
+  3 permissions
+
+Who has permissions · Installed plugin
+  Installed plugin
+  example-plugin
+  3 permissions
+
+Who has permissions · Programs
+  Programs
+  3 permissions
+
+Who has permissions · Programs
+  Programs
+  3 permissions
+
+Who has permissions · Automations
+  Automations
+  3 permissions
+
+Who has permissions · Automations
+  Automations
+  3 permissions
+
+Who has permissions · The person
+  Yours
+  3 permissions
+
+Who has permissions · The person
+  Yours
+  3 permissions
+
+Who has permissions · Others
+  Others
+  3 permissions
+
+Who has permissions · Others
+  Others
+  3 permissions
+
+Checked just now, minutes, hours, one day, several days
+  Checked just now
+  Checked 5 min ago
+  Checked 9 hr ago
+  Checked 1 day ago
+  Checked 3 days ago
+
+Permissions restored from a backup
+  The permissions on a computer · a12 were restored from <day of 1799999901000>. Some that you revoked since then may be back.
+  Dismiss
+
+One computer's service has something to say after a change
+  a computer · a12
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  a computer · a12 hasn’t answered yet
+  a computer · a12 hasn’t answered yet
+  Its permissions are from <at 1800000000000>.
+  a computer · b34 isn’t answering
+  Its permissions are from <at 1800000000000>.
+  These computers aren’t answering, so their permissions aren’t listed here: a computer · a12, a computer and a computer.
+  This iPhone isn’t allowed to view permissions on a computer · a12.
+  The computer is still starting, so some of its permissions may be missing here.
+  a computer · a12 hasn’t started everything yet, so some of its permissions may be missing here.
+  Unnamed service is off on a computer · b34
+  These are from <at 1800000000000>.
+  Couldn’t read what Unnamed service allows on a computer · a12, so it may be missing here.
+  Couldn’t read what Unnamed service allows on a computer · b34, so what’s shown of it here may be out of date.
+  1 rule about mail is missing here until a computer · b34 answers.
+  Some permissions of Unnamed service on a computer · a12 couldn’t be read. They don’t apply until they can be.
+  2 permissions can’t be shown. See them on a computer.
+
+One computer still starting · the empty list
+  The computer is still starting, so some of its permissions may be missing here.
+
+One computer still starting · a Fonso without permissions
+  The computer is still starting, so some of its permissions may be missing here.
+
+One computer still starting, for long · the empty list
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+One computer still starting, for long · a Fonso without permissions
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+A computer without a name still starting · the empty list
+  The computer is still starting, so some of its permissions may be missing here.
+
+A computer without a name still starting · a Fonso without permissions
+  The computer is still starting, so some of its permissions may be missing here.
+
+A computer without a name still starting, for long · the empty list
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+Two computers still starting · the empty list
+  The computer is still starting, so some of its permissions may be missing here.
+  The computer is still starting, so some of its permissions may be missing here.
+
+Two computers still starting · a Fonso without permissions
+  The computer is still starting, so some of its permissions may be missing here.
+  The computer is still starting, so some of its permissions may be missing here.
+
+Two computers still starting, for long · the empty list
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+Two computers still starting, for long · a Fonso without permissions
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+  The computer hasn’t started everything yet, so some of its permissions may be missing here.
+
+What ends with a permission
+  These permissions end with the one above.
+  These end with the bot’s access to the repository.
+  This also ends:
+
+Revoke a rule for a single address
+  Revoke this permission?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  Account: account@example.com
+  From: from@example.com
+  To: press@example.com
+  Sent from another computer · ef5
+  A Fonso and its workers will have to ask again.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Still allowed on a computer, which can’t be reached.
+  Another computer · ef5: Also allowed, as far as the other computers know · That computer isn’t paired with this phone. Revoke it there.
+  Another computer · ef5: Also allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
+  On these computers
+  a computer · a12 and a computer · b34
+  Revoke on these computers
+  Only on a computer · a12
+  This permission stays on a computer · b34 and a computer.
+  Revoke on a computer · a12
+  Only on a computer · b34
+  This permission stays on a computer · a12 and a computer.
+  Revoke on a computer · b34
+  Only on a computer
+  This permission stays on a computer · a12 and a computer · b34.
+  Revoke on a computer
+
+Allow mail to a domain again
+  Allow this again?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  Account: account@example.com
+  From: from@example.com
+  To: Anyone at example.com
+  Sent from another computer · ef5
+  Another rule reads the same, but it uses another sign-in to Google.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Still not allowed on a computer, which can’t be reached.
+  Another computer · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
+  On these computers
+  a computer · a12 and a computer · b34
+  Allow again on these computers
+  Only on a computer · a12
+  Still not allowed on a computer · b34 and a computer.
+  Allow again on a computer · a12
+  Only on a computer · b34
+  Still not allowed on a computer · a12 and a computer.
+  Allow again on a computer · b34
+  Only on a computer
+  Still not allowed on a computer · a12 and a computer · b34.
+  Allow again on a computer
+
+Revoke a rule for any recipient
+  Revoke this permission?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  Account: account@example.com
+  From: from@example.com
+  To: Anyone
+  Sent from another computer · ef5
+  A Fonso and its workers will have to ask again.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Still allowed on a computer, which can’t be reached.
+  Another computer · ef5: Also allowed, as far as the other computers know · That computer isn’t paired with this phone. Revoke it there.
+  Another computer · ef5: Also allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
+  On these computers
+  a computer · a12 and a computer · b34
+  Revoke on these computers
+  Only on a computer · a12
+  This permission stays on a computer · b34 and a computer.
+  Revoke on a computer · a12
+  Only on a computer · b34
+  This permission stays on a computer · a12 and a computer.
+  Revoke on a computer · b34
+  Only on a computer
+  This permission stays on a computer · a12 and a computer · b34.
+  Revoke on a computer
+
+Allow replies again
+  Allow this again?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  Account: account@example.com
+  From: from@example.com
+  Only replies to mail sent to answer@example.com
+  Sent from another computer · ef5
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Still not allowed on a computer, which can’t be reached.
+  Another computer · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
+  On these computers
+  a computer · a12 and a computer · b34
+  Allow again on these computers
+  Only on a computer · a12
+  Still not allowed on a computer · b34 and a computer.
+  Allow again on a computer · a12
+  Only on a computer · b34
+  Still not allowed on a computer · a12 and a computer.
+  Allow again on a computer · b34
+  Only on a computer
+  Still not allowed on a computer · a12 and a computer · b34.
+  Allow again on a computer
+
+What the question can't read about an email rule
+  Allow this again?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Sender and recipients unavailable.
+  Rule ID: example-mail
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Still not allowed on a computer, which can’t be reached.
+  Another computer · ef5: Also not allowed, as far as the other computers know · That computer isn’t paired with this phone. Change it there.
+  Another computer · ef5: Also not allowed, as far as the other computers know · This phone doesn’t know whether it’s one of the computers shown here.
+  On these computers
+  a computer · a12 and a computer · b34
+  Allow again on these computers
+  Only on a computer · a12
+  Still not allowed on a computer · b34 and a computer.
+  Allow again on a computer · a12
+  Only on a computer · b34
+  Still not allowed on a computer · a12 and a computer.
+  Allow again on a computer · b34
+  Only on a computer
+  Still not allowed on a computer · a12 and a computer · b34.
+  Allow again on a computer
+
+Everyone who has this permission can be reached
+  Revoke this permission?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Sender and recipients unavailable.
+  Rule ID: example-mail
+  A Fonso and its workers will have to ask again.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  On all computers
+  a computer · a12, a computer · b34 and a computer
+  Revoke on all computers
+  Only on a computer · a12
+  This permission stays on a computer · b34 and a computer.
+  Revoke on a computer · a12
+  Only on a computer · b34
+  This permission stays on a computer · a12 and a computer.
+  Revoke on a computer · b34
+  Only on a computer
+  This permission stays on a computer · a12 and a computer · b34.
+  Revoke on a computer
+
+Everyone holding this refusal can be reached
+  Allow this again?
+  For: Unknown Fonso and its workers
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Sender and recipients unavailable.
+  Rule ID: example-mail
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  On all computers
+  a computer · a12, a computer · b34 and a computer
+  Allow again on all computers
+  Only on a computer · a12
+  Still not allowed on a computer · b34 and a computer.
+  Allow again on a computer · a12
+  Only on a computer · b34
+  Still not allowed on a computer · a12 and a computer.
+  Allow again on a computer · b34
+  Only on a computer
+  Still not allowed on a computer · a12 and a computer · b34.
+  Allow again on a computer
+
+Reading the question
+  Reading permissions…
+
+The permission ended
+  This is over already.
+
+The permission isn't here
+  This rule is gone already.
+
+The app cannot sign
+  This version of Alfonso can’t confirm this. Do it on a computer.
+
+No answer from its computer
+  a computer · a12 couldn’t be reached. Nothing was changed.
+
+No permission to read
+  This phone isn’t allowed to view permissions on a computer · b34.
+
+The service's answer can't be read
+  Couldn’t read what Unnamed service allows on a computer · a12.
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  This rule has changed in the meantime.
+  [As written] Sending email to the press list
+  Unnamed service isn’t answering on a computer · a12. Try again in a moment.
+  [As written] Sending email to the press list
+  This can be lifted in a moment. Try again.
+  [As written] Sending email to the press list
+  This can be lifted from <at 1800000001000>. The device that didn’t allow it has a wrong clock.
+  [As written] Sending email to the press list
+  This can’t be lifted yet. The device that didn’t allow it has a wrong clock.
+  [As written] Sending email to the press list
+  This version of Alfonso can’t confirm this. Do it on a computer.
+
+The question is ready
+
+Confirm several permissions on a phone
+  Confirm these 2 permissions?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On another computer, another computer · fed7 and another computer · fed7
+  Until <at 1800000010000>
+  2 of 3
+  This belongs together and can only be confirmed as a whole.
+  [As written] Sending email to the press list
+  This rule has changed in the meantime.
+  [As written] Sending email to the press list
+  Unnamed service isn’t answering on a computer · a12. Try again in a moment.
+  [As written] Sending email to the press list
+  This can be lifted in a moment. Try again.
+  [As written] Sending email to the press list
+  This can be lifted from <at 1800000001000>. The device that didn’t allow it has a wrong clock.
+  [As written] Sending email to the press list
+  This can’t be lifted yet. The device that didn’t allow it has a wrong clock.
+  [As written] Sending email to the press list
+  This version of Alfonso can’t confirm this. Do it on a computer.
+  Confirm with your fingerprint
+  Scroll down to confirm
+
+Allow again on some computers
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On another computer, another computer · fed7 and another computer · fed7
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on another computer, another computer · fed7 and another computer · fed7.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again while another computer does not answer
+  Allow this again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  a computer · b34 isn’t answering
+  If it has an older permission for this, that permission counts there again without a question.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Allow this again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  a computer · b34 isn’t answering
+  If it has an older permission for this, that permission counts there again without a question.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again while another computer is still starting
+  Allow this again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  a computer · b34 is still starting, so some of its permissions may be missing here.
+  If it has an older permission for this, that permission counts there again without a question.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again while another computer is still starting, for long
+  Allow this again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  a computer · b34 hasn’t started everything yet, so some of its permissions may be missing here.
+  If it has an older permission for this, that permission counts there again without a question.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Signed change · Confirm · FaceId
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with Face ID
+  Scroll down to confirm
+
+Signed change · AllowAgain · FaceId
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with Face ID
+  Scroll down to allow again
+
+Signed change · Confirm · TouchId
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with Touch ID
+  Scroll down to confirm
+
+Signed change · AllowAgain · TouchId
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with Touch ID
+  Scroll down to allow again
+
+Signed change · Confirm · WindowsHello
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with Windows Hello
+  Scroll down to confirm
+
+Signed change · AllowAgain · WindowsHello
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with Windows Hello
+  Scroll down to allow again
+
+Signed change · Confirm · Password
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with your password
+  Scroll down to confirm
+
+Signed change · AllowAgain · Password
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your password
+  Scroll down to allow again
+
+Signed change · Confirm · ScreenLock
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with your screen lock
+  Scroll down to confirm
+
+Signed change · AllowAgain · ScreenLock
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your screen lock
+  Scroll down to allow again
+
+Signed change · Confirm · Face
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with your face
+  Scroll down to confirm
+
+Signed change · AllowAgain · Face
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your face
+  Scroll down to allow again
+
+Signed change · Confirm · Fingerprint
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm with your fingerprint
+  Scroll down to confirm
+
+Signed change · AllowAgain · Fingerprint
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Signed change · Confirm · ThenVerify
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm, then verify it’s you
+  Scroll down to confirm
+
+Signed change · AllowAgain · ThenVerify
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again, then verify it’s you
+  Scroll down to allow again
+
+Checking the person
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Waiting for you to verify it’s you…
+
+Identity not verified
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Nothing was changed. Verifying it’s you didn’t complete.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Could not sign
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  This phone couldn’t sign, so nothing was changed. Try again.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Clock needs attention
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Check the date and time on this phone.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Time to answer has passed
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  This request has expired. The Fonso has to ask again.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Permission expired
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  This permission has expired.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Time to deliver passed
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  The delivery deadline has passed.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Nothing was answered
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  The request wasn’t answered. Try again.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+This device isn't accepted
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  This phone isn’t set up to approve permissions on a computer · a12 yet.
+
+No screen lock
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  To approve this, set up a screen lock on this phone.
+
+No fingerprint
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  To approve this, add a fingerprint or your face in Android’s settings. On this phone, a screen lock alone isn’t enough.
+
+No sensor
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  This phone can’t approve this. It needs a fingerprint or your face to verify it’s you, and it has no sensor for either. Approve on another device.
+
+Preparing the device
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Setting up approvals from this phone for a computer · a12…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Allowed
+  this iPhone · On a computer · a12
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Not allowed
+  this iPhone · On a computer · a12
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Allowed again
+  this iPhone · On a computer · a12
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Revoked
+  this iPhone · On a computer · a12
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Removed
+  this iPhone · On a computer · a12
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  Deleted
+  this iPhone · On a computer · a12
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  It isn’t known what was answered
+  this iPhone · On a computer · a12
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Worker of an unknown Fonso
+  It isn’t known what was answered
+  a device this app doesn’t know · On a computer · a12
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  It isn’t known who asked
+  It isn’t known what was answered
+  it isn’t known by whom · On a computer · a12
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  On the Permissions page
+  It isn’t known what was answered
+  a device that’s no longer paired · On a computer · a12
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  On the Permissions page
+  It isn’t known what was answered
+  a device this app doesn’t know · On a computer · a12
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  [As written] An outside program
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  History deleted
+  It isn’t known what was answered
+  a device this app doesn’t know · On a computer · a12
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Worker of an unknown Fonso
+  It isn’t known what was answered
+  a device that’s no longer paired · On a computer · a12
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  [As written] An outside program
+  It isn’t known what was answered
+  a device that’s no longer paired · On a computer · a12
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  It isn’t known who asked
+  It isn’t known what was answered
+  a device this app doesn’t know · On a computer · a12
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  [As written] An outside program
+  It isn’t known what was answered
+  a device this app doesn’t know · On a computer · a12
+
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  It isn’t known what was answered
+  this iPhone · On a computer · a12
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  Unknown Fonso
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  Unknown Fonso
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  A Fonso and a Fonso
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  A Fonso and 2 others
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  A Fonso and 3 others
+  It isn’t known what was answered
+  by a Fonso · On a computer · a12
+
+Your whole answer
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Your answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  This iPhone
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+A Fonso's whole answer
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  A Fonso’s answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  Unknown Fonso
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+The whole answer of a Fonso without a name
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  A Fonso’s answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  Unknown Fonso
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+An answer from an old device
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Your answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  A device that’s no longer paired
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+Whose answer it was is not known
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+An answer that only refused something
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Not allowed
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+An answer that allowed one part and refused another
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Allowed
+  Not allowed
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+The person ended a Fonso's permission
+  Answered request
+  A permission
+  For a Fonso, on a computer · a12
+  For a Fonso
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+The person ended a worker's permission
+  Answered request
+  A permission
+  For one of a Fonso’s workers, on a computer · a12
+  For a Fonso
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+The person lifted a refusal for a Fonso
+  Answered request
+  A permission
+  For a Fonso, on a computer · a12
+  For a Fonso
+  Answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  It isn’t known
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  A Fonso’s permissions
+
+What is missing from history
+  a computer · a12’s history couldn’t be read just now.
+  Its answers from before <at 1800000000000> are missing here.
+  a computer · a12 needs an update to keep a history.
+  Its answers from before <at 1800000000000> are missing here.
+  a computer · a12’s answers can’t be shown right now.
+  Its answers from before <at 1800000000000> are missing here.
+  a computer · a12’s answers can’t be shown right now.
+  Its answers from before <at 1800000000000> are missing here.
+  Still reading a computer · a12’s answers…
+  1 answer on a computer · a12 can’t be shown by this version.
+  2 answers on a computer · a12 can’t be shown by this version.
+  Pull down to try again.
+
+Delete the history on a computer
+  Delete the history on a computer · a12?
+  Deletes the list of your answers that a computer · a12 keeps.
+  Your permissions stay as they are.
+  Backups keep these entries until newer backups replace them. One line stays in the list: that you deleted it, when, and on which device.
+  Delete with Face ID
+  Delete the history of your answers on a computer · a12
+
+Checking who is asking
+  Waiting for you to verify it’s you…
+
+Deleting
+  Deleting the history on a computer · a12…
+
+The deletion reply was lost
+  a computer · a12’s reply was lost. Checking whether the history was deleted…
+
+History deleted
+  The history on a computer · a12 was deleted.
+
+Identity verification did not finish
+  The history on a computer · a12 wasn’t deleted. Verifying it’s you didn’t complete.
+
+Couldn't reach the computer
+  Not deleted. Couldn’t reach a computer · a12.
+
+The history is still there
+  The history on a computer · a12 is still there.
+
+We don't know if it was deleted
+  It isn’t known whether a computer · a12 has deleted it. Check when it’s back.
+
+The deletion was refused
+  a computer · a12 refused it, so the history there wasn’t deleted.
+
+History delete · verification unavailable · NoScreenLock
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
+  This iPhone doesn’t have a passcode, so it can’t verify it’s you. Set one up in Settings.
+
+History delete · verification unavailable · NoFinger
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
+  This iPhone needs a fingerprint or your face to verify it’s you; a passcode alone isn’t enough. Add one in Settings.
+
+History delete · verification unavailable · NoSensor
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
+  This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+
+History delete · verification unavailable · KeyGone
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
+  This iPhone can’t use its approval key any more. Set up approvals again.
+
+History delete · verification unavailable · Other
+  This iPhone can’t check that it’s you right now. Nothing was deleted.
+  This iPhone couldn’t verify it’s you. Try again.
+
+Project folder · Approved
+  Project folder
+  Garden · /example/garden
+  Approved
+
+Project folder · Available to approve
+  Project folder
+  Garden · /example/garden
+  Approve…
+
+Project folder · Waiting
+  Project folder
+  Garden · /example/garden
+  Waiting for confirmation…
+
+Project folder · Checking
+  Project folder
+  Garden · /example/garden
+  Checking…
+
+Project folder · Cannot verify the folder
+  Project folder
+  Garden · /example/garden
+  Can’t verify this folder, so it isn’t known whether it’s approved on a computer.
+
+Project folder · Computer away
+  Project folder
+  Garden · /example/garden
+  Can’t reach the computer
+
+Project folder · Approval isn't offered
+  Project folder
+  Garden · /example/garden
+  Approve it on a computer.
+
+Project folder · The folder wasn't read
+  Project folder
+  Garden · /example/garden
+  Couldn’t read the folders on a computer.
+
+The approval was not confirmed · It can be approved again
+  Project folder
+  Garden · /example/garden
+  The folder isn’t approved on a computer.
+  Approve…
+
+The approval was not confirmed · Computer away
+  Project folder
+  Garden · /example/garden
+  Can’t reach the computer
+  It isn’t known whether the folder is approved on a computer.
+
+The approval was not confirmed · Approval isn't offered
+  Project folder
+  Garden · /example/garden
+  Approve it on a computer.
+  The folder isn’t approved on a computer.
+
+The approval was not confirmed · The folder wasn't read
+  Project folder
+  Garden · /example/garden
+  Couldn’t read the folders on a computer.
+  It isn’t known whether the folder is approved on a computer.
+
+Folder disappeared from the list · Changed
+  Workspace folder
+  Garden · /example/garden
+  The folder changed. Check it again.
+
+Folder disappeared from the list · Declined
+  Workspace folder
+  Garden · /example/garden
+  You didn’t approve it.
+
+Folder disappeared from the list · No identity check
+  Workspace folder
+  Garden · /example/garden
+  The computer couldn’t ask you to confirm it, so the folder wasn’t approved there.
+
+Folder disappeared from the list · Refused on the computer
+  Workspace folder
+  Garden · /example/garden
+  The computer refused it, so the folder wasn’t approved there.
+
+Folder disappeared from the list · Didn't reach the computer
+  Workspace folder
+  Garden · /example/garden
+  This didn’t reach a computer. Try again.
+
+Folder disappeared from the list · Not confirmed
+  Workspace folder
+  Garden · /example/garden
+  It isn’t known whether the folder is approved on a computer.
+
+Folder has no row · Waiting for confirmation
+  Project folder
+  Garden · /example/garden
+  Waiting for confirmation…
+
+Folder has no row · Checking
+  Project folder
+  Garden · /example/garden
+  Checking…
+
+Workspace approval sheet · Reading
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Checking the folder…
+
+Workspace approval sheet · Ready to approve
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Approve
+
+Workspace approval sheet · Not read
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Couldn’t read the folders on a computer, so it isn’t known whether this one is approved now.
+
+Workspace approval sheet · Away
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Can’t reach the computer
+
+Workspace approval sheet · Not offered
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Approve it on a computer.
+
+Workspace approval sheet · Changed
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  The folder changed. Check it again.
+
+Workspace approval sheet · Cannot verify
+  Workspace folder · On the computer
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Can’t verify this folder, so it isn’t known whether it’s approved on a computer.
+
+Folder page · reading the list
+  Folder approvals
+  Approve only folders you trust. Fonsos can read and change the files in an approved folder.
+  Workspaces
+  Projects
+  Reading folders…
+
+Folder page · Away
+  Can’t reach the computer
+  Try again
+
+Folder page · Not offered
+  The computer can’t show its folders here yet. Update CortexKit there.
+  Try again
+
+Folder page · No reply
+  Couldn’t read the folders on a computer, so it isn’t known which ones are approved.
+  Try again
+
+Folder page · Refused
+  The computer refused to show its folders.
+  Try again
+
+Folder page · Unreadable
+  Couldn’t read the folders on a computer, so it isn’t known which ones are approved.
+  Try again
+
+Folder page · no reply, with the folders from the last list
+  Couldn’t read the folders on a computer, so what’s shown here may be out of date.
+
+Folder page · no reply, and the last list had no folders
+  Couldn’t read the folders on a computer, so what’s shown here may be out of date.
+  No folders.
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  The folder changed. Check it again.
+  No folders.
+
+Folder page · 1 unreadable
+  The folder changed. Check it again.
+  1 folder can’t be shown here. Look at it on a computer.
+
+Folder page · 3 unreadable
+  The folder changed. Check it again.
+  3 folders can’t be shown here. Look at them on a computer.

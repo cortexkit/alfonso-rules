@@ -10,10 +10,10 @@ use serde_json::{Value, json};
 // Reuse the rules' own little computers. The recording files still come from the rules crates.
 #[allow(dead_code)]
 #[path = "../../../phone-folders/tests/behaviour/support.rs"]
-mod f;
+pub(crate) mod f;
 #[allow(dead_code)]
 #[path = "../../../phone-history/tests/behaviour/support.rs"]
-mod h;
+pub(crate) mod h;
 #[allow(dead_code)]
 #[path = "../../../phone-permissions/tests/behaviour/support.rs"]
 pub(crate) mod p;

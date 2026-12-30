@@ -170,6 +170,14 @@ recovery_key_changed
         help: Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
         command: ck auth status
 
+recovery_key_differs_from_fleet
+    all: Bu bilgisayardaki kurtarma anahtarı, diğer bilgisayarlarınızdakinden farklı.
+        help: Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
+    on studio: studio bilgisayarındaki kurtarma anahtarı, diğer bilgisayarlarınızdakinden farklı.
+        help: Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
+    on one without a name: Bilgisayarlarınızdan birindeki kurtarma anahtarı, diğerlerindekinden farklı.
+        help: Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
+
 recovery_key_elsewhere
     all: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını burada da kullanın.

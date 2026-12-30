@@ -170,6 +170,14 @@ recovery_key_changed
         help: Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
         command: ck auth status
 
+recovery_key_differs_from_fleet
+    all: La clé de récupération de cet ordinateur est différente de celle de vos autres ordinateurs.
+        help: Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
+    on studio: La clé de récupération sur studio est différente de celle de vos autres ordinateurs.
+        help: Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
+    on one without a name: La clé de récupération de l’un de vos ordinateurs est différente de celle des autres.
+        help: Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
+
 recovery_key_elsewhere
     all: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération ici.

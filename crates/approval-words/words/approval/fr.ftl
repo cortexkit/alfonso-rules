@@ -123,6 +123,8 @@ line_no_check = { WORDS($device, -this-device-first) } n’a pas pu confirmer qu
 line_no_finger = { WORDS($device, -this-device-first) } a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; { WORDS($device, -screen-lock-the) } seul ne suffit pas. Enregistrez votre empreinte ou votre visage dans { WORDS($device, -device-settings) }.
 line_no_screen_lock = { WORDS($device, -this-device-first) } n’a pas de { WORDS($device, -screen-lock-bare) } et ne peut donc pas confirmer que c’est vous. Définissez-en un dans { WORDS($device, -device-settings) }.
 line_no_sensor = { WORDS($device, -this-device-first) } ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+
+line_no_sensor_delete = { WORDS($device, -this-device-first) } ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
 line_not_answered = La demande n’a pas reçu de réponse. Réessayez.
 line_not_offered = Ce choix n’est plus proposé. Ouvrez la carte à nouveau.
 line_not_sent = { $home ->

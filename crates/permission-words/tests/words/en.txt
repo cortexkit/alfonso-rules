@@ -35,13 +35,12 @@ Permission · Waiting for the change
 Permission · Nobody knows if the change arrived
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: It isn’t known whether this was revoked.
-  It still counts on studio · a12 until the change is confirmed there.
+  studio · a12: It isn’t known whether this was revoked. It may still be allowed.
 
 Permission · The change couldn't reach the computer
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12 hasn’t confirmed this yet. The permission may still count there.
+  studio · a12 couldn’t be reached, so nothing was revoked there.
 
 Permission · Identity check did not finish
   [As written] Use a saved key
@@ -184,8 +183,7 @@ Refusal · Nobody knows if the change arrived
   [As written] Use a saved key
   Not allowed
   studio · a12, studio · b34
-  studio · a12: It isn’t known whether this is allowed again. The list will show it.
-  It still counts on studio · a12 until the change is confirmed there.
+  studio · a12: It isn’t known whether this is allowed again. It may be allowed already. The list will show it.
 
 Refusal · The change couldn't reach the computer
   [As written] Use a saved key
@@ -348,14 +346,13 @@ Unknown effect · Nobody knows if the change arrived
   [As written] Use a saved key
   This app can’t tell what this allows
   studio · a12, studio · b34
-  studio · a12: It isn’t known whether this was revoked.
-  It still counts on studio · a12 until the change is confirmed there.
+  studio · a12: It isn’t known whether this was revoked. It may still be allowed.
 
 Unknown effect · The change couldn't reach the computer
   [As written] Use a saved key
   This app can’t tell what this allows
   studio · a12, studio · b34
-  studio · a12 hasn’t confirmed this yet. The permission may still count there.
+  studio · a12 couldn’t be reached, so nothing was revoked there.
 
 Unknown effect · Identity check did not finish
   [As written] Use a saved key
@@ -501,7 +498,7 @@ Signed Confirm · It never reached the computer
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
   studio · a12
-  studio · a12: It isn’t known yet whether this has arrived.
+  studio · a12: It isn’t known whether this has arrived. Alfonso won’t send it again by itself.
 
 Signed AllowAgain · On its way
   [As written] Use a saved key
@@ -540,8 +537,7 @@ Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
   Not allowed
   studio · a12
-  studio · a12: It isn’t known yet whether this has arrived.
-  It still counts on studio · a12 until the change is confirmed there.
+  studio · a12: It isn’t known whether this has arrived. Alfonso won’t send it again by itself.
 
 Permission on 1 computer(s), with limits and an end
   [As written] Use a saved key
@@ -716,7 +712,8 @@ What the permissions list doesn't know
   studio · a12 hasn’t started everything yet, so some of its permissions may be missing here.
   Service Connections is off on studio · b34
   These are from <at 1800000000000>.
-  Couldn’t read what Service Connections allows on studio · a12.
+  Couldn’t read what Service Connections allows on studio · a12, so it may be missing here.
+  Couldn’t read what Service Connections allows on studio · b34, so what’s shown of it here may be out of date.
   1 rule about mail is missing here until studio · b34 answers.
   Some permissions of Service Connections on studio · a12 couldn’t be read. They don’t apply until they can be.
   2 permissions can’t be shown. See them on loft.
@@ -1604,13 +1601,37 @@ Alfonso on the computer itself
   It isn’t known what was answered
   Alfonso on loft · On studio · a12
 
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  It isn’t known what was answered
+  this iPhone · On studio · a12
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  A request
+  Unknown Fonso
+  It isn’t known what was answered
+  by a Fonso · On studio · a12
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  A permission
+  Unknown Fonso
+  It isn’t known what was answered
+  by a Fonso · On studio · a12
+
 A permission given to 1 Fonsos
   <day of 1800000000000>
   <at 1800000000000>
   A permission
   Cedar
   It isn’t known what was answered
-  Alfonso on loft · On studio · a12
+  by a Fonso · On studio · a12
 
 A permission given to 2 Fonsos
   <day of 1800000000000>
@@ -1618,7 +1639,7 @@ A permission given to 2 Fonsos
   A permission
   Cedar and a Fonso
   It isn’t known what was answered
-  Alfonso on loft · On studio · a12
+  by a Fonso · On studio · a12
 
 A permission given to 3 Fonsos
   <day of 1800000000000>
@@ -1626,7 +1647,7 @@ A permission given to 3 Fonsos
   A permission
   Cedar and 2 others
   It isn’t known what was answered
-  Alfonso on loft · On studio · a12
+  by a Fonso · On studio · a12
 
 A permission given to 4 Fonsos
   <day of 1800000000000>
@@ -1634,7 +1655,7 @@ A permission given to 4 Fonsos
   A permission
   Cedar and 3 others
   It isn’t known what was answered
-  Alfonso on loft · On studio · a12
+  by a Fonso · On studio · a12
 
 Your whole answer
   Answered request
@@ -1664,6 +1685,23 @@ A Fonso's whole answer
   <at 1800000000000>
   From
   Cedar
+  Verify it’s you
+  Confirmed
+  Shortened when it was saved.
+  This version of Alfonso can’t show all of this.
+  Cedar’s permissions
+
+The whole answer of a Fonso without a name
+  Answered request
+  A permission
+  For one of Cedar’s workers, on studio · a12
+  For Cedar
+  A Fonso’s answer
+  It isn’t known what was answered
+  When
+  <at 1800000000000>
+  From
+  Unknown Fonso
   Verify it’s you
   Confirmed
   Shortened when it was saved.
@@ -1827,7 +1865,7 @@ History deleted
   The history on studio · a12 was deleted.
 
 Identity verification did not finish
-  Not deleted. Verifying it’s you didn’t complete.
+  The history on studio · a12 wasn’t deleted. Verifying it’s you didn’t complete.
 
 Couldn't reach the computer
   Not deleted. Couldn’t reach studio · a12.
@@ -1839,7 +1877,7 @@ We don't know if it was deleted
   It isn’t known whether studio · a12 has deleted it. Check when it’s back.
 
 The deletion was refused
-  Not deleted. studio · a12 refused it.
+  studio · a12 refused it, so the history there wasn’t deleted.
 
 History delete · verification unavailable · NoScreenLock
   This iPhone can’t check that it’s you right now. Nothing was deleted.
@@ -1851,7 +1889,7 @@ History delete · verification unavailable · NoFinger
 
 History delete · verification unavailable · NoSensor
   This iPhone can’t check that it’s you right now. Nothing was deleted.
-  This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
+  This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
 
 History delete · verification unavailable · KeyGone
   This iPhone can’t check that it’s you right now. Nothing was deleted.
@@ -1884,7 +1922,7 @@ Project folder · Checking
 Project folder · Cannot verify the folder
   Project folder
   Garden · /example/garden
-  Can’t verify this folder.
+  Can’t verify this folder, so it isn’t known whether it’s approved on studio · a12.
 
 Project folder · Computer away
   Project folder
@@ -1899,7 +1937,31 @@ Project folder · Approval isn't offered
 Project folder · The folder wasn't read
   Project folder
   Garden · /example/garden
-  Couldn’t read the folders.
+  Couldn’t read the folders on studio · a12.
+
+The approval was not confirmed · It can be approved again
+  Project folder
+  Garden · /example/garden
+  The folder isn’t approved on studio · a12.
+  Approve…
+
+The approval was not confirmed · Computer away
+  Project folder
+  Garden · /example/garden
+  Can’t reach studio · a12
+  It isn’t known whether the folder is approved on studio · a12.
+
+The approval was not confirmed · Approval isn't offered
+  Project folder
+  Garden · /example/garden
+  Approve it on studio · a12.
+  The folder isn’t approved on studio · a12.
+
+The approval was not confirmed · The folder wasn't read
+  Project folder
+  Garden · /example/garden
+  Couldn’t read the folders on studio · a12.
+  It isn’t known whether the folder is approved on studio · a12.
 
 Folder disappeared from the list · Changed
   Workspace folder
@@ -1914,12 +1976,12 @@ Folder disappeared from the list · Declined
 Folder disappeared from the list · No identity check
   Workspace folder
   Garden · /example/garden
-  Confirmation isn’t available right now.
+  studio · a12 couldn’t ask you to confirm it, so the folder wasn’t approved there.
 
 Folder disappeared from the list · Refused on the computer
   Workspace folder
   Garden · /example/garden
-  studio · a12 refused it.
+  studio · a12 refused it, so the folder wasn’t approved there.
 
 Folder disappeared from the list · Didn't reach the computer
   Workspace folder
@@ -1929,7 +1991,7 @@ Folder disappeared from the list · Didn't reach the computer
 Folder disappeared from the list · Not confirmed
   Workspace folder
   Garden · /example/garden
-  studio · a12 hasn’t confirmed it yet.
+  It isn’t known whether the folder is approved on studio · a12.
 
 Folder has no row · Waiting for confirmation
   Project folder
@@ -1954,7 +2016,7 @@ Workspace approval sheet · Ready to approve
 Workspace approval sheet · Not read
   Workspace folder · On studio · a12
   Approve only folders you trust. Fonsos can read and change the files in an approved folder.
-  Couldn’t read the folders.
+  Couldn’t read the folders on studio · a12, so it isn’t known whether this one is approved now.
 
 Workspace approval sheet · Away
   Workspace folder · On studio · a12
@@ -1974,7 +2036,7 @@ Workspace approval sheet · Changed
 Workspace approval sheet · Cannot verify
   Workspace folder · On studio · a12
   Approve only folders you trust. Fonsos can read and change the files in an approved folder.
-  Can’t verify this folder.
+  Can’t verify this folder, so it isn’t known whether it’s approved on studio · a12.
 
 Folder page · reading the list
   Folder approvals
@@ -1992,7 +2054,7 @@ Folder page · Not offered
   Try again
 
 Folder page · No reply
-  Couldn’t read the folders.
+  Couldn’t read the folders on studio · a12, so it isn’t known which ones are approved.
   Try again
 
 Folder page · Refused
@@ -2000,8 +2062,15 @@ Folder page · Refused
   Try again
 
 Folder page · Unreadable
-  Couldn’t read the folders.
+  Couldn’t read the folders on studio · a12, so it isn’t known which ones are approved.
   Try again
+
+Folder page · no reply, with the folders from the last list
+  Couldn’t read the folders on studio · a12, so what’s shown here may be out of date.
+
+Folder page · no reply, and the last list had no folders
+  Couldn’t read the folders on studio · a12, so what’s shown here may be out of date.
+  No folders.
 
 The computer is starting and might still offer approval
 
@@ -2020,7 +2089,7 @@ Folder page · 3 unreadable
 Recorded permissions · causes-cingulate-v1/module-list-unread.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Unnamed service allows on studio.
+  Couldn’t read what Unnamed service allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · made-up-stopped-v1/list-all.json
@@ -3414,7 +3483,7 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   What your Fonsos may do without asking you.
-  Couldn’t read what Browser and Computer Use allows on studio.
+  Couldn’t read what Browser and Computer Use allows on studio, so it may be missing here.
   mbp hasn’t answered yet
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3471,19 +3540,19 @@ Recorded permissions · permissions-last-read-v1/empty.json
 Recorded permissions · permissions-last-read-v1/empty.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/never-read.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/never-read.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/non-durable.json
@@ -3512,13 +3581,13 @@ Recorded permissions · permissions-last-read-v1/non-durable.json
 Recorded permissions · permissions-last-read-v1/non-durable.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/non-durable.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-local-desktop.json
@@ -3910,7 +3979,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
 Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
@@ -3987,7 +4056,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.json
@@ -4005,19 +4074,19 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/never-read.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/never-read.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
@@ -4046,13 +4115,13 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-du
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-local-desktop.json
@@ -4407,7 +4476,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-local-desktop.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
@@ -4484,7 +4553,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-linked-rows-v1/link-agent-filtered.json
@@ -4990,7 +5059,7 @@ Recorded permissions · permissions-v1/federated-holders.json
 Recorded permissions · permissions-v1/federated-provider-liveness-unavailable.json
   What your Fonsos may do without asking you.
   Reading permissions…
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
 
 Recorded permissions · permissions-v1/list-all-holder-labels.json
@@ -5044,7 +5113,7 @@ Recorded permissions · permissions-v1/list-all-ok.json
 
 Recorded permissions · permissions-v1/list-all-unreachable.json
   What your Fonsos may do without asking you.
-  Couldn’t read what Service Connections allows on studio.
+  Couldn’t read what Service Connections allows on studio, so it may be missing here.
   mbp hasn’t answered yet
   [As written] All sites
   Broad access
@@ -5075,7 +5144,7 @@ Recorded permissions · permissions-v1/list-all-unreachable.json
 
 Recorded permissions · permissions-v1/list-all-unsupported.json
   What your Fonsos may do without asking you.
-  Couldn’t read what Agent Foundational Toolkit allows on studio.
+  Couldn’t read what Agent Foundational Toolkit allows on studio, so it may be missing here.
   mbp hasn’t answered yet
   [As written] All sites
   Broad access
@@ -5124,7 +5193,7 @@ Recorded permissions · permissions-v1/served-list-all-revoke-pending.json
 
 Recorded permissions · permissions-v1/served-list-not-ready.json
   What your Fonsos may do without asking you.
-  Couldn’t read what Unnamed service allows on studio.
+  Couldn’t read what Unnamed service allows on studio, so it may be missing here.
   mbp hasn’t answered yet
   [As written] TextEdit
   [As written] the app TextEdit
@@ -5145,7 +5214,7 @@ Recorded permissions · permissions-v1/served-list-sim.json
 
 Recorded permissions · permissions-v1/served-list-timeout.json
   What your Fonsos may do without asking you.
-  Couldn’t read what Unnamed service allows on studio.
+  Couldn’t read what Unnamed service allows on studio, so it may be missing here.
   mbp hasn’t answered yet
   [As written] TextEdit
   [As written] the app TextEdit
@@ -9712,7 +9781,7 @@ Recorded history · approvals-history-removals-v1/ability-reduced.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Calendar: Work and Home
-  a Fonso
+  Unknown Fonso
   [As written] Revoked
   a device this app doesn’t know
   Answered request
@@ -9732,7 +9801,7 @@ Recorded history · approvals-history-removals-v1/denial-removed.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Removed a "Don't allow": Mail to example.test
-  a Fonso
+  Unknown Fonso
   [As written] Removed
   a device this app doesn’t know
   Answered request
@@ -9750,7 +9819,7 @@ Recorded history · approvals-history-removals-v1/plugin-off.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Cedar may use Mail
-  a Fonso
+  Unknown Fonso
   [As written] Revoked
   a device this app doesn’t know
   Answered request
@@ -9787,7 +9856,7 @@ Recorded history · approvals-history-removals-v1/without-by.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Birch may use Maps
-  a Fonso
+  Unknown Fonso
   [As written] Revoked
   a device this app doesn’t know
   Answered request

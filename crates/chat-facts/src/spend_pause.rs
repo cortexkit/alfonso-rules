@@ -17,6 +17,9 @@ pub fn different_cost(language: Language) -> String {
     text(&facts::spend_send_changed(language))
 }
 
+/// The scope of a limit that one saved key or account has for itself.
+pub(crate) const SIGN_IN: &str = "sign_in";
+
 /// A limit on spending that stopped or paused work.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 pub struct SpendLimit {
@@ -128,8 +131,30 @@ fn has_room(limit: &SpendLimit) -> bool {
     limit.spent_nanos < limit.limit_nanos
 }
 
+/// The limit of a sign-in, with what the person calls that sign-in. None for
+/// every other limit, and for a name of which nothing can be seen.
+fn reached_by_name(limit: &SpendLimit, saved: Option<&str>, language: Language) -> Option<String> {
+    let saved = saved.filter(|_| limit.scope == SIGN_IN)?;
+    let saved = Filling::quote(language, saved, None)?;
+    let sentence = match (limit.period.as_str(), has_room(limit)) {
+        ("day", false) => facts::spend_named_sign_in_daily_reached,
+        ("month", false) => facts::spend_named_sign_in_monthly_reached,
+        ("day", true) => facts::spend_named_sign_in_daily_short,
+        ("month", true) => facts::spend_named_sign_in_monthly_short,
+        _ => return None,
+    };
+    Some(text(&sentence(
+        language,
+        amount(limit.limit_nanos, language),
+        saved,
+    )))
+}
+
 /// Who reached which limit, or whose next step doesn't fit into what is left.
-fn reached(limit: &SpendLimit, language: Language) -> String {
+fn reached(limit: &SpendLimit, saved: Option<&str>, language: Language) -> String {
+    if let Some(words) = reached_by_name(limit, saved, language) {
+        return words;
+    }
     let sentence: fn(Language, Filling) -> chat_words::Sentence =
         match (limit.scope.as_str(), limit.period.as_str(), has_room(limit)) {
             ("alfonso", "day", false) => facts::spend_agent_daily_reached,
@@ -228,6 +253,21 @@ fn resumes(card: bool, language: Language) -> String {
 /// next step doesn't fit, what counts against the limit, and when it resets. `card` says an approval
 /// card for it is open.
 pub fn paused(limit: &SpendLimit, card: bool, now: i64, zone: Zone, language: Language) -> String {
+    paused_named(limit, card, now, zone, None, language)
+}
+
+/// [`paused`] with what the person calls the sign-in whose limit it is, by
+/// [`SpendLimit::id`]. One provider can have several, and only the name says
+/// which limit to raise. None where the app has no name: the id is never shown.
+/// The words for any other limit don't use it.
+pub fn paused_named(
+    limit: &SpendLimit,
+    card: bool,
+    now: i64,
+    zone: Zone,
+    saved: Option<&str>,
+    language: Language,
+) -> String {
     use facts::{SpendPauseOfflineCard, SpendPauseUnknownCard};
     let card_choice = match stop(limit.reason.as_deref()) {
         Stop::Limit => None,
@@ -253,7 +293,7 @@ pub fn paused(limit: &SpendLimit, card: bool, now: i64, zone: Zone, language: La
     }
     let reset = resets_in(limit.resets_at_ms, now, zone, language);
     let resume = (reset.is_some() && limit.resets_at_ms > now).then(|| resumes(card, language));
-    let mut words = reached(limit, language);
+    let mut words = reached(limit, saved, language);
     for sentence in [spent(limit, language), resume, reset]
         .into_iter()
         .flatten()

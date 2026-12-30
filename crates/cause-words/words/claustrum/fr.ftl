@@ -95,6 +95,12 @@ recovery_key_changed = { $computer ->
        *[other] La clé de récupération a changé sur { $computer } pendant que la demande était ouverte.
     }
     .help = Regardez l’état du coffre pour voir quelle clé de récupération est conservée maintenant.
+recovery_key_differs_from_fleet = { $computer ->
+        [here] La clé de récupération de cet ordinateur est différente de celle de vos autres ordinateurs.
+        [unnamed] La clé de récupération de l’un de vos ordinateurs est différente de celle des autres.
+       *[other] La clé de récupération sur { $computer } est différente de celle de vos autres ordinateurs.
+    }
+    .help = Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
 recovery_key_elsewhere = Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
     .help = { $computer ->
         [here] Utilisez la même clé de récupération ici.

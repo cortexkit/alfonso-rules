@@ -1,0 +1,574 @@
+
+folders/folders_cant_verify
+  $computer=named → No se puede verificar esta carpeta, así que no se sabe si está aprobada en studio.
+  $computer=unnamed → No se puede verificar esta carpeta, así que no se sabe si está aprobada en el equipo.
+  $computer=marked → No se puede verificar esta carpeta, así que no se sabe si está aprobada en a12 (equipo sin nombre).
+
+folders/folders_no_check
+  $computer=named → studio no pudo pedirte que lo confirmaras, así que la carpeta no se aprobó allí.
+  $computer=unnamed → El equipo no pudo pedirte que lo confirmaras, así que la carpeta no se aprobó allí.
+  $computer=marked → a12 (equipo sin nombre) no pudo pedirte que lo confirmaras, así que la carpeta no se aprobó allí.
+
+folders/folders_not_approved
+  $computer=named → La carpeta no está aprobada en studio.
+  $computer=unnamed → La carpeta no está aprobada en el equipo.
+  $computer=marked → La carpeta no está aprobada en a12 (equipo sin nombre).
+
+folders/folders_not_confirmed
+  $computer=named → No se sabe si la carpeta está aprobada en studio.
+  $computer=unnamed → No se sabe si la carpeta está aprobada en el equipo.
+  $computer=marked → No se sabe si la carpeta está aprobada en a12 (equipo sin nombre).
+
+folders/folders_not_read
+  $computer=named → No se pudieron leer las carpetas de studio.
+  $computer=unnamed → No se pudieron leer las carpetas del equipo.
+  $computer=marked → No se pudieron leer las carpetas de a12 (equipo sin nombre).
+
+folders/folders_not_read_any
+  $computer=named → No se pudieron leer las carpetas de studio, así que no se sabe cuáles están aprobadas.
+  $computer=unnamed → No se pudieron leer las carpetas del equipo, así que no se sabe cuáles están aprobadas.
+  $computer=marked → No se pudieron leer las carpetas de a12 (equipo sin nombre), así que no se sabe cuáles están aprobadas.
+
+folders/folders_not_read_older
+  $computer=named → No se pudieron leer las carpetas de studio, así que lo que se muestra aquí puede estar desactualizado.
+  $computer=unnamed → No se pudieron leer las carpetas del equipo, así que lo que se muestra aquí puede estar desactualizado.
+  $computer=marked → No se pudieron leer las carpetas de a12 (equipo sin nombre), así que lo que se muestra aquí puede estar desactualizado.
+
+folders/folders_not_read_this
+  $computer=named → No se pudieron leer las carpetas de studio, así que no se sabe si esta ya está aprobada.
+  $computer=unnamed → No se pudieron leer las carpetas del equipo, así que no se sabe si esta ya está aprobada.
+  $computer=marked → No se pudieron leer las carpetas de a12 (equipo sin nombre), así que no se sabe si esta ya está aprobada.
+
+folders/folders_not_sent
+  $computer=named → Esto no llegó a studio. Inténtalo de nuevo.
+  $computer=unnamed → Esto no llegó al equipo. Inténtalo de nuevo.
+  $computer=marked → Esto no llegó a a12 (equipo sin nombre). Inténtalo de nuevo.
+
+folders/folders_not_shown
+  $computer=named → studio no permitió mostrar sus carpetas.
+  $computer=unnamed → El equipo no permitió mostrar sus carpetas.
+  $computer=marked → a12 (equipo sin nombre) no permitió mostrar sus carpetas.
+
+folders/folders_on_computer
+  $computer=named → Apruébala en studio.
+  $computer=unnamed → Apruébala en el equipo.
+  $computer=marked → Apruébala en a12 (equipo sin nombre).
+
+folders/folders_refused
+  $computer=named → studio rechazó la aprobación, así que la carpeta no se aprobó allí.
+  $computer=unnamed → El equipo rechazó la aprobación, así que la carpeta no se aprobó allí.
+  $computer=marked → a12 (equipo sin nombre) rechazó la aprobación, así que la carpeta no se aprobó allí.
+
+folders/folders_too_old
+  $computer=named → studio todavía no puede mostrar sus carpetas aquí. Actualiza CortexKit en ese equipo.
+  $computer=unnamed → El equipo todavía no puede mostrar sus carpetas aquí. Actualiza CortexKit en ese equipo.
+  $computer=marked → a12 (equipo sin nombre) todavía no puede mostrar sus carpetas aquí. Actualiza CortexKit en ese equipo.
+
+folders/folders_unreadable
+  $computer=named $count=1 → 1 carpeta no se puede mostrar aquí. Mírala en studio.
+  $computer=named $count=2 → 2 carpetas no se pueden mostrar aquí. Míralas en studio.
+  $computer=unnamed $count=1 → 1 carpeta no se puede mostrar aquí. Mírala en el equipo.
+  $computer=unnamed $count=2 → 2 carpetas no se pueden mostrar aquí. Míralas en el equipo.
+  $computer=marked $count=1 → 1 carpeta no se puede mostrar aquí. Mírala en a12 (equipo sin nombre).
+  $computer=marked $count=2 → 2 carpetas no se pueden mostrar aquí. Míralas en a12 (equipo sin nombre).
+
+history/history_alfonso_on
+  $computer=named → Alfonso en studio
+  $computer=marked → Alfonso en a12 (equipo sin nombre)
+
+history/history_and_others
+  $count=1 $name=named → Cedar y otros 1
+  $count=1 $name=unnamed → Un Fonso y otros 1
+  $count=2 $name=named → Cedar y otros 2
+  $count=2 $name=unnamed → Un Fonso y otros 2
+
+history/history_asked_on
+  $computer=named $name=named → Lo pidió Cedar, en studio
+  $computer=named $name=unnamed → Lo pidió un Fonso, en studio
+  $computer=unnamed $name=named → Lo pidió Cedar, en el equipo
+  $computer=unnamed $name=unnamed → Lo pidió un Fonso, en el equipo
+  $computer=marked $name=named → Lo pidió Cedar, en a12 (equipo sin nombre)
+  $computer=marked $name=unnamed → Lo pidió un Fonso, en a12 (equipo sin nombre)
+
+history/history_by
+  $fonso=named → por Cedar
+  $fonso=unnamed → por un Fonso
+
+history/history_checking
+  $computer=named → Se perdió la respuesta de studio. Comprobando si el historial se eliminó…
+  $computer=unnamed → Se perdió la respuesta del equipo. Comprobando si el historial se eliminó…
+  $computer=marked → Se perdió la respuesta de a12 (equipo sin nombre). Comprobando si el historial se eliminó…
+
+history/history_delete_ask
+  $computer=named → ¿Eliminar el historial en studio?
+  $computer=unnamed → ¿Eliminar el historial en el equipo?
+  $computer=marked → ¿Eliminar el historial en a12 (equipo sin nombre)?
+
+history/history_delete_on
+  $computer=named → Eliminar historial en studio…
+  $computer=unnamed → Eliminar historial en el equipo…
+  $computer=marked → Eliminar historial en a12 (equipo sin nombre)…
+
+history/history_delete_reason
+  $computer=named → Eliminar el historial de tus respuestas en studio
+  $computer=unnamed → Eliminar el historial de tus respuestas en el equipo
+  $computer=marked → Eliminar el historial de tus respuestas en a12 (equipo sin nombre)
+
+history/history_delete_what
+  $computer=named → Se elimina la lista de tus respuestas que guarda studio.
+  $computer=unnamed → Se elimina la lista de tus respuestas que guarda el equipo.
+  $computer=marked → Se elimina la lista de tus respuestas que guarda a12 (equipo sin nombre).
+
+history/history_deleting
+  $computer=named → Eliminando el historial en studio…
+  $computer=unnamed → Eliminando el historial en el equipo…
+  $computer=marked → Eliminando el historial en a12 (equipo sin nombre)…
+
+history/history_done
+  $computer=named → El historial en studio se eliminó.
+  $computer=unnamed → El historial en el equipo se eliminó.
+  $computer=marked → El historial en a12 (equipo sin nombre) se eliminó.
+
+history/history_for
+  $fonsos=named → Para Cedar y Pine
+  $fonsos=unnamed → Para un Fonso
+  $fonsos=first → Para un Fonso y Pine
+  $fonsos=last → Para Cedar y un Fonso
+  $fonsos=several → Para un Fonso, un Fonso y un Fonso
+
+history/history_for_on
+  $computer=named $name=named → Para Cedar, en studio
+  $computer=named $name=unnamed → Para un Fonso, en studio
+  $computer=unnamed $name=named → Para Cedar, en el equipo
+  $computer=unnamed $name=unnamed → Para un Fonso, en el equipo
+  $computer=marked $name=named → Para Cedar, en a12 (equipo sin nombre)
+  $computer=marked $name=unnamed → Para un Fonso, en a12 (equipo sin nombre)
+
+history/history_for_worker_on
+  $computer=named $fonso=named → Para un agente auxiliar de Cedar, en studio
+  $computer=named $fonso=unnamed → Para un agente auxiliar de un Fonso, en studio
+  $computer=unnamed $fonso=named → Para un agente auxiliar de Cedar, en el equipo
+  $computer=unnamed $fonso=unnamed → Para un agente auxiliar de un Fonso, en el equipo
+  $computer=marked $fonso=named → Para un agente auxiliar de Cedar, en a12 (equipo sin nombre)
+  $computer=marked $fonso=unnamed → Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+
+history/history_its_answer
+  $fonso=named → Respuesta de Cedar
+  $fonso=unnamed → Respuesta de un Fonso
+
+history/history_needs_update
+  $computer=named → studio necesita una actualización para guardar un historial.
+  $computer=unnamed → El equipo necesita una actualización para guardar un historial.
+  $computer=marked → a12 (equipo sin nombre) necesita una actualización para guardar un historial.
+
+history/history_not_known
+  $computer=named → No se sabe si studio lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
+  $computer=unnamed → No se sabe si el equipo lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
+  $computer=marked → No se sabe si a12 (equipo sin nombre) lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
+
+history/history_not_reached
+  $computer=named → No se eliminó. No se pudo conectar con studio.
+  $computer=unnamed → No se eliminó. No se pudo conectar con el equipo.
+  $computer=marked → No se eliminó. No se pudo conectar con a12 (equipo sin nombre).
+
+history/history_not_read
+  $computer=named → Esta vez no se pudo leer el historial de studio.
+  $computer=unnamed → Esta vez no se pudo leer el historial del equipo.
+  $computer=marked → Esta vez no se pudo leer el historial de a12 (equipo sin nombre).
+
+history/history_not_shown
+  $computer=named → Ahora no se pueden mostrar las respuestas guardadas en studio.
+  $computer=unnamed → Ahora no se pueden mostrar las respuestas guardadas en el equipo.
+  $computer=marked → Ahora no se pueden mostrar las respuestas guardadas en a12 (equipo sin nombre).
+
+history/history_not_verified
+  $computer=named → El historial en studio no se eliminó. La verificación de que eres tú no se completó.
+  $computer=unnamed → El historial en el equipo no se eliminó. La verificación de que eres tú no se completó.
+  $computer=marked → El historial en a12 (equipo sin nombre) no se eliminó. La verificación de que eres tú no se completó.
+
+history/history_permissions
+  $fonso=named → Permisos de Cedar
+  $fonso=unnamed → Permisos de un Fonso
+
+history/history_refused
+  $computer=named → studio lo rechazó, así que el historial de ese equipo no se eliminó.
+  $computer=unnamed → El equipo lo rechazó, así que el historial de ese equipo no se eliminó.
+  $computer=marked → a12 (equipo sin nombre) lo rechazó, así que el historial de ese equipo no se eliminó.
+
+history/history_still_reading
+  $computer=named → Todavía leyendo las respuestas guardadas en studio…
+  $computer=unnamed → Todavía leyendo las respuestas guardadas en el equipo…
+  $computer=marked → Todavía leyendo las respuestas guardadas en a12 (equipo sin nombre)…
+
+history/history_still_there
+  $computer=named → El historial sigue en studio.
+  $computer=unnamed → El historial sigue en el equipo.
+  $computer=marked → El historial sigue en a12 (equipo sin nombre).
+
+history/history_unpaired_alfonso_on
+  $computer=named → Alfonso en studio, ya sin vincular
+  $computer=marked → Alfonso en a12 (equipo sin nombre), ya sin vincular
+
+history/history_unreadable
+  $computer=named $count=1 → Esta versión no puede mostrar 1 respuesta del historial de studio.
+  $computer=named $count=2 → Esta versión no puede mostrar 2 respuestas del historial de studio.
+  $computer=unnamed $count=1 → Esta versión no puede mostrar 1 respuesta del historial del equipo.
+  $computer=unnamed $count=2 → Esta versión no puede mostrar 2 respuestas del historial del equipo.
+  $computer=marked $count=1 → Esta versión no puede mostrar 1 respuesta del historial de a12 (equipo sin nombre).
+  $computer=marked $count=2 → Esta versión no puede mostrar 2 respuestas del historial de a12 (equipo sin nombre).
+
+history/history_worker
+  $fonso=named → Agente auxiliar de Cedar
+  $fonso=unnamed → Agente auxiliar de un Fonso desconocido
+
+history/history_worker_asked_on
+  $computer=named $fonso=named → Lo pidió un agente auxiliar de Cedar, en studio
+  $computer=named $fonso=unnamed → Lo pidió un agente auxiliar de un Fonso, en studio
+  $computer=unnamed $fonso=named → Lo pidió un agente auxiliar de Cedar, en el equipo
+  $computer=unnamed $fonso=unnamed → Lo pidió un agente auxiliar de un Fonso, en el equipo
+  $computer=marked $fonso=named → Lo pidió un agente auxiliar de Cedar, en a12 (equipo sin nombre)
+  $computer=marked $fonso=unnamed → Lo pidió un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+
+permissions/holder_with_workers
+  $name=named → Cedar y sus agentes auxiliares
+
+permissions/one_worker
+  $fonso=named → Uno de los agentes auxiliares de Cedar
+  $fonso=unnamed → Uno de los agentes auxiliares de un Fonso
+
+permissions/perm_again_not_reached
+  $computer=named → No se pudo conectar con studio. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+  $computer=unnamed → No se pudo conectar con el equipo. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+  $computer=marked → No se pudo conectar con a12 (equipo sin nombre). Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+
+permissions/perm_again_pending
+  $computer=named → studio todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
+  $computer=unnamed → El equipo todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
+  $computer=marked → a12 (equipo sin nombre) todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
+
+permissions/perm_ask_for
+  $holder=named → Para: Cedar
+  $holder=unnamed → Para: un Fonso
+
+permissions/perm_ask_module_away
+  $computer=named $service=named → Example no responde en studio. Inténtalo de nuevo en un momento.
+  $computer=named $service=unnamed → Un servicio sin nombre no responde en studio. Inténtalo de nuevo en un momento.
+  $computer=unnamed $service=named → Example no responde en el equipo. Inténtalo de nuevo en un momento.
+  $computer=unnamed $service=unnamed → Un servicio sin nombre no responde en el equipo. Inténtalo de nuevo en un momento.
+  $computer=marked $service=named → Example no responde en a12 (equipo sin nombre). Inténtalo de nuevo en un momento.
+  $computer=marked $service=unnamed → Un servicio sin nombre no responde en a12 (equipo sin nombre). Inténtalo de nuevo en un momento.
+
+permissions/perm_ask_must_ask
+  $fonso=named → Cedar tendrá que volver a pedir permiso.
+
+permissions/perm_ask_must_ask_with_workers
+  $fonso=named → Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
+
+permissions/perm_ask_no_answer
+  $computer=named → No se pudo conectar con studio. No se cambió nada.
+  $computer=unnamed → No se pudo conectar con el equipo. No se cambió nada.
+  $computer=marked → No se pudo conectar con a12 (equipo sin nombre). No se cambió nada.
+
+permissions/perm_ask_will_ask
+  $fonso=named → Cedar te preguntará la próxima vez.
+
+permissions/perm_here_not_accepted
+  $computer=named → Este teléfono aún no está configurado para aprobar permisos en studio.
+  $computer=unnamed → Este teléfono aún no está configurado para aprobar permisos en el equipo.
+  $computer=marked → Este teléfono aún no está configurado para aprobar permisos en a12 (equipo sin nombre).
+
+permissions/perm_keeps
+  $computers=named → Este permiso sigue vigente en studio y loft.
+  $computers=unnamed → Este permiso sigue vigente en un equipo.
+  $computers=first → Este permiso sigue vigente en un equipo y loft.
+  $computers=last → Este permiso sigue vigente en studio y un equipo.
+  $computers=marked → Este permiso sigue vigente en studio y a12 (equipo sin nombre).
+  $computers=unpaired → Este permiso sigue vigente en studio y ef5 (otro equipo).
+  $computers=both → Este permiso sigue vigente en studio, un equipo y otro equipo.
+
+permissions/perm_left
+  $computer=named $fonso=named $other_computer=named → Se quedó en studio. Ahora Cedar funciona en loft.
+  $computer=named $fonso=named $other_computer=unnamed → Se quedó en studio. Ahora Cedar funciona en otro equipo.
+  $computer=named $fonso=unnamed $other_computer=named → Se quedó en studio. Ahora un Fonso funciona en loft.
+  $computer=named $fonso=unnamed $other_computer=unnamed → Se quedó en studio. Ahora un Fonso funciona en otro equipo.
+  $computer=unnamed $fonso=named $other_computer=named → Se quedó en el equipo. Ahora Cedar funciona en loft.
+  $computer=unnamed $fonso=named $other_computer=unnamed → Se quedó en el equipo. Ahora Cedar funciona en otro equipo.
+  $computer=unnamed $fonso=unnamed $other_computer=named → Se quedó en el equipo. Ahora un Fonso funciona en loft.
+  $computer=unnamed $fonso=unnamed $other_computer=unnamed → Se quedó en el equipo. Ahora un Fonso funciona en otro equipo.
+  $computer=marked $fonso=named $other_computer=named → Se quedó en a12 (equipo sin nombre). Ahora Cedar funciona en loft.
+  $computer=marked $fonso=named $other_computer=unnamed → Se quedó en a12 (equipo sin nombre). Ahora Cedar funciona en otro equipo.
+  $computer=marked $fonso=unnamed $other_computer=named → Se quedó en a12 (equipo sin nombre). Ahora un Fonso funciona en loft.
+  $computer=marked $fonso=unnamed $other_computer=unnamed → Se quedó en a12 (equipo sin nombre). Ahora un Fonso funciona en otro equipo.
+
+permissions/perm_mail_sent_from
+  $computer=named → Enviado desde studio
+  $computer=unnamed → Enviado desde el equipo
+  $computer=marked → Enviado desde a12 (equipo sin nombre)
+
+permissions/perm_needs_confirm
+  $computer=named → Necesita tu confirmación para studio
+  $computer=unnamed → Necesita tu confirmación para el equipo
+  $computer=marked → Necesita tu confirmación para a12 (equipo sin nombre)
+
+permissions/perm_not_counting_yet
+  $computer=named → Todavía no es válido en studio
+  $computer=unnamed → Todavía no es válido en el equipo
+  $computer=marked → Todavía no es válido en a12 (equipo sin nombre)
+
+permissions/perm_not_reached
+  $computer=named → No se pudo conectar con studio, así que allí no se revocó nada.
+  $computer=unnamed → No se pudo conectar con el equipo, así que allí no se revocó nada.
+  $computer=marked → No se pudo conectar con a12 (equipo sin nombre), así que allí no se revocó nada.
+
+permissions/perm_note_incomplete
+  $computer=named $service=named → No se pudieron leer algunos permisos de «Example» en studio. No se aplican hasta que se puedan leer.
+  $computer=named $service=unnamed → No se pudieron leer algunos permisos de un servicio sin nombre en studio. No se aplican hasta que se puedan leer.
+  $computer=unnamed $service=named → No se pudieron leer algunos permisos de «Example» en el equipo. No se aplican hasta que se puedan leer.
+  $computer=unnamed $service=unnamed → No se pudieron leer algunos permisos de un servicio sin nombre en el equipo. No se aplican hasta que se puedan leer.
+  $computer=marked $service=named → No se pudieron leer algunos permisos de «Example» en a12 (equipo sin nombre). No se aplican hasta que se puedan leer.
+  $computer=marked $service=unnamed → No se pudieron leer algunos permisos de un servicio sin nombre en a12 (equipo sin nombre). No se aplican hasta que se puedan leer.
+
+permissions/perm_note_not_allowed
+  $computer=named → Este teléfono no tiene permiso para ver los permisos de studio.
+  $computer=unnamed → Este teléfono no tiene permiso para ver los permisos del equipo.
+  $computer=marked → Este teléfono no tiene permiso para ver los permisos de a12 (equipo sin nombre).
+
+permissions/perm_note_not_kept
+  $computer=named $count=1 → Aquí falta 1 regla sobre el correo hasta que studio responda.
+  $computer=named $count=2 → Aquí faltan 2 reglas sobre el correo hasta que studio responda.
+  $computer=unnamed $count=1 → Aquí falta 1 regla sobre el correo hasta que el equipo responda.
+  $computer=unnamed $count=2 → Aquí faltan 2 reglas sobre el correo hasta que el equipo responda.
+  $computer=marked $count=1 → Aquí falta 1 regla sobre el correo hasta que a12 (equipo sin nombre) responda.
+  $computer=marked $count=2 → Aquí faltan 2 reglas sobre el correo hasta que a12 (equipo sin nombre) responda.
+
+permissions/perm_note_not_yet
+  $computer=named → studio todavía no ha respondido
+  $computer=unnamed → El equipo todavía no ha respondido
+  $computer=marked → a12 (equipo sin nombre) todavía no ha respondido
+
+permissions/perm_note_off
+  $computer=named $service=named → El servicio «Example» está desactivado en studio
+  $computer=named $service=unnamed → Un servicio sin nombre está desactivado en studio
+  $computer=unnamed $service=named → El servicio «Example» está desactivado en el equipo
+  $computer=unnamed $service=unnamed → Un servicio sin nombre está desactivado en el equipo
+  $computer=marked $service=named → El servicio «Example» está desactivado en a12 (equipo sin nombre)
+  $computer=marked $service=unnamed → Un servicio sin nombre está desactivado en a12 (equipo sin nombre)
+
+permissions/perm_note_quiet
+  $computer=named → studio no responde
+  $computer=unnamed → El equipo no responde
+  $computer=marked → a12 (equipo sin nombre) no responde
+
+permissions/perm_note_rows
+  $computer=named $count=1 → 1 permiso no se puede mostrar. Míralo en studio.
+  $computer=named $count=2 → 2 permisos no se pueden mostrar. Míralos en studio.
+  $computer=unnamed $count=1 → 1 permiso no se puede mostrar. Míralo en el equipo.
+  $computer=unnamed $count=2 → 2 permisos no se pueden mostrar. Míralos en el equipo.
+  $computer=marked $count=1 → 1 permiso no se puede mostrar. Míralo en a12 (equipo sin nombre).
+  $computer=marked $count=2 → 2 permisos no se pueden mostrar. Míralos en a12 (equipo sin nombre).
+
+permissions/perm_note_silent
+  $computer=named → studio no responde, así que sus permisos no aparecen aquí.
+  $computer=unnamed → El equipo no responde, así que sus permisos no aparecen aquí.
+  $computer=marked → a12 (equipo sin nombre) no responde, así que sus permisos no aparecen aquí.
+
+permissions/perm_note_silent_many
+  $computers=named → Estos equipos no responden, así que sus permisos no aparecen aquí: studio y loft.
+  $computers=unnamed → Estos equipos no responden, así que sus permisos no aparecen aquí: un equipo.
+  $computers=first → Estos equipos no responden, así que sus permisos no aparecen aquí: un equipo y loft.
+  $computers=last → Estos equipos no responden, así que sus permisos no aparecen aquí: studio y un equipo.
+  $computers=marked → Estos equipos no responden, así que sus permisos no aparecen aquí: studio y a12 (equipo sin nombre).
+  $computers=unpaired → Estos equipos no responden, así que sus permisos no aparecen aquí: studio y ef5 (otro equipo).
+  $computers=both → Estos equipos no responden, así que sus permisos no aparecen aquí: studio, un equipo y otro equipo.
+
+permissions/perm_note_starting
+  $computer=named → studio todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  $computer=unnamed → El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  $computer=marked → a12 (equipo sin nombre) todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+permissions/perm_note_starting_long
+  $computer=named → studio todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  $computer=unnamed → El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  $computer=marked → a12 (equipo sin nombre) todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+permissions/perm_note_unread
+  $computer=named $service=named → No se pudo leer lo que «Example» permite en studio, así que puede que falte aquí.
+  $computer=named $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en studio, así que puede que falte aquí.
+  $computer=unnamed $service=named → No se pudo leer lo que «Example» permite en el equipo, así que puede que falte aquí.
+  $computer=unnamed $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en el equipo, así que puede que falte aquí.
+  $computer=marked $service=named → No se pudo leer lo que «Example» permite en a12 (equipo sin nombre), así que puede que falte aquí.
+  $computer=marked $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en a12 (equipo sin nombre), así que puede que falte aquí.
+
+permissions/perm_note_unread_older
+  $computer=named $service=named → No se pudo leer lo que «Example» permite en studio, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  $computer=named $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en studio, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  $computer=unnamed $service=named → No se pudo leer lo que «Example» permite en el equipo, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  $computer=unnamed $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en el equipo, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  $computer=marked $service=named → No se pudo leer lo que «Example» permite en a12 (equipo sin nombre), así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  $computer=marked $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en a12 (equipo sin nombre), así que lo que se muestra aquí de este servicio puede estar desactualizado.
+
+permissions/perm_only_on
+  $computer=named → Solo en studio
+  $computer=unnamed → Solo en el equipo
+  $computer=marked → Solo en a12 (equipo sin nombre)
+
+permissions/perm_removed_failed
+  $computer=named → Quitado en studio. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+  $computer=unnamed → Quitado en el equipo. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+  $computer=marked → Quitado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+
+permissions/perm_removed_here
+  $computer=named → Se quitó en studio.
+  $computer=unnamed → Se quitó en el equipo.
+  $computer=marked → Se quitó en a12 (equipo sin nombre).
+
+permissions/perm_removed_not_confirmed
+  $computer=named → Quitado en studio. No se pudo confirmar en otros equipos.
+  $computer=unnamed → Quitado en el equipo. No se pudo confirmar en otros equipos.
+  $computer=marked → Quitado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos.
+
+permissions/perm_removed_only_here
+  $computer=named → Se quitó solo en studio.
+  $computer=unnamed → Se quitó solo en el equipo.
+  $computer=marked → Se quitó solo en a12 (equipo sin nombre).
+
+permissions/perm_removing
+  $computer=named → Quitado en studio. Quitando en otros equipos…
+  $computer=unnamed → Quitado en el equipo. Quitando en otros equipos…
+  $computer=marked → Quitado en a12 (equipo sin nombre). Quitando en otros equipos…
+
+permissions/perm_revoked_failed
+  $computer=named → Revocado en studio. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+  $computer=unnamed → Revocado en el equipo. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+  $computer=marked → Revocado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+
+permissions/perm_revoked_here
+  $computer=named → Se revocó en studio.
+  $computer=unnamed → Se revocó en el equipo.
+  $computer=marked → Se revocó en a12 (equipo sin nombre).
+
+permissions/perm_revoked_not_confirmed
+  $computer=named → Revocado en studio. No se pudo confirmar en otros equipos.
+  $computer=unnamed → Revocado en el equipo. No se pudo confirmar en otros equipos.
+  $computer=marked → Revocado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos.
+
+permissions/perm_revoked_only_here
+  $computer=named → Se revocó solo en studio.
+  $computer=unnamed → Se revocó solo en el equipo.
+  $computer=marked → Se revocó solo en a12 (equipo sin nombre).
+
+permissions/perm_revoked_stopping_on
+  $computer=named → Se revocó en studio. Se está deteniendo el trabajo que usaba el permiso.
+  $computer=unnamed → Se revocó en el equipo. Se está deteniendo el trabajo que usaba el permiso.
+  $computer=marked → Se revocó en a12 (equipo sin nombre). Se está deteniendo el trabajo que usaba el permiso.
+
+permissions/perm_revoked_stopping_only_on
+  $computer=named → Se revocó solo en studio. Se está deteniendo el trabajo que usaba el permiso.
+  $computer=unnamed → Se revocó solo en el equipo. Se está deteniendo el trabajo que usaba el permiso.
+  $computer=marked → Se revocó solo en a12 (equipo sin nombre). Se está deteniendo el trabajo que usaba el permiso.
+
+permissions/perm_revoking_elsewhere
+  $computer=named → Revocado en studio. Revocando en otros equipos…
+  $computer=unnamed → Revocado en el equipo. Revocando en otros equipos…
+  $computer=marked → Revocado en a12 (equipo sin nombre). Revocando en otros equipos…
+
+permissions/perm_says
+  $computer=named → studio:
+  $computer=unnamed → El equipo:
+  $computer=marked → a12 (equipo sin nombre):
+
+permissions/perm_sheet_again
+  $fonso=named → ¿Dejar que Cedar vuelva a pedirlo?
+
+permissions/perm_sheet_goes_away_on
+  $computers=named → Este «no» deja de aplicarse en studio y loft.
+  $computers=unnamed → Este «no» deja de aplicarse en otro equipo.
+  $computers=first → Este «no» deja de aplicarse en otro equipo y loft.
+  $computers=last → Este «no» deja de aplicarse en studio y otro equipo.
+
+permissions/perm_sheet_older
+  $fonso=named → Si allí hay un permiso anterior para esto, Cedar puede usarlo sin preguntar.
+
+permissions/perm_signed_confirmed
+  $computer=named → Confirmado. Falta que studio lo aplique.
+  $computer=unnamed → Confirmado. Falta que el equipo lo aplique.
+  $computer=marked → Confirmado. Falta que a12 (equipo sin nombre) lo aplique.
+
+permissions/perm_signed_not_confirmed
+  $computer=named → No se pudo confirmar. Sigue sin ser válido en studio.
+  $computer=unnamed → No se pudo confirmar. Sigue sin ser válido en el equipo.
+  $computer=marked → No se pudo confirmar. Sigue sin ser válido en a12 (equipo sin nombre).
+
+permissions/perm_state_on
+  $computer=named → studio: x
+  $computer=unnamed → El equipo: x
+  $computer=marked → a12 (equipo sin nombre): x
+
+permissions/perm_still_allowed
+  $computers=named → Sigue permitido en studio y loft: no se puede conectar.
+  $computers=unnamed → Sigue permitido en un equipo: no se puede conectar.
+  $computers=first → Sigue permitido en un equipo y loft: no se puede conectar.
+  $computers=last → Sigue permitido en studio y un equipo: no se puede conectar.
+  $computers=marked → Sigue permitido en studio y a12 (equipo sin nombre): no se puede conectar.
+  $computers=unpaired → Sigue permitido en studio y ef5 (otro equipo): no se puede conectar.
+  $computers=both → Sigue permitido en studio, un equipo y otro equipo: no se puede conectar.
+
+permissions/perm_still_counts
+  $computers=named → Esta regla sigue vigente en studio y loft hasta que el cambio se confirme allí.
+  $computers=unnamed → Esta regla sigue vigente en un equipo hasta que el cambio se confirme allí.
+  $computers=first → Esta regla sigue vigente en un equipo y loft hasta que el cambio se confirme allí.
+  $computers=last → Esta regla sigue vigente en studio y un equipo hasta que el cambio se confirme allí.
+  $computers=marked → Esta regla sigue vigente en studio y a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+  $computers=unpaired → Esta regla sigue vigente en studio y ef5 (otro equipo) hasta que el cambio se confirme allí.
+  $computers=both → Esta regla sigue vigente en studio, un equipo y otro equipo hasta que el cambio se confirme allí.
+
+permissions/perm_still_counts_and_another
+  $computers=named → Esta regla sigue vigente en studio y loft y en otro equipo hasta que el cambio se confirme allí.
+  $computers=marked → Esta regla sigue vigente en studio y a12 (equipo sin nombre) y en otro equipo hasta que el cambio se confirme allí.
+  $computers=unpaired → Esta regla sigue vigente en studio y ef5 (otro equipo) y en otro equipo hasta que el cambio se confirme allí.
+
+permissions/perm_still_not
+  $computers=named → Sigue sin estar permitido en studio y loft.
+  $computers=unnamed → Sigue sin estar permitido en un equipo.
+  $computers=first → Sigue sin estar permitido en un equipo y loft.
+  $computers=last → Sigue sin estar permitido en studio y un equipo.
+  $computers=marked → Sigue sin estar permitido en studio y a12 (equipo sin nombre).
+  $computers=unpaired → Sigue sin estar permitido en studio y ef5 (otro equipo).
+  $computers=both → Sigue sin estar permitido en studio, un equipo y otro equipo.
+
+permissions/perm_still_refused
+  $computers=named → Sigue sin estar permitido en studio y loft: no se puede conectar.
+  $computers=unnamed → Sigue sin estar permitido en un equipo: no se puede conectar.
+  $computers=first → Sigue sin estar permitido en un equipo y loft: no se puede conectar.
+  $computers=last → Sigue sin estar permitido en studio y un equipo: no se puede conectar.
+  $computers=marked → Sigue sin estar permitido en studio y a12 (equipo sin nombre): no se puede conectar.
+  $computers=unpaired → Sigue sin estar permitido en studio y ef5 (otro equipo): no se puede conectar.
+  $computers=both → Sigue sin estar permitido en studio, un equipo y otro equipo: no se puede conectar.
+
+permissions/perm_unavailable
+  $computer=named → studio no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+  $computer=unnamed → El equipo no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+  $computer=marked → a12 (equipo sin nombre) no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+permissions/perm_unread
+  $computer=named $service=named → No se pudo leer lo que «Example» permite en studio.
+  $computer=named $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en studio.
+  $computer=unnamed $service=named → No se pudo leer lo que «Example» permite en el equipo.
+  $computer=unnamed $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en el equipo.
+  $computer=marked $service=named → No se pudo leer lo que «Example» permite en a12 (equipo sin nombre).
+  $computer=marked $service=unnamed → No se pudo leer lo que un servicio sin nombre permite en a12 (equipo sin nombre).
+
+permissions/perm_went_back
+  $computer=named → Se restauraron en studio los permisos de la copia de seguridad (<day of 0>). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+  $computer=unnamed → Se restauraron en el equipo los permisos de la copia de seguridad (<day of 0>). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+  $computer=marked → Se restauraron en a12 (equipo sin nombre) los permisos de la copia de seguridad (<day of 0>). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+
+permissions/perm_yes_again_on
+  $computer=named → Volver a permitir en studio
+  $computer=unnamed → Volver a permitir en el equipo
+  $computer=marked → Volver a permitir en a12 (equipo sin nombre)
+
+permissions/perm_yes_on
+  $computer=named → Revocar en studio
+  $computer=unnamed → Revocar en el equipo
+  $computer=marked → Revocar en a12 (equipo sin nombre)

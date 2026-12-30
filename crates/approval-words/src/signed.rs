@@ -1144,16 +1144,15 @@ pub(crate) fn listed(lang: Language, computers: &[Computer], are_all: bool) -> O
     let mut names: Vec<_> = computers
         .iter()
         .map(|one| {
-            let another = || w::signed::another_computer(lang);
+            let another = || sentences::text(&w::signed::another_computer(lang));
+            let unnamed = || Filling::unnamed(&another(), &another());
             let id = Some(one.machine_id.as_str());
             if one.needs_id {
                 marked_computer(one.name.as_deref(), &one.short_id, id)
-                    .or_else(|| {
-                        marked_computer(Some(&sentences::text(&another())), &one.short_id, id)
-                    })
-                    .unwrap_or_else(|| another().fill())
+                    .or_else(|| marked_computer(Some(&another()), &one.short_id, id))
+                    .unwrap_or_else(unnamed)
             } else {
-                name(one.name.as_deref(), Of::Computer, id).unwrap_or_else(|| another().fill())
+                name(one.name.as_deref(), Of::Computer, id).unwrap_or_else(unnamed)
             }
         })
         .collect();

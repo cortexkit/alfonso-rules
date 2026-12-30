@@ -1,0 +1,2086 @@
+
+Permission · In force
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+
+Permission · Checking the person
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : En attente : confirmez que c’est vous…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Révocation…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom).
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom). Le travail qui l’utilisait est en cours d’arrêt.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Révocation en attente. L’accès est peut-être encore autorisé.
+  [As written] Waiting for the sign-in to close.
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas si cette autorisation a été révoquée. C’est peut-être encore autorisé.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  Impossible de joindre a12 (ordinateur sans nom), rien n’y a donc été révoqué.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Rien n’a été modifié. La confirmation de votre identité n’a pas abouti.
+
+Permission · The row changed
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Cela a changé entre-temps, rien n’a donc été fait. Regardez à nouveau.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) ne peut pas faire cela pour le moment, rien n’a donc été modifié. Réessayez plus tard.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible de révoquer. C’est toujours autorisé.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom).
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible de lire où en est la révocation.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom). Révocation en cours sur d’autres ordinateurs…
+  b34 (ordinateur sans nom) : Révoquée
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Révocation en cours
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : État indisponible
+  Cette règle reste en vigueur sur un autre ordinateur tant que la modification n’y est pas confirmée.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom).
+  Un autre ordinateur : Révoquée
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  b34 (ordinateur sans nom)
+  Révoquée sur a12 (ordinateur sans nom). Impossible de le confirmer sur d’autres ordinateurs. Révoquez l’autorisation sur chaque ordinateur ci-dessous où elle est encore active.
+  Un autre ordinateur : Active
+  Un autre ordinateur : Révoquée
+  Un autre ordinateur : Expirée
+  Un autre ordinateur : Remplacée
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : Révocation en cours
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Refusée
+  Un autre ordinateur : État indisponible
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Révoquée sur tous les ordinateurs.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  Ordinateur sans nom
+  Révoquée seulement sur l’ordinateur.
+  [As written] Use a saved key
+  Ordinateur sans nom
+  Révoquée seulement sur l’ordinateur. Le travail qui l’utilisait est en cours d’arrêt.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
+  Révoquée
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Révoquée sur tous les ordinateurs.
+  Un autre ordinateur : Révoquée
+  Un autre ordinateur : Révoquée
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Révoquée sur tous les ordinateurs. Le travail qui l’utilisait est en cours d’arrêt.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Révoquée sur l’ordinateur. Impossible de le confirmer sur d’autres ordinateurs.
+  Un autre ordinateur : Révoquée
+  Un autre ordinateur : Expirée
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  Ordinateur sans nom
+  L’ordinateur : Impossible de révoquer.
+  Bloquée par une autre règle
+
+Refusal · In force
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : En attente : confirmez que c’est vous…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Envoi de votre réponse…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) n’a pas encore retiré ce refus. D’ici là, ce n’est toujours pas autorisé.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas si c’est de nouveau autorisé. C’est peut-être déjà le cas. La liste l’indiquera.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  Impossible de joindre a12 (ordinateur sans nom). Ce n’est toujours pas autorisé sur cet ordinateur. Réessayez quand il sera de nouveau joignable.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Rien n’a été modifié. La confirmation de votre identité n’a pas abouti.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Cela a changé entre-temps, rien n’a donc été fait. Regardez à nouveau.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) ne peut pas faire cela pour le moment, rien n’a donc été modifié. Réessayez plus tard.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible d’autoriser cela à nouveau. Ce n’est toujours pas autorisé.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible de lire où en est le retrait.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom). Retrait en cours sur d’autres ordinateurs…
+  b34 (ordinateur sans nom) : Retiré
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Retrait en cours
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : État indisponible
+  Cette règle reste en vigueur sur un autre ordinateur tant que la modification n’y est pas confirmée.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+  Un autre ordinateur : Retiré
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Non autorisé
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom). Impossible de le confirmer sur d’autres ordinateurs. Retirez-le sur chaque ordinateur ci-dessous où il est encore actif.
+  Un autre ordinateur : Active
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Expirée
+  Un autre ordinateur : Remplacée
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : Modification en cours
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Refusée
+  Un autre ordinateur : État indisponible
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  Non autorisé
+  Ordinateur sans nom
+  Retiré seulement sur l’ordinateur.
+  [As written] Use a saved key
+  Non autorisé
+  Ordinateur sans nom
+  Retiré seulement sur l’ordinateur.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
+  Retiré
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Retiré
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Retiré sur tous les ordinateurs.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Non autorisé
+  Retiré sur l’ordinateur. Impossible de le confirmer sur d’autres ordinateurs.
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Expirée
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  Non autorisé
+  Ordinateur sans nom
+  L’ordinateur : Impossible d’autoriser cela à nouveau. Ce n’est toujours pas autorisé.
+  Bloquée par une autre règle
+
+Unknown effect · In force
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : En attente : confirmez que c’est vous…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Révocation…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Révocation en attente. L’accès est peut-être encore autorisé.
+  [As written] Waiting for the sign-in to close.
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas si cette autorisation a été révoquée. C’est peut-être encore autorisé.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  Impossible de joindre a12 (ordinateur sans nom), rien n’y a donc été révoqué.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Rien n’a été modifié. La confirmation de votre identité n’a pas abouti.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Cela a changé entre-temps, rien n’a donc été fait. Regardez à nouveau.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) ne peut pas faire cela pour le moment, rien n’a donc été modifié. Réessayez plus tard.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible de révoquer.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible de lire où en est la révocation.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom). Retrait en cours sur d’autres ordinateurs…
+  b34 (ordinateur sans nom) : Retiré
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Retrait en cours
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : État indisponible
+  Cette règle reste en vigueur sur un autre ordinateur tant que la modification n’y est pas confirmée.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom).
+  Un autre ordinateur : Retiré
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  b34 (ordinateur sans nom)
+  Retiré sur a12 (ordinateur sans nom). Impossible de le confirmer sur d’autres ordinateurs. Retirez-le sur chaque ordinateur ci-dessous où il est encore actif.
+  Un autre ordinateur : Active
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Expirée
+  Un autre ordinateur : Remplacée
+  Un autre ordinateur : En attente de l’ordinateur
+  Un autre ordinateur : Modification en cours
+  Un autre ordinateur : Non confirmée
+  Un autre ordinateur : Refusée
+  Un autre ordinateur : État indisponible
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Ordinateur sans nom
+  Retiré seulement sur l’ordinateur.
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Ordinateur sans nom
+  Retiré seulement sur l’ordinateur.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Retiré
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur tous les ordinateurs.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Retiré sur l’ordinateur. Impossible de le confirmer sur d’autres ordinateurs.
+  Un autre ordinateur : Retiré
+  Un autre ordinateur : Expirée
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Cette application ne peut pas dire ce que cela autorise
+  Ordinateur sans nom
+  L’ordinateur : Impossible de révoquer.
+  Bloquée par une autre règle
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Envoi de votre réponse…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas encore si cela est arrivé. Alfonso continue d’essayer.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  Autorisation confirmée. a12 (ordinateur sans nom) doit encore l’appliquer.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  Impossible de confirmer cette autorisation. Elle reste sans effet sur a12 (ordinateur sans nom).
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  Impossible de joindre a12 (ordinateur sans nom). Rien n’a été modifié.
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas si cela est arrivé. Alfonso ne le renverra pas de lui-même.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Envoi de votre réponse…
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas encore si cela est arrivé. Alfonso continue d’essayer.
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Envoyé. Les ordinateurs doivent encore l’appliquer.
+  Cette règle reste en vigueur sur a12 (ordinateur sans nom) tant que la modification n’y est pas confirmée.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : Impossible d’autoriser cela à nouveau. Ce n’est toujours pas autorisé.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  Impossible de joindre a12 (ordinateur sans nom). Rien n’a été modifié.
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom)
+  a12 (ordinateur sans nom) : On ne sait pas si cela est arrivé. Alfonso ne le renverra pas de lui-même.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Accès étendu
+  Un des agents auxiliaires d’un Fonso
+  Seulement les requêtes GET et HEAD
+  Sur tous les ordinateurs
+  Expiration : <at 1800000001000>
+  Révoquer
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Accès étendu
+  Un des agents auxiliaires d’un Fonso
+  Seulement les requêtes GET et HEAD
+  Sur tous les ordinateurs
+  Jusqu’à la fin du travail de cet agent auxiliaire · Au plus tard : <at 1800000001000>
+  Révoquer
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Accès étendu
+  Un des agents auxiliaires d’un Fonso
+  Seulement les requêtes GET et HEAD
+  Sur tous les ordinateurs
+  Tant que cette version est installée · Au plus tard : <at 1800000001000>
+  Révoquer
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  Non autorisé
+  a12 (ordinateur sans nom), un ordinateur
+  Prend fin automatiquement
+  a12 (ordinateur sans nom) : Dernière vérification : <at 1799999999999>
+  L’ordinateur : Pas encore vérifié
+  Un autre ordinateur : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à cet iPhone. Modifiez ce refus là-bas.
+  b34 (ordinateur sans nom) : Également non autorisé, d’après les autres ordinateurs · Cet iPhone ne peut pas vérifier l’autre ordinateur pour le moment.
+  Un autre ordinateur : Également non autorisé, d’après les autres ordinateurs · Cet iPhone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  b34 (ordinateur sans nom) : Pas encore reçu
+  Autoriser à nouveau…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  L’autorisation est restée sur a12 (ordinateur sans nom). Un Fonso fonctionne désormais sur un autre ordinateur.
+  Sans effet pour le moment
+  Pas encore valable sur l’ordinateur
+  Modifiez cela sur un ordinateur.
+  a12 (ordinateur sans nom) : Bloquée par « Don't send to “press” »
+  b34 (ordinateur sans nom) : Bloquée par une autre règle
+  L’ordinateur :
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  Votre confirmation est nécessaire pour b34 (ordinateur sans nom)
+  Confirmer…
+
+Who has permissions · Fonso
+  Fonso inconnu
+  example
+  3 autorisations
+
+Who has permissions · Fonso
+  Fonso inconnu
+  example
+  3 autorisations
+
+Who has permissions · Fonso and workers
+  Fonso inconnu et ses agents auxiliaires
+  example
+  3 autorisations
+
+Who has permissions · Fonso and workers
+  Fonso inconnu et ses agents auxiliaires
+  example
+  3 autorisations
+
+Who has permissions · Any Fonso
+  N’importe quel Fonso
+  3 autorisations
+
+Who has permissions · Any Fonso
+  N’importe quel Fonso
+  3 autorisations
+
+Who has permissions · Project
+  Tout le monde dans un projet
+  /example
+  3 autorisations
+
+Who has permissions · Project
+  Tout le monde dans un projet
+  /example
+  3 autorisations
+
+Who has permissions · Services
+  Services de CortexKit
+  3 autorisations
+
+Who has permissions · Services
+  Services de CortexKit
+  3 autorisations
+
+Who has permissions · Installed plugin
+  Extension installée
+  example-plugin
+  3 autorisations
+
+Who has permissions · Installed plugin
+  Extension installée
+  example-plugin
+  3 autorisations
+
+Who has permissions · Programs
+  Programmes
+  3 autorisations
+
+Who has permissions · Programs
+  Programmes
+  3 autorisations
+
+Who has permissions · Automations
+  Automatisations
+  3 autorisations
+
+Who has permissions · Automations
+  Automatisations
+  3 autorisations
+
+Who has permissions · The person
+  Les vôtres
+  3 autorisations
+
+Who has permissions · The person
+  Les vôtres
+  3 autorisations
+
+Who has permissions · Others
+  Autres
+  3 autorisations
+
+Who has permissions · Others
+  Autres
+  3 autorisations
+
+Checked just now, minutes, hours, one day, several days
+  Dernière vérification : à l’instant
+  Vérifié il y a 5 min
+  Vérifié il y a 9 h
+  Vérifié il y a 1 jour
+  Vérifié il y a 3 jours
+
+Permissions restored from a backup
+  Les autorisations sur a12 (ordinateur sans nom) ont été rétablies dans leur état du <day of 1799999901000>. Certaines de celles que vous avez révoquées depuis cette date sont peut-être de nouveau actives.
+  Masquer
+
+One computer's service has something to say after a change
+  a12 (ordinateur sans nom)
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  a12 (ordinateur sans nom) n’a pas encore répondu
+  a12 (ordinateur sans nom) n’a pas encore répondu
+  Dernier relevé de ses autorisations : <at 1800000000000>.
+  b34 (ordinateur sans nom) ne répond pas
+  Dernier relevé de ses autorisations : <at 1800000000000>.
+  Ces ordinateurs ne répondent pas, leurs autorisations ne figurent donc pas ici : a12 (ordinateur sans nom), un ordinateur et un ordinateur.
+  Cet iPhone n’est pas autorisé à voir les autorisations sur a12 (ordinateur sans nom).
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  a12 (ordinateur sans nom) n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  Un service sans nom est désactivé sur b34 (ordinateur sans nom)
+  Dernier relevé de ces autorisations : <at 1800000000000>.
+  Impossible de lire ce qu’un service sans nom autorise sur a12 (ordinateur sans nom). Il manque donc peut-être des autorisations ici.
+  Impossible de lire ce qu’un service sans nom autorise sur b34 (ordinateur sans nom). Ce qui s’affiche ici pour ce service n’est donc peut-être plus à jour.
+  Il manque ici 1 règle sur les e-mails tant que b34 (ordinateur sans nom) n’a pas répondu.
+  Certaines autorisations d’un service sans nom sur a12 (ordinateur sans nom) n’ont pas pu être lues. Elles restent sans effet tant qu’elles sont illisibles.
+  2 autorisations ne peuvent pas s’afficher. Consultez-les sur l’ordinateur.
+
+One computer still starting · the empty list
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting · a Fonso without permissions
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting, for long · the empty list
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+One computer still starting, for long · a Fonso without permissions
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting · the empty list
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting · a Fonso without permissions
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting, for long · the empty list
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting · the empty list
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting · a Fonso without permissions
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  L’ordinateur est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting, for long · the empty list
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+Two computers still starting, for long · a Fonso without permissions
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  L’ordinateur n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+
+What ends with a permission
+  Ces autorisations prennent fin en même temps que celle du dessus.
+  Ces autorisations prennent fin quand le bot perd l’accès au dépôt.
+  Ces autorisations prennent aussi fin :
+
+Revoke a rule for a single address
+  Révoquer cette autorisation ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  Compte : account@example.com
+  De : from@example.com
+  À : press@example.com
+  Envoyé depuis un autre ordinateur · ef5
+  Un Fonso et ses agents auxiliaires devront demander à nouveau.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Toujours autorisé sur un ordinateur (impossible à joindre).
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Révoquez l’autorisation là-bas.
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  Sur ces ordinateurs
+  a12 (ordinateur sans nom) et b34 (ordinateur sans nom)
+  Révoquer sur ces ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur b34 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Révoquer sur l’ordinateur
+
+Allow mail to a domain again
+  Autoriser à nouveau ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  Compte : account@example.com
+  De : from@example.com
+  À : Toute adresse du domaine example.com
+  Envoyé depuis un autre ordinateur · ef5
+  Une autre règle a le même texte, mais elle utilise une autre session Google.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Toujours non autorisé sur un ordinateur (impossible à joindre).
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  Sur ces ordinateurs
+  a12 (ordinateur sans nom) et b34 (ordinateur sans nom)
+  Autoriser à nouveau sur ces ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Toujours non autorisé sur b34 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Toujours non autorisé sur a12 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Toujours non autorisé sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Autoriser à nouveau sur l’ordinateur
+
+Revoke a rule for any recipient
+  Révoquer cette autorisation ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  Compte : account@example.com
+  De : from@example.com
+  À : N’importe qui
+  Envoyé depuis un autre ordinateur · ef5
+  Un Fonso et ses agents auxiliaires devront demander à nouveau.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Toujours autorisé sur un ordinateur (impossible à joindre).
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Révoquez l’autorisation là-bas.
+  Un autre ordinateur · ef5 : Également autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  Sur ces ordinateurs
+  a12 (ordinateur sans nom) et b34 (ordinateur sans nom)
+  Révoquer sur ces ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur b34 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Révoquer sur l’ordinateur
+
+Allow replies again
+  Autoriser à nouveau ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  Compte : account@example.com
+  De : from@example.com
+  Uniquement les réponses aux e-mails envoyés à answer@example.com
+  Envoyé depuis un autre ordinateur · ef5
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Toujours non autorisé sur un ordinateur (impossible à joindre).
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  Sur ces ordinateurs
+  a12 (ordinateur sans nom) et b34 (ordinateur sans nom)
+  Autoriser à nouveau sur ces ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Toujours non autorisé sur b34 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Toujours non autorisé sur a12 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Toujours non autorisé sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Autoriser à nouveau sur l’ordinateur
+
+What the question can't read about an email rule
+  Autoriser à nouveau ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Expéditeur et destinataires indisponibles.
+  ID de la règle : example-mail
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Toujours non autorisé sur un ordinateur (impossible à joindre).
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · L’autre ordinateur n’est pas associé à ce téléphone. Modifiez ce refus là-bas.
+  Un autre ordinateur · ef5 : Également non autorisé, d’après les autres ordinateurs · Ce téléphone ne sait pas si l’autre ordinateur figure parmi ceux affichés ici.
+  Sur ces ordinateurs
+  a12 (ordinateur sans nom) et b34 (ordinateur sans nom)
+  Autoriser à nouveau sur ces ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Toujours non autorisé sur b34 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Toujours non autorisé sur a12 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Toujours non autorisé sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Autoriser à nouveau sur l’ordinateur
+
+Everyone who has this permission can be reached
+  Révoquer cette autorisation ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Expéditeur et destinataires indisponibles.
+  ID de la règle : example-mail
+  Un Fonso et ses agents auxiliaires devront demander à nouveau.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Sur tous les ordinateurs
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom) et un ordinateur
+  Révoquer sur tous les ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur b34 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et un ordinateur.
+  Révoquer sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Cette autorisation reste en vigueur sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Révoquer sur l’ordinateur
+
+Everyone holding this refusal can be reached
+  Autoriser à nouveau ?
+  Pour : Fonso inconnu et ses agents auxiliaires
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Expéditeur et destinataires indisponibles.
+  ID de la règle : example-mail
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Sur tous les ordinateurs
+  a12 (ordinateur sans nom), b34 (ordinateur sans nom) et un ordinateur
+  Autoriser à nouveau sur tous les ordinateurs
+  Seulement sur a12 (ordinateur sans nom)
+  Toujours non autorisé sur b34 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur a12 (ordinateur sans nom)
+  Seulement sur b34 (ordinateur sans nom)
+  Toujours non autorisé sur a12 (ordinateur sans nom) et un ordinateur.
+  Autoriser à nouveau sur b34 (ordinateur sans nom)
+  Seulement sur l’ordinateur
+  Toujours non autorisé sur a12 (ordinateur sans nom) et b34 (ordinateur sans nom).
+  Autoriser à nouveau sur l’ordinateur
+
+Reading the question
+  Chargement des autorisations…
+
+The permission ended
+  Cette question n’est plus d’actualité.
+
+The permission isn't here
+  Cette règle n’existe déjà plus.
+
+The app cannot sign
+  Cette version d’Alfonso ne peut pas confirmer cela. Faites-le sur un ordinateur.
+
+No answer from its computer
+  Impossible de joindre a12 (ordinateur sans nom). Rien n’a été modifié.
+
+No permission to read
+  Ce téléphone n’est pas autorisé à voir les autorisations sur b34 (ordinateur sans nom).
+
+The service's answer can't be read
+  Impossible de lire ce qu’un service sans nom autorise sur a12 (ordinateur sans nom).
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  Cette règle a changé entre-temps.
+  [As written] Sending email to the press list
+  Un service sans nom ne répond pas sur a12 (ordinateur sans nom). Réessayez dans un instant.
+  [As written] Sending email to the press list
+  Ce refus pourra être retiré dans un instant. Réessayez.
+  [As written] Sending email to the press list
+  Ce refus ne pourra être retiré qu’à partir de ce moment : <at 1800000001000>. L’appareil qui a refusé n’est pas à l’heure.
+  [As written] Sending email to the press list
+  Ce refus ne peut pas encore être retiré. L’appareil qui a refusé n’est pas à l’heure.
+  [As written] Sending email to the press list
+  Cette version d’Alfonso ne peut pas confirmer cela. Faites-le sur un ordinateur.
+
+The question is ready
+
+Confirm several permissions on a phone
+  Confirmer ces 2 autorisations ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur un autre ordinateur, un autre ordinateur · fed7 et un autre ordinateur · fed7
+  Expiration : <at 1800000010000>
+  2 sur 3
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  [As written] Sending email to the press list
+  Cette règle a changé entre-temps.
+  [As written] Sending email to the press list
+  Un service sans nom ne répond pas sur a12 (ordinateur sans nom). Réessayez dans un instant.
+  [As written] Sending email to the press list
+  Ce refus pourra être retiré dans un instant. Réessayez.
+  [As written] Sending email to the press list
+  Ce refus ne pourra être retiré qu’à partir de ce moment : <at 1800000001000>. L’appareil qui a refusé n’est pas à l’heure.
+  [As written] Sending email to the press list
+  Ce refus ne peut pas encore être retiré. L’appareil qui a refusé n’est pas à l’heure.
+  [As written] Sending email to the press list
+  Cette version d’Alfonso ne peut pas confirmer cela. Faites-le sur un ordinateur.
+  Confirmer avec votre empreinte
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Allow again on some computers
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur un autre ordinateur, un autre ordinateur · fed7 et un autre ordinateur · fed7
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur un autre ordinateur, un autre ordinateur · fed7 et un autre ordinateur · fed7.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again while another computer does not answer
+  Autoriser à nouveau ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  b34 (ordinateur sans nom) ne répond pas
+  S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Autoriser à nouveau ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  b34 (ordinateur sans nom) ne répond pas
+  S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again while another computer is still starting
+  Autoriser à nouveau ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  b34 (ordinateur sans nom) est encore en train de démarrer, il manque donc peut-être ici certaines de ses autorisations.
+  S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again while another computer is still starting, for long
+  Autoriser à nouveau ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  b34 (ordinateur sans nom) n’a pas encore tout démarré, il manque donc peut-être ici certaines de ses autorisations.
+  S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · FaceId
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec Face ID
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · FaceId
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec Face ID
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · TouchId
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec Touch ID
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · TouchId
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec Touch ID
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · WindowsHello
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec Windows Hello
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · WindowsHello
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec Windows Hello
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · Password
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec votre mot de passe
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · Password
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec votre mot de passe
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · ScreenLock
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec le verrouillage de l’écran
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · ScreenLock
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec le verrouillage de l’écran
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · Face
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec votre visage
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · Face
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec votre visage
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · Fingerprint
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer avec votre empreinte
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · Fingerprint
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Signed change · Confirm · ThenVerify
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer, puis vérifier que c’est vous
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · ThenVerify
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau, puis vérifier que c’est vous
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Checking the person
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  En attente : confirmez que c’est vous…
+
+Identity not verified
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Rien n’a été modifié. La confirmation de votre identité n’a pas abouti.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Could not sign
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Ce téléphone n’a pas pu signer. Rien n’a changé. Réessayez.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Clock needs attention
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Vérifiez la date et l’heure sur ce téléphone.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Time to answer has passed
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Cette demande a expiré. Le Fonso doit demander à nouveau.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Permission expired
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Cette autorisation a expiré.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Time to deliver passed
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Le délai d’envoi est dépassé.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Nothing was answered
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  La demande n’a pas reçu de réponse. Réessayez.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+This device isn't accepted
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Ce téléphone n’est pas encore configuré pour approuver des autorisations sur a12 (ordinateur sans nom).
+
+No screen lock
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Pour approuver cela, définissez un verrouillage de l’écran sur ce téléphone.
+
+No fingerprint
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Pour approuver cela, enregistrez votre empreinte ou votre visage dans les paramètres d’Android. Sur ce téléphone, le verrouillage de l’écran seul ne suffit pas.
+
+No sensor
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Ce téléphone ne peut pas approuver cela. Il faut une empreinte ou votre visage pour confirmer que c’est vous, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
+
+Preparing the device
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Configuration des approbations depuis ce téléphone pour a12 (ordinateur sans nom)…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  Autorisé
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  Non autorisé
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  De nouveau autorisé
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  Révoquée
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  Retiré
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  Supprimé
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Agent auxiliaire lancé par un Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  un appareil que cette application ne connaît pas · Sur a12 (ordinateur sans nom)
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  On ne sait pas qui a fait la demande
+  On ne sait pas quelle réponse a été donnée
+  on ne sait pas par qui · Sur a12 (ordinateur sans nom)
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Sur la page « Autorisations »
+  On ne sait pas quelle réponse a été donnée
+  un appareil qui n’est plus associé · Sur a12 (ordinateur sans nom)
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Sur la page « Autorisations »
+  On ne sait pas quelle réponse a été donnée
+  un appareil que cette application ne connaît pas · Sur a12 (ordinateur sans nom)
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  [As written] An outside program
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Historique supprimé
+  On ne sait pas quelle réponse a été donnée
+  un appareil que cette application ne connaît pas · Sur a12 (ordinateur sans nom)
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Agent auxiliaire lancé par un Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  un appareil qui n’est plus associé · Sur a12 (ordinateur sans nom)
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  [As written] An outside program
+  On ne sait pas quelle réponse a été donnée
+  un appareil qui n’est plus associé · Sur a12 (ordinateur sans nom)
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  On ne sait pas qui a fait la demande
+  On ne sait pas quelle réponse a été donnée
+  un appareil que cette application ne connaît pas · Sur a12 (ordinateur sans nom)
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  [As written] An outside program
+  On ne sait pas quelle réponse a été donnée
+  un appareil que cette application ne connaît pas · Sur a12 (ordinateur sans nom)
+
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  cet iPhone · Sur a12 (ordinateur sans nom)
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une demande
+  Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Fonso inconnu
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Un Fonso et un Fonso
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Un Fonso et 2 autres
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Une autorisation
+  Un Fonso et 3 autres
+  On ne sait pas quelle réponse a été donnée
+  par un Fonso · Sur a12 (ordinateur sans nom)
+
+Your whole answer
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Votre réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  Cet iPhone
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+A Fonso's whole answer
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse donnée par un Fonso
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  Fonso inconnu
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+The whole answer of a Fonso without a name
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse donnée par un Fonso
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  Fonso inconnu
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+An answer from an old device
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Votre réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  Un appareil qui n’est plus associé
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+Whose answer it was is not known
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+An answer that only refused something
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Non autorisé
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+An answer that allowed one part and refused another
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Autorisé
+  Non autorisé
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+The person ended a Fonso's permission
+  Demande traitée
+  Une autorisation
+  Pour un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+The person ended a worker's permission
+  Demande traitée
+  Une autorisation
+  Pour un agent auxiliaire lancé par un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+The person lifted a refusal for a Fonso
+  Demande traitée
+  Une autorisation
+  Pour un Fonso, sur a12 (ordinateur sans nom)
+  Pour un Fonso
+  Réponse
+  On ne sait pas quelle réponse a été donnée
+  Date et heure
+  <at 1800000000000>
+  Depuis
+  On ne sait pas
+  Confirmation de votre identité
+  Confirmée
+  Raccourci lors de l’enregistrement.
+  Cette version d’Alfonso ne peut pas tout afficher.
+  Autorisations pour un Fonso
+
+What is missing from history
+  L’historique sur a12 (ordinateur sans nom) n’a pas pu être lu à l’instant.
+  Il manque ici ses réponses d’avant cette date : <at 1800000000000>.
+  a12 (ordinateur sans nom) a besoin d’une mise à jour pour conserver un historique.
+  Il manque ici ses réponses d’avant cette date : <at 1800000000000>.
+  Les réponses conservées sur a12 (ordinateur sans nom) ne peuvent pas s’afficher pour le moment.
+  Il manque ici ses réponses d’avant cette date : <at 1800000000000>.
+  Les réponses conservées sur a12 (ordinateur sans nom) ne peuvent pas s’afficher pour le moment.
+  Il manque ici ses réponses d’avant cette date : <at 1800000000000>.
+  Chargement encore en cours des réponses conservées sur a12 (ordinateur sans nom)…
+  1 réponse sur a12 (ordinateur sans nom) ne peut pas être affichée par cette version.
+  2 réponses sur a12 (ordinateur sans nom) ne peuvent pas être affichées par cette version.
+  Tirez vers le bas pour réessayer.
+
+Delete the history on a computer
+  Supprimer l’historique sur a12 (ordinateur sans nom) ?
+  Supprime la liste de vos réponses conservée sur a12 (ordinateur sans nom).
+  Vos autorisations restent telles quelles.
+  Ces entrées restent dans les sauvegardes jusqu’à ce que des sauvegardes plus récentes les remplacent. Une ligne reste dans la liste pour indiquer que vous avez supprimé l’historique, quand et sur quel appareil.
+  Supprimer avec Face ID
+  Supprimer l’historique de vos réponses sur a12 (ordinateur sans nom)
+
+Checking who is asking
+  En attente : confirmez que c’est vous…
+
+Deleting
+  Suppression de l’historique sur a12 (ordinateur sans nom)…
+
+The deletion reply was lost
+  La réponse envoyée par a12 (ordinateur sans nom) a été perdue. On vérifie si l’historique a été supprimé…
+
+History deleted
+  L’historique sur a12 (ordinateur sans nom) a été supprimé.
+
+Identity verification did not finish
+  L’historique sur a12 (ordinateur sans nom) n’a pas été supprimé. La confirmation de votre identité n’a pas abouti.
+
+Couldn't reach the computer
+  Rien n’a été supprimé. Impossible de joindre a12 (ordinateur sans nom).
+
+The history is still there
+  L’historique sur a12 (ordinateur sans nom) est toujours là.
+
+We don't know if it was deleted
+  On ne sait pas si a12 (ordinateur sans nom) a supprimé l’historique. Vérifiez quand l’ordinateur sera de nouveau joignable.
+
+The deletion was refused
+  a12 (ordinateur sans nom) a refusé la demande, l’historique n’y a donc pas été supprimé.
+
+History delete · verification unavailable · NoScreenLock
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
+  Cet iPhone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en un dans les Réglages.
+
+History delete · verification unavailable · NoFinger
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
+  Cet iPhone a besoin d’une empreinte ou de votre visage pour confirmer que c’est vous ; le code seul ne suffit pas. Enregistrez votre empreinte ou votre visage dans les Réglages.
+
+History delete · verification unavailable · NoSensor
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
+  Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
+
+History delete · verification unavailable · KeyGone
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
+  Cet iPhone ne peut plus utiliser sa clé d’approbation. Configurez à nouveau les approbations.
+
+History delete · verification unavailable · Other
+  Cet iPhone ne peut pas confirmer que c’est vous pour le moment. Rien n’a été supprimé.
+  Cet iPhone n’a pas pu confirmer que c’est vous. Réessayez.
+
+Project folder · Approved
+  Dossier de projet
+  Garden · /example/garden
+  Approuvé
+
+Project folder · Available to approve
+  Dossier de projet
+  Garden · /example/garden
+  Approuver…
+
+Project folder · Waiting
+  Dossier de projet
+  Garden · /example/garden
+  En attente de confirmation…
+
+Project folder · Checking
+  Dossier de projet
+  Garden · /example/garden
+  Vérification…
+
+Project folder · Cannot verify the folder
+  Dossier de projet
+  Garden · /example/garden
+  Impossible de vérifier ce dossier. On ne sait donc pas s’il est approuvé sur l’ordinateur.
+
+Project folder · Computer away
+  Dossier de projet
+  Garden · /example/garden
+  Impossible de joindre l’ordinateur
+
+Project folder · Approval isn't offered
+  Dossier de projet
+  Garden · /example/garden
+  Approuvez-le sur l’ordinateur.
+
+Project folder · The folder wasn't read
+  Dossier de projet
+  Garden · /example/garden
+  Impossible de lire les dossiers sur l’ordinateur.
+
+The approval was not confirmed · It can be approved again
+  Dossier de projet
+  Garden · /example/garden
+  Le dossier n’est pas approuvé sur l’ordinateur.
+  Approuver…
+
+The approval was not confirmed · Computer away
+  Dossier de projet
+  Garden · /example/garden
+  Impossible de joindre l’ordinateur
+  On ne sait pas si le dossier est approuvé sur l’ordinateur.
+
+The approval was not confirmed · Approval isn't offered
+  Dossier de projet
+  Garden · /example/garden
+  Approuvez-le sur l’ordinateur.
+  Le dossier n’est pas approuvé sur l’ordinateur.
+
+The approval was not confirmed · The folder wasn't read
+  Dossier de projet
+  Garden · /example/garden
+  Impossible de lire les dossiers sur l’ordinateur.
+  On ne sait pas si le dossier est approuvé sur l’ordinateur.
+
+Folder disappeared from the list · Changed
+  Dossier d’espace de travail
+  Garden · /example/garden
+  Le dossier a changé. Vérifiez-le à nouveau.
+
+Folder disappeared from the list · Declined
+  Dossier d’espace de travail
+  Garden · /example/garden
+  Vous ne l’avez pas approuvé.
+
+Folder disappeared from the list · No identity check
+  Dossier d’espace de travail
+  Garden · /example/garden
+  L’ordinateur n’a pas pu vous demander de confirmer, le dossier n’y a donc pas été approuvé.
+
+Folder disappeared from the list · Refused on the computer
+  Dossier d’espace de travail
+  Garden · /example/garden
+  L’ordinateur a refusé votre approbation, le dossier n’y a donc pas été approuvé.
+
+Folder disappeared from the list · Didn't reach the computer
+  Dossier d’espace de travail
+  Garden · /example/garden
+  Votre approbation n’est pas parvenue à l’ordinateur. Réessayez.
+
+Folder disappeared from the list · Not confirmed
+  Dossier d’espace de travail
+  Garden · /example/garden
+  On ne sait pas si le dossier est approuvé sur l’ordinateur.
+
+Folder has no row · Waiting for confirmation
+  Dossier de projet
+  Garden · /example/garden
+  En attente de confirmation…
+
+Folder has no row · Checking
+  Dossier de projet
+  Garden · /example/garden
+  Vérification…
+
+Workspace approval sheet · Reading
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Vérification du dossier…
+
+Workspace approval sheet · Ready to approve
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Approuver
+
+Workspace approval sheet · Not read
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Impossible de lire les dossiers sur l’ordinateur. On ne sait donc pas si celui-ci est approuvé maintenant.
+
+Workspace approval sheet · Away
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Impossible de joindre l’ordinateur
+
+Workspace approval sheet · Not offered
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Approuvez-le sur l’ordinateur.
+
+Workspace approval sheet · Changed
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Le dossier a changé. Vérifiez-le à nouveau.
+
+Workspace approval sheet · Cannot verify
+  Dossier d’espace de travail · Sur l’ordinateur
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Impossible de vérifier ce dossier. On ne sait donc pas s’il est approuvé sur l’ordinateur.
+
+Folder page · reading the list
+  Approbations de dossiers
+  N’approuvez que les dossiers que vous jugez sûrs. Les Fonsos peuvent lire et modifier les fichiers de chaque dossier approuvé.
+  Espaces de travail
+  Projets
+  Lecture des dossiers…
+
+Folder page · Away
+  Impossible de joindre l’ordinateur
+  Réessayer
+
+Folder page · Not offered
+  L’ordinateur ne peut pas encore afficher ses dossiers ici. Mettez CortexKit à jour sur cet ordinateur.
+  Réessayer
+
+Folder page · No reply
+  Impossible de lire les dossiers sur l’ordinateur. On ne sait donc pas lesquels sont approuvés.
+  Réessayer
+
+Folder page · Refused
+  L’ordinateur a refusé d’afficher ses dossiers.
+  Réessayer
+
+Folder page · Unreadable
+  Impossible de lire les dossiers sur l’ordinateur. On ne sait donc pas lesquels sont approuvés.
+  Réessayer
+
+Folder page · no reply, with the folders from the last list
+  Impossible de lire les dossiers sur l’ordinateur. Ce qui s’affiche ici n’est donc peut-être plus à jour.
+
+Folder page · no reply, and the last list had no folders
+  Impossible de lire les dossiers sur l’ordinateur. Ce qui s’affiche ici n’est donc peut-être plus à jour.
+  Aucun dossier.
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  Le dossier a changé. Vérifiez-le à nouveau.
+  Aucun dossier.
+
+Folder page · 1 unreadable
+  Le dossier a changé. Vérifiez-le à nouveau.
+  1 dossier ne peut pas s’afficher ici. Regardez-le sur l’ordinateur.
+
+Folder page · 3 unreadable
+  Le dossier a changé. Vérifiez-le à nouveau.
+  3 dossiers ne peuvent pas s’afficher ici. Regardez-les sur l’ordinateur.

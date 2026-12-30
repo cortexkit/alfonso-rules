@@ -1,0 +1,2086 @@
+
+Permission · In force
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+
+Permission · Checking the person
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Revocando…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Se revocó en a12 (equipo sin nombre).
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Se revocó en a12 (equipo sin nombre). Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Revocación pendiente. Puede que el acceso siga permitido.
+  [As written] Waiting for the sign-in to close.
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se sabe si esto se revocó. Puede que siga permitido.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  No se pudo conectar con a12 (equipo sin nombre), así que allí no se revocó nada.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se cambió nada. La verificación de que eres tú no se completó.
+
+Permission · The row changed
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre) no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se pudo revocar. Sigue permitido.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Se revocó en a12 (equipo sin nombre).
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se puede leer en qué equipos se ha revocado ya.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Revocado en a12 (equipo sin nombre). Revocando en otros equipos…
+  b34 (equipo sin nombre): Revocado
+  Otro equipo: Sin confirmar
+  Otro equipo: Se está revocando
+  Otro equipo: En espera del equipo
+  Otro equipo: Estado no disponible
+  Esta regla sigue vigente en otro equipo hasta que el cambio se confirme allí.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Se revocó en a12 (equipo sin nombre).
+  Otro equipo: Revocado
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  b34 (equipo sin nombre)
+  Revocado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+  Otro equipo: Activo
+  Otro equipo: Revocado
+  Otro equipo: Caducado
+  Otro equipo: Sustituido
+  Otro equipo: En espera del equipo
+  Otro equipo: Se está revocando
+  Otro equipo: Sin confirmar
+  Otro equipo: Rechazado
+  Otro equipo: Estado no disponible
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Revocado en todos los equipos.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  Equipo sin nombre
+  Se revocó solo en el equipo.
+  [As written] Use a saved key
+  Equipo sin nombre
+  Se revocó solo en el equipo. Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
+  Revocado
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Revocado en todos los equipos.
+  Otro equipo: Revocado
+  Otro equipo: Revocado
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Se revocó en todos los equipos. Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Revocado en el equipo. No se pudo confirmar en otros equipos.
+  Otro equipo: Revocado
+  Otro equipo: Caducado
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  Equipo sin nombre
+  El equipo: No se pudo revocar.
+  Bloqueado por otra regla
+
+Refusal · In force
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Enviando tu respuesta…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre) todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se sabe si esto vuelve a estar permitido. Puede que ya lo esté. La lista lo mostrará.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  No se pudo conectar con a12 (equipo sin nombre). Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se cambió nada. La verificación de que eres tú no se completó.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre) no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se pudo volver a permitir. Sigue sin estar permitido.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se puede leer en qué equipos se ha quitado ya.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Quitado en a12 (equipo sin nombre). Quitando en otros equipos…
+  b34 (equipo sin nombre): Quitado
+  Otro equipo: Sin confirmar
+  Otro equipo: Se está quitando
+  Otro equipo: En espera del equipo
+  Otro equipo: Estado no disponible
+  Esta regla sigue vigente en otro equipo hasta que el cambio se confirme allí.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+  Otro equipo: Quitado
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  No permitido
+  b34 (equipo sin nombre)
+  Quitado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+  Otro equipo: Activo
+  Otro equipo: Quitado
+  Otro equipo: Caducado
+  Otro equipo: Sustituido
+  Otro equipo: En espera del equipo
+  Otro equipo: Se está cambiando
+  Otro equipo: Sin confirmar
+  Otro equipo: Rechazado
+  Otro equipo: Estado no disponible
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Quitado en todos los equipos.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  No permitido
+  Equipo sin nombre
+  Se quitó solo en el equipo.
+  [As written] Use a saved key
+  No permitido
+  Equipo sin nombre
+  Se quitó solo en el equipo.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
+  Quitado
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Quitado en todos los equipos.
+  Otro equipo: Quitado
+  Otro equipo: Quitado
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Quitado en todos los equipos.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  No permitido
+  Quitado en el equipo. No se pudo confirmar en otros equipos.
+  Otro equipo: Quitado
+  Otro equipo: Caducado
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  No permitido
+  Equipo sin nombre
+  El equipo: No se pudo volver a permitir. Sigue sin estar permitido.
+  Bloqueado por otra regla
+
+Unknown effect · In force
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Revocando…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Revocación pendiente. Puede que el acceso siga permitido.
+  [As written] Waiting for the sign-in to close.
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se sabe si esto se revocó. Puede que siga permitido.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  No se pudo conectar con a12 (equipo sin nombre), así que allí no se revocó nada.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se cambió nada. La verificación de que eres tú no se completó.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre) no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  a12 (equipo sin nombre), b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se pudo revocar.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  a12 (equipo sin nombre): No se puede leer en qué equipos se ha revocado ya.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Quitado en a12 (equipo sin nombre). Quitando en otros equipos…
+  b34 (equipo sin nombre): Quitado
+  Otro equipo: Sin confirmar
+  Otro equipo: Se está quitando
+  Otro equipo: En espera del equipo
+  Otro equipo: Estado no disponible
+  Esta regla sigue vigente en otro equipo hasta que el cambio se confirme allí.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Se quitó en a12 (equipo sin nombre).
+  Otro equipo: Quitado
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  b34 (equipo sin nombre)
+  Quitado en a12 (equipo sin nombre). No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+  Otro equipo: Activo
+  Otro equipo: Quitado
+  Otro equipo: Caducado
+  Otro equipo: Sustituido
+  Otro equipo: En espera del equipo
+  Otro equipo: Se está cambiando
+  Otro equipo: Sin confirmar
+  Otro equipo: Rechazado
+  Otro equipo: Estado no disponible
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Equipo sin nombre
+  Se quitó solo en el equipo.
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Equipo sin nombre
+  Se quitó solo en el equipo.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+  Otro equipo: Quitado
+  Otro equipo: Quitado
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en todos los equipos.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado en el equipo. No se pudo confirmar en otros equipos.
+  Otro equipo: Quitado
+  Otro equipo: Caducado
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Equipo sin nombre
+  El equipo: No se pudo revocar.
+  Bloqueado por otra regla
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): Enviando tu respuesta…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): Todavía no se sabe si esto llegó. Alfonso lo sigue intentando.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  Confirmado. Falta que a12 (equipo sin nombre) lo aplique.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  No se pudo confirmar. Sigue sin ser válido en a12 (equipo sin nombre).
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  No se pudo conectar con a12 (equipo sin nombre). No se cambió nada.
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): No se sabe si esto llegó. Alfonso no lo volverá a enviar por sí solo.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): Enviando tu respuesta…
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): Todavía no se sabe si esto llegó. Alfonso lo sigue intentando.
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): Enviado. Falta que los equipos lo apliquen.
+  Esta regla sigue vigente en a12 (equipo sin nombre) hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): No se pudo volver a permitir. Sigue sin estar permitido.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  No se pudo conectar con a12 (equipo sin nombre). No se cambió nada.
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre)
+  a12 (equipo sin nombre): No se sabe si esto llegó. Alfonso no lo volverá a enviar por sí solo.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de un Fonso
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Hasta: <at 1800000001000>
+  Revocar
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de un Fonso
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Hasta que termine este agente auxiliar · Como muy tarde: <at 1800000001000>
+  Revocar
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de un Fonso
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Mientras esta versión esté instalada · Como muy tarde: <at 1800000001000>
+  Revocar
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  No permitido
+  a12 (equipo sin nombre), un equipo
+  Termina por sí solo
+  a12 (equipo sin nombre): Última comprobación: <at 1799999999999>
+  El equipo: Todavía sin comprobar
+  Otro equipo: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este iPhone. Cámbialo allí.
+  b34 (equipo sin nombre): Tampoco permitido, según lo que saben los otros equipos · Este iPhone no puede comprobar ese equipo ahora.
+  Otro equipo: Tampoco permitido, según lo que saben los otros equipos · Este iPhone no sabe si es uno de los equipos que aparecen aquí.
+  b34 (equipo sin nombre): Todavía no ha llegado
+  Volver a permitir…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  Se quedó en a12 (equipo sin nombre). Ahora un Fonso funciona en otro equipo.
+  No es válido por ahora
+  Todavía no es válido en el equipo
+  Cambia esto en un equipo.
+  a12 (equipo sin nombre): Bloqueado por «Don't send to “press”»
+  b34 (equipo sin nombre): Bloqueado por otra regla
+  El equipo:
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  Necesita tu confirmación para b34 (equipo sin nombre)
+  Confirmar…
+
+Who has permissions · Fonso
+  Fonso desconocido
+  example
+  3 permisos
+
+Who has permissions · Fonso
+  Fonso desconocido
+  example
+  3 permisos
+
+Who has permissions · Fonso and workers
+  Fonso desconocido y sus agentes auxiliares
+  example
+  3 permisos
+
+Who has permissions · Fonso and workers
+  Fonso desconocido y sus agentes auxiliares
+  example
+  3 permisos
+
+Who has permissions · Any Fonso
+  Cualquier Fonso
+  3 permisos
+
+Who has permissions · Any Fonso
+  Cualquier Fonso
+  3 permisos
+
+Who has permissions · Project
+  Todos los de un proyecto
+  /example
+  3 permisos
+
+Who has permissions · Project
+  Todos los de un proyecto
+  /example
+  3 permisos
+
+Who has permissions · Services
+  Servicios de CortexKit
+  3 permisos
+
+Who has permissions · Services
+  Servicios de CortexKit
+  3 permisos
+
+Who has permissions · Installed plugin
+  Complemento instalado
+  example-plugin
+  3 permisos
+
+Who has permissions · Installed plugin
+  Complemento instalado
+  example-plugin
+  3 permisos
+
+Who has permissions · Programs
+  Programas
+  3 permisos
+
+Who has permissions · Programs
+  Programas
+  3 permisos
+
+Who has permissions · Automations
+  Automatizaciones
+  3 permisos
+
+Who has permissions · Automations
+  Automatizaciones
+  3 permisos
+
+Who has permissions · The person
+  Tuyos
+  3 permisos
+
+Who has permissions · The person
+  Tuyos
+  3 permisos
+
+Who has permissions · Others
+  Otros
+  3 permisos
+
+Who has permissions · Others
+  Otros
+  3 permisos
+
+Checked just now, minutes, hours, one day, several days
+  Comprobado hace un momento
+  Comprobado hace 5 min
+  Comprobado hace 9 h
+  Comprobado hace 1 día
+  Comprobado hace 3 días
+
+Permissions restored from a backup
+  Se restauraron en a12 (equipo sin nombre) los permisos de la copia de seguridad (<day of 1799999901000>). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+  Descartar
+
+One computer's service has something to say after a change
+  a12 (equipo sin nombre)
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  a12 (equipo sin nombre) todavía no ha respondido
+  a12 (equipo sin nombre) todavía no ha respondido
+  Última lectura de sus permisos: <at 1800000000000>.
+  b34 (equipo sin nombre) no responde
+  Última lectura de sus permisos: <at 1800000000000>.
+  Estos equipos no responden, así que sus permisos no aparecen aquí: a12 (equipo sin nombre), un equipo y un equipo.
+  Este iPhone no tiene permiso para ver los permisos de a12 (equipo sin nombre).
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  a12 (equipo sin nombre) todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  Un servicio sin nombre está desactivado en b34 (equipo sin nombre)
+  Última lectura: <at 1800000000000>.
+  No se pudo leer lo que un servicio sin nombre permite en a12 (equipo sin nombre), así que puede que falte aquí.
+  No se pudo leer lo que un servicio sin nombre permite en b34 (equipo sin nombre), así que lo que se muestra aquí de este servicio puede estar desactualizado.
+  Aquí falta 1 regla sobre el correo hasta que b34 (equipo sin nombre) responda.
+  No se pudieron leer algunos permisos de un servicio sin nombre en a12 (equipo sin nombre). No se aplican hasta que se puedan leer.
+  2 permisos no se pueden mostrar. Míralos en el equipo.
+
+One computer still starting · the empty list
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting · a Fonso without permissions
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting, for long · the empty list
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+One computer still starting, for long · a Fonso without permissions
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting · the empty list
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting · a Fonso without permissions
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting, for long · the empty list
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting · the empty list
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting · a Fonso without permissions
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  El equipo todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting, for long · the empty list
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+Two computers still starting, for long · a Fonso without permissions
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  El equipo todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+
+What ends with a permission
+  Estos permisos terminan junto con el permiso de arriba.
+  Estos permisos terminan cuando el bot pierde el acceso al repositorio.
+  También terminan estos permisos:
+
+Revoke a rule for a single address
+  ¿Revocar este permiso?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: press@example.com
+  Enviado desde otro equipo · ef5
+  Un Fonso y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue permitido en un equipo: no se puede conectar.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Revoca el permiso allí.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
+  En estos equipos
+  a12 (equipo sin nombre) y b34 (equipo sin nombre)
+  Revocar en estos equipos
+  Solo en a12 (equipo sin nombre)
+  Este permiso sigue vigente en b34 (equipo sin nombre) y un equipo.
+  Revocar en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Este permiso sigue vigente en a12 (equipo sin nombre) y un equipo.
+  Revocar en b34 (equipo sin nombre)
+  Solo en el equipo
+  Este permiso sigue vigente en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Revocar en el equipo
+
+Allow mail to a domain again
+  ¿Volver a permitir esto?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: Cualquiera de example.com
+  Enviado desde otro equipo · ef5
+  Otra regla dice lo mismo, pero usa otra sesión de Google.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en un equipo: no se puede conectar.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
+  En estos equipos
+  a12 (equipo sin nombre) y b34 (equipo sin nombre)
+  Volver a permitir en estos equipos
+  Solo en a12 (equipo sin nombre)
+  Sigue sin estar permitido en b34 (equipo sin nombre) y un equipo.
+  Volver a permitir en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Sigue sin estar permitido en a12 (equipo sin nombre) y un equipo.
+  Volver a permitir en b34 (equipo sin nombre)
+  Solo en el equipo
+  Sigue sin estar permitido en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Volver a permitir en el equipo
+
+Revoke a rule for any recipient
+  ¿Revocar este permiso?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: Cualquiera
+  Enviado desde otro equipo · ef5
+  Un Fonso y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue permitido en un equipo: no se puede conectar.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Revoca el permiso allí.
+  Otro equipo · ef5: También permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
+  En estos equipos
+  a12 (equipo sin nombre) y b34 (equipo sin nombre)
+  Revocar en estos equipos
+  Solo en a12 (equipo sin nombre)
+  Este permiso sigue vigente en b34 (equipo sin nombre) y un equipo.
+  Revocar en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Este permiso sigue vigente en a12 (equipo sin nombre) y un equipo.
+  Revocar en b34 (equipo sin nombre)
+  Solo en el equipo
+  Este permiso sigue vigente en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Revocar en el equipo
+
+Allow replies again
+  ¿Volver a permitir esto?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Solo respuestas a los correos enviados a answer@example.com
+  Enviado desde otro equipo · ef5
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en un equipo: no se puede conectar.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
+  En estos equipos
+  a12 (equipo sin nombre) y b34 (equipo sin nombre)
+  Volver a permitir en estos equipos
+  Solo en a12 (equipo sin nombre)
+  Sigue sin estar permitido en b34 (equipo sin nombre) y un equipo.
+  Volver a permitir en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Sigue sin estar permitido en a12 (equipo sin nombre) y un equipo.
+  Volver a permitir en b34 (equipo sin nombre)
+  Solo en el equipo
+  Sigue sin estar permitido en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Volver a permitir en el equipo
+
+What the question can't read about an email rule
+  ¿Volver a permitir esto?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en un equipo: no se puede conectar.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Ese equipo no está vinculado con este teléfono. Cámbialo allí.
+  Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos · Este teléfono no sabe si es uno de los equipos que aparecen aquí.
+  En estos equipos
+  a12 (equipo sin nombre) y b34 (equipo sin nombre)
+  Volver a permitir en estos equipos
+  Solo en a12 (equipo sin nombre)
+  Sigue sin estar permitido en b34 (equipo sin nombre) y un equipo.
+  Volver a permitir en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Sigue sin estar permitido en a12 (equipo sin nombre) y un equipo.
+  Volver a permitir en b34 (equipo sin nombre)
+  Solo en el equipo
+  Sigue sin estar permitido en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Volver a permitir en el equipo
+
+Everyone who has this permission can be reached
+  ¿Revocar este permiso?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  Un Fonso y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  En todos los equipos
+  a12 (equipo sin nombre), b34 (equipo sin nombre) y un equipo
+  Revocar en todos los equipos
+  Solo en a12 (equipo sin nombre)
+  Este permiso sigue vigente en b34 (equipo sin nombre) y un equipo.
+  Revocar en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Este permiso sigue vigente en a12 (equipo sin nombre) y un equipo.
+  Revocar en b34 (equipo sin nombre)
+  Solo en el equipo
+  Este permiso sigue vigente en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Revocar en el equipo
+
+Everyone holding this refusal can be reached
+  ¿Volver a permitir esto?
+  Para: Fonso desconocido y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  En todos los equipos
+  a12 (equipo sin nombre), b34 (equipo sin nombre) y un equipo
+  Volver a permitir en todos los equipos
+  Solo en a12 (equipo sin nombre)
+  Sigue sin estar permitido en b34 (equipo sin nombre) y un equipo.
+  Volver a permitir en a12 (equipo sin nombre)
+  Solo en b34 (equipo sin nombre)
+  Sigue sin estar permitido en a12 (equipo sin nombre) y un equipo.
+  Volver a permitir en b34 (equipo sin nombre)
+  Solo en el equipo
+  Sigue sin estar permitido en a12 (equipo sin nombre) y b34 (equipo sin nombre).
+  Volver a permitir en el equipo
+
+Reading the question
+  Leyendo los permisos…
+
+The permission ended
+  Esto ya terminó.
+
+The permission isn't here
+  Esta regla ya no existe.
+
+The app cannot sign
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+
+No answer from its computer
+  No se pudo conectar con a12 (equipo sin nombre). No se cambió nada.
+
+No permission to read
+  Este teléfono no tiene permiso para ver los permisos de b34 (equipo sin nombre).
+
+The service's answer can't be read
+  No se pudo leer lo que un servicio sin nombre permite en a12 (equipo sin nombre).
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  Esta regla cambió mientras tanto.
+  [As written] Sending email to the press list
+  Un servicio sin nombre no responde en a12 (equipo sin nombre). Inténtalo de nuevo en un momento.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar en un momento. Inténtalo de nuevo.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar a partir de esta hora: <at 1800000001000>. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta prohibición todavía no se puede quitar. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+
+The question is ready
+
+Confirm several permissions on a phone
+  ¿Confirmar estos 2 permisos?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En otro equipo, otro equipo · fed7 y otro equipo · fed7
+  Hasta: <at 1800000010000>
+  2 de 3
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  [As written] Sending email to the press list
+  Esta regla cambió mientras tanto.
+  [As written] Sending email to the press list
+  Un servicio sin nombre no responde en a12 (equipo sin nombre). Inténtalo de nuevo en un momento.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar en un momento. Inténtalo de nuevo.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar a partir de esta hora: <at 1800000001000>. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta prohibición todavía no se puede quitar. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+  Confirmar con tu huella
+  Desplázate hasta el final para confirmar
+
+Allow again on some computers
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En otro equipo, otro equipo · fed7 y otro equipo · fed7
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en otro equipo, otro equipo · fed7 y otro equipo · fed7.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again while another computer does not answer
+  ¿Volver a permitir esto?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  b34 (equipo sin nombre) no responde
+  Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again for an unnamed Fonso while another computer does not answer
+  ¿Volver a permitir esto?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  b34 (equipo sin nombre) no responde
+  Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again while another computer is still starting
+  ¿Volver a permitir esto?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  b34 (equipo sin nombre) todavía se está iniciando, así que puede que aquí falten algunos de sus permisos.
+  Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again while another computer is still starting, for long
+  ¿Volver a permitir esto?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  b34 (equipo sin nombre) todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
+  Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · FaceId
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Face ID
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · FaceId
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Face ID
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · TouchId
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Touch ID
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · TouchId
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Touch ID
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · WindowsHello
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Windows Hello
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · WindowsHello
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Windows Hello
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Password
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu contraseña
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Password
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu contraseña
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · ScreenLock
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu bloqueo de pantalla
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · ScreenLock
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu bloqueo de pantalla
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Face
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu rostro
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Face
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu rostro
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Fingerprint
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu huella
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Fingerprint
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · ThenVerify
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar y luego verificar que eres tú
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · ThenVerify
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir y luego verificar que eres tú
+  Desplázate hasta el final para volver a permitirlo
+
+Checking the person
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Esperando a que verifiques que eres tú…
+
+Identity not verified
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  No se cambió nada. La verificación de que eres tú no se completó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Could not sign
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono no pudo firmar, así que no cambió nada. Inténtalo de nuevo.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Clock needs attention
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Comprueba la fecha y la hora de este teléfono.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Time to answer has passed
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Permission expired
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este permiso caducó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Time to deliver passed
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  El plazo para enviar la respuesta terminó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Nothing was answered
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  No se respondió a la solicitud. Inténtalo de nuevo.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+This device isn't accepted
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono aún no está configurado para aprobar permisos en a12 (equipo sin nombre).
+
+No screen lock
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Para aprobar esto, configura un bloqueo de pantalla en este teléfono.
+
+No fingerprint
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Para aprobar esto, añade una huella o tu rostro en los ajustes de Android. En este teléfono no basta con un bloqueo de pantalla.
+
+No sensor
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono no puede aprobar esto. Para verificar que eres tú necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
+
+Preparing the device
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Configurando las aprobaciones de a12 (equipo sin nombre) desde este teléfono…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  Permitido
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No permitido
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  Permitido de nuevo
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  Revocado
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  Quitado
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  Eliminado
+  este iPhone · En a12 (equipo sin nombre)
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No se sabe qué se respondió
+  este iPhone · En a12 (equipo sin nombre)
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Agente auxiliar de un Fonso desconocido
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En a12 (equipo sin nombre)
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  No se sabe quién lo pidió
+  No se sabe qué se respondió
+  no se sabe por quién · En a12 (equipo sin nombre)
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  En la página «Permisos»
+  No se sabe qué se respondió
+  un dispositivo que ya no está vinculado · En a12 (equipo sin nombre)
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  En la página «Permisos»
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En a12 (equipo sin nombre)
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  [As written] An outside program
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Historial eliminado
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En a12 (equipo sin nombre)
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Agente auxiliar de un Fonso desconocido
+  No se sabe qué se respondió
+  un dispositivo que ya no está vinculado · En a12 (equipo sin nombre)
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  [As written] An outside program
+  No se sabe qué se respondió
+  un dispositivo que ya no está vinculado · En a12 (equipo sin nombre)
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  No se sabe quién lo pidió
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En a12 (equipo sin nombre)
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  [As written] An outside program
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En a12 (equipo sin nombre)
+
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No se sabe qué se respondió
+  este iPhone · En a12 (equipo sin nombre)
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Fonso desconocido
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Fonso desconocido
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Fonso desconocido
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Un Fonso y un Fonso
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Un Fonso y otros 2
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Un Fonso y otros 3
+  No se sabe qué se respondió
+  por un Fonso · En a12 (equipo sin nombre)
+
+Your whole answer
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Tu respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Este iPhone
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+A Fonso's whole answer
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta de un Fonso
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Fonso desconocido
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+The whole answer of a Fonso without a name
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta de un Fonso
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Fonso desconocido
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+An answer from an old device
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Tu respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Un dispositivo que ya no está vinculado
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+Whose answer it was is not known
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+An answer that only refused something
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  No permitido
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+An answer that allowed one part and refused another
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Permitido
+  No permitido
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+The person ended a Fonso's permission
+  Solicitud respondida
+  Un permiso
+  Para un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+The person ended a worker's permission
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+The person lifted a refusal for a Fonso
+  Solicitud respondida
+  Un permiso
+  Para un Fonso, en a12 (equipo sin nombre)
+  Para un Fonso
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de un Fonso
+
+What is missing from history
+  Esta vez no se pudo leer el historial de a12 (equipo sin nombre).
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  a12 (equipo sin nombre) necesita una actualización para guardar un historial.
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Ahora no se pueden mostrar las respuestas guardadas en a12 (equipo sin nombre).
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Ahora no se pueden mostrar las respuestas guardadas en a12 (equipo sin nombre).
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Todavía leyendo las respuestas guardadas en a12 (equipo sin nombre)…
+  Esta versión no puede mostrar 1 respuesta del historial de a12 (equipo sin nombre).
+  Esta versión no puede mostrar 2 respuestas del historial de a12 (equipo sin nombre).
+  Desliza hacia abajo para reintentar.
+
+Delete the history on a computer
+  ¿Eliminar el historial en a12 (equipo sin nombre)?
+  Se elimina la lista de tus respuestas que guarda a12 (equipo sin nombre).
+  Tus permisos se quedan como están.
+  Las copias de seguridad conservan estas entradas hasta que otras más recientes las sustituyan. En la lista queda una línea que indica que eliminaste el historial, cuándo y en qué dispositivo.
+  Eliminar con Face ID
+  Eliminar el historial de tus respuestas en a12 (equipo sin nombre)
+
+Checking who is asking
+  Esperando a que verifiques que eres tú…
+
+Deleting
+  Eliminando el historial en a12 (equipo sin nombre)…
+
+The deletion reply was lost
+  Se perdió la respuesta de a12 (equipo sin nombre). Comprobando si el historial se eliminó…
+
+History deleted
+  El historial en a12 (equipo sin nombre) se eliminó.
+
+Identity verification did not finish
+  El historial en a12 (equipo sin nombre) no se eliminó. La verificación de que eres tú no se completó.
+
+Couldn't reach the computer
+  No se eliminó. No se pudo conectar con a12 (equipo sin nombre).
+
+The history is still there
+  El historial sigue en a12 (equipo sin nombre).
+
+We don't know if it was deleted
+  No se sabe si a12 (equipo sin nombre) lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
+
+The deletion was refused
+  a12 (equipo sin nombre) lo rechazó, así que el historial de ese equipo no se eliminó.
+
+History delete · verification unavailable · NoScreenLock
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
+  Este iPhone no tiene un código, así que no puede verificar que eres tú. Configura un código en Ajustes.
+
+History delete · verification unavailable · NoFinger
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
+  Este iPhone necesita una huella o tu rostro para verificar que eres tú; con un código no basta. Añade una huella o tu rostro en Ajustes.
+
+History delete · verification unavailable · NoSensor
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
+  Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
+
+History delete · verification unavailable · KeyGone
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
+  Este iPhone ya no puede usar su clave de aprobación. Vuelve a configurar las aprobaciones.
+
+History delete · verification unavailable · Other
+  Este iPhone no puede verificar ahora que eres tú. No se eliminó nada.
+  Este iPhone no pudo verificar que eres tú. Inténtalo de nuevo.
+
+Project folder · Approved
+  Carpeta del proyecto
+  Garden · /example/garden
+  Aprobada
+
+Project folder · Available to approve
+  Carpeta del proyecto
+  Garden · /example/garden
+  Aprobar…
+
+Project folder · Waiting
+  Carpeta del proyecto
+  Garden · /example/garden
+  Esperando la confirmación…
+
+Project folder · Checking
+  Carpeta del proyecto
+  Garden · /example/garden
+  Comprobando…
+
+Project folder · Cannot verify the folder
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede verificar esta carpeta, así que no se sabe si está aprobada en el equipo.
+
+Project folder · Computer away
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede conectar con el equipo
+
+Project folder · Approval isn't offered
+  Carpeta del proyecto
+  Garden · /example/garden
+  Apruébala en el equipo.
+
+Project folder · The folder wasn't read
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se pudieron leer las carpetas del equipo.
+
+The approval was not confirmed · It can be approved again
+  Carpeta del proyecto
+  Garden · /example/garden
+  La carpeta no está aprobada en el equipo.
+  Aprobar…
+
+The approval was not confirmed · Computer away
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede conectar con el equipo
+  No se sabe si la carpeta está aprobada en el equipo.
+
+The approval was not confirmed · Approval isn't offered
+  Carpeta del proyecto
+  Garden · /example/garden
+  Apruébala en el equipo.
+  La carpeta no está aprobada en el equipo.
+
+The approval was not confirmed · The folder wasn't read
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se pudieron leer las carpetas del equipo.
+  No se sabe si la carpeta está aprobada en el equipo.
+
+Folder disappeared from the list · Changed
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  La carpeta cambió. Compruébala de nuevo.
+
+Folder disappeared from the list · Declined
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  No la aprobaste.
+
+Folder disappeared from the list · No identity check
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  El equipo no pudo pedirte que lo confirmaras, así que la carpeta no se aprobó allí.
+
+Folder disappeared from the list · Refused on the computer
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  El equipo rechazó la aprobación, así que la carpeta no se aprobó allí.
+
+Folder disappeared from the list · Didn't reach the computer
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  Esto no llegó al equipo. Inténtalo de nuevo.
+
+Folder disappeared from the list · Not confirmed
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  No se sabe si la carpeta está aprobada en el equipo.
+
+Folder has no row · Waiting for confirmation
+  Carpeta del proyecto
+  Garden · /example/garden
+  Esperando la confirmación…
+
+Folder has no row · Checking
+  Carpeta del proyecto
+  Garden · /example/garden
+  Comprobando…
+
+Workspace approval sheet · Reading
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Comprobando la carpeta…
+
+Workspace approval sheet · Ready to approve
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Aprobar
+
+Workspace approval sheet · Not read
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se pudieron leer las carpetas del equipo, así que no se sabe si esta ya está aprobada.
+
+Workspace approval sheet · Away
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se puede conectar con el equipo
+
+Workspace approval sheet · Not offered
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Apruébala en el equipo.
+
+Workspace approval sheet · Changed
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  La carpeta cambió. Compruébala de nuevo.
+
+Workspace approval sheet · Cannot verify
+  Carpeta del espacio de trabajo · En el equipo
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se puede verificar esta carpeta, así que no se sabe si está aprobada en el equipo.
+
+Folder page · reading the list
+  Aprobaciones de carpetas
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Espacios de trabajo
+  Proyectos
+  Leyendo carpetas…
+
+Folder page · Away
+  No se puede conectar con el equipo
+  Reintentar
+
+Folder page · Not offered
+  El equipo todavía no puede mostrar sus carpetas aquí. Actualiza CortexKit en ese equipo.
+  Reintentar
+
+Folder page · No reply
+  No se pudieron leer las carpetas del equipo, así que no se sabe cuáles están aprobadas.
+  Reintentar
+
+Folder page · Refused
+  El equipo no permitió mostrar sus carpetas.
+  Reintentar
+
+Folder page · Unreadable
+  No se pudieron leer las carpetas del equipo, así que no se sabe cuáles están aprobadas.
+  Reintentar
+
+Folder page · no reply, with the folders from the last list
+  No se pudieron leer las carpetas del equipo, así que lo que se muestra aquí puede estar desactualizado.
+
+Folder page · no reply, and the last list had no folders
+  No se pudieron leer las carpetas del equipo, así que lo que se muestra aquí puede estar desactualizado.
+  No hay carpetas.
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  No hay carpetas.
+
+Folder page · 1 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  1 carpeta no se puede mostrar aquí. Mírala en el equipo.
+
+Folder page · 3 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  3 carpetas no se pueden mostrar aquí. Míralas en el equipo.

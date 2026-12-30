@@ -122,6 +122,8 @@ line_no_check = { WORDS($device, -this-device-first) } konnte nicht bestätigen,
 line_no_finger = { WORDS($device, -this-device-first) } braucht deinen Fingerabdruck oder dein Gesicht, um zu bestätigen, dass du es bist. { WORDS($device, -screen-lock-first) } allein reicht nicht. Richte Fingerabdruck oder Gesicht in { WORDS($device, -device-settings) } ein.
 line_no_screen_lock = { WORDS($device, -this-device-first) } hat { WORDS($device, -no-screen-lock) } und kann deshalb nicht bestätigen, dass du es bist. Richte in { WORDS($device, -device-settings) } { WORDS($device, -screen-lock) } ein.
 line_no_sensor = { WORDS($device, -this-device-first) } kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+
+line_no_sensor_delete = { WORDS($device, -this-device-first) } kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Nutze zum Löschen ein anderes Gerät.
 line_not_answered = Die Anfrage wurde nicht beantwortet. Versuch es noch einmal.
 line_not_offered = Diese Option wird nicht mehr angeboten. Öffne die Karte noch einmal.
 line_not_sent = { $home ->

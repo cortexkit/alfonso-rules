@@ -308,6 +308,12 @@ approval/line_no_sensor
   $device=ipad → Dieses iPad kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
   $device=iphone → Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
 
+approval/line_no_sensor_delete
+  $device=android_phone → Dieses Telefon kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Nutze zum Löschen ein anderes Gerät.
+  $device=computer → Dieser Computer kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Nutze zum Löschen ein anderes Gerät.
+  $device=ipad → Dieses iPad kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Nutze zum Löschen ein anderes Gerät.
+  $device=iphone → Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Nutze zum Löschen ein anderes Gerät.
+
 approval/line_not_answered
   Die Anfrage wurde nicht beantwortet. Versuch es noch einmal.
 

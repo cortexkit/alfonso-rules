@@ -95,6 +95,12 @@ recovery_key_changed = { $computer ->
        *[other] { $computer } 上的恢复密钥在请求尚未结束时发生了变化。
     }
     .help = 请查看保险库的状态，了解现在保存的是哪个恢复密钥。
+recovery_key_differs_from_fleet = { $computer ->
+        [here] 这台电脑上的恢复密钥与你其他电脑上的不同。
+        [unnamed] 你的一台电脑上的恢复密钥与其他电脑上的不同。
+       *[other] { $computer } 上的恢复密钥与你其他电脑上的不同。
+    }
+    .help = 请在所有电脑上使用同一个恢复密钥。你在云端的备份可能仍然需要被替换的那个密钥。
 recovery_key_elsewhere = 另一台电脑有一个恢复密钥，这个保险库还没有使用。
     .help = { $computer ->
         [here] 请在这里也使用同一个恢复密钥。

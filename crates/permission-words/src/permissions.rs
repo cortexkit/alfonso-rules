@@ -8,6 +8,7 @@ use phone_permissions::{
 };
 use sentences::{Filling, Of};
 
+use crate::names::FillSentence;
 use crate::{
     App, Heading, Language, Millis, Reading, Reason, Sentence, Timed, names,
     words::permissions as w,
@@ -188,18 +189,18 @@ pub(super) fn identity(key: &HolderKey, needed: bool, lang: Language) -> Option<
     Filling::name(id, Of::Address, None).map(|id| names::alone(lang, id))
 }
 
-/// The holder as a title that stands by itself, where "a Fonso" would read like the beginning of a sentence.
+/// The holder as a title that stands by itself.
 fn holder_title(key: &HolderKey, name: Option<&str>, lang: Language) -> Sentence {
-    let named = |id: &str| name.and_then(|name| Filling::name(name, Of::Fonso, Some(id)));
     match key {
-        HolderKey::Fonso(id) if named(id.as_str()).is_none() => w::holder_unknown(lang),
-        _ => holder_name(key, name, lang),
+        HolderKey::Fonso(id) => names::fonso_alone(lang, name, id.as_str()),
+        _ => names::alone(lang, holder_name(key, name, lang)),
     }
 }
 
-pub(super) fn holder_name(key: &HolderKey, name: Option<&str>, lang: Language) -> Sentence {
-    match key {
-        HolderKey::Fonso(id) => names::alone(lang, names::fonso(lang, name, Some(id.as_str()))),
+/// The holder inside a sentence.
+pub(super) fn holder_name(key: &HolderKey, name: Option<&str>, lang: Language) -> Filling {
+    let words = match key {
+        HolderKey::Fonso(id) => return names::fonso(lang, name, Some(id.as_str())),
         HolderKey::FonsoAndWorkers(id) => {
             match name.and_then(|name| Filling::name(name, Of::Fonso, Some(id.as_str()))) {
                 Some(name) => w::holder_with_workers(lang, name),
@@ -214,14 +215,18 @@ pub(super) fn holder_name(key: &HolderKey, name: Option<&str>, lang: Language) -
                 |name| w::holder_project(lang, name),
             ),
         HolderKey::Modules => w::perm_services(lang),
-        HolderKey::Installed(id) => name
-            .and_then(|name| Filling::name(name, Of::Other, Some(id)))
-            .map_or_else(|| w::perm_installed(lang), |name| names::alone(lang, name)),
+        HolderKey::Installed(id) => {
+            match name.and_then(|name| Filling::name(name, Of::Other, Some(id))) {
+                Some(name) => return name,
+                None => w::perm_installed(lang),
+            }
+        }
         HolderKey::Programs => w::perm_programs(lang),
         HolderKey::Flows => w::perm_flows(lang),
         HolderKey::Yours => w::perm_yours(lang),
         HolderKey::Others => w::perm_others(lang),
-    }
+    };
+    words.fill()
 }
 
 /// The empty line on a page for one person, project or program. When a computer is still starting, it says that, and no page says
@@ -290,11 +295,21 @@ pub fn note(note: &Note, app: &App<'_>) -> Heading {
             read_at.map(|at| w::perm_note_off_from(l, Filling::time(at))),
         ),
         Note::ModuleUnread {
-            computer, module, ..
-        } => Heading::new(
-            w::perm_note_unread(l, name(computer), names::service(l, module)),
-            None,
-        ),
+            computer,
+            module,
+            has_older_rows,
+            ..
+        } => {
+            let (computer, service) = (name(computer), names::service(l, module));
+            Heading::new(
+                if *has_older_rows {
+                    w::perm_note_unread_older(l, computer, service)
+                } else {
+                    w::perm_note_unread(l, computer, service)
+                },
+                None,
+            )
+        }
         Note::NotKept {
             computer, count, ..
         } => Heading::new(
@@ -328,6 +343,7 @@ fn reasons(note: &Note) -> Vec<Reason> {
             computer,
             module,
             why,
+            ..
         } => Reason::list(why.as_ref(), computer, Some(&module.id)),
         Note::NotYetRead { .. }
         | Note::StillStarting { .. }
@@ -416,7 +432,7 @@ pub fn notes(notes: &[Note], app: &App<'_>) -> Vec<NoteSays> {
 /// The computer, subject and message about the last change, with its own words set apart, and the reason that came with it.
 pub fn said(said: &Said, lang: Language) -> (Sentence, Reading, Reading, Option<Reason>) {
     (
-        names::alone(lang, names::computer(lang, &said.computer)),
+        names::alone(lang, names::computer_alone(lang, &said.computer)),
         Reading::own(said.subject.as_str()),
         Reading::own(said.message.as_str()),
         Reason::list(said.why.as_ref(), &said.computer, Some(&said.module.id)).pop(),

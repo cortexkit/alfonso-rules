@@ -115,6 +115,13 @@ recovery_key_changed = { $computer ->
     }
     .help = Look at the vault’s status to see which recovery key is kept now.
     .command = ck auth status
+# Two different recovery keys are kept in the vaults of the same person. Nothing is broken. The one that gets replaced can be the only key to older backups.
+recovery_key_differs_from_fleet = { $computer ->
+        [here] The recovery key on this computer differs from the one on your other computers.
+        [unnamed] The recovery key on one of your computers differs from the one on the others.
+       *[other] The recovery key on { $computer } differs from the one on your other computers.
+    }
+    .help = Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
 recovery_key_elsewhere = Another computer has a recovery key this vault doesn’t use yet.
     .help = { $computer ->
         [here] Use the same recovery key here.

@@ -1,6 +1,6 @@
 use std::sync::Arc;
 
-use super::{NOW, Page, app, computer, outside};
+use super::{NOW, Page, app, called, computer, outside, service};
 use permission_words::{CheckBy, Device, permissions as words};
 use phone_permissions as p;
 
@@ -31,7 +31,7 @@ pub(crate) fn changes(page: &mut Page) {
         change: p::Change::Revoke,
         row: "example".into(),
         holder: p::HolderKey::FonsoAndWorkers("example-fonso".into()),
-        holder_name: Some("Cedar".into()),
+        holder_name: called("Cedar").map(Into::into),
         needs_id: true,
         held_by: None,
         subject: subject.clone(),
@@ -179,22 +179,19 @@ pub(crate) fn changes(page: &mut Page) {
     assert!(words.silent.is_none());
     let local = sentences::text(words.choices[1].label.text.as_ref().unwrap());
     assert!(
-        local.contains("cabin") && local.contains("studio"),
+        called("cabin").is_none() || local.contains("cabin") && local.contains("studio"),
         "{local}"
     );
     let scope = sentences::text(words.choices[0].label.text.as_ref().unwrap());
     assert!(
-        scope.contains("cabin") && scope.contains("studio"),
+        called("cabin").is_none() || scope.contains("cabin") && scope.contains("studio"),
         "{scope}"
     );
     page.case("Everyone holding this refusal can be reached");
     all.change = p::Change::AllowAgain;
     draw_question(page, words::question(&all, &app));
 
-    let module = Arc::new(p::Module {
-        id: "vault".into(),
-        name: "Vault".into(),
-    });
+    let module = service("vault", "Vault");
     let left: Vec<_> = [
         p::WhyLeftOut::Changed,
         p::WhyLeftOut::ModuleAway {
@@ -279,7 +276,7 @@ pub(crate) fn changes(page: &mut Page) {
             .map(|(id, name, needs_id)| phone_signed::Computer {
                 machine_id: id.into(),
                 short_id: "fed7".into(),
-                name: name.map(Into::into),
+                name: name.and_then(called).map(Into::into),
                 named_by: "paired".into(),
                 needs_id,
             })
@@ -292,7 +289,7 @@ pub(crate) fn changes(page: &mut Page) {
         change: p::SignedChange::Confirm,
         computer: computer(0),
         holder: p::HolderKey::Fonso("example".into()),
-        holder_name: Some("Cedar".into()),
+        holder_name: called("Cedar").map(Into::into),
         needs_id: false,
         parts: vec![whole.clone(), some.clone()],
         belongs_together: true,

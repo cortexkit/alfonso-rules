@@ -308,6 +308,12 @@ approval/line_no_sensor
   $device=ipad → 这台 iPad 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
   $device=iphone → 这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
 
+approval/line_no_sensor_delete
+  $device=android_phone → 这部手机无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
+  $device=computer → 这台电脑无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
+  $device=ipad → 这台 iPad 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
+  $device=iphone → 这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
+
 approval/line_not_answered
   这个请求没有得到回答。请再试一次。
 

@@ -66,6 +66,7 @@ fn each_note_has_the_reason_of_what_it_is_about() {
     let unread = |why| Note::ModuleUnread {
         computer: computer(2),
         module: module(),
+        has_older_rows: false,
         why,
     };
     let notes: [Case<'_, Note>; 4] = [

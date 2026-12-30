@@ -95,7 +95,7 @@ history_not_read = { $computer }’s history couldn’t be read just now.
 
 history_not_shown = { $computer }’s answers can’t be shown right now.
 
-history_not_verified = Not deleted. Verifying it’s you didn’t complete.
+history_not_verified = The history on { $computer } wasn’t deleted. Verifying it’s you didn’t complete.
 
 history_not_whole = The list isn’t complete.
 
@@ -113,7 +113,7 @@ history_pull = Pull down to try again.
 
 history_reading = Reading history…
 
-history_refused = Not deleted. { $computer } refused it.
+history_refused = { $computer } refused it, so the history there wasn’t deleted.
 
 history_removed = Removed
 
@@ -156,7 +156,11 @@ history_was_deleted = History deleted
 
 history_when = When
 
-history_worker = { $fonso }’s worker
+# Who asked, on a line of its own.
+history_worker = { $fonso ->
+    [unnamed] Worker of an unknown Fonso
+   *[other] { $fonso }’s worker
+}
 
 history_worker_asked_on = One of { $fonso }’s workers asked, on { $computer }
 

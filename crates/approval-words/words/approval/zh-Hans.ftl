@@ -119,6 +119,8 @@ line_no_check = { WORDS($device, -this-device-cannot) }验证你的身份。请�
 line_no_finger = 在{ WORDS($device, -this-device-on) }验证身份需要指纹或面容，只有{ WORDS($device, -screen-lock) }还不够。请在{ WORDS($device, -device-settings) }中添加。
 line_no_screen_lock = { WORDS($device, -this-device-on) }没有设定{ WORDS($device, -screen-lock) }，因此无法验证你的身份。请在{ WORDS($device, -device-settings) }中设定一个。
 line_no_sensor = { WORDS($device, -this-device-cannot) }验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+
+line_no_sensor_delete = { WORDS($device, -this-device-cannot) }验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请使用另一台设备来删除。
 line_not_answered = 这个请求没有得到回答。请再试一次。
 line_not_offered = 这个选项已不再提供。请重新打开卡片。
 line_not_sent = { $home ->

@@ -1,0 +1,574 @@
+
+folders/folders_cant_verify
+  $computer=named → Can’t verify this folder, so it isn’t known whether it’s approved on studio.
+  $computer=unnamed → Can’t verify this folder, so it isn’t known whether it’s approved on a computer.
+  $computer=marked → Can’t verify this folder, so it isn’t known whether it’s approved on a computer · a12.
+
+folders/folders_no_check
+  $computer=named → studio couldn’t ask you to confirm it, so the folder wasn’t approved there.
+  $computer=unnamed → The computer couldn’t ask you to confirm it, so the folder wasn’t approved there.
+  $computer=marked → a computer · a12 couldn’t ask you to confirm it, so the folder wasn’t approved there.
+
+folders/folders_not_approved
+  $computer=named → The folder isn’t approved on studio.
+  $computer=unnamed → The folder isn’t approved on a computer.
+  $computer=marked → The folder isn’t approved on a computer · a12.
+
+folders/folders_not_confirmed
+  $computer=named → It isn’t known whether the folder is approved on studio.
+  $computer=unnamed → It isn’t known whether the folder is approved on a computer.
+  $computer=marked → It isn’t known whether the folder is approved on a computer · a12.
+
+folders/folders_not_read
+  $computer=named → Couldn’t read the folders on studio.
+  $computer=unnamed → Couldn’t read the folders on a computer.
+  $computer=marked → Couldn’t read the folders on a computer · a12.
+
+folders/folders_not_read_any
+  $computer=named → Couldn’t read the folders on studio, so it isn’t known which ones are approved.
+  $computer=unnamed → Couldn’t read the folders on a computer, so it isn’t known which ones are approved.
+  $computer=marked → Couldn’t read the folders on a computer · a12, so it isn’t known which ones are approved.
+
+folders/folders_not_read_older
+  $computer=named → Couldn’t read the folders on studio, so what’s shown here may be out of date.
+  $computer=unnamed → Couldn’t read the folders on a computer, so what’s shown here may be out of date.
+  $computer=marked → Couldn’t read the folders on a computer · a12, so what’s shown here may be out of date.
+
+folders/folders_not_read_this
+  $computer=named → Couldn’t read the folders on studio, so it isn’t known whether this one is approved now.
+  $computer=unnamed → Couldn’t read the folders on a computer, so it isn’t known whether this one is approved now.
+  $computer=marked → Couldn’t read the folders on a computer · a12, so it isn’t known whether this one is approved now.
+
+folders/folders_not_sent
+  $computer=named → This didn’t reach studio. Try again.
+  $computer=unnamed → This didn’t reach a computer. Try again.
+  $computer=marked → This didn’t reach a computer · a12. Try again.
+
+folders/folders_not_shown
+  $computer=named → studio refused to show its folders.
+  $computer=unnamed → The computer refused to show its folders.
+  $computer=marked → a computer · a12 refused to show its folders.
+
+folders/folders_on_computer
+  $computer=named → Approve it on studio.
+  $computer=unnamed → Approve it on a computer.
+  $computer=marked → Approve it on a computer · a12.
+
+folders/folders_refused
+  $computer=named → studio refused it, so the folder wasn’t approved there.
+  $computer=unnamed → The computer refused it, so the folder wasn’t approved there.
+  $computer=marked → a computer · a12 refused it, so the folder wasn’t approved there.
+
+folders/folders_too_old
+  $computer=named → studio can’t show its folders here yet. Update CortexKit there.
+  $computer=unnamed → The computer can’t show its folders here yet. Update CortexKit there.
+  $computer=marked → a computer · a12 can’t show its folders here yet. Update CortexKit there.
+
+folders/folders_unreadable
+  $computer=named $count=1 → 1 folder can’t be shown here. Look at it on studio.
+  $computer=named $count=2 → 2 folders can’t be shown here. Look at them on studio.
+  $computer=unnamed $count=1 → 1 folder can’t be shown here. Look at it on a computer.
+  $computer=unnamed $count=2 → 2 folders can’t be shown here. Look at them on a computer.
+  $computer=marked $count=1 → 1 folder can’t be shown here. Look at it on a computer · a12.
+  $computer=marked $count=2 → 2 folders can’t be shown here. Look at them on a computer · a12.
+
+history/history_alfonso_on
+  $computer=named → Alfonso on studio
+  $computer=marked → Alfonso on a computer · a12
+
+history/history_and_others
+  $count=1 $name=named → Cedar and 1 others
+  $count=1 $name=unnamed → A Fonso and 1 others
+  $count=2 $name=named → Cedar and 2 others
+  $count=2 $name=unnamed → A Fonso and 2 others
+
+history/history_asked_on
+  $computer=named $name=named → Cedar asked, on studio
+  $computer=named $name=unnamed → A Fonso asked, on studio
+  $computer=unnamed $name=named → Cedar asked, on a computer
+  $computer=unnamed $name=unnamed → A Fonso asked, on a computer
+  $computer=marked $name=named → Cedar asked, on a computer · a12
+  $computer=marked $name=unnamed → A Fonso asked, on a computer · a12
+
+history/history_by
+  $fonso=named → by Cedar
+  $fonso=unnamed → by a Fonso
+
+history/history_checking
+  $computer=named → studio’s reply was lost. Checking whether the history was deleted…
+  $computer=unnamed → The computer’s reply was lost. Checking whether the history was deleted…
+  $computer=marked → a computer · a12’s reply was lost. Checking whether the history was deleted…
+
+history/history_delete_ask
+  $computer=named → Delete the history on studio?
+  $computer=unnamed → Delete the history on a computer?
+  $computer=marked → Delete the history on a computer · a12?
+
+history/history_delete_on
+  $computer=named → Delete history on studio…
+  $computer=unnamed → Delete history on a computer…
+  $computer=marked → Delete history on a computer · a12…
+
+history/history_delete_reason
+  $computer=named → Delete the history of your answers on studio
+  $computer=unnamed → Delete the history of your answers on a computer
+  $computer=marked → Delete the history of your answers on a computer · a12
+
+history/history_delete_what
+  $computer=named → Deletes the list of your answers that studio keeps.
+  $computer=unnamed → Deletes the list of your answers that a computer keeps.
+  $computer=marked → Deletes the list of your answers that a computer · a12 keeps.
+
+history/history_deleting
+  $computer=named → Deleting the history on studio…
+  $computer=unnamed → Deleting the history on a computer…
+  $computer=marked → Deleting the history on a computer · a12…
+
+history/history_done
+  $computer=named → The history on studio was deleted.
+  $computer=unnamed → The history on a computer was deleted.
+  $computer=marked → The history on a computer · a12 was deleted.
+
+history/history_for
+  $fonsos=named → For Cedar and Pine
+  $fonsos=unnamed → For a Fonso
+  $fonsos=first → For a Fonso and Pine
+  $fonsos=last → For Cedar and a Fonso
+  $fonsos=several → For a Fonso, a Fonso and a Fonso
+
+history/history_for_on
+  $computer=named $name=named → For Cedar, on studio
+  $computer=named $name=unnamed → For a Fonso, on studio
+  $computer=unnamed $name=named → For Cedar, on a computer
+  $computer=unnamed $name=unnamed → For a Fonso, on a computer
+  $computer=marked $name=named → For Cedar, on a computer · a12
+  $computer=marked $name=unnamed → For a Fonso, on a computer · a12
+
+history/history_for_worker_on
+  $computer=named $fonso=named → For one of Cedar’s workers, on studio
+  $computer=named $fonso=unnamed → For one of a Fonso’s workers, on studio
+  $computer=unnamed $fonso=named → For one of Cedar’s workers, on a computer
+  $computer=unnamed $fonso=unnamed → For one of a Fonso’s workers, on a computer
+  $computer=marked $fonso=named → For one of Cedar’s workers, on a computer · a12
+  $computer=marked $fonso=unnamed → For one of a Fonso’s workers, on a computer · a12
+
+history/history_its_answer
+  $fonso=named → Cedar’s answer
+  $fonso=unnamed → A Fonso’s answer
+
+history/history_needs_update
+  $computer=named → studio needs an update to keep a history.
+  $computer=unnamed → The computer needs an update to keep a history.
+  $computer=marked → a computer · a12 needs an update to keep a history.
+
+history/history_not_known
+  $computer=named → It isn’t known whether studio has deleted it. Check when it’s back.
+  $computer=unnamed → It isn’t known whether a computer has deleted it. Check when it’s back.
+  $computer=marked → It isn’t known whether a computer · a12 has deleted it. Check when it’s back.
+
+history/history_not_reached
+  $computer=named → Not deleted. Couldn’t reach studio.
+  $computer=unnamed → Not deleted. Couldn’t reach a computer.
+  $computer=marked → Not deleted. Couldn’t reach a computer · a12.
+
+history/history_not_read
+  $computer=named → studio’s history couldn’t be read just now.
+  $computer=unnamed → The computer’s history couldn’t be read just now.
+  $computer=marked → a computer · a12’s history couldn’t be read just now.
+
+history/history_not_shown
+  $computer=named → studio’s answers can’t be shown right now.
+  $computer=unnamed → The computer’s answers can’t be shown right now.
+  $computer=marked → a computer · a12’s answers can’t be shown right now.
+
+history/history_not_verified
+  $computer=named → The history on studio wasn’t deleted. Verifying it’s you didn’t complete.
+  $computer=unnamed → The history on a computer wasn’t deleted. Verifying it’s you didn’t complete.
+  $computer=marked → The history on a computer · a12 wasn’t deleted. Verifying it’s you didn’t complete.
+
+history/history_permissions
+  $fonso=named → Cedar’s permissions
+  $fonso=unnamed → A Fonso’s permissions
+
+history/history_refused
+  $computer=named → studio refused it, so the history there wasn’t deleted.
+  $computer=unnamed → The computer refused it, so the history there wasn’t deleted.
+  $computer=marked → a computer · a12 refused it, so the history there wasn’t deleted.
+
+history/history_still_reading
+  $computer=named → Still reading studio’s answers…
+  $computer=unnamed → Still reading a computer’s answers…
+  $computer=marked → Still reading a computer · a12’s answers…
+
+history/history_still_there
+  $computer=named → The history on studio is still there.
+  $computer=unnamed → The history on a computer is still there.
+  $computer=marked → The history on a computer · a12 is still there.
+
+history/history_unpaired_alfonso_on
+  $computer=named → Alfonso on studio, no longer paired
+  $computer=marked → Alfonso on a computer · a12, no longer paired
+
+history/history_unreadable
+  $computer=named $count=1 → 1 answer on studio can’t be shown by this version.
+  $computer=named $count=2 → 2 answers on studio can’t be shown by this version.
+  $computer=unnamed $count=1 → 1 answer on a computer can’t be shown by this version.
+  $computer=unnamed $count=2 → 2 answers on a computer can’t be shown by this version.
+  $computer=marked $count=1 → 1 answer on a computer · a12 can’t be shown by this version.
+  $computer=marked $count=2 → 2 answers on a computer · a12 can’t be shown by this version.
+
+history/history_worker
+  $fonso=named → Cedar’s worker
+  $fonso=unnamed → Worker of an unknown Fonso
+
+history/history_worker_asked_on
+  $computer=named $fonso=named → One of Cedar’s workers asked, on studio
+  $computer=named $fonso=unnamed → One of a Fonso’s workers asked, on studio
+  $computer=unnamed $fonso=named → One of Cedar’s workers asked, on a computer
+  $computer=unnamed $fonso=unnamed → One of a Fonso’s workers asked, on a computer
+  $computer=marked $fonso=named → One of Cedar’s workers asked, on a computer · a12
+  $computer=marked $fonso=unnamed → One of a Fonso’s workers asked, on a computer · a12
+
+permissions/holder_with_workers
+  $name=named → Cedar and its workers
+
+permissions/one_worker
+  $fonso=named → One of Cedar’s workers
+  $fonso=unnamed → One of a Fonso’s workers
+
+permissions/perm_again_not_reached
+  $computer=named → studio couldn’t be reached. It’s still not allowed there. Try again when it’s back.
+  $computer=unnamed → The computer couldn’t be reached. It’s still not allowed there. Try again when it’s back.
+  $computer=marked → a computer · a12 couldn’t be reached. It’s still not allowed there. Try again when it’s back.
+
+permissions/perm_again_pending
+  $computer=named → studio hasn’t removed this yet. Until then it’s still not allowed.
+  $computer=unnamed → The computer hasn’t removed this yet. Until then it’s still not allowed.
+  $computer=marked → a computer · a12 hasn’t removed this yet. Until then it’s still not allowed.
+
+permissions/perm_ask_for
+  $holder=named → For: Cedar
+  $holder=unnamed → For: a Fonso
+
+permissions/perm_ask_module_away
+  $computer=named $service=named → Example isn’t answering on studio. Try again in a moment.
+  $computer=named $service=unnamed → Unnamed service isn’t answering on studio. Try again in a moment.
+  $computer=unnamed $service=named → Example isn’t answering on a computer. Try again in a moment.
+  $computer=unnamed $service=unnamed → Unnamed service isn’t answering on a computer. Try again in a moment.
+  $computer=marked $service=named → Example isn’t answering on a computer · a12. Try again in a moment.
+  $computer=marked $service=unnamed → Unnamed service isn’t answering on a computer · a12. Try again in a moment.
+
+permissions/perm_ask_must_ask
+  $fonso=named → Cedar will have to ask again.
+
+permissions/perm_ask_must_ask_with_workers
+  $fonso=named → Cedar and its workers will have to ask again.
+
+permissions/perm_ask_no_answer
+  $computer=named → studio couldn’t be reached. Nothing was changed.
+  $computer=unnamed → The computer couldn’t be reached. Nothing was changed.
+  $computer=marked → a computer · a12 couldn’t be reached. Nothing was changed.
+
+permissions/perm_ask_will_ask
+  $fonso=named → Cedar will ask you the next time.
+
+permissions/perm_here_not_accepted
+  $computer=named → This phone isn’t set up to approve permissions on studio yet.
+  $computer=unnamed → This phone isn’t set up to approve permissions on a computer yet.
+  $computer=marked → This phone isn’t set up to approve permissions on a computer · a12 yet.
+
+permissions/perm_keeps
+  $computers=named → This permission stays on studio and loft.
+  $computers=unnamed → This permission stays on a computer.
+  $computers=first → This permission stays on a computer and loft.
+  $computers=last → This permission stays on studio and a computer.
+  $computers=marked → This permission stays on studio and a computer · a12.
+  $computers=unpaired → This permission stays on studio and Another computer · ef5.
+  $computers=both → This permission stays on studio, a computer and another computer.
+
+permissions/perm_left
+  $computer=named $fonso=named $other_computer=named → Left on studio. Cedar now runs on loft.
+  $computer=named $fonso=named $other_computer=unnamed → Left on studio. Cedar now runs on a computer.
+  $computer=named $fonso=unnamed $other_computer=named → Left on studio. A Fonso now runs on loft.
+  $computer=named $fonso=unnamed $other_computer=unnamed → Left on studio. A Fonso now runs on a computer.
+  $computer=unnamed $fonso=named $other_computer=named → Left on a computer. Cedar now runs on loft.
+  $computer=unnamed $fonso=named $other_computer=unnamed → Left on a computer. Cedar now runs on a computer.
+  $computer=unnamed $fonso=unnamed $other_computer=named → Left on a computer. A Fonso now runs on loft.
+  $computer=unnamed $fonso=unnamed $other_computer=unnamed → Left on a computer. A Fonso now runs on a computer.
+  $computer=marked $fonso=named $other_computer=named → Left on a computer · a12. Cedar now runs on loft.
+  $computer=marked $fonso=named $other_computer=unnamed → Left on a computer · a12. Cedar now runs on a computer.
+  $computer=marked $fonso=unnamed $other_computer=named → Left on a computer · a12. A Fonso now runs on loft.
+  $computer=marked $fonso=unnamed $other_computer=unnamed → Left on a computer · a12. A Fonso now runs on a computer.
+
+permissions/perm_mail_sent_from
+  $computer=named → Sent from studio
+  $computer=unnamed → Sent from a computer
+  $computer=marked → Sent from a computer · a12
+
+permissions/perm_needs_confirm
+  $computer=named → Needs your confirmation for studio
+  $computer=unnamed → Needs your confirmation for a computer
+  $computer=marked → Needs your confirmation for a computer · a12
+
+permissions/perm_not_counting_yet
+  $computer=named → Doesn’t count on studio yet
+  $computer=unnamed → Doesn’t count on a computer yet
+  $computer=marked → Doesn’t count on a computer · a12 yet
+
+permissions/perm_not_reached
+  $computer=named → studio couldn’t be reached, so nothing was revoked there.
+  $computer=unnamed → The computer couldn’t be reached, so nothing was revoked there.
+  $computer=marked → a computer · a12 couldn’t be reached, so nothing was revoked there.
+
+permissions/perm_note_incomplete
+  $computer=named $service=named → Some permissions of Example on studio couldn’t be read. They don’t apply until they can be.
+  $computer=named $service=unnamed → Some permissions of Unnamed service on studio couldn’t be read. They don’t apply until they can be.
+  $computer=unnamed $service=named → Some permissions of Example on a computer couldn’t be read. They don’t apply until they can be.
+  $computer=unnamed $service=unnamed → Some permissions of Unnamed service on a computer couldn’t be read. They don’t apply until they can be.
+  $computer=marked $service=named → Some permissions of Example on a computer · a12 couldn’t be read. They don’t apply until they can be.
+  $computer=marked $service=unnamed → Some permissions of Unnamed service on a computer · a12 couldn’t be read. They don’t apply until they can be.
+
+permissions/perm_note_not_allowed
+  $computer=named → This phone isn’t allowed to view permissions on studio.
+  $computer=unnamed → This phone isn’t allowed to view permissions on a computer.
+  $computer=marked → This phone isn’t allowed to view permissions on a computer · a12.
+
+permissions/perm_note_not_kept
+  $computer=named $count=1 → 1 rule about mail is missing here until studio answers.
+  $computer=named $count=2 → 2 rules about mail are missing here until studio answers.
+  $computer=unnamed $count=1 → 1 rule about mail is missing here until a computer answers.
+  $computer=unnamed $count=2 → 2 rules about mail are missing here until a computer answers.
+  $computer=marked $count=1 → 1 rule about mail is missing here until a computer · a12 answers.
+  $computer=marked $count=2 → 2 rules about mail are missing here until a computer · a12 answers.
+
+permissions/perm_note_not_yet
+  $computer=named → studio hasn’t answered yet
+  $computer=unnamed → The computer hasn’t answered yet
+  $computer=marked → a computer · a12 hasn’t answered yet
+
+permissions/perm_note_off
+  $computer=named $service=named → Example is off on studio
+  $computer=named $service=unnamed → Unnamed service is off on studio
+  $computer=unnamed $service=named → Example is off on a computer
+  $computer=unnamed $service=unnamed → Unnamed service is off on a computer
+  $computer=marked $service=named → Example is off on a computer · a12
+  $computer=marked $service=unnamed → Unnamed service is off on a computer · a12
+
+permissions/perm_note_quiet
+  $computer=named → studio isn’t answering
+  $computer=unnamed → The computer isn’t answering
+  $computer=marked → a computer · a12 isn’t answering
+
+permissions/perm_note_rows
+  $computer=named $count=1 → 1 permission can’t be shown. See it on studio.
+  $computer=named $count=2 → 2 permissions can’t be shown. See them on studio.
+  $computer=unnamed $count=1 → 1 permission can’t be shown. See it on a computer.
+  $computer=unnamed $count=2 → 2 permissions can’t be shown. See them on a computer.
+  $computer=marked $count=1 → 1 permission can’t be shown. See it on a computer · a12.
+  $computer=marked $count=2 → 2 permissions can’t be shown. See them on a computer · a12.
+
+permissions/perm_note_silent
+  $computer=named → studio isn’t answering, so its permissions aren’t listed here.
+  $computer=unnamed → The computer isn’t answering, so its permissions aren’t listed here.
+  $computer=marked → a computer · a12 isn’t answering, so its permissions aren’t listed here.
+
+permissions/perm_note_silent_many
+  $computers=named → These computers aren’t answering, so their permissions aren’t listed here: studio and loft.
+  $computers=unnamed → These computers aren’t answering, so their permissions aren’t listed here: a computer.
+  $computers=first → These computers aren’t answering, so their permissions aren’t listed here: a computer and loft.
+  $computers=last → These computers aren’t answering, so their permissions aren’t listed here: studio and a computer.
+  $computers=marked → These computers aren’t answering, so their permissions aren’t listed here: studio and a computer · a12.
+  $computers=unpaired → These computers aren’t answering, so their permissions aren’t listed here: studio and Another computer · ef5.
+  $computers=both → These computers aren’t answering, so their permissions aren’t listed here: studio, a computer and another computer.
+
+permissions/perm_note_starting
+  $computer=named → studio is still starting, so some of its permissions may be missing here.
+  $computer=unnamed → The computer is still starting, so some of its permissions may be missing here.
+  $computer=marked → a computer · a12 is still starting, so some of its permissions may be missing here.
+
+permissions/perm_note_starting_long
+  $computer=named → studio hasn’t started everything yet, so some of its permissions may be missing here.
+  $computer=unnamed → The computer hasn’t started everything yet, so some of its permissions may be missing here.
+  $computer=marked → a computer · a12 hasn’t started everything yet, so some of its permissions may be missing here.
+
+permissions/perm_note_unread
+  $computer=named $service=named → Couldn’t read what Example allows on studio, so it may be missing here.
+  $computer=named $service=unnamed → Couldn’t read what Unnamed service allows on studio, so it may be missing here.
+  $computer=unnamed $service=named → Couldn’t read what Example allows on a computer, so it may be missing here.
+  $computer=unnamed $service=unnamed → Couldn’t read what Unnamed service allows on a computer, so it may be missing here.
+  $computer=marked $service=named → Couldn’t read what Example allows on a computer · a12, so it may be missing here.
+  $computer=marked $service=unnamed → Couldn’t read what Unnamed service allows on a computer · a12, so it may be missing here.
+
+permissions/perm_note_unread_older
+  $computer=named $service=named → Couldn’t read what Example allows on studio, so what’s shown of it here may be out of date.
+  $computer=named $service=unnamed → Couldn’t read what Unnamed service allows on studio, so what’s shown of it here may be out of date.
+  $computer=unnamed $service=named → Couldn’t read what Example allows on a computer, so what’s shown of it here may be out of date.
+  $computer=unnamed $service=unnamed → Couldn’t read what Unnamed service allows on a computer, so what’s shown of it here may be out of date.
+  $computer=marked $service=named → Couldn’t read what Example allows on a computer · a12, so what’s shown of it here may be out of date.
+  $computer=marked $service=unnamed → Couldn’t read what Unnamed service allows on a computer · a12, so what’s shown of it here may be out of date.
+
+permissions/perm_only_on
+  $computer=named → Only on studio
+  $computer=unnamed → Only on a computer
+  $computer=marked → Only on a computer · a12
+
+permissions/perm_removed_failed
+  $computer=named → Removed on studio. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+  $computer=unnamed → Removed on a computer. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+  $computer=marked → Removed on a computer · a12. It couldn’t be confirmed elsewhere. Remove it on any computer below where it’s still active.
+
+permissions/perm_removed_here
+  $computer=named → Removed on studio.
+  $computer=unnamed → Removed on a computer.
+  $computer=marked → Removed on a computer · a12.
+
+permissions/perm_removed_not_confirmed
+  $computer=named → Removed on studio. It couldn’t be confirmed elsewhere.
+  $computer=unnamed → Removed on a computer. It couldn’t be confirmed elsewhere.
+  $computer=marked → Removed on a computer · a12. It couldn’t be confirmed elsewhere.
+
+permissions/perm_removed_only_here
+  $computer=named → Removed on studio only.
+  $computer=unnamed → Removed on a computer only.
+  $computer=marked → Removed on a computer · a12 only.
+
+permissions/perm_removing
+  $computer=named → Removed on studio. Removing on other computers…
+  $computer=unnamed → Removed on a computer. Removing on other computers…
+  $computer=marked → Removed on a computer · a12. Removing on other computers…
+
+permissions/perm_revoked_failed
+  $computer=named → Revoked on studio. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
+  $computer=unnamed → Revoked on a computer. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
+  $computer=marked → Revoked on a computer · a12. It couldn’t be confirmed elsewhere. Revoke it on any computer below where it’s still active.
+
+permissions/perm_revoked_here
+  $computer=named → Revoked on studio.
+  $computer=unnamed → Revoked on a computer.
+  $computer=marked → Revoked on a computer · a12.
+
+permissions/perm_revoked_not_confirmed
+  $computer=named → Revoked on studio. It couldn’t be confirmed elsewhere.
+  $computer=unnamed → Revoked on a computer. It couldn’t be confirmed elsewhere.
+  $computer=marked → Revoked on a computer · a12. It couldn’t be confirmed elsewhere.
+
+permissions/perm_revoked_only_here
+  $computer=named → Revoked on studio only.
+  $computer=unnamed → Revoked on a computer only.
+  $computer=marked → Revoked on a computer · a12 only.
+
+permissions/perm_revoked_stopping_on
+  $computer=named → Revoked on studio. Stopping work that was using it.
+  $computer=unnamed → Revoked on a computer. Stopping work that was using it.
+  $computer=marked → Revoked on a computer · a12. Stopping work that was using it.
+
+permissions/perm_revoked_stopping_only_on
+  $computer=named → Revoked on studio only. Stopping work that was using it.
+  $computer=unnamed → Revoked on a computer only. Stopping work that was using it.
+  $computer=marked → Revoked on a computer · a12 only. Stopping work that was using it.
+
+permissions/perm_revoking_elsewhere
+  $computer=named → Revoked on studio. Revoking on other computers…
+  $computer=unnamed → Revoked on a computer. Revoking on other computers…
+  $computer=marked → Revoked on a computer · a12. Revoking on other computers…
+
+permissions/perm_says
+  $computer=named → studio:
+  $computer=unnamed → The computer:
+  $computer=marked → a computer · a12:
+
+permissions/perm_sheet_again
+  $fonso=named → Let Cedar ask again?
+
+permissions/perm_sheet_goes_away_on
+  $computers=named → This “no” goes away on studio and loft.
+  $computers=unnamed → This “no” goes away on another computer.
+  $computers=first → This “no” goes away on another computer and loft.
+  $computers=last → This “no” goes away on studio and another computer.
+
+permissions/perm_sheet_older
+  $fonso=named → If it has an older permission for this, Cedar can use it there without asking.
+
+permissions/perm_signed_confirmed
+  $computer=named → Confirmed. Waiting for studio to apply it.
+  $computer=unnamed → Confirmed. Waiting for a computer to apply it.
+  $computer=marked → Confirmed. Waiting for a computer · a12 to apply it.
+
+permissions/perm_signed_not_confirmed
+  $computer=named → Couldn’t confirm this. It still doesn’t count on studio.
+  $computer=unnamed → Couldn’t confirm this. It still doesn’t count on a computer.
+  $computer=marked → Couldn’t confirm this. It still doesn’t count on a computer · a12.
+
+permissions/perm_state_on
+  $computer=named → studio: x
+  $computer=unnamed → The computer: x
+  $computer=marked → a computer · a12: x
+
+permissions/perm_still_allowed
+  $computers=named → Still allowed on studio and loft, which can’t be reached.
+  $computers=unnamed → Still allowed on a computer, which can’t be reached.
+  $computers=first → Still allowed on a computer and loft, which can’t be reached.
+  $computers=last → Still allowed on studio and a computer, which can’t be reached.
+  $computers=marked → Still allowed on studio and a computer · a12, which can’t be reached.
+  $computers=unpaired → Still allowed on studio and Another computer · ef5, which can’t be reached.
+  $computers=both → Still allowed on studio, a computer and another computer, which can’t be reached.
+
+permissions/perm_still_counts
+  $computers=named → It still counts on studio and loft until the change is confirmed there.
+  $computers=unnamed → It still counts on a computer until the change is confirmed there.
+  $computers=first → It still counts on a computer and loft until the change is confirmed there.
+  $computers=last → It still counts on studio and a computer until the change is confirmed there.
+  $computers=marked → It still counts on studio and a computer · a12 until the change is confirmed there.
+  $computers=unpaired → It still counts on studio and Another computer · ef5 until the change is confirmed there.
+  $computers=both → It still counts on studio, a computer and another computer until the change is confirmed there.
+
+permissions/perm_still_counts_and_another
+  $computers=named → It still counts on studio and loft and another computer until the change is confirmed there.
+  $computers=marked → It still counts on studio and a computer · a12 and another computer until the change is confirmed there.
+  $computers=unpaired → It still counts on studio and Another computer · ef5 and another computer until the change is confirmed there.
+
+permissions/perm_still_not
+  $computers=named → Still not allowed on studio and loft.
+  $computers=unnamed → Still not allowed on a computer.
+  $computers=first → Still not allowed on a computer and loft.
+  $computers=last → Still not allowed on studio and a computer.
+  $computers=marked → Still not allowed on studio and a computer · a12.
+  $computers=unpaired → Still not allowed on studio and Another computer · ef5.
+  $computers=both → Still not allowed on studio, a computer and another computer.
+
+permissions/perm_still_refused
+  $computers=named → Still not allowed on studio and loft, which can’t be reached.
+  $computers=unnamed → Still not allowed on a computer, which can’t be reached.
+  $computers=first → Still not allowed on a computer and loft, which can’t be reached.
+  $computers=last → Still not allowed on studio and a computer, which can’t be reached.
+  $computers=marked → Still not allowed on studio and a computer · a12, which can’t be reached.
+  $computers=unpaired → Still not allowed on studio and Another computer · ef5, which can’t be reached.
+  $computers=both → Still not allowed on studio, a computer and another computer, which can’t be reached.
+
+permissions/perm_unavailable
+  $computer=named → studio can’t do that right now, so nothing was changed. Try again later.
+  $computer=unnamed → The computer can’t do that right now, so nothing was changed. Try again later.
+  $computer=marked → a computer · a12 can’t do that right now, so nothing was changed. Try again later.
+
+permissions/perm_unread
+  $computer=named $service=named → Couldn’t read what Example allows on studio.
+  $computer=named $service=unnamed → Couldn’t read what Unnamed service allows on studio.
+  $computer=unnamed $service=named → Couldn’t read what Example allows on a computer.
+  $computer=unnamed $service=unnamed → Couldn’t read what Unnamed service allows on a computer.
+  $computer=marked $service=named → Couldn’t read what Example allows on a computer · a12.
+  $computer=marked $service=unnamed → Couldn’t read what Unnamed service allows on a computer · a12.
+
+permissions/perm_went_back
+  $computer=named → The permissions on studio were restored from <day of 0>. Some that you revoked since then may be back.
+  $computer=unnamed → The permissions on a computer were restored from <day of 0>. Some that you revoked since then may be back.
+  $computer=marked → The permissions on a computer · a12 were restored from <day of 0>. Some that you revoked since then may be back.
+
+permissions/perm_yes_again_on
+  $computer=named → Allow again on studio
+  $computer=unnamed → Allow again on a computer
+  $computer=marked → Allow again on a computer · a12
+
+permissions/perm_yes_on
+  $computer=named → Revoke on studio
+  $computer=unnamed → Revoke on a computer
+  $computer=marked → Revoke on a computer · a12

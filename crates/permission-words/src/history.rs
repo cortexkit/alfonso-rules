@@ -61,7 +61,7 @@ pub fn page(page: &Page, app: &App<'_>) -> PageSays {
                     .iter()
                     .find(|one| &one.id == id)
                     .and_then(|one| one.name.as_deref());
-                names::alone(l, names::fonso(l, name, Some(id.as_str())))
+                names::fonso_alone(l, name, id.as_str())
             },
         ),
         all_fonsos: w::history_all_fonsos(l),
@@ -187,7 +187,7 @@ fn given(given: &Given, read: Option<&EntryWording>, l: Language) -> Reading {
 
 fn who(who: &Who, read: Option<&EntryWording>, l: Language) -> Option<Reading> {
     match who {
-        Who::Fonso(named) => Some(Reading::app(names::alone(l, name(l, named)))),
+        Who::Fonso(named) => Some(Reading::app(name_alone(l, named))),
         Who::Worker { of, .. } => Some(Reading::app(w::history_worker(l, name(l, of)))),
         Who::Other(text) => Some(filed(&text.text, "subject/label", read)),
         Who::NotNamed => None,
@@ -198,10 +198,14 @@ fn name(l: Language, named: &Named) -> Filling {
     names::fonso(l, named.name.as_deref(), Some(named.id.as_str()))
 }
 
+fn name_alone(l: Language, named: &Named) -> Sentence {
+    names::fonso_alone(l, named.name.as_deref(), named.id.as_str())
+}
+
 fn got(l: Language, all: &[Named]) -> Sentence {
     match all {
         [] => w::history_on_the_page(l),
-        [one] => names::alone(l, name(l, one)),
+        [one] => name_alone(l, one),
         [one, two] => names::listed(l, [name(l, one), name(l, two)]).map_or_else(
             || names::alone(l, name(l, one)),
             |names| names::alone(l, names),
@@ -222,7 +226,7 @@ fn author(by: &By, first: bool, app: &App<'_>) -> Sentence {
     let l = app.language;
     match by {
         By::You(one) => device(one, first, app),
-        By::Fonso(one) if first => names::alone(l, name(l, one)),
+        By::Fonso(one) if first => name_alone(l, one),
         By::Fonso(one) => w::history_by(l, name(l, one)),
         By::NotKnown if first => w::history_by_unknown_first(l),
         By::NotKnown => w::history_by_unknown(l),
@@ -536,11 +540,11 @@ pub fn deletion(deletion: &Deletion, app: &App<'_>) -> Heading {
         Deleting::Sending => w::history_deleting(l, name()),
         Deleting::Checking => w::history_checking(l, name()),
         Deleting::Done => w::history_done(l, name()),
-        Deleting::NotVerified => w::history_not_verified(l),
+        Deleting::NotVerified => w::history_not_verified(l, name()),
         Deleting::NoCheck(why) => {
             return Heading::new(
                 w::history_no_check(l, app.device.into()),
-                outside::no_check(l, *why, app.device),
+                outside::no_check_for_delete(l, *why, app.device),
             );
         }
         Deleting::NotReached => w::history_not_reached(l, name()),

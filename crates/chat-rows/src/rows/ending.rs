@@ -29,7 +29,21 @@ pub fn run_ending_named(
     naming: Naming<'_>,
     language: Language,
 ) -> Option<Line> {
-    run.ending_named(now, zone, computer, naming, language)
+    run_ending_saved(run, now, zone, computer, naming, &|_| None, language)
+}
+
+/// The same with `saved`, which gives what the person calls a saved key or
+/// account, by its id, for a run paused at the spending limit of one.
+pub fn run_ending_saved(
+    run: &LastRun,
+    now: i64,
+    zone: Zone,
+    computer: &str,
+    naming: Naming<'_>,
+    saved: &dyn Fn(&str) -> Option<String>,
+    language: Language,
+) -> Option<Line> {
+    run.ending_saved(now, zone, computer, naming, saved, language)
         .map(|ending| ending_line(run, ending, false, language))
 }
 

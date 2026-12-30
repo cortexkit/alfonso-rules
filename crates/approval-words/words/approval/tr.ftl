@@ -122,6 +122,8 @@ line_no_check = { WORDS($device, -this-device-first) } siz olduğunuzu doğrulay
 line_no_finger = { WORDS($device, -this-device-of-first) } siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor. Yalnızca { WORDS($device, -screen-lock) } yetmez. Parmak izinizi veya yüzünüzü { WORDS($device, -device-settings) } kaydedin.
 line_no_screen_lock = { WORDS($device, -this-device-on-first) } { WORDS($device, -screen-lock) } yok, bu yüzden siz olduğunuz doğrulanamıyor. { WORDS($device, -device-settings-first) } bir { WORDS($device, -screen-lock) } ayarlayın.
 line_no_sensor = { WORDS($device, -this-device-first) } siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+
+line_no_sensor_delete = { WORDS($device, -this-device-first) } siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
 line_not_answered = İstek cevaplanmadı. Yeniden deneyin.
 line_not_offered = Bu seçenek artık sunulmuyor. Kartı yeniden açın.
 line_not_sent = { $home ->

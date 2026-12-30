@@ -170,6 +170,14 @@ recovery_key_changed
         help: Mira el estado de la bóveda para ver qué clave de recuperación se guarda ahora.
         command: ck auth status
 
+recovery_key_differs_from_fleet
+    all: La clave de recuperación de este equipo es distinta de la de tus otros equipos.
+        help: Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
+    on studio: La clave de recuperación de studio es distinta de la de tus otros equipos.
+        help: Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
+    on one without a name: La clave de recuperación de uno de tus equipos es distinta de la de los demás.
+        help: Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
+
 recovery_key_elsewhere
     all: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
         help: Usa aquí la misma clave de recuperación.

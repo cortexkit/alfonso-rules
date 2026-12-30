@@ -17,6 +17,16 @@ pub fn no_check(lang: Language, why: NoCheck, device: Device) -> Sentence {
     }
 }
 
+/// The same below the end of a delete. Nothing is approved there, so it doesn't send the person to another device to approve something.
+pub fn no_check_for_delete(lang: Language, why: NoCheck, device: Device) -> Sentence {
+    match why {
+        NoCheck::NoSensor => w::approval::line_no_sensor_delete(lang, device.into()),
+        NoCheck::NoScreenLock | NoCheck::NoFinger | NoCheck::KeyGone | NoCheck::Other => {
+            no_check(lang, why, device)
+        }
+    }
+}
+
 /// Why a device can't sign an approval. Some reasons refer to the vault or to a different device.
 pub fn cannot_sign(
     lang: Language,

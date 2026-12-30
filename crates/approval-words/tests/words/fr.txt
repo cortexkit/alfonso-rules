@@ -308,6 +308,12 @@ approval/line_no_sensor
   $device=ipad → Cet iPad ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
   $device=iphone → Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Approuvez sur un autre appareil.
 
+approval/line_no_sensor_delete
+  $device=android_phone → Ce téléphone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
+  $device=computer → Cet ordinateur ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
+  $device=ipad → Cet iPad ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
+  $device=iphone → Cet iPhone ne peut pas confirmer que c’est vous. Il faut pour cela une empreinte ou votre visage, et cet appareil n’a de capteur ni pour les empreintes ni pour le visage. Pour supprimer, utilisez un autre appareil.
+
 approval/line_not_answered
   La demande n’a pas reçu de réponse. Réessayez.
 

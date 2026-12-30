@@ -2,16 +2,26 @@
 
 mod cases;
 mod ends;
+mod forms;
 mod reasons;
 mod recordings;
 
-use std::{fmt::Write as _, fs, path::Path, sync::Arc};
+use std::{cell::Cell, fmt::Write as _, fs, path::Path, sync::Arc};
 
 use permission_words::{
     App, CheckBy, Device, Heading, Language, Reading, Sentence, folders, history, permissions,
 };
 use phone_permissions as rules;
 use sentences::{Of, Piece, text};
+
+thread_local! {
+    static NOBODY_KNOWS_A_NAME: Cell<bool> = const { Cell::new(false) };
+}
+
+/// The name, or `None` while a page is drawn on which nobody has a name.
+fn called(name: &str) -> Option<&str> {
+    (!NOBODY_KNOWS_A_NAME.get()).then_some(name)
+}
 
 const NOW: i64 = 1_800_000_000_000;
 
@@ -21,7 +31,7 @@ fn app(language: Language, device: Device, check: CheckBy) -> App<'static> {
         device,
         check,
         computer: &|_| None,
-        fonso: &|_| Some("Cedar".into()),
+        fonso: &|_| called("Cedar").map(Into::into),
         project: &|_| None,
         workspace: &|_| None,
         provider: &|_| None,
@@ -38,7 +48,7 @@ fn computer(i: usize) -> Arc<rules::ComputerName> {
     ][i];
     Arc::new(rules::ComputerName {
         key: format!("computer-{i}").into(),
-        name: label.into(),
+        name: called(label).unwrap_or_default().into(),
         mark: mark.map(Into::into),
     })
 }
@@ -171,35 +181,87 @@ impl Page {
     }
 }
 
+/// Compares the page with the recorded one, or records it.
+fn is_recorded(folder: &str, page: &Page) -> bool {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("tests")
+        .join(folder);
+    let file = dir.join(format!("{}.txt", page.language.tag()));
+    if std::env::var_os("UPDATE").is_some() {
+        fs::create_dir_all(&dir).unwrap();
+        fs::write(&file, &page.text).unwrap();
+    }
+    fs::read_to_string(&file).ok().as_deref() == Some(&page.text)
+}
+
+fn all_cases(language: Language) -> Page {
+    let mut page = Page {
+        language,
+        text: String::new(),
+    };
+    cases::permissions(&mut page);
+    cases::changes(&mut page);
+    cases::history(&mut page);
+    cases::folders(&mut page);
+    page
+}
+
 #[test]
 fn references() {
     let mut different = Vec::new();
     for language in Language::ALL {
-        let mut page = Page {
-            language,
-            text: String::new(),
-        };
-        cases::permissions(&mut page);
-        cases::changes(&mut page);
-        cases::history(&mut page);
-        cases::folders(&mut page);
+        let mut page = all_cases(language);
         if matches!(language, Language::English | Language::Turkish) {
             recordings::show(&mut page);
         }
-        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/words");
-        let file = dir.join(format!("{}.txt", language.tag()));
-        if std::env::var_os("UPDATE").is_some() {
-            fs::create_dir_all(&dir).unwrap();
-            fs::write(&file, &page.text).unwrap();
-        }
-        if fs::read_to_string(&file).ok().as_deref() != Some(&page.text) {
-            different.push(file);
+        if !is_recorded("words", &page) {
+            different.push(language);
         }
     }
     assert!(
         different.is_empty(),
         "review the words and update: {different:?}"
     );
+}
+
+/// The same pages when no Fonso, computer, device and service has a name.
+#[test]
+fn pages_on_which_nobody_has_a_name() {
+    let mut different = Vec::new();
+    let mut mistakes = Vec::new();
+    for language in Language::ALL {
+        NOBODY_KNOWS_A_NAME.set(true);
+        let without = all_cases(language);
+        NOBODY_KNOWS_A_NAME.set(false);
+        for name in ["Cedar", "studio", "loft", "shed", "Service Connections"] {
+            let mut own = without.text.lines().filter(|line| !is_filed(line));
+            assert!(
+                own.all(|line| !line.starts_with("  ") || !line.contains(name)),
+                "{name} is on a page without names"
+            );
+        }
+        if !is_recorded("unnamed", &without) {
+            different.push(language);
+        }
+        for page in [without, all_cases(language)] {
+            let lines = page.text.lines().filter(|line| line.starts_with("  "));
+            for line in lines.filter(|line| !is_filed(line)) {
+                if let Some(wrong) = forms::mistake(language, line) {
+                    mistakes.push(format!("{language:?}: {wrong} in “{}”", line.trim()));
+                }
+            }
+        }
+    }
+    assert!(mistakes.is_empty(), "{}", mistakes.join("\n"));
+    assert!(
+        different.is_empty(),
+        "review the words and update: {different:?}"
+    );
+}
+
+/// The words that a computer wrote itself.
+fn is_filed(line: &str) -> bool {
+    line.starts_with("  [As written]")
 }
 
 fn random_rows(mut check: impl FnMut(&rules::Row, permissions::RowSays)) {

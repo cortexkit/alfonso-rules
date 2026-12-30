@@ -1,4 +1,4 @@
-use super::{Page, computer};
+use super::{Page, called, computer};
 use permission_words::folders as words;
 use phone_folders as f;
 
@@ -7,7 +7,7 @@ pub(crate) fn folders(page: &mut Page) {
     let computer = computer(0);
     let mut around = words::Around {
         language: page.language,
-        computer: Some(&computer),
+        computer: called("studio").map(|_| &*computer),
         is_starting: false,
     };
     let mut row = f::Row {
@@ -30,6 +30,17 @@ pub(crate) fn folders(page: &mut Page) {
     ] {
         page.case(&format!("Project folder · {case}"));
         row.state = state;
+        page.folder(words::row(&row, f::Kind::Project, &around));
+    }
+    for (case, state) in [
+        ("It can be approved again", State::ToApprove),
+        ("Computer away", State::NotNow(N::Away)),
+        ("Approval isn't offered", State::NotNow(N::NotOffered)),
+        ("The folder wasn't read", State::NotNow(N::NotRead)),
+    ] {
+        page.case(&format!("The approval was not confirmed · {case}"));
+        row.state = state;
+        row.why = Some(f::Why::NotConfirmed);
         page.folder(words::row(&row, f::Kind::Project, &around));
     }
     for (case, why) in [
@@ -133,6 +144,19 @@ pub(crate) fn folders(page: &mut Page) {
         }
         page.maybe(says.retry);
     }
+    page.case("Folder page · no reply, with the folders from the last list");
+    list.trouble = Some(Trouble::NoAnswer);
+    list.projects = vec![row];
+    for line in words::notes(&list, &around).lines {
+        page.words(line);
+    }
+    list.projects.clear();
+    page.case("Folder page · no reply, and the last list had no folders");
+    list.nothing = true;
+    for line in words::notes(&list, &around).lines {
+        page.words(line);
+    }
+    list.nothing = false;
     page.case("The computer is starting and might still offer approval");
     list.trouble = Some(Trouble::NotOffered);
     around.is_starting = true;

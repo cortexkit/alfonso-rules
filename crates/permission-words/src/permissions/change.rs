@@ -1,4 +1,3 @@
-use crate::names::FillSentence;
 use approval_words::outside;
 use phone_approval::NotHere;
 use phone_permissions::{
@@ -60,8 +59,11 @@ pub fn linked_ends(
                 None => Reading::own(end.row.words.as_str()),
             };
             let places = if around.several_computers && !covers_all(&end) {
-                names::listed(lang, end.on.iter().map(|one| names::computer(lang, one)))
-                    .map(|list| names::alone(lang, list))
+                names::listed(
+                    lang,
+                    end.on.iter().map(|one| names::computer_alone(lang, one)),
+                )
+                .map(|list| names::alone(lang, list))
             } else {
                 None
             };
@@ -159,10 +161,7 @@ pub fn question(q: &Question, app: &App<'_>) -> QuestionSays {
             Change::Revoke => w::perm_ask_revoke(l),
             Change::AllowAgain => w::perm_ask_again(l),
         },
-        whom: w::perm_ask_for(
-            l,
-            holder_name(&q.holder, q.holder_name.as_deref(), l).fill(),
-        ),
+        whom: w::perm_ask_for(l, holder_name(&q.holder, q.holder_name.as_deref(), l)),
         identity: identity(&q.holder, q.needs_id, l),
         paragraphs,
         afterwards,
@@ -212,11 +211,13 @@ fn choice(choice: &Choice, q: &Question, l: Language) -> ChoiceSays {
                 // The individual choices name reachable copies, not the scope of
                 // a single revoke that also reaches unpaired computers.
                 if q.fleet_targets.is_empty() {
-                    names::listed(l, all().map(|one| name(one)))
+                    names::listed(l, all().map(|one| names::computer_alone(l, one)))
                 } else {
                     names::listed(
                         l,
-                        q.fleet_targets.iter().map(|one| names::which(l, one, true)),
+                        q.fleet_targets
+                            .iter()
+                            .map(|one| names::which_listed(l, one)),
                     )
                 }
                 .map(|one| names::alone(l, one)),
@@ -230,7 +231,7 @@ fn choice(choice: &Choice, q: &Question, l: Language) -> ChoiceSays {
         Choice::These { computers } => (
             Heading::new(
                 w::perm_these_computers(l),
-                names::listed(l, computers.iter().map(|one| name(one)))
+                names::listed(l, computers.iter().map(|one| names::computer_alone(l, one)))
                     .map(|one| names::alone(l, one)),
             ),
             if q.change == Change::Revoke {
@@ -258,7 +259,7 @@ fn choice(choice: &Choice, q: &Question, l: Language) -> ChoiceSays {
                                 .as_ref()
                                 .is_none_or(|paired| paired.key != one.key)
                         })
-                        .map(|other| names::which(l, other, true)),
+                        .map(|other| names::which_listed(l, other)),
                 )
             };
             let text = others.map(|others| match q.change {
@@ -330,7 +331,7 @@ pub fn asking(asking: &Asking, app: &App<'_>) -> AskingSays {
         Asking::NotAllowed { computer, .. } => Some(not_allowed(computer, app)),
         Asking::CantRead {
             computer, module, ..
-        } => Some(w::perm_note_unread(
+        } => Some(w::perm_unread(
             l,
             names::computer(l, computer),
             names::service(l, module),
@@ -437,8 +438,11 @@ fn not_known(one: &Note, sheet: &Sheet, app: &App<'_>) -> Heading {
         Note::NotYetRead { .. }
         | Note::NotAllowed { .. }
         | Note::StillStarting { .. }
-        | Note::ModuleOff { .. }
-        | Note::ModuleUnread { .. } => says.title,
+        | Note::ModuleOff { .. } => says.title,
+        // No list stands here in which something could be missing or old.
+        Note::ModuleUnread {
+            computer, module, ..
+        } => w::perm_unread(l, names::computer(l, computer), names::service(l, module)),
         // These have their own word on whether what can't be read counts.
         Note::NotKept { .. } | Note::ModuleIncomplete { .. } | Note::RowsUnreadable { .. } => {
             return says;
@@ -495,9 +499,9 @@ pub fn sheet(sheet: &Sheet, cannot_sign: Option<&NotHere>, app: &App<'_>) -> She
             w::perm_here_not_accepted(l, names::computer(l, &sheet.computer), app.device.into())
         }
         _ => {
-            let name = names::alone(l, names::computer(l, &sheet.computer));
-            let computer = sentences::text(&name);
-            outside::cannot_sign(l, why, Some(&computer), None, app.device)
+            // Without a name the sentence takes its own form for that.
+            let computer = names::computer_text(l, &sheet.computer);
+            outside::cannot_sign(l, why, computer.as_deref(), None, app.device)
         }
     });
     let show_button = blocked.is_none();
@@ -524,7 +528,7 @@ pub fn sheet(sheet: &Sheet, cannot_sign: Option<&NotHere>, app: &App<'_>) -> She
         },
         whom: w::perm_ask_for(
             l,
-            holder_name(&sheet.holder, sheet.holder_name.as_deref(), l).fill(),
+            holder_name(&sheet.holder, sheet.holder_name.as_deref(), l),
         ),
         identity: identity(&sheet.holder, sheet.needs_id, l),
         parts: sheet.parts.iter().map(|one| part(one, l)).collect(),

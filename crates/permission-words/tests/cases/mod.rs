@@ -7,17 +7,29 @@ pub(super) use folders::folders;
 pub(crate) use history::draw_answer;
 pub(super) use history::history;
 
-use super::{NOW, Page, app, computer, place, plain};
+use super::{NOW, Page, app, called, computer, place, plain};
 use permission_words::{CheckBy, Device, permissions as words};
 use phone_permissions as p;
 use std::sync::Arc;
 
 fn outside(name: Option<&str>, paired: bool) -> p::WhichComputer {
     p::WhichComputer {
-        name: name.map(Into::into),
+        name: name.and_then(called).map(Into::into),
         paired: paired.then(|| computer(1)),
         short_id: "ef5".into(),
     }
+}
+
+/// A service of this name, or one that neither the computer nor this version of the app has a name for.
+fn service(id: &str, name: &str) -> Arc<p::Module> {
+    let (id, name) = match called(name) {
+        Some(name) => (id, name),
+        None => ("newer-service", "newer-service"),
+    };
+    Arc::new(p::Module {
+        id: id.into(),
+        name: name.into(),
+    })
 }
 
 pub(super) fn permissions(page: &mut Page) {
@@ -344,7 +356,7 @@ pub(super) fn permissions(page: &mut Page) {
         ("The person", p::HolderKey::Yours),
         ("Others", p::HolderKey::Others),
     ] {
-        for name in [Some("Cedar".into()), None] {
+        for name in [called("Cedar").map(Into::into), None] {
             page.case(&format!("Who has permissions · {label}"));
             let shown = words::holder(
                 &p::HolderRow {
@@ -383,10 +395,7 @@ pub(super) fn permissions(page: &mut Page) {
         &p::Said {
             id: 3,
             computer: computer(0),
-            module: Arc::new(p::Module {
-                id: "vault".into(),
-                name: "Credential Vault".into(),
-            }),
+            module: service("vault", "Credential Vault"),
             subject: p::TheirWords::of("Saved key", 50).unwrap(),
             message: p::TheirWords::of("Some work is stopping.", 50).unwrap(),
             why: None,
@@ -397,10 +406,7 @@ pub(super) fn permissions(page: &mut Page) {
     page.reading(title);
     page.reading(body);
     page.case("What the permissions list doesn't know");
-    let module = Arc::new(p::Module {
-        id: "plexus".into(),
-        name: "Service Connections".into(),
-    });
+    let module = service("plexus", "Service Connections");
     for one in words::notes(
         &[
             p::Note::NotYetRead {
@@ -452,6 +458,13 @@ pub(super) fn permissions(page: &mut Page) {
             p::Note::ModuleUnread {
                 computer: computer(0),
                 module: module.clone(),
+                has_older_rows: false,
+                why: None,
+            },
+            p::Note::ModuleUnread {
+                computer: computer(1),
+                module: module.clone(),
+                has_older_rows: true,
                 why: None,
             },
             p::Note::NotKept {
@@ -524,7 +537,7 @@ pub(super) fn empty_page(notes: Arc<[p::Note]>) -> p::HolderPage {
     p::HolderPage {
         holder: p::HolderRow {
             key: p::HolderKey::Fonso("example".into()),
-            name: Some("Cedar".into()),
+            name: called("Cedar").map(Into::into),
             needs_id: false,
             count: 0,
         },

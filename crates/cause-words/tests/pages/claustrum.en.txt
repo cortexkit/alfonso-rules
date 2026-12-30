@@ -170,6 +170,14 @@ recovery_key_changed
         help: Look at the vault’s status to see which recovery key is kept now.
         command: ck auth status
 
+recovery_key_differs_from_fleet
+    all: The recovery key on this computer differs from the one on your other computers.
+        help: Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
+    on studio: The recovery key on studio differs from the one on your other computers.
+        help: Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
+    on one without a name: The recovery key on one of your computers differs from the one on the others.
+        help: Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
+
 recovery_key_elsewhere
     all: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key here.

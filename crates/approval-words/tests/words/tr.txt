@@ -308,6 +308,12 @@ approval/line_no_sensor
   $device=ipad → Bu iPad siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
   $device=iphone → Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
 
+approval/line_no_sensor_delete
+  $device=android_phone → Bu telefon siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
+  $device=computer → Bu bilgisayar siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
+  $device=ipad → Bu iPad siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
+  $device=iphone → Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
+
 approval/line_not_answered
   İstek cevaplanmadı. Yeniden deneyin.
 

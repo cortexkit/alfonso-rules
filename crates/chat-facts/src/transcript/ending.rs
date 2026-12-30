@@ -75,6 +75,21 @@ impl LastRun {
         naming: Naming<'_>,
         language: Language,
     ) -> Option<Ending> {
+        self.ending_saved(now, zone, computer, naming, &|_| None, language)
+    }
+
+    /// [`Self::ending_named`] with `saved`, which gives what the person calls a
+    /// saved key or account, by its id. A run paused at the limit of one names it
+    /// then. Nothing else is looked up.
+    pub fn ending_saved(
+        &self,
+        now: i64,
+        zone: Zone,
+        computer: &str,
+        naming: Naming<'_>,
+        saved: &dyn Fn(&str) -> Option<String>,
+        language: Language,
+    ) -> Option<Ending> {
         // Looked at before what the run awaits: the same effort is refused again,
         // so the line never says that the message is sent once more.
         if let Some(words) = self.effort_unavailable_words(naming, language) {
@@ -119,7 +134,7 @@ impl LastRun {
                     .and_then(|awaits| awaits.message.clone()),
             });
         }
-        if let Some(ending) = self.spend_limit_ending(now, zone, language) {
+        if let Some(ending) = self.spend_limit_ending(now, zone, saved, language) {
             return Some(ending);
         }
         let Some(awaits) = &self.awaits else {
@@ -154,18 +169,29 @@ impl LastRun {
 
     /// A spending limit pauses the run, so the line shows a wait rather
     /// than a failure.
-    fn spend_limit_ending(&self, now: i64, zone: Zone, language: Language) -> Option<Ending> {
+    fn spend_limit_ending(
+        &self,
+        now: i64,
+        zone: Zone,
+        saved: &dyn Fn(&str) -> Option<String>,
+        language: Language,
+    ) -> Option<Ending> {
         if !self.at_spend_limit() {
             return None;
         }
         let words = match &self.spend_limit {
-            Some(limit) => crate::spend_pause::paused(
-                &limit.limit(),
-                limit.card_id.is_some(),
-                now,
-                zone,
-                language,
-            ),
+            Some(limit) => {
+                let is_sign_in = limit.scope == crate::spend_pause::SIGN_IN;
+                let id = limit.id.as_deref().filter(|_| is_sign_in);
+                crate::spend_pause::paused_named(
+                    &limit.limit(),
+                    limit.card_id.is_some(),
+                    now,
+                    zone,
+                    id.and_then(saved).as_deref(),
+                    language,
+                )
+            }
             None => text(&facts::run_spending_paused(language)),
         };
         Some(Ending {

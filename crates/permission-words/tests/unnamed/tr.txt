@@ -1,0 +1,2086 @@
+
+Permission · In force
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+
+Permission · Checking the person
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Siz olduğunuzu doğrulamanız bekleniyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Geri alınıyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı.
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı. Bu izni kullanan işler durduruluyor.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): İznin geri alınması bekleniyor. Erişime hâlâ izin veriliyor olabilir.
+  [As written] Waiting for the sign-in to close.
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu iznin geri alınıp alınmadığı bilinmiyor. Hâlâ izin veriliyor olabilir.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+
+Permission · The row changed
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu arada bir değişiklik oldu, bu yüzden hiçbir şey yapılmadı. Yeniden bakın.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu izin geri alınamadı. Hâlâ izin veriliyor.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı.
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız): Geri alma işleminin ne durumda olduğu okunamadı.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı. Diğer bilgisayarlarda geri alınıyor…
+  b34 (adsız): Geri alındı
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Geri alınıyor
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Durumu bilinmiyor
+  Bu kural başka bir bilgisayarda, değişiklik orada onaylanana kadar geçerli kalır.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı.
+  Başka bir bilgisayar: Geri alındı
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  b34 (adsız)
+  a12 (adsız) bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
+  Başka bir bilgisayar: Geçerli
+  Başka bir bilgisayar: Geri alındı
+  Başka bir bilgisayar: Süresi doldu
+  Başka bir bilgisayar: Yerine başkası geçti
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Geri alınıyor
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Reddedildi
+  Başka bir bilgisayar: Durumu bilinmiyor
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı.
+
+Permission · removed only here, and still on the other
+  [As written] Use a saved key
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda geri alındı.
+  [As written] Use a saved key
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda geri alındı. Bu izni kullanan işler durduruluyor.
+
+Permission · the only computer that had it has removed it
+  [As written] Use a saved key
+  Geri alındı
+
+Permission · the record names every computer as done
+  [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı.
+  Başka bir bilgisayar: Geri alındı
+  Başka bir bilgisayar: Geri alındı
+
+Permission · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Tüm bilgisayarlarda geri alındı. Bu izni kullanan işler durduruluyor.
+
+Permission · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  O bilgisayarda geri alındı. Diğer bilgisayarlarda doğrulanamadı.
+  Başka bir bilgisayar: Geri alındı
+  Başka bir bilgisayar: Süresi doldu
+
+Permission · refused while something else stops it
+  [As written] Use a saved key
+  Adsız bilgisayar
+  O bilgisayar: Bu izin geri alınamadı.
+  Başka bir kural engelliyor
+
+Refusal · In force
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Siz olduğunuzu doğrulamanız bekleniyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Cevabınız gönderiliyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bu yasağı henüz kaldırmadı. O zamana kadar buna hâlâ izin verilmiyor.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Buna yeniden izin verilip verilmediği bilinmiyor. Artık izin veriliyor olabilir. Sonucu listede göreceksiniz.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bilgisayarına ulaşılamadı. Orada buna hâlâ izin verilmiyor. Bilgisayar geri gelince yeniden deneyin.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu arada bir değişiklik oldu, bu yüzden hiçbir şey yapılmadı. Yeniden bakın.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Buna yeniden izin verilemedi. Hâlâ izin verilmiyor.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız): Kaldırma işleminin ne durumda olduğu okunamıyor.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
+  b34 (adsız): Kaldırıldı
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Kaldırılıyor
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Durumu bilinmiyor
+  Bu kural başka bir bilgisayarda, değişiklik orada onaylanana kadar geçerli kalır.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+  Başka bir bilgisayar: Kaldırıldı
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  İzin verilmedi
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+  Başka bir bilgisayar: Geçerli
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Süresi doldu
+  Başka bir bilgisayar: Yerine başkası geçti
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Değiştiriliyor
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Reddedildi
+  Başka bir bilgisayar: Durumu bilinmiyor
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+
+Refusal · removed only here, and still on the other
+  [As written] Use a saved key
+  İzin verilmedi
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda kaldırıldı.
+  [As written] Use a saved key
+  İzin verilmedi
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda kaldırıldı.
+
+Refusal · the only computer that had it has removed it
+  [As written] Use a saved key
+  Kaldırıldı
+
+Refusal · the record names every computer as done
+  [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Kaldırıldı
+
+Refusal · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Tüm bilgisayarlarda kaldırıldı.
+
+Refusal · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  İzin verilmedi
+  O bilgisayarda kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Süresi doldu
+
+Refusal · refused while something else stops it
+  [As written] Use a saved key
+  İzin verilmedi
+  Adsız bilgisayar
+  O bilgisayar: Buna yeniden izin verilemedi. Hâlâ izin verilmiyor.
+  Başka bir kural engelliyor
+
+Unknown effect · In force
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Siz olduğunuzu doğrulamanız bekleniyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Geri alınıyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): İznin geri alınması bekleniyor. Erişime hâlâ izin veriliyor olabilir.
+  [As written] Waiting for the sign-in to close.
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu iznin geri alınıp alınmadığı bilinmiyor. Hâlâ izin veriliyor olabilir.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu arada bir değişiklik oldu, bu yüzden hiçbir şey yapılmadı. Yeniden bakın.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız) bunu şu anda yapamıyor, bu yüzden hiçbir şey değiştirilmedi. Daha sonra yeniden deneyin.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  a12 (adsız), b34 (adsız)
+  a12 (adsız): Bu izin geri alınamadı.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız): Geri alma işleminin ne durumda olduğu okunamadı.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
+  b34 (adsız): Kaldırıldı
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Kaldırılıyor
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Durumu bilinmiyor
+  Bu kural başka bir bilgisayarda, değişiklik orada onaylanana kadar geçerli kalır.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı.
+  Başka bir bilgisayar: Kaldırıldı
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  b34 (adsız)
+  a12 (adsız) bilgisayarında kaldırıldı. Diğer bilgisayarlarda doğrulanamadı. Aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da kaldırın.
+  Başka bir bilgisayar: Geçerli
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Süresi doldu
+  Başka bir bilgisayar: Yerine başkası geçti
+  Başka bir bilgisayar: Bilgisayarı bekliyor
+  Başka bir bilgisayar: Değiştiriliyor
+  Başka bir bilgisayar: Doğrulanmadı
+  Başka bir bilgisayar: Reddedildi
+  Başka bir bilgisayar: Durumu bilinmiyor
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+
+Unknown effect · removed only here, and still on the other
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda kaldırıldı.
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Adsız bilgisayar
+  Yalnızca o bilgisayarda kaldırıldı.
+
+Unknown effect · the only computer that had it has removed it
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Kaldırıldı
+
+Unknown effect · the record names every computer as done
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Kaldırıldı
+
+Unknown effect · gone everywhere while work is stopping
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Tüm bilgisayarlarda kaldırıldı.
+
+Unknown effect · unconfirmed, but over on each computer
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  O bilgisayarda kaldırıldı. Diğer bilgisayarlarda doğrulanamadı.
+  Başka bir bilgisayar: Kaldırıldı
+  Başka bir bilgisayar: Süresi doldu
+
+Unknown effect · refused while something else stops it
+  [As written] Use a saved key
+  Bu uygulama bunun neye izin verdiğini anlayamıyor
+  Adsız bilgisayar
+  O bilgisayar: Bu izin geri alınamadı.
+  Başka bir kural engelliyor
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  a12 (adsız)
+  a12 (adsız): Cevabınız gönderiliyor…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  a12 (adsız)
+  a12 (adsız): Bunun ulaşıp ulaşmadığı henüz bilinmiyor. Alfonso denemeye devam ediyor.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  a12 (adsız)
+  Onaylandı. a12 (adsız) bilgisayarında uygulanması bekleniyor.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  a12 (adsız)
+  Bu izin onaylanamadı. a12 (adsız) bilgisayarında hâlâ geçerli değil.
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  a12 (adsız)
+  a12 (adsız) bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  a12 (adsız)
+  a12 (adsız): Bunun ulaşıp ulaşmadığı bilinmiyor. Alfonso bunu kendiliğinden yeniden göndermeyecek.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız): Cevabınız gönderiliyor…
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız): Bunun ulaşıp ulaşmadığı henüz bilinmiyor. Alfonso denemeye devam ediyor.
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız): Gönderildi. Bilgisayarlarda uygulanması bekleniyor.
+  Bu kural a12 (adsız) üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız): Buna yeniden izin verilemedi. Hâlâ izin verilmiyor.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız) bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız)
+  a12 (adsız): Bunun ulaşıp ulaşmadığı bilinmiyor. Alfonso bunu kendiliğinden yeniden göndermeyecek.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Geniş erişim
+  Bir Fonsonun yardımcı ajanlarından biri
+  Yalnızca GET ve HEAD istekleri
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000001000>
+  Geri almak
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Geniş erişim
+  Bir Fonsonun yardımcı ajanlarından biri
+  Yalnızca GET ve HEAD istekleri
+  Tüm bilgisayarlarda
+  Bu yardımcı ajanın işi bitene kadar · En geç <at 1800000001000>
+  Geri almak
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Geniş erişim
+  Bir Fonsonun yardımcı ajanlarından biri
+  Yalnızca GET ve HEAD istekleri
+  Tüm bilgisayarlarda
+  Bu sürüm yüklü olduğu sürece · En geç <at 1800000001000>
+  Geri almak
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  İzin verilmedi
+  a12 (adsız), bir bilgisayar
+  Kendiliğinden sona erer
+  a12 (adsız): Son kontrol: <at 1799999999999>
+  O bilgisayar: Henüz kontrol edilmedi
+  Başka bir bilgisayar: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  b34 (adsız): Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
+  Başka bir bilgisayar: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  b34 (adsız): Henüz ulaşmadı
+  Yeniden izin vermek…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  a12 (adsız) bilgisayarında kaldı. Bir Fonso artık başka bir bilgisayarda çalışıyor.
+  Şu anda geçerli değil
+  O bilgisayarda henüz geçerli değil
+  Bunu bir bilgisayarda değiştirin.
+  a12 (adsız): Engelleyen yasak: “Don't send to ‘press’”
+  b34 (adsız): Başka bir kural engelliyor
+  O bilgisayar:
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  b34 (adsız) bilgisayarı için onayınız gerekiyor
+  Onaylamak…
+
+Who has permissions · Fonso
+  Bilinmeyen Fonso
+  example
+  3 izin
+
+Who has permissions · Fonso
+  Bilinmeyen Fonso
+  example
+  3 izin
+
+Who has permissions · Fonso and workers
+  Bilinmeyen Fonso ve yardımcı ajanları
+  example
+  3 izin
+
+Who has permissions · Fonso and workers
+  Bilinmeyen Fonso ve yardımcı ajanları
+  example
+  3 izin
+
+Who has permissions · Any Fonso
+  Herhangi bir Fonso
+  3 izin
+
+Who has permissions · Any Fonso
+  Herhangi bir Fonso
+  3 izin
+
+Who has permissions · Project
+  Bir projedeki herkes
+  /example
+  3 izin
+
+Who has permissions · Project
+  Bir projedeki herkes
+  /example
+  3 izin
+
+Who has permissions · Services
+  CortexKit hizmetleri
+  3 izin
+
+Who has permissions · Services
+  CortexKit hizmetleri
+  3 izin
+
+Who has permissions · Installed plugin
+  Yüklü eklenti
+  example-plugin
+  3 izin
+
+Who has permissions · Installed plugin
+  Yüklü eklenti
+  example-plugin
+  3 izin
+
+Who has permissions · Programs
+  Programlar
+  3 izin
+
+Who has permissions · Programs
+  Programlar
+  3 izin
+
+Who has permissions · Automations
+  Otomasyonlar
+  3 izin
+
+Who has permissions · Automations
+  Otomasyonlar
+  3 izin
+
+Who has permissions · The person
+  Sizinkiler
+  3 izin
+
+Who has permissions · The person
+  Sizinkiler
+  3 izin
+
+Who has permissions · Others
+  Diğerleri
+  3 izin
+
+Who has permissions · Others
+  Diğerleri
+  3 izin
+
+Checked just now, minutes, hours, one day, several days
+  Az önce kontrol edildi
+  5 dk önce kontrol edildi
+  9 sa önce kontrol edildi
+  1 gün önce kontrol edildi
+  3 gün önce kontrol edildi
+
+Permissions restored from a backup
+  a12 (adsız) bilgisayarındaki izinler <day of 1799999901000> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
+  Kapatmak
+
+One computer's service has something to say after a change
+  a12 (adsız)
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  a12 (adsız) henüz yanıt vermedi
+  a12 (adsız) henüz yanıt vermedi
+  İzinlerinin okunduğu zaman: <at 1800000000000>.
+  b34 (adsız) bilgisayarı yanıt vermiyor
+  İzinlerinin okunduğu zaman: <at 1800000000000>.
+  Şu bilgisayarlar yanıt vermediği için izinleri bu listede yok: a12 (adsız), bir bilgisayar ve bir bilgisayar.
+  Bu iPhone için a12 (adsız) bilgisayarındaki izinleri görme izni yok.
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  a12 (adsız) henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  Adsız bir hizmet, b34 (adsız) bilgisayarında kapalı
+  Bu izinlerin okunduğu zaman: <at 1800000000000>.
+  a12 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  b34 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
+  b34 (adsız) yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
+  a12 (adsız) bilgisayarındaki adsız bir hizmetin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
+  2 izin gösterilemiyor. Bu izinlere o bilgisayarda bakın.
+
+One computer still starting · the empty list
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting · a Fonso without permissions
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting, for long · the empty list
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+One computer still starting, for long · a Fonso without permissions
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting · the empty list
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting · a Fonso without permissions
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting, for long · the empty list
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+A computer without a name still starting, for long · a Fonso without permissions
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting · the empty list
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting · a Fonso without permissions
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting, for long · the empty list
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+Two computers still starting, for long · a Fonso without permissions
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+
+What ends with a permission
+  Üstteki izin sona erdiğinde bu izinler de sona erer.
+  Botun depoya erişimi sona erdiğinde bu izinler de sona erer.
+  Şu izinler de sona erer:
+
+Revoke a rule for a single address
+  Bu izin geri alınsın mı?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  Hesap: account@example.com
+  Gönderen: from@example.com
+  Alıcı: press@example.com
+  Başka bir bilgisayardan gönderilir · ef5
+  Bir Fonso ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ulaşılamayan bir bilgisayar üzerinde hâlâ izin veriliyor.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu telefon ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  Bu bilgisayarlarda
+  a12 (adsız) ve b34 (adsız)
+  Bu bilgisayarlarda geri almak
+  Yalnızca a12 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında geri almak
+  Yalnızca b34 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında geri almak
+  Yalnızca o bilgisayar üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve b34 (adsız).
+  O bilgisayarda geri almak
+
+Allow mail to a domain again
+  Buna yeniden izin verilsin mi?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  Hesap: account@example.com
+  Gönderen: from@example.com
+  Alıcı: Tüm example.com adresleri
+  Başka bir bilgisayardan gönderilir · ef5
+  Başka bir kural da aynı görünüyor, ama o başka bir Google oturumunu kullanıyor.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ulaşılamayan bir bilgisayar üzerinde hâlâ izin verilmiyor.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  Bu bilgisayarlarda
+  a12 (adsız) ve b34 (adsız)
+  Bu bilgisayarlarda yeniden izin vermek
+  Yalnızca a12 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca b34 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca o bilgisayar üzerinde
+  a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
+  O bilgisayarda yeniden izin vermek
+
+Revoke a rule for any recipient
+  Bu izin geri alınsın mı?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  Hesap: account@example.com
+  Gönderen: from@example.com
+  Alıcı: Herkes
+  Başka bir bilgisayardan gönderilir · ef5
+  Bir Fonso ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ulaşılamayan bir bilgisayar üzerinde hâlâ izin veriliyor.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu telefon ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  Bu bilgisayarlarda
+  a12 (adsız) ve b34 (adsız)
+  Bu bilgisayarlarda geri almak
+  Yalnızca a12 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında geri almak
+  Yalnızca b34 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında geri almak
+  Yalnızca o bilgisayar üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve b34 (adsız).
+  O bilgisayarda geri almak
+
+Allow replies again
+  Buna yeniden izin verilsin mi?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  Hesap: account@example.com
+  Gönderen: from@example.com
+  Yalnızca answer@example.com adresine gelen e-postalara yanıt
+  Başka bir bilgisayardan gönderilir · ef5
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ulaşılamayan bir bilgisayar üzerinde hâlâ izin verilmiyor.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  Bu bilgisayarlarda
+  a12 (adsız) ve b34 (adsız)
+  Bu bilgisayarlarda yeniden izin vermek
+  Yalnızca a12 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca b34 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca o bilgisayar üzerinde
+  a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
+  O bilgisayarda yeniden izin vermek
+
+What the question can't read about an email rule
+  Buna yeniden izin verilsin mi?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Gönderen ve alıcılar gösterilemiyor.
+  Kural kimliği: example-mail
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ulaşılamayan bir bilgisayar üzerinde hâlâ izin verilmiyor.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu telefon ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
+  Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
+  Bu bilgisayarlarda
+  a12 (adsız) ve b34 (adsız)
+  Bu bilgisayarlarda yeniden izin vermek
+  Yalnızca a12 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca b34 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca o bilgisayar üzerinde
+  a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
+  O bilgisayarda yeniden izin vermek
+
+Everyone who has this permission can be reached
+  Bu izin geri alınsın mı?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Gönderen ve alıcılar gösterilemiyor.
+  Kural kimliği: example-mail
+  Bir Fonso ve yardımcı ajanları yeniden izin istemek zorunda kalacak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Tüm bilgisayarlarda
+  a12 (adsız), b34 (adsız) ve bir bilgisayar
+  Tüm bilgisayarlarda geri almak
+  Yalnızca a12 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında geri almak
+  Yalnızca b34 (adsız) üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında geri almak
+  Yalnızca o bilgisayar üzerinde
+  Bu izin şu bilgisayarlarda kalır: a12 (adsız) ve b34 (adsız).
+  O bilgisayarda geri almak
+
+Everyone holding this refusal can be reached
+  Buna yeniden izin verilsin mi?
+  Kimin için: Bilinmeyen Fonso ve yardımcı ajanları
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Gönderen ve alıcılar gösterilemiyor.
+  Kural kimliği: example-mail
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Tüm bilgisayarlarda
+  a12 (adsız), b34 (adsız) ve bir bilgisayar
+  Tüm bilgisayarlarda yeniden izin vermek
+  Yalnızca a12 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
+  a12 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca b34 (adsız) üzerinde
+  Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
+  b34 (adsız) bilgisayarında yeniden izin vermek
+  Yalnızca o bilgisayar üzerinde
+  a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
+  O bilgisayarda yeniden izin vermek
+
+Reading the question
+  İzinler okunuyor…
+
+The permission ended
+  Bu soru zaten sona ermiş.
+
+The permission isn't here
+  Bu kural zaten kalkmış.
+
+The app cannot sign
+  Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
+
+No answer from its computer
+  a12 (adsız) bilgisayarına ulaşılamadı. Hiçbir şey değiştirilmedi.
+
+No permission to read
+  Bu telefon için b34 (adsız) bilgisayarındaki izinleri görme izni yok.
+
+The service's answer can't be read
+  a12 (adsız) bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı.
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  Bu kural bu arada değişti.
+  [As written] Sending email to the press list
+  Adsız bir hizmet, a12 (adsız) bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+  [As written] Sending email to the press list
+  Bu yasak biraz sonra kaldırılabilir. Yeniden deneyin.
+  [As written] Sending email to the press list
+  Bu yasağın en erken kaldırılabileceği zaman: <at 1800000001000>. Yasağı koyan cihazın saati yanlış.
+  [As written] Sending email to the press list
+  Bu yasak henüz kaldırılamıyor. Yasağı koyan cihazın saati yanlış.
+  [As written] Sending email to the press list
+  Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
+
+The question is ready
+
+Confirm several permissions on a phone
+  Bu 2 izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Şurada geçerli: başka bir bilgisayar, başka bir bilgisayar · fed7 ve başka bir bilgisayar · fed7
+  Şu zamana kadar: <at 1800000010000>
+  2 / 3
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  [As written] Sending email to the press list
+  Bu kural bu arada değişti.
+  [As written] Sending email to the press list
+  Adsız bir hizmet, a12 (adsız) bilgisayarında yanıt vermiyor. Biraz sonra tekrar deneyin.
+  [As written] Sending email to the press list
+  Bu yasak biraz sonra kaldırılabilir. Yeniden deneyin.
+  [As written] Sending email to the press list
+  Bu yasağın en erken kaldırılabileceği zaman: <at 1800000001000>. Yasağı koyan cihazın saati yanlış.
+  [As written] Sending email to the press list
+  Bu yasak henüz kaldırılamıyor. Yasağı koyan cihazın saati yanlış.
+  [As written] Sending email to the press list
+  Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
+  Parmak izinizle onaylamak
+  Onaylamak için aşağı kaydırın
+
+Allow again on some computers
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Şurada geçerli: başka bir bilgisayar, başka bir bilgisayar · fed7 ve başka bir bilgisayar · fed7
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak şu bilgisayarlarda kalkar: başka bir bilgisayar, başka bir bilgisayar · fed7 ve başka bir bilgisayar · fed7.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again while another computer does not answer
+  Buna yeniden izin verilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  b34 (adsız) bilgisayarı yanıt vermiyor
+  Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Buna yeniden izin verilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  b34 (adsız) bilgisayarı yanıt vermiyor
+  Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again while another computer is still starting
+  Buna yeniden izin verilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  b34 (adsız) hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again while another computer is still starting, for long
+  Buna yeniden izin verilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  b34 (adsız) henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · FaceId
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Face ID ile onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · FaceId
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Face ID ile yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · TouchId
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Touch ID ile onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · TouchId
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Touch ID ile yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · WindowsHello
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Windows Hello ile onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · WindowsHello
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Windows Hello ile yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · Password
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Parolanızla onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · Password
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Parolanızla yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · ScreenLock
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Ekran kilidinizle onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · ScreenLock
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Ekran kilidinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · Face
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Yüzünüzle onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · Face
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Yüzünüzle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · Fingerprint
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Parmak izinizle onaylamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · Fingerprint
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · ThenVerify
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Onaylamak ve ardından kimliğinizi doğrulamak
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · ThenVerify
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Yeniden izin vermek ve ardından kimliğinizi doğrulamak
+  Yeniden izin vermek için sona kadar kaydırın
+
+Checking the person
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Siz olduğunuzu doğrulamanız bekleniyor…
+
+Identity not verified
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Could not sign
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu telefon imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Clock needs attention
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu telefonun tarih ve saatini kontrol edin.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Time to answer has passed
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Permission expired
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu iznin süresi doldu.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Time to deliver passed
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Onayın bilgisayara ulaşması için tanınan süre geçti.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Nothing was answered
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  İstek cevaplanmadı. Yeniden deneyin.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+This device isn't accepted
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu telefon henüz a12 (adsız) bilgisayarındaki izinleri onaylamak için ayarlanmadı.
+
+No screen lock
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bunu onaylamak için bu telefonda bir ekran kilidi ayarlayın.
+
+No fingerprint
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bunu onaylamak için Android ayarlarında parmak izinizi veya yüzünüzü ekleyin. Bu telefonda yalnızca ekran kilidi yetmez.
+
+No sensor
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu telefon bunu onaylayamıyor. Siz olduğunuzu doğrulamak için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+
+Preparing the device
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Bu telefon, a12 (adsız) bilgisayarı için onay vermeye ayarlanıyor…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  İzin verildi
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  İzin verilmedi
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Yeniden izin verildi
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Geri alındı
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Kaldırıldı
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Silindi
+  bu iPhone · a12 (adsız) bilgisayarında
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  bu iPhone · a12 (adsız) bilgisayarında
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen bir Fonsonun yardımcı ajanı
+  Ne cevap verildiği bilinmiyor
+  bu uygulamanın tanımadığı bir cihaz · a12 (adsız) bilgisayarında
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Kimin sorduğu bilinmiyor
+  Ne cevap verildiği bilinmiyor
+  kimin cevapladığı bilinmiyor · a12 (adsız) bilgisayarında
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  İzinler sayfasında
+  Ne cevap verildiği bilinmiyor
+  artık eşleştirilmemiş bir cihaz · a12 (adsız) bilgisayarında
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  İzinler sayfasında
+  Ne cevap verildiği bilinmiyor
+  bu uygulamanın tanımadığı bir cihaz · a12 (adsız) bilgisayarında
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  [As written] An outside program
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Geçmiş silindi
+  Ne cevap verildiği bilinmiyor
+  bu uygulamanın tanımadığı bir cihaz · a12 (adsız) bilgisayarında
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen bir Fonsonun yardımcı ajanı
+  Ne cevap verildiği bilinmiyor
+  artık eşleştirilmemiş bir cihaz · a12 (adsız) bilgisayarında
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  [As written] An outside program
+  Ne cevap verildiği bilinmiyor
+  artık eşleştirilmemiş bir cihaz · a12 (adsız) bilgisayarında
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Kimin sorduğu bilinmiyor
+  Ne cevap verildiği bilinmiyor
+  bu uygulamanın tanımadığı bir cihaz · a12 (adsız) bilgisayarında
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  [As written] An outside program
+  Ne cevap verildiği bilinmiyor
+  bu uygulamanın tanımadığı bir cihaz · a12 (adsız) bilgisayarında
+
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  bu iPhone · a12 (adsız) bilgisayarında
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bir Fonso ve bir Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bir Fonso ve 2 Fonso daha
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bir Fonso ve 3 Fonso daha
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · a12 (adsız) bilgisayarında
+
+Your whole answer
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Cevabınız
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bu iPhone
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+A Fonso's whole answer
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Bir Fonsonun cevabı
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmeyen Fonso
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+The whole answer of a Fonso without a name
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Bir Fonsonun cevabı
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmeyen Fonso
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+An answer from an old device
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Cevabınız
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Artık eşleştirilmemiş bir cihaz
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+Whose answer it was is not known
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+An answer that only refused something
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  İzin verilmedi
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+An answer that allowed one part and refused another
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  İzin verildi
+  İzin verilmedi
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+The person ended a Fonso's permission
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonso için
+  Bir Fonso için
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+The person ended a worker's permission
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
+  Bir Fonso için
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+The person lifted a refusal for a Fonso
+  Cevaplanan istek
+  Bir izin
+  a12 (adsız) bilgisayarında, bir Fonso için
+  Bir Fonso için
+  Cevap
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmiyor
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Bir Fonsonun izinleri
+
+What is missing from history
+  a12 (adsız) bilgisayarının geçmişi şu anda okunamadı.
+  Bu tarihten önceki cevapları burada eksik: <at 1800000000000>.
+  a12 (adsız) bilgisayarının geçmiş tutması için güncellenmesi gerekiyor.
+  Bu tarihten önceki cevapları burada eksik: <at 1800000000000>.
+  a12 (adsız) bilgisayarının cevapları şu anda gösterilemiyor.
+  Bu tarihten önceki cevapları burada eksik: <at 1800000000000>.
+  a12 (adsız) bilgisayarının cevapları şu anda gösterilemiyor.
+  Bu tarihten önceki cevapları burada eksik: <at 1800000000000>.
+  a12 (adsız) bilgisayarının cevapları hâlâ okunuyor…
+  a12 (adsız) bilgisayarındaki 1 cevap bu sürümde gösterilemiyor.
+  a12 (adsız) bilgisayarındaki 2 cevap bu sürümde gösterilemiyor.
+  Tekrar denemek için aşağı çekin.
+
+Delete the history on a computer
+  a12 (adsız) bilgisayarındaki geçmiş silinsin mi?
+  a12 (adsız) bilgisayarında saklanan cevap listeniz silinir.
+  İzinleriniz olduğu gibi kalır.
+  Yeni yedekler eskilerinin yerini alana kadar bu kayıtlar yedeklerde kalır. Listede geçmişi sildiğinizi, bunu ne zaman ve hangi cihazda yaptığınızı gösteren tek bir satır kalır.
+  Face ID ile silmek
+  a12 (adsız) bilgisayarındaki cevap geçmişinizi silmek için
+
+Checking who is asking
+  Siz olduğunuzu doğrulamanız bekleniyor…
+
+Deleting
+  a12 (adsız) bilgisayarındaki geçmiş siliniyor…
+
+The deletion reply was lost
+  a12 (adsız) bilgisayarının yanıtı ulaşmadı. Geçmişin silinip silinmediği kontrol ediliyor…
+
+History deleted
+  a12 (adsız) bilgisayarındaki geçmiş silindi.
+
+Identity verification did not finish
+  a12 (adsız) bilgisayarındaki geçmiş silinmedi. Kimlik doğrulaması tamamlanmadı.
+
+Couldn't reach the computer
+  Silinmedi. a12 (adsız) bilgisayarına ulaşılamadı.
+
+The history is still there
+  a12 (adsız) bilgisayarındaki geçmiş hâlâ duruyor.
+
+We don't know if it was deleted
+  a12 (adsız) bilgisayarının geçmişi silip silmediği bilinmiyor. Yeniden yanıt verdiğinde kontrol edin.
+
+The deletion was refused
+  a12 (adsız) isteği reddetti, bu yüzden oradaki geçmiş silinmedi.
+
+History delete · verification unavailable · NoScreenLock
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
+  Bu iPhone’da parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Ayarlar uygulamasında bir parola ayarlayın.
+
+History delete · verification unavailable · NoFinger
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
+  Bu iPhone’un siz olduğunuzu doğrulaması için parmak iziniz veya yüzünüz gerekiyor. Yalnızca parola yetmez. Parmak izinizi veya yüzünüzü Ayarlar uygulamasında kaydedin.
+
+History delete · verification unavailable · NoSensor
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
+  Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
+
+History delete · verification unavailable · KeyGone
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
+  Bu iPhone onay anahtarını artık kullanamıyor. Onay vermek için yeniden ayarlayın.
+
+History delete · verification unavailable · Other
+  Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
+  Bu iPhone siz olduğunuzu doğrulayamadı. Yeniden deneyin.
+
+Project folder · Approved
+  Proje klasörü
+  Garden · /example/garden
+  Onaylandı
+
+Project folder · Available to approve
+  Proje klasörü
+  Garden · /example/garden
+  Onaylamak…
+
+Project folder · Waiting
+  Proje klasörü
+  Garden · /example/garden
+  Doğrulama bekleniyor…
+
+Project folder · Checking
+  Proje klasörü
+  Garden · /example/garden
+  Kontrol ediliyor…
+
+Project folder · Cannot verify the folder
+  Proje klasörü
+  Garden · /example/garden
+  Bu klasör doğrulanamıyor, bu yüzden o bilgisayarda onaylı olup olmadığı bilinmiyor.
+
+Project folder · Computer away
+  Proje klasörü
+  Garden · /example/garden
+  Bilgisayara ulaşılamıyor
+
+Project folder · Approval isn't offered
+  Proje klasörü
+  Garden · /example/garden
+  O bilgisayarda onaylayın.
+
+Project folder · The folder wasn't read
+  Proje klasörü
+  Garden · /example/garden
+  O bilgisayardaki klasörler okunamadı.
+
+The approval was not confirmed · It can be approved again
+  Proje klasörü
+  Garden · /example/garden
+  Klasör o bilgisayarda onaylı değil.
+  Onaylamak…
+
+The approval was not confirmed · Computer away
+  Proje klasörü
+  Garden · /example/garden
+  Bilgisayara ulaşılamıyor
+  Klasörün o bilgisayarda onaylı olup olmadığı bilinmiyor.
+
+The approval was not confirmed · Approval isn't offered
+  Proje klasörü
+  Garden · /example/garden
+  O bilgisayarda onaylayın.
+  Klasör o bilgisayarda onaylı değil.
+
+The approval was not confirmed · The folder wasn't read
+  Proje klasörü
+  Garden · /example/garden
+  O bilgisayardaki klasörler okunamadı.
+  Klasörün o bilgisayarda onaylı olup olmadığı bilinmiyor.
+
+Folder disappeared from the list · Changed
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  Klasör değişti. Yeniden kontrol edin.
+
+Folder disappeared from the list · Declined
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  Klasörü onaylamadınız.
+
+Folder disappeared from the list · No identity check
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  O bilgisayar sizden doğrulama isteyemedi, bu yüzden klasör orada onaylanmadı.
+
+Folder disappeared from the list · Refused on the computer
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  O bilgisayar bunu reddetti, bu yüzden klasör orada onaylanmadı.
+
+Folder disappeared from the list · Didn't reach the computer
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  Bu istek o bilgisayara ulaşmadı. Tekrar deneyin.
+
+Folder disappeared from the list · Not confirmed
+  Çalışma alanı klasörü
+  Garden · /example/garden
+  Klasörün o bilgisayarda onaylı olup olmadığı bilinmiyor.
+
+Folder has no row · Waiting for confirmation
+  Proje klasörü
+  Garden · /example/garden
+  Doğrulama bekleniyor…
+
+Folder has no row · Checking
+  Proje klasörü
+  Garden · /example/garden
+  Kontrol ediliyor…
+
+Workspace approval sheet · Reading
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Klasör kontrol ediliyor…
+
+Workspace approval sheet · Ready to approve
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Onaylamak
+
+Workspace approval sheet · Not read
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  O bilgisayardaki klasörler okunamadı, bu yüzden bu klasörün şu anda onaylı olup olmadığı bilinmiyor.
+
+Workspace approval sheet · Away
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Bilgisayara ulaşılamıyor
+
+Workspace approval sheet · Not offered
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  O bilgisayarda onaylayın.
+
+Workspace approval sheet · Changed
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Klasör değişti. Yeniden kontrol edin.
+
+Workspace approval sheet · Cannot verify
+  Çalışma alanı klasörü · Bilgisayarda
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Bu klasör doğrulanamıyor, bu yüzden o bilgisayarda onaylı olup olmadığı bilinmiyor.
+
+Folder page · reading the list
+  Klasör onayları
+  Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
+  Çalışma alanları
+  Projeler
+  Klasörler okunuyor…
+
+Folder page · Away
+  Bilgisayara ulaşılamıyor
+  Yeniden dene
+
+Folder page · Not offered
+  O bilgisayar klasörlerini burada henüz gösteremiyor. Orada CortexKit’i güncelleyin.
+  Yeniden dene
+
+Folder page · No reply
+  O bilgisayardaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
+  Yeniden dene
+
+Folder page · Refused
+  O bilgisayar klasörlerini göstermeyi reddetti.
+  Yeniden dene
+
+Folder page · Unreadable
+  O bilgisayardaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
+  Yeniden dene
+
+Folder page · no reply, with the folders from the last list
+  O bilgisayardaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+
+Folder page · no reply, and the last list had no folders
+  O bilgisayardaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+  Klasör yok.
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  Klasör değişti. Yeniden kontrol edin.
+  Klasör yok.
+
+Folder page · 1 unreadable
+  Klasör değişti. Yeniden kontrol edin.
+  1 klasör burada gösterilemiyor. O bilgisayarda bakın.
+
+Folder page · 3 unreadable
+  Klasör değişti. Yeniden kontrol edin.
+  3 klasör burada gösterilemiyor. O bilgisayarda bakın.

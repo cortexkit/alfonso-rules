@@ -1,0 +1,574 @@
+
+folders/folders_cant_verify
+  $computer=named → 无法核实这个文件夹，因此不清楚它在 studio 上是否已批准。
+  $computer=unnamed → 无法核实这个文件夹，因此不清楚它在那台电脑上是否已批准。
+  $computer=marked → 无法核实这个文件夹，因此不清楚它在未命名的电脑 · a12 上是否已批准。
+
+folders/folders_no_check
+  $computer=named → studio 未能请你确认，因此这个文件夹在那里没有获得批准。
+  $computer=unnamed → 那台电脑未能请你确认，因此这个文件夹在那里没有获得批准。
+  $computer=marked → 未命名的电脑 · a12 未能请你确认，因此这个文件夹在那里没有获得批准。
+
+folders/folders_not_approved
+  $computer=named → 这个文件夹在 studio 上没有获得批准。
+  $computer=unnamed → 这个文件夹在那台电脑上没有获得批准。
+  $computer=marked → 这个文件夹在未命名的电脑 · a12 上没有获得批准。
+
+folders/folders_not_confirmed
+  $computer=named → 不清楚这个文件夹在 studio 上是否已批准。
+  $computer=unnamed → 不清楚这个文件夹在那台电脑上是否已批准。
+  $computer=marked → 不清楚这个文件夹在未命名的电脑 · a12 上是否已批准。
+
+folders/folders_not_read
+  $computer=named → 无法读取 studio 上的文件夹。
+  $computer=unnamed → 无法读取那台电脑上的文件夹。
+  $computer=marked → 无法读取未命名的电脑 · a12 上的文件夹。
+
+folders/folders_not_read_any
+  $computer=named → 无法读取 studio 上的文件夹，因此不清楚哪些已批准。
+  $computer=unnamed → 无法读取那台电脑上的文件夹，因此不清楚哪些已批准。
+  $computer=marked → 无法读取未命名的电脑 · a12 上的文件夹，因此不清楚哪些已批准。
+
+folders/folders_not_read_older
+  $computer=named → 无法读取 studio 上的文件夹，因此这里显示的内容可能不是最新的。
+  $computer=unnamed → 无法读取那台电脑上的文件夹，因此这里显示的内容可能不是最新的。
+  $computer=marked → 无法读取未命名的电脑 · a12 上的文件夹，因此这里显示的内容可能不是最新的。
+
+folders/folders_not_read_this
+  $computer=named → 无法读取 studio 上的文件夹，因此不清楚这个文件夹目前是否已批准。
+  $computer=unnamed → 无法读取那台电脑上的文件夹，因此不清楚这个文件夹目前是否已批准。
+  $computer=marked → 无法读取未命名的电脑 · a12 上的文件夹，因此不清楚这个文件夹目前是否已批准。
+
+folders/folders_not_sent
+  $computer=named → 批准没有送达 studio。请再试一次。
+  $computer=unnamed → 批准没有送达那台电脑。请再试一次。
+  $computer=marked → 批准没有送达未命名的电脑 · a12。请再试一次。
+
+folders/folders_not_shown
+  $computer=named → studio 拒绝显示它的文件夹。
+  $computer=unnamed → 那台电脑拒绝显示它的文件夹。
+  $computer=marked → 未命名的电脑 · a12 拒绝显示它的文件夹。
+
+folders/folders_on_computer
+  $computer=named → 请在 studio 上批准它。
+  $computer=unnamed → 请在那台电脑上批准它。
+  $computer=marked → 请在未命名的电脑 · a12 上批准它。
+
+folders/folders_refused
+  $computer=named → studio 拒绝了这次批准，因此这个文件夹在那里没有获得批准。
+  $computer=unnamed → 那台电脑拒绝了这次批准，因此这个文件夹在那里没有获得批准。
+  $computer=marked → 未命名的电脑 · a12 拒绝了这次批准，因此这个文件夹在那里没有获得批准。
+
+folders/folders_too_old
+  $computer=named → studio 的文件夹还无法在这里显示。请更新那台电脑上的 CortexKit。
+  $computer=unnamed → 那台电脑的文件夹还无法在这里显示。请更新那台电脑上的 CortexKit。
+  $computer=marked → 未命名的电脑 · a12 的文件夹还无法在这里显示。请更新那台电脑上的 CortexKit。
+
+folders/folders_unreadable
+  $computer=named $count=1 → 有 1 个文件夹无法在这里显示。请在 studio 上查看。
+  $computer=named $count=2 → 有 2 个文件夹无法在这里显示。请在 studio 上查看。
+  $computer=unnamed $count=1 → 有 1 个文件夹无法在这里显示。请在那台电脑上查看。
+  $computer=unnamed $count=2 → 有 2 个文件夹无法在这里显示。请在那台电脑上查看。
+  $computer=marked $count=1 → 有 1 个文件夹无法在这里显示。请在未命名的电脑 · a12 上查看。
+  $computer=marked $count=2 → 有 2 个文件夹无法在这里显示。请在未命名的电脑 · a12 上查看。
+
+history/history_alfonso_on
+  $computer=named → studio 上的 Alfonso
+  $computer=marked → 未命名的电脑 · a12 上的 Alfonso
+
+history/history_and_others
+  $count=1 $name=named → Cedar 和另外 1 个 Fonso
+  $count=1 $name=unnamed → 一个 Fonso 和另外 1 个 Fonso
+  $count=2 $name=named → Cedar 和另外 2 个 Fonso
+  $count=2 $name=unnamed → 一个 Fonso 和另外 2 个 Fonso
+
+history/history_asked_on
+  $computer=named $name=named → Cedar 在 studio 上提出请求
+  $computer=named $name=unnamed → 一个 Fonso 在 studio 上提出请求
+  $computer=unnamed $name=named → Cedar 在那台电脑上提出请求
+  $computer=unnamed $name=unnamed → 一个 Fonso 在那台电脑上提出请求
+  $computer=marked $name=named → Cedar 在未命名的电脑 · a12 上提出请求
+  $computer=marked $name=unnamed → 一个 Fonso 在未命名的电脑 · a12 上提出请求
+
+history/history_by
+  $fonso=named → 由 Cedar 回答
+  $fonso=unnamed → 由一个 Fonso 回答
+
+history/history_checking
+  $computer=named → 没有收到 studio 的响应。正在检查历史记录是否已删除…
+  $computer=unnamed → 没有收到那台电脑的响应。正在检查历史记录是否已删除…
+  $computer=marked → 没有收到未命名的电脑 · a12 的响应。正在检查历史记录是否已删除…
+
+history/history_delete_ask
+  $computer=named → 删除 studio 上的历史记录吗？
+  $computer=unnamed → 删除那台电脑上的历史记录吗？
+  $computer=marked → 删除未命名的电脑 · a12 上的历史记录吗？
+
+history/history_delete_on
+  $computer=named → 删除 studio 上的历史记录…
+  $computer=unnamed → 删除那台电脑上的历史记录…
+  $computer=marked → 删除未命名的电脑 · a12 上的历史记录…
+
+history/history_delete_reason
+  $computer=named → 删除你在 studio 上的回答历史记录
+  $computer=unnamed → 删除你在那台电脑上的回答历史记录
+  $computer=marked → 删除你在未命名的电脑 · a12 上的回答历史记录
+
+history/history_delete_what
+  $computer=named → 这会删除 studio 上保存的你的回答列表。
+  $computer=unnamed → 这会删除那台电脑上保存的你的回答列表。
+  $computer=marked → 这会删除未命名的电脑 · a12 上保存的你的回答列表。
+
+history/history_deleting
+  $computer=named → 正在删除 studio 上的历史记录…
+  $computer=unnamed → 正在删除那台电脑上的历史记录…
+  $computer=marked → 正在删除未命名的电脑 · a12 上的历史记录…
+
+history/history_done
+  $computer=named → studio 上的历史记录已删除。
+  $computer=unnamed → 那台电脑上的历史记录已删除。
+  $computer=marked → 未命名的电脑 · a12 上的历史记录已删除。
+
+history/history_for
+  $fonsos=named → 适用于 Cedar 和 Pine
+  $fonsos=unnamed → 适用于：一个 Fonso
+  $fonsos=first → 适用于：一个 Fonso 和 Pine
+  $fonsos=last → 适用于：Cedar 和一个 Fonso
+  $fonsos=several → 适用于：一个 Fonso、一个 Fonso 和一个 Fonso
+
+history/history_for_on
+  $computer=named $name=named → studio 上的 Cedar
+  $computer=named $name=unnamed → studio 上的一个 Fonso
+  $computer=unnamed $name=named → 那台电脑上的 Cedar
+  $computer=unnamed $name=unnamed → 那台电脑上的一个 Fonso
+  $computer=marked $name=named → 未命名的电脑 · a12 上的 Cedar
+  $computer=marked $name=unnamed → 未命名的电脑 · a12 上的一个 Fonso
+
+history/history_for_worker_on
+  $computer=named $fonso=named → studio 上 Cedar 的一个辅助智能体
+  $computer=named $fonso=unnamed → studio 上某个 Fonso 的一个辅助智能体
+  $computer=unnamed $fonso=named → 那台电脑上 Cedar 的一个辅助智能体
+  $computer=unnamed $fonso=unnamed → 那台电脑上某个 Fonso 的一个辅助智能体
+  $computer=marked $fonso=named → 未命名的电脑 · a12 上 Cedar 的一个辅助智能体
+  $computer=marked $fonso=unnamed → 未命名的电脑 · a12 上某个 Fonso 的一个辅助智能体
+
+history/history_its_answer
+  $fonso=named → Cedar 的回答
+  $fonso=unnamed → 一个 Fonso 的回答
+
+history/history_needs_update
+  $computer=named → studio 需要先更新，才能保存历史记录。
+  $computer=unnamed → 那台电脑需要先更新，才能保存历史记录。
+  $computer=marked → 未命名的电脑 · a12 需要先更新，才能保存历史记录。
+
+history/history_not_known
+  $computer=named → 不清楚 studio 是否已删除历史记录。请等它恢复连接后再查看。
+  $computer=unnamed → 不清楚那台电脑是否已删除历史记录。请等它恢复连接后再查看。
+  $computer=marked → 不清楚未命名的电脑 · a12 是否已删除历史记录。请等它恢复连接后再查看。
+
+history/history_not_reached
+  $computer=named → 没有删除。无法连接 studio。
+  $computer=unnamed → 没有删除。无法连接那台电脑。
+  $computer=marked → 没有删除。无法连接未命名的电脑 · a12。
+
+history/history_not_read
+  $computer=named → 刚才无法读取 studio 上的历史记录。
+  $computer=unnamed → 刚才无法读取那台电脑上的历史记录。
+  $computer=marked → 刚才无法读取未命名的电脑 · a12 上的历史记录。
+
+history/history_not_shown
+  $computer=named → 目前无法显示 studio 上的回答。
+  $computer=unnamed → 目前无法显示那台电脑上的回答。
+  $computer=marked → 目前无法显示未命名的电脑 · a12 上的回答。
+
+history/history_not_verified
+  $computer=named → studio 上的历史记录没有删除。身份验证没有完成。
+  $computer=unnamed → 那台电脑上的历史记录没有删除。身份验证没有完成。
+  $computer=marked → 未命名的电脑 · a12 上的历史记录没有删除。身份验证没有完成。
+
+history/history_permissions
+  $fonso=named → Cedar 的权限
+  $fonso=unnamed → 一个 Fonso 的权限
+
+history/history_refused
+  $computer=named → studio 拒绝了，因此那里的历史记录没有删除。
+  $computer=unnamed → 那台电脑拒绝了，因此那里的历史记录没有删除。
+  $computer=marked → 未命名的电脑 · a12 拒绝了，因此那里的历史记录没有删除。
+
+history/history_still_reading
+  $computer=named → 仍在读取 studio 上的回答…
+  $computer=unnamed → 仍在读取那台电脑上的回答…
+  $computer=marked → 仍在读取未命名的电脑 · a12 上的回答…
+
+history/history_still_there
+  $computer=named → studio 上的历史记录仍然存在。
+  $computer=unnamed → 那台电脑上的历史记录仍然存在。
+  $computer=marked → 未命名的电脑 · a12 上的历史记录仍然存在。
+
+history/history_unpaired_alfonso_on
+  $computer=named → studio 上的 Alfonso（已解除配对）
+  $computer=marked → 未命名的电脑 · a12 上的 Alfonso（已解除配对）
+
+history/history_unreadable
+  $computer=named $count=1 → 这个版本无法显示 studio 上的 1 个回答。
+  $computer=named $count=2 → 这个版本无法显示 studio 上的 2 个回答。
+  $computer=unnamed $count=1 → 这个版本无法显示那台电脑上的 1 个回答。
+  $computer=unnamed $count=2 → 这个版本无法显示那台电脑上的 2 个回答。
+  $computer=marked $count=1 → 这个版本无法显示未命名的电脑 · a12 上的 1 个回答。
+  $computer=marked $count=2 → 这个版本无法显示未命名的电脑 · a12 上的 2 个回答。
+
+history/history_worker
+  $fonso=named → Cedar 的辅助智能体
+  $fonso=unnamed → 未知 Fonso 的辅助智能体
+
+history/history_worker_asked_on
+  $computer=named $fonso=named → Cedar 的一个辅助智能体在 studio 上提出请求
+  $computer=named $fonso=unnamed → 一个 Fonso 的一个辅助智能体在 studio 上提出请求
+  $computer=unnamed $fonso=named → Cedar 的一个辅助智能体在那台电脑上提出请求
+  $computer=unnamed $fonso=unnamed → 一个 Fonso 的一个辅助智能体在那台电脑上提出请求
+  $computer=marked $fonso=named → Cedar 的一个辅助智能体在未命名的电脑 · a12 上提出请求
+  $computer=marked $fonso=unnamed → 一个 Fonso 的一个辅助智能体在未命名的电脑 · a12 上提出请求
+
+permissions/holder_with_workers
+  $name=named → Cedar 及其辅助智能体
+
+permissions/one_worker
+  $fonso=named → Cedar 的一个辅助智能体
+  $fonso=unnamed → 一个 Fonso 的一个辅助智能体
+
+permissions/perm_again_not_reached
+  $computer=named → 无法连接 studio。那里仍然不允许。请等它恢复响应后再试一次。
+  $computer=unnamed → 无法连接那台电脑。那里仍然不允许。请等它恢复响应后再试一次。
+  $computer=marked → 无法连接未命名的电脑 · a12。那里仍然不允许。请等它恢复响应后再试一次。
+
+permissions/perm_again_pending
+  $computer=named → studio 还没有移除这条规则。在此之前，仍然不允许。
+  $computer=unnamed → 那台电脑还没有移除这条规则。在此之前，仍然不允许。
+  $computer=marked → 未命名的电脑 · a12 还没有移除这条规则。在此之前，仍然不允许。
+
+permissions/perm_ask_for
+  $holder=named → 适用对象：Cedar
+  $holder=unnamed → 适用对象：一个 Fonso
+
+permissions/perm_ask_module_away
+  $computer=named $service=named → studio 上的 Example 未回应。请稍后重试。
+  $computer=named $service=unnamed → studio 上的某个未命名的服务未回应。请稍后重试。
+  $computer=unnamed $service=named → 那台电脑上的 Example 未回应。请稍后重试。
+  $computer=unnamed $service=unnamed → 那台电脑上的某个未命名的服务未回应。请稍后重试。
+  $computer=marked $service=named → 未命名的电脑 · a12 上的 Example 未回应。请稍后重试。
+  $computer=marked $service=unnamed → 未命名的电脑 · a12 上的某个未命名的服务未回应。请稍后重试。
+
+permissions/perm_ask_must_ask
+  $fonso=named → Cedar 需要重新请求权限。
+
+permissions/perm_ask_must_ask_with_workers
+  $fonso=named → Cedar 及其辅助智能体需要重新请求权限。
+
+permissions/perm_ask_no_answer
+  $computer=named → 无法连接 studio。没有任何更改。
+  $computer=unnamed → 无法连接那台电脑。没有任何更改。
+  $computer=marked → 无法连接未命名的电脑 · a12。没有任何更改。
+
+permissions/perm_ask_will_ask
+  $fonso=named → 下次 Cedar 会先询问你。
+
+permissions/perm_here_not_accepted
+  $computer=named → 这部手机尚未设置为在 studio 上批准权限。
+  $computer=unnamed → 这部手机尚未设置为在那台电脑上批准权限。
+  $computer=marked → 这部手机尚未设置为在未命名的电脑 · a12 上批准权限。
+
+permissions/perm_keeps
+  $computers=named → 此权限在 studio 和 loft 上仍然有效。
+  $computers=unnamed → 此权限在以下电脑上仍然有效：一台电脑。
+  $computers=first → 此权限在以下电脑上仍然有效：一台电脑和 loft。
+  $computers=last → 此权限在以下电脑上仍然有效：studio 和一台电脑。
+  $computers=marked → 此权限在 studio 和未命名的电脑 · a12 上仍然有效。
+  $computers=unpaired → 此权限在 studio 和另一台电脑 · ef5 上仍然有效。
+  $computers=both → 此权限在以下电脑上仍然有效：studio、一台电脑和另一台电脑。
+
+permissions/perm_left
+  $computer=named $fonso=named $other_computer=named → 留在了 studio 上。Cedar 现在在 loft 上运行。
+  $computer=named $fonso=named $other_computer=unnamed → 留在了 studio 上。Cedar 现在在另一台电脑上运行。
+  $computer=named $fonso=unnamed $other_computer=named → 留在了 studio 上。一个 Fonso 现在在 loft 上运行。
+  $computer=named $fonso=unnamed $other_computer=unnamed → 留在了 studio 上。一个 Fonso 现在在另一台电脑上运行。
+  $computer=unnamed $fonso=named $other_computer=named → 留在了那台电脑上。Cedar 现在在 loft 上运行。
+  $computer=unnamed $fonso=named $other_computer=unnamed → 留在了那台电脑上。Cedar 现在在另一台电脑上运行。
+  $computer=unnamed $fonso=unnamed $other_computer=named → 留在了那台电脑上。一个 Fonso 现在在 loft 上运行。
+  $computer=unnamed $fonso=unnamed $other_computer=unnamed → 留在了那台电脑上。一个 Fonso 现在在另一台电脑上运行。
+  $computer=marked $fonso=named $other_computer=named → 留在了未命名的电脑 · a12 上。Cedar 现在在 loft 上运行。
+  $computer=marked $fonso=named $other_computer=unnamed → 留在了未命名的电脑 · a12 上。Cedar 现在在另一台电脑上运行。
+  $computer=marked $fonso=unnamed $other_computer=named → 留在了未命名的电脑 · a12 上。一个 Fonso 现在在 loft 上运行。
+  $computer=marked $fonso=unnamed $other_computer=unnamed → 留在了未命名的电脑 · a12 上。一个 Fonso 现在在另一台电脑上运行。
+
+permissions/perm_mail_sent_from
+  $computer=named → 从 studio 发送
+  $computer=unnamed → 从那台电脑发送
+  $computer=marked → 从未命名的电脑 · a12 发送
+
+permissions/perm_needs_confirm
+  $computer=named → 要在 studio 上生效，需要你确认
+  $computer=unnamed → 要在那台电脑上生效，需要你确认
+  $computer=marked → 要在未命名的电脑 · a12 上生效，需要你确认
+
+permissions/perm_not_counting_yet
+  $computer=named → 在 studio 上还未生效
+  $computer=unnamed → 在那台电脑上还未生效
+  $computer=marked → 在未命名的电脑 · a12 上还未生效
+
+permissions/perm_not_reached
+  $computer=named → 无法连接 studio，因此那里没有撤销任何权限。
+  $computer=unnamed → 无法连接那台电脑，因此那里没有撤销任何权限。
+  $computer=marked → 无法连接未命名的电脑 · a12，因此那里没有撤销任何权限。
+
+permissions/perm_note_incomplete
+  $computer=named $service=named → studio 上“Example”的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  $computer=named $service=unnamed → studio 上某个未命名的服务的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  $computer=unnamed $service=named → 那台电脑上“Example”的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  $computer=unnamed $service=unnamed → 那台电脑上某个未命名的服务的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  $computer=marked $service=named → 未命名的电脑 · a12 上“Example”的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  $computer=marked $service=unnamed → 未命名的电脑 · a12 上某个未命名的服务的部分权限无法读取。在能够读取之前，这些权限不会生效。
+
+permissions/perm_note_not_allowed
+  $computer=named → 这部手机无权查看 studio 上的权限。
+  $computer=unnamed → 这部手机无权查看那台电脑上的权限。
+  $computer=marked → 这部手机无权查看未命名的电脑 · a12 上的权限。
+
+permissions/perm_note_not_kept
+  $computer=named $count=1 → studio 响应之前，这里会缺少 1 条邮件规则。
+  $computer=named $count=2 → studio 响应之前，这里会缺少 2 条邮件规则。
+  $computer=unnamed $count=1 → 那台电脑响应之前，这里会缺少 1 条邮件规则。
+  $computer=unnamed $count=2 → 那台电脑响应之前，这里会缺少 2 条邮件规则。
+  $computer=marked $count=1 → 未命名的电脑 · a12 响应之前，这里会缺少 1 条邮件规则。
+  $computer=marked $count=2 → 未命名的电脑 · a12 响应之前，这里会缺少 2 条邮件规则。
+
+permissions/perm_note_not_yet
+  $computer=named → studio 尚未响应
+  $computer=unnamed → 那台电脑尚未响应
+  $computer=marked → 未命名的电脑 · a12 尚未响应
+
+permissions/perm_note_off
+  $computer=named $service=named → “Example”在 studio 上已关闭
+  $computer=named $service=unnamed → 某个未命名的服务在 studio 上已关闭
+  $computer=unnamed $service=named → “Example”在那台电脑上已关闭
+  $computer=unnamed $service=unnamed → 某个未命名的服务在那台电脑上已关闭
+  $computer=marked $service=named → “Example”在未命名的电脑 · a12 上已关闭
+  $computer=marked $service=unnamed → 某个未命名的服务在未命名的电脑 · a12 上已关闭
+
+permissions/perm_note_quiet
+  $computer=named → studio 未回应
+  $computer=unnamed → 那台电脑未回应
+  $computer=marked → 未命名的电脑 · a12 未回应
+
+permissions/perm_note_rows
+  $computer=named $count=1 → 有 1 项权限无法显示。请在 studio 上查看。
+  $computer=named $count=2 → 有 2 项权限无法显示。请在 studio 上查看。
+  $computer=unnamed $count=1 → 有 1 项权限无法显示。请在那台电脑上查看。
+  $computer=unnamed $count=2 → 有 2 项权限无法显示。请在那台电脑上查看。
+  $computer=marked $count=1 → 有 1 项权限无法显示。请在未命名的电脑 · a12 上查看。
+  $computer=marked $count=2 → 有 2 项权限无法显示。请在未命名的电脑 · a12 上查看。
+
+permissions/perm_note_silent
+  $computer=named → studio 没有响应，因此这里没有列出它的权限。
+  $computer=unnamed → 那台电脑没有响应，因此这里没有列出它的权限。
+  $computer=marked → 未命名的电脑 · a12 没有响应，因此这里没有列出它的权限。
+
+permissions/perm_note_silent_many
+  $computers=named → 以下电脑未回应，因此此处未列出它们的权限：studio 和 loft。
+  $computers=unnamed → 以下电脑未回应，因此此处未列出它们的权限：一台电脑。
+  $computers=first → 以下电脑未回应，因此此处未列出它们的权限：一台电脑和 loft。
+  $computers=last → 以下电脑未回应，因此此处未列出它们的权限：studio 和一台电脑。
+  $computers=marked → 以下电脑未回应，因此此处未列出它们的权限：studio 和未命名的电脑 · a12。
+  $computers=unpaired → 以下电脑未回应，因此此处未列出它们的权限：studio 和另一台电脑 · ef5。
+  $computers=both → 以下电脑未回应，因此此处未列出它们的权限：studio、一台电脑和另一台电脑。
+
+permissions/perm_note_starting
+  $computer=named → studio 仍在启动，因此这里可能缺少它的部分权限。
+  $computer=unnamed → 那台电脑仍在启动，因此这里可能缺少它的部分权限。
+  $computer=marked → 未命名的电脑 · a12 仍在启动，因此这里可能缺少它的部分权限。
+
+permissions/perm_note_starting_long
+  $computer=named → studio 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
+  $computer=unnamed → 那台电脑上的 CortexKit 还有部分功能未启动，因此这里可能缺少它的部分权限。
+  $computer=marked → 未命名的电脑 · a12 上的 CortexKit 还有部分功能未启动，因此这里可能缺少这台电脑的部分权限。
+
+permissions/perm_note_unread
+  $computer=named $service=named → 无法读取“Example”在 studio 上允许了什么，因此这里可能缺少这些内容。
+  $computer=named $service=unnamed → 无法读取某个未命名的服务在 studio 上允许了什么，因此这里可能缺少这些内容。
+  $computer=unnamed $service=named → 无法读取“Example”在那台电脑上允许了什么，因此这里可能缺少这些内容。
+  $computer=unnamed $service=unnamed → 无法读取某个未命名的服务在那台电脑上允许了什么，因此这里可能缺少这些内容。
+  $computer=marked $service=named → 无法读取“Example”在未命名的电脑 · a12 上允许了什么，因此这里可能缺少这些内容。
+  $computer=marked $service=unnamed → 无法读取某个未命名的服务在未命名的电脑 · a12 上允许了什么，因此这里可能缺少这些内容。
+
+permissions/perm_note_unread_older
+  $computer=named $service=named → 无法读取“Example”在 studio 上允许了什么，因此这里显示的相关内容可能不是最新的。
+  $computer=named $service=unnamed → 无法读取某个未命名的服务在 studio 上允许了什么，因此这里显示的相关内容可能不是最新的。
+  $computer=unnamed $service=named → 无法读取“Example”在那台电脑上允许了什么，因此这里显示的相关内容可能不是最新的。
+  $computer=unnamed $service=unnamed → 无法读取某个未命名的服务在那台电脑上允许了什么，因此这里显示的相关内容可能不是最新的。
+  $computer=marked $service=named → 无法读取“Example”在未命名的电脑 · a12 上允许了什么，因此这里显示的相关内容可能不是最新的。
+  $computer=marked $service=unnamed → 无法读取某个未命名的服务在未命名的电脑 · a12 上允许了什么，因此这里显示的相关内容可能不是最新的。
+
+permissions/perm_only_on
+  $computer=named → 仅在 studio 上
+  $computer=unnamed → 仅在那台电脑上
+  $computer=marked → 仅在未命名的电脑 · a12 上
+
+permissions/perm_removed_failed
+  $computer=named → 已在 studio 上移除。未能确认其他电脑上的移除。请在下方它仍然有效的电脑上移除。
+  $computer=unnamed → 已在那台电脑上移除。未能确认其他电脑上的移除。请在下方它仍然有效的电脑上移除。
+  $computer=marked → 已在未命名的电脑 · a12 上移除。未能确认其他电脑上的移除。请在下方它仍然有效的电脑上移除。
+
+permissions/perm_removed_here
+  $computer=named → 已从 studio 上移除。
+  $computer=unnamed → 已从那台电脑上移除。
+  $computer=marked → 已从未命名的电脑 · a12 上移除。
+
+permissions/perm_removed_not_confirmed
+  $computer=named → 已在 studio 上移除。未能确认其他电脑上的移除。
+  $computer=unnamed → 已在那台电脑上移除。未能确认其他电脑上的移除。
+  $computer=marked → 已在未命名的电脑 · a12 上移除。未能确认其他电脑上的移除。
+
+permissions/perm_removed_only_here
+  $computer=named → 只在 studio 上移除了。
+  $computer=unnamed → 只在那台电脑上移除了。
+  $computer=marked → 只在未命名的电脑 · a12 上移除了。
+
+permissions/perm_removing
+  $computer=named → 已在 studio 上移除。正在其他电脑上移除…
+  $computer=unnamed → 已在那台电脑上移除。正在其他电脑上移除…
+  $computer=marked → 已在未命名的电脑 · a12 上移除。正在其他电脑上移除…
+
+permissions/perm_revoked_failed
+  $computer=named → 已在 studio 上撤销。未能确认其他电脑上的撤销。请在下方这项权限仍然有效的电脑上撤销。
+  $computer=unnamed → 已在那台电脑上撤销。未能确认其他电脑上的撤销。请在下方这项权限仍然有效的电脑上撤销。
+  $computer=marked → 已在未命名的电脑 · a12 上撤销。未能确认其他电脑上的撤销。请在下方这项权限仍然有效的电脑上撤销。
+
+permissions/perm_revoked_here
+  $computer=named → 已在 studio 上撤销。
+  $computer=unnamed → 已在那台电脑上撤销。
+  $computer=marked → 已在未命名的电脑 · a12 上撤销。
+
+permissions/perm_revoked_not_confirmed
+  $computer=named → 已在 studio 上撤销。未能确认其他电脑上的撤销。
+  $computer=unnamed → 已在那台电脑上撤销。未能确认其他电脑上的撤销。
+  $computer=marked → 已在未命名的电脑 · a12 上撤销。未能确认其他电脑上的撤销。
+
+permissions/perm_revoked_only_here
+  $computer=named → 只在 studio 上撤销了。
+  $computer=unnamed → 只在那台电脑上撤销了。
+  $computer=marked → 只在未命名的电脑 · a12 上撤销了。
+
+permissions/perm_revoked_stopping_on
+  $computer=named → 已在 studio 上撤销。正在停止使用这项权限的工作。
+  $computer=unnamed → 已在那台电脑上撤销。正在停止那些使用了这项权限的工作。
+  $computer=marked → 已在未命名的电脑 · a12 上撤销。正在停止使用这项权限的工作。
+
+permissions/perm_revoked_stopping_only_on
+  $computer=named → 只在 studio 上撤销了。正在停止那些使用了这项权限的工作。
+  $computer=unnamed → 只在那台电脑上撤销了。正在停止那些使用了这项权限的工作。
+  $computer=marked → 只在未命名的电脑 · a12 上撤销了。正在停止那些使用了这项权限的工作。
+
+permissions/perm_revoking_elsewhere
+  $computer=named → 已在 studio 上撤销。正在其他电脑上撤销…
+  $computer=unnamed → 已在那台电脑上撤销。正在其他电脑上撤销…
+  $computer=marked → 已在未命名的电脑 · a12 上撤销。正在其他电脑上撤销…
+
+permissions/perm_says
+  $computer=named → studio：
+  $computer=unnamed → 那台电脑：
+  $computer=marked → 未命名的电脑 · a12：
+
+permissions/perm_sheet_again
+  $fonso=named → 允许 Cedar 再次请求吗？
+
+permissions/perm_sheet_goes_away_on
+  $computers=named → 这条禁止规则会从 studio 和 loft 上移除。
+  $computers=unnamed → 这条禁止规则会从以下电脑上移除：另一台电脑。
+  $computers=first → 这条禁止规则会从以下电脑上移除：另一台电脑和 loft。
+  $computers=last → 这条禁止规则会从以下电脑上移除：studio 和另一台电脑。
+
+permissions/perm_sheet_older
+  $fonso=named → 如果那里有针对此项的旧权限，Cedar 无需询问就能使用它。
+
+permissions/perm_signed_confirmed
+  $computer=named → 已确认。正在等待 studio 使其生效。
+  $computer=unnamed → 已确认。正在等待那台电脑使其生效。
+  $computer=marked → 已确认。正在等待未命名的电脑 · a12 使其生效。
+
+permissions/perm_signed_not_confirmed
+  $computer=named → 无法确认这项权限。它在 studio 上仍不生效。
+  $computer=unnamed → 无法确认这项权限。它在那台电脑上仍不生效。
+  $computer=marked → 无法确认这项权限。它在未命名的电脑 · a12 上仍不生效。
+
+permissions/perm_state_on
+  $computer=named → studio：x
+  $computer=unnamed → 那台电脑：x
+  $computer=marked → 未命名的电脑 · a12：x
+
+permissions/perm_still_allowed
+  $computers=named → 无法连接 studio 和 loft，那里仍然允许。
+  $computers=unnamed → 无法连接以下电脑，那里仍然允许：一台电脑。
+  $computers=first → 无法连接以下电脑，那里仍然允许：一台电脑和 loft。
+  $computers=last → 无法连接以下电脑，那里仍然允许：studio 和一台电脑。
+  $computers=marked → 无法连接 studio 和未命名的电脑 · a12，那里仍然允许。
+  $computers=unpaired → 无法连接 studio 和另一台电脑 · ef5，那里仍然允许。
+  $computers=both → 无法连接以下电脑，那里仍然允许：studio、一台电脑和另一台电脑。
+
+permissions/perm_still_counts
+  $computers=named → 在 studio 和 loft 确认这项更改之前，这条规则在那里仍然有效。
+  $computers=unnamed → 在以下电脑确认这项更改之前，这条规则在那里仍然有效：一台电脑。
+  $computers=first → 在以下电脑确认这项更改之前，这条规则在那里仍然有效：一台电脑和 loft。
+  $computers=last → 在以下电脑确认这项更改之前，这条规则在那里仍然有效：studio 和一台电脑。
+  $computers=marked → 在 studio 和未命名的电脑 · a12 确认这项更改之前，这条规则在那里仍然有效。
+  $computers=unpaired → 在 studio 和另一台电脑 · ef5 确认这项更改之前，这条规则在那里仍然有效。
+  $computers=both → 在以下电脑确认这项更改之前，这条规则在那里仍然有效：studio、一台电脑和另一台电脑。
+
+permissions/perm_still_counts_and_another
+  $computers=named → 在 studio 和 loft 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+  $computers=marked → 在 studio 和未命名的电脑 · a12 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+  $computers=unpaired → 在 studio 和另一台电脑 · ef5 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+
+permissions/perm_still_not
+  $computers=named → 在 studio 和 loft 上仍然不允许。
+  $computers=unnamed → 以下电脑上仍然不允许：一台电脑。
+  $computers=first → 以下电脑上仍然不允许：一台电脑和 loft。
+  $computers=last → 以下电脑上仍然不允许：studio 和一台电脑。
+  $computers=marked → 在 studio 和未命名的电脑 · a12 上仍然不允许。
+  $computers=unpaired → 在 studio 和另一台电脑 · ef5 上仍然不允许。
+  $computers=both → 以下电脑上仍然不允许：studio、一台电脑和另一台电脑。
+
+permissions/perm_still_refused
+  $computers=named → 无法连接 studio 和 loft，那里仍然不允许。
+  $computers=unnamed → 无法连接以下电脑，那里仍然不允许：一台电脑。
+  $computers=first → 无法连接以下电脑，那里仍然不允许：一台电脑和 loft。
+  $computers=last → 无法连接以下电脑，那里仍然不允许：studio 和一台电脑。
+  $computers=marked → 无法连接 studio 和未命名的电脑 · a12，那里仍然不允许。
+  $computers=unpaired → 无法连接 studio 和另一台电脑 · ef5，那里仍然不允许。
+  $computers=both → 无法连接以下电脑，那里仍然不允许：studio、一台电脑和另一台电脑。
+
+permissions/perm_unavailable
+  $computer=named → studio 目前无法执行此操作，因此没有任何更改。请稍后再试。
+  $computer=unnamed → 那台电脑目前无法执行此操作，因此没有任何更改。请稍后再试。
+  $computer=marked → 未命名的电脑 · a12 目前无法执行此操作，因此没有任何更改。请稍后再试。
+
+permissions/perm_unread
+  $computer=named $service=named → 无法读取“Example”在 studio 上允许了什么。
+  $computer=named $service=unnamed → 无法读取某个未命名的服务在 studio 上允许了什么。
+  $computer=unnamed $service=named → 无法读取“Example”在那台电脑上允许了什么。
+  $computer=unnamed $service=unnamed → 无法读取某个未命名的服务在那台电脑上允许了什么。
+  $computer=marked $service=named → 无法读取“Example”在未命名的电脑 · a12 上允许了什么。
+  $computer=marked $service=unnamed → 无法读取某个未命名的服务在未命名的电脑 · a12 上允许了什么。
+
+permissions/perm_went_back
+  $computer=named → studio 上的权限已恢复到 <day of 0> 时的状态。你自那天以来撤销的部分权限可能又生效了。
+  $computer=unnamed → 那台电脑上的权限已恢复到 <day of 0> 时的状态。你自那天以来撤销的部分权限可能又生效了。
+  $computer=marked → 未命名的电脑 · a12 上的权限已恢复到 <day of 0> 时的状态。你自那天以来撤销的部分权限可能又生效了。
+
+permissions/perm_yes_again_on
+  $computer=named → 在 studio 上再次允许
+  $computer=unnamed → 在那台电脑上再次允许
+  $computer=marked → 在未命名的电脑 · a12 上再次允许
+
+permissions/perm_yes_on
+  $computer=named → 在 studio 上撤销
+  $computer=unnamed → 在那台电脑上撤销
+  $computer=marked → 在未命名的电脑 · a12 上撤销

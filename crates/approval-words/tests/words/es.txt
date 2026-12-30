@@ -308,6 +308,12 @@ approval/line_no_sensor
   $device=ipad → Este iPad no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
   $device=iphone → Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
 
+approval/line_no_sensor_delete
+  $device=android_phone → Este teléfono no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
+  $device=computer → Este equipo no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
+  $device=ipad → Este iPad no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
+  $device=iphone → Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Para eliminar, usa otro dispositivo.
+
 approval/line_not_answered
   No se respondió a la solicitud. Inténtalo de nuevo.
 

@@ -1427,6 +1427,26 @@ facts/spend_dictation_unknown
     El dictado se detuvo: un límite de gasto lo impide por ahora.
 
 
+facts/spend_named_sign_in_daily_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› daily spending limit.
+    En pausa: la sesión «‹name›» alcanzó su límite de gasto diario de ‹limit›.
+
+
+facts/spend_named_sign_in_daily_short
+    Paused: the next step could cost more than the ‹limit› daily spending limit of the sign-in “‹name›” has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto diario de ‹limit› de la sesión «‹name›».
+
+
+facts/spend_named_sign_in_monthly_reached
+    Paused: the sign-in “‹name›” reached its ‹limit› monthly spending limit.
+    En pausa: la sesión «‹name›» alcanzó su límite de gasto mensual de ‹limit›.
+
+
+facts/spend_named_sign_in_monthly_short
+    Paused: the next step could cost more than the ‹limit› monthly spending limit of the sign-in “‹name›” has left.
+    En pausa: el siguiente paso podría costar más de lo que queda del límite de gasto mensual de ‹limit› de la sesión «‹name›».
+
+
 facts/spend_overall_daily_reached
     Paused: your ‹limit› daily spending limit is reached.
     En pausa: se alcanzó tu límite de gasto diario de ‹limit›.

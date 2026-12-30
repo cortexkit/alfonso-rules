@@ -95,6 +95,12 @@ recovery_key_changed = { $computer ->
        *[other] Der Wiederherstellungsschlüssel auf { $computer } hat sich geändert, während die Anfrage offen war.
     }
     .help = Sieh dir den Zustand des Tresors an. Dort steht, welcher Wiederherstellungsschlüssel jetzt aufbewahrt wird.
+recovery_key_differs_from_fleet = { $computer ->
+        [here] Der Wiederherstellungsschlüssel auf diesem Computer ist ein anderer als auf deinen anderen Computern.
+        [unnamed] Der Wiederherstellungsschlüssel auf einem deiner Computer ist ein anderer als auf den übrigen.
+       *[other] Der Wiederherstellungsschlüssel auf { $computer } ist ein anderer als auf deinen anderen Computern.
+    }
+    .help = Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
 recovery_key_elsewhere = Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
     .help = { $computer ->
         [here] Verwende hier denselben Wiederherstellungsschlüssel.

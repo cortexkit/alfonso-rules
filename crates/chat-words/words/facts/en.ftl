@@ -561,6 +561,22 @@ spend_sign_in_monthly_reached = Paused: the Fonso’s sign-in reached its { $lim
 # $limit: the full limit, e.g. $2.00, not the money left.
 spend_sign_in_monthly_short = Paused: the next step could cost more than the { $limit } monthly spending limit of the Fonso’s sign-in has left.
 
+# The person has given this sign-in a name, and it reached its daily spending limit. The word is the same for an account and for a key.
+# $name: what the person calls it, e.g. Second key. $limit: the amount of the limit, e.g. $2.00.
+spend_named_sign_in_daily_reached = Paused: the sign-in “{ $name }” reached its { $limit } daily spending limit.
+
+# The next step might use more than the money left under the daily limit of the sign-in with this name.
+# $name: what the person calls it, e.g. Second key. $limit: the full limit, e.g. $2.00, not the money left.
+spend_named_sign_in_daily_short = Paused: the next step could cost more than the { $limit } daily spending limit of the sign-in “{ $name }” has left.
+
+# The person has given this sign-in a name, and it reached its monthly spending limit. The word is the same for an account and for a key.
+# $name: what the person calls it, e.g. Second key. $limit: the amount of the limit, e.g. $2.00.
+spend_named_sign_in_monthly_reached = Paused: the sign-in “{ $name }” reached its { $limit } monthly spending limit.
+
+# The next step might use more than the money left under the monthly limit of the sign-in with this name.
+# $name: what the person calls it, e.g. Second key. $limit: the full limit, e.g. $2.00, not the money left.
+spend_named_sign_in_monthly_short = Paused: the next step could cost more than the { $limit } monthly spending limit of the sign-in “{ $name }” has left.
+
 # all of the person’s work reached a daily spending limit. $limit: the amount of the limit, e.g. $2.00.
 spend_overall_daily_reached = Paused: your { $limit } daily spending limit is reached.
 

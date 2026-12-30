@@ -314,6 +314,12 @@ approval/line_no_sensor
   $device=ipad → This iPad can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
   $device=iphone → This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
 
+approval/line_no_sensor_delete
+  $device=android_phone → This phone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+  $device=computer → This computer can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+  $device=ipad → This iPad can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+  $device=iphone → This iPhone can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+
 approval/line_not_answered
   The request wasn’t answered. Try again.
 

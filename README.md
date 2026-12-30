@@ -146,6 +146,49 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.47.0
+
+**The pages of permissions, of the history and of the folders say more about what didn’t work.** They now say whether something was done or that nobody knows it, and on which
+computer. **No call has another argument, and every call returns the same type as before.** Only an app that builds or matches one of the notes has something to change. Take the
+sentences as they come, and remove the app's own sentence wherever it stood beside or in place of one of these:
+
+- **An app that builds a `phone_permissions::Note::ModuleUnread` itself,** for example for a preview, or matches it without `..`, has one more member: `has_older_rows`. It's `true` while
+  rows from an earlier reading of that service stand on the same page. Then the note says "Couldn’t read what Credential Vault allows on studio, so what’s shown of it here may be out of
+  date.", and otherwise "…, so it may be missing here." On the page of one Fonso only the rows of that Fonso count, so **give `holder_notes` the page that `Permissions::holder` returned,**
+  and not the notes of the first page.
+- **After a revoke:** "studio couldn’t be reached, so nothing was revoked there." and "It isn’t known whether this was revoked. It may still be allowed." The second part isn't there when
+  something else surely stops the permission or its time is over. After a lost "Allow again" it's "It may be allowed already." While nobody knows whether a change has arrived, "It still
+  counts on studio until the change is confirmed there." doesn't stand below it any more, because nobody knows that either.
+- **After a signature whose end nobody knows:** "It isn’t known whether this has arrived. Alfonso won’t send it again by itself." The button on the row is for doing it once more.
+- **In the history:** a delete that wasn't done names its computer: "The history on studio wasn’t deleted. Verifying it’s you didn’t complete." and "studio refused it, so the history there
+  wasn’t deleted." A device without a sensor for a fingerprint or a face says "To delete, use another device." in place of "Approve on another device." A Fonso without a name is "Unknown
+  Fonso" where it stands alone: as the chosen one in the filter, as the asker and as the author. Inside a sentence it's still "a Fonso". An app that words the other rows of the filter's
+  menu itself should call such a Fonso the same.
+- **New for an app that words the end of its own delete:** `approval_words::outside::no_check_for_delete(language, why, device)`, with the same arguments as `no_check`.
+- **On the page of the folders:** after an approval that came to nothing the row says "studio refused it, so the folder wasn’t approved there." or "studio couldn’t ask you to confirm it, so
+  the folder wasn’t approved there." When the answer was lost, it's "It isn’t known whether the folder is approved on studio." until a list was read, and "The folder isn’t approved on
+  studio." when that list says so. When the list couldn't be read, the page, the sheet and the row each say what that means there, and all of them name the computer. Give
+  `folders::Around::computer`, or the sentences only say "a computer" there.
+- **A Fonso, a computer or a service without a name reads right in every language.** There's nothing to do for it: take the sentences as before. The word for such a thing used to be put
+  where a name stands, as in "von ein Fonso". Now each sentence that needs it has a form of its own, "von einem Fonso". On a line of its own a computer without a name is "Unnamed
+  computer", and a worker of such a Fonso who asked is "Worker of an unknown Fonso". English inside of a sentence is as it was, but for one: why a device can't sign for such a computer
+  now says "the computer". No sentence with a name in it has changed.
+- **An app with word files of its own that gives `sentences::Filling::named_list` something from `Filling::unnamed`:** the sentence then takes its form `[unnamed]`, if it has one, and
+  no longer one by the number of names.
+
+**A chat paused at a sign-in's own limit says which sign-in.** A person can have two keys of the same provider, and "the Fonso’s sign-in reached its $1.00 daily spending
+limit" didn't say which limit to raise. Now it can say "Paused: the sign-in “Second key” reached its $1.00 daily spending limit." The same holds for the monthly limit, and
+for a next step that doesn't fit into what's left. No type changed, and an app that does nothing shows the same sentences as before.
+
+- **One call to swap:** where the app makes the line at the chat's end for `Beside::ending`, call `rows::ending::run_ending_saved` in place of `run_ending_named` or
+  `run_ending`. It takes `saved` before the language: what the person calls a saved key or account, by its id, the same as `approval_words::App::saved`. An app that words
+  the run itself has `LastRun::ending_saved`, and for a limit alone `spend_pause::paused_named`.
+- **Give `None` for a name that the app doesn't have,** and never the id. Then the sentence without a name stands there, as it does for an empty name. For the limit of a
+  Fonso, a project or everything, nothing is looked up.
+- **Read the vault's list** when a paused run names a sign-in that the app doesn't know yet, and make the line anew when the name comes or changes.
+
+**Words only, nothing to do:** the vault's new cause `recovery_key_differs_from_fleet` stands in all six languages.
+
 ### Moving to 0.46.0
 
 **What a card allows without saying it has a heading.** `approval_words::Shown::left_out` has the files, folders or the command that no text of the card names. Without

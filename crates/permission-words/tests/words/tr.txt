@@ -35,13 +35,12 @@ Permission · Waiting for the change
 Permission · Nobody knows if the change arrived
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12: Bu iznin geri alınıp alınmadığı bilinmiyor.
-  Bu kural studio · a12 üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  studio · a12: Bu iznin geri alınıp alınmadığı bilinmiyor. Hâlâ izin veriliyor olabilir.
 
 Permission · The change couldn't reach the computer
   [As written] Use a saved key
   studio · a12, studio · b34
-  studio · a12 henüz bu değişikliği onaylamadı. İzin o bilgisayarda hâlâ geçerli olabilir.
+  studio · a12 bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
 
 Permission · Identity check did not finish
   [As written] Use a saved key
@@ -184,8 +183,7 @@ Refusal · Nobody knows if the change arrived
   [As written] Use a saved key
   İzin verilmedi
   studio · a12, studio · b34
-  studio · a12: Buna yeniden izin verilip verilmediği bilinmiyor. Sonucu listede göreceksiniz.
-  Bu kural studio · a12 üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  studio · a12: Buna yeniden izin verilip verilmediği bilinmiyor. Artık izin veriliyor olabilir. Sonucu listede göreceksiniz.
 
 Refusal · The change couldn't reach the computer
   [As written] Use a saved key
@@ -348,14 +346,13 @@ Unknown effect · Nobody knows if the change arrived
   [As written] Use a saved key
   Bu uygulama bunun neye izin verdiğini anlayamıyor
   studio · a12, studio · b34
-  studio · a12: Bu iznin geri alınıp alınmadığı bilinmiyor.
-  Bu kural studio · a12 üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  studio · a12: Bu iznin geri alınıp alınmadığı bilinmiyor. Hâlâ izin veriliyor olabilir.
 
 Unknown effect · The change couldn't reach the computer
   [As written] Use a saved key
   Bu uygulama bunun neye izin verdiğini anlayamıyor
   studio · a12, studio · b34
-  studio · a12 henüz bu değişikliği onaylamadı. İzin o bilgisayarda hâlâ geçerli olabilir.
+  studio · a12 bilgisayarına ulaşılamadı, bu yüzden orada hiçbir şey geri alınmadı.
 
 Unknown effect · Identity check did not finish
   [As written] Use a saved key
@@ -501,7 +498,7 @@ Signed Confirm · It never reached the computer
 Signed Confirm · It isn't known if it arrived
   [As written] Use a saved key
   studio · a12
-  studio · a12: Bunun ulaşıp ulaşmadığı henüz bilinmiyor.
+  studio · a12: Bunun ulaşıp ulaşmadığı bilinmiyor. Alfonso bunu kendiliğinden yeniden göndermeyecek.
 
 Signed AllowAgain · On its way
   [As written] Use a saved key
@@ -540,8 +537,7 @@ Signed AllowAgain · It isn't known if it arrived
   [As written] Use a saved key
   İzin verilmedi
   studio · a12
-  studio · a12: Bunun ulaşıp ulaşmadığı henüz bilinmiyor.
-  Bu kural studio · a12 üzerinde, değişiklik orada onaylanana kadar geçerli kalır.
+  studio · a12: Bunun ulaşıp ulaşmadığı bilinmiyor. Alfonso bunu kendiliğinden yeniden göndermeyecek.
 
 Permission on 1 computer(s), with limits and an end
   [As written] Use a saved key
@@ -716,7 +712,8 @@ What the permissions list doesn't know
   studio · a12 henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
   Hizmet Bağlantıları, studio · b34 bilgisayarında kapalı
   Bu izinlerin okunduğu zaman: <at 1800000000000>.
-  studio · a12 bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio · a12 bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
+  studio · b34 bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden burada bu hizmet için gösterilenler güncel olmayabilir.
   studio · b34 yanıt verene kadar burada e-postayla ilgili 1 kural eksik.
   studio · a12 bilgisayarındaki Hizmet Bağlantıları hizmetinin bazı izinleri okunamadı. Okunana kadar geçerli olmazlar.
   2 izin gösterilemiyor. Bu izinlere loft bilgisayarında bakın.
@@ -734,16 +731,16 @@ One computer still starting, for long · a Fonso without permissions
   loft henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
 
 A computer without a name still starting · the empty list
-  Bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
 
 A computer without a name still starting · a Fonso without permissions
-  Bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
 
 A computer without a name still starting, for long · the empty list
-  Bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
 
 A computer without a name still starting, for long · a Fonso without permissions
-  Bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
+  O bilgisayar henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
 
 Two computers still starting · the empty list
   loft hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
@@ -1604,13 +1601,37 @@ Alfonso on the computer itself
   Ne cevap verildiği bilinmiyor
   loft bilgisayarındaki Alfonso · studio · a12 bilgisayarında
 
+A Fonso without a name asked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  bu iPhone · studio · a12 bilgisayarında
+
+A Fonso without a name asked and answered
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir istek
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · studio · a12 bilgisayarında
+
+A permission given to a Fonso without a name
+  <day of 1800000000000>
+  <at 1800000000000>
+  Bir izin
+  Bilinmeyen Fonso
+  Ne cevap verildiği bilinmiyor
+  Bir Fonso tarafından · studio · a12 bilgisayarında
+
 A permission given to 1 Fonsos
   <day of 1800000000000>
   <at 1800000000000>
   Bir izin
   Cedar
   Ne cevap verildiği bilinmiyor
-  loft bilgisayarındaki Alfonso · studio · a12 bilgisayarında
+  Bir Fonso tarafından · studio · a12 bilgisayarında
 
 A permission given to 2 Fonsos
   <day of 1800000000000>
@@ -1618,7 +1639,7 @@ A permission given to 2 Fonsos
   Bir izin
   Cedar ve bir Fonso
   Ne cevap verildiği bilinmiyor
-  loft bilgisayarındaki Alfonso · studio · a12 bilgisayarında
+  Bir Fonso tarafından · studio · a12 bilgisayarında
 
 A permission given to 3 Fonsos
   <day of 1800000000000>
@@ -1626,7 +1647,7 @@ A permission given to 3 Fonsos
   Bir izin
   Cedar ve 2 Fonso daha
   Ne cevap verildiği bilinmiyor
-  loft bilgisayarındaki Alfonso · studio · a12 bilgisayarında
+  Bir Fonso tarafından · studio · a12 bilgisayarında
 
 A permission given to 4 Fonsos
   <day of 1800000000000>
@@ -1634,7 +1655,7 @@ A permission given to 4 Fonsos
   Bir izin
   Cedar ve 3 Fonso daha
   Ne cevap verildiği bilinmiyor
-  loft bilgisayarındaki Alfonso · studio · a12 bilgisayarında
+  Bir Fonso tarafından · studio · a12 bilgisayarında
 
 Your whole answer
   Cevaplanan istek
@@ -1664,6 +1685,23 @@ A Fonso's whole answer
   <at 1800000000000>
   Cihaz
   Cedar
+  Kimlik doğrulaması
+  Doğrulandı
+  Kaydedilirken kısaltıldı.
+  Alfonso’nun bu sürümü bunun tamamını gösteremiyor.
+  Cedar adlı Fonsonun izinleri
+
+The whole answer of a Fonso without a name
+  Cevaplanan istek
+  Bir izin
+  studio · a12 bilgisayarında, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  Cedar için
+  Bir Fonsonun cevabı
+  Ne cevap verildiği bilinmiyor
+  Ne zaman
+  <at 1800000000000>
+  Cihaz
+  Bilinmeyen Fonso
   Kimlik doğrulaması
   Doğrulandı
   Kaydedilirken kısaltıldı.
@@ -1827,7 +1865,7 @@ History deleted
   studio · a12 bilgisayarındaki geçmiş silindi.
 
 Identity verification did not finish
-  Silinmedi. Kimlik doğrulaması tamamlanmadı.
+  studio · a12 bilgisayarındaki geçmiş silinmedi. Kimlik doğrulaması tamamlanmadı.
 
 Couldn't reach the computer
   Silinmedi. studio · a12 bilgisayarına ulaşılamadı.
@@ -1839,7 +1877,7 @@ We don't know if it was deleted
   studio · a12 bilgisayarının geçmişi silip silmediği bilinmiyor. Yeniden yanıt verdiğinde kontrol edin.
 
 The deletion was refused
-  Silinmedi. studio · a12 isteği reddetti.
+  studio · a12 isteği reddetti, bu yüzden oradaki geçmiş silinmedi.
 
 History delete · verification unavailable · NoScreenLock
   Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
@@ -1851,7 +1889,7 @@ History delete · verification unavailable · NoFinger
 
 History delete · verification unavailable · NoSensor
   Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
-  Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Başka bir cihazda onaylayın.
+  Bu iPhone siz olduğunuzu doğrulayamıyor. Bunun için parmak iziniz veya yüzünüz gerekiyor, ama cihazda ikisi için de sensör yok. Silmek için başka bir cihaz kullanın.
 
 History delete · verification unavailable · KeyGone
   Bu iPhone şu anda siz olduğunuzu doğrulayamıyor. Hiçbir şey silinmedi.
@@ -1884,7 +1922,7 @@ Project folder · Checking
 Project folder · Cannot verify the folder
   Proje klasörü
   Garden · /example/garden
-  Bu klasör doğrulanamıyor.
+  Bu klasör doğrulanamıyor, bu yüzden studio · a12 bilgisayarında onaylı olup olmadığı bilinmiyor.
 
 Project folder · Computer away
   Proje klasörü
@@ -1899,7 +1937,31 @@ Project folder · Approval isn't offered
 Project folder · The folder wasn't read
   Proje klasörü
   Garden · /example/garden
-  Klasörler okunamadı.
+  studio · a12 bilgisayarındaki klasörler okunamadı.
+
+The approval was not confirmed · It can be approved again
+  Proje klasörü
+  Garden · /example/garden
+  Klasör studio · a12 bilgisayarında onaylı değil.
+  Onaylamak…
+
+The approval was not confirmed · Computer away
+  Proje klasörü
+  Garden · /example/garden
+  studio · a12 bilgisayarına ulaşılamıyor
+  Klasörün studio · a12 bilgisayarında onaylı olup olmadığı bilinmiyor.
+
+The approval was not confirmed · Approval isn't offered
+  Proje klasörü
+  Garden · /example/garden
+  studio · a12 bilgisayarında onaylayın.
+  Klasör studio · a12 bilgisayarında onaylı değil.
+
+The approval was not confirmed · The folder wasn't read
+  Proje klasörü
+  Garden · /example/garden
+  studio · a12 bilgisayarındaki klasörler okunamadı.
+  Klasörün studio · a12 bilgisayarında onaylı olup olmadığı bilinmiyor.
 
 Folder disappeared from the list · Changed
   Çalışma alanı klasörü
@@ -1914,12 +1976,12 @@ Folder disappeared from the list · Declined
 Folder disappeared from the list · No identity check
   Çalışma alanı klasörü
   Garden · /example/garden
-  Şu anda doğrulama yapılamıyor.
+  studio · a12 bilgisayarı sizden doğrulama isteyemedi, bu yüzden klasör orada onaylanmadı.
 
 Folder disappeared from the list · Refused on the computer
   Çalışma alanı klasörü
   Garden · /example/garden
-  studio · a12 bilgisayarı bunu reddetti.
+  studio · a12 bilgisayarı bunu reddetti, bu yüzden klasör orada onaylanmadı.
 
 Folder disappeared from the list · Didn't reach the computer
   Çalışma alanı klasörü
@@ -1929,7 +1991,7 @@ Folder disappeared from the list · Didn't reach the computer
 Folder disappeared from the list · Not confirmed
   Çalışma alanı klasörü
   Garden · /example/garden
-  studio · a12 bilgisayarı henüz bunu doğrulamadı.
+  Klasörün studio · a12 bilgisayarında onaylı olup olmadığı bilinmiyor.
 
 Folder has no row · Waiting for confirmation
   Proje klasörü
@@ -1954,7 +2016,7 @@ Workspace approval sheet · Ready to approve
 Workspace approval sheet · Not read
   Çalışma alanı klasörü · studio · a12 bilgisayarında
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
-  Klasörler okunamadı.
+  studio · a12 bilgisayarındaki klasörler okunamadı, bu yüzden bu klasörün şu anda onaylı olup olmadığı bilinmiyor.
 
 Workspace approval sheet · Away
   Çalışma alanı klasörü · studio · a12 bilgisayarında
@@ -1974,7 +2036,7 @@ Workspace approval sheet · Changed
 Workspace approval sheet · Cannot verify
   Çalışma alanı klasörü · studio · a12 bilgisayarında
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
-  Bu klasör doğrulanamıyor.
+  Bu klasör doğrulanamıyor, bu yüzden studio · a12 bilgisayarında onaylı olup olmadığı bilinmiyor.
 
 Folder page · reading the list
   Klasör onayları
@@ -1992,7 +2054,7 @@ Folder page · Not offered
   Yeniden dene
 
 Folder page · No reply
-  Klasörler okunamadı.
+  studio · a12 bilgisayarındaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
   Yeniden dene
 
 Folder page · Refused
@@ -2000,8 +2062,15 @@ Folder page · Refused
   Yeniden dene
 
 Folder page · Unreadable
-  Klasörler okunamadı.
+  studio · a12 bilgisayarındaki klasörler okunamadı, bu yüzden hangilerinin onaylı olduğu bilinmiyor.
   Yeniden dene
+
+Folder page · no reply, with the folders from the last list
+  studio · a12 bilgisayarındaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+
+Folder page · no reply, and the last list had no folders
+  studio · a12 bilgisayarındaki klasörler okunamadı, bu yüzden burada gösterilenler güncel olmayabilir.
+  Klasör yok.
 
 The computer is starting and might still offer approval
 
@@ -2020,7 +2089,7 @@ Folder page · 3 unreadable
 Recorded permissions · causes-cingulate-v1/module-list-unread.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Adsız hizmet hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · made-up-stopped-v1/list-all.json
@@ -3414,7 +3483,7 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
   [As written] Send email
   [As written] Send email to mail.example.test
@@ -3471,19 +3540,19 @@ Recorded permissions · permissions-last-read-v1/empty.json
 Recorded permissions · permissions-last-read-v1/empty.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/never-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/never-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/non-durable.json
@@ -3512,13 +3581,13 @@ Recorded permissions · permissions-last-read-v1/non-durable.json
 Recorded permissions · permissions-last-read-v1/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-local-desktop.json
@@ -3818,7 +3887,7 @@ Recorded permissions · permissions-last-read-v1/row-words.json
 
 Recorded permissions · permissions-last-read-v1/row-words.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  Adsız hizmet, studio bilgisayarında kapalı
+  Adsız bir hizmet, studio bilgisayarında kapalı
   Bu izinlerin okunduğu zaman: <at 1060000>.
   mbp henüz yanıt vermedi
   [As written] Grove settings
@@ -3910,7 +3979,7 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
 Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
@@ -3987,7 +4056,7 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.json
@@ -4005,19 +4074,19 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/empty.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/never-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/never-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
@@ -4046,13 +4115,13 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-du
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-local-desktop.json
@@ -4407,7 +4476,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
@@ -4484,7 +4553,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-linked-rows-v1/link-agent-filtered.json
@@ -4591,9 +4660,9 @@ Recorded permissions · permissions-linked-rows-v1/link-other-holder.json
 
 Recorded permissions · permissions-linked-rows-v1/list-last-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  Adsız hizmet, studio bilgisayarında kapalı
+  Adsız bir hizmet, studio bilgisayarında kapalı
   Bu izinlerin okunduğu zaman: <at 1060000>.
-  Adsız hizmet, studio bilgisayarında kapalı
+  Adsız bir hizmet, studio bilgisayarında kapalı
   Bu izinlerin okunduğu zaman: <at 1060000>.
   mbp henüz yanıt vermedi
   [As written] Wren bot
@@ -4990,7 +5059,7 @@ Recorded permissions · permissions-v1/federated-holders.json
 Recorded permissions · permissions-v1/federated-provider-liveness-unavailable.json
   Fonsolarınızın size sormadan yapabilecekleri.
   İzinler okunuyor…
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
 
 Recorded permissions · permissions-v1/list-all-holder-labels.json
@@ -5044,7 +5113,7 @@ Recorded permissions · permissions-v1/list-all-ok.json
 
 Recorded permissions · permissions-v1/list-all-unreachable.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Hizmet Bağlantıları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
   [As written] All sites
   Geniş erişim
@@ -5075,7 +5144,7 @@ Recorded permissions · permissions-v1/list-all-unreachable.json
 
 Recorded permissions · permissions-v1/list-all-unsupported.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  studio bilgisayarında Temel Ajan Araçları hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında Temel Ajan Araçları hizmetinin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
   [As written] All sites
   Geniş erişim
@@ -5124,7 +5193,7 @@ Recorded permissions · permissions-v1/served-list-all-revoke-pending.json
 
 Recorded permissions · permissions-v1/served-list-not-ready.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  studio bilgisayarında Adsız hizmet hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
   [As written] TextEdit
   [As written] the app TextEdit
@@ -5145,7 +5214,7 @@ Recorded permissions · permissions-v1/served-list-sim.json
 
 Recorded permissions · permissions-v1/served-list-timeout.json
   Fonsolarınızın size sormadan yapabilecekleri.
-  studio bilgisayarında Adsız hizmet hizmetinin nelere izin verdiği okunamadı.
+  studio bilgisayarında adsız bir hizmetin nelere izin verdiği okunamadı, bu yüzden bunlar burada eksik olabilir.
   mbp henüz yanıt vermedi
   [As written] TextEdit
   [As written] the app TextEdit
@@ -9712,7 +9781,7 @@ Recorded history · approvals-history-removals-v1/ability-reduced.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Calendar: Work and Home
-  bir Fonso
+  Bilinmeyen Fonso
   [As written] Revoked
   bu uygulamanın tanımadığı bir cihaz
   Cevaplanan istek
@@ -9732,7 +9801,7 @@ Recorded history · approvals-history-removals-v1/denial-removed.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Removed a "Don't allow": Mail to example.test
-  bir Fonso
+  Bilinmeyen Fonso
   [As written] Removed
   bu uygulamanın tanımadığı bir cihaz
   Cevaplanan istek
@@ -9750,7 +9819,7 @@ Recorded history · approvals-history-removals-v1/plugin-off.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Cedar may use Mail
-  bir Fonso
+  Bilinmeyen Fonso
   [As written] Revoked
   bu uygulamanın tanımadığı bir cihaz
   Cevaplanan istek
@@ -9768,13 +9837,13 @@ Recorded history · approvals-history-removals-v1/server-removed.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Cedar may use Map tool 1, and 69 more
-  Kimin sorduğu bilinmiyor · bir Fonso, bir Fonso ve bir Fonso için
+  Kimin sorduğu bilinmiyor · Bir Fonso, bir Fonso ve bir Fonso için
   [As written] Revoked
   bu uygulamanın tanımadığı bir cihaz
   Cevaplanan istek
   [As written] Revoked: Cedar may use Map tool 1, and 69 more
   studio bilgisayarında
-  bir Fonso, bir Fonso ve bir Fonso için
+  Bir Fonso, bir Fonso ve bir Fonso için
   Cevabınız
   [As written] Revoked
   Ne zaman
@@ -9787,7 +9856,7 @@ Recorded history · approvals-history-removals-v1/without-by.json
   <day of 1798355470000>
   <at 1798355470000>
   [As written] Revoked: Birch may use Maps
-  bir Fonso
+  Bilinmeyen Fonso
   [As written] Revoked
   bu uygulamanın tanımadığı bir cihaz
   Cevaplanan istek

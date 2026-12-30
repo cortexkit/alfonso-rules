@@ -95,6 +95,12 @@ recovery_key_changed = { $computer ->
        *[other] { $computer } bilgisayarındaki kurtarma anahtarı istek açıkken değişti.
     }
     .help = Şimdi hangi kurtarma anahtarının saklandığını görmek için kasanın durumuna bakın.
+recovery_key_differs_from_fleet = { $computer ->
+        [here] Bu bilgisayardaki kurtarma anahtarı, diğer bilgisayarlarınızdakinden farklı.
+        [unnamed] Bilgisayarlarınızdan birindeki kurtarma anahtarı, diğerlerindekinden farklı.
+       *[other] { $computer } bilgisayarındaki kurtarma anahtarı, diğer bilgisayarlarınızdakinden farklı.
+    }
+    .help = Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
 recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
     .help = { $computer ->
         [here] Aynı kurtarma anahtarını burada da kullanın.

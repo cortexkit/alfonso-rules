@@ -1,14 +1,28 @@
 a_computer = un equipo
 
+a_computer_marked = { $mark } (equipo sin nombre)
+
 a_fonso = un Fonso
 
-a_service = Servicio sin nombre
+a_fonso_first = Un Fonso
+
+a_service = un servicio sin nombre
+
+a_service_first = Un servicio sin nombre
+
+alone = { $name }
 
 another_computer = Otro equipo
+
+another_computer_inside = otro equipo
+
+another_computer_marked = { $mark } (otro equipo)
 
 beside = { $left } · { $right }
 
 comma = { $left }, { $right }
+
+computer_unnamed = Equipo sin nombre
 
 holder_project = Todos en «{ $project }»
 
@@ -26,9 +40,12 @@ perm_again = Volver a permitir…
 
 perm_again_not = No se pudo volver a permitir. Sigue sin estar permitido.
 
-perm_again_not_known = No se sabe si esto vuelve a estar permitido. La lista lo mostrará.
+perm_again_not_known = No se sabe si esto vuelve a estar permitido. Puede que ya lo esté. La lista lo mostrará.
 
-perm_again_not_reached = No se pudo conectar con { $computer }. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+perm_again_not_reached = { $computer ->
+    [unnamed] No se pudo conectar con el equipo. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+   *[other] No se pudo conectar con { $computer }. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+}
 
 perm_again_pending = { $computer } todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
 
@@ -58,7 +75,10 @@ perm_ask_for = Para: { $holder }
 
 perm_ask_gone = Esta regla ya no existe.
 
-perm_ask_module_away = { $service } no responde en { $computer }. Inténtalo de nuevo en un momento.
+perm_ask_module_away = { $computer ->
+    [unnamed] { $service } no responde en el equipo. Inténtalo de nuevo en un momento.
+   *[other] { $service } no responde en { $computer }. Inténtalo de nuevo en un momento.
+}
 
 perm_ask_must_ask = { $fonso } tendrá que volver a pedir permiso.
 
@@ -70,7 +90,10 @@ perm_ask_must_ask_with_workers = { $fonso } y sus agentes auxiliares tendrán qu
 
 perm_ask_must_ask_with_workers_unknown = Un Fonso y sus agentes auxiliares tendrán que volver a pedir permiso.
 
-perm_ask_no_answer = No se pudo conectar con { $computer }. No se cambió nada.
+perm_ask_no_answer = { $computer ->
+    [unnamed] No se pudo conectar con el equipo. No se cambió nada.
+   *[other] No se pudo conectar con { $computer }. No se cambió nada.
+}
 
 perm_ask_not_before = Esta prohibición se podrá quitar a partir de esta hora: { $time }. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
 
@@ -134,7 +157,10 @@ perm_heading_fonsos = Fonsos
 
 perm_heading_other = Otros
 
-perm_here_not_accepted = { WORDS($device, -this-device-first) } aún no está configurado para aprobar permisos en { $computer }.
+perm_here_not_accepted = { $computer ->
+    [unnamed] { WORDS($device, -this-device-first) } aún no está configurado para aprobar permisos en el equipo.
+   *[other] { WORDS($device, -this-device-first) } aún no está configurado para aprobar permisos en { $computer }.
+}
 
 perm_installed = Complemento instalado
 
@@ -144,7 +170,16 @@ perm_keeps = Este permiso sigue vigente en { $computers }.
 
 perm_latest = Como muy tarde: { $time }
 
-perm_left = Se quedó en { $computer }. Ahora { $fonso } funciona en { $other_computer }.
+perm_left = { $computer ->
+    [unnamed] { $other_computer ->
+        [unnamed] Se quedó en el equipo. Ahora { $fonso } funciona en otro equipo.
+       *[other] Se quedó en el equipo. Ahora { $fonso } funciona en { $other_computer }.
+    }
+   *[other] { $other_computer ->
+        [unnamed] Se quedó en { $computer }. Ahora { $fonso } funciona en otro equipo.
+       *[other] Se quedó en { $computer }. Ahora { $fonso } funciona en { $other_computer }.
+    }
+}
 
 perm_mail_account = Cuenta: { $address }
 
@@ -160,7 +195,10 @@ perm_mail_rule_id = ID de la regla: { $id }
 
 perm_mail_same = Otra regla dice lo mismo, pero usa otra sesión de Google.
 
-perm_mail_sent_from = Enviado desde { $computer }
+perm_mail_sent_from = { $computer ->
+    [unnamed] Enviado desde el equipo
+   *[other] Enviado desde { $computer }
+}
 
 perm_mail_sent_from_unknown = Enviado desde otro equipo
 
@@ -170,7 +208,10 @@ perm_mail_to = Para: { $recipient }
 
 perm_mail_unreadable = El remitente y los destinatarios no están disponibles.
 
-perm_needs_confirm = Necesita tu confirmación para { $computer }
+perm_needs_confirm = { $computer ->
+    [unnamed] Necesita tu confirmación para el equipo
+   *[other] Necesita tu confirmación para { $computer }
+}
 
 perm_no_match = Ningún permiso coincide con «{ $query }»
 
@@ -182,11 +223,19 @@ perm_none_here = Aquí no aparece ningún permiso.
 
 perm_not_checked = Todavía sin comprobar
 
-perm_not_counting_yet = Todavía no es válido en { $computer }
+perm_not_counting_yet = { $computer ->
+    [unnamed] Todavía no es válido en el equipo
+   *[other] Todavía no es válido en { $computer }
+}
 
-perm_not_known = No se sabe si esto se revocó.
+perm_not_known = No se sabe si esto se revocó. Puede que siga permitido.
 
-perm_not_reached = { $computer } todavía no ha confirmado el cambio. Puede que el permiso siga siendo válido allí.
+perm_not_known_only = No se sabe si esto se revocó.
+
+perm_not_reached = { $computer ->
+    [unnamed] No se pudo conectar con el equipo, así que allí no se revocó nada.
+   *[other] No se pudo conectar con { $computer }, así que allí no se revocó nada.
+}
 
 perm_not_revoked = No se pudo revocar. Sigue permitido.
 
@@ -198,28 +247,67 @@ perm_not_verified = No se cambió nada. La verificación de que eres tú no se c
 
 perm_note_from = Última lectura de sus permisos: { $time }.
 
-perm_note_incomplete = No se pudieron leer algunos permisos de «{ $service }» en { $computer }. No se aplican hasta que se puedan leer.
+perm_note_incomplete = { $service ->
+    [unnamed] { $computer ->
+        [unnamed] No se pudieron leer algunos permisos de un servicio sin nombre en el equipo. No se aplican hasta que se puedan leer.
+       *[other] No se pudieron leer algunos permisos de un servicio sin nombre en { $computer }. No se aplican hasta que se puedan leer.
+    }
+   *[other] { $computer ->
+        [unnamed] No se pudieron leer algunos permisos de «{ $service }» en el equipo. No se aplican hasta que se puedan leer.
+       *[other] No se pudieron leer algunos permisos de «{ $service }» en { $computer }. No se aplican hasta que se puedan leer.
+    }
+}
 
-perm_note_not_allowed = { WORDS($device, -this-device-first) } no tiene permiso para ver los permisos de { $computer }.
+perm_note_not_allowed = { $computer ->
+    [unnamed] { WORDS($device, -this-device-first) } no tiene permiso para ver los permisos del equipo.
+   *[other] { WORDS($device, -this-device-first) } no tiene permiso para ver los permisos de { $computer }.
+}
 
 perm_note_not_kept = { $count ->
-    [one] Aquí falta { NUMBER($count) } regla sobre el correo hasta que { $computer } responda.
-    [many] Aquí faltan { NUMBER($count) } de reglas sobre el correo hasta que { $computer } responda.
-   *[other] Aquí faltan { NUMBER($count) } reglas sobre el correo hasta que { $computer } responda.
+    [one] { $computer ->
+        [unnamed] Aquí falta { NUMBER($count) } regla sobre el correo hasta que el equipo responda.
+       *[other] Aquí falta { NUMBER($count) } regla sobre el correo hasta que { $computer } responda.
+    }
+    [many] { $computer ->
+        [unnamed] Aquí faltan { NUMBER($count) } de reglas sobre el correo hasta que el equipo responda.
+       *[other] Aquí faltan { NUMBER($count) } de reglas sobre el correo hasta que { $computer } responda.
+    }
+   *[other] { $computer ->
+        [unnamed] Aquí faltan { NUMBER($count) } reglas sobre el correo hasta que el equipo responda.
+       *[other] Aquí faltan { NUMBER($count) } reglas sobre el correo hasta que { $computer } responda.
+    }
 }
 
 perm_note_not_yet = { $computer } todavía no ha respondido
 
-perm_note_off = El servicio «{ $service }» está desactivado en { $computer }
+perm_note_off = { $service ->
+    [unnamed] { $computer ->
+        [unnamed] Un servicio sin nombre está desactivado en el equipo
+       *[other] Un servicio sin nombre está desactivado en { $computer }
+    }
+   *[other] { $computer ->
+        [unnamed] El servicio «{ $service }» está desactivado en el equipo
+       *[other] El servicio «{ $service }» está desactivado en { $computer }
+    }
+}
 
 perm_note_off_from = Última lectura: { $time }.
 
 perm_note_quiet = { $computer } no responde
 
 perm_note_rows = { $count ->
-    [one] { NUMBER($count) } permiso no se puede mostrar. Míralo en { $computer }.
-    [many] { NUMBER($count) } de permisos no se pueden mostrar. Míralos en { $computer }.
-   *[other] { NUMBER($count) } permisos no se pueden mostrar. Míralos en { $computer }.
+    [one] { $computer ->
+        [unnamed] { NUMBER($count) } permiso no se puede mostrar. Míralo en el equipo.
+       *[other] { NUMBER($count) } permiso no se puede mostrar. Míralo en { $computer }.
+    }
+    [many] { $computer ->
+        [unnamed] { NUMBER($count) } de permisos no se pueden mostrar. Míralos en el equipo.
+       *[other] { NUMBER($count) } de permisos no se pueden mostrar. Míralos en { $computer }.
+    }
+   *[other] { $computer ->
+        [unnamed] { NUMBER($count) } permisos no se pueden mostrar. Míralos en el equipo.
+       *[other] { NUMBER($count) } permisos no se pueden mostrar. Míralos en { $computer }.
+    }
 }
 
 perm_note_silent = { $computer } no responde, así que sus permisos no aparecen aquí.
@@ -230,13 +318,36 @@ perm_note_starting = { $computer } todavía se está iniciando, así que puede q
 
 perm_note_starting_long = { $computer } todavía no ha iniciado todo, así que puede que aquí falten algunos de sus permisos.
 
-perm_note_unread = No se pudo leer lo que «{ $service }» permite en { $computer }.
+perm_note_unread = { $service ->
+    [unnamed] { $computer ->
+        [unnamed] No se pudo leer lo que un servicio sin nombre permite en el equipo, así que puede que falte aquí.
+       *[other] No se pudo leer lo que un servicio sin nombre permite en { $computer }, así que puede que falte aquí.
+    }
+   *[other] { $computer ->
+        [unnamed] No se pudo leer lo que «{ $service }» permite en el equipo, así que puede que falte aquí.
+       *[other] No se pudo leer lo que «{ $service }» permite en { $computer }, así que puede que falte aquí.
+    }
+}
+
+perm_note_unread_older = { $service ->
+    [unnamed] { $computer ->
+        [unnamed] No se pudo leer lo que un servicio sin nombre permite en el equipo, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+       *[other] No se pudo leer lo que un servicio sin nombre permite en { $computer }, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+    }
+   *[other] { $computer ->
+        [unnamed] No se pudo leer lo que «{ $service }» permite en el equipo, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+       *[other] No se pudo leer lo que «{ $service }» permite en { $computer }, así que lo que se muestra aquí de este servicio puede estar desactualizado.
+    }
+}
 
 perm_nothing = No se permite nada sin preguntar.
 
 perm_on_computer = Cambia esto en un equipo.
 
-perm_only_on = Solo en { $computer }
+perm_only_on = { $computer ->
+    [unnamed] Solo en el equipo
+   *[other] Solo en { $computer }
+}
 
 perm_others = Otros
 
@@ -250,17 +361,32 @@ perm_refused = No permitido
 
 perm_removal_unreadable = No se puede leer en qué equipos se ha quitado ya.
 
-perm_removed_failed = Quitado en { $computer }. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+perm_removed_failed = { $computer ->
+    [unnamed] Quitado en el equipo. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+   *[other] Quitado en { $computer }. No se pudo confirmar en otros equipos. Quítalo en los equipos de abajo donde siga activo.
+}
 
 perm_removed_everywhere = Quitado en todos los equipos.
 
-perm_removed_here = Se quitó en { $computer }.
+perm_removed_here = { $computer ->
+    [unnamed] Se quitó en el equipo.
+   *[other] Se quitó en { $computer }.
+}
 
-perm_removed_not_confirmed = Quitado en { $computer }. No se pudo confirmar en otros equipos.
+perm_removed_not_confirmed = { $computer ->
+    [unnamed] Quitado en el equipo. No se pudo confirmar en otros equipos.
+   *[other] Quitado en { $computer }. No se pudo confirmar en otros equipos.
+}
 
-perm_removed_only_here = Se quitó solo en { $computer }.
+perm_removed_only_here = { $computer ->
+    [unnamed] Se quitó solo en el equipo.
+   *[other] Se quitó solo en { $computer }.
+}
 
-perm_removing = Quitado en { $computer }. Quitando en otros equipos…
+perm_removing = { $computer ->
+    [unnamed] Quitado en el equipo. Quitando en otros equipos…
+   *[other] Quitado en { $computer }. Quitando en otros equipos…
+}
 
 perm_revoke = Revocar
 
@@ -272,23 +398,44 @@ perm_revoked_everywhere = Revocado en todos los equipos.
 
 perm_revoked_everywhere_stopping = Se revocó en todos los equipos. Se está deteniendo el trabajo que usaba el permiso.
 
-perm_revoked_failed = Revocado en { $computer }. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+perm_revoked_failed = { $computer ->
+    [unnamed] Revocado en el equipo. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+   *[other] Revocado en { $computer }. No se pudo confirmar en otros equipos. Revoca el permiso en los equipos de abajo donde siga activo.
+}
 
-perm_revoked_here = Se revocó en { $computer }.
+perm_revoked_here = { $computer ->
+    [unnamed] Se revocó en el equipo.
+   *[other] Se revocó en { $computer }.
+}
 
-perm_revoked_not_confirmed = Revocado en { $computer }. No se pudo confirmar en otros equipos.
+perm_revoked_not_confirmed = { $computer ->
+    [unnamed] Revocado en el equipo. No se pudo confirmar en otros equipos.
+   *[other] Revocado en { $computer }. No se pudo confirmar en otros equipos.
+}
 
-perm_revoked_only_here = Se revocó solo en { $computer }.
+perm_revoked_only_here = { $computer ->
+    [unnamed] Se revocó solo en el equipo.
+   *[other] Se revocó solo en { $computer }.
+}
 
 perm_revoked_stopping = Se revocó. Se está deteniendo el trabajo que usaba el permiso.
 
-perm_revoked_stopping_on = Se revocó en { $computer }. Se está deteniendo el trabajo que usaba el permiso.
+perm_revoked_stopping_on = { $computer ->
+    [unnamed] Se revocó en el equipo. Se está deteniendo el trabajo que usaba el permiso.
+   *[other] Se revocó en { $computer }. Se está deteniendo el trabajo que usaba el permiso.
+}
 
-perm_revoked_stopping_only_on = Se revocó solo en { $computer }. Se está deteniendo el trabajo que usaba el permiso.
+perm_revoked_stopping_only_on = { $computer ->
+    [unnamed] Se revocó solo en el equipo. Se está deteniendo el trabajo que usaba el permiso.
+   *[other] Se revocó solo en { $computer }. Se está deteniendo el trabajo que usaba el permiso.
+}
 
 perm_revoking = Revocando…
 
-perm_revoking_elsewhere = Revocado en { $computer }. Revocando en otros equipos…
+perm_revoking_elsewhere = { $computer ->
+    [unnamed] Revocado en el equipo. Revocando en otros equipos…
+   *[other] Revocado en { $computer }. Revocando en otros equipos…
+}
 
 perm_says = { $computer }:
 
@@ -338,11 +485,17 @@ perm_sheet_whole_confirm = Estos permisos van juntos y solo se pueden confirmar 
 
 perm_signed_again = Enviado. Falta que los equipos lo apliquen.
 
-perm_signed_confirmed = Confirmado. Falta que { $computer } lo aplique.
+perm_signed_confirmed = { $computer ->
+    [unnamed] Confirmado. Falta que el equipo lo aplique.
+   *[other] Confirmado. Falta que { $computer } lo aplique.
+}
 
-perm_signed_not_confirmed = No se pudo confirmar. Sigue sin ser válido en { $computer }.
+perm_signed_not_confirmed = { $computer ->
+    [unnamed] No se pudo confirmar. Sigue sin ser válido en el equipo.
+   *[other] No se pudo confirmar. Sigue sin ser válido en { $computer }.
+}
 
-perm_signed_not_known = Todavía no se sabe si esto llegó.
+perm_signed_not_known = No se sabe si esto llegó. Alfonso no lo volverá a enviar por sí solo.
 
 perm_signed_unsure = Todavía no se sabe si esto llegó. Alfonso lo sigue intentando.
 
@@ -398,19 +551,39 @@ perm_unavailable = { $computer } no puede hacer eso en este momento, así que no
 
 perm_until_worker = Hasta que termine este agente auxiliar
 
-perm_went_back = Se restauraron en { $computer } los permisos de la copia de seguridad ({ DAY($date) }). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+perm_unread = { $service ->
+    [unnamed] { $computer ->
+        [unnamed] No se pudo leer lo que un servicio sin nombre permite en el equipo.
+       *[other] No se pudo leer lo que un servicio sin nombre permite en { $computer }.
+    }
+   *[other] { $computer ->
+        [unnamed] No se pudo leer lo que «{ $service }» permite en el equipo.
+       *[other] No se pudo leer lo que «{ $service }» permite en { $computer }.
+    }
+}
+
+perm_went_back = { $computer ->
+    [unnamed] Se restauraron en el equipo los permisos de la copia de seguridad ({ DAY($date) }). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+   *[other] Se restauraron en { $computer } los permisos de la copia de seguridad ({ DAY($date) }). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+}
 
 perm_went_back_dismiss = Descartar
 
 perm_yes_again_all = Volver a permitir en todos los equipos
 
-perm_yes_again_on = Volver a permitir en { $computer }
+perm_yes_again_on = { $computer ->
+    [unnamed] Volver a permitir en el equipo
+   *[other] Volver a permitir en { $computer }
+}
 
 perm_yes_again_these = Volver a permitir en estos equipos
 
 perm_yes_all = Revocar en todos los equipos
 
-perm_yes_on = Revocar en { $computer }
+perm_yes_on = { $computer ->
+    [unnamed] Revocar en el equipo
+   *[other] Revocar en { $computer }
+}
 
 perm_yes_these = Revocar en estos equipos
 

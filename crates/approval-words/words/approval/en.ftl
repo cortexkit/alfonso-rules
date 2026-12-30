@@ -335,6 +335,9 @@ line_no_screen_lock = { WORDS($device, -this-device-first) } doesn’t have { WO
 # Direct the person to another device; setting a lock here is not a fix.
 line_no_sensor = { WORDS($device, -this-device-first) } can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. Approve on another device.
 
+# The same below the end of a delete, such as of the history of a computer. Nothing is approved there.
+line_no_sensor_delete = { WORDS($device, -this-device-first) } can’t verify it’s you. It needs a fingerprint or your face for that and has no sensor for either. To delete, use another device.
+
 # Status when the answer attempt did not finish in time, but the request remains open for retry. Not a decline.
 line_not_answered = The request wasn’t answered. Try again.
 

@@ -30,9 +30,10 @@ pub(crate) enum Picks {
         words: Vec<usize>,
         total: u64,
     },
-    /// It has no name, and a neutral word stands for it. This is the same word at the beginning of a sentence.
+    /// It has no name, and a neutral word stands for it, or it's a list with such a word. At the beginning of a sentence these words
+    /// stand in place of the first piece. A list that begins with a name needs none.
     Unnamed {
-        at_start: String,
+        at_start: Option<String>,
     },
     /// This very computer, for which each sentence has its own words.
     Here,
@@ -106,7 +107,8 @@ impl Filling {
     }
 
     /// A list of names that already carry their identities, and how many names were left out. A neutral word from
-    /// [`Filling::unnamed`] can stand where the app doesn't know a name.
+    /// [`Filling::unnamed`] can stand where the app doesn't know a name. The sentence then takes its form for something without a name,
+    /// because the word that stands for it may not fit where a list of names does.
     pub fn named_list(language: Language, names: Vec<Self>, more: u64) -> Option<Self> {
         let (last, others) = names.split_last()?;
         let [Piece::Name { text, .. } | Piece::Words(text)] = last.pieces() else {
@@ -114,6 +116,11 @@ impl Filling {
         };
         let (before_last, before) = language.between_names(text);
         let last_index = others.len();
+        let at_start = names.first().and_then(|first| match &first.picks {
+            Picks::Unnamed { at_start } => at_start.clone(),
+            _ => None,
+        });
+        let has_unnamed = names.iter().any(Self::is_unnamed);
         let mut pieces: Vec<Piece> = Vec::new();
         for (at, name) in names.into_iter().enumerate() {
             if at > 0 {
@@ -130,7 +137,16 @@ impl Filling {
             }
             pieces.extend(name.pieces);
         }
-        Some(Self::end_list(language, pieces, last_index, more))
+        let mut list = Self::end_list(language, pieces, last_index, more);
+        if has_unnamed {
+            list.picks = Picks::Unnamed { at_start };
+        }
+        Some(list)
+    }
+
+    /// Whether a neutral word stands in it for something that has no name.
+    pub const fn is_unnamed(&self) -> bool {
+        matches!(self.picks, Picks::Unnamed { .. })
     }
 
     fn row<'a>(
@@ -284,7 +300,7 @@ impl Filling {
         Self {
             pieces: vec![Piece::Words(words.to_owned())],
             picks: Picks::Unnamed {
-                at_start: at_start.to_owned(),
+                at_start: Some(at_start.to_owned()),
             },
         }
     }

@@ -50,7 +50,6 @@ fn matters(place: &str) -> bool {
             "picksDigest",
             "inputs",
             "command",
-            "paths",
             "sandboxEscape",
             "grant",
             "transientPreview",
@@ -228,7 +227,7 @@ fn shown(text: &CardText) -> &str {
 }
 
 /// Whether the page says everything that this yes allows.
-fn judge(card: &Value, page: &Page, offer: &Offer) {
+fn judge(card: &Value, page: &Page, offer: &Offer, twice: Option<&str>) {
     let what = page.what.as_ref().expect("the card is shown");
     let kind = match card["kind"].as_str() {
         Some("consent") => Kind::Consent,
@@ -417,9 +416,16 @@ fn judge(card: &Value, page: &Page, offer: &Offer) {
             tool.command.as_ref().map(shown),
             card.get("command").and_then(text)
         );
+        // An unreadable display hint is absent; the ordinary question and options must still stand.
+        let paths = card.get("paths").filter(|paths| {
+            twice != Some("/paths")
+                && paths
+                    .as_array()
+                    .is_some_and(|paths| paths.iter().all(Value::is_string))
+        });
         assert_eq!(
             json!(tool.paths.iter().map(|path| &path.text).collect::<Vec<_>>()),
-            card.get("paths").cloned().unwrap_or(json!([]))
+            paths.cloned().unwrap_or(json!([]))
         );
     }
 }
@@ -601,7 +607,7 @@ fn a_yes_only_to_what_is_shown() {
             assert!(!matters(place), "{place} stands twice in {card}");
         }
         offered.fetch_add(1, Ordering::Relaxed);
-        judge(&card, &page, offer);
+        judge(&card, &page, offer, twice.as_deref());
 
         // And what goes out is just that.
         let (_, params) = answer_of(&actions).expect("it goes out");

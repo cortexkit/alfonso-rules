@@ -1,0 +1,422 @@
+[
+ {
+  "case": "six folders, and the project is suggested",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Users/alice/Work/Projects/Gardens/orchard/plans/2027/trees.json"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard/plans/2027",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans/2027"
+    },
+    {
+     "id": "allow_scope_2",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard/plans",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard"
+    },
+    {
+     "id": "allow_scope_4",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens"
+    },
+    {
+     "id": "allow_scope_5",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects"
+    },
+    {
+     "id": "allow_scope_6",
+     "label": "Always allow changes to everything in /Users/alice/Work",
+     "effect": "grant",
+     "folder": "/Users/alice/Work"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "project"
+  }
+ },
+ {
+  "case": "reading, and the folder of the file is suggested",
+  "card": {
+   "operation": "read",
+   "paths": [
+    "/Users/alice/Documents/recipes/bread.md"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading everything in /Users/alice/Documents/recipes",
+     "effect": "grant",
+     "folder": "/Users/alice/Documents/recipes"
+    },
+    {
+     "id": "allow_scope_2",
+     "label": "Always allow reading everything in /Users/alice/Documents",
+     "effect": "grant",
+     "folder": "/Users/alice/Documents"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "folder"
+  }
+ },
+ {
+  "case": "a wider folder is suggested, and nobody says what it is",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Users/alice/Work/Projects/Gardens/orchard/plans/2027/trees.json"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard/plans/2027",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans/2027"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard/plans",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice"
+  }
+ },
+ {
+  "case": "two files, and the project is suggested",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Users/alice/Work/Projects/Gardens/orchard/plans/trees.json",
+    "/Users/alice/Work/Projects/Gardens/orchard/plans/2027/pears.json"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard/plans",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens/orchard",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow changes to everything in /Users/alice/Work/Projects/Gardens",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "project"
+  }
+ },
+ {
+  "case": "the narrowest folder is not the one of the file",
+  "card": {
+   "operation": "read",
+   "paths": [
+    "/Users/alice/Work/Projects/Gardens/orchard/plans/2027/trees.json"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading everything in /Users/alice/Work/Projects/Gardens/orchard/plans",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard/plans"
+    },
+    {
+     "id": "allow_scope_2",
+     "label": "Always allow reading everything in /Users/alice/Work/Projects/Gardens/orchard",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens/orchard"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow reading everything in /Users/alice/Work/Projects/Gardens",
+     "effect": "grant",
+     "folder": "/Users/alice/Work/Projects/Gardens"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "folder"
+  }
+ },
+ {
+  "case": "outside of the home folder",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Volumes/Archive/letters/1998/may.txt"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Volumes/Archive/letters/1998",
+     "effect": "grant",
+     "folder": "/Volumes/Archive/letters/1998"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Volumes/Archive/letters",
+     "effect": "grant",
+     "folder": "/Volumes/Archive/letters"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow changes to everything in /Volumes/Archive",
+     "effect": "grant",
+     "folder": "/Volumes/Archive"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "folder"
+  }
+ },
+ {
+  "case": "a drive of Windows",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "C:\\Users\\zoe\\garden\\plans\\trees.json"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in C:\\Users\\zoe\\garden\\plans",
+     "effect": "grant",
+     "folder": "C:\\Users\\zoe\\garden\\plans"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in C:\\Users\\zoe\\garden",
+     "effect": "grant",
+     "folder": "C:\\Users\\zoe\\garden"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow changes to everything in C:\\Users\\zoe",
+     "effect": "grant",
+     "folder": "C:\\Users\\zoe"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "suggestedIs": "project"
+  }
+ },
+ {
+  "case": "a server",
+  "card": {
+   "operation": "read",
+   "paths": [
+    "\\\\attic\\photos\\2024\\May\\list.txt"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow reading everything in \\\\attic\\photos\\2024\\May",
+     "effect": "grant",
+     "folder": "\\\\attic\\photos\\2024\\May"
+    },
+    {
+     "id": "allow_scope_2",
+     "label": "Always allow reading everything in \\\\attic\\photos\\2024",
+     "effect": "grant",
+     "folder": "\\\\attic\\photos\\2024"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow reading everything in \\\\attic\\photos",
+     "effect": "grant",
+     "folder": "\\\\attic\\photos"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "suggestedIs": "folder"
+  }
+ },
+ {
+  "case": "a name with letters from right to left",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Users/alice/Documents/مشاريع البستان/خطط/a.txt"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Users/alice/Documents/مشاريع البستان/خطط",
+     "effect": "grant",
+     "folder": "/Users/alice/Documents/مشاريع البستان/خطط"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Users/alice/Documents/مشاريع البستان",
+     "effect": "grant",
+     "folder": "/Users/alice/Documents/مشاريع البستان"
+    },
+    {
+     "id": "allow_scope_3",
+     "label": "Always allow changes to everything in /Users/alice/Documents",
+     "effect": "grant",
+     "folder": "/Users/alice/Documents"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "folder"
+  }
+ },
+ {
+  "case": "names that aren't plain to see",
+  "card": {
+   "operation": "write",
+   "paths": [
+    "/Users/alice/a\nb/Our  photos ❤️/or​chard/a.txt"
+   ],
+   "options": [
+    {
+     "id": "allow_once",
+     "label": "Allow once",
+     "effect": "grant"
+    },
+    {
+     "id": "allow_scope_1",
+     "label": "Always allow changes to everything in /Users/alice/a\nb/Our  photos ❤️/or​chard",
+     "effect": "grant",
+     "folder": "/Users/alice/a\nb/Our  photos ❤️/or​chard"
+    },
+    {
+     "id": "allow_scope_2",
+     "label": "Always allow changes to everything in /Users/alice/a\nb/Our  photos ❤️",
+     "effect": "grant",
+     "folder": "/Users/alice/a\nb/Our  photos ❤️"
+    },
+    {
+     "id": "allow_scope",
+     "label": "Always allow changes to everything in /Users/alice/a\nb",
+     "effect": "grant",
+     "folder": "/Users/alice/a\nb"
+    },
+    {
+     "id": "deny",
+     "label": "Don't allow",
+     "effect": "decline"
+    }
+   ],
+   "home": "/Users/alice",
+   "suggestedIs": "folder"
+  }
+ }
+]

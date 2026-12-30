@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: Este programa de instalación no corresponde a la versión de CortexKit que debe instalar.
         help: Descarga el programa de instalación más reciente y abre ese.
 
+cancel_hub_has_other_members
+    all: Este equipo no puede volver a ser su propio equipo principal.
+        help: Mira qué equipos lo usan como equipo principal y si sigue unido a otros equipos.
+    on studio: studio no puede volver a ser su propio equipo principal.
+        help: Mira qué equipos lo usan como equipo principal y si sigue unido a otros equipos.
+    on one without a name: Ese equipo no puede volver a ser su propio equipo principal.
+        help: Mira qué equipos lo usan como equipo principal y si sigue unido a otros equipos.
+
+cancel_hub_move_held
+    all: El cambio de equipo principal aún no ha terminado.
+        help: Espera a que termine y vuelve a intentarlo.
+
 cancel_hub_unavailable
     all: La unión de tus equipos aún no se puede cancelar, porque no hay conexión con tu equipo principal.
         help: Vuelve a intentarlo en un momento.
+
+cancel_join_changed
+    all: Mientras se esperaba la confirmación, cambió algo en la unión de tus equipos.
+        help: Vuelve a intentar cancelar la unión.
+        command: ck hub join --cancel
+
+cancel_pending
+    all: Este equipo está volviendo a ser su propio equipo principal.
+        help: Para ver el resultado, repite el comando de cancelación.
+        command: ck hub join --cancel
+    on studio: studio está volviendo a ser su propio equipo principal.
+        help: Para ver el resultado, repite el comando de cancelación.
+        command: ck hub join --cancel
+    on one without a name: Ese equipo está volviendo a ser su propio equipo principal.
+        help: Para ver el resultado, repite el comando de cancelación.
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: Esta versión de CortexKit no puede hacer que este equipo vuelva a ser su propio equipo principal.
+        help: Actualiza CortexKit.
+    on studio: Esta versión de CortexKit no puede hacer que studio vuelva a ser su propio equipo principal.
+        help: Actualiza CortexKit.
+    on one without a name: Esta versión de CortexKit no puede hacer que ese equipo vuelva a ser su propio equipo principal.
+        help: Actualiza CortexKit.
 
 cancel_unconfirmed
     all: No está claro si la unión de tus equipos se canceló.
@@ -240,6 +276,36 @@ contents_unread
         help: Vuelve a intentarlo en un momento.
     on one without a name: CortexKit no pudo averiguar qué Fonsos y proyectos hay en ese equipo.
         help: Vuelve a intentarlo en un momento.
+
+core_update_incomplete
+    all: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 1 of 1: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 2: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt y b.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 3: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 1 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 7: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 5 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    not_updated 2 of 1000002: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y 1000000 más.
+        help: Vuelve a iniciar la actualización para terminarla.
+    without not_updated: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 1 of 1: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 2: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt y b.txt. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 3: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y 1 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 7: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y 5 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    updated 2 of 1000002: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: a.txt, b.txt y 1000000 más. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    without updated: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua. Aún sin actualizar: a.txt, b.txt y c.txt.
+        help: Vuelve a iniciar la actualización para terminarla.
+    without not_updated or updated: El servicio de CortexKit está actualizado, pero el programa «ck» sigue en su versión antigua.
+        help: Vuelve a iniciar la actualización para terminarla.
 
 daemon_busy
     all: El servicio de CortexKit está en marcha, pero no respondió a tiempo.
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: La descarga no ha avanzado durante cinco minutos.
         help: Comprueba tu conexión y luego continúa la restauración.
+
+drain_press_r
+    all: Pulsa R para reiniciar esta parte ahora.
+
+drain_restarting_now
+    all: «Bóveda de credenciales» se está reiniciando ahora. El Fonso vuelve a escribir su respuesta desde el principio.
+    module without a name: «newer-than-this» se está reiniciando ahora. El Fonso vuelve a escribir su respuesta desde el principio.
+
+drain_time
+    second 1: 1 segundo
+    second 2: 2 segundos
+    second 0: 0 segundos
+    second 5: 5 segundos
+    second 1000000: 1000000 de segundos
+    minute 1: 1 minuto
+    minute 2: 2 minutos
+    minute 0: 0 minutos
+    minute 5: 5 minutos
+    minute 1000000: 1000000 de minutos
+
+drain_wait_general
+    all, one minute: «Bóveda de credenciales» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 1 minuto más.
+    all, a worker: «Bóveda de credenciales» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 30 segundos más.
+    all, several: «Bóveda de credenciales» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 8 minutos más.
+    module without a name, one minute: «newer-than-this» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 1 minuto más.
+    module without a name, a worker: «newer-than-this» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 30 segundos más.
+    module without a name, several: «newer-than-this» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 8 minutos más.
+
+drain_wait_legacy
+    all, one minute: «model.json» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 1 minuto.
+    all, a worker: «model.json» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 30 segundos.
+    all, several: «model.json» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta 8 minutos.
+
+drain_wait_named
+    all, one minute: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una respuesta. La respuesta que empezó primero lleva 1 minuto en curso. Quedan como máximo 1 minuto de espera.
+    all, a worker: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una tarea de un agente auxiliar. La respuesta que empezó primero lleva 30 segundos en curso. Quedan como máximo 30 segundos de espera.
+    all, several: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: 2 respuestas, un resumen, 3 tareas más. La respuesta que empezó primero lleva 8 minutos en curso. Quedan como máximo 8 minutos de espera.
+    module without a name, one minute: Antes de reiniciarse, «newer-than-this» termina el trabajo en curso: una respuesta. La respuesta que empezó primero lleva 1 minuto en curso. Quedan como máximo 1 minuto de espera.
+    module without a name, a worker: Antes de reiniciarse, «newer-than-this» termina el trabajo en curso: una tarea de un agente auxiliar. La respuesta que empezó primero lleva 30 segundos en curso. Quedan como máximo 30 segundos de espera.
+    module without a name, several: Antes de reiniciarse, «newer-than-this» termina el trabajo en curso: 2 respuestas, un resumen, 3 tareas más. La respuesta que empezó primero lleva 8 minutos en curso. Quedan como máximo 8 minutos de espera.
+    phase tool, one minute: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una respuesta. La llamada a una herramienta que empezó primero lleva 1 minuto en curso. Quedan como máximo 1 minuto de espera.
+    phase tool, a worker: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una tarea de un agente auxiliar. La llamada a una herramienta que empezó primero lleva 30 segundos en curso. Quedan como máximo 30 segundos de espera.
+    phase tool, several: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: 2 respuestas, un resumen, 3 tareas más. La llamada a una herramienta que empezó primero lleva 8 minutos en curso. Quedan como máximo 8 minutos de espera.
+    phase other, one minute: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una respuesta. El trabajo lleva 1 minuto en marcha. Quedan como máximo 1 minuto de espera.
+    phase other, a worker: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: una tarea de un agente auxiliar. El trabajo lleva 30 segundos en marcha. Quedan como máximo 30 segundos de espera.
+    phase other, several: Antes de reiniciarse, «Bóveda de credenciales» termina el trabajo en curso: 2 respuestas, un resumen, 3 tareas más. El trabajo lleva 8 minutos en marcha. Quedan como máximo 8 minutos de espera.
+
+drain_work_count
+    chat 1: una respuesta
+    chat 2: 2 respuestas
+    chat 0: algunas respuestas
+    chat 5: 5 respuestas
+    chat 1000000: 1000000 de respuestas
+    worker 1: una tarea de un agente auxiliar
+    worker 2: 2 tareas de agentes auxiliares
+    worker 0: algunas tareas de agentes auxiliares
+    worker 5: 5 tareas de agentes auxiliares
+    worker 1000000: 1000000 de tareas de agentes auxiliares
+    consultation 1: una consulta
+    consultation 2: 2 consultas
+    consultation 0: algunas consultas
+    consultation 5: 5 consultas
+    consultation 1000000: 1000000 de consultas
+    side_question 1: una pregunta aparte
+    side_question 2: 2 preguntas aparte
+    side_question 0: algunas preguntas aparte
+    side_question 5: 5 preguntas aparte
+    side_question 1000000: 1000000 de preguntas aparte
+    automation 1: una automatización
+    automation 2: 2 automatizaciones
+    automation 0: algunas automatizaciones
+    automation 5: 5 automatizaciones
+    automation 1000000: 1000000 de automatizaciones
+    summary 1: un resumen
+    summary 2: 2 resúmenes
+    summary 0: algunos resúmenes
+    summary 5: 5 resúmenes
+    summary 1000000: 1000000 de resúmenes
+    other 1: otra tarea
+    other 2: otras 2 tareas
+    other 0: algunas otras tareas
+    other 5: otras 5 tareas
+    other 1000000: 1000000 de otras tareas
+
+drain_work_more
+    all: 2 tareas más
+    count 0: algunas tareas más
+    count 1: una tarea más
+    count 5: 5 tareas más
+    count 1000000: 1000000 de tareas más
 
 files_not_saved
     all: La configuración inicial no pudo guardar un archivo que necesita.
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: La versión que se puede descargar en este momento es demasiado antigua para este programa de instalación.
         help: Vuelve a intentarlo más tarde.
+
+intel_local_ai_unavailable
+    all: «Motor de IA local» necesita un Mac con chip de Apple. En este equipo, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+    on studio: «Motor de IA local» necesita un Mac con chip de Apple. En studio, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+    on one without a name: «Motor de IA local» necesita un Mac con chip de Apple. En ese equipo, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+
+intel_packages_pending
+    all: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt, b.txt y c.txt.
+    parts 1 of 1: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt.
+    parts 2 of 2: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt y b.txt.
+    parts 2 of 3: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt, b.txt y 1 más.
+    parts 2 of 7: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt, b.txt y 5 más.
+    parts 2 of 1000002: CortexKit para los Mac con chip de Intel está en camino. Aún no se puede descargar: a.txt, b.txt y 1000000 más.
 
 interrupted
     all: La restauración se ha interrumpido mientras colocaba los datos de una parte en su sitio.
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: La nueva versión que estaba en espera ya no se ofrece.
         help: La próxima actualización traerá la versión más reciente que se ofrezca.
 
+remote_builds_detail
+    all: Ejecuta compilaciones y pruebas en los servidores de compilación de CortexKit. Tu cuenta necesita tener acceso a ellos.
+
 remove_lost_computer
     all: Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: El nivel de seguridad no se puede cambiar de esta forma, porque tienes que confirmar el cambio.
         help: Cámbialo en Alfonso.
+
+service_not_installed_by_setup
+    all: El servicio de CortexKit no se instaló con la configuración inicial, así que el programa «ck» no puede actualizarlo. Volver a iniciar la actualización no servirá.
 
 service_not_loaded
     all: El servicio de CortexKit no está bien configurado en este equipo, así que no puede iniciarse.
@@ -1997,6 +2172,10 @@ unknown_module
     on one without a name: La aplicación pidió comprobar «example-tools», pero esa parte no está en ese equipo.
     without module: La aplicación pidió comprobar una parte que no está en este equipo.
 
+update_already_ended
+    all: Esta actualización ya ha acabado.
+        help: Mira cómo acabó.
+
 update_cleanup_blocked
     all: El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
         help: Libera espacio en otra parte del disco.
@@ -2159,6 +2338,10 @@ update_run_not_found
 update_running
     all: Una actualización sigue en curso. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
     without parts: Una actualización sigue en curso.
+
+update_stop_too_late
+    all: La actualización está tan avanzada que ya no se puede detener.
+        help: Deja que termine.
 
 update_undo_interrupted
     all: Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.

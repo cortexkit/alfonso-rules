@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: Onay gerekiyor
+Place: studio bilgisayarında
+Card title: Fonso için izin
+Card question: Juniper şunu değiştirmek istiyor: plan.md
+Klasör: ~/Work/orchard/plans
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Bu proje için geçerli (önerilen).
+Option: orchard klasöründe her zaman izin ver
+Option: İzin verme
+
+=== allow_scope_1 ===
+Who: Onay gerekiyor
+Place: studio bilgisayarında
+Card title: Fonso için izin
+Card question: Juniper şunu değiştirmek istiyor: plan.md
+Klasör: ~/Work/orchard/plans
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+Option: plans klasöründe her zaman izin ver
+Option: İzin verme
+
+=== allow_scope_3 ===
+Who: Onay gerekiyor
+Place: studio bilgisayarında
+Card title: Fonso için izin
+Card question: Juniper şunu değiştirmek istiyor: plan.md
+Klasör: ~/Work/orchard/plans
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: Bir kez izin ver
+Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Work içindeki her şey için geçerli.
+Option: Work klasöründe her zaman izin ver
+Option: İzin verme

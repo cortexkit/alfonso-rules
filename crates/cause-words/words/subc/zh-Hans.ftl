@@ -23,6 +23,7 @@ ask_approver_key = 允许“{ $device }”（{ $kind }，{ $fingerprint }）批�
 ask_reset_approvers = 重新建立可批准请求的设备列表，因为这台电脑在你的账户中有了新身份
     .alone = 这台电脑在你的账户中有了新身份。要重新建立可批准请求的设备列表吗？
 
+helpers_not_ended = { -cortexkit } 未能确认由某个部分启动的程序是否已经结束。这个部分的数据没有更改。
 part_busy = “{ $module }”正忙于其他任务。
     .help = 请稍后重试。
 part_coming_back = 正在从备份中恢复“{ $module }”的数据。这可能需要几个小时。

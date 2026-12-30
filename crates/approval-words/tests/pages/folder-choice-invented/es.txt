@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: Se necesita aprobación
+Place: En studio
+Card title: Permiso para un Fonso
+Card question: Juniper quiere modificar plan.md
+Carpeta: ~/Work/orchard/plans
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Folder choice: Permitir siempre modificar todo lo que hay en la carpeta elegida
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Se aplica a este proyecto (sugerido).
+Option: Permitir siempre en orchard
+Option: No permitir
+
+=== allow_scope_1 ===
+Who: Se necesita aprobación
+Place: En studio
+Card title: Permiso para un Fonso
+Card question: Juniper quiere modificar plan.md
+Carpeta: ~/Work/orchard/plans
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Folder choice: Permitir siempre modificar todo lo que hay en la carpeta elegida
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+Option: Permitir siempre en plans
+Option: No permitir
+
+=== allow_scope_3 ===
+Who: Se necesita aprobación
+Place: En studio
+Card title: Permiso para un Fonso
+Card question: Juniper quiere modificar plan.md
+Carpeta: ~/Work/orchard/plans
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir una vez
+Folder choice: Permitir siempre modificar todo lo que hay en la carpeta elegida
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Se aplica a todo lo que hay en Work.
+Option: Permitir siempre en Work
+Option: No permitir

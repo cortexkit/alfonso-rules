@@ -9,9 +9,11 @@ publish.workspace = true
 
 [dependencies]
 approval-marks.workspace = true
+card-words.workspace = true
 phone-signed.workspace = true
 serde.workspace = true
 serde_json = { workspace = true, features = ["raw_value"] }
+sentences.workspace = true
 service-answers.workspace = true
 tick-list.workspace = true
 

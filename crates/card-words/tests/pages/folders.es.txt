@@ -1,0 +1,153 @@
+=== six folders, and the project is suggested
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    [Work]
+        Se aplica a todo lo que hay en Work.
+        [ Permitir siempre en Work ]
+    [Projects]
+        Se aplica a todo lo que hay en Projects.
+        [ Permitir siempre en Projects ]
+    [Gardens]
+        Se aplica a todo lo que hay en Gardens.
+        [ Permitir siempre en Gardens ]
+  * [orchard]
+        Se aplica a este proyecto (sugerido).
+        [ Permitir siempre en orchard ]
+    [plans]
+        Se aplica a esta carpeta del proyecto.
+        [ Permitir siempre en plans ]
+    [2027]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en 2027 ]
+
+=== reading, and the folder of the file is suggested
+
+Permitir siempre leer todo lo que hay en la carpeta elegida
+    ~
+    [Documents]
+        Se aplica a todo lo que hay en Documents.
+        [ Permitir siempre en Documents ]
+  * [recipes]
+        Se aplica a todo lo que hay en la carpeta de este archivo (sugerida) y a nada fuera de ella.
+        [ Permitir siempre en recipes ]
+
+=== a wider folder is suggested, and nobody says what it is
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    Work
+    Projects
+    Gardens
+    [orchard]
+        Se aplica a todo lo que hay en orchard.
+        [ Permitir siempre en orchard ]
+  * [plans]
+        Se aplica a todo lo que hay en la carpeta plans (sugerida).
+        [ Permitir siempre en plans ]
+    [2027]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en 2027 ]
+
+=== two files, and the project is suggested
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    Work
+    Projects
+    [Gardens]
+        Se aplica a todo lo que hay en Gardens.
+        [ Permitir siempre en Gardens ]
+  * [orchard]
+        Se aplica a este proyecto (sugerido).
+        [ Permitir siempre en orchard ]
+    [plans]
+        Se aplica a esta carpeta del proyecto.
+        [ Permitir siempre en plans ]
+
+=== the narrowest folder is not the one of the file
+
+Permitir siempre leer todo lo que hay en la carpeta elegida
+    ~
+    Work
+    Projects
+    [Gardens]
+        Se aplica a todo lo que hay en Gardens.
+        [ Permitir siempre en Gardens ]
+    [orchard]
+        Se aplica a todo lo que hay en orchard.
+        [ Permitir siempre en orchard ]
+  * [plans]
+        Se aplica a todo lo que hay en la carpeta plans (sugerida).
+        [ Permitir siempre en plans ]
+
+=== outside of the home folder
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    /
+    Volumes
+    [Archive]
+        Se aplica a todo lo que hay en Archive.
+        [ Permitir siempre en Archive ]
+  * [letters]
+        Se aplica a todo lo que hay en la carpeta letters (sugerida).
+        [ Permitir siempre en letters ]
+    [1998]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en 1998 ]
+
+=== a drive of Windows
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    C:\
+    Users
+    [zoe]
+        Se aplica a todo lo que hay en zoe.
+        [ Permitir siempre en zoe ]
+  * [garden]
+        Se aplica a este proyecto (sugerido).
+        [ Permitir siempre en garden ]
+    [plans]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en plans ]
+
+=== a server
+
+Permitir siempre leer todo lo que hay en la carpeta elegida
+  * [\\attic\photos]
+        Se aplica a todo lo que hay en la carpeta \\attic\photos (sugerida).
+        [ Permitir siempre en \\attic\photos ]
+    [2024]
+        Se aplica a todo lo que hay en 2024.
+        [ Permitir siempre en 2024 ]
+    [May]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en May ]
+
+=== a name with letters from right to left
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+    [Documents]
+        Se aplica a todo lo que hay en Documents.
+        [ Permitir siempre en Documents ]
+  * [⁨مشاريع البستان⁩]
+        Se aplica a todo lo que hay en la carpeta ⁨مشاريع البستان⁩ (sugerida).
+        [ Permitir siempre en ⁨مشاريع البستان⁩ ]
+    [⁨خطط⁩]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en ⁨خطط⁩ ]
+
+=== names that aren't plain to see
+
+Permitir siempre modificar todo lo que hay en la carpeta elegida
+    ~
+  * [a�b]
+        Se aplica a todo lo que hay en la carpeta a�b (sugerida).
+        [ Permitir siempre en a�b ]
+    [Our  photos ❤️]
+        Se aplica a todo lo que hay en Our  photos ❤️.
+        [ Permitir siempre en Our  photos ❤️ ]
+    [or�chard]
+        Se aplica a todo lo que hay en la carpeta de este archivo y a nada fuera de ella.
+        [ Permitir siempre en or�chard ]

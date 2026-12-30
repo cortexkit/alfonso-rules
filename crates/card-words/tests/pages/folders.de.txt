@@ -1,0 +1,153 @@
+=== six folders, and the project is suggested
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    [Work]
+        Gilt für alles in Work.
+        [ Immer erlauben in Work ]
+    [Projects]
+        Gilt für alles in Projects.
+        [ Immer erlauben in Projects ]
+    [Gardens]
+        Gilt für alles in Gardens.
+        [ Immer erlauben in Gardens ]
+  * [orchard]
+        Gilt für dieses Projekt (vorgeschlagen).
+        [ Immer erlauben in orchard ]
+    [plans]
+        Gilt für diesen Ordner des Projekts.
+        [ Immer erlauben in plans ]
+    [2027]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in 2027 ]
+
+=== reading, and the folder of the file is suggested
+
+Immer erlauben: Lesen von allem im gewählten Ordner
+    ~
+    [Documents]
+        Gilt für alles in Documents.
+        [ Immer erlauben in Documents ]
+  * [recipes]
+        Gilt für alles im Ordner dieser Datei (vorgeschlagener Ordner), aber nur dort.
+        [ Immer erlauben in recipes ]
+
+=== a wider folder is suggested, and nobody says what it is
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    Work
+    Projects
+    Gardens
+    [orchard]
+        Gilt für alles in orchard.
+        [ Immer erlauben in orchard ]
+  * [plans]
+        Gilt für alles in plans (vorgeschlagener Ordner).
+        [ Immer erlauben in plans ]
+    [2027]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in 2027 ]
+
+=== two files, and the project is suggested
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    Work
+    Projects
+    [Gardens]
+        Gilt für alles in Gardens.
+        [ Immer erlauben in Gardens ]
+  * [orchard]
+        Gilt für dieses Projekt (vorgeschlagen).
+        [ Immer erlauben in orchard ]
+    [plans]
+        Gilt für diesen Ordner des Projekts.
+        [ Immer erlauben in plans ]
+
+=== the narrowest folder is not the one of the file
+
+Immer erlauben: Lesen von allem im gewählten Ordner
+    ~
+    Work
+    Projects
+    [Gardens]
+        Gilt für alles in Gardens.
+        [ Immer erlauben in Gardens ]
+    [orchard]
+        Gilt für alles in orchard.
+        [ Immer erlauben in orchard ]
+  * [plans]
+        Gilt für alles in plans (vorgeschlagener Ordner).
+        [ Immer erlauben in plans ]
+
+=== outside of the home folder
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    /
+    Volumes
+    [Archive]
+        Gilt für alles in Archive.
+        [ Immer erlauben in Archive ]
+  * [letters]
+        Gilt für alles in letters (vorgeschlagener Ordner).
+        [ Immer erlauben in letters ]
+    [1998]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in 1998 ]
+
+=== a drive of Windows
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    C:\
+    Users
+    [zoe]
+        Gilt für alles in zoe.
+        [ Immer erlauben in zoe ]
+  * [garden]
+        Gilt für dieses Projekt (vorgeschlagen).
+        [ Immer erlauben in garden ]
+    [plans]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in plans ]
+
+=== a server
+
+Immer erlauben: Lesen von allem im gewählten Ordner
+  * [\\attic\photos]
+        Gilt für alles in \\attic\photos (vorgeschlagener Ordner).
+        [ Immer erlauben in \\attic\photos ]
+    [2024]
+        Gilt für alles in 2024.
+        [ Immer erlauben in 2024 ]
+    [May]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in May ]
+
+=== a name with letters from right to left
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+    [Documents]
+        Gilt für alles in Documents.
+        [ Immer erlauben in Documents ]
+  * [⁨مشاريع البستان⁩]
+        Gilt für alles in ⁨مشاريع البستان⁩ (vorgeschlagener Ordner).
+        [ Immer erlauben in ⁨مشاريع البستان⁩ ]
+    [⁨خطط⁩]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in ⁨خطط⁩ ]
+
+=== names that aren't plain to see
+
+Immer erlauben: Ändern von allem im gewählten Ordner
+    ~
+  * [a�b]
+        Gilt für alles in a�b (vorgeschlagener Ordner).
+        [ Immer erlauben in a�b ]
+    [Our  photos ❤️]
+        Gilt für alles in Our  photos ❤️.
+        [ Immer erlauben in Our  photos ❤️ ]
+    [or�chard]
+        Gilt für alles im Ordner dieser Datei, aber nur dort.
+        [ Immer erlauben in or�chard ]

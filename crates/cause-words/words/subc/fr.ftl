@@ -23,6 +23,7 @@ ask_approver_key = autoriser « { $device } » ({ $kind }, { $fingerprint })
 ask_reset_approvers = créer une nouvelle liste d’appareils autorisés à approuver, car cet ordinateur a une nouvelle identité dans votre compte
     .alone = Cet ordinateur a une nouvelle identité dans votre compte. Créer une nouvelle liste d’appareils autorisés à approuver ?
 
+helpers_not_ended = { -cortexkit } n’a pas pu vérifier si les programmes lancés par une partie s’étaient arrêtés. Les données de cette partie n’ont pas été modifiées.
 part_busy = La fonction « { $module } » est occupée à autre chose en ce moment.
     .help = Réessayez dans un instant.
 part_coming_back = Les données de « { $module } » sont en cours de restauration depuis une sauvegarde. Cela peut prendre des heures.

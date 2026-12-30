@@ -144,6 +144,8 @@ pub(crate) struct Choice {
     pub detail: Option<String>,
     pub effect: Effect,
     pub group: Group,
+    /// A folder grouping is all or nothing, so keep an unreadable folder distinct from a missing one.
+    pub folder: Option<Result<String, ()>>,
     pub require_presence: bool,
     /// It allows a single time what its text says.
     pub once: bool,
@@ -235,7 +237,7 @@ const SETTINGS_YES: &str = "approve";
 
 /// Every member that is read here, or that is known and isn't shown. `scope`, `duration` and `argsDigest` are the asker's own
 /// data: whatever a yes allows is in the title, the prompt, the facts and the texts of the options.
-const KNOWN: [&str; 95] = [
+const KNOWN: [&str; 97] = [
     "answerSeq",
     "answerNote",
     "answeredAtMs",
@@ -279,6 +281,7 @@ const KNOWN: [&str; 95] = [
     "grant",
     "head",
     "headPolicy",
+    "home",
     "includeWorktrees",
     "input_supplied",
     "inputs",
@@ -323,6 +326,7 @@ const KNOWN: [&str; 95] = [
     "statement",
     "steps",
     "subject",
+    "suggestedIs",
     "target",
     "title",
     "transientPreview",
@@ -538,6 +542,11 @@ impl Card {
             .then(|| always(card, &mut unknown))
             .flatten();
         let mut options = options(card, &what.kind, &mut unknown);
+        if let Some(tool) = &mut what.tool {
+            tool.has_lasting_yes = options
+                .iter()
+                .any(|option| option.id == "allow_scope" && option.effect == Effect::Grant);
+        }
         reads_what_is_behind(&mut options, raw, place);
         let sections = card.inner("cardPicks", picks::read).unwrap_or_default();
         let digest: Option<String> = card.take("picksDigest");
@@ -1031,12 +1040,16 @@ fn what(card: &mut Object<'_>, kind: Kind) -> What {
     let tool = (kind == Kind::ToolPermission).then(|| Tool {
         command: card.take("command").map(CardText::as_written),
         paths: (card
-            .take::<Vec<String>>("paths")
+            .glance::<Vec<String>>("paths")
             .unwrap_or_default()
             .into_iter())
         .map(CardText::as_written)
         .collect(),
-        covers: card.take("pattern").map(CardText::as_written),
+        covers: card.glance("pattern").map(CardText::as_written),
+        operation: card.glance("operation"),
+        home: card.glance("home"),
+        suggested_is: card.glance("suggestedIs"),
+        has_lasting_yes: false,
     });
     What {
         media: None,
@@ -1177,6 +1190,9 @@ fn options(card: &mut Object<'_>, kind: &Kind, unknown: &mut Vec<String>) -> Vec
                 detail,
                 effect,
                 group,
+                folder: option
+                    .has("folder")
+                    .then(|| option.glance("folder").ok_or(())),
                 require_presence: presence.unwrap_or(false),
                 once: once.unwrap_or(false),
                 // Until it's read, nobody can say what it allows.
@@ -1197,10 +1213,11 @@ fn options(card: &mut Object<'_>, kind: &Kind, unknown: &mut Vec<String>) -> Vec
         card.breaks();
         return Vec::new();
     }
-    const OF_AN_OPTION: [&str; 8] = [
+    const OF_AN_OPTION: [&str; 9] = [
         "id",
         "label",
         "effect",
+        "folder",
         "detail",
         "grant",
         "group",

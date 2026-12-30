@@ -79,8 +79,30 @@ bad_args = Bu { -cortexkit } sürümü isteği anlamıyor, bu yüzden bilgisayar
     .help = { -cortexkit } yazılımını güncelleyin.
 bootstrap_release_mismatch = Bu kurulum programı, yüklemesi gereken { -cortexkit } sürümüne uygun değil.
     .help = En yeni kurulum programını indirip onu başlatın.
+cancel_hub_has_other_members = { $computer ->
+        [here] Bu bilgisayar yeniden kendi ana bilgisayarı olamıyor.
+        [unnamed] O bilgisayar yeniden kendi ana bilgisayarı olamıyor.
+       *[other] { $computer } bilgisayarı yeniden kendi ana bilgisayarı olamıyor.
+    }
+    .help = Onu hangi bilgisayarların ana bilgisayar olarak kullandığına ve hâlâ başka bilgisayarlarla birleştirilmiş olup olmadığına bakın.
+cancel_hub_move_held = Ana bilgisayarın değiştirilmesi henüz tamamlanmadı.
+    .help = Tamamlanmasını bekleyin, ardından yeniden deneyin.
 cancel_hub_unavailable = Ana bilgisayarınızla bağlantı olmadığı için birleştirme henüz iptal edilemiyor.
     .help = Biraz sonra yeniden deneyin.
+cancel_join_changed = Size soru sorulurken bilgisayarlarınızın birleştirilmesiyle ilgili bir şey değişti.
+    .help = Birleştirmeyi iptal etmeyi yeniden deneyin.
+cancel_pending = { $computer ->
+        [here] Bu bilgisayar şu anda yeniden kendi ana bilgisayarı oluyor.
+        [unnamed] O bilgisayar şu anda yeniden kendi ana bilgisayarı oluyor.
+       *[other] { $computer } bilgisayarı şu anda yeniden kendi ana bilgisayarı oluyor.
+    }
+    .help = Sonucu görmek için birleştirmeyi bir kez daha iptal edin.
+cancel_unavailable = { $computer ->
+        [here] Bu { -cortexkit } sürümü bu bilgisayarı yeniden kendi ana bilgisayarı yapamıyor.
+        [unnamed] Bu { -cortexkit } sürümü o bilgisayarı yeniden kendi ana bilgisayarı yapamıyor.
+       *[other] Bu { -cortexkit } sürümü { $computer } bilgisayarını yeniden kendi ana bilgisayarı yapamıyor.
+    }
+    .help = { -cortexkit } yazılımını güncelleyin.
 cancel_unconfirmed = Birleştirmenin iptal edilip edilmediği belli değil.
     .help = Yeniden denemeden önce hangi ana bilgisayarı kullandığınıza bakın.
 cancel_verify_declined = Siz olduğunuz doğrulanmadığı için birleştirme iptal edilmedi.
@@ -130,6 +152,17 @@ contents_unread = { $computer ->
        *[other] { -cortexkit } { $computer } bilgisayarında hangi Fonsoların ve projelerin olduğunu öğrenemedi.
     }
     .help = Biraz sonra yeniden deneyin.
+core_update_incomplete = { $updated ->
+        [missing] { $not_updated ->
+                [missing] { -cortexkit } hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde.
+               *[other] { -cortexkit } hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Henüz güncellenmeyen: { $not_updated }.
+            }
+       *[other] { $not_updated ->
+                [missing] { -cortexkit } hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: { $updated }.
+               *[other] { -cortexkit } hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: { $updated }. Henüz güncellenmeyen: { $not_updated }.
+            }
+    }
+    .help = Tamamlamak için güncellemeyi yeniden başlatın.
 daemon_busy = { -cortexkit } hizmeti çalışıyor ama zamanında yanıt vermedi.
     .help = Biraz sonra { -cortexkit } kendini bir kez daha denetlesin.
 daemon_connection_lost = Denetim sırasında { -cortexkit } hizmetiyle bağlantı koptu.
@@ -165,6 +198,50 @@ download_failed = İndirme tamamlanmadı.
     .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
 download_missing = İndirilen dosya artık yerinde değil, bu yüzden kurulum, uygulamayı denetleyemiyor.
     .help = Uygulamayı kendiniz açın.
+drain_press_r = Beklemeden yeniden başlatmak için R tuşuna basın.
+drain_restarting_now = { $module } şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
+drain_time = { $unit ->
+        [second] { $count } saniye
+       *[other] { $count } dakika
+    }
+drain_wait_general = { $module } yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla { $left } daha sürebilir.
+drain_wait_legacy = { $module } yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla { $limit } sürebilir.
+drain_wait_named = { $phase ->
+        [answer] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. En eski yanıt { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
+        [tool] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. En eski araç çağrısı { $age } önce başladı. Bu en fazla { $left } daha sürebilir.
+       *[other] { $module } yeniden başlamadan önce şunu bitiriyor: { $work }. Bu iş { $age } önce başladı ve en fazla { $left } daha sürebilir.
+    }
+drain_work_count = { $kind ->
+        [chat] { $count ->
+                [one] bir yanıt
+               *[other] { $count } yanıt
+            }
+        [worker] { $count ->
+                [one] bir yardımcı ajan
+               *[other] { $count } yardımcı ajan
+            }
+        [consultation] { $count ->
+                [one] bir danışma
+               *[other] { $count } danışma
+            }
+        [side_question] { $count ->
+                [one] bir ara soru
+               *[other] { $count } ara soru
+            }
+        [automation] { $count ->
+                [one] bir otomasyon
+               *[other] { $count } otomasyon
+            }
+        [summary] { $count ->
+                [one] bir özet
+               *[other] { $count } özet
+            }
+       *[other] { $count ->
+                [one] başka bir iş
+               *[other] { $count } başka iş
+            }
+    }
+drain_work_more = { $count } tane daha
 files_not_saved = Kurulum, ihtiyaç duyduğu bir dosyayı kaydedemedi.
     .help = Diskin dolu olup olmadığına ve hesabınızın oraya dosya kaydetme izni olup olmadığına bakın. Ardından yeniden deneyin.
 fix_applied = Bölüm, onarımın yapıldığını bildiriyor.
@@ -331,6 +408,12 @@ installation_needs_repair = { $computer ->
     .help = { -cortexkit } kendini denetlesin, siz de önerdiği onarımları uygulayın. Ardından yeniden deneyin.
 installer_too_new = Şu anda indirilebilen sürüm, bu kurulum programı için çok eski.
     .help = Daha sonra yeniden deneyin.
+intel_local_ai_unavailable = { $computer ->
+        [here] { -local-ai-engine } için Apple çipli bir Mac gerekiyor. Bu bilgisayarda arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+        [unnamed] { -local-ai-engine } için Apple çipli bir Mac gerekiyor. O bilgisayarda arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+       *[other] { -local-ai-engine } için Apple çipli bir Mac gerekiyor. { $computer } bilgisayarında arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+    }
+intel_packages_pending = Intel çipli Mac’ler için { -cortexkit } geliyor. Henüz indirilemeyen: { $parts }.
 issue_no_targets = GitHub üzerinde yayımlanabilecek bir rapor yok.
 issue_not_confirmed = Raporun GitHub üzerinde yayımlanıp yayımlanmadığı belli değil.
     .help = Yeniden denemeden önce raporun GitHub üzerinde olup olmadığına bakın.
@@ -793,6 +876,7 @@ release_not_published = Bu güncellemenin bu sistem için gereken bazı dosyalar
     .help = Daha sonra yeniden deneyin.
 release_withdrawn = Yüklenmeyi bekleyen yeni sürüm artık sunulmuyor.
     .help = Bir sonraki güncelleme en güncel sürümü getirir.
+remote_builds_detail = Derlemeleri ve testleri { -cortexkit } derleme sunucularında çalıştırır. Hesabınızın bu sunuculara erişimi olması gerekir.
 report_changed = Birlikte gelecekler bu arada değişti.
     .help = Yeniden deneyin ve yeni listeye bakın.
 report_of_another_hub = Birlikte geleceklerin bu listesi, kullandığınızdan başka bir ana bilgisayar için.
@@ -829,6 +913,7 @@ safety_level_refused = { -cortexkit }, hesabınızın ayarları değiştirme izn
     .help = cortexkit.io/support adresinden yardım isteyin.
 safety_level_unavailable = Güvenlik düzeyi bu yolla değiştirilemez, çünkü değişikliği onaylamanız gerekir.
     .help = Alfonso uygulamasında değiştirin.
+service_not_installed_by_setup = { -cortexkit } hizmeti kurulumla yüklenmemiş, bu yüzden “ck” programı onu güncelleyemiyor. Güncellemeyi yeniden başlatmak işe yaramaz.
 service_not_loaded = { $computer ->
         [here] { -cortexkit } hizmeti bu bilgisayarda doğru kurulmamış, bu yüzden başlatılamıyor.
         [unnamed] { -cortexkit } hizmeti o bilgisayarda doğru kurulmamış, bu yüzden başlatılamıyor.
@@ -1036,6 +1121,8 @@ unknown_module = { $computer ->
                *[other] Uygulama “{ $module }” bölümünü denetlemek istedi, ancak o bölüm { $computer } bilgisayarında yok.
             }
     }
+update_already_ended = Bu güncelleme zaten sona erdi.
+    .help = Nasıl sonuçlandığına bakın.
 update_cleanup_blocked = { $parts ->
         [missing] Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor.
        *[other] Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor. Güncellemenin kapsadığı bölümler: { $parts }.
@@ -1108,6 +1195,8 @@ update_running = { $parts ->
         [missing] Bir güncelleme hâlâ sürüyor.
        *[other] Bir güncelleme hâlâ sürüyor. Güncellemenin kapsadığı bölümler: { $parts }.
     }
+update_stop_too_late = Güncelleme artık durdurulamayacak kadar ilerledi.
+    .help = Tamamlanmasını bekleyin.
 update_undo_interrupted = { $parts ->
         [missing] Bir güncellemenin geri alınması yarıda kaldı.
        *[other] Bir güncellemenin geri alınması yarıda kaldı. Güncellemenin kapsadığı bölümler: { $parts }.

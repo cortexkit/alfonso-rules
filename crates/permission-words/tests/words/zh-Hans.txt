@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   这些内容是一个整体，只能一起再次允许。
   这条禁止规则会从你的所有电脑上移除。
   你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
-  studio · b34 没有响应，因此这里没有列出它的权限。
+  studio · b34 未回应
+  如果那里有针对此项的旧权限，Cedar 无需询问就能使用它。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Allow again for an unnamed Fonso while another computer does not answer
+  再次允许吗？
+  适用对象：一个 Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  studio · b34 未回应
+  如果那里有针对此项的旧权限，它会在不询问你的情况下重新生效。
   再次允许，用指纹验证
   向下滚动到底部才能再次允许
 

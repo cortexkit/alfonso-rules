@@ -27,6 +27,9 @@ ask_reset_approvers = start a new list of approving devices because this compute
 # "Verify it's you" is the name of the question that a computer asks before something important: fingerprint, face or password. Each
 # language has one form for it, the same as in the apps. Whoever reads this may hold a phone, and the question was on the computer.
 
+# A part was stopped, for example for an update. It had started other programs, and it isn’t clear whether they have ended. They might still
+# be writing, so CortexKit left the part’s data as it was. Each language has to say that: it’s what the person worries about.
+helpers_not_ended = { -cortexkit } couldn’t confirm that the programs that a part had started have ended. The part’s data wasn’t changed.
 # The part can't take one more task for a short moment.
 part_busy = { $module } is busy with something else right now.
     .help = Try again in a moment.

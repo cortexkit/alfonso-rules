@@ -1,0 +1,9 @@
+allow_in = Immer erlauben in { $folder }
+covers_everything = Gilt für alles in { $folder }.
+covers_everything_suggested = Gilt für alles in { $folder } (vorgeschlagener Ordner).
+covers_file_folder = Gilt für alles im Ordner dieser Datei, aber nur dort.
+covers_file_folder_suggested = Gilt für alles im Ordner dieser Datei (vorgeschlagener Ordner), aber nur dort.
+covers_project_folder = Gilt für diesen Ordner des Projekts.
+covers_project_suggested = Gilt für dieses Projekt (vorgeschlagen).
+title_changes = Immer erlauben: Ändern von allem im gewählten Ordner
+title_reading = Immer erlauben: Lesen von allem im gewählten Ordner

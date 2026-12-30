@@ -1,0 +1,9 @@
+allow_in = 在 { $folder } 中始终允许
+covers_everything = 适用于 { $folder } 中的所有内容。
+covers_everything_suggested = 适用于 { $folder } 中的所有内容（推荐文件夹）。
+covers_file_folder = 仅适用于此文件所在文件夹内的所有内容。
+covers_file_folder_suggested = 仅适用于此文件所在文件夹内的所有内容（推荐文件夹）。
+covers_project_folder = 适用于项目中的这个文件夹。
+covers_project_suggested = 适用于这个项目（推荐项目）。
+title_changes = 始终允许更改所选文件夹中的所有内容
+title_reading = 始终允许读取所选文件夹中的所有内容

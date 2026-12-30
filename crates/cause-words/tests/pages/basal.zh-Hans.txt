@@ -22,6 +22,9 @@ approval_expired
     all: 批准请求没有得到回答就结束了。
         help: 请让 Fonso 重新安装这个自动化，这样会收到新的请求。
 
+automation_skipped_by_undo
+    all: 这项自动化到了预定的运行时间，当时系统正在使用恢复后的数据。它可能已经运行过，因此没有再次运行。
+
 bus_unreachable
     all: “自动化”已有 1:30 无法接收事件。
         help: 它会继续尝试。有些事件可能会晚到，或因太旧而无法使用。
@@ -140,6 +143,9 @@ persona_unknown
 rate_paused
     all: 这个自动化多次达到上限，因此已暂停。
         help: 在你重新开启之前，它会一直暂停。
+
+reminder_skipped_by_undo
+    all: 这条提醒到了预定的发送时间，当时系统正在使用恢复后的数据。它可能已经发出，因此没有再次发送。
 
 restarting_after_error
     all: “自动化”因出错而停止，需要重新启动。

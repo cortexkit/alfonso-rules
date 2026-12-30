@@ -1,0 +1,9 @@
+allow_in = Toujours autoriser dans { $folder }
+covers_everything = S’applique à tout ce qui est dans { $folder }.
+covers_everything_suggested = S’applique à tout ce qui est dans { $folder } (dossier suggéré).
+covers_file_folder = S’applique à tout le contenu du dossier de ce fichier et à rien en dehors.
+covers_file_folder_suggested = S’applique à tout le contenu du dossier de ce fichier (dossier suggéré) et à rien en dehors.
+covers_project_folder = S’applique à ce dossier du projet.
+covers_project_suggested = S’applique à ce projet (suggéré).
+title_changes = Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+title_reading = Toujours autoriser : lire tout ce qui est dans le dossier choisi

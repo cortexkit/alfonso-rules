@@ -23,6 +23,7 @@ ask_approver_key = „{ $device }“ ({ $kind }, { $fingerprint }) erlauben, Anf
 ask_reset_approvers = die Liste der Geräte mit Genehmigungsrecht neu beginnen, weil dieser Computer in deinem Konto eine neue Identität hat
     .alone = Dieser Computer hat in deinem Konto eine neue Identität. Die Liste der Geräte mit Genehmigungsrecht neu beginnen?
 
+helpers_not_ended = { -cortexkit } konnte nicht feststellen, ob die Programme, die ein Teil gestartet hatte, schon beendet waren. Die Daten dieses Teils wurden nicht geändert.
 part_busy = „{ $module }“ ist gerade mit etwas anderem beschäftigt.
     .help = Versuch es gleich noch einmal.
 part_coming_back = Die Daten von „{ $module }“ werden gerade aus einer Sicherung wiederhergestellt. Das kann Stunden dauern.

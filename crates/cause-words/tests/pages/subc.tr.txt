@@ -33,6 +33,9 @@ copied_computer
         help: Hangi bilgisayarla devam edeceğinizi seçin.
         command: ck machine
 
+helpers_not_ended
+    all: CortexKit, bir bölümün başlattığı programların sona erdiğini doğrulayamadı. Bölümün verileri değiştirilmedi.
+
 module_not_stopped
     all: Bir CortexKit bölümü durmadığı için verileri henüz değiştirilemedi.
         help: Yeniden denemek için geri yüklemeye devam edin.

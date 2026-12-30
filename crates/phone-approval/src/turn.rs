@@ -1,10 +1,12 @@
 //! What every rule needs while one event is handled: the time, new numbers, and the list of actions.
 
+use crate::Draws;
 use crate::events::{Action, Millis, Now};
 
 /// One call of the machine.
 #[derive(Debug)]
 pub(crate) struct Turn {
+    pub draws: Draws,
     pub transfers: crate::transfer::Transfers,
     pub now: Now,
     pub wake: Option<Millis>,
@@ -17,8 +19,9 @@ pub(crate) struct Turn {
 }
 
 impl Turn {
-    pub fn new(now: Now) -> Self {
+    pub fn new(now: Now, draws: Draws) -> Self {
         Self {
+            draws,
             transfers: Default::default(),
             now,
             wake: None,

@@ -155,3 +155,5 @@ worker_needs_native_program = «{ -automations }» no puede funcionar, porque la
     .help = Instala allí la versión Arm64 de CortexKit.
 worker_start_failed = No se pudo iniciar el programa que ejecuta tus automatizaciones.
     .help = CortexKit intentará iniciarlo de nuevo. Si sigue fallando, deja que CortexKit se revise a sí mismo.
+automation_skipped_by_undo = Esta automatización debía ejecutarse mientras se usaban los datos restaurados. Es posible que ya se ejecutara, así que no se volvió a ejecutar.
+reminder_skipped_by_undo = Este recordatorio debía enviarse mientras se usaban los datos restaurados. Es posible que ya se enviara, así que no se volvió a enviar.

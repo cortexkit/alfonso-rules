@@ -328,6 +328,10 @@ pub(crate) fn changes(page: &mut Page) {
     sheet.not_known.push(silent);
     page.case("Allow again while another computer does not answer");
     draw_sheet(page, words::sheet(&sheet, None, &app));
+    let named = sheet.holder_name.take();
+    page.case("Allow again for an unnamed Fonso while another computer does not answer");
+    draw_sheet(page, words::sheet(&sheet, None, &app));
+    sheet.holder_name = named;
     sheet.not_known.clear();
     sheet.asks_again = asks;
     for (device, check) in all {

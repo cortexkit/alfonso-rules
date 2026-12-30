@@ -146,3 +146,5 @@ worker_needs_native_program = { -automations } çalışamıyor, çünkü Arm iş
     .help = O bilgisayara CortexKit yazılımının Arm64 sürümünü yükleyin.
 worker_start_failed = Otomasyonlarınızı çalıştıran program başlatılamadı.
     .help = CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
+automation_skipped_by_undo = Bu otomasyonun zamanı, geri yüklenen veriler kullanılırken geldi. Zaten çalışmış olabilir, bu yüzden yeniden çalıştırılmadı.
+reminder_skipped_by_undo = Bu hatırlatmanın zamanı, geri yüklenen veriler kullanılırken geldi. Zaten gönderilmiş olabilir, bu yüzden yeniden gönderilmedi.

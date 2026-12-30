@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: Genehmigung nötig
+Place: Auf studio
+Card title: Berechtigung für einen Fonso
+Card question: Juniper möchte ändern: plan.md
+Ordner: ~/Work/orchard/plans
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Folder choice: Immer erlauben: Ändern von allem im gewählten Ordner
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Gilt für dieses Projekt (vorgeschlagen).
+Option: Immer erlauben in orchard
+Option: Nicht erlauben
+
+=== allow_scope_1 ===
+Who: Genehmigung nötig
+Place: Auf studio
+Card title: Berechtigung für einen Fonso
+Card question: Juniper möchte ändern: plan.md
+Ordner: ~/Work/orchard/plans
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Folder choice: Immer erlauben: Ändern von allem im gewählten Ordner
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Gilt für alles im Ordner dieser Datei, aber nur dort.
+Option: Immer erlauben in plans
+Option: Nicht erlauben
+
+=== allow_scope_3 ===
+Who: Genehmigung nötig
+Place: Auf studio
+Card title: Berechtigung für einen Fonso
+Card question: Juniper möchte ändern: plan.md
+Ordner: ~/Work/orchard/plans
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Folder choice: Immer erlauben: Ändern von allem im gewählten Ordner
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Gilt für alles in Work.
+Option: Immer erlauben in Work
+Option: Nicht erlauben

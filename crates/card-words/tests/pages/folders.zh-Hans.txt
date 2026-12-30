@@ -1,0 +1,153 @@
+=== six folders, and the project is suggested
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    [Work]
+        适用于 Work 中的所有内容。
+        [ 在 Work 中始终允许 ]
+    [Projects]
+        适用于 Projects 中的所有内容。
+        [ 在 Projects 中始终允许 ]
+    [Gardens]
+        适用于 Gardens 中的所有内容。
+        [ 在 Gardens 中始终允许 ]
+  * [orchard]
+        适用于这个项目（推荐项目）。
+        [ 在 orchard 中始终允许 ]
+    [plans]
+        适用于项目中的这个文件夹。
+        [ 在 plans 中始终允许 ]
+    [2027]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 2027 中始终允许 ]
+
+=== reading, and the folder of the file is suggested
+
+始终允许读取所选文件夹中的所有内容
+    ~
+    [Documents]
+        适用于 Documents 中的所有内容。
+        [ 在 Documents 中始终允许 ]
+  * [recipes]
+        仅适用于此文件所在文件夹内的所有内容（推荐文件夹）。
+        [ 在 recipes 中始终允许 ]
+
+=== a wider folder is suggested, and nobody says what it is
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    Work
+    Projects
+    Gardens
+    [orchard]
+        适用于 orchard 中的所有内容。
+        [ 在 orchard 中始终允许 ]
+  * [plans]
+        适用于 plans 中的所有内容（推荐文件夹）。
+        [ 在 plans 中始终允许 ]
+    [2027]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 2027 中始终允许 ]
+
+=== two files, and the project is suggested
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    Work
+    Projects
+    [Gardens]
+        适用于 Gardens 中的所有内容。
+        [ 在 Gardens 中始终允许 ]
+  * [orchard]
+        适用于这个项目（推荐项目）。
+        [ 在 orchard 中始终允许 ]
+    [plans]
+        适用于项目中的这个文件夹。
+        [ 在 plans 中始终允许 ]
+
+=== the narrowest folder is not the one of the file
+
+始终允许读取所选文件夹中的所有内容
+    ~
+    Work
+    Projects
+    [Gardens]
+        适用于 Gardens 中的所有内容。
+        [ 在 Gardens 中始终允许 ]
+    [orchard]
+        适用于 orchard 中的所有内容。
+        [ 在 orchard 中始终允许 ]
+  * [plans]
+        适用于 plans 中的所有内容（推荐文件夹）。
+        [ 在 plans 中始终允许 ]
+
+=== outside of the home folder
+
+始终允许更改所选文件夹中的所有内容
+    /
+    Volumes
+    [Archive]
+        适用于 Archive 中的所有内容。
+        [ 在 Archive 中始终允许 ]
+  * [letters]
+        适用于 letters 中的所有内容（推荐文件夹）。
+        [ 在 letters 中始终允许 ]
+    [1998]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 1998 中始终允许 ]
+
+=== a drive of Windows
+
+始终允许更改所选文件夹中的所有内容
+    C:\
+    Users
+    [zoe]
+        适用于 zoe 中的所有内容。
+        [ 在 zoe 中始终允许 ]
+  * [garden]
+        适用于这个项目（推荐项目）。
+        [ 在 garden 中始终允许 ]
+    [plans]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 plans 中始终允许 ]
+
+=== a server
+
+始终允许读取所选文件夹中的所有内容
+  * [\\attic\photos]
+        适用于 \\attic\photos 中的所有内容（推荐文件夹）。
+        [ 在 \\attic\photos 中始终允许 ]
+    [2024]
+        适用于 2024 中的所有内容。
+        [ 在 2024 中始终允许 ]
+    [May]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 May 中始终允许 ]
+
+=== a name with letters from right to left
+
+始终允许更改所选文件夹中的所有内容
+    ~
+    [Documents]
+        适用于 Documents 中的所有内容。
+        [ 在 Documents 中始终允许 ]
+  * [⁨مشاريع البستان⁩]
+        适用于 ⁨مشاريع البستان⁩ 中的所有内容（推荐文件夹）。
+        [ 在 ⁨مشاريع البستان⁩ 中始终允许 ]
+    [⁨خطط⁩]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 ⁨خطط⁩ 中始终允许 ]
+
+=== names that aren't plain to see
+
+始终允许更改所选文件夹中的所有内容
+    ~
+  * [a�b]
+        适用于 a�b 中的所有内容（推荐文件夹）。
+        [ 在 a�b 中始终允许 ]
+    [Our  photos ❤️]
+        适用于 Our  photos ❤️ 中的所有内容。
+        [ 在 Our  photos ❤️ 中始终允许 ]
+    [or�chard]
+        仅适用于此文件所在文件夹内的所有内容。
+        [ 在 or�chard 中始终允许 ]

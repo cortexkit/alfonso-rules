@@ -80,7 +80,11 @@ impl Sent {
         self.to.as_ref().is_none_or(|to| {
             let (what, choice) = to.as_ref();
             what.says_the_same(&card.terms.what)
-                && (card.option(&self.option)).is_some_and(|it| it.says_the_same(choice))
+                && (card.option(&self.option)).is_some_and(|it| {
+                    // Pending answers bind the exact folder. Once settled, the chosen label can stand without the picker data.
+                    it.says_the_same(choice)
+                        && (it.folder == choice.folder || !card.is_pending() && it.folder.is_none())
+                })
         })
     }
 }
@@ -202,6 +206,7 @@ struct Sealing {
 
 #[derive(Debug)]
 pub(crate) struct OpenCard {
+    pub folder_choice: Option<crate::FolderChoice>,
     pub computer: String,
     pub id: String,
     pub names: Names,
@@ -316,6 +321,7 @@ impl OpenCard {
             turn.transfers.on(&opening.computer, &opening.id).cloned(),
         );
         let mut open = Self {
+            folder_choice: None,
             computer: opening.computer,
             id: opening.id,
             names: opening.names,
@@ -468,6 +474,43 @@ impl OpenCard {
         }
     }
 
+    /// The group can replace ordinary buttons only when it represents every one of its options as offered here.
+    pub fn shown_folders(&self, offers: &[Offer]) -> Option<&crate::FolderChoice> {
+        let group = self.folder_choice.as_ref()?;
+        group
+            .offered
+            .iter()
+            .all(|folder| {
+                offers
+                    .iter()
+                    .any(|offer| offer.id == folder.id && offer.signs.is_none())
+            })
+            .then_some(group)
+    }
+
+    pub fn choose_folder(&mut self, version: Version, option: &str, turn: &mut Turn) {
+        if self.version != version || !matches!(self.state(), State::Open { .. } | State::Away) {
+            return;
+        }
+        let Some(chosen) = self
+            .shown_folders(&self.offers())
+            .and_then(|group| {
+                group
+                    .offered
+                    .iter()
+                    .find(|folder| folder.id == option && **folder != group.chosen)
+            })
+            .cloned()
+        else {
+            return;
+        };
+        if let Some(group) = &mut self.folder_choice {
+            group.chosen = chosen;
+            self.choices = ChoicesVersion(turn.number());
+            self.armed = None;
+        }
+    }
+
     /// The box for the project's other worktrees. The first of two taps was made on the page without this, so it's forgotten.
     pub fn tick(&mut self, version: Version, on: bool, turn: &Turn) {
         let is_offered = |held: &Held| {
@@ -519,6 +562,14 @@ impl OpenCard {
             return None;
         }
         let offer = self.offer(&tap.option)?;
+        if self.folder_choice.is_some()
+            && self.shown_folders(&self.offers()).is_some_and(|group| {
+                offer.id != group.chosen.id
+                    && group.offered.iter().any(|folder| folder.id == offer.id)
+            })
+        {
+            return None;
+        }
         if !self.choice_was_seen(&offer, turn) {
             return None;
         }
@@ -791,7 +842,7 @@ impl OpenCard {
         if matches!(self.text, Text::Wanted) {
             let number = TextId(turn.number());
             let until = turn.after(READING);
-            let call = calls::open_text(&self.computer, &self.id);
+            let call = calls::open_text(&self.computer, &self.id, turn.draws);
             turn.act(Action::OpenText(number, call));
             turn.has_come(until);
             self.text = Text::Opening { number, until };
@@ -968,7 +1019,7 @@ impl OpenCard {
         if let Some(signed) = &held.card.signed {
             // Without a signature only the no can go out.
             let members = signed.card.decline().filter(|_| !offer.allows)?;
-            let call = calls::signed_answer(&self.computer, members);
+            let call = calls::signed_answer(&self.computer, members, turn.draws);
             if let Some(transfer) = held.card.transfer() {
                 let digest = transfer.statement_sha256.clone();
                 let until = turn.now.steady.checked_add(SENDING)?;
@@ -1021,7 +1072,7 @@ impl OpenCard {
                 .map(|(sealed, field)| (held.card.round, field.id.clone(), sealed)),
         };
         let has_input = beside.sealed.is_some();
-        let call = calls::answer(&self.computer, &self.id, &offer.id, beside);
+        let call = calls::answer(&self.computer, &self.id, &offer.id, beside, turn.draws);
         let repeat = has_input.then(|| call.clone());
         let mut sent = self.goes_out_with(
             (call, has_input),
@@ -1663,6 +1714,11 @@ impl OpenCard {
             Some(own) if !has_changed => own.carried(&signed.card),
             _ => Own::new(&signed.card, turn.now.steady),
         });
+        self.folder_choice = turn
+            .draws
+            .folder_choice
+            .then(|| crate::FolderChoice::for_card(&card, self.folder_choice.as_ref()))
+            .flatten();
         self.held = Some(Held {
             card,
             asked: age.asked,
@@ -2005,7 +2061,10 @@ impl OpenCard {
         {
             let number = ReadId(turn.number());
             let until = turn.after(READING);
-            turn.act(Action::Read(number, calls::read(&self.computer, &self.id)));
+            turn.act(Action::Read(
+                number,
+                calls::read(&self.computer, &self.id, turn.draws),
+            ));
             self.reading = Some(Underway {
                 number,
                 begun: turn.count,

@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: This setup program doesn’t fit the version of CortexKit that it should install.
         help: Download the newest setup program and start that one.
 
+cancel_hub_has_other_members
+    all: This computer can’t go back to being its own main computer.
+        help: Check which computers use it as their main computer, and whether it’s still joined with other computers.
+    on studio: studio can’t go back to being its own main computer.
+        help: Check which computers use it as their main computer, and whether it’s still joined with other computers.
+    on one without a name: That computer can’t go back to being its own main computer.
+        help: Check which computers use it as their main computer, and whether it’s still joined with other computers.
+
+cancel_hub_move_held
+    all: The change of the main computer isn’t finished yet.
+        help: Wait until it’s done, then try again.
+
 cancel_hub_unavailable
     all: Joining can’t be cancelled yet, because there’s no connection to your main computer.
         help: Try again in a moment.
+
+cancel_join_changed
+    all: While you were being asked, something about joining your computers changed.
+        help: Try again to cancel joining.
+        command: ck hub join --cancel
+
+cancel_pending
+    all: This computer is going back to being its own main computer.
+        help: To see the result, cancel joining once more.
+        command: ck hub join --cancel
+    on studio: studio is going back to being its own main computer.
+        help: To see the result, cancel joining once more.
+        command: ck hub join --cancel
+    on one without a name: That computer is going back to being its own main computer.
+        help: To see the result, cancel joining once more.
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: This version of CortexKit can’t make this computer its own main computer again.
+        help: Update CortexKit.
+    on studio: This version of CortexKit can’t make studio its own main computer again.
+        help: Update CortexKit.
+    on one without a name: This version of CortexKit can’t make that computer its own main computer again.
+        help: Update CortexKit.
 
 cancel_unconfirmed
     all: It isn’t clear whether joining was cancelled.
@@ -240,6 +276,36 @@ contents_unread
         help: Try again in a moment.
     on one without a name: CortexKit couldn’t find out which Fonsos and projects are on that computer.
         help: Try again in a moment.
+
+core_update_incomplete
+    all: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    not_updated 1 of 1: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt.
+        help: Start the update again to finish it.
+    not_updated 2 of 2: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt and b.txt.
+        help: Start the update again to finish it.
+    not_updated 2 of 3: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 1 more.
+        help: Start the update again to finish it.
+    not_updated 2 of 7: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 5 more.
+        help: Start the update again to finish it.
+    not_updated 2 of 1000002: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and 1000000 more.
+        help: Start the update again to finish it.
+    without not_updated: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 1 of 1: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 2: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt and b.txt. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 3: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and 1 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 7: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and 5 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    updated 2 of 1000002: The CortexKit service is updated, but the program “ck” still has its old version. Already updated: a.txt, b.txt and 1000000 more. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    without updated: The CortexKit service is updated, but the program “ck” still has its old version. Not updated yet: a.txt, b.txt and c.txt.
+        help: Start the update again to finish it.
+    without not_updated or updated: The CortexKit service is updated, but the program “ck” still has its old version.
+        help: Start the update again to finish it.
 
 daemon_busy
     all: The CortexKit service is running, but it didn’t answer in time.
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: The download didn’t go on for five minutes.
         help: Check your connection, then continue the restore.
+
+drain_press_r
+    all: Press R to restart it now.
+
+drain_restarting_now
+    all: Credential Vault is restarting now. The answer begins again from the start.
+    module without a name: newer-than-this is restarting now. The answer begins again from the start.
+
+drain_time
+    second 1: 1 second
+    second 2: 2 seconds
+    second 0: 0 seconds
+    second 5: 5 seconds
+    second 1000000: 1000000 seconds
+    minute 1: 1 minute
+    minute 2: 2 minutes
+    minute 0: 0 minutes
+    minute 5: 5 minutes
+    minute 1000000: 1000000 minutes
+
+drain_wait_general
+    all, one minute: Credential Vault finishes the work it’s doing before it restarts. This can take up to 1 minute more.
+    all, a worker: Credential Vault finishes the work it’s doing before it restarts. This can take up to 30 seconds more.
+    all, several: Credential Vault finishes the work it’s doing before it restarts. This can take up to 8 minutes more.
+    module without a name, one minute: newer-than-this finishes the work it’s doing before it restarts. This can take up to 1 minute more.
+    module without a name, a worker: newer-than-this finishes the work it’s doing before it restarts. This can take up to 30 seconds more.
+    module without a name, several: newer-than-this finishes the work it’s doing before it restarts. This can take up to 8 minutes more.
+
+drain_wait_legacy
+    all, one minute: model.json finishes the work it’s doing before it restarts. This can take up to 1 minute.
+    all, a worker: model.json finishes the work it’s doing before it restarts. This can take up to 30 seconds.
+    all, several: model.json finishes the work it’s doing before it restarts. This can take up to 8 minutes.
+
+drain_wait_named
+    all, one minute: Credential Vault finishes an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
+    all, a worker: Credential Vault finishes a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
+    all, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
+    module without a name, one minute: newer-than-this finishes an answer before it restarts. The oldest answer has been running for 1 minute. This can take up to 1 minute more.
+    module without a name, a worker: newer-than-this finishes a worker’s task before it restarts. The oldest answer has been running for 30 seconds. This can take up to 30 seconds more.
+    module without a name, several: newer-than-this finishes 2 answers, a summary, 3 more before it restarts. The oldest answer has been running for 8 minutes. This can take up to 8 minutes more.
+    phase tool, one minute: Credential Vault finishes an answer before it restarts. The oldest tool call has been running for 1 minute. This can take up to 1 minute more.
+    phase tool, a worker: Credential Vault finishes a worker’s task before it restarts. The oldest tool call has been running for 30 seconds. This can take up to 30 seconds more.
+    phase tool, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. The oldest tool call has been running for 8 minutes. This can take up to 8 minutes more.
+    phase other, one minute: Credential Vault finishes an answer before it restarts. This has been running for 1 minute and can take up to 1 minute more.
+    phase other, a worker: Credential Vault finishes a worker’s task before it restarts. This has been running for 30 seconds and can take up to 30 seconds more.
+    phase other, several: Credential Vault finishes 2 answers, a summary, 3 more before it restarts. This has been running for 8 minutes and can take up to 8 minutes more.
+
+drain_work_count
+    chat 1: an answer
+    chat 2: 2 answers
+    chat 0: 0 answers
+    chat 5: 5 answers
+    chat 1000000: 1000000 answers
+    worker 1: a worker’s task
+    worker 2: 2 workers’ tasks
+    worker 0: 0 workers’ tasks
+    worker 5: 5 workers’ tasks
+    worker 1000000: 1000000 workers’ tasks
+    consultation 1: a consultation
+    consultation 2: 2 consultations
+    consultation 0: 0 consultations
+    consultation 5: 5 consultations
+    consultation 1000000: 1000000 consultations
+    side_question 1: a side question
+    side_question 2: 2 side questions
+    side_question 0: 0 side questions
+    side_question 5: 5 side questions
+    side_question 1000000: 1000000 side questions
+    automation 1: an automation
+    automation 2: 2 automations
+    automation 0: 0 automations
+    automation 5: 5 automations
+    automation 1000000: 1000000 automations
+    summary 1: a summary
+    summary 2: 2 summaries
+    summary 0: 0 summaries
+    summary 5: 5 summaries
+    summary 1000000: 1000000 summaries
+    other 1: another task
+    other 2: 2 other tasks
+    other 0: 0 other tasks
+    other 5: 5 other tasks
+    other 1000000: 1000000 other tasks
+
+drain_work_more
+    all: 2 more
+    count 0: 0 more
+    count 1: 1 more
+    count 5: 5 more
+    count 1000000: 1000000 more
 
 files_not_saved
     all: Setup couldn’t save a file that it needs.
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: The version that can be downloaded at the moment is too old for this setup program.
         help: Try again later.
+
+intel_local_ai_unavailable
+    all: Local AI Engine needs a Mac with an Apple chip. On this computer, search finds the exact words, and speech goes to a provider.
+    on studio: Local AI Engine needs a Mac with an Apple chip. On studio, search finds the exact words, and speech goes to a provider.
+    on one without a name: Local AI Engine needs a Mac with an Apple chip. On that computer, search finds the exact words, and speech goes to a provider.
+
+intel_packages_pending
+    all: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt, b.txt and c.txt.
+    parts 1 of 1: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt.
+    parts 2 of 2: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt and b.txt.
+    parts 2 of 3: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt, b.txt and 1 more.
+    parts 2 of 7: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt, b.txt and 5 more.
+    parts 2 of 1000002: CortexKit for Macs with an Intel chip is coming. Not ready to download yet: a.txt, b.txt and 1000000 more.
 
 interrupted
     all: The restore was interrupted while putting one part’s data in place.
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: The new version that was waiting isn’t offered any more.
         help: The next update brings the newest version that’s offered.
 
+remote_builds_detail
+    all: Runs builds and tests on CortexKit’s build servers. Your account needs access to them.
+
 remove_lost_computer
     all: Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: The safety level can’t be changed in this way, because you have to confirm it.
         help: Change it in Alfonso.
+
+service_not_installed_by_setup
+    all: The CortexKit service wasn’t installed by the setup, so the program “ck” can’t update it. Starting the update again won’t help.
 
 service_not_loaded
     all: The CortexKit service isn’t set up properly on this computer, so it can’t start.
@@ -1997,6 +2172,10 @@ unknown_module
     on one without a name: The app asked to check “example-tools”, but it isn’t on that computer.
     without module: The app asked to check a part that isn’t on this computer.
 
+update_already_ended
+    all: This update has already ended.
+        help: Look at how it ended.
+
 update_cleanup_blocked
     all: The disk is almost full, but the saved data of an update can’t be deleted yet. Parts in the update: Usage Limits and Approvals.
         help: Free up some space elsewhere on the disk.
@@ -2159,6 +2338,10 @@ update_run_not_found
 update_running
     all: An update is still running. Parts in the update: Usage Limits and Approvals.
     without parts: An update is still running.
+
+update_stop_too_late
+    all: The update is so far along that it can’t be stopped any more.
+        help: Let it finish.
 
 update_undo_interrupted
     all: Undoing an update stopped before it was finished. Parts in the update: Usage Limits and Approvals.

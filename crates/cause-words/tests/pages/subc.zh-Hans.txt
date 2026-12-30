@@ -33,6 +33,9 @@ copied_computer
         help: 请选择继续使用哪一台电脑。
         command: ck machine
 
+helpers_not_ended
+    all: CortexKit 未能确认由某个部分启动的程序是否已经结束。这个部分的数据没有更改。
+
 module_not_stopped
     all: CortexKit 的一个部分没有停止，因此暂时无法替换它的数据。
         help: 请继续恢复，以便重试。

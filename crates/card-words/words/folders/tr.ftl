@@ -1,0 +1,9 @@
+allow_in = { $folder } klasöründe her zaman izin ver
+covers_everything = { $folder } içindeki her şey için geçerli.
+covers_everything_suggested = { $folder } içindeki her şey için geçerli (önerilen).
+covers_file_folder = Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+covers_file_folder_suggested = Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
+covers_project_folder = Projenin bu klasörü için geçerli.
+covers_project_suggested = Bu proje için geçerli (önerilen).
+title_changes = Şu klasörde değiştirmeye her zaman izin ver
+title_reading = Şu klasörde okumaya her zaman izin ver

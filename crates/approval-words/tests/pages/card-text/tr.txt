@@ -91,6 +91,8 @@ Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 Card title: Fonso için izin
 Card question: Cedar şunu okumak istiyor: /example/orchard/a�.txt
+Unnamed path: /example/orchard/a‮.txt
+Unnamed pattern: /example/orchard/a‮.txt
 İşlem: Dosyaları okumak
 Dosyalar ve klasörler: /example/orchard/a�.txt
 Neden: Read the inventory.
@@ -223,6 +225,7 @@ Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 /example/orchard/plan.md
@@ -290,6 +293,8 @@ Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: A Fonso wants to read /example/orchard/a�.txt
+Unnamed path: /example/orchard/a‮.txt
+Unnamed pattern: /example/orchard/a‮.txt
 Action: Reads files
 Files and folders: /example/orchard/a�.txt
 Reason: Read the inventory.
@@ -470,6 +475,7 @@ Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 Card title: Worker permission
 Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 Reason: Read the inventory.
@@ -489,6 +495,7 @@ Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 Card title: Worker permission
 Card question: A Fonso wants to read /example/orchard/inventory.txt
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 Reason: Read the inventory.

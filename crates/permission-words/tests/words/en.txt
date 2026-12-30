@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   This belongs together and can only be allowed again as a whole.
   This “no” goes away on all your computers.
   What you allowed before counts again, unless another “Don’t allow” covers it.
-  studio · b34 isn’t answering, so its permissions aren’t listed here.
+  studio · b34 isn’t answering
+  If it has an older permission for this, Cedar can use it there without asking.
+  Allow again with your fingerprint
+  Scroll down to allow again
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Allow this again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  studio · b34 isn’t answering
+  If it has an older permission for this, that permission counts there again without a question.
   Allow again with your fingerprint
   Scroll down to allow again
 

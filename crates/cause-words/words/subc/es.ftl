@@ -23,6 +23,7 @@ ask_approver_key = permitir que «{ $device }» ({ $kind }, { $fingerprint }) ap
 ask_reset_approvers = crear una lista nueva de dispositivos que pueden aprobar, porque este equipo tiene una identidad nueva en tu cuenta
     .alone = Este equipo tiene una identidad nueva en tu cuenta. ¿Crear una lista nueva de dispositivos que pueden aprobar?
 
+helpers_not_ended = { -cortexkit } no pudo comprobar si ya habían terminado los programas que había iniciado una parte. Los datos de esa parte no se modificaron.
 part_busy = La parte «{ $module }» está ocupada con otra cosa en este momento.
     .help = Vuelve a intentarlo en un momento.
 part_coming_back = Los datos de «{ $module }» se están restaurando desde una copia de seguridad. Puede tardar horas.

@@ -79,8 +79,30 @@ bad_args = La versión en uso de { -cortexkit } no entiende la solicitud, así q
     .help = Actualiza { -cortexkit }.
 bootstrap_release_mismatch = Este programa de instalación no corresponde a la versión de { -cortexkit } que debe instalar.
     .help = Descarga el programa de instalación más reciente y abre ese.
+cancel_hub_has_other_members = { $computer ->
+        [here] Este equipo no puede volver a ser su propio equipo principal.
+        [unnamed] Ese equipo no puede volver a ser su propio equipo principal.
+       *[other] { $computer } no puede volver a ser su propio equipo principal.
+    }
+    .help = Mira qué equipos lo usan como equipo principal y si sigue unido a otros equipos.
+cancel_hub_move_held = El cambio de equipo principal aún no ha terminado.
+    .help = Espera a que termine y vuelve a intentarlo.
 cancel_hub_unavailable = La unión de tus equipos aún no se puede cancelar, porque no hay conexión con tu equipo principal.
     .help = Vuelve a intentarlo en un momento.
+cancel_join_changed = Mientras se esperaba la confirmación, cambió algo en la unión de tus equipos.
+    .help = Vuelve a intentar cancelar la unión.
+cancel_pending = { $computer ->
+        [here] Este equipo está volviendo a ser su propio equipo principal.
+        [unnamed] Ese equipo está volviendo a ser su propio equipo principal.
+       *[other] { $computer } está volviendo a ser su propio equipo principal.
+    }
+    .help = Para ver el resultado, repite el comando de cancelación.
+cancel_unavailable = { $computer ->
+        [here] Esta versión de { -cortexkit } no puede hacer que este equipo vuelva a ser su propio equipo principal.
+        [unnamed] Esta versión de { -cortexkit } no puede hacer que ese equipo vuelva a ser su propio equipo principal.
+       *[other] Esta versión de { -cortexkit } no puede hacer que { $computer } vuelva a ser su propio equipo principal.
+    }
+    .help = Actualiza { -cortexkit }.
 cancel_unconfirmed = No está claro si la unión de tus equipos se canceló.
     .help = Mira qué equipo principal estás usando antes de volver a intentarlo.
 cancel_verify_declined = La unión de tus equipos no se canceló, porque no se confirmó que eres tú.
@@ -130,6 +152,17 @@ contents_unread = { $computer ->
        *[other] { -cortexkit } no pudo averiguar qué Fonsos y proyectos hay en { $computer }.
     }
     .help = Vuelve a intentarlo en un momento.
+core_update_incomplete = { $updated ->
+        [missing] { $not_updated ->
+                [missing] El servicio de { -cortexkit } está actualizado, pero el programa «ck» sigue en su versión antigua.
+               *[other] El servicio de { -cortexkit } está actualizado, pero el programa «ck» sigue en su versión antigua. Aún sin actualizar: { $not_updated }.
+            }
+       *[other] { $not_updated ->
+                [missing] El servicio de { -cortexkit } está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: { $updated }.
+               *[other] El servicio de { -cortexkit } está actualizado, pero el programa «ck» sigue en su versión antigua. Ya actualizado: { $updated }. Aún sin actualizar: { $not_updated }.
+            }
+    }
+    .help = Vuelve a iniciar la actualización para terminarla.
 daemon_busy = El servicio de { -cortexkit } está en marcha, pero no respondió a tiempo.
     .help = Dentro de un momento, deja que { -cortexkit } se revise a sí mismo otra vez.
 daemon_connection_lost = La conexión con el servicio de { -cortexkit } se perdió durante la revisión.
@@ -165,6 +198,77 @@ download_failed = La descarga no terminó.
     .help = Comprueba la conexión a internet y vuelve a intentarlo.
 download_missing = La configuración inicial no puede comprobar la aplicación, porque el archivo descargado ya no está.
     .help = Abre tú la aplicación.
+drain_press_r = Pulsa R para reiniciar esta parte ahora.
+drain_restarting_now = «{ $module }» se está reiniciando ahora. El Fonso vuelve a escribir su respuesta desde el principio.
+drain_time = { $unit ->
+        [second] { $count ->
+                [one] 1 segundo
+                [many] { $count } de segundos
+               *[other] { $count } segundos
+            }
+       *[other] { $count ->
+                [one] 1 minuto
+                [many] { $count } de minutos
+               *[other] { $count } minutos
+            }
+    }
+drain_wait_general = «{ $module }» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta { $left } más.
+drain_wait_legacy = «{ $module }» termina el trabajo que está haciendo antes de reiniciarse. Puede tardar hasta { $limit }.
+drain_wait_named = { $phase ->
+        [answer] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. La respuesta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
+        [tool] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. La llamada a una herramienta que empezó primero lleva { $age } en curso. Quedan como máximo { $left } de espera.
+       *[other] Antes de reiniciarse, «{ $module }» termina el trabajo en curso: { $work }. El trabajo lleva { $age } en marcha. Quedan como máximo { $left } de espera.
+    }
+drain_work_count = { $kind ->
+        [chat] { $count ->
+                [0] algunas respuestas
+                [one] una respuesta
+                [many] { $count } de respuestas
+               *[other] { $count } respuestas
+            }
+        [worker] { $count ->
+                [0] algunas tareas de agentes auxiliares
+                [one] una tarea de un agente auxiliar
+                [many] { $count } de tareas de agentes auxiliares
+               *[other] { $count } tareas de agentes auxiliares
+            }
+        [consultation] { $count ->
+                [0] algunas consultas
+                [one] una consulta
+                [many] { $count } de consultas
+               *[other] { $count } consultas
+            }
+        [side_question] { $count ->
+                [0] algunas preguntas aparte
+                [one] una pregunta aparte
+                [many] { $count } de preguntas aparte
+               *[other] { $count } preguntas aparte
+            }
+        [automation] { $count ->
+                [0] algunas automatizaciones
+                [one] una automatización
+                [many] { $count } de automatizaciones
+               *[other] { $count } automatizaciones
+            }
+        [summary] { $count ->
+                [0] algunos resúmenes
+                [one] un resumen
+                [many] { $count } de resúmenes
+               *[other] { $count } resúmenes
+            }
+       *[other] { $count ->
+                [0] algunas otras tareas
+                [one] otra tarea
+                [many] { $count } de otras tareas
+               *[other] otras { $count } tareas
+            }
+    }
+drain_work_more = { $count ->
+        [0] algunas tareas más
+        [1] una tarea más
+        [many] { $count } de tareas más
+       *[other] { $count } tareas más
+    }
 files_not_saved = La configuración inicial no pudo guardar un archivo que necesita.
     .help = Comprueba que el disco no esté lleno y que tu cuenta tenga permiso para guardar archivos allí. Después, vuelve a intentarlo.
 fix_applied = La parte indica que la reparación está hecha.
@@ -331,6 +435,12 @@ installation_needs_repair = { $computer ->
     .help = Deja que { -cortexkit } se revise a sí mismo y usa las reparaciones que ofrezca. Después, vuelve a intentarlo.
 installer_too_new = La versión que se puede descargar en este momento es demasiado antigua para este programa de instalación.
     .help = Vuelve a intentarlo más tarde.
+intel_local_ai_unavailable = { $computer ->
+        [here] «{ -local-ai-engine }» necesita un Mac con chip de Apple. En este equipo, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+        [unnamed] «{ -local-ai-engine }» necesita un Mac con chip de Apple. En ese equipo, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+       *[other] «{ -local-ai-engine }» necesita un Mac con chip de Apple. En { $computer }, la búsqueda encuentra las palabras exactas. Un proveedor en internet procesa la voz.
+    }
+intel_packages_pending = { -cortexkit } para los Mac con chip de Intel está en camino. Aún no se puede descargar: { $parts }.
 issue_no_targets = No hay ningún informe que se pueda publicar en GitHub.
 issue_not_confirmed = No está claro si el informe se publicó en GitHub.
     .help = Comprueba si el informe aparece en GitHub antes de volver a intentar publicarlo.
@@ -799,6 +909,7 @@ release_not_published = Aún no está disponible toda la actualización para est
     .help = Vuelve a intentarlo más tarde.
 release_withdrawn = La nueva versión que estaba en espera ya no se ofrece.
     .help = La próxima actualización traerá la versión más reciente que se ofrezca.
+remote_builds_detail = Ejecuta compilaciones y pruebas en los servidores de compilación de { -cortexkit }. Tu cuenta necesita tener acceso a ellos.
 report_changed = Lo que se incorporará al unir los equipos ha cambiado entretanto.
     .help = Vuelve a intentarlo y mira la nueva lista.
 report_of_another_hub = La lista de lo que se incorporará al unir los equipos corresponde a un equipo principal distinto del que estás usando.
@@ -835,6 +946,7 @@ safety_level_refused = { -cortexkit } no puede saber si tu cuenta de usuario tie
     .help = Pide ayuda en cortexkit.io/support.
 safety_level_unavailable = El nivel de seguridad no se puede cambiar de esta forma, porque tienes que confirmar el cambio.
     .help = Cámbialo en Alfonso.
+service_not_installed_by_setup = El servicio de { -cortexkit } no se instaló con la configuración inicial, así que el programa «ck» no puede actualizarlo. Volver a iniciar la actualización no servirá.
 service_not_loaded = { $computer ->
         [here] El servicio de { -cortexkit } no está bien configurado en este equipo, así que no puede iniciarse.
         [unnamed] El servicio de { -cortexkit } no está bien configurado en ese equipo, así que no puede iniciarse.
@@ -1043,6 +1155,8 @@ unknown_module = { $computer ->
                *[other] La aplicación pidió comprobar «{ $module }», pero esa parte no está en { $computer }.
             }
     }
+update_already_ended = Esta actualización ya ha acabado.
+    .help = Mira cómo acabó.
 update_cleanup_blocked = { $parts ->
         [missing] El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar.
        *[other] El disco está casi lleno, pero los datos guardados de una actualización aún no se pueden eliminar. Partes incluidas en la actualización: { $parts }.
@@ -1115,6 +1229,8 @@ update_running = { $parts ->
         [missing] Una actualización sigue en curso.
        *[other] Una actualización sigue en curso. Partes incluidas en la actualización: { $parts }.
     }
+update_stop_too_late = La actualización está tan avanzada que ya no se puede detener.
+    .help = Deja que termine.
 update_undo_interrupted = { $parts ->
         [missing] Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar.
        *[other] Se estaba deshaciendo una actualización, pero eso se detuvo antes de terminar. Partes incluidas en la actualización: { $parts }.

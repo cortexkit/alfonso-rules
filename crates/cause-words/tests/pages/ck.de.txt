@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: Dieses Installationsprogramm passt nicht zu der Version von CortexKit, die es installieren soll.
         help: Lade das neueste Installationsprogramm herunter und starte dieses.
 
+cancel_hub_has_other_members
+    all: Dieser Computer kann nicht wieder sein eigener Hauptcomputer werden.
+        help: Sieh nach, welche Computer ihn als Hauptcomputer verwenden und ob er noch mit anderen Computern zusammengeführt ist.
+    on studio: studio kann nicht wieder sein eigener Hauptcomputer werden.
+        help: Sieh nach, welche Computer ihn als Hauptcomputer verwenden und ob er noch mit anderen Computern zusammengeführt ist.
+    on one without a name: Der Computer kann nicht wieder sein eigener Hauptcomputer werden.
+        help: Sieh nach, welche Computer ihn als Hauptcomputer verwenden und ob er noch mit anderen Computern zusammengeführt ist.
+
+cancel_hub_move_held
+    all: Der Wechsel des Hauptcomputers ist noch nicht abgeschlossen.
+        help: Warte, bis er abgeschlossen ist, und versuch es dann noch einmal.
+
 cancel_hub_unavailable
     all: Das Zusammenführen lässt sich noch nicht abbrechen, weil es keine Verbindung zu deinem Hauptcomputer gibt.
         help: Versuch es gleich noch einmal.
+
+cancel_join_changed
+    all: Während die Frage zur Bestätigung offen war, hat sich beim Zusammenführen deiner Computer etwas geändert.
+        help: Versuch noch einmal, das Zusammenführen abzubrechen.
+        command: ck hub join --cancel
+
+cancel_pending
+    all: Dieser Computer wird gerade wieder sein eigener Hauptcomputer.
+        help: Wiederhole den Befehl zum Abbrechen, um das Ergebnis zu sehen.
+        command: ck hub join --cancel
+    on studio: studio wird gerade wieder sein eigener Hauptcomputer.
+        help: Wiederhole den Befehl zum Abbrechen, um das Ergebnis zu sehen.
+        command: ck hub join --cancel
+    on one without a name: Der Computer wird gerade wieder sein eigener Hauptcomputer.
+        help: Wiederhole den Befehl zum Abbrechen, um das Ergebnis zu sehen.
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: Diese Version von CortexKit kann diesen Computer nicht wieder zu seinem eigenen Hauptcomputer machen.
+        help: Aktualisiere CortexKit.
+    on studio: Diese Version von CortexKit kann studio nicht wieder zu seinem eigenen Hauptcomputer machen.
+        help: Aktualisiere CortexKit.
+    on one without a name: Diese Version von CortexKit kann den Computer nicht wieder zu seinem eigenen Hauptcomputer machen.
+        help: Aktualisiere CortexKit.
 
 cancel_unconfirmed
     all: Es ist nicht klar, ob das Zusammenführen abgebrochen wurde.
@@ -240,6 +276,36 @@ contents_unread
         help: Versuch es gleich noch einmal.
     on one without a name: CortexKit konnte nicht herausfinden, welche Fonsos und Projekte es auf dem Computer gibt.
         help: Versuch es gleich noch einmal.
+
+core_update_incomplete
+    all: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 1 of 1: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 2: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt und b.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 3: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 1.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 7: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 5.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    not_updated 2 of 1000002: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und noch 1000000.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without not_updated: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 1 of 1: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 2: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt und b.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 3: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und noch 1. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 7: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und noch 5. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    updated 2 of 1000002: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Schon aktualisiert: a.txt, b.txt und noch 1000000. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without updated: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version. Noch nicht aktualisiert: a.txt, b.txt und c.txt.
+        help: Starte das Update noch einmal, um es abzuschließen.
+    without not_updated or updated: Der CortexKit-Dienst ist aktualisiert, aber das Programm „ck“ hat noch seine alte Version.
+        help: Starte das Update noch einmal, um es abzuschließen.
 
 daemon_busy
     all: Der CortexKit-Dienst läuft, hat aber nicht rechtzeitig geantwortet.
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: Der Download kam fünf Minuten lang nicht weiter.
         help: Prüfe deine Verbindung und setze dann die Wiederherstellung fort.
+
+drain_press_r
+    all: Drücke R, um den Teil sofort neu zu starten.
+
+drain_restarting_now
+    all: „Zugangsdaten-Tresor“ startet jetzt neu. Der Fonso schreibt seine Antwort noch einmal von Anfang an.
+    module without a name: „newer-than-this“ startet jetzt neu. Der Fonso schreibt seine Antwort noch einmal von Anfang an.
+
+drain_time
+    second 1: 1 Sekunde
+    second 2: 2 Sekunden
+    second 0: 0 Sekunden
+    second 5: 5 Sekunden
+    second 1000000: 1000000 Sekunden
+    minute 1: 1 Minute
+    minute 2: 2 Minuten
+    minute 0: 0 Minuten
+    minute 5: 5 Minuten
+    minute 1000000: 1000000 Minuten
+
+drain_wait_general
+    all, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 1 Minute.
+    all, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 30 Sekunden.
+    all, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 8 Minuten.
+    module without a name, one minute: „newer-than-this“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 1 Minute.
+    module without a name, a worker: „newer-than-this“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 30 Sekunden.
+    module without a name, several: „newer-than-this“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens noch 8 Minuten.
+
+drain_wait_legacy
+    all, one minute: „model.json“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens 1 Minute.
+    all, a worker: „model.json“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens 30 Sekunden.
+    all, several: „model.json“ schließt vor dem Neustart noch laufende Arbeit ab. Das dauert höchstens 8 Minuten.
+
+drain_wait_named
+    all, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    all, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    all, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    module without a name, one minute: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit an der ältesten Antwort läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    module without a name, a worker: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit an der ältesten Antwort läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    module without a name, several: „newer-than-this“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit an der ältesten Antwort läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    phase tool, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Der älteste Werkzeugaufruf läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    phase tool, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Der älteste Werkzeugaufruf läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    phase tool, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Der älteste Werkzeugaufruf läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+    phase other, one minute: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Antwort. Die Arbeit läuft schon 1 Minute. Bis zum Neustart sind es höchstens noch 1 Minute.
+    phase other, a worker: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: eine Aufgabe eines Hilfsagenten. Die Arbeit läuft schon 30 Sekunden. Bis zum Neustart sind es höchstens noch 30 Sekunden.
+    phase other, several: „Zugangsdaten-Tresor“ schließt vor dem Neustart noch Folgendes ab: 2 Antworten, eine Zusammenfassung, 3 weitere Aufgaben. Die Arbeit läuft schon 8 Minuten. Bis zum Neustart sind es höchstens noch 8 Minuten.
+
+drain_work_count
+    chat 1: eine Antwort
+    chat 2: 2 Antworten
+    chat 0: einige Antworten
+    chat 5: 5 Antworten
+    chat 1000000: 1000000 Antworten
+    worker 1: eine Aufgabe eines Hilfsagenten
+    worker 2: 2 Aufgaben von Hilfsagenten
+    worker 0: einige Aufgaben von Hilfsagenten
+    worker 5: 5 Aufgaben von Hilfsagenten
+    worker 1000000: 1000000 Aufgaben von Hilfsagenten
+    consultation 1: eine Beratung
+    consultation 2: 2 Beratungen
+    consultation 0: einige Beratungen
+    consultation 5: 5 Beratungen
+    consultation 1000000: 1000000 Beratungen
+    side_question 1: eine Zwischenfrage
+    side_question 2: 2 Zwischenfragen
+    side_question 0: einige Zwischenfragen
+    side_question 5: 5 Zwischenfragen
+    side_question 1000000: 1000000 Zwischenfragen
+    automation 1: eine Automatisierung
+    automation 2: 2 Automatisierungen
+    automation 0: einige Automatisierungen
+    automation 5: 5 Automatisierungen
+    automation 1000000: 1000000 Automatisierungen
+    summary 1: eine Zusammenfassung
+    summary 2: 2 Zusammenfassungen
+    summary 0: einige Zusammenfassungen
+    summary 5: 5 Zusammenfassungen
+    summary 1000000: 1000000 Zusammenfassungen
+    other 1: eine andere Aufgabe
+    other 2: 2 andere Aufgaben
+    other 0: einige andere Aufgaben
+    other 5: 5 andere Aufgaben
+    other 1000000: 1000000 andere Aufgaben
+
+drain_work_more
+    all: 2 weitere Aufgaben
+    count 0: einige weitere Aufgaben
+    count 1: eine weitere Aufgabe
+    count 5: 5 weitere Aufgaben
+    count 1000000: 1000000 weitere Aufgaben
 
 files_not_saved
     all: Die Einrichtung konnte eine Datei nicht speichern, die sie braucht.
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: Die Version, die sich im Moment herunterladen lässt, ist für dieses Installationsprogramm zu alt.
         help: Versuch es später noch einmal.
+
+intel_local_ai_unavailable
+    all: „Lokale KI-Engine“ braucht einen Mac mit Apple-Chip. Auf diesem Computer findet die Suche genau die eingegebenen Wörter. Ein Anbieter im Internet übernimmt die Sprachverarbeitung.
+    on studio: „Lokale KI-Engine“ braucht einen Mac mit Apple-Chip. Auf studio findet die Suche genau die eingegebenen Wörter. Ein Anbieter im Internet übernimmt die Sprachverarbeitung.
+    on one without a name: „Lokale KI-Engine“ braucht einen Mac mit Apple-Chip. Auf dem Computer findet die Suche genau die eingegebenen Wörter. Ein Anbieter im Internet übernimmt die Sprachverarbeitung.
+
+intel_packages_pending
+    all: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt, b.txt und c.txt.
+    parts 1 of 1: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt.
+    parts 2 of 2: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt und b.txt.
+    parts 2 of 3: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt, b.txt und noch 1.
+    parts 2 of 7: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt, b.txt und noch 5.
+    parts 2 of 1000002: CortexKit für Macs mit Intel-Chip kommt noch. Noch nicht zum Herunterladen bereit: a.txt, b.txt und noch 1000000.
 
 interrupted
     all: Die Wiederherstellung wurde unterbrochen, als die Daten eines Teils an ihren Platz kamen.
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
         help: Das nächste Update bringt die neueste Version, die angeboten wird.
 
+remote_builds_detail
+    all: Erstellt Programme und führt Tests aus, beides auf den Build-Servern von CortexKit. Dein Konto braucht Zugang dazu.
+
 remove_lost_computer
     all: Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: Auf diesem Weg lässt sich die Sicherheitsstufe nicht ändern, weil du die Änderung bestätigen musst.
         help: Ändere sie in Alfonso.
+
+service_not_installed_by_setup
+    all: Der CortexKit-Dienst wurde nicht über die Einrichtung installiert, deshalb kann das Programm „ck“ ihn nicht aktualisieren. Das Update noch einmal zu starten hilft nicht.
 
 service_not_loaded
     all: Der CortexKit-Dienst ist auf diesem Computer nicht richtig eingerichtet und kann deshalb nicht starten.
@@ -1997,6 +2172,10 @@ unknown_module
     on one without a name: Die App wollte „example-tools“ prüfen, aber dieser Teil ist auf dem anderen Computer nicht vorhanden.
     without module: Die App wollte einen Teil prüfen, der auf diesem Computer nicht vorhanden ist.
 
+update_already_ended
+    all: Dieses Update ist schon beendet.
+        help: Sieh nach, wie es ausgegangen ist.
+
 update_cleanup_blocked
     all: Der Speicher ist fast voll, aber die gespeicherten Daten eines Updates lassen sich noch nicht löschen. Teile im Update: Nutzungslimits und Genehmigungen.
         help: Schaff auf demselben Laufwerk an anderer Stelle etwas Platz.
@@ -2159,6 +2338,10 @@ update_run_not_found
 update_running
     all: Ein Update läuft noch. Teile im Update: Nutzungslimits und Genehmigungen.
     without parts: Ein Update läuft noch.
+
+update_stop_too_late
+    all: Das Update ist schon so weit, dass es sich nicht mehr stoppen lässt.
+        help: Warte, bis das Update beendet ist.
 
 update_undo_interrupted
     all: Das Rückgängigmachen eines Updates wurde unterbrochen. Teile im Update: Nutzungslimits und Genehmigungen.

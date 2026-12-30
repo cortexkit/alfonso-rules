@@ -2,9 +2,9 @@
 
 use std::{collections::BTreeMap, sync::Arc};
 
-use card_words::{Reader, Text};
+use card_words::{Paragraph, Reader, Text};
 use phone_approval::{
-    At, CardText, Change, Check, CheckAbout, GlanceLine, GlanceReading, PageReading, Silence,
+    At, CardText, Change, Check, CheckAbout, GlanceLine, GlanceReading, PageReading, Silence, What,
 };
 use sentences::{Filling, Language, Of, Piece, Sentence};
 
@@ -29,7 +29,7 @@ impl CardSays {
         self.texts.iter().map(|(path, text)| (path.as_ref(), text))
     }
 
-    fn for_text(&self, text: &CardText) -> Option<&Text> {
+    pub(crate) fn for_text(&self, text: &CardText) -> Option<&Text> {
         let At::Card(path) = &text.at else {
             return None;
         };
@@ -138,13 +138,87 @@ pub(crate) fn for_page(
         }
     }
     for (option, app_words) in page.options.iter().zip(options) {
+        if app_words.in_folder_choice {
+            continue;
+        }
         if app_words.title.is_none() {
             texts.push(&option.label);
         }
         texts.extend(&option.detail);
     }
     texts.extend(page.text.iter().map(|text| &text.label));
-    read(reading.served(), texts, lang, app)
+    read(reading.served(), texts, lang, app).or_else(|| everything_in_english(reading, app))
+}
+
+/// English normally uses the filed words. For a wildcard only the typed Everything phrase can stand in for the pattern,
+/// so draw the phrase itself rather than letting an unrelated filed value hide what the yes would allow.
+fn everything_in_english(reading: &PageReading<'_>, app: &App<'_>) -> Option<CardSays> {
+    let What {
+        tool: Some(tool),
+        facts,
+        ..
+    } = reading.page().what.as_deref()?
+    else {
+        return None;
+    };
+    if !tool.has_lasting_yes
+        || !tool
+            .covers
+            .as_ref()
+            .is_some_and(|pattern| matches!(pattern.text.as_str(), "*" | "**"))
+    {
+        return None;
+    }
+    let mut paths = facts
+        .iter()
+        .filter_map(|row| everything_path(reading, &row.value))
+        .peekable();
+    paths.peek()?;
+    let language = Language::English;
+    let phrase = cause_words::phrase(
+        &cause_words::Phrase::new("everything"),
+        "cingulate",
+        None,
+        &Reader {
+            language,
+            names: app,
+        },
+    )
+    .ok()?;
+    let text = Text::Ours(vec![Paragraph {
+        lines: vec![phrase],
+    }]);
+    Some(CardSays {
+        language,
+        texts: paths.map(|path| (path.clone(), text.clone())).collect(),
+    })
+}
+
+pub(crate) fn everything_path<'a>(
+    reading: &PageReading<'_>,
+    source: &'a CardText,
+) -> Option<&'a Arc<str>> {
+    let At::Card(path) = &source.at else {
+        return None;
+    };
+    let served = reading.served()?;
+    let phrase = served
+        .card()
+        .pointer(&format!("/words/{path}"))?
+        .as_object()?;
+    let module = match phrase.get("module") {
+        Some(module) => module.as_str(),
+        None => served.filed_by(),
+    };
+    (module == Some("cingulate")
+        && phrase.get("code").and_then(|code| code.as_str()) == Some("everything")
+        && phrase
+            .keys()
+            .all(|key| matches!(key.as_str(), "module" | "code" | "values"))
+        && phrase
+            .get("values")
+            .is_none_or(|values| values.as_object().is_some_and(|values| values.is_empty())))
+    .then_some(path)
 }
 
 pub(crate) fn for_glance(

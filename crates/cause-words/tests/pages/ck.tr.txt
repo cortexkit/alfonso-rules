@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: Bu kurulum programı, yüklemesi gereken CortexKit sürümüne uygun değil.
         help: En yeni kurulum programını indirip onu başlatın.
 
+cancel_hub_has_other_members
+    all: Bu bilgisayar yeniden kendi ana bilgisayarı olamıyor.
+        help: Onu hangi bilgisayarların ana bilgisayar olarak kullandığına ve hâlâ başka bilgisayarlarla birleştirilmiş olup olmadığına bakın.
+    on studio: studio bilgisayarı yeniden kendi ana bilgisayarı olamıyor.
+        help: Onu hangi bilgisayarların ana bilgisayar olarak kullandığına ve hâlâ başka bilgisayarlarla birleştirilmiş olup olmadığına bakın.
+    on one without a name: O bilgisayar yeniden kendi ana bilgisayarı olamıyor.
+        help: Onu hangi bilgisayarların ana bilgisayar olarak kullandığına ve hâlâ başka bilgisayarlarla birleştirilmiş olup olmadığına bakın.
+
+cancel_hub_move_held
+    all: Ana bilgisayarın değiştirilmesi henüz tamamlanmadı.
+        help: Tamamlanmasını bekleyin, ardından yeniden deneyin.
+
 cancel_hub_unavailable
     all: Ana bilgisayarınızla bağlantı olmadığı için birleştirme henüz iptal edilemiyor.
         help: Biraz sonra yeniden deneyin.
+
+cancel_join_changed
+    all: Size soru sorulurken bilgisayarlarınızın birleştirilmesiyle ilgili bir şey değişti.
+        help: Birleştirmeyi iptal etmeyi yeniden deneyin.
+        command: ck hub join --cancel
+
+cancel_pending
+    all: Bu bilgisayar şu anda yeniden kendi ana bilgisayarı oluyor.
+        help: Sonucu görmek için birleştirmeyi bir kez daha iptal edin.
+        command: ck hub join --cancel
+    on studio: studio bilgisayarı şu anda yeniden kendi ana bilgisayarı oluyor.
+        help: Sonucu görmek için birleştirmeyi bir kez daha iptal edin.
+        command: ck hub join --cancel
+    on one without a name: O bilgisayar şu anda yeniden kendi ana bilgisayarı oluyor.
+        help: Sonucu görmek için birleştirmeyi bir kez daha iptal edin.
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: Bu CortexKit sürümü bu bilgisayarı yeniden kendi ana bilgisayarı yapamıyor.
+        help: CortexKit yazılımını güncelleyin.
+    on studio: Bu CortexKit sürümü studio bilgisayarını yeniden kendi ana bilgisayarı yapamıyor.
+        help: CortexKit yazılımını güncelleyin.
+    on one without a name: Bu CortexKit sürümü o bilgisayarı yeniden kendi ana bilgisayarı yapamıyor.
+        help: CortexKit yazılımını güncelleyin.
 
 cancel_unconfirmed
     all: Birleştirmenin iptal edilip edilmediği belli değil.
@@ -240,6 +276,36 @@ contents_unread
         help: Biraz sonra yeniden deneyin.
     on one without a name: CortexKit o bilgisayarda hangi Fonsoların ve projelerin olduğunu öğrenemedi.
         help: Biraz sonra yeniden deneyin.
+
+core_update_incomplete
+    all: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 1 of 1: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 2: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt ve b.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 3: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 1 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 7: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 5 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    not_updated 2 of 1000002: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve 1000000 tane daha.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    without not_updated: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 1 of 1: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 2: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt ve b.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 3: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve 1 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 7: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve 5 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    updated 2 of 1000002: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Güncellenen: a.txt, b.txt ve 1000000 tane daha. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    without updated: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+    without not_updated or updated: CortexKit hizmeti güncellendi ama “ck” programı hâlâ eski sürümünde.
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
 
 daemon_busy
     all: CortexKit hizmeti çalışıyor ama zamanında yanıt vermedi.
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: İndirme beş dakika boyunca ilerlemedi.
         help: Bağlantınızı kontrol edin, sonra geri yüklemeye devam edin.
+
+drain_press_r
+    all: Beklemeden yeniden başlatmak için R tuşuna basın.
+
+drain_restarting_now
+    all: Kimlik Bilgileri Kasası şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
+    module without a name: newer-than-this şimdi yeniden başlatılıyor. Yanıt en baştan başlıyor.
+
+drain_time
+    second 1: 1 saniye
+    second 2: 2 saniye
+    second 0: 0 saniye
+    second 5: 5 saniye
+    second 1000000: 1000000 saniye
+    minute 1: 1 dakika
+    minute 2: 2 dakika
+    minute 0: 0 dakika
+    minute 5: 5 dakika
+    minute 1000000: 1000000 dakika
+
+drain_wait_general
+    all, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 1 dakika daha sürebilir.
+    all, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 30 saniye daha sürebilir.
+    all, several: Kimlik Bilgileri Kasası yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 8 dakika daha sürebilir.
+    module without a name, one minute: newer-than-this yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 1 dakika daha sürebilir.
+    module without a name, a worker: newer-than-this yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 30 saniye daha sürebilir.
+    module without a name, several: newer-than-this yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 8 dakika daha sürebilir.
+
+drain_wait_legacy
+    all, one minute: model.json yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 1 dakika sürebilir.
+    all, a worker: model.json yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 30 saniye sürebilir.
+    all, several: model.json yeniden başlamadan önce yapmakta olduğu işi bitiriyor. Bu en fazla 8 dakika sürebilir.
+
+drain_wait_named
+    all, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    all, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    all, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    module without a name, one minute: newer-than-this yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski yanıt 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    module without a name, a worker: newer-than-this yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski yanıt 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    module without a name, several: newer-than-this yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski yanıt 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    phase tool, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. En eski araç çağrısı 1 dakika önce başladı. Bu en fazla 1 dakika daha sürebilir.
+    phase tool, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. En eski araç çağrısı 30 saniye önce başladı. Bu en fazla 30 saniye daha sürebilir.
+    phase tool, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. En eski araç çağrısı 8 dakika önce başladı. Bu en fazla 8 dakika daha sürebilir.
+    phase other, one minute: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yanıt. Bu iş 1 dakika önce başladı ve en fazla 1 dakika daha sürebilir.
+    phase other, a worker: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: bir yardımcı ajan. Bu iş 30 saniye önce başladı ve en fazla 30 saniye daha sürebilir.
+    phase other, several: Kimlik Bilgileri Kasası yeniden başlamadan önce şunu bitiriyor: 2 yanıt, bir özet, 3 tane daha. Bu iş 8 dakika önce başladı ve en fazla 8 dakika daha sürebilir.
+
+drain_work_count
+    chat 1: bir yanıt
+    chat 2: 2 yanıt
+    chat 0: 0 yanıt
+    chat 5: 5 yanıt
+    chat 1000000: 1000000 yanıt
+    worker 1: bir yardımcı ajan
+    worker 2: 2 yardımcı ajan
+    worker 0: 0 yardımcı ajan
+    worker 5: 5 yardımcı ajan
+    worker 1000000: 1000000 yardımcı ajan
+    consultation 1: bir danışma
+    consultation 2: 2 danışma
+    consultation 0: 0 danışma
+    consultation 5: 5 danışma
+    consultation 1000000: 1000000 danışma
+    side_question 1: bir ara soru
+    side_question 2: 2 ara soru
+    side_question 0: 0 ara soru
+    side_question 5: 5 ara soru
+    side_question 1000000: 1000000 ara soru
+    automation 1: bir otomasyon
+    automation 2: 2 otomasyon
+    automation 0: 0 otomasyon
+    automation 5: 5 otomasyon
+    automation 1000000: 1000000 otomasyon
+    summary 1: bir özet
+    summary 2: 2 özet
+    summary 0: 0 özet
+    summary 5: 5 özet
+    summary 1000000: 1000000 özet
+    other 1: başka bir iş
+    other 2: 2 başka iş
+    other 0: 0 başka iş
+    other 5: 5 başka iş
+    other 1000000: 1000000 başka iş
+
+drain_work_more
+    all: 2 tane daha
+    count 0: 0 tane daha
+    count 1: 1 tane daha
+    count 5: 5 tane daha
+    count 1000000: 1000000 tane daha
 
 files_not_saved
     all: Kurulum, ihtiyaç duyduğu bir dosyayı kaydedemedi.
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: Şu anda indirilebilen sürüm, bu kurulum programı için çok eski.
         help: Daha sonra yeniden deneyin.
+
+intel_local_ai_unavailable
+    all: Yerel Yapay Zekâ Motoru için Apple çipli bir Mac gerekiyor. Bu bilgisayarda arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+    on studio: Yerel Yapay Zekâ Motoru için Apple çipli bir Mac gerekiyor. studio bilgisayarında arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+    on one without a name: Yerel Yapay Zekâ Motoru için Apple çipli bir Mac gerekiyor. O bilgisayarda arama birebir aynı kelimeleri buluyor, ses ise bir sağlayıcıya gidiyor.
+
+intel_packages_pending
+    all: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt, b.txt ve c.txt.
+    parts 1 of 1: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt.
+    parts 2 of 2: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt ve b.txt.
+    parts 2 of 3: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt, b.txt ve 1 tane daha.
+    parts 2 of 7: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt, b.txt ve 5 tane daha.
+    parts 2 of 1000002: Intel çipli Mac’ler için CortexKit geliyor. Henüz indirilemeyen: a.txt, b.txt ve 1000000 tane daha.
 
 interrupted
     all: Bir bölümün verileri yerine konurken geri yükleme kesildi.
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: Yüklenmeyi bekleyen yeni sürüm artık sunulmuyor.
         help: Bir sonraki güncelleme en güncel sürümü getirir.
 
+remote_builds_detail
+    all: Derlemeleri ve testleri CortexKit derleme sunucularında çalıştırır. Hesabınızın bu sunuculara erişimi olması gerekir.
+
 remove_lost_computer
     all: Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: Güvenlik düzeyi bu yolla değiştirilemez, çünkü değişikliği onaylamanız gerekir.
         help: Alfonso uygulamasında değiştirin.
+
+service_not_installed_by_setup
+    all: CortexKit hizmeti kurulumla yüklenmemiş, bu yüzden “ck” programı onu güncelleyemiyor. Güncellemeyi yeniden başlatmak işe yaramaz.
 
 service_not_loaded
     all: CortexKit hizmeti bu bilgisayarda doğru kurulmamış, bu yüzden başlatılamıyor.
@@ -1997,6 +2172,10 @@ unknown_module
     on one without a name: Uygulama “example-tools” bölümünü denetlemek istedi, ancak o bölüm o bilgisayarda yok.
     without module: Uygulama bu bilgisayarda bulunmayan bir bölümü denetlemek istedi.
 
+update_already_ended
+    all: Bu güncelleme zaten sona erdi.
+        help: Nasıl sonuçlandığına bakın.
+
 update_cleanup_blocked
     all: Disk neredeyse dolu, ama bir güncellemenin kayıtlı verileri henüz silinemiyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
         help: Diskin başka bir yerinde biraz yer açın.
@@ -2159,6 +2338,10 @@ update_run_not_found
 update_running
     all: Bir güncelleme hâlâ sürüyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
     without parts: Bir güncelleme hâlâ sürüyor.
+
+update_stop_too_late
+    all: Güncelleme artık durdurulamayacak kadar ilerledi.
+        help: Tamamlanmasını bekleyin.
 
 update_undo_interrupted
     all: Bir güncellemenin geri alınması yarıda kaldı. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.

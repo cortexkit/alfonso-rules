@@ -52,3 +52,5 @@ In `card-words-v1.1` the asking module has filed its reasons with phrases that w
 `permissions-last-read-v1.3/row-words.json` is from the same version (`SHA256SUMS` begins with `cdf6fe44`; its other files have no words and aren't here): rows of three invented services on the page of the permissions, with the two sentences that Approvals adds to a row itself. `tests/rows.rs` reads them.
 
 `deny-words-v1/samples.json` is from the library of Approvals for permissions, for its version 0.6.7 and before that was released: 24 refusals that count on all computers, each with its English line and the phrase that says it.
+
+`folder-choice-v1/` isn't here yet. It's the recording of Approvals 0.98.0 for cards on which the person chooses for which folder a lasting yes counts. Copy it unchanged, add its lines to `SHA256SUMS`, and add its cards to `cards` in `tests/folders.rs`. Until then that test reads the invented cards in `tests/filings/folders.json`, and `tests/pages/folders.*.txt` has each of them as a person reads it.

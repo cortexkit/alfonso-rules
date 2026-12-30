@@ -163,3 +163,8 @@ worker_needs_native_program = { -automations } can’t run, because the x64 vers
 worker_start_failed = { -automations } couldn’t start the program that runs your automations.
     .help = CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
     .command = ck doctor
+# In the history of automations, below one that is over. The person had brought back data from a backup and then undone that. The time of this one
+# came in between. Nobody knows whether it ran then, so don't say that it did, or that it didn't.
+automation_skipped_by_undo = This automation came due while the restored data was in use. It may already have run, so it wasn’t run again.
+# The same for a reminder.
+reminder_skipped_by_undo = This reminder came due while the restored data was in use. It may already have been sent, so it wasn’t sent again.

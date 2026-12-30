@@ -33,6 +33,9 @@ copied_computer
         help: Elige con cuál de los dos equipos sigues.
         command: ck machine
 
+helpers_not_ended
+    all: CortexKit no pudo comprobar si ya habían terminado los programas que había iniciado una parte. Los datos de esa parte no se modificaron.
+
 module_not_stopped
     all: Una parte de CortexKit no se detuvo, así que sus datos aún no se han podido reemplazar.
         help: Continúa la restauración para volver a intentarlo.

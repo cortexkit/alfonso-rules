@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  studio · b34 yanıt vermiyor, bu yüzden izinleri burada listelenmiyor.
+  studio · b34 bilgisayarı yanıt vermiyor
+  Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
+  Parmak izinizle yeniden izin vermek
+  Yeniden izin vermek için sona kadar kaydırın
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Buna yeniden izin verilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  studio · b34 bilgisayarı yanıt vermiyor
+  Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
   Parmak izinizle yeniden izin vermek
   Yeniden izin vermek için sona kadar kaydırın
 

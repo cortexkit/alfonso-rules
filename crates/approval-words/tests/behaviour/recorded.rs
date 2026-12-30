@@ -560,6 +560,10 @@ fn recorded_cards_and_answers_match_their_pages() {
     let mut seen = 0;
     for folder in directories(&root).into_iter().filter(|one| one.is_dir()) {
         let set = folder.file_name().unwrap().to_str().unwrap();
+        if set.ends_with("-invented") {
+            // Invented fixtures have their own page tests rather than standing in for recordings.
+            continue;
+        }
         for file in directories(&folder)
             .into_iter()
             .filter(|file| file.extension().is_some_and(|ext| ext == "json"))

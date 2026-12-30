@@ -128,3 +128,5 @@ worker_needs_native_program = “{ -automations }”无法运行，因为一台�
     .help = 请在那台电脑上安装 Arm64 版本的 CortexKit。
 worker_start_failed = 未能启动运行你的自动化的程序。
     .help = CortexKit 会再次尝试启动它。如果仍然失败，请让 CortexKit 自行检查。
+automation_skipped_by_undo = 这项自动化到了预定的运行时间，当时系统正在使用恢复后的数据。它可能已经运行过，因此没有再次运行。
+reminder_skipped_by_undo = 这条提醒到了预定的发送时间，当时系统正在使用恢复后的数据。它可能已经发出，因此没有再次发送。

@@ -5,6 +5,7 @@ mod changes;
 mod check_setting;
 mod checks;
 mod choices;
+mod folders;
 mod glance;
 mod in_words;
 mod media;

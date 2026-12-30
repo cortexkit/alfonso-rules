@@ -11,7 +11,7 @@ use std::collections::BTreeSet;
 use phone_signed::{Choice, Clock, Facts, Holder, Needs, Now, Part};
 use service_answers::VaultCode;
 
-use crate::calls::{self, CLIENT_FEATURES};
+use crate::calls::{self, feature_names};
 use crate::card::Card;
 use crate::events::{Action, AnswerId, Millis, Note};
 use crate::hidden::is_blank;
@@ -400,7 +400,7 @@ impl OpenCard {
         let (key, to_sign) = (&ceremony.signer.key, &ceremony.to_sign);
         // The signature is checked with the public key before anything of the answer exists.
         let wrong = if to_sign.is_for_the_vault() {
-            match to_sign.for_the_vault(signature, key, &CLIENT_FEATURES) {
+            match to_sign.for_the_vault(signature, key, &feature_names(turn.draws)) {
                 Ok(yes) => return Some(Leaves::ToTheVault(self.hands_over(yes, ceremony, turn))),
                 Err(wrong) => wrong,
             }
@@ -409,7 +409,7 @@ impl OpenCard {
                 Ok(members) => {
                     let option = members.get("choiceId").and_then(|id| id.as_str());
                     let option = option.unwrap_or_default().to_owned();
-                    let call = calls::signed_answer(&self.computer, members);
+                    let call = calls::signed_answer(&self.computer, members, turn.draws);
                     // The requests on the card can end sooner than the card itself.
                     let end = self.end_of_all(self.held.as_ref()?.end);
                     let sent = self.goes_out(call, &option, None, Some(verified), end, turn);

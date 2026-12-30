@@ -57,6 +57,13 @@ pub enum Event {
 
     /// The person taps an option.
     Tap(Tap),
+    /// The person selects a folder without answering the card.
+    ChooseFolder {
+        /// The version on which this folder was shown.
+        version: Version,
+        /// The offered id for the folder.
+        option: String,
+    },
     /// The options that allow much more were folded away. The first of two taps on one of them is forgotten, so that nobody finds it half
     /// pressed when they unfold it again.
     Folded,

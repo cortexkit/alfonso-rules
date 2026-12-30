@@ -33,6 +33,9 @@ copied_computer
         help: Choose which of the two computers you go on with.
         command: ck machine
 
+helpers_not_ended
+    all: CortexKit couldn’t confirm that the programs that a part had started have ended. The part’s data wasn’t changed.
+
 module_not_stopped
     all: A part of CortexKit didn’t stop, so its data couldn’t be replaced yet.
         help: Continue the restore to try again.

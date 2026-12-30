@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: 需要批准
+Place: 在 studio 上
+Card title: Fonso 的权限
+Card question: Juniper 想更改 plan.md
+文件夹: ~/Work/orchard/plans
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Folder choice: 始终允许更改所选文件夹中的所有内容
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: 适用于这个项目（推荐项目）。
+Option: 在 orchard 中始终允许
+Option: 不允许
+
+=== allow_scope_1 ===
+Who: 需要批准
+Place: 在 studio 上
+Card title: Fonso 的权限
+Card question: Juniper 想更改 plan.md
+文件夹: ~/Work/orchard/plans
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Folder choice: 始终允许更改所选文件夹中的所有内容
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: 仅适用于此文件所在文件夹内的所有内容。
+Option: 在 plans 中始终允许
+Option: 不允许
+
+=== allow_scope_3 ===
+Who: 需要批准
+Place: 在 studio 上
+Card title: Fonso 的权限
+Card question: Juniper 想更改 plan.md
+文件夹: ~/Work/orchard/plans
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Folder choice: 始终允许更改所选文件夹中的所有内容
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: 适用于 Work 中的所有内容。
+Option: 在 Work 中始终允许
+Option: 不允许

@@ -268,6 +268,10 @@ perm_sheet_again = { $fonso } yeniden izin isteyebilsin mi?
 
 perm_sheet_again_unknown = Bir Fonso yeniden sorabilsin mi?
 
+perm_sheet_older = Orada bunun için daha eski bir izin varsa { $fonso } onu sormadan kullanabilir.
+
+perm_sheet_older_unknown = Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] Yeniden izin vermek ve ardından kimliğinizi doğrulamak
    *[other] { WORDS($check_by, -check-method-first) } yeniden izin vermek

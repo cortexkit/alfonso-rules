@@ -469,7 +469,10 @@ impl OpenCard {
             }
         };
         let mut sent = self.answer_until(
-            (calls::signed_answer(&self.computer, members), false),
+            (
+                calls::signed_answer(&self.computer, members, turn.draws),
+                false,
+            ),
             "allow",
             None,
             Some(*verified),

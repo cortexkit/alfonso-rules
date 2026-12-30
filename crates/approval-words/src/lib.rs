@@ -32,10 +32,12 @@
 
 mod approval;
 mod card;
+mod folders;
 mod glance;
 mod media;
 pub mod outside;
 mod parts;
+mod said;
 mod settings;
 mod signed;
 mod transfer;
@@ -54,9 +56,11 @@ pub use approval::{
 };
 pub use card::CardSays;
 pub use card_words::{Paragraph as CardParagraph, Text as CardWording};
+pub use folders::{FolderPart, FolderWords};
 pub use glance::{GlanceWords, Headline, glance};
 pub use media::{Covers, CrossedRow, LabelledWords, MediaWords, SpendsFor};
 pub use phone_approval::SignWords;
+pub use said::LeftOut;
 pub use settings::{
     AuthorWords, ChangeWords, ChangedByWords, EntryWords, PolicyWords, RollbackWords, SettingValue,
     SettingsCardWords, SettingsWords, StartWords, changed_by, settings_card,

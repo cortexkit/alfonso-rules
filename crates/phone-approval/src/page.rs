@@ -5,6 +5,7 @@ use std::sync::Arc;
 use phone_signed::{Named, PermissionLine};
 
 use crate::events::Millis;
+use crate::folders::FolderChoice;
 use crate::lasting::{Pale, Signs, TicksAllow};
 use crate::media::Media;
 use crate::picks::{Section, Ticked};
@@ -76,9 +77,9 @@ pub struct Page {
     /// only a time, a name, a choice, [`Offer::needs_check`] or [`Offer::then_a_tap_is_enough`] does. It never comes twice, not even on the pages of different cards.
     pub version: Version,
     /// Names what is chosen in the [`sections`](Self::sections) and what stands below them in
-    /// [`ticks_allow`](Self::ticks_allow). It goes up with every change of either.
+    /// [`ticks_allow`](Self::ticks_allow), and which [folder](Self::folder_choice) is chosen.
     pub choices: ChoicesVersion,
-    /// How the request stands. Only in [`State::Open`] can anything be tapped.
+    /// How the request stands. Only in [`State::Open`] can an answer be tapped.
     pub state: State,
     /// Where it counts. It's always there and always has to be shown.
     pub place: Place,
@@ -113,6 +114,8 @@ pub struct Page {
     ///
     /// For a card whose yes is a signature that's only the no. The yes is in [`signed`](Self::signed).
     pub options: Vec<Offer>,
+    /// The folder group and its current selection, if the host draws it. The confirmation still uses an entry in `options`.
+    pub folder_choice: Option<FolderChoice>,
     /// Why this version offers no yes, if it doesn't. For a card whose yes is a signature see
     /// [`Signed::no_yes`](crate::Signed::no_yes).
     pub only_decline: Option<OnlyDecline>,
@@ -524,7 +527,7 @@ pub struct What {
     pub target: Option<Target>,
     /// The command that would run outside the sandbox. All of it has to be shown, in letters of one width.
     pub command: Option<Command>,
-    /// What a tool wants to do. The facts name it, too.
+    /// What a tool wants to do, as filed. The words of the page decide which of it needs to be drawn separately.
     pub tool: Option<Tool>,
     /// What a Fonso has written to a request that it passed on. The facts can have it, too.
     pub note: Option<CardText>,
@@ -568,10 +571,18 @@ pub struct SpendingFor {
 impl What {
     /// Whether the person would read the same. A field to type in and a button on the computer are there only while a card waits.
     pub(crate) fn says_the_same(&self, other: &Self) -> bool {
-        let said = |what: &Self| Self {
-            field: None,
-            has_sign_in: false,
-            ..what.clone()
+        let said = |what: &Self| {
+            let mut shown = Self {
+                field: None,
+                has_sign_in: false,
+                ..what.clone()
+            };
+            if let Some(tool) = &mut shown.tool {
+                // The settled card no longer needs to list the alternatives or recommend one of them.
+                tool.has_lasting_yes = false;
+                tool.suggested_is = None;
+            }
+            shown
         };
         said(self) == said(other)
     }
@@ -758,6 +769,14 @@ pub struct Tool {
     pub paths: Vec<CardText>,
     /// The pattern of what a lasting yes covers.
     pub covers: Option<CardText>,
+    /// The filed operation, such as `read` or `write`.
+    pub operation: Option<String>,
+    /// The home folder on the computer that asks, as filed.
+    pub home: Option<String>,
+    /// What the suggested folder is, if the card says.
+    pub suggested_is: Option<String>,
+    /// The card includes a lasting yes for this pattern.
+    pub has_lasting_yes: bool,
 }
 
 /// One fact.

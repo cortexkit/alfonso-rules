@@ -272,6 +272,13 @@ perm_sheet_again = Let { $fonso } ask again?
 
 perm_sheet_again_unknown = Let a Fonso ask again?
 
+# On the sheet that lifts a “Don’t allow”, below a warning such as “studio isn’t answering”, and above the button. “It” is that computer. The phone
+# can't see what is allowed there, and the person can go on all the same. So they have to know what can follow. Don't soften it.
+perm_sheet_older = If it has an older permission for this, { $fonso } can use it there without asking.
+
+# The same when the phone doesn’t know who the permission is for.
+perm_sheet_older_unknown = If it has an older permission for this, that permission counts there again without a question.
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] Allow again, then verify it’s you
    *[other] Allow again with { WORDS($check_by, -check-method) }

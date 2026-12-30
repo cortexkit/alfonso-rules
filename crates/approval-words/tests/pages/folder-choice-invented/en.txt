@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: Approval needed
+Place: On studio
+Card title: Fonso permission
+Card question: Juniper wants to change plan.md
+Folder: ~/Work/orchard/plans
+Without an answer: If you don’t answer: “Don’t allow”
+Option: Allow once
+Folder choice: Always allow changes in
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Covers this project (suggested).
+Option: Always allow in orchard
+Option: Don’t allow
+
+=== allow_scope_1 ===
+Who: Approval needed
+Place: On studio
+Card title: Fonso permission
+Card question: Juniper wants to change plan.md
+Folder: ~/Work/orchard/plans
+Without an answer: If you don’t answer: “Don’t allow”
+Option: Allow once
+Folder choice: Always allow changes in
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Covers only the folder of this file.
+Option: Always allow in plans
+Option: Don’t allow
+
+=== allow_scope_3 ===
+Who: Approval needed
+Place: On studio
+Card title: Fonso permission
+Card question: Juniper wants to change plan.md
+Folder: ~/Work/orchard/plans
+Without an answer: If you don’t answer: “Don’t allow”
+Option: Allow once
+Folder choice: Always allow changes in
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: Covers everything in Work.
+Option: Always allow in Work
+Option: Don’t allow

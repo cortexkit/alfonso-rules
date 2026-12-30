@@ -12,7 +12,7 @@ use crate::signing::{Handed, SignsFor};
 use crate::turn::Turn;
 use crate::vault::{Known, VaultNews, VaultStage};
 use crate::yes::Leaves;
-use crate::{TransferAttempt, TransferRestoreError};
+use crate::{Draws, TransferAttempt, TransferRestoreError};
 
 /// The page of one approval. See the [crate] for how it's used.
 #[derive(Debug)]
@@ -39,8 +39,14 @@ impl Approval {
     /// numbers and versions are what keeps an old tap from a new page.
     /// A host that may have stored transfer attempts must use [`Self::with_transfer_attempts`] instead.
     pub fn new(now: Now) -> Self {
+        Self::with_draws(now, Draws::default())
+    }
+
+    /// Begins with the optional parts of the page that the host draws. A host that may have stored transfer attempts must use
+    /// [`Self::with_transfer_attempts_and_draws`] instead.
+    pub fn with_draws(now: Now, draws: Draws) -> Self {
         Self {
-            turn: Turn::new(now),
+            turn: Turn::new(now, draws),
             open: None,
             sent: Vec::new(),
             handed: Vec::new(),
@@ -57,7 +63,17 @@ impl Approval {
         now: Now,
         initial: Result<Vec<TransferAttempt>, TransferRestoreError>,
     ) -> Result<Self, TransferRestoreError> {
-        let mut approval = Self::new(now);
+        Self::with_transfer_attempts_and_draws(now, initial, Draws::default())
+    }
+
+    /// Restores the complete transfer log and sets the optional parts of the page that the host draws. The same dispatch rules as
+    /// [`Self::with_transfer_attempts`] apply.
+    pub fn with_transfer_attempts_and_draws(
+        now: Now,
+        initial: Result<Vec<TransferAttempt>, TransferRestoreError>,
+        draws: Draws,
+    ) -> Result<Self, TransferRestoreError> {
+        let mut approval = Self::with_draws(now, draws);
         approval.turn.transfers.restore(initial?)?;
         Ok(approval)
     }
@@ -386,6 +402,7 @@ impl Approval {
         };
         match event {
             Event::Tap(tap) => self.sent.extend(open.tap(&tap, turn)),
+            Event::ChooseFolder { version, option } => open.choose_folder(version, &option, turn),
             Event::Folded => open.forget_the_first_tap(),
             Event::FieldChanged { version, bytes } => open.field_changed(version, bytes),
             Event::Send(tap) => {

@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: 这个安装程序与它要安装的 CortexKit 版本不匹配。
         help: 请下载最新的安装程序，然后运行那一个。
 
+cancel_hub_has_other_members
+    all: 这台电脑无法重新成为自己的主电脑。
+        help: 请查看哪些电脑把它用作主电脑，以及它是否仍与其他电脑合并在一起。
+    on studio: studio 无法重新成为自己的主电脑。
+        help: 请查看哪些电脑把它用作主电脑，以及它是否仍与其他电脑合并在一起。
+    on one without a name: 那台电脑无法重新成为自己的主电脑。
+        help: 请查看哪些电脑把它用作主电脑，以及它是否仍与其他电脑合并在一起。
+
+cancel_hub_move_held
+    all: 主电脑的更换还没有完成。
+        help: 请等待更换完成，然后重试。
+
 cancel_hub_unavailable
     all: 还不能取消加入，因为连接不上你的主电脑。
         help: 请稍后重试。
+
+cancel_join_changed
+    all: 等待确认期间，你的电脑合并情况有了变化。
+        help: 请重试取消合并。
+        command: ck hub join --cancel
+
+cancel_pending
+    all: 这台电脑正在重新成为自己的主电脑。
+        help: 要查看结果，请再次运行取消合并的命令。
+        command: ck hub join --cancel
+    on studio: studio 正在重新成为自己的主电脑。
+        help: 要查看结果，请再次运行取消合并的命令。
+        command: ck hub join --cancel
+    on one without a name: 那台电脑正在重新成为自己的主电脑。
+        help: 要查看结果，请再次运行取消合并的命令。
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: 这个 CortexKit 版本无法让这台电脑重新成为自己的主电脑。
+        help: 请更新 CortexKit。
+    on studio: 这个 CortexKit 版本无法让 studio 重新成为自己的主电脑。
+        help: 请更新 CortexKit。
+    on one without a name: 这个 CortexKit 版本无法让那台电脑重新成为自己的主电脑。
+        help: 请更新 CortexKit。
 
 cancel_unconfirmed
     all: 无法确定是否已取消加入。
@@ -240,6 +276,36 @@ contents_unread
         help: 请稍后重试。
     on one without a name: CortexKit 未能查明那台电脑上有哪些 Fonso 和项目。
         help: 请稍后重试。
+
+core_update_incomplete
+    all: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    not_updated 1 of 1: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    not_updated 2 of 2: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt 和 b.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    not_updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1 个。
+        help: 请重新开始更新，完成余下的步骤。
+    not_updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 5 个。
+        help: 请重新开始更新，完成余下的步骤。
+    not_updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt以及另外 1000000 个。
+        help: 请重新开始更新，完成余下的步骤。
+    without not_updated: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    updated 1 of 1: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    updated 2 of 2: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt 和 b.txt。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    updated 2 of 3: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 1 个。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    updated 2 of 7: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 5 个。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    updated 2 of 1000002: CortexKit 服务已更新，但程序“ck”仍是旧版本。已更新：a.txt、b.txt以及另外 1000000 个。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    without updated: CortexKit 服务已更新，但程序“ck”仍是旧版本。尚未更新：a.txt、b.txt 和 c.txt。
+        help: 请重新开始更新，完成余下的步骤。
+    without not_updated or updated: CortexKit 服务已更新，但程序“ck”仍是旧版本。
+        help: 请重新开始更新，完成余下的步骤。
 
 daemon_busy
     all: CortexKit 服务正在运行，但没有及时回应。
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: 下载已有五分钟没有进展。
         help: 请检查网络连接，然后继续恢复。
+
+drain_press_r
+    all: 按 R 键可立即重新启动这个部分。
+
+drain_restarting_now
+    all: “凭据保险库”正在重新启动。Fonso 会从头写这条回复。
+    module without a name: “newer-than-this”正在重新启动。Fonso 会从头写这条回复。
+
+drain_time
+    second 1: 1 秒
+    second 2: 2 秒
+    second 0: 0 秒
+    second 5: 5 秒
+    second 1000000: 1000000 秒
+    minute 1: 1 分钟
+    minute 2: 2 分钟
+    minute 0: 0 分钟
+    minute 5: 5 分钟
+    minute 1000000: 1000000 分钟
+
+drain_wait_general
+    all, one minute: “凭据保险库”会先完成手头的工作，再重新启动。最多还需要 1 分钟。
+    all, a worker: “凭据保险库”会先完成手头的工作，再重新启动。最多还需要 30 秒。
+    all, several: “凭据保险库”会先完成手头的工作，再重新启动。最多还需要 8 分钟。
+    module without a name, one minute: “newer-than-this”会先完成手头的工作，再重新启动。最多还需要 1 分钟。
+    module without a name, a worker: “newer-than-this”会先完成手头的工作，再重新启动。最多还需要 30 秒。
+    module without a name, several: “newer-than-this”会先完成手头的工作，再重新启动。最多还需要 8 分钟。
+
+drain_wait_legacy
+    all, one minute: “model.json”会先完成手头的工作，再重新启动。这最多需要 1 分钟。
+    all, a worker: “model.json”会先完成手头的工作，再重新启动。这最多需要 30 秒。
+    all, several: “model.json”会先完成手头的工作，再重新启动。这最多需要 8 分钟。
+
+drain_wait_named
+    all, one minute: “凭据保险库”会在重新启动前完成以下工作：1 条回复。最早开始的那条回复已写了 1 分钟。最多还要等 1 分钟。
+    all, a worker: “凭据保险库”会在重新启动前完成以下工作：1 项辅助智能体的任务。最早开始的那条回复已写了 30 秒。最多还要等 30 秒。
+    all, several: “凭据保险库”会在重新启动前完成以下工作：2 条回复, 1 份摘要, 另外 3 项工作。最早开始的那条回复已写了 8 分钟。最多还要等 8 分钟。
+    module without a name, one minute: “newer-than-this”会在重新启动前完成以下工作：1 条回复。最早开始的那条回复已写了 1 分钟。最多还要等 1 分钟。
+    module without a name, a worker: “newer-than-this”会在重新启动前完成以下工作：1 项辅助智能体的任务。最早开始的那条回复已写了 30 秒。最多还要等 30 秒。
+    module without a name, several: “newer-than-this”会在重新启动前完成以下工作：2 条回复, 1 份摘要, 另外 3 项工作。最早开始的那条回复已写了 8 分钟。最多还要等 8 分钟。
+    phase tool, one minute: “凭据保险库”会在重新启动前完成以下工作：1 条回复。最早的一次工具调用已运行 1 分钟。最多还要等 1 分钟。
+    phase tool, a worker: “凭据保险库”会在重新启动前完成以下工作：1 项辅助智能体的任务。最早的一次工具调用已运行 30 秒。最多还要等 30 秒。
+    phase tool, several: “凭据保险库”会在重新启动前完成以下工作：2 条回复, 1 份摘要, 另外 3 项工作。最早的一次工具调用已运行 8 分钟。最多还要等 8 分钟。
+    phase other, one minute: “凭据保险库”会在重新启动前完成以下工作：1 条回复。手头的工作已持续 1 分钟，最多还要等 1 分钟。
+    phase other, a worker: “凭据保险库”会在重新启动前完成以下工作：1 项辅助智能体的任务。手头的工作已持续 30 秒，最多还要等 30 秒。
+    phase other, several: “凭据保险库”会在重新启动前完成以下工作：2 条回复, 1 份摘要, 另外 3 项工作。手头的工作已持续 8 分钟，最多还要等 8 分钟。
+
+drain_work_count
+    chat 1: 1 条回复
+    chat 2: 2 条回复
+    chat 0: 一些回复
+    chat 5: 5 条回复
+    chat 1000000: 1000000 条回复
+    worker 1: 1 项辅助智能体的任务
+    worker 2: 2 项辅助智能体的任务
+    worker 0: 一些辅助智能体的任务
+    worker 5: 5 项辅助智能体的任务
+    worker 1000000: 1000000 项辅助智能体的任务
+    consultation 1: 1 次咨询
+    consultation 2: 2 次咨询
+    consultation 0: 一些咨询
+    consultation 5: 5 次咨询
+    consultation 1000000: 1000000 次咨询
+    side_question 1: 1 个附带问题
+    side_question 2: 2 个附带问题
+    side_question 0: 一些附带问题
+    side_question 5: 5 个附带问题
+    side_question 1000000: 1000000 个附带问题
+    automation 1: 1 项自动化
+    automation 2: 2 项自动化
+    automation 0: 一些自动化
+    automation 5: 5 项自动化
+    automation 1000000: 1000000 项自动化
+    summary 1: 1 份摘要
+    summary 2: 2 份摘要
+    summary 0: 一些摘要
+    summary 5: 5 份摘要
+    summary 1000000: 1000000 份摘要
+    other 1: 1 项其他工作
+    other 2: 2 项其他工作
+    other 0: 一些其他工作
+    other 5: 5 项其他工作
+    other 1000000: 1000000 项其他工作
+
+drain_work_more
+    all: 另外 2 项工作
+    count 0: 另外还有一些工作
+    count 1: 另外 1 项工作
+    count 5: 另外 5 项工作
+    count 1000000: 另外 1000000 项工作
 
 files_not_saved
     all: 初始设置未能保存它需要的一个文件。
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: 目前可下载的版本对这个安装程序来说太旧。
         help: 请稍后重试。
+
+intel_local_ai_unavailable
+    all: “本地 AI 引擎”需要配备 Apple 芯片的 Mac。在这台电脑上，搜索会查找完全相同的词，语音则交给提供商处理。
+    on studio: “本地 AI 引擎”需要配备 Apple 芯片的 Mac。在 studio 上，搜索会查找完全相同的词，语音则交给提供商处理。
+    on one without a name: “本地 AI 引擎”需要配备 Apple 芯片的 Mac。在那台电脑上，搜索会查找完全相同的词，语音则交给提供商处理。
+
+intel_packages_pending
+    all: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt 和 c.txt。
+    parts 1 of 1: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt。
+    parts 2 of 2: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt 和 b.txt。
+    parts 2 of 3: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 1 个。
+    parts 2 of 7: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 5 个。
+    parts 2 of 1000002: CortexKit 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：a.txt、b.txt以及另外 1000000 个。
 
 interrupted
     all: 恢复在放置其中一个部分的数据时中断了。
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: 等待安装的新版本已不再提供。
         help: 下一次更新会提供届时可用的版本。
 
+remote_builds_detail
+    all: 在 CortexKit 的构建服务器上构建程序并运行测试。你的账户需要有这些服务器的访问权限。
+
 remove_lost_computer
     all: 请检查丢失的电脑是否仍列在“电脑”中。如果还在，请将其从你的账户中移除。
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: 无法用这种方式更改安全级别，因为你需要确认这项更改。
         help: 请在 Alfonso 中更改。
+
+service_not_installed_by_setup
+    all: CortexKit 服务不是通过初始设置安装的，因此程序“ck”无法更新它。重新开始更新也没有用。
 
 service_not_loaded
     all: CortexKit 服务在这台电脑上没有正确设置，因此无法启动。
@@ -1997,6 +2172,10 @@ unknown_module
     on one without a name: 应用请求检查“example-tools”，但那台电脑上没有这个部分。
     without module: 应用请求检查一个不在这台电脑上的部分。
 
+update_already_ended
+    all: 这次更新已经结束。
+        help: 请查看它的结果。
+
 update_cleanup_blocked
     all: 磁盘快满了，但还不能删除某次更新保存的数据。此次更新包含的部分：用量限额和批准。
         help: 请在磁盘的其他地方腾出一些空间。
@@ -2159,6 +2338,10 @@ update_run_not_found
 update_running
     all: 有一次更新仍在进行。此次更新包含的部分：用量限额和批准。
     without parts: 有一次更新仍在进行。
+
+update_stop_too_late
+    all: 更新已经进行到无法再停止的阶段。
+        help: 请等它完成。
 
 update_undo_interrupted
     all: 撤销某次更新时停止了，还没有完成。此次更新包含的部分：用量限额和批准。

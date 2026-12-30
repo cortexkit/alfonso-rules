@@ -2,9 +2,9 @@
 //! It can open cards, feed the page events, and advance time on demand.
 
 use phone_approval::{
-    Action, Age, AnswerId, Answered, Approval, Came, CheckId, Checked, Event, Listed, Millis,
-    Names, Now, Offer, Opening, Page, ReadId, Reading, RowsId, SecondKey, SignEnd, SignId, State,
-    Tap,
+    Action, Age, AnswerId, Answered, Approval, Came, CheckId, Checked, Draws, Event, Listed,
+    Millis, Names, Now, Offer, Opening, Page, ReadId, Reading, RowsId, SecondKey, SignEnd, SignId,
+    State, Tap,
 };
 use phone_signed::OwnFonso;
 use serde_json::{Value, json};
@@ -194,12 +194,17 @@ impl Default for Phone {
 impl Phone {
     /// Starts a phone at [`START`], paired with the studio computer, with no card open.
     pub fn new() -> Self {
+        Self::new_with_draws(Draws::default())
+    }
+
+    /// Starts a phone without an open card, drawing the requested optional parts of the page.
+    pub fn new_with_draws(draws: Draws) -> Self {
         let now = Now {
             steady: 5_000_000,
             real: START,
         };
         Self {
-            approval: Approval::new(now),
+            approval: Approval::with_draws(now, draws),
             now,
             reading: None,
             vault: HERE.to_owned(),
@@ -211,7 +216,12 @@ impl Phone {
     /// A phone with this card open from the list, read once, and long enough for a tap.
     /// Panics if the card lacks a string id or opening it starts no read.
     pub fn with(card: &Value) -> Self {
-        let mut phone = Self::new();
+        Self::with_draws(card, Draws::default())
+    }
+
+    /// Opens and reads a card on a phone drawing the requested optional parts of the page.
+    pub fn with_draws(card: &Value, draws: Draws) -> Self {
+        let mut phone = Self::new_with_draws(draws);
         phone.opens(Some(card), id(card));
         phone.reads(card);
         phone.waits(SECOND);

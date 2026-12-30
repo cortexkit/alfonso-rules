@@ -268,6 +268,10 @@ perm_sheet_again = Darf { $fonso } wieder fragen?
 
 perm_sheet_again_unknown = Darf ein Fonso wieder fragen?
 
+perm_sheet_older = Falls es dort eine ältere Berechtigung dafür gibt, kann { $fonso } sie ohne Nachfrage nutzen.
+
+perm_sheet_older_unknown = Falls es dort eine ältere Berechtigung dafür gibt, gilt sie dort wieder ohne Nachfrage.
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] Wieder erlauben und danach deine Identität prüfen
    *[other] Mit { WORDS($check_by, -check-method) } wieder erlauben

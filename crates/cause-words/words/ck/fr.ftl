@@ -79,8 +79,30 @@ bad_args = Cette version de { -cortexkit } ne comprend pas la demande, donc elle
     .help = Mettez { -cortexkit } à jour.
 bootstrap_release_mismatch = Ce programme d’installation ne correspond pas à la version de { -cortexkit } qu’il doit installer.
     .help = Téléchargez le programme d’installation le plus récent et lancez celui-ci.
+cancel_hub_has_other_members = { $computer ->
+        [here] Cet ordinateur ne peut pas redevenir son propre ordinateur principal.
+        [unnamed] L’ordinateur ne peut pas redevenir son propre ordinateur principal.
+       *[other] { $computer } ne peut pas redevenir son propre ordinateur principal.
+    }
+    .help = Regardez quels ordinateurs l’utilisent comme ordinateur principal et s’il est encore regroupé avec d’autres.
+cancel_hub_move_held = Le changement d’ordinateur principal n’est pas encore terminé.
+    .help = Attendez qu’il soit terminé, puis réessayez.
 cancel_hub_unavailable = Le regroupement de vos ordinateurs ne peut pas encore être annulé, car il n’y a pas de connexion à votre ordinateur principal.
     .help = Réessayez dans un instant.
+cancel_join_changed = Quelque chose a changé dans le regroupement de vos ordinateurs pendant l’attente de la confirmation.
+    .help = Réessayez d’annuler le regroupement.
+cancel_pending = { $computer ->
+        [here] Cet ordinateur est en train de redevenir son propre ordinateur principal.
+        [unnamed] L’ordinateur est en train de redevenir son propre ordinateur principal.
+       *[other] { $computer } est en train de redevenir son propre ordinateur principal.
+    }
+    .help = Pour voir le résultat, relancez la commande d’annulation du regroupement.
+cancel_unavailable = { $computer ->
+        [here] Avec cette version de { -cortexkit }, cet ordinateur ne peut pas redevenir son propre ordinateur principal.
+        [unnamed] Avec cette version de { -cortexkit }, l’ordinateur ne peut pas redevenir son propre ordinateur principal.
+       *[other] Avec cette version de { -cortexkit }, { $computer } ne peut pas redevenir son propre ordinateur principal.
+    }
+    .help = Mettez { -cortexkit } à jour.
 cancel_unconfirmed = On ne sait pas si le regroupement de vos ordinateurs a été annulé.
     .help = Regardez quel ordinateur principal vous utilisez avant de réessayer.
 cancel_verify_declined = Le regroupement de vos ordinateurs n’a pas été annulé, car il n’a pas été confirmé que c’est vous.
@@ -130,6 +152,17 @@ contents_unread = { $computer ->
        *[other] { -cortexkit } n’a pas pu savoir quels Fonsos et projets se trouvent sur { $computer }.
     }
     .help = Réessayez dans un instant.
+core_update_incomplete = { $updated ->
+        [missing] { $not_updated ->
+                [missing] Le service { -cortexkit } est à jour, mais le programme « ck » a toujours son ancienne version.
+               *[other] Le service { -cortexkit } est à jour, mais le programme « ck » a toujours son ancienne version. Parties pas encore mises à jour : { $not_updated }.
+            }
+       *[other] { $not_updated ->
+                [missing] Le service { -cortexkit } est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : { $updated }.
+               *[other] Le service { -cortexkit } est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : { $updated }. Parties pas encore mises à jour : { $not_updated }.
+            }
+    }
+    .help = Relancez la mise à jour pour la terminer.
 daemon_busy = Le service { -cortexkit } est en marche, mais n’a pas répondu à temps.
     .help = Dans un instant, laissez { -cortexkit } se vérifier lui-même encore une fois.
 daemon_connection_lost = La connexion au service { -cortexkit } a été perdue pendant la vérification.
@@ -165,6 +198,77 @@ download_failed = Le téléchargement ne s’est pas terminé.
     .help = Vérifiez la connexion internet, puis réessayez.
 download_missing = La configuration initiale ne peut pas vérifier l’application, car le fichier téléchargé n’est plus là.
     .help = Ouvrez l’application vous-même.
+drain_press_r = Appuyez sur R pour redémarrer cette partie maintenant.
+drain_restarting_now = « { $module } » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
+drain_time = { $unit ->
+        [second] { $count ->
+                [one] { $count } seconde
+                [many] { $count } de secondes
+               *[other] { $count } secondes
+            }
+       *[other] { $count ->
+                [one] { $count } minute
+                [many] { $count } de minutes
+               *[other] { $count } minutes
+            }
+    }
+drain_wait_general = « { $module } » termine le travail en cours avant de redémarrer. Cela peut durer encore { $left } au maximum.
+drain_wait_legacy = « { $module } » termine le travail en cours avant de redémarrer. Cela peut durer { $limit } au maximum.
+drain_wait_named = { $phase ->
+        [answer] « { $module } » termine le travail en cours avant de redémarrer : { $work }. La rédaction de la réponse la plus ancienne a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
+        [tool] « { $module } » termine le travail en cours avant de redémarrer : { $work }. L’appel d’outil le plus ancien est en cours depuis { $age }. Il reste au maximum { $left } d’attente.
+       *[other] « { $module } » termine le travail en cours avant de redémarrer : { $work }. Le travail a commencé il y a { $age }. Il reste au maximum { $left } d’attente.
+    }
+drain_work_count = { $kind ->
+        [chat] { $count ->
+                [0] des réponses
+                [1] une réponse
+                [many] { $count } de réponses
+               *[other] { $count } réponses
+            }
+        [worker] { $count ->
+                [0] des tâches d’agents auxiliaires
+                [1] une tâche d’un agent auxiliaire
+                [many] { $count } de tâches d’agents auxiliaires
+               *[other] { $count } tâches d’agents auxiliaires
+            }
+        [consultation] { $count ->
+                [0] des consultations
+                [1] une consultation
+                [many] { $count } de consultations
+               *[other] { $count } consultations
+            }
+        [side_question] { $count ->
+                [0] des questions à part
+                [1] une question à part
+                [many] { $count } de questions à part
+               *[other] { $count } questions à part
+            }
+        [automation] { $count ->
+                [0] des automatisations
+                [1] une automatisation
+                [many] { $count } d’automatisations
+               *[other] { $count } automatisations
+            }
+        [summary] { $count ->
+                [0] des résumés
+                [1] un résumé
+                [many] { $count } de résumés
+               *[other] { $count } résumés
+            }
+       *[other] { $count ->
+                [0] d’autres tâches
+                [1] une autre tâche
+                [many] { $count } d’autres tâches
+               *[other] { $count } autres tâches
+            }
+    }
+drain_work_more = { $count ->
+        [0] d’autres tâches
+        [1] une autre tâche
+        [many] { $count } d’autres tâches
+       *[other] { $count } autres tâches
+    }
 files_not_saved = La configuration initiale n’a pas pu enregistrer un fichier dont elle a besoin.
     .help = Vérifiez que le disque n’est pas plein et que votre compte a le droit d’y enregistrer des fichiers. Réessayez ensuite.
 fix_applied = La partie signale que la réparation est faite.
@@ -331,6 +435,12 @@ installation_needs_repair = { $computer ->
     .help = Laissez { -cortexkit } se vérifier lui-même et utilisez les réparations qu’il propose. Réessayez ensuite.
 installer_too_new = La version qui peut être téléchargée en ce moment est trop ancienne pour ce programme d’installation.
     .help = Réessayez plus tard.
+intel_local_ai_unavailable = { $computer ->
+        [here] « { -local-ai-engine } » a besoin d’un Mac avec une puce Apple. Sur cet ordinateur, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+        [unnamed] « { -local-ai-engine } » a besoin d’un Mac avec une puce Apple. Sur l’ordinateur, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+       *[other] « { -local-ai-engine } » a besoin d’un Mac avec une puce Apple. Sur { $computer }, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+    }
+intel_packages_pending = { -cortexkit } pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : { $parts }.
 issue_no_targets = Il n’y a aucun rapport qui puisse être publié sur GitHub.
 issue_not_confirmed = On ne sait pas si le rapport a été publié sur GitHub.
     .help = Regardez sur GitHub s’il y est avant de réessayer.
@@ -800,6 +910,7 @@ release_not_published = La mise à jour n’est pas encore disponible en entier 
     .help = Réessayez plus tard.
 release_withdrawn = La nouvelle version qui était en attente n’est plus proposée.
     .help = La prochaine mise à jour apportera la version désormais proposée.
+remote_builds_detail = Exécute des compilations et des tests sur les serveurs de compilation de { -cortexkit }. Votre compte doit y avoir accès.
 report_changed = Ce qui vient avec l’ordinateur a changé entre-temps.
     .help = Réessayez et regardez la nouvelle liste.
 report_of_another_hub = Cette liste de ce qui vient avec l’ordinateur concerne un autre ordinateur principal que celui que vous utilisez.
@@ -836,6 +947,7 @@ safety_level_refused = { -cortexkit } ne sait pas si votre compte utilisateur a 
     .help = Demandez de l’aide sur cortexkit.io/support.
 safety_level_unavailable = Le niveau de sécurité ne peut pas être changé de cette manière, car vous devez confirmer le changement.
     .help = Changez-le dans Alfonso.
+service_not_installed_by_setup = Le service { -cortexkit } n’a pas été installé par la configuration initiale, donc le programme « ck » ne peut pas le mettre à jour. Relancer la mise à jour n’y changera rien.
 service_not_loaded = { $computer ->
         [here] Le service { -cortexkit } n’est pas bien configuré sur cet ordinateur, donc il ne peut pas démarrer.
         [unnamed] Le service { -cortexkit } n’est pas bien configuré sur l’ordinateur, donc il ne peut pas démarrer.
@@ -1045,6 +1157,8 @@ unknown_module = { $computer ->
                *[other] L’application a demandé de vérifier « { $module } », mais cette partie n’est pas sur { $computer }.
             }
     }
+update_already_ended = Cette mise à jour a déjà pris fin.
+    .help = Regardez comment elle s’est terminée.
 update_cleanup_blocked = { $parts ->
         [missing] Le disque est presque plein, mais les données enregistrées d’une mise à jour ne peuvent pas encore être supprimées.
        *[other] Le disque est presque plein, mais les données enregistrées d’une mise à jour ne peuvent pas encore être supprimées. Parties incluses dans la mise à jour : { $parts }.
@@ -1117,6 +1231,8 @@ update_running = { $parts ->
         [missing] Une mise à jour est encore en cours.
        *[other] Une mise à jour est encore en cours. Parties incluses dans la mise à jour : { $parts }.
     }
+update_stop_too_late = La mise à jour est si avancée qu’elle ne peut plus être arrêtée.
+    .help = Laissez-la se terminer.
 update_undo_interrupted = { $parts ->
         [missing] L’annulation d’une mise à jour s’est arrêtée avant la fin.
        *[other] L’annulation d’une mise à jour s’est arrêtée avant la fin. Parties incluses dans la mise à jour : { $parts }.

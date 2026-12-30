@@ -1,0 +1,153 @@
+=== six folders, and the project is suggested
+
+Always allow changes in
+    ~
+    [Work]
+        Covers everything in Work.
+        [ Always allow in Work ]
+    [Projects]
+        Covers everything in Projects.
+        [ Always allow in Projects ]
+    [Gardens]
+        Covers everything in Gardens.
+        [ Always allow in Gardens ]
+  * [orchard]
+        Covers this project (suggested).
+        [ Always allow in orchard ]
+    [plans]
+        Covers this folder of the project.
+        [ Always allow in plans ]
+    [2027]
+        Covers only the folder of this file.
+        [ Always allow in 2027 ]
+
+=== reading, and the folder of the file is suggested
+
+Always allow reading in
+    ~
+    [Documents]
+        Covers everything in Documents.
+        [ Always allow in Documents ]
+  * [recipes]
+        Covers only the folder of this file (suggested).
+        [ Always allow in recipes ]
+
+=== a wider folder is suggested, and nobody says what it is
+
+Always allow changes in
+    ~
+    Work
+    Projects
+    Gardens
+    [orchard]
+        Covers everything in orchard.
+        [ Always allow in orchard ]
+  * [plans]
+        Covers everything in plans (suggested).
+        [ Always allow in plans ]
+    [2027]
+        Covers only the folder of this file.
+        [ Always allow in 2027 ]
+
+=== two files, and the project is suggested
+
+Always allow changes in
+    ~
+    Work
+    Projects
+    [Gardens]
+        Covers everything in Gardens.
+        [ Always allow in Gardens ]
+  * [orchard]
+        Covers this project (suggested).
+        [ Always allow in orchard ]
+    [plans]
+        Covers this folder of the project.
+        [ Always allow in plans ]
+
+=== the narrowest folder is not the one of the file
+
+Always allow reading in
+    ~
+    Work
+    Projects
+    [Gardens]
+        Covers everything in Gardens.
+        [ Always allow in Gardens ]
+    [orchard]
+        Covers everything in orchard.
+        [ Always allow in orchard ]
+  * [plans]
+        Covers everything in plans (suggested).
+        [ Always allow in plans ]
+
+=== outside of the home folder
+
+Always allow changes in
+    /
+    Volumes
+    [Archive]
+        Covers everything in Archive.
+        [ Always allow in Archive ]
+  * [letters]
+        Covers everything in letters (suggested).
+        [ Always allow in letters ]
+    [1998]
+        Covers only the folder of this file.
+        [ Always allow in 1998 ]
+
+=== a drive of Windows
+
+Always allow changes in
+    C:\
+    Users
+    [zoe]
+        Covers everything in zoe.
+        [ Always allow in zoe ]
+  * [garden]
+        Covers this project (suggested).
+        [ Always allow in garden ]
+    [plans]
+        Covers only the folder of this file.
+        [ Always allow in plans ]
+
+=== a server
+
+Always allow reading in
+  * [\\attic\photos]
+        Covers everything in \\attic\photos (suggested).
+        [ Always allow in \\attic\photos ]
+    [2024]
+        Covers everything in 2024.
+        [ Always allow in 2024 ]
+    [May]
+        Covers only the folder of this file.
+        [ Always allow in May ]
+
+=== a name with letters from right to left
+
+Always allow changes in
+    ~
+    [Documents]
+        Covers everything in Documents.
+        [ Always allow in Documents ]
+  * [⁨مشاريع البستان⁩]
+        Covers everything in ⁨مشاريع البستان⁩ (suggested).
+        [ Always allow in ⁨مشاريع البستان⁩ ]
+    [⁨خطط⁩]
+        Covers only the folder of this file.
+        [ Always allow in ⁨خطط⁩ ]
+
+=== names that aren't plain to see
+
+Always allow changes in
+    ~
+  * [a�b]
+        Covers everything in a�b (suggested).
+        [ Always allow in a�b ]
+    [Our  photos ❤️]
+        Covers everything in Our  photos ❤️.
+        [ Always allow in Our  photos ❤️ ]
+    [or�chard]
+        Covers only the folder of this file.
+        [ Always allow in or�chard ]

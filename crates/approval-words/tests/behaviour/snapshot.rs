@@ -50,6 +50,15 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
                 out.own("Card question", prompt);
             }
         }
+        if let Some(command) = &shown.left_out.command {
+            out.raw("Unnamed command", command);
+        }
+        for path in &shown.left_out.paths {
+            out.raw("Unnamed path", path);
+        }
+        if let Some(pattern) = &shown.left_out.pattern {
+            out.raw("Unnamed pattern", pattern);
+        }
         for line in &shown.spends_for {
             out.say("For whom", &line.title);
         }
@@ -169,7 +178,21 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
         out.maybe("Warning", &programs.note);
     }
     out.heading("Danger", &shown.danger);
+    let mut group = shown.folder_choice.as_ref();
     for (option, wording) in source.options.iter().zip(&shown.options) {
+        if wording.in_folder_choice {
+            if let Some(group) = group.take() {
+                out.folders(group);
+            }
+            if shown
+                .folder_choice
+                .as_ref()
+                .is_some_and(|group| group.option == option.id)
+            {
+                out.maybe("Hint", &wording.hint);
+            }
+            continue;
+        }
         if let Some(title) = &wording.title {
             out.say("Option", title);
         } else {
@@ -199,6 +222,9 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
         out.maybe("Later", &wording.then_a_tap);
         out.maybe("Waits", &wording.waits);
     }
+    if let Some(group) = group {
+        out.folders(group);
+    }
     out.maybe("Only decline", &shown.only_decline);
     if let Some(signed) = &shown.signed {
         out.signed(signed, source.signed.as_ref().unwrap());
@@ -227,6 +253,22 @@ pub(super) fn card_text<'a>(card: Option<&CardSays>, source: &'a CardText) -> Co
 }
 
 impl View<'_> {
+    fn folders(&mut self, group: &approval_words::FolderWords) {
+        self.say("Folder choice", &group.title);
+        for part in &group.parts {
+            let role = if part.is_chosen {
+                "Chosen folder"
+            } else if part.option.is_some() {
+                "Offered folder"
+            } else {
+                "Path part"
+            };
+            self.raw(role, &format!("{} ({})", part.name, part.folder));
+        }
+        self.say("What it covers", &group.covers);
+        self.say("Option", &group.button);
+    }
+
     fn own(&mut self, field: &str, value: &CardText) {
         self.raw(field, &card_text(self.1, value));
     }

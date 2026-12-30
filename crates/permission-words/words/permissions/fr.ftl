@@ -272,6 +272,10 @@ perm_sheet_again = Laisser { $fonso } refaire la demande ?
 
 perm_sheet_again_unknown = Laisser un Fonso refaire la demande ?
 
+perm_sheet_older = S’il y existe une autorisation plus ancienne pour cela, { $fonso } peut l’utiliser sans demander.
+
+perm_sheet_older_unknown = S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] Autoriser à nouveau, puis vérifier que c’est vous
    *[other] Autoriser à nouveau avec { WORDS($check_by, -check-method) }

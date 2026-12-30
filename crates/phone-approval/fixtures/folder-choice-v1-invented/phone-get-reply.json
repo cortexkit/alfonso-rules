@@ -1,0 +1,35 @@
+{
+  "result": {
+    "elicitationId": "el_folder_choice",
+    "kind": "tool_permission",
+    "state": "pending",
+    "title": "Fonso permission",
+    "prompt": "Juniper wants to change plan.md",
+    "operation": "write",
+    "home": "/home/ada",
+    "suggestedIs": "project",
+    "paths": ["/home/ada/Work/orchard/plans/plan.md"],
+    "pattern": "/home/ada/Work/orchard/**",
+    "facts": [{"label": "Folder", "value": "~/Work/orchard/plans"}],
+    "options": [
+      {"id": "allow_once", "label": "Allow once", "effect": "grant"},
+      {"id": "allow_scope_1", "label": "Always allow changes to everything in ~/Work/orchard/plans", "effect": "grant", "folder": "/home/ada/Work/orchard/plans"},
+      {"id": "allow_scope", "label": "Always allow changes to everything in ~/Work/orchard", "effect": "grant", "folder": "/home/ada/Work/orchard"},
+      {"id": "allow_scope_3", "label": "Always allow changes to everything in ~/Work", "effect": "grant", "folder": "/home/ada/Work"},
+      {"id": "deny", "label": "Don’t allow", "effect": "decline"}
+    ],
+    "default": "deny",
+    "words": {
+      "title": {"module": "cingulate", "code": "fonso_permission"},
+      "prompt": {"module": "cingulate", "code": "wants_to_change", "values": {"who": "named", "asker": "Juniper", "path": "plan.md"}},
+      "facts": [{"label": {"module": "cingulate", "code": "folder"}, "value": "as_written"}],
+      "options": {
+        "allow_once": {"label": {"module": "cingulate", "code": "allow_once"}},
+        "allow_scope_1": {"label": {"module": "cingulate", "code": "always_allow_changes_to_everything_in", "values": {"folder": "~/Work/orchard/plans"}}},
+        "allow_scope": {"label": {"module": "cingulate", "code": "always_allow_changes_to_everything_in", "values": {"folder": "~/Work/orchard"}}},
+        "allow_scope_3": {"label": {"module": "cingulate", "code": "always_allow_changes_to_everything_in", "values": {"folder": "~/Work"}}},
+        "deny": {"label": {"module": "cingulate", "code": "do_not_allow"}}
+      }
+    }
+  }
+}

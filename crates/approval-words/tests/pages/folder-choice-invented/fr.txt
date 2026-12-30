@@ -1,0 +1,50 @@
+=== allow_scope ===
+Who: Approbation nécessaire
+Place: Sur studio
+Card title: Autorisation pour un Fonso
+Card question: Juniper veut modifier plan.md
+Dossier: ~/Work/orchard/plans
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Folder choice: Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Chosen folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: S’applique à ce projet (suggéré).
+Option: Toujours autoriser dans orchard
+Option: Ne pas autoriser
+
+=== allow_scope_1 ===
+Who: Approbation nécessaire
+Place: Sur studio
+Card title: Autorisation pour un Fonso
+Card question: Juniper veut modifier plan.md
+Dossier: ~/Work/orchard/plans
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Folder choice: Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+Path part: ~ (/home/ada)
+Offered folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Chosen folder: plans (/home/ada/Work/orchard/plans)
+What it covers: S’applique à tout le contenu du dossier de ce fichier et à rien en dehors.
+Option: Toujours autoriser dans plans
+Option: Ne pas autoriser
+
+=== allow_scope_3 ===
+Who: Approbation nécessaire
+Place: Sur studio
+Card title: Autorisation pour un Fonso
+Card question: Juniper veut modifier plan.md
+Dossier: ~/Work/orchard/plans
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Folder choice: Toujours autoriser : modifier tout ce qui est dans le dossier choisi
+Path part: ~ (/home/ada)
+Chosen folder: Work (/home/ada/Work)
+Offered folder: orchard (/home/ada/Work/orchard)
+Offered folder: plans (/home/ada/Work/orchard/plans)
+What it covers: S’applique à tout ce qui est dans Work.
+Option: Toujours autoriser dans Work
+Option: Ne pas autoriser

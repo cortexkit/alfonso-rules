@@ -22,6 +22,9 @@ approval_expired
     all: Onay isteği cevaplanmadan sona erdi.
         help: Yeni bir istek almak için Fonso ile konuşup otomasyonu yeniden yüklemesini isteyin.
 
+automation_skipped_by_undo
+    all: Bu otomasyonun zamanı, geri yüklenen veriler kullanılırken geldi. Zaten çalışmış olabilir, bu yüzden yeniden çalıştırılmadı.
+
 bus_unreachable
     all: Otomasyonlar olay alamıyor. Geçen süre: 1:30.
         help: Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
@@ -140,6 +143,9 @@ persona_unknown
 rate_paused
     all: Bu otomasyon, sınırına tekrar tekrar ulaştığı için duraklatıldı.
         help: Siz yeniden açana kadar duraklatılmış kalır.
+
+reminder_skipped_by_undo
+    all: Bu hatırlatmanın zamanı, geri yüklenen veriler kullanılırken geldi. Zaten gönderilmiş olabilir, bu yüzden yeniden gönderilmedi.
 
 restarting_after_error
     all: Otomasyonlar bir hatadan sonra durdu, yeniden başlatılması gerekiyor.

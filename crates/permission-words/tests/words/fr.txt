@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
   Ce refus cessera de s’appliquer sur tous vos ordinateurs.
   Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
-  studio · b34 ne répond pas, ses autorisations ne sont donc pas affichées ici.
+  studio · b34 ne répond pas
+  S’il y existe une autorisation plus ancienne pour cela, Cedar peut l’utiliser sans demander.
+  Autoriser à nouveau avec votre empreinte
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Autoriser à nouveau ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  studio · b34 ne répond pas
+  S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
   Autoriser à nouveau avec votre empreinte
   Faites défiler jusqu’en bas pour autoriser à nouveau
 

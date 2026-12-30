@@ -51,6 +51,16 @@ impl OpenCard {
                 }
         );
         let open = card.filter(|card| waits && card.is_pending());
+        let options = open.map_or_else(Vec::new, |_| self.offers());
+        let state = self.state();
+        let folder_choice = if open.is_some() {
+            self.shown_folders(&options).cloned()
+        } else if card.is_some_and(Card::is_pending) && state == State::Away {
+            // The folder can still be selected while the computer is away, but no answer is offered.
+            self.shown_folders(&self.offers()).cloned()
+        } else {
+            None
+        };
         let is_signed = card.is_some_and(|card| card.signed.is_some());
         let programs = card.and_then(|card| self.programs(card));
         let has_lookalikes = terms
@@ -66,7 +76,7 @@ impl OpenCard {
             id: self.id.clone(),
             version: self.version,
             choices: self.choices,
-            state: self.state(),
+            state,
             place: self.place(),
             filed_by: card.and_then(|card| filed_by(card, who.as_ref())),
             who,
@@ -93,7 +103,8 @@ impl OpenCard {
             text: self.to_read_shown(),
             programs,
             has_lookalikes,
-            options: open.map_or_else(Vec::new, |_| self.offers()),
+            options,
+            folder_choice,
             only_decline: open
                 .and_then(|card| self.only_decline(card))
                 .filter(|why| !is_signed || *why == crate::OnlyDecline::Input),

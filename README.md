@@ -46,7 +46,7 @@
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
 | [`speech-hints`](crates/speech-hints) | For one recording, puts supplied spellings found in the visible question first and adds only recognized public product names | the apps |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
-| [`card-words`](crates/card-words) | All the texts an approval card, a notice or a permission carries in the person's language, or none | any Alfonso app that draws approval cards, notices or permissions |
+| [`card-words`](crates/card-words) | All the texts an approval card, a notice or a permission carries in the person's language, or none. Also the folders that a person can choose on a card about a file | any Alfonso app that draws approval cards, notices or permissions |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
 | [`sentences-build`](crates/sentences-build) | Checks files with words in several languages and writes them as a table. Only a build needs it, and nothing of it is in an app | `cause-words`, and an app with words of its own |
 | [`cause-check`](crates/cause-check) | Checks a release's cause list and compares the English made from the facts of a card or a notice with the English that came | the release of an app |
@@ -139,6 +139,21 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.41.0
+
+**A card must not allow more than it says.** On iPhone and Android, remove the view's own rule for adding paths and commands from `What::tool` when facts don't name them. Draw `approval_words::Shown::left_out` below the question instead: the command, paths and lasting pattern as filed, without shortening or translating them. They are raw text of a card, so put them through the same safe drawing as its other texts: a sign that nobody can see, or one that turns the direction, stands there as `�`. Keep drawing the question, facts and buttons from the same reading and its translated words. Other renderers can use `card_words::said::left_out` with the texts they actually draw.
+
+**A part that finishes its work before it restarts.** The `drain_*` causes of `ck` are pieces of one line: `drain_time` fills `age`, `left` and `limit`, `drain_work_count` and `drain_work_more` fill `work`, all in the language of the sentence. The other new reasons of `ck` and `subc` need nothing from the app.
+
+**Choosing the folder on a card about a file.** From Approvals 0.98.0 on, a card can offer several folders for which a lasting yes counts. On either phone, opt in only once the app draws the group and its separate confirmation button:
+
+- Use `phone_approval::Draws { folder_choice: true }` at construction (`Approval::with_draws`, or `Approval::with_transfer_attempts_and_draws` for a host with a transfer log). Use `phone_approval::client_features(draws)` with the same value on every host-owned list page and watch. The controller adds it to its own calls. `Draws::default()` and the existing constructors keep exactly `CLIENT_FEATURES`, without `folder-choice`.
+- If `Shown::folder_choice` is absent, draw ordinary buttons with their usual labels. If it is present, draw its title, path parts, Covers sentence and confirmation button in place of options marked `OptionWords::in_folder_choice`. The other options stay ordinary. Draw each part's `name` uncut; use its exact `folder` for accessibility. `/` and `C:\` already have a slash. A part without an option id cannot be chosen.
+- On a part tap, send `Event::ChooseFolder` with the displayed `Page::version` and the part's option id. It selects without answering, even while the computer is away. Draw the new page rather than keeping a separate selection. The controller starts with the suggested folder and retains a choice across a new reading only if both its id and its exact folder still match.
+- On a separate tap of the confirmation button, send the usual `Event::Tap` with the confirmation's option id and the displayed `Page::version` and `Page::choices`. Take readiness and hints from that option in `Page::options` and `Shown::options`, as for any other button. Don't enable confirmation if there is no corresponding offer, or the page isn't open. Handle checks and answers as before; neither the folder nor its words go out as part of the answer.
+
+Other renderers can still call `card_words::folders::read` and `renewed` directly with the filed values and the language.
 
 ### Moving to 0.40.0
 

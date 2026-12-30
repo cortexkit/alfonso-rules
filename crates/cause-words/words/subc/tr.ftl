@@ -23,6 +23,7 @@ ask_approver_key = “{ $device }” cihazına ({ $kind }, { $fingerprint }) bu 
 ask_reset_approvers = bu bilgisayarın hesabınızdaki kimliği değiştiği için onay verebilen cihazların listesini sıfırdan oluşturmak
     .alone = Bu bilgisayarın hesabınızdaki kimliği değişti. Onay verebilen cihazların listesi sıfırdan oluşturulsun mu?
 
+helpers_not_ended = { -cortexkit }, bir bölümün başlattığı programların sona erdiğini doğrulayamadı. Bölümün verileri değiştirilmedi.
 part_busy = { $module } şu anda başka bir işle meşgul.
     .help = Biraz sonra yeniden deneyin.
 part_coming_back = { $module } verileri bir yedekten geri yükleniyor. Bu, saatler sürebilir.

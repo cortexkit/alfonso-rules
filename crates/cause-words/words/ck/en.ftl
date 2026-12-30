@@ -97,8 +97,41 @@ bad_args = This version of { -cortexkit } doesn’t understand what was asked fo
     .help = Update { -cortexkit }.
 bootstrap_release_mismatch = This setup program doesn’t fit the version of { -cortexkit } that it should install.
     .help = Download the newest setup program and start that one.
+# The person has asked to cancel joining. The computer was its own main computer before, and it can’t become that again. Either other
+# computers use it as their main computer now, or it still belongs together with others. Nobody has said which of the two it is, so the
+# sentence doesn’t, either.
+cancel_hub_has_other_members = { $computer ->
+        [here] This computer can’t go back to being its own main computer.
+        [unnamed] That computer can’t go back to being its own main computer.
+       *[other] { $computer } can’t go back to being its own main computer.
+    }
+    .help = Check which computers use it as their main computer, and whether it’s still joined with other computers.
+# The person has asked to cancel joining while the main computer is being changed. Nothing is wrong; it only has to end first.
+cancel_hub_move_held = The change of the main computer isn’t finished yet.
+    .help = Wait until it’s done, then try again.
 cancel_hub_unavailable = Joining can’t be cancelled yet, because there’s no connection to your main computer.
     .help = Try again in a moment.
+# The person has asked to cancel joining and was asked to confirm it. Meanwhile something changed, so the question no longer fitted. The
+# command asks once more. It mustn’t sound as if the person had been too slow, or as if joining were cancelled now.
+cancel_join_changed = While you were being asked, something about joining your computers changed.
+    .help = Try again to cancel joining.
+    .command = ck hub join --cancel
+# Cancelling has begun and is still going on. The same command, given once more, shows how it ended. It mustn’t sound as if the first try had
+# failed, and nobody has said yet that it will succeed.
+cancel_pending = { $computer ->
+        [here] This computer is going back to being its own main computer.
+        [unnamed] That computer is going back to being its own main computer.
+       *[other] { $computer } is going back to being its own main computer.
+    }
+    .help = To see the result, cancel joining once more.
+    .command = ck hub join --cancel
+# The person has asked to cancel joining, but this version is too old for that. A newer one can do it.
+cancel_unavailable = { $computer ->
+        [here] This version of { -cortexkit } can’t make this computer its own main computer again.
+        [unnamed] This version of { -cortexkit } can’t make that computer its own main computer again.
+       *[other] This version of { -cortexkit } can’t make { $computer } its own main computer again.
+    }
+    .help = Update { -cortexkit }.
 cancel_unconfirmed = It isn’t clear whether joining was cancelled.
     .help = Check which main computer you’re using before you try again.
 cancel_verify_declined = Joining wasn’t cancelled, because it wasn’t confirmed that it’s you.
@@ -153,6 +186,19 @@ contents_unread = { $computer ->
        *[other] { -cortexkit } couldn’t find out which Fonsos and projects are on { $computer }.
     }
     .help = Try again in a moment.
+# The update ended in between: the service is new, the program “ck” is old. Starting the update again does help here, unlike in
+# service_not_installed_by_setup. $updated and $not_updated are names of parts, one or several, so no form depends on how many there are.
+core_update_incomplete = { $updated ->
+        [missing] { $not_updated ->
+                [missing] The { -cortexkit } service is updated, but the program “ck” still has its old version.
+               *[other] The { -cortexkit } service is updated, but the program “ck” still has its old version. Not updated yet: { $not_updated }.
+            }
+       *[other] { $not_updated ->
+                [missing] The { -cortexkit } service is updated, but the program “ck” still has its old version. Already updated: { $updated }.
+               *[other] The { -cortexkit } service is updated, but the program “ck” still has its old version. Already updated: { $updated }. Not updated yet: { $not_updated }.
+            }
+    }
+    .help = Start the update again to finish it.
 daemon_busy = The { -cortexkit } service is running, but it didn’t answer in time.
     .help = Let { -cortexkit } check itself again in a moment.
     .command = ck doctor
@@ -197,6 +243,80 @@ download_failed = The download didn’t finish.
     .help = Check the internet connection, then try again.
 download_missing = Setup can’t check the app, because the downloaded file isn’t there any more.
     .help = Open the app yourself.
+# The next eight belong together. Before a part of CortexKit restarts, it finishes what it’s doing, and there’s a limit to how long that may
+# take. Meanwhile one line tells about it, in a terminal and in Alfonso, for example: “Agent Coordination finishes an answer before it
+# restarts. The oldest answer has been running for 2 minutes. This can take up to 8 minutes more. Press R to restart it now.” Some are whole
+# sentences. The others are pieces that fill a value of such a sentence: drain_work_count and drain_work_more fill $work, joined with commas,
+# and drain_time fills $age, $left and $limit. A piece never changes its ending. So write the pieces in their basic form, as they stand in a
+# list, and each sentence so that the basic form is right there, for example after a colon.
+# This one stands behind the others in a terminal. The person doesn’t have to do anything. R is a key on the keyboard and stays R in every
+# language.
+drain_press_r = Press R to restart it now.
+# The person has pressed R. The part didn’t wait for the answer that a Fonso was writing, so that answer begins anew. Nothing has to be asked
+# again.
+drain_restarting_now = { $module } is restarting now. The answer begins again from the start.
+# A piece: a length of time in its basic form. It fills $age, $left and $limit below. $unit is a second or a minute, and [other] is the minute.
+drain_time = { $unit ->
+        [second] { $count ->
+                [one] 1 second
+               *[other] { $count } seconds
+            }
+       *[other] { $count ->
+                [one] 1 minute
+               *[other] { $count } minutes
+            }
+    }
+# The part is still busy, and nobody knows with what. $left is a length of time from drain_time, such as “8 minutes”: that much is left at
+# most. It can be over sooner.
+drain_wait_general = { $module } finishes the work it’s doing before it restarts. This can take up to { $left } more.
+# The same for an older version, which doesn’t say how much time is left. $limit is a length of time from drain_time: the whole of it, counted
+# from the beginning, and not what is left. So this sentence must not say “more” or “left”.
+drain_wait_legacy = { $module } finishes the work it’s doing before it restarts. This can take up to { $limit }.
+# The part has said what it still finishes. $work is one piece from drain_work_count or several, joined with commas: “2 answers, a summary, 3
+# more”. They can be one or many, of any gender, so nothing in the sentence may depend on them. $age and $left are lengths of time from
+# drain_time. $age is how long the oldest piece of work has been running. If a Fonso is writing in it at the moment, or using a tool, the
+# sentence names that. Otherwise the work can be anything, and “this” has to fit one piece as well as several.
+drain_wait_named = { $phase ->
+        [answer] { $module } finishes { $work } before it restarts. The oldest answer has been running for { $age }. This can take up to { $left } more.
+        [tool] { $module } finishes { $work } before it restarts. The oldest tool call has been running for { $age }. This can take up to { $left } more.
+       *[other] { $module } finishes { $work } before it restarts. This has been running for { $age } and can take up to { $left } more.
+    }
+# A piece: one kind of work and how much of it there is, in its basic form. It fills $work in drain_wait_named, alone or in a list with
+# commas. chat: what a Fonso is answering in a chat. worker: a task that an agent does for a Fonso. consultation: several models are asked for
+# advice. side_question: a question that’s asked beside a chat, without interrupting it. automation: one that runs right now. summary: of the
+# older part of a chat. other: some other work.
+drain_work_count = { $kind ->
+        [chat] { $count ->
+                [one] an answer
+               *[other] { $count } answers
+            }
+        [worker] { $count ->
+                [one] a worker’s task
+               *[other] { $count } workers’ tasks
+            }
+        [consultation] { $count ->
+                [one] a consultation
+               *[other] { $count } consultations
+            }
+        [side_question] { $count ->
+                [one] a side question
+               *[other] { $count } side questions
+            }
+        [automation] { $count ->
+                [one] an automation
+               *[other] { $count } automations
+            }
+        [summary] { $count ->
+                [one] a summary
+               *[other] { $count } summaries
+            }
+       *[other] { $count ->
+                [one] another task
+               *[other] { $count } other tasks
+            }
+    }
+# A piece: the last one in $work of drain_wait_named, behind a comma. So much more work is there than the line names, of any kind.
+drain_work_more = { $count } more
 files_not_saved = Setup couldn’t save a file that it needs.
     .help = Check that the disk isn’t full and that your account is allowed to save files there. Then try again.
 fix_applied = The part reports that the fix is done.
@@ -380,6 +500,17 @@ installation_needs_repair = { $computer ->
     .command = ck doctor
 installer_too_new = The version that can be downloaded at the moment is too old for this setup program.
     .help = Try again later.
+# Somebody sets up a Mac with a chip from Intel. This part is only made for Macs with a chip from Apple. Nothing is broken, and CortexKit
+# works without it: search goes by the words themselves and not by meaning, and speech is handled by a provider on the internet. So don’t
+# write “only” or “not available”.
+intel_local_ai_unavailable = { $computer ->
+        [here] { -local-ai-engine } needs a Mac with an Apple chip. On this computer, search finds the exact words, and speech goes to a provider.
+        [unnamed] { -local-ai-engine } needs a Mac with an Apple chip. On that computer, search finds the exact words, and speech goes to a provider.
+       *[other] { -local-ai-engine } needs a Mac with an Apple chip. On { $computer }, search finds the exact words, and speech goes to a provider.
+    }
+# Somebody wants to set up CortexKit on a Mac with a chip from Intel, but some parts aren’t published for it yet. Nothing is broken. Don’t
+# promise when they come. $parts are names for people, one or several, so no form depends on how many there are.
+intel_packages_pending = { -cortexkit } for Macs with an Intel chip is coming. Not ready to download yet: { $parts }.
 # A report is sent as a public “issue” on GitHub.
 issue_no_targets = There’s no report that can be published on GitHub.
 issue_not_confirmed = It isn’t clear whether the report was published on GitHub.
@@ -877,6 +1008,9 @@ release_not_published = Not all of the update is available for this system yet.
     .help = Try again later.
 release_withdrawn = The new version that was waiting isn’t offered any more.
     .help = The next update brings the newest version that’s offered.
+# Not a problem: it stands below the name of the part Remote Builds and says what that part does. So the first sentence begins with the verb.
+# A build makes a finished program from its source.
+remote_builds_detail = Runs builds and tests on { -cortexkit }’s build servers. Your account needs access to them.
 report_changed = What comes along has changed in the meantime.
     .help = Try again, and look at the new list.
 report_of_another_hub = This list of what comes along is for another main computer than the one that you’re using.
@@ -916,6 +1050,9 @@ safety_level_refused = { -cortexkit } can’t tell whether you’re allowed to c
 # Some other program has tried it, for example one in a terminal.
 safety_level_unavailable = The safety level can’t be changed in this way, because you have to confirm it.
     .help = Change it in Alfonso.
+# Somebody has put the CortexKit service there in another way. The update leaves it alone. Starting the update again doesn’t help here, unlike
+# in core_update_incomplete, so the sentence has to say so. Don’t say that anything is broken.
+service_not_installed_by_setup = The { -cortexkit } service wasn’t installed by the setup, so the program “ck” can’t update it. Starting the update again won’t help.
 service_not_loaded = { $computer ->
         [here] The { -cortexkit } service isn’t set up properly on this computer, so it can’t start.
         [unnamed] The { -cortexkit } service isn’t set up properly on that computer, so it can’t start.
@@ -1150,6 +1287,10 @@ unknown_module = { $computer ->
                *[other] The app asked to check “{ $module }”, but it isn’t on { $computer }.
             }
     }
+# The person wanted to stop an update, but it had just ended by itself. That’s nobody’s mistake. It may have worked or not, so don’t say that
+# it was successful.
+update_already_ended = This update has already ended.
+    .help = Look at how it ended.
 update_cleanup_blocked = { $parts ->
         [missing] The disk is almost full, but the saved data of an update can’t be deleted yet.
        *[other] The disk is almost full, but the saved data of an update can’t be deleted yet. Parts in the update: { $parts }.
@@ -1227,6 +1368,10 @@ update_running = { $parts ->
         [missing] An update is still running.
        *[other] An update is still running. Parts in the update: { $parts }.
     }
+# The person wanted to stop an update. Up to some point that’s possible and leaves everything as it was, and the update is past that point. It
+# goes on normally. Say it so that nobody thinks they were too slow, and nobody looks for another way to stop it.
+update_stop_too_late = The update is so far along that it can’t be stopped any more.
+    .help = Let it finish.
 update_undo_interrupted = { $parts ->
         [missing] Undoing an update stopped before it was finished.
        *[other] Undoing an update stopped before it was finished. Parts in the update: { $parts }.

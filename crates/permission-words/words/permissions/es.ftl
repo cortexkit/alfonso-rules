@@ -272,6 +272,10 @@ perm_sheet_again = ¿Dejar que { $fonso } vuelva a pedirlo?
 
 perm_sheet_again_unknown = ¿Dejar que un Fonso vuelva a pedirlo?
 
+perm_sheet_older = Si allí hay un permiso anterior para esto, { $fonso } puede usarlo sin preguntar.
+
+perm_sheet_older_unknown = Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] Volver a permitir y luego verificar que eres tú
    *[other] Volver a permitir con { WORDS($check_by, -check-method) }

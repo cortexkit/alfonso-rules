@@ -252,7 +252,7 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 353);
+        assert_eq!(list.causes.len(), 373);
         assert!(
             list.causes
                 .iter()
@@ -310,7 +310,8 @@ fn module(module: &str, language: Language) -> String {
         let ck_updated = module == "ck"
             && matches!(
                 cause.code.as_str(),
-                "folder_has_unknown_files"
+                "core_update_incomplete"
+                    | "folder_has_unknown_files"
                     | "module_setting_invalid"
                     | "module_setting_unknown"
                     | "no_room"
@@ -329,6 +330,10 @@ fn module(module: &str, language: Language) -> String {
         if ck_updated {
             samples.extend(without_optional_values(&cause.values, &samples[0].1));
         }
+        let drains = module == "ck" && cause.code.starts_with("drain_");
+        if drains {
+            samples = drain_samples(&cause.code, samples, language);
+        }
         for (label, mut values, on) in samples {
             if ck_updated {
                 ck_values(&cause.code, &mut values, language);
@@ -345,6 +350,7 @@ fn module(module: &str, language: Language) -> String {
             assert!(told.is_known, "{module}/{} with {entry}", cause.code);
             if backup_and_restore
                 || ck_updated
+                || drains
                 || (module == "llm-runner" && cause.code == "spending_unsettled")
             {
                 assert_eq!(
@@ -718,6 +724,89 @@ fn without_optional_values(
                 values,
                 Where::Here,
             )
+        })
+        .collect()
+}
+
+/// The line about a part that finishes its work before it restarts is made of several causes: some of them supply
+/// a value of another cause. So the sentences are read here with these pieces in their own language, and each piece with every kind and count.
+fn drain_samples(
+    code: &str,
+    samples: Vec<(String, Map<String, Value>, Where)>,
+    language: Language,
+) -> Vec<(String, Map<String, Value>, Where)> {
+    let piece = |code: &str, values: Value| {
+        let entry = json!({"code": code, "group": "wait", "values": values});
+        let asked = Asked {
+            module: "ck",
+            changes: false,
+            same_again: false,
+            on: Where::Here,
+        };
+        let told = told_when(language, &entry, &asked);
+        assert!(told.is_known, "{entry}");
+        shown(&told.says)
+    };
+    let time = |count: u32, unit: &str| piece("drain_time", json!({"count": count, "unit": unit}));
+    let work =
+        |kind: &str, count: u32| piece("drain_work_count", json!({"kind": kind, "count": count}));
+    let choice = match code {
+        "drain_time" => ("unit", ["second", "minute"].as_slice()),
+        "drain_work_count" => (
+            "kind",
+            [
+                "chat",
+                "worker",
+                "consultation",
+                "side_question",
+                "automation",
+                "summary",
+                "other",
+            ]
+            .as_slice(),
+        ),
+        "drain_wait_general" | "drain_wait_legacy" | "drain_wait_named" => {
+            let several = [
+                work("chat", 2),
+                work("summary", 1),
+                piece("drain_work_more", json!({"count": 3})),
+            ]
+            .join(", ");
+            let filled = [
+                ("one minute", work("chat", 1), time(1, "minute")),
+                ("a worker", work("worker", 1), time(30, "second")),
+                ("several", several, time(8, "minute")),
+            ];
+            return samples
+                .iter()
+                .flat_map(|(label, values, on)| {
+                    filled.iter().map(move |(which, work, length)| {
+                        let mut values = values.clone();
+                        for (name, value) in &mut values {
+                            match name.as_str() {
+                                "work" => *value = json!(work),
+                                "age" | "left" | "limit" => *value = json!(length),
+                                _ => {}
+                            }
+                        }
+                        (format!("{label}, {which}"), values, on.clone())
+                    })
+                })
+                .collect();
+        }
+        _ => return samples,
+    };
+    let (name, words) = choice;
+    words
+        .iter()
+        .flat_map(|word| {
+            [1_u32, 2, 0, 5, 1_000_000].map(|count| {
+                let values = Map::from_iter([
+                    (name.to_owned(), json!(word)),
+                    ("count".to_owned(), json!(count)),
+                ]);
+                (format!("{word} {count}"), values, Where::Here)
+            })
         })
         .collect()
 }

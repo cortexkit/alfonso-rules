@@ -231,7 +231,7 @@
 //!
 //! # What the caller has to do
 //!
-//! - **Send [`CLIENT_FEATURES`] with every call about approvals,** also with the list and its watch.
+//! - **Send [`client_features`] with every call about approvals,** also with the list and its watch. Use the same [`Draws`] as the controller.
 //! - **Pass on every notice of `consent.watch_pending` that is about a card,** as [`Event::Came`], also about one that has been
 //!   answered, has run out or was taken back. Only these say later what became of a thing that was allowed. A notice that
 //!   only removes a card, or wants the list read anew, needs nothing here but the list.
@@ -306,6 +306,7 @@ mod calls;
 mod card;
 mod changes;
 mod events;
+mod folders;
 mod glance;
 pub mod hidden;
 mod lasting;
@@ -338,12 +339,13 @@ mod vault;
 mod yes;
 
 pub use authors::{Author, ChangedBy, NoDoes};
-pub use calls::CLIENT_FEATURES;
+pub use calls::{CLIENT_FEATURES, Draws, client_features};
 pub use changes::{ChangeRow, ChangeWords, ChangedSettings, changed_settings};
 pub use events::{
     Action, Age, AnswerId, Answered, AppProof, Call, Came, Check, CheckAbout, CheckId, Checked,
     Event, Listed, Millis, Names, Note, Now, Opening, ReadId, Reading, Tap, VaultName,
 };
+pub use folders::{ChosenFolder, FolderChoice};
 pub use glance::{Glance, GlanceAsker, GlanceLine, SecretGlance, glance};
 pub use lasting::{ForGood, Pale, Rows, RowsId, Signs, TicksAllow};
 /// The review of an installation has the same rules, and mustn't differ in any of these.

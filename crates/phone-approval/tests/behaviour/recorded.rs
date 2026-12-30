@@ -76,6 +76,7 @@ fn bare(page: &Page, who: Who, what: What, options: Vec<Offer>) -> Page {
         programs: None,
         has_lookalikes: false,
         options,
+        folder_choice: None,
         only_decline: None,
         signed: None,
         line: None,
@@ -127,6 +128,10 @@ fn a_permission_that_a_fonso_has_passed_on() {
             command: None,
             paths: vec![text("/tmp/file")],
             covers: Some(text("/tmp/file")),
+            operation: Some("read".into()),
+            home: None,
+            suggested_is: None,
+            has_lasting_yes: true,
         }),
         note: Some(text("Please decide")),
         facts: vec![

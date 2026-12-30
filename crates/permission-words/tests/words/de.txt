@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
   Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
   Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
-  studio · b34 antwortet nicht, deshalb fehlen hier die Berechtigungen von dort.
+  studio · b34 antwortet nicht
+  Falls es dort eine ältere Berechtigung dafür gibt, kann Cedar sie ohne Nachfrage nutzen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Allow again for an unnamed Fonso while another computer does not answer
+  Dieses Verbot aufheben?
+  Für: ein Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  studio · b34 antwortet nicht
+  Falls es dort eine ältere Berechtigung dafür gibt, gilt sie dort wieder ohne Nachfrage.
   Mit deinem Fingerabdruck wieder erlauben
   Scrolle nach unten, um es wieder zu erlauben
 

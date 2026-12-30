@@ -24,6 +24,7 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: Cedar wants to read 2 files or folders in /example/orchard
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Paths: /example/orchard/inventory.txt
 /example/orchard/plan.md
@@ -91,6 +92,8 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: Cedar wants to read /example/orchard/a�.txt
+Unnamed path: /example/orchard/a‮.txt
+Unnamed pattern: /example/orchard/a‮.txt
 Action: Reads files
 Paths: /example/orchard/a�.txt
 Reason: Read the inventory.
@@ -223,6 +226,7 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: A Fonso wants to read 2 files or folders in /example/orchard
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 /example/orchard/plan.md
@@ -290,6 +294,8 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Fonso permission
 Card question: A Fonso wants to read /example/orchard/a�.txt
+Unnamed path: /example/orchard/a‮.txt
+Unnamed pattern: /example/orchard/a‮.txt
 Action: Reads files
 Files and folders: /example/orchard/a�.txt
 Reason: Read the inventory.
@@ -470,6 +476,7 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Worker permission
 Card question: One of Cedar's workers wants to read /example/orchard/inventory.txt
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 Reason: Read the inventory.
@@ -489,6 +496,7 @@ Place: On studio
 Filed by: From Agent Foundational Toolkit
 Card title: Worker permission
 Card question: A Fonso wants to read /example/orchard/inventory.txt
+Unnamed pattern: /example/orchard/**
 Action: Reads files
 Files and folders: /example/orchard/inventory.txt
 Reason: Read the inventory.

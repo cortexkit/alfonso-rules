@@ -149,3 +149,5 @@ worker_needs_native_program = „{ -automations }“ kann nicht laufen, weil die
     .help = Installiere dort die Arm64-Version von CortexKit.
 worker_start_failed = Das Programm, das deine Automatisierungen ausführt, konnte nicht gestartet werden.
     .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
+automation_skipped_by_undo = Diese Automatisierung wurde fällig, während die wiederhergestellten Daten verwendet wurden. Vielleicht ist sie schon gelaufen, deshalb wurde sie nicht noch einmal ausgeführt.
+reminder_skipped_by_undo = Diese Erinnerung wurde fällig, während die wiederhergestellten Daten verwendet wurden. Vielleicht wurde sie schon gesendet, deshalb wurde sie nicht noch einmal gesendet.

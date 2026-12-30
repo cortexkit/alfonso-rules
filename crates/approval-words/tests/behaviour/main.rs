@@ -3,6 +3,7 @@
 mod android;
 mod devices;
 mod enums;
+mod folders;
 mod glance;
 mod media;
 mod newer;
@@ -55,6 +56,7 @@ fn blank() -> Page {
         programs: None,
         has_lookalikes: false,
         options: Vec::new(),
+        folder_choice: None,
         only_decline: None,
         signed: None,
         line: None,

@@ -22,6 +22,9 @@ approval_expired
     all: Die Genehmigungsanfrage ist ohne Antwort zu Ende gegangen.
         help: Bitte den Fonso, die Automatisierung noch einmal zu installieren. Dann bekommst du eine neue Anfrage.
 
+automation_skipped_by_undo
+    all: Diese Automatisierung wurde fällig, während die wiederhergestellten Daten verwendet wurden. Vielleicht ist sie schon gelaufen, deshalb wurde sie nicht noch einmal ausgeführt.
+
 bus_unreachable
     all: „Automatisierungen“ kann schon 1:30 lang keine Ereignisse empfangen.
         help: Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
@@ -138,6 +141,9 @@ persona_unknown
 rate_paused
     all: Diese Automatisierung wurde angehalten, weil sie ihr Limit wiederholt erreicht hat.
         help: Sie bleibt angehalten, bis du sie wieder einschaltest.
+
+reminder_skipped_by_undo
+    all: Diese Erinnerung wurde fällig, während die wiederhergestellten Daten verwendet wurden. Vielleicht wurde sie schon gesendet, deshalb wurde sie nicht noch einmal gesendet.
 
 restarting_after_error
     all: „Automatisierungen“ wurde nach einem Fehler beendet und muss neu starten.

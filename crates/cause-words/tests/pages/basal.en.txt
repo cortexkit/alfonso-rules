@@ -22,6 +22,9 @@ approval_expired
     all: The approval request ended without an answer.
         help: Ask the Fonso to install the automation again to get a new request.
 
+automation_skipped_by_undo
+    all: This automation came due while the restored data was in use. It may already have run, so it wasn’t run again.
+
 bus_unreachable
     all: Automations has been unable to receive events for 1:30.
         help: It keeps trying. Some events may arrive late or be too old to use.
@@ -140,6 +143,9 @@ persona_unknown
 rate_paused
     all: Automations paused this automation because it repeatedly reached its limit.
         help: It stays paused until you turn it back on.
+
+reminder_skipped_by_undo
+    all: This reminder came due while the restored data was in use. It may already have been sent, so it wasn’t sent again.
 
 restarting_after_error
     all: Automations stopped after an error and needs to restart.

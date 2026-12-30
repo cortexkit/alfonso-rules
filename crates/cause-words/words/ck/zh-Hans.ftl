@@ -79,8 +79,30 @@ bad_args = 当前运行的 { -cortexkit } 版本无法识别这个请求，所�
     .help = 请更新 { -cortexkit }。
 bootstrap_release_mismatch = 这个安装程序与它要安装的 { -cortexkit } 版本不匹配。
     .help = 请下载最新的安装程序，然后运行那一个。
+cancel_hub_has_other_members = { $computer ->
+        [here] 这台电脑无法重新成为自己的主电脑。
+        [unnamed] 那台电脑无法重新成为自己的主电脑。
+       *[other] { $computer } 无法重新成为自己的主电脑。
+    }
+    .help = 请查看哪些电脑把它用作主电脑，以及它是否仍与其他电脑合并在一起。
+cancel_hub_move_held = 主电脑的更换还没有完成。
+    .help = 请等待更换完成，然后重试。
 cancel_hub_unavailable = 还不能取消加入，因为连接不上你的主电脑。
     .help = 请稍后重试。
+cancel_join_changed = 等待确认期间，你的电脑合并情况有了变化。
+    .help = 请重试取消合并。
+cancel_pending = { $computer ->
+        [here] 这台电脑正在重新成为自己的主电脑。
+        [unnamed] 那台电脑正在重新成为自己的主电脑。
+       *[other] { $computer } 正在重新成为自己的主电脑。
+    }
+    .help = 要查看结果，请再次运行取消合并的命令。
+cancel_unavailable = { $computer ->
+        [here] 这个 { -cortexkit } 版本无法让这台电脑重新成为自己的主电脑。
+        [unnamed] 这个 { -cortexkit } 版本无法让那台电脑重新成为自己的主电脑。
+       *[other] 这个 { -cortexkit } 版本无法让 { $computer } 重新成为自己的主电脑。
+    }
+    .help = 请更新 { -cortexkit }。
 cancel_unconfirmed = 无法确定是否已取消加入。
     .help = 重试之前，请先查看你正在使用哪台主电脑。
 cancel_verify_declined = 没有取消加入，因为没有确认是你本人。
@@ -130,6 +152,17 @@ contents_unread = { $computer ->
        *[other] { -cortexkit } 未能查明 { $computer } 上有哪些 Fonso 和项目。
     }
     .help = 请稍后重试。
+core_update_incomplete = { $updated ->
+        [missing] { $not_updated ->
+                [missing] { -cortexkit } 服务已更新，但程序“ck”仍是旧版本。
+               *[other] { -cortexkit } 服务已更新，但程序“ck”仍是旧版本。尚未更新：{ $not_updated }。
+            }
+       *[other] { $not_updated ->
+                [missing] { -cortexkit } 服务已更新，但程序“ck”仍是旧版本。已更新：{ $updated }。
+               *[other] { -cortexkit } 服务已更新，但程序“ck”仍是旧版本。已更新：{ $updated }。尚未更新：{ $not_updated }。
+            }
+    }
+    .help = 请重新开始更新，完成余下的步骤。
 daemon_busy = { -cortexkit } 服务正在运行，但没有及时回应。
     .help = 请稍后让 { -cortexkit } 再次自行检查。
 daemon_connection_lost = 检查期间，与 { -cortexkit } 服务的连接中断了。
@@ -165,6 +198,53 @@ download_failed = 下载没有完成。
     .help = 请检查互联网连接，然后重试。
 download_missing = 下载的文件已经不在了，因此初始设置无法检查应用。
     .help = 请自己打开应用。
+drain_press_r = 按 R 键可立即重新启动这个部分。
+drain_restarting_now = “{ $module }”正在重新启动。Fonso 会从头写这条回复。
+drain_time = { $unit ->
+        [second] { $count } 秒
+       *[other] { $count } 分钟
+    }
+drain_wait_general = “{ $module }”会先完成手头的工作，再重新启动。最多还需要 { $left }。
+drain_wait_legacy = “{ $module }”会先完成手头的工作，再重新启动。这最多需要 { $limit }。
+drain_wait_named = { $phase ->
+        [answer] “{ $module }”会在重新启动前完成以下工作：{ $work }。最早开始的那条回复已写了 { $age }。最多还要等 { $left }。
+        [tool] “{ $module }”会在重新启动前完成以下工作：{ $work }。最早的一次工具调用已运行 { $age }。最多还要等 { $left }。
+       *[other] “{ $module }”会在重新启动前完成以下工作：{ $work }。手头的工作已持续 { $age }，最多还要等 { $left }。
+    }
+drain_work_count = { $kind ->
+        [chat] { $count ->
+                [0] 一些回复
+               *[other] { $count } 条回复
+            }
+        [worker] { $count ->
+                [0] 一些辅助智能体的任务
+               *[other] { $count } 项辅助智能体的任务
+            }
+        [consultation] { $count ->
+                [0] 一些咨询
+               *[other] { $count } 次咨询
+            }
+        [side_question] { $count ->
+                [0] 一些附带问题
+               *[other] { $count } 个附带问题
+            }
+        [automation] { $count ->
+                [0] 一些自动化
+               *[other] { $count } 项自动化
+            }
+        [summary] { $count ->
+                [0] 一些摘要
+               *[other] { $count } 份摘要
+            }
+       *[other] { $count ->
+                [0] 一些其他工作
+               *[other] { $count } 项其他工作
+            }
+    }
+drain_work_more = { $count ->
+        [0] 另外还有一些工作
+       *[other] 另外 { $count } 项工作
+    }
 files_not_saved = 初始设置未能保存它需要的一个文件。
     .help = 请检查磁盘是否已满，以及你的账户是否有权在那里保存文件。然后重试。
 fix_applied = 这个部分报告说修复已完成。
@@ -331,6 +411,12 @@ installation_needs_repair = { $computer ->
     .help = 请让 { -cortexkit } 自行检查，并使用它提供的修复。然后重试。
 installer_too_new = 目前可下载的版本对这个安装程序来说太旧。
     .help = 请稍后重试。
+intel_local_ai_unavailable = { $computer ->
+        [here] “{ -local-ai-engine }”需要配备 Apple 芯片的 Mac。在这台电脑上，搜索会查找完全相同的词，语音则交给提供商处理。
+        [unnamed] “{ -local-ai-engine }”需要配备 Apple 芯片的 Mac。在那台电脑上，搜索会查找完全相同的词，语音则交给提供商处理。
+       *[other] “{ -local-ai-engine }”需要配备 Apple 芯片的 Mac。在 { $computer } 上，搜索会查找完全相同的词，语音则交给提供商处理。
+    }
+intel_packages_pending = { -cortexkit } 将推出适用于 Intel 芯片 Mac 的版本。尚不能下载：{ $parts }。
 issue_no_targets = 没有可以在 GitHub 上发布的报告。
 issue_not_confirmed = 无法确定报告是否已在 GitHub 上发布。
     .help = 重试之前，请先在 GitHub 上查看它是否在那里。
@@ -787,6 +873,7 @@ release_not_published = 适用于这个系统的更新还有一部分尚未提�
     .help = 请稍后重试。
 release_withdrawn = 等待安装的新版本已不再提供。
     .help = 下一次更新会提供届时可用的版本。
+remote_builds_detail = 在 { -cortexkit } 的构建服务器上构建程序并运行测试。你的账户需要有这些服务器的访问权限。
 report_changed = 会一起过来的内容在此期间有了变化。
     .help = 请重试，并查看新的列表。
 report_of_another_hub = 这份列表列出的是会一起过来的内容，但它对应的主电脑不是你正在使用的那台。
@@ -823,6 +910,7 @@ safety_level_refused = { -cortexkit } 无法判断你的用户账户是否有权
     .help = 请到 cortexkit.io/support 寻求帮助。
 safety_level_unavailable = 无法用这种方式更改安全级别，因为你需要确认这项更改。
     .help = 请在 Alfonso 中更改。
+service_not_installed_by_setup = { -cortexkit } 服务不是通过初始设置安装的，因此程序“ck”无法更新它。重新开始更新也没有用。
 service_not_loaded = { $computer ->
         [here] { -cortexkit } 服务在这台电脑上没有正确设置，因此无法启动。
         [unnamed] { -cortexkit } 服务在那台电脑上没有正确设置，因此无法启动。
@@ -1029,6 +1117,8 @@ unknown_module = { $computer ->
                *[other] 应用请求检查“{ $module }”，但在 { $computer } 上没有这个部分。
             }
     }
+update_already_ended = 这次更新已经结束。
+    .help = 请查看它的结果。
 update_cleanup_blocked = { $parts ->
         [missing] 磁盘快满了，但还不能删除某次更新保存的数据。
        *[other] 磁盘快满了，但还不能删除某次更新保存的数据。此次更新包含的部分：{ $parts }。
@@ -1101,6 +1191,8 @@ update_running = { $parts ->
         [missing] 有一次更新仍在进行。
        *[other] 有一次更新仍在进行。此次更新包含的部分：{ $parts }。
     }
+update_stop_too_late = 更新已经进行到无法再停止的阶段。
+    .help = 请等它完成。
 update_undo_interrupted = { $parts ->
         [missing] 撤销某次更新时停止了，还没有完成。
        *[other] 撤销某次更新时停止了，还没有完成。此次更新包含的部分：{ $parts }。

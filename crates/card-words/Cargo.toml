@@ -12,6 +12,10 @@ cause-words.workspace = true
 cortexkit-causes.workspace = true
 sentences.workspace = true
 serde_json.workspace = true
+service-answers.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
 
 [dev-dependencies]
 cause-words = { workspace = true, features = ["example"] }

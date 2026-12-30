@@ -17,7 +17,13 @@ use super::{APP, Replay, cards, directories, manifest, names, read, snapshot, te
 fn files(root: &Path) -> Vec<PathBuf> {
     let mut files_seen = Vec::new();
     for path in directories(root) {
-        if path.is_dir() {
+        if path.is_dir()
+            && !path
+                .file_name()
+                .unwrap()
+                .to_string_lossy()
+                .ends_with("-invented")
+        {
             files_seen.extend(files(&path));
         } else if path.extension().is_some_and(|ext| ext == "json") {
             files_seen.push(path);
@@ -90,9 +96,14 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
                         let page_text = shown.card.as_ref().and_then(|card| card.get(path));
                         assert_eq!(page_text, said.get(path), "{at}: {path}, {language:?}");
                     }
-                    if let Some(card) = &shown.card {
+                    // A wildcard row can render its typed English phrase even when the rest of the card uses filed English.
+                    let card_language = shown
+                        .card
+                        .as_ref()
+                        .map_or(Language::English, |card| card.language);
+                    if card_language != Language::English {
                         translated += 1;
-                        assert_eq!(card.language, language, "{at}");
+                        assert_eq!(card_language, language, "{at}");
                     }
                     let label = if shown
                         .signed
@@ -100,8 +111,8 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
                         .is_some_and(|signed| signed.transfer.is_some())
                     {
                         "Signed transfer facts"
-                    } else if shown.card.is_some() {
-                        language.tag()
+                    } else if card_language != Language::English {
+                        card_language.tag()
                     } else {
                         "English"
                     };

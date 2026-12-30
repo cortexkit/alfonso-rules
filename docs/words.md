@@ -14,6 +14,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/cause-words/words/names.json` | Which id belongs to which part, the names of providers and programs, and the companies behind providers. They're the same in all languages |
 | `crates/approval-words/words/approval`, `signed`, `settings`, `media` and `glance` | The app’s own words on the page, in a system prompt and in the list of approvals |
 | `crates/approval-words/words/terms` | The words that the approval page shares across those folders, such as “Unnamed service” and the different ways of saying “this device” |
+| `crates/card-words/words/folders` | The app’s own words on a card about a file, where the person chooses for which folder a lasting yes counts |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
 | `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |
 | `crates/chat-words/words/rows`, `facts`, `list`, and `times` | Other words of the chat: cards, waits and endings, list messages, and clocks and lengths of time |

@@ -9,12 +9,12 @@ use phone_approval::{
 use phone_signed::{Facts, Lasts, VaultChange};
 
 use crate::{
-    App, CardSays, Device, card, media,
+    App, CardSays, Device, FolderWords, LeftOut, card, folders, media,
     parts::{
         FillSentence, Filling, Requester, address, home_name, marked, name, quoted, render,
         render1, unnamed,
     },
-    signed, w,
+    said, signed, w,
 };
 use sentences::{Language, Of, Sentence};
 
@@ -33,6 +33,8 @@ pub struct Shown {
     pub line: Option<Sentence>,
     /// The app's question and warning, if the card's own don't stand there.
     pub question: Option<Heading>,
+    /// What no text names. Draw these bare values below the question.
+    pub left_out: LeftOut,
     /// When the request ends, if the page says that it can end by itself.
     pub end: Option<Sentence>,
     /// How long the requester waits to continue at once.
@@ -59,6 +61,8 @@ pub struct Shown {
     pub programs: Option<ProgramWords>,
     /// Each option's app text, in the same order as `Page::options`.
     pub options: Vec<OptionWords>,
+    /// The group to draw in place of its ordinary options, if there is a readable choice.
+    pub folder_choice: Option<FolderWords>,
     /// Why an ordinary card offers only a no.
     pub only_decline: Option<Sentence>,
     /// The words above options that reach much further than the request.
@@ -238,6 +242,8 @@ pub struct ProgramWords {
 /// App words around one answer numbered by its position in `Page::options`.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct OptionWords {
+    /// Draw this option through the folder group, not as a separate button.
+    pub in_folder_choice: bool,
     /// The button label, if it isn't the card's own.
     pub title: Option<Sentence>,
     /// What a press does or that there is a check.
@@ -297,10 +303,20 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
         page
     };
     let mut question = question(page, app);
+    let folder_choice = folders::words(page, lang);
     let options = page
         .options
         .iter()
-        .map(|one| option(lang, one, page, app.device))
+        .map(|one| {
+            let mut words = option(lang, one, page, app.device);
+            words.in_folder_choice = folder_choice.as_ref().is_some_and(|group| {
+                group
+                    .parts
+                    .iter()
+                    .any(|part| part.option.as_deref() == Some(&one.id))
+            });
+            words
+        })
         .collect::<Vec<_>>();
     let card = card::for_page(reading, question.is_none(), &options, lang, app);
     if let (Some(media), Some(card)) = (
@@ -330,7 +346,7 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
                 Some(w::approval::offer_danger_explained(lang)),
             )
         });
-    Shown {
+    let mut shown = Shown {
         head,
         state,
         line,
@@ -340,6 +356,7 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
             None
         },
         question,
+        left_out: LeftOut::default(),
         end: end(lang, page.end, app.device),
         continue_until: page
             .continue_until
@@ -375,6 +392,7 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
             .as_ref()
             .map(|one| programs(lang, one, app.device)),
         options,
+        folder_choice,
         only_decline: page
             .only_decline
             .and_then(|one| only_decline(lang, one, page, app.device)),
@@ -399,7 +417,9 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
         ) || matches!(&page.state, State::Settled(settled) if !settled.lasting.is_empty()))
         .then(|| w::approval::approval_open_permissions(lang)),
         card,
-    }
+    };
+    shown.left_out = said::left_out(reading, &shown);
+    shown
 }
 
 /// Translate the system prompt for a check the approval rules have already asked for.
@@ -1283,6 +1303,7 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
         Pale::NotHere(why) => signed::not_here(lang, why, name, vault_of(page), device),
     });
     OptionWords {
+        in_folder_choice: false,
         title,
         hint: hint.map(|make| make(lang)),
         pale,

@@ -867,7 +867,23 @@ Allow again while another computer does not answer
   Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
   Este «no» deja de aplicarse en todos tus equipos.
   Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
-  studio · b34 no responde, así que sus permisos no aparecen aquí.
+  studio · b34 no responde
+  Si allí hay un permiso anterior para esto, Cedar puede usarlo sin preguntar.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Allow again for an unnamed Fonso while another computer does not answer
+  ¿Volver a permitir esto?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  studio · b34 no responde
+  Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
   Volver a permitir con tu huella
   Desplázate hasta el final para volver a permitirlo
 

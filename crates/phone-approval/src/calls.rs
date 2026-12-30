@@ -14,9 +14,9 @@ use crate::text::Challenge;
 /// declared, and it refuses an answer, also a no, that doesn't declare what the card came under. So with one list everywhere,
 /// each card that came can also be declined.
 ///
-/// A feature is added here only when its page is built. From the second group on they are the approvals that are answered with a
-/// signature. **Their yes needs the loop, too:** as long as the caller never says [`Event::Signing`](crate::Event::Signing),
-/// such a card shows its facts, "Preparing" and only the no.
+/// These are the features of the default page. Some, such as `grant-card` and `secret-use-approval`, can bring cards whose yes is a
+/// signature. Their yes requires the caller to send [`Event::Signing`](crate::Event::Signing). Until then the card shows its facts,
+/// "Preparing" and only the no.
 pub const CLIENT_FEATURES: [&str; 27] = [
     "option-group",
     "sandbox-escape-approval",
@@ -61,10 +61,33 @@ pub const CLIENT_FEATURES: [&str; 27] = [
     "vault-recovery-passkey",
 ];
 
+/// Optional parts of the approval page that the host draws.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct Draws {
+    /// The folder group and its separate confirmation button, not just ordinary options.
+    pub folder_choice: bool,
+}
+
+/// The features to declare on host-owned calls such as list and watch. Use the same `draws` as the approval controller.
+pub fn client_features(draws: Draws) -> Vec<String> {
+    feature_names(draws)
+        .into_iter()
+        .map(str::to_owned)
+        .collect()
+}
+
+pub(crate) fn feature_names(draws: Draws) -> Vec<&'static str> {
+    let mut features = Vec::from(CLIENT_FEATURES);
+    if draws.folder_choice {
+        features.push("folder-choice");
+    }
+    features
+}
+
 const SERVICE: &str = "cingulate";
 
-pub(crate) fn read(computer: &str, id: &str) -> Call {
-    let params = json!({ "elicitationId": id, "clientFeatures": CLIENT_FEATURES });
+pub(crate) fn read(computer: &str, id: &str, draws: Draws) -> Call {
+    let params = json!({ "elicitationId": id, "clientFeatures": feature_names(draws) });
     Call {
         computer: computer.to_owned(),
         service: SERVICE,
@@ -74,8 +97,8 @@ pub(crate) fn read(computer: &str, id: &str) -> Call {
 }
 
 /// Opens the text that has to be read before a yes. It changes nothing but which challenge the computer takes from this device.
-pub(crate) fn open_text(computer: &str, id: &str) -> Call {
-    let params = json!({ "elicitationId": id, "clientFeatures": CLIENT_FEATURES });
+pub(crate) fn open_text(computer: &str, id: &str, draws: Draws) -> Call {
+    let params = json!({ "elicitationId": id, "clientFeatures": feature_names(draws) });
     Call {
         computer: computer.to_owned(),
         service: SERVICE,
@@ -90,10 +113,11 @@ pub(crate) fn picked_grants(
     id: &str,
     selections: &BTreeMap<String, Vec<String>>,
     digest: &str,
+    draws: Draws,
 ) -> Call {
     let params = json!({
         "elicitationId": id, "picksDigest": digest, "selections": selections,
-        "clientFeatures": CLIENT_FEATURES,
+        "clientFeatures": feature_names(draws),
     });
     Call {
         computer: computer.to_owned(),
@@ -121,11 +145,11 @@ pub(crate) struct Beside {
     pub sealed: Option<(u64, String, crate::Sealed)>,
 }
 
-pub(crate) fn answer(computer: &str, id: &str, option: &str, beside: Beside) -> Call {
+pub(crate) fn answer(computer: &str, id: &str, option: &str, beside: Beside, draws: Draws) -> Call {
     let mut params = Map::new();
     params.insert("elicitationId".into(), id.into());
     params.insert("choiceId".into(), option.into());
-    params.insert("clientFeatures".into(), json!(CLIENT_FEATURES));
+    params.insert("clientFeatures".into(), json!(feature_names(draws)));
     if let Some((selections, digest)) = &beside.picks {
         params.insert("selections".into(), json!(selections));
         params.insert("picksDigest".into(), digest.as_str().into());
@@ -157,8 +181,8 @@ pub(crate) fn answer(computer: &str, id: &str, option: &str, beside: Beside) -> 
 }
 
 /// An answer to a card whose yes is a signature. Its members are finished, and only the features are added.
-pub(crate) fn signed_answer(computer: &str, mut members: Map<String, Value>) -> Call {
-    members.insert("clientFeatures".into(), json!(CLIENT_FEATURES));
+pub(crate) fn signed_answer(computer: &str, mut members: Map<String, Value>, draws: Draws) -> Call {
+    members.insert("clientFeatures".into(), json!(feature_names(draws)));
     Call {
         computer: computer.to_owned(),
         service: SERVICE,

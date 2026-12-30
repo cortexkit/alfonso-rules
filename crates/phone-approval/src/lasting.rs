@@ -421,7 +421,7 @@ impl OpenCard {
             .ordinary()
             .and_then(|card| card.terms.digest.as_deref());
         let (selections, digest) = self.lasting.ticks.of.as_ref().zip(digest)?;
-        let call = calls::picked_grants(&self.computer, &self.id, selections, digest);
+        let call = calls::picked_grants(&self.computer, &self.id, selections, digest, turn.draws);
         let number = ReadId(turn.number());
         let until = turn.after(READING);
         turn.act(Action::Read(number, call));

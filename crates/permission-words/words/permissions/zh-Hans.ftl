@@ -264,6 +264,10 @@ perm_sheet_again = 允许 { $fonso } 再次请求吗？
 
 perm_sheet_again_unknown = 允许一个 Fonso 再次请求吗？
 
+perm_sheet_older = 如果那里有针对此项的旧权限，{ $fonso } 无需询问就能使用它。
+
+perm_sheet_older_unknown = 如果那里有针对此项的旧权限，它会在不询问你的情况下重新生效。
+
 perm_sheet_again_yes = { $check_by ->
     [then_verify] 再次允许，然后验证身份
    *[other] 再次允许，{ WORDS($check_by, -check-method) }

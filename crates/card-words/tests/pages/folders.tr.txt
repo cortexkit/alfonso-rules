@@ -1,0 +1,153 @@
+=== six folders, and the project is suggested
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    [Work]
+        Work içindeki her şey için geçerli.
+        [ Work klasöründe her zaman izin ver ]
+    [Projects]
+        Projects içindeki her şey için geçerli.
+        [ Projects klasöründe her zaman izin ver ]
+    [Gardens]
+        Gardens içindeki her şey için geçerli.
+        [ Gardens klasöründe her zaman izin ver ]
+  * [orchard]
+        Bu proje için geçerli (önerilen).
+        [ orchard klasöründe her zaman izin ver ]
+    [plans]
+        Projenin bu klasörü için geçerli.
+        [ plans klasöründe her zaman izin ver ]
+    [2027]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ 2027 klasöründe her zaman izin ver ]
+
+=== reading, and the folder of the file is suggested
+
+Şu klasörde okumaya her zaman izin ver
+    ~
+    [Documents]
+        Documents içindeki her şey için geçerli.
+        [ Documents klasöründe her zaman izin ver ]
+  * [recipes]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
+        [ recipes klasöründe her zaman izin ver ]
+
+=== a wider folder is suggested, and nobody says what it is
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    Work
+    Projects
+    Gardens
+    [orchard]
+        orchard içindeki her şey için geçerli.
+        [ orchard klasöründe her zaman izin ver ]
+  * [plans]
+        plans içindeki her şey için geçerli (önerilen).
+        [ plans klasöründe her zaman izin ver ]
+    [2027]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ 2027 klasöründe her zaman izin ver ]
+
+=== two files, and the project is suggested
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    Work
+    Projects
+    [Gardens]
+        Gardens içindeki her şey için geçerli.
+        [ Gardens klasöründe her zaman izin ver ]
+  * [orchard]
+        Bu proje için geçerli (önerilen).
+        [ orchard klasöründe her zaman izin ver ]
+    [plans]
+        Projenin bu klasörü için geçerli.
+        [ plans klasöründe her zaman izin ver ]
+
+=== the narrowest folder is not the one of the file
+
+Şu klasörde okumaya her zaman izin ver
+    ~
+    Work
+    Projects
+    [Gardens]
+        Gardens içindeki her şey için geçerli.
+        [ Gardens klasöründe her zaman izin ver ]
+    [orchard]
+        orchard içindeki her şey için geçerli.
+        [ orchard klasöründe her zaman izin ver ]
+  * [plans]
+        plans içindeki her şey için geçerli (önerilen).
+        [ plans klasöründe her zaman izin ver ]
+
+=== outside of the home folder
+
+Şu klasörde değiştirmeye her zaman izin ver
+    /
+    Volumes
+    [Archive]
+        Archive içindeki her şey için geçerli.
+        [ Archive klasöründe her zaman izin ver ]
+  * [letters]
+        letters içindeki her şey için geçerli (önerilen).
+        [ letters klasöründe her zaman izin ver ]
+    [1998]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ 1998 klasöründe her zaman izin ver ]
+
+=== a drive of Windows
+
+Şu klasörde değiştirmeye her zaman izin ver
+    C:\
+    Users
+    [zoe]
+        zoe içindeki her şey için geçerli.
+        [ zoe klasöründe her zaman izin ver ]
+  * [garden]
+        Bu proje için geçerli (önerilen).
+        [ garden klasöründe her zaman izin ver ]
+    [plans]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ plans klasöründe her zaman izin ver ]
+
+=== a server
+
+Şu klasörde okumaya her zaman izin ver
+  * [\\attic\photos]
+        \\attic\photos içindeki her şey için geçerli (önerilen).
+        [ \\attic\photos klasöründe her zaman izin ver ]
+    [2024]
+        2024 içindeki her şey için geçerli.
+        [ 2024 klasöründe her zaman izin ver ]
+    [May]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ May klasöründe her zaman izin ver ]
+
+=== a name with letters from right to left
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+    [Documents]
+        Documents içindeki her şey için geçerli.
+        [ Documents klasöründe her zaman izin ver ]
+  * [⁨مشاريع البستان⁩]
+        ⁨مشاريع البستان⁩ içindeki her şey için geçerli (önerilen).
+        [ ⁨مشاريع البستان⁩ klasöründe her zaman izin ver ]
+    [⁨خطط⁩]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ ⁨خطط⁩ klasöründe her zaman izin ver ]
+
+=== names that aren't plain to see
+
+Şu klasörde değiştirmeye her zaman izin ver
+    ~
+  * [a�b]
+        a�b içindeki her şey için geçerli (önerilen).
+        [ a�b klasöründe her zaman izin ver ]
+    [Our  photos ❤️]
+        Our  photos ❤️ içindeki her şey için geçerli.
+        [ Our  photos ❤️ klasöründe her zaman izin ver ]
+    [or�chard]
+        Yalnızca bu dosyanın bulunduğu klasör için geçerli.
+        [ or�chard klasöründe her zaman izin ver ]

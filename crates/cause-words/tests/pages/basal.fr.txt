@@ -22,6 +22,9 @@ approval_expired
     all: La demande d’approbation s’est terminée sans réponse.
         help: Demandez au Fonso de réinstaller l’automatisation pour recevoir une nouvelle demande.
 
+automation_skipped_by_undo
+    all: Cette automatisation était prévue à un moment où les données restaurées étaient utilisées. Elle a peut-être déjà été exécutée, donc elle ne l’a pas été de nouveau.
+
 bus_unreachable
     all: « Automatisations » n’arrive plus à recevoir d’événements depuis 1:30.
         help: Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
@@ -140,6 +143,9 @@ persona_unknown
 rate_paused
     all: Cette automatisation est en pause, car elle a atteint sa limite plusieurs fois.
         help: Elle reste en pause jusqu’à ce que vous la réactiviez.
+
+reminder_skipped_by_undo
+    all: Ce rappel était prévu à un moment où les données restaurées étaient utilisées. Il a peut-être déjà été envoyé, donc il ne l’a pas été de nouveau.
 
 restarting_after_error
     all: La fonction « Automatisations » s’est arrêtée après une erreur et doit redémarrer.

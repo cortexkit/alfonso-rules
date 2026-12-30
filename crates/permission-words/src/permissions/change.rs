@@ -2,8 +2,8 @@ use crate::names::FillSentence;
 use approval_words::outside;
 use phone_approval::NotHere;
 use phone_permissions::{
-    Asking, Change, Choice, Effect, HolderKey, LeftOut, Mail, NotSigned, Question, RowKey, Sheet,
-    SheetPart, SheetState, SignedChange, WhyLeftOut,
+    Asking, Change, Choice, Effect, HolderKey, LeftOut, Mail, NotSigned, Note, Question, RowKey,
+    Sheet, SheetPart, SheetState, SignedChange, WhyLeftOut,
 };
 use sentences::{Filling, Of};
 
@@ -427,6 +427,35 @@ pub struct SheetPartSays {
     pub ends: Option<Sentence>,
 }
 
+/// A note as it stands above the button that lifts a refusal. In the list it says that rows are missing. Here it has to say what can follow from
+/// that: a permission from before, which the phone can't see, counts again.
+fn not_known(one: &Note, sheet: &Sheet, app: &App<'_>) -> Heading {
+    let l = app.language;
+    let says = note(one, app);
+    let title = match one {
+        Note::Silent { computer, .. } => w::perm_note_quiet(l, names::computer(l, computer)),
+        Note::NotYetRead { .. }
+        | Note::NotAllowed { .. }
+        | Note::ModuleOff { .. }
+        | Note::ModuleUnread { .. } => says.title,
+        // These have their own word on whether what can't be read counts.
+        Note::NotKept { .. } | Note::ModuleIncomplete { .. } | Note::RowsUnreadable { .. } => {
+            return says;
+        }
+    };
+    let holder = (sheet.holder_name.as_deref())
+        .filter(|_| matches!(sheet.holder, HolderKey::Fonso(_)))
+        .and_then(|name| Filling::name(name, Of::Fonso, None));
+    Heading {
+        title,
+        text: Some(holder.map_or_else(
+            || w::perm_sheet_older_unknown(l),
+            |fonso| w::perm_sheet_older(l, fonso),
+        )),
+        reasons: says.reasons,
+    }
+}
+
 /// The complete signed-change sheet, with no action offered when the app knows it can't sign.
 pub fn sheet(sheet: &Sheet, cannot_sign: Option<&NotHere>, app: &App<'_>) -> SheetSays {
     let l = app.language;
@@ -501,7 +530,9 @@ pub fn sheet(sheet: &Sheet, cannot_sign: Option<&NotHere>, app: &App<'_>) -> She
             .filter(|total| (*total as usize) > sheet.parts.len())
             .map(|total| w::perm_sheet_some(l, sheet.parts.len() as u64, total.into())),
         afterwards,
-        not_known: sheet.not_known.iter().map(|one| note(one, app)).collect(),
+        not_known: (sheet.not_known.iter())
+            .map(|one| not_known(one, sheet, app))
+            .collect(),
         left_out: sheet.left_out.iter().map(|one| left(one, app)).collect(),
         button: show_button.then(|| {
             if signing {

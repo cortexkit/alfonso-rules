@@ -22,6 +22,9 @@ approval_expired
     all: La solicitud de aprobación terminó sin respuesta.
         help: Pídele al Fonso que vuelva a instalar la automatización para recibir una solicitud nueva.
 
+automation_skipped_by_undo
+    all: Esta automatización debía ejecutarse mientras se usaban los datos restaurados. Es posible que ya se ejecutara, así que no se volvió a ejecutar.
+
 bus_unreachable
     all: «Automatizaciones» lleva 1:30 sin poder recibir eventos.
         help: Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
@@ -138,6 +141,9 @@ persona_unknown
 rate_paused
     all: Esta automatización está en pausa porque alcanzó su límite varias veces.
         help: Seguirá en pausa hasta que vuelvas a activarla.
+
+reminder_skipped_by_undo
+    all: Este recordatorio debía enviarse mientras se usaban los datos restaurados. Es posible que ya se enviara, así que no se volvió a enviar.
 
 restarting_after_error
     all: «Automatizaciones» se detuvo por un error y tiene que reiniciarse.

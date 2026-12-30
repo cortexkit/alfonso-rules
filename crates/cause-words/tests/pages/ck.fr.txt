@@ -154,9 +154,45 @@ bootstrap_release_mismatch
     all: Ce programme d’installation ne correspond pas à la version de CortexKit qu’il doit installer.
         help: Téléchargez le programme d’installation le plus récent et lancez celui-ci.
 
+cancel_hub_has_other_members
+    all: Cet ordinateur ne peut pas redevenir son propre ordinateur principal.
+        help: Regardez quels ordinateurs l’utilisent comme ordinateur principal et s’il est encore regroupé avec d’autres.
+    on studio: studio ne peut pas redevenir son propre ordinateur principal.
+        help: Regardez quels ordinateurs l’utilisent comme ordinateur principal et s’il est encore regroupé avec d’autres.
+    on one without a name: L’ordinateur ne peut pas redevenir son propre ordinateur principal.
+        help: Regardez quels ordinateurs l’utilisent comme ordinateur principal et s’il est encore regroupé avec d’autres.
+
+cancel_hub_move_held
+    all: Le changement d’ordinateur principal n’est pas encore terminé.
+        help: Attendez qu’il soit terminé, puis réessayez.
+
 cancel_hub_unavailable
     all: Le regroupement de vos ordinateurs ne peut pas encore être annulé, car il n’y a pas de connexion à votre ordinateur principal.
         help: Réessayez dans un instant.
+
+cancel_join_changed
+    all: Quelque chose a changé dans le regroupement de vos ordinateurs pendant l’attente de la confirmation.
+        help: Réessayez d’annuler le regroupement.
+        command: ck hub join --cancel
+
+cancel_pending
+    all: Cet ordinateur est en train de redevenir son propre ordinateur principal.
+        help: Pour voir le résultat, relancez la commande d’annulation du regroupement.
+        command: ck hub join --cancel
+    on studio: studio est en train de redevenir son propre ordinateur principal.
+        help: Pour voir le résultat, relancez la commande d’annulation du regroupement.
+        command: ck hub join --cancel
+    on one without a name: L’ordinateur est en train de redevenir son propre ordinateur principal.
+        help: Pour voir le résultat, relancez la commande d’annulation du regroupement.
+        command: ck hub join --cancel
+
+cancel_unavailable
+    all: Avec cette version de CortexKit, cet ordinateur ne peut pas redevenir son propre ordinateur principal.
+        help: Mettez CortexKit à jour.
+    on studio: Avec cette version de CortexKit, studio ne peut pas redevenir son propre ordinateur principal.
+        help: Mettez CortexKit à jour.
+    on one without a name: Avec cette version de CortexKit, l’ordinateur ne peut pas redevenir son propre ordinateur principal.
+        help: Mettez CortexKit à jour.
 
 cancel_unconfirmed
     all: On ne sait pas si le regroupement de vos ordinateurs a été annulé.
@@ -240,6 +276,36 @@ contents_unread
         help: Réessayez dans un instant.
     on one without a name: CortexKit n’a pas pu savoir quels Fonsos et projets se trouvent sur l’ordinateur.
         help: Réessayez dans un instant.
+
+core_update_incomplete
+    all: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    not_updated 1 of 1: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt.
+        help: Relancez la mise à jour pour la terminer.
+    not_updated 2 of 2: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt et b.txt.
+        help: Relancez la mise à jour pour la terminer.
+    not_updated 2 of 3: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 1 autre.
+        help: Relancez la mise à jour pour la terminer.
+    not_updated 2 of 7: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 5 autres.
+        help: Relancez la mise à jour pour la terminer.
+    not_updated 2 of 1000002: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et 1000000 d’autres.
+        help: Relancez la mise à jour pour la terminer.
+    without not_updated: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    updated 1 of 1: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    updated 2 of 2: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt et b.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    updated 2 of 3: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et 1 autre. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    updated 2 of 7: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et 5 autres. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    updated 2 of 1000002: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties déjà mises à jour : a.txt, b.txt et 1000000 d’autres. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    without updated: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version. Parties pas encore mises à jour : a.txt, b.txt et c.txt.
+        help: Relancez la mise à jour pour la terminer.
+    without not_updated or updated: Le service CortexKit est à jour, mais le programme « ck » a toujours son ancienne version.
+        help: Relancez la mise à jour pour la terminer.
 
 daemon_busy
     all: Le service CortexKit est en marche, mais n’a pas répondu à temps.
@@ -337,6 +403,96 @@ download_models
 download_timed_out
     all: Le téléchargement n’a pas avancé pendant cinq minutes.
         help: Vérifiez votre connexion, puis continuez la restauration.
+
+drain_press_r
+    all: Appuyez sur R pour redémarrer cette partie maintenant.
+
+drain_restarting_now
+    all: « Coffre d’identifiants » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
+    module without a name: « newer-than-this » redémarre maintenant. Le Fonso recommence à rédiger sa réponse.
+
+drain_time
+    second 1: 1 seconde
+    second 2: 2 secondes
+    second 0: 0 seconde
+    second 5: 5 secondes
+    second 1000000: 1000000 de secondes
+    minute 1: 1 minute
+    minute 2: 2 minutes
+    minute 0: 0 minute
+    minute 5: 5 minutes
+    minute 1000000: 1000000 de minutes
+
+drain_wait_general
+    all, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer. Cela peut durer encore 1 minute au maximum.
+    all, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer. Cela peut durer encore 30 secondes au maximum.
+    all, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer. Cela peut durer encore 8 minutes au maximum.
+    module without a name, one minute: « newer-than-this » termine le travail en cours avant de redémarrer. Cela peut durer encore 1 minute au maximum.
+    module without a name, a worker: « newer-than-this » termine le travail en cours avant de redémarrer. Cela peut durer encore 30 secondes au maximum.
+    module without a name, several: « newer-than-this » termine le travail en cours avant de redémarrer. Cela peut durer encore 8 minutes au maximum.
+
+drain_wait_legacy
+    all, one minute: « model.json » termine le travail en cours avant de redémarrer. Cela peut durer 1 minute au maximum.
+    all, a worker: « model.json » termine le travail en cours avant de redémarrer. Cela peut durer 30 secondes au maximum.
+    all, several: « model.json » termine le travail en cours avant de redémarrer. Cela peut durer 8 minutes au maximum.
+
+drain_wait_named
+    all, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    all, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    all, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+    module without a name, one minute: « newer-than-this » termine le travail en cours avant de redémarrer : une réponse. La rédaction de la réponse la plus ancienne a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    module without a name, a worker: « newer-than-this » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. La rédaction de la réponse la plus ancienne a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    module without a name, several: « newer-than-this » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. La rédaction de la réponse la plus ancienne a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+    phase tool, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. L’appel d’outil le plus ancien est en cours depuis 1 minute. Il reste au maximum 1 minute d’attente.
+    phase tool, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. L’appel d’outil le plus ancien est en cours depuis 30 secondes. Il reste au maximum 30 secondes d’attente.
+    phase tool, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. L’appel d’outil le plus ancien est en cours depuis 8 minutes. Il reste au maximum 8 minutes d’attente.
+    phase other, one minute: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une réponse. Le travail a commencé il y a 1 minute. Il reste au maximum 1 minute d’attente.
+    phase other, a worker: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : une tâche d’un agent auxiliaire. Le travail a commencé il y a 30 secondes. Il reste au maximum 30 secondes d’attente.
+    phase other, several: « Coffre d’identifiants » termine le travail en cours avant de redémarrer : 2 réponses, un résumé, 3 autres tâches. Le travail a commencé il y a 8 minutes. Il reste au maximum 8 minutes d’attente.
+
+drain_work_count
+    chat 1: une réponse
+    chat 2: 2 réponses
+    chat 0: des réponses
+    chat 5: 5 réponses
+    chat 1000000: 1000000 de réponses
+    worker 1: une tâche d’un agent auxiliaire
+    worker 2: 2 tâches d’agents auxiliaires
+    worker 0: des tâches d’agents auxiliaires
+    worker 5: 5 tâches d’agents auxiliaires
+    worker 1000000: 1000000 de tâches d’agents auxiliaires
+    consultation 1: une consultation
+    consultation 2: 2 consultations
+    consultation 0: des consultations
+    consultation 5: 5 consultations
+    consultation 1000000: 1000000 de consultations
+    side_question 1: une question à part
+    side_question 2: 2 questions à part
+    side_question 0: des questions à part
+    side_question 5: 5 questions à part
+    side_question 1000000: 1000000 de questions à part
+    automation 1: une automatisation
+    automation 2: 2 automatisations
+    automation 0: des automatisations
+    automation 5: 5 automatisations
+    automation 1000000: 1000000 d’automatisations
+    summary 1: un résumé
+    summary 2: 2 résumés
+    summary 0: des résumés
+    summary 5: 5 résumés
+    summary 1000000: 1000000 de résumés
+    other 1: une autre tâche
+    other 2: 2 autres tâches
+    other 0: d’autres tâches
+    other 5: 5 autres tâches
+    other 1000000: 1000000 d’autres tâches
+
+drain_work_more
+    all: 2 autres tâches
+    count 0: d’autres tâches
+    count 1: une autre tâche
+    count 5: 5 autres tâches
+    count 1000000: 1000000 d’autres tâches
 
 files_not_saved
     all: La configuration initiale n’a pas pu enregistrer un fichier dont elle a besoin.
@@ -566,6 +722,19 @@ installer_busy
 installer_too_new
     all: La version qui peut être téléchargée en ce moment est trop ancienne pour ce programme d’installation.
         help: Réessayez plus tard.
+
+intel_local_ai_unavailable
+    all: « Moteur d’IA local » a besoin d’un Mac avec une puce Apple. Sur cet ordinateur, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+    on studio: « Moteur d’IA local » a besoin d’un Mac avec une puce Apple. Sur studio, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+    on one without a name: « Moteur d’IA local » a besoin d’un Mac avec une puce Apple. Sur l’ordinateur, la recherche trouve les mots exacts. Un fournisseur en ligne traite la voix.
+
+intel_packages_pending
+    all: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt, b.txt et c.txt.
+    parts 1 of 1: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt.
+    parts 2 of 2: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt et b.txt.
+    parts 2 of 3: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt, b.txt et 1 autre.
+    parts 2 of 7: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt, b.txt et 5 autres.
+    parts 2 of 1000002: CortexKit pour les Mac avec une puce Intel est en préparation. Téléchargement pas encore disponible : a.txt, b.txt et 1000000 d’autres.
 
 interrupted
     all: La restauration s’est interrompue en remettant en place les données d’une partie.
@@ -1542,6 +1711,9 @@ release_withdrawn
     all: La nouvelle version qui était en attente n’est plus proposée.
         help: La prochaine mise à jour apportera la version désormais proposée.
 
+remote_builds_detail
+    all: Exécute des compilations et des tests sur les serveurs de compilation de CortexKit. Votre compte doit y avoir accès.
+
 remove_lost_computer
     all: Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
 
@@ -1640,6 +1812,9 @@ safety_level_refused
 safety_level_unavailable
     all: Le niveau de sécurité ne peut pas être changé de cette manière, car vous devez confirmer le changement.
         help: Changez-le dans Alfonso.
+
+service_not_installed_by_setup
+    all: Le service CortexKit n’a pas été installé par la configuration initiale, donc le programme « ck » ne peut pas le mettre à jour. Relancer la mise à jour n’y changera rien.
 
 service_not_loaded
     all: Le service CortexKit n’est pas bien configuré sur cet ordinateur, donc il ne peut pas démarrer.
@@ -1995,6 +2170,10 @@ unknown_module
     on one without a name: L’application a demandé de vérifier « example-tools », mais cette partie n’est pas sur cet autre ordinateur.
     without module: L’application a demandé de vérifier une partie qui n’est pas sur cet ordinateur.
 
+update_already_ended
+    all: Cette mise à jour a déjà pris fin.
+        help: Regardez comment elle s’est terminée.
+
 update_cleanup_blocked
     all: Le disque est presque plein, mais les données enregistrées d’une mise à jour ne peuvent pas encore être supprimées. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
         help: Libérez de la place ailleurs sur le disque.
@@ -2157,6 +2336,10 @@ update_run_not_found
 update_running
     all: Une mise à jour est encore en cours. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
     without parts: Une mise à jour est encore en cours.
+
+update_stop_too_late
+    all: La mise à jour est si avancée qu’elle ne peut plus être arrêtée.
+        help: Laissez-la se terminer.
 
 update_undo_interrupted
     all: L’annulation d’une mise à jour s’est arrêtée avant la fin. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.

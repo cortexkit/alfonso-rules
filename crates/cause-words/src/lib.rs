@@ -61,7 +61,7 @@ mod lists;
 
 use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_up_to};
 
-pub use cortexkit_causes::{Cause, Causes, Group, Phrase, Started};
+pub use cortexkit_causes::{Cause, Causes, Group, Phrase, Started, Value};
 #[cfg(feature = "lists")]
 pub use known::lists;
 pub use known::{known_name, provider_company, provider_page, table};
@@ -350,6 +350,38 @@ pub fn command_title(language: Language, on: &Where) -> Sentence {
 /// ```
 pub fn link_title(language: Language) -> Sentence {
     title("link_title", language, &[])
+}
+
+/// A pending task's next attempt, not a promise that it will start. Compare the
+/// scheduled time and the current time on the same clock, in Unix milliseconds.
+pub fn next_try(language: Language, at: Option<i64>, now: i64) -> Option<Sentence> {
+    let at = at.filter(|at| *at > now)?;
+    Some(title("next_try", language, &[Some(Filling::time(at))]))
+}
+
+/// Above the reason a signed answer to “Verify it’s you” did not count.
+pub fn answer_not_accepted(language: Language, on: &Where) -> Sentence {
+    title(
+        "answer_not_accepted",
+        language,
+        &[Some(Filling::place(on.clone()))],
+    )
+}
+
+/// Why CortexKit’s GitHub app no longer sends notices for one account. Pass `account` and
+/// `reason` from `connections.overview.github_app.ended`, or `account` and `disconnected`
+/// from a `github_account_disconnected` reply. Other accounts may still be connected.
+/// A new reason must not suggest an action that may be wrong for it.
+pub fn github_ended(language: Language, account: &str, reason: Option<&str>) -> Option<Sentence> {
+    let id = match reason {
+        Some("admin_left") => "github_admin_left",
+        Some("app_removed") => "github_app_removed",
+        Some("moved") => "github_moved",
+        Some("disconnected") => "github_disconnected",
+        _ => "github_ended",
+    };
+    let name = Filling::name(account, Of::Other, None)?;
+    known::general(id, language, &[Some(name)]).map(|said| said.says)
 }
 
 /// One of the general sentences by itself. The build has checked that it's there.

@@ -1,0 +1,26 @@
+[package]
+name = "phone-history"
+description = "Who allowed what, when and from where: the answers of all computers in one list, one answer, and deleting them, without connection, clock, thread or file"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+card-words.workspace = true
+# For the look of texts from outside, and the kinds of requests.
+phone-approval.workspace = true
+phone-merge.workspace = true
+# For the names of computers and Fonsos: the page of the permissions stands beside this one.
+phone-permissions.workspace = true
+sentences.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

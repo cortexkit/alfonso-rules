@@ -1,0 +1,164 @@
+history_a_permission = Une autorisation
+
+history_a_request = Une demande
+
+history_alfonso_on = Alfonso sur { $computer }
+
+history_all_fonsos = Tous les Fonsos
+
+history_allowed = Autorisé
+
+history_allowed_again = De nouveau autorisé
+
+history_and_others = { $name } et { NUMBER($count) } autres
+
+history_answer = Réponse
+
+history_answer_unknown = On ne sait pas quelle réponse a été donnée
+
+history_answered_by = Réponse donnée par
+
+history_asked_on = Demande présentée par { $name }, sur { $computer }
+
+history_by = par { $fonso }
+
+history_by_unknown = on ne sait pas par qui
+
+history_by_unknown_first = On ne sait pas
+
+history_checking = La réponse envoyée par { $computer } a été perdue. On vérifie si l’historique a été supprimé…
+
+history_day = { DAY($time) }
+
+history_delete_ask = Supprimer l’historique sur { $computer } ?
+
+history_delete_backups = Ces entrées restent dans les sauvegardes jusqu’à ce que des sauvegardes plus récentes les remplacent. Une ligne reste dans la liste pour indiquer que vous avez supprimé l’historique, quand et sur quel appareil.
+
+history_delete_on = Supprimer l’historique sur { $computer }…
+
+history_delete_permissions = Vos autorisations restent telles quelles.
+
+history_delete_reason = Supprimer l’historique de vos réponses sur { $computer }
+
+history_delete_what = Supprime la liste de vos réponses conservée sur { $computer }.
+
+history_delete_yes = { $check_by ->
+    [then_verify] Supprimer, puis vérifier que c’est vous
+   *[other] Supprimer avec { WORDS($check_by, -check-method) }
+}
+
+history_deleted = Supprimé
+
+history_deleting = Suppression…
+
+history_device_unknown = un appareil que cette application ne connaît pas
+
+history_device_unknown_first = Un appareil que cette application ne connaît pas
+
+history_done = L’historique sur { $computer } a été supprimé.
+
+history_everybody = Tout le monde
+
+history_for = Pour { $fonsos }
+
+history_for_on = Pour { $name }, sur { $computer }
+
+history_for_worker_on = Pour un agent auxiliaire lancé par { $fonso }, sur { $computer }
+
+history_from = Depuis
+
+history_incomplete = Cette version d’Alfonso ne peut pas tout afficher.
+
+history_its_answer = Réponse donnée par { $fonso }
+
+history_missing_before = Il manque ici ses réponses d’avant cette date : { $date }.
+
+history_needs_update = { $computer } a besoin d’une mise à jour pour conserver un historique.
+
+history_no_check = La vérification de l’identité est indisponible pour le moment.
+
+history_nobody = On ne sait pas qui a fait la demande
+
+history_none = Aucun résultat avec ce filtre.
+
+history_not_allowed = Non autorisé
+
+history_not_known = On ne sait pas si { $computer } a supprimé l’historique. Vérifiez quand l’ordinateur sera de nouveau joignable.
+
+history_not_reached = Rien n’a été supprimé. Impossible de joindre { $computer }.
+
+history_not_read = L’historique sur { $computer } n’a pas pu être lu à l’instant.
+
+history_not_shown = Les réponses conservées sur { $computer } ne peuvent pas s’afficher pour le moment.
+
+history_not_verified = Rien n’a été supprimé. La confirmation de votre identité n’a pas abouti.
+
+history_not_whole = La liste est incomplète.
+
+history_nothing = Rien pour l’instant. Quand vous répondez à une demande, elle apparaît ici.
+
+history_older = Lecture des réponses plus anciennes…
+
+history_on_the_page = Sur la page « Autorisations »
+
+history_page = Demande traitée
+
+history_permissions = Autorisations pour { $fonso }
+
+history_pull = Tirez vers le bas pour réessayer.
+
+history_reading = Chargement de l’historique…
+
+history_refused = Rien n’a été supprimé. { $computer } a refusé la demande.
+
+history_removed = Retiré
+
+history_revoked = Révoquée
+
+history_shortened = Raccourci lors de l’enregistrement.
+
+history_show_all = Tout afficher
+
+history_still_reading = Chargement encore en cours des réponses conservées sur { $computer }…
+
+history_still_there = L’historique sur { $computer } est toujours là.
+
+history_this_device = { WORDS($device, -this-device) }
+
+history_this_device_first = { WORDS($device, -this-device-first) }
+
+history_time = { $time }
+
+history_title = Historique
+
+history_unpaired = un appareil qui n’est plus associé
+
+history_unpaired_alfonso_on = Alfonso sur { $computer } (ordinateur qui n’est plus associé)
+
+history_unpaired_first = Un appareil qui n’est plus associé
+
+history_unpaired_named = Appareil { $device_name } (n’est plus associé)
+
+history_unreadable = { $count ->
+    [one] { NUMBER($count) } réponse sur { $computer } ne peut pas être affichée par cette version.
+    [many] { NUMBER($count) } de réponses sur { $computer } ne peuvent pas être affichées par cette version.
+   *[other] { NUMBER($count) } réponses sur { $computer } ne peuvent pas être affichées par cette version.
+}
+
+history_verified = Confirmée
+
+history_verify = Confirmation de votre identité
+
+history_was_deleted = Historique supprimé
+
+history_when = Date et heure
+
+history_worker = Agent auxiliaire lancé par { $fonso }
+
+history_worker_asked_on = Demande présentée par un agent auxiliaire lancé par { $fonso }, sur { $computer }
+
+history_you = Vous
+
+history_your_answer = Votre réponse
+
+history_your_fonsos = Vos Fonsos

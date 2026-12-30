@@ -121,6 +121,10 @@ exceeds_allowance = Damit würde ein Medienbudget überschritten.
 exceeds_limit = Damit würde ein Ausgabenlimit überschritten.
 extra_run = Extra nur für diesen Durchlauf
 extra_step = Extra nur für diesen Schritt
+images = { $count ->
+        [one] { $count } Bild
+       *[other] { $count } Bilder
+    }
 limit_amount = { $period ->
         [day] { $scope ->
             [overall] Dein Tageslimit beträgt { $limit }.
@@ -165,7 +169,21 @@ limit_used = { $period ->
         }
     }
 make_for = „{ $output }“ für { $amount } erstellen?
+make_images = { $count ->
+        [one] { $count } Bild erstellen?
+       *[other] { $count } Bilder erstellen?
+    }
+make_music = { $count ->
+        [one] { $count } Musikstück erstellen?
+       *[other] { $count } Musikstücke erstellen?
+    }
 make_output = „{ $output }“ erstellen?
+make_speech = Den Text in Sprache umwandeln?
+make_transcript = Aufschreiben, was in der Aufnahme gesagt wird?
+make_videos = { $count ->
+        [one] { $count } Video erstellen?
+       *[other] { $count } Videos erstellen?
+    }
 media_allowance = { $kind ->
         [media] { $media_scope ->
             [overall] Medienbudget insgesamt
@@ -206,6 +224,7 @@ media_allowance = { $kind ->
     }
 media_balance = Limit { $limit }; übrig { $left }
 media_cost = Geschätzt { $estimate }; vorgesehene Reservierung: { $reserve }
+media_length = { $duration }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Tageslimit insgesamt
@@ -221,9 +240,14 @@ media_limit = { $period ->
         }
     }
 media_reservation = Geschätzte Kosten: { $estimate }. Dafür sollen { $reserve } reserviert werden.
+media_size = { $width } × { $height }
 media_title = Ausgaben für Medien erlauben?
 model = Modell
 monthly_limit = Monatslimit
+music_pieces = { $count ->
+        [one] { $count } Musikstück
+       *[other] { $count } Musikstücke
+    }
 need_approval = Warum eine Genehmigung nötig ist
 no_allowance = Es ist kein Medienbudget festgelegt.
 not_known = Nicht bekannt
@@ -267,7 +291,12 @@ run_over_limit = Darf dieser Durchlauf bis zu { $extra } über das Limit gehen?
 run_title = Bis zu { $extra } extra für diesen Durchlauf erlauben?
 search_resume = Andernfalls muss dieses Programm dieselbe Suche wieder aufnehmen.
 search_waiting = „Einmal erlauben“ startet diese Suche, falls das Programm, das sie angefordert hat, noch darauf wartet.
+speech_clips = { $count ->
+        [one] { $count } Sprachclip
+       *[other] { $count } Sprachclips
+    }
 spending_limit = Ausgabenlimit
+spoken_characters = { $count } Zeichen
 step_above_limit = { $period ->
         [day] Nur diesen Schritt erlauben, auch wenn er das Limit heute um { $extra } überschreitet?
        *[month] Nur diesen Schritt erlauben, auch wenn er das Limit diesen Monat um { $extra } überschreitet?
@@ -281,3 +310,11 @@ step_from_total = Darf dieser Schritt bis zu { $extra } über die bisherigen { $
 step_over_limit = Darf dieser Schritt bis zu { $extra } über das Limit gehen?
 step_title = { $extra } extra für diesen Schritt erlauben?
 tracker = { -spending-tracker }
+transcripts = { $count ->
+        [one] { $count } Transkript
+       *[other] { $count } Transkripte
+    }
+videos = { $count ->
+        [one] { $count } Video
+       *[other] { $count } Videos
+    }

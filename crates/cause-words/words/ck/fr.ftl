@@ -1368,6 +1368,7 @@ programs_changed = { $computer ->
     .short = Les programmes ont changé pendant la restauration
     .help = Revenez à l’état d’avant la restauration, puis préparez un nouveau plan.
 
+remove_lost_computer = Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
 remove_lost_unavailable = Cette version de { -cortexkit } ne peut pas retirer un ordinateur perdu de votre compte pendant une restauration.
     .short = La restauration ne peut pas retirer l’ordinateur perdu
     .help = Retirez d’abord l’ordinateur perdu de votre compte, puis recommencez.

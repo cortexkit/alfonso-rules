@@ -2,6 +2,7 @@
 
 use serde_json::{Map, Value};
 
+use crate::causes::Causes;
 use crate::events::Millis;
 use crate::names::{Address, MessageId, Room};
 use crate::shown::{ForNow, NotBack, PausedBy};
@@ -43,8 +44,8 @@ pub enum Shows {
         awaits: Option<Awaits>,
     },
     /// It has ended without reaching the Fonso, and why. The entry stays in the list on all devices until somebody takes it back
-    /// with `session.chat_take_back`. **Whoever shows the chat does that when the message goes from the outbox or gets another
-    /// id,** which is after "Delete", "Edit" and "Send again".
+    /// with `session.chat_take_back` or replaces it with a guarded retry. To decide whether to take it back, whoever
+    /// shows the chat uses [`crate::Outbox::settled_ids`], not disappearance from the outbox alone.
     Refused(Unsent),
     /// It was passed on, and nobody can say whether it ran.
     Unknown,
@@ -79,6 +80,8 @@ pub struct Awaits {
     pub deadline: Option<Millis>,
     /// When the computer tries again, in Unix milliseconds.
     pub next: Option<Millis>,
+    /// The published pool reset, in Unix milliseconds. It is not a retry time.
+    pub account_reset_at_ms: Option<Millis>,
     /// A wait that lasts until somebody does something, not until the `held` time.
     pub without_end: Option<WithoutEnd>,
 }
@@ -109,6 +112,10 @@ pub struct Unsent {
     pub retry_after: Option<Millis>,
     /// When it ended, by the computer's clock.
     pub ended_at: Option<Millis>,
+    /// The published pool reset, in Unix milliseconds. It is not a retry time.
+    pub account_reset_at_ms: Option<Millis>,
+    /// What the computer has given as the reasons.
+    pub causes: Option<Causes>,
 }
 
 /// What an answer of a computer shows of a room.
@@ -116,8 +123,12 @@ pub struct Unsent {
 pub struct RoomShows {
     /// The room.
     pub room: Room,
-    /// The `eventId` of each event that is shown. A room's events have no `sendId`.
+    /// The `eventId` of each event that is shown.
     pub events: Vec<String>,
+    /// The `sendId` in the `body` of each post that is shown and has one: the id under which this device, or another one, has
+    /// sent it. A shared room has the same posts on each of its computers. So these end the wait of a post whose own
+    /// computer never said what became of it, whichever computer it is that shows them.
+    pub posts: Vec<MessageId>,
     /// The moment of the oldest event that the app holds of this room, by the computer's clock. `None` if it holds none, or
     /// doesn't know the moment.
     pub oldest: Option<Millis>,
@@ -169,18 +180,30 @@ impl Shows {
         match state {
             "" | "settled" => Self::Arrived,
             "waiting" => Self::Waits {
-                awaits: content.get("awaits").and_then(Value::as_object).map(awaits),
+                awaits: content
+                    .get("awaits")
+                    .and_then(Value::as_object)
+                    .map(|entry| awaits(entry, content.get("held").is_none_or(Value::is_null))),
             },
-            "refused" => Self::Refused(Unsent {
-                reason: text(content, "reason"),
-                runner_code: text(content, "runnerCode"),
-                cause: text(content, "cause"),
-                path: text(content, "path"),
-                model: (content.get("detail").and_then(Value::as_object)).and_then(model),
-                retry_after: number(content, "retryAfterMs"),
-                ended_at: number(content, "endedAtMs"),
-            }),
-            "unknown" => Self::Unknown,
+            "refused"
+                if content.get("state").and_then(Value::as_str) == Some("unsent")
+                    && ["reason", "runnerCode"]
+                        .iter()
+                        .all(|key| content.get(*key).is_none_or(Value::is_string)) =>
+            {
+                Self::Refused(Unsent {
+                    reason: text(content, "reason"),
+                    runner_code: text(content, "runnerCode"),
+                    cause: text(content, "cause"),
+                    path: text(content, "path"),
+                    model: detail(content).and_then(model),
+                    causes: detail(content).and_then(Causes::of),
+                    retry_after: number(content, "retryAfterMs"),
+                    ended_at: number(content, "endedAtMs"),
+                    account_reset_at_ms: refused_account_reset(content),
+                })
+            }
+            "unknown" | "refused" => Self::Unknown,
             "withdrawn" => Self::TakenBack,
             _ => Self::Other,
         }
@@ -227,15 +250,40 @@ impl WaitingPosts {
     }
 }
 
+fn detail(content: &Map<String, Value>) -> Option<&Map<String, Value>> {
+    content.get("detail").and_then(Value::as_object)
+}
+
 /// The provider's id and the model's. One without the other doesn't say which model it is.
 pub(crate) fn model(detail: &Map<String, Value>) -> Option<(String, String)> {
     let named = |name| text(detail, name).filter(|id| !id.is_empty());
     named("provider").zip(named("model"))
 }
 
-fn awaits(entry: &Map<String, Value>) -> Awaits {
+pub(crate) fn refused_account_reset(detail: &Map<String, Value>) -> Option<Millis> {
+    match detail.get("runnerCode")?.as_str()? {
+        "account_selection_refused" | "account_limit_exhausted" => pool_time(detail),
+        _ => None,
+    }
+}
+
+fn pool_time(entry: &Map<String, Value>) -> Option<Millis> {
+    let (at_ms, _) = service_answers::proved_reset(entry.get("poolReset"), None)?;
+    Some(at_ms)
+}
+
+fn awaits(entry: &Map<String, Value>, not_held: bool) -> Awaits {
     let cause = text(entry, "cause");
     let reason = text(entry, "reason").unwrap_or_default();
+    let party = text(entry, "party").unwrap_or_default();
+    let account_reset_at_ms = if not_held
+        && party == "runner"
+        && matches!(reason.as_str(), "account_limit" | "account_free")
+    {
+        pool_time(entry)
+    } else {
+        None
+    };
     let refusal = |why| Some(WithoutEnd::Refusal(why));
     let without_end = match (reason.as_str(), cause.as_deref()) {
         ("agent_asleep", None) => Some(WithoutEnd::Asleep),
@@ -262,7 +310,7 @@ fn awaits(entry: &Map<String, Value>) -> Awaits {
             .is_none_or(|cause| cause.is_string() || cause.is_null())
     });
     Awaits {
-        party: text(entry, "party").unwrap_or_default(),
+        party,
         reason,
         since: number(entry, "sinceMs"),
         deadline: without_end
@@ -273,6 +321,7 @@ fn awaits(entry: &Map<String, Value>) -> Awaits {
             .is_none()
             .then(|| number(entry, "nextMs"))
             .flatten(),
+        account_reset_at_ms,
         without_end,
     }
 }

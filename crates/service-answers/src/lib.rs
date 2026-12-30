@@ -18,17 +18,34 @@ mod words;
 
 pub mod answer;
 pub mod paths;
+mod pool_reset;
 mod vault;
+mod why;
 
 pub use answer::Unexpected;
+pub use pool_reset::proved_reset;
+mod retry;
+pub use retry::allows_listed_retry;
 pub use vault::{
     ACCESS_APPROVE, RefusalClass, RequestResult, SECRET_APPROVE, VaultRefusal, VaultReply,
     read_access_approval, read_secret_approval, read_vault_reply, vault_sentence,
 };
+pub use why::Why;
 
 use std::ops::Deref;
 
 use serde_json::value::RawValue;
+
+/// A lost connection alone is not evidence that a computer is being restored.
+/// A direct refusal names its reason; a forwarded refusal names the host's reason.
+pub fn held_for_restore(code: &str, detail: &serde_json::Map<String, serde_json::Value>) -> bool {
+    let field = match code {
+        "target_unavailable" => "reason",
+        "fed_target_unavailable" => "host_reason",
+        _ => return false,
+    };
+    detail.get(field).and_then(serde_json::Value::as_str) == Some("restoring")
+}
 
 /// JSON exactly as the computer sent it, byte for byte.
 ///

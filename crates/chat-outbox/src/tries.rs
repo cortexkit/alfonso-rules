@@ -34,7 +34,7 @@ pub(crate) fn ask(id: &MessageId, live: &mut Live, door: &Door, wakes: bool, tur
 impl Outbox {
     /// A request has ended.
     pub(crate) fn ended(&mut self, number: RequestId, outcome: &Outcome) {
-        if self.wish_was_answered(number, outcome) {
+        if self.retry_answered(number, outcome) || self.wish_was_answered(number, outcome) {
             return;
         }
         let is_asked = |held: &mut Held| {
@@ -152,6 +152,9 @@ impl Outbox {
             && let Some(refused) = &mut waiting.refused
         {
             refused.is_old = true;
+            if refused.account_reset_at_ms.take().is_some() {
+                dirt = Dirt::Now;
+            }
         }
 
         if forgets_move {
@@ -210,7 +213,7 @@ impl Outbox {
                     if in_doubt {
                         live.stops_because(Why::MayHaveArrived, stop.code, now);
                     } else {
-                        live.stops(stop, now);
+                        live.stops(*stop, now);
                     }
                     dirt = Dirt::Now;
                 }
@@ -271,6 +274,8 @@ impl Outbox {
                     Stop {
                         why: Why::Moved,
                         code: None,
+                        causes: None,
+                        account_reset_at_ms: None,
                         again: Again::No,
                         is_final: false,
                     },
@@ -308,7 +313,7 @@ fn come_otherwise(
     door: &Door,
     code: String,
     in_doubt: bool,
-) -> Result<(), Stop> {
+) -> Result<(), Box<Stop>> {
     let files = &mut live.files;
     let chat = match door {
         // Without a file for the model there is nothing that could come in another way.
@@ -320,7 +325,7 @@ fn come_otherwise(
             files.given_is_spent();
             files.lost = files.lost.saturating_add(1);
             if files.lost > FILES_ANEW {
-                return Err(files::stop(FileTrouble::Lost, Some(code)));
+                return Err(Box::new(files::stop(FileTrouble::Lost, Some(code))));
             }
         }
         // With their paths in the text it's another message, and the first one may have arrived.
@@ -335,13 +340,15 @@ fn come_otherwise(
     Ok(())
 }
 
-fn no_way(code: String) -> Stop {
-    Stop {
+fn no_way(code: String) -> Box<Stop> {
+    Box::new(Stop {
         why: Why::Files,
         code: Some(code),
+        causes: None,
+        account_reset_at_ms: None,
         again: Again::No,
         is_final: false,
-    }
+    })
 }
 
 fn refuse(
@@ -368,11 +375,10 @@ fn refuse(
     // What has no end of its own is asked again long before the message's own time is over.
     let is_too_far = refused.ends.is_some() && refused.next.steady >= waiting.until.steady;
     let is_enough = refused.ends.is_some_and(|ends| ends.is_over(now));
-    let (by, code) = (refused.by.clone(), refused.code.clone());
-    let until = refused.is_named.then_some(refused.next.real);
+    let stop = refused.stops(refused.is_named.then_some(refused.next.real));
     waiting.refused = Some(refused);
     // One that may have arrived goes on for as long as the computer recognizes it. "It wasn't sent" could be wrong.
     if !in_doubt && (is_too_far || is_enough) {
-        live.stops_because(by.stopped(until), Some(code), now);
+        live.stops(stop, now);
     }
 }

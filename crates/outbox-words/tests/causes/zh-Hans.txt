@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: 正在等待可用的账户 | Anthropic 不接受你的密钥。请保存一个新密钥。到 <at 1800000120000> 就会停止尝试。
+    [Step(OpenSignIns)]
+  room: 正在等待可用的账户 | Anthropic 不接受你的密钥。请保存一个新密钥。到 <at 1800000120000> 就会停止尝试。
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: 正在等待可用的账户 | “聊天视图”正在停止。到 <at 1800000120000> 就会停止尝试。
+  room: 正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。到 <at 1800000120000> 就会停止尝试。
+
+Waiting, next first, key
+  Fonso: 正在等待可用的账户 | Anthropic 不接受你的密钥。请保存一个新密钥。下次尝试：<at 1800000060000>。
+    [Step(OpenSignIns)]
+  room: 正在等待可用的账户 | Anthropic 不接受你的密钥。请保存一个新密钥。下次尝试：<at 1800000060000>。
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: Den 尚未就绪 | “聊天视图”缺少一项权限。到 <at 1800000120000> 就会停止尝试。
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den 尚未就绪 | “智能体协调”缺少一项权限。到 <at 1800000120000> 就会停止尝试。
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: 已暂停 | Anthropic 不接受你的密钥。请保存一个新密钥。上一条回复继续后，你的消息就会发出。
+    [Step(OpenSignIns)]
+  room: 已暂停 | Anthropic 不接受你的密钥。请保存一个新密钥。上一条回复继续后，你的消息就会发出。
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: Den 尚未就绪 | “聊天视图”正在停止。一旦可以发送，消息就会发出。
+  room: Den 尚未就绪 | “智能体协调”出了问题。一旦可以发送，消息就会发出。
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: Den 尚未就绪 | Anthropic 不接受你的密钥。请保存一个新密钥。一旦可以发送，消息就会发出。
+    [Step(OpenSignIns)]
+  room: Den 尚未就绪 | Anthropic 不接受你的密钥。请保存一个新密钥。一旦可以发送，消息就会发出。
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: Den 尚未就绪 | “聊天视图”缺少一项权限。一旦可以发送，消息就会发出。
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den 尚未就绪 | “智能体协调”缺少一项权限。一旦可以发送，消息就会发出。
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: 无法发送 | Anthropic 不接受你的密钥。请保存一个新密钥。
+    [Step(OpenSignIns)]
+  room: 无法发送 | Anthropic 不接受你的密钥。请保存一个新密钥。
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: 无法发送 | “聊天视图”正在停止。请等它启动后再试。
+  room: 无法发送 | “智能体协调”出了问题。
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: 无法发送 | “聊天视图”缺少一项权限。
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: 无法发送 | “智能体协调”缺少一项权限。
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: 未送达 Rowan | 这条消息没有送达模型。“聊天视图”正在停止。请重新发送。
+  room: 未送达 The Lantern | 这条消息没有送达模型。“聊天视图”正在停止。请重新发送。
+
+Stopped after refusals, key
+  Fonso: 未送达 Rowan | Anthropic 不接受你的密钥。请保存一个新密钥。
+    [Step(OpenSignIns)]
+  room: 未送达 The Lantern | Anthropic 不接受你的密钥。请保存一个新密钥。
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: 未送达 Rowan | “聊天视图”正在停止。请等它启动后再试。
+  room: 未送达 The Lantern | 这个 Fonso 的账户已达到用量限额。
+
+Stopped until a time, key
+  Fonso: 未送达 Rowan | Anthropic 不接受你的密钥。请保存一个新密钥。你可以在 <at 1800000120000> 之后再次发送。
+    [Step(OpenSignIns)]
+  room: 未送达 The Lantern | Anthropic 不接受你的密钥。请保存一个新密钥。你可以在 <at 1800000120000> 之后再次发送。
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: 未送达 Rowan | “聊天视图”正在停止。你可以在 <at 1800000120000> 之后再次发送。
+  room: 未送达 The Lantern | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。

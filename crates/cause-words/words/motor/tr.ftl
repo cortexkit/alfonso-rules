@@ -1,5 +1,7 @@
 account_not_enabled = { -remote-builds } bu hesapta kullanılamıyor.
     .help = Erişimi olan bir hesapla oturum açın.
+account_permission_missing = { -remote-builds }’in { -cortexkit } hesabınızı kullanma izni yok.
+    .help = { -remote-builds } kurulumunu kontrol edin.
 account_unavailable = Hesap hizmeti { -remote-builds } için oturumunuzu doğrulayamadı.
     .help = Ağ bağlantısını kontrol edin. { -remote-builds } denemeye devam edecek.
 build_service_unavailable = Derleme hizmeti kullanılamıyor, bu yüzden hesabınız kontrol edilemedi. Kontrolün başarısız olması, çalışmakta olan derlemeleri durdurmaz.

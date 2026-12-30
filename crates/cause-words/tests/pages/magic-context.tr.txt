@@ -60,6 +60,9 @@ memories_unreadable
 memory_gone
     all: Bu bellek kaydı artık yok.
 
+messages_lost
+    all: Bu sohbetteki bazı eski mesajlarda arama yapılamıyor, çünkü kayıtlı kopyaları okunamıyor.
+
 project_without_chats
     all: garden projesinde Bağlam ve Bellek Yöneticisi bölümünü kullanmış bir sohbet henüz yok.
     project without a name: Bu projede Bağlam ve Bellek Yöneticisi bölümünü kullanmış bir sohbet henüz yok.

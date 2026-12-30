@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: En espera de una cuenta | Anthropic no acepta tu clave de API. Guarda una clave nueva. Se seguirá intentando hasta: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: En espera de una cuenta | Anthropic no acepta tu clave de API. Guarda una clave nueva. Se seguirá intentando hasta: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: En espera de una cuenta | «Vistas de chats» se está cerrando. Se seguirá intentando hasta: <at 1800000120000>.
+  room: En espera de una cuenta | La cuenta del Fonso ha alcanzado su límite de uso. Se seguirá intentando hasta: <at 1800000120000>.
+
+Waiting, next first, key
+  Fonso: En espera de una cuenta | Anthropic no acepta tu clave de API. Guarda una clave nueva. Próximo intento: <at 1800000060000>.
+    [Step(OpenSignIns)]
+  room: En espera de una cuenta | Anthropic no acepta tu clave de API. Guarda una clave nueva. Próximo intento: <at 1800000060000>.
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: El equipo Den no está listo | A «Vistas de chats» le falta un permiso. Se seguirá intentando hasta: <at 1800000120000>.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: El equipo Den no está listo | A «Coordinación de agentes» le falta un permiso. Se seguirá intentando hasta: <at 1800000120000>.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: En pausa | Anthropic no acepta tu clave de API. Guarda una clave nueva. Tu mensaje se enviará cuando se reanude la respuesta.
+    [Step(OpenSignIns)]
+  room: En pausa | Anthropic no acepta tu clave de API. Guarda una clave nueva. Tu mensaje se enviará cuando se reanude la respuesta.
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: El equipo Den no está listo | «Vistas de chats» se está cerrando. El mensaje se enviará en cuanto sea posible.
+  room: El equipo Den no está listo | «Coordinación de agentes» tiene un problema. El mensaje se enviará en cuanto sea posible.
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: El equipo Den no está listo | Anthropic no acepta tu clave de API. Guarda una clave nueva. El mensaje se enviará en cuanto sea posible.
+    [Step(OpenSignIns)]
+  room: El equipo Den no está listo | Anthropic no acepta tu clave de API. Guarda una clave nueva. El mensaje se enviará en cuanto sea posible.
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: El equipo Den no está listo | A «Vistas de chats» le falta un permiso. El mensaje se enviará en cuanto sea posible.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: El equipo Den no está listo | A «Coordinación de agentes» le falta un permiso. El mensaje se enviará en cuanto sea posible.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: No se pudo enviar | Anthropic no acepta tu clave de API. Guarda una clave nueva.
+    [Step(OpenSignIns)]
+  room: No se pudo enviar | Anthropic no acepta tu clave de API. Guarda una clave nueva.
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: No se pudo enviar | «Vistas de chats» se está cerrando. Vuelve a intentarlo cuando se inicie.
+  room: No se pudo enviar | «Coordinación de agentes» tiene un problema.
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: No se pudo enviar | A «Vistas de chats» le falta un permiso.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: No se pudo enviar | A «Coordinación de agentes» le falta un permiso.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: No llegó a Rowan | Este mensaje no llegó al modelo. «Vistas de chats» se está cerrando. Envíalo otra vez.
+  room: No llegó a The Lantern | Este mensaje no llegó al modelo. «Vistas de chats» se está cerrando. Envíalo otra vez.
+
+Stopped after refusals, key
+  Fonso: No llegó a Rowan | Anthropic no acepta tu clave de API. Guarda una clave nueva.
+    [Step(OpenSignIns)]
+  room: No llegó a The Lantern | Anthropic no acepta tu clave de API. Guarda una clave nueva.
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: No llegó a Rowan | «Vistas de chats» se está cerrando. Vuelve a intentarlo cuando se inicie.
+  room: No llegó a The Lantern | La cuenta del Fonso ha alcanzado su límite de uso.
+
+Stopped until a time, key
+  Fonso: No llegó a Rowan | Anthropic no acepta tu clave de API. Guarda una clave nueva. Puedes enviar el mensaje de nuevo después de esta hora: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: No llegó a The Lantern | Anthropic no acepta tu clave de API. Guarda una clave nueva. Puedes enviar el mensaje de nuevo después de esta hora: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: No llegó a Rowan | «Vistas de chats» se está cerrando. Puedes enviar el mensaje de nuevo después de esta hora: <at 1800000120000>.
+  room: No llegó a The Lantern | La cuenta del Fonso ha alcanzado su límite de uso. Puedes enviar el mensaje de nuevo después de esta hora: <at 1800000120000>.

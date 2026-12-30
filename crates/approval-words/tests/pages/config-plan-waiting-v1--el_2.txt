@@ -1,8 +1,8 @@
 === replaced-card.json/open_page/items/2/card ===
 Who: Approval needed
 Place: On studio
-Option: Undo the change
-Signed question: A setting was changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: A change to a CortexKit setting
 Explanation: It doesn’t count until you approve it.
 Module: Unnamed service
 Old exact: off
@@ -17,7 +17,7 @@ Who: Approval needed
 Place: On studio
 State: Withdrawn before you answered
 Ended: <at 10000>
-Signed question: A setting was changed in CortexKit’s files
+Signed question: A change to a CortexKit setting
 Module: Unnamed service
 Old exact: off
 New exact: on

@@ -125,6 +125,36 @@ fn rule_3_what_the_app_knows_beside_a_chat_is_compared() {
 }
 
 #[test]
+fn a_queue_entry_from_another_device_counts_down_without_new_chat_data() {
+    let mut queued = crate::list::making::tests::waiting("q1", "Please check.");
+    queued.content.insert(
+        "awaits".into(),
+        json!({
+            "party": "runner", "reason": "account_limit", "sinceMs": 0, "nextMs": 600_000,
+            "poolReset": {"accounts": 2, "resetsAtMs": 65_000, "limitWindow": "five_hour"}
+        }),
+    );
+    let mut desk = Desk::of(vec![simple(person("p", 1, "Hello")), queued]);
+    desk.known().setting.now = 0;
+    desk.shows(1, "a", Level::Everything, Part::End);
+    assert_eq!(desk.passes().due, Some(Duration::from_millis(5_001)));
+    assert!(says(&desk, 1, "q1:person").contains("Next account reset in 1 min."));
+    let before = says(&desk, 1, "p:person");
+    desk.now += Duration::from_secs(5);
+    desk.known().setting.now = 5_000;
+    let early = desk.passes();
+    assert!(early.changed.is_empty());
+    assert_eq!(early.due, Some(Duration::from_millis(1)));
+    desk.now += Duration::from_secs(2);
+    desk.known().setting.now = 7_000;
+    let due = desk.passes();
+    assert_eq!(due.changed, [Screen(1)]);
+    assert_eq!(due.due, Some(Duration::from_secs(58)));
+    assert!(says(&desk, 1, "q1:person").contains("Next account reset in under a minute."));
+    assert_eq!(says(&desk, 1, "p:person"), before);
+}
+
+#[test]
 fn rule_4_both_ends_and_the_two_parts_left_last_stay_until_the_chat_is_forgotten() {
     let mut desk = Desk::of(history(200));
     desk.shows(1, "a", Level::Everything, Part::End);

@@ -159,15 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
 shared_permissions_paused = { $computer ->
-        [here] Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi buraya ulaşana kadar bu bilgisayarda geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
-        [unnamed] Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi oraya ulaşana kadar bilgisayarlardan birinde geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
-       *[other] Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi oraya ulaşana kadar { $computer } bilgisayarında geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
+        [here] Bu bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+        [unnamed] O bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+       *[other] { $computer } paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
     }
-    .help = { $computer ->
-        [here] Sorun sürerse bu bilgisayarın çevrim içi olup olmadığına bakın.
-        [unnamed] Sorun sürerse o bilgisayarın çevrim içi olup olmadığına bakın.
-       *[other] Sorun sürerse { $computer } bilgisayarının çevrim içi olup olmadığına bakın.
-    }
+    .help = Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
 email_still_handed_over = Onay kartlarında verdiğiniz izinler şimdilik geçerli değil, çünkü Apple Mail hâlâ bir e-postayla meşgul.
     .help = { $computer ->
         [here] Birkaç dakikadan uzun sürerse bu bilgisayarda Mail uygulamasından çıkıp yeniden açın.
@@ -561,14 +557,14 @@ fonso_chrome_not_checked = { $computer ->
 
 a_browser_on_this_computer = Bu bilgisayardaki bir tarayıcı.
 access_on_listed_sites = { $access ->
-    [browse] Bu kartta adı geçen web sitelerinde gezinmek
-    [edit] Bu kartta adı geçen web sitelerinde düzenlemek
-   *[full] Bu kartta adı geçen web sitelerinde tam site erişimi
+    [browse] Bu kartta adı geçen web sitelerinde: “Gezinmek”
+    [edit] Bu kartta adı geçen web sitelerinde: “Düzenlemek”
+   *[full] Bu kartta adı geçen web sitelerinde: “Tam site erişimi”
  }
 access_on_public_sites = { $access ->
-    [browse] Herkese açık tüm web sitelerinde gezinmek
-    [edit] Herkese açık tüm web sitelerinde düzenlemek
-   *[full] Herkese açık tüm web sitelerinde tam site erişimi
+    [browse] Herkese açık tüm web sitelerinde: “Gezinmek”
+    [edit] Herkese açık tüm web sitelerinde: “Düzenlemek”
+   *[full] Herkese açık tüm web sitelerinde: “Tam site erişimi”
  }
 accessibility = Erişilebilirlik
 account = Hesap
@@ -619,7 +615,7 @@ allow_mouse_in_app = { $app ->
  }
 allow_on_listed_sites_for_a_while = Aşağıda yazan web sitelerinde en fazla { $time } boyunca izin ver
 allow_on_public_sites_for_a_while = Herkese açık tüm web sitelerinde en fazla { $time } boyunca izin ver
-allow_on_sites_for_a_while = En fazla { $time } boyunca izin ver, alt alan adları hariç: { $sites }
+allow_on_sites_for_a_while = En fazla { $time } boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): { $sites }
 allow_this_call_once = Bir kez izin ver, yalnızca bu tek işlem için
 allow_this_takeover_once = Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için
 allow_until_app_closes = Uygulama kapanana kadar izin ver
@@ -630,12 +626,12 @@ always_allow_app = { $app ->
 always_allow_computer = Terminaller hariç bilgisayarın tamamına her zaman izin ver
 always_allow_emails_to = { $where ->
     [this_computer] { $fonso ->
-        [missing] Gönder ve yalnızca bu bilgisayarda bu Fonso için { $address } adresine e-posta göndermeye her zaman izin ver
-       *[other] Gönder ve yalnızca bu bilgisayarda { $fonso } için { $address } adresine e-posta göndermeye her zaman izin ver
+        [missing] Gönder ve bu Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
+       *[other] Gönder ve { $fonso } adlı Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
     }
    *[unsaid] { $fonso ->
-        [missing] Gönder ve bu Fonso için { $address } adresine e-posta göndermeye her zaman izin ver
-       *[other] Gönder ve { $fonso } için { $address } adresine e-posta göndermeye her zaman izin ver
+        [missing] Gönder ve bu Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver
+       *[other] Gönder ve { $fonso } adlı Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver
     }
  }
 always_allow_on_listed_sites = { $where ->
@@ -650,21 +646,21 @@ always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
             [missing] Bu web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
-           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), alt alan adları hariç: { $sites }
+           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (alt alan adları hariç): { $sites }
         }
        *[other] { $sites ->
-            [missing] Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: { $domains }
-           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: { $domains }; alt alan adları hariç: { $sites }
+            [missing] Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): { $domains }
+           *[other] Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): { $domains }; yalnızca şu sitelerde (alt alan adları hariç): { $sites }
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] Bu web sitelerinde her zaman izin ver
-           *[other] Her zaman izin ver, alt alan adları hariç: { $sites }
+           *[other] Her zaman izin ver, yalnızca şu sitelerde (alt alan adları hariç): { $sites }
         }
        *[other] { $sites ->
-            [missing] Her zaman izin ver, tüm alt alan adları dahil: { $domains }
-           *[other] Her zaman izin ver, tüm alt alan adları dahil: { $domains }; alt alan adları hariç: { $sites }
+            [missing] Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): { $domains }
+           *[other] Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): { $domains }; yalnızca şu sitelerde (alt alan adları hariç): { $sites }
         }
     }
  }
@@ -788,7 +784,7 @@ email_not_checked = Alfonso bu e-postayı denetleyemedi. Sahte olabilir veya zat
 email_sender_not_proven = Alfonso, bu e-postanın gerçekten bu adresten gelip gelmediğini anlayamıyor.
 ends_early_after_a_restart = { -browser-and-computer-use } bölümü yeniden başlarsa daha erken biter.
 fix_the_fonso_browser = Fonso tarayıcısını onarmak
-from = Kopyalandığı yer
+from = Kopyalama kaynağı
 front_and_pointer_in_any_app = Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
 i_sign_in_myself = Oturumu kendim açacağım
 in_a_new_empty_window = { $system ->
@@ -810,15 +806,15 @@ mail_adds_it_below = Mail bunu yanıtın altına ekler.
 mail_it_may_read = Okunabilecek e-postalar
 mailboxes_it_may_read = Okunabilecek posta kutuları
 may_sign_you_out_elsewhere = Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
-may_submit_forms = { WORDS($forms, -cerebellum-forms) } gönderebilir.
+may_submit_forms = Fonso şu formları gönderebilir: { WORDS($forms, -cerebellum-forms) }.
 mouse_by_identifier = Farenizi { $app } uygulamasında kullanmak
 mouse_control_in_app = { $app ->
     [missing] Adı okunamayan bir uygulamada fareyi kontrol etmek
    *[other] { $app } uygulamasında fareyi kontrol etmek
  }
 mouse_in_app_covers = { $app ->
-    [missing] { $time } boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
-   *[other] { $time } boyunca farenizin { $app } uygulamasında kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    [missing] Bu izin, önümüzdeki { $time } boyunca adı okunamayan bir uygulamada farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
+   *[other] Bu izin, önümüzdeki { $time } boyunca { $app } uygulamasında farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
  }
 named_access_covers = { $access ->
     [browse] Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
@@ -843,7 +839,7 @@ opened_after_sign_in = Oturum açtıktan sonra açılan sayfa
 original_email = Asıl e-posta
 other_browsers = Diğer tarayıcılar
 other_programs_can_change_it = Başka programlar bu uygulamanın dosyalarını değiştirebilir.
-permission_catching_up = Henüz geçerli değil: Bu bilgisayar diğer bilgisayarlarınızla eşitlenmeye devam ediyor. O zamana kadar size sorulur.
+permission_catching_up = Bu bilgisayar değişiklik olup olmadığını kontrol ederken bu izin geçici olarak askıda.
 privacy = Gizlilik
 profiles_affected = Etkilenen profiller
 public_sites_ask_again = Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
@@ -864,7 +860,7 @@ send_email_in_mail = Mail uygulamasıyla e-posta göndermek
 send_email_with_apple_mail = Apple Mail ile e-posta göndermek
 shows_your_own_network = Bu sayfa, kendi ağınızdan da içerik gösteriyor. İzin verirseniz Fonso onu da görür.
 sign_in_page = Oturum açma sayfası
-signature_has_changed = Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+signature_has_changed = Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. Bu, artık izin verdiğiniz uygulama olmayabilir.
 site = Web sitesi
 site_can_save_by_itself = Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 site_with_subdomains_in_browser = { $browser ->

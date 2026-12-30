@@ -137,6 +137,9 @@ all_settings (value)
 allow_once (button)
     all: Allow once
 
+allowed_with (label)
+    all: Allowed with
+
 also_in_worktrees (label)
     all: Also in its worktrees
 
@@ -216,6 +219,9 @@ answer_removed (value)
 answer_revoked (value)
     all: Revoked
 
+arguments (label)
+    all: Arguments
+
 automation_version (value)
     all: Version model.json on studio
     computer without a name: Version model.json on c2
@@ -223,11 +229,23 @@ automation_version (value)
 back_to_version (label)
     all: Goes back to version
 
+by_ability_changed (value)
+    all: Changing the choices for abilities
+
 by_ability_off (value)
     all: Switching the ability off
 
+by_ability_on (value)
+    all: Switching the ability on
+
 by_ability_reduced (value)
     all: Keeping fewer choices for the ability
+
+by_ability_widened (value)
+    all: Keeping more choices for the ability
+
+by_command (value)
+    all: A command (who ran it isn’t known)
 
 by_command_line (value)
     all: Using the command line
@@ -235,8 +253,17 @@ by_command_line (value)
 by_plugin_off (value)
     all: Switching the plugin off
 
+by_plugin_on (value)
+    all: Switching the plugin on
+
+by_rule_added (value)
+    all: Adding the rule
+
 by_server (value)
     all: Removing the tool server
+
+by_server_added (value)
+    all: Adding the tool server
 
 by_server_change (value)
     all: Accepting a change to the tool server
@@ -268,8 +295,14 @@ command (label)
 command_not_read_in_full (sentence)
     all: AFT couldn’t read every part of this command, so it may use files that aren’t shown here.
 
+computer_with_id (value)
+    all: model.json (model.json)
+
 computers (label)
     all: Computers
+
+counts_on (label)
+    all: Counts on
 
 covers (label)
     all: Covers
@@ -279,6 +312,9 @@ covers_fonso_only (value)
 
 covers_workers (value)
     all: Covers the Fonso and all its workers
+
+decline (button)
+    all: Decline
 
 do_not_allow (button)
     all: Don’t allow
@@ -319,6 +355,15 @@ for_a_day (value)
 for_an_hour (value)
     all: For an hour
 
+give_recovery_key (button)
+    all: Give recovery key
+
+give_recovery_key_question (sentence)
+    all: Give the recovery key of model.json to model.json?
+
+history_allowed (title)
+    all: Allowed
+
 history_change_files (title)
     all: Change 2 files or folders
     count 0: Change 0 files or folders
@@ -351,6 +396,9 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: History deleted
+
+history_denial_given (title)
+    all: Set a “Don’t allow”
 
 history_denial_removed (title)
     all: Removed a “Don’t allow”
@@ -492,6 +540,9 @@ history_sign_in_with (title)
 history_use_secret (title)
     all: Use “weather-key” for api.example.com, files.example.com
 
+history_use_secret_for_program (title)
+    all: Use “weather-key” for harbour-cli
+
 history_use_secret_for_ssh (title)
     all: Use “weather-key” for SSH to anna@server.example.com
 
@@ -555,6 +606,9 @@ named_to (value)
 new_program (label)
     all: New program
 
+no_arguments (value)
+    all: none
+
 no_longer_counts (label)
     all: No longer counts
 
@@ -572,8 +626,14 @@ program_changed (value)
     all: Credential Vault: its program changed
     module without a name: newer-than-this: its program changed
 
+program_file (label)
+    all: Actual program file
+
 program_needs_folder (sentence)
     all: model.json needs macOS permission to access model.json
+
+program_path (label)
+    all: Program
 
 project (label)
     all: Project
@@ -583,6 +643,27 @@ reads_files (value)
 
 reason (label)
     all: Reason
+
+recovery_key_opens (value)
+    all: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+
+recovery_key_stays (value)
+    all: Removing model.json doesn’t take the key back
+
+recovery_transfer (title)
+    all: Recovery key for another computer
+
+recovery_transfer_from (label)
+    all: From
+
+recovery_transfer_later (label)
+    all: Later
+
+recovery_transfer_opens (label)
+    all: What it opens
+
+recovery_transfer_to (label)
+    all: To
 
 removed_on (label)
     all: Removed on
@@ -633,6 +714,9 @@ service_settings (value)
 
 session_permission (title)
     all: Session permission
+
+set_with (label)
+    all: Set with
 
 setting (label)
     all: Setting
@@ -693,6 +777,10 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Until this worker ends, allow reading everything in model.json
+
+used_by_program_on (value)
+    all: Used by model.json on studio
+    computer without a name: Used by model.json on c2
 
 used_by_ssh_for (value)
     all: Used by SSH for anna@server.example.com:model.json

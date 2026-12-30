@@ -605,6 +605,14 @@ sign_in_with_this_login = Se connecter avec cet identifiant
 until_revoked = Jusqu’à ce que vous la révoquiez
 used_by_ssh_for = Utilisé par SSH pour { $user }@{ $host } (port { $port })
 used_by_sudo_on = Utilisé par sudo sur { $computer }
+
+# A program receives a saved password. Only the name of the password is shown.
+arguments = Arguments
+history_use_secret_for_program = Utiliser « { $secret } » pour { $program }
+no_arguments = aucun
+program_file = Fichier réel du programme
+program_path = Programme
+used_by_program_on = Utilisé par { $program } sur { $computer }
 what_for = Pour quoi faire
 a_permission_in = une autorisation dans « { $module } »
 about = Concerne
@@ -620,6 +628,18 @@ answer_revoked = Révoqué
 by_ability_off = Désactivation de la capacité
 by_ability_reduced = Réduction des choix de la capacité
 by_command_line = Utilisation de la ligne de commande
+history_allowed = Autorisé
+history_denial_given = Un « Ne pas autoriser » défini
+allowed_with = Autorisé par
+set_with = Défini par
+counts_on = S’applique sur
+by_plugin_on = Activation de l’extension
+by_server_added = Ajout du serveur d’outils
+by_rule_added = Ajout de la règle
+by_ability_on = Activation de la capacité
+by_ability_widened = Élargissement des choix de la capacité
+by_ability_changed = Modification des choix des capacités
+by_command = Une commande (on ne sait pas qui l’a exécutée)
 by_plugin_off = Désactivation de l’extension
 by_server = Retrait du serveur d’outils
 by_server_change = Acceptation d’une modification du serveur d’outils
@@ -653,3 +673,15 @@ this_computer = { $computer ->
    *[other] { $computer }
 }
 you = Vous
+
+recovery_transfer = Clé de récupération pour un autre ordinateur
+give_recovery_key_question = Donner la clé de récupération de l’ordinateur { $sender } à l’ordinateur { $receiver } ?
+recovery_transfer_from = De
+recovery_transfer_to = À
+computer_with_id = { $computer } ({ $id })
+recovery_transfer_opens = Ce que la clé ouvre
+recovery_key_opens = Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+recovery_transfer_later = Plus tard
+recovery_key_stays = Retirer l’ordinateur { $receiver } ne permet pas de lui reprendre la clé
+give_recovery_key = Donner la clé de récupération
+decline = Refuser

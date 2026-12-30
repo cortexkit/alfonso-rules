@@ -1,13 +1,14 @@
 //! What comes after "taken": the chat shows the message, or says that it never arrived.
 
 use chat_outbox::{
-    Awaits, Event, ForNow, Offers, Outcome, PostState, RoomShows, Shows, State, Unsent,
-    WaitingPost, WaitingPosts, Why,
+    Action, Awaits, Change, ChatShows, Event, FileId, FileOrder, FilesSay, ForNow, Offers, Outcome,
+    Part, PostState, RetryModel, Room, RoomShows, Shows, Standing, State, Unsent, WaitingPost,
+    WaitingPosts, Why,
 };
 
 use crate::support::{
-    App, AsId, DAY, HOUR, MINUTE, SECOND, done, id_in, queued, replied, room, sent, studio,
-    to_the_room, words,
+    App, AsId, DAY, HOUR, MINUTE, SECOND, done, guarded, id_in, laptop, queued, replied,
+    retry_accepted, room, sent, studio, to_mila, to_the_room, words,
 };
 
 fn unsent(reason: &str) -> Shows {
@@ -179,11 +180,12 @@ fn without_any_chat_the_words_stay_for_thirty_days() {
 }
 
 #[test]
-fn a_taken_message_can_still_stop_and_goes_again_as_a_new_one() {
+fn a_taken_message_can_still_stop_and_goes_again_through_the_guard() {
     let mut app = App::at_studio();
     app.has_taken("m1");
     let entry = [("m1", unsent("runner_unavailable"))];
     app.shows(&entry);
+    app.offers_retry_at(studio());
     let why = Why::NotDelivered(Some("runner_unavailable".to_owned()));
     assert_eq!(app.why("m1"), why);
     let all_but_try_now = Offers {
@@ -198,19 +200,18 @@ fn a_taken_message_can_still_stop_and_goes_again_as_a_new_one() {
     app.shows(&entry);
     assert_eq!(app.writes, writes);
 
-    let actions = app.wants_again("m1", "n1");
+    let request = guarded(&app.wants_again("m1", "n1"), "m1", "n1");
+    let actions = app.answers(&request, &retry_accepted("n1"));
     assert_eq!(
         actions[0],
         replied("m1", chat_outbox::Command::SendAgain, done("n1"))
     );
-    let request = sent(&actions[1..]);
-    assert_eq!(id_in(&request), "n1".as_id());
     assert!(!app.is_there("m1"));
     assert_eq!(app.message("n1").text.as_ref(), words("m1"));
     // The old id in the list says nothing about the new message.
     app.shows(&entry);
-    assert_eq!(app.state("n1"), State::OnItsWay);
-    assert_eq!(app.writes, writes + 1);
+    assert_eq!(app.state("n1"), State::Taken { awaits: None });
+    assert_eq!(app.writes, writes + 3);
 }
 
 #[test]
@@ -232,6 +233,16 @@ fn an_account_counts_its_time_from_the_end_of_the_message() {
         until: Some(ended + 2 * MINUTE),
     };
     assert_eq!(app.why("m1"), why);
+    assert!(!app.offers("m1").send_again);
+    app.does(Event::RetryOffer {
+        chat: studio(),
+        model: Some(RetryModel {
+            provider: "provider".into(),
+            model: "model".into(),
+            variant: None,
+            service_tier: None,
+        }),
+    });
     app.waits(MINUTE - 1);
     assert!(!app.offers("m1").send_again && app.offers("m1").edit);
     app.waits(1);
@@ -283,8 +294,111 @@ fn a_list_settles_every_doubt() {
             Shows::Waits { .. } => {
                 assert_eq!(app.state("m1"), State::Taken { awaits: None });
             }
-            _ => assert!(app.offers("m1").send_again && app.offers("m1").edit),
+            _ => {
+                assert!(!app.offers("m1").send_again && app.offers("m1").edit);
+                app.is_here("studio");
+                app.offers_retry_at(studio());
+                assert!(app.offers("m1").send_again);
+            }
         }
+    }
+}
+
+#[test]
+fn the_list_and_receipt_settle_a_send_only_once() {
+    let id = "m1".as_id();
+    let file = FileId::new("f1");
+    let awaits = Awaits {
+        party: "runner".to_owned(),
+        reason: "runner_restart".to_owned(),
+        since: Some(7),
+        ..Awaits::default()
+    };
+    let waiting = Shows::Waits {
+        awaits: Some(awaits.clone()),
+    };
+    for (list_first, listed) in [
+        (true, waiting.clone()),
+        (false, waiting),
+        (true, Shows::Arrived),
+    ] {
+        let mut app = App::at_studio();
+        let mut letter = app.letter("m1", to_mila());
+        letter.files.push(file.clone());
+        app.does(Event::Send(letter));
+        let request = sent(&app.does(Event::Files {
+            id: id.clone(),
+            to: studio(),
+            says: FilesSay::Ready(vec![Part::Attachment {
+                id: "up1".to_owned(),
+                name: "photo.jpg".to_owned(),
+                mime: "image/jpeg".to_owned(),
+            }]),
+        }));
+        assert_eq!(app.state("m1"), State::OnItsWay);
+
+        let arrived = listed == Shows::Arrived;
+        let list = Event::ChatShows(ChatShows {
+            chat: studio(),
+            messages: vec![(id.clone(), listed)],
+        });
+        let receipt = Event::Ended(
+            request.number,
+            Outcome::Answered(r#"{"ok":true,"clientMessageId":"m1"}"#.to_owned()),
+        );
+        let (first, second) = if list_first {
+            (list, receipt)
+        } else {
+            (receipt, list)
+        };
+        let actions = app.handles(first);
+        let [Action::Write(write), Action::Changed(changed)] = &actions[..] else {
+            panic!("the first proof settles the message: {actions:?}");
+        };
+        assert_eq!(changed, &id);
+        if arrived {
+            assert!(matches!(&write.changes[..], [Change::Bare { id: bare, .. }] if bare == &id));
+            assert!(!app.is_there("m1"));
+        } else {
+            assert!(matches!(&write.changes[..], [Change::Keep { id: kept, .. }] if kept == &id));
+            assert_eq!(
+                app.state("m1"),
+                State::Taken {
+                    awaits: list_first.then(|| awaits.clone())
+                }
+            );
+        }
+
+        // The second proof can add the list's wait, but must not settle or send the letter again.
+        let actions = app.handles(second);
+        if list_first {
+            assert_eq!(actions, []);
+        } else {
+            assert_eq!(actions, [Action::Changed(id.clone())]);
+        }
+        app.puts(write.clone());
+        let actions = app.does(Event::Stored(write.number));
+        if arrived {
+            assert_eq!(
+                actions,
+                [Action::Files(FileOrder::Free {
+                    id: id.clone(),
+                    may_be_used: true
+                })]
+            );
+            assert!(!app.is_there("m1"));
+        } else {
+            assert_eq!(actions, []);
+            assert_eq!(
+                app.state("m1"),
+                State::Taken {
+                    awaits: Some(awaits.clone())
+                }
+            );
+            assert_eq!(app.message("m1").files, std::slice::from_ref(&file));
+        }
+        assert_eq!(app.is_here("studio"), []);
+        assert_eq!(app.waits(MINUTE), []);
     }
 }
 
@@ -326,6 +440,7 @@ fn a_post_stays_until_its_event_is_shown() {
         Event::RoomShows(RoomShows {
             room: room(),
             events: events.iter().map(|&event| event.to_owned()).collect(),
+            posts: Vec::new(),
             oldest: None,
             waiting: Some(WaitingPosts {
                 is_whole: true,
@@ -364,6 +479,56 @@ fn a_post_stays_until_its_event_is_shown() {
     assert!(!app.is_there("p2"));
 }
 
+/// The room is shared, and the computer that has got the post can't be reached any more.
+#[test]
+fn another_computer_of_the_room_shows_what_became_of_a_post() {
+    let shows = |of: Room, posts: &[&str]| {
+        Event::RoomShows(RoomShows {
+            room: of,
+            events: vec!["ev:7".to_owned()],
+            posts: posts.iter().map(|post| post.as_id()).collect(),
+            oldest: None,
+            waiting: None,
+        })
+    };
+    let on_laptop = |room: &str| Room {
+        computer: laptop().computer,
+        room: room.to_owned(),
+    };
+    for (standing, why) in [
+        (Standing::Away, None),
+        (Standing::NotPaired, Some(Why::MayHaveArrived)),
+    ] {
+        let mut app = App::at_studio();
+        app.is_here("laptop");
+        let letter = app.letter("p1", to_the_room());
+        let request = sent(&app.does(Event::Send(letter))[1..]);
+        app.loses_the_answer(&request);
+        app.does(Event::Computer(studio().computer, standing));
+        assert_eq!(
+            why.is_some(),
+            matches!(app.state("p1"), State::Stopped { .. })
+        );
+        // The posts of others, and the same id in another room, say nothing about it.
+        app.does(shows(on_laptop("rm_release"), &["p0"]));
+        app.does(shows(on_laptop("rm_other"), &["p1"]));
+        assert!(app.is_there("p1"));
+        app.does(shows(on_laptop("rm_release"), &["p0", "p1"]));
+        assert!(!app.is_there("p1"));
+        // It isn't there after a new start either, and never goes again.
+        app.starts_again(MINUTE);
+        app.is_here("studio");
+        app.is_here("laptop");
+        let actions = app.waits(HOUR);
+        assert!(
+            !actions
+                .iter()
+                .any(|action| matches!(action, Action::Send(_)))
+        );
+        assert!(!app.is_there("p1"));
+    }
+}
+
 #[test]
 fn a_post_that_the_room_refuses_later_goes_again_as_a_new_one() {
     let mut app = App::at_studio();
@@ -377,6 +542,7 @@ fn a_post_that_the_room_refuses_later_goes_again_as_a_new_one() {
     app.does(Event::RoomShows(RoomShows {
         room: room(),
         events: Vec::new(),
+        posts: Vec::new(),
         oldest: None,
         waiting: Some(WaitingPosts {
             is_whole: true,
@@ -407,7 +573,7 @@ fn an_entry_says_how_its_message_stands() {
     // What can't be read costs only itself.
     assert_eq!(read("waiting", serde_json::json!({"awaits": 7})), queued());
     let refused = serde_json::json!({
-        "reason": "error", "runnerCode": "account_limit_exhausted", "retryAfterMs": 5, "endedAtMs": "soon",
+        "state": "unsent", "reason": "error", "runnerCode": "account_limit_exhausted", "retryAfterMs": 5, "endedAtMs": "soon",
     });
     let unsent = Unsent {
         reason: Some("error".into()),

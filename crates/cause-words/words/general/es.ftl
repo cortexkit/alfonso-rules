@@ -22,9 +22,21 @@ command_title = { $computer ->
        *[other] En un terminal de { $computer }:
     }
 link_title = Abrir la página
+next_try = Próximo intento: { $time }.
+answer_not_accepted = { $computer ->
+        [here] Este equipo no aceptó tu respuesta.
+        [unnamed] El equipo no aceptó tu respuesta.
+       *[other] { $computer } no aceptó tu respuesta.
+    }
 a_fonso = un Fonso
 a_fonso_first = Un Fonso
 a_computer = un equipo
 a_computer_first = Un equipo
 a_project = un proyecto
 a_project_first = Un proyecto
+
+github_admin_left = La aplicación de GitHub de CortexKit ya no está conectada a { $account } porque ya no tienes permisos de administración allí. Quien administre { $account } puede conectarla.
+github_app_removed = Se eliminó la aplicación de GitHub de CortexKit de { $account } en GitHub. Vuelve a instalarla allí para recibir avisos sobre sus repositorios.
+github_moved = { $account } ahora está conectado a otra cuenta de CortexKit.
+github_disconnected = Se desconectó { $account } de la aplicación de GitHub de CortexKit. Vuelve a conectar la cuenta para recibir avisos sobre sus repositorios.
+github_ended = La aplicación de GitHub de CortexKit ya no está conectada a { $account }.

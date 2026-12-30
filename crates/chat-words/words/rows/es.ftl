@@ -11,6 +11,7 @@ mark_automation = Automatización
 mark_ask = Pregunta para ti
 mark_command = Comando
 mark_notice = Aviso
+mark_mail = Correo nuevo
 delivery_woken = { $clock ->
     [missing] Se despertó al Fonso
    *[other] Se despertó al Fonso: { $clock }

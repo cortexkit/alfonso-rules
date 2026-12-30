@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Declined on another device
 
+approval/approval_recorded
+  Approval recorded
+
 approval/approval_replaced
   This request was replaced by a newer one
 
@@ -581,9 +584,6 @@ approval/quick_project
 approval/quoted
   $text=Harbour Studio → “Harbour Studio”
 
-approval/request_calls_itself
-  $name=Harbour → The request calls itself “Harbour”.
-
 approval/send_answer_again
   Send the answer again
 
@@ -592,6 +592,9 @@ approval/settings_expired
 
 approval/settings_keep
   Keep the approved ones
+
+approval/settings_leave
+  Don’t use the new settings
 
 approval/settings_still_wait
   The changes still wait, and a new request comes for them.
@@ -736,6 +739,9 @@ glance/glance_media_no_output
 
 glance/glance_recovery_file
   Make a recovery passkey file
+
+glance/glance_settings
+  A change to CortexKit’s settings
 
 glance/glance_spending
   Spending limit reached.
@@ -2075,6 +2081,12 @@ signed/secret_sudo_on
 signed/secrets_never_seen
   The Fonso never sees them. The computer adds them to the Fonso’s requests.
 
+signed/settings_change
+  $count=0 → Changes to 0 CortexKit settings
+  $count=1 → A change to a CortexKit setting
+  $count=2 → Changes to 2 CortexKit settings
+  $count=5 → Changes to 5 CortexKit settings
+
 signed/settings_changed_in_files
   $count=0 → 0 settings were changed in CortexKit’s files
   $count=1 → A setting was changed in CortexKit’s files
@@ -2304,6 +2316,45 @@ signed/wants_ssh
   $asker=unknown_worker, $host=build.example → A worker wants to log in to “build.example”
   $asker=worker, $fonso=[unnamed], $host=build.example → One of a Fonso’s workers wants to log in to “build.example”
   $asker=worker, $fonso=Juniper, $host=build.example → One of Juniper’s workers wants to log in to “build.example”
+
+signed/wants_program
+  $home=[unnamed] → This request’s computer isn’t known here
+  $asker=fonso, $fonso=[unnamed], $home=studio, $program=Backup Helper → A Fonso wants to run Backup Helper on studio
+  $asker=fonso, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper wants to run Backup Helper on studio
+  $asker=nobody, $fonso=[unnamed], $home=studio, $program=Backup Helper → A Fonso wants to run Backup Helper on studio
+  $asker=nobody, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper wants to run Backup Helper on studio
+  $asker=program, $fonso=[unnamed], $home=studio, $program=Backup Helper → A Fonso wants to run Backup Helper on studio
+  $asker=program, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper wants to run Backup Helper on studio
+  $asker=program_on_home, $home=studio, $program=Backup Helper → A program on studio wants to run Backup Helper
+  $asker=quick, $fonso=[unnamed], $home=studio, $program=Backup Helper → A Fonso wants to run Backup Helper on studio
+  $asker=quick, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper wants to run Backup Helper on studio
+  $asker=something_on_home, $fonso=[unnamed], $home=studio, $program=Backup Helper → A Fonso wants to run Backup Helper on studio
+  $asker=something_on_home, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper wants to run Backup Helper on studio
+  $asker=unknown_fonso, $device=android_phone, $home=studio, $program=Backup Helper → A Fonso this phone doesn’t know wants to run Backup Helper on studio
+  $asker=unknown_fonso, $device=computer, $home=studio, $program=Backup Helper → A Fonso this computer doesn’t know wants to run Backup Helper on studio
+  $asker=unknown_fonso, $device=ipad, $home=studio, $program=Backup Helper → A Fonso this iPad doesn’t know wants to run Backup Helper on studio
+  $asker=unknown_fonso, $device=iphone, $home=studio, $program=Backup Helper → A Fonso this iPhone doesn’t know wants to run Backup Helper on studio
+  $asker=unknown_worker, $home=studio, $program=Backup Helper → A worker wants to run Backup Helper on studio
+  $asker=worker, $fonso=[unnamed], $home=studio, $program=Backup Helper → One of a Fonso’s workers wants to run Backup Helper on studio
+  $asker=worker, $fonso=Juniper, $home=studio, $program=Backup Helper → One of Juniper’s workers wants to run Backup Helper on studio
+
+signed/program_gets_password
+  $password=Harbour Studio, $program=Backup Helper → Backup Helper gets the password named “Harbour Studio”. CortexKit can’t check what Backup Helper does with it.
+
+signed/program_path
+  Program
+
+signed/program_file
+  Actual program file
+
+signed/program_arguments
+  Arguments
+
+signed/program_no_arguments
+  Arguments: none
+
+signed/program_computer
+  Computer
 
 signed/wants_sudo
   $asker=fonso, $fonso=[unnamed] → A Fonso wants to run a command as the administrator

@@ -205,7 +205,11 @@ fn selected<'a, 's>(
         .1
 }
 
-pub(super) fn unused_terms(out: &mut String, text: &str, seen: &BTreeSet<TermUse>) {
+pub(super) fn unused_terms<'a>(
+    out: &mut String,
+    entries: impl Iterator<Item = Entry<&'a str>>,
+    seen: &BTreeSet<TermUse>,
+) {
     let mut wrote_heading = false;
     let mut line = |term: &str, variant: &str, body: &Pattern<&str>| {
         if seen.contains(&(term.to_owned(), variant.to_owned())) {
@@ -229,7 +233,7 @@ pub(super) fn unused_terms(out: &mut String, text: &str, seen: &BTreeSet<TermUse
             writeln!(out, "  -{term}[{variant}] → {words}").unwrap();
         }
     };
-    for item in parse(text).body {
+    for item in entries {
         let Entry::Term(term) = item else { continue };
         match term.value.elements.as_slice() {
             [

@@ -121,6 +121,7 @@ exceeds_allowance = 这会超出一项媒体预算。
 exceeds_limit = 这会超出一项支出限额。
 extra_run = 仅限这次运行的额外支出
 extra_step = 仅限这个步骤的额外支出
+images = { $count } 张图片
 limit_amount = { $period ->
         [day] { $scope ->
             [overall] 你的每日限额为 { $limit }。
@@ -165,7 +166,12 @@ limit_used = { $period ->
         }
     }
 make_for = 要花 { $amount } 生成“{ $output }”吗？
+make_images = 要生成 { $count } 张图片吗？
+make_music = 要生成 { $count } 段音乐吗？
 make_output = 要生成“{ $output }”吗？
+make_speech = 要把文字转换成语音吗？
+make_transcript = 要把录音中说的内容转写成文字吗？
+make_videos = 要生成 { $count } 个视频吗？
 media_allowance = { $kind ->
         [media] { $media_scope ->
             [overall] 媒体总预算
@@ -206,6 +212,7 @@ media_allowance = { $kind ->
     }
 media_balance = 限额 { $limit }，剩余 { $left }
 media_cost = 预计 { $estimate }，为此将预留 { $reserve }
+media_length = { $duration }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] 每日总限额
@@ -221,9 +228,11 @@ media_limit = { $period ->
         }
     }
 media_reservation = 预计费用为 { $estimate }，为此将预留 { $reserve }。
+media_size = { $width } × { $height }
 media_title = 要允许媒体支出吗？
 model = 模型
 monthly_limit = 每月限额
+music_pieces = { $count } 段音乐
 need_approval = 需要批准的原因
 no_allowance = 没有设定媒体预算。
 not_known = 未知
@@ -267,7 +276,9 @@ run_over_limit = 要允许这次运行最多比限额多花 { $extra } 吗？
 run_title = 要允许这次运行最多额外支出 { $extra } 吗？
 search_resume = 否则，需要由该程序继续同一次搜索。
 search_waiting = 如果请求这次搜索的程序仍在等待，选择“允许一次”就会运行这次搜索。
+speech_clips = { $count } 段语音
 spending_limit = 支出限额
+spoken_characters = { $count } 个字符
 step_above_limit = { $period ->
         [day] 要只允许这个步骤今天比限额多花 { $extra } 吗？
        *[month] 要只允许这个步骤本月比限额多花 { $extra } 吗？
@@ -281,3 +292,5 @@ step_from_total = 要允许这个步骤在目前总额 { $total } 的基础上�
 step_over_limit = 要允许这个步骤最多比限额多花 { $extra } 吗？
 step_title = 要允许这个步骤额外支出 { $extra } 吗？
 tracker = “{ -spending-tracker }”
+transcripts = { $count } 份转写文本
+videos = { $count } 个视频

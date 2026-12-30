@@ -48,7 +48,17 @@ enum Wire<'a> {
     #[serde(borrow)]
     Message(Box<Words<'a>>),
     /// The words aren't needed any more. The id stays until this moment.
-    Gone { until: Ending },
+    Gone {
+        until: Ending,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        intake_id: Option<Cow<'a, MessageId>>,
+    },
+    /// An older reader must not mistake this id for an invitation to withdraw the original.
+    GuardedGone {
+        until: Ending,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        intake_id: Option<Cow<'a, MessageId>>,
+    },
 }
 
 #[derive(Serialize, Deserialize)]
@@ -68,6 +78,8 @@ struct Words<'a> {
     /// The id under which the person has sent it, if it has another one by now.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     first_id: Option<Cow<'a, MessageId>>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    intake_id: Option<Cow<'a, MessageId>>,
     #[serde(default, skip_serializing_if = "is_false")]
     has_tried: bool,
     step: Cow<'a, Step>,
@@ -88,7 +100,8 @@ fn has_none(files: &Files) -> bool {
 }
 
 /// The bytes for this message. `None` when nothing is to be kept any more.
-pub(crate) fn write(stand: &Stand, now: Now) -> Option<Record> {
+pub(crate) fn write(stand: &Stand, now: Now, intake_id: Option<&MessageId>) -> Option<Record> {
+    let intake_id = intake_id.map(Cow::Borrowed);
     let wire = match stand {
         Stand::Live(live) => Wire::Message(Box::new(Words {
             to: Cow::Borrowed(&live.to),
@@ -103,11 +116,19 @@ pub(crate) fn write(stand: &Stand, now: Now) -> Option<Record> {
             place: live.place,
             home: Cow::Borrowed(&live.home),
             first_id: live.first_id.as_ref().map(Cow::Borrowed),
+            intake_id,
             // Write the first-try boundary along with "may have left", before anything can go out.
             has_tried: live.has_tried || matches!(live.trying, Trying::Writing(_)),
             step: Cow::Borrowed(&live.step),
         })),
-        Stand::Gone { until } => Wire::Gone { until: *until },
+        Stand::Gone { until, guarded } => {
+            let until = *until;
+            if *guarded {
+                Wire::GuardedGone { until, intake_id }
+            } else {
+                Wire::Gone { until, intake_id }
+            }
+        }
         Stand::Over => return None,
     };
     let mut bytes = vec![VERSION];
@@ -119,10 +140,10 @@ pub(crate) fn write(stand: &Stand, now: Now) -> Option<Record> {
     Some(Record(bytes))
 }
 
-/// Reads a record, and says whether the clock was set back since. `None` if it can't be read.
-pub(crate) fn read(record: &Record, now: Now) -> Option<(Stand, bool)> {
+/// Reads a record, with its intake id and whether the clock was set back since. `None` if it can't be read.
+pub(crate) fn read(record: &Record, now: Now) -> Option<(Stand, bool, Option<MessageId>)> {
     let json = record.bytes().strip_prefix(&[VERSION])?;
-    let mut stand = match serde_json::from_slice(json).ok()? {
+    let (mut stand, intake_id) = match serde_json::from_slice(json).ok()? {
         Wire::Message(words) => {
             let (to, text) = (words.to.into_owned(), words.text.into());
             let mut live = Live::new(to, text, words.written, words.place);
@@ -140,10 +161,46 @@ pub(crate) fn read(record: &Record, now: Now) -> Option<(Stand, bool)> {
             live.has_tried = words.has_tried
                 || matches!(words.step.as_ref(), Step::Waiting(waiting) if waiting.left.is_some());
             live.step = words.step.into_owned();
-            Stand::Live(Box::new(live))
+            // A saved retry offer alone doesn't prove the message never ran.
+            if let Step::Stopped(stopped) = &mut live.step
+                && !stopped.refused_before_turn
+                && match &stopped.why {
+                    crate::Why::NotChecked => true,
+                    crate::Why::Refused {
+                        by: crate::ForNow::NoAccountNow,
+                        ..
+                    } => stopped.is_final,
+                    // Older receipts kept only the outer code and discarded the runner code.
+                    crate::Why::NotDelivered(Some(reason)) => {
+                        stopped.code.as_deref() == Some("not_delivered")
+                            && matches!(reason.as_str(), "error" | "routing_refused")
+                    }
+                    _ => false,
+                }
+            {
+                stopped.again = crate::message::Again::No;
+            }
+            if let Step::Retrying(retry) = &mut live.step {
+                // A finished request may have left after the write, even if its answer was never stored.
+                retry.ambiguous = retry.may_have_left();
+            }
+            (Stand::Live(Box::new(live)), words.intake_id)
         }
-        Wire::Gone { until } => Stand::Gone { until },
+        Wire::Gone { until, intake_id } => (
+            Stand::Gone {
+                until,
+                guarded: false,
+            },
+            intake_id,
+        ),
+        Wire::GuardedGone { until, intake_id } => (
+            Stand::Gone {
+                until,
+                guarded: true,
+            },
+            intake_id,
+        ),
     };
     let was_set_back = stand.restore(now);
-    Some((stand, was_set_back))
+    Some((stand, was_set_back, intake_id.map(Cow::into_owned)))
 }

@@ -1,8 +1,13 @@
 # Recorded requests and answers
 
 Each folder is a copy, byte for byte, of samples that the service itself has made. All names and texts in them are
-invented. Don't edit a file to make a test pass: copy a newer one, and give it its line in `tests/behaviour/answers.rs`.
-A file without a line fails a test there.
+invented. Don't edit a file to make a test pass: copy a newer one and update the checksum list.
+`retry-unsent` contains the `session.retry_unsent` recordings from Chat Views (`occipital`,
+`chat-retry-unsent-v2`, manifest SHA-256 prefix `34426f0d`). Compare `05-file-only.request.json`
+with `08-desktop.request.json` in this folder to see the two request forms.
+Manual requests identify both messages in the same chat. Only the automatic retry names the selected model.
+`tests/behaviour/retry.rs` checks the requests, stale choices and lost receipts.
+The ordinary send replies are covered by `tests/behaviour/answers.rs`.
 
 | Folder | Repository | Commit | Path there |
 |---|---|---|---|

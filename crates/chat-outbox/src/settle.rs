@@ -2,11 +2,12 @@
 
 use std::collections::BTreeMap;
 
+use crate::answer::Stop;
 use crate::events::{Action, Millis, Outcome, Place, Standing};
 use crate::files::{Carries, FileOrder};
 use crate::limits::{BARE_ID, MOVE, REPEATS};
 use crate::machine::{Outbox, World};
-use crate::message::{Again, Dirt, Held, Last, Left, Live, Moving, Stand, Step, Trying};
+use crate::message::{Again, Dirt, Held, Last, Left, Live, Moving, Stand, Step, Trying, Waits};
 use crate::names::{Door, Line, MessageId};
 use crate::shown::{Message, Offers, State, WaitsFor, Why};
 use crate::tries;
@@ -16,7 +17,7 @@ use crate::wishes::Calling;
 /// The first message in a line through one door.
 #[derive(Clone, Default)]
 struct Head {
-    waits: Option<WaitsFor>,
+    waits: Option<Waits>,
     can_try: bool,
 }
 
@@ -34,8 +35,8 @@ impl Outbox {
         self.storage_at = self.storage_at.filter(|at| *at > now);
         self.follow_the_moves();
         self.end_what_is_over();
+        self.progress_retries();
         self.look_after_the_wishes();
-        self.send_what_was_taken_over();
         self.take_new_ids();
         self.let_go();
         self.order_files();
@@ -134,7 +135,7 @@ impl Outbox {
                 continue;
             }
             match &mut held.stand {
-                Stand::Gone { until } => {
+                Stand::Gone { until, .. } => {
                     if turn.has_come(until.steady) {
                         held.stand = Stand::Over;
                         held.has_to_write(Dirt::Lazy);
@@ -143,7 +144,10 @@ impl Outbox {
                 Stand::Live(live) => match (&mut live.step, &live.trying) {
                     (Step::Taken(taken), _) => {
                         // Whoever still waits for the words has to get them.
-                        if taken.open_wish().is_none() && turn.has_come(taken.until.steady) {
+                        if taken.open_wish().is_none()
+                            && !taken.may_be_the_only_copy()
+                            && turn.has_come(taken.until.steady)
+                        {
                             held.frees_files(true);
                             held.stand = Stand::Over;
                             held.has_to_write(Dirt::Lazy);
@@ -155,17 +159,21 @@ impl Outbox {
                         }
                     }
                     (Step::Waiting(_), Trying::Rest) => {
-                        if let Some((why, code)) = reason_to_stop(live, world, turn) {
-                            let needs_place = why == Why::Moved
+                        if let Some(end) = reason_to_stop(live, world, turn) {
+                            let needs_place = end == End::Because(Why::Moved)
                                 && world.place_of(&live.to) == Some(&Place::OutOfReach);
-                            live.stops_because(why, code, turn.now);
+                            match end {
+                                End::Because(why) => live.stops_because(why, None, turn.now),
+                                End::Refused(stop) => live.stops(stop, turn.now),
+                            }
                             if needs_place && let Step::Stopped(stopped) = &mut live.step {
                                 stopped.again = Again::AtPairedPlace;
                             }
                             held.has_to_write(Dirt::Now);
                         }
                     }
-                    (Step::Waiting(_), Trying::Writing(_)) | (Step::Stopped(_), _) => {}
+                    (Step::Waiting(_), Trying::Writing(_))
+                    | (Step::Stopped(_) | Step::Retrying(_), _) => {}
                 },
                 Stand::Over => {}
             }
@@ -198,7 +206,7 @@ impl Outbox {
             .collect();
         for id in ids {
             let mut new_id = id.next();
-            while self.held.contains_key(&new_id) || self.unreadable.contains_key(&new_id) {
+            while self.id_in_use(&new_id) {
                 new_id = new_id.next();
             }
             let Some(live) = self.held.get_mut(&id).and_then(Held::free) else {
@@ -210,6 +218,7 @@ impl Outbox {
             anew.first_id.get_or_insert_with(|| id.clone());
             let gone = Stand::Gone {
                 until: Ending::after(BARE_ID, self.turn.now),
+                guarded: false,
             };
             self.open(&id, None, new_id.clone(), gone);
             self.begin(new_id, anew, Some(id));
@@ -258,6 +267,7 @@ impl Outbox {
         };
         let mut flights: Vec<_> = self.held.values().filter_map(flight).collect();
         let mut heads: BTreeMap<(Line, Option<Door>), Head> = BTreeMap::new();
+        let retries = self.retry_chats();
 
         for (_, id) in order {
             let Some(held) = self.held.get_mut(&id) else {
@@ -283,6 +293,14 @@ impl Outbox {
             }
 
             let in_doubt = live.is_in_doubt();
+            if let Some(Door::Chat(chat)) = &door
+                && retries.contains(chat)
+            {
+                live.immediate = false;
+                live.can_try = false;
+                live.waits_for(WaitsFor::Answer(chat.computer.clone()).into(), &self.turn);
+                continue;
+            }
             let mut has_home = false;
             if live.home.is_none()
                 && let Some(door) = &door
@@ -290,7 +308,8 @@ impl Outbox {
                 live.home = Some(door.computer().clone());
                 has_home = !self.world.follows;
             }
-            let agreement = self.world.needs_agreement(live).map(WaitsFor::Agreement);
+            let agreement = self.world.needs_agreement(live);
+            let agreement = agreement.map(|computer| WaitsFor::Agreement(computer).into());
             // As long as nobody knows where a message in flight will end up, no other one may overtake it. But one that
             // may have arrived at an old address holds up only what goes there, too.
             let is_blocked = |flight: &Flight| {
@@ -332,7 +351,7 @@ impl Outbox {
                     Carries::Wants(wanted) => {
                         // Nothing may leave for a message that isn't stored yet.
                         live.files.wanted = is_kept.then_some(wanted);
-                        what = Some(WaitsFor::Files);
+                        what = Some(WaitsFor::Files.into());
                     }
                     Carries::Another => {
                         live.stops_because(Why::MayHaveArrived, None, self.turn.now);
@@ -341,7 +360,7 @@ impl Outbox {
                     }
                 }
             }
-            live.can_try = match &what {
+            live.can_try = match what.as_ref().map(|waits: &Waits| &waits.what) {
                 None | Some(WaitsFor::Agreement(_) | WaitsFor::Files) => false,
                 Some(_) => !has_to_respect_a_time(live, &self.turn),
             };
@@ -367,7 +386,7 @@ impl Outbox {
                 }
                 (what, _) => {
                     live.immediate = false;
-                    live.waits_for(what.unwrap_or(WaitsFor::Place), &self.turn);
+                    live.waits_for(what.unwrap_or_else(|| WaitsFor::Place.into()), &self.turn);
                 }
             }
             let head = Head {
@@ -389,6 +408,11 @@ impl Outbox {
         let (world, turn) = (&self.world, &mut self.turn);
         for (id, held) in &mut self.held {
             let shown = view(id, held, world, turn);
+            // Leaving the device changes what could be lost at sign-out, but
+            // not how the message looks. Update that fact without redrawing.
+            if let (Some(before), Some(now)) = (&mut held.shown, &shown) {
+                before.has_left_unanswered = now.has_left_unanswered;
+            }
             if shown != held.shown {
                 turn.act(Action::Changed(id.clone()));
                 held.shown = shown;
@@ -397,12 +421,16 @@ impl Outbox {
     }
 }
 
+/// How the time of a message is over.
+#[derive(PartialEq, Eq)]
+enum End {
+    Because(Why),
+    /// Its computer has refused it for long enough.
+    Refused(Stop),
+}
+
 /// Whether the time of a message is over. It isn't under way.
-fn reason_to_stop(
-    live: &mut Live,
-    world: &World,
-    turn: &mut Turn,
-) -> Option<(Why, Option<String>)> {
+fn reason_to_stop(live: &mut Live, world: &World, turn: &mut Turn) -> Option<End> {
     let in_doubt = live.is_in_doubt();
     let door = world.door_of(live);
     let place = world.place_of(&live.to);
@@ -434,16 +462,16 @@ fn reason_to_stop(
             || standing == Some(Standing::NotPaired)
             || is_not_moving_in_time
             || is_forgotten;
-        return is_over.then_some((Why::MayHaveArrived, None));
+        return is_over.then_some(End::Because(Why::MayHaveArrived));
     }
     if place == Some(&Place::OutOfReach) {
-        return Some((Why::Moved, None));
+        return Some(End::Because(Why::Moved));
     }
     if standing == Some(Standing::NotPaired) {
-        return Some((Why::NotPaired, None));
+        return Some(End::Because(Why::NotPaired));
     }
     if place == Some(&Place::Archived) {
-        return Some((Why::Archived, None));
+        return Some(End::Because(Why::Archived));
     }
     if let Some(refused) = &waiting.refused
         && !is_confirmed
@@ -452,14 +480,13 @@ fn reason_to_stop(
             .ends
             .is_some_and(|ends| turn.is_overdue(ends.steady))
     {
-        let why = refused.by.clone().stopped(None);
-        return Some((why, Some(refused.code.clone())));
+        return Some(End::Refused(refused.stops(None)));
     }
     if is_not_moving_in_time {
-        return Some((Why::Moved, None));
+        return Some(End::Because(Why::Moved));
     }
     let is_too_long = turn.is_overdue(waiting.until.steady);
-    is_too_long.then_some((Why::TooLong, None))
+    is_too_long.then_some(End::Because(Why::TooLong))
 }
 
 /// Why the first message of a line can't go now, or nothing.
@@ -469,21 +496,22 @@ fn obstacle(
     world: &World,
     storage_at: Option<Millis>,
     turn: &mut Turn,
-) -> Option<WaitsFor> {
+) -> Option<Waits> {
     let in_doubt = live.is_in_doubt();
     let Some(door) = door else {
-        return Some(if live.is_moving {
+        let what = if live.is_moving {
             WaitsFor::Move
         } else {
             WaitsFor::Place
-        });
+        };
+        return Some(what.into());
     };
     if !in_doubt && world.is_refused_by(&live.to, door) {
-        return Some(WaitsFor::Move);
+        return Some(WaitsFor::Move.into());
     }
     let computer = || door.computer().clone();
     let is_here = world.standing(door.computer()) == Standing::Here;
-    let (again_at, last) = (live.again_at, live.last);
+    let (again_at, last) = (live.again_at, live.last.as_ref());
     let waiting = live.waiting()?;
     if let Some(refused) = &waiting.refused {
         // The last tick hasn't come yet that says that it's over. Until then no other try begins.
@@ -498,11 +526,14 @@ fn obstacle(
             let next = (refused.is_named && is_in_time).then_some(refused.next.real);
             let until = ends.filter(|_| !in_doubt).map(|ends| ends.real);
             let by = refused.by.clone();
-            return Some(WaitsFor::Refusal { by, next, until });
+            return Some(Waits {
+                what: WaitsFor::Refusal { by, next, until },
+                causes: refused.causes.clone(),
+            });
         }
     }
     if !is_here {
-        return Some(WaitsFor::Computer(computer()));
+        return Some(WaitsFor::Computer(computer()).into());
     }
     let is_over = if in_doubt {
         waiting.left.as_ref().map(|left| left.until)
@@ -518,17 +549,22 @@ fn obstacle(
                 .and_then(|moving| moving.until)
                 .is_some_and(|until| until.is_over(turn.now));
     if is_over || again_at.is_some_and(|at| !turn.has_come(at)) {
-        return Some(match last {
+        let causes = match last {
+            Some(Last::NotReady(causes)) => causes.clone(),
+            _ => None,
+        };
+        let what = match last {
             Some(Last::Moving) => WaitsFor::Move,
             Some(Last::Lost) => WaitsFor::Answer(computer()),
-            Some(Last::NotReady) => WaitsFor::Service(computer()),
+            Some(Last::NotReady(_)) => WaitsFor::Service(computer()),
             Some(Last::Restoring) => WaitsFor::Restore(computer()),
             Some(Last::NoConnection) | None => WaitsFor::Computer(computer()),
-        });
+        };
+        return Some(Waits { what, causes });
     }
     // One that needs a new id gets it as soon as the storage works again.
     let storage_at = storage_at.filter(|_| !in_doubt)?;
-    (!turn.has_come(storage_at)).then_some(WaitsFor::Storage)
+    (!turn.has_come(storage_at)).then(|| WaitsFor::Storage.into())
 }
 
 /// The computer has named a time for the next try, and it's still to come.
@@ -541,12 +577,13 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
     if held.begins.is_some() {
         return None;
     }
-    let live = held.seen()?;
+    // The words of another device's message are only in its chat, so there's nothing to show in the place of its entry.
+    let live = held.seen().filter(|live| !live.is_listed_retry())?;
     let mut offers = Offers::default();
     let mut taking_back = None;
     let state = match &live.step {
         Step::Waiting(waiting) => match (&live.waits, live.mark) {
-            (Some(what), Some(mark)) if turn.has_come(mark) => {
+            (Some(Waits { what, causes }), Some(mark)) if turn.has_come(mark) => {
                 if live.rests() {
                     offers = Offers {
                         try_now: live.can_try,
@@ -558,10 +595,22 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
                         agree: matches!(what, WaitsFor::Agreement(_)),
                     };
                 }
+                let account_reset_at_ms = match (what, &waiting.refused) {
+                    // A wait inherited from the head of the line doesn't give this message a reset.
+                    (WaitsFor::Refusal { by, .. }, Some(refused))
+                        if by == &refused.by && !live.is_in_doubt() =>
+                    {
+                        refused.account_reset_at_ms
+                    }
+                    _ => None,
+                };
                 State::Waiting {
                     what: what.clone(),
                     since: waiting.since.unwrap_or(live.written),
                     may_have_arrived: live.is_in_doubt(),
+                    // They are about the last try, and what the page has to say then is about the earlier one.
+                    causes: causes.clone().filter(|_| !live.is_in_doubt()),
+                    account_reset_at_ms,
                 }
             }
             _ => State::OnItsWay,
@@ -588,19 +637,29 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
             }
         }
         Step::Stopped(stopped) => {
-            let door = world.door(&live.to);
-            let may_go = match stopped.again {
-                Again::No => false,
-                Again::SameId => true,
-                Again::AtPairedPlace => door.is_some(),
-                Again::NewId { not_before } => {
-                    not_before.is_none_or(|not_before| turn.has_come(not_before.steady))
-                }
+            let send_again = if stopped.requires_guarded_retry() {
+                held.writing.is_none()
+                    && held.dirt == Dirt::None
+                    && world
+                        .retry_selection(live, stopped, |at| turn.has_come(at))
+                        .is_some()
+            } else {
+                let door = world.door(&live.to);
+                let may_go = match stopped.again {
+                    Again::No => false,
+                    Again::SameId => true,
+                    Again::AtPairedPlace => door.is_some(),
+                    Again::NewId { not_before } => {
+                        not_before.is_none_or(|not_before| turn.has_come(not_before.steady))
+                    }
+                };
+                let is_paired = world.place_of(&live.to) != Some(&Place::OutOfReach)
+                    && door
+                        .is_none_or(|door| world.standing(door.computer()) != Standing::NotPaired);
+                may_go && is_paired && !stopped.retry_lost
             };
-            let is_paired = world.place_of(&live.to) != Some(&Place::OutOfReach)
-                && door.is_none_or(|door| world.standing(door.computer()) != Standing::NotPaired);
             offers = Offers {
-                send_again: may_go && is_paired,
+                send_again,
                 edit: stopped.why != Why::MayHaveArrived,
                 delete: true,
                 ..offers
@@ -609,8 +668,27 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
                 why: stopped.why.clone(),
                 code: stopped.code.clone(),
                 since: stopped.since,
+                causes: stopped.causes.clone(),
+                account_reset_at_ms: stopped.account_reset_at_ms,
             }
         }
+        Step::Retrying(retry) if retry.lets_go => {
+            offers.delete = true;
+            State::Stopped {
+                why: Why::MayHaveArrived,
+                code: None,
+                since: retry.original.since,
+                causes: None,
+                account_reset_at_ms: None,
+            }
+        }
+        Step::Retrying(retry) => State::Stopped {
+            why: retry.original.why.clone(),
+            code: retry.original.code.clone(),
+            since: retry.original.since,
+            causes: retry.original.causes.clone(),
+            account_reset_at_ms: retry.original.account_reset_at_ms,
+        },
     };
     if held.command.is_some() || held.wished.is_some() {
         offers = Offers::default();
@@ -619,6 +697,7 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
         Step::Waiting(_) => None,
         Step::Taken(taken) => Some(&taken.door),
         Step::Stopped(stopped) => stopped.left.as_ref(),
+        Step::Retrying(retry) => retry.original.left.as_ref(),
     };
     let refused_by = match &live.step {
         // What its chat's list says is about the chat that has it.
@@ -626,6 +705,7 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
             let is_from_its_chat = stopped.is_final && stopped.why != Why::MayHaveArrived;
             stopped.left.as_ref().filter(|_| is_from_its_chat)
         }),
+        Step::Retrying(retry) => retry.original.left.as_ref(),
         Step::Waiting(_) | Step::Taken(_) => None,
     };
     let chat = |door: Option<&Door>| match door {
@@ -642,6 +722,7 @@ fn view(id: &MessageId, held: &Held, world: &World, turn: &mut Turn) -> Option<M
         files: live.files.ids.clone(),
         written: live.written,
         state,
+        has_left_unanswered: live.has_left_unanswered(),
         taking_back,
         offers,
     })

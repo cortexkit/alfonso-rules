@@ -1,0 +1,95 @@
+# Restore reference (synthetic)
+
+## Computer · progress and parts
+Restauration de Fern Desk en cours
+Téléchargement en cours
+<256 bytes> sur <512 bytes>
+Cela continuera tout seul.
+Restauration de Fern Desk en cours
+Vous ne pouvez pas écrire dans les discussions de studio Desk tant que ce n’est pas terminé.
+Coffre d’identifiants
+Restauré
+Coordination des agents
+Téléchargement en cours
+<256 bytes> sur <512 bytes>
+Partie de la sauvegarde
+
+## Computer · outcome and checklist
+Seule une partie de la sauvegarde a été restaurée
+L’ordinateur restauré n’a pas pu vérifier cette automatisation.
+Fern Desk ne fait déjà plus partie de votre compte.
+Vous pouvez continuer dans Alfonso sur studio Desk.
+Ce qu’il reste à faire
+Après une restauration, 3 automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
+Elles restent en pause jusqu’à ce que vous les réactiviez.
+« Appareils connectés » a un problème avec une session ou une clé.
+Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
+
+## Computer · missing facts and list label
+Restauration de la sauvegarde du <day of 1767312000000>
+La restauration est terminée
+État de la restauration
+Restauration en cours
+
+## Computer · tick notices
+Votre modification de la liste de tâches n’a pas été envoyée.
+L’ordinateur n’a pas accepté votre modification de la liste de tâches.
+Votre modification de la liste de tâches est peut-être arrivée à l’ordinateur.
+
+## Automations · count 0
+studio Desk a été restauré
+Il n’y a aucune automatisation à réactiver.
+Automatisations qui peuvent reprendre
+Rappels à vérifier
+Terminé
+
+## Automations · count 1
+studio Desk a été restauré
+Ses automatisations sont désactivées. Choisissez si vous souhaitez les réactiver.
+Automatisations qui peuvent reprendre
+Rappels à vérifier
+En réactiver 1
+Toutes les laisser désactivées
+Si vous les réactivez, elles reprendront à partir de maintenant. Les exécutions manquées ne sont pas rattrapées. Vous pouvez aussi réactiver les automatisations une par une plus tard.
+
+## Automations · count 5
+studio Desk a été restauré
+Ses automatisations sont désactivées. Choisissez si vous souhaitez les réactiver.
+Automatisations qui peuvent reprendre
+Rappels à vérifier
+En réactiver 5
+Toutes les laisser désactivées
+Si vous les réactivez, elles reprendront à partir de maintenant. Les exécutions manquées ne sont pas rattrapées. Vous pouvez aussi réactiver les automatisations une par une plus tard.
+Peuvent reprendre
+Désactivées depuis la restauration de studio Desk. Si vous les réactivez, elles reprendront à partir de maintenant.
+Seulement 3 sur 5 peuvent être affichées ici. Le bouton réactive les 5.
+Seulement 0 sur 5 peuvent être affichées ici. Le bouton réactive les 5.
+Elle ne peut pas être affichée ici. Le bouton la réactive quand même.
+Désactivée depuis la restauration de studio Desk
+« Automatisations » a un problème avec une session ou une clé.
+
+## Automations · reminders
+Rappels à vérifier
+Ils étaient prévus pour avant la restauration de studio Desk. Ils ne reviendront pas d’eux-mêmes.
+Cette liste est incomplète.
+Rappel pour Maple Desk · <at 1767312000000>
+« Board notes »
+« Ask about the handout. »
+La sauvegarde n’indique aucun lancement. L’ancien ordinateur a peut-être envoyé le rappel plus tard.
+Rappel pour Maple Desk · <at 1767312000000>
+« Board notes »
+« Ask about the handout. »
+La sauvegarde n’indique aucun lancement. L’ancien ordinateur a peut-être envoyé le rappel plus tard.
+Rappel · <at 1767312001000>
+L’exécution a commencé, mais la sauvegarde ne contient aucun résultat. Vous avez peut-être déjà reçu le rappel.
+La sauvegarde n’indique pas ce qu’il est advenu de ce rappel.
+
+## Automations · notices
+La situation a changé depuis votre dernière consultation. Vérifiez à nouveau.
+Vérification de votre choix.
+Choix enregistré : réactiver.
+Choix enregistré : toutes les laisser désactivées.
+Impossible de confirmer quel choix a été enregistré.
+Vérifier à nouveau
+Votre choix n’a pas été envoyé.
+L’ordinateur n’a pas accepté votre choix.

@@ -722,6 +722,18 @@ back_in_account (value)
 choose_computer_hub (sentence)
     choice set: Faire de « studio » le centre de tous vos ordinateurs ?
     choice clear: Arrêter d’utiliser un centre pour vos ordinateurs ?
+    choice rejoin: Utiliser « studio » comme centre ? Seul cet ordinateur change de centre.
+    choice rejoin, on Laptop: Utiliser « studio » comme centre pour Laptop ? Rien ne change pour vos autres ordinateurs.
+    choice rejoin, on one without a name: Utiliser « studio » comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
+    choice rejoin_unnamed: Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+    choice rejoin_unnamed, on Laptop: Utiliser l’autre ordinateur comme centre pour Laptop ? Rien ne change pour vos autres ordinateurs.
+    choice rejoin_unnamed, on one without a name: Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
+    choice leave: Revenir au centre propre à cet ordinateur au lieu de « studio » ? Seul cet ordinateur change.
+    choice leave, on Laptop: Revenir au centre propre à Laptop au lieu de « studio » ? Rien ne change pour vos autres ordinateurs.
+    choice leave, on one without a name: Ne plus utiliser « studio » comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
+    choice leave_unnamed: Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+    choice leave_unnamed, on Laptop: Revenir au centre propre à Laptop au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
+    choice leave_unnamed, on one without a name: Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
     choice set, but no target: Faire d’un ordinateur le centre de tous vos ordinateurs ?
 
 confirm_pairing_with_other_computer (sentence)

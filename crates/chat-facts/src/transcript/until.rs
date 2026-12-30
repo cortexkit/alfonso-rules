@@ -7,7 +7,7 @@
 use chat_words::{HoldForm, Language, facts, text};
 use serde::{Deserialize, Serialize};
 
-use super::ending::account_words;
+use super::ending::{account_search_line, account_words};
 use super::spend_check::{self, SPEND_CHECK, UNSETTLED};
 use super::{Awaits, QueuedSend, Restoring, Zone};
 
@@ -116,14 +116,20 @@ impl QueuedSend {
     /// needs the person; the runner's next check needs no action.
     fn account_wait(&self, now: i64, zone: Zone, language: Language) -> Option<String> {
         let wait = self.awaits.as_ref().filter(|_| self.runner_queued())?;
-        match (wait.party.as_str(), wait.reason.as_deref()?) {
-            ("runner", "account_limit") => Some(account_words(wait.next_ms, now, zone, language)),
+        let reset = self.account_limit_reset();
+        let mut words = match (wait.party.as_str(), wait.reason.as_deref()?) {
+            ("runner", "account_limit") => account_words(wait.next_ms, now, zone, language),
+            ("runner", "account_free") if reset.is_some() => account_search_line(language),
             ("person", "auth_required") => {
                 let person = wait.person.as_ref().filter(|p| p.action == "sign_in")?;
-                Some(person.sign_in_words(language))
+                return Some(person.sign_in_words(language));
             }
-            _ => None,
+            _ => return None,
+        };
+        if let Some(reset) = reset {
+            reset.append_to(&mut words, now, zone, language);
         }
+        Some(words)
     }
 
     fn spend_check(&self, now: i64, zone: Zone, language: Language) -> Option<String> {

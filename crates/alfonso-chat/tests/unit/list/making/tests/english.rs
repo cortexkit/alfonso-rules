@@ -185,6 +185,24 @@ impl English {
     }
 }
 
+#[test]
+fn only_the_computers_explicit_reason_identifies_a_restore() {
+    for (code, field) in [
+        ("target_unavailable", "reason"),
+        ("fed_target_unavailable", "host_reason"),
+    ] {
+        for member in ["reason", "host_reason", "host_refusal"] {
+            let detail = json!({ (member): "restoring" });
+            assert_eq!(
+                words::held_for_restore(&failure(code, Some(detail))),
+                member == field
+            );
+        }
+        assert!(!words::held_for_restore(&failure(code, None)));
+    }
+    assert!(!words::held_for_restore(&Failure::RouteDead));
+}
+
 fn failure(code: &str, detail: Option<Value>) -> Failure {
     Failure::Refused {
         code: code.into(),
@@ -276,6 +294,7 @@ fn failures(out: &mut English) {
 fn outbox(out: &mut English) {
     let mut setting = setting();
     setting.withdraws_waiting = true;
+    setting.retries_unsent = true;
     let mut app = App::default();
     let mut shown = |entry: &Entry, app: &App| {
         for what in thing::thing(entry, None, &setting, app).things {
@@ -318,9 +337,12 @@ fn outbox(out: &mut English) {
     ] {
         let mut entry = waiting("waiting", "Let’s finish the report.");
         entry.state = State::Refused;
+        entry.content.insert("state".into(), json!("unsent"));
         entry.content.insert("reason".into(), json!(reason));
         entry.content.insert("cause".into(), json!(cause));
-        entry.content.insert("runnerCode".into(), json!(runner));
+        if let Some(code) = runner {
+            entry.content.insert("runnerCode".into(), json!(code));
+        }
         shown(&entry, &app);
     }
     let mut entry = waiting("waiting", "Let’s finish the report.");

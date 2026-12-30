@@ -1,0 +1,119 @@
+reading
+  title  Geräte
+  line   Die Geräte werden gelesen…
+
+all of it
+  title  Geräte
+  name   Name: Studio at home [Umbenennen]
+  field  Studio umbenennen · Deine anderen Geräte zeigen den neuen Namen auch. · Speichern · Abbrechen
+  device Laptop (Computer): Hauptcomputer · Zuletzt gesehen: <at 1789999998000> [Entkoppeln]
+  device Attic · 42bb44f0 (Computer): Verbunden [Entkoppeln]
+  device Phone · bae93fea (Phone): Verbunden [Entkoppeln, gray]
+       - Dieses Telefon kann auf Studio noch nichts genehmigen und dieses Gerät deshalb nicht entkoppeln.
+  device Phone · f607f615 (Phone): Nicht verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Gerät ohne Namen · 7f343b4e (Phone): Simulator · Nicht verbunden [Entkoppeln]
+  device Glasses (Unknown): Verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Pocket phone (Phone): Dieses Telefon
+  link   Laptop ist nicht mit Attic · 42bb44f0 gekoppelt [Koppeln]
+  line   Was jedes Gerät darf, wird am Computer eingestellt.
+
+not signed in
+  title  Geräte
+  name   Name: Kein Name [Umbenennen, gray]
+       - Studio ist nicht bei deinem Konto angemeldet und lässt sich deshalb von hier aus nicht umbenennen.
+  field  Studio umbenennen · Deine anderen Geräte zeigen den neuen Namen auch. · Speichern · Abbrechen
+  device Laptop (Computer): Hauptcomputer · Zuletzt gesehen: <at 1789999998000> [Entkoppeln]
+  device Attic · 42bb44f0 (Computer): Verbunden [Entkoppeln]
+  device Phone · bae93fea (Phone): Verbunden [Entkoppeln, gray]
+       - Dieses Telefon kann auf Studio noch nichts genehmigen und dieses Gerät deshalb nicht entkoppeln.
+  device Phone · f607f615 (Phone): Nicht verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Gerät ohne Namen · 7f343b4e (Phone): Simulator · Nicht verbunden [Entkoppeln]
+  device Glasses (Unknown): Verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Pocket phone (Phone): Dieses Telefon
+  link   Laptop ist nicht mit Attic · 42bb44f0 gekoppelt [Koppeln, gray]
+       - Studio ist nicht bei deinem Konto angemeldet und kann sie deshalb nicht koppeln.
+  line   Was jedes Gerät darf, wird am Computer eingestellt.
+
+offline
+  title  Geräte
+  name   Name: Studio at home [Umbenennen, gray]
+  field  Studio umbenennen · Deine anderen Geräte zeigen den neuen Namen auch. · Speichern · Abbrechen
+  device Laptop (Computer): Hauptcomputer · Zuletzt gesehen: <at 1789999998000> [Entkoppeln, gray]
+  device Attic · 42bb44f0 (Computer):  [Entkoppeln, gray]
+  device Phone · bae93fea (Phone):  [Entkoppeln, gray]
+  device Phone · f607f615 (Phone):  [Entkoppeln, gray]
+  device Gerät ohne Namen · 7f343b4e (Phone): Simulator [Entkoppeln, gray]
+  device Glasses (Unknown):  [Entkoppeln, gray]
+  device Pocket phone (Phone): Dieses Telefon
+  link   Laptop ist nicht mit Attic · 42bb44f0 gekoppelt [Koppeln, gray]
+  line   Studio ist nicht verbunden. Deshalb lässt sich hier gerade nichts ändern.
+  line   Was jedes Gerät darf, wird am Computer eingestellt.
+
+the app isn’t confirmed
+  title  Geräte
+  line   Studio hat diese App noch nicht bestätigt. Deshalb lässt sich hier gerade nichts ändern.
+
+another computer answered
+  title  Geräte
+  line   Die Geräte von Studio lassen sich gerade nicht lesen.
+
+a computer that only reads
+  title  Geräte
+  name   Name: Studio at home
+  field  Studio umbenennen · Deine anderen Geräte zeigen den neuen Namen auch. · Speichern · Abbrechen
+  device Laptop (Computer): Hauptcomputer · Zuletzt gesehen: <at 1789999998000>
+  device Attic · 42bb44f0 (Computer): Verbunden
+  device Phone · bae93fea (Phone): Verbunden
+  device Phone · f607f615 (Phone): Nicht verbunden
+  device Gerät ohne Namen · 7f343b4e (Phone): Simulator · Nicht verbunden
+  device Glasses (Unknown): Verbunden
+  device Pocket phone (Phone): Dieses Telefon
+  link   Laptop ist nicht mit Attic · 42bb44f0 gekoppelt
+  line   Was jedes Gerät darf, wird am Computer eingestellt.
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  Geräte
+  name   Name: Studio at home [Umbenennen]
+  field  Studio umbenennen · Deine anderen Geräte zeigen den neuen Namen auch. · Speichern · Abbrechen
+  device Laptop (Computer): Hauptcomputer · Zuletzt gesehen: <at 1789999998000> [Entkoppeln]
+  device Attic · 42bb44f0 (Computer): Verbunden [Entkoppeln]
+  device Phone · bae93fea (Phone): Verbunden [Entkoppeln, gray]
+       - Dieses Telefon kann auf Studio noch nichts genehmigen und dieses Gerät deshalb nicht entkoppeln.
+  device Phone · f607f615 (Phone): Nicht verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Gerät ohne Namen · 7f343b4e (Phone): Simulator · Nicht verbunden [Entkoppeln]
+  device Glasses (Unknown): Verbunden [Entkoppeln, gray]
+       - Studio kann das gerade nicht.
+  device Pocket phone (Phone): Dieses Telefon
+  link   Laptop ist nicht mit Attic · 42bb44f0 gekoppelt [Koppeln, gray]
+       - Ob der letzte Versuch geklappt hat, ist noch nicht bekannt.
+  line   Was jedes Gerät darf, wird am Computer eingestellt.
+
+question: Laptop von Studio entkoppeln? | Die beiden erreichen sich dann nicht mehr. Um sie wieder zusammen zu benutzen, koppelst du sie neu. | [Abbrechen] [Entkoppeln]
+question: Phone · bae93fea von Studio entkoppeln? | Die beiden erreichen sich dann nicht mehr. Um sie wieder zusammen zu benutzen, koppelst du sie neu. Das Gerät, das du entkoppelst, kann Anfragen auf diesem Computer genehmigen. Dein Telefon wird dich bitten, deine Identität zu bestätigen. | [Abbrechen] [Entkoppeln]
+
+Confirmed: Der Computer heißt jetzt Workshop.
+Confirmed: Phone · bae93fea ist von Studio entkoppelt.
+Confirmed: Laptop und Attic · 42bb44f0 sind gekoppelt.
+Cancelled: nothing
+Unknown: Ob es geklappt hat, ist nicht bekannt.
+NotSent(Superseded): Inzwischen hat sich etwas geändert, deshalb ist nichts passiert. Sieh dir die Liste noch einmal an.
+NotSent(InvalidName): Dieser Name geht nicht. Nimm einen kürzeren, ohne das Zeichen |.
+NotSent(Clock): Dein Telefon konnte nicht bestätigen, dass die Anfrage noch gültig war. Es wurde nichts gesendet.
+NotSent(Signature): Dein Telefon konnte die Anfrage nicht signieren. Es wurde nichts gesendet.
+NotSent(SigningFailed): Dein Telefon konnte die Anfrage nicht signieren. Es wurde nichts gesendet.
+NotSent(Transport): Die Anfrage wurde nicht an Studio gesendet.
+NotSent(Unsettled): Ob der letzte Versuch geklappt hat, ist noch nicht bekannt.
+Refused(ApprovalRequired): Studio verlangt eine Identitätsprüfung, um Phone · bae93fea zu entkoppeln. Es wurde nichts geändert.
+Refused(InvalidApproval): Studio hat die Bestätigung dieses Telefons nicht angenommen, deshalb ist nichts passiert.
+Refused(Unavailable): Studio kann das gerade nicht.
+Refused(NotExposed): Studio hat das abgelehnt, deshalb ist nichts passiert.
+Refused(BadRequest): Studio hat das abgelehnt, deshalb ist nichts passiert.
+Refused(PairingChanged): Inzwischen hat sich etwas geändert, deshalb ist nichts passiert. Sieh dir die Liste noch einmal an.

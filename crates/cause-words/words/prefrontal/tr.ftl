@@ -46,6 +46,18 @@ chat_already_here = Bu sohbetlerden biri zaten içe aktarılmış.
     .help = O sohbeti seçmeden yeniden deneyin.
 chat_module_unusable = { $module }, sohbetlerinize bakma iznine sahip, ama bunu bu sohbette yapamıyor, bu yüzden sohbet başlamadı.
     .help = { $module } bölümünü güncelleyin veya kapatın.
+chat_moving = Sohbet başka bir bilgisayara veya programa taşınıyor.
+    .help = Bu işlem bitince yeniden deneyin.
+chat_program_not_running = { $program ->
+        [missing] Sohbet programı yanıt vermiyor.
+       *[other] { $program } yanıt vermiyor.
+    }
+    .help = Programın çalıştığını kontrol edip yeniden deneyin.
+chat_program_too_old = { $program ->
+        [missing] Sohbet programı güncellenmeden yeni klasörü kullanamaz.
+       *[other] { $program } güncellenmeden yeni klasörü kullanamaz.
+    }
+    .help = Güncellemeleri yükleyip yeniden deneyin.
 chat_state_unreadable = Bir Fonso için yazılan mesajlar bekliyor, çünkü programı Fonso meşgul mü değil mi bildirmiyor. Mesajlar saklanıyor.
 chat_was_replaced = Bu Fonso başka bir sohbette devam ettiği için hiçbir şey değiştirilmedi.
     .help = Yeniden deneyin.
@@ -94,6 +106,24 @@ folder_not_readable = { $folder ->
     }
 folder_too_broad = Diskinizin tamamını veya kişisel klasörünüzün tamamını seçtiniz.
     .help = İçinden bir klasör seçin.
+fonso_admission_wait = { $reason ->
+        [computer_replaced] Başka bir bilgisayar görevi devraldı. Mesajlar artık orada yanıtlanıyor.
+        [residence_pending] Kopyalama veya geri yüklemeden sonra { -cortexkit } bu Fonsonun hangi bilgisayarda çalıştığını henüz doğrulamadı.
+        [replacement_summary_pending] İlk bilgisayar yeniden kullanılıyor. { -cortexkit } hangi işlerin yarıda kaldığını kontrol ediyor.
+        [folder_not_approved] Geri yüklemeden sonra proje klasörünün hâlâ onaylanması gerekiyor.
+        [restored_chat_pending] { -cortexkit }, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ediyor.
+        [restored_chat_missing] Bu Fonso yanıt veremiyor, çünkü geri yüklemeden sonra sohbeti eksik.
+       *[other] Bu Fonso henüz mesaj alamıyor.
+    }
+    .help = { $reason ->
+        [computer_replaced] Görevi devralan bilgisayarda devam edin.
+        [residence_pending] Bilgisayarın çevrimiçi olduğundan emin olun. Kontrol bitmezse güncelleme olup olmadığına bakın.
+        [replacement_summary_pending] Mesajlar kontrol bitene kadar bekler.
+        [folder_not_approved] Proje klasörünü onaylayın veya şu anki konumunu seçin.
+        [restored_chat_pending] Mesajlar kontrol bitene kadar bekler.
+        [restored_chat_missing] Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+       *[other] Fonsonun durumuna kendi bilgisayarında bakın.
+    }
 fonso_archived = { $fonso ->
         [unnamed] Bu Fonso arşivlenmiş.
        *[other] { $fonso } arşivlenmiş.
@@ -470,6 +500,8 @@ program_keeps_model = Bu sohbeti yürüten program, devam eden bir sohbetin mode
     .help = Güncellemeleri yükleyin veya diğer modelle yeni bir sohbet başlatın.
 program_not_ready = { $program } şu anda sohbet başlatamıyor.
     .help = Biraz sonra yeniden deneyin veya başka bir program seçin.
+project_folder_changing = Bu projenin klasörü şu anda taşınıyor, bu yüzden içinde yeni bir iş başlamıyor.
+    .help = Biraz sonra yeniden deneyin.
 project_folder_not_here = { $folder ->
         [missing] { $computer ->
                 [here] Bu projenin klasörü bu bilgisayarda değil.
@@ -549,6 +581,9 @@ records_not_readable_now = { -agent-coordination } şu anda kayıtlarına ulaşa
 records_skipped = { -agent-coordination } okuyamadığı bazı mesajları atladı.
 release_details_wrong = Yayımlama bilgilerinden biri kullanılamıyor.
     .help = Bilgileri kontrol edip yeniden deneyin.
+release_has_local_skills = Bu persona yalnızca bu bilgisayarda bulunan beceri klasörlerini kullandığı için yayımlanamaz.
+    .help = Önce bu becerileri yayımlayın veya personadan çıkarın.
+
 release_needs_catalog_base = Bu persona yayımlanamaz, çünkü Katalogda olmayan bir personaya dayanıyor.
     .help = Önce temel olarak Katalogdan bir persona seçin.
 release_not_written = Yayımlanacak dosyaların klasörü yazılamadı.
@@ -709,6 +744,11 @@ switch_saving_stalled = Bu Fonso için eski mesajların kaydedilmesi bir saat bo
     .help = Daha sonra yeniden deneyin.
 switch_stopped = Başka programa geçiş tamamlanmadan durdu.
     .help = Daha sonra yeniden deneyin.
+switch_summary_spend_limit = { $resets ->
+        [missing] Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Hiçbir şey taşınmadı.
+       *[other] Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Hiçbir şey taşınmadı. Sınırın sıfırlanacağı zaman: { $resets }.
+    }
+    .help = Geçişi yeniden başlatmadan önce sınırı yükseltin veya sıfırlanmasını bekleyin.
 switch_summary_stalled = Bu sohbetin özeti bir saat boyunca ilerlemedi, bu yüzden hiçbir şey değişmedi.
     .help = Daha sonra yeniden deneyin.
 switch_turn_paused = Bu Fonso bir yanıtın ortasında ve o yanıt duraklatılmış.
@@ -721,6 +761,18 @@ switch_turn_waits_for_sign_in = Bu Fonso bir yanıtın ortasında ve o yanıt, y
     .help = Oturum açın veya o yanıtı durdurun. Sonra yeniden deneyin.
 switch_turn_waits_for_spending = Bu Fonso bir yanıtın ortasında ve o yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor.
     .help = Kararınızı verin veya o yanıtı durdurun. Sonra yeniden deneyin.
+task_goes_on_without_extra_cost = Harcama sınırına ulaşıldığı için görev ek ücret gerektirmeyen bir modelle devam ediyor. Bir şey yapmanız gerekmiyor.
+task_waits_for_model = { $waits_for ->
+    [missing] Görev bir model bekliyor.
+    [paid_choice] Görev, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+    [concurrency_full] Model, hesabın izin verdiği sayıda görevi zaten aynı anda yürüttüğü için bu görev bekliyor.
+    [routing_outage] { -ai-model-routing } yanıt vermediği için görev bekliyor.
+   *[other] Görev bir model bekliyor.
+}
+
+work_waits_for_paid_choice = İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+work_waits_for_paid_choice_more = Bu işi yapabilecek tek model, her kullanımında ücret ödediğiniz bir anahtar gerektiriyor. “Oturumlar ve anahtarlar” sayfasında Fonsoların bu anahtarı kullanıp kullanamayacağına karar verin. Onay vermediğiniz sürece iş bekleyecek.
+
 task_account_used_up = Bu görevin kullandığı hesabın sınırı doldu.
     .help = Görev, sınır sıfırlanınca veya başka bir modelle sürdürülebilir.
 task_changed_at_start = Bu görev, modeli seçilirken değiştirildiği için başlamadı.
@@ -774,6 +826,8 @@ tools_with_same_name = { $tool ->
     .help = Birini kapatın.
 turn_failed = Son yanıt bir hatayla bitti.
     .help = Devam etmek için yeniden yazın.
+turn_running = Bir yanıt yazılıyor.
+    .help = Yanıt bitince yeniden deneyin.
 updates_waiting = { -agent-coordination } bölümünden gelen yenilikler yavaş iletiliyor, bu yüzden uygulamalar ve diğer bilgisayarlarınız bir süre eski bilgiler gösterebilir.
 upload_damaged = Bu dosya eksik ulaştı.
     .help = Dosyayı yeniden ekleyin.
@@ -789,6 +843,12 @@ wake_fonsos = { $count ->
     }
 wakeups_stuck = Otomasyonlar şu anda Fonsolarınızı uyandıramıyor. Uyandırma istekleri saklanıyor.
 work_records_differ = { -agent-coordination } bölümünün süren işlerle ilgili kayıtları, kaydedilmiş olanlarla uyuşmuyor.
+work_running = { $count ->
+        [0] Bu klasörde hâlâ süren görevler var.
+        [one] Bu klasörde hâlâ süren bir görev var.
+       *[other] Bu klasörde hâlâ süren { $count } görev var.
+    }
+    .help = İş bitince yeniden deneyin.
 worker_ended = Bu görev zaten bitti.
 worker_gone = { $computer ->
         [here] Bu görev artık bu bilgisayarda değil.
@@ -830,6 +890,7 @@ change_not_possible = { $from } programından { $to } programına geçişten vaz
         [older_messages_not_saved] { $from }, eski mesajları henüz { $to } için kaydedemiyor.
         [older_messages_not_read] { $to }, eski mesajları henüz okuyamıyor. { -cortexkit } yazılımını güncelleyip yeniden deneyin.
         [memory_left_behind] Fonsonun belleği { $to } programına ulaşmadı. Yeniden deneyin. Yine orada durursa { $from } için bir güncelleme gerekiyor.
+        [spending_limit] Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Sınırı yükseltin veya sınır sıfırlandığında tekrar deneyin.
        *[other] Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.
     }
 change_part_failed = { $how ->
@@ -883,6 +944,19 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] { $fonsos } bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor.
     } Diğer sohbetleriniz bu modül olmadan devam ediyor.
 do_not_allow = İzin verme
+fonso_admission_wait_notice = { $computer ->
+        [here] { $fonsos } şu anda bu bilgisayarda mesaj alamıyor
+        [unnamed] { $fonsos } şu anda bilgisayarlarınızdan birinde mesaj alamıyor
+       *[other] { $fonsos } şu anda { $computer } bilgisayarında mesaj alamıyor
+    }
+fonso_admission_wait_notice_more = { $reason ->
+        [computer_replaced] Bilgisayarın yerini başka bir bilgisayar aldı. Mesajlar artık orada yanıtlanıyor.
+        [residence_pending] Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, { -cortexkit } orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+        [replacement_summary_pending] Bir süre başka bir bilgisayar kullanıldıktan sonra eski bilgisayar yeniden devrede. Mesajlar, { -cortexkit } hangi işlerin yarıda kaldığını belirleyene kadar bekler.
+        [folder_not_approved] Veriler bir yedekten geri yüklendi. Mesajlar, proje klasörü bilgisayarda onaylanana kadar bekler. Klasörü onaylayın veya şu anki konumunu seçin.
+        [restored_chat_pending] { -cortexkit }, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ederken mesajlar bekler.
+       *[restored_chat_missing] Sohbet bilgisayarda yok ve sohbet olmadan kimse yanıt veremez. Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+    }
 fonso_chat_missing = { $fonso } için sohbet yedekte yok.
 fonso_chat_missing_more = Panosu, işleri ve mesajları burada, ama sohbeti olmadan yanıt veremez. Sohbetin içinde olduğu başka bir yedeği geri yükleyin veya işi için yeni bir Fonso işe alın.
 fonso_chat_not_started = { $fonso } için sohbet başlamadı
@@ -904,6 +978,29 @@ fonso_files_stayed = { $computer ->
        *[other] { $fonso } taşındı, kendi dosyaları { $computer } bilgisayarında kaldı
     }
 fonso_files_stayed_more = Dosyaların bulunduğu klasör: { $folder }. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada { $fonso } ile sohbet ederek öğrenin.
+fonso_files_left_more = Tüm dosyalar hâlâ şu klasörde: { $folder }. { $count ->
+        [1] Atlanan dosya: { $files }
+       *[other] { $count } dosya atlandı: { $files }
+    }
+fonso_files_not_archived = { $how ->
+        [all] { $fonso } arşivlendi, kendi dosyaları arşive alınmadı
+       *[some] { $fonso } arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+    }
+fonso_files_not_archived_more = Dosyalar hâlâ şu klasörde: { $folder }. Arşivleme işlemi dosyaları silmez.
+fonso_files_not_written = { $computer ->
+        [here] { $fonso } taşındı, ama kendi dosyalarının bir kısmı bu bilgisayara kaydedilemedi
+        [unnamed] { $fonso } taşındı, ama kendi dosyalarının bir kısmı yeni bilgisayara kaydedilemedi
+       *[other] { $fonso } taşındı, ama kendi dosyalarının bir kısmı { $computer } bilgisayarına kaydedilemedi
+    }
+fonso_files_not_written_more = Tüm dosyalar, { $fonso } adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. { $count ->
+        [1] Atlanan dosya: { $files }
+       *[other] { $count } dosya atlandı: { $files }
+    }
+fonso_files_stayed_some = { $computer ->
+        [here] { $fonso } taşındı, kendi dosyalarının bir kısmı bu bilgisayarda kaldı
+        [unnamed] { $fonso } taşındı, kendi dosyalarının bir kısmı eski bilgisayarda kaldı
+       *[other] { $fonso } taşındı, kendi dosyalarının bir kısmı { $computer } bilgisayarında kaldı
+    }
 fonso_folder_not_approved = { $fonso }, klasörünü onaylamanızı bekliyor
 fonso_folder_not_approved_more = { $waiting ->
         [1] Bekleyen mesaj saklanıyor.
@@ -1096,6 +1193,8 @@ move_unconfirmed_more = Fonso artık orada çalışıyor, ama o bilgisayar tüm 
 program = Program
 program_takes_no_messages = { $module } mesajları almıyor
 program_takes_no_messages_more = { $fonsos } için gelen mesajlar { $stuck } boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
+project_folder_gone = Bazı sohbetler projelerinin klasörünü kaybetti
+project_folder_gone_more = { $folder } klasörü projesinden çıkarıldı ve yerine başka bir klasör gelmedi. Orada çalışan Fonsolar ve hızlı sohbetler bekliyor. Devam edebilmeleri için bu klasörü projeye yeniden ekleyin.
 records_set_back = { -cortexkit } kayıtları daha eski bir zamana ait
 records_set_back_more = Şu iki zaman arasında olanlar eksik: { $from } ve { $to }. Mesajlar kaybolmuş veya iki kez ulaşmış olabilir, bitmiş işler bitmemiş görünebilir ve cevapladığınız sorular yeniden açık.
 retire_fonso = İşe alınmış Fonso { $fonso } emekli edilsin mi?
@@ -1245,6 +1344,8 @@ work_waits_for_room_more = { $count ->
         [1] Bir görev bekliyor.
        *[other] { $count } görev bekliyor.
     } Beklemenin başlangıcı: { $since }. Sonraki deneme: { $next }. İş kendiliğinden devam edecek.
+worker_folder_not_joined = Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
+worker_folder_not_joined_more = Tüm dosyalar hâlâ şu klasörde: { $folder }. Her dakika otomatik olarak yeniden deneniyor. Kendiniz onarmak isterseniz projenin yeni klasörünü bir terminalde açıp şu komutu çalıştırın: git worktree repair
 hook_removed_both = Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır. Mesajlarınızı ve araç sonuçlarını da onun değişiklikleri olmadan görürler.
 hook_removed_changes = Bundan sonra Fonsolarınız mesajlarınızı ve araç sonuçlarını bu modülün değişiklikleri olmadan görür.
 hook_removed_checks = Bundan sonra Fonsolarınızın araç çağrıları bu modülün denetimi olmadan çalışır.
@@ -1271,3 +1372,10 @@ module_program_too_old = { $programs ->
     }
 module_refused_to_say = “{ $module }” modülü çalışıyor, ancak sohbetlerde ne yaptığını söylemeyi reddetti.
 your_chats = Sohbetleriniz
+
+fonso_persona_missing = { $computer ->
+        [here] { $fonso } için seçilen persona artık bu bilgisayarda yüklü değil.
+        [unnamed] { $fonso } için seçilen persona, bu Fonsonun çalıştığı bilgisayarda artık yüklü değil.
+       *[other] { $fonso } için seçilen persona artık { $computer } bilgisayarında yüklü değil.
+    }
+fonso_persona_missing_more = { $fonso } mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya { $fonso } sayfasında başka bir persona seçin.

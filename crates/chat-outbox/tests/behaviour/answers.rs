@@ -13,8 +13,8 @@ use chat_outbox::{
 use serde_json::{Value, json};
 
 use crate::support::{
-    App, AsId, MINUTE, OK, SECOND, at, id_in, room, sent, studio, to_a_post_of_the_room, to_mila,
-    to_the_room, words,
+    App, AsId, MINUTE, OK, SECOND, at, guarded, id_in, room, sent, studio, to_a_post_of_the_room,
+    to_mila, to_the_room, words,
 };
 
 /// What the page shows a few seconds after the answer.
@@ -45,9 +45,10 @@ enum Again {
     No,
     SameId,
     NewId,
+    Guarded,
 }
 
-use Again::{NewId, No, SameId};
+use Again::{Guarded, NewId, No, SameId};
 use Then::{Arrived, Stops, Taken, TakenAwaits, Waits};
 
 fn refusal(by: ForNow, named: Option<i64>) -> Then {
@@ -124,7 +125,7 @@ fn answers() -> Vec<(&'static str, Then)> {
         ("phone-reader-harness-not-installed-v1/01-send-not-installed.json", Stops(no_program("claude-code", false), SameId)),
         ("phone-reader-harness-not-installed-v1/02-send-broken.json", Stops(no_program("claude-code", true), SameId)),
         ("phone-reader-harness-not-installed-v1/03-send-again-after-install.json", Taken),
-        ("phone-reader-recovery-v3/01-finished-without-delivery.json", Stops(not_delivered("error"), NewId)),
+        ("phone-reader-recovery-v3/01-finished-without-delivery.json", Stops(not_delivered("error"), No)),
         ("phone-reader-recovery-v3/03-prompt-description-unavailable.json", Taken),
         ("phone-reader-recovery-v3/07-send-without-key.json", Stops(Why::Invalid, No)),
         ("phone-reader-send-awaits-v2/01-send-restarting.json", Taken),
@@ -144,7 +145,7 @@ fn answers() -> Vec<(&'static str, Then)> {
         ("phone-reader-send-moved-v2/02-send-moved-here.json", Waits(On::Move)),
         ("phone-reader-send-moved-v2/03-send-runner-moved.json", Waits(On::Move)),
         ("phone-reader-send-moved-v2/04-send-runner-moved-no-holder.json", Waits(On::Move)),
-        ("phone-reader-send-not-delivered-v1/01-send-refused.json", Stops(not_delivered("handover_failed"), NewId)),
+        ("phone-reader-send-not-delivered-v1/01-send-refused.json", Stops(not_delivered("handover_failed"), No)),
         ("phone-reader-send-released-v1/01-send-released.json", Stops(Why::Released { deleted_at: Some(1_795_394_242_735) }, No)),
         ("phone-reader-send-released-v1/02-send-released-no-time.json", Stops(Why::Released { deleted_at: None }, No)),
         ("phone-reader-send-runner-moving-v2/01-send-runner-moving.json", Waits(On::Move)),
@@ -180,19 +181,20 @@ type Lines = Vec<(&'static str, Vec<(&'static str, Then)>)>;
 fn lists() -> Lines {
     // The moment at which the recorded messages with an account's reason have ended.
     const ENDED: i64 = 1_767_225_605_000;
-    let account = |by, pause: i64| Stops(refused(by, Some(ENDED + pause * 1_000)), NewId);
-    let model_list = |list| Stops(refused(ForNow::ModelList(list), None), NewId);
-    let unsent = |reason| Stops(not_delivered(reason), NewId);
+    let account = |by, pause: i64| Stops(refused(by, Some(ENDED + pause * 1_000)), Guarded);
+    let model_list = |list| Stops(refused(ForNow::ModelList(list), None), Guarded);
+    let unsent = |reason| Stops(not_delivered(reason), Guarded);
     let unreadable = Some("attachment_unreadable".to_owned());
     vec![
-        ("chat-list-queued-refusals-v1/model-unknown.json", vec![("q1", Stops(model_gone(ModelEnd::Unknown, None), NewId))]),
-        ("chat-list-queued-refusals-v1/off.json", vec![("q1", Stops(Why::ProgramSwitchedOff { harness: None }, NewId))]),
-        ("chat-list-queued-refusals-v1/provider-not-signed-in.json", vec![("q1", Stops(model_gone(ModelEnd::NotSignedIn, None), NewId))]),
-        ("chat-list-spending-placement-v1/queued.json", vec![("q1", Stops(Why::SpendingPlacementChanged, NewId))]),
+        ("chat-list-queued-refusals-v1/model-unknown.json", vec![("q1", Stops(model_gone(ModelEnd::Unknown, None), Guarded))]),
+        ("chat-list-queued-refusals-v1/off.json", vec![("q1", Stops(Why::ProgramSwitchedOff { harness: None }, Guarded))]),
+        ("chat-list-queued-refusals-v1/provider-not-signed-in.json", vec![("q1", Stops(model_gone(ModelEnd::NotSignedIn, None), Guarded))]),
+        ("chat-list-spending-placement-v1/queued.json", vec![("q1", Stops(Why::SpendingPlacementChanged, Guarded))]),
         ("phone-message-idempotency-v1/transcript-page.json", vec![("81da9e96-3e61-4e48-92d4-fbf1d7075710", Arrived)]),
         ("phone-reader-account-wait-v2/05-queued-limit.json", vec![("q1", account(ForNow::AccountLimit, 120))]),
-        ("phone-reader-account-wait-v2/06-queued-selection.json", vec![("q1", account(ForNow::NoAccountNow, 30))]),
-        ("phone-reader-account-wait-v2/07-queued-final.json", vec![("q1", Stops(Why::NoAccount, NewId))]),
+        // A finished run can also produce this account-selection refusal. Its delay is known, but a second send isn't safe.
+        ("phone-reader-account-wait-v2/06-queued-selection.json", vec![("q1", Stops(refused(ForNow::NoAccountNow, Some(ENDED + 30_000)), No))]),
+        ("phone-reader-account-wait-v2/07-queued-final.json", vec![("q1", Stops(Why::NoAccount, Guarded))]),
         ("phone-reader-capacity-wait-v1/04-queued-unsent.json", vec![("q1", account(ForNow::AccountBusy, 60))]),
         ("phone-reader-catalog-withdrawn-v1/04-page-unsent-withdrawn.json", vec![("04-page-unsent-withdrawn", model_list(ModelList::Withdrawn))]),
         ("phone-reader-catalog-withdrawn-v1/05-page-unsent-refresh-failed.json", vec![("05-page-unsent-refresh-failed", model_list(ModelList::Unchecked))]),
@@ -207,7 +209,7 @@ fn lists() -> Lines {
         ("phone-reader-send-host-refused-v1/02-newest-page.json", vec![("c-unsent", Stops(Why::HostRefused(unreadable), No))]),
         ("phone-reader-send-not-delivered-v1/02-newest-page.json", vec![("c-unsent", unsent("handover_failed"))]),
         // The rooms.
-        ("desktop-operator-v1/rooms-posts-watch-pending.json", vec![("refused-post", unsent("rate_limited"))]),
+        ("desktop-operator-v1/rooms-posts-watch-pending.json", vec![("refused-post", Stops(not_delivered("rate_limited"), NewId))]),
         ("rooms-operator-hub-v1/healthy-read.json", vec![("hub-state-post", Taken)]),
         ("rooms-operator-hub-v1/moving-read-watch.json", vec![("hub-state-post", TakenAwaits("moving"))]),
         ("rooms-operator-hub-v1/moving-read.json", vec![("hub-state-post", TakenAwaits("moving"))]),
@@ -396,6 +398,10 @@ fn then(app: &mut App, id: &str) -> Then {
                 return Stops(why, No);
             }
             let actions = app.wants_again(id, "a-new-id");
+            if matches!(&actions[..], [chat_outbox::Action::Send(_)]) {
+                guarded(&actions, id, "a-new-id");
+                return Stops(why, Guarded);
+            }
             let again = if id_in(&sent(&actions[1..])) == id.as_id() {
                 SameId
             } else {
@@ -420,6 +426,34 @@ fn each_recorded_answer_has_its_meaning() {
 }
 
 #[test]
+fn a_final_runner_refusal_ends_a_passing_refusal() {
+    let mut app = App::at_studio();
+    let first = app.sends("m1");
+    let passing = read("phone-reader-capacity-wait-v1/05-send-refused.json");
+    assert_eq!(
+        app.does(Event::Ended(first.number, outcome(answer(&passing)))),
+        []
+    );
+    assert_eq!(app.waits(30 * SECOND - 1), []);
+    let repeat = sent(&app.waits(1));
+    assert_eq!(id_in(&repeat), id_in(&first));
+
+    // A final answer to the same letter must end the earlier automatic wait.
+    let last = read("phone-reader-account-wait-v2/04-selection-final.json");
+    assert_eq!(
+        app.does(Event::Ended(repeat.number, outcome(answer(&last)))),
+        []
+    );
+    assert_eq!(app.why("m1"), Why::NoAccount);
+    assert_eq!(app.waits(30 * MINUTE), []);
+    assert_eq!(app.is_here("studio"), []);
+    assert_eq!(app.waits(MINUTE), []);
+    assert_eq!(app.why("m1"), Why::NoAccount);
+    assert!(app.offers("m1").edit);
+    assert_eq!(app.message("m1").text.as_ref(), words("m1"));
+}
+
+#[test]
 fn each_recorded_list_has_its_meaning() {
     for (name, expected) in lists() {
         let file = read(name);
@@ -435,11 +469,13 @@ fn each_recorded_list_has_its_meaning() {
                 Event::RoomShows(RoomShows {
                     room: room(),
                     events: Vec::new(),
+                    posts: Vec::new(),
                     oldest: None,
                     waiting: Some(WaitingPosts::read(&answer)),
                 })
             } else {
                 app.answers(&request, OK);
+                app.offers_retry_at(studio());
                 Event::ChatShows(ChatShows {
                     chat: studio(),
                     messages: shows(crate::answers::answer(&file)),
@@ -583,14 +619,16 @@ fn an_answer_that_cannot_be_read_is_no_answer() {
 #[rustfmt::skip]
 #[test]
 fn answers_without_a_sample() {
-    let chat: [(&str, &str, Then); 14] = [
+    let chat: [(&str, &str, Then); 16] = [
         ("account_limit_exhausted", "", Stops(Why::Unknown, No)),
         ("later_code", r#"{"class":"transient"}"#, refusal(ForNow::Busy, None)),
         ("later_code", r#"{"class":"final"}"#, Stops(Why::Unknown, No)),
         ("runner_refused", "", Stops(Why::Unknown, No)),
         ("runner_refused", r#"{"class":"final"}"#, Stops(Why::RunnerRefused, No)),
         ("runner_refused", r#"{"class":"final","runnerCode":"pre_user_unavailable"}"#, Stops(Why::NotChecked, SameId)),
-        ("runner_refused", r#"{"class":"transient","runnerCode":"pre_user_unavailable"}"#, refusal(ForNow::Busy, None)),
+        ("runner_refused", r#"{"class":"transient","runnerCode":"pre_user_unavailable"}"#, Stops(Why::NotChecked, No)),
+        ("runner_refused", r#"{"class":"unknown","runnerCode":"pre_user_unavailable"}"#, Stops(Why::NotChecked, No)),
+        ("runner_refused", r#"{"runnerCode":"pre_user_unavailable"}"#, Stops(Why::NotChecked, No)),
         ("runner_refused", r#"{"runnerCode":"concurrency_full"}"#, refusal(ForNow::AccountBusy, None)),
         ("runner_refused", r#"{"class":"final","runnerCode":"catalog_withdrawn"}"#, Stops(Why::RunnerRefused, No)),
         ("runner_refused", r#"{"class":"transient","runnerCode":"catalog_withdrawn","cause":7}"#, refusal(ForNow::ModelList(ModelList::Other), None)),
@@ -621,7 +659,7 @@ fn answers_without_a_sample() {
         assert_eq!(then(&mut app, "m1"), expected, "{code} {detail}");
     }
     for (body, expected) in [
-        (r#"{"ok":false,"code":"not_delivered"}"#, Stops(Why::NotDelivered(None), SameId)),
+        (r#"{"ok":false,"code":"not_delivered"}"#, Stops(Why::NotDelivered(None), No)),
         (r#"{"ok":false,"code":"not_delivered","reason":"host_refused"}"#, Stops(Why::HostRefused(None), No)),
         (r#"{"ok":false,"code":"later_code","terminal":true}"#, Stops(Why::Unknown, No)),
     ] {
@@ -673,16 +711,92 @@ fn a_folder_or_a_model_that_is_gone_is_said_by_its_own_name() {
         (r#"{"reason":"runner_refused","runnerCode":"invalid_params","cause":"workdir_missing","endedAtMs":5}"#, no_folder(None)),
         (r#"{"reason":"error","runnerCode":"provider_not_signed_in","detail":{"provider":"openai-platform","model":"gpt-6-luna"}}"#, model_gone(NotSignedIn, luna)),
         (r#"{"reason":"error","runnerCode":"model_unknown"}"#, model_gone(Unknown, None)),
-        (r#"{"reason":"runner_refused","runnerCode":"pre_user_unavailable"}"#, Why::NotChecked),
     ];
     for (entry, why) in entries {
         let mut app = App::at_studio();
         app.has_taken("m1");
-        let entry: Value = serde_json::from_str(entry).expect("JSON");
+        let mut entry: Value = serde_json::from_str(entry).expect("JSON");
+        entry["state"] = json!("unsent");
         app.shows(&[("m1", Shows::read("refused", entry.as_object().expect("an entry")))]);
         // The computer keeps this end under the message's id.
-        assert_eq!(then(&mut app, "m1"), Stops(why, NewId), "{entry}");
+        app.offers_retry_at(studio());
+        assert_eq!(then(&mut app, "m1"), Stops(why, Guarded), "{entry}");
     }
+}
+
+#[test]
+fn a_saved_offer_is_not_proof_of_a_final_refusal_at_admission() {
+    let mut app = App::at_studio();
+    let request = app.sends("first");
+    app.refuses(
+        &request,
+        "runner_refused",
+        r#"{"class":"final","runnerCode":"pre_user_unavailable"}"#,
+    );
+    app.starts_again(SECOND);
+    assert!(app.offers("first").send_again);
+
+    // Earlier versions stored the same offer even if the refusal had no class.
+    let id = "first".as_id();
+    let record = std::str::from_utf8(app.disk[&id].bytes()).unwrap();
+    let old = record.replace(r#","refused_before_turn":true"#, "");
+    assert_ne!(old, record);
+    app.disk
+        .insert(id, chat_outbox::Record::new(old.into_bytes()));
+    app.starts_again(SECOND);
+    assert_eq!(app.why("first"), Why::NotChecked);
+    assert!(!app.offers("first").send_again);
+}
+
+#[test]
+fn a_missing_check_allows_a_retry_only_when_non_delivery_is_proved() {
+    for body in [
+        r#"{"ok":false,"code":"not_delivered","runnerCode":"pre_user_unavailable","terminal":true}"#,
+        r#"{"ok":false,"code":"not_delivered","runnerCode":"pre_user_unavailable","terminal":true,"reason":"error"}"#,
+        r#"{"ok":false,"code":"not_delivered","reason":"pre_user_unavailable"}"#,
+    ] {
+        let mut app = App::at_studio();
+        let request = app.sends("first");
+        app.answers(&request, body);
+        assert_eq!(then(&mut app, "first"), Stops(Why::NotChecked, No));
+        app.starts_again(SECOND);
+        assert!(!app.offers("first").send_again);
+    }
+
+    let mut app = App::at_studio();
+    let request = app.sends("lost");
+    app.answers(&request, "{}");
+    let repeated = sent(&app.waits(5 * SECOND));
+    app.refuses(
+        &repeated,
+        "runner_refused",
+        r#"{"runnerCode":"pre_user_unavailable","class":"final"}"#,
+    );
+    assert_eq!(app.why("lost"), Why::MayHaveArrived);
+    assert!(!app.offers("lost").send_again);
+
+    for reason in [
+        "runner_refused",
+        "routing_refused",
+        "start_refused",
+        "error",
+    ] {
+        let mut app = App::at_studio();
+        app.has_taken("m1");
+        let entry = json!({"state":"unsent", "reason":reason, "runnerCode":"pre_user_unavailable"});
+        app.shows(&[("m1", Shows::read("refused", entry.as_object().unwrap()))]);
+        assert_eq!(then(&mut app, "m1"), Stops(Why::NotChecked, No));
+        app.starts_again(SECOND);
+        assert!(!app.offers("m1").send_again);
+    }
+    let mut app = App::at_studio();
+    let request = app.sends("started");
+    app.answers(
+        &request,
+        r#"{"ok":true,"runId":"r1","error":{"providerCode":"pre_user_unavailable"}}"#,
+    );
+    assert_eq!(then(&mut app, "started"), Taken);
+    assert!(!app.offers("started").send_again);
 }
 
 #[test]

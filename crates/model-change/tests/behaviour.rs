@@ -116,6 +116,97 @@ fn bare_ask_false_sends_and_closes_after_slow() {
 }
 
 #[test]
+fn expired_press_keeps_the_exact_choice_until_a_fresh_press() {
+    for slow in [true, false] {
+        for (offered, basis, from) in [
+            (false, None, None),
+            (true, None, Some(ModelFrom::NextRun)),
+            (true, Some(" exact/一 "), Some(ModelFrom::NextStep)),
+        ] {
+            let (mut choice, id) = pending(facts());
+            if slow {
+                choice.slow();
+            }
+            choice.expire_press();
+            let reply = response(&facts(), false, basis, json!([]), json!([]));
+            let action = if offered {
+                answer(&mut choice, id, &reply)
+            } else {
+                choice.costs(id, CostsAnswer::NotOffered)
+            };
+            assert_eq!(action, None);
+            choice.expire_press();
+            assert_eq!(choice.facts(facts()), None);
+            assert_eq!(choice.costs(id, CostsAnswer::Lost), None);
+            let page = choice.sheet(&HERE).unwrap();
+            assert_eq!(ids(&page), [Change, Cancel]);
+            assert!(page.buttons[0].filled);
+            assert!(page.lines.is_empty());
+            assert_eq!(choice.press(Now), None);
+            assert_eq!(
+                choice.press(Change),
+                Some(sends(facts().picked.selection, from, basis))
+            );
+            assert_eq!(choice.press(Change), None);
+            assert_eq!(choice.sheet(&HERE), None);
+        }
+    }
+}
+
+#[test]
+fn expired_press_never_carries_the_basis_to_another_turn() {
+    let (mut choice, id) = pending(facts());
+    choice.expire_press();
+    let reply = response(&facts(), false, Some("old"), json!([]), json!([]));
+    assert_eq!(answer(&mut choice, id, &reply), None);
+    let mut next = facts();
+    next.turn = running("another");
+    let second = read(choice.facts(next.clone()).unwrap());
+    assert_eq!(choice.press(Change), None);
+    assert_eq!(answer(&mut choice, id, &reply), None);
+    let reply = response(&next, false, Some("new"), json!([]), json!([]));
+    assert_eq!(answer(&mut choice, second, &reply), None);
+    assert_eq!(
+        choice.press(Change),
+        Some(sends(
+            next.picked.selection,
+            Some(ModelFrom::NextStep),
+            Some("new")
+        ))
+    );
+}
+
+#[test]
+fn expired_press_when_the_turn_ends_never_sends_by_itself() {
+    for answered in [true, false] {
+        let (mut choice, id) = pending(facts());
+        choice.expire_press();
+        if answered {
+            let reply = response(&facts(), false, Some("old"), json!([]), json!([]));
+            assert_eq!(answer(&mut choice, id, &reply), None);
+        }
+        let mut idle = facts();
+        idle.turn = Turn::None;
+        assert_eq!(choice.facts(idle), None);
+        assert_eq!(ids(&choice.sheet(&HERE).unwrap()), [Change, Cancel]);
+        assert_eq!(choice.costs(id, CostsAnswer::NotOffered), None);
+        if answered {
+            assert_eq!(
+                choice.press(Change),
+                Some(sends(
+                    facts().picked.selection,
+                    Some(ModelFrom::NextRun),
+                    None
+                ))
+            );
+        } else {
+            assert_eq!(choice.press(Cancel), Some(Does::Close));
+            assert_eq!(choice.press(Change), None);
+        }
+    }
+}
+
+#[test]
 fn rule_04_ask_true_shows_the_lines_and_buttons() {
     let (mut choice, id) = pending(facts());
     assert_eq!(

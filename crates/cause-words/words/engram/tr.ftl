@@ -62,9 +62,9 @@ backup_project_skipped = Bir proje klasörü bu yedeğe alınamadı.
     .short = Bir proje klasörü yedeklenmedi
     .help = Klasörün erişilebilir olduğunu ve bilgisayarın yedek listesini okuyabildiğini kontrol edin.
 
-backup_retired_list_unavailable = Bilgisayar, artık yedeklenmeyen verilerle ilgili bilgileri yenileyemedi.
-    .short = Artık yedeklenmeyen veriler listesi yenilenemedi
-    .help = Son kopyayı silmeden önce yeniden kontrol edin.
+backup_retired_cache_kept = { -backup-and-restore } eski bir önbelleği kaldıramadı.
+    .short = Eski bir önbellek kaldırılamadı
+    .help = Herhangi bir şeyi taşımadan önce uyarının ayrıntılarından önbelleğin konumunu kontrol edin.
 
 backup_source_missing = { $computer ->
         [here] Daha önce yedeklenen veriler bu bilgisayarda bulunamadı.

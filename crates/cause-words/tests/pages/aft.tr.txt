@@ -381,6 +381,9 @@ windows_sandbox_needs_update
 
 Phrases
 
+local_secret_allow_hour (button)
+    all: Bir saatliğine izin ver
+
 local_secret_allow_hours (button)
     all: 2 saatliğine izin ver
     hours 0: 0 saatliğine izin ver
@@ -392,7 +395,7 @@ local_secret_allow_once (button)
     all: Bir kez izin ver
 
 local_secret_allow_session (button)
-    all: Bu sohbet için izin ver
+    all: Bu sohbet bitene kadar izin ver
 
 local_secret_command (label)
     all: Komut
@@ -401,13 +404,13 @@ local_secret_decline (button)
     all: Reddet
 
 local_secret_expects (label)
-    all: Fonsonun beklediği sonuç
+    all: Fonso ne olmasını bekliyor?
 
 local_secret_folder (label)
     all: Klasör
 
 local_secret_git_fetch_prompt (sentence)
-    all: Git programının model.json deposundan kayıtlı oturumunuzla veri indirmesine izin verilsin mi?
+    all: Git programının kayıtlı oturum açma bilgilerinizle model.json deposundan veri indirmesine izin verilsin mi?
 
 local_secret_git_fetch_title (title)
     all: Git ile indirmeye izin verilsin mi?
@@ -416,13 +419,13 @@ local_secret_git_how (label)
     all: Nasıl çalışır
 
 local_secret_git_push_prompt (sentence)
-    all: Git programının model.json deposuna kayıtlı oturumunuzla değişiklik göndermesine izin verilsin mi?
+    all: Git programının kayıtlı oturum açma bilgilerinizle model.json deposuna değişiklik göndermesine izin verilsin mi?
 
 local_secret_git_push_title (title)
     all: Git ile değişiklik göndermeye izin verilsin mi?
 
 local_secret_git_token (value)
-    all: Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca model.json adresine giden isteklere ekler.
+    all: Git, oturum açma bilgilerinizi hiçbir zaman görmez. Temel Ajan Araçları bu bilgileri yalnızca model.json adresine giden isteklere ekler.
 
 local_secret_purpose (label)
     all: Fonso şöyle açıklıyor
@@ -431,19 +434,19 @@ local_secret_send (button)
     all: Gönder
 
 local_secret_ssh_allows (label)
-    all: Neye izin verir
+    all: Onay verirseniz neye izin vermiş olursunuz?
 
 local_secret_ssh_passphrase (label)
     all: model.json SSH anahtarının parolası
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, model.json sunucusunda model.json kullanıcısı olarak her komutu çalıştırabilir.
+    all: Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. Fonso ve SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, model.json sunucusunda model.json kullanıcısı olarak her komutu çalıştırabilir.
 
 local_secret_ssh_passphrase_title (title)
-    all: model.json@model.json sunucusunda oturum açmak için model.json SSH anahtarının parolası girilsin mi?
+    all: model.json sunucusunda model.json olarak oturum açmak için model.json SSH anahtarının parolası girilsin mi?
 
 local_secret_ssh_prompt (sentence)
-    all: model.json@model.json sunucusunda SSH anahtarınızla oturum açılsın mı?
+    all: model.json sunucusunda model.json olarak SSH anahtarınızla oturum açılsın mı?
 
 local_secret_ssh_shell (value)
     all: Oturum açıldıktan sonra Fonso, model.json sunucusunda model.json kullanıcısı olarak her komutu çalıştırabilir.
@@ -455,13 +458,13 @@ local_secret_sudo_password (label)
     all: model.json bilgisayarındaki model.json kullanıcısının parolası
 
 local_secret_sudo_prompt (sentence)
-    all: Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+    all: Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır. Parola yalnızca bu komut için kullanılır. Fonso parolayı hiçbir zaman görmez.
 
 local_secret_sudo_title (title)
     all: model.json bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
 
 local_secret_undoable (label)
-    all: Fonsoya göre geri alınabilir mi?
+    all: Fonso’ya göre bu işlem geri alınabilir mi?
 
 local_secret_undoable_no (value)
     all: Hayır
@@ -482,7 +485,7 @@ permission_read_file (sentence)
     all: Yalnızca bu dosyayı okumak için geçerlidir.
 
 permission_read_tree (sentence)
-    all: Bu klasörün içindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
 
 permission_remote_read (sentence)
     all: model.json bilgisayarındaki model.json, model.json klasöründeki dosyaları okumak istiyor.
@@ -512,27 +515,30 @@ permission_row_programs_with_checkouts (label)
     programs 2 of 1000002: Korumalı alanın dışında çalışabilir: a.txt, b.txt ve 1000000 tane daha. Şu çalışma kopyalarında da: a.txt, b.txt ve c.txt
 
 permission_row_read_file (label)
-    all: model.json dosyasını okuma
+    all: model.json dosyasını okuma izni
 
 permission_row_read_tree (label)
-    all: model.json içindeki dosyaları okuma
+    all: model.json içindeki dosyaları okuma izni
 
 permission_row_remote_read (label)
-    all: f1 · model.json
-    agent without a name: f2 · model.json
+    all: model.json bilgisayarındaki f1 yalnızca okuyabilir
+    agent without a name: model.json bilgisayarındaki f2 yalnızca okuyabilir
 
 permission_row_remote_write (label)
-    all: f1 · model.json
-    agent without a name: f2 · model.json
+    all: model.json bilgisayarındaki f1 okuyabilir ve değiştirebilir
+    agent without a name: model.json bilgisayarındaki f2 okuyabilir ve değiştirebilir
 
 permission_row_write_file (label)
-    all: model.json dosyasını okuma ve değiştirme
+    all: model.json dosyasını okuma ve değiştirme izni
 
 permission_row_write_tree (label)
-    all: model.json içindeki dosyaları okuma ve değiştirme
+    all: model.json içindeki dosyaları okuma ve değiştirme izni
 
 permission_write_file (sentence)
     all: Yalnızca bu dosyayı okumak ve değiştirmek için geçerlidir.
 
 permission_write_tree (sentence)
-    all: Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    all: Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+
+sandbox_escape_agent_writable (sentence)
+    all: Bir Fonso, bu komutun başlatabileceği bir programı değiştirebileceği için her seferinde onayınız istenir.

@@ -1,0 +1,144 @@
+{
+ "from": "cortexkit-cloud, tag removals-other-v1, test-vectors/removals-other/routes.json: the cases that a phone meets, without their tokens",
+ "cases": [
+  {
+   "name": "phone (off): challenge",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\"}",
+   "status": 200,
+   "headers": {
+    "ck-removal-entries": "rendezvous:7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14, machine:01R0JWVT40GXFS8PZKJ2D6G0YZ",
+    "ck-removal-scope": "account"
+   },
+   "reply": "{\"challenge_id\":\"01R0JWVT40DPF4J8W7VA7T561C\",\"nonce\":\"zzTsg6gL_HYHaBh2jPa70a3b4O_NAIQMRE0RNRX8iTw\",\"expires_at_ms\":\"1924779900000\",\"account\":\"01K00000000000000000000D01\",\"lifecycle_generation\":\"1\",\"removal_id\":\"01R0JWVT4088T0D8JHV356GJM1\",\"removal_version\":\"1\",\"action\":\"authorize\",\"kind\":\"revoke\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36\",\"ed25519_pubkey_hex\":\"5e212c0980e4b39fc09721134aa02109374edfd260c0d3d03cb501c8d65457a9\",\"x25519_pubkey_hex\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"actor_roster\":\"rendezvous\",\"actor_device_id\":\"ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527\",\"actor_approval_generation\":\"1\",\"actor_key_id\":\"01R0JWVT40DTP6SJBWNM2CKZVJ\",\"transcript\":\"ck-phone-device-removal-authorize-v1|account.cortexkit.io|01K00000000000000000000D01|1|01R0JWVT4088T0D8JHV356GJM1|1|revoke|rendezvous|7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14|1|92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36|rendezvous|ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527|1|01R0JWVT40DTP6SJBWNM2CKZVJ|01R0JWVT40DPF4J8W7VA7T561C|zzTsg6gL_HYHaBh2jPa70a3b4O_NAIQMRE0RNRX8iTw|1924779900000\"}"
+  },
+  {
+   "name": "phone (off): decide",
+   "path": "/v1/device/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40DPF4J8W7VA7T561C\",\"signature\":\"c6c533cfea995fae073cc749aff44c5bb49818eddd5c4a446638c81aaa559a5372fd676008fcc4a78fbf257a314b597af32ad6e851f6bfba8f81d04adf9a096b\"}",
+   "status": 200,
+   "headers": {},
+   "reply": "{\"removal\":{\"removal_id\":\"01R0JWVT4088T0D8JHV356GJM1\",\"account\":\"01K00000000000000000000D01\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36\",\"ed25519_pubkey_hex\":\"5e212c0980e4b39fc09721134aa02109374edfd260c0d3d03cb501c8d65457a9\",\"x25519_pubkey_hex\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"kind\":\"revoke\",\"device_name\":\"Travel laptop\",\"platform\":\"macos\",\"signin_method\":\"github\",\"created_at_ms\":\"1924779600000\",\"execute_after_ms\":\"1924952400000\",\"state\":\"retiring\",\"state_version\":\"1\",\"automatic_hold\":null,\"owner_fenced\":false,\"external_cleanup_pending\":true},\"scope\":\"account\",\"entries\":[{\"roster\":\"rendezvous\",\"device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\"},{\"roster\":\"machine\",\"device_id\":\"01R0JWVT40GXFS8PZKJ2D6G0YZ\"}]}"
+  },
+  {
+   "name": "ck account (off): another signature refused",
+   "path": "/v1/machine/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40XT5RAYJ0GZ8J7QPA\",\"signature\":\"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"}",
+   "status": 409,
+   "headers": {},
+   "reply": "{\"error\":\"challenge_spent\"}"
+  },
+  {
+   "name": "phone (enforced): challenge",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\"}",
+   "status": 200,
+   "headers": {
+    "ck-removal-entries": "rendezvous:7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14, machine:01R0JWVT40GXFS8PZKJ2D6G0YZ",
+    "ck-removal-scope": "account"
+   },
+   "reply": "{\"challenge_id\":\"01R0JWVT40XHY0HMF61DMNDKB1\",\"nonce\":\"TQ6OhhzCxE8hGNXgLOHIIiG1JFX9Kpp7D4L-jpI-YAs\",\"expires_at_ms\":\"1924779900000\",\"account\":\"01K00000000000000000000D01\",\"lifecycle_generation\":\"1\",\"removal_id\":\"01R0JWVT40E2H8TSVPN0XWJMC1\",\"removal_version\":\"1\",\"action\":\"authorize\",\"kind\":\"revoke\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36\",\"ed25519_pubkey_hex\":\"5e212c0980e4b39fc09721134aa02109374edfd260c0d3d03cb501c8d65457a9\",\"x25519_pubkey_hex\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"actor_roster\":\"rendezvous\",\"actor_device_id\":\"ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527\",\"actor_approval_generation\":\"1\",\"actor_key_id\":\"01R0JWVT40DTP6SJBWNM2CKZVJ\",\"transcript\":\"ck-phone-device-removal-authorize-v1|account.cortexkit.io|01K00000000000000000000D01|1|01R0JWVT40E2H8TSVPN0XWJMC1|1|revoke|rendezvous|7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14|1|92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36|rendezvous|ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527|1|01R0JWVT40DTP6SJBWNM2CKZVJ|01R0JWVT40XHY0HMF61DMNDKB1|TQ6OhhzCxE8hGNXgLOHIIiG1JFX9Kpp7D4L-jpI-YAs|1924779900000\"}"
+  },
+  {
+   "name": "phone (enforced): decide",
+   "path": "/v1/device/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40XHY0HMF61DMNDKB1\",\"signature\":\"dd05342b16b4320cf9d3414567fa7fe8a4a7710b00ef02e52f9a2116f23174ef134c9fd85a9761e244126b68efea4612910f4268190f21d4d48a7a6c6f51a9c2\"}",
+   "status": 200,
+   "headers": {},
+   "reply": "{\"removal\":{\"removal_id\":\"01R0JWVT40E2H8TSVPN0XWJMC1\",\"account\":\"01K00000000000000000000D01\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"92f51f053233937c7afdd161caf87a40170bdb48ecbc78426a21cc5c2cc6fe36\",\"ed25519_pubkey_hex\":\"5e212c0980e4b39fc09721134aa02109374edfd260c0d3d03cb501c8d65457a9\",\"x25519_pubkey_hex\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\",\"kind\":\"revoke\",\"device_name\":\"Travel laptop\",\"platform\":\"macos\",\"signin_method\":\"github\",\"created_at_ms\":\"1924779600000\",\"execute_after_ms\":\"1924952400000\",\"state\":\"retiring\",\"state_version\":\"1\",\"automatic_hold\":null,\"owner_fenced\":false,\"external_cleanup_pending\":true},\"scope\":\"account\",\"entries\":[{\"roster\":\"rendezvous\",\"device_id\":\"7b0d47d93427f8311160781c7c733fd89f88970aef490d8aa0ee19a4cb8a1b14\"},{\"roster\":\"machine\",\"device_id\":\"01R0JWVT40GXFS8PZKJ2D6G0YZ\"}]}"
+  },
+  {
+   "name": "phone: another phone not allowed",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"627967ac833d07ad274bdfb6fb7ba2a336780e721e82f1447e859bf90a69ad62\"}",
+   "status": 403,
+   "headers": {},
+   "reply": "{\"error\":\"target_not_allowed\"}"
+  },
+  {
+   "name": "phone: current phone refused",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527\"}",
+   "status": 409,
+   "headers": {},
+   "reply": "{\"error\":\"removal_self\"}"
+  },
+  {
+   "name": "phone: no registered action key",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}",
+   "status": 403,
+   "headers": {},
+   "reply": "{\"error\":\"action_key_required\"}"
+  },
+  {
+   "name": "phone: desktop app challenge",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}",
+   "status": 200,
+   "headers": {
+    "ck-removal-entries": "rendezvous:e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d",
+    "ck-removal-scope": "entry"
+   },
+   "reply": "{\"challenge_id\":\"01R0JWVT40954ANK0AQTZ25GQP\",\"nonce\":\"n5DMA--_85doeMPZ0wHq7a-AUnsUvzsNucS1Pon0gn8\",\"expires_at_ms\":\"1924779900000\",\"account\":\"01K00000000000000000000D01\",\"lifecycle_generation\":\"1\",\"removal_id\":\"01R0JWVT40AJDF8V2RFM2E4TP7\",\"removal_version\":\"1\",\"action\":\"authorize\",\"kind\":\"revoke\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"cdf4f52d63f43d2229d7233fe2f9cc6d29fd1f8768afa7c8621d84a41ca7a8de\",\"ed25519_pubkey_hex\":\"9109db55f79797a396462fb895c2adcea7e8683c2f3056c07a5475155537b73e\",\"x25519_pubkey_hex\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\",\"actor_roster\":\"rendezvous\",\"actor_device_id\":\"ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527\",\"actor_approval_generation\":\"1\",\"actor_key_id\":\"01R0JWVT40DTP6SJBWNM2CKZVJ\",\"transcript\":\"ck-phone-device-removal-authorize-v1|account.cortexkit.io|01K00000000000000000000D01|1|01R0JWVT40AJDF8V2RFM2E4TP7|1|revoke|rendezvous|e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d|1|cdf4f52d63f43d2229d7233fe2f9cc6d29fd1f8768afa7c8621d84a41ca7a8de|rendezvous|ffc951aa6f2fa03096d1d1b579735b2f6f84019fe2f617aa65ff3d68705f2527|1|01R0JWVT40DTP6SJBWNM2CKZVJ|01R0JWVT40954ANK0AQTZ25GQP|n5DMA--_85doeMPZ0wHq7a-AUnsUvzsNucS1Pon0gn8|1924779900000\"}"
+  },
+  {
+   "name": "phone: desktop app removal",
+   "path": "/v1/device/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40954ANK0AQTZ25GQP\",\"signature\":\"205d74fe14582a087222aa95c0bcf54072e5f703df02f2680623925c1cd59b725a48b4e58144ec55e82417e630b936899d20facdf82b513791187b142f3dc24e\"}",
+   "status": 200,
+   "headers": {},
+   "reply": "{\"removal\":{\"removal_id\":\"01R0JWVT40AJDF8V2RFM2E4TP7\",\"account\":\"01K00000000000000000000D01\",\"target_roster\":\"rendezvous\",\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\",\"target_approval_generation\":\"1\",\"target_approval_fingerprint\":\"cdf4f52d63f43d2229d7233fe2f9cc6d29fd1f8768afa7c8621d84a41ca7a8de\",\"ed25519_pubkey_hex\":\"9109db55f79797a396462fb895c2adcea7e8683c2f3056c07a5475155537b73e\",\"x25519_pubkey_hex\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\",\"kind\":\"revoke\",\"device_name\":\"Alfonso on the study computer\",\"platform\":\"macos\",\"signin_method\":\"email\",\"created_at_ms\":\"1924779600000\",\"execute_after_ms\":\"1924952400000\",\"state\":\"retiring\",\"state_version\":\"1\",\"automatic_hold\":null,\"owner_fenced\":false,\"external_cleanup_pending\":true},\"scope\":\"entry\",\"entries\":[{\"roster\":\"rendezvous\",\"device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}]}"
+  },
+  {
+   "name": "phone: target already gone",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}",
+   "status": 404,
+   "headers": {},
+   "reply": "{\"error\":\"target_not_found\"}"
+  },
+  {
+   "name": "ck account: replaced challenge",
+   "path": "/v1/machine/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40G57250FMHVNPH9ZK\",\"signature\":\"a60199c368ca032bbdad92b179422a360e1991fa9fbf187a66351327200978f72d01ece2e1e0cde4977745dfd8a827bc190c86ba89aaaefe65f21d6198a71e06\"}",
+   "status": 409,
+   "headers": {},
+   "reply": "{\"error\":\"challenge_expired\"}"
+  },
+  {
+   "name": "ck account: removal_changed",
+   "path": "/v1/machine/removals/other",
+   "body": "{\"challenge_id\":\"01R0JWVT40N20HVWBDAKVNQ35A\",\"signature\":\"c3c94a211e632e5457c41bcbd281c11583b8cc7a308b72577de72593ea6daac00477b7610ce7e89adeac8b8aac8bb528e93ea646006912957d0d35faee92040b\"}",
+   "status": 409,
+   "headers": {},
+   "reply": "{\"error\":\"removal_changed\"}"
+  },
+  {
+   "name": "phone: eleventh hour challenge",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}",
+   "status": 429,
+   "headers": {},
+   "reply": "{\"error\":\"rate_limited\",\"retry_after_s\":3600}"
+  },
+  {
+   "name": "device feature on",
+   "path": "/v1/device/approvals",
+   "body": null,
+   "status": 200,
+   "headers": {
+    "ck-account-features": "removals-other"
+   },
+   "reply": "{\"enrollments\":[],\"cursor\":null}"
+  },
+  {
+   "name": "device feature off",
+   "path": "/v1/device/removals/other/challenge",
+   "body": "{\"target_device_id\":\"e5cde2019dc0b3e464d3d8e12952426e0acca21beabd1e499fb0265bd1e9614d\"}",
+   "status": 404,
+   "headers": {},
+   "reply": "{\"error\":\"removal_not_found\"}"
+  }
+ ]
+}

@@ -28,9 +28,9 @@ are missing here.
 `config-plan-authors-v1` says who changed a setting and what the two answers do, **from before its tag.** Its `SHA256SUMS` begins with
 `6eca98fb` and names two more files: what the service refuses, and a filing whose code no app sees before the answer.
 
-`config-plan-filed-v1` holds three cards that Connected Devices' own code has filed, as Approvals 0.90.0 serves them: a person's own settings,
-those of the CortexKit service, and the file of a project. A fourth is the last one again, from the version after it, which says in a code what a
-no does. Its `SHA256SUMS` begins with `2af31f9c`.
+`config-plan-filed-v1` holds seven settings cards from Approvals' `config-plan-filed-v1.1` recordings (`SHA256SUMS`
+starts with `0132f2f4`). Personal, service and project settings each have a card with and without `declineDoes`. A program waiting
+for approval before it writes the file has no change to undo.
 
 `config-field-texts` is from Connected Devices (Callosum), given out on 24 December 2026, before that repository had a tag for it: what it
 files for 19 changes of settings, with their words and directions. **It has no served card, so the frame around it is made up:**

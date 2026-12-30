@@ -227,24 +227,27 @@ impl Language {
     /// A joining word between two names, with the spaces that it needs beside these names. Chinese has a space between its own signs and Latin
     /// letters or numbers, and none between two of its signs: "studio 和 laptop", but "小明和小红".
     pub(crate) fn beside_names(self, before: &str, join: &str, after: &str) -> String {
-        let meet = |left: Option<char>, right: Option<char>| match (left, right) {
-            (Some(left), Some(right)) => {
-                is_han(left) && is_latin_like(right) || is_latin_like(left) && is_han(right)
-            }
-            _ => false,
-        };
         if self != Self::SimplifiedChinese {
             return join.to_owned();
         }
         let mut words = String::with_capacity(join.len() + 2);
-        if meet(before.chars().next_back(), join.chars().next()) {
+        if self.wants_a_space(before, join) {
             words.push(' ');
         }
         words.push_str(join);
-        if meet(join.chars().next_back(), after.chars().next()) {
+        if self.wants_a_space(join, after) {
             words.push(' ');
         }
         words
+    }
+
+    /// Whether a space belongs where these meet, because one is written in Chinese and the other in Latin letters.
+    pub(crate) fn wants_a_space(self, left: &str, right: &str) -> bool {
+        let (Some(left), Some(right)) = (left.chars().next_back(), right.chars().next()) else {
+            return false;
+        };
+        self == Self::SimplifiedChinese
+            && (is_han(left) && is_latin_like(right) || is_latin_like(left) && is_han(right))
     }
 
     /// Takes out the space beside a name that is written in Chinese itself. The word files have one there, because most names aren't:

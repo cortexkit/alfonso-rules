@@ -99,6 +99,8 @@ pub struct Making {
     index: Index,
     /// Rows whose parts couldn't be placed and must be tried at the next update.
     unplaced: BTreeSet<Spot>,
+    /// Ordered by time so that a growing reply doesn't scan every countdown on each word.
+    reset_wakes: BTreeSet<(i64, Spot)>,
     /// The parts whose words go on after what the entry holds, by their key,
     /// with the length of all of them.
     cut_short: HashMap<Arc<str>, u64>,
@@ -541,6 +543,9 @@ impl Making {
 
     /// Nothing counts this row any more.
     fn untie(&mut self, row: &Row, work: &mut Work) {
+        if let Some(wake) = row.made.reset_wake {
+            self.reset_wakes.remove(&(wake, row.spot.clone()));
+        }
         for key in &row.keys {
             self.cut_short.remove(key);
         }
@@ -660,6 +665,12 @@ impl Making {
 
     /// Makes the things of every entry that a change reached.
     fn make_all(&mut self, seen: Seen, work: &mut Work) {
+        work.make.extend(
+            self.reset_wakes
+                .iter()
+                .take_while(|(wake, _)| *wake <= seen.setting.now)
+                .map(|(_, spot)| spot.clone()),
+        );
         let is_set = |setting: &Setting| setting.is_same(seen.setting);
         if !self.setting.as_ref().is_some_and(is_set) {
             self.setting = Some(seen.setting.clone());
@@ -671,6 +682,10 @@ impl Making {
         while let Some(spot) = work.make.pop_first() {
             self.make(&spot, seen, work);
         }
+    }
+
+    pub(super) fn next_reset_wake(&self) -> Option<i64> {
+        self.reset_wakes.first().map(|(wake, _)| *wake)
     }
 
     /// Makes one entry's thing.
@@ -708,6 +723,14 @@ impl Making {
             None
         };
         let made = thing_with_clock(entry, words.as_deref(), seen.setting, &noting, clock);
+        if row.made.reset_wake != made.reset_wake {
+            if let Some(wake) = row.made.reset_wake {
+                self.reset_wakes.remove(&(wake, spot.clone()));
+            }
+            if let Some(wake) = made.reset_wake {
+                self.reset_wakes.insert((wake, spot.clone()));
+            }
+        }
         work.made += 1;
         self.asked.forget(spot, &row.asked);
         row.asked = self

@@ -76,7 +76,7 @@ impl MessageId {
             Some((id, number))
         });
         let (id, number) = numbered.unwrap_or((&self.0, 0));
-        let ending = format!("-p{}", number.saturating_add(1));
+        let ending = format!("-p{}", number.checked_add(1).unwrap_or(1));
         let id: String = id.chars().take(LONGEST_ID - ending.len()).collect();
         Self(id + &ending)
     }

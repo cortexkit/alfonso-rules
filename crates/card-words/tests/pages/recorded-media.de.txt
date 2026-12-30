@@ -1,0 +1,141 @@
+=== image
+
+Ausgaben für Medien erlauben?
+
+2 Bilder erstellen? Diese Anfrage könnte $0.00000025 kosten. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 2 Bilder, 512 × 512, image/png
+    Anbieter | fixture-provider
+    Modell | fixture-model
+    Kosten | $0.00000025
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== video
+
+Ausgaben für Medien erlauben?
+
+1 Video erstellen? Diese Anfrage könnte $0.0000005 kosten. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 1 Video, 4 seconds, 1280 × 720, video/mp4
+    Anbieter | fixture-provider
+    Modell | fixture-model
+    Kosten | $0.0000005
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== speech
+
+Ausgaben für Medien erlauben?
+
+Den Text in Sprache umwandeln? Diese Anfrage könnte $0.0000005 kosten. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 1 Sprachclip, 4 Zeichen, audio/wav
+    Anbieter | fixture-provider
+    Modell | fixture-model
+    Kosten | $0.0000005
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== transcription
+
+Ausgaben für Medien erlauben?
+
+Aufschreiben, was in der Aufnahme gesagt wird? Diese Anfrage könnte $0.00000125 kosten. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 2 seconds
+    Anbieter | fixture-provider
+    Modell | fixture-model
+    Kosten | $0.00000125
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== music
+
+Ausgaben für Medien erlauben?
+
+2 Musikstücke erstellen? Diese Anfrage könnte $1.00 kosten. Es ist kein Medienbudget festgelegt. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 2 Musikstücke
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | $1.00
+    Warum eine Genehmigung nötig ist | Es ist kein Medienbudget festgelegt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== allowances
+
+Ausgaben für Medien erlauben?
+
+Aufschreiben, was in der Aufnahme gesagt wird? Geschätzte Kosten: $2.00. Dafür sollen $3.00 reserviert werden. Damit würde ein Medienbudget überschritten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 1 Transkript, 2 seconds
+    Anbieter | fixture-provider
+    Modell | fixture-model
+    Kosten | Geschätzt $2.00; vorgesehene Reservierung: $3.00
+    Warum eine Genehmigung nötig ist | Damit würde ein Medienbudget überschritten.
+    Transkriptionsbudget des Projekts | Limit $1.00; übrig $1.00
+    Medienbudget insgesamt | Limit $1.00; übrig $1.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.
+
+
+=== limit
+
+Ausgaben für Medien erlauben?
+
+1 Video erstellen? Diese Anfrage könnte $2.00 kosten. Damit würde ein Ausgabenlimit überschritten. Einmal erlauben?
+
+Ausgabenübersicht
+
+    Ergebnis | 1 Video, 4 seconds
+    Anbieter | example-provider
+    Modell | example-model
+    Kosten | $2.00
+    Warum eine Genehmigung nötig ist | Damit würde ein Ausgabenlimit überschritten.
+    Tageslimit des Projekts | Limit $1.00; übrig $1.00
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+Ohne Genehmigung bleibt die Anfrage gesperrt.

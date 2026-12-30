@@ -713,6 +713,18 @@ back_in_account (value)
 choose_computer_hub (sentence)
     choice set: 要把“studio”设为你所有电脑的中心吗？
     choice clear: 要停止为你的电脑使用中心吗？
+    choice rejoin: 要让这台电脑使用“studio”作为中心吗？其他电脑不会受到影响。
+    choice rejoin, on Laptop: 要让Laptop使用“studio”作为中心吗？其他电脑不会受到影响。
+    choice rejoin, on one without a name: 要让请求批准的电脑使用“studio”作为中心吗？其他电脑不会受到影响。
+    choice rejoin_unnamed: 要让这台电脑使用另一台电脑作为中心吗？其他电脑不会受到影响。
+    choice rejoin_unnamed, on Laptop: 要让Laptop使用另一台电脑作为中心吗？其他电脑不会受到影响。
+    choice rejoin_unnamed, on one without a name: 要让请求批准的电脑使用另一台电脑作为中心吗？其他电脑不会受到影响。
+    choice leave: 要让这台电脑停止使用“studio”作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
+    choice leave, on Laptop: 要让Laptop停止使用“studio”作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
+    choice leave, on one without a name: 要让请求批准的电脑停止使用“studio”作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
+    choice leave_unnamed: 要让这台电脑停止使用另一台电脑作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
+    choice leave_unnamed, on Laptop: 要让Laptop停止使用另一台电脑作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
+    choice leave_unnamed, on one without a name: 要让请求批准的电脑停止使用另一台电脑作为中心，重新使用自己的中心吗？其他电脑不会受到影响。
     choice set, but no target: 要把一台电脑设为你所有电脑的中心吗？
 
 confirm_pairing_with_other_computer (sentence)

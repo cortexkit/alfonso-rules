@@ -1,0 +1,21 @@
+[package]
+name = "devices-page"
+description = "What a phone shows and asks about the devices of one computer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+computer-devices = { path = "../computer-devices" }
+sentences.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

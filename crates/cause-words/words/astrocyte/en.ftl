@@ -174,6 +174,12 @@ extra_run = Extra for this run only
 # Fact label. The extra money covers this one model reply only.
 extra_step = Extra for this step only
 
+# Fact value. What the media request makes. The size and the file format can follow after a comma.
+images = { $count ->
+        [one] { $count } image
+       *[other] { $count } images
+    }
+
 # Sentence in the question. The scope says whose limit or allowance this is.
 limit_amount = { $period ->
         [day] { $scope ->
@@ -228,8 +234,32 @@ limit_used = { $period ->
 # Sentence in the question. The output is a description supplied by the requester.
 make_for = Make { $output } for { $amount }?
 
+# Sentence in the question. The price follows in a sentence of its own.
+make_images = { $count ->
+        [one] Make { $count } image?
+       *[other] Make { $count } images?
+    }
+
+# Sentence in the question. The price follows in a sentence of its own.
+make_music = { $count ->
+        [one] Make { $count } piece of music?
+       *[other] Make { $count } pieces of music?
+    }
+
 # Sentence in the question. The output is a description supplied by the requester.
 make_output = Make { $output }?
+
+# Sentence in the question. An AI voice reads a text aloud, and the result is a sound file.
+make_speech = Turn the text into speech?
+
+# Sentence in the question. The speech in a recording becomes written text.
+make_transcript = Write down what is said in the recording?
+
+# Sentence in the question. The price follows in a sentence of its own.
+make_videos = { $count ->
+        [one] Make { $count } video?
+       *[other] Make { $count } videos?
+    }
 
 # Fact label. The scope says whose limit or allowance this is.
 media_allowance = { $kind ->
@@ -277,6 +307,9 @@ media_balance = { $limit } limit, { $left } left
 # Fact value. The amount to reserve is not a second fee.
 media_cost = Estimated { $estimate }, { $reserve } to reserve
 
+# Fact value. How long a video or a recording is. It can stand alone or follow after a comma.
+media_length = { $duration }
+
 # Fact label. The scope says whose limit or allowance this is.
 media_limit = { $period ->
         [day] { $scope ->
@@ -296,6 +329,9 @@ media_limit = { $period ->
 # Sentence in the question. The estimate and the amount reserved are different.
 media_reservation = Estimated cost { $estimate }, { $reserve } to reserve.
 
+# Fact value. Width and height of an image or a video in pixels.
+media_size = { $width } × { $height }
+
 # Card title.
 media_title = Allow spending for media?
 
@@ -304,6 +340,12 @@ model = Model
 
 # Fact label.
 monthly_limit = Monthly limit
+
+# Fact value. What the media request makes. Not every piece is a song.
+music_pieces = { $count ->
+        [one] { $count } piece of music
+       *[other] { $count } pieces of music
+    }
 
 # Fact label. Introduces the reason for a media approval.
 need_approval = Why approval is needed
@@ -396,8 +438,20 @@ search_resume = Otherwise, that program must resume the same search.
 # Sentence in the question. The quoted phrase is the label of the allow_once button.
 search_waiting = “Allow once” runs this search if the program that requested it is still waiting.
 
+# Fact value. Sound files in which an AI voice reads a text aloud, not recordings of a person.
+speech_clips = { $count ->
+        [one] { $count } speech clip
+       *[other] { $count } speech clips
+    }
+
 # Card title.
 spending_limit = Spending limit
+
+# Fact value. How long the text is that an AI voice reads aloud: letters, spaces and marks, not words.
+spoken_characters = { $count ->
+        [one] { $count } character
+       *[other] { $count } characters
+    }
 
 # Sentence in the question.
 step_above_limit = { $period ->
@@ -425,3 +479,15 @@ step_title = Allow { $extra } extra for this step?
 
 # Name of the module asking the question.
 tracker = { -spending-tracker }
+
+# Fact value. Written texts of what is said in a recording.
+transcripts = { $count ->
+        [one] { $count } transcript
+       *[other] { $count } transcripts
+    }
+
+# Fact value. What the media request makes. The length and the size can follow after a comma.
+videos = { $count ->
+        [one] { $count } video
+       *[other] { $count } videos
+    }

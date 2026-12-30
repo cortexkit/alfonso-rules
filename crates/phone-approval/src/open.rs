@@ -34,6 +34,15 @@ use crate::turn::Turn;
 use crate::vault::VaultStage;
 use crate::yes::SignedFace;
 
+mod transfer_open;
+use transfer_open::{TransferPage, TransferRead};
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub(crate) enum TransferSend {
+    Allow,
+    Decline(Option<String>),
+}
+
 /// An answer that has gone out and has no end yet, or had one while its page was open.
 #[derive(Clone, Debug, PartialEq)]
 pub(crate) struct Sent {
@@ -61,6 +70,8 @@ pub(crate) struct Sent {
     pub is_repeat: bool,
     /// What was on the page for a sealed answer waiting to leave.
     pub sealed_reading: Option<u64>,
+    pub transfer: Option<TransferSend>,
+    pub dispatch_blocked: bool,
 }
 
 impl Sent {
@@ -150,6 +161,17 @@ struct Underway {
     /// The event at which it began.
     begun: u64,
     until: Millis,
+    transfer: TransferRead,
+}
+
+struct ListedRow(String);
+
+impl std::fmt::Debug for ListedRow {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("ListedRow")
+            .field("card_bytes", &self.0.len())
+            .finish()
+    }
 }
 
 /// What can be read and tapped. As long as it's equal, the page's version stays.
@@ -186,7 +208,7 @@ pub(crate) struct OpenCard {
     pub app_proof: crate::AppProof,
     /// A refusal can arrive before the list or a read reflects the stricter setting.
     presence_required_in: Option<u64>,
-    own_device: Option<String>,
+    pub own_device: Option<String>,
     pub held: Option<Held>,
     /// Goes up when the card held says something else than the one before.
     reading_number: u64,
@@ -222,6 +244,7 @@ pub(crate) struct OpenCard {
     /// one has. The card inside a reply doesn't say it, and what is known stays.
     pub takes_a_list: Option<bool>,
     pub stage: Stage,
+    pub transfer: TransferPage,
     armed: Option<Armed>,
     pub line: Option<Line>,
 
@@ -242,7 +265,7 @@ pub(crate) struct OpenCard {
 
     /// The card in the last list, byte for byte. The list is told anew whenever *any* card has changed, and an old row in it
     /// is no news.
-    listed: Option<String>,
+    listed: Option<ListedRow>,
     /// When the first list without the card was asked for. A list with it begins anew.
     missing_since: Option<Millis>,
     siblings: Vec<Sibling>,
@@ -268,6 +291,17 @@ pub(crate) struct OpenCard {
 impl OpenCard {
     pub fn new(opening: Opening, unfinished: Option<Sent>, turn: &mut Turn) -> Self {
         let stage = match &unfinished {
+            Some(sent) if sent.transfer == Some(TransferSend::Allow) => {
+                match turn.transfers.guard_at(&opening.computer, &opening.id) {
+                    Some(until) => Stage::Sending {
+                        answer: sent.number,
+                        option: sent.option.clone(),
+                        until,
+                        is_overdue: false,
+                    },
+                    None => Stage::Looking(Why::NotKnown),
+                }
+            }
             // The page was closed while it was on its way. Until its end is there, nothing else goes out.
             Some(sent) => Stage::Sending {
                 answer: sent.number,
@@ -277,6 +311,10 @@ impl OpenCard {
             },
             None => Stage::Looking(Why::NotThereYet),
         };
+        let transfer = TransferPage::new(
+            turn.transfers.initialized(),
+            turn.transfers.on(&opening.computer, &opening.id).cloned(),
+        );
         let mut open = Self {
             computer: opening.computer,
             id: opening.id,
@@ -305,6 +343,7 @@ impl OpenCard {
             is_read: false,
             takes_a_list: None,
             stage,
+            transfer,
             armed: None,
             line: None,
             reading: None,
@@ -348,6 +387,9 @@ impl OpenCard {
     /// An answer that is out comes first, whatever names its card. If it has counted, the page stays with it, unless the computer
     /// says something else since, see [`finish`](Self::finish).
     pub fn leads_to(&self) -> Option<(&str, &Came)> {
+        if self.transfer_rules() {
+            return None;
+        }
         let stays = match &self.stage {
             Stage::Sending { .. } | Stage::AtTheVault(_) => true,
             Stage::Settled => self.is_answered(),
@@ -490,6 +532,9 @@ impl OpenCard {
     }
 
     fn field(&self) -> Option<&Definition> {
+        if self.transfer_rules() {
+            return None;
+        }
         let card = &self.held.as_ref()?.card;
         (card.is_pending() && self.only_decline(card).is_none())
             .then_some(card.terms.field.as_ref())
@@ -600,6 +645,9 @@ impl OpenCard {
 
     /// `with_ticks` is false for what in them belongs to the card alone, and not to what is ticked just now.
     fn offers_with(&self, with_ticks: bool) -> Vec<Offer> {
+        if self.transfer_rules() && !self.transfer_declines() {
+            return Vec::new();
+        }
         let armed = self.armed.as_ref().map(|armed| armed.option.as_str());
         let card = (self.held.iter()).map(|held| &held.card);
         let mut offers: Vec<Offer> = card
@@ -640,6 +688,9 @@ impl OpenCard {
 
     /// The text that belongs to the card, as long as an answer can still come of it.
     fn to_read(&self) -> Option<&Marker> {
+        if self.transfer_rules() {
+            return None;
+        }
         let card = &self.held.as_ref()?.card;
         let is_there = card.is_pending()
             && matches!(
@@ -817,7 +868,9 @@ impl OpenCard {
         match &self.stage {
             Stage::Checking { check, .. } => turn.act(Action::EndCheck(*check)),
             Stage::Signing(ceremony) => {
-                turn.act(Action::EndSign(ceremony.sign));
+                if !matches!(ceremony.step, crate::signing::Step::TransferRecheck { .. }) {
+                    turn.act(Action::EndSign(ceremony.sign));
+                }
                 self.line = Some(Line::Signed(SignedLine::ChangedMeanwhile));
             }
             _ => return,
@@ -916,6 +969,20 @@ impl OpenCard {
             // Without a signature only the no can go out.
             let members = signed.card.decline().filter(|_| !offer.allows)?;
             let call = calls::signed_answer(&self.computer, members);
+            if let Some(transfer) = held.card.transfer() {
+                let digest = transfer.statement_sha256.clone();
+                let until = turn.now.steady.checked_add(SENDING)?;
+                let until = self
+                    .transfer
+                    .expiry
+                    .map_or(until, |expiry| expiry.min(until));
+                turn.now.steady.checked_add(NO_END)?;
+                let mut sent =
+                    self.answer_until((call, false), &offer.id, None, None, until, turn)?;
+                sent.transfer = Some(TransferSend::Decline(digest));
+                self.sent = Some(sent.clone());
+                return Some(sent);
+            }
             let end = held.end;
             return self.goes_out(call, &offer.id, None, None, end, turn);
         }
@@ -1069,6 +1136,8 @@ impl OpenCard {
             is_tapped: false,
             is_repeat: false,
             sealed_reading: sealed.then_some(self.reading_number),
+            transfer: None,
+            dispatch_blocked: false,
         };
         self.sent = Some(sent.clone());
         Some(sent)
@@ -1331,11 +1400,16 @@ impl OpenCard {
 
     pub fn came(&mut self, came: &Came, turn: &mut Turn) {
         if came.computer != self.computer || card::id_of(&came.card).as_ref() != Some(&self.id) {
-            if came.computer == self.computer
+            if !self.transfer_rules()
+                && came.computer == self.computer
                 && let Some(newer) = Object::read(&came.card).and_then(|card| Newer::read(&card))
             {
                 self.newer.hears(newer, came.clone());
             }
+            return;
+        }
+        if self.transfer_rules() || phone_signed::is_recovery_transfer(&came.card) {
+            self.transfer_notice(self.read(&came.card), came.age, turn);
             return;
         }
         match self.read(&came.card) {
@@ -1361,6 +1435,9 @@ impl OpenCard {
                 row = Some(raw);
                 continue;
             }
+            if self.transfer_rules() {
+                continue;
+            }
             self.siblings.extend(Sibling::read(&card));
             if let Some(newer) = Newer::read(&card) {
                 let came = Came {
@@ -1373,8 +1450,8 @@ impl OpenCard {
         }
         if let Some(raw) = row {
             self.missing_since = None;
-            if self.listed.as_deref() != Some(raw.get()) {
-                self.listed = Some(raw.get().to_owned());
+            if self.listed.as_ref().map(|row| row.0.as_str()) != Some(raw.get()) {
+                self.listed = Some(ListedRow(raw.get().to_owned()));
                 let came = Came {
                     computer: listed.computer.clone(),
                     card: raw.clone(),
@@ -1385,6 +1462,10 @@ impl OpenCard {
             return;
         }
         self.listed = None;
+        if self.transfer_rules() {
+            self.transfer_missing_from_list(listed.age, turn);
+            return;
+        }
         let is_news = (self.held.as_ref()).is_none_or(|held| listed.age.asked >= held.asked);
         // A reading that is on its way began before this list. That the card still waits, it can't say any more. Only the first list
         // without the card counts here: with a slow connection, no reading would ever be new enough otherwise.
@@ -1422,6 +1503,10 @@ impl OpenCard {
             ..age
         };
         let is_older = (self.held.as_ref()).is_some_and(|held| age.asked < held.asked);
+        if self.transfer_rules() || card.transfer().is_some() {
+            self.transfer_notice(Some(card), age, turn);
+            return;
+        }
         if card.terms.what.kind.own_page().is_some() {
             return self.is_shown_elsewhere(card, age, turn);
         }
@@ -1664,7 +1749,7 @@ impl OpenCard {
 
     /// The card has to be read, beginning now or later. A reading that is under way began too early.
     pub fn want(&mut self, turn: &Turn) {
-        if matches!(self.stage, Stage::HasItsOwnPage) {
+        if !self.transfer_rules() && matches!(self.stage, Stage::HasItsOwnPage) {
             return;
         }
         self.wanted = Some(turn.count);
@@ -1673,6 +1758,10 @@ impl OpenCard {
     }
 
     pub fn look_again(&mut self, turn: &Turn) {
+        if self.transfer_rules() {
+            self.want(turn);
+            return;
+        }
         let has_no_text = matches!(self.text, Text::Failed { .. });
         if has_no_text {
             self.forget_the_text();
@@ -1683,13 +1772,12 @@ impl OpenCard {
         }
     }
 
-    pub fn was_read(&mut self, number: ReadId, end: Reading, turn: &mut Turn) {
+    pub fn was_read(&mut self, number: ReadId, end: Reading, turn: &mut Turn) -> Option<Sent> {
         if self.lasting.has_asked(number) {
-            return self.ticks_were_read(end, turn);
+            self.ticks_were_read(end, turn);
+            return None;
         }
-        let Some(reading) = self.reading.take_if(|reading| reading.number == number) else {
-            return;
-        };
+        let reading = self.reading.take_if(|reading| reading.number == number)?;
         let (raw, end) = match end {
             Reading::Answered(bytes, age) => {
                 let raw = reply::body(&bytes);
@@ -1702,6 +1790,18 @@ impl OpenCard {
             }
             end => (None, end),
         };
+        let first_transfer = raw.as_ref().is_some_and(|raw| {
+            card::id_of(raw).as_ref() == Some(&self.id) && phone_signed::is_recovery_transfer(raw)
+        });
+        if self.transfer_rules() || first_transfer {
+            if first_transfer
+                && !self.transfer_rules()
+                && self.wanted.is_some_and(|since| reading.begun >= since)
+            {
+                self.wanted = None;
+            }
+            return self.transfer_read(reading.transfer, raw, end, turn);
+        }
         // One that began before the doubt says nothing about it.
         let is_enough = self.wanted.is_none_or(|since| reading.begun >= since);
         match end {
@@ -1739,6 +1839,7 @@ impl OpenCard {
                 }
             }
         }
+        None
     }
 
     /// The computer has just said that the card still waits.
@@ -1796,6 +1897,33 @@ impl OpenCard {
     /// Applies what the clock alone has changed. It comes before every event, so that nobody can tap an option whose time is
     /// over, and once more after it.
     pub fn is_due(&mut self, turn: &mut Turn) {
+        if self.transfer_rules() {
+            self.transfer_time(turn);
+            self.requests_are_due(turn);
+            if self.transfer.lock.is_some() {
+                if let Some(until) = turn.transfers.guard_at(&self.computer, &self.id)
+                    && turn.is_overdue(until)
+                {
+                    turn.transfers.guarded(&self.computer, &self.id);
+                    self.stage = Stage::Looking(Why::NotKnown);
+                    self.transfer_signer_changed(turn);
+                }
+            } else if let Stage::Sending {
+                until,
+                is_overdue: is_overdue @ false,
+                ..
+            } = &mut self.stage
+                && turn.is_overdue(*until)
+            {
+                *is_overdue = true;
+                self.transfer_supersede();
+                self.want(turn);
+            }
+            if let Some(read) = self.reading.take_if(|read| turn.is_overdue(read.until)) {
+                self.transfer_read(read.transfer, None, Reading::Failed, turn);
+            }
+            return;
+        }
         if let Some(held) = &mut self.held
             && held
                 .continue_until
@@ -1865,11 +1993,16 @@ impl OpenCard {
             self.clear_field(turn);
         }
         self.was_shown |= self.held.is_some();
-        self.asks_whether_it_still_counts(turn);
-        if self.wanted.is_none() && self.has_no_yes_before_a_reading() {
-            self.want(turn);
+        if !self.transfer_rules() {
+            self.asks_whether_it_still_counts(turn);
+            if self.wanted.is_none() && self.has_no_yes_before_a_reading() {
+                self.want(turn);
+            }
         }
-        if self.wanted.is_some() && self.reading.is_none() && !self.has_failed {
+        if self.wanted.is_some()
+            && self.reading.is_none()
+            && (!self.has_failed || self.transfer_rules())
+        {
             let number = ReadId(turn.number());
             let until = turn.after(READING);
             turn.act(Action::Read(number, calls::read(&self.computer, &self.id)));
@@ -1877,12 +2010,18 @@ impl OpenCard {
                 number,
                 begun: turn.count,
                 until,
+                transfer: self.transfer_read_binding(turn),
             });
+            if self.transfer_rules() {
+                self.wanted = None;
+            }
             turn.has_come(until);
         }
         self.text_goes_on(turn);
         self.signing_fits();
-        self.ticks_go_on(turn);
+        if !self.transfer_rules() {
+            self.ticks_go_on(turn);
+        }
         self.choices_were_shown(turn);
         let mut offers = self.offers_with(false);
         for offer in &mut offers {
@@ -1950,6 +2089,34 @@ impl OpenCard {
 
     /// The names have changed. The facts of a signed card have those of computers in them.
     pub fn is_named(&mut self, names: Names, turn: &mut Turn) {
+        if self.transfer_rules() {
+            let vault_changed = self.names.computers.this_vault != names.computers.this_vault;
+            let lost =
+                (!is_blank(&self.names.computer) && is_blank(&names.computer)) || vault_changed;
+            self.names = names;
+            if lost {
+                let had_signer = self.transfer_signer_context().is_some();
+                self.signing = None;
+                if had_signer || vault_changed {
+                    self.transfer_signer_changed(turn);
+                } else {
+                    self.transfer_invalidate(turn);
+                }
+                if vault_changed
+                    && let Some(card) = self
+                        .held
+                        .as_ref()
+                        .and_then(|held| self.read(held.card.raw()?))
+                    && let Some(held) = &mut self.held
+                {
+                    if let Some(signed) = &card.signed {
+                        self.own = Some(Own::new(&signed.card, turn.now.steady));
+                    }
+                    held.card = card;
+                }
+            }
+            return;
+        }
         let is_same = self.names.computers == names.computers;
         self.names = names;
         if is_blank(&self.names.computer) {

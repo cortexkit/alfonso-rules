@@ -50,6 +50,7 @@
   "recovery_key_wrong",
   "recovery_not_set_up",
   "release_withdrawn",
+  "remove_lost_computer",
   "remove_lost_unavailable",
   "restore_open",
   "resume_not_allowed",

@@ -2,18 +2,18 @@
 
 ¿Permitir descargar con Git?
 
-¿Permitir que Git descargue datos de git.example.com/cedar/orchard con tu sesión guardada?
+¿Permitir que Git descargue datos de example.test/org/repo con tus datos de acceso guardados?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Cómo funciona | Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a git.example.com.
-    Comando | git fetch origin
-    Carpeta | /example/orchard
-    El Fonso dice | Get the newest harvest list.
+    Cómo funciona | Git nunca ve tus datos de acceso. «Herramientas básicas de agentes» solo los añade a las solicitudes enviadas a example.test.
+    Comando | git-remote-https origin https://example.test/org/repo.git
+    Carpeta | /work/project
+    El Fonso dice | fetch the fake repository
 
 [ Permitir una vez ]
 [ Permitir durante una hora ]
-[ Permitir para este chat ]
+[ Permitir hasta que termine este chat ]
 [ Rechazar ]
 
 
@@ -21,18 +21,37 @@ git.example.com/cedar/orchard
 
 ¿Permitir subir cambios con Git?
 
-¿Permitir que Git suba cambios a git.example.com/cedar/orchard con tu sesión guardada?
+¿Permitir que Git suba cambios a example.test/org/repo con tus datos de acceso guardados?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Cómo funciona | Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a git.example.com.
-    Comando | git push origin main
-    Carpeta | /example/orchard
-    El Fonso dice | Bring the harvest list up to date.
+    Cómo funciona | Git nunca ve tus datos de acceso. «Herramientas básicas de agentes» solo los añade a las solicitudes enviadas a example.test.
+    Comando | git-remote-https origin https://example.test/org/repo.git
+    Carpeta | /work/project
+    El Fonso dice | push the fake repository
 
 [ Permitir una vez ]
-[ Permitir durante 8 horas ]
-[ Permitir para este chat ]
+[ Permitir durante una hora ]
+[ Permitir hasta que termine este chat ]
+[ Rechazar ]
+
+
+=== git-push-numbered-hours
+
+¿Permitir subir cambios con Git?
+
+¿Permitir que Git suba cambios a example.test/org/repo con tus datos de acceso guardados?
+
+example.test/org/repo
+
+    Cómo funciona | Git nunca ve tus datos de acceso. «Herramientas básicas de agentes» solo los añade a las solicitudes enviadas a example.test.
+    Comando | git-remote-https origin https://example.test/org/repo.git
+    Carpeta | /work/project
+    El Fonso dice | push the fake repository
+
+[ Permitir una vez ]
+[ Permitir durante una hora ]
+[ Permitir hasta que termine este chat ]
 [ Rechazar ]
 
 
@@ -40,31 +59,31 @@ git.example.com/cedar/orchard
 
 ¿Permitir el inicio de sesión por SSH?
 
-¿Iniciar sesión en willow@build.example.com con tu clave SSH?
+¿Iniciar sesión en alice@example.test con tu clave SSH?
 
-willow@build.example.com
+alice@example.test
 
-    Qué permite | Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en build.example.com como willow.
-    Comando | ssh willow@build.example.com
-    Carpeta | /example/orchard
+    Qué autorizas al aceptar | Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en example.test como alice.
+    Comando | ssh alice@example.test
+    Carpeta | /work/project
 
 [ Permitir una vez ]
 [ Permitir durante una hora ]
-[ Permitir para este chat ]
+[ Permitir hasta que termine este chat ]
 [ Rechazar ]
 
 
 === ssh-passphrase
 
-¿Escribir la contraseña de la clave SSH /example/keys/id_orchard para iniciar sesión en willow@build.example.com?
+¿Escribir la contraseña de la clave SSH /home/alice/.ssh/fake_ed25519 para iniciar sesión en alice@example.test?
 
-«Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. El programa SSH nunca ve la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en build.example.com como willow.
+«Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. Ni el Fonso ni el programa SSH ven nunca la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en example.test como alice.
 
-willow@build.example.com
+alice@example.test
 
-    Comando | ssh willow@build.example.com
-    Carpeta | /example/orchard
-    Contraseña de la clave SSH /example/keys/id_orchard | ________
+    Comando | ssh alice@example.test
+    Carpeta | /work/project
+    Contraseña de la clave SSH /home/alice/.ssh/fake_ed25519 | ________
 
 [ Enviar ]
 [ Rechazar ]
@@ -74,7 +93,7 @@ willow@build.example.com
 
 ¿Escribir la contraseña para ejecutar un comando como administrador en studio?
 
-Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo. La contraseña solo se usa para este comando y el Fonso nunca la ve.
 
 studio
 
@@ -93,7 +112,7 @@ studio
 
 ¿Escribir la contraseña para ejecutar un comando como administrador en studio?
 
-Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo. La contraseña solo se usa para este comando y el Fonso nunca la ve.
 
 studio
 
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-¿Escribir la contraseña para ejecutar un comando como administrador en studio?
+¿Escribir la contraseña para ejecutar un comando como administrador en fake-computer?
 
-Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo. La contraseña solo se usa para este comando y el Fonso nunca la ve.
 
-studio
+fake-computer
 
-    Comando | sudo ./install.sh
-    Carpeta | /example/orchard
-    El Fonso dice | Install the new press.
-    Resultado que espera el Fonso | The new press starts with the computer.
+    Comando | /usr/bin/sudo -S -k -- id
+    Carpeta | /work/project
+    El Fonso dice | Inspect the fake deployment
+    Resultado que espera el Fonso | The fake change succeeds
     ¿Se puede deshacer, según el Fonso? | El Fonso no lo sabe
-    Contraseña de willow en studio | ________
+    Contraseña de alice en fake-computer | ________
 
 [ Enviar ]
 [ Rechazar ]
@@ -150,7 +169,7 @@ Cedar quiere leer /example/orchard
 
     Acción | Leer archivos
     Archivos y carpetas | /example/orchard
-    Motivo | Se aplica a la lectura de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    Motivo | Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
 
 [ Permitir una vez ]
 [ Permitir siempre leer todo lo que hay en orchard ]
@@ -195,7 +214,7 @@ Cedar quiere modificar /example/orchard
 
     Acción | Modificar archivos
     Archivos y carpetas | /example/orchard
-    Motivo | Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    Motivo | Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
 
 [ Permitir una vez ]
 [ Permitir siempre modificar todo lo que hay en orchard ]
@@ -242,3 +261,18 @@ Cedar Sync necesita el permiso de macOS para acceder a /example/orchard
     Carpeta | /example/orchard
     Motivo | En «Ajustes del Sistema» → «Privacidad y seguridad» → «Archivos y carpetas», permite que Cedar Sync acceda a esta carpeta y vuelve a intentarlo.
 
+
+
+=== asked-each-time
+
+¿Ejecutar un comando fuera del entorno aislado?
+
+Se ejecuta fuera del entorno aislado «Estándar», con acceso completo a tus credenciales y archivos.
+
+Comando de shell
+
+Se te pide permiso cada vez porque un Fonso podría modificar un programa que este comando pueda iniciar.
+
+
+[ Ejecutar una vez ]
+[ No ejecutar ]

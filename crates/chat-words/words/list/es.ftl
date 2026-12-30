@@ -61,6 +61,11 @@ ask_part_count = { $count ->
 another_session = Otro chat
 ask_not_filed = No se registró
 sender_unknown = Remitente desconocido
+mail_arrived = { $count ->
+    [one] { NUMBER($count) } correo nuevo para { $address }
+    *[other] { NUMBER($count) } correos nuevos para { $address }
+}
+
 room_posts = { $count ->
     [one] { NUMBER($count) } mensaje
     [many] { NUMBER($count) } de mensajes

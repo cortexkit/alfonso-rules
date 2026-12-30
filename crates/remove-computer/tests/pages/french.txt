@@ -1,0 +1,312 @@
+before the service answered
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  busy   Retirer
+  close  Garder
+
+the service didn’t answer
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Votre compte n’a pas répondu. Rien ne peut donc être retiré pour l’instant.
+  button Réessayer
+  close  Garder
+
+the question
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+something changed
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Quelque chose a changé dans votre compte. Relisez la question.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  busy   Retirer
+  close  Garder
+
+too late
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Cela a pris trop de temps. Rien n’a donc été retiré. Vous pouvez toujours le faire.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  busy   Retirer
+  close  Garder
+
+unknown
+  title  On ignore si Laptop a été retiré
+  text   Votre compte n’a pas répondu. Réessayez : le retrait ne peut pas avoir lieu deux fois.
+  button Réessayer
+  close  Fermer
+
+removed
+  title  Laptop a été retiré de votre compte
+  text   Sa connexion à vos autres appareils a pris fin.
+  others Autres connexions
+  others Alfonso sur un ordinateur, ou une ancienne version de CortexKit, peut avoir sa propre connexion dans votre compte. N’en retirez une que si elle appartenait à Laptop.
+  others Retirer…
+  keys   Changez les clés et les mots de passe enregistrés sur l’ordinateur
+  keys   La personne qui a l’ordinateur pourrait les utiliser. Changez chaque élément auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+  keys   Ouvrir Sessions et clés
+  close  Terminé
+
+removed, some devices don’t know it yet
+  title  Laptop a été retiré de votre compte
+  text   Sa connexion à vos autres appareils a pris fin. Ceux qui sont éteints l’apprendront lors de leur prochaine connexion.
+  others Autres connexions
+  others Alfonso sur un ordinateur, ou une ancienne version de CortexKit, peut avoir sa propre connexion dans votre compte. N’en retirez une que si elle appartenait à Laptop.
+  others Retirer…
+  keys   Changez les clés et les mots de passe enregistrés sur l’ordinateur
+  keys   La personne qui a l’ordinateur pourrait les utiliser. Changez chaque élément auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+  keys   Ouvrir Sessions et clés
+  close  Terminé
+
+one entry
+  title  La connexion de Laptop a été retirée
+  text   Son autre entrée est peut-être encore dans votre compte. Vérifiez avec « ck account » sur un ordinateur.
+  others Autres connexions
+  others Alfonso sur un ordinateur, ou une ancienne version de CortexKit, peut avoir sa propre connexion dans votre compte. N’en retirez une que si elle appartenait à Laptop.
+  others Retirer…
+  keys   Changez les clés et les mots de passe enregistrés sur l’ordinateur
+  keys   La personne qui a l’ordinateur pourrait les utiliser. Changez chaque élément auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+  keys   Ouvrir Sessions et clés
+  close  Terminé
+
+gone
+  title  Laptop n’est plus dans cette liste
+  text   Son autre entrée est peut-être encore dans votre compte. Vérifiez avec « ck account » sur un ordinateur.
+  close  Fermer
+
+a phone
+  title  Ce téléphone ne peut pas le retirer
+  text   Pour retirer un téléphone, utilisez l’un de vos ordinateurs.
+  close  Fermer
+
+too many
+  title  Laptop n’a pas été retiré
+  text   Il y a eu trop de tentatives. Réessayez plus tard.
+  close  Fermer
+
+no key
+  title  Laptop n’a pas été retiré
+  text   Ce téléphone ne peut encore rien approuver pour votre compte.
+  close  Fermer
+
+this phone was removed
+  title  Laptop n’a pas été retiré
+  text   Ce téléphone a été retiré de votre compte.
+  close  Fermer
+
+refused
+  title  Laptop n’a pas été retiré
+  text   Votre compte a refusé.
+  close  Fermer
+
+1 Fonsos
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+      -  Cedar. Ce Fonso travaille sur cet ordinateur et n’apparaîtra plus dans cette application.
+  amber  Ce que vous perdrez si vous le retirez
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+2 Fonsos
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+      -  Cedar et Mae. Ils travaillent sur cet ordinateur et n’apparaîtront plus dans cette application.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+3 Fonsos
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+      -  Cedar, Mae et Juniper. Ils travaillent sur cet ordinateur et n’apparaîtront plus dans cette application.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+6 Fonsos
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+      -  Cedar, Mae et 4 autres. Ils travaillent sur cet ordinateur et n’apparaîtront plus dans cette application.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+four keys
+  title  Laptop a été retiré de votre compte
+  text   Sa connexion à vos autres appareils a pris fin.
+  others Autres connexions
+  others Alfonso sur un ordinateur, ou une ancienne version de CortexKit, peut avoir sa propre connexion dans votre compte. N’en retirez une que si elle appartenait à Laptop.
+  others Retirer…
+  keys   Changez les clés et les mots de passe enregistrés sur l’ordinateur
+  keys   La personne qui a l’ordinateur pourrait les utiliser. Changez chaque élément auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+      - OpenAI: Clé API
+      - Google: Session
+      - sudo: Mot de passe sur Studio
+      - build-key: Clé API pour les Fonsos
+      ?  Cette liste est peut-être incomplète. Vérifiez aussi vos autres ordinateurs.
+  keys   Ouvrir la liste
+  close  Terminé
+
+seven keys
+  title  Laptop a été retiré de votre compte
+  text   Sa connexion à vos autres appareils a pris fin.
+  others Autres connexions
+  others Alfonso sur un ordinateur, ou une ancienne version de CortexKit, peut avoir sa propre connexion dans votre compte. N’en retirez une que si elle appartenait à Laptop.
+  others Retirer…
+  keys   Changez les clés et les mots de passe enregistrés sur l’ordinateur
+  keys   La personne qui a l’ordinateur pourrait les utiliser. Changez chaque élément auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+      - OpenAI: Clé API
+      - Google: Session
+      - sudo: Mot de passe sur Studio
+      +  4 de plus
+      ?  Cette liste est peut-être incomplète. Vérifiez aussi vos autres ordinateurs.
+  keys   Ouvrir la liste
+  close  Terminé
+
+the list
+  title  Clés et mots de passe à changer
+  text   Ils étaient sur Laptop. La personne qui a l’ordinateur peut peut-être les utiliser. Changez chacun d’eux auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+      -  OpenAI
+         Clé API
+         Pas encore changé
+      -  Google
+         Session
+         Pas encore changé
+      -  sudo
+         Mot de passe sur Studio
+         Pas encore changé
+      -  build-key
+         Clé API pour les Fonsos
+         Pas encore changé
+      -  shop.example.com
+         Identifiants de site web
+         Pas encore changé
+      -  ssh
+         Mot de passe sur un ordinateur
+         Pas encore changé
+      -  deploy-key
+         Pas encore changé
+  text   Cette liste est peut-être incomplète. Vérifiez aussi vos autres ordinateurs.
+  button Supprimer cette liste
+  card   7 clés et mots de passe à changer
+         Enregistré sur Laptop.
+
+the list
+  title  Clés et mots de passe à changer
+  text   Ils étaient sur Laptop. La personne qui a l’ordinateur peut peut-être les utiliser. Changez chacun d’eux auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+      x  OpenAI
+         Clé API
+         Changé
+      -  Google
+         Session
+         Pas encore changé
+      -  sudo
+         Mot de passe sur Studio
+         Pas encore changé
+      -  build-key
+         Clé API pour les Fonsos
+         Pas encore changé
+      -  shop.example.com
+         Identifiants de site web
+         Pas encore changé
+      -  ssh
+         Mot de passe sur un ordinateur
+         Pas encore changé
+      -  deploy-key
+         Pas encore changé
+  text   Cette liste est peut-être incomplète. Vérifiez aussi vos autres ordinateurs.
+  button Supprimer cette liste
+  card   6 clés et mots de passe à changer
+         Enregistré sur Laptop.
+
+the list
+  title  Clés et mots de passe à changer
+  text   Ils étaient sur Laptop. La personne qui a l’ordinateur peut peut-être les utiliser. Changez chacun d’eux auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».
+      x  OpenAI
+         Clé API
+         Changé
+      x  Google
+         Session
+         Changé
+      x  sudo
+         Mot de passe sur Studio
+         Changé
+      x  build-key
+         Clé API pour les Fonsos
+         Changé
+      x  shop.example.com
+         Identifiants de site web
+         Changé
+      x  ssh
+         Mot de passe sur un ordinateur
+         Changé
+      -  deploy-key
+         Pas encore changé
+  text   Cette liste est peut-être incomplète. Vérifiez aussi vos autres ordinateurs.
+  button Supprimer cette liste
+  card   1 clé ou mot de passe à changer
+         Enregistré sur Laptop.
+
+Text: Vous l’avez perdu, vendu ou donné ? Retirez-le aussi de votre compte. Sa connexion à vos autres appareils prendra fin.
+Button: Retirer de votre compte…
+Unpaired: Vous n’avez plus cet ordinateur ?
+UnpairedLink: Le retirer de votre compte…

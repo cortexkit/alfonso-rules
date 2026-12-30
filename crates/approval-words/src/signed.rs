@@ -7,8 +7,8 @@ use phone_approval::{
 use phone_signed::{
     Asker, Choice, Computer, Decision, Destination, Effect, Facts, Holder, Install, InstallRequest,
     InstallWants, Lasts, Named, NothingOn, OnlyNo, Part as AskerPart, Permission, Reach, Request,
-    ResourceKind, Row, RunsOn, SecretUse, SubjectKind, TimeState, Undoable, Use, VaultAccess,
-    VaultChange, VaultEntries, VaultGrant, VaultRight, Wants, Who,
+    ResourceKind, Row, RunsOn, SecretUse, SubjectKind, Undoable, Use, VaultAccess, VaultChange,
+    VaultEntries, VaultGrant, VaultRight, Wants, Who,
 };
 use service_answers::VaultCode;
 
@@ -19,7 +19,7 @@ use crate::{
         FillSentence, Filling, Requester, address, home_name, marked, name, number, quoted, render,
         render1, unnamed,
     },
-    settings, w,
+    settings, transfer, w,
 };
 use sentences::{Language, Of, Piece, Sentence};
 
@@ -56,6 +56,8 @@ pub struct SignedWords {
     pub install: Option<InstallWords>,
     /// The words around what a program would get in the vault.
     pub vault: Option<VaultWords>,
+    /// The checked recovery transfer details, present only when the whole description renders.
+    pub transfer: Option<transfer::RecoveryTransferWords>,
 }
 
 /// The words around a request to use a saved item.
@@ -77,6 +79,8 @@ pub struct RequestWords {
     pub asked_from: Option<Sentence>,
     /// That the computer also presses the sign-in button for this one, when it doesn't for every request on the card.
     pub signs_in: Option<Sentence>,
+    /// The labels for a single program that gets a saved password, when the full description can be shown.
+    pub program: Option<RequestProgramWords>,
 }
 
 /// The labels beside every destination. The actual addresses remain whole in the facts.
@@ -86,6 +90,23 @@ pub struct DestinationWords {
     pub title: Sentence,
     /// Where the key goes in a request, if it is a key.
     pub key_place: Option<Sentence>,
+}
+
+/// Words beside a local program's details. Paths and argument lines stay in `Wants::Program`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RequestProgramWords {
+    /// Beside the requested program path.
+    pub path: Sentence,
+    /// Beside the resolved file when different from the requested path.
+    pub file: Sentence,
+    /// Above the arguments, or the whole line when there are none.
+    pub arguments: Sentence,
+    /// Beside the working folder.
+    pub folder: Sentence,
+    /// Beside the computer's name.
+    pub computer: Sentence,
+    /// The paired computer's name from the page.
+    pub computer_name: Sentence,
 }
 
 /// The words on one signed permission.
@@ -171,7 +192,12 @@ pub struct VaultWords {
 
 type VaultName<'a> = (Option<&'a str>, Option<&'a str>);
 
-pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
+pub(crate) fn show(
+    signed: &Signed,
+    page: &Page,
+    description: Option<transfer::Description>,
+    app: &App<'_>,
+) -> SignedWords {
     let lang = crate::language(app.language);
     let computer_name = Some(computer_of(&page.place));
     let facts = signed.facts.as_deref();
@@ -236,9 +262,12 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
         settings: None,
         install: None,
         vault: None,
+        transfer: None,
     };
     let Some(facts) = facts else { return result };
-    result.question = question(lang, facts, computer_name, app.device);
+    if !matches!(facts, Facts::RecoveryTransfer(_)) {
+        result.question = question(lang, facts, signed.no_does, computer_name, app.device);
+    }
     if matches!(facts, Facts::Settings(_)) && matches!(page.state, State::Settled(_)) {
         // "It doesn't count until you approve it" is over with the answer.
         result.question.line = None;
@@ -290,9 +319,28 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
                     )
                 })
                 .collect();
+            if use_.requests.iter().any(is_program) {
+                if let [shown] = result.requests.as_mut_slice()
+                    && let Some((heading, words)) =
+                        program_request(lang, use_, &page.place, app.device)
+                {
+                    result.question = heading;
+                    result.reach =
+                        chosen.map(|_| w::signed::reach_only(lang, home_name(computer_name, None)));
+                    shown.program = Some(words);
+                } else {
+                    result.question = Heading::new(w::signed::no_unreadable(lang), None);
+                    if result.yes.take().is_some() {
+                        result.no_yes.push(w::signed::no_unreadable(lang));
+                    }
+                }
+            }
+            // The program heading already says when the device does not know the
+            // Fonso. A missing local name does not prove it belongs to someone else.
             result.asker_note = use_
                 .requests
                 .iter()
+                .filter(|request| !is_program(request))
                 .filter_map(|one| one.says.as_ref())
                 .any(|one| {
                     one.asks
@@ -320,11 +368,28 @@ pub(crate) fn show(signed: &Signed, page: &Page, app: &App<'_>) -> SignedWords {
             }
         }
         Facts::VaultAccess(access) => result.vault = Some(vault_words(lang, access)),
+        Facts::RecoveryTransfer(_) => {
+            result.reach = None;
+            if let Some(description) = description {
+                result.question = Heading::new(description.question, None);
+                result.transfer = Some(description.details);
+                result.yes = signed.yes.as_ref().map(|_| description.give);
+            } else {
+                result.question = Heading::new(w::signed::no_unreadable(lang), None);
+                result.yes = None;
+            }
+        }
     }
     result
 }
 
-fn question(lang: Language, facts: &Facts, computer_name: Option<&str>, device: Device) -> Heading {
+fn question(
+    lang: Language,
+    facts: &Facts,
+    no_does: NoDoes,
+    computer_name: Option<&str>,
+    device: Device,
+) -> Heading {
     let (title, line) = match facts {
         Facts::Permission(permission) => {
             let login = match permission.rows.as_slice() {
@@ -353,7 +418,9 @@ fn question(lang: Language, facts: &Facts, computer_name: Option<&str>, device: 
                 .map_or(Decision::Use, |one| one.decision);
             (permission_title(lang, first, permissions.len()), None)
         }
-        Facts::Settings(settings) => return settings::question(lang, settings, computer_name),
+        Facts::Settings(settings) => {
+            return settings::question(lang, settings, no_does, computer_name);
+        }
         Facts::Install(install) => (
             quoted(lang, Some(&install.automation.flow_id)).map_or_else(
                 || w::signed::permission_install(lang),
@@ -380,6 +447,14 @@ fn question(lang: Language, facts: &Facts, computer_name: Option<&str>, device: 
                     VaultChange::TakesIn { .. } | VaultChange::Gives(_) => w::signed::access_can,
                 },
             )),
+        ),
+        Facts::RecoveryTransfer(transfer) => (
+            transfer
+                .names
+                .as_ref()
+                .and_then(|names| transfer::question(lang, names))
+                .unwrap_or_else(|| w::signed::no_unreadable(lang)),
+            None,
         ),
     };
     Heading::new(title, line)
@@ -408,6 +483,119 @@ pub(crate) fn permission_title(lang: Language, decision: Decision, count: usize)
 
 fn named_fonso(fonso: &Named) -> Option<Filling> {
     name(fonso.name.as_deref(), Of::Fonso, Some(&fonso.id))
+}
+
+fn is_program(request: &Request) -> bool {
+    request
+        .says
+        .as_ref()
+        .is_some_and(|one| matches!(one.wants, Wants::Program { .. }))
+}
+
+fn program_request(
+    lang: Language,
+    requests: &SecretUse,
+    place: &Place,
+    device: Device,
+) -> Option<(Heading, RequestProgramWords)> {
+    let [request] = requests.requests.as_slice() else {
+        return None;
+    };
+    let use_ = request.says.as_ref()?;
+    let Wants::Program {
+        name: password,
+        program,
+        argument_lines,
+        ..
+    } = &use_.wants
+    else {
+        return None;
+    };
+    if request.only_no.is_some() {
+        return None;
+    }
+    let Place::On(computer) = place else {
+        return None;
+    };
+    let computer = full_name(computer, Of::Computer, None)?;
+    let program = full_name(program, Of::Program, None)?;
+    let password = quoted(lang, Some(full_text(password)?))?;
+    let title = program_title(
+        lang,
+        &use_.asks.part,
+        use_.asks.fonso.as_ref(),
+        device,
+        program.clone(),
+        computer.clone(),
+    )?;
+    let line = w::signed::program_gets_password(lang, password, program);
+    Some((
+        Heading::new(title, Some(line)),
+        RequestProgramWords {
+            path: w::signed::program_path(lang),
+            file: w::signed::program_file(lang),
+            arguments: if argument_lines.is_empty() {
+                w::signed::program_no_arguments(lang)
+            } else {
+                w::signed::program_arguments(lang)
+            },
+            folder: w::signed::resource_folder(lang),
+            computer: w::signed::program_computer(lang),
+            computer_name: Sentence {
+                language: lang,
+                pieces: computer.pieces().to_vec(),
+            },
+        },
+    ))
+}
+
+fn full_text(text: &str) -> Option<&str> {
+    let rendered = sentences::outside(text)?;
+    // Ignore only the Unicode direction markers the renderer adds around the name.
+    let plain = rendered
+        .strip_prefix('\u{2068}')
+        .and_then(|value| value.strip_suffix('\u{2069}'))
+        .unwrap_or(&rendered);
+    (plain == text).then_some(text)
+}
+
+pub(crate) fn full_name(text: &str, of: Of, id: Option<&str>) -> Option<Filling> {
+    name(Some(full_text(text)?), of, id)
+}
+
+fn program_fonso(fonso: &Named) -> Option<Filling> {
+    full_name(fonso.name.as_deref()?, Of::Fonso, Some(&fonso.id))
+}
+
+pub(crate) fn program_title(
+    lang: Language,
+    part: &AskerPart,
+    fonso: Option<&Named>,
+    device: Device,
+    program: Filling,
+    computer: Filling,
+) -> Option<Sentence> {
+    let who = match (part, fonso) {
+        // Knowing the Fonso’s name does not identify who an unfamiliar requester role represents.
+        (AskerPart::Other(_), _) => return None,
+        (AskerPart::Worker, Some(fonso)) if !fonso.needs_id => {
+            Requester::new(w::Asker::Worker, Some(program_fonso(fonso)?))
+        }
+        (AskerPart::Worker, _) => Requester::new(w::Asker::UnknownWorker, None),
+        (AskerPart::Itself, Some(fonso)) if !fonso.needs_id => {
+            Requester::new(w::Asker::Fonso, Some(program_fonso(fonso)?))
+        }
+        (AskerPart::Itself, Some(_)) => Requester::new(w::Asker::UnknownFonso, None),
+        (AskerPart::Itself, None) => Requester::new(w::Asker::ProgramOnHome, None),
+    };
+    Some(w::signed::wants_program(
+        lang,
+        who.kind,
+        device.into(),
+        who.fonso,
+        computer,
+        program,
+    ))
 }
 
 fn asker(asker: &Asker, computer_name: Option<&str>) -> Requester {
@@ -458,7 +646,7 @@ fn wants(
             .unwrap_or_else(|| secrets_title(lang, who, device, 1)),
         Some(Wants::Sudo { user, .. }) => sudo_title(lang, who, device, user),
         Some(Wants::Ssh { host, .. }) => ssh_title(lang, who, device, host),
-        None => secrets_title(lang, who, device, 1),
+        Some(Wants::Program { .. }) | None => secrets_title(lang, who, device, 1),
     }
 }
 
@@ -556,7 +744,7 @@ fn never_seen(lang: Language, use_: &SecretUse) -> Option<Sentence> {
         .map(
             |request| match request.says.as_ref().map(|one| &one.wants) {
                 Some(Wants::Secret { goes_to, .. }) => Ok(Some(goes_to)),
-                Some(Wants::Sudo { .. } | Wants::Ssh { .. }) => Err(()),
+                Some(Wants::Sudo { .. } | Wants::Ssh { .. } | Wants::Program { .. }) => Err(()),
                 None => Ok(None),
             },
         )
@@ -605,13 +793,25 @@ fn request_words(
     result.signs_in = (use_.signs_in && !all_sign_in).then(|| w::signed::login_presses(lang));
     match &use_.wants {
         Wants::Secret { goes_to, .. } => result.destination = Some(destination(lang, goes_to)),
-        Wants::Sudo {
+        Wants::Program {
+            undoable,
+            purpose,
+            expects,
+            ..
+        }
+        | Wants::Sudo {
             undoable,
             purpose,
             expects,
             ..
         } => {
-            let who = use_.asks.fonso.as_ref().and_then(named_fonso);
+            let who = use_.asks.fonso.as_ref().and_then(|fonso| {
+                if matches!(use_.wants, Wants::Program { .. }) {
+                    (!fonso.needs_id).then(|| program_fonso(fonso)).flatten()
+                } else {
+                    named_fonso(fonso)
+                }
+            });
             result.undoable = Some(render1(
                 lang,
                 match undoable {
@@ -801,7 +1001,8 @@ fn reach(
                         | Facts::Permissions(_)
                         | Facts::Settings(_)
                         | Facts::Install(_)
-                        | Facts::VaultAccess(_),
+                        | Facts::VaultAccess(_)
+                        | Facts::RecoveryTransfer(_),
                     )
                     | None => None,
                 };
@@ -1056,8 +1257,7 @@ fn holder(lang: Language, holder: &Holder, device: Device) -> Sentence {
 }
 
 fn methods(lang: Language, methods: &[String]) -> Option<Sentence> {
-    Filling::names(lang, methods.iter().map(String::as_str), Of::Other)
-        .map(|methods| w::signed::only_methods(lang, methods))
+    super::outside::methods(lang, methods.iter().map(String::as_str))
 }
 
 fn version(version: i64) -> Filling {
@@ -1278,13 +1478,7 @@ pub(crate) fn line(
         SignedLine::ChangedMeanwhile => w::signed::signed_changed(lang),
         SignedLine::WrongSignature => w::signed::signed_wrong(lang),
         SignedLine::CannotBeWritten => w::signed::signed_cannot(lang, device.into()),
-        SignedLine::Time(timing) => match timing.state {
-            TimeState::CheckClock => w::signed::signed_check_clock(lang, device.into()),
-            TimeState::PermissionOver => w::signed::signed_permission_over(lang),
-            TimeState::DeliveryOver => w::signed::signed_delivery_over(lang),
-            TimeState::Open => w::approval::line_not_answered(lang),
-            TimeState::RequestOver => w::signed::code_expired(lang),
-        },
+        SignedLine::Time(timing) => super::outside::time(lang, timing.state, device),
         SignedLine::NotVerified => w::signed::signed_not_verified(lang),
         SignedLine::TapNotSetUp => w::signed::signed_tap_not_set_up(lang, home_name(home, None)),
         SignedLine::VaultNotAllowed { granted, .. } => render(
@@ -1341,13 +1535,33 @@ fn code(lang: Language, code: &VaultCode, vault: VaultName<'_>, device: Device) 
 
 /// The system's prompt for a signature. The title says what is allowed and the line says who
 /// gets it, how long, and where, in that order so a prompt cut from the end loses the place first.
-/// Everything comes from what is signed, except the names of computers that the app itself knows.
-/// The title is never `CheckTitle::Card`.
-pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
+/// A recovery transfer or program request has no prompt if the complete warning cannot be rendered.
+/// On `None`, end the signing without a signature and do not open a system prompt.
+/// The title of a rendered prompt is never `CheckTitle::Card`.
+pub fn sign(words: &SignWords, app: &App<'_>) -> Option<CheckWords> {
     let lang = crate::language(app.language);
     let computer_name = Some(computer_of(&words.place));
     let facts = words.facts.as_deref();
     let title = match facts {
+        Some(Facts::SecretUse(use_)) if use_.requests.iter().any(is_program) => {
+            // Use the same verified requester and paired computer as the page.
+            // A generic saved-key prompt could repeat an unverified requester label.
+            let (heading, _) = program_request(lang, use_, &words.place, app.device)?;
+            let [request] = use_.requests.as_slice() else {
+                return None;
+            };
+            let vault = &request.says.as_ref()?.vault.id;
+            if words.choice.lasts != Some(Lasts::Once)
+                || !matches!(&words.choice.reach, Reach::OnlyVault { vault: id } if id == vault)
+            {
+                return None;
+            }
+            let place = w::approval::check_on(lang, home_name(computer_name, None));
+            return Some(CheckWords {
+                title: CheckTitle::App(heading.title),
+                line: w::approval::parts(lang, lasts(lang, Lasts::Once).fill(), place.fill()),
+            });
+        }
         Some(Facts::Settings(_)) => w::signed::sign_settings_title(lang),
         Some(
             facts @ (Facts::Permission(_)
@@ -1355,7 +1569,13 @@ pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
             | Facts::Install(_)
             | Facts::SecretUse(_)
             | Facts::VaultAccess(_)),
-        ) => question(lang, facts, computer_name, app.device).title,
+        ) => {
+            // Settings have a title of their own above, so what a no does isn't asked here.
+            question(lang, facts, NoDoes::NotSaid, computer_name, app.device).title
+        }
+        Some(Facts::RecoveryTransfer(transfer)) => {
+            return transfer::prompt(lang, transfer.names.as_ref()?);
+        }
         None => w::approval::check_title(lang),
     };
     let duration = words
@@ -1382,10 +1602,10 @@ pub fn sign(words: &SignWords, app: &App<'_>) -> CheckWords {
         }),
         None => w::signed::check_everywhere(lang),
     };
-    CheckWords {
+    Some(CheckWords {
         title: CheckTitle::App(title),
         line,
-    }
+    })
 }
 
 /// Who gets what is signed, when the title doesn't say it. [`SignWords::who`] is not used: it's who
@@ -1425,7 +1645,10 @@ fn who_gets_it(
                 .collect(),
         ),
         // These titles name the automation or the plugin that gets it, and a settings change has nobody.
-        Facts::Install(_) | Facts::VaultAccess(_) | Facts::Settings(_) => None,
+        Facts::Install(_)
+        | Facts::VaultAccess(_)
+        | Facts::Settings(_)
+        | Facts::RecoveryTransfer(_) => None,
     }
 }
 

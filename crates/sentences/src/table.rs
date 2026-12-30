@@ -408,6 +408,7 @@ impl Message<'_> {
             values,
             shows,
             pieces: Vec::new(),
+            is_beside_unnamed: false,
             exact_shows,
         };
         laid.lay(pattern, 0)?;
@@ -458,6 +459,9 @@ struct Laid<'a> {
     values: &'a [Option<Filling>],
     shows: &'a mut [bool],
     pieces: Vec<Piece>,
+    /// The next words stand beside the app's own words for something without a name. In Chinese some of these end in Latin letters and
+    /// some don't: "这个 Fonso", "这段聊天". So a sentence leaves out the space beside them, and it's put in where it belongs.
+    is_beside_unnamed: bool,
     exact_shows: bool,
 }
 
@@ -594,31 +598,41 @@ impl Laid<'_> {
         if let Some(shows) = self.shows.get_mut(which) {
             *shows = true;
         }
-        if let Picks::Unnamed { at_start } = &value.picks
+        let unnamed = match &value.picks {
+            Picks::Unnamed { at_start } => Some(at_start),
+            _ => None,
+        };
+        self.is_beside_unnamed = unnamed.is_some();
+        if let Some(at_start) = unnamed
             && self.is_at_start()
         {
             self.add_words(at_start);
-            return Some(());
-        }
-        for piece in &value.pieces {
-            match piece {
-                Piece::Words(words) => self.add_words(words),
-                Piece::Time { at, .. } if form != 0 => self.pieces.push(Piece::Time {
-                    at: *at,
-                    form: match form {
-                        1 => TimeForm::Day,
-                        _ => TimeForm::Left,
-                    },
-                }),
-                _ => self.pieces.push(piece.clone()),
+        } else {
+            for piece in &value.pieces {
+                match piece {
+                    Piece::Words(words) => self.add_words(words),
+                    Piece::Time { at, .. } if form != 0 => self.pieces.push(Piece::Time {
+                        at: *at,
+                        form: match form {
+                            1 => TimeForm::Day,
+                            _ => TimeForm::Left,
+                        },
+                    }),
+                    _ => self.pieces.push(piece.clone()),
+                }
             }
         }
+        self.is_beside_unnamed = unnamed.is_some();
         Some(())
     }
 
     /// Words beside words are one piece.
     fn add_words(&mut self, words: &str) {
+        let is_beside_unnamed = std::mem::take(&mut self.is_beside_unnamed);
         if let Some(Piece::Words(before)) = self.pieces.last_mut() {
+            if is_beside_unnamed && self.language.wants_a_space(before, words) {
+                before.push(' ');
+            }
             before.push_str(words);
         } else {
             self.pieces.push(Piece::Words(words.to_owned()));

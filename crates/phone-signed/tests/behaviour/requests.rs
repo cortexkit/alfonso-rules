@@ -20,6 +20,174 @@ const ONE: &str = "01HF7YAT000000000000000001";
 const TWO: &str = "01HF7YAT000000000000000002";
 const THREE: &str = "01HF7YAT000000000000000003";
 
+#[test]
+fn a_program_exposes_exactly_one_run_and_only_with_a_complete_statement() {
+    let rows = sample("secret-program-input-v1/statements.json");
+    let cases = rows.as_array().unwrap();
+    assert_eq!(cases.len(), 3);
+    for row in cases {
+        let statement = &row["statement"];
+        let raw = use_card(&[
+            json!({"request_id":statement["request_id"],"statement_b64url":row["b64url"]}),
+        ]);
+        let card = signed(&raw);
+        let Some(Facts::SecretUse(data)) = card.facts() else {
+            panic!("missing request")
+        };
+        let phone_signed::Wants::Program {
+            path,
+            file,
+            argument_lines,
+            folder,
+            name,
+            program,
+            ..
+        } = &data.requests[0].says.as_ref().unwrap().wants
+        else {
+            panic!("wrong request kind")
+        };
+        assert_eq!(name, "restic-repo");
+        assert_eq!(
+            program,
+            if row["case"] == "home-windows" {
+                "restic.exe"
+            } else {
+                "restic"
+            }
+        );
+        assert_eq!(json!(path), statement["run"]["path"]);
+        assert_eq!(json!(file), statement["run"]["file"]);
+        assert_eq!(json!(argument_lines), row["argumentLines"]);
+        assert_eq!(json!(folder), statement["workdir"]);
+        assert_eq!(data.requests[0].only_no, None);
+        assert_eq!(
+            card.choices().map(|one| one.lasts).collect::<Vec<_>>(),
+            [Some(Lasts::Once)],
+            "{:?}",
+            card.only_no()
+        );
+        assert!(card.decline().is_some());
+    }
+    let refused = sample("secret-program-input-v1/refusals.json");
+    let bad = refused.as_array().unwrap();
+    assert_eq!(bad.len(), 27);
+    for row in bad {
+        let raw = use_card(
+            row["filing"]["params"]["secret_use"]["items"]
+                .as_array()
+                .unwrap(),
+        );
+        let card = signed(&raw);
+        assert!(card.choices().next().is_none(), "{}", row["case"]);
+        let Some(Facts::SecretUse(data)) = card.facts() else {
+            panic!("missing refusal")
+        };
+        assert!(data.requests[0].says.is_none(), "{}", row["case"]);
+    }
+}
+
+#[test]
+fn the_recorded_unfamiliar_requester_never_offers_a_password() {
+    let rows = sample("secret-program-input-v1/refusals.json");
+    let row = rows
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|row| row["case"] == "other-kind-of-asker")
+        .unwrap();
+    let raw = use_card(
+        row["filing"]["params"]["secret_use"]["items"]
+            .as_array()
+            .unwrap(),
+    );
+    let card = signed(&raw);
+    assert!(card.choices().next().is_none());
+    assert!(
+        card.prepare("once", by(&Phone::new(7).key()), at(ISSUED))
+            .is_err()
+    );
+    assert!(card.decline().is_some());
+}
+
+#[test]
+fn a_program_can_only_be_approved_for_a_recognized_requester_role() {
+    let mut body = sample("secret-program-input-v1/statements.json")[0]["statement"].clone();
+    for role in ["head", "worker", "future_role"] {
+        body["scope"]["kind"] = json!(role);
+        let card = signed(&use_card(&[item(&statement(&body))]));
+        assert_eq!(
+            card.choices().next().is_some(),
+            role != "future_role",
+            "{role}: {:?}",
+            card.only_no()
+        );
+        if role == "future_role" {
+            // The statement reader rejects an unfamiliar program scope before it can name a requester.
+            assert_eq!(card.only_no(), [OnlyNo::Unreadable("statement_b64url")]);
+            let Some(Facts::SecretUse(data)) = card.facts() else {
+                panic!("missing refusal")
+            };
+            assert!(data.requests[0].says.is_none());
+            assert!(
+                card.prepare("once", by(&Phone::new(7).key()), at(ISSUED))
+                    .is_err()
+            );
+        }
+        assert!(card.decline().is_some());
+    }
+}
+
+#[test]
+fn one_program_run_matches_the_recorded_envelope_on_the_paired_phone() {
+    let routes = sample("secret-program-input-v1/routes.json");
+    let route = &routes["paired-phone"];
+    let raw = &route["get"]["reply"]["result"];
+    // Both clients see the card, but only one declares that it can show how the program receives the password.
+    assert_eq!(raw, &route["getOld"]["reply"]["result"]);
+    assert_eq!(
+        route["allowOld"]["reply"]["error"]["code"],
+        "elicitation_invalid_choice"
+    );
+    let params = &route["answer"]["params"];
+    let expected = decode(&params["envelope_b64url"]);
+    let body: Value = serde_json::from_slice(&expected).unwrap();
+    let key = ApprovalKey::new(body["device_fingerprint"].as_str().unwrap()).unwrap();
+    let now = at(body["issued_at_ms"].as_i64().unwrap());
+    let card = signed(raw);
+    assert_eq!(card.only_no(), []);
+    assert_eq!(card.on().len(), 1);
+    let prepared = card.prepare("once", bare(&key), now).unwrap();
+    assert_eq!(prepared.bytes(), expected);
+    for longer in ["hour", "day", "session", "permanent"] {
+        assert!(card.prepare(longer, bare(&key), now).is_err());
+    }
+    assert!(
+        card.prepare("once", bare(&key), at(raw["expiresAtMs"].as_i64().unwrap()))
+            .is_err()
+    );
+    let other = phone_signed::Place {
+        this_vault: Some(format!("fed-computer:{}", "2".repeat(32))),
+        ..Default::default()
+    };
+    let phone_signed::Reading::Here(wrong) =
+        phone_signed::read(&serde_json::value::to_raw_value(raw).unwrap(), &other)
+    else {
+        panic!("card should still be readable")
+    };
+    assert!(wrong.choices().next().is_none());
+    assert!(wrong.prepare("once", bare(&key), now).is_err());
+
+    let mut mixed = raw.clone();
+    let items = mixed["secretUse"]["items"].as_array_mut().unwrap();
+    items.push(json!({"request_id":"unreadable-other-item"}));
+    let mixed = signed(&mixed);
+    for card in [&mixed, &mixed.switched(card.on())] {
+        assert!(card.choices().next().is_none());
+        assert!(card.prepare("once", bare(&key), now).is_err());
+        assert!(card.decline().is_some());
+    }
+}
+
 pub fn cases(path: &str, list: &str) -> Vec<Value> {
     sample(&format!("vault-statements-v1.1/{path}"))[list]
         .as_array()
@@ -333,28 +501,27 @@ fn a_card_says_who_asks() {
         let says = asked(&card).requests[0].says.clone().unwrap();
         (says.asks.fonso, says.asks.part, card.only_no().to_vec())
     };
-    let cedar = Named {
-        id: "agent-A".to_owned(),
-        name: Some("Cedar".to_owned()),
-        named_by: "card".to_owned(),
-        needs_id: true,
-    };
     let nameless = Named {
+        id: "agent-A".to_owned(),
         name: None,
         named_by: String::new(),
         needs_id: true,
-        ..cedar.clone()
     };
     let fleet = "secret-use-fleet-statements-v1";
     let result = "/reply/result";
-    assert_eq!(
-        who(&format!("{fleet}/v4-get.json"), result),
-        (Some(cedar.clone()), Part::Itself, vec![])
-    );
-    assert_eq!(
-        who(&format!("{fleet}/vault-worker-get.json"), result),
-        (Some(cedar), Part::Worker, vec![])
-    );
+    // Neither a worker nor the Fonso itself may supply a name for the signed id.
+    for (name, part) in [
+        ("v4", Part::Itself),
+        ("local-v2-ssh", Part::Itself),
+        ("vault-worker", Part::Worker),
+    ] {
+        let path = format!("{fleet}/{name}-get.json");
+        assert_eq!(
+            sample(&path)["reply"]["result"]["subject"]["label"],
+            "Cedar"
+        );
+        assert_eq!(who(&path, result), (Some(nameless.clone()), part, vec![]));
+    }
     // The card calls this Fonso by its id. That's no name.
     let older = "local-secret-cards-served-v1.3";
     assert_eq!(

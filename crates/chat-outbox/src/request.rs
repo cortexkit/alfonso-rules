@@ -9,15 +9,35 @@ use crate::names::{Address, Door, MessageId, Mode, To};
 /// How many bytes a request may have until the computer says otherwise.
 pub fn default_request_bytes(operation: &str) -> usize {
     match operation {
-        ENQUEUE => 1024 * 1024,
+        ENQUEUE | RETRY_UNSENT => 1024 * 1024,
         _ => LEGACY_REQUEST_BYTES,
     }
 }
 
 /// The request by which a message enters the computer's chat queue.
 pub const ENQUEUE: &str = "session.enqueue_user_message";
+/// Atomically replaces a terminal account-limit refusal with a held message. The request names only the chat and the two
+/// message ids. The computer finds the original's text and files itself.
+pub const RETRY_UNSENT: &str = "session.retry_unsent";
 /// What an older computer takes for any operation.
 pub const LEGACY_REQUEST_BYTES: usize = 64 * 1024;
+
+/// The exact normalized model selection reported by the chat's current watch. It only decides on this device whether a
+/// retry may leave, and is never sent with it.
+#[derive(Clone, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct RetryModel {
+    /// The provider's id.
+    pub provider: String,
+    /// The model's id.
+    pub model: String,
+    /// The selected variant, if any.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub variant: Option<String>,
+    /// The selected service tier, if any.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub service_tier: Option<String>,
+}
 
 /// The size of a refused request and the limit it exceeded, in JSON bytes.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
@@ -123,6 +143,17 @@ pub(crate) fn take_back(number: RequestId, chat: &Address, id: &MessageId) -> Re
         params: params.to_string(),
         first_try: None,
     }
+}
+
+/// The parameters of [`RETRY_UNSENT`]. The same ids always make the same bytes.
+pub(crate) fn retry_unsent(chat: &Address, previous_id: &MessageId, new_id: &MessageId) -> String {
+    json!({
+        "harness": chat.harness,
+        "session": chat.session,
+        "previousClientMessageId": previous_id.as_str(),
+        "clientMessageId": new_id.as_str(),
+    })
+    .to_string()
 }
 
 /// A repeat keeps the client message id and contents, even when its age is newer.

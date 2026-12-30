@@ -60,6 +60,9 @@ memories_unreadable
 memory_gone
     all: Ce souvenir n’est plus disponible.
 
+messages_lost
+    all: La recherche ne couvre pas certains anciens messages de cette discussion, car leur copie enregistrée est illisible.
+
 project_without_chats
     all: Dans garden, aucune discussion n’a encore utilisé « Gestionnaire de contexte et de mémoire ».
     project without a name: Dans ce projet, aucune discussion n’a encore utilisé « Gestionnaire de contexte et de mémoire ».

@@ -140,12 +140,14 @@ pub struct Setting {
     /// Whose turn a message is said to wait for: the Fonso's, by name, or
     /// “the session” where no Fonso has one.
     pub waits_for: String,
-    /// The person can delete a message here that was refused, and send its words
-    /// again.
+    /// The person can edit or delete a refused message here.
     pub takes_back: bool,
     /// Unlike refused messages, waiting messages require the current chat's
     /// explicit offer. A change of runner can remove that offer.
     pub withdraws_waiting: bool,
+    /// The live `session.chat_watch` reports `sender.retryUnsent: true` and this device
+    /// can call `session.retry_unsent`. Set false on a saved or stale list.
+    pub retries_unsent: bool,
     /// Whom a message to this chat's Fonso is to.
     pub addressee: Party,
     /// Whom the chat's asks go to.
@@ -165,8 +167,9 @@ pub struct Setting {
     pub zone: Zone,
     /// The language of every word the app writes in this chat.
     pub language: Language,
-    /// The app's clock. Only its day counts: a time on another day is given
-    /// with its day.
+    /// Current Unix time in milliseconds. Refresh it on every pass, including
+    /// those scheduled by `Passed::due`, so account countdowns advance.
+    /// The times beside messages need a new date label only when the day changes.
     pub now: i64,
 }
 
@@ -178,6 +181,7 @@ impl Setting {
             && self.waits_for == other.waits_for
             && self.takes_back == other.takes_back
             && self.withdraws_waiting == other.withdraws_waiting
+            && self.retries_unsent == other.retries_unsent
             && self.addressee == other.addressee
             && self.ask_to == other.ask_to
             && self.ask_cards == other.ask_cards
@@ -209,6 +213,7 @@ pub struct Made {
     /// beginning of them.
     pub(super) whole: Option<u64>,
     pub(super) ties: Ties,
+    pub(super) reset_wake: Option<i64>,
 }
 
 /// How an entry is tied to others, for the rules that look at more than one.
@@ -379,12 +384,57 @@ fn length_if_cut(entry: &Entry) -> Option<u64> {
     length.filter(|length| *length > holds)
 }
 
-/// The words of a message that can go once more or be edited. None when there
-/// are none, or when the list holds only their beginning: the refused message
-/// is taken back with the same press, and the rest would be gone.
+/// Editing removes the original from the chat. A text prefix would lose the rest.
 pub fn whole_words(entry: &Entry) -> Option<&str> {
     let words = entry.text().filter(|text| !text.trim().is_empty())?;
     length_if_cut(entry).is_none().then_some(words)
+}
+
+/// Can the computer be asked to retry the original message by id? A file
+/// reference is enough to ask, not proof that the computer still has it.
+/// A caller that reads a long message separately must also have its complete
+/// text before offering the action. Never send that text. Check the live offer
+/// again at dispatch.
+pub fn can_retry_refusal(entry: &Entry, retries_unsent: bool) -> bool {
+    retries_unsent
+        && entry.kind == Kind::Person
+        && entry.state == State::Refused
+        && entry.content.get("state").and_then(Value::as_str) == Some("unsent")
+        && ["reason", "runnerCode"]
+            .iter()
+            .all(|key| entry.content.get(*key).is_none_or(Value::is_string))
+        && service_answers::allows_listed_retry(
+            entry.content.get("reason").and_then(Value::as_str),
+            entry.content.get("runnerCode").and_then(Value::as_str),
+            entry.content.get("cause").and_then(Value::as_str),
+        )
+        && has_retry_content(entry)
+}
+
+fn has_retry_content(entry: &Entry) -> bool {
+    let mut present = entry.text().is_some_and(|text| !text.trim().is_empty());
+    let parts = match entry.content.get("parts") {
+        None | Some(Value::Null) => return present,
+        Some(Value::Array(parts)) => parts,
+        _ => return false,
+    };
+    for part in parts {
+        match part.get("type").and_then(Value::as_str) {
+            Some("text") if part.get("text").is_some_and(Value::is_string) => {}
+            Some("file")
+                if part
+                    .get("sha256")
+                    .and_then(Value::as_str)
+                    .is_some_and(|hash| {
+                        hash.len() == 64 && hash.bytes().all(|byte| byte.is_ascii_hexdigit())
+                    }) =>
+            {
+                present = true
+            }
+            _ => return false,
+        }
+    }
+    present
 }
 
 /// An entry on its way to become a thing.
@@ -546,7 +596,10 @@ impl One<'_> {
     fn person(&self) -> Made {
         let (quote, text) = crate::words::quoting(self.word("text"));
         let files = self.files();
-        let sending = self.sending();
+        let (sending, reset_wake) = self
+            .sending()
+            .map(|(sending, wake)| (Some(sending), wake))
+            .unwrap_or_default();
         if text.is_empty() && quote.is_none() && files.is_empty() && sending.is_none() {
             return self.unsupported();
         }
@@ -562,6 +615,7 @@ impl One<'_> {
             time: self.time(),
         }));
         made.ties.wrote = Some(self.message().to_owned());
+        made.reset_wake = reset_wake;
         made
     }
 
@@ -641,14 +695,17 @@ impl One<'_> {
     }
 
     /// How a message stands that the Fonso hasn't read. None for one it has.
-    fn sending(&self) -> Option<Sending> {
+    fn sending(&self) -> Option<(Sending, Option<i64>)> {
         let whose = &self.setting.waits_for;
         let language = self.setting.language;
         let say = |phrase: fn(Language) -> chat_words::Sentence| text(&phrase(language));
+        let send = QueuedSend::of_entry(self.entry);
+        let send = send.as_ref();
+        let reset = send.and_then(QueuedSend::account_limit_reset);
+        let mut reset_wake =
+            reset.and_then(|reset| reset.next_wake(self.setting.now, self.setting.zone));
         let (kind, text, reason) = match self.entry.state {
             State::Waiting => {
-                let send = self.send("queued");
-                let send = send.as_ref();
                 match send.and_then(|send| {
                     send.waits(
                         whose,
@@ -673,13 +730,11 @@ impl One<'_> {
             }
             State::Unknown => (SendingKind::Unconfirmed, say(list::send_unconfirmed), None),
             State::Refused => {
-                let send = self.send("unsent");
-                let send = send.as_ref();
                 let spend_check = send.is_some_and(|send| {
                     let codes = [send.reason.as_deref(), send.runner_code.as_deref()];
                     codes.into_iter().any(is_spending_unchecked)
                 });
-                let (text, reason) = if spend_check {
+                let (text, mut reason) = if spend_check {
                     (spend_check_unsent(self.setting.language), None)
                 } else {
                     (
@@ -693,6 +748,14 @@ impl One<'_> {
                         }),
                     )
                 };
+                if let Some(reason) = &mut reason
+                    && let Some(sentence) = reset.and_then(|reset| {
+                        reset.sentence(self.setting.now, self.setting.zone, language)
+                    })
+                {
+                    reason.push(' ');
+                    reason.push_str(&sentence);
+                }
                 (SendingKind::Failed, text, reason)
             }
             _ => return None,
@@ -707,11 +770,14 @@ impl One<'_> {
         };
         let here = self.outside.sent(&self.entry.id).unwrap_or_default();
         let is_sent_here = here.standing.is_some();
+        if is_sent_here {
+            reset_wake = None;
+        }
         let mut sending = here.standing.unwrap_or(own);
         if self.entry.state == State::Waiting {
             use items::Does::{DeleteWaiting, EditWaiting};
             let note = match here.withdrawal {
-                Some(Withdrawal::Ineligible) => return Some(sending),
+                Some(Withdrawal::Ineligible) => return Some((sending, reset_wake)),
                 Some(Withdrawal::Asking) => Some(say(list::withdraw_asking)),
                 Some(Withdrawal::Checking) => Some(say(list::withdraw_checking)),
                 Some(Withdrawal::Delivered) => Some(say(list::withdraw_delivered)),
@@ -724,6 +790,7 @@ impl One<'_> {
             if let Some(note) = note {
                 sending.text = note;
                 sending.reason = None;
+                reset_wake = None;
             }
             if matches!(
                 here.withdrawal,
@@ -753,17 +820,24 @@ impl One<'_> {
                     does: Some(DeleteWaiting),
                 });
             }
-            return Some(sending);
+            return Some((sending, reset_wake));
         }
         // Whoever sent it, a message that was refused can be taken back from
         // here, so that its row doesn't stay for as long as the chat does.
         let is_over = self.entry.state == State::Refused || here.not_deleted.is_some();
-        // Its words can be sent once more, too. Its files were only on the device
-        // that sent it. One that couldn't be deleted may stand here because its
-        // words went again already.
+        // A failed withdrawal may already have a replacement. Only Chat Views
+        // can resend a file without a local copy, including a file with no text.
         let has_words = whole_words(self.entry).is_some();
-        let goes_again =
-            self.entry.state == State::Refused && here.not_deleted.is_none() && has_words;
+        // Editing here would send the words alone and take the files away with
+        // the original. They're only on the device that sent it.
+        let has_files = self.entry.content.get("parts").is_some_and(|parts| {
+            parts.as_array().is_none_or(|parts| {
+                let is_text =
+                    |part: &Value| part.get("type").and_then(Value::as_str) == Some("text");
+                parts.iter().any(|part| !is_text(part))
+            })
+        });
+        let refused = self.entry.state == State::Refused && here.not_deleted.is_none();
         let mut offer = |label: &str, does| {
             sending.actions.push(Action {
                 label: label.into(),
@@ -771,20 +845,22 @@ impl One<'_> {
             });
         };
         let comes_back = self.setting.takes_back && !is_sent_here;
-        if comes_back && goes_again {
+        if comes_back
+            && refused
+            && can_retry_refusal(self.entry, self.setting.retries_unsent)
+            && length_if_cut(self.entry).is_none()
+        {
             offer(&say(list::resend_message), items::Does::TryAgain);
         }
         // Another model can be picked for whoever sent it.
-        let model_gone = self
-            .send("unsent")
-            .is_some_and(|send| send.model_gone().is_some());
+        let model_gone = send.is_some_and(|send| send.model_gone().is_some());
         if self.entry.state == State::Refused && !is_sent_here && model_gone {
             offer(
                 &choose_model(self.setting.language),
                 items::Does::ChooseModel,
             );
         }
-        if comes_back && goes_again {
+        if comes_back && refused && has_words && !has_files {
             offer(&say(list::edit_message), items::Does::Edit);
         }
         if comes_back && is_over {
@@ -794,7 +870,7 @@ impl One<'_> {
             sending.kind = SendingKind::Failed;
             sending.text = chat_words::text(&list::not_deleted(language, name(&why, Of::Other)));
         }
-        Some(sending)
+        Some((sending, reset_wake))
     }
 
     /// Why no model answers a message any more, with the names the app has.
@@ -810,14 +886,6 @@ impl One<'_> {
             models: models.as_ref(),
         };
         gone.sentence(Whose::Fonso, naming, self.setting.language)
-    }
-
-    /// What is known of a message on its way, in this state.
-    fn send(&self, state: &str) -> Option<QueuedSend> {
-        let mut send = self.content().clone();
-        send.insert("state".into(), state.into());
-        send.insert("clientMessageId".into(), self.entry.id.as_str().into());
-        serde_json::from_value(Value::Object(send)).ok()
     }
 
     /// The Fonso's words: to the person when they are final, and otherwise

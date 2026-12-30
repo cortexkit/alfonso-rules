@@ -1542,6 +1542,9 @@ release_withdrawn
     all: La nouvelle version qui était en attente n’est plus proposée.
         help: La prochaine mise à jour apportera la version désormais proposée.
 
+remove_lost_computer
+    all: Vérifiez si l’ordinateur perdu figure encore dans « Ordinateurs ». Si oui, retirez-le de votre compte.
+
 remove_lost_unavailable
     all: Cette version de CortexKit ne peut pas retirer un ordinateur perdu de votre compte pendant une restauration.
         short: La restauration ne peut pas retirer l’ordinateur perdu

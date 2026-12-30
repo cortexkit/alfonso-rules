@@ -20,6 +20,7 @@ mark_automation = Automation
 mark_ask = Your ask
 mark_command = Command
 mark_notice = Notice
+mark_mail = New mail
 
 # A heading for things that arrived together. When an arrival is shown on its own, the time is included.
 # $clock: a time or date and time, e.g. 21:11, if shown.

@@ -8,6 +8,11 @@
       "about": "The current account does not have access to Remote Builds. Sign in with an account that does."
     },
     {
+      "code": "account_permission_missing",
+      "group": "permission",
+      "about": "Remote Builds doesn't have permission to use your CortexKit account. Check the Remote Builds installation."
+    },
+    {
       "code": "account_unavailable",
       "group": "connection",
       "about": "The account service could not provide a sign-in. Check the connection while Remote Builds tries again."

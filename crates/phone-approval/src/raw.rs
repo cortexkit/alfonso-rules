@@ -12,10 +12,19 @@ use serde::{
 use serde_json::value::RawValue;
 
 /// An object's members, each still unread.
-#[derive(Debug, Default)]
+#[derive(Default)]
 pub struct Object<'a> {
     members: Vec<(String, &'a RawValue)>,
     broken: bool,
+}
+
+impl fmt::Debug for Object<'_> {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Object")
+            .field("members", &self.members.len())
+            .field("broken", &self.broken)
+            .finish()
+    }
 }
 
 /// What stands under one name.

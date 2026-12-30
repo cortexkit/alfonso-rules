@@ -552,6 +552,13 @@ secret_sudo_on = { $home ->
 # Same non-disclosure note for several saved secrets. “Them” are the secret values used in the Fonso’s requests.
 secrets_never_seen = The Fonso never sees them. The computer adds them to the Fonso’s requests.
 
+# Heading for a settings change when the computer hasn’t said that a file was changed already. A program can ask before it writes anything.
+# $count: number of settings, e.g. 3.
+settings_change = { $count ->
+    [one] A change to a CortexKit setting
+   *[other] Changes to { $count } CortexKit settings
+}
+
 # Question-area heading or list summary for a settings edit already written to files but not yet approved to apply.
 # $count: number of changed settings, e.g. 3. In the list the app has only the generic singular summary.
 settings_changed_in_files = { $count ->
@@ -735,6 +742,35 @@ wants_ssh = { $asker ->
        *[other] Something on { $home } wants to log in to “{ $host }”
     }
 }
+
+# Title for one local program that gets a saved password. $program is the basename (e.g. restic), not the path.
+# $home is the paired computer it runs on; $asker, $fonso and $device are the same as in wants_secret.
+wants_program = { $home ->
+    [unnamed] This request’s computer isn’t known here
+   *[other] { $asker ->
+        [worker] { $fonso ->
+            [unnamed] One of a Fonso’s workers wants to run { $program } on { $home }
+           *[other] One of { $fonso }’s workers wants to run { $program } on { $home }
+        }
+        [unknown_worker] A worker wants to run { $program } on { $home }
+        [unknown_fonso] A Fonso { WORDS($device, -this-device) } doesn’t know wants to run { $program } on { $home }
+        [program_on_home] A program on { $home } wants to run { $program }
+       *[other] { $fonso ->
+            [unnamed] A Fonso wants to run { $program } on { $home }
+           *[other] { $fonso } wants to run { $program } on { $home }
+        }
+    }
+}
+
+# $password is the quoted name of the saved password, never its value. $program is the same basename as in wants_program.
+program_gets_password = { $program } gets the password named “{ $password }”. CortexKit can’t check what { $program } does with it.
+
+# Labels beside the unchanged local program details. Use program_no_arguments only if there are zero arguments.
+program_path = Program
+program_file = Actual program file
+program_arguments = Arguments
+program_no_arguments = Arguments: none
+program_computer = Computer
 
 # Same short title for a command run as the administrator, not just an ordinary login.
 # $asker, $fonso, $home and $device have the same meanings as in the one-secret title above.

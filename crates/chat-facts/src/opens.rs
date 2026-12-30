@@ -80,7 +80,7 @@ pub fn opens(item: &WakeItem, record: Option<&NoticeRecord>) -> Opens {
         WakeRefs::ApprovalCard { id } => Opens::Approval { id: id.clone() },
         WakeRefs::AskAnswer { ask, .. } => Opens::Ask { id: ask.clone() },
         WakeRefs::Notice { .. } => record.map_or(Opens::Words, opens_notice),
-        WakeRefs::Unknown { .. } => Opens::Words,
+        WakeRefs::Mail(_) | WakeRefs::Unknown { .. } => Opens::Words,
     }
 }
 

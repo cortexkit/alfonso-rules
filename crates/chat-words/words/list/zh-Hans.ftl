@@ -57,6 +57,8 @@ ask_part_count = { NUMBER($count) } 个问题
 another_session = 另一个会话
 ask_not_filed = 未提交
 sender_unknown = 未知
+mail_arrived = { $address } 收到 { NUMBER($count) } 封新邮件
+
 room_posts = { NUMBER($count) } 条消息
 ask_no_answer = 没有回答
 ask_default_applied = 已按默认方式处理。

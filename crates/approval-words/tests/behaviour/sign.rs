@@ -57,6 +57,7 @@ fn prompt_for(facts: Option<Facts>, chosen: phone_signed::Choice) -> approval_wo
         },
         &app(),
     )
+    .expect("ordinary signing has a prompt")
 }
 
 fn app_title(words: &approval_words::CheckWords) -> String {
@@ -177,7 +178,8 @@ fn sign_permissions_facts() {
             ])))
         },
         &app(),
-    );
+    )
+    .expect("ordinary signing has a prompt");
     assert_eq!(app_title(&everywhere), "Keep these 2 permissions?");
     assert_eq!(text(&everywhere.line), "Tally · on every computer");
     assert_clean_line(&everywhere.line);
@@ -275,7 +277,8 @@ fn sign_secret_use_facts() {
             })))
         },
         &app(),
-    );
+    )
+    .expect("ordinary signing has a prompt");
     assert_eq!(
         app_title(&login_words),
         "Sign in to example.com with the saved login “harbour”?"

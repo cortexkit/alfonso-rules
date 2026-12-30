@@ -62,9 +62,9 @@ backup_project_skipped = 有一个项目文件夹未能纳入此次备份。
     .short = 有一个项目文件夹未备份
     .help = 请检查能否访问该文件夹，以及电脑能否读取它的备份清单。
 
-backup_retired_list_unavailable = 电脑未能更新关于不再备份哪些数据的信息。
-    .short = 未能更新不再备份哪些数据
-    .help = 删除最后一份副本前，请再检查一次。
+backup_retired_cache_kept = “{ -backup-and-restore }”无法移除旧缓存。
+    .short = 无法移除旧缓存
+    .help = 移动任何内容之前，请先在警告详情中查看缓存的位置。
 
 backup_source_missing = { $computer ->
         [here] 之前备份过的数据现在在这台电脑上找不到了。

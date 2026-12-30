@@ -68,6 +68,11 @@
       "about": "The requested memory is no longer available to the app. Return to the memory list."
     },
     {
+      "code": "messages_lost",
+      "group": "disk",
+      "about": "Some older messages of the chat can't be searched, because the stored part that holds them can't be opened. The search still answers with everything else. There is nothing the person needs to do."
+    },
+    {
       "code": "project_without_chats",
       "group": "not_found",
       "about": "The module has not set up a chat for this project. If needed, run a chat in this project once.",

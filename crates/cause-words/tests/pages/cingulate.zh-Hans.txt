@@ -137,6 +137,9 @@ all_settings (value)
 allow_once (button)
     all: 允许一次
 
+allowed_with (label)
+    all: 允许方式
+
 also_in_worktrees (label)
     all: 也适用于项目的工作树
 
@@ -216,6 +219,9 @@ answer_removed (value)
 answer_revoked (value)
     all: 已撤销
 
+arguments (label)
+    all: 参数
+
 automation_version (value)
     all: studio 上的版本 model.json
     computer without a name: c2 上的版本 model.json
@@ -223,11 +229,23 @@ automation_version (value)
 back_to_version (label)
     all: 恢复到版本
 
+by_ability_changed (value)
+    all: 更改能力选项
+
 by_ability_off (value)
     all: 关闭该能力
 
+by_ability_on (value)
+    all: 开启该能力
+
 by_ability_reduced (value)
     all: 为该能力保留更少的选项
+
+by_ability_widened (value)
+    all: 为该能力保留更多选项
+
+by_command (value)
+    all: 一条命令（不知道是谁运行的）
 
 by_command_line (value)
     all: 使用命令行
@@ -235,8 +253,17 @@ by_command_line (value)
 by_plugin_off (value)
     all: 关闭该插件
 
+by_plugin_on (value)
+    all: 开启该插件
+
+by_rule_added (value)
+    all: 添加规则
+
 by_server (value)
     all: 移除工具服务器
+
+by_server_added (value)
+    all: 添加工具服务器
 
 by_server_change (value)
     all: 接受工具服务器的更改
@@ -268,8 +295,14 @@ command (label)
 command_not_read_in_full (sentence)
     all: “智能体基础工具”没能看懂整条命令，因此这条命令可能会用到这里没有显示的文件。
 
+computer_with_id (value)
+    all: model.json (model.json)
+
 computers (label)
     all: 电脑
+
+counts_on (label)
+    all: 生效位置
 
 covers (label)
     all: 适用范围
@@ -279,6 +312,9 @@ covers_fonso_only (value)
 
 covers_workers (value)
     all: 适用于这个 Fonso 和它的所有辅助智能体
+
+decline (button)
+    all: 拒绝
 
 do_not_allow (button)
     all: 不允许
@@ -319,6 +355,15 @@ for_a_day (value)
 for_an_hour (value)
     all: 一小时内
 
+give_recovery_key (button)
+    all: 提供恢复密钥
+
+give_recovery_key_question (sentence)
+    all: 要把 model.json 的恢复密钥交给 model.json 吗？
+
+history_allowed (title)
+    all: 已允许
+
 history_change_files (title)
     all: 更改 2 个文件或文件夹
     count 0: 更改 0 个文件或文件夹
@@ -351,6 +396,9 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: 历史记录已删除
+
+history_denial_given (title)
+    all: 已设置一条“不允许”规则
 
 history_denial_removed (title)
     all: 已移除一条“不允许”规则
@@ -492,6 +540,9 @@ history_sign_in_with (title)
 history_use_secret (title)
     all: 将“weather-key”用于 api.example.com, files.example.com
 
+history_use_secret_for_program (title)
+    all: 将“weather-key”用于 harbour-cli
+
 history_use_secret_for_ssh (title)
     all: 用“weather-key”通过 SSH 连接 anna@server.example.com
 
@@ -555,6 +606,9 @@ named_to (value)
 new_program (label)
     all: 新程序
 
+no_arguments (value)
+    all: 无
+
 no_longer_counts (label)
     all: 不再生效
 
@@ -572,8 +626,14 @@ program_changed (value)
     all: “凭据保险库”：它的程序有变化
     module without a name: “newer-than-this”：它的程序有变化
 
+program_file (label)
+    all: 实际程序文件
+
 program_needs_folder (sentence)
     all: model.json 需要 macOS 的权限才能访问 model.json
+
+program_path (label)
+    all: 程序
 
 project (label)
     all: 项目
@@ -583,6 +643,27 @@ reads_files (value)
 
 reason (label)
     all: 原因
+
+recovery_key_opens (value)
+    all: 此密钥保护的任何云备份或保险库副本，包括其中仅保存在一台电脑上的密钥。
+
+recovery_key_stays (value)
+    all: 即使移除 model.json，也无法收回已交给它的密钥
+
+recovery_transfer (title)
+    all: 给另一台电脑的恢复密钥
+
+recovery_transfer_from (label)
+    all: 提供方
+
+recovery_transfer_later (label)
+    all: 之后
+
+recovery_transfer_opens (label)
+    all: 可解锁的内容
+
+recovery_transfer_to (label)
+    all: 接收方
 
 removed_on (label)
     all: 移除位置
@@ -633,6 +714,9 @@ service_settings (value)
 
 session_permission (title)
     all: 快速聊天的权限
+
+set_with (label)
+    all: 设置方式
 
 setting (label)
     all: 设置
@@ -693,6 +777,10 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: 在这个辅助智能体结束工作之前允许读取 model.json 中的所有内容
+
+used_by_program_on (value)
+    all: 供 studio 上的 model.json 使用
+    computer without a name: 供 c2 上的 model.json 使用
 
 used_by_ssh_for (value)
     all: 供 SSH 用于 anna@server.example.com:model.json

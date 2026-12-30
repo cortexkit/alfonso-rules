@@ -1,0 +1,1803 @@
+
+Permission · In force
+  [As written] Use a saved key
+  studio · a12, studio · b34
+
+Permission · Checking the person
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Revocando…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  studio · b34
+  Se revocó en studio · a12.
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  studio · b34
+  Se revocó en studio · a12. Se está deteniendo el trabajo que usaba el permiso.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Revocación pendiente. Puede que el acceso siga permitido.
+  [As written] Waiting for the sign-in to close.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: No se sabe si esto se revocó.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12 todavía no ha confirmado el cambio. Puede que el permiso siga siendo válido allí.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: No se cambió nada. La verificación de que eres tú no se completó.
+
+Permission · The row changed
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12 no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: No se pudo revocar.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  studio · b34
+  Se revocó en studio · a12.
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  studio · b34
+  studio · a12: No se puede leer en qué equipos se ha revocado ya.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  studio · b34
+  Revocado en studio · a12. Revocando en otros equipos…
+  studio · b34: Revocado
+  Otro equipo: Sin confirmar
+  loft: Se está revocando
+  den: En cola
+  workshop: Estado no disponible
+  Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  studio · b34
+  Se revocó en studio · a12.
+  loft: Revocado
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  studio · b34
+  Revocado en studio · a12. No se pudo confirmar en otros equipos.
+  loft: Activo
+  loft: Revocado
+  loft: Caducado
+  loft: Sustituido
+  loft: En cola
+  loft: Se está revocando
+  loft: Sin confirmar
+  loft: Rechazado
+  loft: Estado no disponible
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Revocado
+
+Refusal · In force
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: Enviando tu respuesta…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Se quitó en studio · a12.
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Se quitó en studio · a12.
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12 todavía no ha quitado esta prohibición. Hasta entonces, sigue sin estar permitido.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: No se sabe si esto vuelve a estar permitido. La lista lo mostrará.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  No se pudo conectar con studio · a12. Allí sigue sin estar permitido. Inténtalo de nuevo cuando el equipo vuelva a responder.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: No se cambió nada. La verificación de que eres tú no se completó.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12 no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  No permitido
+  studio · a12, studio · b34
+  studio · a12: No se pudo volver a permitir. Sigue sin estar permitido.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Se quitó en studio · a12.
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  studio · a12: No se puede leer en qué equipos se ha quitado ya.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Quitado en studio · a12. Quitando en otros equipos…
+  studio · b34: Quitado
+  Otro equipo: Sin confirmar
+  loft: Se está quitando
+  den: En cola
+  workshop: Estado no disponible
+  Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Se quitó en studio · a12.
+  loft: Quitado
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  No permitido
+  studio · b34
+  Quitado en studio · a12. No se pudo confirmar en otros equipos.
+  loft: Activo
+  loft: Quitado
+  loft: Caducado
+  loft: Sustituido
+  loft: En cola
+  loft: Se está cambiando
+  loft: Sin confirmar
+  loft: Rechazado
+  loft: Estado no disponible
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Quitado
+
+Unknown effect · In force
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: Esperando a que verifiques que eres tú…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: Revocando…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Se quitó en studio · a12.
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Se quitó en studio · a12.
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: Revocación pendiente. Puede que el acceso siga permitido.
+  [As written] Waiting for the sign-in to close.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: No se sabe si esto se revocó.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12 todavía no ha confirmado el cambio. Puede que el permiso siga siendo válido allí.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: No se cambió nada. La verificación de que eres tú no se completó.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: Esto cambió mientras tanto, así que no se hizo nada. Vuelve a revisarlo.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12 no puede hacer eso en este momento, así que no se cambió nada. Inténtalo de nuevo más tarde.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · a12, studio · b34
+  studio · a12: No se pudo revocar.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Se quitó en studio · a12.
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  studio · a12: No se puede leer en qué equipos se ha revocado ya.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Quitado en studio · a12. Quitando en otros equipos…
+  studio · b34: Quitado
+  Otro equipo: Sin confirmar
+  loft: Se está quitando
+  den: En cola
+  workshop: Estado no disponible
+  Esta regla sigue vigente en loft, den, workshop y en otro equipo hasta que el cambio se confirme allí.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Se quitó en studio · a12.
+  loft: Quitado
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  studio · b34
+  Quitado en studio · a12. No se pudo confirmar en otros equipos.
+  loft: Activo
+  loft: Quitado
+  loft: Caducado
+  loft: Sustituido
+  loft: En cola
+  loft: Se está cambiando
+  loft: Sin confirmar
+  loft: Rechazado
+  loft: Estado no disponible
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  Esta aplicación no puede saber qué permite esta regla
+  Quitado
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Enviando tu respuesta…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Todavía no se sabe si esto llegó. Alfonso lo sigue intentando.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  studio · a12
+  Confirmado. Falta que studio · a12 lo aplique.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  studio · a12
+  No se pudo confirmar. Sigue sin ser válido en studio · a12.
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  studio · a12
+  No se puede conectar con studio · a12
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Todavía no se sabe si esto llegó.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  studio · a12: Enviando tu respuesta…
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  studio · a12: Todavía no se sabe si esto llegó. Alfonso lo sigue intentando.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  studio · a12: Enviado. Falta que los equipos lo apliquen.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  studio · a12: No se pudo volver a permitir. Sigue sin estar permitido.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  No se puede conectar con studio · a12
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  No permitido
+  studio · a12
+  studio · a12: Todavía no se sabe si esto llegó.
+  Esta regla sigue vigente en studio · a12 hasta que el cambio se confirme allí.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de Cedar
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Hasta: <at 1800000001000>
+  Revocar
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de Cedar
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Hasta que termine este agente auxiliar · Como muy tarde: <at 1800000001000>
+  Revocar
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Acceso amplio
+  Uno de los agentes auxiliares de Cedar
+  Solo solicitudes de red GET y HEAD
+  En todos los equipos
+  Mientras esta versión esté instalada · Como muy tarde: <at 1800000001000>
+  Revocar
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  No permitido
+  studio · a12, loft
+  Termina por sí solo
+  studio · a12: Última comprobación: <at 1799999999999>
+  loft: Todavía sin comprobar
+  Ese equipo no está vinculado con este iPhone. · Otro equipo: Tampoco permitido, según lo que saben los otros equipos
+  Este iPhone no puede comprobar ese equipo ahora. · studio · b34: Tampoco permitido, según lo que saben los otros equipos
+  Este iPhone no sabe si es uno de los equipos que aparecen aquí. · island: Tampoco permitido, según lo que saben los otros equipos
+  studio · b34: Todavía no ha llegado
+  Volver a permitir…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  Se quedó en studio · a12. Ahora Cedar funciona en shed.
+  No es válido por ahora
+  Todavía no es válido en loft
+  Cambia esto en un equipo.
+  studio · a12: Bloqueado por «Don't send to “press”»
+  studio · b34: Bloqueado por otra regla
+  loft:
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  Necesita tu confirmación para studio · b34
+  Confirmar…
+
+Who has permissions · Fonso
+  Cedar
+  example
+  3 permisos
+
+Who has permissions · Fonso
+  un Fonso
+  example
+  3 permisos
+
+Who has permissions · Fonso and workers
+  Cedar y sus agentes auxiliares
+  example
+  3 permisos
+
+Who has permissions · Fonso and workers
+  Fonso desconocido y sus agentes auxiliares
+  example
+  3 permisos
+
+Who has permissions · Any Fonso
+  Cualquier Fonso
+  3 permisos
+
+Who has permissions · Any Fonso
+  Cualquier Fonso
+  3 permisos
+
+Who has permissions · Project
+  Todos en «Cedar»
+  /example
+  3 permisos
+
+Who has permissions · Project
+  Todos los de un proyecto
+  /example
+  3 permisos
+
+Who has permissions · Services
+  Servicios de CortexKit
+  3 permisos
+
+Who has permissions · Services
+  Servicios de CortexKit
+  3 permisos
+
+Who has permissions · Installed plugin
+  Cedar
+  example-plugin
+  Complemento instalado
+  3 permisos
+
+Who has permissions · Installed plugin
+  Complemento instalado
+  example-plugin
+  3 permisos
+
+Who has permissions · Programs
+  Programas
+  3 permisos
+
+Who has permissions · Programs
+  Programas
+  3 permisos
+
+Who has permissions · Automations
+  Automatizaciones
+  3 permisos
+
+Who has permissions · Automations
+  Automatizaciones
+  3 permisos
+
+Who has permissions · The person
+  Tuyos
+  3 permisos
+
+Who has permissions · The person
+  Tuyos
+  3 permisos
+
+Who has permissions · Others
+  Otros
+  3 permisos
+
+Who has permissions · Others
+  Otros
+  3 permisos
+
+Checked just now, minutes, hours, one day, several days
+  Comprobado hace un momento
+  Comprobado hace 5 min
+  Comprobado hace 9 h
+  Comprobado hace 1 día
+  Comprobado hace 3 días
+
+Permissions restored from a backup
+  Se restauraron en studio · a12 los permisos de la copia de seguridad (<day of 1799999901000>). Algunos que revocaste desde entonces podrían estar activos de nuevo.
+  Descartar
+
+One computer's service has something to say after a change
+  studio · a12
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  studio · a12 todavía no ha respondido
+  studio · a12 todavía no ha respondido
+  Última lectura de sus permisos: <at 1800000000000>.
+  studio · b34 no responde
+  Última lectura de sus permisos: <at 1800000000000>.
+  Estos equipos no responden, así que sus permisos no aparecen aquí: studio · a12, loft y shed.
+  Esta conexión no tiene permiso para ver los permisos de studio · a12.
+  El servicio «Conexiones con servicios» está desactivado en studio · b34
+  Última lectura: <at 1800000000000>.
+  No se pudo leer lo que «Conexiones con servicios» permite en studio · a12.
+  Aquí falta 1 regla sobre el correo hasta que studio · b34 responda.
+  No se pudieron leer algunos permisos de «Conexiones con servicios» en studio · a12. No se aplican hasta que se puedan leer.
+  2 permisos no se pueden mostrar. Míralos en loft.
+
+What ends with a permission
+  Estos permisos terminan junto con el permiso de arriba.
+  Estos permisos terminan cuando el bot pierde el acceso al repositorio.
+  También terminan estos permisos:
+
+Revoke a rule for a single address
+  ¿Revocar este permiso?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: press@example.com
+  Enviado desde nest · ef5
+  Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue permitido en shed: no se puede conectar.
+  Ese equipo no está vinculado con este teléfono. · studio · ef5: También permitido, según lo que saben los otros equipos
+  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: También permitido, según lo que saben los otros equipos
+  En estos equipos
+  studio · a12 y studio · b34
+  Revocar en estos equipos
+  Solo en studio · a12
+  Este permiso sigue vigente en studio · b34 y loft.
+  Revocar en studio · a12
+  Solo en studio · b34
+  Este permiso sigue vigente en studio · a12 y loft.
+  Revocar en studio · b34
+  Solo en loft
+  Este permiso sigue vigente en studio · a12 y studio · b34.
+  Revocar en loft
+
+Allow mail to a domain again
+  ¿Volver a permitir esto?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: Cualquiera de example.com
+  Enviado desde otro equipo · ef5
+  Otra regla dice lo mismo, pero usa otra sesión de Google.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en shed: no se puede conectar.
+  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
+  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  En estos equipos
+  studio · a12 y studio · b34
+  Volver a permitir en estos equipos
+  Solo en studio · a12
+  Sigue sin estar permitido en studio · b34 y loft.
+  Volver a permitir en studio · a12
+  Solo en studio · b34
+  Sigue sin estar permitido en studio · a12 y loft.
+  Volver a permitir en studio · b34
+  Solo en loft
+  Sigue sin estar permitido en studio · a12 y studio · b34.
+  Volver a permitir en loft
+
+Revoke a rule for any recipient
+  ¿Revocar este permiso?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Para: Cualquiera
+  Enviado desde nest · ef5
+  Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue permitido en shed: no se puede conectar.
+  Ese equipo no está vinculado con este teléfono. · studio · ef5: También permitido, según lo que saben los otros equipos
+  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: También permitido, según lo que saben los otros equipos
+  En estos equipos
+  studio · a12 y studio · b34
+  Revocar en estos equipos
+  Solo en studio · a12
+  Este permiso sigue vigente en studio · b34 y loft.
+  Revocar en studio · a12
+  Solo en studio · b34
+  Este permiso sigue vigente en studio · a12 y loft.
+  Revocar en studio · b34
+  Solo en loft
+  Este permiso sigue vigente en studio · a12 y studio · b34.
+  Revocar en loft
+
+Allow replies again
+  ¿Volver a permitir esto?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  Cuenta: account@example.com
+  De: from@example.com
+  Solo respuestas a los correos enviados a answer@example.com
+  Enviado desde otro equipo · ef5
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en shed: no se puede conectar.
+  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
+  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  En estos equipos
+  studio · a12 y studio · b34
+  Volver a permitir en estos equipos
+  Solo en studio · a12
+  Sigue sin estar permitido en studio · b34 y loft.
+  Volver a permitir en studio · a12
+  Solo en studio · b34
+  Sigue sin estar permitido en studio · a12 y loft.
+  Volver a permitir en studio · b34
+  Solo en loft
+  Sigue sin estar permitido en studio · a12 y studio · b34.
+  Volver a permitir en loft
+
+What the question can't read about an email rule
+  ¿Volver a permitir esto?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Sigue sin estar permitido en shed: no se puede conectar.
+  Ese equipo no está vinculado con este teléfono. · studio · ef5: Tampoco permitido, según lo que saben los otros equipos
+  Este teléfono no sabe si es uno de los equipos que aparecen aquí. · Otro equipo · ef5: Tampoco permitido, según lo que saben los otros equipos
+  En estos equipos
+  studio · a12 y studio · b34
+  Volver a permitir en estos equipos
+  Solo en studio · a12
+  Sigue sin estar permitido en studio · b34 y loft.
+  Volver a permitir en studio · a12
+  Solo en studio · b34
+  Sigue sin estar permitido en studio · a12 y loft.
+  Volver a permitir en studio · b34
+  Solo en loft
+  Sigue sin estar permitido en studio · a12 y studio · b34.
+  Volver a permitir en loft
+
+Everyone who has this permission can be reached
+  ¿Revocar este permiso?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  Cedar y sus agentes auxiliares tendrán que volver a pedir permiso.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  En todos los equipos
+  studio · a12, studio · b34 y loft
+  Revocar en todos los equipos
+  Solo en studio · a12
+  Este permiso sigue vigente en studio · b34 y loft.
+  Revocar en studio · a12
+  Solo en studio · b34
+  Este permiso sigue vigente en studio · a12 y loft.
+  Revocar en studio · b34
+  Solo en loft
+  Este permiso sigue vigente en studio · a12 y studio · b34.
+  Revocar en loft
+
+Everyone holding this refusal can be reached
+  ¿Volver a permitir esto?
+  Para: Cedar y sus agentes auxiliares
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  El remitente y los destinatarios no están disponibles.
+  ID de la regla: example-mail
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  En todos los equipos
+  studio · a12, studio · b34 y loft
+  Volver a permitir en todos los equipos
+  Solo en studio · a12
+  Sigue sin estar permitido en studio · b34 y loft.
+  Volver a permitir en studio · a12
+  Solo en studio · b34
+  Sigue sin estar permitido en studio · a12 y loft.
+  Volver a permitir en studio · b34
+  Solo en loft
+  Sigue sin estar permitido en studio · a12 y studio · b34.
+  Volver a permitir en loft
+
+Reading the question
+  Leyendo los permisos…
+
+The permission ended
+  Esto ya terminó.
+
+The permission isn't here
+  Esta regla ya no existe.
+
+The app cannot sign
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+
+No answer from its computer
+  No se pudo conectar con studio · a12. No se cambió nada.
+
+No permission to read
+  Esta conexión no tiene permiso para ver los permisos de studio · b34.
+
+The service's answer can't be read
+  No se pudo leer lo que «Vault» permite en studio · a12.
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  Esta regla cambió mientras tanto.
+  [As written] Sending email to the press list
+  Vault no responde en studio · a12. Inténtalo de nuevo en un momento.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar en un momento. Inténtalo de nuevo.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar a partir de esta hora: <at 1800000001000>. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta prohibición todavía no se puede quitar. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+
+The question is ready
+
+Confirm several permissions on a phone
+  ¿Confirmar estos 2 permisos?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En studio, loft · fed7 y otro equipo · fed7
+  Hasta: <at 1800000010000>
+  2 de 3
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  [As written] Sending email to the press list
+  Esta regla cambió mientras tanto.
+  [As written] Sending email to the press list
+  Vault no responde en studio · a12. Inténtalo de nuevo en un momento.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar en un momento. Inténtalo de nuevo.
+  [As written] Sending email to the press list
+  Esta prohibición se podrá quitar a partir de esta hora: <at 1800000001000>. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta prohibición todavía no se puede quitar. El reloj del dispositivo donde se denegó el permiso marca una hora incorrecta.
+  [As written] Sending email to the press list
+  Esta versión de Alfonso no puede confirmar esto. Hazlo en un equipo.
+  Confirmar con tu huella
+  Desplázate hasta el final para confirmar
+
+Allow again while another computer does not answer
+  ¿Volver a permitir esto?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  studio · b34 no responde, así que sus permisos no aparecen aquí.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · FaceId
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Face ID
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · FaceId
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Face ID
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · TouchId
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Touch ID
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · TouchId
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Touch ID
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · WindowsHello
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con Windows Hello
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · WindowsHello
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con Windows Hello
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Password
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu contraseña
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Password
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu contraseña
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · ScreenLock
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu bloqueo de pantalla
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · ScreenLock
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu bloqueo de pantalla
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Face
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu rostro
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Face
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu rostro
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · Fingerprint
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar con tu huella
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Fingerprint
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Signed change · Confirm · ThenVerify
+  ¿Confirmar este permiso?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar y luego verificar que eres tú
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · ThenVerify
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir y luego verificar que eres tú
+  Desplázate hasta el final para volver a permitirlo
+
+Checking the person
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Esperando a que verifiques que eres tú…
+
+Identity not verified
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  No se cambió nada. La verificación de que eres tú no se completó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Could not sign
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono no pudo firmar, así que no cambió nada. Inténtalo de nuevo.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Clock needs attention
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Comprueba la fecha y la hora de este teléfono.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Time to answer has passed
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Permission expired
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este permiso caducó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Time to deliver passed
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  El plazo para enviar la respuesta terminó.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+Nothing was answered
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  No se respondió a la solicitud. Inténtalo de nuevo.
+  Volver a permitir con tu huella
+  Desplázate hasta el final para volver a permitirlo
+
+This device isn't accepted
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono aún no está configurado para aprobar permisos en studio · a12.
+
+No screen lock
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Para aprobar esto, configura un bloqueo de pantalla en este teléfono.
+
+No fingerprint
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Para aprobar esto, añade una huella o tu rostro en los ajustes de Android. En este teléfono no basta con un bloqueo de pantalla.
+
+No sensor
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Este teléfono no puede aprobar esto. Para verificar que eres tú necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
+
+Preparing the device
+  ¿Dejar que Cedar vuelva a pedirlo?
+  Para: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  Cedar te preguntará la próxima vez.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Configurando las aprobaciones de studio · a12 desde este teléfono…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  Permitido
+  este iPhone · En studio · a12
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  No permitido
+  este iPhone · En studio · a12
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  Permitido de nuevo
+  este iPhone · En studio · a12
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  Revocado
+  este iPhone · En studio · a12
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  Quitado
+  este iPhone · En studio · a12
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  Eliminado
+  este iPhone · En studio · a12
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Cedar
+  No se sabe qué se respondió
+  este iPhone · En studio · a12
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Agente auxiliar de Cedar
+  No se sabe qué se respondió
+  Alfonso en studio · En studio · a12
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  No se sabe quién lo pidió
+  No se sabe qué se respondió
+  no se sabe por quién · En studio · a12
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  En la página «Permisos»
+  No se sabe qué se respondió
+  un dispositivo que ya no está vinculado · En studio · a12
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  En la página «Permisos»
+  No se sabe qué se respondió
+  Handset · En studio · a12
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  [As written] An outside program
+  No se sabe qué se respondió
+  por Cedar · En studio · a12
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Historial eliminado
+  No se sabe qué se respondió
+  un dispositivo que esta aplicación no conoce · En studio · a12
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  Agente auxiliar de Cedar
+  No se sabe qué se respondió
+  Alfonso en loft, ya sin vincular · En studio · a12
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  [As written] An outside program
+  No se sabe qué se respondió
+  Handset, ya sin vincular · En studio · a12
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  No se sabe quién lo pidió
+  No se sabe qué se respondió
+  Handset · En studio · a12
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  Una solicitud
+  [As written] An outside program
+  No se sabe qué se respondió
+  Alfonso en loft · En studio · a12
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Cedar
+  No se sabe qué se respondió
+  Alfonso en loft · En studio · a12
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Cedar y un Fonso
+  No se sabe qué se respondió
+  Alfonso en loft · En studio · a12
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Cedar y otros 2
+  No se sabe qué se respondió
+  Alfonso en loft · En studio · a12
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Un permiso
+  Cedar y otros 3
+  No se sabe qué se respondió
+  Alfonso en loft · En studio · a12
+
+Your whole answer
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Tu respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Este iPhone
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+A Fonso's whole answer
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Respuesta de Cedar
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Cedar
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+An answer from an old device
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Tu respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  Un dispositivo que ya no está vinculado
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+Whose answer it was is not known
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+An answer that only refused something
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  No permitido
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+An answer that allowed one part and refused another
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Permitido
+  No permitido
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+The person ended a Fonso's permission
+  Solicitud respondida
+  Un permiso
+  Para Cedar, en studio · a12
+  Para Cedar
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+The person ended a worker's permission
+  Solicitud respondida
+  Un permiso
+  Para un agente auxiliar de Cedar, en studio · a12
+  Para Cedar
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+The person lifted a refusal for a Fonso
+  Solicitud respondida
+  Un permiso
+  Para Cedar, en studio · a12
+  Para Cedar
+  Respuesta
+  No se sabe qué se respondió
+  Cuándo
+  <at 1800000000000>
+  Desde
+  No se sabe
+  Verificación de que eres tú
+  Confirmado
+  Se acortó al guardarse.
+  Esta versión de Alfonso no puede mostrar todo esto.
+  Permisos de Cedar
+
+What is missing from history
+  Esta vez no se pudo leer el historial de studio · a12.
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  studio · a12 necesita una actualización para guardar un historial.
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Ahora no se pueden mostrar las respuestas guardadas en studio · a12.
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Ahora no se pueden mostrar las respuestas guardadas en studio · a12.
+  Aquí faltan sus respuestas anteriores a esta fecha: <at 1800000000000>.
+  Todavía leyendo las respuestas guardadas en studio · a12…
+  Esta versión no puede mostrar 1 respuesta del historial de studio · a12.
+  Esta versión no puede mostrar 2 respuestas del historial de studio · a12.
+  Desliza hacia abajo para reintentar.
+
+Delete the history on a computer
+  ¿Eliminar el historial en studio · a12?
+  Se elimina la lista de tus respuestas que guarda studio · a12.
+  Tus permisos se quedan como están.
+  Las copias de seguridad conservan estas entradas hasta que otras más recientes las sustituyan. En la lista queda una línea que indica que eliminaste el historial, cuándo y en qué dispositivo.
+  Eliminar con Face ID
+  Eliminar el historial de tus respuestas en studio · a12
+
+Checking who is asking
+  Esperando a que verifiques que eres tú…
+
+Deleting
+  Eliminando…
+
+The deletion reply was lost
+  Se perdió la respuesta de studio · a12. Comprobando si el historial se eliminó…
+
+History deleted
+  El historial en studio · a12 se eliminó.
+
+Identity verification did not finish
+  No se eliminó. La verificación de que eres tú no se completó.
+
+Couldn't reach the computer
+  No se eliminó. No se pudo conectar con studio · a12.
+
+The history is still there
+  El historial sigue en studio · a12.
+
+We don't know if it was deleted
+  No se sabe si studio · a12 lo ha eliminado. Compruébalo cuando el equipo vuelva a responder.
+
+The deletion was refused
+  No se eliminó. studio · a12 lo rechazó.
+
+History delete · verification unavailable · NoScreenLock
+  La verificación de identidad no está disponible ahora.
+  Este iPhone no tiene un código, así que no puede verificar que eres tú. Configura un código en Ajustes.
+
+History delete · verification unavailable · NoFinger
+  La verificación de identidad no está disponible ahora.
+  Este iPhone necesita una huella o tu rostro para verificar que eres tú; con un código no basta. Añade una huella o tu rostro en Ajustes.
+
+History delete · verification unavailable · NoSensor
+  La verificación de identidad no está disponible ahora.
+  Este iPhone no puede verificar que eres tú. Para eso necesita una huella o tu rostro, y no tiene sensor para ninguno de los dos. Aprueba desde otro dispositivo.
+
+History delete · verification unavailable · KeyGone
+  La verificación de identidad no está disponible ahora.
+  Este iPhone ya no puede usar su clave de aprobación. Vuelve a configurar las aprobaciones.
+
+History delete · verification unavailable · Other
+  La verificación de identidad no está disponible ahora.
+  Este iPhone no pudo verificar que eres tú. Inténtalo de nuevo.
+
+Project folder · Approved
+  Carpeta del proyecto
+  Garden · /example/garden
+  Aprobada
+
+Project folder · Available to approve
+  Carpeta del proyecto
+  Garden · /example/garden
+  Aprobar…
+
+Project folder · Waiting
+  Carpeta del proyecto
+  Garden · /example/garden
+  Esperando la confirmación…
+
+Project folder · Checking
+  Carpeta del proyecto
+  Garden · /example/garden
+  Comprobando…
+
+Project folder · Cannot verify the folder
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede verificar esta carpeta.
+
+Project folder · Computer away
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se puede conectar con studio · a12
+
+Project folder · Approval isn't offered
+  Carpeta del proyecto
+  Garden · /example/garden
+  Apruébala en studio · a12.
+
+Project folder · The folder wasn't read
+  Carpeta del proyecto
+  Garden · /example/garden
+  No se pudieron leer las carpetas.
+
+Folder disappeared from the list · Changed
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  La carpeta cambió. Compruébala de nuevo.
+
+Folder disappeared from the list · Declined
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  No la aprobaste.
+
+Folder disappeared from the list · No identity check
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  La confirmación no está disponible en este momento.
+
+Folder disappeared from the list · Refused on the computer
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  studio · a12 rechazó la aprobación.
+
+Folder disappeared from the list · Didn't reach the computer
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  Esto no llegó a studio · a12. Inténtalo de nuevo.
+
+Folder disappeared from the list · Not confirmed
+  Carpeta del espacio de trabajo
+  Garden · /example/garden
+  studio · a12 todavía no lo ha confirmado.
+
+Folder has no row · Waiting for confirmation
+  Carpeta del proyecto
+  Garden · /example/garden
+  Esperando la confirmación…
+
+Folder has no row · Checking
+  Carpeta del proyecto
+  Garden · /example/garden
+  Comprobando…
+
+Workspace approval sheet · Reading
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Comprobando la carpeta…
+
+Workspace approval sheet · Ready to approve
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Aprobar
+
+Workspace approval sheet · Not read
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se pudieron leer las carpetas.
+
+Workspace approval sheet · Away
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se puede conectar con studio · a12
+
+Workspace approval sheet · Not offered
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Apruébala en studio · a12.
+
+Workspace approval sheet · Changed
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  La carpeta cambió. Compruébala de nuevo.
+
+Workspace approval sheet · Cannot verify
+  Carpeta del espacio de trabajo · En studio · a12
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  No se puede verificar esta carpeta.
+
+Folder page · reading the list
+  Aprobaciones de carpetas
+  Aprueba solo carpetas en las que confíes. Los Fonsos pueden leer y modificar los archivos de una carpeta aprobada.
+  Espacios de trabajo
+  Proyectos
+  Leyendo carpetas…
+
+Folder page · Away
+  No se puede conectar con studio · a12
+  Reintentar
+
+Folder page · Not offered
+  studio · a12 todavía no puede mostrar sus carpetas aquí. Actualiza CortexKit en ese equipo.
+  Reintentar
+
+Folder page · No reply
+  No se pudieron leer las carpetas.
+  Reintentar
+
+Folder page · Refused
+  studio · a12 no permitió mostrar sus carpetas.
+  Reintentar
+
+Folder page · Unreadable
+  No se pudieron leer las carpetas.
+  Reintentar
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  No hay carpetas.
+
+Folder page · 1 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  1 carpeta no se puede mostrar aquí. Mírala en studio · a12.
+
+Folder page · 3 unreadable
+  La carpeta cambió. Compruébala de nuevo.
+  3 carpetas no se pueden mostrar aquí. Míralas en studio · a12.

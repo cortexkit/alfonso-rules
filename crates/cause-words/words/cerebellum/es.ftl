@@ -159,15 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
 shared_permissions_paused = { $computer ->
-        [here] Los permisos que comparten tus equipos no valen en este equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
-        [unnamed] Los permisos que comparten tus equipos no valen en ese equipo hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
-       *[other] Los permisos que comparten tus equipos no valen en { $computer } hasta que reciba todas tus revocaciones, así que tus Fonsos vuelven a preguntar.
+        [here] Este equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
+        [unnamed] Ese equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
+       *[other] { $computer } está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
     }
-    .help = { $computer ->
-        [here] Si sigue así, comprueba que este equipo esté conectado.
-        [unnamed] Si sigue así, comprueba que ese equipo esté conectado.
-       *[other] Si sigue así, comprueba que { $computer } esté conectado.
-    }
+    .help = Si tarda más de unos minutos, comprueba tu conexión.
 email_still_handed_over = Lo que permitiste en tarjetas de aprobación no vale por ahora, porque Apple Mail sigue ocupado con un correo.
     .help = { $computer ->
         [here] Si esto dura más de unos minutos, cierra Mail en este equipo y vuelve a abrirlo.
@@ -619,7 +615,7 @@ allow_mouse_in_app = { $app ->
  }
 allow_on_listed_sites_for_a_while = Permitir durante { $time } como máximo en los sitios web que figuran abajo
 allow_on_public_sites_for_a_while = Permitir en todos los sitios web públicos durante { $time } como máximo
-allow_on_sites_for_a_while = Permitir durante { $time } como máximo, sin subdominios: { $sites }
+allow_on_sites_for_a_while = Permitir durante { $time } como máximo solo en estos sitios (sin subdominios): { $sites }
 allow_this_call_once = Permitir una vez, solo para esta acción
 allow_this_takeover_once = Permitir una vez el control de tu ratón y tu teclado, solo para esta acción
 allow_until_app_closes = Permitir hasta que se cierre la aplicación
@@ -630,12 +626,12 @@ always_allow_app = { $app ->
 always_allow_computer = Permitir siempre todo el equipo, excepto los terminales
 always_allow_emails_to = { $where ->
     [this_computer] { $fonso ->
-        [missing] Enviar y permitir siempre que este Fonso envíe correos a { $address }, solo en este equipo
-       *[other] Enviar y permitir siempre que { $fonso } envíe correos a { $address }, solo en este equipo
+        [missing] Enviar y permitir siempre a este Fonso enviar correos a { $address }, solo en este equipo
+       *[other] Enviar y permitir siempre a { $fonso } enviar correos a { $address }, solo en este equipo
     }
    *[unsaid] { $fonso ->
-        [missing] Enviar y permitir siempre que este Fonso envíe correos a { $address }
-       *[other] Enviar y permitir siempre que { $fonso } envíe correos a { $address }
+        [missing] Enviar y permitir siempre a este Fonso enviar correos a { $address }
+       *[other] Enviar y permitir siempre a { $fonso } enviar correos a { $address }
     }
  }
 always_allow_on_listed_sites = { $where ->
@@ -650,21 +646,21 @@ always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
             [missing] Permitir siempre (solo en este equipo) en estos sitios web
-           *[other] Permitir siempre (solo en este equipo), sin subdominios: { $sites }
+           *[other] Permitir siempre (solo en este equipo) solo en estos sitios (sin subdominios): { $sites }
         }
        *[other] { $sites ->
-            [missing] Permitir siempre (solo en este equipo), con todos los subdominios: { $domains }
-           *[other] Permitir siempre (solo en este equipo), con todos los subdominios: { $domains }; sin subdominios: { $sites }
+            [missing] Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): { $domains }
+           *[other] Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): { $domains }; solo en estos sitios (sin subdominios): { $sites }
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] Permitir siempre en estos sitios web
-           *[other] Permitir siempre, sin subdominios: { $sites }
+           *[other] Permitir siempre solo en estos sitios (sin subdominios): { $sites }
         }
        *[other] { $sites ->
-            [missing] Permitir siempre, con todos los subdominios: { $domains }
-           *[other] Permitir siempre, con todos los subdominios: { $domains }; sin subdominios: { $sites }
+            [missing] Permitir siempre en estos sitios (con todos los subdominios): { $domains }
+           *[other] Permitir siempre en estos sitios (con todos los subdominios): { $domains }; solo en estos sitios (sin subdominios): { $sites }
         }
     }
  }
@@ -730,9 +726,9 @@ ask_to_use_profiles_here = ¿Usar los perfiles del navegador de los Fonsos en su
 before_clearing = Antes de eso
 block_email = Bloquear el envío de correo
 block_email_anywhere = Bloquear el envío de correo con Apple Mail desde cualquier cuenta
-block_email_anywhere_to = Bloquear el envío de correo a { $to } con Apple Mail desde cualquier cuenta
-block_email_anywhere_to_anyone = Bloquear el envío de correo a cualquier destinatario con Apple Mail desde cualquier cuenta
-block_email_anywhere_to_domain = Bloquear el envío de correo a cualquier destinatario de { $domain } con Apple Mail desde cualquier cuenta
+block_email_anywhere_to = Bloquear el envío de correo con Apple Mail desde cualquier cuenta a { $to }
+block_email_anywhere_to_anyone = Bloquear el envío de correo con Apple Mail desde cualquier cuenta a cualquier destinatario
+block_email_anywhere_to_domain = Bloquear el envío de correo con Apple Mail desde cualquier cuenta a cualquier dirección del dominio { $domain }
 block_email_from_this_account = Bloquear el envío de correo desde esta cuenta
 browser = Navegador
 browser_checks = { $programs ->
@@ -844,7 +840,7 @@ opened_after_sign_in = Se abre después de iniciar sesión
 original_email = Correo original
 other_browsers = Otros navegadores
 other_programs_can_change_it = Otros programas pueden modificar los archivos de esta aplicación.
-permission_catching_up = Todavía no se aplica: este equipo se está poniendo al día con tus otros equipos. Hasta entonces, se te pide permiso.
+permission_catching_up = Este permiso está en pausa mientras este equipo comprueba si hay cambios.
 privacy = Privacidad
 profiles_affected = Perfiles afectados
 public_sites_ask_again = El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
@@ -860,7 +856,7 @@ send_email = Enviar correo
 send_email_from_this_account = Enviar correo desde esta cuenta
 send_email_from_to = Enviar correo desde { $from } a { $to }
 send_email_from_to_anyone = Enviar correo desde { $from } a cualquier destinatario
-send_email_from_to_domain = Enviar correo desde { $from } a cualquier destinatario de { $domain }
+send_email_from_to_domain = Enviar correo desde { $from } a cualquier dirección del dominio { $domain }
 send_email_in_mail = Enviar correos con Mail
 send_email_with_apple_mail = Enviar un correo con Apple Mail
 shows_your_own_network = Esta página también muestra contenido de tu propia red. Si permites el acceso, el Fonso también lo ve.

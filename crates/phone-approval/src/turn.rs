@@ -5,6 +5,7 @@ use crate::events::{Action, Millis, Now};
 /// One call of the machine.
 #[derive(Debug)]
 pub(crate) struct Turn {
+    pub transfers: crate::transfer::Transfers,
     pub now: Now,
     pub wake: Option<Millis>,
     pub actions: Vec<Action>,
@@ -18,6 +19,7 @@ pub(crate) struct Turn {
 impl Turn {
     pub fn new(now: Now) -> Self {
         Self {
+            transfers: Default::default(),
             now,
             wake: None,
             actions: Vec::new(),

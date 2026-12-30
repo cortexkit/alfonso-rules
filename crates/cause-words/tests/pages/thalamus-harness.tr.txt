@@ -52,6 +52,14 @@ download_failed
     program without a name: newer-than-this indirilemedi.
         help: Bu bilgisayarın internet bağlantısını kontrol edip yeniden deneyin.
 
+effort_unavailable
+    all: Claude Code, Z.AI üzerinde Claude Opus 5 ile xhigh düzeyini kullanamadı.
+        help: Başka bir düşünme düzeyi seçin.
+    program without a name: newer-than-this, Z.AI üzerinde Claude Opus 5 ile xhigh düzeyini kullanamadı.
+        help: Başka bir düşünme düzeyi seçin.
+    provider without a name: Claude Code, Newer Than This üzerinde Claude Opus 5 ile xhigh düzeyini kullanamadı.
+        help: Başka bir düşünme düzeyi seçin.
+
 events_not_kept
     all: Sohbetlerle ilgili bazı haberler kaydedilemedi, bu yüzden bir liste eski bir durumu gösterebilir.
         help: Gerçek durumu görmek için sohbeti açın.

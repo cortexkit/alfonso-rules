@@ -367,6 +367,11 @@
       "retired": true
     },
     {
+      "code": "allowed_with",
+      "as": "label",
+      "about": "Introduces the action that gave the permission: Allowed with."
+    },
+    {
       "code": "also_in_worktrees",
       "as": "label",
       "about": "Beside the project's worktree folders, where this permission also counts."
@@ -582,6 +587,11 @@
       "about": "The finished answer for a revoked permission."
     },
     {
+      "code": "arguments",
+      "as": "label",
+      "about": "Beside the program's arguments, one per line."
+    },
+    {
       "code": "automation_version",
       "as": "value",
       "about": "The permission applies only to version, the automation's numeric version, on computer, the named computer where it is installed.",
@@ -603,9 +613,19 @@
       "about": "Beside the saved settings version that this change would restore."
     },
     {
+      "code": "by_ability_changed",
+      "as": "value",
+      "about": "The person changed the choices for abilities."
+    },
+    {
       "code": "by_ability_off",
       "as": "value",
       "about": "A permission or rule ended when the person switched off an ability."
+    },
+    {
+      "code": "by_ability_on",
+      "as": "value",
+      "about": "The person switched the ability on."
     },
     {
       "code": "by_ability_reduced",
@@ -613,9 +633,19 @@
       "about": "A permission or rule ended when the person kept fewer choices for an ability."
     },
     {
+      "code": "by_ability_widened",
+      "as": "value",
+      "about": "The person kept more choices for the ability."
+    },
+    {
+      "code": "by_command",
+      "as": "value",
+      "about": "A command on the computer gave or ended a permission or rule. Nobody was asked to verify it's them, so it could have been the person, a Fonso or a script."
+    },
+    {
       "code": "by_command_line",
       "as": "value",
-      "about": "A permission or rule ended when the person used a command in the terminal."
+      "about": "The person gave or ended a permission or rule with a command in the terminal and verified that it's them."
     },
     {
       "code": "by_plugin_off",
@@ -623,9 +653,24 @@
       "about": "A permission or rule ended when the person switched off a plugin."
     },
     {
+      "code": "by_plugin_on",
+      "as": "value",
+      "about": "The person switched the plugin on."
+    },
+    {
+      "code": "by_rule_added",
+      "as": "value",
+      "about": "The person added the rule."
+    },
+    {
       "code": "by_server",
       "as": "value",
       "about": "A permission or rule ended when the person removed a tool server."
+    },
+    {
+      "code": "by_server_added",
+      "as": "value",
+      "about": "The person added the tool server."
     },
     {
       "code": "by_server_change",
@@ -696,9 +741,29 @@
       "about": "A note under the command. AFT is the part of CortexKit that runs commands (Agent Foundational Toolkit)."
     },
     {
+      "code": "computer_with_id",
+      "as": "value",
+      "about": "Show the computer name followed by its id in parentheses. id is either the full fingerprint or a suffix that already includes the ellipsis.",
+      "values": [
+        {
+          "name": "computer",
+          "type": "name"
+        },
+        {
+          "name": "id",
+          "type": "name"
+        }
+      ]
+    },
+    {
       "code": "computers",
       "as": "label",
       "about": "Beside the names of the computers where these permissions count."
+    },
+    {
+      "code": "counts_on",
+      "as": "label",
+      "about": "Introduces the computer or computers where a permission or Don't allow rule applies: Counts on."
     },
     {
       "code": "covers",
@@ -714,6 +779,11 @@
       "code": "covers_workers",
       "as": "value",
       "about": "The permission applies to the Fonso and all of its workers."
+    },
+    {
+      "code": "decline",
+      "as": "button",
+      "about": "Decline the request on the card; nothing is given."
     },
     {
       "code": "do_not_allow",
@@ -793,6 +863,31 @@
       "about": "How long the approval lasts: one hour."
     },
     {
+      "code": "give_recovery_key",
+      "as": "button",
+      "about": "Give the recovery key to the computer shown on the card."
+    },
+    {
+      "code": "give_recovery_key_question",
+      "as": "sentence",
+      "about": "Ask whether to give the recovery key of sender to receiver. Both are the signed display names of computers.",
+      "values": [
+        {
+          "name": "receiver",
+          "type": "name"
+        },
+        {
+          "name": "sender",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "history_allowed",
+      "as": "title",
+      "about": "Starts a history summary when a person gave a permission on a page. The text of the permission follows separately."
+    },
+    {
       "code": "history_change_files",
       "as": "title",
       "about": "A request to change files or folders in different places. count is how many.",
@@ -866,6 +961,11 @@
       "code": "history_deleted",
       "as": "title",
       "about": "The history's own record that the person deleted the history on this computer."
+    },
+    {
+      "code": "history_denial_given",
+      "as": "title",
+      "about": "Starts a history summary when a person set a Don't allow rule on a page. The text of the rule follows separately."
     },
     {
       "code": "history_denial_removed",
@@ -1176,6 +1276,21 @@
       ]
     },
     {
+      "code": "history_use_secret_for_program",
+      "as": "title",
+      "about": "A request to run program with a saved password named secret.",
+      "values": [
+        {
+          "name": "program",
+          "type": "name"
+        },
+        {
+          "name": "secret",
+          "type": "name"
+        }
+      ]
+    },
+    {
       "code": "history_use_secret_for_ssh",
       "as": "title",
       "about": "A request to connect with SSH. secret is the saved key's name, user is the account on the other computer, and host is its address.",
@@ -1381,6 +1496,11 @@
       "about": "Beside the program that would be added to the vault."
     },
     {
+      "code": "no_arguments",
+      "as": "value",
+      "about": "Beside Arguments when there are no arguments."
+    },
+    {
       "code": "no_longer_counts",
       "as": "label",
       "about": "Introduces the sentence of a lifted Don't allow rule. The rule no longer applies."
@@ -1430,6 +1550,11 @@
       ]
     },
     {
+      "code": "program_file",
+      "as": "label",
+      "about": "Beside the path of the file that really runs, when the program's path is only a link to it."
+    },
+    {
       "code": "program_needs_folder",
       "as": "sentence",
       "about": "The question on the card about a folder that macOS keeps closed.",
@@ -1445,6 +1570,11 @@
       ]
     },
     {
+      "code": "program_path",
+      "as": "label",
+      "about": "Beside the program's path, as the command names it."
+    },
+    {
       "code": "project",
       "as": "label",
       "about": "Beside the project's folder, where this permission counts."
@@ -1458,6 +1588,47 @@
       "code": "reason",
       "as": "label",
       "about": "Label of a fact: why it is asked, or what helps."
+    },
+    {
+      "code": "recovery_key_opens",
+      "as": "value",
+      "about": "Any cloud backup or copy of a vault that this key protects can be opened, including keys in that copy that the person has chosen to keep on one computer only."
+    },
+    {
+      "code": "recovery_key_stays",
+      "as": "value",
+      "about": "Removing receiver doesn't take the key back. receiver is the signed name of the receiving computer.",
+      "values": [
+        {
+          "name": "receiver",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "recovery_transfer",
+      "as": "title",
+      "about": "The title of the card asking whether to give a recovery key to another computer."
+    },
+    {
+      "code": "recovery_transfer_from",
+      "as": "label",
+      "about": "From: introduces the computer giving its recovery key."
+    },
+    {
+      "code": "recovery_transfer_later",
+      "as": "label",
+      "about": "Later: introduces a consequence that still holds after removal."
+    },
+    {
+      "code": "recovery_transfer_opens",
+      "as": "label",
+      "about": "What it opens: introduces what can be unlocked with the recovery key."
+    },
+    {
+      "code": "recovery_transfer_to",
+      "as": "label",
+      "about": "To: introduces the computer receiving the recovery key."
     },
     {
       "code": "removed_on",
@@ -1578,6 +1749,11 @@
       "code": "session_permission",
       "as": "title",
       "about": "Title of the same card when a quick session asks, a chat without a Fonso."
+    },
+    {
+      "code": "set_with",
+      "as": "label",
+      "about": "Introduces the action that set the Don't allow rule: Set with."
     },
     {
       "code": "setting",
@@ -1743,6 +1919,22 @@
       "values": [
         {
           "name": "folder",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "used_by_program_on",
+      "as": "value",
+      "about": "The named program gets a saved password on computer, the named computer where it runs.",
+      "values": [
+        {
+          "name": "computer",
+          "type": "thing",
+          "of": "computer"
+        },
+        {
+          "name": "program",
           "type": "name"
         }
       ]

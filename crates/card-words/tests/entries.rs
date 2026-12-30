@@ -3,8 +3,9 @@
 use std::{fs, path::Path};
 
 use card_words::{
-    Reader, Text, Unreadable, Where, Why, Words, explain_entry, on_computer, read_entry,
+    Difference, Reader, Text, Unreadable, Where, Why, Words, explain_entry, on_computer, read_entry,
 };
+use cause_words::PhraseProblem;
 use sentences::{EnglishZone, Language, english};
 use serde_json::{Value, json};
 
@@ -190,13 +191,17 @@ fn recorded(recording: &str) -> Vec<(String, Value)> {
     found
 }
 
-/// The service whose permissions ended was invented for the recording, and so were its two phrases. No list has them.
+/// The reader has no phrases for Orchard Tools because the service was invented for the recordings.
 fn as_the_maker_wrote_it(words: &mut Value, in_a_join: bool) {
     match words {
         Value::Object(fields) if fields.get("module") == Some(&json!("orchard-tools")) => {
             let text = match fields["code"].as_str() {
-                Some("read_notes") => "Read the orchard notes.",
-                Some("send_notes") => "Send the orchard notes.",
+                Some("read_notes") => "Read the orchard notes.".to_owned(),
+                Some("send_notes") => "Send the orchard notes.".to_owned(),
+                Some("read_notes_in") => format!(
+                    "Read the orchard notes in {}.",
+                    fields["values"]["places"].as_str().unwrap()
+                ),
                 other => panic!("{other:?}"),
             };
             *words = if in_a_join {
@@ -217,6 +222,81 @@ fn as_the_maker_wrote_it(words: &mut Value, in_a_join: bool) {
         }
         _ => {}
     }
+}
+
+#[test]
+fn a_programs_arguments_stay_verbatim_and_no_arguments_has_its_own_word() {
+    // The paired phone's approval and refusal entries, with and without program arguments.
+    let entries: [Value; 2] =
+        serde_json::from_str(include_str!("filings/program-entries.json")).unwrap();
+    for (index, entry) in entries.iter().enumerate() {
+        for language in Language::ALL {
+            let words = explain_entry(entry, KEEPER, &Where::Here, &reader(language)).unwrap();
+            if language == Language::English {
+                assert!(words.differences(zone()).next().is_none());
+            }
+            assert_ne!(words.summary().unwrap(), &Text::AsWritten);
+            // A command may name a link. The file that runs has its own label.
+            let program = said(words.detail(1).map(|(label, _)| label));
+            let file = said(words.detail(2).map(|(label, _)| label));
+            assert_ne!(program, file, "{language:?}");
+            if language == Language::English {
+                assert_eq!(program, "Program");
+                assert_eq!(file, "Actual program file");
+            }
+            for path in [1, 2] {
+                let (label, value) = words.detail(path).unwrap();
+                assert_ne!(label, &Text::AsWritten);
+                assert_eq!(value, &Text::AsWritten);
+            }
+            let (label, value) = words.detail(3).unwrap();
+            assert_ne!(label, &Text::AsWritten);
+            assert_eq!(value == &Text::AsWritten, index == 0);
+        }
+    }
+}
+
+#[test]
+fn only_a_verified_command_identifies_a_person() {
+    let rows = recorded("history-given-v1.2");
+    assert_eq!(rows.len(), 11);
+    let mut verified = 0;
+    let mut unknown = 0;
+    let mut unknown_provider = 0;
+    for (name, entry) in rows {
+        // An unknown Calendar or Maps phrase requires the original English entry
+        // in full. Translating only the surrounding labels could change its meaning.
+        let provider = &entry["words"]["summary"]["of"][1];
+        let invented = matches!(
+            (provider["module"].as_str(), provider["code"].as_str()),
+            (Some("cerebellum"), Some("calendars")) | (Some("plexus"), Some("may_use_map"))
+        );
+        unknown_provider += usize::from(invented);
+        for language in Language::ALL {
+            if invented {
+                let why =
+                    explain_entry(&entry, KEEPER, &Where::Here, &reader(language)).unwrap_err();
+                assert_eq!(why.path, "summary/of/1");
+                assert_eq!(why.reason, Why::Phrase(PhraseProblem::Unknown));
+                assert!(read_entry(&entry, KEEPER, &Where::Here, &reader(language)).is_none());
+                continue;
+            }
+            let words = explain_entry(&entry, KEEPER, &Where::Here, &reader(language))
+                .unwrap_or_else(|why| panic!("{name} in {language:?}: {why:?}"));
+            if language == Language::English && name.starts_with("commands ") {
+                let expected = if entry["answeredBy"]["verified"] == true {
+                    verified += 1;
+                    "Using the command line"
+                } else {
+                    unknown += 1;
+                    assert_eq!(entry["answeredBy"]["kind"], "command");
+                    "A command (who ran it isn’t known)"
+                };
+                assert_eq!(said(words.detail(0).map(|(_, value)| value)), expected);
+            }
+        }
+    }
+    assert_eq!((verified, unknown, unknown_provider), (1, 2, 4));
 }
 
 /// Every recorded entry with words reads whole in every language, and its English is the one that came.
@@ -251,6 +331,52 @@ fn the_recorded_entries_say_exactly_what_their_words_say() {
         assert_eq!(read, with_words, "{recording}");
     }
     assert_eq!(named, ["saved-answers \"el_orchard_15\""]);
+}
+
+/// This fixture holds the two invented entries added to the recorded Approvals history reply
+/// `reported.json` in `answer-history-words-v1.1-pretag` (the SHA-256 of `SHA256SUMS` starts with `78c66eee`).
+#[test]
+fn the_two_long_reported_summaries_keep_their_beginning_and_ending() {
+    let entries: [Value; 2] =
+        serde_json::from_str(include_str!("filings/answer-history-cut-summaries.json")).unwrap();
+    let english = reader(Language::English);
+    for (mut entry, ending) in entries.into_iter().zip([" · and 3 more", ""]) {
+        let name = entry["id"].as_str().unwrap().to_owned();
+        assert_eq!(
+            explain_entry(&entry, KEEPER, &Where::Here, &english).unwrap_err(),
+            Unreadable {
+                path: "summary/of/1".to_owned(),
+                reason: Why::Phrase(PhraseProblem::Unknown),
+            },
+            "{name}: the invented provider's words are unknown without the test substitution"
+        );
+        as_the_maker_wrote_it(&mut entry["words"], false);
+        let words = explain_entry(&entry, KEEPER, &Where::Here, &english).unwrap();
+        let filed = entry["summary"].as_str().unwrap();
+        let rendered = said(words.summary());
+
+        let (prefix, suffix) = filed.split_once('…').unwrap();
+        assert_eq!(suffix, ending, "{name}");
+        let uncut = rendered.strip_suffix(ending).unwrap();
+        // Only the permission wording can be cut. The rendered summary still has its action and permission before any count.
+        assert_eq!(uncut.split(" · ").count(), 2, "{name}");
+        let budget = 120 - 1 - suffix.chars().count();
+        assert!(uncut.chars().count() > budget, "{name}");
+        let at_cut: String = uncut.chars().take(budget).collect();
+        assert_eq!(prefix, at_cut.trim_end_matches(' '), "{name}");
+        assert!((119..=120).contains(&filed.chars().count()), "{name}");
+
+        assert_eq!(
+            words.differences(zone()).collect::<Vec<_>>(),
+            [Difference {
+                path: "summary",
+                filed,
+                rendered,
+                index: prefix.chars().count(),
+            }],
+            "{name}: even an intentional cut is an exact diagnostic difference"
+        );
+    }
 }
 
 /// "This computer" in a removal is the one that keeps the history, and a phone says its name.

@@ -4,6 +4,46 @@ use super::*;
 
 const LONG: &str = "Some words that take their time to come in here, one by one. ";
 
+#[test]
+fn queued_pool_reset_counts_down_and_is_cleared_on_reread() {
+    let mut queued = waiting("q1", "Please check.");
+    queued.content.insert(
+        "awaits".into(),
+        json!({
+            "party": "runner", "reason": "account_limit", "sinceMs": 0, "nextMs": 600_000,
+            "poolReset": {"accounts": 2, "resetsAtMs": 120_000, "limitWindow": "five_hour"}
+        }),
+    );
+    let mut pane = Pane::new();
+    pane.setting.now = 0;
+    pane.opens(None, vec![queued.clone()]);
+    let words = |pane: &Pane| {
+        let Item::User(user) = pane.item("q1:person") else {
+            panic!("the queued message lost its row")
+        };
+        user.sending.unwrap().text
+    };
+    assert_eq!(pane.looks().due, Some(Duration::from_millis(1)));
+    assert!(words(&pane).ends_with("Next account reset in 2 min."));
+    pane.setting.now = 1;
+    pane.now += Duration::from_millis(1);
+    assert_eq!(pane.looks().due, Some(Duration::from_secs(60)));
+    assert!(words(&pane).ends_with("Next account reset in 1 min."));
+    queued
+        .content
+        .get_mut("awaits")
+        .unwrap()
+        .as_object_mut()
+        .unwrap()
+        .remove("poolReset");
+    pane.opens(None, vec![queued]);
+    assert_eq!(pane.looks().due, None);
+    assert_eq!(
+        words(&pane),
+        "Waiting for the Fonso’s account. Trying again at 00:10."
+    );
+}
+
 /// The person asks, and the Fonso's words come in with these behind them.
 fn with_behind(before: Vec<Entry>, behind: Vec<Entry>) -> Pane {
     let mut pane = Pane::of(before);

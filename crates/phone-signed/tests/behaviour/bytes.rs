@@ -39,6 +39,11 @@ fn look(reading: Reading) -> Option<Seen> {
             Ok(made) => made.bytes().to_vec(),
             // A changed byte in a time can make a card that nobody can sign at any moment.
             Err(CantSign::Time(_)) => Vec::new(),
+            Err(CantSign::NotOffered)
+                if matches!(card.facts(), Some(Facts::RecoveryTransfer(_))) =>
+            {
+                Vec::new()
+            }
             Err(why) => panic!("{why:?} at {now}: {choice:?}"),
         })
         .collect();
@@ -71,7 +76,7 @@ fn good_moment(facts: &Facts) -> i64 {
                 .collect(),
         ),
         Facts::VaultAccess(access) => (Vec::new(), vec![access.ends_at_ms]),
-        Facts::Settings(_) => return FILED,
+        Facts::Settings(_) | Facts::RecoveryTransfer(_) => return FILED,
     };
     (records.iter().map(|record| record.issued_at_ms).max())
         .or_else(|| ends.into_iter().min().map(|end| end - 1))

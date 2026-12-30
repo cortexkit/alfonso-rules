@@ -28,6 +28,9 @@ bus_unreachable
     without duration: «Automatizaciones» no puede recibir eventos.
         help: Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
 
+computer_replaced
+    all: Esta automatización se ha pausado porque se ha sustituido este equipo.
+
 event_reader_retrying
     all: «Automatizaciones» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
         help: Es posible que algunos eventos ya sean demasiado antiguos cuando lleguen.
@@ -153,6 +156,24 @@ restore_automations_paused
     count 1000000: Tras una restauración hay 1000000 de automatizaciones en pausa, para que puedas revisarlas antes.
         help: Seguirán en pausa hasta que vuelvas a activarlas.
 
+restore_changed
+    all: Ha habido un cambio desde la última vez que lo revisaste. Vuelve a comprobarlo.
+
+restore_folder_needed
+    all: Vuelve a elegir la carpeta del proyecto en el equipo restaurado.
+
+restore_not_verified
+    all: El equipo restaurado no ha podido verificar esta automatización.
+
+restore_package_unconfirmed
+    all: El equipo restaurado no ha podido confirmar que tenga el mismo paquete.
+
+restore_permission_needed
+    all: Esta automatización necesita permiso en el equipo restaurado.
+
+restore_reminder_missed
+    all: Este recordatorio está en la lista de pendientes de revisión. No se volverá a ejecutar.
+
 restore_reminders_due
     all: 2 recordatorios estaban previstos para antes de la restauración, y es posible que nunca te llegaran.
         help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
@@ -180,6 +201,16 @@ restore_reminders_unfinished
 restore_stage_failed
     all: No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
         help: Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.
+
+restore_swap_failed
+    all: «Automatizaciones» no pudo terminar de mover los datos restaurados.
+        help: Deshaz la restauración. Si es necesario, puedes volver a deshacerla.
+
+restore_time_ended
+    all: Ya ha pasado la fecha de finalización de esta automatización.
+
+restore_undo_pending
+    all: No se puede iniciar otra restauración hasta que se termine de deshacer la anterior.
 
 run_cancelled
     all: La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.

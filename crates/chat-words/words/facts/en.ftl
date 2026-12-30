@@ -112,26 +112,48 @@ chat_archived = { $agent } is archived.
 chat_unlocking = This chat is still unlocking after a restart. It tries again by itself.
 
 # The chat is missing here and has no recoverable messages in the backup.
-chat_not_backed_up = This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+chat_not_backed_up = { $computer ->
+     [here] This chat’s messages are missing on this computer, and the backup doesn’t hold them.
+     [unnamed] This chat’s messages are missing on that computer, and the backup doesn’t hold them.
+    *[other] This chat’s messages are missing on { $computer }, and the backup doesn’t hold them.
+}
 
 # A chat is moving back from a backup. This is a wait, not a failure.
 chat_restoring = This chat is being brought back from the backup.
 
 # The chat works in a folder, and that has to be chosen on this computer. It can be another one than before. The old path is known only in the second form.
 # $path: a folder, e.g. /home/sam/work.
-chat_restore_folder = { $path ->
-    [missing] This chat comes back once its folder is chosen on this computer.
-   *[other] This chat comes back once its folder is chosen on this computer. It was { $path }.
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] This chat comes back once its folder is chosen on this computer.
+           *[other] This chat comes back once its folder is chosen on this computer. It was { $path }.
+        }
+     [unnamed] { $path ->
+             [missing] This chat comes back once its folder is chosen on that computer.
+            *[other] This chat comes back once its folder is chosen on that computer. It was { $path }.
+        }
+    *[other] { $path ->
+             [missing] This chat comes back once its folder is chosen on { $computer }.
+            *[other] This chat comes back once its folder is chosen on { $computer }. It was { $path }.
+        }
 }
 
 # Two computers cannot use the same chat at once; this one is waiting for the original computer to let go.
-chat_restore_in_use = The computer that the backup is from still uses this chat. It comes back here a few minutes after { -cortexkit } stops there.
+chat_restore_in_use = { $computer ->
+     [here] The computer that the backup is from still uses this chat. It comes back here a few minutes after { -cortexkit } stops there.
+     [unnamed] The computer that the backup is from still uses this chat. It comes back a few minutes after { -cortexkit } stops on the original computer.
+    *[other] The computer that the backup is from still uses this chat. It comes back on { $computer } a few minutes after { -cortexkit } stops on the original computer.
+}
 
 # The backup could not be restored on the latest try. The app will try again.
 chat_restore_retrying = This chat couldn’t be brought back from the backup yet. { -cortexkit } keeps trying.
 
 # A message was refused because the restored chat's account has no owner here yet. Its existing messages can already be read.
-chat_restore_needs_owner = This chat can be read here, but nobody on this computer answers for its account yet.
+chat_restore_needs_owner = { $computer ->
+     [here] This chat can be read here, but nobody on this computer answers for its account yet.
+     [unnamed] This chat can be read here, but nobody on that computer answers for its account yet.
+    *[other] This chat can be read here, but nobody on { $computer } answers for its account yet.
+}
 
 # In a chat transcript after a person stopped the previous reply.
 host_note_interrupted = You stopped the previous reply.
@@ -672,6 +694,25 @@ account_reset_days = { $days ->
    *[other] It resets in { $days } days, on { $reset_day } at { $clock }.
 }
 
+# The first known account reset in a pool, not when a turn resumes.
+pool_reset_today = Next account reset was at { $clock }.
+
+pool_reset_past = Next account reset was on { $reset_day } at { $clock }.
+
+pool_reset_soon = Next account reset in under a minute.
+
+pool_reset_minutes = Next account reset in { NUMBER($minutes) } min.
+
+pool_reset_hours = { $minutes ->
+    [0] Next account reset in { NUMBER($hours) } h, at { $clock }.
+   *[other] Next account reset in { NUMBER($hours) } h { NUMBER($minutes) } min, at { $clock }.
+}
+
+pool_reset_days = { $days ->
+    [one] Next account reset in { $days } day, on { $reset_day } at { $clock }.
+   *[other] Next account reset in { $days } days, on { $reset_day } at { $clock }.
+}
+
 # The next try is due now, or no future time was supplied.
 retry_now = Retrying now…
 
@@ -722,24 +763,37 @@ send_hold_line = { $until ->
 }
 
 # The longer line under a send held on the vault. The app expects the message to send without a press.
-send_hold_vault = It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+send_hold_vault = { $computer ->
+     [here] It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
+     [unnamed] The { -credential-vault } on that computer is locked or still starting. Your message goes out when the vault is ready.
+    *[other] The { -credential-vault } on { $computer } is locked or still starting. Your message goes out when the vault is ready.
+}
 
 # Why the turn before a queued message is paused. The sentence form starts with a capital and stands alone under the hold label.
 send_hold_auth = { $hold_form ->
     [part] this Fonso’s last reply is paused until its sign-in or key works again
-   *[sentence] This Fonso’s last reply is paused until its sign-in or key works again.
+   *[sentence] { $fonso ->
+             [missing] This Fonso’s last reply is paused until its sign-in or key works again.
+            *[other] { $fonso }’s last reply is paused until its sign-in or key works again.
+        }
 }
 
 # The turn before the message is paused until a model account has room for it.
 send_hold_account = { $hold_form ->
     [part] this Fonso’s last reply is paused until a model account has room
-   *[sentence] This Fonso’s last reply is paused until a model account has room.
+   *[sentence] { $fonso ->
+             [missing] This Fonso’s last reply is paused until a model account has room.
+            *[other] { $fonso }’s last reply is paused until a model account has room.
+        }
 }
 
 # The turn before the message is held by a spending limit, not a model account limit.
 send_hold_spending = { $hold_form ->
     [part] a spending limit pauses this Fonso’s last reply
-   *[sentence] A spending limit pauses this Fonso’s last reply.
+   *[sentence] { $fonso ->
+             [missing] A spending limit pauses this Fonso’s last reply.
+            *[other] A spending limit pauses { $fonso }’s last reply.
+        }
 }
 
 # The turn before the message waits because spending cannot be checked, not because a known limit was reached.
@@ -757,19 +811,28 @@ send_hold_spending_unsettled = { $hold_form ->
 # The turn before the message waits for the person to approve a tool call.
 send_hold_tool = { $hold_form ->
     [part] this Fonso’s last reply waits for an approval
-   *[sentence] This Fonso’s last reply waits for an approval.
+   *[sentence] { $fonso ->
+             [missing] This Fonso’s last reply waits for an approval.
+            *[other] { $fonso }’s last reply waits for an approval.
+        }
 }
 
 # The turn before the message can continue once the runner restarts.
 send_hold_restart = { $hold_form ->
     [part] this Fonso’s last reply goes on after a restart
-   *[sentence] This Fonso’s last reply goes on after a restart.
+   *[sentence] { $fonso ->
+             [missing] This Fonso’s last reply goes on after a restart.
+            *[other] { $fonso }’s last reply goes on after a restart.
+        }
 }
 
 # The turn before the message is paused and the app cannot say why.
 send_hold_unknown = { $hold_form ->
     [part] this Fonso’s last reply is paused
-   *[sentence] This Fonso’s last reply is paused.
+   *[sentence] { $fonso ->
+             [missing] This Fonso’s last reply is paused.
+            *[other] { $fonso }’s last reply is paused.
+        }
 }
 
 # A permission check on this computer prevented the app from reading the item. $item: e.g. this chat.

@@ -1,0 +1,132 @@
+Waiting: Computer: no
+Waiting: Computer, earlier try uncertain: no
+Waiting: offline: no
+Waiting: offline, earlier try uncertain: no
+Waiting: Service: any
+Waiting: Service, earlier try uncertain: no
+Waiting: Restore: no
+Waiting: Restore, earlier try uncertain: no
+Waiting: Answer: no
+Waiting: Place: no
+Waiting: Move: no
+Waiting: Agreement: no
+Waiting: Files: no
+Waiting: Storage: no
+Stopped: restore, Underway: no
+Stopped: restore, Needs folder: no
+Stopped: restore, Needs folder, unnamed: no
+Stopped: restore, Still used: no
+Stopped: restore, Failing: no
+Stopped: restore, Needs owner: no
+Waiting after refusal: Account limit, no time: a known one
+Stopped after refusal: Account limit: a known one
+Waiting after refusal: No account now, no time: a known one
+Stopped after refusal: No account now: a known one
+Waiting after refusal: Account busy, no time: a known one
+Stopped after refusal: Account busy: a known one
+Waiting after refusal: Spend check, no time: a known one
+Stopped after refusal: Spend check: a known one
+Waiting after refusal: Vault not open, no time: no
+Stopped after refusal: Vault not open: no
+Waiting after refusal: Busy, no time: any
+Stopped after refusal: Busy: any
+Waiting after refusal: Models: Withdrawn, no time: no
+Stopped after refusal: Models: Withdrawn: no
+Waiting after refusal: Models: Unchecked, no time: a known one
+Stopped after refusal: Models: Unchecked: a known one
+Waiting after refusal: Models: Replaced, no time: no
+Stopped after refusal: Models: Replaced: no
+Waiting after refusal: Models: Other, no time: any
+Stopped after refusal: Models: Other: any
+Waiting after refusal: Restore: Underway, no time: no
+Stopped after refusal: Restore: Underway: no
+Waiting after refusal: Restore: Needs folder, no time: no
+Stopped after refusal: Restore: Needs folder: no
+Waiting after refusal: Restore: Needs folder, unnamed, no time: no
+Stopped after refusal: Restore: Needs folder, unnamed: no
+Waiting after refusal: Restore: Still used, no time: no
+Stopped after refusal: Restore: Still used: no
+Waiting after refusal: Restore: Failing, no time: no
+Stopped after refusal: Restore: Failing: no
+Waiting after refusal: Restore: Needs owner, no time: no
+Stopped after refusal: Restore: Needs owner: no
+Waiting after refusal: Paused reply: Sign-in or key, no time: a known one
+Stopped after refusal: Paused reply: Sign-in or key: a known one
+Waiting after refusal: Paused reply: Account limit, no time: a known one
+Stopped after refusal: Paused reply: Account limit: a known one
+Waiting after refusal: Paused reply: Spend limit, no time: a known one
+Stopped after refusal: Paused reply: Spend limit: a known one
+Waiting after refusal: Paused reply: Spend check, no time: a known one
+Stopped after refusal: Paused reply: Spend check: a known one
+Waiting after refusal: Paused reply: Approval, no time: no
+Stopped after refusal: Paused reply: Approval: no
+Waiting after refusal: Paused reply: Restart, no time: no
+Stopped after refusal: Paused reply: Restart: no
+Waiting after refusal: Paused reply: Other, no time: any
+Stopped after refusal: Paused reply: Other: any
+Waiting after refusal: Paused reply: No reason, no time: any
+Stopped after refusal: Paused reply: No reason: any
+Waiting after refusal, earlier try uncertain: no
+Stopped: May have arrived: no
+Stopped: Taken back: no
+Stopped: Too long: no
+Stopped: Moved: no
+Stopped: Not paired: no
+Stopped: Chat not running: a known one
+Stopped: Paused: no
+Stopped: No account: a known one
+Stopped: Spending changed: no
+Stopped: Spend check unavailable: a known one
+Stopped: Program missing: no
+Stopped: Program missing, unnamed: no
+Stopped: Program broken: no
+Stopped: Program broken, unnamed: no
+Stopped: Program switched off: no
+Stopped: Program switched off, unnamed: no
+Stopped: No folder: no
+Stopped: No folder, unnamed: no
+Stopped: Not backed up: no
+Stopped: Was moving: no
+Stopped: Not delivered: any
+Stopped: Not delivered, other reason: any
+Stopped: Not delivered, restart: a known one
+Stopped: Not delivered, vault: no
+Stopped: Fonso’s program refused: any
+Stopped: Fonso’s program refused, other reason: any
+Stopped: Fonso’s program refused, unreadable file: no
+Stopped: Fonso’s program refused, setup: no
+Stopped: Fonso’s program refused, version: no
+Stopped: Fonso’s program refused, policy: no
+Stopped: Archived: no
+Stopped: Released: no
+Stopped: Released, deletion named: no
+Stopped: Not allowed: a known one
+Stopped: Refused by the program: any
+Stopped: Not checked: no
+Stopped: Invalid: any
+Stopped: Too large: no
+Stopped: Request too long: no
+Stopped: Another message has this id: no
+Stopped: Files: a known one
+Stopped: Room ended: no
+Stopped: Not in room: no
+Stopped: Unknown: any
+Stopped: model, No longer signed in, named: no
+Stopped: model, No longer signed in, unnamed: no
+Stopped: model, No longer signed in, unknown provider: no
+Stopped: model, Gone, named: no
+Stopped: model, Gone, unnamed: no
+Stopped: model, Gone, unknown provider: no
+Stopped: file, Too large: no
+Stopped: file, Too large, limit given: no
+Stopped: file, No space: no
+Stopped: file, Not taken: no
+Stopped: file, Damaged: no
+Stopped: file, Lost: no
+Stopped: file, Not permitted: no
+Stopped: file, Folder changed: no
+Stopped: file, Folder unsafe: no
+Stopped: file, Not on this device: no
+Stopped: file, Too many: no
+Stopped: file, Too large together: no
+Stopped: file, Too large together, limit given: no

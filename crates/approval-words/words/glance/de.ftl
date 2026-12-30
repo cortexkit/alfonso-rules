@@ -11,6 +11,8 @@ glance_media_no_output = { $fonso ->
    *[other] { $cost } · { $fonso }
 }
 glance_recovery_file = Wiederherstellungsdatei mit Passkey erstellen
+glance_settings = Änderung an den Einstellungen von CortexKit
+
 glance_spending = Ausgabenlimit erreicht.
 glance_unreadable = Diese Version von Alfonso kann diese Anfrage nicht lesen.
 module_asks = { $module ->

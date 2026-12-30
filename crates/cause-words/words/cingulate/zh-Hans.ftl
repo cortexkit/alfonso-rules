@@ -446,6 +446,14 @@ sign_in_with_this_login = 用这个登录信息登录
 until_revoked = 直到你撤销
 used_by_ssh_for = 供 SSH 用于 { $user }@{ $host }:{ $port }
 used_by_sudo_on = 供 { $computer } 上的 sudo 使用
+
+# A program receives a saved password. Only the name of the password is shown.
+arguments = 参数
+history_use_secret_for_program = 将“{ $secret }”用于 { $program }
+no_arguments = 无
+program_file = 实际程序文件
+program_path = 程序
+used_by_program_on = 供 { $computer } 上的 { $program } 使用
 what_for = 用途
 a_permission_in = “{ $module }”中的一项权限
 about = 相关内容
@@ -457,6 +465,18 @@ answer_revoked = 已撤销
 by_ability_off = 关闭该能力
 by_ability_reduced = 为该能力保留更少的选项
 by_command_line = 使用命令行
+history_allowed = 已允许
+history_denial_given = 已设置一条“不允许”规则
+allowed_with = 允许方式
+set_with = 设置方式
+counts_on = 生效位置
+by_plugin_on = 开启该插件
+by_server_added = 添加工具服务器
+by_rule_added = 添加规则
+by_ability_on = 开启该能力
+by_ability_widened = 为该能力保留更多选项
+by_ability_changed = 更改能力选项
+by_command = 一条命令（不知道是谁运行的）
 by_plugin_off = 关闭该插件
 by_server = 移除工具服务器
 by_server_change = 接受工具服务器的更改
@@ -489,3 +509,15 @@ this_computer = { $computer ->
    *[other] { $computer }
 }
 you = 你
+
+recovery_transfer = 给另一台电脑的恢复密钥
+give_recovery_key_question = 要把 { $sender } 的恢复密钥交给 { $receiver } 吗？
+recovery_transfer_from = 提供方
+recovery_transfer_to = 接收方
+computer_with_id = { $computer } ({ $id })
+recovery_transfer_opens = 可解锁的内容
+recovery_key_opens = 此密钥保护的任何云备份或保险库副本，包括其中仅保存在一台电脑上的密钥。
+recovery_transfer_later = 之后
+recovery_key_stays = 即使移除 { $receiver }，也无法收回已交给它的密钥
+give_recovery_key = 提供恢复密钥
+decline = 拒绝

@@ -381,6 +381,9 @@ windows_sandbox_needs_update
 
 Phrases
 
+local_secret_allow_hour (button)
+    all: 允许一小时
+
 local_secret_allow_hours (button)
     all: 允许 2 小时
     hours 0: 允许 0 小时
@@ -392,7 +395,7 @@ local_secret_allow_once (button)
     all: 允许一次
 
 local_secret_allow_session (button)
-    all: 允许用于此聊天
+    all: 允许至本次聊天结束
 
 local_secret_command (label)
     all: 命令
@@ -422,7 +425,7 @@ local_secret_git_push_title (title)
     all: 允许使用 Git 上传更改吗？
 
 local_secret_git_token (value)
-    all: Git 始终看不到你的登录 token。“智能体基础工具”只会将你已保存的登录信息加入发往 model.json 的请求中。
+    all: Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 model.json 的请求中。
 
 local_secret_purpose (label)
     all: Fonso 的说明
@@ -431,13 +434,13 @@ local_secret_send (button)
     all: 发送
 
 local_secret_ssh_allows (label)
-    all: 允许后可以做什么
+    all: 同意后允许的操作
 
 local_secret_ssh_passphrase (label)
     all: SSH 密钥 model.json 的密码
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。SSH 程序始终看不到密码。登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
+    all: “智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，Fonso 可以在 model.json 上以 model.json 的身份运行任何命令。
 
 local_secret_ssh_passphrase_title (title)
     all: 要输入 SSH 密钥 model.json 的密码并登录 model.json@model.json 吗？
@@ -455,16 +458,16 @@ local_secret_sudo_password (label)
     all: model.json 在 model.json 上的密码
 
 local_secret_sudo_prompt (sentence)
-    all: 以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+    all: 以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
 
 local_secret_sudo_title (title)
     all: 要输入密码，以管理员身份在 model.json 上运行一条命令吗？
 
 local_secret_undoable (label)
-    all: Fonso 认为可以撤销吗？
+    all: Fonso 认为这条命令造成的更改可以撤销吗？
 
 local_secret_undoable_no (value)
-    all: 不可以
+    all: 不能
 
 local_secret_undoable_unknown (value)
     all: Fonso 不知道
@@ -482,7 +485,7 @@ permission_read_file (sentence)
     all: 仅适用于读取这个文件。
 
 permission_read_tree (sentence)
-    all: 适用于读取这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+    all: 适用于读取这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 
 permission_remote_read (sentence)
     all: model.json 上的 model.json 想读取 model.json 中的文件。
@@ -518,12 +521,12 @@ permission_row_read_tree (label)
     all: 读取 model.json 中的文件
 
 permission_row_remote_read (label)
-    all: model.json 上的 f1
-    agent without a name: model.json 上的 f2
+    all: model.json 上的 f1，只读
+    agent without a name: model.json 上的 f2，只读
 
 permission_row_remote_write (label)
-    all: model.json 上的 f1
-    agent without a name: model.json 上的 f2
+    all: model.json 上的 f1，可读取和更改
+    agent without a name: model.json 上的 f2，可读取和更改
 
 permission_row_write_file (label)
     all: 读取和更改文件 model.json
@@ -535,4 +538,7 @@ permission_write_file (sentence)
     all: 仅适用于读取和更改这个文件。
 
 permission_write_tree (sentence)
-    all: 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+    all: 适用于读取和更改这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+
+sandbox_escape_agent_writable (sentence)
+    all: 每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。

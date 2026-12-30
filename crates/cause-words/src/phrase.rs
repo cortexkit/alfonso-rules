@@ -131,7 +131,7 @@ fn render(
         Form::Any | Form::Reason => message.primary(&fillings),
         Form::Question => message.alone(&fillings),
     };
-    let (sentence, shows) = read.ok_or_else(|| {
+    let (mut sentence, shows) = read.ok_or_else(|| {
         let place = wants.iter().find(|want| want.kind == Kind::Place);
         let missing = place
             .filter(|_| on.is_none())
@@ -146,6 +146,15 @@ fn render(
         let is_sent = phrase.values.contains_key(want.name);
         if is_sent && !shown && !(want.name == PROVIDER && shows_company) {
             return Err(PhraseProblem::Unused(want.name.to_owned()));
+        }
+    }
+    // Pixel dimensions are written as 1280 × 720, not as quantities with thousands separators.
+    // Keep both inputs as checked counts until the template has accounted for each of them.
+    if module == "astrocyte" && phrase.code == "media_size" {
+        for piece in &mut sentence.pieces {
+            if let sentences::Piece::Count(pixels) = piece {
+                *piece = sentences::Piece::Words(pixels.to_string());
+            }
         }
     }
     Ok(sentence)

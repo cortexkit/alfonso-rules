@@ -1,0 +1,27 @@
+[package]
+name = "chat-files"
+description = "The way of each file from the app's folder to its computer, piece by piece, without connection, clock, thread or file"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+# For the names of chats and files, and for what a message says about its files and hears of them.
+chat-outbox.workspace = true
+# What this has in common with every other upload in pieces.
+upload-pieces.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+chat-files-fakes.workspace = true
+
+[lints]
+workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

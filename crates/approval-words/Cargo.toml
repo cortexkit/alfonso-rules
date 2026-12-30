@@ -9,6 +9,7 @@ publish.workspace = true
 
 [dependencies]
 card-words.workspace = true
+cause-words.workspace = true
 phone-approval.workspace = true
 phone-signed.workspace = true
 sentences.workspace = true

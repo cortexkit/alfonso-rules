@@ -3,9 +3,9 @@
 use std::collections::BTreeMap;
 
 use chat_outbox::{
-    Action, Address, Answer, Change, ChatShows, Command, ComputerId, Event, FonsoId, Found, Kept,
-    Letter, Message, MessageId, Millis, Mode, NotRun, Now, Offers, Outbox, Outcome, Place, Record,
-    Request, Room, Shows, Standing, State, To, WaitsFor, Why, Write,
+    Action, Address, Answer, Change, ChatShows, Command, ComputerId, Event, FileId, FonsoId, Found,
+    Kept, Letter, Message, MessageId, Millis, Mode, NotRun, Now, Offers, Outbox, Outcome, Place,
+    Record, Request, Room, Shows, Standing, State, To, WaitsFor, Why, Write,
 };
 
 pub const SECOND: Millis = 1_000;
@@ -23,6 +23,8 @@ pub struct App {
     pub outbox: Outbox,
     pub now: Now,
     pub disk: BTreeMap<MessageId, Record>,
+    pub outside_files: BTreeMap<FileId, Vec<u8>>,
+    pub taken_in_files: BTreeMap<MessageId, Vec<Vec<u8>>>,
     /// The words that "Edit" has put back into the field.
     pub field: Option<String>,
     pub writes: usize,
@@ -55,6 +57,8 @@ impl App {
             outbox,
             now,
             disk: BTreeMap::new(),
+            outside_files: BTreeMap::new(),
+            taken_in_files: BTreeMap::new(),
             field: None,
             writes: 0,
             disk_fails: false,
@@ -128,7 +132,13 @@ impl App {
         // The storage needs a moment, so its answer comes after everything else.
         for write in writes {
             let number = write.number;
-            let event = if self.disk_fails {
+            let missing_file = write.changes.iter().any(|change| match change {
+                Change::TakeIn { files, .. } => files
+                    .iter()
+                    .any(|file| !self.outside_files.contains_key(file)),
+                _ => false,
+            });
+            let event = if self.disk_fails || missing_file {
                 Event::NotStored(number)
             } else {
                 self.puts(write);
@@ -144,9 +154,21 @@ impl App {
         self.writes += 1;
         for change in write.changes {
             match change {
-                Change::Begin { id, record, .. }
-                | Change::Keep { id, record }
-                | Change::Bare { id, record } => {
+                Change::TakeIn {
+                    id, record, files, ..
+                } => {
+                    let bytes = files
+                        .iter()
+                        .map(|file| self.outside_files[file].clone())
+                        .collect();
+                    self.taken_in_files.insert(id.clone(), bytes);
+                    self.disk.insert(id, record);
+                }
+                Change::Begin { id, record, .. } | Change::Keep { id, record } => {
+                    self.disk.insert(id, record);
+                }
+                Change::Bare { id, record } => {
+                    self.taken_in_files.remove(&id);
                     self.disk.insert(id, record);
                 }
                 Change::HandBack {
@@ -156,6 +178,7 @@ impl App {
                     self.field = Some(text.to_string());
                 }
                 Change::Forget { id } => {
+                    self.taken_in_files.remove(&id);
                     self.disk.remove(&id);
                 }
             }
@@ -312,6 +335,22 @@ impl App {
             new_id: new_id.as_id(),
         })
     }
+
+    pub fn offers_retry_at(&mut self, chat: Address) {
+        let model = chat_outbox::RetryModel {
+            provider: "sample".into(),
+            model: "green".into(),
+            variant: None,
+            service_tier: None,
+        };
+        assert_eq!(
+            self.does(Event::RetryOffer {
+                chat,
+                model: Some(model)
+            }),
+            []
+        );
+    }
 }
 
 pub trait AsId {
@@ -326,6 +365,25 @@ impl AsId for str {
 
 pub fn words(id: &str) -> String {
     format!("The words of {id}")
+}
+
+pub fn guarded(actions: &[Action], previous: &str, replacement: &str) -> Request {
+    let request = sent(actions);
+    assert_eq!(request.operation, chat_outbox::RETRY_UNSENT);
+    let chat_outbox::Door::Chat(chat) = &request.door else {
+        panic!("a guarded send must go to a chat");
+    };
+    let params: serde_json::Value = serde_json::from_str(&request.params).unwrap();
+    assert_eq!(
+        params,
+        serde_json::json!({"harness":chat.harness,"session":chat.session,
+        "previousClientMessageId":previous,"clientMessageId":replacement})
+    );
+    request
+}
+
+pub fn retry_accepted(id: &str) -> String {
+    serde_json::json!({"ok":true,"clientMessageId":id,"duplicate":false,"held":true}).to_string()
 }
 
 pub fn at(computer: &str, harness: &str, session: &str) -> Address {

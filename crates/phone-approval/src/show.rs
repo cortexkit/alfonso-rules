@@ -1,6 +1,6 @@
 //! Makes the page out of what the machine knows.
 
-use phone_signed::PermissionLine;
+use phone_signed::{Pairing, PermissionLine, TransferEnd};
 use service_answers::ApprovalState;
 
 use crate::card::{Card, Effect, QUICK_SESSION};
@@ -22,6 +22,7 @@ impl OpenCard {
         PageReading {
             page: self.page(),
             served: match self.stage {
+                _ if self.transfer_rules() => None,
                 Stage::Gone(..) | Stage::Unreadable | Stage::HasItsOwnPage => None,
                 _ => served,
             },
@@ -29,7 +30,11 @@ impl OpenCard {
     }
 
     pub fn page(&self) -> Page {
-        let card = self.held.as_ref().map(|held| &held.card);
+        let card = self
+            .held
+            .as_ref()
+            .map(|held| &held.card)
+            .filter(|_| !self.transfer_replaced_while_locked());
         let terms = card.map(|card| &card.terms);
         let waits = matches!(
             self.stage,
@@ -63,7 +68,6 @@ impl OpenCard {
             choices: self.choices,
             state: self.state(),
             place: self.place(),
-            request_calls_itself: card.and_then(|card| self.claimed_name(card, who.as_ref())),
             filed_by: card.and_then(|card| filed_by(card, who.as_ref())),
             who,
             what: terms.map(|terms| match self.field_shown() {
@@ -74,8 +78,13 @@ impl OpenCard {
                     what
                 }
             }),
-            end: (self.held.as_ref().filter(|_| open.is_some()))
-                .map_or(End::Never, |held| self.end_of_all(held.end)),
+            end: (self.held.as_ref().filter(|_| open.is_some())).map_or(End::Never, |held| {
+                if self.transfer_rules() && self.transfer.ready {
+                    self.transfer.expiry.map_or(End::Never, End::At)
+                } else {
+                    self.end_of_all(held.end)
+                }
+            }),
             continue_until: (self.held.as_ref().filter(|_| open.is_some()))
                 .and_then(|held| held.continue_until),
             silence: open.map_or(Silence::NotSaid, silence),
@@ -88,8 +97,10 @@ impl OpenCard {
             only_decline: open
                 .and_then(|card| self.only_decline(card))
                 .filter(|why| !is_signed || *why == crate::OnlyDecline::Input),
-            signed: self.signed_page(open.is_some()),
-            line: if self.is_refused {
+            signed: card.and_then(|_| self.signed_page(open.is_some())),
+            line: if self.transfer.lock.is_some() {
+                None
+            } else if self.is_refused {
                 Some(Line::PhoneNotAccepted)
             } else {
                 self.line.clone()
@@ -97,38 +108,13 @@ impl OpenCard {
         }
     }
 
-    fn claimed_name(&self, card: &Card, who: Option<&Who>) -> Option<CardText> {
-        let (id, label) = if let Some(signed) = &card.signed {
-            let (Who::Fonso(fonso) | Who::Worker { of: fonso, .. }) = who? else {
-                return None;
-            };
-            (fonso.id.as_str(), signed.claimed_fonso.as_deref()?)
-        } else {
-            let label = card.asker.label.as_deref()?;
-            if Some(label) == card.requester_name.as_deref() {
-                return None;
-            }
-            (card.asker.fonso.as_deref()?, label)
-        };
-        let own = self
-            .names
-            .computers
-            .own_fonsos
-            .iter()
-            .find(|known| known.agent_id == id)?;
-        let label = label.trim();
-        let own = own.name.trim();
-        if crate::hidden::is_blank(label)
-            || crate::hidden::is_blank(own)
-            || label == id
-            || label.to_lowercase() == own.to_lowercase()
-        {
-            return None;
-        }
-        Some(CardText::as_written(crate::unseen::line(label)))
-    }
-
     pub fn state(&self) -> State {
+        if self.transfer.lock.is_some()
+            && (self.transfer_replaced_while_locked()
+                || !matches!(&self.stage, Stage::Sending { is_overdue: false, option, .. } if option == "allow"))
+        {
+            return State::NotKnown;
+        }
         match &self.stage {
             Stage::Looking(Why::NotKnown) if self.has_failed => State::NotKnown,
             Stage::Looking(Why::NotKnown) => State::Unsure,
@@ -195,6 +181,10 @@ impl OpenCard {
 
     fn without(&self) -> Option<Without> {
         let held = self.held.as_ref()?;
+        if held.card.transfer().is_some() {
+            // The signed part of the page tells why neither button is shown.
+            return None;
+        }
         if !self.offers().is_empty() || self.offers_a_yes() {
             return None;
         }
@@ -239,6 +229,12 @@ impl OpenCard {
     }
 
     pub fn place(&self) -> Place {
+        if self.transfer_rules() {
+            return Place::On(
+                self.transfer_names()
+                    .map_or_else(String::new, |names| names.sender.clone()),
+            );
+        }
         let name = self.names.computer.clone();
         match &self.held {
             Some(held) if held.card.terms.every_computer => Place::EveryComputer { asked_on: name },
@@ -277,6 +273,47 @@ impl OpenCard {
     }
 
     fn settled(&self, card: &Card) -> Settled {
+        if let Some(transfer) = card.transfer() {
+            let (how, by) = match &transfer.end {
+                Some(TransferEnd::AllowedByDevice { .. })
+                    if self.transfer.result == Some(crate::transfer::TransferResult::Recorded) =>
+                {
+                    (Ending::ApprovalRecorded, By::ThisPhone)
+                }
+                Some(TransferEnd::AllowedByDevice { device, .. }) => {
+                    let own = self.own_device.as_deref().and_then(Pairing::new);
+                    let by = if self.transfer.result
+                        == Some(crate::transfer::TransferResult::Elsewhere)
+                        || own.is_some_and(|own| own != *device)
+                    {
+                        By::AnotherDevice
+                    } else {
+                        By::Somebody
+                    };
+                    (Ending::Allowed(None), by)
+                }
+                Some(TransferEnd::AllowedAtComputer { .. }) => {
+                    (Ending::Allowed(None), By::AnotherDevice)
+                }
+                Some(TransferEnd::Declined) if self.transfer.result.is_some() => {
+                    (Ending::Declined(None), By::Somebody)
+                }
+                Some(TransferEnd::Declined) => {
+                    (Ending::Declined(None), self.transfer_declined_by(card))
+                }
+                Some(TransferEnd::Withdrawn) => (Ending::Withdrawn, By::Nobody),
+                Some(TransferEnd::Expired) => (Ending::Expired, By::Nobody),
+                None => (Ending::Unclear(None), By::Somebody),
+            };
+            return Settled {
+                how,
+                by,
+                at: None,
+                lasting: Vec::new(),
+                outcome: None,
+                replaced_by: None,
+            };
+        }
         let by = self.ended_by(card);
         let how = match card.state {
             ApprovalState::Answered => answered_with(card),

@@ -713,6 +713,18 @@ back_in_account (value)
 choose_computer_hub (sentence)
     choice set: Make “studio” the hub for all your computers?
     choice clear: Stop using a hub for your computers?
+    choice rejoin: Make this computer use “studio” as its hub? Your other computers don’t change.
+    choice rejoin, on Laptop: Make Laptop use “studio” as its hub? Your other computers don’t change.
+    choice rejoin, on one without a name: Make the computer asking for approval use “studio” as its hub? Your other computers don’t change.
+    choice rejoin_unnamed: Make this computer use the other computer as its hub? Your other computers don’t change.
+    choice rejoin_unnamed, on Laptop: Make Laptop use the other computer as its hub? Your other computers don’t change.
+    choice rejoin_unnamed, on one without a name: Make the computer asking for approval use the other computer as its hub? Your other computers don’t change.
+    choice leave: Stop joining “studio” and use this computer’s own hub again? Your other computers don’t change.
+    choice leave, on Laptop: Have Laptop stop using “studio” as its hub and use its own hub again? Your other computers don’t change.
+    choice leave, on one without a name: Have the computer asking for approval stop using “studio” as its hub and use its own hub again? Your other computers don’t change.
+    choice leave_unnamed: Stop joining the other computer and use this computer’s own hub again? Your other computers don’t change.
+    choice leave_unnamed, on Laptop: Have Laptop stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+    choice leave_unnamed, on one without a name: Have the computer asking for approval stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
     choice set, but no target: Make a computer the hub for all your computers?
 
 confirm_pairing_with_other_computer (sentence)

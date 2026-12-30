@@ -1,7 +1,7 @@
 //! Messages that another store has kept until now, and how they become records of this crate.
 //!
 //! An app that had an outbox of its own before has unsent messages in it on the day it changes over. [`bring`] takes them
-//! over. The outbox itself learns nothing of that: it starts with records, as on any other day.
+//! over before the outbox starts. [`Event::TakeIn`](crate::Event::TakeIn) does the same for one message while it runs.
 
 use std::collections::{BTreeMap, BTreeSet};
 use std::sync::Arc;
@@ -49,7 +49,8 @@ pub enum Was {
     MayHaveLeft {
         /// Where it went.
         door: Door,
-        /// When the first try left that may have arrived, as the time of day.
+        /// When the first try left that may have arrived, as the time of day. If somebody has set the clock back since, the
+        /// outbox sees it only as long as this moment is in the future. Otherwise it takes the try for younger than it is.
         first_at: Millis,
         /// What that try carried of its files, one [`Part`] for each in their order. Empty when that isn't known: then the
         /// files are brought anew, with the same bytes. When the text of that try has named a file in the project, its path
@@ -140,10 +141,13 @@ pub fn bring(there: &[Kept], brought: Vec<Brought>, now: Now) -> Vec<Kept> {
     let mut place = 0_u64;
     for Kept { id, record } in there {
         known.insert(id.clone());
-        if let Some((Stand::Live(live), _)) = record::read(record, now) {
-            place = place.max(live.place.saturating_add(1));
-            // Sent again under another id, it's still the same message.
-            known.extend(live.first_id);
+        if let Some((stand, _, intake_id)) = record::read(record, now) {
+            known.extend(intake_id);
+            if let Stand::Live(live) = stand {
+                place = place.max(live.place.saturating_add(1));
+                // Sent again under another id, it's still the same message.
+                known.extend(live.first_id);
+            }
         }
     }
     let ids = brought.iter().map(|message| &message.id);
@@ -173,14 +177,14 @@ pub fn bring(there: &[Kept], brought: Vec<Brought>, now: Now) -> Vec<Kept> {
         let can_go = keeps_its_id && message.can_go();
         let stand = Stand::Live(Box::new(message.into_live(can_go, place, now)));
         place = place.saturating_add(1);
-        new.extend(record::write(&stand, now).map(|record| Kept { id, record }));
+        new.extend(record::write(&stand, now, None).map(|record| Kept { id, record }));
     }
     new
 }
 
 impl Brought {
     /// Whether a computer could ever take it as it is.
-    fn can_go(&self) -> bool {
+    pub(crate) fn can_go(&self) -> bool {
         let has_files_for_a_room = matches!(self.to, To::Room { .. }) && !self.files.is_empty();
         let (door, given) = match &self.was {
             Was::NeverLeft { refused, .. } => (refused.as_ref().map(|it| &it.door), &[][..]),
@@ -193,7 +197,7 @@ impl Brought {
             && (given.is_empty() || given.len() == self.files.len())
     }
 
-    fn into_live(self, can_go: bool, place: u64, now: Now) -> Live {
+    pub(crate) fn into_live(self, can_go: bool, place: u64, now: Now) -> Live {
         let mut live = Live::new(self.to, self.text, self.written, place);
         live.files = Files::new(self.files);
         live.first_id = self.first_id.filter(|first| *first != self.id);
@@ -206,14 +210,19 @@ impl Brought {
             since: Some(self.written.min(now.real)),
         };
         let stopped = |why, left| Stopped {
+            listed_retry: Default::default(),
+            refused_before_turn: false,
             why,
             code: None,
+            causes: None,
+            account_reset_at_ms: None,
             again: Again::No,
             since: now.real,
             is_final: false,
             left,
             refused_by: None,
             is_wanted_back: false,
+            retry_lost: false,
         };
         live.step = match self.was {
             Was::NeverLeft { home, refused } if can_go => {
@@ -250,7 +259,9 @@ impl Brought {
                 left,
             } => {
                 let again = match again {
-                    _ if !can_go || why == Why::MayHaveArrived => Again::No,
+                    _ if !can_go || matches!(why, Why::MayHaveArrived | Why::NotChecked) => {
+                        Again::No
+                    }
                     SendAgain::No => Again::No,
                     SendAgain::SameId => Again::SameId,
                     SendAgain::NewId { not_before } => {
@@ -263,9 +274,14 @@ impl Brought {
                     }
                 };
                 Step::Stopped(Stopped {
+                    listed_retry: Default::default(),
+                    refused_before_turn: false,
                     is_wanted_back: why == Why::TakenBack,
+                    retry_lost: false,
                     why,
                     code,
+                    causes: None,
+                    account_reset_at_ms: None,
                     again,
                     since: since.min(now.real),
                     // Only what this crate has heard itself is better than what the chat's list says.
@@ -292,6 +308,8 @@ impl Turned {
             is_named: self.not_before.is_some() && !self.by.has_no_end(),
             by: self.by,
             code: self.code,
+            causes: None,
+            account_reset_at_ms: None,
             door: self.door,
             is_old: true,
         }

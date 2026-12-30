@@ -1,0 +1,1803 @@
+
+Permission · In force
+  [As written] Use a saved key
+  studio · a12, studio · b34
+
+Permission · Checking the person
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Wartet auf deine Bestätigung, dass du es bist…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Permission · Sending a change
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Wird widerrufen…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen.
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen. Laufende Arbeit mit dieser Berechtigung wird gestoppt.
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Die Berechtigung wird noch widerrufen. Bis dahin ist der Zugriff vielleicht noch erlaubt.
+  [As written] Waiting for the sign-in to close.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Es ist nicht bekannt, ob das widerrufen wurde.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12 hat das noch nicht bestätigt. Die Berechtigung gilt dort vielleicht noch.
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Es wurde nichts geändert. Die Identitätsprüfung wurde nicht abgeschlossen.
+
+Permission · The row changed
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Hier hat sich inzwischen etwas geändert, deshalb ist nichts passiert. Sieh es dir noch einmal an.
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12 kann das gerade nicht, deshalb wurde nichts geändert. Versuch es später noch einmal.
+
+Permission · The computer refused
+  [As written] Use a saved key
+  studio · a12, studio · b34
+  studio · a12: Konnte nicht widerrufen werden.
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen.
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  studio · b34
+  studio · a12: Es konnte nicht gelesen werden, wo das schon widerrufen ist.
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen. Auf anderen Computern läuft der Widerruf…
+  studio · b34: Wurde widerrufen
+  Ein anderer Computer: Nicht bestätigt
+  loft: Wird widerrufen
+  den: Noch nicht gesendet
+  workshop: Status nicht verfügbar
+  Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen.
+  loft: Wurde widerrufen
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  studio · b34
+  Wurde auf studio · a12 widerrufen. Auf anderen Computern konnte das nicht bestätigt werden.
+  loft: Aktiv
+  loft: Wurde widerrufen
+  loft: Abgelaufen
+  loft: Ersetzt
+  loft: Noch nicht gesendet
+  loft: Wird widerrufen
+  loft: Nicht bestätigt
+  loft: Abgelehnt
+  loft: Status nicht verfügbar
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  Wurde widerrufen
+
+Refusal · In force
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Wartet auf deine Bestätigung, dass du es bist…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Deine Antwort wird gesendet…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12 hat dieses Verbot noch nicht aufgehoben. Bis dahin ist es weiterhin nicht erlaubt.
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Es ist nicht bekannt, ob das wieder erlaubt ist. Du siehst es dann in der Liste.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12 war nicht erreichbar. Dort ist es weiterhin nicht erlaubt. Versuch es noch einmal, wenn der Computer wieder da ist.
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Es wurde nichts geändert. Die Identitätsprüfung wurde nicht abgeschlossen.
+
+Refusal · The row changed
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Hier hat sich inzwischen etwas geändert, deshalb ist nichts passiert. Sieh es dir noch einmal an.
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12 kann das gerade nicht, deshalb wurde nichts geändert. Versuch es später noch einmal.
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, studio · b34
+  studio · a12: Das konnte nicht wieder erlaubt werden. Es ist weiterhin nicht erlaubt.
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  studio · a12: Der Fortschritt beim Entfernen konnte nicht ermittelt werden.
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt. Wird auf anderen Computern entfernt…
+  studio · b34: Entfernt
+  Ein anderer Computer: Nicht bestätigt
+  loft: Wird entfernt
+  den: Noch nicht gesendet
+  workshop: Status nicht verfügbar
+  Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+  loft: Entfernt
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · b34
+  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  loft: Aktiv
+  loft: Entfernt
+  loft: Abgelaufen
+  loft: Ersetzt
+  loft: Noch nicht gesendet
+  loft: Wird geändert
+  loft: Nicht bestätigt
+  loft: Abgelehnt
+  loft: Status nicht verfügbar
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  Entfernt
+
+Unknown effect · In force
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Wartet auf deine Bestätigung, dass du es bist…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Wird widerrufen…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Die Berechtigung wird noch widerrufen. Bis dahin ist der Zugriff vielleicht noch erlaubt.
+  [As written] Waiting for the sign-in to close.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Es ist nicht bekannt, ob das widerrufen wurde.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12 hat das noch nicht bestätigt. Die Berechtigung gilt dort vielleicht noch.
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Es wurde nichts geändert. Die Identitätsprüfung wurde nicht abgeschlossen.
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Hier hat sich inzwischen etwas geändert, deshalb ist nichts passiert. Sieh es dir noch einmal an.
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12 kann das gerade nicht, deshalb wurde nichts geändert. Versuch es später noch einmal.
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · a12, studio · b34
+  studio · a12: Konnte nicht widerrufen werden.
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  studio · a12: Es konnte nicht gelesen werden, wo das schon widerrufen ist.
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt. Wird auf anderen Computern entfernt…
+  studio · b34: Entfernt
+  Ein anderer Computer: Nicht bestätigt
+  loft: Wird entfernt
+  den: Noch nicht gesendet
+  workshop: Status nicht verfügbar
+  Die Regel gilt noch auf loft, den, workshop und einem anderen Computer, bis die Änderung dort bestätigt ist.
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt.
+  loft: Entfernt
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  studio · b34
+  Auf studio · a12 entfernt. Auf anderen Computern konnte das nicht bestätigt werden.
+  loft: Aktiv
+  loft: Entfernt
+  loft: Abgelaufen
+  loft: Ersetzt
+  loft: Noch nicht gesendet
+  loft: Wird geändert
+  loft: Nicht bestätigt
+  loft: Abgelehnt
+  loft: Status nicht verfügbar
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  Diese App erkennt nicht, was das erlaubt
+  Entfernt
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Deine Antwort wird gesendet…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Noch steht nicht fest, ob das angekommen ist. Alfonso versucht es weiter.
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  studio · a12
+  Bestätigt. studio · a12 muss es noch übernehmen.
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  studio · a12
+  Das konnte nicht bestätigt werden. Auf studio · a12 gilt es weiterhin nicht.
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  studio · a12
+  studio · a12 ist nicht erreichbar
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  studio · a12
+  studio · a12: Noch steht nicht fest, ob das angekommen ist.
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12: Deine Antwort wird gesendet…
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12: Noch steht nicht fest, ob das angekommen ist. Alfonso versucht es weiter.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12: Gesendet. Die Computer müssen es noch übernehmen.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12: Das konnte nicht wieder erlaubt werden. Es ist weiterhin nicht erlaubt.
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12 ist nicht erreichbar
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12
+  studio · a12: Noch steht nicht fest, ob das angekommen ist.
+  Die Regel gilt noch auf studio · a12, bis die Änderung dort bestätigt ist.
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  Weitreichender Zugriff
+  Einer der Hilfsagenten von Cedar
+  Nur Netzwerkanfragen mit GET und HEAD
+  Auf allen Computern
+  Bis <at 1800000001000>
+  Widerrufen
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  Weitreichender Zugriff
+  Einer der Hilfsagenten von Cedar
+  Nur Netzwerkanfragen mit GET und HEAD
+  Auf allen Computern
+  Bis die Arbeit dieses Hilfsagenten endet · Spätestens <at 1800000001000>
+  Widerrufen
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  Weitreichender Zugriff
+  Einer der Hilfsagenten von Cedar
+  Nur Netzwerkanfragen mit GET und HEAD
+  Auf allen Computern
+  Solange diese Version installiert ist · Spätestens <at 1800000001000>
+  Widerrufen
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  Nicht erlaubt
+  studio · a12, loft
+  Endet automatisch
+  studio · a12: Nicht erneut geprüft · Stand: <at 1799999999999>
+  loft: Noch nicht geprüft
+  Dieses iPhone ist nicht mit dem anderen Computer gekoppelt. · Ein anderer Computer: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Dieses iPhone kann das gerade nicht auf diesem anderen Computer prüfen. · studio · b34: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Dieses iPhone weiß nicht, ob das einer der hier gezeigten Computer ist. · island: Soweit die anderen Computer wissen, auch nicht erlaubt
+  studio · b34: Noch nicht angekommen
+  Wieder erlauben…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  Auf studio · a12 zurückgeblieben. Cedar läuft jetzt auf shed.
+  Gilt im Moment nicht
+  Gilt auf loft noch nicht
+  Ändere das auf einem Computer.
+  studio · a12: Gilt nicht wegen „Don't send to ‘press”“
+  studio · b34: Gilt nicht wegen einer anderen Regel
+  loft:
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  Für studio · b34 fehlt noch deine Bestätigung
+  Bestätigen…
+
+Who has permissions · Fonso
+  Cedar
+  example
+  3 Berechtigungen
+
+Who has permissions · Fonso
+  ein Fonso
+  example
+  3 Berechtigungen
+
+Who has permissions · Fonso and workers
+  Cedar mit allen eigenen Hilfsagenten
+  example
+  3 Berechtigungen
+
+Who has permissions · Fonso and workers
+  Unbekannter Fonso und seine Hilfsagenten
+  example
+  3 Berechtigungen
+
+Who has permissions · Any Fonso
+  Jeder Fonso
+  3 Berechtigungen
+
+Who has permissions · Any Fonso
+  Jeder Fonso
+  3 Berechtigungen
+
+Who has permissions · Project
+  Alle im Projekt „Cedar“
+  /example
+  3 Berechtigungen
+
+Who has permissions · Project
+  Alle in einem Projekt
+  /example
+  3 Berechtigungen
+
+Who has permissions · Services
+  Dienste von CortexKit
+  3 Berechtigungen
+
+Who has permissions · Services
+  Dienste von CortexKit
+  3 Berechtigungen
+
+Who has permissions · Installed plugin
+  Cedar
+  example-plugin
+  Installiertes Plugin
+  3 Berechtigungen
+
+Who has permissions · Installed plugin
+  Installiertes Plugin
+  example-plugin
+  3 Berechtigungen
+
+Who has permissions · Programs
+  Programme
+  3 Berechtigungen
+
+Who has permissions · Programs
+  Programme
+  3 Berechtigungen
+
+Who has permissions · Automations
+  Automatisierungen
+  3 Berechtigungen
+
+Who has permissions · Automations
+  Automatisierungen
+  3 Berechtigungen
+
+Who has permissions · The person
+  Deine
+  3 Berechtigungen
+
+Who has permissions · The person
+  Deine
+  3 Berechtigungen
+
+Who has permissions · Others
+  Andere
+  3 Berechtigungen
+
+Who has permissions · Others
+  Andere
+  3 Berechtigungen
+
+Checked just now, minutes, hours, one day, several days
+  Gerade eben geprüft
+  Vor 5 Min. geprüft
+  Vor 9 Std. geprüft
+  Vor 1 Tag geprüft
+  Vor 3 Tagen geprüft
+
+Permissions restored from a backup
+  Die Berechtigungen auf studio · a12 wurden aus der Sicherung vom <day of 1799999901000> wiederhergestellt. Einige, die du seitdem widerrufen hast, gelten vielleicht wieder.
+  Ausblenden
+
+One computer's service has something to say after a change
+  studio · a12
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  studio · a12 hat noch nicht geantwortet
+  studio · a12 hat noch nicht geantwortet
+  Stand der Berechtigungen: <at 1800000000000>.
+  studio · b34 antwortet nicht
+  Stand der Berechtigungen: <at 1800000000000>.
+  Diese Computer antworten nicht. Ihre Berechtigungen stehen deshalb nicht in der Liste: studio · a12, loft und shed.
+  Diese Verbindung darf die Berechtigungen auf studio · a12 nicht einsehen.
+  „Dienstverbindungen“ ist auf studio · b34 ausgeschaltet
+  Stand der Angaben: <at 1800000000000>.
+  Es konnte nicht gelesen werden, was „Dienstverbindungen“ auf studio · a12 erlaubt.
+  1 E-Mail-Regel fehlt hier, bis studio · b34 antwortet.
+  Einige Berechtigungen von „Dienstverbindungen“ auf studio · a12 konnten nicht gelesen werden. Solange das so ist, gelten sie nicht.
+  2 Berechtigungen können nicht angezeigt werden. Sieh sie dir auf loft an.
+
+What ends with a permission
+  Diese Berechtigungen enden mit der Berechtigung darüber.
+  Diese Berechtigungen enden, wenn der Bot den Zugriff auf das Repository verliert.
+  Damit enden auch folgende Berechtigungen:
+
+Revoke a rule for a single address
+  Diese Berechtigung widerrufen?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  Konto: account@example.com
+  Von: from@example.com
+  An: press@example.com
+  Versand über nest · ef5
+  Cedar und alle eigenen Hilfsagenten müssen dann wieder fragen.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Weiterhin erlaubt auf shed (nicht erreichbar).
+  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  Auf diesen Computern
+  studio · a12 und studio · b34
+  Auf diesen Computern widerrufen
+  Nur auf studio · a12
+  Diese Berechtigung bleibt bestehen auf: studio · b34 und loft.
+  Auf studio · a12 widerrufen
+  Nur auf studio · b34
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und loft.
+  Auf studio · b34 widerrufen
+  Nur auf loft
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und studio · b34.
+  Auf loft widerrufen
+
+Allow mail to a domain again
+  Dieses Verbot aufheben?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  Konto: account@example.com
+  Von: from@example.com
+  An: Alle Adressen unter example.com
+  Versand über einen anderen Computer · ef5
+  Eine andere Regel hat denselben Wortlaut, verwendet aber eine andere Anmeldung bei Google.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Weiterhin nicht erlaubt auf shed (nicht erreichbar).
+  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Auf diesen Computern
+  studio · a12 und studio · b34
+  Auf diesen Computern wieder erlauben
+  Nur auf studio · a12
+  Weiterhin nicht erlaubt auf studio · b34 und loft.
+  Auf studio · a12 wieder erlauben
+  Nur auf studio · b34
+  Weiterhin nicht erlaubt auf studio · a12 und loft.
+  Auf studio · b34 wieder erlauben
+  Nur auf loft
+  Weiterhin nicht erlaubt auf studio · a12 und studio · b34.
+  Auf loft wieder erlauben
+
+Revoke a rule for any recipient
+  Diese Berechtigung widerrufen?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  Konto: account@example.com
+  Von: from@example.com
+  An: Alle
+  Versand über nest · ef5
+  Cedar und alle eigenen Hilfsagenten müssen dann wieder fragen.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Weiterhin erlaubt auf shed (nicht erreichbar).
+  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch erlaubt
+  Auf diesen Computern
+  studio · a12 und studio · b34
+  Auf diesen Computern widerrufen
+  Nur auf studio · a12
+  Diese Berechtigung bleibt bestehen auf: studio · b34 und loft.
+  Auf studio · a12 widerrufen
+  Nur auf studio · b34
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und loft.
+  Auf studio · b34 widerrufen
+  Nur auf loft
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und studio · b34.
+  Auf loft widerrufen
+
+Allow replies again
+  Dieses Verbot aufheben?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  Konto: account@example.com
+  Von: from@example.com
+  Nur Antworten auf E-Mails, die an answer@example.com gesendet wurden
+  Versand über einen anderen Computer · ef5
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Weiterhin nicht erlaubt auf shed (nicht erreichbar).
+  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Auf diesen Computern
+  studio · a12 und studio · b34
+  Auf diesen Computern wieder erlauben
+  Nur auf studio · a12
+  Weiterhin nicht erlaubt auf studio · b34 und loft.
+  Auf studio · a12 wieder erlauben
+  Nur auf studio · b34
+  Weiterhin nicht erlaubt auf studio · a12 und loft.
+  Auf studio · b34 wieder erlauben
+  Nur auf loft
+  Weiterhin nicht erlaubt auf studio · a12 und studio · b34.
+  Auf loft wieder erlauben
+
+What the question can't read about an email rule
+  Dieses Verbot aufheben?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Absender und Empfänger sind nicht verfügbar.
+  Regel-ID: example-mail
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Weiterhin nicht erlaubt auf shed (nicht erreichbar).
+  Dieses Telefon ist nicht mit dem anderen Computer gekoppelt. · studio · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Dieses Telefon weiß nicht, ob das einer der hier gezeigten Computer ist. · Ein anderer Computer · ef5: Soweit die anderen Computer wissen, auch nicht erlaubt
+  Auf diesen Computern
+  studio · a12 und studio · b34
+  Auf diesen Computern wieder erlauben
+  Nur auf studio · a12
+  Weiterhin nicht erlaubt auf studio · b34 und loft.
+  Auf studio · a12 wieder erlauben
+  Nur auf studio · b34
+  Weiterhin nicht erlaubt auf studio · a12 und loft.
+  Auf studio · b34 wieder erlauben
+  Nur auf loft
+  Weiterhin nicht erlaubt auf studio · a12 und studio · b34.
+  Auf loft wieder erlauben
+
+Everyone who has this permission can be reached
+  Diese Berechtigung widerrufen?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Absender und Empfänger sind nicht verfügbar.
+  Regel-ID: example-mail
+  Cedar und alle eigenen Hilfsagenten müssen dann wieder fragen.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Auf allen Computern
+  studio · a12, studio · b34 und loft
+  Auf allen Computern widerrufen
+  Nur auf studio · a12
+  Diese Berechtigung bleibt bestehen auf: studio · b34 und loft.
+  Auf studio · a12 widerrufen
+  Nur auf studio · b34
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und loft.
+  Auf studio · b34 widerrufen
+  Nur auf loft
+  Diese Berechtigung bleibt bestehen auf: studio · a12 und studio · b34.
+  Auf loft widerrufen
+
+Everyone holding this refusal can be reached
+  Dieses Verbot aufheben?
+  Für: Cedar mit allen eigenen Hilfsagenten
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  Absender und Empfänger sind nicht verfügbar.
+  Regel-ID: example-mail
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Auf allen Computern
+  studio · a12, studio · b34 und loft
+  Auf allen Computern wieder erlauben
+  Nur auf studio · a12
+  Weiterhin nicht erlaubt auf studio · b34 und loft.
+  Auf studio · a12 wieder erlauben
+  Nur auf studio · b34
+  Weiterhin nicht erlaubt auf studio · a12 und loft.
+  Auf studio · b34 wieder erlauben
+  Nur auf loft
+  Weiterhin nicht erlaubt auf studio · a12 und studio · b34.
+  Auf loft wieder erlauben
+
+Reading the question
+  Berechtigungen werden geladen…
+
+The permission ended
+  Das hat sich schon erledigt.
+
+The permission isn't here
+  Diese Regel gibt es schon nicht mehr.
+
+The app cannot sign
+  Diese Version von Alfonso kann das nicht bestätigen. Mach es auf einem Computer.
+
+No answer from its computer
+  studio · a12 war nicht erreichbar. Es wurde nichts geändert.
+
+No permission to read
+  Diese Verbindung darf die Berechtigungen auf studio · b34 nicht einsehen.
+
+The service's answer can't be read
+  Es konnte nicht gelesen werden, was „Vault“ auf studio · a12 erlaubt.
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  Diese Regel hat sich inzwischen geändert.
+  [As written] Sending email to the press list
+  Vault antwortet auf studio · a12 nicht. Versuche es gleich noch einmal.
+  [As written] Sending email to the press list
+  Dieses Verbot kann in einem Moment aufgehoben werden. Versuch es gleich noch einmal.
+  [As written] Sending email to the press list
+  Dieses Verbot lässt sich noch nicht aufheben. Möglich ab: <at 1800000001000>. Die Uhr des Geräts, auf dem es ausgesprochen wurde, geht falsch.
+  [As written] Sending email to the press list
+  Dieses Verbot lässt sich noch nicht aufheben. Die Uhr des Geräts, auf dem es ausgesprochen wurde, geht falsch.
+  [As written] Sending email to the press list
+  Diese Version von Alfonso kann das nicht bestätigen. Mach es auf einem Computer.
+
+The question is ready
+
+Confirm several permissions on a phone
+  Diese 2 Berechtigungen bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf studio, loft · fed7 und einem anderen Computer · fed7
+  Bis <at 1800000010000>
+  2 von 3
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  [As written] Sending email to the press list
+  Diese Regel hat sich inzwischen geändert.
+  [As written] Sending email to the press list
+  Vault antwortet auf studio · a12 nicht. Versuche es gleich noch einmal.
+  [As written] Sending email to the press list
+  Dieses Verbot kann in einem Moment aufgehoben werden. Versuch es gleich noch einmal.
+  [As written] Sending email to the press list
+  Dieses Verbot lässt sich noch nicht aufheben. Möglich ab: <at 1800000001000>. Die Uhr des Geräts, auf dem es ausgesprochen wurde, geht falsch.
+  [As written] Sending email to the press list
+  Dieses Verbot lässt sich noch nicht aufheben. Die Uhr des Geräts, auf dem es ausgesprochen wurde, geht falsch.
+  [As written] Sending email to the press list
+  Diese Version von Alfonso kann das nicht bestätigen. Mach es auf einem Computer.
+  Mit deinem Fingerabdruck bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Allow again while another computer does not answer
+  Dieses Verbot aufheben?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  studio · b34 antwortet nicht, deshalb fehlen hier die Berechtigungen von dort.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · FaceId
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit Face ID bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · FaceId
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit Face ID wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · TouchId
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit Touch ID bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · TouchId
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit Touch ID wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · WindowsHello
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit Windows Hello bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · WindowsHello
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit Windows Hello wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · Password
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit deinem Passwort bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · Password
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit deinem Passwort wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · ScreenLock
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit deiner Bildschirmsperre bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · ScreenLock
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit deiner Bildschirmsperre wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · Face
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit deinem Gesicht bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · Face
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit deinem Gesicht wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · Fingerprint
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Mit deinem Fingerabdruck bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · Fingerprint
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Signed change · Confirm · ThenVerify
+  Diese Berechtigung bestätigen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Bestätigen und danach deine Identität prüfen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · ThenVerify
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Wieder erlauben und danach deine Identität prüfen
+  Scrolle nach unten, um es wieder zu erlauben
+
+Checking the person
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Wartet auf deine Bestätigung, dass du es bist…
+
+Identity not verified
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Es wurde nichts geändert. Die Identitätsprüfung wurde nicht abgeschlossen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Could not sign
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Dieses Telefon konnte nicht unterschreiben. Es wurde nichts geändert. Versuch es erneut.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Clock needs attention
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Prüfe Datum und Uhrzeit auf diesem Telefon.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Time to answer has passed
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Diese Anfrage ist abgelaufen. Der Fonso muss noch einmal fragen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Permission expired
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Diese Berechtigung ist abgelaufen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Time to deliver passed
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Die Zeit zum Senden der Genehmigung ist abgelaufen.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+Nothing was answered
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Die Anfrage wurde nicht beantwortet. Versuch es noch einmal.
+  Mit deinem Fingerabdruck wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
+This device isn't accepted
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Dieses Telefon ist noch nicht dafür eingerichtet, Berechtigungen auf studio · a12 zu bestätigen.
+
+No screen lock
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Um das zu genehmigen, richte auf diesem Telefon eine Bildschirmsperre ein.
+
+No fingerprint
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Um das zu genehmigen, richte in den Android-Einstellungen deinen Fingerabdruck oder dein Gesicht ein. Eine Bildschirmsperre allein reicht auf diesem Telefon nicht.
+
+No sensor
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Dieses Telefon kann das nicht genehmigen. Zur Bestätigung, dass du es bist, ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+
+Preparing the device
+  Darf Cedar wieder fragen?
+  Für: Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Cedar fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Genehmigungen von diesem Telefon aus werden für studio · a12 eingerichtet…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Erlaubt
+  dieses iPhone · Auf studio · a12
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Nicht erlaubt
+  dieses iPhone · Auf studio · a12
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Wieder erlaubt
+  dieses iPhone · Auf studio · a12
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Wurde widerrufen
+  dieses iPhone · Auf studio · a12
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Entfernt
+  dieses iPhone · Auf studio · a12
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Gelöscht
+  dieses iPhone · Auf studio · a12
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Cedar
+  Es ist nicht bekannt, was geantwortet wurde
+  dieses iPhone · Auf studio · a12
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Hilfsagent von Cedar
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf studio · Auf studio · a12
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Es ist nicht bekannt, wer gefragt hat
+  Es ist nicht bekannt, was geantwortet wurde
+  es ist nicht bekannt, von wem · Auf studio · a12
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Auf der Seite „Berechtigungen“
+  Es ist nicht bekannt, was geantwortet wurde
+  ein Gerät, das nicht mehr gekoppelt ist · Auf studio · a12
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Auf der Seite „Berechtigungen“
+  Es ist nicht bekannt, was geantwortet wurde
+  Handset · Auf studio · a12
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  [As written] An outside program
+  Es ist nicht bekannt, was geantwortet wurde
+  von Cedar · Auf studio · a12
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  Verlauf gelöscht
+  Es ist nicht bekannt, was geantwortet wurde
+  ein Gerät, das diese App nicht kennt · Auf studio · a12
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Hilfsagent von Cedar
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft, nicht mehr gekoppelt · Auf studio · a12
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  [As written] An outside program
+  Es ist nicht bekannt, was geantwortet wurde
+  Handset, nicht mehr gekoppelt · Auf studio · a12
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  Es ist nicht bekannt, wer gefragt hat
+  Es ist nicht bekannt, was geantwortet wurde
+  Handset · Auf studio · a12
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Anfrage
+  [As written] An outside program
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft · Auf studio · a12
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Cedar
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft · Auf studio · a12
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Cedar und ein Fonso
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft · Auf studio · a12
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Cedar und 2 weitere
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft · Auf studio · a12
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  Eine Berechtigung
+  Cedar und 3 weitere
+  Es ist nicht bekannt, was geantwortet wurde
+  Alfonso auf loft · Auf studio · a12
+
+Your whole answer
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Deine Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Dieses iPhone
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+A Fonso's whole answer
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Antwort von Cedar
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Cedar
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+An answer from an old device
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Deine Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Ein Gerät, das nicht mehr gekoppelt ist
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+Whose answer it was is not known
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+An answer that only refused something
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Nicht erlaubt
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+An answer that allowed one part and refused another
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Erlaubt
+  Nicht erlaubt
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+The person ended a Fonso's permission
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für Cedar, auf studio · a12
+  Für Cedar
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+The person ended a worker's permission
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für einen Hilfsagenten von Cedar, auf studio · a12
+  Für Cedar
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+The person lifted a refusal for a Fonso
+  Beantwortete Anfrage
+  Eine Berechtigung
+  Für Cedar, auf studio · a12
+  Für Cedar
+  Antwort
+  Es ist nicht bekannt, was geantwortet wurde
+  Wann
+  <at 1800000000000>
+  Gerät
+  Nicht bekannt
+  Prüfung, ob du es bist
+  Bestätigt
+  Beim Speichern gekürzt.
+  Diese Version von Alfonso kann nicht alles davon anzeigen.
+  Berechtigungen von Cedar
+
+What is missing from history
+  Der Verlauf auf studio · a12 konnte gerade nicht gelesen werden.
+  Antworten von dort aus der Zeit vor dem <at 1800000000000> fehlen hier.
+  studio · a12 braucht ein Update, um einen Verlauf zu führen.
+  Antworten von dort aus der Zeit vor dem <at 1800000000000> fehlen hier.
+  Die auf studio · a12 gespeicherten Antworten können gerade nicht angezeigt werden.
+  Antworten von dort aus der Zeit vor dem <at 1800000000000> fehlen hier.
+  Die auf studio · a12 gespeicherten Antworten können gerade nicht angezeigt werden.
+  Antworten von dort aus der Zeit vor dem <at 1800000000000> fehlen hier.
+  Auf studio · a12 gespeicherte Antworten werden noch geladen…
+  1 auf studio · a12 gespeicherte Antwort kann von dieser Version nicht angezeigt werden.
+  2 auf studio · a12 gespeicherte Antworten können von dieser Version nicht angezeigt werden.
+  Zieh nach unten, um es noch einmal zu versuchen.
+
+Delete the history on a computer
+  Verlauf auf studio · a12 löschen?
+  Die auf studio · a12 gespeicherte Liste deiner Antworten wird gelöscht.
+  Deine Berechtigungen bleiben, wie sie sind.
+  Die Einträge bleiben in Sicherungen, bis neuere Sicherungen sie ersetzen. In der Liste bleibt eine Zeile, die festhält, dass du den Verlauf gelöscht hast, wann und auf welchem Gerät.
+  Mit Face ID löschen
+  Den auf studio · a12 gespeicherten Verlauf deiner Antworten löschen
+
+Checking who is asking
+  Wartet auf deine Bestätigung, dass du es bist…
+
+Deleting
+  Wird gelöscht…
+
+The deletion reply was lost
+  Die Antwort von studio · a12 ist verloren gegangen. Es wird geprüft, ob der Verlauf gelöscht wurde…
+
+History deleted
+  Der Verlauf auf studio · a12 wurde gelöscht.
+
+Identity verification did not finish
+  Nicht gelöscht. Die Identitätsprüfung wurde nicht abgeschlossen.
+
+Couldn't reach the computer
+  Nicht gelöscht. studio · a12 war nicht erreichbar.
+
+The history is still there
+  Den Verlauf auf studio · a12 gibt es noch.
+
+We don't know if it was deleted
+  Es ist nicht bekannt, ob studio · a12 den Verlauf gelöscht hat. Sieh nach, wenn der Computer wieder da ist.
+
+The deletion was refused
+  Nicht gelöscht. studio · a12 hat es abgelehnt.
+
+History delete · verification unavailable · NoScreenLock
+  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone hat keinen Code und kann deshalb nicht bestätigen, dass du es bist. Richte in „Einstellungen“ einen Code ein.
+
+History delete · verification unavailable · NoFinger
+  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone braucht deinen Fingerabdruck oder dein Gesicht, um zu bestätigen, dass du es bist. Ein Code allein reicht nicht. Richte Fingerabdruck oder Gesicht in „Einstellungen“ ein.
+
+History delete · verification unavailable · NoSensor
+  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann nicht bestätigen, dass du es bist. Dafür ist dein Fingerabdruck oder dein Gesicht nötig, aber hier gibt es für beides keinen Sensor. Genehmige auf einem anderen Gerät.
+
+History delete · verification unavailable · KeyGone
+  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone kann seinen Genehmigungsschlüssel nicht mehr verwenden. Richte Genehmigungen neu ein.
+
+History delete · verification unavailable · Other
+  Die Identitätsprüfung ist gerade nicht verfügbar.
+  Dieses iPhone konnte nicht bestätigen, dass du es bist. Versuch es noch einmal.
+
+Project folder · Approved
+  Projektordner
+  Garden · /example/garden
+  Genehmigt
+
+Project folder · Available to approve
+  Projektordner
+  Garden · /example/garden
+  Genehmigen…
+
+Project folder · Waiting
+  Projektordner
+  Garden · /example/garden
+  Wartet auf Bestätigung…
+
+Project folder · Checking
+  Projektordner
+  Garden · /example/garden
+  Wird geprüft…
+
+Project folder · Cannot verify the folder
+  Projektordner
+  Garden · /example/garden
+  Es konnte nicht geprüft werden, ob das der richtige Ordner ist.
+
+Project folder · Computer away
+  Projektordner
+  Garden · /example/garden
+  studio · a12 ist nicht erreichbar
+
+Project folder · Approval isn't offered
+  Projektordner
+  Garden · /example/garden
+  Genehmige den Ordner auf studio · a12.
+
+Project folder · The folder wasn't read
+  Projektordner
+  Garden · /example/garden
+  Die Ordner konnten nicht gelesen werden.
+
+Folder disappeared from the list · Changed
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  Der Ordner hat sich geändert. Prüfe ihn noch einmal.
+
+Folder disappeared from the list · Declined
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  Du hast den Ordner nicht genehmigt.
+
+Folder disappeared from the list · No identity check
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  Die Bestätigung ist gerade nicht verfügbar.
+
+Folder disappeared from the list · Refused on the computer
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  studio · a12 hat es abgelehnt.
+
+Folder disappeared from the list · Didn't reach the computer
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  Genehmigung kam nicht bei studio · a12 an. Versuch es noch einmal.
+
+Folder disappeared from the list · Not confirmed
+  Ordner des Arbeitsbereichs
+  Garden · /example/garden
+  studio · a12 hat deine Genehmigung noch nicht bestätigt.
+
+Folder has no row · Waiting for confirmation
+  Projektordner
+  Garden · /example/garden
+  Wartet auf Bestätigung…
+
+Folder has no row · Checking
+  Projektordner
+  Garden · /example/garden
+  Wird geprüft…
+
+Workspace approval sheet · Reading
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Ordner wird geprüft…
+
+Workspace approval sheet · Ready to approve
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Genehmigen
+
+Workspace approval sheet · Not read
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Die Ordner konnten nicht gelesen werden.
+
+Workspace approval sheet · Away
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  studio · a12 ist nicht erreichbar
+
+Workspace approval sheet · Not offered
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Genehmige den Ordner auf studio · a12.
+
+Workspace approval sheet · Changed
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Der Ordner hat sich geändert. Prüfe ihn noch einmal.
+
+Workspace approval sheet · Cannot verify
+  Ordner des Arbeitsbereichs · Auf studio · a12
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Es konnte nicht geprüft werden, ob das der richtige Ordner ist.
+
+Folder page · reading the list
+  Ordnergenehmigungen
+  Genehmige nur Ordner, denen du vertraust. In einem genehmigten Ordner können Fonsos die Dateien lesen und ändern.
+  Arbeitsbereiche
+  Projekte
+  Ordner werden gelesen…
+
+Folder page · Away
+  studio · a12 ist nicht erreichbar
+  Erneut versuchen
+
+Folder page · Not offered
+  Die Ordner auf studio · a12 können hier noch nicht angezeigt werden. Aktualisiere dort CortexKit.
+  Erneut versuchen
+
+Folder page · No reply
+  Die Ordner konnten nicht gelesen werden.
+  Erneut versuchen
+
+Folder page · Refused
+  studio · a12 hat es abgelehnt, die Ordner anzuzeigen.
+  Erneut versuchen
+
+Folder page · Unreadable
+  Die Ordner konnten nicht gelesen werden.
+  Erneut versuchen
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  Der Ordner hat sich geändert. Prüfe ihn noch einmal.
+  Keine Ordner.
+
+Folder page · 1 unreadable
+  Der Ordner hat sich geändert. Prüfe ihn noch einmal.
+  1 Ordner kann hier nicht angezeigt werden. Sieh ihn dir auf studio · a12 an.
+
+Folder page · 3 unreadable
+  Der Ordner hat sich geändert. Prüfe ihn noch einmal.
+  3 Ordner können hier nicht angezeigt werden. Sieh sie dir auf studio · a12 an.

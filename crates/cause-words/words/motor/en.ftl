@@ -1,5 +1,7 @@
 account_not_enabled = { -remote-builds } isn’t available for this account.
     .help = Sign in with an account that has access.
+account_permission_missing = { -remote-builds } doesn’t have permission to use your { -cortexkit } account.
+    .help = Check the { -remote-builds } installation.
 account_unavailable = The account service couldn’t confirm your sign-in for { -remote-builds }.
     .help = Check the network connection. { -remote-builds } will keep trying.
 build_service_unavailable = The build service is unavailable, so your account couldn’t be checked. The failed check doesn’t stop builds that are already running.

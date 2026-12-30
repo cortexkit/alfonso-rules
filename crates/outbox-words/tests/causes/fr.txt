@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: En attente d’un compte | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Fin des essais : <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: En attente d’un compte | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Fin des essais : <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: En attente d’un compte | « Affichage des discussions » est en train de s’arrêter. Fin des essais : <at 1800000120000>.
+  room: En attente d’un compte | Le compte du Fonso a atteint sa limite d’utilisation. Fin des essais : <at 1800000120000>.
+
+Waiting, next first, key
+  Fonso: En attente d’un compte | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Prochain essai : <at 1800000060000>.
+    [Step(OpenSignIns)]
+  room: En attente d’un compte | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Prochain essai : <at 1800000060000>.
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: Den n’est pas encore prêt | Il manque une autorisation à « Affichage des discussions ». Fin des essais : <at 1800000120000>.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den n’est pas encore prêt | Il manque une autorisation à « Coordination des agents ». Fin des essais : <at 1800000120000>.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: En pause | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Votre message partira quand la réponse reprendra.
+    [Step(OpenSignIns)]
+  room: En pause | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Votre message partira quand la réponse reprendra.
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: Den n’est pas encore prêt | « Affichage des discussions » est en train de s’arrêter. Le message partira dès que possible.
+  room: Den n’est pas encore prêt | « Coordination des agents » a un problème. Le message partira dès que possible.
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: Den n’est pas encore prêt | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Le message partira dès que possible.
+    [Step(OpenSignIns)]
+  room: Den n’est pas encore prêt | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Le message partira dès que possible.
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: Den n’est pas encore prêt | Il manque une autorisation à « Affichage des discussions ». Le message partira dès que possible.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den n’est pas encore prêt | Il manque une autorisation à « Coordination des agents ». Le message partira dès que possible.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: Envoi impossible | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé.
+    [Step(OpenSignIns)]
+  room: Envoi impossible | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé.
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: Envoi impossible | « Affichage des discussions » est en train de s’arrêter. Réessayez quand la fonction aura redémarré.
+  room: Envoi impossible | « Coordination des agents » a un problème.
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: Envoi impossible | Il manque une autorisation à « Affichage des discussions ».
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Envoi impossible | Il manque une autorisation à « Coordination des agents ».
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: Non reçu par Rowan | Ce message n’est pas arrivé au modèle. « Affichage des discussions » est en train de s’arrêter. Envoyez-le à nouveau.
+  room: Non reçu dans le salon The Lantern | Ce message n’est pas arrivé au modèle. « Affichage des discussions » est en train de s’arrêter. Envoyez-le à nouveau.
+
+Stopped after refusals, key
+  Fonso: Non reçu par Rowan | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé.
+    [Step(OpenSignIns)]
+  room: Non reçu dans le salon The Lantern | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé.
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: Non reçu par Rowan | « Affichage des discussions » est en train de s’arrêter. Réessayez quand la fonction aura redémarré.
+  room: Non reçu dans le salon The Lantern | Le compte du Fonso a atteint sa limite d’utilisation.
+
+Stopped until a time, key
+  Fonso: Non reçu par Rowan | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Vous pourrez renvoyer le message après <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Non reçu dans le salon The Lantern | Anthropic n’accepte pas votre clé. Enregistrez une nouvelle clé. Vous pourrez renvoyer le message après <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: Non reçu par Rowan | « Affichage des discussions » est en train de s’arrêter. Vous pourrez renvoyer le message après <at 1800000120000>.
+  room: Non reçu dans le salon The Lantern | Le compte du Fonso a atteint sa limite d’utilisation. Vous pourrez renvoyer le message après <at 1800000120000>.

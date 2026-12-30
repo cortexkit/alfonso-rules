@@ -159,15 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = 如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
 shared_permissions_paused = { $computer ->
-        [here] 在收到你的所有撤销之前，你的电脑之间共享的权限在这台电脑上不生效，因此你的 Fonso 会再次询问。
-        [unnamed] 在收到你的所有撤销之前，你的电脑之间共享的权限在那台电脑上不生效，因此你的 Fonso 会再次询问。
-       *[other] 在收到你的所有撤销之前，你的电脑之间共享的权限在 { $computer } 上不生效，因此你的 Fonso 会再次询问。
+        [here] 这台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+        [unnamed] 那台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+       *[other] { $computer } 正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
     }
-    .help = { $computer ->
-        [here] 如果一直这样，请检查这台电脑是否在线。
-        [unnamed] 如果一直这样，请检查那台电脑是否在线。
-       *[other] 如果一直这样，请检查 { $computer } 是否在线。
-    }
+    .help = 如果几分钟后仍未完成，请检查网络连接。
 email_still_handed_over = 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
     .help = { $computer ->
         [here] 如果几分钟后还是这样，请在这台电脑上退出 Apple Mail，然后重新打开。
@@ -561,14 +557,14 @@ fonso_chrome_not_checked = { $computer ->
 
 a_browser_on_this_computer = 这台电脑上的一个浏览器。
 access_on_listed_sites = { $access ->
-    [browse] 在此卡片列出的网站上浏览
-    [edit] 在此卡片列出的网站上编辑
-   *[full] 在此卡片列出的网站上完全访问网站
+    [browse] 此卡片列出的网站：“浏览”
+    [edit] 此卡片列出的网站：“编辑”
+   *[full] 此卡片列出的网站：“完全访问网站”
  }
 access_on_public_sites = { $access ->
-    [browse] 在所有公开网站上浏览
-    [edit] 在所有公开网站上编辑
-   *[full] 在所有公开网站上完全访问网站
+    [browse] 所有公开网站：“浏览”
+    [edit] 所有公开网站：“编辑”
+   *[full] 所有公开网站：“完全访问网站”
  }
 accessibility = 无障碍功能
 account = 账户
@@ -619,7 +615,7 @@ allow_mouse_in_app = { $app ->
  }
 allow_on_listed_sites_for_a_while = 最多允许 { $time }：下方列出的网站
 allow_on_public_sites_for_a_while = 在所有公开网站上最多允许 { $time }
-allow_on_sites_for_a_while = 最多允许 { $time }，不包括子域名：{ $sites }
+allow_on_sites_for_a_while = 最多允许 { $time }，仅限以下网站（不包括子域名）：{ $sites }
 allow_this_call_once = 允许一次，仅限这一个操作
 allow_this_takeover_once = 允许控制你的鼠标和键盘一次，仅限这一个操作
 allow_until_app_closes = 在应用关闭之前允许
@@ -650,21 +646,21 @@ always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
             [missing] 在这些网站上始终允许（仅限在这台电脑上）
-           *[other] 始终允许（仅限在这台电脑上），不包括子域名：{ $sites }
+           *[other] 始终允许（仅限在这台电脑上），仅限以下网站（不包括子域名）：{ $sites }
         }
        *[other] { $sites ->
-            [missing] 始终允许（仅限在这台电脑上），包括所有子域名：{ $domains }
-           *[other] 始终允许（仅限在这台电脑上），包括所有子域名：{ $domains }；不包括子域名：{ $sites }
+            [missing] 始终允许（仅限在这台电脑上），以下网站（包括所有子域名）：{ $domains }
+           *[other] 始终允许（仅限在这台电脑上），以下网站（包括所有子域名）：{ $domains }；仅限以下网站（不包括子域名）：{ $sites }
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] 在这些网站上始终允许
-           *[other] 始终允许，不包括子域名：{ $sites }
+           *[other] 始终允许，仅限以下网站（不包括子域名）：{ $sites }
         }
        *[other] { $sites ->
-            [missing] 始终允许，包括所有子域名：{ $domains }
-           *[other] 始终允许，包括所有子域名：{ $domains }；不包括子域名：{ $sites }
+            [missing] 始终允许，以下网站（包括所有子域名）：{ $domains }
+           *[other] 始终允许，以下网站（包括所有子域名）：{ $domains }；仅限以下网站（不包括子域名）：{ $sites }
         }
     }
  }
@@ -814,8 +810,8 @@ mouse_control_in_app = { $app ->
    *[other] 在 { $app } 中控制鼠标
  }
 mouse_in_app_covers = { $app ->
-    [missing] { $time } 内在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
-   *[other] { $time } 内在 { $app } 中使用你的鼠标。在此期间，这个应用 可能会切换到最前面。
+    [missing] 此权限允许在接下来的 { $time } 内，在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
+   *[other] 此权限允许在接下来的 { $time } 内，在 { $app } 中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
  }
 named_access_covers = { $access ->
     [browse] 浏览：读取页面，点击普通的链接和按钮。
@@ -840,7 +836,7 @@ opened_after_sign_in = 登录后打开的页面
 original_email = 原邮件
 other_browsers = 其他浏览器
 other_programs_can_change_it = 其他程序可以更改这个应用的文件。
-permission_catching_up = 尚未生效：这台电脑仍在与你的其他电脑同步。在此之前，仍会征求你的许可。
+permission_catching_up = 这台电脑正在检查是否有变化，在此期间此权限暂停生效。
 privacy = 隐私
 profiles_affected = 受影响的配置文件
 public_sites_ask_again = 对于浏览器识别为保存、发送、发布或提交表单的操作，Fonso 需要另外获得批准。

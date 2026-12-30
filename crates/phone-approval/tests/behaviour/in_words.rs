@@ -289,7 +289,7 @@ fn the_no_for_a_projects_file_leaves_the_file() {
         &items[items.len() - 2]["card"],
         &items[items.len() - 1]["card"],
     ];
-    assert_eq!(does(first), (NoDoes::PutsBack, vec![]));
+    assert_eq!(does(first), (NoDoes::NotSaid, vec![]));
     assert_eq!(does(second), (NoDoes::LeavesTheFile, vec![]));
 
     // The open card takes both later, under its id. The buttons mean something else by then, so the person looks again.
@@ -401,12 +401,25 @@ fn a_page_of_its_own_gets_the_rows_of_the_card() {
 #[test]
 fn the_cards_that_a_real_service_files_are_shown_whole_and_answered_as_recorded() {
     for (file, title, to, no_does) in [
-        ("own-file", "Lines", "200", NoDoes::PutsBack),
+        ("own-file", "Lines", "200", NoDoes::NotSaid),
+        (
+            "own-file-with-decline-does",
+            "Lines",
+            "200",
+            NoDoes::PutsBack,
+        ),
+        ("program-before-write", "Lines", "200", NoDoes::NotSaid),
+        (
+            "service-settings-with-decline-does",
+            "Ask before restarting or stopping modules",
+            "On",
+            NoDoes::PutsBack,
+        ),
         (
             "service-settings",
             "Ask before restarting or stopping modules",
             "On",
-            NoDoes::PutsBack,
+            NoDoes::NotSaid,
         ),
         ("project-file", "Lines", "200", NoDoes::LeavesTheFile),
         (
@@ -430,7 +443,12 @@ fn the_cards_that_a_real_service_files_are_shown_whole_and_answered_as_recorded(
             let words = row.words.as_ref().expect("the filing has words for it");
             assert_eq!(text(&words.title), title, "{file}");
             assert_eq!(text(&words.to), to, "{file}");
-            assert!(row.changed_by.is_some(), "{file}");
+            // A program asking before it writes has no previous edit to attribute.
+            assert_eq!(
+                row.changed_by.is_some(),
+                file != "program-before-write",
+                "{file}"
+            );
 
             let (_, params) = answer_of(&phone.allows_and_signs()).expect("the yes");
             let recorded = &sample["answers"][0]["answer"]["params"];

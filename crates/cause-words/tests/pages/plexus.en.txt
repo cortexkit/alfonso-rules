@@ -274,6 +274,9 @@ keys_unavailable
     all: The Credential Vault doesn’t answer, so your keys can’t be read.
         help: Try again in a moment.
 
+limited_to_assigned_mail
+    all: This Fonso may only read the mail that you assigned to it.
+
 list_damaged
     all: Service Connections can’t start, because its list of revoked permissions is damaged (a.txt, b.txt and c.txt).
         help: Move the damaged files out of model.json, then start Service Connections again. If you restored an older database, look through your permissions right after that: some that you revoked may count again.
@@ -309,6 +312,10 @@ local_programs_unavailable
     on studio: CortexKit can’t reach the part that starts the programs with tools on studio.
         help: Try again in a moment.
     on one without a name: CortexKit can’t reach the part that starts the programs with tools on that computer.
+        help: Try again in a moment.
+
+mail_limits_unknown
+    all: Service Connections has just started and doesn’t know yet which mail this Fonso may use.
         help: Try again in a moment.
 
 newer_version_for_denial
@@ -535,6 +542,9 @@ service_lost_tools
 shared_permissions_full
     all: There’s no room for another permission that counts on all of your computers.
         help: Revoke some that you don’t need any more.
+
+shared_permissions_wait
+    all: Permissions that you gave for several computers don’t count on this computer at the moment, because Connected Devices hasn’t answered since the last start.
 
 sign_in_broken
     all: The sign-ins or keys for a.txt, b.txt and c.txt don’t work any more.
@@ -779,16 +789,16 @@ reads_only (sentence)
     all: This tool reads data from Bike Rides and changes nothing.
 
 row_all_tools (label)
-    all: Bike Rides: All actions
+    all: Bike Rides: All tools
 
 row_bot_default (sentence)
-    all: Read issues and comments, and add reactions, as model.json
+    all: Can read issues and comments, and add reactions, as model.json
 
 row_bot_issues (sentence)
-    all: model.json can open new issues. No repository is bound to it now.
+    all: model.json can open new issues. It has no repository at the moment.
 
 row_bot_issues_heading (label)
-    all: Open issues as model.json
+    all: Create issues as model.json
 
 row_bot_issues_on (sentence)
     all: model.json can open new issues on a.txt, b.txt and c.txt.
@@ -799,10 +809,10 @@ row_bot_issues_on (sentence)
     repositories 2 of 1000002: model.json can open new issues on a.txt, b.txt and 1000000 more.
 
 row_bot_pull_requests (sentence)
-    all: model.json can open new pull requests. No repository is bound to it now.
+    all: model.json can open new pull requests. It has no repository at the moment.
 
 row_bot_pull_requests_heading (label)
-    all: Open pull requests as model.json
+    all: Create pull requests as model.json
 
 row_bot_pull_requests_on (sentence)
     all: model.json can open new pull requests on a.txt, b.txt and c.txt.
@@ -813,7 +823,7 @@ row_bot_pull_requests_on (sentence)
     repositories 2 of 1000002: model.json can open new pull requests on a.txt, b.txt and 1000000 more.
 
 row_bot_speak (sentence)
-    all: model.json can comment, review, react, edit, close and reopen issues and pull requests. No repository is bound to it now.
+    all: model.json can comment, review, react, edit, close and reopen issues and pull requests. It has no repository at the moment.
 
 row_bot_speak_heading (label)
     all: Speak as model.json
@@ -897,10 +907,10 @@ row_may_do_any (sentence)
     without a place: Any Fonso may model.json without asking
 
 row_may_do_no_fonso (sentence)
-    all: Calls without a Fonso may model.json model.json without asking
-    place subdomains: Calls without a Fonso may model.json model.json and its subdomains without asking
-    place everyone_at: Calls without a Fonso may model.json anyone at model.json without asking
-    without a place: Calls without a Fonso may model.json without asking
+    all: Tool calls without a Fonso may model.json model.json without asking
+    place subdomains: Tool calls without a Fonso may model.json model.json and its subdomains without asking
+    place everyone_at: Tool calls without a Fonso may model.json anyone at model.json without asking
+    without a place: Tool calls without a Fonso may model.json without asking
 
 row_may_email (sentence)
     all: f1 may send email from model.json to model.json without asking
@@ -924,10 +934,10 @@ row_may_not_do_any (sentence)
     without a place: No Fonso may model.json
 
 row_may_not_do_no_fonso (sentence)
-    all: Calls without a Fonso may not model.json model.json
-    place subdomains: Calls without a Fonso may not model.json model.json and its subdomains
-    place everyone_at: Calls without a Fonso may not model.json anyone at model.json
-    without a place: Calls without a Fonso may not model.json
+    all: Tool calls without a Fonso may not model.json model.json
+    place subdomains: Tool calls without a Fonso may not model.json model.json and its subdomains
+    place everyone_at: Tool calls without a Fonso may not model.json anyone at model.json
+    without a place: Tool calls without a Fonso may not model.json
 
 row_may_not_email (sentence)
     all: f1 may not send email from model.json to model.json
@@ -945,23 +955,23 @@ row_may_not_use_all_any (sentence)
     all: No Fonso may use any tool in Bike Rides
 
 row_may_not_use_all_for (sentence)
-    all: f1 may not use any tool in Bike Rides for model.json
-    who without a name: f2 may not use any tool in Bike Rides for model.json
-    place subdomains: f1 may not use any tool in Bike Rides for model.json and its subdomains
-    place everyone_at: f1 may not use any tool in Bike Rides for anyone at model.json
+    all: f1 may not use any tool in Bike Rides when the destination is model.json
+    who without a name: f2 may not use any tool in Bike Rides when the destination is model.json
+    place subdomains: f1 may not use any tool in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: f1 may not use any tool in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_all_for_any (sentence)
-    all: No Fonso may use any tool in Bike Rides for model.json
-    place subdomains: No Fonso may use any tool in Bike Rides for model.json and its subdomains
-    place everyone_at: No Fonso may use any tool in Bike Rides for anyone at model.json
+    all: No Fonso may use any tool in Bike Rides when the destination is model.json
+    place subdomains: No Fonso may use any tool in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: No Fonso may use any tool in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_all_for_no_fonso (sentence)
-    all: Calls without a Fonso may not use any tool in Bike Rides for model.json
-    place subdomains: Calls without a Fonso may not use any tool in Bike Rides for model.json and its subdomains
-    place everyone_at: Calls without a Fonso may not use any tool in Bike Rides for anyone at model.json
+    all: Tool calls without a Fonso may not use any tool in Bike Rides when the destination is model.json
+    place subdomains: Tool calls without a Fonso may not use any tool in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: Tool calls without a Fonso may not use any tool in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_all_no_fonso (sentence)
-    all: Calls without a Fonso may not use any tool in Bike Rides
+    all: Tool calls without a Fonso may not use any tool in Bike Rides
 
 row_may_not_use_tool (sentence)
     all: f1 may not use “model.json” in Bike Rides
@@ -971,23 +981,23 @@ row_may_not_use_tool_any (sentence)
     all: No Fonso may use “model.json” in Bike Rides
 
 row_may_not_use_tool_for (sentence)
-    all: f1 may not use “model.json” in Bike Rides for model.json
-    who without a name: f2 may not use “model.json” in Bike Rides for model.json
-    place subdomains: f1 may not use “model.json” in Bike Rides for model.json and its subdomains
-    place everyone_at: f1 may not use “model.json” in Bike Rides for anyone at model.json
+    all: f1 may not use “model.json” in Bike Rides when the destination is model.json
+    who without a name: f2 may not use “model.json” in Bike Rides when the destination is model.json
+    place subdomains: f1 may not use “model.json” in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: f1 may not use “model.json” in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_tool_for_any (sentence)
-    all: No Fonso may use “model.json” in Bike Rides for model.json
-    place subdomains: No Fonso may use “model.json” in Bike Rides for model.json and its subdomains
-    place everyone_at: No Fonso may use “model.json” in Bike Rides for anyone at model.json
+    all: No Fonso may use “model.json” in Bike Rides when the destination is model.json
+    place subdomains: No Fonso may use “model.json” in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: No Fonso may use “model.json” in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_tool_for_no_fonso (sentence)
-    all: Calls without a Fonso may not use “model.json” in Bike Rides for model.json
-    place subdomains: Calls without a Fonso may not use “model.json” in Bike Rides for model.json and its subdomains
-    place everyone_at: Calls without a Fonso may not use “model.json” in Bike Rides for anyone at model.json
+    all: Tool calls without a Fonso may not use “model.json” in Bike Rides when the destination is model.json
+    place subdomains: Tool calls without a Fonso may not use “model.json” in Bike Rides when the destination is model.json or one of its subdomains
+    place everyone_at: Tool calls without a Fonso may not use “model.json” in Bike Rides when the destination is anyone at model.json
 
 row_may_not_use_tool_no_fonso (sentence)
-    all: Calls without a Fonso may not use “model.json” in Bike Rides
+    all: Tool calls without a Fonso may not use “model.json” in Bike Rides
 
 row_may_use_all (sentence)
     all: f1 may use all tools in Bike Rides without asking
@@ -997,23 +1007,23 @@ row_may_use_all_any (sentence)
     all: Any Fonso may use all tools in Bike Rides without asking
 
 row_may_use_all_for (sentence)
-    all: f1 may use all tools in Bike Rides for model.json without asking
-    who without a name: f2 may use all tools in Bike Rides for model.json without asking
-    place subdomains: f1 may use all tools in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: f1 may use all tools in Bike Rides for anyone at model.json without asking
+    all: f1 may use all tools in Bike Rides without asking when the destination is model.json
+    who without a name: f2 may use all tools in Bike Rides without asking when the destination is model.json
+    place subdomains: f1 may use all tools in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: f1 may use all tools in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_all_for_any (sentence)
-    all: Any Fonso may use all tools in Bike Rides for model.json without asking
-    place subdomains: Any Fonso may use all tools in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: Any Fonso may use all tools in Bike Rides for anyone at model.json without asking
+    all: Any Fonso may use all tools in Bike Rides without asking when the destination is model.json
+    place subdomains: Any Fonso may use all tools in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: Any Fonso may use all tools in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_all_for_no_fonso (sentence)
-    all: Calls without a Fonso may use all tools in Bike Rides for model.json without asking
-    place subdomains: Calls without a Fonso may use all tools in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: Calls without a Fonso may use all tools in Bike Rides for anyone at model.json without asking
+    all: Tool calls without a Fonso may use all tools in Bike Rides without asking when the destination is model.json
+    place subdomains: Tool calls without a Fonso may use all tools in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: Tool calls without a Fonso may use all tools in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_all_no_fonso (sentence)
-    all: Calls without a Fonso may use all tools in Bike Rides without asking
+    all: Tool calls without a Fonso may use all tools in Bike Rides without asking
 
 row_may_use_tool (sentence)
     all: f1 may use “model.json” in Bike Rides without asking
@@ -1023,38 +1033,38 @@ row_may_use_tool_any (sentence)
     all: Any Fonso may use “model.json” in Bike Rides without asking
 
 row_may_use_tool_for (sentence)
-    all: f1 may use “model.json” in Bike Rides for model.json without asking
-    who without a name: f2 may use “model.json” in Bike Rides for model.json without asking
-    place subdomains: f1 may use “model.json” in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: f1 may use “model.json” in Bike Rides for anyone at model.json without asking
+    all: f1 may use “model.json” in Bike Rides without asking when the destination is model.json
+    who without a name: f2 may use “model.json” in Bike Rides without asking when the destination is model.json
+    place subdomains: f1 may use “model.json” in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: f1 may use “model.json” in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_tool_for_any (sentence)
-    all: Any Fonso may use “model.json” in Bike Rides for model.json without asking
-    place subdomains: Any Fonso may use “model.json” in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: Any Fonso may use “model.json” in Bike Rides for anyone at model.json without asking
+    all: Any Fonso may use “model.json” in Bike Rides without asking when the destination is model.json
+    place subdomains: Any Fonso may use “model.json” in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: Any Fonso may use “model.json” in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_tool_for_no_fonso (sentence)
-    all: Calls without a Fonso may use “model.json” in Bike Rides for model.json without asking
-    place subdomains: Calls without a Fonso may use “model.json” in Bike Rides for model.json and its subdomains without asking
-    place everyone_at: Calls without a Fonso may use “model.json” in Bike Rides for anyone at model.json without asking
+    all: Tool calls without a Fonso may use “model.json” in Bike Rides without asking when the destination is model.json
+    place subdomains: Tool calls without a Fonso may use “model.json” in Bike Rides without asking when the destination is model.json or one of its subdomains
+    place everyone_at: Tool calls without a Fonso may use “model.json” in Bike Rides without asking when the destination is anyone at model.json
 
 row_may_use_tool_no_fonso (sentence)
-    all: Calls without a Fonso may use “model.json” in Bike Rides without asking
+    all: Tool calls without a Fonso may use “model.json” in Bike Rides without asking
 
 row_paired_change (sentence)
     all: make changes in Bike Rides
 
 row_paired_never_change (sentence)
-    all: never make changes in Bike Rides
+    all: May never make changes in Bike Rides
 
 row_paired_never_read (sentence)
-    all: never read from Bike Rides
+    all: May never read from Bike Rides
 
 row_paired_never_search_code (sentence)
-    all: never search public code
+    all: May never search public code
 
 row_paired_never_search_web (sentence)
-    all: never search the web
+    all: May never search the web
 
 row_paired_read (sentence)
     all: read from Bike Rides

@@ -102,20 +102,15 @@ fn away(refusal: &ErrorBody) -> Option<&str> {
     detail.get("runner")?.as_str().filter(|_| is_away)
 }
 
-/// A lost connection alone doesn't say a restore is running. The local
-/// service names the reason directly; a paired computer labels it as its own.
+/// Whether the computer explicitly said it is restoring from a backup.
+pub fn held_for_restore(failure: &Failure) -> bool {
+    matches!(failure, Failure::Refused { code, detail: Some(serde_json::Value::Object(detail)), .. }
+        if service_answers::held_for_restore(code, detail))
+}
+
 fn computer_restore(refusal: &ErrorBody) -> bool {
-    let field = match refusal.code.as_str() {
-        "target_unavailable" => "reason",
-        "fed_target_unavailable" => "host_reason",
-        _ => return false,
-    };
-    refusal
-        .detail
-        .as_ref()
-        .and_then(|d| d.get(field))
-        .and_then(|v| v.as_str())
-        == Some("restoring")
+    matches!(&refusal.detail, Some(serde_json::Value::Object(detail))
+        if service_answers::held_for_restore(&refusal.code, detail))
 }
 
 /// What stands over the rows of a chat to which nothing new comes: which

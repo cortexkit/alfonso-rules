@@ -229,6 +229,20 @@ fn history_replies() -> Vec<String> {
     [
         of("answer-history-words-v1", &words),
         of("answer-history-v1.5", &newer),
+        vec!["tests/filings/program-entries.json".to_owned()],
+        of(
+            "history-given-v1.2",
+            &[
+                "calendar-swap",
+                "commands",
+                "denial-everywhere-without-by",
+                "denial-here",
+                "ends-with-holder",
+                "more-choices",
+                "plugin-on",
+                "server-added",
+            ],
+        ),
     ]
     .concat()
 }
@@ -247,7 +261,7 @@ fn words_in(value: &Value, of: &str, found: &mut Vec<Value>) {
 }
 
 #[test]
-fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
+fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     fn walk(value: &Value, codes: &mut BTreeSet<String>, levels: &mut BTreeSet<String>) {
         match value {
             Value::Object(fields) => {
@@ -281,7 +295,7 @@ fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
     for reply in history_replies() {
         words_in(&json_at(&reply), "answeredAtMs", &mut history);
     }
-    assert_eq!(history.len(), 57);
+    assert_eq!(history.len(), 57 + 11 + 2);
     for words in &history {
         walk(words, &mut codes, &mut levels);
     }
@@ -292,8 +306,30 @@ fn each_phrase_of_approvals_stands_on_a_card_or_in_the_history() {
     for text in ["problem", "removal_note"] {
         (rows.iter()).for_each(|words| walk(&words[text], &mut codes, &mut levels));
     }
-    assert_eq!(listed.len(), 194);
-    assert_eq!(codes, listed);
+    // Apps render these from typed recovery-transfer facts, not from the card or history's words.
+    let typed: BTreeSet<_> = [
+        "computer_with_id",
+        "decline",
+        "give_recovery_key",
+        "give_recovery_key_question",
+        "recovery_key_opens",
+        "recovery_key_stays",
+        "recovery_transfer",
+        "recovery_transfer_from",
+        "recovery_transfer_later",
+        "recovery_transfer_opens",
+        "recovery_transfer_to",
+    ]
+    .into_iter()
+    .map(str::to_owned)
+    .collect();
+    assert_eq!(listed.len(), 212 + typed.len());
+    assert!(codes.contains("program_file"));
+    assert!(codes.is_disjoint(&typed));
+    assert_eq!(
+        codes.union(&typed).cloned().collect::<BTreeSet<_>>(),
+        listed
+    );
     assert_eq!(levels.len(), 3);
 }
 

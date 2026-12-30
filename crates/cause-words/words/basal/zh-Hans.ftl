@@ -15,6 +15,7 @@ bus_unreachable = { $duration ->
        *[other] “{ -automations }”已有 { $duration } 无法接收事件。
     }
     .help = 它会继续尝试。有些事件可能会晚到，或因太旧而无法使用。
+computer_replaced = 这台电脑已被取代，因此这个自动化已暂停。
 event_reader_retrying = “{ -automations }”正在重新尝试接收事件。有些自动化可能会晚一点开始。
     .help = 有些事件到达时可能已太旧，无法使用。
 flow_change_unknown = “{ -automations }”无法确认更改是否已生效。
@@ -96,8 +97,18 @@ restore_reminders_due = 有 { $count } 个提醒在恢复之前就该发出了�
     .help = 请先查看你收到了哪些，再决定要不要重新设置提醒。
 restore_reminders_unfinished = 备份显示有 { $count } 个提醒已经开始，但没有显示是否完成。你可能从未收到。
     .help = 请先查看你收到了哪些，再决定要不要重新设置提醒。
+restore_changed = 自上次查看后，内容已更改。请重新检查。
+restore_folder_needed = 请在恢复后的电脑上重新选择项目文件夹。
+restore_not_verified = 恢复后的电脑无法验证这个自动化。
+restore_package_unconfirmed = 恢复后的电脑无法确认是否有相同的软件包。
+restore_permission_needed = 这个自动化需要在恢复后的电脑上获得权限。
+restore_reminder_missed = 这条提醒在待检查列表中，不会再次运行。
+restore_time_ended = 这个自动化的结束日期已过。
+restore_undo_pending = 先前恢复的撤销操作完成后，才能开始新的恢复。
 restore_stage_failed = 无法准备来自备份的副本。原有的内容没有任何变化。
     .help = 请确认磁盘工作正常且有可用空间，然后重试。
+restore_swap_failed = “{ -automations }”未能完成已恢复数据的移动。
+    .help = 请撤销恢复操作。如有必要，可以再次执行撤销操作。
 run_cancelled = 这次运行已取消。有些步骤可能已经完成。
 run_engine_mismatch = 这次运行无法继续，因为负责运行的程序已经改变。
 run_failed = 这次运行失败了。有些步骤可能已经完成。

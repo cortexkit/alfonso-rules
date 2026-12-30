@@ -1,10 +1,12 @@
 //! What the person does with a message: each command has one answer, and is done only when it's stored.
 
-use chat_outbox::{Action, Answer, Change, Command, Event, NotRun, Place, State, Why};
+use chat_outbox::{
+    Action, Answer, Change, Command, Event, NotRun, Place, Shows, State, Unsent, Why,
+};
 
 use crate::support::{
-    App, AsId, HELD_ELSEWHERE, HOUR, MINUTE, SECOND, done, id_in, replied, sent, studio,
-    to_a_post_of_the_room, words,
+    App, AsId, HELD_ELSEWHERE, HOUR, MINUTE, SECOND, busy, done, guarded, id_in, replied, sent,
+    studio, to_a_post_of_the_room, words,
 };
 
 const NOT_DELIVERED: &str =
@@ -26,7 +28,7 @@ impl App {
         if keeps_its_id {
             self.refuses(&request, "task_paused", "");
         } else {
-            self.answers(&request, NOT_DELIVERED);
+            self.refuses(&request, "model_unknown", "");
         }
         assert!(self.offers(id).send_again);
     }
@@ -40,6 +42,18 @@ impl App {
             }
             other => panic!("it doesn't write first: {other:?}"),
         }
+    }
+
+    fn a_line_with_a_refusal() -> Self {
+        let mut app = Self::at_studio();
+        let head = app.sends("m1");
+        app.has_waiting("m2");
+        assert_eq!(
+            app.refuses(&head, "runner_refused", &busy("concurrency_full", MINUTE)),
+            []
+        );
+        assert_eq!(app.waits(10 * SECOND), []);
+        app
     }
 }
 
@@ -62,6 +76,37 @@ fn edit_gives_the_words_back_in_the_same_write() {
     assert!(!app.is_there("m1"));
     // The words are in the field now, and nowhere else.
     assert_eq!(app.wants(Event::Edit("m1".as_id())), Answer::Gone);
+}
+
+#[test]
+fn editing_or_deleting_the_refused_head_lets_the_next_go_at_once() {
+    for (event, command) in [
+        (Event::Edit("m1".as_id()), Command::Edit),
+        (Event::Delete("m1".as_id()), Command::Delete),
+    ] {
+        let mut app = App::a_line_with_a_refusal();
+        // The next letter should not wait out the removed letter's refusal,
+        // but it must wait for the removal to be stored.
+        let write = app.written(event);
+        assert!(app.is_there("m1"));
+        assert_eq!(app.does(Event::Tick), []);
+        let number = write.number;
+        app.puts(write);
+        let actions = app.does(Event::Stored(number));
+        assert_eq!(actions[0], replied("m1", command, done("m1")));
+        assert_eq!(id_in(&sent(&actions[1..])), "m2".as_id());
+        assert!(!app.is_there("m1"));
+    }
+}
+
+#[test]
+fn deleting_the_follower_keeps_the_heads_original_retry_time() {
+    let mut app = App::a_line_with_a_refusal();
+    // Removing a later letter must neither hurry nor restart the head's wait.
+    assert_eq!(app.wants(Event::Delete("m2".as_id())), done("m2"));
+    assert!(!app.is_there("m2"));
+    assert_eq!(app.waits(50 * SECOND - 1), []);
+    assert_eq!(id_in(&sent(&app.waits(1))), "m1".as_id());
 }
 
 /// The person has chosen whom they answer and that it's urgent for these words. In the field they'd have to do it once more, and wouldn't
@@ -110,6 +155,38 @@ fn a_command_that_cannot_be_stored_changes_nothing() {
         assert!(!app.is_there("n1"));
         app.disk_fails = false;
         sent(&app.does(again)[1..]);
+    }
+}
+
+#[test]
+fn a_pending_write_must_not_authorize_withdrawal_from_the_chat() {
+    for event in [
+        Event::Delete("m1".as_id()),
+        Event::Edit("m1".as_id()),
+        Event::SendAgain {
+            id: "m1".as_id(),
+            new_id: "m2".as_id(),
+        },
+    ] {
+        for stored in [false, true] {
+            let mut app = App::at_studio();
+            app.has_stopped("m1", false);
+            let id = "m1".as_id();
+            let write = app.written(event.clone());
+            // The chat sees the disabled buttons immediately, before the write can fail.
+            assert!(!app.outbox.is_settled(&id), "{event:?}");
+            assert!(app.outbox.settled_ids().is_empty());
+            let number = write.number;
+            if stored {
+                app.puts(write);
+                app.does(Event::Stored(number));
+            } else {
+                app.does(Event::NotStored(number));
+                assert_eq!(app.message("m1").text.as_ref(), words("m1"));
+            }
+            assert_eq!(app.outbox.is_settled(&id), stored);
+            assert_eq!(app.outbox.settled_ids().contains(&id), stored);
+        }
     }
 }
 
@@ -196,7 +273,7 @@ fn a_new_id_and_the_end_of_the_old_one_are_one_write() {
 }
 
 #[test]
-fn the_end_of_an_id_waits_for_a_write_that_is_still_open() {
+fn a_press_during_the_receipt_write_does_not_authorize_a_retry() {
     let mut app = App::at_studio();
     let request = app.sends("m1");
     // The end of the message is still being written when the person presses.
@@ -206,12 +283,26 @@ fn the_end_of_an_id_waits_for_a_write_that_is_still_open() {
         id: "m1".as_id(),
         new_id: "n1".as_id(),
     };
-    let is_write = |action: &Action| matches!(action, Action::Write(_));
-    assert!(!app.handles(event).iter().any(is_write));
+    assert_eq!(
+        app.does(event.clone()),
+        [replied("m1", Command::SendAgain, Answer::NotNow)]
+    );
     let number = open.number;
     app.puts(open);
-    let write = app.written(Event::Stored(number));
-    assert_eq!(write.changes.len(), 2);
+    assert_eq!(app.does(Event::Stored(number)), []);
+    app.offers_retry_at(studio());
+    assert_eq!(
+        app.does(event.clone()),
+        [replied("m1", Command::SendAgain, Answer::NotNow)]
+    );
+    app.shows(&[(
+        "m1",
+        Shows::Refused(Unsent {
+            reason: Some("handover_failed".into()),
+            ..Unsent::default()
+        }),
+    )]);
+    guarded(&app.does(event), "m1", "n1");
 }
 
 #[test]
@@ -226,7 +317,7 @@ fn a_new_id_has_to_be_new() {
     assert_eq!(app.wants(again("m0")), Answer::IdInUse);
     assert_eq!(app.wants(again("m1")), Answer::IdInUse);
     assert_eq!(app.wants(again("")), Answer::BadId);
-    assert!(matches!(app.why("m1"), Why::NotDelivered(_)));
+    assert!(matches!(app.why("m1"), Why::ModelGone { .. }));
 }
 
 #[test]
@@ -291,7 +382,7 @@ fn a_message_keeps_the_id_that_it_began_with() {
         if keeps_its_id {
             app.refuses(&request, "task_paused", "");
         } else {
-            app.answers(&request, NOT_DELIVERED);
+            app.refuses(&request, "model_unknown", "");
         }
         app.wants_again("m1", "n1");
         app.starts_again(MINUTE);

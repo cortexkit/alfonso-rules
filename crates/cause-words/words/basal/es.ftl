@@ -15,6 +15,7 @@ bus_unreachable = { $duration ->
        *[other] «{ -automations }» lleva { $duration } sin poder recibir eventos.
     }
     .help = Lo sigue intentando. Es posible que algunos eventos lleguen tarde o ya sean demasiado antiguos.
+computer_replaced = Esta automatización se ha pausado porque se ha sustituido este equipo.
 event_reader_retrying = «{ -automations }» está intentando recibir eventos de nuevo. Es posible que algunas automatizaciones empiecen tarde.
     .help = Es posible que algunos eventos ya sean demasiado antiguos cuando lleguen.
 flow_change_unknown = «{ -automations }» no pudo confirmar si el cambio se aplicó.
@@ -123,8 +124,18 @@ restore_reminders_unfinished = { $count ->
         [one] Comprueba si te llegó antes de volver a pedirlo.
        *[other] Comprueba cuáles te llegaron antes de volver a pedir alguno.
     }
+restore_changed = Ha habido un cambio desde la última vez que lo revisaste. Vuelve a comprobarlo.
+restore_folder_needed = Vuelve a elegir la carpeta del proyecto en el equipo restaurado.
+restore_not_verified = El equipo restaurado no ha podido verificar esta automatización.
+restore_package_unconfirmed = El equipo restaurado no ha podido confirmar que tenga el mismo paquete.
+restore_permission_needed = Esta automatización necesita permiso en el equipo restaurado.
+restore_reminder_missed = Este recordatorio está en la lista de pendientes de revisión. No se volverá a ejecutar.
+restore_time_ended = Ya ha pasado la fecha de finalización de esta automatización.
+restore_undo_pending = No se puede iniciar otra restauración hasta que se termine de deshacer la anterior.
 restore_stage_failed = No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
     .help = Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.
+restore_swap_failed = «{ -automations }» no pudo terminar de mover los datos restaurados.
+    .help = Deshaz la restauración. Si es necesario, puedes volver a deshacerla.
 run_cancelled = La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.
 run_engine_mismatch = Esta ejecución no puede continuar porque ha cambiado el programa que la lleva a cabo.
 run_failed = La ejecución falló. Es posible que algunos pasos ya se hayan completado.

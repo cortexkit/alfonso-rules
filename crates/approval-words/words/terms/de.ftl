@@ -1,18 +1,3 @@
--this-device = { $word ->
-    [android_phone] dieses Telefon
-    [iphone] dieses iPhone
-    [ipad] dieses iPad
-   *[computer] dieser Computer
-}
-
-# The same at the beginning of a sentence.
--this-device-first = { $word ->
-    [android_phone] Dieses Telefon
-    [iphone] Dieses iPhone
-    [ipad] Dieses iPad
-   *[computer] Dieser Computer
-}
-
 # After “auf”, “von” or “mit”, and where something is allowed to the device.
 -this-device-dative = { $word ->
     [android_phone] diesem Telefon
@@ -70,16 +55,6 @@
 }
 
 # After “mit”.
--check-method = { $word ->
-    [fingerprint] deinem Fingerabdruck
-    [face] deinem Gesicht
-    [screen_lock] deiner Bildschirmsperre
-    [face_id] Face ID
-    [touch_id] Touch ID
-    [windows_hello] Windows Hello
-    [password] deinem Passwort
-   *[then_verify] der Prüfung des Systems
-}
 
 # The usual form is for a heading. The others have an article and stand in a sentence.
 -unnamed-service = { $case ->

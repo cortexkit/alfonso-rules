@@ -2,18 +2,18 @@
 
 Git ile indirmeye izin verilsin mi?
 
-Git programının git.example.com/cedar/orchard deposundan kayıtlı oturumunuzla veri indirmesine izin verilsin mi?
+Git programının kayıtlı oturum açma bilgilerinizle example.test/org/repo deposundan veri indirmesine izin verilsin mi?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Nasıl çalışır | Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca git.example.com adresine giden isteklere ekler.
-    Komut | git fetch origin
-    Klasör | /example/orchard
-    Fonso şöyle açıklıyor | Get the newest harvest list.
+    Nasıl çalışır | Git, oturum açma bilgilerinizi hiçbir zaman görmez. Temel Ajan Araçları bu bilgileri yalnızca example.test adresine giden isteklere ekler.
+    Komut | git-remote-https origin https://example.test/org/repo.git
+    Klasör | /work/project
+    Fonso şöyle açıklıyor | fetch the fake repository
 
 [ Bir kez izin ver ]
 [ Bir saatliğine izin ver ]
-[ Bu sohbet için izin ver ]
+[ Bu sohbet bitene kadar izin ver ]
 [ Reddet ]
 
 
@@ -21,18 +21,37 @@ git.example.com/cedar/orchard
 
 Git ile değişiklik göndermeye izin verilsin mi?
 
-Git programının git.example.com/cedar/orchard deposuna kayıtlı oturumunuzla değişiklik göndermesine izin verilsin mi?
+Git programının kayıtlı oturum açma bilgilerinizle example.test/org/repo deposuna değişiklik göndermesine izin verilsin mi?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Nasıl çalışır | Git programı, oturumunuzun token bilgisini hiçbir zaman görmez. Temel Ajan Araçları, kayıtlı oturumunuzu yalnızca git.example.com adresine giden isteklere ekler.
-    Komut | git push origin main
-    Klasör | /example/orchard
-    Fonso şöyle açıklıyor | Bring the harvest list up to date.
+    Nasıl çalışır | Git, oturum açma bilgilerinizi hiçbir zaman görmez. Temel Ajan Araçları bu bilgileri yalnızca example.test adresine giden isteklere ekler.
+    Komut | git-remote-https origin https://example.test/org/repo.git
+    Klasör | /work/project
+    Fonso şöyle açıklıyor | push the fake repository
 
 [ Bir kez izin ver ]
-[ 8 saatliğine izin ver ]
-[ Bu sohbet için izin ver ]
+[ Bir saatliğine izin ver ]
+[ Bu sohbet bitene kadar izin ver ]
+[ Reddet ]
+
+
+=== git-push-numbered-hours
+
+Git ile değişiklik göndermeye izin verilsin mi?
+
+Git programının kayıtlı oturum açma bilgilerinizle example.test/org/repo deposuna değişiklik göndermesine izin verilsin mi?
+
+example.test/org/repo
+
+    Nasıl çalışır | Git, oturum açma bilgilerinizi hiçbir zaman görmez. Temel Ajan Araçları bu bilgileri yalnızca example.test adresine giden isteklere ekler.
+    Komut | git-remote-https origin https://example.test/org/repo.git
+    Klasör | /work/project
+    Fonso şöyle açıklıyor | push the fake repository
+
+[ Bir kez izin ver ]
+[ Bir saatliğine izin ver ]
+[ Bu sohbet bitene kadar izin ver ]
 [ Reddet ]
 
 
@@ -40,31 +59,31 @@ git.example.com/cedar/orchard
 
 SSH ile oturum açmaya izin verilsin mi?
 
-willow@build.example.com sunucusunda SSH anahtarınızla oturum açılsın mı?
+example.test sunucusunda alice olarak SSH anahtarınızla oturum açılsın mı?
 
-willow@build.example.com
+alice@example.test
 
-    Neye izin verir | Oturum açıldıktan sonra Fonso, build.example.com sunucusunda willow kullanıcısı olarak her komutu çalıştırabilir.
-    Komut | ssh willow@build.example.com
-    Klasör | /example/orchard
+    Onay verirseniz neye izin vermiş olursunuz? | Oturum açıldıktan sonra Fonso, example.test sunucusunda alice kullanıcısı olarak her komutu çalıştırabilir.
+    Komut | ssh alice@example.test
+    Klasör | /work/project
 
 [ Bir kez izin ver ]
 [ Bir saatliğine izin ver ]
-[ Bu sohbet için izin ver ]
+[ Bu sohbet bitene kadar izin ver ]
 [ Reddet ]
 
 
 === ssh-passphrase
 
-willow@build.example.com sunucusunda oturum açmak için /example/keys/id_orchard SSH anahtarının parolası girilsin mi?
+example.test sunucusunda alice olarak oturum açmak için /home/alice/.ssh/fake_ed25519 SSH anahtarının parolası girilsin mi?
 
-Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, build.example.com sunucusunda willow kullanıcısı olarak her komutu çalıştırabilir.
+Yazdığınız parolayı Temel Ajan Araçları alır ve SSH anahtarının kilidini onunla açar. Fonso ve SSH programı parolayı hiçbir zaman görmez. Oturum açıldıktan sonra Fonso, example.test sunucusunda alice kullanıcısı olarak her komutu çalıştırabilir.
 
-willow@build.example.com
+alice@example.test
 
-    Komut | ssh willow@build.example.com
-    Klasör | /example/orchard
-    /example/keys/id_orchard SSH anahtarının parolası | ________
+    Komut | ssh alice@example.test
+    Klasör | /work/project
+    /home/alice/.ssh/fake_ed25519 SSH anahtarının parolası | ________
 
 [ Gönder ]
 [ Reddet ]
@@ -74,15 +93,15 @@ willow@build.example.com
 
 studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
 
-Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır. Parola yalnızca bu komut için kullanılır. Fonso parolayı hiçbir zaman görmez.
 
 studio
 
     Komut | sudo systemctl stop press
     Klasör | /example/orchard
     Fonso şöyle açıklıyor | Stop the old press before the update.
-    Fonsonun beklediği sonuç | The press stops and can be started again.
-    Fonsoya göre geri alınabilir mi? | Evet
+    Fonso ne olmasını bekliyor? | The press stops and can be started again.
+    Fonso’ya göre bu işlem geri alınabilir mi? | Evet
     studio bilgisayarındaki willow kullanıcısının parolası | ________
 
 [ Gönder ]
@@ -93,15 +112,15 @@ studio
 
 studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
 
-Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır. Parola yalnızca bu komut için kullanılır. Fonso parolayı hiçbir zaman görmez.
 
 studio
 
     Komut | sudo rm -r /example/old-press
     Klasör | /example/orchard
     Fonso şöyle açıklıyor | Free the space of the old press.
-    Fonsonun beklediği sonuç | The folder of the old press is gone.
-    Fonsoya göre geri alınabilir mi? | Hayır
+    Fonso ne olmasını bekliyor? | The folder of the old press is gone.
+    Fonso’ya göre bu işlem geri alınabilir mi? | Hayır
     studio bilgisayarındaki willow kullanıcısının parolası | ________
 
 [ Gönder ]
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-studio bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
+fake-computer bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
 
-Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır.
+Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır. Parola yalnızca bu komut için kullanılır. Fonso parolayı hiçbir zaman görmez.
 
-studio
+fake-computer
 
-    Komut | sudo ./install.sh
-    Klasör | /example/orchard
-    Fonso şöyle açıklıyor | Install the new press.
-    Fonsonun beklediği sonuç | The new press starts with the computer.
-    Fonsoya göre geri alınabilir mi? | Fonso bilmiyor
-    studio bilgisayarındaki willow kullanıcısının parolası | ________
+    Komut | /usr/bin/sudo -S -k -- id
+    Klasör | /work/project
+    Fonso şöyle açıklıyor | Inspect the fake deployment
+    Fonso ne olmasını bekliyor? | The fake change succeeds
+    Fonso’ya göre bu işlem geri alınabilir mi? | Fonso bilmiyor
+    fake-computer bilgisayarındaki alice kullanıcısının parolası | ________
 
 [ Gönder ]
 [ Reddet ]
@@ -150,7 +169,7 @@ Cedar şunu okumak istiyor: /example/orchard
 
     İşlem | Dosyaları okumak
     Dosyalar ve klasörler | /example/orchard
-    Neden | Bu klasörün içindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
 
 [ Bir kez izin ver ]
 [ Her zaman okumaya izin ver: orchard içindeki her şey ]
@@ -195,7 +214,7 @@ Cedar şunu değiştirmek istiyor: /example/orchard
 
     İşlem | Dosyaları değiştirmek
     Dosyalar ve klasörler | /example/orchard
-    Neden | Bu klasörün içindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
+    Neden | Bu klasördeki ve alt klasörlerindeki her şeyi okumak ve değiştirmek için geçerlidir. Kayıtlı giriş bilgileri gibi, her zaman kapalı olan yerler hariçtir.
 
 [ Bir kez izin ver ]
 [ Her zaman değiştirmeye izin ver: orchard içindeki her şey ]
@@ -242,3 +261,18 @@ Cedar Sync programının şu klasöre erişebilmesi için macOS izni gerekiyor: 
     Klasör | /example/orchard
     Neden | Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde Cedar Sync programının bu klasöre erişmesine izin verin ve yeniden deneyin.
 
+
+
+=== asked-each-time
+
+Bir komut korumalı alanın dışında çalıştırılsın mı?
+
+“Standart” korumalı alanının dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+
+Kabuk komutu
+
+Bir Fonso, bu komutun başlatabileceği bir programı değiştirebileceği için her seferinde onayınız istenir.
+
+
+[ Bir kez çalıştır ]
+[ Çalıştırma ]

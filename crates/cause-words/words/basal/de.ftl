@@ -15,6 +15,7 @@ bus_unreachable = { $duration ->
        *[other] „{ -automations }“ kann schon { $duration } lang keine Ereignisse empfangen.
     }
     .help = Es wird weiter versucht. Manche Ereignisse kommen vielleicht verspätet an oder sind dann zu alt.
+computer_replaced = Diese Automatisierung wurde angehalten, weil dieser Computer ersetzt wurde.
 event_reader_retrying = „{ -automations }“ versucht wieder, Ereignisse zu empfangen. Einige Automatisierungen starten vielleicht verspätet.
     .help = Manche Ereignisse sind vielleicht zu alt, wenn sie ankommen.
 flow_change_unknown = „{ -automations }“ konnte nicht feststellen, ob die Änderung wirksam wurde.
@@ -117,8 +118,18 @@ restore_reminders_unfinished = { $count ->
         [one] Sieh nach, ob du sie bekommen hast, bevor du noch einmal um sie bittest.
        *[other] Sieh nach, welche du bekommen hast, bevor du noch einmal um eine bittest.
     }
+restore_changed = Seit deiner letzten Prüfung hat sich etwas geändert. Prüfe es noch einmal.
+restore_folder_needed = Wähle den Projektordner auf dem wiederhergestellten Computer erneut aus.
+restore_not_verified = Der wiederhergestellte Computer konnte diese Automatisierung nicht überprüfen.
+restore_package_unconfirmed = Der wiederhergestellte Computer konnte nicht bestätigen, dass er dasselbe Paket hat.
+restore_permission_needed = Diese Automatisierung braucht eine Berechtigung auf dem wiederhergestellten Computer.
+restore_reminder_missed = Diese Erinnerung steht auf der Liste zum Prüfen. Sie wird nicht erneut ausgeführt.
+restore_time_ended = Das Enddatum dieser Automatisierung ist überschritten.
+restore_undo_pending = Eine neue Wiederherstellung kann erst beginnen, wenn die vorherige vollständig rückgängig gemacht wurde.
 restore_stage_failed = Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
     .help = Prüf, ob der Datenträger funktioniert und noch Platz hat, und versuch es dann noch einmal.
+restore_swap_failed = „{ -automations }“ konnte das Verschieben der wiederhergestellten Daten nicht abschließen.
+    .help = Mach die Wiederherstellung rückgängig. Bei Bedarf kannst du das Rückgängigmachen wiederholen.
 run_cancelled = Der Durchlauf wurde abgebrochen. Einige Schritte sind vielleicht schon erledigt.
 run_engine_mismatch = Dieser Durchlauf kann nicht weitergehen, weil sich das Programm dafür geändert hat.
 run_failed = Der Durchlauf ist fehlgeschlagen. Einige Schritte sind vielleicht schon erledigt.

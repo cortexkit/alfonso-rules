@@ -274,6 +274,9 @@ keys_unavailable
     all: « Coffre d’identifiants » ne répond pas, donc vos clés ne peuvent pas être lues.
         help: Réessayez dans un instant.
 
+limited_to_assigned_mail
+    all: Ce Fonso peut lire uniquement les e-mails que vous lui avez attribués.
+
 list_damaged
     all: « Connexions aux services » ne peut pas démarrer, car sa liste des autorisations révoquées est endommagée (a.txt, b.txt et c.txt).
         help: Sortez les fichiers endommagés de model.json, puis redémarrez « Connexions aux services ». Si vous avez restauré une base de données plus ancienne, vérifiez vos autorisations juste après : certaines que vous aviez révoquées s’appliquent peut-être à nouveau.
@@ -309,6 +312,10 @@ local_programs_unavailable
     on studio: CortexKit n’arrive pas à joindre la partie qui lance les programmes qui proposent des outils sur studio.
         help: Réessayez dans un instant.
     on one without a name: CortexKit n’arrive pas à joindre la partie qui lance les programmes qui proposent des outils sur l’ordinateur.
+        help: Réessayez dans un instant.
+
+mail_limits_unknown
+    all: « Connexions aux services » vient de démarrer et ne sait pas encore quels e-mails ce Fonso peut utiliser.
         help: Réessayez dans un instant.
 
 newer_version_for_denial
@@ -535,6 +542,9 @@ service_lost_tools
 shared_permissions_full
     all: Il n’y a plus de place pour une autre autorisation valable sur tous vos ordinateurs.
         help: Révoquez celles dont vous n’avez plus besoin.
+
+shared_permissions_wait
+    all: Les autorisations que vous avez accordées pour plusieurs ordinateurs ne s’appliquent pas pour le moment sur cet ordinateur, car « Appareils connectés » n’a pas répondu depuis le dernier démarrage.
 
 sign_in_broken
     all: Les sessions ou les clés pour a.txt, b.txt et c.txt ne fonctionnent plus.
@@ -785,10 +795,10 @@ row_bot_default (sentence)
     all: Peut lire les issues et les commentaires, et ajouter des réactions, en tant que model.json
 
 row_bot_issues (sentence)
-    all: model.json peut ouvrir de nouvelles issues. Aucun dépôt ne lui est attribué pour le moment.
+    all: model.json peut ouvrir de nouvelles issues. Il n’a aucun dépôt pour le moment.
 
 row_bot_issues_heading (label)
-    all: Ouvrir des issues en tant que model.json
+    all: Créer des issues en tant que model.json
 
 row_bot_issues_on (sentence)
     all: model.json peut ouvrir de nouvelles issues dans a.txt, b.txt et c.txt.
@@ -799,10 +809,10 @@ row_bot_issues_on (sentence)
     repositories 2 of 1000002: model.json peut ouvrir de nouvelles issues dans a.txt, b.txt et 1000000 d’autres.
 
 row_bot_pull_requests (sentence)
-    all: model.json peut ouvrir de nouvelles pull requests. Aucun dépôt ne lui est attribué pour le moment.
+    all: model.json peut ouvrir de nouvelles pull requests. Il n’a aucun dépôt pour le moment.
 
 row_bot_pull_requests_heading (label)
-    all: Ouvrir des pull requests en tant que model.json
+    all: Créer des pull requests en tant que model.json
 
 row_bot_pull_requests_on (sentence)
     all: model.json peut ouvrir de nouvelles pull requests dans a.txt, b.txt et c.txt.
@@ -813,7 +823,7 @@ row_bot_pull_requests_on (sentence)
     repositories 2 of 1000002: model.json peut ouvrir de nouvelles pull requests dans a.txt, b.txt et 1000000 d’autres.
 
 row_bot_speak (sentence)
-    all: model.json peut commenter, examiner, modifier, fermer et rouvrir des issues et des pull requests, et y réagir. Aucun dépôt ne lui est attribué pour le moment.
+    all: model.json peut commenter, examiner, modifier, fermer et rouvrir des issues et des pull requests, et y réagir. Il n’a aucun dépôt pour le moment.
 
 row_bot_speak_heading (label)
     all: Écrire en tant que model.json
@@ -887,19 +897,19 @@ row_may_do (sentence)
     all: f1 peut, sans vous demander, faire ceci à destination de model.json : « model.json »
     who without a name: f2 peut, sans vous demander, faire ceci à destination de model.json : « model.json »
     place subdomains: f1 peut, sans vous demander, faire ceci à destination de model.json et de tous ses sous-domaines : « model.json »
-    place everyone_at: f1 peut, sans vous demander, faire ceci à destination de n’importe quelle adresse de model.json : « model.json »
+    place everyone_at: f1 peut, sans vous demander, faire ceci à destination de n’importe quelle adresse e-mail de model.json : « model.json »
     without a place: f1 peut, sans vous demander, faire ceci : « model.json »
 
 row_may_do_any (sentence)
     all: Tous les Fonsos peuvent, sans vous demander, faire ceci à destination de model.json : « model.json »
     place subdomains: Tous les Fonsos peuvent, sans vous demander, faire ceci à destination de model.json et de tous ses sous-domaines : « model.json »
-    place everyone_at: Tous les Fonsos peuvent, sans vous demander, faire ceci à destination de n’importe quelle adresse de model.json : « model.json »
+    place everyone_at: Tous les Fonsos peuvent, sans vous demander, faire ceci à destination de n’importe quelle adresse e-mail de model.json : « model.json »
     without a place: Tous les Fonsos peuvent, sans vous demander, faire ceci : « model.json »
 
 row_may_do_no_fonso (sentence)
     all: Les appels d’outil sans Fonso peuvent, sans vous demander, faire ceci à destination de model.json : « model.json »
     place subdomains: Les appels d’outil sans Fonso peuvent, sans vous demander, faire ceci à destination de model.json et de tous ses sous-domaines : « model.json »
-    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, faire ceci à destination de n’importe quelle adresse de model.json : « model.json »
+    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, faire ceci à destination de n’importe quelle adresse e-mail de model.json : « model.json »
     without a place: Les appels d’outil sans Fonso peuvent, sans vous demander, faire ceci : « model.json »
 
 row_may_email (sentence)
@@ -914,19 +924,19 @@ row_may_not_do (sentence)
     all: f1 ne peut pas faire ceci à destination de model.json : « model.json »
     who without a name: f2 ne peut pas faire ceci à destination de model.json : « model.json »
     place subdomains: f1 ne peut pas faire ceci à destination de model.json ni de ses sous-domaines : « model.json »
-    place everyone_at: f1 ne peut pas faire ceci à destination d’une adresse de model.json, quelle qu’elle soit : « model.json »
+    place everyone_at: f1 ne peut pas faire ceci à destination d’une adresse e-mail de model.json, quelle qu’elle soit : « model.json »
     without a place: f1 ne peut pas faire ceci : « model.json »
 
 row_may_not_do_any (sentence)
     all: Aucun Fonso ne peut faire ceci à destination de model.json : « model.json »
     place subdomains: Aucun Fonso ne peut faire ceci à destination de model.json ni de ses sous-domaines : « model.json »
-    place everyone_at: Aucun Fonso ne peut faire ceci à destination d’une adresse de model.json, quelle qu’elle soit : « model.json »
+    place everyone_at: Aucun Fonso ne peut faire ceci à destination d’une adresse e-mail de model.json, quelle qu’elle soit : « model.json »
     without a place: Aucun Fonso ne peut faire ceci : « model.json »
 
 row_may_not_do_no_fonso (sentence)
     all: Les appels d’outil sans Fonso ne peuvent pas faire ceci à destination de model.json : « model.json »
     place subdomains: Les appels d’outil sans Fonso ne peuvent pas faire ceci à destination de model.json ni de ses sous-domaines : « model.json »
-    place everyone_at: Les appels d’outil sans Fonso ne peuvent pas faire ceci à destination d’une adresse de model.json, quelle qu’elle soit : « model.json »
+    place everyone_at: Les appels d’outil sans Fonso ne peuvent pas faire ceci à destination d’une adresse e-mail de model.json, quelle qu’elle soit : « model.json »
     without a place: Les appels d’outil sans Fonso ne peuvent pas faire ceci : « model.json »
 
 row_may_not_email (sentence)
@@ -948,17 +958,17 @@ row_may_not_use_all_for (sentence)
     all: f1 ne peut utiliser aucun outil dans Bike Rides à destination de model.json
     who without a name: f2 ne peut utiliser aucun outil dans Bike Rides à destination de model.json
     place subdomains: f1 ne peut utiliser aucun outil dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: f1 ne peut utiliser aucun outil dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: f1 ne peut utiliser aucun outil dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_all_for_any (sentence)
     all: Aucun Fonso ne peut utiliser le moindre outil dans Bike Rides à destination de model.json
     place subdomains: Aucun Fonso ne peut utiliser le moindre outil dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: Aucun Fonso ne peut utiliser le moindre outil dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: Aucun Fonso ne peut utiliser le moindre outil dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_all_for_no_fonso (sentence)
     all: Les appels d’outil sans Fonso ne peuvent utiliser aucun outil dans Bike Rides à destination de model.json
     place subdomains: Les appels d’outil sans Fonso ne peuvent utiliser aucun outil dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: Les appels d’outil sans Fonso ne peuvent utiliser aucun outil dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: Les appels d’outil sans Fonso ne peuvent utiliser aucun outil dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_all_no_fonso (sentence)
     all: Les appels d’outil sans Fonso ne peuvent utiliser aucun outil dans Bike Rides
@@ -974,17 +984,17 @@ row_may_not_use_tool_for (sentence)
     all: f1 ne peut pas utiliser « model.json » dans Bike Rides à destination de model.json
     who without a name: f2 ne peut pas utiliser « model.json » dans Bike Rides à destination de model.json
     place subdomains: f1 ne peut pas utiliser « model.json » dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: f1 ne peut pas utiliser « model.json » dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: f1 ne peut pas utiliser « model.json » dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_tool_for_any (sentence)
     all: Aucun Fonso ne peut utiliser « model.json » dans Bike Rides à destination de model.json
     place subdomains: Aucun Fonso ne peut utiliser « model.json » dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: Aucun Fonso ne peut utiliser « model.json » dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: Aucun Fonso ne peut utiliser « model.json » dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_tool_for_no_fonso (sentence)
     all: Les appels d’outil sans Fonso ne peuvent pas utiliser « model.json » dans Bike Rides à destination de model.json
     place subdomains: Les appels d’outil sans Fonso ne peuvent pas utiliser « model.json » dans Bike Rides à destination de model.json ni de ses sous-domaines
-    place everyone_at: Les appels d’outil sans Fonso ne peuvent pas utiliser « model.json » dans Bike Rides à destination d’une adresse de model.json, quelle qu’elle soit
+    place everyone_at: Les appels d’outil sans Fonso ne peuvent pas utiliser « model.json » dans Bike Rides à destination d’une adresse e-mail de model.json, quelle qu’elle soit
 
 row_may_not_use_tool_no_fonso (sentence)
     all: Les appels d’outil sans Fonso ne peuvent pas utiliser « model.json » dans Bike Rides
@@ -999,18 +1009,18 @@ row_may_use_all_any (sentence)
 row_may_use_all_for (sentence)
     all: f1 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json
     who without a name: f2 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json
-    place subdomains: f1 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: f1 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: f1 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: f1 peut, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_all_for_any (sentence)
     all: Tous les Fonsos peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json
-    place subdomains: Tous les Fonsos peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: Tous les Fonsos peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: Tous les Fonsos peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: Tous les Fonsos peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_all_for_no_fonso (sentence)
     all: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json
-    place subdomains: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_all_no_fonso (sentence)
     all: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser tous les outils dans Bike Rides
@@ -1025,18 +1035,18 @@ row_may_use_tool_any (sentence)
 row_may_use_tool_for (sentence)
     all: f1 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json
     who without a name: f2 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json
-    place subdomains: f1 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: f1 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: f1 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: f1 peut, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_tool_for_any (sentence)
     all: Tous les Fonsos peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json
-    place subdomains: Tous les Fonsos peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: Tous les Fonsos peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: Tous les Fonsos peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: Tous les Fonsos peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_tool_for_no_fonso (sentence)
     all: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json
-    place subdomains: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json et de tous ses sous-domaines
-    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse de model.json
+    place subdomains: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de model.json ou de l’un de ses sous-domaines
+    place everyone_at: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides à destination de n’importe quelle adresse e-mail de model.json
 
 row_may_use_tool_no_fonso (sentence)
     all: Les appels d’outil sans Fonso peuvent, sans vous demander, utiliser « model.json » dans Bike Rides

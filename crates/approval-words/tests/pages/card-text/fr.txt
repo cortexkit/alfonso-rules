@@ -676,6 +676,84 @@ Shell: /example/bin/sh
 Whose reason: Pourquoi, selon ALF
 Reason: Show the inventory report in the example folder.
 
+=== card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-desktop-get/reply/result ===
+Card texts: English
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Shell command
+Command: AWS_PROFILE=staging aws s3 ls
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Don't run »
+Option: Run once
+Hint: Pour approuver, confirmez que c’est vous
+Option: Don't run
+
+=== card-words/sandbox-escape-v1.8/asked-each-time.json/both-sentences-phone-get/reply/result ===
+Card texts: English
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Shell command
+Command: AWS_PROFILE=staging aws s3 ls
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Only this program runs outside the sandbox. The rest of the command stays inside. You're asked each time, because a Fonso could change a program that this command may start.
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Don't run »
+Option: Run once
+Option: Don't run
+
+=== card-words/sandbox-escape-v1.8/asked-each-time.json/desktop-get/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command: /bin/pwd
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Option: Exécuter une fois
+Hint: Pour approuver, confirmez que c’est vous
+Option: Ne pas exécuter
+
+=== card-words/sandbox-escape-v1.8/asked-each-time.json/phone-get/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command: /bin/pwd
+Folder: /example/orchard
+Shell: /example/bin/sh
+Service's note: Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Option: Exécuter une fois
+Option: Ne pas exécuter
+
 === card-words/sandbox-escape-worker-title-v1.1/operator-get.json/reply/result ===
 Card texts: fr
 Who: Demande présentée par un agent auxiliaire lancé par Lark
@@ -1144,3 +1222,144 @@ End: Expire dans <left until 5600000>
 Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
 Option: Exécuter une fois
 Option: Ne pas exécuter
+
+=== phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/1/reply/result ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Café Oak ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: À
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Café Oak ne permet pas de lui reprendre la clé
+No yes: Configuration des approbations depuis ce téléphone pour Café Oak…
+
+=== phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/2/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/3/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/4/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/local-wins.json/cases/9/reply/result/elicitation ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+State: Autorisé sur un autre appareil
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Café Oak ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: À
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Café Oak ne permet pas de lui reprendre la clé
+
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/1/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/3/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/5/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/7/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/9/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/11/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/13/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/15/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/17/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/19/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/21/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/7/item/card ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/8/item/card ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/9/reply/result/records/0 ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/10/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/11/reply/result/records/0 ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/12/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/13/reply/result ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Lake Desk 🦆 ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: À
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Lake Desk 🦆 ne permet pas de lui reprendre la clé
+No yes: Configuration des approbations depuis ce téléphone pour Café Oak…
+
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/22/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/23/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/24/reply/result ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+State: Refusé
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Lake Desk 🦆 ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: À
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Lake Desk 🦆 ne permet pas de lui reprendre la clé
+
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/27/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/28/reply/result ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+State: Demande retirée avant votre réponse
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Lake Desk 🦆 ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: À
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Lake Desk 🦆 ne permet pas de lui reprendre la clé
+
+=== phone-signed/vault-recovery-transfer-served-v1/no-release.json/cases/30/reply/result ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+State: Expiré sans réponse
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Lake Desk 🦆 ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: À
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Lake Desk 🦆 ne permet pas de lui reprendre la clé
+
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/15/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/16/item/card ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/17/item/card ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/18/reply/result/elicitation ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/19/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/20/reply/result ===
+=== phone-signed/vault-recovery-transfer-served-v1/phone-wins.json/cases/26/reply/result/elicitation ===
+Card texts: Signed transfer facts
+Who: Approbation nécessaire
+Place: Sur Café Oak
+State: Autorisé sur un autre appareil
+Signed question: Donner la clé de récupération de l’ordinateur Café Oak à l’ordinateur Lake Desk 🦆 ?
+Transfer: Clé de récupération pour un autre ordinateur
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: À
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Ce que la clé ouvre
+Explanation: Toute sauvegarde dans le cloud ou copie d’un coffre protégée par cette clé, y compris les clés qui y figurent et ne sont conservées que sur un seul ordinateur.
+Transfer detail: Plus tard
+Explanation: Retirer l’ordinateur Lake Desk 🦆 ne permet pas de lui reprendre la clé

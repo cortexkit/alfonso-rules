@@ -258,10 +258,12 @@ impl Now {
         if is_limit(run.and_then(|run| run.reason.as_deref()))
             || is_limit(awaits.and_then(|awaits| awaits.reason.as_deref()))
         {
-            let resumes = run.and_then(|run| run.resume_not_before_ms);
             return Turn::WaitingForLimit {
                 run_id,
-                resets_at_ms: resumes.or_else(|| awaits.and_then(|awaits| awaits.next_ms)),
+                // The picker would say when the model's limit resets. Neither
+                // the next attempt to find an account nor the first reset in
+                // the pool tells us that.
+                resets_at_ms: None,
             };
         }
         Turn::Running { run_id }

@@ -52,6 +52,14 @@ download_failed
     program without a name: 未能下载 newer-than-this。
         help: 请检查这台电脑的网络连接，然后重试。
 
+effort_unavailable
+    all: Claude Code 无法在 Z.AI 上为 Claude Opus 5 使用 xhigh。
+        help: 请选择另一个思考强度。
+    program without a name: newer-than-this 无法在 Z.AI 上为 Claude Opus 5 使用 xhigh。
+        help: 请选择另一个思考强度。
+    provider without a name: Claude Code 无法在 Newer Than This 上为 Claude Opus 5 使用 xhigh。
+        help: 请选择另一个思考强度。
+
 events_not_kept
     all: 有关聊天的一些动态未能记录，因此列表中的内容可能不是最新的。
         help: 请打开聊天，查看实际情况。

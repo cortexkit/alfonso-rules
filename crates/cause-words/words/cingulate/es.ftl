@@ -593,6 +593,14 @@ sign_in_with_this_login = Iniciar sesión con este acceso
 until_revoked = Hasta que lo revoques
 used_by_ssh_for = Lo usa SSH para { $user }@{ $host }:{ $port }
 used_by_sudo_on = Lo usa sudo en { $computer }
+
+# A program receives a saved password. Only the name of the password is shown.
+arguments = Argumentos
+history_use_secret_for_program = Usar «{ $secret }» para { $program }
+no_arguments = ninguno
+program_file = Archivo real del programa
+program_path = Programa
+used_by_program_on = Lo usa { $program } en { $computer }
 what_for = Para qué
 a_permission_in = un permiso en «{ $module }»
 about = Se refiere a
@@ -604,6 +612,18 @@ answer_revoked = Revocado
 by_ability_off = Desactivación de la capacidad
 by_ability_reduced = Reducción de las opciones de la capacidad
 by_command_line = Uso de la línea de comandos
+history_allowed = Permitido
+history_denial_given = Se estableció un «No permitir»
+allowed_with = Permitido por
+set_with = Establecido por
+counts_on = Se aplica en
+by_plugin_on = Activación del complemento
+by_server_added = Adición del servidor de herramientas
+by_rule_added = Adición de la regla
+by_ability_on = Activación de la capacidad
+by_ability_widened = Ampliación de las opciones de la capacidad
+by_ability_changed = Cambio de las opciones de las capacidades
+by_command = Un comando (no se sabe quién lo ejecutó)
 by_plugin_off = Desactivación del complemento
 by_server = Eliminación del servidor de herramientas
 by_server_change = Aceptación de un cambio en el servidor de herramientas
@@ -637,3 +657,15 @@ this_computer = { $computer ->
    *[other] { $computer }
 }
 you = Tú
+
+recovery_transfer = Clave de recuperación para otro equipo
+give_recovery_key_question = ¿Dar la clave de recuperación de { $sender } a { $receiver }?
+recovery_transfer_from = De
+recovery_transfer_to = A
+computer_with_id = { $computer } ({ $id })
+recovery_transfer_opens = Qué abre la clave
+recovery_key_opens = Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+recovery_transfer_later = Más adelante
+recovery_key_stays = Aunque quites el equipo { $receiver }, no podrás retirarle la clave
+give_recovery_key = Dar la clave de recuperación
+decline = Rechazar

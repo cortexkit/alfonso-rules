@@ -137,6 +137,9 @@ all_settings (value)
 allow_once (button)
     all: Bir kez izin ver
 
+allowed_with (label)
+    all: Nasıl izin verildi
+
 also_in_worktrees (label)
     all: Projenin çalışma kopyalarında da
 
@@ -216,6 +219,9 @@ answer_removed (value)
 answer_revoked (value)
     all: Geri alındı
 
+arguments (label)
+    all: Bağımsız değişkenler
+
 automation_version (value)
     all: Sürüm model.json, studio bilgisayarında
     computer without a name: Sürüm model.json, c2 bilgisayarında
@@ -223,11 +229,23 @@ automation_version (value)
 back_to_version (label)
     all: Geri dönülecek sürüm
 
+by_ability_changed (value)
+    all: Yeteneklerin seçenekleri değiştirilerek
+
 by_ability_off (value)
     all: Yetenek kapatılarak
 
+by_ability_on (value)
+    all: Yetenek açılarak
+
 by_ability_reduced (value)
     all: Yetenek için daha az seçenek bırakılarak
+
+by_ability_widened (value)
+    all: Yetenek için daha fazla seçenek bırakılarak
+
+by_command (value)
+    all: Bir komutla (kimin çalıştırdığı bilinmiyor)
 
 by_command_line (value)
     all: Komut satırı kullanılarak
@@ -235,8 +253,17 @@ by_command_line (value)
 by_plugin_off (value)
     all: Eklenti kapatılarak
 
+by_plugin_on (value)
+    all: Eklenti açılarak
+
+by_rule_added (value)
+    all: Kural eklenerek
+
 by_server (value)
     all: Araç sunucusu kaldırılarak
+
+by_server_added (value)
+    all: Araç sunucusu eklenerek
 
 by_server_change (value)
     all: Araç sunucusundaki bir değişiklik kabul edilerek
@@ -268,8 +295,14 @@ command (label)
 command_not_read_in_full (sentence)
     all: Temel Ajan Araçları bu komutun her bölümünü okuyamadı, bu yüzden komut burada gösterilmeyen dosyaları kullanabilir.
 
+computer_with_id (value)
+    all: model.json (model.json)
+
 computers (label)
     all: Bilgisayarlar
+
+counts_on (label)
+    all: Geçerli olduğu yer
 
 covers (label)
     all: Kapsam
@@ -279,6 +312,9 @@ covers_fonso_only (value)
 
 covers_workers (value)
     all: Fonso ve tüm yardımcı ajanları için geçerli
+
+decline (button)
+    all: Reddet
 
 do_not_allow (button)
     all: İzin verme
@@ -319,6 +355,15 @@ for_a_day (value)
 for_an_hour (value)
     all: Bir saatliğine
 
+give_recovery_key (button)
+    all: Kurtarma anahtarını ver
+
+give_recovery_key_question (sentence)
+    all: model.json bilgisayarının kurtarma anahtarı model.json bilgisayarına verilsin mi?
+
+history_allowed (title)
+    all: İzin verildi
+
 history_change_files (title)
     all: 2 dosya veya klasörü değiştirmek
     count 0: 0 dosya veya klasörü değiştirmek
@@ -351,6 +396,9 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: Geçmiş silindi
+
+history_denial_given (title)
+    all: Bir “İzin verme” kuralı kondu
 
 history_denial_removed (title)
     all: Bir “İzin verme” kuralı kaldırıldı
@@ -492,6 +540,9 @@ history_sign_in_with (title)
 history_use_secret (title)
     all: “weather-key” gizli bilgisini şunun için kullanmak: api.example.com, files.example.com
 
+history_use_secret_for_program (title)
+    all: “weather-key” parolasını harbour-cli için kullanmak
+
 history_use_secret_for_ssh (title)
     all: “weather-key” ile şuraya SSH bağlantısı kurmak: anna@server.example.com
 
@@ -555,6 +606,9 @@ named_to (value)
 new_program (label)
     all: Yeni program
 
+no_arguments (value)
+    all: yok
+
 no_longer_counts (label)
     all: Artık geçerli değil
 
@@ -572,8 +626,14 @@ program_changed (value)
     all: Kimlik Bilgileri Kasası: programı değişti
     module without a name: newer-than-this: programı değişti
 
+program_file (label)
+    all: Asıl program dosyası
+
 program_needs_folder (sentence)
     all: model.json programının şu klasöre erişebilmesi için macOS izni gerekiyor: model.json
+
+program_path (label)
+    all: Program
 
 project (label)
     all: Proje
@@ -583,6 +643,27 @@ reads_files (value)
 
 reason (label)
     all: Neden
+
+recovery_key_opens (value)
+    all: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+
+recovery_key_stays (value)
+    all: model.json bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+recovery_transfer (title)
+    all: Başka bir bilgisayar için kurtarma anahtarı
+
+recovery_transfer_from (label)
+    all: Veren bilgisayar
+
+recovery_transfer_later (label)
+    all: Daha sonra
+
+recovery_transfer_opens (label)
+    all: Anahtarın açtıkları
+
+recovery_transfer_to (label)
+    all: Alan bilgisayar
 
 removed_on (label)
     all: Kaldırıldığı yer
@@ -633,6 +714,9 @@ service_settings (value)
 
 session_permission (title)
     all: Hızlı sohbet için izin
+
+set_with (label)
+    all: Nasıl kondu
 
 setting (label)
     all: Ayar
@@ -693,6 +777,10 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Bu yardımcı ajanın işi bitene kadar okumaya izin ver: model.json içindeki her şey
+
+used_by_program_on (value)
+    all: studio bilgisayarındaki model.json programı kullanır
+    computer without a name: c2 bilgisayarındaki model.json programı kullanır
 
 used_by_ssh_for (value)
     all: SSH şunun için kullanır: anna@server.example.com:model.json

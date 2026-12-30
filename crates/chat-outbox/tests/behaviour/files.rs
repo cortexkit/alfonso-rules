@@ -7,8 +7,8 @@ use chat_outbox::{
 use serde_json::{Value, json};
 
 use crate::support::{
-    App, AsId, DAY, HOUR, MINUTE, OK, SECOND, done, laptop, refused, replied, sent, studio,
-    to_mila, to_the_room, words,
+    App, AsId, DAY, HOUR, MINUTE, OK, SECOND, done, guarded, id_in, laptop, refused, replied,
+    retry_accepted, sent, studio, to_mila, to_the_room, words,
 };
 
 fn photo(upload: &str) -> Part {
@@ -158,6 +158,46 @@ fn files_in_the_project_are_named_in_the_text() {
         assert_eq!(params(&request)["text"], expected);
         // The page shows what the person has written.
         assert_eq!(app.message("m1").text.as_ref(), text);
+    }
+}
+
+#[test]
+fn the_same_id_keeps_exact_text_with_or_without_project_paths() {
+    for (text, parts, expected) in [
+        ("typed\r\n", vec![], "typed\r\n"),
+        (
+            "typed",
+            vec![path("a.txt")],
+            "typed\n\nUploaded file: /project/a.txt",
+        ),
+        (
+            "typed",
+            vec![path("b.txt"), path("a.txt")],
+            "typed\n\nUploaded file: /project/b.txt\nUploaded file: /project/a.txt",
+        ),
+    ] {
+        let mut app = App::at_studio();
+        let mut letter = app.letter_with_files("m1", &["f1", "f2"][..parts.len()]);
+        letter.text = text.into();
+        let actions = app.does(Event::Send(letter));
+        let first = if parts.is_empty() {
+            sent(&actions[1..])
+        } else {
+            sent(&app.are_ready("m1", &parts))
+        };
+        assert_eq!(
+            params(&first)["text"].as_str().unwrap().as_bytes(),
+            expected.as_bytes()
+        );
+
+        // The computer can recognize a repeat only if the original payload is unchanged.
+        assert_eq!(app.loses_the_answer(&first), []);
+        let repeat = sent(&app.waits(5 * SECOND));
+        assert_eq!(id_in(&repeat), id_in(&first));
+        assert_eq!(
+            params(&repeat)["text"].as_str().unwrap().as_bytes(),
+            expected.as_bytes()
+        );
     }
 }
 
@@ -316,14 +356,14 @@ fn a_message_in_doubt_gets_no_new_id() {
 }
 
 #[test]
-fn an_accepted_message_that_goes_again_brings_its_files_anew() {
+fn a_listed_file_refusal_retries_without_bringing_the_files_anew() {
     let unsent = |reason: &str| {
         Shows::Refused(Unsent {
             reason: Some(reason.to_owned()),
             ..Unsent::default()
         })
     };
-    for (reason, is_for_the_project) in [("handover_failed", false), ("media_unsupported", true)] {
+    for reason in ["handover_failed", "media_unsupported"] {
         let mut app = App::at_studio();
         let request = app.sends_with_photo("m1");
         app.answers(&request, OK);
@@ -332,21 +372,27 @@ fn an_accepted_message_that_goes_again_brings_its_files_anew() {
         app.starts_again(HOUR);
         app.mila(Place::At(studio()));
         app.is_here("studio");
-        let actions = app.wants_again("m1", "n1");
-        let mut expected = wanted(studio());
-        if is_for_the_project {
-            // The computer has kept the upload, because it was never given to the Fonso.
-            expected.into_project = true;
-        } else {
-            expected.spent = vec!["up1".to_owned()];
-        }
         let (old, new) = ("m1".as_id(), "n1".as_id());
-        let expected = [
-            replied("m1", Command::SendAgain, done("n1")),
-            Action::Files(FileOrder::Renamed { old, new }),
-            bring("n1", expected),
-        ];
-        assert_eq!(actions, expected);
+        assert_eq!(
+            app.wants_again("m1", "n1"),
+            [replied("m1", Command::SendAgain, Answer::NotNow)]
+        );
+        app.offers_retry_at(studio());
+        let request = guarded(&app.wants_again("m1", "n1"), "m1", "n1");
+        assert_eq!(app.message("m1").files, [FileId::new("f1")]);
+        assert_eq!(
+            app.answers(&request, &retry_accepted("n1")),
+            [
+                replied("m1", Command::SendAgain, done("n1")),
+                Action::ReadRetry {
+                    chat: studio(),
+                    previous_id: old.clone(),
+                    new_id: new.clone()
+                },
+                Action::Files(FileOrder::Renamed { old, new }),
+            ]
+        );
+        assert_eq!(app.message("n1").files, [FileId::new("f1")]);
     }
 }
 
@@ -418,10 +464,11 @@ fn a_message_that_was_sent_again_does_not_give_up_what_the_first_one_has() {
         reason: Some("runner_unavailable".to_owned()),
         ..Unsent::default()
     });
-    app.shows(&[("m1", unsent)]);
-    app.is_away("studio");
-    app.wants_again("m1", "n1");
-    app.waits(MINUTE);
+    app.shows(&[("m1", unsent.clone())]);
+    app.offers_retry_at(studio());
+    let request = guarded(&app.wants_again("m1", "n1"), "m1", "n1");
+    app.answers(&request, &retry_accepted("n1"));
+    app.shows(&[("n1", unsent)]);
     let actions = app.does(Event::Edit("n1".as_id()));
     let edited = replied("n1", Command::Edit, done("n1"));
     assert_eq!(actions, [free("n1", true), edited]);

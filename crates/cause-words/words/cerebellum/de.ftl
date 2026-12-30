@@ -159,15 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Falls das länger als ein paar Minuten dauert, starte „{ -connected-devices }“ neu.
 shared_permissions_paused = { $computer ->
-        [here] Die gemeinsamen Berechtigungen deiner Computer gelten auf diesem Computer erst wieder, wenn hier alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
-        [unnamed] Die gemeinsamen Berechtigungen deiner Computer gelten auf dem Computer erst wieder, wenn dort alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
-       *[other] Die gemeinsamen Berechtigungen deiner Computer gelten auf { $computer } erst wieder, wenn dort alles angekommen ist, was du widerrufen hast. Bis dahin fragen deine Fonsos noch einmal.
+        [here] Dieser Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
+        [unnamed] Der betroffene Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
+       *[other] { $computer } prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
     }
-    .help = { $computer ->
-        [here] Falls das so bleibt, prüfe, ob dieser Computer online ist.
-        [unnamed] Falls das so bleibt, prüfe, ob der Computer online ist.
-       *[other] Falls das so bleibt, prüfe, ob { $computer } online ist.
-    }
+    .help = Wenn das länger als ein paar Minuten dauert, prüfe deine Verbindung.
 email_still_handed_over = Was du auf Genehmigungskarten erlaubt hast, gilt vorerst nicht, weil Apple Mail noch mit einer E-Mail beschäftigt ist.
     .help = { $computer ->
         [here] Falls das länger als ein paar Minuten dauert, beende Mail auf diesem Computer und öffne es wieder.
@@ -590,7 +586,7 @@ account_without_junk = { $account ->
  }
 all_chats = Alle Chats
 all_public_websites_in_browser = { $browser ->
-    [own] Alle öffentlichen Websites, im eigenen Browser des Fonso.
+    [own] Alle öffentlichen Websites, im eigenen Browser des Fonsos.
    *[yours] Alle öffentlichen Websites, in deinem Chrome.
  }
 all_public_websites_permission = Alle öffentlichen Websites: { $access ->
@@ -619,7 +615,7 @@ allow_mouse_in_app = { $app ->
  }
 allow_on_listed_sites_for_a_while = Für höchstens { $time } erlauben auf den Websites, die unten stehen
 allow_on_public_sites_for_a_while = Auf allen öffentlichen Websites für höchstens { $time } erlauben
-allow_on_sites_for_a_while = Für höchstens { $time } erlauben, ohne Subdomains: { $sites }
+allow_on_sites_for_a_while = Für höchstens { $time } erlauben nur auf diesen Websites (ohne Subdomains): { $sites }
 allow_this_call_once = Einmal erlauben, nur für diese eine Aktion
 allow_this_takeover_once = Deine Maus und Tastatur einmal erlauben, nur für diese eine Aktion
 allow_until_app_closes = Erlauben, bis die App geschlossen wird
@@ -650,21 +646,21 @@ always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
             [missing] Immer erlauben (nur auf diesem Computer) auf diesen Websites
-           *[other] Immer erlauben (nur auf diesem Computer), ohne Subdomains: { $sites }
+           *[other] Immer erlauben (nur auf diesem Computer) nur auf diesen Websites (ohne Subdomains): { $sites }
         }
        *[other] { $sites ->
-            [missing] Immer erlauben (nur auf diesem Computer), mit allen Subdomains: { $domains }
-           *[other] Immer erlauben (nur auf diesem Computer), mit allen Subdomains: { $domains }; ohne Subdomains: { $sites }
+            [missing] Immer erlauben (nur auf diesem Computer) auf diesen Websites (mit allen Subdomains): { $domains }
+           *[other] Immer erlauben (nur auf diesem Computer) auf diesen Websites (mit allen Subdomains): { $domains }; nur auf diesen Websites (ohne Subdomains): { $sites }
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] Immer erlauben auf diesen Websites
-           *[other] Immer erlauben, ohne Subdomains: { $sites }
+           *[other] Immer erlauben nur auf diesen Websites (ohne Subdomains): { $sites }
         }
        *[other] { $sites ->
-            [missing] Immer erlauben, mit allen Subdomains: { $domains }
-           *[other] Immer erlauben, mit allen Subdomains: { $domains }; ohne Subdomains: { $sites }
+            [missing] Immer erlauben auf diesen Websites (mit allen Subdomains): { $domains }
+           *[other] Immer erlauben auf diesen Websites (mit allen Subdomains): { $domains }; nur auf diesen Websites (ohne Subdomains): { $sites }
         }
     }
  }
@@ -728,12 +724,12 @@ ask_to_send_this_email = Diese E-Mail mit Apple Mail senden?
 ask_to_send_this_reply = Diese Antwort mit Apple Mail senden?
 ask_to_use_profiles_here = Die Profile des Fonso-Browsers am neuen Ort verwenden?
 before_clearing = Davor
-block_email = E-Mails blockieren
-block_email_anywhere = E-Mails mit Apple Mail von jedem Konto blockieren
-block_email_anywhere_to = E-Mails an { $to } mit Apple Mail von jedem Konto blockieren
-block_email_anywhere_to_anyone = E-Mails an alle Empfänger mit Apple Mail von jedem Konto blockieren
-block_email_anywhere_to_domain = E-Mails an alle Empfänger bei { $domain } mit Apple Mail von jedem Konto blockieren
-block_email_from_this_account = E-Mails von diesem Konto blockieren
+block_email = E-Mail-Versand blockieren
+block_email_anywhere = In Apple Mail für jedes Konto den E-Mail-Versand blockieren
+block_email_anywhere_to = In Apple Mail für jedes Konto den E-Mail-Versand an { $to } blockieren
+block_email_anywhere_to_anyone = In Apple Mail für jedes Konto den E-Mail-Versand an beliebige Empfänger blockieren
+block_email_anywhere_to_domain = In Apple Mail für jedes Konto den E-Mail-Versand an beliebige Adressen der Domain { $domain } blockieren
+block_email_from_this_account = E-Mail-Versand über dieses Konto blockieren
 browser = Browser
 browser_checks = { $programs ->
     [none_uses_it] Kein laufendes Programm verwendet das Profil des Fonso-Browsers.
@@ -843,7 +839,7 @@ opened_after_sign_in = Nach der Anmeldung geöffnet
 original_email = Ursprüngliche E-Mail
 other_browsers = Andere Browser
 other_programs_can_change_it = Andere Programme können die Dateien dieser App ändern.
-permission_catching_up = Gilt noch nicht: Dieser Computer gleicht sich noch mit deinen anderen Computern ab. Bis dahin wirst du gefragt.
+permission_catching_up = Diese Berechtigung ruht, während dieser Computer nach Änderungen sucht.
 privacy = Datenschutz
 profiles_affected = Betroffene Profile
 public_sites_ask_again = Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
@@ -868,11 +864,11 @@ signature_has_changed = Die digitale Signatur dieser App hat sich geändert, sei
 site = Website
 site_can_save_by_itself = Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 site_with_subdomains_in_browser = { $browser ->
-    [own] { $site } mit allen Subdomains, im eigenen Browser des Fonso.
+    [own] { $site } mit allen Subdomains, im eigenen Browser des Fonsos.
    *[yours] { $site } mit allen Subdomains, in deinem Chrome.
  }
 site_without_subdomains_in_browser = { $browser ->
-    [own] { $site } ohne Subdomains, im eigenen Browser des Fonso.
+    [own] { $site } ohne Subdomains, im eigenen Browser des Fonsos.
    *[yours] { $site } ohne Subdomains, in deinem Chrome.
  }
 sites_are = Websites ohne Subdomains: { $sites }

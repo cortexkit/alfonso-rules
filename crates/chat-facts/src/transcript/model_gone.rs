@@ -70,6 +70,16 @@ pub struct Naming<'a> {
     pub models: Option<&'a Names>,
 }
 
+impl Naming<'_> {
+    /// What a sentence calls this model of this provider.
+    pub(super) fn model_name(&self, provider: &str, model: &str) -> String {
+        match self.models {
+            Some(names) => model_names::shown(model, Some(provider), names),
+            None => model_names::made_of_id(model),
+        }
+    }
+}
+
 /// Such an end, with the model it was about.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ModelGone {
@@ -152,10 +162,7 @@ impl ModelGone {
                 ))
             }
             ModelEnd::Unknown => {
-                let model = match naming.models {
-                    Some(names) => model_names::shown(model, Some(provider), names),
-                    None => model_names::made_of_id(model),
-                };
+                let model = naming.model_name(provider, model);
                 let model = Filling::name(&model, Of::Model, None)?;
                 Some(facts::model_gone_unknown_model(
                     language, computer, model, form,

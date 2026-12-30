@@ -127,7 +127,7 @@ pub trait Beside {
     /// The person's messages that are only on this device.
     fn unsent(&self) -> &[Unsent];
     /// The line that says how the last turn ended, from [`Now::ending_run`]. A
-    /// countdown isn't among its words: they would change with every second.
+    /// retry countdown isn't among its words: those would change every second.
     fn ending(&self, now: &Now) -> Option<Arc<Item>>;
 }
 
@@ -341,8 +341,10 @@ impl Screens {
     }
 
     /// Takes in everything that came, for all screens. An app calls it once
-    /// after that, and when [`Passed::due`] is over, but never from a draw. A
-    /// chat that `beside` or `chats` doesn't know yet is left as it is.
+    /// after that, and when [`Passed::due`] is over, but never from a draw.
+    /// Supply both clocks on each pass: `now` is the monotonic instant for
+    /// scheduling, and `beside` supplies current Unix milliseconds for the
+    /// countdowns. A chat unknown to `beside` or `chats` stays as it is.
     pub fn pass<'a>(
         &mut self,
         chats: &Chats,
@@ -608,6 +610,21 @@ impl Chat {
             self.place(held, &lists, screens, number, out);
         }
         let ending = beside.ending(&self.now);
+        let setting = beside.setting();
+        if ending.is_some()
+            && let Some(wake) = self
+                .now
+                .ending_run()
+                .and_then(|run| run.account_limit_reset())
+                .and_then(|reset| reset.next_wake(setting.now, setting.zone))
+            && let Ok(wait) = u64::try_from(wake.saturating_sub(setting.now))
+        {
+            out.due = out
+                .due
+                .into_iter()
+                .chain(Some(Duration::from_millis(wait)))
+                .min();
+        }
         let is_other = grown.is_none() && !self.knows(beside, ending.as_ref());
         if is_other {
             self.beside = Some(Kept {

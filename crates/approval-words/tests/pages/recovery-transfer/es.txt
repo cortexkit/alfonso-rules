@@ -1,0 +1,494 @@
+=== List: pending ===
+Asker: Se necesita aprobación
+Place: En Café Oak
+Line: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+
+=== Page with actions ===
+Who: Se necesita aprobación
+Place: En Café Oak
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+Yes: Dar la clave de recuperación
+
+=== Missing state ===
+Who: Se necesita aprobación
+Place: En el equipo
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+
+=== List: Missing state ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.
+
+=== Unknown state ===
+Who: Se necesita aprobación
+Place: En el equipo
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+
+=== List: Unknown state ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.
+
+=== Preparing ===
+Who: Se necesita aprobación
+Place: En Café Oak
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Configurando las aprobaciones de Café Oak desde este teléfono…
+
+=== Unreadable statement ===
+Who: Se necesita aprobación
+Place: En el equipo
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+No yes: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+
+=== List: Unreadable statement ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.
+
+=== Markers disagree ===
+Who: Se necesita aprobación
+Place: En el equipo
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+No yes: Esta solicitud se contradice, así que no se puede permitir. Recházala.
+
+=== Other vault ===
+Who: Se necesita aprobación
+Place: En el equipo
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+No yes: Esta solicitud se refiere a la bóveda de otro equipo, así que solo puedes rechazarla.
+
+=== List: Other vault ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.
+
+=== Ineligible wrapper ===
+Who: Se necesita aprobación
+Place: En el equipo
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+No yes: Esta solicitud se contradice, así que no se puede permitir. Recházala.
+
+=== Computer has no name ===
+Who: Se necesita aprobación
+Place: En Café Oak
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Este teléfono no sabe a qué equipo se refiere esta solicitud, así que no se puede permitir desde aquí. Aun así, puedes rechazarla.
+
+=== No usable key ===
+Who: Se necesita aprobación
+Place: En Café Oak
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Este teléfono todavía no está configurado para aprobar en Café Oak. Aun así, puedes rechazar la solicitud.
+
+=== Waiting for a live read ===
+Who: Se necesita aprobación
+Place: En Café Oak
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Comprobando la solicitud en Café Oak…
+
+=== Request over by trusted time ===
+Who: Se necesita aprobación
+Place: En Café Oak
+End: Caduca en <left until 1>
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Esta solicitud caducó. El Fonso tiene que enviar otra solicitud.
+
+=== System prompt ===
+Title: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Line: De · Café Oak (…5abc782d) · A · Lake Desk 🦆 (…747a14d6)
+
+=== Signing ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Esperando a que verifiques que eres tú…
+End: Caduca en <left until 3600000>
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Rechecking ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Esperando a que verifiques que eres tú…
+End: Caduca en <left until 3600000>
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Allow on its way ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Enviando tu respuesta…
+End: Caduca en <left until 3600000>
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Not sent ===
+Who: Se necesita aprobación
+Place: En Café Oak
+News: No se envió nada. No se pudo conectar con Café Oak.
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+Yes: Dar la clave de recuperación
+
+=== Decline on its way ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Enviando tu respuesta…
+End: Caduca en <left until 3600000>
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+No yes: Configurando las aprobaciones de Café Oak desde este teléfono…
+
+=== Declined from this page ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Rechazaste la solicitud
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Decline lost to another answer ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Se permitió desde otro dispositivo
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Changed during signing ===
+Who: Se necesita aprobación
+Place: En Café Oak
+News: La solicitud cambió. No se envió nada.
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café Oak a New recipient?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: New recipient (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo New recipient, no podrás retirarle la clave
+No yes: Comprobando la solicitud en Café Oak…
+
+=== Allowed, no known answerer ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Permitido
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Allowed on another device or at the computer ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Se permitió desde otro dispositivo
+Signed question: ¿Dar la clave de recuperación de Café Oak a Café Oak?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: A
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Café Oak, no podrás retirarle la clave
+
+=== Declined ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Rechazado
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Withdrawn ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Se retiró antes de que respondieras
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Expired ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: La solicitud caducó sin respuesta
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Unclear answer ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Ya se respondió, con una opción que esta aplicación no reconoce
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== List: ended ===
+Asker: Se necesita aprobación
+Place: En Café Oak
+Line: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+
+=== Uncertain attempt ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: No se sabe si esto se permitió. Compruébalo en Café Oak.
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+Try again: Reintentar
+
+=== Approval recorded ===
+Who: Se necesita aprobación
+Place: En Café Oak
+State: Aprobación registrada
+Signed question: ¿Dar la clave de recuperación de Café Oak a Lake Desk 🦆?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (…5abc782d)
+Transfer detail: A
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Lake Desk 🦆, no podrás retirarle la clave
+
+=== Colliding ID suffixes ===
+Who: Se necesita aprobación
+Place: En Café Oak
+Signed question: ¿Dar la clave de recuperación de Café Oak a Café Oak?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: A
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo Café Oak, no podrás retirarle la clave
+No yes: Configurando las aprobaciones de Café Oak desde este teléfono…
+
+=== System prompt: full IDs ===
+Title: ¿Dar la clave de recuperación de Café Oak a Café Oak?
+Line: De · Café Oak (9a1b770246dc582398a10d395abc782d) · A · Café Oak (cc397b399340c1ac6b296d735abc782d)
+
+=== List: longest names ===
+Asker: Se necesita aprobación
+Place: En Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Line: ¿Dar la clave de recuperación de Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA a ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+
+=== Page with actions: longest names ===
+Who: Se necesita aprobación
+Place: En Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: ¿Dar la clave de recuperación de Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA a ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+Transfer: Clave de recuperación para otro equipo
+Transfer detail: De
+Explanation: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d)
+Transfer detail: A
+Explanation: ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+Transfer detail: Qué abre la clave
+Explanation: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+Transfer detail: Más adelante
+Explanation: Aunque quites el equipo ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩, no podrás retirarle la clave
+Yes: Dar la clave de recuperación
+
+=== System prompt: longest names ===
+Title: ¿Dar la clave de recuperación de Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA a ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+Line: De · Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d) · A · ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+
+=== Unrenderable sender ===
+Who: Se necesita aprobación
+Place: En el equipo
+News: No se aprobó nada. La verificación de que eres tú no se completó.
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+
+=== List: unrenderable sender ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.
+
+=== Unrenderable receiver ===
+Who: Se necesita aprobación
+Place: En el equipo
+News: No se aprobó nada. La verificación de que eres tú no se completó.
+End: Caduca en <left until 3600000>
+Option: Rechazar
+Signed question: Esta solicitud no se puede leer aquí, así que no se puede permitir.
+
+=== List: unrenderable receiver ===
+Asker: Se necesita aprobación
+Place: En el equipo
+Line: Esta versión de Alfonso no puede leer esta solicitud.

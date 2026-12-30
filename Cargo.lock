@@ -25,7 +25,7 @@ dependencies = [
 
 [[package]]
 name = "alfonso-chat"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "alfonso-chat-facts",
  "alfonso-chat-rows",
@@ -35,13 +35,15 @@ dependencies = [
  "model-change",
  "serde",
  "serde_json",
+ "service-answers",
  "subc-protocol",
 ]
 
 [[package]]
 name = "alfonso-chat-facts"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
+ "cause-words",
  "chat-words",
  "chrono",
  "cortexkit-occipital-chat-list",
@@ -50,13 +52,14 @@ dependencies = [
  "hex",
  "serde",
  "serde_json",
+ "service-answers",
  "sha2",
  "subc-protocol",
 ]
 
 [[package]]
 name = "alfonso-chat-rows"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "alfonso-chat-facts",
  "chat-words",
@@ -74,10 +77,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "approval-marks"
+version = "0.40.0"
+
+[[package]]
 name = "approval-words"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "card-words",
+ "cause-words",
  "fluent-syntax",
  "phone-approval",
  "phone-signed",
@@ -93,6 +101,14 @@ name = "autocfg"
 version = "1.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c"
+
+[[package]]
+name = "automation-review"
+version = "0.40.0"
+dependencies = [
+ "serde_json",
+ "service-answers",
+]
 
 [[package]]
 name = "base16ct"
@@ -135,7 +151,7 @@ checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
 
 [[package]]
 name = "card-words"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "cause-words",
  "chrono",
@@ -146,7 +162,7 @@ dependencies = [
 
 [[package]]
 name = "cause-check"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "card-words",
  "cause-words",
@@ -158,7 +174,7 @@ dependencies = [
 
 [[package]]
 name = "cause-words"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "cause-words",
  "cortexkit-causes",
@@ -184,16 +200,45 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
+name = "chat-files"
+version = "0.40.0"
+dependencies = [
+ "chat-files-fakes",
+ "chat-outbox",
+ "serde",
+ "serde_json",
+ "upload-pieces",
+]
+
+[[package]]
+name = "chat-files-fakes"
+version = "0.40.0"
+dependencies = [
+ "chat-outbox",
+ "serde_json",
+]
+
+[[package]]
 name = "chat-outbox"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "serde",
+ "serde_json",
+ "service-answers",
+]
+
+[[package]]
+name = "chat-own"
+version = "0.40.0"
+dependencies = [
+ "chat-outbox",
+ "cortexkit-occipital-chat-list",
  "serde_json",
 ]
 
 [[package]]
 name = "chat-words"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "sentences",
  "sentences-build",
@@ -229,9 +274,9 @@ dependencies = [
 
 [[package]]
 name = "cingulate-statements"
-version = "0.3.0"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5910cc079104bdf8c19b40a5b7491f91c2a1a26abb06196cb609d0d9465cba22"
+checksum = "01b0aa21fe0e50d05944700ff1f6525cd38f86ab7391c127fb14480ee7d467d8"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -239,6 +284,18 @@ dependencies = [
  "serde_jcs",
  "serde_json",
  "sha2",
+]
+
+[[package]]
+name = "computer-devices"
+version = "0.40.0"
+dependencies = [
+ "base64",
+ "cingulate-grant",
+ "phone-signed",
+ "serde",
+ "serde_json",
+ "unicode-normalization",
 ]
 
 [[package]]
@@ -414,6 +471,16 @@ checksum = "e7c1832837b905bbfb5101e07cc24c8deddf52f93225eee6ead5f4d63d53ddcb"
 dependencies = [
  "const-oid",
  "zeroize",
+]
+
+[[package]]
+name = "devices-page"
+version = "0.40.0"
+dependencies = [
+ "computer-devices",
+ "sentences",
+ "sentences-build",
+ "serde_json",
 ]
 
 [[package]]
@@ -797,7 +864,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "link-words"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "psl",
  "url",
@@ -823,7 +890,7 @@ checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 
 [[package]]
 name = "model-change"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "cause-words",
  "sentences",
@@ -839,6 +906,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
 dependencies = [
  "autocfg",
+]
+
+[[package]]
+name = "outbox-words"
+version = "0.40.0"
+dependencies = [
+ "cause-words",
+ "chat-outbox",
+ "chat-words",
+ "sentences",
+ "sentences-build",
+ "serde_json",
 ]
 
 [[package]]
@@ -860,9 +939,27 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
-name = "phone-approval"
-version = "0.37.1"
+name = "permission-words"
+version = "0.40.0"
 dependencies = [
+ "approval-words",
+ "card-words",
+ "cause-words",
+ "phone-approval",
+ "phone-folders",
+ "phone-history",
+ "phone-permissions",
+ "phone-signed",
+ "sentences",
+ "sentences-build",
+ "serde_json",
+]
+
+[[package]]
+name = "phone-approval"
+version = "0.40.0"
+dependencies = [
+ "approval-marks",
  "base64",
  "cingulate-grant",
  "p256",
@@ -876,7 +973,7 @@ dependencies = [
 
 [[package]]
 name = "phone-approval-fakes"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -890,8 +987,64 @@ dependencies = [
 ]
 
 [[package]]
+name = "phone-folders"
+version = "0.40.0"
+dependencies = [
+ "phone-approval",
+ "phone-merge",
+ "serde_json",
+ "service-answers",
+ "unicode-normalization",
+]
+
+[[package]]
+name = "phone-history"
+version = "0.40.0"
+dependencies = [
+ "card-words",
+ "phone-approval",
+ "phone-merge",
+ "phone-permissions",
+ "sentences",
+ "serde_json",
+]
+
+[[package]]
+name = "phone-merge"
+version = "0.40.0"
+
+[[package]]
+name = "phone-permissions"
+version = "0.40.0"
+dependencies = [
+ "base64",
+ "card-words",
+ "cingulate-grant",
+ "cortexkit-fleet-records",
+ "p256",
+ "phone-merge",
+ "phone-signed",
+ "phone-signed-fakes",
+ "sentences",
+ "serde",
+ "serde_json",
+ "service-answers",
+ "sha2",
+ "unicode-normalization",
+]
+
+[[package]]
+name = "phone-restore"
+version = "0.40.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "service-answers",
+]
+
+[[package]]
 name = "phone-signed"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -905,7 +1058,7 @@ dependencies = [
 
 [[package]]
 name = "phone-signed-fakes"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "base64",
  "cingulate-grant",
@@ -917,7 +1070,7 @@ dependencies = [
 
 [[package]]
 name = "phone-worker"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "serde_json",
 ]
@@ -945,6 +1098,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661"
 dependencies = [
  "zerovec",
+]
+
+[[package]]
+name = "presence-results"
+version = "0.40.0"
+dependencies = [
+ "base64",
+ "cause-words",
+ "hex",
+ "sentences",
+ "serde",
+ "serde_json",
+ "sha2",
 ]
 
 [[package]]
@@ -1039,6 +1205,36 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
+name = "remove-computer"
+version = "0.40.0"
+dependencies = [
+ "sentences",
+ "sentences-build",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "restore-words"
+version = "0.40.0"
+dependencies = [
+ "automation-review",
+ "cause-words",
+ "phone-restore",
+ "sentences",
+ "sentences-build",
+ "serde_json",
+]
+
+[[package]]
+name = "review-news"
+version = "0.40.0"
+dependencies = [
+ "sentences",
+ "sentences-build",
+]
+
+[[package]]
 name = "rfc6979"
 version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1111,14 +1307,14 @@ checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
 
 [[package]]
 name = "sentences"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "chrono",
 ]
 
 [[package]]
 name = "sentences-build"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "fluent-syntax",
  "sentences",
@@ -1183,7 +1379,7 @@ dependencies = [
 
 [[package]]
 name = "service-answers"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -1218,7 +1414,7 @@ dependencies = [
 
 [[package]]
 name = "signed-answers"
-version = "0.37.1"
+version = "0.40.0"
 dependencies = [
  "phone-signed-fakes",
  "serde",
@@ -1237,6 +1433,15 @@ name = "smallvec"
 version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
+
+[[package]]
+name = "speech-hints"
+version = "0.40.0"
+dependencies = [
+ "sentences",
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "spki"
@@ -1352,7 +1557,7 @@ dependencies = [
 
 [[package]]
 name = "tick-list"
-version = "0.37.1"
+version = "0.40.0"
 
 [[package]]
 name = "tinystr"
@@ -1363,6 +1568,12 @@ dependencies = [
  "displaydoc",
  "zerovec",
 ]
+
+[[package]]
+name = "tinyvec"
+version = "1.13.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "tokio"
@@ -1392,10 +1603,29 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "unicode-normalization"
+version = "0.1.26"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
+dependencies = [
+ "tinyvec",
+]
+
+[[package]]
 name = "untrusted"
 version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
+
+[[package]]
+name = "upload-pieces"
+version = "0.40.0"
+dependencies = [
+ "chat-outbox",
+ "serde",
+ "serde_json",
+ "service-answers",
+]
 
 [[package]]
 name = "url"

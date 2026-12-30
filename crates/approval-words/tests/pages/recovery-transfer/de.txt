@@ -1,0 +1,494 @@
+=== List: pending ===
+Asker: Genehmigung nötig
+Place: Auf Café Oak
+Line: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+
+=== Page with actions ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+Yes: Wiederherstellungsschlüssel weitergeben
+
+=== Missing state ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+
+=== List: Missing state ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.
+
+=== Unknown state ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+
+=== List: Unknown state ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.
+
+=== Preparing ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Genehmigungen von diesem Telefon aus werden für Café Oak eingerichtet…
+
+=== Unreadable statement ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+No yes: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+
+=== List: Unreadable statement ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.
+
+=== Markers disagree ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+No yes: Diese Anfrage widerspricht sich selbst, deshalb kannst du sie nicht erlauben. Lehne sie ab.
+
+=== Other vault ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+No yes: Diese Anfrage bezieht sich auf den Tresor eines anderen Computers. Deshalb kannst du sie nur ablehnen.
+
+=== List: Other vault ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.
+
+=== Ineligible wrapper ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+No yes: Diese Anfrage widerspricht sich selbst, deshalb kannst du sie nicht erlauben. Lehne sie ab.
+
+=== Computer has no name ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Dieses Telefon weiß nicht, um welchen Computer es in dieser Anfrage geht. Deshalb kannst du sie von hier aus nicht erlauben. Ablehnen kannst du sie trotzdem.
+
+=== No usable key ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Dieses Telefon ist noch nicht für Genehmigungen auf Café Oak eingerichtet. Ablehnen kannst du trotzdem.
+
+=== Waiting for a live read ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Die Anfrage wird auf Café Oak geprüft…
+
+=== Request over by trusted time ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+End: Noch <left until 1> zum Antworten
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Diese Anfrage ist abgelaufen. Der Fonso muss noch einmal fragen.
+
+=== System prompt ===
+Title: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Line: Von · Café Oak (…5abc782d) · An · Lake Desk 🦆 (…747a14d6)
+
+=== Signing ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Wartet auf deine Bestätigung, dass du es bist…
+End: Noch <left until 3600000> zum Antworten
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Rechecking ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Wartet auf deine Bestätigung, dass du es bist…
+End: Noch <left until 3600000> zum Antworten
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Allow on its way ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Deine Antwort wird gesendet…
+End: Noch <left until 3600000> zum Antworten
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Not sent ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+News: Es wurde nichts gesendet. Café Oak war nicht erreichbar.
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+Yes: Wiederherstellungsschlüssel weitergeben
+
+=== Decline on its way ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Deine Antwort wird gesendet…
+End: Noch <left until 3600000> zum Antworten
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Genehmigungen von diesem Telefon aus werden für Café Oak eingerichtet…
+
+=== Declined from this page ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Du hast es abgelehnt
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Decline lost to another answer ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Von einem anderen Gerät aus erlaubt
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Changed during signing ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+News: Die Anfrage hat sich geändert. Es wurde nichts gesendet.
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an New recipient weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: New recipient (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du New recipient entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Die Anfrage wird auf Café Oak geprüft…
+
+=== Allowed, no known answerer ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Erlaubt
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Allowed on another device or at the computer ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Von einem anderen Gerät aus erlaubt
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Café Oak weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: An
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Café Oak entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Declined ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Abgelehnt
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Withdrawn ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Zurückgezogen, bevor du geantwortet hast
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Expired ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Ohne Antwort abgelaufen
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Unclear answer ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Schon beantwortet: mit einer Option, die diese App nicht benennen kann
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== List: ended ===
+Asker: Genehmigung nötig
+Place: Auf Café Oak
+Line: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+
+=== Uncertain attempt ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Es ist nicht bekannt, ob das erlaubt wurde. Sieh auf Café Oak nach.
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+Try again: Erneut versuchen
+
+=== Approval recorded ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+State: Genehmigung erfasst
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Lake Desk 🦆 weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (…5abc782d)
+Transfer detail: An
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Lake Desk 🦆 entfernst, kannst du den Schlüssel nicht zurückholen
+
+=== Colliding ID suffixes ===
+Who: Genehmigung nötig
+Place: Auf Café Oak
+Signed question: Den Wiederherstellungsschlüssel von Café Oak an Café Oak weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: An
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du Café Oak entfernst, kannst du den Schlüssel nicht zurückholen
+No yes: Genehmigungen von diesem Telefon aus werden für Café Oak eingerichtet…
+
+=== System prompt: full IDs ===
+Title: Den Wiederherstellungsschlüssel von Café Oak an Café Oak weitergeben?
+Line: Von · Café Oak (9a1b770246dc582398a10d395abc782d) · An · Café Oak (cc397b399340c1ac6b296d735abc782d)
+
+=== List: longest names ===
+Asker: Genehmigung nötig
+Place: Auf Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Line: Den Wiederherstellungsschlüssel von Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA an ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ weitergeben?
+
+=== Page with actions: longest names ===
+Who: Genehmigung nötig
+Place: Auf Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Den Wiederherstellungsschlüssel von Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA an ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ weitergeben?
+Transfer: Wiederherstellungsschlüssel für einen anderen Computer
+Transfer detail: Von
+Explanation: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d)
+Transfer detail: An
+Explanation: ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+Transfer detail: Was der Schlüssel öffnet
+Explanation: Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+Transfer detail: Später
+Explanation: Auch wenn du ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ entfernst, kannst du den Schlüssel nicht zurückholen
+Yes: Wiederherstellungsschlüssel weitergeben
+
+=== System prompt: longest names ===
+Title: Den Wiederherstellungsschlüssel von Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA an ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ weitergeben?
+Line: Von · Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d) · An · ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+
+=== Unrenderable sender ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+News: Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+
+=== List: unrenderable sender ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.
+
+=== Unrenderable receiver ===
+Who: Genehmigung nötig
+Place: Auf dem Computer
+News: Es wurde nichts genehmigt. Die Prüfung, ob du es bist, wurde nicht abgeschlossen.
+End: Noch <left until 3600000> zum Antworten
+Option: Ablehnen
+Signed question: Diese Anfrage kann hier nicht gelesen werden. Deshalb kannst du sie nicht erlauben.
+
+=== List: unrenderable receiver ===
+Asker: Genehmigung nötig
+Place: Auf dem Computer
+Line: Diese Version von Alfonso kann diese Anfrage nicht lesen.

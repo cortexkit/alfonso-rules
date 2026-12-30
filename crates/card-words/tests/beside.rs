@@ -38,6 +38,43 @@ fn read_from(
 }
 
 #[test]
+fn a_hub_question_preserves_apostrophes_in_a_computer_name() {
+    let words = json!({"module":"callosum","code":"choose_computer_hub","values":{"choice":"rejoin","target":"Ada's Mac"}});
+    let filed =
+        "Make this computer use \"Ada's Mac\" as its hub? Your other computers don't change.";
+    let read = |s| read_from(s, &words, "callosum", &Where::Here, Language::German);
+    assert!(read(filed).unwrap().contains("Ada's Mac"));
+    assert!(read(&filed.replace("Ada's", "Ada’s")).is_none());
+}
+
+#[test]
+fn a_quote_and_the_rest_of_the_question_can_be_part_of_the_name() {
+    let tail = "\" as its hub? Your other computers don't change.";
+    let target = format!("Studio{tail}");
+    let words = json!({"module":"callosum","code":"choose_computer_hub","values":{"choice":"rejoin","target":target}});
+    let filed = format!("Make this computer use \"{target}{tail}");
+    for language in Language::ALL {
+        let asking = on_computer("Workshop", Some("c1"), language);
+        let read = |s: &str| read_from(s, &words, "callosum", &asking, language);
+        let line = read(&filed).unwrap();
+        assert!(
+            line.contains("Workshop") && line.contains(&target),
+            "{line}"
+        );
+        assert!(read(filed.strip_suffix(tail).unwrap()).is_none());
+        assert!(read(&filed.replacen("don't", "don’t", 1)).is_none());
+    }
+}
+
+#[test]
+fn a_hub_question_checks_the_name_before_adding_direction_marks() {
+    let words = json!({"module":"callosum","code":"choose_computer_hub","values":{"choice":"rejoin","target":"مكتب"}});
+    let filed = "Make this computer use \"مكتب\" as its hub? Your other computers don't change.";
+    let line = read_from(filed, &words, "callosum", &Where::Here, Language::German).unwrap();
+    assert!(line.contains("\u{2068}مكتب\u{2069}"));
+}
+
+#[test]
 fn the_question_is_said_in_each_language_and_names_the_computer_on_a_phone() {
     let studio = on_computer("Studio", Some("c1"), Language::German);
     for language in Language::ALL {

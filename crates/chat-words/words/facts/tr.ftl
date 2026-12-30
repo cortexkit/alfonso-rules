@@ -67,15 +67,37 @@ chat_unsupported = Uygulama bu sohbeti bulunduğu sunucudan okuyamıyor.
 chat_not_kept = Bu sohbet artık saklanmıyor.
 chat_archived = { $agent } arşivlenmiş.
 chat_unlocking = Yeniden başlatıldıktan sonra bu sohbetin kilidi henüz açılmadı. Otomatik olarak yeniden denenecek.
-chat_not_backed_up = Bu sohbetin mesajları bu bilgisayarda yok, yedekte de bulunmuyor.
-chat_restoring = Bu sohbet yedekten geri yükleniyor.
-chat_restore_folder = { $path ->
-    [missing] Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek.
-   *[other] Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek. Önceki klasör: { $path }.
+chat_not_backed_up = { $computer ->
+     [here] Bu sohbetin mesajları bu bilgisayarda yok, yedekte de bulunmuyor.
+     [unnamed] Bu sohbetin mesajları o bilgisayarda yok, yedekte de bulunmuyor.
+    *[other] Bu sohbetin mesajları { $computer } bilgisayarında yok, yedekte de bulunmuyor.
 }
-chat_restore_in_use = Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada { -cortexkit } durduktan birkaç dakika sonra sohbet buraya geri gelecek.
+chat_restoring = Bu sohbet yedekten geri yükleniyor.
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek.
+           *[other] Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek. Önceki klasör: { $path }.
+        }
+     [unnamed] { $path ->
+             [missing] O bilgisayarda klasörü seçilince bu sohbet geri gelecek.
+            *[other] O bilgisayarda klasörü seçilince bu sohbet geri gelecek. Önceki klasör: { $path }.
+        }
+    *[other] { $path ->
+             [missing] { $computer } bilgisayarında klasörü seçilince bu sohbet geri gelecek.
+            *[other] { $computer } bilgisayarında klasörü seçilince bu sohbet geri gelecek. Önceki klasör: { $path }.
+        }
+}
+chat_restore_in_use = { $computer ->
+     [here] Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada { -cortexkit } durduktan birkaç dakika sonra sohbet buraya geri gelecek.
+     [unnamed] Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada { -cortexkit } durduktan birkaç dakika sonra sohbet geri gelecek.
+    *[other] Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada { -cortexkit } durduktan birkaç dakika sonra sohbet { $computer } bilgisayarına geri gelecek.
+}
 chat_restore_retrying = Bu sohbet henüz yedekten geri yüklenemedi. { -cortexkit } denemeye devam ediyor.
-chat_restore_needs_owner = Bu sohbet burada okunabiliyor, ama kullandığı hesabı bu bilgisayarda henüz kimse üstlenmedi.
+chat_restore_needs_owner = { $computer ->
+     [here] Bu sohbet burada okunabiliyor, ama kullandığı hesabı bu bilgisayarda henüz kimse üstlenmedi.
+     [unnamed] Bu sohbet burada okunabiliyor, ama kullandığı hesabı o bilgisayarda henüz kimse üstlenmedi.
+    *[other] Bu sohbet burada okunabiliyor, ama kullandığı hesabı { $computer } bilgisayarında henüz kimse üstlenmedi.
+}
 host_note_interrupted = Önceki yanıtı durdurdunuz.
 host_note_tool_interrupted = Yanıtı bir araç çağrısı sırasında durdurdunuz.
 host_note_continued_after_interruption = Yanıt yarıda kesildi, bu yüzden Fonsodan devam etmesi istendi.
@@ -313,6 +335,16 @@ account_limit = { $window ->
     [credit] Yanıt gelmedi: Fonsonun kullandığı hesapta kredi kalmadı.
    *[other] Yanıt gelmedi: Fonsonun kullandığı hesap kullanım sınırına ulaştı.
 }
+pool_reset_today = Bir hesabın sıradaki sınır sıfırlaması gerçekleşti: { $clock }.
+pool_reset_past = Bir hesabın sıradaki sınır sıfırlaması gerçekleşti: { $reset_day } { $clock }.
+pool_reset_soon = Bir hesabın sıradaki sınır sıfırlamasına bir dakikadan az kaldı.
+pool_reset_minutes = Bir hesabın sıradaki sınır sıfırlamasına { NUMBER($minutes) } dk kaldı.
+pool_reset_hours = { $minutes ->
+    [0] Bir hesabın sıradaki sınır sıfırlamasına { NUMBER($hours) } sa kaldı: { $clock }.
+   *[other] Bir hesabın sıradaki sınır sıfırlamasına { NUMBER($hours) } sa { NUMBER($minutes) } dk kaldı: { $clock }.
+}
+pool_reset_days = Bir hesabın sıradaki sınır sıfırlamasına { $days } gün kaldı: { $reset_day } { $clock }.
+
 account_reset_today = Sınır sıfırlandı: { $clock }.
 account_reset_past = Sınır sıfırlandı: { $reset_day } { $clock }.
 account_reset_soon = Sınır bir dakika içinde sıfırlanacak.
@@ -346,18 +378,31 @@ send_hold_line = { $until ->
     [restore] Bu sohbetin geri gelmesi bekleniyor
    *[other] Önceki yanıt bekleniyor
 }
-send_hold_vault = Kasa, Fonsonun bilgisayarında kilitli veya hâlâ başlatılıyor. Kasa açılınca mesajınız kendiliğinden gönderilecek.
+send_hold_vault = { $computer ->
+     [here] Kasa, Fonsonun bilgisayarında kilitli veya hâlâ başlatılıyor. Kasa açılınca mesajınız kendiliğinden gönderilecek.
+     [unnamed] O bilgisayardaki { -credential-vault } kilitli veya hâlâ başlatılıyor. Kasa hazır olunca mesajınız gönderilecek.
+    *[other] { $computer } bilgisayarındaki { -credential-vault } kilitli veya hâlâ başlatılıyor. Kasa hazır olunca mesajınız gönderilecek.
+}
 send_hold_auth = { $hold_form ->
     [part] bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı
-   *[sentence] Bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
+   *[sentence] { $fonso ->
+             [missing] Bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
+            *[other] { $fonso } adlı Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
+        }
 }
 send_hold_account = { $hold_form ->
     [part] bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı
-   *[sentence] Bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
+   *[sentence] { $fonso ->
+             [missing] Bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
+            *[other] { $fonso } adlı Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
+        }
 }
 send_hold_spending = { $hold_form ->
     [part] bir harcama sınırı bu Fonsonun son yanıtını duraklattı
-   *[sentence] Bir harcama sınırı bu Fonsonun son yanıtını duraklattı.
+   *[sentence] { $fonso ->
+             [missing] Bir harcama sınırı bu Fonsonun son yanıtını duraklattı.
+            *[other] Bir harcama sınırı { $fonso } adlı Fonsonun son yanıtını duraklattı.
+        }
 }
 send_hold_spend_check = { $hold_form ->
     [part] bu Fonsonun son yanıtı, harcamalarınız kontrol edilebilene kadar bekliyor
@@ -369,15 +414,24 @@ send_hold_spending_unsettled = { $hold_form ->
 }
 send_hold_tool = { $hold_form ->
     [part] bu Fonsonun son yanıtı bir onay bekliyor
-   *[sentence] Bu Fonsonun son yanıtı bir onay bekliyor.
+   *[sentence] { $fonso ->
+             [missing] Bu Fonsonun son yanıtı bir onay bekliyor.
+            *[other] { $fonso } adlı Fonsonun son yanıtı bir onay bekliyor.
+        }
 }
 send_hold_restart = { $hold_form ->
     [part] bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek
-   *[sentence] Bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
+   *[sentence] { $fonso ->
+             [missing] Bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
+            *[other] { $fonso } adlı Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
+        }
 }
 send_hold_unknown = { $hold_form ->
     [part] bu Fonsonun son yanıtı duraklatıldı
-   *[sentence] Bu Fonsonun son yanıtı duraklatıldı.
+   *[sentence] { $fonso ->
+             [missing] Bu Fonsonun son yanıtı duraklatıldı.
+            *[other] { $fonso } adlı Fonsonun son yanıtı duraklatıldı.
+        }
 }
 read_refused_permission = { $item ->
     [missing] Bu bilgisayar, uygulamanın bu sohbeti okumasına izin vermedi.

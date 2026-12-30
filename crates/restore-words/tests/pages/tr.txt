@@ -1,0 +1,95 @@
+# Restore reference (synthetic)
+
+## Computer · progress and parts
+Fern Desk geri yükleniyor
+İndiriliyor
+<256 bytes> / <512 bytes>
+Bu kendiliğinden devam edecek.
+Fern Desk geri yükleniyor
+Bu işlem bitene kadar studio Desk bilgisayarındaki sohbetlere yazamazsınız.
+Kimlik Bilgileri Kasası
+Geri yüklendi
+Ajan Koordinasyonu
+İndiriliyor
+<256 bytes> / <512 bytes>
+Yedeğin bir bölümü
+
+## Computer · outcome and checklist
+Yedeğin yalnızca bir bölümü geri yüklendi
+Geri yüklenen bilgisayar bu otomasyonu doğrulayamadı.
+Fern Desk artık hesabınızda değil.
+studio Desk bilgisayarında Alfonso üzerinden devam edebilirsiniz.
+Yapılacaklar
+Geri yüklemeden sonra 3 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
+Siz yeniden açana kadar duraklatılmış kalırlar.
+Bağlı Cihazlar bir oturumla veya anahtarla ilgili sorun yaşıyor.
+Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
+
+## Computer · missing facts and list label
+<day of 1767312000000> tarihli yedek geri yükleniyor
+Geri yükleme tamamlandı
+Geri yükleme durumu
+Geri yükleniyor
+
+## Computer · tick notices
+Görev listesindeki değişikliğiniz gönderilmedi.
+Bilgisayar görev listesindeki değişikliğinizi kabul etmedi.
+Görev listesindeki değişikliğiniz bilgisayara ulaşmış olabilir.
+
+## Automations · count 0
+studio Desk bilgisayarı geri yüklendi
+Yeniden açılacak otomasyon yok.
+Devam edebilecek otomasyonlar
+Kontrol edilecek hatırlatmalar
+Bitti
+
+## Automations · count 1
+studio Desk bilgisayarı geri yüklendi
+Bilgisayarın otomasyonları kapalı. Bunları yeniden açıp açmayacağınızı seçin.
+Devam edebilecek otomasyonlar
+Kontrol edilecek hatırlatmalar
+1 otomasyonu yeniden aç
+Tümünü kapalı tut
+Yeniden açarsanız şu andan itibaren devam ederler. Kaçırılan çalıştırmalar tekrarlanmaz. Otomasyonları daha sonra tek tek de açabilirsiniz.
+
+## Automations · count 5
+studio Desk bilgisayarı geri yüklendi
+Bilgisayarın otomasyonları kapalı. Bunları yeniden açıp açmayacağınızı seçin.
+Devam edebilecek otomasyonlar
+Kontrol edilecek hatırlatmalar
+5 otomasyonu yeniden aç
+Tümünü kapalı tut
+Yeniden açarsanız şu andan itibaren devam ederler. Kaçırılan çalıştırmalar tekrarlanmaz. Otomasyonları daha sonra tek tek de açabilirsiniz.
+Devam edebilir
+studio Desk bilgisayarı geri yüklendiğinden beri kapalılar. Yeniden açarsanız şu andan itibaren devam ederler.
+Burada 5 otomasyondan yalnızca 3 tanesi gösterilebiliyor. Düğme 5 otomasyonun tümünü yeniden açar.
+Burada 5 otomasyondan yalnızca 0 tanesi gösterilebiliyor. Düğme 5 otomasyonun tümünü yeniden açar.
+Bu otomasyon burada gösterilemiyor. Düğme onu da yeniden açar.
+studio Desk bilgisayarı geri yüklendiğinden beri kapalı
+Otomasyonlar bir oturumla veya anahtarla ilgili sorun yaşıyor.
+
+## Automations · reminders
+Kontrol edilecek hatırlatmalar
+studio Desk bilgisayarı geri yüklenmeden önce gönderilmeleri gerekiyordu. Kendiliğinden tekrar gelmezler.
+Bu liste eksik.
+Maple Desk için hatırlatma · <at 1767312000000>
+“Board notes”
+“Ask about the handout.”
+Yedekte başladığına dair kayıt yok. Eski bilgisayar hatırlatmayı daha sonra göndermiş olabilir.
+Maple Desk için hatırlatma · <at 1767312000000>
+“Board notes”
+“Ask about the handout.”
+Yedekte başladığına dair kayıt yok. Eski bilgisayar hatırlatmayı daha sonra göndermiş olabilir.
+Hatırlatma · <at 1767312001000>
+Başladı, ancak yedekte sonuç yok. Hatırlatmayı zaten almış olabilirsiniz.
+Yedek bu hatırlatmaya ne olduğunu göstermiyor.
+
+## Automations · notices
+Son baktığınızdan beri durum değişti. Yeniden kontrol edin.
+Seçiminiz kontrol ediliyor.
+Seçim kaydedildi: Yeniden aç.
+Seçim kaydedildi: Tümünü kapalı tut.
+Hangi seçimin kaydedildiği doğrulanamadı.
+Yeniden kontrol et
+Seçiminiz gönderilmedi.
+Bilgisayar seçiminizi kabul etmedi.

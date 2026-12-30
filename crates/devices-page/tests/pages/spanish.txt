@@ -1,0 +1,119 @@
+reading
+  title  Dispositivos
+  line   Leyendo los dispositivos…
+
+all of it
+  title  Dispositivos
+  name   Nombre: Studio at home [Cambiar nombre]
+  field  Cambiar el nombre de Studio · Tus otros dispositivos también muestran el nombre nuevo. · Guardar · Cancelar
+  device Laptop (Computer): Equipo principal · Visto por última vez: <at 1789999998000> [Desvincular]
+  device Attic · 42bb44f0 (Computer): Conectado [Desvincular]
+  device Phone · bae93fea (Phone): Conectado [Desvincular, gray]
+       - Este teléfono todavía no puede aprobar nada en Studio, así que no puede desvincular este dispositivo.
+  device Phone · f607f615 (Phone): No conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Dispositivo sin nombre · 7f343b4e (Phone): Simulador · No conectado [Desvincular]
+  device Glasses (Unknown): Conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Pocket phone (Phone): Este teléfono
+  link   Laptop no está vinculado con Attic · 42bb44f0 [Vincularlos]
+  line   Lo que puede hacer cada dispositivo se configura en el equipo.
+
+not signed in
+  title  Dispositivos
+  name   Nombre: Sin nombre [Cambiar nombre, gray]
+       - Studio no ha iniciado sesión en tu cuenta, así que no se le puede cambiar el nombre desde aquí.
+  field  Cambiar el nombre de Studio · Tus otros dispositivos también muestran el nombre nuevo. · Guardar · Cancelar
+  device Laptop (Computer): Equipo principal · Visto por última vez: <at 1789999998000> [Desvincular]
+  device Attic · 42bb44f0 (Computer): Conectado [Desvincular]
+  device Phone · bae93fea (Phone): Conectado [Desvincular, gray]
+       - Este teléfono todavía no puede aprobar nada en Studio, así que no puede desvincular este dispositivo.
+  device Phone · f607f615 (Phone): No conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Dispositivo sin nombre · 7f343b4e (Phone): Simulador · No conectado [Desvincular]
+  device Glasses (Unknown): Conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Pocket phone (Phone): Este teléfono
+  link   Laptop no está vinculado con Attic · 42bb44f0 [Vincularlos, gray]
+       - Studio no ha iniciado sesión en tu cuenta, así que no puede vincularlos.
+  line   Lo que puede hacer cada dispositivo se configura en el equipo.
+
+offline
+  title  Dispositivos
+  name   Nombre: Studio at home [Cambiar nombre, gray]
+  field  Cambiar el nombre de Studio · Tus otros dispositivos también muestran el nombre nuevo. · Guardar · Cancelar
+  device Laptop (Computer): Equipo principal · Visto por última vez: <at 1789999998000> [Desvincular, gray]
+  device Attic · 42bb44f0 (Computer):  [Desvincular, gray]
+  device Phone · bae93fea (Phone):  [Desvincular, gray]
+  device Phone · f607f615 (Phone):  [Desvincular, gray]
+  device Dispositivo sin nombre · 7f343b4e (Phone): Simulador [Desvincular, gray]
+  device Glasses (Unknown):  [Desvincular, gray]
+  device Pocket phone (Phone): Este teléfono
+  link   Laptop no está vinculado con Attic · 42bb44f0 [Vincularlos, gray]
+  line   Studio no está conectado, así que ahora no se puede cambiar nada aquí.
+  line   Lo que puede hacer cada dispositivo se configura en el equipo.
+
+the app isn’t confirmed
+  title  Dispositivos
+  line   Studio todavía no ha confirmado esta aplicación, así que ahora no se puede cambiar nada aquí.
+
+another computer answered
+  title  Dispositivos
+  line   Ahora no se pueden leer los dispositivos de Studio.
+
+a computer that only reads
+  title  Dispositivos
+  name   Nombre: Studio at home
+  field  Cambiar el nombre de Studio · Tus otros dispositivos también muestran el nombre nuevo. · Guardar · Cancelar
+  device Laptop (Computer): Equipo principal · Visto por última vez: <at 1789999998000>
+  device Attic · 42bb44f0 (Computer): Conectado
+  device Phone · bae93fea (Phone): Conectado
+  device Phone · f607f615 (Phone): No conectado
+  device Dispositivo sin nombre · 7f343b4e (Phone): Simulador · No conectado
+  device Glasses (Unknown): Conectado
+  device Pocket phone (Phone): Este teléfono
+  link   Laptop no está vinculado con Attic · 42bb44f0
+  line   Lo que puede hacer cada dispositivo se configura en el equipo.
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  Dispositivos
+  name   Nombre: Studio at home [Cambiar nombre]
+  field  Cambiar el nombre de Studio · Tus otros dispositivos también muestran el nombre nuevo. · Guardar · Cancelar
+  device Laptop (Computer): Equipo principal · Visto por última vez: <at 1789999998000> [Desvincular]
+  device Attic · 42bb44f0 (Computer): Conectado [Desvincular]
+  device Phone · bae93fea (Phone): Conectado [Desvincular, gray]
+       - Este teléfono todavía no puede aprobar nada en Studio, así que no puede desvincular este dispositivo.
+  device Phone · f607f615 (Phone): No conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Dispositivo sin nombre · 7f343b4e (Phone): Simulador · No conectado [Desvincular]
+  device Glasses (Unknown): Conectado [Desvincular, gray]
+       - Studio no puede hacerlo ahora.
+  device Pocket phone (Phone): Este teléfono
+  link   Laptop no está vinculado con Attic · 42bb44f0 [Vincularlos, gray]
+       - Todavía no se sabe si el último intento funcionó.
+  line   Lo que puede hacer cada dispositivo se configura en el equipo.
+
+question: ¿Desvincular Laptop de Studio? | Ya no podrán comunicarse entre sí. Para volver a usarlos juntos, vincúlalos de nuevo. | [Cancelar] [Desvincular]
+question: ¿Desvincular Phone · bae93fea de Studio? | Ya no podrán comunicarse entre sí. Para volver a usarlos juntos, vincúlalos de nuevo. El dispositivo que vas a desvincular puede aprobar solicitudes en este equipo. Tu teléfono te pedirá que confirmes tu identidad. | [Cancelar] [Desvincular]
+
+Confirmed: El equipo se llama ahora Workshop.
+Confirmed: Phone · bae93fea está desvinculado de Studio.
+Confirmed: Laptop y Attic · 42bb44f0 están vinculados.
+Cancelled: nothing
+Unknown: No se sabe si funcionó.
+NotSent(Superseded): Algo cambió entretanto, así que no se hizo nada. Vuelve a mirar la lista.
+NotSent(InvalidName): Este nombre no sirve. Usa uno más corto, sin el signo |.
+NotSent(Clock): Tu teléfono no pudo confirmar que la solicitud siguiera siendo válida. No se envió nada.
+NotSent(Signature): Tu teléfono no pudo firmar la solicitud. No se envió nada.
+NotSent(SigningFailed): Tu teléfono no pudo firmar la solicitud. No se envió nada.
+NotSent(Transport): No se envió la solicitud a Studio.
+NotSent(Unsettled): Todavía no se sabe si el último intento funcionó.
+Refused(ApprovalRequired): Studio requiere verificar tu identidad para desvincular Phone · bae93fea. No se cambió nada.
+Refused(InvalidApproval): Studio no aceptó la confirmación de este teléfono, así que no se hizo nada.
+Refused(Unavailable): Studio no puede hacerlo ahora.
+Refused(NotExposed): Studio lo rechazó, así que no se hizo nada.
+Refused(BadRequest): Studio lo rechazó, así que no se hizo nada.
+Refused(PairingChanged): Algo cambió entretanto, así que no se hizo nada. Vuelve a mirar la lista.

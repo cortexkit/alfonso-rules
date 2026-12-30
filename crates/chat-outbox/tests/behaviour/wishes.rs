@@ -1,8 +1,8 @@
 //! The person takes back a message that waits at its computer.
 
 use chat_outbox::{
-    Action, Address, Answer, Command, Event, NotRun, Offers, Outcome, Request, Shows, Standing,
-    State, TakingBack, Unsent, Why,
+    Action, Address, Answer, Awaits, Command, Event, NotRun, Offers, Outcome, Request, Shows,
+    Standing, State, TakingBack, Unsent, Why,
 };
 use serde_json::{Value, json};
 
@@ -177,6 +177,46 @@ fn it_is_not_offered_where_the_fonso_no_longer_lives() {
         assert_eq!(app.wants(Event::Edit("m1".as_id())), Answer::NotNow);
         app.mila(Place::At(studio()));
         assert_eq!(app.offers("m1"), EDIT_AND_DELETE);
+    }
+}
+
+#[test]
+fn a_take_back_answer_that_ends_the_wait_clears_its_account_reset() {
+    for (body, reply) in [
+        (gone("m1"), done("m1")),
+        (stays("m1", "delivered"), Answer::HasArrived),
+    ] {
+        let mut app = App::at_studio();
+        app.has_in_line("m1");
+        let reset = app.now.real + MINUTE;
+        let queued = Shows::Waits {
+            awaits: Some(Awaits {
+                party: "runner".into(),
+                reason: "account_limit".into(),
+                account_reset_at_ms: Some(reset),
+                ..Awaits::default()
+            }),
+        };
+        app.shows(&[("m1", queued)]);
+        assert_eq!(app.state("m1").account_reset_at_ms(), Some(reset));
+        let request = app.wants_back("m1");
+        assert_eq!(app.answers(&request, &body), edited("m1", reply));
+        assert_eq!(app.state("m1").account_reset_at_ms(), None);
+        if matches!(
+            app.state("m1"),
+            State::Stopped {
+                why: Why::TakenBack,
+                ..
+            }
+        ) {
+            let stale = Shows::Refused(Unsent {
+                runner_code: Some("account_limit_exhausted".into()),
+                account_reset_at_ms: Some(reset),
+                ..Unsent::default()
+            });
+            assert_eq!(app.shows(&[("m1", stale)]), []);
+            assert_eq!(app.state("m1").account_reset_at_ms(), None);
+        }
     }
 }
 

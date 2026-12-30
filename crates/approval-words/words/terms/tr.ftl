@@ -1,18 +1,6 @@
 # Turkish puts an ending on the noun where English has “of”, “on”, “from”, “to” or “with”.
 # So “this device” has a term for each ending, and one more where that word begins a sentence.
 
--this-device = { $word ->
-    [android_phone] bu telefon
-    [iphone] bu iPhone
-    [ipad] bu iPad
-   *[computer] bu bilgisayar
-}
--this-device-first = { $word ->
-    [android_phone] Bu telefon
-    [iphone] Bu iPhone
-    [ipad] Bu iPad
-   *[computer] Bu bilgisayar
-}
 # “this phone’s”, also before a verb that turns into a noun: “that this phone can’t show”.
 -this-device-of = { $word ->
     [android_phone] bu telefonun
@@ -111,26 +99,6 @@
     [iphone] Ayarlar uygulamasında
     [ipad] Ayarlar uygulamasında
    *[computer] Bilgisayarınızın ayarlarında
-}
--check-method = { $word ->
-    [fingerprint] parmak izinizle
-    [face] yüzünüzle
-    [screen_lock] ekran kilidinizle
-    [face_id] Face ID ile
-    [touch_id] Touch ID ile
-    [windows_hello] Windows Hello ile
-    [password] parolanızla
-   *[then_verify] kimlik doğrulamasıyla
-}
--check-method-first = { $word ->
-    [fingerprint] Parmak izinizle
-    [face] Yüzünüzle
-    [screen_lock] Ekran kilidinizle
-    [face_id] Face ID ile
-    [touch_id] Touch ID ile
-    [windows_hello] Windows Hello ile
-    [password] Parolanızla
-   *[then_verify] Kimlik doğrulamasıyla
 }
 # The names of the parts stand before “bölümü”, which takes the ending. This one is no name, so it takes it itself.
 -unnamed-service = { $case ->

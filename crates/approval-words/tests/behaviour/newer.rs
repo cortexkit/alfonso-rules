@@ -100,24 +100,6 @@ fn a_warning_about_letters_that_look_alike_names_only_buttons_that_are_there() {
     );
 }
 
-#[test]
-fn a_request_with_another_name_is_a_warning_beside_the_known_one() {
-    let shown = page(
-        &Page {
-            request_calls_itself: Some(CardText {
-                text: "Ada\u{202e}".into(),
-                at: phone_approval::At::AsWritten,
-            }),
-            ..blank()
-        },
-        &APP,
-    );
-    assert_eq!(
-        said(shown.head.calls_itself).unwrap(),
-        "The request calls itself “Ada”."
-    );
-}
-
 fn field(state: FieldState, cleared: bool, requester: Option<&str>) -> Page {
     Page {
         options: vec![

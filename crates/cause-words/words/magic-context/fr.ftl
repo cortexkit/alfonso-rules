@@ -4,6 +4,7 @@ chats_unreadable = Les informations sur cette discussion ne peuvent pas être lu
     .help = Réessayez dans un instant. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
 search_unreadable = La recherche dans les messages de cette discussion n’est pas possible en ce moment.
     .help = Réessayez dans un instant. Si cela continue, laissez { -cortexkit } se vérifier lui-même.
+messages_lost = La recherche ne couvre pas certains anciens messages de cette discussion, car leur copie enregistrée est illisible.
 chat_ready_with_next_message = Cela s’affichera après le prochain message dans la discussion.
     .help = Envoyez un message dans la discussion pour voir cela.
 chat_not_started = Cela s’affichera après la prochaine réponse dans la discussion.

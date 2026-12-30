@@ -183,6 +183,13 @@ extra_run (label)
 extra_step (label)
     all: Extra nur für diesen Schritt
 
+images (value)
+    all: 2 Bilder
+    count 0: 0 Bilder
+    count 1: 1 Bild
+    count 5: 5 Bilder
+    count 1000000: 1000000 Bilder
+
 limit_amount (sentence)
     all: Dein Tageslimit beträgt 20 USD.
     period month: Dein Monatslimit beträgt 20 USD.
@@ -216,11 +223,32 @@ limit_used (sentence)
     period month, scope project: Das Monatslimit von 20 USD für dieses Projekt ist aufgebraucht.
     period month, scope alfonso: Das Monatslimit von 20 USD für diesen Fonso ist aufgebraucht.
 
-make_for (sentence)
-    all: „model.json“ für 20 USD erstellen?
+make_images (sentence)
+    all: 2 Bilder erstellen?
+    count 0: 0 Bilder erstellen?
+    count 1: 1 Bild erstellen?
+    count 5: 5 Bilder erstellen?
+    count 1000000: 1000000 Bilder erstellen?
 
-make_output (sentence)
-    all: „model.json“ erstellen?
+make_music (sentence)
+    all: 2 Musikstücke erstellen?
+    count 0: 0 Musikstücke erstellen?
+    count 1: 1 Musikstück erstellen?
+    count 5: 5 Musikstücke erstellen?
+    count 1000000: 1000000 Musikstücke erstellen?
+
+make_speech (sentence)
+    all: Den Text in Sprache umwandeln?
+
+make_transcript (sentence)
+    all: Aufschreiben, was in der Aufnahme gesagt wird?
+
+make_videos (sentence)
+    all: 2 Videos erstellen?
+    count 0: 0 Videos erstellen?
+    count 1: 1 Video erstellen?
+    count 5: 5 Videos erstellen?
+    count 1000000: 1000000 Videos erstellen?
 
 media_allowance (label)
     all: Medienbudget insgesamt
@@ -239,6 +267,9 @@ media_balance (value)
 media_cost (value)
     all: Geschätzt 20 USD; vorgesehene Reservierung: 20 USD
 
+media_length (value)
+    all: 1:30
+
 media_limit (label)
     all: Tageslimit insgesamt
     period month: Monatslimit insgesamt
@@ -252,11 +283,29 @@ media_limit (label)
 media_reservation (sentence)
     all: Geschätzte Kosten: 20 USD. Dafür sollen 20 USD reserviert werden.
 
+media_size (value)
+    all: 2 × 2
+    height 0: 2 × 0
+    height 1: 2 × 1
+    height 5: 2 × 5
+    height 1000000: 2 × 1000000
+    width 0: 0 × 2
+    width 1: 1 × 2
+    width 5: 5 × 2
+    width 1000000: 1000000 × 2
+
 media_title (title)
     all: Ausgaben für Medien erlauben?
 
 model (label)
     all: Modell
+
+music_pieces (value)
+    all: 2 Musikstücke
+    count 0: 0 Musikstücke
+    count 1: 1 Musikstück
+    count 5: 5 Musikstücke
+    count 1000000: 1000000 Musikstücke
 
 need_approval (label)
     all: Warum eine Genehmigung nötig ist
@@ -325,6 +374,20 @@ search_resume (sentence)
 search_waiting (sentence)
     all: „Einmal erlauben“ startet diese Suche, falls das Programm, das sie angefordert hat, noch darauf wartet.
 
+speech_clips (value)
+    all: 2 Sprachclips
+    count 0: 0 Sprachclips
+    count 1: 1 Sprachclip
+    count 5: 5 Sprachclips
+    count 1000000: 1000000 Sprachclips
+
+spoken_characters (value)
+    all: 2 Zeichen
+    count 0: 0 Zeichen
+    count 1: 1 Zeichen
+    count 5: 5 Zeichen
+    count 1000000: 1000000 Zeichen
+
 step_cost (sentence)
     all: Der nächste Schritt könnte 20 USD kosten.
 
@@ -336,3 +399,17 @@ step_over_limit (title)
 
 tracker (label)
     all: Ausgabenübersicht
+
+transcripts (value)
+    all: 2 Transkripte
+    count 0: 0 Transkripte
+    count 1: 1 Transkript
+    count 5: 5 Transkripte
+    count 1000000: 1000000 Transkripte
+
+videos (value)
+    all: 2 Videos
+    count 0: 0 Videos
+    count 1: 1 Video
+    count 5: 5 Videos
+    count 1000000: 1000000 Videos

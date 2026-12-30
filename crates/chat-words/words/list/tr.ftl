@@ -57,6 +57,8 @@ ask_part_count = { NUMBER($count) } soru
 another_session = Başka bir sohbet
 ask_not_filed = Kaydedilmedi
 sender_unknown = Bilinmiyor
+mail_arrived = { $address } adresine { NUMBER($count) } yeni e-posta
+
 room_posts = { NUMBER($count) } mesaj
 ask_no_answer = Cevap yok
 ask_default_applied = Varsayılan cevap kullanıldı.

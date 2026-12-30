@@ -475,6 +475,11 @@
   ],
   "phrases": [
     {
+      "code": "local_secret_allow_hour",
+      "as": "button",
+      "about": "Answer allowing use of a local credential for one hour."
+    },
+    {
       "code": "local_secret_allow_hours",
       "as": "button",
       "about": "Answer allowing use of a local credential for the stated number of hours.",
@@ -884,6 +889,11 @@
       "code": "permission_write_tree",
       "as": "sentence",
       "about": "Reason for permission to read and change a folder tree."
+    },
+    {
+      "code": "sandbox_escape_agent_writable",
+      "as": "sentence",
+      "about": "Note below an outside-the-sandbox command when a Fonso could change a program it might start."
     }
   ]
 }

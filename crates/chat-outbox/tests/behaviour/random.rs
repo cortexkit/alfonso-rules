@@ -4,13 +4,14 @@
 //! at. In the end the world is well, and each message has arrived or has stopped with a reason.
 //!
 //! In half of the worlds, the app has had an outbox of its own until now, and brings its messages at one of its starts.
+//! In other lives a sender gives its messages to the running outbox instead.
 
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 
 use chat_outbox::{
     Action, Address, Answer, Awaits, Brought, Change, ChatShows, Command, ComputerId, Door, Event,
     FonsoId, ForNow, Kept, Letter, Message, MessageId, Millis, NotRun, Offers, Outcome, Place,
-    PostState, Request, RequestId, RoomShows, SendAgain, Shows, Standing, State, To, Turned,
+    PostState, Request, RequestId, Room, RoomShows, SendAgain, Shows, Standing, State, To, Turned,
     Unsent, WaitingPost, WaitingPosts, Was, Why, Write, bring,
 };
 use serde_json::{Value, json};
@@ -79,6 +80,8 @@ struct Words {
     chosen: (bool, Option<u64>),
     /// They come from the other store, and stood like this there.
     came_as: Option<&'static str>,
+    taken_in: bool,
+    stopped_outside: bool,
 }
 
 /// What a computer remembers of an id.
@@ -123,6 +126,9 @@ struct World {
     changes_over: bool,
     /// The messages that it has brought, and when.
     brought: (Vec<Brought>, Millis),
+    /// What the other sender keeps until a successful answer.
+    outside: BTreeMap<MessageId, Brought>,
+    takes_messages_in: bool,
     count: u64,
     is_well: bool,
     log: Vec<String>,
@@ -182,6 +188,8 @@ impl World {
             repeats: Vec::new(),
             changes_over: false,
             brought: (Vec::new(), 0),
+            outside: BTreeMap::new(),
+            takes_messages_in: false,
             count: 0,
             is_well: false,
             log: Vec::new(),
@@ -266,6 +274,7 @@ impl World {
             Action::PlaceIsOld(_) => self.comes(Thing::TellPlace),
             Action::Changed(_) | Action::UnknownCode { .. } => {}
             Action::Unreadable(id) => panic!("{id} can't be read\n{}", self.story()),
+            Action::ReadRetry { .. } => panic!("no guarded retry was offered\n{}", self.story()),
             Action::Files(_) | Action::OurMistake { .. } => {
                 panic!("no message has files here\n{}", self.story());
             }
@@ -282,6 +291,24 @@ impl World {
         let place = place.unwrap_or_else(|| panic!("nobody has asked\n{}", self.story()));
         self.asked.remove(place);
         let is_done = matches!(answer, Answer::Done(_));
+        if command == Command::TakeIn {
+            match answer {
+                Answer::Done(kept) => {
+                    assert!(
+                        self.app.disk.contains_key(kept),
+                        "Done before storage\n{}",
+                        self.story()
+                    );
+                    self.outside.remove(id);
+                }
+                Answer::NotStored => {
+                    assert!(self.outside.contains_key(id), "{}", self.story());
+                    assert!(!self.app.disk.contains_key(id), "{}", self.story());
+                    self.seen.insert("TakeIn write failed".to_owned());
+                }
+                other => panic!("unexpected intake answer: {other:?}\n{}", self.story()),
+            }
+        }
         if command == Command::Send {
             assert!(
                 is_done || *answer == Answer::NotStored,
@@ -386,7 +413,7 @@ impl World {
             let is_in_a_chat = self.is_in_a_chat(number);
             assert!(shown.insert(number), "twice on the page\n{}", self.story());
             let (surely_not, may_have) = match &message.state {
-                State::OnItsWay => (false, false),
+                State::OnItsWay => (!message.has_left_unanswered, false),
                 // While a try is under way, nothing is offered, and nobody says anything about this one.
                 State::Waiting {
                     may_have_arrived, ..
@@ -403,6 +430,10 @@ impl World {
                     (!may_have, may_have)
                 }
             };
+            assert!(!may_have || message.has_left_unanswered, "{message:?}");
+            let is_taken = matches!(message.state, State::Taken { .. });
+            assert!(!is_taken || !message.has_left_unanswered, "{message:?}");
+            let surely_not = surely_not || !is_taken && !message.has_left_unanswered;
             assert!(
                 !(surely_not && is_in_a_chat),
                 "{message:?} has arrived\n{}",
@@ -448,7 +479,12 @@ impl World {
                 || words
                     .taken
                     .is_some_and(|taken| self.now() - taken >= 30 * DAY)
-                || !words.is_kept;
+                || !words.is_kept && !words.taken_in
+                || words.ids.iter().any(|id| {
+                    self.outside
+                        .get(id)
+                        .is_some_and(|message| words_in(&message.text) == number)
+                });
             assert!(is_somewhere, "{number} has vanished\n{}", self.story());
         }
         if self.writes.is_empty() {
@@ -550,6 +586,16 @@ impl World {
                 }
             }
         }
+        // The other store was not told to remove these copies, even if the disk finished the write.
+        for message in self.outside.values().cloned().collect::<Vec<_>>() {
+            let was_stored = self.app.disk.contains_key(&message.id);
+            self.offers_intake(message.clone());
+            if was_stored {
+                assert!(!self.outside.contains_key(&message.id), "{}", self.story());
+                self.seen
+                    .insert("TakeIn repeated after commit and restart".to_owned());
+            }
+        }
         if let Some((behind, is_set_right)) = is_behind {
             self.knows_the_clock(|world| {
                 if is_set_right {
@@ -568,13 +614,20 @@ impl World {
         serde_json::from_slice(&bytes[1..]).expect("JSON")
     }
 
+    /// Whether a message waits in another store that may have left. The outbox can only take the moment on it as it is. If
+    /// somebody sets the clock back meanwhile, the first try looks younger than it is, and nobody could notice.
+    fn needs_the_clock(&self) -> bool {
+        let mut outside = self.outside.values();
+        outside.any(|it| matches!(it.was, Was::MayHaveLeft { .. }))
+    }
+
     /// While the app is closed, somebody sets the clock back, or the phone starts with a clock that is behind. Says by how
     /// much, and whether it's set right soon after the start.
     ///
     /// An app can't notice a clock that is behind by less than the age of its messages. So the world does that only when it's
     /// set right before a computer can have forgotten one.
     fn is_set_back(&mut self) -> Option<(Millis, bool)> {
-        if !self.random.once_in(4) {
+        if !self.random.once_in(4) || self.needs_the_clock() {
             return None;
         }
         let ages = self.app.disk.keys().filter_map(|id| {
@@ -629,7 +682,8 @@ impl World {
         if self.changes_over {
             self.changes_over = false;
             for _ in 0..=self.random.below(8) {
-                let message = self.any_old_message();
+                let chat = self.random.below(3);
+                let message = self.any_old_message(chat);
                 self.log.push(format!("{} brings {message:?}", self.now()));
                 self.brought.0.push(message);
             }
@@ -662,9 +716,8 @@ impl World {
     }
 
     /// A message as the other store may have it, and what has really become of it.
-    fn any_old_message(&mut self) -> Brought {
+    fn any_old_message(&mut self, chat: usize) -> Brought {
         let (now, real) = (self.now(), self.app.now.real);
-        let chat = self.random.below(3);
         let number = self.words.len();
         let id = format!("b{number}").as_id();
         let age = self.random.between(0, 60 * HOUR);
@@ -714,8 +767,14 @@ impl World {
             3..6 => {
                 self.has_perhaps_left(&id, number, &door, age, has_moved);
                 let first_at = if self.random.once_in(6) {
-                    // Somebody has set the clock back since.
-                    real + self.random.between(2 * MINUTE, 30 * DAY)
+                    // Somebody has set the clock back since. A message in another store can be offered for many days, if the
+                    // storage fails. Once the clock has passed this moment, nobody could notice any more that it was wrong.
+                    let (least, most) = if self.takes_messages_in {
+                        (1_000 * DAY, 2_000 * DAY)
+                    } else {
+                        (2 * MINUTE, 30 * DAY)
+                    };
+                    real + self.random.between(least, most)
                 } else {
                     real - age
                 };
@@ -858,6 +917,11 @@ impl World {
         let index = index.expect("a computer of this world");
         let number = request.number;
         let words = self.words_of(request);
+        assert!(
+            !self.words[words].stopped_outside,
+            "a stopped intake left by itself\n{}",
+            self.story()
+        );
         if !self.is_up[index] || self.fails(12) {
             return self.comes(Thing::Answer(
                 number,
@@ -1191,9 +1255,24 @@ impl World {
                 },
                 id,
             };
+            // Another computer of the shared room shows its copy. It knows the ids of the posts, and nothing of what waits here.
+            if !self.is_well && self.random.once_in(4) {
+                let copy = Event::RoomShows(RoomShows {
+                    room: Room {
+                        computer: ComputerId::new("laptop"),
+                        ..room()
+                    },
+                    events: landed.iter().map(|it| format!("ev-{}", it.id)).collect(),
+                    posts: landed.iter().map(|it| it.id.clone()).collect(),
+                    oldest,
+                    waiting: None,
+                });
+                return self.happens(copy);
+            }
             Event::RoomShows(RoomShows {
                 room: room(),
                 events: landed.iter().map(|it| format!("ev-{}", it.id)).collect(),
+                posts: Vec::new(),
                 oldest,
                 waiting: Some(WaitingPosts {
                     is_whole,
@@ -1371,6 +1450,42 @@ impl World {
         self.happens(Event::Send(letter));
     }
 
+    fn offers_intake(&mut self, message: Brought) {
+        let words = words_in(&message.text);
+        if !self.words[words].is_kept && !self.in_line.contains_key(&message.id) {
+            let order = self.number();
+            self.in_line.insert(message.id.clone(), (words, order));
+        }
+        self.asked.push((message.id.clone(), Command::TakeIn));
+        self.happens(Event::TakeIn(message));
+    }
+
+    fn finds_an_intake(&mut self) {
+        if !self.outside.is_empty() && self.random.once_in(3) {
+            let at = self.random.below(self.outside.len());
+            let message = self
+                .outside
+                .values()
+                .nth(at)
+                .expect("an outside copy")
+                .clone();
+            self.offers_intake(message);
+            return;
+        }
+        // Another sender can finish a message at any moment in the fixed chat.
+        let message = self.any_old_message(WORKER);
+        let words = words_in(&message.text);
+        self.words[words].is_kept = false;
+        self.words[words].taken_in = true;
+        self.words[words].stopped_outside = matches!(message.was, Was::Stopped { .. });
+        self.seen.insert(format!("TakeIn {}", name(&message.was)));
+        if self.is_in_a_chat(words) {
+            self.seen.insert("TakeIn with earlier delivery".to_owned());
+        }
+        self.outside.insert(message.id.clone(), message.clone());
+        self.offers_intake(message);
+    }
+
     fn to(&self, chat: usize) -> To {
         match chat {
             MILA => to_mila(),
@@ -1419,6 +1534,10 @@ impl World {
         let message = messages[self.random.below(messages.len())];
         let id = message.id.clone();
         let words = words_in(&message.text);
+        // These intakes have no person to send them again, so any request for them would be automatic.
+        if self.words[words].stopped_outside {
+            return;
+        }
         let offers = message.offers;
         if let Some((_, pending)) = self.wished.iter().find(|(asked, _)| *asked == id) {
             // A tap on an older page can ask for the opposite action after the first one was stored.
@@ -1473,6 +1592,10 @@ impl World {
     }
 
     fn anything(&mut self) {
+        if self.takes_messages_in && self.random.once_in(5) {
+            self.finds_an_intake();
+            return;
+        }
         match self.random.below(24) {
             0..6 => self.writes_something(),
             6..9 => self.presses(),
@@ -1507,7 +1630,10 @@ impl World {
             22 if self.random.once_in(3) => self.asks_the_wrong_chat(),
             23 => {
                 // Somebody sets the clock while the app runs.
-                let by = self.random.between(-30 * DAY, 30 * DAY);
+                let mut by = self.random.between(-30 * DAY, 30 * DAY);
+                if self.needs_the_clock() {
+                    by = by.abs();
+                }
                 self.knows_the_clock(|world| {
                     world.app.now.real += by;
                     world.happens(Event::Tick);
@@ -1613,6 +1739,9 @@ impl World {
         self.is_up = [true; 2];
         self.is_paired = [true; 2];
         self.run(3 * HOUR);
+        for message in self.outside.values().cloned().collect::<Vec<_>>() {
+            self.offers_intake(message);
+        }
         self.comes(Thing::TellPlace);
         for computer in 0..COMPUTERS.len() {
             self.comes(Thing::TellComputer(computer));
@@ -1625,6 +1754,11 @@ impl World {
             self.is_shown(chat);
         }
         self.run(HOUR);
+        assert!(
+            self.outside.is_empty(),
+            "the other copy is still needed\n{}",
+            self.story()
+        );
         for message in self.app.outbox.all_messages() {
             let has_ended = matches!(message.state, State::Stopped { .. } | State::Taken { .. });
             assert!(has_ended, "{message:?}\n{}", self.story());
@@ -1731,5 +1865,36 @@ fn whatever_happens_each_message_arrives_once_or_says_why_not() {
             .filter(|its| !seen.contains(**its))
             .collect();
         assert!(missing.is_empty(), "never seen: {missing:?}");
+    }
+}
+
+#[test]
+fn taking_in_during_a_random_life_keeps_every_copy_safe_and_answers_once() {
+    let seen = std::sync::Mutex::new(BTreeSet::new());
+    cases("taking_in_during_a_random_life", 200, |case| {
+        let mut world = World::new(case);
+        world.takes_messages_in = true;
+        for _ in 0..200 {
+            world.anything();
+            let time = world.any_time();
+            world.run(time);
+        }
+        world.gets_well();
+        seen.lock()
+            .expect("no other case has failed")
+            .append(&mut world.seen);
+    });
+    if std::env::var("CHAT_OUTBOX_CASE").is_err() {
+        let seen = seen.into_inner().expect("no case has failed");
+        for expected in [
+            "TakeIn NeverLeft",
+            "TakeIn MayHaveLeft",
+            "TakeIn Stopped",
+            "TakeIn write failed",
+            "TakeIn repeated after commit and restart",
+            "TakeIn with earlier delivery",
+        ] {
+            assert!(seen.contains(expected), "never seen: {expected}");
+        }
     }
 }

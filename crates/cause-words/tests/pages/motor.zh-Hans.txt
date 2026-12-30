@@ -2,6 +2,10 @@ account_not_enabled
     all: 这个账户无法使用“远程构建”。
         help: 请用有权使用的账户登录。
 
+account_permission_missing
+    all: “远程构建”没有权限使用你的 CortexKit 账户。
+        help: 请检查“远程构建”的安装情况。
+
 account_unavailable
     all: 账户服务未能确认你用于“远程构建”的登录。
         help: 请检查网络连接。“远程构建”会继续尝试。

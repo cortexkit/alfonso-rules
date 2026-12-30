@@ -4,6 +4,7 @@ use std::sync::Arc;
 
 use serde::{Deserialize, Serialize};
 
+use crate::causes::Causes;
 use crate::events::Millis;
 use crate::lists::Awaits;
 use crate::names::{Address, ComputerId, FileId, MessageId, To};
@@ -34,6 +35,10 @@ pub struct Message {
     pub written: Millis,
     /// How it stands.
     pub state: State,
+    /// It has left, and no answer has said what became of it. This also holds in the first seconds, for the try that is under
+    /// way. **Whoever deletes the message now can't say that the person's words have never arrived**, for example when this
+    /// phone was removed from the account. When this is `false` and the message isn't [`Taken`](State::Taken), nobody has it.
+    pub has_left_unanswered: bool,
     /// It still waits at its computer, and the person has asked for it back. It's not known yet whether that has worked, and
     /// until then nothing else is offered. **Say only that it's being taken back.** It can go on after a start of the app.
     pub taking_back: Option<TakingBack>,
@@ -54,6 +59,10 @@ pub enum State {
         since: Millis,
         /// An earlier try may have arrived. The computer recognizes the next one, so the Fonso gets the message once.
         may_have_arrived: bool,
+        /// What the computer has said for it with the last try.
+        causes: Option<Causes>,
+        /// The published pool reset for this message, in Unix milliseconds. It is not a retry time.
+        account_reset_at_ms: Option<Millis>,
     },
     /// The computer has it. The page takes the message away when the chat shows it.
     Taken {
@@ -68,7 +77,31 @@ pub enum State {
         code: Option<String>,
         /// Since when, in Unix milliseconds.
         since: Millis,
+        /// What the computer has said for it.
+        causes: Option<Causes>,
+        /// The published pool reset for this message, in Unix milliseconds. It is not a retry time.
+        account_reset_at_ms: Option<Millis>,
     },
+}
+
+impl State {
+    /// The published pool reset for this message, not when it will be retried.
+    pub fn account_reset_at_ms(&self) -> Option<Millis> {
+        match self {
+            Self::Waiting {
+                account_reset_at_ms,
+                may_have_arrived: false,
+                ..
+            } => *account_reset_at_ms,
+            Self::Stopped {
+                why,
+                account_reset_at_ms,
+                ..
+            } if *why != Why::MayHaveArrived => *account_reset_at_ms,
+            Self::Taken { awaits } => awaits.as_ref()?.account_reset_at_ms,
+            Self::OnItsWay | Self::Waiting { .. } | Self::Stopped { .. } => None,
+        }
+    }
 }
 
 /// What a message waits for.
@@ -440,9 +473,6 @@ pub enum TakingBack {
     Edit,
     /// That it ends, by [`Event::Delete`](crate::Event::Delete).
     Delete,
-    /// That its words go again as a new message of this device, by [`Event::TakeOver`](crate::Event::TakeOver). Only for one that
-    /// another device has sent.
-    SendAgain,
 }
 
 /// What the person can do about a message now. A command that isn't offered is answered with

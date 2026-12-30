@@ -367,6 +367,7 @@ impl Sample {
             waits_for: "Alma".into(),
             takes_back: false,
             withdraws_waiting: false,
+            retries_unsent: false,
             addressee: Party::Alfonso {
                 name: "Alma".into(),
                 id: None,

@@ -28,6 +28,9 @@ bus_unreachable
     without duration: « Automatisations » n’arrive pas à recevoir d’événements.
         help: Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
 
+computer_replaced
+    all: Cette automatisation est en pause, car cet ordinateur a été remplacé.
+
 event_reader_retrying
     all: « Automatisations » essaie à nouveau de recevoir des événements. Certaines automatisations démarreront peut-être en retard.
         help: Certains événements seront peut-être trop anciens pour servir quand ils arriveront.
@@ -155,6 +158,24 @@ restore_automations_paused
     count 1000000: Après une restauration, 1000000 d’automatisations sont en pause, pour que vous puissiez d’abord les vérifier.
         help: Elles restent en pause jusqu’à ce que vous les réactiviez.
 
+restore_changed
+    all: Il y a eu un changement depuis votre dernière consultation. Vérifiez à nouveau.
+
+restore_folder_needed
+    all: Sélectionnez à nouveau le dossier du projet sur l’ordinateur restauré.
+
+restore_not_verified
+    all: L’ordinateur restauré n’a pas pu vérifier cette automatisation.
+
+restore_package_unconfirmed
+    all: L’ordinateur restauré n’a pas pu confirmer qu’il disposait du même paquet.
+
+restore_permission_needed
+    all: Cette automatisation nécessite une autorisation sur l’ordinateur restauré.
+
+restore_reminder_missed
+    all: Ce rappel figure sur la liste des rappels à vérifier. Il ne sera pas exécuté à nouveau.
+
 restore_reminders_due
     all: 2 rappels étaient prévus avant la restauration, et ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
@@ -182,6 +203,16 @@ restore_reminders_unfinished
 restore_stage_failed
     all: La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
         help: Vérifiez que le disque fonctionne et qu’il reste de l’espace libre, puis réessayez.
+
+restore_swap_failed
+    all: « Automatisations » n’a pas pu terminer le déplacement des données restaurées.
+        help: Annulez la restauration. Vous pouvez répéter l’annulation si nécessaire.
+
+restore_time_ended
+    all: La date de fin de cette automatisation est passée.
+
+restore_undo_pending
+    all: L’annulation d’une restauration précédente doit se terminer avant qu’une nouvelle restauration puisse commencer.
 
 run_cancelled
     all: L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.

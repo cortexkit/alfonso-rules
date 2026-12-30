@@ -7,6 +7,7 @@ use crate::limits::CLOCK_WAS_SET;
 use crate::message::{Dirt, Held, Live, Stand, Step};
 use crate::names::{Address, ComputerId, Door, FonsoId, Line, MessageId, To};
 use crate::record;
+use crate::request::RetryModel;
 use crate::shown::Message;
 use crate::turn::Turn;
 
@@ -43,6 +44,7 @@ pub(crate) struct World {
     pub wakes_sleeping: BTreeSet<ComputerId>,
     /// The chats that give back a message that waits there.
     pub gives_back: BTreeSet<Address>,
+    pub retry_offers: BTreeMap<Address, RetryModel>,
 }
 
 #[derive(Debug, Default)]
@@ -71,6 +73,12 @@ pub struct LeftToSend {
     pub computers: BTreeMap<ComputerId, Millis>,
     /// The Fonsos whose place has to be known first.
     pub fonsos: BTreeSet<FonsoId>,
+}
+
+fn can_withdraw(held: &Held) -> bool {
+    // Disabling a button also reports a changed row. Until the command's write
+    // succeeds, the message can come back and the chat must keep its copy.
+    held.command.is_none() && matches!(held.stand, Stand::Gone { guarded: false, .. })
 }
 
 impl World {
@@ -171,11 +179,16 @@ impl Outbox {
         };
         for Kept { id, record } in found.kept {
             match record::read(&record, now) {
-                Some((stand, was_set_back)) => {
+                Some((stand, was_set_back, intake_id)) => {
                     if let Stand::Live(live) = &stand {
                         outbox.next_place = outbox.next_place.max(live.place.saturating_add(1));
+                        if let Some(retry) = live.retry() {
+                            outbox.next_place =
+                                outbox.next_place.max(retry.place.saturating_add(1));
+                        }
                     }
                     let mut held = Held::new(stand);
+                    held.intake_id = intake_id;
                     if was_set_back {
                         // Otherwise each start would begin the same wait anew.
                         held.has_to_write(Dirt::Now);
@@ -208,15 +221,19 @@ impl Outbox {
         match event {
             Event::Send(letter) => self.send(letter),
             Event::SendTogether(letters) => self.send_together(letters),
+            Event::TakeIn(brought) => self.take_in(brought),
             Event::TryNow(id) => self.try_now(&id),
             Event::SendAgain { id, new_id } => self.send_again(&id, new_id),
             Event::Edit(id) => self.edit(&id),
             Event::Delete(id) => self.delete(&id),
-            Event::TakeOver {
-                letter,
+            Event::TakeOver { letter, chat } => self.take_over(letter, chat),
+            Event::RetryListed {
+                to,
                 chat,
+                id,
                 new_id,
-            } => self.take_over(letter, chat, new_id),
+                refusal,
+            } => self.retry_listed(to, chat, &id, new_id, &refusal),
             Event::Agree(id) => self.agree(&id),
             Event::Ended(number, outcome) => self.ended(number, &outcome),
             Event::Stored(number) => self.stored(number),
@@ -242,6 +259,7 @@ impl Outbox {
                     self.world.gives_back.remove(&chat);
                 }
             }
+            Event::RetryOffer { chat, model } => self.retry_offer(chat, model),
             Event::Tick => {}
         }
         self.finish()
@@ -272,17 +290,28 @@ impl Outbox {
     /// [`State::Waiting`](crate::State::Waiting), a try that is still without an answer counts, too. The app asks this when it's about to throw the
     /// messages away, and then it never hears that answer.
     pub fn is_unsure(&self, id: &MessageId) -> bool {
-        let live = self.held.get(id).and_then(Held::seen);
+        let live = self
+            .held
+            .get(id)
+            .filter(|held| !held.is_taking_in())
+            .and_then(Held::seen);
         live.is_some_and(Live::has_left_unanswered)
     }
 
-    /// The ids under which nothing is sent any more: of messages that have arrived, that were deleted, or that were sent again
-    /// under another id. Whoever shows a chat asks once, at the start, because the chat can still list a refused message under one
-    /// of them. Which ids are added later shows by itself: their messages aren't in [`messages`](Self::messages) any more.
+    /// Ids that can be reconciled by ordinary withdrawal if their chat still lists a refused entry. Use this at startup;
+    /// for a single changed row use [`Self::is_settled`]. Disappearing from [`messages`](Self::messages) does not suffice:
+    /// an id retired by a guarded retry is not listed here.
     pub fn settled_ids(&self) -> Vec<MessageId> {
-        let held = self.held.iter();
-        let settled = held.filter(|(_, held)| matches!(held.stand, Stand::Gone { .. }));
-        settled.map(|(id, _)| id.clone()).collect()
+        self.held
+            .iter()
+            .filter(|(_, held)| can_withdraw(held))
+            .map(|(id, _)| id.clone())
+            .collect()
+    }
+
+    /// Whether this id is in [`Self::settled_ids`], without collecting the entire list.
+    pub fn is_settled(&self, id: &MessageId) -> bool {
+        self.held.get(id).is_some_and(can_withdraw)
     }
 
     fn in_order(&self, is_meant: impl Fn(&Live) -> bool) -> Vec<&Message> {
@@ -299,16 +328,28 @@ impl Outbox {
         messages.into_iter().map(|(_, message)| message).collect()
     }
 
-    /// The Fonsos with messages that haven't left. The app has to say with [`Event::Fonso`] where they are.
+    /// The Fonsos with messages that haven't left, or that their chat has refused: such a one can go again as a whole only while its Fonso
+    /// is still in that chat. The app has to say with [`Event::Fonso`] where they are.
     pub fn fonsos(&self) -> BTreeSet<FonsoId> {
         let waiting = |held: &Held| match &held.stand {
-            Stand::Live(live) => match (&live.to, &live.step) {
-                (To::Fonso { fonso, .. }, Step::Waiting(_)) => Some(fonso.clone()),
-                _ => None,
-            },
+            Stand::Live(live) => {
+                let needs_place = match &live.step {
+                    Step::Waiting(_) | Step::Retrying(_) => true,
+                    Step::Stopped(stopped) => stopped.requires_guarded_retry(),
+                    Step::Taken(_) => false,
+                };
+                match &live.to {
+                    To::Fonso { fonso, .. } if needs_place => Some(fonso.clone()),
+                    _ => None,
+                }
+            }
             _ => None,
         };
-        self.held.values().filter_map(waiting).collect()
+        self.held
+            .values()
+            .filter(|held| !held.is_taking_in())
+            .filter_map(waiting)
+            .collect()
     }
 
     /// What should go out while the app isn't in front, and to which computers. The app keeps these connections open, or
@@ -319,6 +360,7 @@ impl Outbox {
         let mut waiting: Vec<_> = self
             .held
             .values()
+            .filter(|held| !held.is_taking_in())
             .filter_map(|held| match &held.stand {
                 Stand::Live(live) => Some((live, live.waiting()?)),
                 Stand::Gone { .. } | Stand::Over => None,
@@ -327,9 +369,11 @@ impl Outbox {
         waiting.sort_by_key(|(live, _)| live.place);
         // Behind the first one of a line, nothing can go anyway.
         let mut seen = BTreeSet::new();
+        let retries = self.retry_chats();
         for (live, waiting) in waiting {
             let door = self.world.door_of(live);
-            if !seen.insert((&live.line, door.clone()))
+            if matches!(&door, Some(Door::Chat(chat)) if retries.contains(chat))
+                || !seen.insert((&live.line, door.clone()))
                 || self.world.needs_agreement(live).is_some()
             {
                 continue;
@@ -375,6 +419,7 @@ impl Outbox {
 
     fn fonso(&mut self, id: FonsoId, place: Place) {
         let fonso = self.world.fonsos.entry(id.clone()).or_default();
+        // An unchanged address leaves the retry offer from the chat watch valid. A new computer connection does not.
         if fonso.place.as_ref() == Some(&place) {
             return;
         }
@@ -382,6 +427,9 @@ impl Outbox {
         let is_first =
             matches!(fonso.place, None | Some(Place::Unknown)) && fonso.refused.is_none();
         let is_there = matches!(place, Place::At(_));
+        if let Some(Place::At(before)) = &fonso.place {
+            self.world.retry_offers.remove(before);
+        }
         fonso.place = Some(place);
         if is_there {
             fonso.refused = None;
@@ -442,6 +490,9 @@ impl Outbox {
 
     fn computer(&mut self, computer: ComputerId, standing: Standing) {
         self.world.computers.insert(computer.clone(), standing);
+        self.world
+            .retry_offers
+            .retain(|chat, _| chat.computer != computer);
         if standing != Standing::Here {
             self.world.wakes_sleeping.remove(&computer);
             return;

@@ -5,12 +5,14 @@ use std::sync::Arc;
 use serde::{Deserialize, Serialize};
 
 use crate::answer::{self, Stop};
+use crate::causes::Causes;
 use crate::events::{Command, Millis, Now, RequestId, WriteId};
 use crate::files::Files;
 use crate::limits::{BARE_ID, LATER_TRY, LISTED_ID, NEXT_TRY, QUICK_TRIES, QUIET, TAKEN, UNSENT};
 use crate::lists::Awaits;
 use crate::names::{ComputerId, Door, Line, MessageId, To};
 use crate::refused::Refused;
+use crate::retry::Retry;
 use crate::shown::{Message, WaitsFor, Why};
 use crate::turn::{Ending, Turn};
 use crate::wishes::{Wish, Wished};
@@ -25,6 +27,8 @@ pub(crate) struct Held {
     pub writing: Option<(WriteId, Dirt)>,
     /// It has never been stored, so nobody sees it yet.
     pub begins: Option<Begins>,
+    /// The id from the other store when it couldn't be used here. Not the message's first id on the page.
+    pub intake_id: Option<MessageId>,
     /// A command of the person that isn't stored yet.
     pub command: Option<Open>,
     /// The person waits to hear whether the computer has let go of the message.
@@ -47,10 +51,27 @@ pub(crate) enum Dirt {
 /// The first record of a message is on its way to the storage.
 #[derive(Debug)]
 pub(crate) struct Begins {
-    /// It takes the place of this message, whose id is used up.
-    pub replaces: Option<MessageId>,
-    /// How often the command has come meanwhile.
+    pub from: BeginFrom,
+    /// How often Send has come meanwhile.
     pub times: usize,
+    /// The ids on TakeIn commands waiting for the first write.
+    pub take_ins: Vec<MessageId>,
+}
+
+#[derive(Debug)]
+pub(crate) enum BeginFrom {
+    Draft,
+    Replaces(MessageId),
+    Outside,
+}
+
+impl Begins {
+    pub fn replaces(&self) -> Option<&MessageId> {
+        match &self.from {
+            BeginFrom::Replaces(old) => Some(old),
+            _ => None,
+        }
+    }
 }
 
 /// A command that has changed a message, but not yet its record.
@@ -73,6 +94,7 @@ pub(crate) enum Stand {
     /// Only the id is left.
     Gone {
         until: Ending,
+        guarded: bool,
     },
     /// Nothing is left but the record.
     Over,
@@ -113,7 +135,7 @@ pub(crate) struct Live {
     /// Its Fonso moves, as far as anybody has said since the app has started.
     pub is_moving: bool,
     /// What it waited for when it was last looked at. It stays while the app tries by itself.
-    pub waits: Option<WaitsFor>,
+    pub waits: Option<Waits>,
     /// From this moment on the page says that it waits.
     pub mark: Option<Millis>,
     /// "Try now" would do something.
@@ -126,6 +148,7 @@ pub(crate) enum Step {
     Waiting(Waiting),
     Taken(Taken),
     Stopped(Stopped),
+    Retrying(Box<Retry>),
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -183,6 +206,10 @@ pub(crate) struct Taken {
 pub(crate) struct Stopped {
     pub why: Why,
     pub code: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub causes: Option<Causes>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub account_reset_at_ms: Option<Millis>,
     pub again: Again,
     pub since: Millis,
     /// The computer has said it about this very message, so an older list can't say otherwise.
@@ -200,6 +227,32 @@ pub(crate) struct Stopped {
     /// answer to them, and the words stay here. Otherwise it's somebody else who has deleted it.
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub is_wanted_back: bool,
+    /// The retry lost its claim; a stale list must not discard this local copy or offer another retry.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub retry_lost: bool,
+    /// Older records could offer a retry for an unchecked message or a failed account
+    /// selection without knowing whether the failure preceded the turn.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub refused_before_turn: bool,
+    /// Proof from the list at `left`, not from a receipt or a previous store's retry offer.
+    #[serde(default, skip_serializing_if = "ListedRetry::is_unproved")]
+    pub listed_retry: ListedRetry,
+}
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub(crate) enum ListedRetry {
+    #[default]
+    Unproved,
+    Proved,
+    // The chat no longer confirms this refusal. Replaying the old list cannot restore the proof.
+    Revoked,
+}
+
+impl ListedRetry {
+    fn is_unproved(&self) -> bool {
+        *self == Self::Unproved
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -228,13 +281,27 @@ pub(crate) enum Trying {
     },
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) enum Last {
     NoConnection,
-    NotReady,
+    /// With what the computer has said for it.
+    NotReady(Option<Causes>),
     Restoring,
     Lost,
     Moving,
+}
+
+/// What a message waits for, and what its computer has said for it.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub(crate) struct Waits {
+    pub what: WaitsFor,
+    pub causes: Option<Causes>,
+}
+
+impl From<WaitsFor> for Waits {
+    fn from(what: WaitsFor) -> Self {
+        Self { what, causes: None }
+    }
 }
 
 /// The pause after so many tries in a row that led to nothing.
@@ -260,6 +327,7 @@ impl Held {
             dirt: Dirt::None,
             writing: None,
             begins: None,
+            intake_id: None,
             command: None,
             wished: None,
             shown: None,
@@ -281,8 +349,17 @@ impl Held {
         self.dirt = self.dirt.max(dirt);
     }
 
+    pub fn is_taking_in(&self) -> bool {
+        self.begins
+            .as_ref()
+            .is_some_and(|begins| matches!(begins.from, BeginFrom::Outside))
+    }
+
     /// The message, if it has words and no command waits to be stored.
     pub fn free(&mut self) -> Option<&mut Live> {
+        if self.is_taking_in() {
+            return None;
+        }
         match &mut self.stand {
             Stand::Live(live) if self.command.is_none() => Some(live),
             _ => None,
@@ -326,16 +403,20 @@ impl Held {
 
     /// The words aren't needed any more.
     pub fn lose_words(&mut self, dirt: Dirt, now: Now) {
+        let guarded = self.seen().is_some_and(
+            |live| matches!(&live.step, Step::Stopped(stopped) if stopped.requires_guarded_retry()),
+        );
         self.frees_files(true);
         self.stand = Stand::Gone {
             until: Ending::after(BARE_ID, now),
+            guarded,
         };
         self.has_to_write(dirt);
     }
 
     /// It's gone, and its chat still lists it as undelivered. See [`LISTED_ID`].
     pub fn stays_listed(&mut self, now: Now) {
-        if let Stand::Gone { until } = &mut self.stand {
+        if let Stand::Gone { until, .. } = &mut self.stand {
             *until = Ending::after(LISTED_ID, now);
         }
     }
@@ -370,7 +451,7 @@ impl Stand {
     pub fn shift(&mut self, by: Millis) {
         match self {
             Self::Live(live) => live.shift(by),
-            Self::Gone { until } => until.shift(by),
+            Self::Gone { until, .. } => until.shift(by),
             Self::Over => {}
         }
     }
@@ -378,7 +459,7 @@ impl Stand {
     fn endings(&mut self) -> Vec<&mut Ending> {
         match self {
             Self::Live(live) => live.endings(),
-            Self::Gone { until } => vec![until],
+            Self::Gone { until, .. } => vec![until],
             Self::Over => Vec::new(),
         }
     }
@@ -433,6 +514,7 @@ impl Live {
         match &mut self.step {
             Step::Waiting(waiting) => waiting.since.as_mut(),
             Step::Stopped(stopped) => Some(&mut stopped.since),
+            Step::Retrying(retry) => Some(&mut retry.original.since),
             Step::Taken(_) => None,
         }
         .into_iter()
@@ -449,7 +531,7 @@ impl Live {
                 let wish = taken.wish.as_mut().filter(|wish| !wish.is_over);
                 (taken.listed.as_mut()).or(wish.map(|wish| &mut wish.until))
             }
-            Step::Stopped(_) => None,
+            Step::Stopped(_) | Step::Retrying(_) => None,
         }
     }
 
@@ -466,7 +548,7 @@ impl Live {
                 taken.listed = None;
                 taken.wish_is_over();
             }
-            Step::Stopped(_) => {}
+            Step::Stopped(_) | Step::Retrying(_) => {}
         }
         true
     }
@@ -491,10 +573,12 @@ impl Live {
                 endings.extend(taken.wish.as_mut().map(|wish| &mut wish.until));
                 endings
             }
-            Step::Stopped(stopped) => match &mut stopped.again {
-                Again::NewId { not_before } => not_before.iter_mut().collect(),
-                Again::No | Again::SameId | Again::AtPairedPlace => Vec::new(),
-            },
+            Step::Stopped(stopped) => stopped.endings(),
+            Step::Retrying(retry) => {
+                let mut endings = retry.original.endings();
+                endings.push(&mut retry.until);
+                endings
+            }
         }
     }
 
@@ -533,11 +617,20 @@ impl Live {
             Step::Waiting(waiting) => {
                 (waiting.left.as_ref()).is_some_and(|left| matches!(left.door, Door::Chat(_)))
             }
-            Step::Taken(_) => false,
+            Step::Taken(_) | Step::Retrying(_) => false,
+        };
+        let guarded = match &self.step {
+            // Explicit Edit and Delete still authorize cleanup. Losing a retry claim never does.
+            Step::Stopped(stopped) => {
+                stopped.retry_lost || stopped.listed_retry == ListedRetry::Revoked
+            }
+            Step::Retrying(_) => true,
+            _ => false,
         };
         let stays = if is_listed { LISTED_ID } else { BARE_ID };
         Stand::Gone {
             until: Ending::after(stays, now),
+            guarded,
         }
     }
 
@@ -579,6 +672,7 @@ impl Live {
             }
             Step::Taken(_) => false,
             Step::Stopped(stopped) => stopped.why == Why::MayHaveArrived,
+            Step::Retrying(retry) => retry.ambiguous || !self.rests(),
         }
     }
 
@@ -595,7 +689,7 @@ impl Live {
     }
 
     /// It waits for this now. The page says so after six seconds.
-    pub fn waits_for(&mut self, what: WaitsFor, turn: &Turn) {
+    pub fn waits_for(&mut self, what: Waits, turn: &Turn) {
         self.waits = Some(what);
         if self.mark.is_none() {
             self.mark = Some(turn.after(QUIET));
@@ -629,21 +723,35 @@ impl Live {
             Step::Waiting(waiting) => waiting.left.as_ref().map(|left| left.door.clone()),
             Step::Taken(taken) => Some(taken.door.clone()),
             Step::Stopped(stopped) => stopped.left.clone(),
+            Step::Retrying(retry) => retry.original.left.clone(),
         };
         let is_wanted_back = match &self.step {
             Step::Waiting(_) => false,
             Step::Taken(taken) => (taken.wish.as_ref()).is_some_and(Wish::is_for_the_words),
             Step::Stopped(stopped) => stopped.is_wanted_back,
+            Step::Retrying(retry) => retry.original.is_wanted_back,
         };
         self.step = Step::Stopped(Stopped {
+            listed_retry: ListedRetry::Unproved,
+            refused_before_turn: match &stop.why {
+                Why::NotChecked => again == Again::SameId && !stop.is_final,
+                Why::Refused {
+                    by: crate::ForNow::NoAccountNow,
+                    ..
+                } => stop.is_final && matches!(again, Again::NewId { .. }),
+                _ => false,
+            },
             left,
             refused_by: None,
             is_wanted_back,
             why: stop.why,
             code: stop.code,
+            causes: stop.causes,
+            account_reset_at_ms: stop.account_reset_at_ms,
             again,
             since: now.real,
             is_final: stop.is_final,
+            retry_lost: false,
         });
         self.trying = Trying::Rest;
     }
@@ -658,11 +766,29 @@ impl Live {
             Stop {
                 why,
                 code,
+                causes: None,
+                account_reset_at_ms: None,
                 again,
                 is_final: false,
             },
             now,
         );
+    }
+}
+
+impl Stopped {
+    /// The chat may still have the original. This includes old records that stored only a new-id retry offer.
+    pub fn requires_guarded_retry(&self) -> bool {
+        matches!(self.left, Some(Door::Chat(_)))
+            && (self.is_final || matches!(self.again, Again::NewId { .. }))
+            && self.why != Why::TakenBack
+    }
+
+    fn endings(&mut self) -> Vec<&mut Ending> {
+        match &mut self.again {
+            Again::NewId { not_before } => not_before.iter_mut().collect(),
+            Again::No | Again::SameId | Again::AtPairedPlace => Vec::new(),
+        }
     }
 }
 

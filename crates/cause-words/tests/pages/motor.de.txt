@@ -2,6 +2,10 @@ account_not_enabled
     all: „Remote-Builds“ ist für dieses Konto nicht verfügbar.
         help: Melde dich mit einem Konto an, das Zugriff hat.
 
+account_permission_missing
+    all: „Remote-Builds“ hat keine Berechtigung, dein CortexKit-Konto zu verwenden.
+        help: Prüfe die Installation von „Remote-Builds“.
+
 account_unavailable
     all: Der Kontodienst konnte deine Anmeldung für „Remote-Builds“ nicht bestätigen.
         help: Prüfe die Netzwerkverbindung. „Remote-Builds“ versucht es weiter.

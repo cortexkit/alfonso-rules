@@ -183,6 +183,13 @@ extra_run (label)
 extra_step (label)
     all: Extra for this step only
 
+images (value)
+    all: 2 images
+    count 0: 0 images
+    count 1: 1 image
+    count 5: 5 images
+    count 1000000: 1000000 images
+
 limit_amount (sentence)
     all: Your daily limit is 20 USD.
     period month: Your monthly limit is 20 USD.
@@ -216,11 +223,32 @@ limit_used (sentence)
     period month, scope project: This project’s 20 USD monthly limit is used up.
     period month, scope alfonso: This Fonso’s 20 USD monthly limit is used up.
 
-make_for (sentence)
-    all: Make model.json for 20 USD?
+make_images (sentence)
+    all: Make 2 images?
+    count 0: Make 0 images?
+    count 1: Make 1 image?
+    count 5: Make 5 images?
+    count 1000000: Make 1000000 images?
 
-make_output (sentence)
-    all: Make model.json?
+make_music (sentence)
+    all: Make 2 pieces of music?
+    count 0: Make 0 pieces of music?
+    count 1: Make 1 piece of music?
+    count 5: Make 5 pieces of music?
+    count 1000000: Make 1000000 pieces of music?
+
+make_speech (sentence)
+    all: Turn the text into speech?
+
+make_transcript (sentence)
+    all: Write down what is said in the recording?
+
+make_videos (sentence)
+    all: Make 2 videos?
+    count 0: Make 0 videos?
+    count 1: Make 1 video?
+    count 5: Make 5 videos?
+    count 1000000: Make 1000000 videos?
 
 media_allowance (label)
     all: Overall media allowance
@@ -239,6 +267,9 @@ media_balance (value)
 media_cost (value)
     all: Estimated 20 USD, 20 USD to reserve
 
+media_length (value)
+    all: 1:30
+
 media_limit (label)
     all: Overall daily limit
     period month: Overall monthly limit
@@ -252,11 +283,29 @@ media_limit (label)
 media_reservation (sentence)
     all: Estimated cost 20 USD, 20 USD to reserve.
 
+media_size (value)
+    all: 2 × 2
+    height 0: 2 × 0
+    height 1: 2 × 1
+    height 5: 2 × 5
+    height 1000000: 2 × 1000000
+    width 0: 0 × 2
+    width 1: 1 × 2
+    width 5: 5 × 2
+    width 1000000: 1000000 × 2
+
 media_title (title)
     all: Allow spending for media?
 
 model (label)
     all: Model
+
+music_pieces (value)
+    all: 2 pieces of music
+    count 0: 0 pieces of music
+    count 1: 1 piece of music
+    count 5: 5 pieces of music
+    count 1000000: 1000000 pieces of music
 
 need_approval (label)
     all: Why approval is needed
@@ -325,6 +374,20 @@ search_resume (sentence)
 search_waiting (sentence)
     all: “Allow once” runs this search if the program that requested it is still waiting.
 
+speech_clips (value)
+    all: 2 speech clips
+    count 0: 0 speech clips
+    count 1: 1 speech clip
+    count 5: 5 speech clips
+    count 1000000: 1000000 speech clips
+
+spoken_characters (value)
+    all: 2 characters
+    count 0: 0 characters
+    count 1: 1 character
+    count 5: 5 characters
+    count 1000000: 1000000 characters
+
 step_cost (sentence)
     all: The next step could cost 20 USD.
 
@@ -336,3 +399,17 @@ step_over_limit (title)
 
 tracker (label)
     all: Spending Tracker
+
+transcripts (value)
+    all: 2 transcripts
+    count 0: 0 transcripts
+    count 1: 1 transcript
+    count 5: 5 transcripts
+    count 1000000: 1000000 transcripts
+
+videos (value)
+    all: 2 videos
+    count 0: 0 videos
+    count 1: 1 video
+    count 5: 5 videos
+    count 1000000: 1000000 videos

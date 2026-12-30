@@ -102,10 +102,7 @@ fn every_line_says_what_the_page_would() {
             }),
             "Ada wants to log in to “example.com”",
         ),
-        (
-            GlanceLine::Settings,
-            "A setting was changed in CortexKit’s files",
-        ),
+        (GlanceLine::Settings, "A change to CortexKit’s settings"),
         (
             GlanceLine::Install {
                 flow: "queue".into(),

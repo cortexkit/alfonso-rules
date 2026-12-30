@@ -713,6 +713,18 @@ back_in_account (value)
 choose_computer_hub (sentence)
     choice set: „studio“ zur Zentrale für alle deine Computer machen?
     choice clear: Keine Zentrale mehr für deine Computer verwenden?
+    choice rejoin: „studio“ als Zentrale nutzen? Nur dieser Computer wechselt.
+    choice rejoin, on Laptop: Soll Laptop den Computer „studio“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+    choice rejoin, on one without a name: Soll der anfragende Computer „studio“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+    choice rejoin_unnamed: Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+    choice rejoin_unnamed, on Laptop: Soll Laptop den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+    choice rejoin_unnamed, on one without a name: Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+    choice leave: Soll dieser Computer statt „studio“ wieder die eigene Zentrale nutzen? Nur er wechselt.
+    choice leave, on Laptop: Soll Laptop nicht mehr „studio“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+    choice leave, on one without a name: Soll der anfragende Computer nicht mehr „studio“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+    choice leave_unnamed: Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
+    choice leave_unnamed, on Laptop: Soll Laptop nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+    choice leave_unnamed, on one without a name: Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
     choice set, but no target: Einen Computer zur Zentrale für alle deine Computer machen?
 
 confirm_pairing_with_other_computer (sentence)

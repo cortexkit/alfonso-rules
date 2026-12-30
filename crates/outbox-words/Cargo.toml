@@ -1,0 +1,21 @@
+[package]
+name = "outbox-words"
+description = "Words for messages that wait or have stopped in Alfonso"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+cause-words.workspace = true
+chat-outbox = { path = "../chat-outbox" }
+chat-words.workspace = true
+sentences.workspace = true
+serde_json.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true

@@ -6,6 +6,7 @@ mod history;
 mod hostile;
 mod pages;
 mod questions;
+mod recovery_transfer;
 mod refused;
 mod routing;
 mod samples;

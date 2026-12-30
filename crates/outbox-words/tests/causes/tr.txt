@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: Bir hesap bekleniyor | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Denemelerin biteceği zaman: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Bir hesap bekleniyor | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Denemelerin biteceği zaman: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: Bir hesap bekleniyor | Sohbet Görünümleri kapanıyor. Denemelerin biteceği zaman: <at 1800000120000>.
+  room: Bir hesap bekleniyor | Fonsonun kullandığı hesap, kullanım sınırına ulaştı. Denemelerin biteceği zaman: <at 1800000120000>.
+
+Waiting, next first, key
+  Fonso: Bir hesap bekleniyor | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Sonraki deneme: <at 1800000060000>.
+    [Step(OpenSignIns)]
+  room: Bir hesap bekleniyor | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Sonraki deneme: <at 1800000060000>.
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: Den hazır değil | Sohbet Görünümleri için bir izin eksik. Denemelerin biteceği zaman: <at 1800000120000>.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den hazır değil | Ajan Koordinasyonu için bir izin eksik. Denemelerin biteceği zaman: <at 1800000120000>.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: Duraklatıldı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Yanıt devam edince mesajınız gönderilecek.
+    [Step(OpenSignIns)]
+  room: Duraklatıldı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Yanıt devam edince mesajınız gönderilecek.
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: Den hazır değil | Sohbet Görünümleri kapanıyor. Mesaj ilk fırsatta gönderilecek.
+  room: Den hazır değil | Ajan Koordinasyonu bir sorun yaşıyor. Mesaj ilk fırsatta gönderilecek.
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: Den hazır değil | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Mesaj ilk fırsatta gönderilecek.
+    [Step(OpenSignIns)]
+  room: Den hazır değil | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Mesaj ilk fırsatta gönderilecek.
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: Den hazır değil | Sohbet Görünümleri için bir izin eksik. Mesaj ilk fırsatta gönderilecek.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den hazır değil | Ajan Koordinasyonu için bir izin eksik. Mesaj ilk fırsatta gönderilecek.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: Gönderilemedi | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin.
+    [Step(OpenSignIns)]
+  room: Gönderilemedi | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin.
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: Gönderilemedi | Sohbet Görünümleri kapanıyor. Yeniden başladığında tekrar deneyin.
+  room: Gönderilemedi | Ajan Koordinasyonu bir sorun yaşıyor.
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: Gönderilemedi | Sohbet Görünümleri için bir izin eksik.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Gönderilemedi | Ajan Koordinasyonu için bir izin eksik.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: Rowan adlı Fonsoya ulaşmadı | Bu mesaj modele ulaşmadı. Sohbet Görünümleri kapanıyor. Mesajı yeniden gönderin.
+  room: The Lantern odasına ulaşmadı | Bu mesaj modele ulaşmadı. Sohbet Görünümleri kapanıyor. Mesajı yeniden gönderin.
+
+Stopped after refusals, key
+  Fonso: Rowan adlı Fonsoya ulaşmadı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin.
+    [Step(OpenSignIns)]
+  room: The Lantern odasına ulaşmadı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin.
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: Rowan adlı Fonsoya ulaşmadı | Sohbet Görünümleri kapanıyor. Yeniden başladığında tekrar deneyin.
+  room: The Lantern odasına ulaşmadı | Fonsonun kullandığı hesap, kullanım sınırına ulaştı.
+
+Stopped until a time, key
+  Fonso: Rowan adlı Fonsoya ulaşmadı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Şu zamandan sonra yeniden gönderebilirsiniz: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: The Lantern odasına ulaşmadı | Anthropic anahtarınızı kabul etmiyor. Yeni bir anahtar kaydedin. Şu zamandan sonra yeniden gönderebilirsiniz: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: Rowan adlı Fonsoya ulaşmadı | Sohbet Görünümleri kapanıyor. Şu zamandan sonra yeniden gönderebilirsiniz: <at 1800000120000>.
+  room: The Lantern odasına ulaşmadı | Fonsonun kullandığı hesap, kullanım sınırına ulaştı. Şu zamandan sonra yeniden gönderebilirsiniz: <at 1800000120000>.

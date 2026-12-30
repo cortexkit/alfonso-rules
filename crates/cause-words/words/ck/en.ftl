@@ -1537,6 +1537,8 @@ programs_changed = { $computer ->
     .short = Programs changed during the restore
     .help = Undo the restore, then make a new plan.
 
+remove_lost_computer = Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+
 # This version can’t remove the lost computer from the account as part of the restore.
 remove_lost_unavailable = This version of { -cortexkit } can’t remove a lost computer from your account during a restore.
     .short = The restore can’t remove the lost computer

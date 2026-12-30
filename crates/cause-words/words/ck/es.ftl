@@ -1366,6 +1366,7 @@ programs_changed = { $computer ->
     .short = Los programas han cambiado durante la restauración
     .help = Deshaz la restauración y luego crea un plan nuevo.
 
+remove_lost_computer = Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
 remove_lost_unavailable = Esta versión de { -cortexkit } no puede quitar un equipo perdido de tu cuenta durante una restauración.
     .short = La restauración no puede quitar el equipo perdido
     .help = Quita primero el equipo perdido de tu cuenta y luego vuelve a empezar.

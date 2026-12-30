@@ -28,3 +28,40 @@
 -third-party-harnesses = Üçüncü Taraf Ajan Programları
 -usage-limits = Kullanım Sınırları
 -voice-and-media = Ses ve Medya
+
+# The device showing the words, inside a sentence.
+-this-device = { $word ->
+    [android_phone] bu telefon
+    [iphone] bu iPhone
+    [ipad] bu iPad
+   *[computer] bu bilgisayar
+}
+
+-check-method = { $word ->
+    [fingerprint] parmak izinizle
+    [face] yüzünüzle
+    [screen_lock] ekran kilidinizle
+    [face_id] Face ID ile
+    [touch_id] Touch ID ile
+    [windows_hello] Windows Hello ile
+    [password] parolanızla
+   *[then_verify] kimlik doğrulamasıyla
+}
+-check-method-first = { $word ->
+    [fingerprint] Parmak izinizle
+    [face] Yüzünüzle
+    [screen_lock] Ekran kilidinizle
+    [face_id] Face ID ile
+    [touch_id] Touch ID ile
+    [windows_hello] Windows Hello ile
+    [password] Parolanızla
+   *[then_verify] Kimlik doğrulamasıyla
+}
+
+# The same device at the start of a sentence.
+-this-device-first = { $word ->
+    [android_phone] Bu telefon
+    [iphone] Bu iPhone
+    [ipad] Bu iPad
+   *[computer] Bu bilgisayar
+}

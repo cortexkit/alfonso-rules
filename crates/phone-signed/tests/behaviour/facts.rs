@@ -87,6 +87,23 @@ fn in_the_owners_words(facts: &Facts) -> Value {
                     "kind": "agent_secret", "secret": {"name": name, "incarnation": secret_version},
                     "destination": destination(goes_to, &Value::Null),
                 }),
+                Wants::Program {
+                    name,
+                    secret_version,
+                    program,
+                    path,
+                    file,
+                    argument_lines,
+                    folder,
+                    purpose,
+                    expects,
+                    undoable,
+                } => json!({
+                    "kind": "local_program", "workdir": folder,
+                    "program": {"kind": "file", "name": program, "path": path, "file": file, "argument_lines": argument_lines,
+                        "secret": {"name": name, "incarnation": secret_version}, "purpose": purpose, "expects": expects,
+                        "undoable": match undoable { Undoable::Yes => "yes", Undoable::No => "no", Undoable::Unknown => "unknown" }},
+                }),
                 Wants::Sudo {
                     name,
                     secret_version,

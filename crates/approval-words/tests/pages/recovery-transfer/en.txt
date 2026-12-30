@@ -1,0 +1,494 @@
+=== List: pending ===
+Asker: Approval needed
+Place: On Café Oak
+Line: Give the recovery key of Café Oak to Lake Desk 🦆?
+
+=== Page with actions ===
+Who: Approval needed
+Place: On Café Oak
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+Yes: Give recovery key
+
+=== Missing state ===
+Who: Approval needed
+Place: On the computer
+Signed question: This request can’t be read here, so it can’t be allowed.
+
+=== List: Missing state ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.
+
+=== Unknown state ===
+Who: Approval needed
+Place: On the computer
+Signed question: This request can’t be read here, so it can’t be allowed.
+
+=== List: Unknown state ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.
+
+=== Preparing ===
+Who: Approval needed
+Place: On Café Oak
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: Setting up approvals from this phone for Café Oak…
+
+=== Unreadable statement ===
+Who: Approval needed
+Place: On the computer
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+No yes: This request can’t be read here, so it can’t be allowed.
+
+=== List: Unreadable statement ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.
+
+=== Markers disagree ===
+Who: Approval needed
+Place: On the computer
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+No yes: This request contradicts itself, so it can’t be allowed. Decline it.
+
+=== Other vault ===
+Who: Approval needed
+Place: On the computer
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+No yes: This request names the vault of another computer, so you can only decline it.
+
+=== List: Other vault ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.
+
+=== Ineligible wrapper ===
+Who: Approval needed
+Place: On the computer
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+No yes: This request contradicts itself, so it can’t be allowed. Decline it.
+
+=== Computer has no name ===
+Who: Approval needed
+Place: On Café Oak
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: This phone doesn’t know which computer this is about, so it can’t be allowed from here. You can still decline it.
+
+=== No usable key ===
+Who: Approval needed
+Place: On Café Oak
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: This phone isn’t set up to approve on Café Oak yet. You can still decline.
+
+=== Waiting for a live read ===
+Who: Approval needed
+Place: On Café Oak
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: Checking the request on Café Oak…
+
+=== Request over by trusted time ===
+Who: Approval needed
+Place: On Café Oak
+End: Expires in <left until 1>
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: This request has expired. The Fonso has to ask again.
+
+=== System prompt ===
+Title: Give the recovery key of Café Oak to Lake Desk 🦆?
+Line: From · Café Oak (…5abc782d) · To · Lake Desk 🦆 (…747a14d6)
+
+=== Signing ===
+Who: Approval needed
+Place: On Café Oak
+State: Waiting for you to verify it’s you…
+End: Expires in <left until 3600000>
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Rechecking ===
+Who: Approval needed
+Place: On Café Oak
+State: Waiting for you to verify it’s you…
+End: Expires in <left until 3600000>
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Allow on its way ===
+Who: Approval needed
+Place: On Café Oak
+State: Sending your answer…
+End: Expires in <left until 3600000>
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Not sent ===
+Who: Approval needed
+Place: On Café Oak
+News: Nothing was sent. Café Oak couldn’t be reached.
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+Yes: Give recovery key
+
+=== Decline on its way ===
+Who: Approval needed
+Place: On Café Oak
+State: Sending your answer…
+End: Expires in <left until 3600000>
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+No yes: Setting up approvals from this phone for Café Oak…
+
+=== Declined from this page ===
+Who: Approval needed
+Place: On Café Oak
+State: You declined it
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Decline lost to another answer ===
+Who: Approval needed
+Place: On Café Oak
+State: Allowed on another device
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Changed during signing ===
+Who: Approval needed
+Place: On Café Oak
+News: The request changed. Nothing was sent.
+Option: Decline
+Signed question: Give the recovery key of Café Oak to New recipient?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: New recipient (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing New recipient doesn’t take the key back
+No yes: Checking the request on Café Oak…
+
+=== Allowed, no known answerer ===
+Who: Approval needed
+Place: On Café Oak
+State: Allowed
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Allowed on another device or at the computer ===
+Who: Approval needed
+Place: On Café Oak
+State: Allowed on another device
+Signed question: Give the recovery key of Café Oak to Café Oak?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: To
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Café Oak doesn’t take the key back
+
+=== Declined ===
+Who: Approval needed
+Place: On Café Oak
+State: Declined
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Withdrawn ===
+Who: Approval needed
+Place: On Café Oak
+State: Withdrawn before you answered
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Expired ===
+Who: Approval needed
+Place: On Café Oak
+State: Expired without an answer
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Unclear answer ===
+Who: Approval needed
+Place: On Café Oak
+State: Already answered: a choice this app cannot name
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== List: ended ===
+Asker: Approval needed
+Place: On Café Oak
+Line: Give the recovery key of Café Oak to Lake Desk 🦆?
+
+=== Uncertain attempt ===
+Who: Approval needed
+Place: On Café Oak
+State: It isn’t known whether this was allowed. Look on Café Oak.
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+Try again: Try again
+
+=== Approval recorded ===
+Who: Approval needed
+Place: On Café Oak
+State: Approval recorded
+Signed question: Give the recovery key of Café Oak to Lake Desk 🦆?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (…5abc782d)
+Transfer detail: To
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Lake Desk 🦆 doesn’t take the key back
+
+=== Colliding ID suffixes ===
+Who: Approval needed
+Place: On Café Oak
+Signed question: Give the recovery key of Café Oak to Café Oak?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: To
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing Café Oak doesn’t take the key back
+No yes: Setting up approvals from this phone for Café Oak…
+
+=== System prompt: full IDs ===
+Title: Give the recovery key of Café Oak to Café Oak?
+Line: From · Café Oak (9a1b770246dc582398a10d395abc782d) · To · Café Oak (cc397b399340c1ac6b296d735abc782d)
+
+=== List: longest names ===
+Asker: Approval needed
+Place: On Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Line: Give the recovery key of Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA to ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+
+=== Page with actions: longest names ===
+Who: Approval needed
+Place: On Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: Give the recovery key of Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA to ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+Transfer: Recovery key for another computer
+Transfer detail: From
+Explanation: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d)
+Transfer detail: To
+Explanation: ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+Transfer detail: What it opens
+Explanation: Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+Transfer detail: Later
+Explanation: Removing ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ doesn’t take the key back
+Yes: Give recovery key
+
+=== System prompt: longest names ===
+Title: Give the recovery key of Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA to ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩?
+Line: From · Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d) · To · ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+
+=== Unrenderable sender ===
+Who: Approval needed
+Place: On the computer
+News: Nothing was approved. Verifying it’s you didn’t complete.
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+
+=== List: unrenderable sender ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.
+
+=== Unrenderable receiver ===
+Who: Approval needed
+Place: On the computer
+News: Nothing was approved. Verifying it’s you didn’t complete.
+End: Expires in <left until 3600000>
+Option: Decline
+Signed question: This request can’t be read here, so it can’t be allowed.
+
+=== List: unrenderable receiver ===
+Asker: Approval needed
+Place: On the computer
+Line: This version of Alfonso can’t read this request.

@@ -88,6 +88,24 @@ chat_already_here = One of these chats was already imported.
 chat_module_unusable = { $module } is allowed to look into your chats, but it can’t do that in this one, so the chat didn’t start.
     .help = Update { $module }, or turn it off.
 
+# This can be either a Fonso’s chat or a quick session. The row supplies the name if known.
+chat_moving = The chat is moving to another computer or switching to another program.
+    .help = Try again when the move is finished.
+
+# The program that runs the chat doesn't answer right now.
+chat_program_not_running = { $program ->
+        [missing] The chat program isn’t responding.
+       *[other] { $program } isn’t responding.
+    }
+    .help = Check that it’s running, then try again.
+
+# The installed version of the program that runs the chat can't follow a moved folder.
+chat_program_too_old = { $program ->
+        [missing] The chat program needs an update to use the new folder.
+       *[other] { $program } needs an update to use the new folder.
+    }
+    .help = Install the updates, then try again.
+
 # The program that runs a Fonso's chat doesn't say whether it is busy, so its messages wait.
 chat_state_unreadable = Messages to a Fonso wait, because its program doesn’t say whether it is busy. They’re kept.
 
@@ -165,6 +183,26 @@ folder_not_readable = { $folder ->
 # The whole disk or the whole home folder was chosen.
 folder_too_broad = This is your whole disk or your whole home folder.
     .help = Choose a folder inside of it.
+
+# A Fonso can't take messages yet, because its computer was replaced by another one, is used again, or has its data from a backup. The reason says what is still missing.
+fonso_admission_wait = { $reason ->
+        [computer_replaced] Another computer took over. Messages are answered there now.
+        [residence_pending] After a copy or restore, { -cortexkit } still needs to check where this Fonso works.
+        [replacement_summary_pending] The original computer is back in use. { -cortexkit } is checking which work was interrupted.
+        [folder_not_approved] The project folder still needs approval after the restore.
+        [restored_chat_pending] { -cortexkit } is checking the restored chat with the program that runs it.
+        [restored_chat_missing] This Fonso can’t answer because its chat is missing after the restore.
+       *[other] This Fonso can’t take messages yet.
+    }
+    .help = { $reason ->
+        [computer_replaced] Continue on the replacement computer.
+        [residence_pending] Make sure the computer is online. If the check doesn’t finish, check for updates.
+        [replacement_summary_pending] Messages wait until the check finishes.
+        [folder_not_approved] Approve the project folder or choose its current location.
+        [restored_chat_pending] Messages wait until the check finishes.
+        [restored_chat_missing] Restore a backup that includes the chat or hire a new Fonso for the work.
+       *[other] Check the Fonso’s status on its computer.
+    }
 
 # The Fonso is archived.
 fonso_archived = { $fonso ->
@@ -732,6 +770,10 @@ program_keeps_model = The program that runs this chat can’t change the model o
 program_not_ready = { $program } can’t start a chat right now.
     .help = Try again in a moment, or choose another program.
 
+# The project's folder is being moved right now, so nothing new starts in it for a moment.
+project_folder_changing = This project’s folder is being moved right now, so nothing new starts in it.
+    .help = Try again in a moment.
+
 # None of the project's folders is on this computer, or the chosen one isn't.
 project_folder_not_here = { $folder ->
         [missing] { $computer ->
@@ -852,6 +894,9 @@ records_skipped = { -agent-coordination } skipped some messages that it couldn�
 # A field of the release has a value that can't be used.
 release_details_wrong = Something in the details of this release can’t be used.
     .help = Check the details, then try again.
+
+release_has_local_skills = This persona can’t be released, because it uses skill folders that only this computer has.
+    .help = Publish those skills first, or take them out of the persona.
 
 # The persona builds on one that isn't in the Catalog, so others couldn't install it.
 release_needs_catalog_base = This persona can’t be published, because it builds on one that isn’t in the Catalog.
@@ -1144,6 +1189,12 @@ switch_saving_stalled = Saving this Fonso’s older messages made no progress fo
 switch_stopped = The change to another program stopped before it finished.
     .help = Try again later.
 
+switch_summary_spend_limit = { $resets ->
+        [missing] The Fonso’s chat needed a summary first, but a spending limit is reached. Nothing moved.
+       *[other] The Fonso’s chat needed a summary first, but a spending limit is reached. Nothing moved. Limit reset: { $resets }.
+    }
+    .help = Raise the limit or wait for it to reset before starting a new move.
+
 # The summary of the chat made no progress for an hour, so the change was given up. Nothing changed.
 switch_summary_stalled = The summary of this chat made no progress for an hour, so nothing changed.
     .help = Try again later.
@@ -1167,6 +1218,22 @@ switch_turn_waits_for_sign_in = This Fonso is in the middle of an answer that wa
 # The Fonso's turn waits for the person's answer about a spending limit.
 switch_turn_waits_for_spending = This Fonso is in the middle of an answer that waits for you to decide about a spending limit.
     .help = Decide, or stop that answer. Then try again.
+
+# A running task has already switched models. No payment decision is needed.
+task_goes_on_without_extra_cost = Goes on with a model that costs nothing extra, because a spending limit was reached. You don’t have to do anything.
+
+# The task has not started. Anything new must stay general, without printing a service code. Agent Coordination names what is missing since 0.1.14.
+task_waits_for_model = { $waits_for ->
+    [missing] Waits for a model.
+    [paid_choice] Waits for your decision about a pay-per-use key.
+    [concurrency_full] Waits because its model already runs as many tasks as its account allows.
+    [routing_outage] Waits because { -ai-model-routing } isn’t answering.
+   *[other] Waits for a model.
+}
+
+# Title and body of the notice. Use the actual page name in this language.
+work_waits_for_paid_choice = Work waits for your decision about a pay-per-use key.
+work_waits_for_paid_choice_more = The only model that could do it uses a key where you pay for each use. Decide on the page “Sign-ins & keys” whether Fonsos may use it. Without your yes, the work goes on waiting.
 
 # The account that the task ran on is used up. The work can go on after the reset or with another model.
 task_account_used_up = The account for this task is used up.
@@ -1268,6 +1335,10 @@ tools_with_same_name = { $tool ->
 turn_failed = The last answer ended with an error.
     .help = Write again to go on.
 
+# The chat is answering right now.
+turn_running = A reply is in progress.
+    .help = Try again when it has finished.
+
 # Updates to other parts and computers have been waiting for five minutes or more. They go out by themselves.
 updates_waiting = Updates from { -agent-coordination } are going out slowly, so the apps and your other computers may show something old for a while.
 
@@ -1294,6 +1365,14 @@ wakeups_stuck = Automations can’t wake your Fonsos right now. The wake-ups are
 
 # What Agent Coordination knows about running work and what is stored differ.
 work_records_differ = { -agent-coordination }’s records of running work don’t match what is saved.
+
+# Workers, lookups, reviews or hires are at work in the folder. The service sends a positive count.
+work_running = { $count ->
+        [0] Tasks are still running in this folder.
+        [one] One task is still running in this folder.
+       *[other] { $count } tasks are still running in this folder.
+    }
+    .help = Try again when the work is finished.
 
 # The task has already ended.
 worker_ended = This task has already ended.
@@ -1357,6 +1436,7 @@ change_not_possible = The change from { $from } to { $to } was given up. { $why 
         [older_messages_not_saved] { $from } can’t save the Fonso’s older messages for { $to } yet.
         [older_messages_not_read] { $to } can’t read the Fonso’s older messages yet. Update { -cortexkit }, then try again.
         [memory_left_behind] { $to } didn’t get the Fonso’s memory. Try again. If it stops there again, { $from } needs an update.
+        [spending_limit] The Fonso’s chat needed a summary first, but a spending limit is reached. Raise the limit, or try again when it starts anew.
        *[other] Nothing moved. The Fonso’s page says more.
     }
 
@@ -1438,6 +1518,23 @@ chat_module_gone_needed_more = { $fonsos ->
 # No to the module.
 do_not_allow = Don’t allow
 
+# Fonsos can't take messages for ten minutes or longer, because their computer was replaced or its data was restored.
+fonso_admission_wait_notice = { $computer ->
+        [here] { $fonsos } can’t take messages on this computer right now.
+        [unnamed] { $fonsos } can’t take messages on one of your computers right now.
+       *[other] { $fonsos } can’t take messages on { $computer } right now.
+    }
+
+# The text below the title of `fonso_admission_wait_notice`: why they can't take messages, and what the person can do. It is about one or more Fonsos, so it names none.
+fonso_admission_wait_notice_more = { $reason ->
+        [computer_replaced] The computer was replaced by another one, and messages are answered there.
+        [residence_pending] The computer’s data was copied or restored, and { -cortexkit } still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+        [replacement_summary_pending] The computer is used again after another one had taken its place, and { -cortexkit } is still finding out which work was cut off. Messages wait until then.
+        [folder_not_approved] The data comes from a backup, and the project’s folder isn’t approved on the computer yet. Approve it, or choose where the folder is now. Messages wait until then.
+        [restored_chat_pending] The data comes from a backup, and { -cortexkit } is still checking the chat with the program that runs it. Messages wait until then.
+       *[restored_chat_missing] There is no chat on the computer, and nobody can answer without one. Bring back a backup that has the chat, or hire a new Fonso for the work.
+    }
+
 # Title of a notice. A Fonso came back from a backup, but its chat wasn't in it.
 fonso_chat_missing = { $fonso }’s chat isn’t in the backup.
 
@@ -1477,6 +1574,29 @@ fonso_files_stayed = { $computer ->
 
 # The text below the title of `fonso_files_stayed`.
 fonso_files_stayed_more = They are in { $folder }. Copy the ones that it needs to its new computer, and ask { $fonso } there which folder it works in.
+fonso_files_left_more = All the files are still in { $folder }. { $count ->
+        [1] Left out: { $files }
+       *[other] { $count } files were left out: { $files }
+    }
+fonso_files_not_archived = { $how ->
+        [all] { $fonso }’s own files aren’t in the archive.
+       *[some] Some of { $fonso }’s own files aren’t in the archive.
+    }
+fonso_files_not_archived_more = The files are still in { $folder }. Archiving doesn’t delete them.
+fonso_files_not_written = { $computer ->
+        [here] Some of { $fonso }’s own files couldn’t be written on this computer.
+        [unnamed] Some of { $fonso }’s own files couldn’t be written on its new computer.
+       *[other] Some of { $fonso }’s own files couldn’t be written on { $computer }.
+    }
+fonso_files_not_written_more = All the files are still on the computer that { $fonso } came from. { $count ->
+        [1] Left out: { $files }
+       *[other] { $count } files were left out: { $files }
+    }
+fonso_files_stayed_some = { $computer ->
+        [here] Some of { $fonso }’s own files stayed on this computer.
+        [unnamed] Some of { $fonso }’s own files stayed on the old computer.
+       *[other] Some of { $fonso }’s own files stayed on { $computer }.
+    }
 
 # The Fonso's folder isn't approved in its project any more, so it gets no messages.
 fonso_folder_not_approved = { $fonso } waits until you approve its folder.
@@ -1818,6 +1938,12 @@ program_takes_no_messages = Messages aren’t reaching { $module }.
 # The text below the title of `program_takes_no_messages`.
 program_takes_no_messages_more = { $fonsos } got none for { $stuck }. They wait and arrive once it works again.
 
+# Title of a notice. The folder of a project was taken out of it while chats worked there, and no other folder took its place.
+project_folder_gone = Some chats have lost their project’s folder.
+
+# The text below the title of `project_folder_gone`.
+project_folder_gone_more = The folder { $folder } was taken out of its project, and no other folder took its place. The Fonsos and quick sessions that worked there wait. To let them go on, add this folder to the project again.
+
 # An update was undone or a backup was put back, so what happened in between is missing in the records.
 records_set_back = { -cortexkit }’s records are from an earlier time.
 
@@ -2052,6 +2178,12 @@ work_waits_for_room_more = { $count ->
        *[other] { $count } tasks have waited since { $since }.
     } The next try is at { $next }, and the work goes on by itself.
 
+# Title of a notice. A project's folder was moved. The folder in which a coding worker did its work isn't connected to the new place yet.
+worker_folder_not_joined = A coding worker’s folder isn’t connected to its moved project.
+
+# The text below the title of `worker_folder_not_joined`. The command at its end is typed as it is, so it stays in English, and nothing stands behind it.
+worker_folder_not_joined_more = All its files are still in { $folder }. This is tried again every minute. To repair it yourself, open the project’s new folder in a terminal and run: git worktree repair
+
 # After the person took the permission back, below the row on the Permissions page.
 hook_removed_both = From now on, your Fonsos’ tool calls run without its check, and they see your messages and tool results without its changes.
 
@@ -2105,3 +2237,13 @@ module_refused_to_say = The module { $module } runs, but refused to say what it 
 
 # Heading of a row on the Permissions page: the permission is about the person's chats.
 your_chats = Your chats
+
+# The package with a Fonso's persona (its instructions and settings) isn't installed on its computer any more, for example because the computer joined others that don't have it. The Fonso goes on working.
+fonso_persona_missing = { $computer ->
+        [here] { $fonso }’s persona isn’t installed on this computer any more.
+        [unnamed] { $fonso }’s persona isn’t installed on its computer any more.
+       *[other] { $fonso }’s persona isn’t installed on { $computer } any more.
+    }
+
+# The text below the title of `fonso_persona_missing`. A Fonso's page is its page in Alfonso.
+fonso_persona_missing_more = { $fonso } goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on { $fonso }’s page.

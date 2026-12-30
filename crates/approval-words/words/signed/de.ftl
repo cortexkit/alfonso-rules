@@ -248,6 +248,11 @@ secret_sudo_on = { $home ->
    *[other] Wird von sudo auf { $home } verwendet
 }
 secrets_never_seen = Der Fonso sieht sie nie. Der Computer fügt sie in die Anfragen des Fonsos ein.
+settings_change = { $count ->
+    [one] Änderung an einer Einstellung von CortexKit
+   *[other] Änderungen an { $count } Einstellungen von CortexKit
+}
+
 settings_changed_in_files = { $count ->
     [one] In den Dateien von CortexKit wurde eine Einstellung geändert
    *[other] In den Dateien von CortexKit wurden { $count } Einstellungen geändert
@@ -359,6 +364,28 @@ wants_ssh = { $asker ->
        *[other] Etwas auf { $home } möchte sich bei „{ $host }“ anmelden
     }
 }
+wants_program = { $home ->
+    [unnamed] Der Computer für diese Anfrage ist hier nicht bekannt
+   *[other] { $asker ->
+        [worker] { $fonso ->
+            [unnamed] Ein Hilfsagent eines Fonsos möchte { $program } auf { $home } ausführen
+           *[other] Ein Hilfsagent von { $fonso } möchte { $program } auf { $home } ausführen
+        }
+        [unknown_worker] Ein Hilfsagent möchte { $program } auf { $home } ausführen
+        [unknown_fonso] Ein Fonso, den { WORDS($device, -this-device) } nicht kennt, möchte { $program } auf { $home } ausführen
+        [program_on_home] Ein Programm auf { $home } möchte { $program } ausführen
+       *[other] { $fonso ->
+            [unnamed] Ein Fonso möchte { $program } auf { $home } ausführen
+           *[other] { $fonso } möchte { $program } auf { $home } ausführen
+        }
+    }
+}
+program_gets_password = { $program } erhält das Passwort mit dem Namen „{ $password }“. CortexKit kann nicht prüfen, was { $program } damit macht.
+program_path = Programm
+program_file = Tatsächliche Programmdatei
+program_arguments = Argumente
+program_no_arguments = Argumente: keine
+program_computer = Computer
 wants_sudo = { $asker ->
     [worker] { $fonso ->
         [unnamed] Ein Hilfsagent eines Fonsos möchte einen Befehl als Administrator ausführen

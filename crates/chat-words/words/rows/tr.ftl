@@ -11,6 +11,7 @@ mark_automation = Otomasyon
 mark_ask = Size sorulan soru
 mark_command = Komut
 mark_notice = Duyuru
+mark_mail = Yeni e-posta
 delivery_woken = { $clock ->
     [missing] Uyandırıldı
    *[other] Uyandırıldı: { $clock }

@@ -249,7 +249,7 @@ pub struct Tap {
 }
 
 /// A card, with what is needed to put it in order and to tell its time.
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, PartialEq)]
 pub struct Came {
     /// Which computer it's from.
     pub computer: String,
@@ -273,7 +273,7 @@ pub struct Age {
 }
 
 /// A computer's approvals.
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, PartialEq)]
 pub struct Listed {
     /// Which computer it is.
     pub computer: String,
@@ -284,7 +284,7 @@ pub struct Listed {
 }
 
 /// The end of a reading.
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, PartialEq, Eq)]
 pub enum Reading {
     /// The computer has answered. The whole body.
     Answered(Vec<u8>, Age),
@@ -306,7 +306,7 @@ pub enum Checked {
 }
 
 /// The end of an answer.
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, PartialEq)]
 pub enum Answered {
     /// The computer has answered. The whole body, which can still be a no. The age counts from the sending.
     Answered(Vec<u8>, Age),
@@ -321,6 +321,64 @@ pub enum Answered {
     NotSent,
     /// Nobody knows whether it has arrived. With the card if it could be read *afterwards*.
     NotKnown(Option<Came>),
+}
+
+impl fmt::Debug for Came {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Came")
+            .field("computer", &self.computer)
+            .field("card_bytes", &self.card.get().len())
+            .field("age", &self.age)
+            .finish()
+    }
+}
+
+impl fmt::Debug for Listed {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let sizes: Vec<_> = self.cards.iter().map(|card| card.get().len()).collect();
+        f.debug_struct("Listed")
+            .field("computer", &self.computer)
+            .field("card_bytes", &sizes)
+            .field("age", &self.age)
+            .finish()
+    }
+}
+
+impl fmt::Debug for Reading {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            Self::Answered(bytes, age) => f
+                .debug_struct("Reading::Answered")
+                .field("reply_bytes", &bytes.len())
+                .field("age", age)
+                .finish(),
+            Self::Refused(code, age) => f
+                .debug_struct("Reading::Refused")
+                .field("code_bytes", &code.len())
+                .field("age", age)
+                .finish(),
+            Self::Failed => f.write_str("Reading::Failed"),
+        }
+    }
+}
+
+impl fmt::Debug for Answered {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            Self::Answered(bytes, age) => f
+                .debug_struct("Answered::Answered")
+                .field("reply_bytes", &bytes.len())
+                .field("age", age)
+                .finish(),
+            Self::Refused { code, message } => f
+                .debug_struct("Answered::Refused")
+                .field("code_bytes", &code.len())
+                .field("message_bytes", &message.len())
+                .finish(),
+            Self::NotSent => f.write_str("Answered::NotSent"),
+            Self::NotKnown(card) => f.debug_tuple("Answered::NotKnown").field(card).finish(),
+        }
+    }
 }
 
 /// Something to be done, in the order given.
@@ -397,12 +455,18 @@ pub struct Call {
     pub params: String,
 }
 
-/// Without the parameters if they hold a signature or the challenge of a text: with it they are a permission, and belong into no
-/// log.
+/// Answer parameters can carry a permission. Other calls can also contain signing material or a text challenge.
 impl fmt::Debug for Call {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        let secrets = ["signature_b64url", "previewChallenge", "\"inputs\":"];
-        let is_secret = secrets.iter().any(|name| self.params.contains(name));
+        let secrets = [
+            "signature_b64url",
+            "statement_b64url",
+            "envelope_b64url",
+            "previewChallenge",
+            "\"inputs\":",
+        ];
+        let is_secret = self.operation == "consent.answer"
+            || secrets.iter().any(|name| self.params.contains(name));
         let params: &dyn fmt::Debug = if is_secret { &"secret" } else { &self.params };
         f.debug_struct("Call")
             .field("computer", &self.computer)

@@ -2,6 +2,10 @@ account_not_enabled
     all: Esta cuenta no tiene acceso a «Compilaciones remotas».
         help: Inicia sesión con una cuenta que tenga acceso.
 
+account_permission_missing
+    all: «Compilaciones remotas» no tiene permiso para usar tu cuenta de CortexKit.
+        help: Comprueba la instalación de «Compilaciones remotas».
+
 account_unavailable
     all: El servicio de cuentas no pudo confirmar tu sesión para «Compilaciones remotas».
         help: Comprueba la conexión de red. «Compilaciones remotas» lo seguirá intentando.

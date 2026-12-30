@@ -183,6 +183,13 @@ extra_run (label)
 extra_step (label)
     all: Yalnızca bu adım için ek harcama
 
+images (value)
+    all: 2 resim
+    count 0: 0 resim
+    count 1: 1 resim
+    count 5: 5 resim
+    count 1000000: 1000000 resim
+
 limit_amount (sentence)
     all: Günlük sınırınız 20 USD.
     period month: Aylık sınırınız 20 USD.
@@ -216,11 +223,32 @@ limit_used (sentence)
     period month, scope project: Bu projenin 20 USD olan aylık sınırı doldu.
     period month, scope alfonso: Bu Fonsonun 20 USD olan aylık sınırı doldu.
 
-make_for (sentence)
-    all: “model.json” 20 USD karşılığında oluşturulsun mu?
+make_images (sentence)
+    all: 2 resim oluşturulsun mu?
+    count 0: 0 resim oluşturulsun mu?
+    count 1: 1 resim oluşturulsun mu?
+    count 5: 5 resim oluşturulsun mu?
+    count 1000000: 1000000 resim oluşturulsun mu?
 
-make_output (sentence)
-    all: “model.json” oluşturulsun mu?
+make_music (sentence)
+    all: 2 müzik parçası oluşturulsun mu?
+    count 0: 0 müzik parçası oluşturulsun mu?
+    count 1: 1 müzik parçası oluşturulsun mu?
+    count 5: 5 müzik parçası oluşturulsun mu?
+    count 1000000: 1000000 müzik parçası oluşturulsun mu?
+
+make_speech (sentence)
+    all: Metin seslendirilsin mi?
+
+make_transcript (sentence)
+    all: Kayıtta söylenenler yazıya dökülsün mü?
+
+make_videos (sentence)
+    all: 2 video oluşturulsun mu?
+    count 0: 0 video oluşturulsun mu?
+    count 1: 1 video oluşturulsun mu?
+    count 5: 5 video oluşturulsun mu?
+    count 1000000: 1000000 video oluşturulsun mu?
 
 media_allowance (label)
     all: Genel medya bütçesi
@@ -239,6 +267,9 @@ media_balance (value)
 media_cost (value)
     all: Tahmini 20 USD; bunun için 20 USD ayrılacak
 
+media_length (value)
+    all: 1:30
+
 media_limit (label)
     all: Genel günlük sınır
     period month: Genel aylık sınır
@@ -252,11 +283,29 @@ media_limit (label)
 media_reservation (sentence)
     all: Tahmini maliyet: 20 USD. Bunun için 20 USD ayrılacak.
 
+media_size (value)
+    all: 2 × 2
+    height 0: 2 × 0
+    height 1: 2 × 1
+    height 5: 2 × 5
+    height 1000000: 2 × 1000000
+    width 0: 0 × 2
+    width 1: 1 × 2
+    width 5: 5 × 2
+    width 1000000: 1000000 × 2
+
 media_title (title)
     all: Medya harcamasına izin verilsin mi?
 
 model (label)
     all: Model
+
+music_pieces (value)
+    all: 2 müzik parçası
+    count 0: 0 müzik parçası
+    count 1: 1 müzik parçası
+    count 5: 5 müzik parçası
+    count 1000000: 1000000 müzik parçası
 
 need_approval (label)
     all: Onay neden gerekiyor
@@ -325,6 +374,20 @@ search_resume (sentence)
 search_waiting (sentence)
     all: Aramayı isteyen program hâlâ bekliyorsa “Bir kez izin ver” bu aramayı başlatır.
 
+speech_clips (value)
+    all: 2 seslendirme
+    count 0: 0 seslendirme
+    count 1: 1 seslendirme
+    count 5: 5 seslendirme
+    count 1000000: 1000000 seslendirme
+
+spoken_characters (value)
+    all: 2 karakterlik metin
+    count 0: 0 karakterlik metin
+    count 1: 1 karakterlik metin
+    count 5: 5 karakterlik metin
+    count 1000000: 1000000 karakterlik metin
+
 step_cost (sentence)
     all: Sonraki adımın maliyeti 20 USD olabilir.
 
@@ -336,3 +399,17 @@ step_over_limit (title)
 
 tracker (label)
     all: Harcama Takibi
+
+transcripts (value)
+    all: 2 yazılı döküm
+    count 0: 0 yazılı döküm
+    count 1: 1 yazılı döküm
+    count 5: 5 yazılı döküm
+    count 1000000: 1000000 yazılı döküm
+
+videos (value)
+    all: 2 video
+    count 0: 0 video
+    count 1: 1 video
+    count 5: 5 video
+    count 1000000: 1000000 video

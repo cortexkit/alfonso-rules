@@ -93,3 +93,18 @@ command_title
 
 link_title
     Sayfayı aç
+
+github_admin_left
+    Artık acme yöneticisi olmadığınız için CortexKit’in GitHub uygulamasının bu hesapla bağlantısı kesildi. Bir acme yöneticisi bağlantıyı kurabilir.
+
+github_app_removed
+    CortexKit’in GitHub uygulaması GitHub’da acme hesabından kaldırıldı. Bu hesabın depolarıyla ilgili bildirim almak için uygulamayı oraya yeniden yükleyin.
+
+github_moved
+    acme artık başka bir CortexKit hesabına bağlı.
+
+github_disconnected
+    acme ile CortexKit’in GitHub uygulaması arasındaki bağlantı kesildi. Bu hesabın depolarıyla ilgili bildirim almak için bağlantıyı yeniden kurun.
+
+github_ended
+    CortexKit’in GitHub uygulaması artık acme hesabına bağlı değil.

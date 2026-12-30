@@ -200,6 +200,7 @@ mod settings;
 mod sign;
 mod statement;
 mod time;
+mod transfer;
 mod value;
 mod vault;
 
@@ -218,7 +219,7 @@ pub use permission::{
     Ability, Automation, Computer, Decision, Destination, Effect, Holder, Named, Permission,
     Record, Resource, ResourceKind, Row, Rule, Subject, SubjectKind, VaultRequest,
 };
-pub use plugin::{PluginAccess, plugin_access};
+pub use plugin::{PluginAccess, ToolRule, ToolTarget, plugin_access, tool_rule};
 pub use prepared::{
     HistoryNames, Lift, PressedRecord, RecordsToSign, RefusedRow, ToPublish, confirmations,
     history_names, history_names_of_all, lift, sign_confirmations,
@@ -236,6 +237,9 @@ pub use sign::{
 };
 pub use statement::VaultCall;
 pub use time::{Clock, Now, TimeState, Timing};
+pub use transfer::{
+    RecoveryTransfer, TransferEnd, TransferNames, TransferState, is_recovery_transfer,
+};
 pub use value::{Compared, Value};
 
 /// Additional features this reader understands for signed cards. Add them to the app's `clientFeatures` only once

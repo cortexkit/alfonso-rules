@@ -21,6 +21,140 @@ use super::{APP, no_naked_quotes, snapshot};
 
 mod localized;
 
+#[test]
+fn a_secret_request_never_names_its_asker_from_an_unsigned_label() {
+    let mut mismatches = Vec::new();
+    let mut identities = Vec::new();
+    for (file, vault, names_fonso) in [
+        ("secret-use-approval-v2/single-phone-get.json", HERE, true),
+        (
+            "secret-use-fleet-statements-v1/local-v2-ssh-get.json",
+            HERE,
+            true,
+        ),
+        (
+            "local-secret-cards-served-v1.3/sudo-vault-get-pending.json",
+            HOME,
+            true,
+        ),
+        (
+            "local-secret-cards-served-v1.3/sudo-vault-worker-get-pending.json",
+            HOME,
+            false,
+        ),
+        (
+            "local-secret-cards-served-v1.3/ssh-vault-get-pending.json",
+            HOME,
+            false,
+        ),
+    ] {
+        let sample = read(&manifest().join("../phone-signed/fixtures").join(file));
+        let mut found = Vec::new();
+        cards(&sample, file, &mut found);
+        assert_eq!(found.len(), 1);
+        let mut card = found[0].1.clone();
+        card["subject"]["label"] = json!("Unverified Cedar");
+        let mut phone = Replay::at_vault(&card, Some(vault));
+        let shown = phone.page();
+        let yes = shown.signed.as_ref().unwrap().yes.as_ref().expect(file);
+        let actions = phone.event(Event::Allow(phone_approval::Allow {
+            version: shown.version,
+            length: yes.choice.id.clone(),
+            things: yes.things.clone(),
+        }));
+        let [Action::Sign(prompt)] = actions.as_slice() else {
+            panic!("expected a prompt for {file}: {actions:?}")
+        };
+        let raw = serde_json::value::to_raw_value(&card).unwrap().into();
+        let listing = phone_approval::glance(&raw, &names(Some(vault)));
+        for language in sentences::Language::ALL {
+            let app = approval_words::App { language, ..APP };
+            let row = glance(&listing, &app);
+            let page = super::page(&shown, &app);
+            let prompt = approval_words::sign(&prompt.words, &app).expect(file);
+            for (place, words) in [
+                ("list", format!("{row:?}")),
+                ("page", format!("{page:?}")),
+                ("prompt", format!("{prompt:?}")),
+            ] {
+                if words.contains("Unverified Cedar") {
+                    mismatches.push((file, place, language));
+                }
+            }
+        }
+        if names_fonso {
+            let Some(phone_approval::Who::Fonso(unknown)) = &shown.who else {
+                panic!("lost the signed requester on {file}")
+            };
+            identities.push((file, unknown.clone()));
+            let mut known = names(Some(vault));
+            known.computers.own_fonsos.push(OwnFonso {
+                agent_id: "agent-A".into(),
+                name: "Juniper".into(),
+            });
+            let named = Replay::with_names(&card, known).page();
+            assert!(
+                text(&super::page(&named, &APP).head.title).contains("Juniper"),
+                "{file}"
+            );
+        }
+    }
+    assert!(mismatches.is_empty(), "unsigned label on {mismatches:?}");
+    assert_eq!(identities.len(), 3);
+    for (file, unknown) in identities {
+        assert_eq!(unknown.id, "agent-A", "{file}");
+        assert!(unknown.needs_id && unknown.name.is_none(), "{file}");
+    }
+}
+
+#[test]
+fn the_program_prompt_names_the_same_run_and_refuses_an_incomplete_warning() {
+    let routes =
+        read(&manifest().join("../phone-signed/fixtures/secret-program-input-v1/routes.json"));
+    let mut raw = routes["paired-phone"]["get"]["reply"]["result"].clone();
+    raw["title"] = json!("An unrelated title");
+    let mut phone = Replay::at_vault(&raw, Some(HERE));
+    let shown = phone.page();
+    let signed = shown.signed.as_ref().unwrap();
+    let yes = signed.yes.as_ref().expect("one usable request");
+    assert_eq!(yes.choice.lasts, Some(phone_signed::Lasts::Once));
+    assert_eq!(yes.things.len(), 1);
+    let actions = phone.event(Event::Allow(phone_approval::Allow {
+        version: shown.version,
+        length: yes.choice.id.clone(),
+        things: yes.things.clone(),
+    }));
+    let [Action::Sign(prompt)] = actions.as_slice() else {
+        panic!("expected one identity check: {actions:?}")
+    };
+    for language in sentences::Language::ALL {
+        let app = approval_words::App { language, ..APP };
+        let words = super::page(&shown, &app).signed.unwrap();
+        assert!(words.yes.is_some());
+        assert_eq!(words.covers.len(), 1);
+        assert!(text(words.reach.as_ref().unwrap()).contains("studio"));
+        assert!(text(words.question.line.as_ref().unwrap()).contains("restic-repo"));
+        let check = approval_words::sign(&prompt.words, &app).unwrap();
+        assert_eq!(check.title, CheckTitle::App(words.question.title));
+        let line = text(&check.line);
+        assert!(line.contains("studio") && !line.contains("Cedar"), "{line}");
+        let mut wrong = prompt.words.clone();
+        wrong.choice.lasts = Some(phone_signed::Lasts::Day);
+        assert!(approval_words::sign(&wrong, &app).is_none());
+        wrong.choice.lasts = Some(phone_signed::Lasts::Once);
+        wrong.choice.reach = phone_signed::Reach::OnlyVault { vault: HOME.into() };
+        assert!(approval_words::sign(&wrong, &app).is_none());
+        let mut incomplete = shown.clone();
+        incomplete.place = phone_approval::Place::On("studio".repeat(100));
+        let hidden = super::page(&incomplete, &app).signed.unwrap();
+        assert!(hidden.yes.is_none());
+        assert!(hidden.requests[0].program.is_none());
+        let mut invalid = prompt.words.clone();
+        invalid.place = incomplete.place;
+        assert!(approval_words::sign(&invalid, &app).is_none());
+    }
+}
+
 const START: i64 = 1_800_000_000_000;
 const STEADY: i64 = 5_000_000;
 const COMPUTER: &str = "computer-studio";
@@ -110,6 +244,10 @@ impl Replay {
     }
 
     fn at_vault(card: &Value, vault: Option<&str>) -> Self {
+        Self::with_names(card, names(vault))
+    }
+
+    fn with_names(card: &Value, names: Names) -> Self {
         let now = Now {
             steady: STEADY,
             real: card["createdAtMs"].as_i64().unwrap_or(START),
@@ -128,7 +266,7 @@ impl Replay {
                 card: serde_json::value::to_raw_value(card).unwrap().into(),
                 age,
             }),
-            names: names(vault),
+            names,
             own_device: Some(OWN.into()),
         }));
         if let Some(number) = actions.into_iter().find_map(|action| {
@@ -329,6 +467,7 @@ fn a_settings_card_has_the_same_words_without_the_page_of_an_approval() {
     let root = manifest().join("../phone-approval/fixtures");
     let place = names(None).computers;
     let mut nos = BTreeSet::new();
+    let mut filed = BTreeMap::new();
     for folder in directories(&root) {
         let set = folder.file_name().unwrap().to_string_lossy().into_owned();
         if !set.starts_with("config-plan") {
@@ -341,6 +480,16 @@ fn a_settings_card_has_the_same_words_without_the_page_of_an_approval() {
             let sample = read(&file);
             let mut found = Vec::new();
             cards(&sample, "", &mut found);
+            // Newer services say what a no does to the file. Then the button can say it, too.
+            let mut coded = Vec::new();
+            for (at, card) in &found {
+                let mut card = (*card).clone();
+                if card.get("declineDoes").is_none() && card.get("answerNote").is_none() {
+                    card["declineDoes"] = serde_json::json!("restores_the_file");
+                    coded.push((format!("{at}, coded"), card));
+                }
+            }
+            found.extend(coded.iter().map(|(at, card)| (at.clone(), card)));
             for (at, card) in found {
                 let raw = serde_json::value::to_raw_value(card).unwrap();
                 let Some(read) = changed_settings(&raw, &place) else {
@@ -355,6 +504,27 @@ fn a_settings_card_has_the_same_words_without_the_page_of_an_approval() {
                 };
                 let own = settings_card(&read, Some("studio"), APP.language);
                 let signed = shown.signed.expect("a settings card is signed");
+                if set == "config-plan-filed-v1" && !at.ends_with(", coded") {
+                    let expected = match file.file_name().unwrap().to_str().unwrap() {
+                        "service-settings-with-decline-does.json"
+                        | "own-file-with-decline-does.json" => "Undo the change",
+                        "own-file.json" | "service-settings.json" | "program-before-write.json" => {
+                            "Don’t use the new settings"
+                        }
+                        "project-file.json" | "project-file-with-decline-does.json" => {
+                            "Keep the approved ones"
+                        }
+                        other => panic!("missing expectation for {other}"),
+                    };
+                    assert_eq!(text(&own.no), expected, "{file:?} {at}");
+                    let counts = filed.entry(file.clone()).or_insert([0, 0]);
+                    if at.starts_with("/operator_reads/") {
+                        counts[0] += 1;
+                    } else {
+                        assert!(at.starts_with("/app_without_config_plan_files/"), "{at}");
+                        counts[1] += 1;
+                    }
+                }
                 let at = format!("{}{at}", file.display());
                 assert_eq!(own.question, signed.question, "{at}");
                 assert_eq!(Some(own.settings), signed.settings, "{at}");
@@ -363,10 +533,19 @@ fn a_settings_card_has_the_same_words_without_the_page_of_an_approval() {
             }
         }
     }
+    assert_eq!(filed.len(), 7);
+    for (file, counts) in filed {
+        assert_eq!(
+            counts,
+            [9, 1],
+            "{file:?}: nine operator reads and one older reader"
+        );
+    }
     let nos: Vec<_> = nos.iter().map(String::as_str).collect();
     assert_eq!(
         nos,
         [
+            "Don’t use the new settings",
             "Keep the approved ones",
             "Undo the change",
             "Undo the changes"

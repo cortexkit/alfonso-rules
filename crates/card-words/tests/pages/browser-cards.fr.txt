@@ -987,9 +987,9 @@ example.com
     Naviguer sur tous les sites web publics | Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1009,9 +1009,9 @@ example.com
     Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1028,9 +1028,9 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1043,7 +1043,7 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
+Navigateur propre au Fonso : étendre l’accès au niveau « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
 
 example.com
 
@@ -1051,9 +1051,9 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1066,16 +1066,16 @@ example.com
 
 Autoriser l’accès dans le navigateur du Fonso ?
 
-Navigateur propre au Fonso : passer à « Modifier » ?
+Navigateur propre au Fonso : étendre l’accès au niveau « Modifier » ?
 
 example.com
 
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1091,9 +1091,9 @@ example.com
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1109,9 +1109,9 @@ http://localhost:3000
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, sans les sous-domaines : http://localhost:3000 ]
+[ Toujours autoriser sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
 [ Ne pas autoriser ]
 
@@ -1128,9 +1128,9 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1151,9 +1151,9 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1172,9 +1172,9 @@ example.com
 
     Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1189,9 +1189,9 @@ example.com
 
     Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1208,10 +1208,10 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
-    Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
+    Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : example.com
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1233,9 +1233,9 @@ example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com ]
+[ Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1256,9 +1256,9 @@ example.com
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1274,9 +1274,9 @@ http://localhost:3000 et example.com:8443
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et example.com:8443 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
+[ Toujours autoriser sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et example.com:8443 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
 [ Ne pas autoriser ]
 
@@ -1292,10 +1292,10 @@ http://localhost:3000, example.com, example.org et 10.0.0.5
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com et example.org ; sans les sous-domaines : http://localhost:3000 et 10.0.0.5 ]
-    Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com et example.org ; sans les sous-domaines : http://localhost:3000 et 10.0.0.5
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com et example.org ; sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et 10.0.0.5 ]
+    Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : example.com et example.org ; sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et 10.0.0.5
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Pour les sites web avec sous-domaines : uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1311,9 +1311,9 @@ example.com et shop.example.com
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et shop.example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com et shop.example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1329,9 +1329,9 @@ example.com et http://localhost:3000
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et http://localhost:3000 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com et http://localhost:3000 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ; sans les sous-domaines : http://localhost:3000 ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ; sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Pour les sites web avec sous-domaines : uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1408,9 +1408,9 @@ example.com et example.org
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com et example.org ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com et example.org ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com et example.org ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com et example.org ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1429,9 +1429,9 @@ https://example.com
     Naviguer sur tous les sites web publics | Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1454,9 +1454,9 @@ https://example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1469,7 +1469,7 @@ https://example.com
 
 Autoriser l’accès dans votre Chrome ?
 
-Votre Chrome : passer à « Modifier » ?
+Votre Chrome : étendre l’accès au niveau « Modifier » ?
 
 https://example.com
 
@@ -1478,9 +1478,9 @@ https://example.com
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1498,9 +1498,9 @@ http://localhost:3000
     Naviguer sur les sites web indiqués sur cette carte | Lire des pages et cliquer sur des liens et des boutons ordinaires.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, sans les sous-domaines : http://localhost:3000 ]
+[ Toujours autoriser sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 ]
     Naviguer : Lire des pages et cliquer sur des liens et des boutons ordinaires.
 [ Ne pas autoriser ]
 
@@ -1517,9 +1517,9 @@ https://example.com
     Site web | https://example.com
     Accès complet au site sur les sites web indiqués sur cette carte | Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]
 
@@ -1538,9 +1538,9 @@ https://example.com
     Modifier sur tous les sites web publics | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : example.com ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser, avec tous les sous-domaines : example.com ]
+[ Toujours autoriser sur ces sites (avec tous les sous-domaines) : example.com ]
     Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement. Uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Autoriser sur tous les sites web publics pendant 30 minutes au maximum ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
@@ -1605,9 +1605,9 @@ http://localhost:3000 et example.com:8443
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et example.com:8443 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser (uniquement sur cet ordinateur), sans les sous-domaines : http://localhost:3000 et example.com:8443 ]
+[ Toujours autoriser (uniquement sur cet ordinateur) sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et example.com:8443 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
 [ Ne pas autoriser ]
 
@@ -1623,9 +1623,9 @@ http://localhost:3000, example.com, example.org et 10.0.0.5
     Modifier sur les sites web indiqués sur cette carte | Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     Avertissement | Un site web peut enregistrer des modifications quand le Fonso clique ou saisit du texte. Ces limites s’appliquent à ce que fait le Fonso, pas à la réaction du site web.
 
-[ Autoriser pendant 30 minutes au maximum, sans les sous-domaines : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
+[ Autoriser pendant 30 minutes au maximum sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000, example.com, example.org et 10.0.0.5 ]
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Se termine plus tôt si « Utilisation du navigateur et de l’ordinateur » redémarre.
-[ Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com et example.org ; sans les sous-domaines : http://localhost:3000 et 10.0.0.5 ]
-    Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : example.com et example.org ; sans les sous-domaines : http://localhost:3000 et 10.0.0.5
+[ Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : example.com et example.org ; sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et 10.0.0.5 ]
+    Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : example.com et example.org ; sur ces sites uniquement (sans les sous-domaines) : http://localhost:3000 et 10.0.0.5
     Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire. Pour les sites web avec sous-domaines : uniquement par connexion chiffrée (HTTPS) sur le port standard (443).
 [ Ne pas autoriser ]

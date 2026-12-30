@@ -56,6 +56,8 @@ program_silent = { $program ->
             }
     }
     .help = Attendez ou arrêtez ce qui n’avance pas.
+effort_unavailable = { $program } n’a pas pu utiliser { $effort } avec { $model } chez { $provider }.
+    .help = Choisissez un autre niveau de réflexion.
 events_not_kept = Certaines nouvelles des discussions n’ont pas pu être enregistrées, donc une liste montre peut-être quelque chose d’ancien.
     .help = Ouvrez la discussion pour voir où elle en est vraiment.
 cleanup_waits = { $program ->

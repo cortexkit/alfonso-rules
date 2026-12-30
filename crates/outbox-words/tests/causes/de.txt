@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: Wartet auf ein Konto | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Weitere Versuche bis: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Wartet auf ein Konto | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Weitere Versuche bis: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: Wartet auf ein Konto | „Chatansichten“ wird gerade beendet. Weitere Versuche bis: <at 1800000120000>.
+  room: Wartet auf ein Konto | Das Konto des Fonsos hat sein Nutzungslimit erreicht. Weitere Versuche bis: <at 1800000120000>.
+
+Waiting, next first, key
+  Fonso: Wartet auf ein Konto | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Nächster Versuch: <at 1800000060000>.
+    [Step(OpenSignIns)]
+  room: Wartet auf ein Konto | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Nächster Versuch: <at 1800000060000>.
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: Den ist nicht bereit | Für „Chatansichten“ fehlt eine Berechtigung. Weitere Versuche bis: <at 1800000120000>.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den ist nicht bereit | Für „Agentenkoordination“ fehlt eine Berechtigung. Weitere Versuche bis: <at 1800000120000>.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: Pausiert | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Deine Nachricht wird gesendet, sobald die Antwort weitergeht.
+    [Step(OpenSignIns)]
+  room: Pausiert | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Deine Nachricht wird gesendet, sobald die Antwort weitergeht.
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: Den ist nicht bereit | „Chatansichten“ wird gerade beendet. Die Nachricht wird gesendet, sobald es geht.
+  room: Den ist nicht bereit | „Agentenkoordination“ hat ein Problem. Die Nachricht wird gesendet, sobald es geht.
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: Den ist nicht bereit | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Die Nachricht wird gesendet, sobald es geht.
+    [Step(OpenSignIns)]
+  room: Den ist nicht bereit | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Die Nachricht wird gesendet, sobald es geht.
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: Den ist nicht bereit | Für „Chatansichten“ fehlt eine Berechtigung. Die Nachricht wird gesendet, sobald es geht.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den ist nicht bereit | Für „Agentenkoordination“ fehlt eine Berechtigung. Die Nachricht wird gesendet, sobald es geht.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: Konnte nicht gesendet werden | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel.
+    [Step(OpenSignIns)]
+  room: Konnte nicht gesendet werden | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel.
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: Konnte nicht gesendet werden | „Chatansichten“ wird gerade beendet. Versuch es noch einmal, sobald „Chatansichten“ wieder läuft.
+  room: Konnte nicht gesendet werden | „Agentenkoordination“ hat ein Problem.
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: Konnte nicht gesendet werden | Für „Chatansichten“ fehlt eine Berechtigung.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Konnte nicht gesendet werden | Für „Agentenkoordination“ fehlt eine Berechtigung.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: Nicht bei Rowan angekommen | Diese Nachricht hat das Modell nicht erreicht. „Chatansichten“ wird gerade beendet. Sende sie noch einmal.
+  room: Nicht in The Lantern angekommen | Diese Nachricht hat das Modell nicht erreicht. „Chatansichten“ wird gerade beendet. Sende sie noch einmal.
+
+Stopped after refusals, key
+  Fonso: Nicht bei Rowan angekommen | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel.
+    [Step(OpenSignIns)]
+  room: Nicht in The Lantern angekommen | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel.
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: Nicht bei Rowan angekommen | „Chatansichten“ wird gerade beendet. Versuch es noch einmal, sobald „Chatansichten“ wieder läuft.
+  room: Nicht in The Lantern angekommen | Das Konto des Fonsos hat sein Nutzungslimit erreicht.
+
+Stopped until a time, key
+  Fonso: Nicht bei Rowan angekommen | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Erneut senden erst nach: <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Nicht in The Lantern angekommen | Anthropic akzeptiert deinen Schlüssel nicht. Speichere einen neuen Schlüssel. Erneut senden erst nach: <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: Nicht bei Rowan angekommen | „Chatansichten“ wird gerade beendet. Erneut senden erst nach: <at 1800000120000>.
+  room: Nicht in The Lantern angekommen | Das Konto des Fonsos hat sein Nutzungslimit erreicht. Erneut senden erst nach: <at 1800000120000>.

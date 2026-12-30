@@ -46,6 +46,18 @@ chat_already_here = L’une de ces discussions a déjà été importée.
     .help = Laissez-la de côté, puis réessayez.
 chat_module_unusable = La fonction « { $module } » est autorisée à consulter vos discussions, mais elle ne peut pas le faire dans celle-ci, donc la discussion n’a pas démarré.
     .help = Mettez « { $module } » à jour ou désactivez cette fonction.
+chat_moving = La discussion est en cours de transfert vers un autre ordinateur ou un autre programme.
+    .help = Réessayez quand ce sera terminé.
+chat_program_not_running = { $program ->
+        [missing] Le programme de discussion ne répond pas.
+       *[other] { $program } ne répond pas.
+    }
+    .help = Vérifiez qu’il est en marche, puis réessayez.
+chat_program_too_old = { $program ->
+        [missing] Le programme de discussion doit être mis à jour pour utiliser le nouveau dossier.
+       *[other] { $program } doit être mis à jour pour utiliser le nouveau dossier.
+    }
+    .help = Installez les mises à jour, puis réessayez.
 chat_state_unreadable = Des messages pour un Fonso attendent, car son programme n’indique pas s’il est occupé. Ils sont conservés.
 chat_was_replaced = Ce Fonso a continué dans une autre discussion, donc rien n’a été modifié.
     .help = Réessayez.
@@ -94,6 +106,24 @@ folder_not_readable = { $folder ->
     }
 folder_too_broad = C’est tout votre disque ou tout votre dossier personnel.
     .help = Choisissez un dossier à l’intérieur.
+fonso_admission_wait = { $reason ->
+        [computer_replaced] Un autre ordinateur a pris le relais. Les réponses aux messages viennent maintenant de cet ordinateur.
+        [residence_pending] Après une copie ou une restauration, { -cortexkit } doit encore vérifier où ce Fonso travaille.
+        [replacement_summary_pending] L’ordinateur d’origine est de nouveau utilisé. { -cortexkit } vérifie quel travail a été interrompu.
+        [folder_not_approved] Le dossier du projet doit encore être approuvé après la restauration.
+        [restored_chat_pending] { -cortexkit } vérifie la discussion restaurée avec le programme qui l’exécute.
+        [restored_chat_missing] Ce Fonso ne peut pas répondre, car sa discussion est absente après la restauration.
+       *[other] Ce Fonso ne peut pas encore recevoir de messages.
+    }
+    .help = { $reason ->
+        [computer_replaced] Continuez sur l’ordinateur qui a pris le relais.
+        [residence_pending] Vérifiez que l’ordinateur est en ligne. Si la vérification ne se termine pas, recherchez les mises à jour.
+        [replacement_summary_pending] Les messages attendent la fin de la vérification.
+        [folder_not_approved] Approuvez le dossier du projet ou choisissez son emplacement actuel.
+        [restored_chat_pending] Les messages attendent la fin de la vérification.
+        [restored_chat_missing] Restaurez une sauvegarde qui contient la discussion, ou recrutez un nouveau Fonso pour ce travail.
+       *[other] Consultez l’état de ce Fonso sur son ordinateur.
+    }
 fonso_archived = { $fonso ->
         [unnamed] Ce Fonso est archivé.
        *[other] Le Fonso { $fonso } est archivé.
@@ -470,6 +500,8 @@ program_keeps_model = Le programme dans lequel a lieu cette discussion ne peut p
     .help = Installez les mises à jour ou commencez une nouvelle discussion avec l’autre modèle.
 program_not_ready = { $program } ne peut pas démarrer de discussion en ce moment.
     .help = Réessayez dans un instant ou choisissez un autre programme.
+project_folder_changing = Le dossier de ce projet est en cours de déplacement, donc rien de nouveau n’y démarre en ce moment.
+    .help = Réessayez dans un instant.
 project_folder_not_here = { $folder ->
         [missing] { $computer ->
                 [here] Le dossier de ce projet n’est pas sur cet ordinateur.
@@ -550,6 +582,9 @@ records_not_readable_now = « { -agent-coordination } » n’arrive pas à a
 records_skipped = « { -agent-coordination } » a ignoré des messages qu’il n’a pas pu lire.
 release_details_wrong = L’une des informations sur cette publication ne peut pas être utilisée.
     .help = Vérifiez les informations, puis réessayez.
+release_has_local_skills = Ce persona ne peut pas être publié, car il utilise des dossiers de compétences qui se trouvent uniquement sur cet ordinateur.
+    .help = Publiez d’abord ces compétences ou retirez-les du persona.
+
 release_needs_catalog_base = Ce persona ne peut pas être publié, car il s’appuie sur un persona qui n’est pas dans le Catalogue.
     .help = Choisissez d’abord comme base un persona du Catalogue.
 release_not_written = Le dossier de cette publication n’a pas pu être écrit.
@@ -711,6 +746,11 @@ switch_saving_stalled = L’enregistrement des anciens messages de ce Fonso n’
     .help = Réessayez plus tard.
 switch_stopped = Le passage à un autre programme s’est arrêté avant la fin.
     .help = Réessayez plus tard.
+switch_summary_spend_limit = { $resets ->
+        [missing] Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Rien n’a été déplacé.
+       *[other] Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Rien n’a été déplacé. La réinitialisation aura lieu à ce moment : { $resets }.
+    }
+    .help = Augmentez la limite ou attendez sa réinitialisation avant de relancer le changement.
 switch_summary_stalled = Le résumé de cette discussion n’a pas avancé pendant une heure, donc rien n’a changé.
     .help = Réessayez plus tard.
 switch_turn_paused = Ce Fonso est au milieu d’une réponse qui est en pause.
@@ -723,6 +763,18 @@ switch_turn_waits_for_sign_in = Ce Fonso est au milieu d’une réponse qui atte
     .help = Connectez-vous ou arrêtez cette réponse. Puis réessayez.
 switch_turn_waits_for_spending = Ce Fonso est au milieu d’une réponse qui attend votre décision sur une limite de dépenses.
     .help = Décidez ou arrêtez cette réponse. Puis réessayez.
+task_goes_on_without_extra_cost = Une limite de dépenses a été atteinte. La tâche continue avec un modèle sans frais supplémentaires. Vous n’avez rien à faire.
+task_waits_for_model = { $waits_for ->
+    [missing] La tâche attend un modèle.
+    [paid_choice] La tâche attend votre décision concernant une clé facturée à l’utilisation.
+    [concurrency_full] La tâche attend, car le modèle exécute déjà le nombre maximal de tâches simultanées autorisé par le compte.
+    [routing_outage] La tâche attend, car « { -ai-model-routing } » ne répond pas.
+   *[other] La tâche attend un modèle.
+}
+
+work_waits_for_paid_choice = Le travail est en attente de votre décision concernant une clé facturée à l’utilisation.
+work_waits_for_paid_choice_more = Le seul modèle qui pourrait faire ce travail nécessite une clé dont chaque utilisation vous est facturée. Dans « Sessions et clés », indiquez si les Fonsos peuvent l’utiliser. Sans votre accord, le travail reste en attente.
+
 task_account_used_up = Le compte utilisé pour cette tâche a épuisé sa limite.
     .help = Elle peut continuer après la réinitialisation de la limite, ou avec un autre modèle.
 task_changed_at_start = Cette tâche a été modifiée pendant le choix de son modèle, donc elle n’a pas démarré.
@@ -778,6 +830,8 @@ tools_with_same_name = { $tool ->
     .help = Désactivez l’un des deux.
 turn_failed = La dernière réponse s’est terminée par une erreur.
     .help = Écrivez à nouveau pour continuer.
+turn_running = Une réponse est en cours.
+    .help = Réessayez quand la réponse sera terminée.
 updates_waiting = « { -agent-coordination } » tarde à transmettre les nouvelles informations. Les applications et vos autres ordinateurs affichent donc peut-être encore d’anciennes informations.
 upload_damaged = Ce fichier n’est pas arrivé en entier.
     .help = Joignez-le à nouveau.
@@ -795,6 +849,13 @@ wake_fonsos = { $count ->
     }
 wakeups_stuck = Les automatisations ne peuvent pas réveiller vos Fonsos en ce moment. Les réveils sont conservés.
 work_records_differ = Ce que « { -agent-coordination } » sait du travail en cours ne correspond pas à ce qui est enregistré.
+work_running = { $count ->
+        [0] Des tâches sont encore en cours dans ce dossier.
+        [1] Une tâche est encore en cours dans ce dossier.
+        [many] { $count } de tâches sont encore en cours dans ce dossier.
+       *[other] { $count } tâches sont encore en cours dans ce dossier.
+    }
+    .help = Réessayez quand le travail sera terminé.
 worker_ended = Cette tâche est déjà terminée.
 worker_gone = { $computer ->
         [here] Cette tâche n’est plus sur cet ordinateur.
@@ -836,6 +897,7 @@ change_not_possible = { $from } reste en place, car le passage à { $to } a ét�
         [older_messages_not_saved] { $from } ne peut pas encore enregistrer les anciens messages du Fonso pour { $to }.
         [older_messages_not_read] { $to } ne peut pas encore lire les anciens messages du Fonso. Mettez { -cortexkit } à jour, puis réessayez.
         [memory_left_behind] { $to } n’a pas reçu la mémoire du Fonso. Réessayez. Si cela s’arrête encore à cet endroit, { $from } a besoin d’une mise à jour.
+        [spending_limit] Il fallait d’abord résumer la discussion du Fonso, mais une limite de dépenses a été atteinte. Augmentez la limite ou réessayez après sa réinitialisation.
        *[other] Rien n’a été transféré. La page du Fonso en dit plus.
     }
 change_part_failed = { $how ->
@@ -890,6 +952,28 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] { $fonsos } ont besoin de ce module et ne peuvent pas utiliser les outils que le module vérifie tant qu’il n’est pas de retour.
     } Vos autres discussions continuent sans lui.
 do_not_allow = Ne pas autoriser
+fonso_admission_wait_notice = { $computer ->
+        [here] { $fonsos } { $fonsos ->
+                [one] ne peut
+               *[other] ne peuvent
+            } pas recevoir de messages sur cet ordinateur pour le moment
+        [unnamed] { $fonsos } { $fonsos ->
+                [one] ne peut
+               *[other] ne peuvent
+            } pas recevoir de messages sur l’un de vos ordinateurs pour le moment
+       *[other] { $fonsos } { $fonsos ->
+                [one] ne peut
+               *[other] ne peuvent
+            } pas recevoir de messages sur { $computer } pour le moment
+    }
+fonso_admission_wait_notice_more = { $reason ->
+        [computer_replaced] L’ordinateur a été remplacé par un autre. C’est maintenant sur cet autre ordinateur que les messages reçoivent une réponse.
+        [residence_pending] Les données de l’ordinateur ont été copiées ou restaurées, et { -cortexkit } doit encore confirmer quels Fonsos y travaillent. Les messages attendent cette confirmation. Vérifiez que l’ordinateur est en ligne. Si la situation ne change pas, recherchez les mises à jour.
+        [replacement_summary_pending] L’ordinateur est de nouveau utilisé après avoir été remplacé par un autre, et { -cortexkit } vérifie encore quel travail a été interrompu. Les messages attendent la fin de cette vérification.
+        [folder_not_approved] Les données proviennent d’une sauvegarde, et le dossier du projet n’est pas encore approuvé sur l’ordinateur. Approuvez le dossier ou choisissez son emplacement actuel. D’ici là, les messages attendent.
+        [restored_chat_pending] Les messages attendent pendant que { -cortexkit } vérifie la discussion restaurée avec le programme qui l’exécute.
+       *[restored_chat_missing] La discussion n’est pas sur l’ordinateur, et sans elle, personne ne peut répondre. Restaurez une sauvegarde qui contient la discussion, ou recrutez un nouveau Fonso pour ce travail.
+    }
 fonso_chat_missing = La discussion de { $fonso } n’est pas dans la sauvegarde.
 fonso_chat_missing_more = Le tableau, les tâches et les messages sont là, mais aucune réponse n’est possible sans la discussion. Restaurez une autre sauvegarde qui la contient, ou recrutez un nouveau Fonso pour ce travail.
 fonso_chat_not_started = La discussion de { $fonso } n’a pas démarré
@@ -911,6 +995,29 @@ fonso_files_stayed = { $computer ->
        *[other] Les fichiers propres à { $fonso } sont restés sur { $computer }
     }
 fonso_files_stayed_more = Ils sont dans { $folder }. Copiez ceux qui sont nécessaires sur le nouvel ordinateur, et demandez là-bas à { $fonso } dans quel dossier se fait son travail.
+fonso_files_left_more = Tous les fichiers sont encore dans { $folder }. { $count ->
+        [1] Fichier omis : { $files }
+       *[other] { $count } fichiers omis : { $files }
+    }
+fonso_files_not_archived = { $how ->
+        [all] Les fichiers propres à { $fonso } ne figurent pas dans l’archive
+       *[some] Certains fichiers propres à { $fonso } ne figurent pas dans l’archive
+    }
+fonso_files_not_archived_more = Les fichiers sont encore dans { $folder }. L’archivage ne les supprime pas.
+fonso_files_not_written = { $computer ->
+        [here] Impossible d’enregistrer certains fichiers propres à { $fonso } sur cet ordinateur
+        [unnamed] Impossible d’enregistrer certains fichiers propres à { $fonso } sur le nouvel ordinateur
+       *[other] Impossible d’enregistrer certains fichiers propres à { $fonso } sur { $computer }
+    }
+fonso_files_not_written_more = Tous les fichiers sont encore sur l’ordinateur d’origine de { $fonso }. { $count ->
+        [1] Fichier omis : { $files }
+       *[other] { $count } fichiers omis : { $files }
+    }
+fonso_files_stayed_some = { $computer ->
+        [here] Certains fichiers propres à { $fonso } sont restés sur cet ordinateur
+        [unnamed] Certains fichiers propres à { $fonso } sont restés sur l’ancien ordinateur
+       *[other] Certains fichiers propres à { $fonso } sont restés sur { $computer }
+    }
 fonso_folder_not_approved = { $fonso } attend que vous approuviez son dossier
 fonso_folder_not_approved_more = { $waiting ->
         [1] Le message en attente est conservé.
@@ -1112,6 +1219,8 @@ program_takes_no_messages_more = { $fonsos ->
         [one] { $fonsos } n’en a pas reçu depuis { $stuck }.
        *[other] { $fonsos } n’en ont pas reçu depuis { $stuck }.
     } Les messages attendent et arriveront quand tout fonctionnera à nouveau.
+project_folder_gone = Certaines discussions ont perdu le dossier de leur projet
+project_folder_gone_more = Le dossier { $folder } a été retiré de son projet, et aucun autre dossier ne l’a remplacé. Les Fonsos et les discussions rapides qui y travaillaient attendent. Pour que tout puisse continuer, ajoutez à nouveau ce dossier au projet.
 records_set_back = Les données enregistrées de { -cortexkit } datent d’un moment antérieur
 records_set_back_more = Il manque ce qui s’est passé entre ces deux moments : { $from } et { $to }. Des messages peuvent être perdus ou arriver deux fois, un travail terminé peut sembler encore ouvert, et les questions auxquelles vous avez répondu sont à nouveau ouvertes.
 retire_fonso = Mettre à la retraite le Fonso recruté { $fonso } ?
@@ -1267,6 +1376,8 @@ work_waits_for_room_more = { $count ->
         [1] Une tâche attend.
        *[other] { $count } tâches attendent.
     } Début de l’attente : { $since }. Prochain essai : { $next }. Le travail continuera tout seul.
+worker_folder_not_joined = Le dossier d’un agent auxiliaire de programmation n’est pas relié au projet déplacé
+worker_folder_not_joined_more = Tous les fichiers sont encore dans { $folder }. Un nouvel essai se fait automatiquement chaque minute. Pour réparer cela vous-même, ouvrez le nouveau dossier du projet dans un terminal et exécutez : git worktree repair
 hook_removed_both = Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module, et vos Fonsos voient vos messages et les résultats des outils sans ses modifications.
 hook_removed_changes = Désormais, vos Fonsos voient vos messages et les résultats des outils sans les modifications de ce module.
 hook_removed_checks = Désormais, les appels d’outil de vos Fonsos sont exécutés sans la vérification de ce module.
@@ -1293,3 +1404,10 @@ module_program_too_old = { $programs ->
     }
 module_refused_to_say = Le module « { $module } » est en marche, mais il a refusé de dire ce qu’il fait dans les discussions.
 your_chats = Vos discussions
+
+fonso_persona_missing = { $computer ->
+        [here] Le persona de { $fonso } n’est plus installé sur cet ordinateur.
+        [unnamed] Le persona de { $fonso } n’est plus installé sur son ordinateur.
+       *[other] Le persona de { $fonso } n’est plus installé sur { $computer }.
+    }
+fonso_persona_missing_more = { $fonso } continue de travailler avec les instructions et les outils dont il dispose. Pour apporter des modifications, réinstallez le persona depuis le Catalogue ou choisissez-en un autre sur la page de { $fonso }.

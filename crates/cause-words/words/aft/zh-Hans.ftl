@@ -282,12 +282,14 @@ windows_sandbox_needs_shell = Windows 沙盒需要 PowerShell 7 或 Git Bash。
 windows_sandbox_needs_update = 沙盒需要安装了最新更新的 Windows 11。
     .help = 运行 Windows 更新，然后重启电脑。
 
+local_secret_allow_hour = 允许一小时
+
 local_secret_allow_hours = { $hours ->
         [1] 允许一小时
        *[other] 允许 { $hours } 小时
     }
 local_secret_allow_once = 允许一次
-local_secret_allow_session = 允许用于此聊天
+local_secret_allow_session = 允许至本次聊天结束
 local_secret_command = 命令
 local_secret_decline = 拒绝
 local_secret_expects = Fonso 预期的结果
@@ -297,37 +299,39 @@ local_secret_git_fetch_title = 允许使用 Git 下载吗？
 local_secret_git_how = 工作方式
 local_secret_git_push_prompt = 要允许 Git 使用你已保存的登录信息向 { $repository } 上传更改吗？
 local_secret_git_push_title = 允许使用 Git 上传更改吗？
-local_secret_git_token = Git 始终看不到你的登录 token。“{ -agent-foundational-toolkit }”只会将你已保存的登录信息加入发往 { $host } 的请求中。
+local_secret_git_token = Git 本身看不到你的登录信息。“{ -agent-foundational-toolkit }”只会将这些信息加入发往 { $host } 的请求中。
 local_secret_purpose = Fonso 的说明
 local_secret_send = 发送
-local_secret_ssh_allows = 允许后可以做什么
+local_secret_ssh_allows = 同意后允许的操作
 local_secret_ssh_passphrase = SSH 密钥 { $file } 的密码
-local_secret_ssh_passphrase_prompt = “{ -agent-foundational-toolkit }”会收到密码，并用它解锁 SSH 密钥。SSH 程序始终看不到密码。登录后，Fonso 可以在 { $host } 上以 { $user } 的身份运行任何命令。
+local_secret_ssh_passphrase_prompt = “{ -agent-foundational-toolkit }”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，Fonso 可以在 { $host } 上以 { $user } 的身份运行任何命令。
 local_secret_ssh_passphrase_title = 要输入 SSH 密钥 { $file } 的密码并登录 { $user }@{ $host } 吗？
 local_secret_ssh_prompt = 要使用你的 SSH 密钥登录 { $user }@{ $host } 吗？
 local_secret_ssh_shell = 登录后，Fonso 可以在 { $host } 上以 { $user } 的身份运行任何命令。
 local_secret_ssh_title = 允许通过 SSH 登录吗？
 local_secret_sudo_password = { $user } 在 { $computer } 上的密码
-local_secret_sudo_prompt = 以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+local_secret_sudo_prompt = 以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
 local_secret_sudo_title = 要输入密码，以管理员身份在 { $computer } 上运行一条命令吗？
-local_secret_undoable = Fonso 认为可以撤销吗？
-local_secret_undoable_no = 不可以
+local_secret_undoable = Fonso 认为这条命令造成的更改可以撤销吗？
+local_secret_undoable_no = 不能
 local_secret_undoable_unknown = Fonso 不知道
 local_secret_undoable_yes = 可以
+sandbox_escape_agent_writable = 每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。
+
 permission_bash = 运行这条命令需要你的允许。
 permission_macos_steps = 请在“系统设置” → “隐私与安全” → “文件和文件夹”中允许 { $program } 访问这个文件夹，然后重试。
 permission_read_file = 仅适用于读取这个文件。
-permission_read_tree = 适用于读取这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+permission_read_tree = 适用于读取这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 permission_remote_read = { $computer } 上的 { $agent } 想读取 { $folder } 中的文件。
 permission_remote_write = { $computer } 上的 { $agent } 想读取和更改 { $folder } 中的文件。
 permission_write_file = 仅适用于读取和更改这个文件。
-permission_write_tree = 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+permission_write_tree = 适用于读取和更改这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 
 permission_row_programs = 可以在沙盒之外运行：{ $programs }
 permission_row_programs_with_checkouts = 可以在沙盒之外运行：{ $programs }。在这些工作树中也可以：{ $checkouts }
 permission_row_read_file = 读取文件 { $file }
 permission_row_read_tree = 读取 { $folder } 中的文件
-permission_row_remote_read = { $computer } 上的 { $agent }
-permission_row_remote_write = { $computer } 上的 { $agent }
+permission_row_remote_read = { $computer } 上的 { $agent }，只读
+permission_row_remote_write = { $computer } 上的 { $agent }，可读取和更改
 permission_row_write_file = 读取和更改文件 { $file }
 permission_row_write_tree = 读取和更改 { $folder } 中的文件

@@ -711,6 +711,40 @@ choose_computer_hub = { $choice ->
                 [missing] ¿Convertir un equipo en el centro de todos tus equipos?
                *[other] ¿Convertir «{ $target }» en el centro de todos tus equipos?
             }
+        [rejoin] { $target ->
+                [missing] { $computer ->
+                        [here] ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
+                        [unnamed] ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
+                       *[other] ¿Usar el otro equipo como centro de { $computer }? Tus otros equipos no cambiarán.
+                    }
+               *[other] { $computer ->
+                        [here] ¿Usar «{ $target }» como centro de este equipo? Los demás no cambian.
+                        [unnamed] ¿Usar «{ $target }» como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
+                       *[other] ¿Usar «{ $target }» como centro de { $computer }? Tus otros equipos no cambiarán.
+                    }
+            }
+        [rejoin_unnamed] { $computer ->
+                [here] ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
+                [unnamed] ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
+               *[other] ¿Usar el otro equipo como centro de { $computer }? Tus otros equipos no cambiarán.
+            }
+        [leave] { $target ->
+                [missing] { $computer ->
+                        [here] ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
+                        [unnamed] ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
+                       *[other] ¿Volver a usar el centro propio de { $computer } en vez del otro equipo? Tus otros equipos no cambiarán.
+                    }
+               *[other] { $computer ->
+                        [here] ¿Volver al centro propio de este equipo en vez de «{ $target }»? Los demás no cambian.
+                        [unnamed] ¿Dejar de usar «{ $target }» como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
+                       *[other] ¿Volver a usar el centro propio de { $computer } en vez de «{ $target }»? Tus otros equipos no cambiarán.
+                    }
+            }
+        [leave_unnamed] { $computer ->
+                [here] ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
+                [unnamed] ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
+               *[other] ¿Volver a usar el centro propio de { $computer } en vez del otro equipo? Tus otros equipos no cambiarán.
+            }
        *[clear] ¿Dejar de usar un centro para tus equipos?
     }
 confirm_pairing_with_other_computer = ¿Vincular «{ $device }» ({ $platform ->

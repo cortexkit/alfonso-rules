@@ -22,9 +22,21 @@ command_title = { $computer ->
        *[other] { $computer } bilgisayarındaki bir terminalde:
     }
 link_title = Sayfayı aç
+next_try = Sonraki deneme: { $time }.
+answer_not_accepted = { $computer ->
+        [here] Bu bilgisayar yanıtınızı kabul etmedi.
+        [unnamed] Bilgisayar yanıtınızı kabul etmedi.
+       *[other] { $computer } yanıtınızı kabul etmedi.
+    }
 a_fonso = bir Fonso
 a_fonso_first = Bir Fonso
 a_computer = bir bilgisayar
 a_computer_first = Bir bilgisayar
 a_project = bir proje
 a_project_first = Bir proje
+
+github_admin_left = Artık { $account } yöneticisi olmadığınız için CortexKit’in GitHub uygulamasının bu hesapla bağlantısı kesildi. Bir { $account } yöneticisi bağlantıyı kurabilir.
+github_app_removed = CortexKit’in GitHub uygulaması GitHub’da { $account } hesabından kaldırıldı. Bu hesabın depolarıyla ilgili bildirim almak için uygulamayı oraya yeniden yükleyin.
+github_moved = { $account } artık başka bir CortexKit hesabına bağlı.
+github_disconnected = { $account } ile CortexKit’in GitHub uygulaması arasındaki bağlantı kesildi. Bu hesabın depolarıyla ilgili bildirim almak için bağlantıyı yeniden kurun.
+github_ended = CortexKit’in GitHub uygulaması artık { $account } hesabına bağlı değil.

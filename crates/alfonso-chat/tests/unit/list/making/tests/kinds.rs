@@ -44,6 +44,61 @@ fn arrived(content: Value) -> (items::Arrival, Option<Delivery>) {
     (card.rows.remove(0), card.delivery)
 }
 
+#[test]
+fn mail_notice_uses_only_the_number_and_address_even_among_other_arrivals() {
+    let delivery = |count: Value, address: &str| {
+        let refs = json!({"family":"other", "title":"Not the subject", "about":{
+            "kind":"mail", "address":address, "count":count, "reference":"private-reference"}});
+        let mut content = woken("notice", refs, "private instruction");
+        content["text"] = json!("private instruction");
+        content
+    };
+    for (count, address, expected) in [
+        (
+            json!(1),
+            "billing@example.com",
+            "1 new mail to \u{2066}billing@example.com\u{2069}",
+        ),
+        (
+            json!(3),
+            "billing@example.com",
+            "3 new mails to \u{2066}billing@example.com\u{2069}",
+        ),
+        (json!(1), "1", "1 new mail to \u{2066}1\u{2069}"),
+        (json!(0), "test", "New mail"),
+        (json!(10000), "test", "New mail"),
+        (json!(1.5), "test", "New mail"),
+        (json!("2"), "test", "New mail"),
+        (Value::Null, "test", "New mail"),
+        (json!(1), "", "New mail"),
+        (json!(1), "a b", "New mail"),
+        (json!(1), "a\u{007f}", "New mail"),
+        (json!(1), "aé", "New mail"),
+        (json!(1), "a\u{202e}b", "New mail"),
+    ] {
+        let (row, _) = arrived(delivery(count, address));
+        assert_eq!(row.from, Party::Mark(Mark::Mail, None));
+        assert_eq!(row.text, expected);
+        assert!(row.subject.is_none() && row.lead.is_none() && !row.time.is_empty());
+        assert!(row.reading.body.is_none() && row.reading.woke.is_none());
+        assert!(!format!("{row:?}").contains("private"));
+    }
+    let mut group = delivery(json!(9999), &"a".repeat(100));
+    group["wake"]["items"].as_array_mut().unwrap().push(json!({"kind":"notice", "refs":{"family":"mail_notice", "title":"Other"},"at":NOON,"excerpt":"Visible"}));
+    let Item::Arrivals(card) = alone(entry("both", Kind::Arrival, 1, group)) else {
+        panic!("a group")
+    };
+    assert_eq!(card.rows.len(), 2);
+    assert!(card.rows[0].text.contains(&"a".repeat(100)));
+    assert_eq!(card.rows[1].text, "Visible");
+    assert!(card.rows[1].reading.body.is_some());
+    assert!(!format!("{card:?}").contains("private"));
+    assert_eq!(
+        arrived(delivery(json!(1), &"a".repeat(101))).0.text,
+        "New mail"
+    );
+}
+
 /// A run's transcript shows what the model was told before the first message, as it
 /// shows what a module asked of it. No other chat does.
 #[test]
@@ -340,7 +395,12 @@ fn spend_check_in_the_chat_distinguishes_waiting_refused_and_delivered_words() {
     waiting
         .content
         .insert("reason".into(), "spend_check_unavailable".into());
-    let Item::User(refused) = alone(in_state(waiting.clone(), State::Refused)) else {
+    let mut entry = in_state(waiting.clone(), State::Refused);
+    entry.content.insert("state".into(), json!("unsent"));
+    let mut list = Bench::of(vec![entry]);
+    list.setting.retries_unsent = true;
+    list.draw();
+    let Item::User(refused) = list.item("c-1:person") else {
         panic!("the refused message should stay visible");
     };
     let refused = refused.sending.unwrap();
@@ -487,8 +547,15 @@ fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
     let Item::User(user) = alone(unchecked) else {
         panic!("the person's bubble");
     };
+    let sending = user.sending.unwrap();
+    assert!(
+        !sending
+            .actions
+            .iter()
+            .any(|a| a.does == Some(items::Does::TryAgain))
+    );
     assert_eq!(
-        user.sending.unwrap().reason.as_deref(),
+        sending.reason.as_deref(),
         Some("A part of CortexKit couldn\u{2019}t check your message.")
     );
     let mut changed = in_state(waiting("p", "Hello"), State::Refused);
@@ -682,7 +749,13 @@ fn a_message_stands_as_the_app_that_sent_it_says() {
     assert_eq!(sending(&bench), moving);
 
     bench.app.sent.clear();
-    bench.notice(vec![in_state(waiting("p", "Hello"), State::Refused)]);
+    let mut unsent = in_state(waiting("p", "Hello"), State::Refused);
+    unsent.content.insert("state".into(), json!("unsent"));
+    unsent
+        .content
+        .insert("reason".into(), json!("runner_unavailable"));
+    bench.setting.retries_unsent = true;
+    bench.notice(vec![unsent]);
     let refused = sending(&bench);
     assert_eq!(refused.text, "Couldn\u{2019}t be sent");
     assert_eq!(
@@ -693,6 +766,36 @@ fn a_message_stands_as_the_app_that_sent_it_says() {
             items::Does::Delete
         ]
     );
+
+    // Its picture is on the device that sent it. Edited here, only the words
+    // would go out, and the picture would be gone with the refused message.
+    let mut with_picture = in_state(waiting("p", "Print this"), State::Refused);
+    with_picture.content.insert("state".into(), json!("unsent"));
+    with_picture
+        .content
+        .insert("reason".into(), json!("runner_unavailable"));
+    let picture =
+        json!({"type": "file", "name": "ramp.jpg", "mime": "image/jpeg", "sha256": "a".repeat(64)});
+    let words = json!({"type": "text", "text": "Print this"});
+    for (parts, expected) in [
+        (
+            json!([words, picture]),
+            vec![items::Does::TryAgain, items::Does::Delete],
+        ),
+        (
+            json!([words]),
+            vec![
+                items::Does::TryAgain,
+                items::Does::Edit,
+                items::Does::Delete,
+            ],
+        ),
+        (json!("later"), vec![items::Does::Delete]),
+    ] {
+        with_picture.content.insert("parts".into(), parts.clone());
+        bench.notice(vec![with_picture.clone()]);
+        assert_eq!(does(&sending(&bench)), expected, "{parts}");
+    }
 
     // The chat holds only the beginning of a very long one. Sent again or edited
     // like that, the rest of the words would be gone with the refused message.

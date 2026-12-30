@@ -2,18 +2,18 @@
 
 Autoriser le téléchargement avec Git ?
 
-Autoriser Git à télécharger des données depuis git.example.com/cedar/orchard avec votre session enregistrée ?
+Autoriser Git à télécharger des données depuis example.test/org/repo avec vos identifiants enregistrés ?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Fonctionnement | Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à git.example.com.
-    Commande | git fetch origin
-    Dossier | /example/orchard
-    Selon le Fonso | Get the newest harvest list.
+    Fonctionnement | Git ne voit jamais vos identifiants. « Outils de base des agents » les ajoute uniquement aux requêtes envoyées à example.test.
+    Commande | git-remote-https origin https://example.test/org/repo.git
+    Dossier | /work/project
+    Selon le Fonso | fetch the fake repository
 
 [ Autoriser une fois ]
 [ Autoriser pendant une heure ]
-[ Autoriser pour cette discussion ]
+[ Autoriser jusqu’à la fin de cette discussion ]
 [ Refuser ]
 
 
@@ -21,18 +21,37 @@ git.example.com/cedar/orchard
 
 Autoriser l’envoi de modifications avec Git ?
 
-Autoriser Git à envoyer des modifications vers git.example.com/cedar/orchard avec votre session enregistrée ?
+Autoriser Git à envoyer des modifications vers example.test/org/repo avec vos identifiants enregistrés ?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    Fonctionnement | Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à git.example.com.
-    Commande | git push origin main
-    Dossier | /example/orchard
-    Selon le Fonso | Bring the harvest list up to date.
+    Fonctionnement | Git ne voit jamais vos identifiants. « Outils de base des agents » les ajoute uniquement aux requêtes envoyées à example.test.
+    Commande | git-remote-https origin https://example.test/org/repo.git
+    Dossier | /work/project
+    Selon le Fonso | push the fake repository
 
 [ Autoriser une fois ]
-[ Autoriser pendant 8 heures ]
-[ Autoriser pour cette discussion ]
+[ Autoriser pendant une heure ]
+[ Autoriser jusqu’à la fin de cette discussion ]
+[ Refuser ]
+
+
+=== git-push-numbered-hours
+
+Autoriser l’envoi de modifications avec Git ?
+
+Autoriser Git à envoyer des modifications vers example.test/org/repo avec vos identifiants enregistrés ?
+
+example.test/org/repo
+
+    Fonctionnement | Git ne voit jamais vos identifiants. « Outils de base des agents » les ajoute uniquement aux requêtes envoyées à example.test.
+    Commande | git-remote-https origin https://example.test/org/repo.git
+    Dossier | /work/project
+    Selon le Fonso | push the fake repository
+
+[ Autoriser une fois ]
+[ Autoriser pendant une heure ]
+[ Autoriser jusqu’à la fin de cette discussion ]
 [ Refuser ]
 
 
@@ -40,31 +59,31 @@ git.example.com/cedar/orchard
 
 Autoriser la connexion par SSH ?
 
-Se connecter à willow@build.example.com avec votre clé SSH ?
+Se connecter à alice@example.test avec votre clé SSH ?
 
-willow@build.example.com
+alice@example.test
 
-    Ce que cela permet | Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur build.example.com sous le compte willow.
-    Commande | ssh willow@build.example.com
-    Dossier | /example/orchard
+    Ce que vous autorisez en acceptant | Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur example.test sous le compte alice.
+    Commande | ssh alice@example.test
+    Dossier | /work/project
 
 [ Autoriser une fois ]
 [ Autoriser pendant une heure ]
-[ Autoriser pour cette discussion ]
+[ Autoriser jusqu’à la fin de cette discussion ]
 [ Refuser ]
 
 
 === ssh-passphrase
 
-Saisir le mot de passe de la clé SSH /example/keys/id_orchard pour se connecter à willow@build.example.com ?
+Saisir le mot de passe de la clé SSH /home/alice/.ssh/fake_ed25519 pour se connecter à alice@example.test ?
 
-« Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Le programme SSH ne voit jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur build.example.com sous le compte willow.
+« Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Ni le Fonso ni le programme SSH ne voient jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur example.test sous le compte alice.
 
-willow@build.example.com
+alice@example.test
 
-    Commande | ssh willow@build.example.com
-    Dossier | /example/orchard
-    Mot de passe de la clé SSH /example/keys/id_orchard | ________
+    Commande | ssh alice@example.test
+    Dossier | /work/project
+    Mot de passe de la clé SSH /home/alice/.ssh/fake_ed25519 | ________
 
 [ Envoyer ]
 [ Refuser ]
@@ -74,7 +93,7 @@ willow@build.example.com
 
 Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
 
-S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur. Le mot de passe ne sert qu’à cette commande. Le Fonso ne le voit jamais.
 
 studio
 
@@ -82,7 +101,7 @@ studio
     Dossier | /example/orchard
     Selon le Fonso | Stop the old press before the update.
     Résultat attendu par le Fonso | The press stops and can be started again.
-    Selon le Fonso, cette action peut-elle être annulée ? | Oui
+    Selon le Fonso, cette action est-elle réversible ? | Oui
     Mot de passe du compte willow sur studio | ________
 
 [ Envoyer ]
@@ -93,7 +112,7 @@ studio
 
 Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
 
-S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur. Le mot de passe ne sert qu’à cette commande. Le Fonso ne le voit jamais.
 
 studio
 
@@ -101,7 +120,7 @@ studio
     Dossier | /example/orchard
     Selon le Fonso | Free the space of the old press.
     Résultat attendu par le Fonso | The folder of the old press is gone.
-    Selon le Fonso, cette action peut-elle être annulée ? | Non
+    Selon le Fonso, cette action est-elle réversible ? | Non
     Mot de passe du compte willow sur studio | ________
 
 [ Envoyer ]
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur studio ?
+Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur fake-computer ?
 
-S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur. Le mot de passe ne sert qu’à cette commande. Le Fonso ne le voit jamais.
 
-studio
+fake-computer
 
-    Commande | sudo ./install.sh
-    Dossier | /example/orchard
-    Selon le Fonso | Install the new press.
-    Résultat attendu par le Fonso | The new press starts with the computer.
-    Selon le Fonso, cette action peut-elle être annulée ? | Le Fonso ne le sait pas
-    Mot de passe du compte willow sur studio | ________
+    Commande | /usr/bin/sudo -S -k -- id
+    Dossier | /work/project
+    Selon le Fonso | Inspect the fake deployment
+    Résultat attendu par le Fonso | The fake change succeeds
+    Selon le Fonso, cette action est-elle réversible ? | Le Fonso ne le sait pas
+    Mot de passe du compte alice sur fake-computer | ________
 
 [ Envoyer ]
 [ Refuser ]
@@ -150,7 +169,7 @@ Cedar veut lire /example/orchard
 
     Action | Lire des fichiers
     Fichiers et dossiers | /example/orchard
-    Raison | S’applique à la lecture de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    Raison | S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
 
 [ Autoriser une fois ]
 [ Toujours autoriser : lire tout ce qui est dans orchard ]
@@ -195,7 +214,7 @@ Cedar veut modifier /example/orchard
 
     Action | Modifier des fichiers
     Fichiers et dossiers | /example/orchard
-    Raison | S’applique à la lecture et à la modification de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    Raison | S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
 
 [ Autoriser une fois ]
 [ Toujours autoriser : modifier tout ce qui est dans orchard ]
@@ -242,3 +261,18 @@ Cedar Sync a besoin de l’autorisation de macOS pour accéder à /example/orcha
     Dossier | /example/orchard
     Raison | Dans « Réglages Système » → « Confidentialité et sécurité » → « Fichiers et dossiers », autorisez Cedar Sync à accéder à ce dossier, puis réessayez.
 
+
+
+=== asked-each-time
+
+Exécuter une commande hors du bac à sable ?
+
+S’exécute hors du bac à sable « Standard », avec un accès complet à vos identifiants et à vos fichiers.
+
+Commande shell
+
+Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.
+
+
+[ Exécuter une fois ]
+[ Ne pas exécuter ]

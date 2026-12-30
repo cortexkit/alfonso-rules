@@ -14,6 +14,7 @@ cortexkit-occipital-chat-list.workspace = true
 cortexkit-occipital-lang.workspace = true
 model-change.workspace = true
 serde.workspace = true
+service-answers.workspace = true
 serde_json = { workspace = true, features = ["preserve_order", "raw_value"] }
 subc-protocol.workspace = true
 

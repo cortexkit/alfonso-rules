@@ -137,6 +137,9 @@ all_settings (value)
 allow_once (button)
     all: Permitir una vez
 
+allowed_with (label)
+    all: Permitido por
+
 also_in_worktrees (label)
     all: También en las copias de trabajo del proyecto
 
@@ -216,6 +219,9 @@ answer_removed (value)
 answer_revoked (value)
     all: Revocado
 
+arguments (label)
+    all: Argumentos
+
 automation_version (value)
     all: Versión model.json en studio
     computer without a name: Versión model.json en c2
@@ -223,11 +229,23 @@ automation_version (value)
 back_to_version (label)
     all: Volver a la versión
 
+by_ability_changed (value)
+    all: Cambio de las opciones de las capacidades
+
 by_ability_off (value)
     all: Desactivación de la capacidad
 
+by_ability_on (value)
+    all: Activación de la capacidad
+
 by_ability_reduced (value)
     all: Reducción de las opciones de la capacidad
+
+by_ability_widened (value)
+    all: Ampliación de las opciones de la capacidad
+
+by_command (value)
+    all: Un comando (no se sabe quién lo ejecutó)
 
 by_command_line (value)
     all: Uso de la línea de comandos
@@ -235,8 +253,17 @@ by_command_line (value)
 by_plugin_off (value)
     all: Desactivación del complemento
 
+by_plugin_on (value)
+    all: Activación del complemento
+
+by_rule_added (value)
+    all: Adición de la regla
+
 by_server (value)
     all: Eliminación del servidor de herramientas
+
+by_server_added (value)
+    all: Adición del servidor de herramientas
 
 by_server_change (value)
     all: Aceptación de un cambio en el servidor de herramientas
@@ -268,8 +295,14 @@ command (label)
 command_not_read_in_full (sentence)
     all: «Herramientas básicas de agentes» no pudo leer todas las partes de este comando, así que el comando puede usar archivos que no se muestran aquí.
 
+computer_with_id (value)
+    all: model.json (model.json)
+
 computers (label)
     all: Equipos
+
+counts_on (label)
+    all: Se aplica en
 
 covers (label)
     all: Se aplica a
@@ -279,6 +312,9 @@ covers_fonso_only (value)
 
 covers_workers (value)
     all: Se aplica al Fonso y a todos sus agentes auxiliares
+
+decline (button)
+    all: Rechazar
 
 do_not_allow (button)
     all: No permitir
@@ -319,6 +355,15 @@ for_a_day (value)
 for_an_hour (value)
     all: Durante una hora
 
+give_recovery_key (button)
+    all: Dar la clave de recuperación
+
+give_recovery_key_question (sentence)
+    all: ¿Dar la clave de recuperación de model.json a model.json?
+
+history_allowed (title)
+    all: Permitido
+
 history_change_files (title)
     all: Modificar 2 archivos o carpetas
     count 0: Modificar 0 archivos o carpetas
@@ -351,6 +396,9 @@ history_change_unnamed_file (title)
 
 history_deleted (title)
     all: Historial eliminado
+
+history_denial_given (title)
+    all: Se estableció un «No permitir»
 
 history_denial_removed (title)
     all: Se quitó un «No permitir»
@@ -502,6 +550,9 @@ history_sign_in_with (title)
 history_use_secret (title)
     all: Usar «weather-key» para api.example.com, files.example.com
 
+history_use_secret_for_program (title)
+    all: Usar «weather-key» para harbour-cli
+
 history_use_secret_for_ssh (title)
     all: Usar «weather-key» para conectarse por SSH a anna@server.example.com
 
@@ -565,6 +616,9 @@ named_to (value)
 new_program (label)
     all: Programa nuevo
 
+no_arguments (value)
+    all: ninguno
+
 no_longer_counts (label)
     all: Ya no se aplica
 
@@ -582,8 +636,14 @@ program_changed (value)
     all: «Bóveda de credenciales»: su programa ha cambiado
     module without a name: «newer-than-this»: su programa ha cambiado
 
+program_file (label)
+    all: Archivo real del programa
+
 program_needs_folder (sentence)
     all: model.json necesita el permiso de macOS para acceder a model.json
+
+program_path (label)
+    all: Programa
 
 project (label)
     all: Proyecto
@@ -593,6 +653,27 @@ reads_files (value)
 
 reason (label)
     all: Motivo
+
+recovery_key_opens (value)
+    all: Cualquier copia de seguridad en la nube o copia de una bóveda que esté protegida por esta clave, incluidas las claves que contiene y que se guardan en un solo equipo.
+
+recovery_key_stays (value)
+    all: Aunque quites el equipo model.json, no podrás retirarle la clave
+
+recovery_transfer (title)
+    all: Clave de recuperación para otro equipo
+
+recovery_transfer_from (label)
+    all: De
+
+recovery_transfer_later (label)
+    all: Más adelante
+
+recovery_transfer_opens (label)
+    all: Qué abre la clave
+
+recovery_transfer_to (label)
+    all: A
 
 removed_on (label)
     all: Quitado en
@@ -643,6 +724,9 @@ service_settings (value)
 
 session_permission (title)
     all: Permiso para un chat rápido
+
+set_with (label)
+    all: Establecido por
 
 setting (label)
     all: Ajuste
@@ -703,6 +787,10 @@ until_worker_ends_reading_covered (button)
 
 until_worker_ends_reading_everything_in (button)
     all: Hasta que termine este agente auxiliar, permitir leer todo lo que hay en model.json
+
+used_by_program_on (value)
+    all: Lo usa model.json en studio
+    computer without a name: Lo usa model.json en c2
 
 used_by_ssh_for (value)
     all: Lo usa SSH para anna@server.example.com:model.json

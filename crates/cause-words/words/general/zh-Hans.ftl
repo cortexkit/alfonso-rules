@@ -22,9 +22,21 @@ command_title = { $computer ->
        *[other] 在 { $computer } 的终端中：
     }
 link_title = 打开页面
+next_try = 下次尝试：{ $time }。
+answer_not_accepted = { $computer ->
+        [here] 这台电脑未接受你的回答。
+        [unnamed] 那台电脑未接受你的回答。
+       *[other] { $computer } 未接受你的回答。
+    }
 a_fonso = 一个 Fonso
 a_fonso_first = 一个 Fonso
 a_computer = 一台电脑
 a_computer_first = 一台电脑
 a_project = 一个项目
 a_project_first = 一个项目
+
+github_admin_left = 你已不再是 { $account } 的管理员，因此 CortexKit 的 GitHub 应用已与该账户断开连接。{ $account } 的管理员可以重新连接。
+github_app_removed = CortexKit 的 GitHub 应用已从 GitHub 上的 { $account } 移除。请在那里重新安装应用，以接收该账户的仓库通知。
+github_moved = { $account } 现已连接到另一个 CortexKit 账户。
+github_disconnected = { $account } 已与 CortexKit 的 GitHub 应用断开连接。请重新连接，以接收该账户的仓库通知。
+github_ended = CortexKit 的 GitHub 应用已不再连接到 { $account }。

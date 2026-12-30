@@ -12,11 +12,12 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-changed-by-v1` | Chat Views | `chat-list-changed-by-v1` (recording version) |
 | `chat-list-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-kept-ends-v2` | Chat Views | the same |
-| `chat-list-model-change-v1` | Chat Views | Preview from an invented chat, before the tagged recording |
-| `chat-list-model-preview` | Chat Views | Preview from an invented chat, before the tagged recording |
+| `chat-list-model-change-v1` | Chat Views | Recorded from an invented chat: a changed model that waits, one that failed, no change, and only another effort. Tagged `chat-list-model-change-v1` |
+| `chat-list-model-preview` | Chat Views | Recorded from an invented chat: a changed model that waits, one that failed, no change, and only another effort. Tagged `chat-list-model-change-v1` |
 | `chat-list-played-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-queued-refusals-v1-pretag` | Chat Views | `chat-list-queued-refusals-v1` (before tagging) |
 | `chat-list-stop-all-v1-pretag` | Chat Views | `chat-list-stop-all-v1` (before tagging) |
+| `chat-list-retry-unsent-v2` | Chat Views | The chat offers a retry on opening and withdraws it on the next update. An older sender omits `retryUnsent`. |
 | `chat-list-stopped-call-v2` | Chat Views | `chat-list-stopped-call-v2` (recording version) |
 | `chat-list-stopped-v2` | Chat Views | `chat-list-stopped-v2` (recording version) |
 | `chat-list-switched-v2` | Chat Views | `chat-list-switched-v2` (recording version) |

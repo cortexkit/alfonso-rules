@@ -285,6 +285,9 @@ facts/chat_not_backed_up
     This chat’s messages are missing on this computer, and the backup doesn’t hold them.
     这台电脑上找不到这段聊天的消息，备份中也没有。
 
+    This chat’s messages are missing on studio, and the backup doesn’t hold them.
+    studio 上找不到这段聊天的消息，备份中也没有。
+
 
 facts/chat_not_kept
     This chat is no longer kept.
@@ -303,15 +306,27 @@ facts/chat_restore_folder
     This chat comes back once its folder is chosen on this computer.
     在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。
 
+    This chat comes back once its folder is chosen on studio. It was ‹path›.
+    在 studio 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 ‹path›。
+
+    This chat comes back once its folder is chosen on studio.
+    在 studio 上为这段聊天选好文件夹后，聊天就会恢复。
+
 
 facts/chat_restore_in_use
     The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
     备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
 
+    The computer that the backup is from still uses this chat. It comes back on studio a few minutes after CortexKit stops on the original computer.
+    备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 studio 上恢复。
+
 
 facts/chat_restore_needs_owner
     This chat can be read here, but nobody on this computer answers for its account yet.
     可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+
+    This chat can be read here, but nobody on studio answers for its account yet.
+    可以在这里阅读这段聊天，但 studio 上还没有人负责它使用的账户。
 
 
 facts/chat_restore_retrying
@@ -824,6 +839,99 @@ facts/open_worker
     打开辅助智能体的窗口
 
 
+facts/pool_reset_days
+    Next account reset in 3 days, on ‹reset_day› at ‹clock›.
+    距下次账户限额重置还有 3 天，重置时间为‹reset_day› ‹clock›。
+
+    Next account reset in 1 day, on ‹reset_day› at ‹clock›.
+    距下次账户限额重置还有 1 天，重置时间为‹reset_day› ‹clock›。
+
+    Next account reset in 2 days, on ‹reset_day› at ‹clock›.
+    距下次账户限额重置还有 2 天，重置时间为‹reset_day› ‹clock›。
+
+    Next account reset in 5 days, on ‹reset_day› at ‹clock›.
+    距下次账户限额重置还有 5 天，重置时间为‹reset_day› ‹clock›。
+
+
+facts/pool_reset_hours
+    Next account reset in 3 h 3 min, at ‹clock›.
+    距下次账户限额重置还有 3 小时 3 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 3 h 1 min, at ‹clock›.
+    距下次账户限额重置还有 3 小时 1 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 3 h 2 min, at ‹clock›.
+    距下次账户限额重置还有 3 小时 2 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 3 h 5 min, at ‹clock›.
+    距下次账户限额重置还有 3 小时 5 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 1 h 3 min, at ‹clock›.
+    距下次账户限额重置还有 1 小时 3 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 1 h 1 min, at ‹clock›.
+    距下次账户限额重置还有 1 小时 1 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 1 h 2 min, at ‹clock›.
+    距下次账户限额重置还有 1 小时 2 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 1 h 5 min, at ‹clock›.
+    距下次账户限额重置还有 1 小时 5 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 2 h 3 min, at ‹clock›.
+    距下次账户限额重置还有 2 小时 3 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 2 h 1 min, at ‹clock›.
+    距下次账户限额重置还有 2 小时 1 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 2 h 2 min, at ‹clock›.
+    距下次账户限额重置还有 2 小时 2 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 2 h 5 min, at ‹clock›.
+    距下次账户限额重置还有 2 小时 5 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 5 h 3 min, at ‹clock›.
+    距下次账户限额重置还有 5 小时 3 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 5 h 1 min, at ‹clock›.
+    距下次账户限额重置还有 5 小时 1 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 5 h 2 min, at ‹clock›.
+    距下次账户限额重置还有 5 小时 2 分钟，重置时间为 ‹clock›。
+
+    Next account reset in 5 h 5 min, at ‹clock›.
+    距下次账户限额重置还有 5 小时 5 分钟，重置时间为 ‹clock›。
+
+
+facts/pool_reset_minutes
+    Next account reset in 3 min.
+    距下次账户限额重置还有 3 分钟。
+
+    Next account reset in 1 min.
+    距下次账户限额重置还有 1 分钟。
+
+    Next account reset in 2 min.
+    距下次账户限额重置还有 2 分钟。
+
+    Next account reset in 5 min.
+    距下次账户限额重置还有 5 分钟。
+
+
+facts/pool_reset_past
+    Next account reset was on ‹reset_day› at ‹clock›.
+    最近一次账户限额重置已于‹reset_day› ‹clock› 发生。
+
+
+facts/pool_reset_soon
+    Next account reset in under a minute.
+    距下次账户限额重置不到一分钟。
+
+
+facts/pool_reset_today
+    Next account reset was at ‹clock›.
+    最近一次账户限额重置已于 ‹clock› 发生。
+
+
 facts/read_refused_busy
     ‹service› is busy right now. The app tries again.
     “‹service›”目前正忙。应用会自动重试。
@@ -1106,6 +1214,9 @@ facts/send_hold_account
     this Fonso’s last reply is paused until a model account has room
     这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续
 
+    ‹fonso›’s last reply is paused until a model account has room.
+    ‹fonso› 的上一条回复已暂停，等有模型账户可用后才会继续。
+
     This Fonso’s last reply is paused until a model account has room.
     这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
 
@@ -1113,6 +1224,9 @@ facts/send_hold_account
 facts/send_hold_auth
     this Fonso’s last reply is paused until its sign-in or key works again
     这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续
+
+    ‹fonso›’s last reply is paused until its sign-in or key works again.
+    ‹fonso› 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
 
     This Fonso’s last reply is paused until its sign-in or key works again.
     这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
@@ -1133,6 +1247,9 @@ facts/send_hold_restart
     this Fonso’s last reply goes on after a restart
     重新启动后，这个 Fonso 的上一条回复会继续
 
+    ‹fonso›’s last reply goes on after a restart.
+    重新启动后，‹fonso› 的上一条回复会继续。
+
     This Fonso’s last reply goes on after a restart.
     重新启动后，这个 Fonso 的上一条回复会继续。
 
@@ -1148,6 +1265,9 @@ facts/send_hold_spend_check
 facts/send_hold_spending
     a spending limit pauses this Fonso’s last reply
     由于支出限额，这个 Fonso 的上一条回复已暂停
+
+    A spending limit pauses ‹fonso›’s last reply.
+    由于支出限额，‹fonso› 的上一条回复已暂停。
 
     A spending limit pauses this Fonso’s last reply.
     由于支出限额，这个 Fonso 的上一条回复已暂停。
@@ -1165,6 +1285,9 @@ facts/send_hold_tool
     this Fonso’s last reply waits for an approval
     这个 Fonso 的上一条回复正在等待你批准
 
+    ‹fonso›’s last reply waits for an approval.
+    ‹fonso› 的上一条回复正在等待你批准。
+
     This Fonso’s last reply waits for an approval.
     这个 Fonso 的上一条回复正在等待你批准。
 
@@ -1173,6 +1296,9 @@ facts/send_hold_unknown
     this Fonso’s last reply is paused
     这个 Fonso 的上一条回复已暂停
 
+    ‹fonso›’s last reply is paused.
+    ‹fonso› 的上一条回复已暂停。
+
     This Fonso’s last reply is paused.
     这个 Fonso 的上一条回复已暂停。
 
@@ -1180,6 +1306,9 @@ facts/send_hold_unknown
 facts/send_hold_vault
     It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
     保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。
+
+    The Credential Vault on studio is locked or still starting. Your message goes out when the vault is ready.
+    studio 上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。
 
 
 facts/send_waits_for_runner
@@ -1911,6 +2040,20 @@ list/host_version
     这个 Fonso 的宿主程序版本不受支持。
 
 
+list/mail_arrived
+    3 new mails to ‹address›
+    ‹address› 收到 3 封新邮件
+
+    1 new mail to ‹address›
+    ‹address› 收到 1 封新邮件
+
+    2 new mails to ‹address›
+    ‹address› 收到 2 封新邮件
+
+    5 new mails to ‹address›
+    ‹address› 收到 5 封新邮件
+
+
 list/message_expired
     It waited too long to be delivered.
     这条消息等待超时，未能送达。
@@ -2336,6 +2479,11 @@ rows/mark_automation
 rows/mark_command
     Command
     命令
+
+
+rows/mark_mail
+    New mail
+    新邮件
 
 
 rows/mark_message

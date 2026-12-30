@@ -381,6 +381,9 @@ windows_sandbox_needs_update
 
 Phrases
 
+local_secret_allow_hour (button)
+    all: Permitir durante una hora
+
 local_secret_allow_hours (button)
     all: Permitir durante 2 horas
     hours 0: Permitir durante 0 horas
@@ -392,7 +395,7 @@ local_secret_allow_once (button)
     all: Permitir una vez
 
 local_secret_allow_session (button)
-    all: Permitir para este chat
+    all: Permitir hasta que termine este chat
 
 local_secret_command (label)
     all: Comando
@@ -407,7 +410,7 @@ local_secret_folder (label)
     all: Carpeta
 
 local_secret_git_fetch_prompt (sentence)
-    all: ¿Permitir que Git descargue datos de model.json con tu sesión guardada?
+    all: ¿Permitir que Git descargue datos de model.json con tus datos de acceso guardados?
 
 local_secret_git_fetch_title (title)
     all: ¿Permitir descargar con Git?
@@ -416,13 +419,13 @@ local_secret_git_how (label)
     all: Cómo funciona
 
 local_secret_git_push_prompt (sentence)
-    all: ¿Permitir que Git suba cambios a model.json con tu sesión guardada?
+    all: ¿Permitir que Git suba cambios a model.json con tus datos de acceso guardados?
 
 local_secret_git_push_title (title)
     all: ¿Permitir subir cambios con Git?
 
 local_secret_git_token (value)
-    all: Git nunca ve el token de tu sesión. «Herramientas básicas de agentes» añade tu sesión guardada solo a las solicitudes de red enviadas a model.json.
+    all: Git nunca ve tus datos de acceso. «Herramientas básicas de agentes» solo los añade a las solicitudes enviadas a model.json.
 
 local_secret_purpose (label)
     all: El Fonso dice
@@ -431,13 +434,13 @@ local_secret_send (button)
     all: Enviar
 
 local_secret_ssh_allows (label)
-    all: Qué permite
+    all: Qué autorizas al aceptar
 
 local_secret_ssh_passphrase (label)
     all: Contraseña de la clave SSH model.json
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: «Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. El programa SSH nunca ve la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en model.json como model.json.
+    all: «Herramientas básicas de agentes» recibe la contraseña y desbloquea con ella la clave SSH. Ni el Fonso ni el programa SSH ven nunca la contraseña. Después de iniciar sesión, el Fonso puede ejecutar cualquier comando en model.json como model.json.
 
 local_secret_ssh_passphrase_title (title)
     all: ¿Escribir la contraseña de la clave SSH model.json para iniciar sesión en model.json@model.json?
@@ -455,7 +458,7 @@ local_secret_sudo_password (label)
     all: Contraseña de model.json en model.json
 
 local_secret_sudo_prompt (sentence)
-    all: Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo.
+    all: Se ejecuta como administrador y fuera del entorno aislado, con acceso completo a todo el equipo. La contraseña solo se usa para este comando y el Fonso nunca la ve.
 
 local_secret_sudo_title (title)
     all: ¿Escribir la contraseña para ejecutar un comando como administrador en model.json?
@@ -482,7 +485,7 @@ permission_read_file (sentence)
     all: Solo se aplica a la lectura de este archivo.
 
 permission_read_tree (sentence)
-    all: Se aplica a la lectura de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    all: Se aplica a la lectura de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
 
 permission_remote_read (sentence)
     all: model.json, en model.json, quiere leer archivos de model.json.
@@ -491,25 +494,25 @@ permission_remote_write (sentence)
     all: model.json, en model.json, quiere leer y modificar archivos de model.json.
 
 permission_row_programs (label)
-    all: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt
-    programs 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt
-    programs 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt y b.txt
-    programs 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1 más
-    programs 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 5 más
-    programs 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1000000 más
+    all: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt
+    programs 1 of 1: Ejecución permitida fuera del entorno aislado: a.txt
+    programs 2 of 2: Ejecución permitida fuera del entorno aislado: a.txt y b.txt
+    programs 2 of 3: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 1 más
+    programs 2 of 7: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 5 más
+    programs 2 of 1000002: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 1000000 más
 
 permission_row_programs_with_checkouts (label)
-    all: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
-    checkouts 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt
-    checkouts 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt y b.txt
-    checkouts 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1 más
-    checkouts 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 5 más
-    checkouts 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1000000 más
-    programs 1 of 1: Pueden ejecutarse fuera del entorno aislado: a.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
-    programs 2 of 2: Pueden ejecutarse fuera del entorno aislado: a.txt y b.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
-    programs 2 of 3: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
-    programs 2 of 7: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 5 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
-    programs 2 of 1000002: Pueden ejecutarse fuera del entorno aislado: a.txt, b.txt y 1000000 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    all: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    checkouts 1 of 1: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt
+    checkouts 2 of 2: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt y b.txt
+    checkouts 2 of 3: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1 más
+    checkouts 2 of 7: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 5 más
+    checkouts 2 of 1000002: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y c.txt. También en estas copias de trabajo: a.txt, b.txt y 1000000 más
+    programs 1 of 1: Ejecución permitida fuera del entorno aislado: a.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 2: Ejecución permitida fuera del entorno aislado: a.txt y b.txt. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 3: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 1 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 7: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 5 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
+    programs 2 of 1000002: Ejecución permitida fuera del entorno aislado: a.txt, b.txt y 1000000 más. También en estas copias de trabajo: a.txt, b.txt y c.txt
 
 permission_row_read_file (label)
     all: leer el archivo model.json
@@ -518,12 +521,12 @@ permission_row_read_tree (label)
     all: leer archivos en model.json
 
 permission_row_remote_read (label)
-    all: f1 en model.json
-    agent without a name: f2 en model.json
+    all: f1 en model.json, solo lectura
+    agent without a name: f2 en model.json, solo lectura
 
 permission_row_remote_write (label)
-    all: f1 en model.json
-    agent without a name: f2 en model.json
+    all: f1 en model.json, lectura y modificación
+    agent without a name: f2 en model.json, lectura y modificación
 
 permission_row_write_file (label)
     all: leer y modificar el archivo model.json
@@ -535,4 +538,7 @@ permission_write_file (sentence)
     all: Solo se aplica a la lectura y modificación de este archivo.
 
 permission_write_tree (sentence)
-    all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta, excepto los lugares que siempre están cerrados, como los accesos guardados.
+    all: Se aplica a la lectura y modificación de todo lo que hay en esta carpeta y sus subcarpetas, excepto los lugares que siempre están cerrados, como los accesos guardados.
+
+sandbox_escape_agent_writable (sentence)
+    all: Se te pide permiso cada vez porque un Fonso podría modificar un programa que este comando pueda iniciar.

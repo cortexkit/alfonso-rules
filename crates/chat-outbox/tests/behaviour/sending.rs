@@ -38,6 +38,37 @@ fn nothing_leaves_before_it_is_stored() {
     assert_eq!(app.handles(Event::Stored(write.number)), []);
 }
 
+/// In the first seconds the page says of all of these that they are on their way.
+#[test]
+fn a_message_says_whether_somebody_may_have_it() {
+    let has_left = |app: &App| {
+        assert_eq!(app.state("m1"), State::OnItsWay);
+        app.message("m1").has_left_unanswered
+    };
+    let mut app = App::new();
+    app.mila(Place::At(studio()));
+    app.writes_to_mila("m1");
+    assert!(!has_left(&app), "its computer isn't there");
+    app.starts_again(SECOND);
+    assert!(!has_left(&app), "it waited when the app ended");
+    app.mila(Place::At(studio()));
+    let request = sent(&app.is_here("studio"));
+    assert!(has_left(&app));
+    app.refuses(&request, "provider_unavailable", "");
+    assert!(!has_left(&app), "the computer hasn't taken it");
+
+    let mut app = App::at_studio();
+    let request = app.sends("m1");
+    app.loses_the_answer(&request);
+    assert!(has_left(&app));
+    app.starts_again(SECOND);
+    assert!(has_left(&app));
+    app.mila(Place::At(studio()));
+    let request = sent(&app.is_here("studio"));
+    app.answers(&request, OK);
+    assert!(!app.message("m1").has_left_unanswered);
+}
+
 #[test]
 fn a_message_that_cannot_be_stored_never_was_there() {
     let mut app = App::at_studio();
@@ -138,6 +169,34 @@ fn a_queued_message_age_uses_the_steady_clock_and_is_kept_in_the_usual_write() {
     let third = sent(&app.is_here("studio"));
     assert_eq!(id_in(&third), id_in(&first));
     assert!(params(&third)["ageMs"].as_i64().unwrap() >= second_age);
+}
+
+#[test]
+fn send_again_counts_age_from_now_even_after_a_restart() {
+    let mut app = App::at_studio();
+    app.does(Event::WakesSleeping(ComputerId::new("studio"), true));
+    let first = app.sends("m1");
+    assert_eq!(app.refuses(&first, "task_paused", ""), []);
+    assert_eq!(app.why("m1"), Why::Paused);
+    assert_eq!(app.waits(HOUR), []);
+
+    // An explicit repeat starts a fresh age, even if it cannot leave that time.
+    let fresh = sent(&app.wants_again("m1", "unused")[1..]);
+    assert_eq!(id_in(&fresh), id_in(&first));
+    let params: Value = serde_json::from_str(&fresh.params).unwrap();
+    assert!(!params.as_object().unwrap().contains_key("ageMs"));
+    assert_eq!(app.did_not_run(&fresh, NotRun::NotReady), []);
+
+    assert_eq!(app.starts_again(MINUTE), []);
+    assert_eq!(
+        app.does(Event::WakesSleeping(ComputerId::new("studio"), true)),
+        []
+    );
+    assert_eq!(app.mila(Place::At(studio())), []);
+    let repeat = sent(&app.is_here("studio"));
+    assert_eq!(id_in(&repeat), id_in(&fresh));
+    let params: Value = serde_json::from_str(&repeat.params).unwrap();
+    assert_eq!(params["ageMs"], MINUTE);
 }
 
 #[test]
@@ -370,6 +429,25 @@ fn an_answer_in_the_queue_comes_before_the_end_of_the_wait_for_it() {
 }
 
 #[test]
+fn only_the_loss_warning_changes_when_the_first_try_leaves() {
+    let mut app = App::new();
+    app.mila(Place::At(studio()));
+    app.has_waiting("m1");
+    let mut before = app.message("m1").clone();
+    assert!(!before.has_left_unanswered);
+    let here = Event::Computer(ComputerId::new("studio"), chat_outbox::Standing::Here);
+    let actions = app.handles(here);
+    let [Action::Write(write)] = &actions[..] else {
+        panic!("{actions:?}")
+    };
+    app.puts(write.clone());
+    let actions = app.handles(Event::Stored(write.number));
+    assert!(matches!(&actions[..], [Action::Send(_)]), "{actions:?}");
+    before.has_left_unanswered = true;
+    assert_eq!(&before, app.message("m1"));
+}
+
+#[test]
 fn a_short_wait_never_shows() {
     let mut app = App::new();
     app.mila(Place::At(studio()));
@@ -383,6 +461,8 @@ fn a_short_wait_never_shows() {
     let actions = app.handles(Event::Tick);
     assert_eq!(actions, [Action::Changed("m1".as_id())]);
     let waits = State::Waiting {
+        causes: None,
+        account_reset_at_ms: None,
         what: WaitsFor::Computer(ComputerId::new("studio")),
         since: written,
         may_have_arrived: false,
@@ -617,4 +697,21 @@ fn a_mode_of_its_own_goes_along() {
     let request = sent(&app.does(Event::Send(letter))[1..]);
     assert!(request.params.contains(r#""mode":"queue""#));
     assert_eq!(room().computer, request.computer);
+}
+
+/// iOS stops an app between asking for a request and sending it, and goes on with it days later.
+#[test]
+fn a_request_that_was_held_up_may_not_leave_any_more() {
+    let mut app = App::at_studio();
+    let first = app.sends("m1");
+    assert!(app.outbox.may_dispatch(&first, app.now));
+    app.loses_the_answer(&first);
+    app.passes(5 * SECOND);
+    let again = sent(&app.does(Event::Tick));
+    assert!(app.outbox.may_dispatch(&again, app.now));
+    assert!(!app.outbox.may_dispatch(&first, app.now), "it has ended");
+    app.passes(5 * MINUTE);
+    assert!(!app.outbox.may_dispatch(&again, app.now));
+    app.passes(2 * DAY);
+    assert!(!app.outbox.may_dispatch(&again, app.now));
 }

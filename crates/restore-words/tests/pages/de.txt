@@ -1,0 +1,95 @@
+# Restore reference (synthetic)
+
+## Computer · progress and parts
+Fern Desk wird wiederhergestellt
+Wird heruntergeladen
+<256 bytes> von <512 bytes>
+Das geht von selbst weiter.
+Fern Desk wird wiederhergestellt
+Bis das abgeschlossen ist, kannst du in den Chats auf studio Desk nicht schreiben.
+Zugangsdaten-Tresor
+Wieder da
+Agentenkoordination
+Wird heruntergeladen
+<256 bytes> von <512 bytes>
+Teil der Sicherung
+
+## Computer · outcome and checklist
+Nur ein Teil der Sicherung wurde wiederhergestellt
+Der wiederhergestellte Computer konnte diese Automatisierung nicht überprüfen.
+Fern Desk gehört nicht mehr zu deinem Konto.
+Du kannst in Alfonso auf studio Desk damit weitermachen.
+Was noch zu tun ist
+Nach einer Wiederherstellung sind 3 Automatisierungen angehalten, damit du sie dir zuerst ansehen kannst.
+Sie bleiben angehalten, bis du sie wieder einschaltest.
+„Verbundene Geräte“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
+
+## Computer · missing facts and list label
+Die Sicherung vom <day of 1767312000000> wird wiederhergestellt
+Die Wiederherstellung ist abgeschlossen
+Stand der Wiederherstellung
+Wird wiederhergestellt
+
+## Computer · tick notices
+Deine Änderung an der Checkliste wurde nicht gesendet.
+Der Computer hat deine Änderung an der Checkliste nicht angenommen.
+Deine Änderung an der Checkliste ist vielleicht beim Computer angekommen.
+
+## Automations · count 0
+studio Desk wurde wiederhergestellt
+Es gibt keine Automatisierungen zum Wiedereinschalten.
+Automatisierungen, die weiterlaufen können
+Erinnerungen zum Prüfen
+Fertig
+
+## Automations · count 1
+studio Desk wurde wiederhergestellt
+Die Automatisierungen sind ausgeschaltet. Wähle, ob du sie wieder einschalten möchtest.
+Automatisierungen, die weiterlaufen können
+Erinnerungen zum Prüfen
+1 wieder einschalten
+Alle ausgeschaltet lassen
+Wenn du sie wieder einschaltest, laufen sie ab jetzt weiter. Verpasste Durchläufe werden nicht nachgeholt. Du kannst einzelne Automatisierungen auch später einschalten.
+
+## Automations · count 5
+studio Desk wurde wiederhergestellt
+Die Automatisierungen sind ausgeschaltet. Wähle, ob du sie wieder einschalten möchtest.
+Automatisierungen, die weiterlaufen können
+Erinnerungen zum Prüfen
+5 wieder einschalten
+Alle ausgeschaltet lassen
+Wenn du sie wieder einschaltest, laufen sie ab jetzt weiter. Verpasste Durchläufe werden nicht nachgeholt. Du kannst einzelne Automatisierungen auch später einschalten.
+Können weiterlaufen
+Seit der Wiederherstellung von studio Desk ausgeschaltet. Sie laufen ab jetzt weiter, wenn du sie wieder einschaltest.
+Hier lassen sich nur 3 von 5 anzeigen. Der Knopf schaltet alle 5 wieder ein.
+Hier lassen sich nur 0 von 5 anzeigen. Der Knopf schaltet alle 5 wieder ein.
+Sie lässt sich hier nicht anzeigen. Der Knopf schaltet sie trotzdem wieder ein.
+Seit der Wiederherstellung von studio Desk ausgeschaltet
+„Automatisierungen“ hat ein Problem mit einer Anmeldung oder einem Schlüssel.
+
+## Automations · reminders
+Erinnerungen zum Prüfen
+Sie waren vor der Wiederherstellung von studio Desk fällig. Sie kommen nicht von selbst noch einmal.
+Diese Liste ist nicht vollständig.
+Erinnerung für Maple Desk · <at 1767312000000>
+„Board notes“
+„Ask about the handout.“
+Die Sicherung zeigt keinen Start. Der alte Computer hat die Erinnerung vielleicht später gesendet.
+Erinnerung für Maple Desk · <at 1767312000000>
+„Board notes“
+„Ask about the handout.“
+Die Sicherung zeigt keinen Start. Der alte Computer hat die Erinnerung vielleicht später gesendet.
+Erinnerung · <at 1767312001000>
+Die Ausführung hat begonnen, aber die Sicherung enthält kein Ergebnis. Vielleicht hast du die Erinnerung schon erhalten.
+Aus der Sicherung geht nicht hervor, was mit dieser Erinnerung passiert ist.
+
+## Automations · notices
+Seit du zuletzt nachgesehen hast, hat sich etwas geändert. Schau noch einmal nach.
+Deine Auswahl wird geprüft.
+Auswahl gespeichert: Wieder einschalten.
+Auswahl gespeichert: Alle ausgeschaltet lassen.
+Es ließ sich nicht bestätigen, welche Auswahl gespeichert wurde.
+Noch einmal prüfen
+Deine Auswahl wurde nicht gesendet.
+Der Computer hat deine Auswahl nicht angenommen.

@@ -1,5 +1,7 @@
 account_not_enabled = 这个账户无法使用“{ -remote-builds }”。
     .help = 请用有权使用的账户登录。
+account_permission_missing = “{ -remote-builds }”没有权限使用你的 { -cortexkit } 账户。
+    .help = 请检查“{ -remote-builds }”的安装情况。
 account_unavailable = 账户服务未能确认你用于“{ -remote-builds }”的登录。
     .help = 请检查网络连接。“{ -remote-builds }”会继续尝试。
 build_service_unavailable = 构建服务不可用，因此未能检查你的账户。检查失败不会停止已在运行的构建。

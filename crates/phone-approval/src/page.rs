@@ -85,9 +85,6 @@ pub struct Page {
     /// Who asks. `None` until the card is there, and on a card whose yes is a signature when nothing that is signed names
     /// somebody. For a change of settings it's the computer itself, and for access to the vault the facts say it.
     pub who: Option<Who>,
-    /// “The request calls itself ‹name›.” The card's own label, when it differs from the device's name for the same Fonso.
-    /// Nobody signed this label. Show it as a separate warning, never instead of the known name.
-    pub request_calls_itself: Option<CardText>,
     /// “From Browser and Computer Use.” The part of CortexKit that has filed the request, when [`who`](Self::who) is a Fonso, a worker or a
     /// quick session and so doesn't say it. `None` on a command, which only one part files, and on a card whose yes is a signature, because nobody signed it.
     pub filed_by: Option<CardText>,
@@ -250,6 +247,8 @@ pub struct Settled {
 pub enum Ending {
     /// It was allowed, with this option.
     Allowed(Option<CardText>),
+    /// The giving computer recorded this device's signed recovery approval. This does not attest delivery.
+    ApprovalRecorded,
     /// It was declined, with this option if the card names one.
     Declined(Option<CardText>),
     /// It was answered with something that is neither a plain yes nor a plain no, or nobody here can say with what. It must not be
@@ -658,6 +657,8 @@ pub enum Kind {
     SecretUse,
     /// A program wants into the Credential Vault, with a signature.
     VaultAccess,
+    /// The giving vault asks whether to give its recovery key to another computer.
+    RecoveryTransfer,
     /// A file that brings the Credential Vault of a computer back is to be made with a passkey. It has a
     /// [page of its own](State::HasItsOwnPage).
     RecoveryFile,
@@ -690,6 +691,7 @@ impl From<String> for Kind {
             "secret_use" => Self::SecretUse,
             "vault_access" => Self::VaultAccess,
             RECOVERY_FILE => Self::RecoveryFile,
+            "vault_recovery_transfer" => Self::RecoveryTransfer,
             _ => Self::Other(word),
         }
     }

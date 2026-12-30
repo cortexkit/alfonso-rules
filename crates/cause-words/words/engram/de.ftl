@@ -62,9 +62,9 @@ backup_project_skipped = Ein Projektordner konnte nicht in diese Sicherung aufge
     .short = Ein Projektordner wurde nicht gesichert
     .help = Prüfe, ob der Ordner verfügbar ist und der Computer dessen Sicherungsliste lesen kann.
 
-backup_retired_list_unavailable = Der Computer konnte die Angaben zu Daten, die nicht mehr gesichert werden, nicht aktualisieren.
-    .short = Angaben zu nicht mehr gesicherten Daten nicht aktualisiert
-    .help = Prüfe das noch einmal, bevor du eine letzte Kopie löschst.
+backup_retired_cache_kept = „{ -backup-and-restore }“ konnte einen alten Cache nicht entfernen.
+    .short = Alter Cache konnte nicht entfernt werden
+    .help = Prüfe zuerst in den Details der Warnung, wo der Cache liegt, bevor du etwas verschiebst.
 
 backup_source_missing = { $computer ->
         [here] Daten, die früher gesichert wurden, ließen sich auf diesem Computer nicht finden.

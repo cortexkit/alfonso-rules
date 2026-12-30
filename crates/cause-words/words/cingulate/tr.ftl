@@ -449,6 +449,14 @@ sign_in_with_this_login = Bu giriş bilgisiyle oturum açmak
 until_revoked = Siz geri alana kadar
 used_by_ssh_for = SSH şunun için kullanır: { $user }@{ $host }:{ $port }
 used_by_sudo_on = { $computer } bilgisayarındaki sudo programı kullanır
+
+# A program receives a saved password. Only the name of the password is shown.
+arguments = Bağımsız değişkenler
+history_use_secret_for_program = “{ $secret }” parolasını { $program } için kullanmak
+no_arguments = yok
+program_file = Asıl program dosyası
+program_path = Program
+used_by_program_on = { $computer } bilgisayarındaki { $program } programı kullanır
 what_for = Ne için
 a_permission_in = { $module } bölümündeki bir izin
 about = İlgili öğe
@@ -460,6 +468,18 @@ answer_revoked = Geri alındı
 by_ability_off = Yetenek kapatılarak
 by_ability_reduced = Yetenek için daha az seçenek bırakılarak
 by_command_line = Komut satırı kullanılarak
+history_allowed = İzin verildi
+history_denial_given = Bir “İzin verme” kuralı kondu
+allowed_with = Nasıl izin verildi
+set_with = Nasıl kondu
+counts_on = Geçerli olduğu yer
+by_plugin_on = Eklenti açılarak
+by_server_added = Araç sunucusu eklenerek
+by_rule_added = Kural eklenerek
+by_ability_on = Yetenek açılarak
+by_ability_widened = Yetenek için daha fazla seçenek bırakılarak
+by_ability_changed = Yeteneklerin seçenekleri değiştirilerek
+by_command = Bir komutla (kimin çalıştırdığı bilinmiyor)
 by_plugin_off = Eklenti kapatılarak
 by_server = Araç sunucusu kaldırılarak
 by_server_change = Araç sunucusundaki bir değişiklik kabul edilerek
@@ -492,3 +512,15 @@ this_computer = { $computer ->
    *[other] { $computer }
 }
 you = Siz
+
+recovery_transfer = Başka bir bilgisayar için kurtarma anahtarı
+give_recovery_key_question = { $sender } bilgisayarının kurtarma anahtarı { $receiver } bilgisayarına verilsin mi?
+recovery_transfer_from = Veren bilgisayar
+recovery_transfer_to = Alan bilgisayar
+computer_with_id = { $computer } ({ $id })
+recovery_transfer_opens = Anahtarın açtıkları
+recovery_key_opens = Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+recovery_transfer_later = Daha sonra
+recovery_key_stays = { $receiver } bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+give_recovery_key = Kurtarma anahtarını ver
+decline = Reddet

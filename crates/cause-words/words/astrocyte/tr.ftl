@@ -121,6 +121,7 @@ exceeds_allowance = Bu, bir medya bütçesini aşar.
 exceeds_limit = Bu, bir harcama sınırını aşar.
 extra_run = Yalnızca bu çalıştırma için ek harcama
 extra_step = Yalnızca bu adım için ek harcama
+images = { $count } resim
 limit_amount = { $period ->
         [day] { $scope ->
             [overall] Günlük sınırınız { $limit }.
@@ -165,7 +166,12 @@ limit_used = { $period ->
         }
     }
 make_for = “{ $output }” { $amount } karşılığında oluşturulsun mu?
+make_images = { $count } resim oluşturulsun mu?
+make_music = { $count } müzik parçası oluşturulsun mu?
 make_output = “{ $output }” oluşturulsun mu?
+make_speech = Metin seslendirilsin mi?
+make_transcript = Kayıtta söylenenler yazıya dökülsün mü?
+make_videos = { $count } video oluşturulsun mu?
 media_allowance = { $kind ->
         [media] { $media_scope ->
             [overall] Genel medya bütçesi
@@ -206,6 +212,7 @@ media_allowance = { $kind ->
     }
 media_balance = Sınır { $limit }; kalan { $left }
 media_cost = Tahmini { $estimate }; bunun için { $reserve } ayrılacak
+media_length = { $duration }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Genel günlük sınır
@@ -221,9 +228,11 @@ media_limit = { $period ->
         }
     }
 media_reservation = Tahmini maliyet: { $estimate }. Bunun için { $reserve } ayrılacak.
+media_size = { $width } × { $height }
 media_title = Medya harcamasına izin verilsin mi?
 model = Model
 monthly_limit = Aylık sınır
+music_pieces = { $count } müzik parçası
 need_approval = Onay neden gerekiyor
 no_allowance = Medya bütçesi belirlenmemiş.
 not_known = Bilinmiyor
@@ -267,7 +276,9 @@ run_over_limit = Bu çalıştırma, sınırı en fazla { $extra } aşabilsin mi?
 run_title = Bu çalıştırma için en fazla { $extra } ek harcamaya izin verilsin mi?
 search_resume = Aksi hâlde o programın aynı aramaya geri dönmesi gerekir.
 search_waiting = Aramayı isteyen program hâlâ bekliyorsa “Bir kez izin ver” bu aramayı başlatır.
+speech_clips = { $count } seslendirme
 spending_limit = Harcama sınırı
+spoken_characters = { $count } karakterlik metin
 step_above_limit = { $period ->
         [day] Bugün sınırı { $extra } aşacak olsa da yalnızca bu adıma izin verilsin mi?
        *[month] Bu ay sınırı { $extra } aşacak olsa da yalnızca bu adıma izin verilsin mi?
@@ -281,3 +292,5 @@ step_from_total = Bu adım, { $total } olan toplamı en fazla { $extra } aşabil
 step_over_limit = Bu adım, sınırı en fazla { $extra } aşabilsin mi?
 step_title = Bu adım için { $extra } ek harcamaya izin verilsin mi?
 tracker = { -spending-tracker }
+transcripts = { $count } yazılı döküm
+videos = { $count } video

@@ -11,6 +11,8 @@ glance_media_no_output = { $fonso ->
    *[other] { $cost } · { $fonso }
 }
 glance_recovery_file = 创建用于恢复的通行密钥文件
+glance_settings = 更改 CortexKit 的设置
+
 glance_spending = 已达到支出限额。
 glance_unreadable = 这个版本的 Alfonso 无法读取这个请求。
 module_asks = { $module ->

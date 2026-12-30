@@ -1,0 +1,312 @@
+before the service answered
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  busy   Quitar
+  close  Conservar
+
+the service didn’t answer
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Tu cuenta no respondió, así que ahora no se puede quitar nada.
+  button Reintentar
+  close  Conservar
+
+the question
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+something changed
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Algo cambió en tu cuenta. Vuelve a leer los detalles.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  busy   Quitar
+  close  Conservar
+
+too late
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Tardó demasiado, así que no se quitó nada. Todavía puedes hacerlo.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  busy   Quitar
+  close  Conservar
+
+unknown
+  title  No se sabe si se quitó Laptop
+  text   Tu cuenta no respondió. Inténtalo de nuevo: no se puede quitar dos veces.
+  button Reintentar
+  close  Cerrar
+
+removed
+  title  Laptop ya no está en tu cuenta
+  text   Perdió la conexión con tus otros dispositivos.
+  others Otras conexiones
+  others Alfonso en un equipo, o una versión anterior de CortexKit, puede tener su propia conexión en tu cuenta. Quita una solo si pertenecía a Laptop.
+  others Quitar…
+  keys   Cambia las claves y contraseñas que tenía
+  keys   Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda la nueva en «Sesiones y claves de API».
+  keys   Abrir Sesiones y claves de API
+  close  Listo
+
+removed, some devices don’t know it yet
+  title  Laptop ya no está en tu cuenta
+  text   Perdió la conexión con tus otros dispositivos. Los que están apagados se enterarán cuando vuelvan a conectarse.
+  others Otras conexiones
+  others Alfonso en un equipo, o una versión anterior de CortexKit, puede tener su propia conexión en tu cuenta. Quita una solo si pertenecía a Laptop.
+  others Quitar…
+  keys   Cambia las claves y contraseñas que tenía
+  keys   Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda la nueva en «Sesiones y claves de API».
+  keys   Abrir Sesiones y claves de API
+  close  Listo
+
+one entry
+  title  Se quitó la conexión de Laptop
+  text   Puede que su otra entrada siga en tu cuenta. Compruébalo con «ck account» en un equipo.
+  others Otras conexiones
+  others Alfonso en un equipo, o una versión anterior de CortexKit, puede tener su propia conexión en tu cuenta. Quita una solo si pertenecía a Laptop.
+  others Quitar…
+  keys   Cambia las claves y contraseñas que tenía
+  keys   Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda la nueva en «Sesiones y claves de API».
+  keys   Abrir Sesiones y claves de API
+  close  Listo
+
+gone
+  title  Laptop ya no está en esta lista
+  text   Puede que su otra entrada siga en tu cuenta. Compruébalo con «ck account» en un equipo.
+  close  Cerrar
+
+a phone
+  title  Este teléfono no puede quitarlo
+  text   Quita un teléfono desde uno de tus equipos.
+  close  Cerrar
+
+too many
+  title  No se quitó Laptop
+  text   Hubo demasiados intentos. Inténtalo de nuevo más tarde.
+  close  Cerrar
+
+no key
+  title  No se quitó Laptop
+  text   Este teléfono todavía no puede aprobar nada en tu cuenta.
+  close  Cerrar
+
+this phone was removed
+  title  No se quitó Laptop
+  text   Este teléfono se quitó de tu cuenta.
+  close  Cerrar
+
+refused
+  title  No se quitó Laptop
+  text   Tu cuenta lo rechazó.
+  close  Cerrar
+
+1 Fonsos
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+      -  Cedar. Trabaja en ese equipo y ya no aparecerá en esta aplicación.
+  amber  Se perderá si lo quitas
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+2 Fonsos
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+      -  Cedar y Mae. Trabajan en ese equipo y ya no aparecerán en esta aplicación.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+3 Fonsos
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+      -  Cedar, Mae y Juniper. Trabajan en ese equipo y ya no aparecerán en esta aplicación.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+6 Fonsos
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+      -  Cedar, Mae y 4 más. Trabajan en ese equipo y ya no aparecerán en esta aplicación.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+four keys
+  title  Laptop ya no está en tu cuenta
+  text   Perdió la conexión con tus otros dispositivos.
+  others Otras conexiones
+  others Alfonso en un equipo, o una versión anterior de CortexKit, puede tener su propia conexión en tu cuenta. Quita una solo si pertenecía a Laptop.
+  others Quitar…
+  keys   Cambia las claves y contraseñas que tenía
+  keys   Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda la nueva en «Sesiones y claves de API».
+      - OpenAI: Clave de API
+      - Google: Sesión
+      - sudo: Contraseña en Studio
+      - build-key: Clave de API para los Fonsos
+      ?  Puede que esta lista esté incompleta. Revisa también tus otros equipos.
+  keys   Abrir la lista
+  close  Listo
+
+seven keys
+  title  Laptop ya no está en tu cuenta
+  text   Perdió la conexión con tus otros dispositivos.
+  others Otras conexiones
+  others Alfonso en un equipo, o una versión anterior de CortexKit, puede tener su propia conexión en tu cuenta. Quita una solo si pertenecía a Laptop.
+  others Quitar…
+  keys   Cambia las claves y contraseñas que tenía
+  keys   Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda la nueva en «Sesiones y claves de API».
+      - OpenAI: Clave de API
+      - Google: Sesión
+      - sudo: Contraseña en Studio
+      +  4 más
+      ?  Puede que esta lista esté incompleta. Revisa también tus otros equipos.
+  keys   Abrir la lista
+  close  Listo
+
+the list
+  title  Claves y contraseñas por cambiar
+  text   Laptop tenía estas. Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda después la nueva en «Sesiones y claves de API».
+      -  OpenAI
+         Clave de API
+         Sin cambiar
+      -  Google
+         Sesión
+         Sin cambiar
+      -  sudo
+         Contraseña en Studio
+         Sin cambiar
+      -  build-key
+         Clave de API para los Fonsos
+         Sin cambiar
+      -  shop.example.com
+         Datos de acceso a un sitio web
+         Sin cambiar
+      -  ssh
+         Contraseña en un equipo
+         Sin cambiar
+      -  deploy-key
+         Sin cambiar
+  text   Puede que esta lista esté incompleta. Revisa también tus otros equipos.
+  button Eliminar esta lista
+  card   7 claves y contraseñas por cambiar
+         Guardado en Laptop.
+
+the list
+  title  Claves y contraseñas por cambiar
+  text   Laptop tenía estas. Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda después la nueva en «Sesiones y claves de API».
+      x  OpenAI
+         Clave de API
+         Cambiada
+      -  Google
+         Sesión
+         Sin cambiar
+      -  sudo
+         Contraseña en Studio
+         Sin cambiar
+      -  build-key
+         Clave de API para los Fonsos
+         Sin cambiar
+      -  shop.example.com
+         Datos de acceso a un sitio web
+         Sin cambiar
+      -  ssh
+         Contraseña en un equipo
+         Sin cambiar
+      -  deploy-key
+         Sin cambiar
+  text   Puede que esta lista esté incompleta. Revisa también tus otros equipos.
+  button Eliminar esta lista
+  card   6 claves y contraseñas por cambiar
+         Guardado en Laptop.
+
+the list
+  title  Claves y contraseñas por cambiar
+  text   Laptop tenía estas. Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda después la nueva en «Sesiones y claves de API».
+      x  OpenAI
+         Clave de API
+         Cambiada
+      x  Google
+         Sesión
+         Cambiada
+      x  sudo
+         Contraseña en Studio
+         Cambiada
+      x  build-key
+         Clave de API para los Fonsos
+         Cambiada
+      x  shop.example.com
+         Datos de acceso a un sitio web
+         Cambiada
+      x  ssh
+         Contraseña en un equipo
+         Cambiada
+      -  deploy-key
+         Sin cambiar
+  text   Puede que esta lista esté incompleta. Revisa también tus otros equipos.
+  button Eliminar esta lista
+  card   1 clave o contraseña por cambiar
+         Guardado en Laptop.
+
+Text: ¿Lo perdiste, lo vendiste o lo regalaste? Entonces quítalo también de tu cuenta. Así termina su conexión con tus otros dispositivos.
+Button: Quitar de tu cuenta…
+Unpaired: ¿Ya no tienes este equipo?
+UnpairedLink: Quitarlo de tu cuenta…

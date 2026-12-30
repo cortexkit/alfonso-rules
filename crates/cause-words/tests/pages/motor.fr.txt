@@ -2,6 +2,10 @@ account_not_enabled
     all: « Compilations à distance » n’est pas disponible pour ce compte.
         help: Connectez-vous avec un compte qui y a accès.
 
+account_permission_missing
+    all: « Compilations à distance » n’a pas l’autorisation d’utiliser votre compte CortexKit.
+        help: Vérifiez l’installation de « Compilations à distance ».
+
 account_unavailable
     all: Le service des comptes n’a pas pu confirmer votre session pour « Compilations à distance ».
         help: Vérifiez la connexion au réseau. « Compilations à distance » continuera d’essayer.

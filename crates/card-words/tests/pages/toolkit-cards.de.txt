@@ -2,18 +2,18 @@
 
 Herunterladen mit Git erlauben?
 
-Erlauben, dass Git mit deiner gespeicherten Anmeldung Daten aus git.example.com/cedar/orchard herunterlädt?
+Erlauben, dass Git mit deinen gespeicherten Anmeldedaten Daten aus example.test/org/repo herunterlädt?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    So funktioniert es | Git selbst sieht das Token deiner Anmeldung nie. „Grundwerkzeuge für Agenten“ fügt deine gespeicherte Anmeldung nur in Anfragen an git.example.com ein.
-    Befehl | git fetch origin
-    Ordner | /example/orchard
-    Der Fonso sagt | Get the newest harvest list.
+    So funktioniert es | Git selbst sieht deine Anmeldedaten nie. „Grundwerkzeuge für Agenten“ fügt sie nur Anfragen an example.test hinzu.
+    Befehl | git-remote-https origin https://example.test/org/repo.git
+    Ordner | /work/project
+    Der Fonso sagt | fetch the fake repository
 
 [ Einmal erlauben ]
 [ Für eine Stunde erlauben ]
-[ Für diesen Chat erlauben ]
+[ Bis zum Ende dieses Chats erlauben ]
 [ Ablehnen ]
 
 
@@ -21,18 +21,37 @@ git.example.com/cedar/orchard
 
 Hochladen von Änderungen mit Git erlauben?
 
-Erlauben, dass Git mit deiner gespeicherten Anmeldung Änderungen in git.example.com/cedar/orchard hochlädt?
+Erlauben, dass Git mit deinen gespeicherten Anmeldedaten Änderungen ins Repository example.test/org/repo hochlädt?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    So funktioniert es | Git selbst sieht das Token deiner Anmeldung nie. „Grundwerkzeuge für Agenten“ fügt deine gespeicherte Anmeldung nur in Anfragen an git.example.com ein.
-    Befehl | git push origin main
-    Ordner | /example/orchard
-    Der Fonso sagt | Bring the harvest list up to date.
+    So funktioniert es | Git selbst sieht deine Anmeldedaten nie. „Grundwerkzeuge für Agenten“ fügt sie nur Anfragen an example.test hinzu.
+    Befehl | git-remote-https origin https://example.test/org/repo.git
+    Ordner | /work/project
+    Der Fonso sagt | push the fake repository
 
 [ Einmal erlauben ]
-[ Für 8 Stunden erlauben ]
-[ Für diesen Chat erlauben ]
+[ Für eine Stunde erlauben ]
+[ Bis zum Ende dieses Chats erlauben ]
+[ Ablehnen ]
+
+
+=== git-push-numbered-hours
+
+Hochladen von Änderungen mit Git erlauben?
+
+Erlauben, dass Git mit deinen gespeicherten Anmeldedaten Änderungen ins Repository example.test/org/repo hochlädt?
+
+example.test/org/repo
+
+    So funktioniert es | Git selbst sieht deine Anmeldedaten nie. „Grundwerkzeuge für Agenten“ fügt sie nur Anfragen an example.test hinzu.
+    Befehl | git-remote-https origin https://example.test/org/repo.git
+    Ordner | /work/project
+    Der Fonso sagt | push the fake repository
+
+[ Einmal erlauben ]
+[ Für eine Stunde erlauben ]
+[ Bis zum Ende dieses Chats erlauben ]
 [ Ablehnen ]
 
 
@@ -40,31 +59,31 @@ git.example.com/cedar/orchard
 
 Anmeldung über SSH erlauben?
 
-Mit deinem SSH-Schlüssel bei willow@build.example.com anmelden?
+Mit deinem SSH-Schlüssel bei alice@example.test anmelden?
 
-willow@build.example.com
+alice@example.test
 
-    Was das erlaubt | Nach der Anmeldung kann der Fonso auf build.example.com als willow jeden Befehl ausführen.
-    Befehl | ssh willow@build.example.com
-    Ordner | /example/orchard
+    Was du damit erlaubst | Nach der Anmeldung kann der Fonso auf example.test als alice jeden Befehl ausführen.
+    Befehl | ssh alice@example.test
+    Ordner | /work/project
 
 [ Einmal erlauben ]
 [ Für eine Stunde erlauben ]
-[ Für diesen Chat erlauben ]
+[ Bis zum Ende dieses Chats erlauben ]
 [ Ablehnen ]
 
 
 === ssh-passphrase
 
-Passwort des SSH-Schlüssels /example/keys/id_orchard eingeben und bei willow@build.example.com anmelden?
+Passwort des SSH-Schlüssels /home/alice/.ssh/fake_ed25519 eingeben und bei alice@example.test anmelden?
 
-„Grundwerkzeuge für Agenten“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Das Programm SSH sieht das Passwort nie. Nach der Anmeldung kann der Fonso auf build.example.com als willow jeden Befehl ausführen.
+„Grundwerkzeuge für Agenten“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Der Fonso und das SSH-Programm sehen das Passwort nie. Nach der Anmeldung kann der Fonso auf example.test als alice jeden Befehl ausführen.
 
-willow@build.example.com
+alice@example.test
 
-    Befehl | ssh willow@build.example.com
-    Ordner | /example/orchard
-    Passwort des SSH-Schlüssels /example/keys/id_orchard | ________
+    Befehl | ssh alice@example.test
+    Ordner | /work/project
+    Passwort des SSH-Schlüssels /home/alice/.ssh/fake_ed25519 | ________
 
 [ Senden ]
 [ Ablehnen ]
@@ -74,14 +93,14 @@ willow@build.example.com
 
 Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
 
-Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer. Das Passwort wird nur für diesen Befehl verwendet. Der Fonso sieht es nie.
 
 studio
 
     Befehl | sudo systemctl stop press
     Ordner | /example/orchard
     Der Fonso sagt | Stop the old press before the update.
-    Der Fonso erwartet | The press stops and can be started again.
+    Vom Fonso erwartetes Ergebnis | The press stops and can be started again.
     Kann es laut dem Fonso rückgängig gemacht werden? | Ja
     Passwort von willow auf studio | ________
 
@@ -93,14 +112,14 @@ studio
 
 Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
 
-Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer. Das Passwort wird nur für diesen Befehl verwendet. Der Fonso sieht es nie.
 
 studio
 
     Befehl | sudo rm -r /example/old-press
     Ordner | /example/orchard
     Der Fonso sagt | Free the space of the old press.
-    Der Fonso erwartet | The folder of the old press is gone.
+    Vom Fonso erwartetes Ergebnis | The folder of the old press is gone.
     Kann es laut dem Fonso rückgängig gemacht werden? | Nein
     Passwort von willow auf studio | ________
 
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-Passwort eingeben und einen Befehl auf studio als Administrator ausführen?
+Passwort eingeben und einen Befehl auf fake-computer als Administrator ausführen?
 
-Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer. Das Passwort wird nur für diesen Befehl verwendet. Der Fonso sieht es nie.
 
-studio
+fake-computer
 
-    Befehl | sudo ./install.sh
-    Ordner | /example/orchard
-    Der Fonso sagt | Install the new press.
-    Der Fonso erwartet | The new press starts with the computer.
+    Befehl | /usr/bin/sudo -S -k -- id
+    Ordner | /work/project
+    Der Fonso sagt | Inspect the fake deployment
+    Vom Fonso erwartetes Ergebnis | The fake change succeeds
     Kann es laut dem Fonso rückgängig gemacht werden? | Das weiß der Fonso nicht
-    Passwort von willow auf studio | ________
+    Passwort von alice auf fake-computer | ________
 
 [ Senden ]
 [ Ablehnen ]
@@ -150,7 +169,7 @@ Cedar möchte lesen: /example/orchard
 
     Aktion | Dateien lesen
     Dateien und Ordner | /example/orchard
-    Grund | Gilt für das Lesen von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+    Grund | Gilt für das Lesen von allem in diesem Ordner und seinen Unterordnern. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
 
 [ Einmal erlauben ]
 [ Immer erlauben: Lesen von allem in orchard ]
@@ -195,7 +214,7 @@ Cedar möchte ändern: /example/orchard
 
     Aktion | Dateien ändern
     Dateien und Ordner | /example/orchard
-    Grund | Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+    Grund | Gilt für das Lesen und Ändern von allem in diesem Ordner und seinen Unterordnern. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
 
 [ Einmal erlauben ]
 [ Immer erlauben: Ändern von allem in orchard ]
@@ -242,3 +261,18 @@ Cedar Sync braucht die Berechtigung von macOS für den Zugriff auf /example/orch
     Ordner | /example/orchard
     Grund | Erlaube Cedar Sync unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Dateien & Ordner“ den Zugriff auf diesen Ordner und versuch es dann noch einmal.
 
+
+
+=== asked-each-time
+
+Einen Befehl außerhalb der Sandbox ausführen?
+
+Läuft außerhalb der Sandbox „Standard“, mit vollem Zugriff auf deine Zugangsdaten und Dateien.
+
+Shell-Befehl
+
+Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
+
+
+[ Einmal ausführen ]
+[ Nicht ausführen ]

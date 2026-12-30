@@ -248,6 +248,11 @@ secret_sudo_on = { $home ->
    *[other] { $home } bilgisayarındaki sudo programı kullanır
 }
 secrets_never_seen = Fonso onları hiçbir zaman görmez. Onları Fonsonun gönderdiği isteklere bilgisayar ekler.
+settings_change = { $count ->
+    [one] Bir CortexKit ayarında değişiklik
+   *[other] { $count } CortexKit ayarında değişiklik
+}
+
 settings_changed_in_files = { $count ->
     [one] CortexKit dosyalarında bir ayar değiştirildi
    *[other] CortexKit dosyalarında { $count } ayar değiştirildi
@@ -359,6 +364,28 @@ wants_ssh = { $asker ->
        *[other] { $home } bilgisayarındaki bir şey “{ $host }” sunucusunda oturum açmak istiyor
     }
 }
+wants_program = { $home ->
+    [unnamed] Bu isteğin hangi bilgisayarla ilgili olduğu burada bilinmiyor
+   *[other] { $asker ->
+        [worker] { $fonso ->
+            [unnamed] Bir Fonsonun yardımcı ajanı { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+           *[other] { $fonso } için çalışan bir yardımcı ajan { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+        }
+        [unknown_worker] Bir yardımcı ajan { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+        [unknown_fonso] { WORDS($device, -this-device-of-first) } tanımadığı bir Fonso { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+        [program_on_home] { $home } bilgisayarındaki bir program { $program } programını çalıştırmak istiyor
+       *[other] { $fonso ->
+            [unnamed] Bir Fonso { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+           *[other] { $fonso }, { $home } bilgisayarında { $program } programını çalıştırmak istiyor
+        }
+    }
+}
+program_gets_password = { $program }, “{ $password }” adlı parolayı alır. CortexKit, { $program } programının parolayla ne yaptığını denetleyemez.
+program_path = Program
+program_file = Asıl program dosyası
+program_arguments = Argümanlar
+program_no_arguments = Argümanlar: yok
+program_computer = Bilgisayar
 wants_sudo = { $asker ->
     [worker] { $fonso ->
         [unnamed] Bir Fonsonun yardımcı ajanı yönetici olarak bir komut çalıştırmak istiyor

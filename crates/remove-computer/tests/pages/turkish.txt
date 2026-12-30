@@ -1,0 +1,312 @@
+before the service answered
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  busy   Kaldır
+  close  Kalsın
+
+the service didn’t answer
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Hesabınız yanıt vermediği için şu anda hiçbir şey kaldırılamıyor.
+  button Yeniden dene
+  close  Kalsın
+
+the question
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+something changed
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Hesabınızda bir şey değişti. Yeniden okuyun.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  busy   Kaldır
+  close  Kalsın
+
+too late
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Çok uzun sürdüğü için hiçbir şey kaldırılmadı. İsterseniz hâlâ kaldırabilirsiniz.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  busy   Kaldır
+  close  Kalsın
+
+unknown
+  title  Laptop bilgisayarının kaldırılıp kaldırılmadığı bilinmiyor
+  text   Hesabınız yanıt vermedi. Yeniden deneyin: İki kez kaldırılamaz.
+  button Yeniden dene
+  close  Kapat
+
+removed
+  title  Laptop hesabınızdan kaldırıldı
+  text   Diğer cihazlarınızla bağlantısı kesildi.
+  others Diğer bağlantılar
+  others Bilgisayardaki Alfonso’nun ya da eski bir CortexKit sürümünün hesabınızda kendi bağlantısı olabilir. Bir bağlantıyı yalnızca Laptop bilgisayarına aitse kaldırın.
+  others Kaldır…
+  keys   O bilgisayardaki anahtarları ve parolaları değiştirin
+  keys   Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+  keys   Oturumlar ve anahtarlar sayfasını aç
+  close  Bitti
+
+removed, some devices don’t know it yet
+  title  Laptop hesabınızdan kaldırıldı
+  text   Diğer cihazlarınızla bağlantısı kesildi. Kapalı olan cihazlar bunu yeniden bağlandıklarında öğrenir.
+  others Diğer bağlantılar
+  others Bilgisayardaki Alfonso’nun ya da eski bir CortexKit sürümünün hesabınızda kendi bağlantısı olabilir. Bir bağlantıyı yalnızca Laptop bilgisayarına aitse kaldırın.
+  others Kaldır…
+  keys   O bilgisayardaki anahtarları ve parolaları değiştirin
+  keys   Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+  keys   Oturumlar ve anahtarlar sayfasını aç
+  close  Bitti
+
+one entry
+  title  Laptop bilgisayarının bağlantısı kaldırıldı
+  text   Diğer kaydı hâlâ hesabınızda olabilir. Bir bilgisayarda “ck account” ile kontrol edin.
+  others Diğer bağlantılar
+  others Bilgisayardaki Alfonso’nun ya da eski bir CortexKit sürümünün hesabınızda kendi bağlantısı olabilir. Bir bağlantıyı yalnızca Laptop bilgisayarına aitse kaldırın.
+  others Kaldır…
+  keys   O bilgisayardaki anahtarları ve parolaları değiştirin
+  keys   Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+  keys   Oturumlar ve anahtarlar sayfasını aç
+  close  Bitti
+
+gone
+  title  Laptop artık bu listede yok
+  text   Diğer kaydı hâlâ hesabınızda olabilir. Bir bilgisayarda “ck account” ile kontrol edin.
+  close  Kapat
+
+a phone
+  title  Bu telefon bunu kaldıramaz
+  text   Bir telefonu bilgisayarlarınızdan birinde kaldırabilirsiniz.
+  close  Kapat
+
+too many
+  title  Laptop kaldırılmadı
+  text   Çok fazla deneme yapıldı. Daha sonra yeniden deneyin.
+  close  Kapat
+
+no key
+  title  Laptop kaldırılmadı
+  text   Bu telefon henüz hesabınız için hiçbir şeyi onaylayamıyor.
+  close  Kapat
+
+this phone was removed
+  title  Laptop kaldırılmadı
+  text   Bu telefon hesabınızdan kaldırıldı.
+  close  Kapat
+
+refused
+  title  Laptop kaldırılmadı
+  text   Hesabınız bunu reddetti.
+  close  Kapat
+
+1 Fonsos
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+      -  Cedar. O bilgisayarda çalışıyor ve artık bu uygulamada görünmeyecek.
+  amber  Kaldırırsanız şunlar kaybolur
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+2 Fonsos
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+      -  Cedar ve Mae. O bilgisayarda çalışıyorlar ve artık bu uygulamada görünmeyecekler.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+3 Fonsos
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+      -  Cedar, Mae ve Juniper. O bilgisayarda çalışıyorlar ve artık bu uygulamada görünmeyecekler.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+6 Fonsos
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+      -  Cedar, Mae ve 4 Fonso daha. O bilgisayarda çalışıyorlar ve artık bu uygulamada görünmeyecekler.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+four keys
+  title  Laptop hesabınızdan kaldırıldı
+  text   Diğer cihazlarınızla bağlantısı kesildi.
+  others Diğer bağlantılar
+  others Bilgisayardaki Alfonso’nun ya da eski bir CortexKit sürümünün hesabınızda kendi bağlantısı olabilir. Bir bağlantıyı yalnızca Laptop bilgisayarına aitse kaldırın.
+  others Kaldır…
+  keys   O bilgisayardaki anahtarları ve parolaları değiştirin
+  keys   Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+      - OpenAI: API anahtarı
+      - Google: Oturum
+      - sudo: Studio bilgisayarındaki parola
+      - build-key: Fonso’lar için API anahtarı
+      ?  Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
+  keys   Listeyi aç
+  close  Bitti
+
+seven keys
+  title  Laptop hesabınızdan kaldırıldı
+  text   Diğer cihazlarınızla bağlantısı kesildi.
+  others Diğer bağlantılar
+  others Bilgisayardaki Alfonso’nun ya da eski bir CortexKit sürümünün hesabınızda kendi bağlantısı olabilir. Bir bağlantıyı yalnızca Laptop bilgisayarına aitse kaldırın.
+  others Kaldır…
+  keys   O bilgisayardaki anahtarları ve parolaları değiştirin
+  keys   Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+      - OpenAI: API anahtarı
+      - Google: Oturum
+      - sudo: Studio bilgisayarındaki parola
+      +  4 tane daha
+      ?  Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
+  keys   Listeyi aç
+  close  Bitti
+
+the list
+  title  Değiştirilecek anahtarlar ve parolalar
+  text   Bunlar Laptop bilgisayarındaydı. Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+      -  OpenAI
+         API anahtarı
+         Henüz değiştirilmedi
+      -  Google
+         Oturum
+         Henüz değiştirilmedi
+      -  sudo
+         Studio bilgisayarındaki parola
+         Henüz değiştirilmedi
+      -  build-key
+         Fonso’lar için API anahtarı
+         Henüz değiştirilmedi
+      -  shop.example.com
+         Web sitesi giriş bilgisi
+         Henüz değiştirilmedi
+      -  ssh
+         Bir bilgisayardaki parola
+         Henüz değiştirilmedi
+      -  deploy-key
+         Henüz değiştirilmedi
+  text   Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
+  button Bu listeyi sil
+  card   Değiştirilecek 7 anahtar veya parola var
+         Laptop bilgisayarındaydı.
+
+the list
+  title  Değiştirilecek anahtarlar ve parolalar
+  text   Bunlar Laptop bilgisayarındaydı. Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+      x  OpenAI
+         API anahtarı
+         Değiştirildi
+      -  Google
+         Oturum
+         Henüz değiştirilmedi
+      -  sudo
+         Studio bilgisayarındaki parola
+         Henüz değiştirilmedi
+      -  build-key
+         Fonso’lar için API anahtarı
+         Henüz değiştirilmedi
+      -  shop.example.com
+         Web sitesi giriş bilgisi
+         Henüz değiştirilmedi
+      -  ssh
+         Bir bilgisayardaki parola
+         Henüz değiştirilmedi
+      -  deploy-key
+         Henüz değiştirilmedi
+  text   Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
+  button Bu listeyi sil
+  card   Değiştirilecek 6 anahtar veya parola var
+         Laptop bilgisayarındaydı.
+
+the list
+  title  Değiştirilecek anahtarlar ve parolalar
+  text   Bunlar Laptop bilgisayarındaydı. Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.
+      x  OpenAI
+         API anahtarı
+         Değiştirildi
+      x  Google
+         Oturum
+         Değiştirildi
+      x  sudo
+         Studio bilgisayarındaki parola
+         Değiştirildi
+      x  build-key
+         Fonso’lar için API anahtarı
+         Değiştirildi
+      x  shop.example.com
+         Web sitesi giriş bilgisi
+         Değiştirildi
+      x  ssh
+         Bir bilgisayardaki parola
+         Değiştirildi
+      -  deploy-key
+         Henüz değiştirilmedi
+  text   Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
+  button Bu listeyi sil
+  card   Değiştirilecek 1 anahtar veya parola var
+         Laptop bilgisayarındaydı.
+
+Text: Kaybettiniz mi, sattınız mı ya da başkasına mı verdiniz? O zaman hesabınızdan da kaldırın. Böylece diğer cihazlarınızla bağlantısı kesilir.
+Button: Hesabınızdan kaldır…
+Unpaired: Bu bilgisayar artık sizde değil mi?
+UnpairedLink: Hesabınızdan kaldır…

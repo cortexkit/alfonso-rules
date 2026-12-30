@@ -3,18 +3,22 @@ resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.37.1"
+version = "0.40.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/cortexkit/alfonso-rules"
 publish = false
 
 [workspace.dependencies]
+approval-marks = { path = "crates/approval-marks" }
 phone-approval = { path = "crates/phone-approval" }
 phone-approval-fakes = { path = "crates/phone-approval-fakes" }
 sentences = { path = "crates/sentences" }
 sentences-build = { path = "crates/sentences-build" }
 chat-words = { path = "crates/chat-words" }
+chat-outbox = { path = "crates/chat-outbox" }
+upload-pieces = { path = "crates/upload-pieces" }
+chat-files-fakes = { path = "crates/chat-files-fakes" }
 # Exactly this version: a newer one may have a group or a type of value that needs words here first.
 cortexkit-causes = "=0.1.3"
 cause-words = { path = "crates/cause-words" }
@@ -23,6 +27,8 @@ phone-signed = { path = "crates/phone-signed" }
 phone-signed-fakes = { path = "crates/phone-signed-fakes" }
 service-answers = { path = "crates/service-answers" }
 tick-list = { path = "crates/tick-list" }
+phone-merge = { path = "crates/phone-merge" }
+phone-permissions = { path = "crates/phone-permissions" }
 model-change = { path = "crates/model-change" }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 cortexkit-occipital-call-view = "=0.1.0"

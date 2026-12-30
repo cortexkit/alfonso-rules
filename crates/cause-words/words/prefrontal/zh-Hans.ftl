@@ -45,6 +45,18 @@ chat_already_here = 其中一个聊天之前已经导入过。
     .help = 请不要选它，然后重试。
 chat_module_unusable = “{ $module }”有权查看你的聊天，但在这个聊天中无法查看，因此聊天没有开始。
     .help = 请更新“{ $module }”，或将它关闭。
+chat_moving = 聊天正在迁移到另一台电脑或另一个程序。
+    .help = 请在完成后重试。
+chat_program_not_running = { $program ->
+        [missing] 聊天程序没有响应。
+       *[other] { $program } 没有响应。
+    }
+    .help = 请检查程序是否正在运行，然后重试。
+chat_program_too_old = { $program ->
+        [missing] 聊天程序需要更新才能使用新文件夹。
+       *[other] { $program } 需要更新才能使用新文件夹。
+    }
+    .help = 请安装更新，然后重试。
 chat_state_unreadable = 发给某个 Fonso 的消息正在等待，因为它的程序没有说明自己是否忙碌。这些消息会保留。
 chat_was_replaced = 这个 Fonso 已转到另一个聊天中继续，因此没有做任何更改。
     .help = 请重试。
@@ -93,6 +105,24 @@ folder_not_readable = { $folder ->
     }
 folder_too_broad = 这是你的整个磁盘或整个个人文件夹。
     .help = 请选择其中的一个文件夹。
+fonso_admission_wait = { $reason ->
+        [computer_replaced] 另一台电脑已接手。现在消息会在那里得到回复。
+        [residence_pending] 复制或恢复数据后，{ -cortexkit } 仍需检查这个 Fonso 在哪里工作。
+        [replacement_summary_pending] 原来的电脑已重新投入使用。{ -cortexkit } 正在检查哪些工作被中断了。
+        [folder_not_approved] 恢复后，项目文件夹仍需批准。
+        [restored_chat_pending] { -cortexkit } 正在与运行这个聊天的程序核对恢复的聊天。
+        [restored_chat_missing] 这个 Fonso 无法回复，因为恢复后缺少它的聊天。
+       *[other] 这个 Fonso 还无法接收消息。
+    }
+    .help = { $reason ->
+        [computer_replaced] 请在接手的那台电脑上继续。
+        [residence_pending] 请确保电脑在线。如果检查一直没有完成，请检查是否有更新。
+        [replacement_summary_pending] 检查完成之前，消息会一直等待。
+        [folder_not_approved] 请批准项目文件夹，或选择它现在的位置。
+        [restored_chat_pending] 检查完成之前，消息会一直等待。
+        [restored_chat_missing] 请恢复包含这个聊天的备份，或招募一个新的 Fonso 来接手工作。
+       *[other] 请在这个 Fonso 所在的电脑上查看它的状态。
+    }
 fonso_archived = { $fonso ->
         [unnamed] 这个 Fonso 已归档。
        *[other] { $fonso } 已归档。
@@ -466,6 +496,8 @@ program_keeps_model = 运行这个聊天的程序无法更换正在进行的聊�
     .help = 请安装更新，或用另一个模型开始新聊天。
 program_not_ready = { $program } 目前无法开始聊天。
     .help = 请稍后重试，或选择另一个程序。
+project_folder_changing = 这个项目的文件夹正在移动，因此目前不会在其中开始新的工作。
+    .help = 请稍后重试。
 project_folder_not_here = { $folder ->
         [missing] { $computer ->
                 [here] 这个项目的文件夹不在这台电脑上。
@@ -544,6 +576,9 @@ records_not_readable_now = “{ -agent-coordination }”目前无法访问自己
 records_skipped = “{ -agent-coordination }”跳过了一些无法读取的消息。
 release_details_wrong = 这次发布的信息中有一项无法使用。
     .help = 请检查这些信息，然后重试。
+release_has_local_skills = 这个角色设定使用了只有这台电脑上才有的技能文件夹，因此无法发布。
+    .help = 请先发布这些技能，或将它们从角色设定中移除。
+
 release_needs_catalog_base = 这个角色设定无法发布，因为它所基于的角色设定不在目录中。
     .help = 请先选择目录中的角色设定作为基础。
 release_not_written = 未能写入这次发布的文件夹。
@@ -695,6 +730,11 @@ switch_saving_stalled = 保存这个 Fonso 的旧消息时，一小时没有进�
     .help = 请过一段时间再试。
 switch_stopped = 更换程序的过程在完成之前停止了。
     .help = 请过一段时间再试。
+switch_summary_spend_limit = { $resets ->
+        [missing] 需要先为 Fonso 的聊天生成摘要，但已达到支出限额。没有移动任何内容。
+       *[other] 需要先为 Fonso 的聊天生成摘要，但已达到支出限额。没有移动任何内容。限额将在 { $resets } 重置。
+    }
+    .help = 请先提高限额或等待限额重置，然后再重新发起更换。
 switch_summary_stalled = 总结这个聊天时，一小时没有进展，因此没有任何变化。
     .help = 请过一段时间再试。
 switch_turn_paused = 这个 Fonso 的回复还没写完，目前已暂停。
@@ -707,6 +747,18 @@ switch_turn_waits_for_sign_in = 这个 Fonso 的一条回复还没写完，正�
     .help = 请重新登录，或停止那条回复。然后重试。
 switch_turn_waits_for_spending = 这个 Fonso 的一条回复还没写完，正在等待你对支出限额作出决定。
     .help = 请作出决定，或停止那条回复。然后重试。
+task_goes_on_without_extra_cost = 已达到支出限额，任务正在使用不产生额外费用的模型继续执行。你无需采取任何操作。
+task_waits_for_model = { $waits_for ->
+    [missing] 任务正在等待模型。
+    [paid_choice] 任务正在等你决定是否允许使用按次收费的密钥。
+    [concurrency_full] 该模型同时执行的任务数已达到账户上限，因此这项任务正在等待。
+    [routing_outage] “{ -ai-model-routing }”没有响应，因此任务正在等待。
+   *[other] 任务正在等待模型。
+}
+
+work_waits_for_paid_choice = 有工作正在等你决定是否允许使用按次收费的密钥。
+work_waits_for_paid_choice_more = 能完成这项工作的唯一模型需要使用一把按次收费的密钥。请在“登录与密钥”页面决定是否允许 Fonso 使用这把密钥。未经你同意，这项工作将继续等待。
+
 task_account_used_up = 这个任务所用账户的限额已用完。
     .help = 限额重置后，或换用另一个模型，它就可以接着进行。
 task_changed_at_start = 为这个任务选择模型时，任务被更改了，因此没有开始。
@@ -754,6 +806,8 @@ tools_with_same_name = { $tool ->
     .help = 请关闭其中一个。
 turn_failed = 上一条回复因出错而结束。
     .help = 请再写一条消息来继续。
+turn_running = 正在生成回复。
+    .help = 请等回复结束后重试。
 updates_waiting = “{ -agent-coordination }”的更新传得很慢，因此应用和你的其他电脑在一段时间内显示的内容可能不是最新的。
 upload_damaged = 这个文件没有完整送达。
     .help = 请重新附上。
@@ -766,6 +820,11 @@ wake_fonsos = { $count ->
     .help = 想让哪个 Fonso 重新工作，就请唤醒它。
 wakeups_stuck = 自动化目前无法唤醒你的 Fonso。唤醒请求会保留。
 work_records_differ = “{ -agent-coordination }”中有关进行中工作的记录与已保存的内容不一致。
+work_running = { $count ->
+        [0] 这个文件夹中仍有任务正在进行。
+       *[other] 这个文件夹中仍有 { $count } 个任务正在进行。
+    }
+    .help = 请等工作完成后重试。
 worker_ended = 这个任务已经结束。
 worker_gone = { $computer ->
         [here] 这个任务已不在这台电脑上。
@@ -807,6 +866,7 @@ change_not_possible = 已放弃从 { $from } 更换到 { $to }。{ $why ->
         [older_messages_not_saved] { $from } 还不能为 { $to } 保存这个 Fonso 的旧消息。
         [older_messages_not_read] { $to } 还不能读取这个 Fonso 的旧消息。请更新 { -cortexkit }，然后重试。
         [memory_left_behind] { $to } 没有收到这个 Fonso 的记忆。请重试。如果又停在这里，{ $from } 需要更新。
+        [spending_limit] 需要先为 Fonso 的聊天生成摘要，但已达到支出限额。请提高限额，或在限额重置后重试。
        *[other] 没有迁移任何内容。这个 Fonso 的页面上有更多说明。
     }
 change_part_failed = { $how ->
@@ -861,6 +921,19 @@ chat_module_gone_needed_more = { $fonsos ->
        *[other] 以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：{ $fonsos }。
     }你的其他聊天会在没有这个程序的情况下继续。
 do_not_allow = 不允许
+fonso_admission_wait_notice = { $computer ->
+        [here] 以下 Fonso 目前无法在这台电脑上接收消息：{ $fonsos }
+        [unnamed] 以下 Fonso 目前无法在你的其中一台电脑上接收消息：{ $fonsos }
+       *[other] 以下 Fonso 目前无法在 { $computer } 上接收消息：{ $fonsos }
+    }
+fonso_admission_wait_notice_more = { $reason ->
+        [computer_replaced] 该电脑已被另一台电脑取代。现在消息会在另一台电脑上得到回复。
+        [residence_pending] 该电脑的数据经过复制或恢复，{ -cortexkit } 仍需确认哪些 Fonso 在其上工作。在此之前，消息会一直等待。请确保该电脑在线。如果一直这样，请检查是否有更新。
+        [replacement_summary_pending] 该电脑曾被另一台电脑取代，现在已重新投入使用。{ -cortexkit } 仍在检查哪些工作被中断了，在此期间消息会等待。
+        [folder_not_approved] 数据来自备份，项目文件夹在该电脑上尚未获得批准。请批准这个文件夹，或选择它现在的位置。在此之前，消息会一直等待。
+        [restored_chat_pending] { -cortexkit } 正在与运行这个聊天的程序核对恢复的聊天，在此期间消息会等待。
+       *[restored_chat_missing] 该电脑上没有这个聊天。没有它，谁都无法回复。请恢复包含这个聊天的备份，或招募一个新的 Fonso 来接手工作。
+    }
 fonso_chat_missing = 备份中没有 { $fonso } 的聊天。
 fonso_chat_missing_more = 看板、任务和消息都在这里，但没有聊天就无法回复。请恢复另一个包含该聊天的备份，或者招募一个新的 Fonso 来接手工作。
 fonso_chat_not_started = { $fonso } 的聊天没有开始
@@ -882,6 +955,29 @@ fonso_files_stayed = { $computer ->
        *[other] { $fonso } 自己的文件留在了 { $computer } 上
     }
 fonso_files_stayed_more = 它们在 { $folder } 中。请把需要的文件复制到新电脑上，并在那里问 { $fonso } 它在哪个文件夹中工作。
+fonso_files_left_more = 所有文件仍在 { $folder } 中。{ $count ->
+        [1] 跳过的文件：{ $files }
+       *[other] 跳过了 { $count } 个文件：{ $files }
+    }
+fonso_files_not_archived = { $how ->
+        [all] 归档中没有包含 { $fonso } 自己的文件
+       *[some] 归档中缺少 { $fonso } 自己的部分文件
+    }
+fonso_files_not_archived_more = 文件仍在 { $folder } 中。归档不会删除这些文件。
+fonso_files_not_written = { $computer ->
+        [here] 无法将 { $fonso } 自己的部分文件写入这台电脑
+        [unnamed] 无法将 { $fonso } 自己的部分文件写入新电脑
+       *[other] 无法将 { $fonso } 自己的部分文件写入 { $computer }
+    }
+fonso_files_not_written_more = 所有文件仍在 { $fonso } 原来所在的电脑上。{ $count ->
+        [1] 跳过的文件：{ $files }
+       *[other] 跳过了 { $count } 个文件：{ $files }
+    }
+fonso_files_stayed_some = { $computer ->
+        [here] { $fonso } 自己的部分文件留在了这台电脑上
+        [unnamed] { $fonso } 自己的部分文件留在了原来的电脑上
+       *[other] { $fonso } 自己的部分文件留在了 { $computer } 上
+    }
 fonso_folder_not_approved = { $fonso } 正在等你批准它的文件夹
 fonso_folder_not_approved_more = { $waiting ->
         [1] 等待中的消息会保留。
@@ -1071,6 +1167,8 @@ move_unconfirmed_more = 这个 Fonso 已在那里运行，但那台电脑还没�
 program = 程序
 program_takes_no_messages = 消息无法送达“{ $module }”
 program_takes_no_messages_more = 以下 Fonso 已有 { $stuck } 没有收到消息：{ $fonsos }。这些消息正在等待，恢复正常后就会送达。
+project_folder_gone = 部分聊天失去了所属项目的文件夹
+project_folder_gone_more = 文件夹 { $folder } 已从它的项目中移除，也没有其他文件夹取代它。在那里工作的 Fonso 和快速聊天正在等待。要让它们继续，请把这个文件夹重新添加到项目中。
 records_set_back = { -cortexkit } 的记录停留在较早的时间
 records_set_back_more = { $from } 至 { $to } 之间的记录缺失：消息可能丢失或送达两次，已完成的工作可能显示为未完成，你回答过的问题也会重新打开。
 retire_fonso = 要让聘用的 Fonso { $fonso } 退休吗？
@@ -1220,6 +1318,8 @@ work_waits_for_room_more = { $count ->
         [1] 有一个任务正在等待。
        *[other] 有 { $count } 个任务正在等待。
     }开始等待的时间：{ $since }。下次尝试：{ $next }。工作会自动继续。
+worker_folder_not_joined = 一个编程辅助智能体的文件夹没有连接到移动后的项目
+worker_folder_not_joined_more = 所有文件仍在 { $folder } 中。系统每分钟会自动重试一次。如果想自己修复，请在终端中打开项目的新文件夹，然后运行：git worktree repair
 hook_removed_both = 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查，看到的消息和工具结果也不再经过它的更改。
 hook_removed_changes = 从现在起，你的 Fonso 看到的消息和工具结果不再经过它的更改。
 hook_removed_checks = 从现在起，你的 Fonso 的工具调用在运行前不再经过它的检查。
@@ -1246,3 +1346,10 @@ module_program_too_old = { $programs ->
     }
 module_refused_to_say = “{ $module }”正在运行，但拒绝说明它在聊天中做什么。
 your_chats = 你的聊天
+
+fonso_persona_missing = { $computer ->
+        [here] { $fonso } 的角色设定已不在这台电脑上。
+        [unnamed] { $fonso } 的角色设定已不在它所在的电脑上。
+       *[other] { $fonso } 的角色设定已不在 { $computer } 上。
+    }
+fonso_persona_missing_more = { $fonso } 会继续使用现有的指令和工具工作。如需更改，请从目录重新安装该角色设定，或在 { $fonso } 的页面上选择其他角色设定。

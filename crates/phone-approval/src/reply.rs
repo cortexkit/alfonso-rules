@@ -7,7 +7,7 @@ use crate::events::Answered;
 use crate::raw::Object;
 
 /// What an answer has led to.
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, PartialEq)]
 pub(crate) enum Meaning {
     /// It's recorded. `is_new` if this very call did it, and not an earlier one.
     Recorded { card: Json, is_new: bool },

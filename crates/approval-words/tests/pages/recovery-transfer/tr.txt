@@ -1,0 +1,494 @@
+=== List: pending ===
+Asker: Onay gerekiyor
+Place: Café Oak bilgisayarında
+Line: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+
+=== Page with actions ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+Yes: Kurtarma anahtarını ver
+
+=== Missing state ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+=== List: Missing state ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+=== Unknown state ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+=== List: Unknown state ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+=== Preparing ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu telefon, Café Oak bilgisayarı için onay vermeye ayarlanıyor…
+
+=== Unreadable statement ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+No yes: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+=== List: Unreadable statement ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+=== Markers disagree ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+No yes: Bu istek kendi içinde çelişiyor, bu yüzden isteğe izin verilemiyor. İsteği reddedin.
+
+=== Other vault ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+No yes: Bu istekte başka bir bilgisayarın kasası belirtilmiş, bu yüzden isteği yalnızca reddedebilirsiniz.
+
+=== List: Other vault ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+=== Ineligible wrapper ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+No yes: Bu istek kendi içinde çelişiyor, bu yüzden isteğe izin verilemiyor. İsteği reddedin.
+
+=== Computer has no name ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu telefon bu isteğin hangi bilgisayarla ilgili olduğunu bilmiyor, bu yüzden isteğe buradan izin verilemiyor. Yine de reddedebilirsiniz.
+
+=== No usable key ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu telefon, Café Oak bilgisayarı için onay vermeye henüz ayarlanmadı. Yine de reddedebilirsiniz.
+
+=== Waiting for a live read ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: İstek Café Oak bilgisayarında kontrol ediliyor…
+
+=== Request over by trusted time ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+End: Süresi <left until 1> sonra doluyor
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
+
+=== System prompt ===
+Title: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Line: Veren bilgisayar · Café Oak (…5abc782d) · Alan bilgisayar · Lake Desk 🦆 (…747a14d6)
+
+=== Signing ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Siz olduğunuzu doğrulamanız bekleniyor…
+End: Süresi <left until 3600000> sonra doluyor
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Rechecking ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Siz olduğunuzu doğrulamanız bekleniyor…
+End: Süresi <left until 3600000> sonra doluyor
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Allow on its way ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Cevabınız gönderiliyor…
+End: Süresi <left until 3600000> sonra doluyor
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Not sent ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+News: Hiçbir şey gönderilmedi. Café Oak bilgisayarına ulaşılamadı.
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+Yes: Kurtarma anahtarını ver
+
+=== Decline on its way ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Cevabınız gönderiliyor…
+End: Süresi <left until 3600000> sonra doluyor
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu telefon, Café Oak bilgisayarı için onay vermeye ayarlanıyor…
+
+=== Declined from this page ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Reddettiniz
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Decline lost to another answer ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Başka bir cihazda izin verildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Changed during signing ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+News: İstek değişti. Hiçbir şey gönderilmedi.
+Option: Reddet
+Signed question: Café Oak bilgisayarının kurtarma anahtarı New recipient bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: New recipient (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: New recipient bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: İstek Café Oak bilgisayarında kontrol ediliyor…
+
+=== Allowed, no known answerer ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: İzin verildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Allowed on another device or at the computer ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Başka bir cihazda izin verildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Café Oak bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Café Oak bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Declined ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Reddedildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Withdrawn ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Siz cevaplamadan geri çekildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Expired ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Cevaplanmadan süresi doldu
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Unclear answer ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Zaten cevaplandı: bu uygulamanın adını bilmediği bir seçenek
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== List: ended ===
+Asker: Onay gerekiyor
+Place: Café Oak bilgisayarında
+Line: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+
+=== Uncertain attempt ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Buna izin verilip verilmediği bilinmiyor. Café Oak bilgisayarına bakın.
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+Try again: Yeniden dene
+
+=== Approval recorded ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+State: Onay kaydedildi
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Lake Desk 🦆 bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Lake Desk 🦆 (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Lake Desk 🦆 bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+
+=== Colliding ID suffixes ===
+Who: Onay gerekiyor
+Place: Café Oak bilgisayarında
+Signed question: Café Oak bilgisayarının kurtarma anahtarı Café Oak bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café Oak (9a1b770246dc582398a10d395abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: Café Oak (cc397b399340c1ac6b296d735abc782d)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: Café Oak bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+No yes: Bu telefon, Café Oak bilgisayarı için onay vermeye ayarlanıyor…
+
+=== System prompt: full IDs ===
+Title: Café Oak bilgisayarının kurtarma anahtarı Café Oak bilgisayarına verilsin mi?
+Line: Veren bilgisayar · Café Oak (9a1b770246dc582398a10d395abc782d) · Alan bilgisayar · Café Oak (cc397b399340c1ac6b296d735abc782d)
+
+=== List: longest names ===
+Asker: Onay gerekiyor
+Place: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA bilgisayarında
+Line: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA bilgisayarının kurtarma anahtarı ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ bilgisayarına verilsin mi?
+
+=== Page with actions: longest names ===
+Who: Onay gerekiyor
+Place: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA bilgisayarında
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA bilgisayarının kurtarma anahtarı ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ bilgisayarına verilsin mi?
+Transfer: Başka bir bilgisayar için kurtarma anahtarı
+Transfer detail: Veren bilgisayar
+Explanation: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d)
+Transfer detail: Alan bilgisayar
+Explanation: ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+Transfer detail: Anahtarın açtıkları
+Explanation: Bu anahtarın koruduğu tüm bulut yedekleri ve kasa kopyaları, içlerindeki yalnızca bir bilgisayarda saklanan anahtarlar da dahil.
+Transfer detail: Daha sonra
+Explanation: ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ bilgisayarını kaldırsanız bile verdiğiniz anahtarı geri alamazsınız
+Yes: Kurtarma anahtarını ver
+
+=== System prompt: longest names ===
+Title: Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA bilgisayarının kurtarma anahtarı ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ bilgisayarına verilsin mi?
+Line: Veren bilgisayar · Café 東京 🦆 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (…5abc782d) · Alan bilgisayar · ⁨İşlik مرحبا 🧭 BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB⁩ (…747a14d6)
+
+=== Unrenderable sender ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+News: Hiçbir şey onaylanmadı. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+=== List: unrenderable sender ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
+
+=== Unrenderable receiver ===
+Who: Onay gerekiyor
+Place: Bilgisayarda
+News: Hiçbir şey onaylanmadı. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
+End: Süresi <left until 3600000> sonra doluyor
+Option: Reddet
+Signed question: Bu istek burada okunamıyor, bu yüzden isteğe izin verilemiyor.
+
+=== List: unrenderable receiver ===
+Asker: Onay gerekiyor
+Place: Bilgisayarda
+Line: Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.

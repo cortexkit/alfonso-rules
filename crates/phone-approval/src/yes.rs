@@ -55,6 +55,22 @@ impl OpenCard {
 
     /// For whom a signature would be, if this device could give one.
     pub fn signs_for(&self) -> Option<SignsFor> {
+        if self.card()?.transfer().is_some() {
+            let own = self.own.as_ref()?;
+            return (self.transfer.ready
+                && !is_blank(&self.names.computer)
+                && self.card()?.is_pending()
+                && own.card.only_no().is_empty())
+            .then(|| SignsFor {
+                computer: self.computer.clone(),
+                vault: None,
+                card_checks_too: false,
+                names_the_pairing: false,
+            });
+        }
+        if self.transfer_rules() {
+            return None;
+        }
         let Some(own) = &self.own else {
             return self.signs_choices_for();
         };
@@ -79,6 +95,9 @@ impl OpenCard {
             SigningHere::Ready(signer) => signer,
             SigningHere::Not(why) => return Err(why.clone()),
         };
+        if self.transfer_rules() && signer.pairing.is_none() {
+            return Err(NotHere::VaultIsElsewhere);
+        }
         match self.own.as_ref().map(|own| own.card.needs()) {
             Some(Needs::Session) if signer.session.is_none() => Err(NotHere::Preparing),
             // Waiting doesn't help: this device and that computer don't know each other.
@@ -90,7 +109,27 @@ impl OpenCard {
     /// Why no yes is offered. What nobody can change stands first, and what the person can last.
     fn no_yes(&self) -> Option<NoYes> {
         let own = self.own.as_ref()?;
-        let signed = self.card()?.signed.as_ref()?;
+        let card = self.card()?;
+        if card.transfer().is_some() {
+            return if self.transfer.lock.is_some() {
+                None
+            } else if !self.transfer.ready {
+                Some(NoYes::NotHere(NotHere::Preparing))
+            } else if !own.card.only_no().is_empty() {
+                Some(NoYes::OnlyNo)
+            } else if is_blank(&self.names.computer) {
+                Some(NoYes::NoComputerName)
+            } else if self.transfer.expired {
+                Some(NoYes::RequestOver)
+            } else if let Err(why) = self.signer() {
+                Some(NoYes::NotHere(why))
+            } else if !self.transfer.live {
+                Some(NoYes::NotReadYet)
+            } else {
+                None
+            };
+        }
+        let signed = card.signed.as_ref()?;
         if !own.card.only_no().is_empty() || self.card()?.terms.only_decline.is_some() {
             Some(NoYes::OnlyNo)
         } else if signed.words_are_broken {
@@ -131,6 +170,9 @@ impl OpenCard {
 
     /// The yes that can be tapped now.
     fn offered(&self) -> Option<&Choice> {
+        if self.transfer_rules() && !self.transfer_may_sign() {
+            return None;
+        }
         if self.no_yes().is_some() {
             return None;
         }
@@ -164,7 +206,7 @@ impl OpenCard {
 
     /// A tap on the yes.
     pub fn allow(&mut self, allow: &Allow, turn: &mut Turn) {
-        if !self.was_seen(allow.version, turn) {
+        if !self.was_seen(allow.version, turn) || (self.transfer_rules() && self.is_in_back) {
             return;
         }
         let Some((choice, own)) = self.offered().cloned().zip(self.own.as_ref()) else {
@@ -188,7 +230,27 @@ impl OpenCard {
 
     /// Makes the bytes of this yes, and asks for the signature.
     fn begins_to_sign(&mut self, choice: Choice, turn: &mut Turn) {
-        let now = self.checks_at(turn);
+        let (now, until) = if self.transfer_rules() {
+            let Some(ms) = turn.transfers.time(&self.computer, turn.now.steady) else {
+                return;
+            };
+            let Some(until) = self
+                .transfer
+                .expiry
+                .filter(|&until| until > turn.now.steady)
+            else {
+                return;
+            };
+            (
+                Now {
+                    ms,
+                    by: Clock::Computer,
+                },
+                until,
+            )
+        } else {
+            (self.checks_at(turn), turn.after(SIGNING))
+        };
         let Some((own, signer)) = self.own.as_ref().zip(self.signer().ok().cloned()) else {
             return;
         };
@@ -197,6 +259,9 @@ impl OpenCard {
             Err(why) => return self.could_not_sign(why, now.by, turn),
         };
         let things = own.card.on().to_vec();
+        if self.transfer_rules() {
+            self.transfer_supersede();
+        }
         let id = SignId(turn.number());
         turn.act(Action::Sign(Box::new(Sign {
             id,
@@ -218,7 +283,7 @@ impl OpenCard {
             option: None,
             tapped: turn.now.steady,
             made_at_ms: now.ms,
-            until: turn.after(SIGNING),
+            until,
             step: Step::Finger,
         }));
     }
@@ -248,6 +313,10 @@ impl OpenCard {
         at: Millis,
         turn: &mut Turn,
     ) -> Option<Leaves> {
+        if self.transfer_rules() {
+            self.transfer_signed(id, end, at, turn);
+            return None;
+        }
         let Stage::Signing(ceremony) = &self.stage else {
             return None;
         };
@@ -391,6 +460,14 @@ impl OpenCard {
         if self.signs_for().as_ref() != Some(&signing.about) {
             return;
         }
+        if self.transfer_rules() {
+            let previous = self.transfer_signer_context();
+            self.signing = Some(signing);
+            if self.transfer_signer_context() != previous {
+                self.transfer_signer_changed(turn);
+            }
+            return;
+        }
         self.shown_clock = match (self.shown_clock, signing.clock) {
             (Some(shown), Some(new)) => Some(time::settled(shown, new)),
             (_, new) => new,
@@ -430,6 +507,9 @@ impl OpenCard {
             self.takes_no_tap |= matches!(ceremony.step, Step::ByTap { .. });
             self.end_prompt(turn);
             self.line = Some(line);
+        }
+        if self.transfer_rules() {
+            return;
         }
         if !matches!(self.stage, Stage::Open | Stage::Signing(_)) {
             return;
@@ -583,7 +663,9 @@ impl OpenCard {
     /// `is_open` says whether the buttons are there.
     pub fn signed_page(&self, is_open: bool) -> Option<Signed> {
         let own = self.own.as_ref()?;
-        let signed = self.card()?.signed.as_ref()?;
+        let card = self.card()?;
+        let transfer = card.transfer().is_some();
+        let signed = card.signed.as_ref()?;
         let mut things = own.switches();
         for left in self.left_out() {
             let mut switches = things.iter_mut();
@@ -599,9 +681,21 @@ impl OpenCard {
             things: own.card.on().to_vec(),
             is_armed: self.is_armed(&choice.id),
         });
+        let facts = match own.facts.as_deref() {
+            Some(Facts::RecoveryTransfer(transfer)) if self.transfer_names().is_none() => {
+                let mut transfer = transfer.clone();
+                transfer.names = None;
+                Some(std::sync::Arc::new(Facts::RecoveryTransfer(transfer)))
+            }
+            _ => own.facts.clone(),
+        };
         Some(Signed {
-            facts: own.facts.clone(),
-            only_no: own.card.only_no().to_vec(),
+            facts,
+            only_no: if transfer {
+                own.card.only_no().first().copied().into_iter().collect()
+            } else {
+                own.card.only_no().to_vec()
+            },
             says_itself: signed.says_itself.clone(),
             changes: if signed.changes.iter().any(|row| row.changed_by.is_some()) {
                 let mut rows = signed.changes.to_vec();
@@ -617,8 +711,15 @@ impl OpenCard {
             },
             no_does: signed.no_does,
             things,
-            lengths: own.card.choices().cloned().collect(),
-            length: own.choice().map(|choice| choice.id.clone()),
+            lengths: if transfer {
+                Vec::new()
+            } else {
+                own.card.choices().cloned().collect()
+            },
+            length: own
+                .choice()
+                .filter(|_| !transfer)
+                .map(|choice| choice.id.clone()),
             yes,
             no_yes: self.no_yes().filter(|_| is_open),
             vault: self.vault_place(),
@@ -675,7 +776,10 @@ impl OpenCard {
                 rows.all(|row| is_it(&row.holder))
                     .then(|| Who::Fonso(Fonso::from(name)))
             }
-            Facts::Settings(_) | Facts::Install(_) | Facts::VaultAccess(_) => None,
+            Facts::Settings(_)
+            | Facts::Install(_)
+            | Facts::VaultAccess(_)
+            | Facts::RecoveryTransfer(_) => None,
         }
     }
 }

@@ -90,6 +90,26 @@ chat_module_unusable
     module without a name: newer-than-this is allowed to look into your chats, but it can’t do that in this one, so the chat didn’t start.
         help: Update newer-than-this, or turn it off.
 
+chat_moving
+    all: The chat is moving to another computer or switching to another program.
+        help: Try again when the move is finished.
+
+chat_program_not_running
+    all: Claude Code isn’t responding.
+        help: Check that it’s running, then try again.
+    program without a name: newer-than-this isn’t responding.
+        help: Check that it’s running, then try again.
+    without program: The chat program isn’t responding.
+        help: Check that it’s running, then try again.
+
+chat_program_too_old
+    all: Claude Code needs an update to use the new folder.
+        help: Install the updates, then try again.
+    program without a name: newer-than-this needs an update to use the new folder.
+        help: Install the updates, then try again.
+    without program: The chat program needs an update to use the new folder.
+        help: Install the updates, then try again.
+
 chat_state_unreadable
     all: Messages to a Fonso wait, because its program doesn’t say whether it is busy. They’re kept.
 
@@ -163,6 +183,20 @@ folder_not_readable
 folder_too_broad
     all: This is your whole disk or your whole home folder.
         help: Choose a folder inside of it.
+
+fonso_admission_wait
+    all: Another computer took over. Messages are answered there now.
+        help: Continue on the replacement computer.
+    reason residence_pending: After a copy or restore, CortexKit still needs to check where this Fonso works.
+        help: Make sure the computer is online. If the check doesn’t finish, check for updates.
+    reason replacement_summary_pending: The original computer is back in use. CortexKit is checking which work was interrupted.
+        help: Messages wait until the check finishes.
+    reason folder_not_approved: The project folder still needs approval after the restore.
+        help: Approve the project folder or choose its current location.
+    reason restored_chat_pending: CortexKit is checking the restored chat with the program that runs it.
+        help: Messages wait until the check finishes.
+    reason restored_chat_missing: This Fonso can’t answer because its chat is missing after the restore.
+        help: Restore a backup that includes the chat or hire a new Fonso for the work.
 
 fonso_archived
     all: Lark is archived.
@@ -726,6 +760,10 @@ program_not_ready
     program without a name: newer-than-this can’t start a chat right now.
         help: Try again in a moment, or choose another program.
 
+project_folder_changing
+    all: This project’s folder is being moved right now, so nothing new starts in it.
+        help: Try again in a moment.
+
 project_folder_not_here
     all: This project’s folder model.json isn’t on this computer.
         help: Choose a folder that is on this computer, or choose another computer.
@@ -824,6 +862,10 @@ records_skipped
 release_details_wrong
     all: Something in the details of this release can’t be used.
         help: Check the details, then try again.
+
+release_has_local_skills
+    all: This persona can’t be released, because it uses skill folders that only this computer has.
+        help: Publish those skills first, or take them out of the persona.
 
 release_needs_catalog_base
     all: This persona can’t be published, because it builds on one that isn’t in the Catalog.
@@ -1060,6 +1102,12 @@ switch_stopped
     all: The change to another program stopped before it finished.
         help: Try again later.
 
+switch_summary_spend_limit
+    all: The Fonso’s chat needed a summary first, but a spending limit is reached. Nothing moved. Limit reset: 09:00.
+        help: Raise the limit or wait for it to reset before starting a new move.
+    without resets: The Fonso’s chat needed a summary first, but a spending limit is reached. Nothing moved.
+        help: Raise the limit or wait for it to reset before starting a new move.
+
 switch_summary_stalled
     all: The summary of this chat made no progress for an hour, so nothing changed.
         help: Try again later.
@@ -1112,6 +1160,9 @@ task_folder_unsaved
     all: The folder of a finished task couldn’t be saved. It stays where it is.
         help: Check that the disk has free space.
 
+task_goes_on_without_extra_cost
+    all: Goes on with a model that costs nothing extra, because a spending limit was reached. You don’t have to do anything.
+
 task_never_answered
     all: This task started but never answered.
         help: Ask its Fonso to start it again.
@@ -1154,6 +1205,12 @@ task_stopped_from_outside
     all: This task was stopped by something other than its Fonso, for example by a restart.
         help: Ask its Fonso to start it again.
 
+task_waits_for_model
+    all: Waits for your decision about a pay-per-use key.
+    waits_for concurrency_full: Waits because its model already runs as many tasks as its account allows.
+    waits_for routing_outage: Waits because AI Model Routing isn’t answering.
+    without waits_for: Waits for a model.
+
 task_went_on_elsewhere
     all: The account for this task was used up, so the work went on with another model.
 
@@ -1195,6 +1252,10 @@ turn_failed
     all: The last answer ended with an error.
         help: Write again to go on.
 
+turn_running
+    all: A reply is in progress.
+        help: Try again when it has finished.
+
 updates_waiting
     all: Updates from Agent Coordination are going out slowly, so the apps and your other computers may show something old for a while.
 
@@ -1223,6 +1284,18 @@ wakeups_stuck
 
 work_records_differ
     all: Agent Coordination’s records of running work don’t match what is saved.
+
+work_running
+    all: 2 tasks are still running in this folder.
+        help: Try again when the work is finished.
+    count 0: Tasks are still running in this folder.
+        help: Try again when the work is finished.
+    count 1: One task is still running in this folder.
+        help: Try again when the work is finished.
+    count 5: 5 tasks are still running in this folder.
+        help: Try again when the work is finished.
+    count 1000000: 1000000 tasks are still running in this folder.
+        help: Try again when the work is finished.
 
 worker_ended
     all: This task has already ended.
@@ -1287,6 +1360,7 @@ change_not_possible (sentence)
     why older_messages_not_saved: The change from claude-code to claude-code was given up. claude-code can’t save the Fonso’s older messages for claude-code yet.
     why older_messages_not_read: The change from claude-code to claude-code was given up. claude-code can’t read the Fonso’s older messages yet. Update CortexKit, then try again.
     why memory_left_behind: The change from claude-code to claude-code was given up. claude-code didn’t get the Fonso’s memory. Try again. If it stops there again, claude-code needs an update.
+    why spending_limit: The change from claude-code to claude-code was given up. The Fonso’s chat needed a summary first, but a spending limit is reached. Raise the limit, or try again when it starts anew.
     why other: The change from claude-code to claude-code was given up. Nothing moved. The Fonso’s page says more.
 
 change_part_failed (sentence)
@@ -1359,6 +1433,24 @@ chat_module_gone_needed_more (sentence)
 do_not_allow (button)
     all: Don’t allow
 
+fonso_admission_wait_notice (title)
+    all: a.txt, b.txt and c.txt can’t take messages on this computer right now.
+    on studio: a.txt, b.txt and c.txt can’t take messages on studio right now.
+    on one without a name: a.txt, b.txt and c.txt can’t take messages on one of your computers right now.
+    fonsos 1 of 1: a.txt can’t take messages on this computer right now.
+    fonsos 2 of 2: a.txt and b.txt can’t take messages on this computer right now.
+    fonsos 2 of 3: a.txt, b.txt and 1 more can’t take messages on this computer right now.
+    fonsos 2 of 7: a.txt, b.txt and 5 more can’t take messages on this computer right now.
+    fonsos 2 of 1000002: a.txt, b.txt and 1000000 more can’t take messages on this computer right now.
+
+fonso_admission_wait_notice_more (sentence)
+    all: The computer was replaced by another one, and messages are answered there.
+    reason residence_pending: The computer’s data was copied or restored, and CortexKit still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+    reason replacement_summary_pending: The computer is used again after another one had taken its place, and CortexKit is still finding out which work was cut off. Messages wait until then.
+    reason folder_not_approved: The data comes from a backup, and the project’s folder isn’t approved on the computer yet. Approve it, or choose where the folder is now. Messages wait until then.
+    reason restored_chat_pending: The data comes from a backup, and CortexKit is still checking the chat with the program that runs it. Messages wait until then.
+    reason restored_chat_missing: There is no chat on the computer, and nobody can answer without one. Bring back a backup that has the chat, or hire a new Fonso for the work.
+
 fonso_chat_missing (title)
     all: f1’s chat isn’t in the backup.
     fonso without a name: f2’s chat isn’t in the backup.
@@ -1395,6 +1487,35 @@ fonso_files_kept_more (sentence)
     all: f1 is retired, but its files aren’t deleted. They are in model.json. Copy what you want to keep. Then you can delete the folder.
     fonso without a name: f2 is retired, but its files aren’t deleted. They are in model.json. Copy what you want to keep. Then you can delete the folder.
 
+fonso_files_left_more (sentence)
+    all: All the files are still in model.json. 2 files were left out: model.json
+    count 0: All the files are still in model.json. 0 files were left out: model.json
+    count 1: All the files are still in model.json. Left out: model.json
+    count 5: All the files are still in model.json. 5 files were left out: model.json
+    count 1000000: All the files are still in model.json. 1000000 files were left out: model.json
+
+fonso_files_not_archived (title)
+    all: f1’s own files aren’t in the archive.
+    fonso without a name: f2’s own files aren’t in the archive.
+    how some: Some of f1’s own files aren’t in the archive.
+
+fonso_files_not_archived_more (sentence)
+    all: The files are still in model.json. Archiving doesn’t delete them.
+
+fonso_files_not_written (title)
+    all: Some of f1’s own files couldn’t be written on this computer.
+    on studio: Some of f1’s own files couldn’t be written on studio.
+    on one without a name: Some of f1’s own files couldn’t be written on its new computer.
+    fonso without a name: Some of f2’s own files couldn’t be written on this computer.
+
+fonso_files_not_written_more (sentence)
+    all: All the files are still on the computer that f1 came from. 2 files were left out: model.json
+    count 0: All the files are still on the computer that f1 came from. 0 files were left out: model.json
+    count 1: All the files are still on the computer that f1 came from. Left out: model.json
+    count 5: All the files are still on the computer that f1 came from. 5 files were left out: model.json
+    count 1000000: All the files are still on the computer that f1 came from. 1000000 files were left out: model.json
+    fonso without a name: All the files are still on the computer that f2 came from. 2 files were left out: model.json
+
 fonso_files_stayed (title)
     all: f1’s own files stayed on this computer.
     on studio: f1’s own files stayed on studio.
@@ -1404,6 +1525,12 @@ fonso_files_stayed (title)
 fonso_files_stayed_more (sentence)
     all: They are in model.json. Copy the ones that it needs to its new computer, and ask f1 there which folder it works in.
     fonso without a name: They are in model.json. Copy the ones that it needs to its new computer, and ask f2 there which folder it works in.
+
+fonso_files_stayed_some (title)
+    all: Some of f1’s own files stayed on this computer.
+    on studio: Some of f1’s own files stayed on studio.
+    on one without a name: Some of f1’s own files stayed on the old computer.
+    fonso without a name: Some of f2’s own files stayed on this computer.
 
 fonso_folder_not_approved (title)
     all: f1 waits until you approve its folder.
@@ -1456,6 +1583,16 @@ fonso_needs_spending_check (title)
 fonso_needs_spending_check_more (sentence)
     all: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f1 to go on. The cost is checked again then.
     fonso without a name: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f2 to go on. The cost is checked again then.
+
+fonso_persona_missing (title)
+    all: f1’s persona isn’t installed on this computer any more.
+    on studio: f1’s persona isn’t installed on studio any more.
+    on one without a name: f1’s persona isn’t installed on its computer any more.
+    fonso without a name: f2’s persona isn’t installed on this computer any more.
+
+fonso_persona_missing_more (sentence)
+    all: f1 goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on f1’s page.
+    fonso without a name: f2 goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on f2’s page.
 
 fonso_runs_again (title)
     all: f1 runs again, and its waiting messages are going out.
@@ -1822,6 +1959,12 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 7: a.txt, b.txt and 5 more got none for 1:30. They wait and arrive once it works again.
     fonsos 2 of 1000002: a.txt, b.txt and 1000000 more got none for 1:30. They wait and arrive once it works again.
 
+project_folder_gone (title)
+    all: Some chats have lost their project’s folder.
+
+project_folder_gone_more (sentence)
+    all: The folder model.json was taken out of its project, and no other folder took its place. The Fonsos and quick sessions that worked there wait. To let them go on, add this folder to the project again.
+
 records_set_back (title)
     all: CortexKit’s records are from an earlier time.
 
@@ -2007,6 +2150,12 @@ work_waits_for_any_room_more (sentence)
     count 5: 5 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
     count 1000000: 1000000 tasks have waited since 09:00, because every model that this work may use is used up or busy. The next try is at 09:00, and the work goes on by itself.
 
+work_waits_for_paid_choice (title)
+    all: Work waits for your decision about a pay-per-use key.
+
+work_waits_for_paid_choice_more (sentence)
+    all: The only model that could do it uses a key where you pay for each use. Decide on the page “Sign-ins & keys” whether Fonsos may use it. Without your yes, the work goes on waiting.
+
 work_waits_for_room (title)
     all: Work waits for room on Claude Opus 5.
 
@@ -2016,6 +2165,12 @@ work_waits_for_room_more (sentence)
     count 1: One task has waited since 09:00. The next try is at 09:00, and the work goes on by itself.
     count 5: 5 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
     count 1000000: 1000000 tasks have waited since 09:00. The next try is at 09:00, and the work goes on by itself.
+
+worker_folder_not_joined (title)
+    all: A coding worker’s folder isn’t connected to its moved project.
+
+worker_folder_not_joined_more (sentence)
+    all: All its files are still in model.json. This is tried again every minute. To repair it yourself, open the project’s new folder in a terminal and run: git worktree repair
 
 your_chats (label)
     all: Your chats

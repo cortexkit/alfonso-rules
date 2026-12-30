@@ -5,8 +5,8 @@ use crate::events::{Millis, Now};
 use crate::limits::{CLOCKS_DIFFER, ROOM_LISTS_ENDED};
 use crate::lists::{Awaits, ChatShows, PostState, ROOMS_HUB, RoomShows, Shows, WaitingPost};
 use crate::machine::{Outbox, World};
-use crate::message::{Dirt, Held, Live, Step, Taken};
-use crate::names::{Door, MessageId, To};
+use crate::message::{Begins, Dirt, Held, ListedRetry, Live, Step, Taken};
+use crate::names::{Door, MessageId, Room, To};
 use crate::shown::Why;
 use crate::turn::Ending;
 use crate::wishes;
@@ -16,9 +16,70 @@ impl Outbox {
         let door = Door::Chat(shows.chat.clone());
         let now = self.turn.now;
         for (id, shows) in &shows.messages {
+            // Until the acceptance write lands, only the predecessor is established locally. Read both again once it lands.
+            let replaces = self
+                .held
+                .get(id)
+                .and_then(|held| held.begins.as_ref())
+                .and_then(Begins::replaces);
+            if replaces.is_some_and(|old| {
+                self.held
+                    .get(old)
+                    .and_then(Held::seen)
+                    .and_then(Live::retry)
+                    .is_some()
+            }) {
+                continue;
+            }
             let Some(held) = self.held.get_mut(id) else {
                 continue;
             };
+            held.listed_retry_is_shown(shows, &door);
+            let refusal = match shows {
+                Shows::Refused(unsent) => {
+                    let stop = answer::unsent(unsent);
+                    let permits_retry = crate::retry::retryable_refusal(unsent, &stop);
+                    Some((stop, permits_retry))
+                }
+                _ => None,
+            };
+            let listed = refusal
+                .as_ref()
+                .filter(|(_, permits)| *permits)
+                .map(|(stop, _)| stop);
+            revokes_retry(held, &door, listed);
+            let step = held.seen().map(|live| &live.step);
+            // Withdrawal of the predecessor is neither a receipt for our replacement nor permission to drop its words.
+            if matches!(step, Some(Step::Retrying(_)))
+                || matches!(step, Some(Step::Stopped(stopped)) if stopped.retry_lost)
+            {
+                continue;
+            }
+            if matches!(step, Some(Step::Stopped(stopped))
+                if stopped.requires_guarded_retry() && stopped.left.as_ref() != Some(&door))
+            {
+                continue;
+            }
+            if refusal.is_some()
+                && let Some(live) = held.seen()
+                && self.world.door(&live.to).as_ref() != Some(&door)
+                && !match &live.step {
+                    Step::Waiting(waiting) => {
+                        waiting.left.as_ref().is_some_and(|left| left.door == door)
+                    }
+                    Step::Taken(taken) => taken.door == door,
+                    Step::Stopped(stopped) => stopped.left.as_ref() == Some(&door),
+                    Step::Retrying(_) => false,
+                }
+            {
+                continue;
+            }
+            // Compare with the door that recorded the refusal, before following a moved chat.
+            let refreshes_same_refusal = matches!((step, shows),
+                (Some(Step::Stopped(stopped)), Shows::Refused(refusal))
+                if stopped.left.as_ref() == Some(&door)
+                    && stopped.code.is_some() && stopped.code == refusal.runner_code
+            );
             if matches!(shows, Shows::Refused(_) | Shows::Unknown) {
                 follows_the_entry(held, &self.world, &door);
             }
@@ -34,6 +95,11 @@ impl Outbox {
                 && let Some(taken) = is_taken(held, door, now)
             {
                 taken.is_in_line = matches!(shows, Shows::Waits { .. });
+                if !taken.is_in_line
+                    && let Some(awaits) = &mut taken.awaits
+                {
+                    awaits.account_reset_at_ms = None;
+                }
             }
             match shows {
                 Shows::Arrived => arrives(held, now),
@@ -42,7 +108,11 @@ impl Outbox {
                         taken.awaits.clone_from(awaits);
                     }
                 }
-                Shows::Refused(unsent) => ends(held, answer::unsent(unsent), door, now),
+                Shows::Refused(_) => {
+                    if let Some((stop, permits_retry)) = refusal {
+                        ends(held, stop, door, now, refreshes_same_refusal, permits_retry);
+                    }
+                }
                 Shows::Unknown => may_have_arrived(held, door, now),
                 // The answer to the person's own wish may have been lost. Then their words are still wanted here.
                 Shows::TakenBack if is_wanted_back(held) => wishes::has_let_go_after_all(held, now),
@@ -74,7 +144,14 @@ impl Outbox {
                         is_under_way(held, &door, list.is_whole, entry, None, now);
                     }
                     PostState::Rejected { reason } => {
-                        ends(held, answer::rejected(reason.clone()), &door, now);
+                        ends(
+                            held,
+                            answer::rejected(reason.clone()),
+                            &door,
+                            now,
+                            false,
+                            false,
+                        );
                     }
                 }
             }
@@ -89,6 +166,15 @@ impl Outbox {
                 _ => None,
             });
             if event.is_some_and(|event| shows.events.contains(event)) {
+                arrives(held, now);
+            }
+        }
+        for id in &shows.posts {
+            if let Some(held) = self.held.get_mut(id)
+                && held
+                    .free()
+                    .is_some_and(|live| is_for_the_room(&live.to, &shows.room))
+            {
                 arrives(held, now);
             }
         }
@@ -118,6 +204,31 @@ impl Outbox {
     }
 }
 
+/// A report about another address cannot revoke the proof, and a missing row in a partial list is not a report.
+fn revokes_retry(held: &mut Held, door: &Door, listed: Option<&answer::Stop>) {
+    let live = if let Some(open) = &mut held.command {
+        // If a local edit or deletion fails to be stored, its undo must not restore a stale offer.
+        matches!(open.undo.step, Step::Stopped(_)).then_some(open.undo.as_mut())
+    } else {
+        held.free()
+    };
+    let Some(live) = live else {
+        return;
+    };
+    let stopped = match &mut live.step {
+        Step::Stopped(stopped) => stopped,
+        Step::Retrying(retry) if !retry.listed => &mut retry.original,
+        _ => return,
+    };
+    if stopped.left.as_ref() == Some(door)
+        && stopped.listed_retry == ListedRetry::Proved
+        && !listed.is_some_and(|stop| stop.code == stopped.code)
+    {
+        stopped.listed_retry = ListedRetry::Revoked;
+        held.has_to_write(Dirt::Now);
+    }
+}
+
 /// A stopped entry is still the same message when the current chat shows it under the same id.
 fn follows_the_entry(held: &mut Held, world: &World, door: &Door) {
     let Some(live) = held.free() else {
@@ -127,11 +238,18 @@ fn follows_the_entry(held: &mut Held, world: &World, door: &Door) {
         return;
     }
     if let Step::Stopped(stopped) = &mut live.step
+        && !crate::retry::account_stop(stopped)
+        && !awaits_account_entry(stopped)
         && stopped.left.as_ref().is_some_and(|left| left != door)
     {
         stopped.left = Some(door.clone());
         held.has_to_write(Dirt::Now);
     }
+}
+
+/// Whether it's for this room, by whichever of its computers.
+fn is_for_the_room(to: &To, shown: &Room) -> bool {
+    matches!(to, To::Room { room, .. } if room.room == shown.room)
 }
 
 /// The chat or the room has the message, or somebody has taken it back. Its words aren't needed here any more.
@@ -161,6 +279,7 @@ fn is_taken<'a>(held: &'a mut Held, door: &Door, now: Now) -> Option<&'a mut Tak
     match &live.step {
         Step::Taken(_) => {}
         Step::Stopped(stopped) if stopped.is_final => return None,
+        Step::Retrying(_) => return None,
         Step::Waiting(_) | Step::Stopped(_) => {
             live.take(Taken::new(door.clone(), None, now));
             dirt = Dirt::Now;
@@ -217,17 +336,61 @@ fn is_under_way(
     }
 }
 
-/// The list says that the message has ended without reaching anybody.
-fn ends(held: &mut Held, stop: answer::Stop, door: &Door, now: Now) {
+fn awaits_account_entry(stopped: &crate::message::Stopped) -> bool {
+    stopped.code.as_deref() == Some("not_delivered")
+        && (matches!(stopped.why, Why::Refused { .. })
+            || matches!(&stopped.why, Why::NotDelivered(Some(reason)) if matches!(reason.as_str(), "routing_refused" | "error")))
+}
+
+/// The chat or room reports that the message has ended.
+fn ends(
+    held: &mut Held,
+    stop: answer::Stop,
+    door: &Door,
+    now: Now,
+    refreshes_same_refusal: bool,
+    permits_retry: bool,
+) {
     let Some(live) = held.free() else {
         return;
     };
-    if matches!(&live.step, Step::Stopped(stopped) if stopped.is_final) {
-        // The same list comes again and again.
-        return;
+    if let Step::Stopped(stopped) = &mut live.step
+        && stopped.is_final
+    {
+        // A replayed receipt lacks the original end time. The same chat's
+        // list can supply it once. Later lists must not restart that pause.
+        let confirms_account = awaits_account_entry(stopped)
+            && stopped.left.as_ref() == Some(door)
+            && matches!(
+                stop.code.as_deref(),
+                Some("account_limit_exhausted" | "account_selection_refused")
+            )
+            && match (&stopped.why, &stop.why) {
+                (Why::Refused { by: old, .. }, Why::Refused { by: new, .. }) => old == new,
+                (Why::NotDelivered(_), Why::Refused { .. }) => true,
+                _ => false,
+            };
+        let proves_listed_refusal = permits_retry
+            && stopped.left.as_ref() == Some(door)
+            && stopped.listed_retry == ListedRetry::Unproved
+            && !matches!(
+                stopped.why,
+                Why::NotChecked | Why::HostRefused(_) | Why::NotBackedUp | Why::TakenBack
+            );
+        if !confirms_account && !proves_listed_refusal {
+            // A newer pool snapshot updates the display, not the retry decision or its deadline.
+            if refreshes_same_refusal && stopped.account_reset_at_ms != stop.account_reset_at_ms {
+                stopped.account_reset_at_ms = stop.account_reset_at_ms;
+                held.has_to_write(Dirt::Now);
+            }
+            return;
+        }
     }
     live.stops(stop, now);
     ended_behind(live, door);
+    if permits_retry && let Step::Stopped(stopped) = &mut live.step {
+        stopped.listed_retry = ListedRetry::Proved;
+    }
     held.has_to_write(Dirt::Now);
 }
 
@@ -291,6 +454,8 @@ fn was_never_seen(held: &mut Held, door: &Door, now: Now) {
             let stop = answer::Stop {
                 why: Why::NotDelivered(None),
                 code: None,
+                causes: None,
+                account_reset_at_ms: None,
                 again,
                 is_final: false,
             };

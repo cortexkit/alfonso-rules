@@ -128,6 +128,9 @@ approval_other_device_allowed = Allowed on another device
 # Same settled heading for another device’s no, when the chosen label cannot be shown.
 approval_other_device_declined = Declined on another device
 
+# Settled heading for a matching signed recovery approval. It does not say that the key arrived.
+approval_recorded = Approval recorded
+
 # Detail on the settled card when a newer request replaces it. Answer the newer card, not this one.
 approval_replaced = This request was replaced by a newer one
 
@@ -579,10 +582,6 @@ quick_project = In the project “{ $project }”
 # $text: supplied model label that isn’t a plain identifier, e.g. “Video Model (beta)”.
 quoted = “{ $text }”
 
-# Separate caution below the known requester’s name, never a replacement for it.
-# $name: the card’s own unsigned requester label, e.g. “Harbour”.
-request_calls_itself = The request calls itself “{ $name }”.
-
 # Button when sending the same answer again is offered. Do not imply a new approval or that the earlier send failed.
 send_answer_again = Send the answer again
 
@@ -592,6 +591,10 @@ settings_expired = This request ended without an answer
 # No-side button on a settings card when it means leaving the previously approved settings in place.
 # “Ones” are the approved settings, not the proposed replacements.
 settings_keep = Keep the approved ones
+
+# No-side button on a settings card whose computer doesn't say what declining does to the file. It has to be true both when the
+# computer puts the old settings back and when nothing was written yet, so it promises neither.
+settings_leave = Don’t use the new settings
 
 # Below the expired settings heading when proposed changes remain pending and a new request will come for them.
 # Do not say the changes were applied or reverted in the meantime.

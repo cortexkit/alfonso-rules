@@ -245,6 +245,8 @@ secret_sudo_on = { $home ->
    *[other] 供 { $home } 上的 sudo 使用
 }
 secrets_never_seen = Fonso 始终看不到这些机密信息。电脑会将它们加入 Fonso 发出的请求中。
+settings_change = 更改 CortexKit 的 { $count } 项设置
+
 settings_changed_in_files = CortexKit 的文件中有 { $count } 项设置被更改
 settings_not_yet = 在你批准之前，这些更改不会生效。
 settings_on = { $home ->
@@ -350,6 +352,28 @@ wants_ssh = { $asker ->
        *[other] { $home } 上的未知来源想登录“{ $host }”
     }
 }
+wants_program = { $home ->
+    [unnamed] 无法在这里确定这个请求涉及哪台电脑
+   *[other] { $asker ->
+        [worker] { $fonso ->
+            [unnamed] 一个 Fonso 的辅助智能体想在 { $home } 上运行 { $program }
+           *[other] { $fonso } 的一个辅助智能体想在 { $home } 上运行 { $program }
+        }
+        [unknown_worker] 一个辅助智能体想在 { $home } 上运行 { $program }
+        [unknown_fonso] { WORDS($device, -this-device-cannot) }识别的一个 Fonso 想在 { $home } 上运行 { $program }
+        [program_on_home] { $home } 上的一个程序想运行 { $program }
+       *[other] { $fonso ->
+            [unnamed] 一个 Fonso 想在 { $home } 上运行 { $program }
+           *[other] { $fonso } 想在 { $home } 上运行 { $program }
+        }
+    }
+}
+program_gets_password = { $program } 会收到名为“{ $password }”的密码。CortexKit 无法检查 { $program } 如何使用这个密码。
+program_path = 程序
+program_file = 实际程序文件
+program_arguments = 参数
+program_no_arguments = 参数：无
+program_computer = 电脑
 wants_sudo = { $asker ->
     [worker] { $fonso ->
         [unnamed] 一个 Fonso 的辅助智能体想以管理员身份运行一条命令

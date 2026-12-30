@@ -2,8 +2,8 @@
 Who: Approval needed
 Place: On studio
 End: Expires in <left until 5600000>
-Option: Undo the changes
-Signed question: 19 settings were changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: Changes to 19 CortexKit settings
 Explanation: They don’t count until you approve them.
 Module: Example Tools
 Setting: Sending messages

@@ -1,0 +1,95 @@
+# Restore reference (synthetic)
+
+## Computer · progress and parts
+Bringing back Fern Desk
+Downloading
+<256 bytes> of <512 bytes>
+It goes on by itself.
+Bringing back Fern Desk
+You can’t write in studio Desk’s chats until it’s done.
+Credential Vault
+Back
+Agent Coordination
+Downloading
+<256 bytes> of <512 bytes>
+Part of the backup
+
+## Computer · outcome and checklist
+Only part of the backup was restored
+The restored computer couldn’t verify this automation.
+Fern Desk has already left your account.
+You can go on with it in Alfonso on studio Desk.
+What’s left to do
+After a restore, 3 automations are paused, so that you can look at them first.
+They stay paused until you turn them back on.
+Connected Devices has a problem with a sign-in or a key.
+Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+
+## Computer · missing facts and list label
+Restoring a backup from <day of 1767312000000>
+The restore is complete
+Restore status
+Being brought back
+
+## Computer · tick notices
+Your checklist change wasn’t sent.
+The computer didn’t accept your checklist change.
+Your checklist change may have reached the computer.
+
+## Automations · count 0
+studio Desk was brought back
+There are no automations to switch back on.
+Automations that can go on
+Reminders to check
+Done
+
+## Automations · count 1
+studio Desk was brought back
+Its automations are off. Choose whether to switch them back on.
+Automations that can go on
+Reminders to check
+Switch 1 back on
+Keep all off
+If you switch them back on, they resume from now. Missed runs aren’t repeated. You can also switch them on one at a time later.
+
+## Automations · count 5
+studio Desk was brought back
+Its automations are off. Choose whether to switch them back on.
+Automations that can go on
+Reminders to check
+Switch 5 back on
+Keep all off
+If you switch them back on, they resume from now. Missed runs aren’t repeated. You can also switch them on one at a time later.
+Can go on
+Off since studio Desk was brought back. They go on from now when you switch them back on.
+Only 3 of 5 can be shown here. The button switches all 5 back on.
+Only 0 of 5 can be shown here. The button switches all 5 back on.
+It can’t be shown here. The button switches it back on, too.
+Off since studio Desk was brought back
+Automations has a problem with a sign-in or a key.
+
+## Automations · reminders
+Reminders to check
+They were due before studio Desk was brought back. They don’t come again by themselves.
+This list isn’t complete.
+Reminder for Maple Desk · <at 1767312000000>
+“Board notes”
+“Ask about the handout.”
+The backup shows no start. The old computer may have sent it later.
+Reminder for Maple Desk · <at 1767312000000>
+“Board notes”
+“Ask about the handout.”
+The backup shows no start. The old computer may have sent it later.
+Reminder for <at 1767312001000>
+It started, but the backup has no result. You may already have received it.
+The backup doesn’t tell us what happened to this reminder.
+
+## Automations · notices
+This has changed since you looked. Check it again.
+Checking your choice.
+Choice recorded: Switch back on.
+Choice recorded: Keep all off.
+Couldn’t confirm which choice was recorded.
+Check again
+Your choice wasn’t sent.
+The computer didn’t accept your choice.

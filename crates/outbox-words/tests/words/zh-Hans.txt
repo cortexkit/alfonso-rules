@@ -1,0 +1,2502 @@
+On its way
+  正在发送…
+
+Taken: nothing more to say
+  —
+
+Waiting: Computer
+  Fonso / Android named, chat / Android named, room / Android named
+    无法连接 Den | 这部手机目前无法连接 Den。它会继续尝试，连接成功后就会发送消息。
+  Fonso / Android unnamed, chat / Android unnamed, room / Android unnamed
+    无法连接那台电脑 | 这部手机目前无法连接那台电脑。它会继续尝试，连接成功后就会发送消息。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    无法连接 Den | 这部 iPhone 目前无法连接 Den。它会继续尝试，连接成功后就会发送消息。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    无法连接 Den | 这台 iPad 目前无法连接 Den。它会继续尝试，连接成功后就会发送消息。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法连接这台电脑 | Alfonso 无法连接这台电脑上的一项服务，会继续尝试。
+  Fonso / computer remote named, chat / computer remote named, room / computer remote named
+    无法连接 Den | 这台电脑目前无法连接 Den。它会继续尝试，连接成功后就会发送消息。
+  Fonso / computer unnamed, chat / computer unnamed, room / computer unnamed
+    无法连接那台电脑 | 这台电脑目前无法连接那台电脑。它会继续尝试，连接成功后就会发送消息。
+
+Waiting: Computer, earlier try uncertain
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Waiting: offline
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed
+    没有互联网连接 | 这部手机未联网。恢复联网后，消息就会发出。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    没有互联网连接 | 这部 iPhone 未联网。恢复联网后，消息就会发出。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    没有互联网连接 | 这台 iPad 未联网。恢复联网后，消息就会发出。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed, room / computer here, room / computer remote named, room / computer unnamed
+    没有互联网连接 | 这台电脑未联网。恢复联网后，消息就会发出。
+
+Waiting: offline, earlier try uncertain
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Waiting: Service
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。服务就绪后，消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。服务就绪后，消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。服务就绪后，消息就会发出。
+
+Waiting: Service, earlier try uncertain
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Waiting: Restore
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在从备份中恢复 Den | 恢复完成后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在从备份中恢复那台电脑 | 恢复完成后，你的消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在从备份中恢复这台电脑 | 恢复完成后，你的消息就会发出。
+
+Waiting: Restore, earlier try uncertain
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Waiting: Answer
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Waiting: Place
+  Fonso / Android named
+    正在等待 Fonso | 这部手机正在查找 Rowan 在哪台电脑上。
+  Fonso / Android unnamed
+    正在等待 Fonso | 这部手机正在查找这个 Fonso 在哪台电脑上。
+  Fonso / iPhone named
+    正在等待 Fonso | 这部 iPhone 正在查找 Rowan 在哪台电脑上。
+  Fonso / iPad named
+    正在等待 Fonso | 这台 iPad 正在查找 Rowan 在哪台电脑上。
+  Fonso / computer here, Fonso / computer remote named
+    正在等待 Fonso | 这台电脑正在查找 Rowan 在哪台电脑上。
+  Fonso / computer unnamed
+    正在等待 Fonso | 这台电脑正在查找这个 Fonso 在哪台电脑上。
+  chat / Android named, chat / Android unnamed
+    正在等待 Fonso | 这部手机正在查找这段聊天在哪台电脑上。
+  chat / iPhone named
+    正在等待 Fonso | 这部 iPhone 正在查找这段聊天在哪台电脑上。
+  chat / iPad named
+    正在等待 Fonso | 这台 iPad 正在查找这段聊天在哪台电脑上。
+  chat / computer here, chat / computer remote named, chat / computer unnamed
+    正在等待 Fonso | 这台电脑正在查找这段聊天在哪台电脑上。
+  room / Android named
+    正在等待 Fonso | 这部手机正在查找 The Lantern 在哪台电脑上。
+  room / Android unnamed
+    正在等待 Fonso | 这部手机正在查找这个聊天室在哪台电脑上。
+  room / iPhone named
+    正在等待 Fonso | 这部 iPhone 正在查找 The Lantern 在哪台电脑上。
+  room / iPad named
+    正在等待 Fonso | 这台 iPad 正在查找 The Lantern 在哪台电脑上。
+  room / computer here, room / computer remote named
+    正在等待 Fonso | 这台电脑正在查找 The Lantern 在哪台电脑上。
+  room / computer unnamed
+    正在等待 Fonso | 这台电脑正在查找这个聊天室在哪台电脑上。
+
+Waiting: Move
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    正在等待 Fonso | Rowan 正在迁移。迁移完成后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    正在等待 Fonso | 这个 Fonso 正在迁移。迁移完成后，你的消息就会发出。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    正在等待 Fonso | 这段聊天正在迁移。迁移完成后，你的消息就会发出。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    正在等待 Fonso | The Lantern 正在迁移。迁移完成后，你的消息就会发出。
+  room / Android unnamed, room / computer unnamed
+    正在等待 Fonso | 这个聊天室正在迁移。迁移完成后，你的消息就会发出。
+
+Waiting: Agreement
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    Rowan 现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给 Den 上的 Rowan 吗？
+  Fonso / Android unnamed, Fonso / computer unnamed
+    这个 Fonso 现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送到这个 Fonso 现在所在的电脑吗？
+  Fonso / computer here
+    Rowan 现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给这台电脑上的 Rowan 吗？
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    这段聊天现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给 Den 上的这段聊天吗？
+  chat / Android unnamed, chat / computer unnamed
+    这段聊天现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送到这段聊天现在所在的电脑吗？
+  chat / computer here
+    这段聊天现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给这台电脑上的这段聊天吗？
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    The Lantern 现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给 Den 上的 The Lantern 吗？
+  room / Android unnamed, room / computer unnamed
+    这个聊天室现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送到这个聊天室现在所在的电脑吗？
+  room / computer here
+    The Lantern 现已在另一台电脑上 | 这条消息原本要发往另一台电脑。要将它发送给这台电脑上的 The Lantern 吗？
+
+Waiting: Files
+  正在发送文件…
+
+Waiting: Storage
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed
+    这部手机目前无法保存任何内容 | 消息保存后才能发出。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    这部 iPhone 目前无法保存任何内容 | 消息保存后才能发出。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    这台 iPad 目前无法保存任何内容 | 消息保存后才能发出。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed, room / computer here, room / computer remote named, room / computer unnamed
+    这台电脑目前无法保存任何内容 | 消息保存后才能发出。
+
+Held: Asleep
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    这条消息会等到 Rowan 结束休眠。 [Step(OpenFonsos)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    这条消息会等到这个 Fonso 结束休眠。 [Step(OpenFonsos)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    这条消息会等到这段聊天结束休眠。 [Step(OpenFonsos)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    这条消息会等到 The Lantern 结束休眠。 [Step(OpenFonsos)]
+  room / Android unnamed, room / computer unnamed
+    这条消息会等到这个聊天室结束休眠。 [Step(OpenFonsos)]
+
+Held: Restart
+  这个 Fonso 的程序正在重新启动。你的消息会等它准备好。
+
+Held: Vault unreachable
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    目前无法连接 Den 上的“凭据保险库”。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    目前无法连接那台电脑上的“凭据保险库”。
+  Fonso / computer here, chat / computer here, room / computer here
+    目前无法连接这台电脑上的“凭据保险库”。
+
+Held: Shared room
+  正在等待共享聊天室的电脑
+
+Held: Other
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    Den 已收到消息，会尽快交给 Rowan。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    那台电脑已收到消息，会尽快交给这个 Fonso。
+  Fonso / computer here
+    这台电脑已收到消息，会尽快交给 Rowan。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    Den 已收到消息，会尽快交给这段聊天。
+  chat / Android unnamed, chat / computer unnamed
+    那台电脑已收到消息，会尽快交给这段聊天。
+  chat / computer here
+    这台电脑已收到消息，会尽快交给这段聊天。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 已收到消息，会尽快交给 The Lantern。
+  room / Android unnamed, room / computer unnamed
+    那台电脑已收到消息，会尽快交给这个聊天室。
+  room / computer here
+    这台电脑已收到消息，会尽快交给 The Lantern。
+
+Held: No further detail
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    Den 已收到消息，会尽快交给 Rowan。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    那台电脑已收到消息，会尽快交给这个 Fonso。
+  Fonso / computer here
+    这台电脑已收到消息，会尽快交给 Rowan。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    Den 已收到消息，会尽快交给这段聊天。
+  chat / Android unnamed, chat / computer unnamed
+    那台电脑已收到消息，会尽快交给这段聊天。
+  chat / computer here
+    这台电脑已收到消息，会尽快交给这段聊天。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 已收到消息，会尽快交给 The Lantern。
+  room / Android unnamed, room / computer unnamed
+    那台电脑已收到消息，会尽快交给这个聊天室。
+  room / computer here
+    这台电脑已收到消息，会尽快交给 The Lantern。
+
+Held: Account limit
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。
+
+Held: Account limit, next try
+  已达使用上限。下次尝试：<at 1800000060000>。
+
+Held: Spend check
+  已暂停 | 正在等待：目前无法检查你的支出。到 <at 1800000120000> 就会停止尝试。
+
+Held: Spending unsettled
+  已暂停 | 正在等待：目前无法检查你的支出。
+
+Stopped: restore, Underway
+  无法发送 | 正在从备份恢复这段聊天。
+
+Stopped: restore, Needs folder
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+
+Stopped: restore, Needs folder, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+
+Stopped: restore, Still used
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+
+Stopped: restore, Failing
+  无法发送 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+
+Stopped: restore, Needs owner
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+
+Waiting after refusal: Account limit, no time
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。
+
+Waiting after refusal: Account limit, next alone
+  已达使用上限。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Account limit, end alone
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Account limit, next first
+  已达使用上限。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Account limit, end first
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Account limit, same time
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。到 <at 1800000060000> 就会停止尝试。
+
+Held: Account limit
+  正在等待可用的账户 | 这个 Fonso 的账户已达到用量限额。
+
+Stopped after refusal: Account limit
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的账户已达到用量限额。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的账户已达到用量限额。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的账户已达到用量限额。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的账户已达到用量限额。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的账户已达到用量限额。
+
+Stopped after refusal: Account limit, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的账户已达到用量限额。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: No account now, no time
+  正在等待可用的账户 | 目前还没有账户可以处理这条消息。
+
+Waiting after refusal: No account now, next alone
+  暂无空闲账户。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: No account now, end alone
+  正在等待可用的账户 | 目前还没有账户可以处理这条消息。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: No account now, next first
+  暂无空闲账户。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: No account now, end first
+  正在等待可用的账户 | 目前还没有账户可以处理这条消息。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: No account now, same time
+  正在等待可用的账户 | 目前还没有账户可以处理这条消息。到 <at 1800000060000> 就会停止尝试。
+
+Held: No account now
+  正在等待可用的账户 | 目前还没有账户可以处理这条消息。
+
+Stopped after refusal: No account now
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 当时没有账户可以处理这条消息。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 当时没有账户可以处理这条消息。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 当时没有账户可以处理这条消息。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 当时没有账户可以处理这条消息。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 当时没有账户可以处理这条消息。
+
+Stopped after refusal: No account now, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 当时没有账户可以处理这条消息。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 当时没有账户可以处理这条消息。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 当时没有账户可以处理这条消息。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 当时没有账户可以处理这条消息。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 当时没有账户可以处理这条消息。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Account busy, no time
+  正在等待可用的账户 | 这个 Fonso 的账户正忙着处理其他回复。
+
+Waiting after refusal: Account busy, next alone
+  账户正忙。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Account busy, end alone
+  正在等待可用的账户 | 这个 Fonso 的账户正忙着处理其他回复。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Account busy, next first
+  账户正忙。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Account busy, end first
+  正在等待可用的账户 | 这个 Fonso 的账户正忙着处理其他回复。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Account busy, same time
+  正在等待可用的账户 | 这个 Fonso 的账户正忙着处理其他回复。到 <at 1800000060000> 就会停止尝试。
+
+Held: Account busy
+  正在等待可用的账户 | 这个 Fonso 的账户正忙着处理其他回复。
+
+Stopped after refusal: Account busy
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的账户当时正忙着处理其他回复。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的账户当时正忙着处理其他回复。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的账户当时正忙着处理其他回复。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的账户当时正忙着处理其他回复。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的账户当时正忙着处理其他回复。
+
+Stopped after refusal: Account busy, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的账户当时正忙着处理其他回复。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的账户当时正忙着处理其他回复。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的账户当时正忙着处理其他回复。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的账户当时正忙着处理其他回复。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的账户当时正忙着处理其他回复。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Spend check, no time
+  已暂停 | 正在等待：目前无法检查你的支出。
+
+Waiting after refusal: Spend check, next alone
+  已暂停 | 正在等待：目前无法检查你的支出。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Spend check, end alone
+  已暂停 | 正在等待：目前无法检查你的支出。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Spend check, next first
+  已暂停 | 正在等待：目前无法检查你的支出。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Spend check, end first
+  已暂停 | 正在等待：目前无法检查你的支出。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Spend check, same time
+  已暂停 | 正在等待：目前无法检查你的支出。到 <at 1800000060000> 就会停止尝试。
+
+Held: Spend check
+  已暂停 | 正在等待：目前无法检查你的支出。
+
+Stopped after refusal: Spend check
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 无法检查你的支出，因此没有发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 无法检查你的支出，因此没有发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 无法检查你的支出，因此没有发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 无法检查你的支出，因此没有发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 无法检查你的支出，因此没有发送。
+
+Stopped after refusal: Spend check, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 无法检查你的支出，因此没有发送。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 无法检查你的支出，因此没有发送。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 无法检查你的支出，因此没有发送。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 无法检查你的支出，因此没有发送。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 无法检查你的支出，因此没有发送。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Vault not open, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。 [Step(UnlockVault)]
+
+Waiting after refusal: Vault not open, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 这台电脑上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+
+Waiting after refusal: Vault not open, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。到 <at 1800000120000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000120000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 这台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000120000> 就会停止尝试。 [Step(UnlockVault)]
+
+Waiting after refusal: Vault not open, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 这台电脑上的“凭据保险库”已锁定或仍在启动。下次尝试：<at 1800000060000>。 [Step(UnlockVault)]
+
+Waiting after refusal: Vault not open, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 这台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+
+Waiting after refusal: Vault not open, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 这台电脑上的“凭据保险库”已锁定或仍在启动。到 <at 1800000060000> 就会停止尝试。 [Step(UnlockVault)]
+
+Held: Vault not open
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待“凭据保险库” | 那台电脑上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。 [Step(UnlockVault)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待“凭据保险库” | 保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。 [Step(UnlockVault)]
+
+Stopped after refusal: Vault not open
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  Fonso / computer here
+    未送达 Rowan | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / computer here
+    未送达聊天 | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  room / computer here
+    未送达 The Lantern | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+
+Stopped after refusal: Vault not open, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 未能及时连接 Den 上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 未能及时连接那台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  Fonso / computer here
+    未送达 Rowan | 未能及时连接这台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 未能及时连接 Den 上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 未能及时连接那台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  chat / computer here
+    未送达聊天 | 未能及时连接这台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 未能及时连接 Den 上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 未能及时连接那台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+  room / computer here
+    未送达 The Lantern | 未能及时连接这台电脑上的“凭据保险库”。你可以在 <at 1800000120000> 之后再次发送。 [Step(UnlockVault)]
+
+Waiting after refusal: Busy, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。
+
+Waiting after refusal: Busy, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Busy, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。到 <at 1800000120000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Busy, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Busy, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Busy, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。到 <at 1800000060000> 就会停止尝试。
+
+Held: Busy
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    Den 尚未就绪 | Den 上有一项服务正在启动或正忙。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    那台电脑尚未就绪 | 那台电脑上有一项服务正在启动或正忙。
+  Fonso / computer here, chat / computer here, room / computer here
+    这台电脑尚未就绪 | 这台电脑上有一项服务正在启动或正忙。
+
+Stopped after refusal: Busy
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | Den 上有一项服务当时正在启动或正忙。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 那台电脑上有一项服务当时正在启动或正忙。
+  Fonso / computer here
+    未送达 Rowan | 这台电脑上有一项服务当时正在启动或正忙。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | Den 上有一项服务当时正在启动或正忙。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 那台电脑上有一项服务当时正在启动或正忙。
+  chat / computer here
+    未送达聊天 | 这台电脑上有一项服务当时正在启动或正忙。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | Den 上有一项服务当时正在启动或正忙。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 那台电脑上有一项服务当时正在启动或正忙。
+  room / computer here
+    未送达 The Lantern | 这台电脑上有一项服务当时正在启动或正忙。
+
+Stopped after refusal: Busy, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | Den 上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 那台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / computer here
+    未送达 Rowan | 这台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | Den 上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 那台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  chat / computer here
+    未送达聊天 | 这台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | Den 上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 那台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+  room / computer here
+    未送达 The Lantern | 这台电脑上有一项服务当时正在启动或正忙。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Models: Withdrawn, no time
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。
+
+Waiting after refusal: Models: Withdrawn, next alone
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Withdrawn, end alone
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Models: Withdrawn, next first
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Withdrawn, end first
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Models: Withdrawn, same time
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Held: Models: Withdrawn
+  正在等待 AI 模型列表 | CortexKit 不再信任当前的 AI 模型列表。
+
+Stopped after refusal: Models: Withdrawn
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | CortexKit 不再信任当前的 AI 模型列表。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | CortexKit 不再信任当前的 AI 模型列表。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | CortexKit 不再信任当前的 AI 模型列表。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | CortexKit 不再信任当前的 AI 模型列表。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | CortexKit 不再信任当前的 AI 模型列表。
+
+Stopped after refusal: Models: Withdrawn, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | CortexKit 不再信任当前的 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | CortexKit 不再信任当前的 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | CortexKit 不再信任当前的 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | CortexKit 不再信任当前的 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | CortexKit 不再信任当前的 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Models: Unchecked, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。
+
+Waiting after refusal: Models: Unchecked, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Unchecked, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。到 <at 1800000120000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Models: Unchecked, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Unchecked, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Models: Unchecked, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Held: Models: Unchecked
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待 AI 模型列表 | Den 目前无法检查 AI 模型列表。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待 AI 模型列表 | 那台电脑目前无法检查 AI 模型列表。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待 AI 模型列表 | 这台电脑目前无法检查 AI 模型列表。
+
+Stopped after refusal: Models: Unchecked
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | Den 未能检查 AI 模型列表。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 那台电脑未能检查 AI 模型列表。
+  Fonso / computer here
+    未送达 Rowan | 这台电脑未能检查 AI 模型列表。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | Den 未能检查 AI 模型列表。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 那台电脑未能检查 AI 模型列表。
+  chat / computer here
+    未送达聊天 | 这台电脑未能检查 AI 模型列表。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | Den 未能检查 AI 模型列表。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 那台电脑未能检查 AI 模型列表。
+  room / computer here
+    未送达 The Lantern | 这台电脑未能检查 AI 模型列表。
+
+Stopped after refusal: Models: Unchecked, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | Den 未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 那台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / computer here
+    未送达 Rowan | 这台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | Den 未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 那台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  chat / computer here
+    未送达聊天 | 这台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | Den 未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 那台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / computer here
+    未送达 The Lantern | 这台电脑未能检查 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Models: Replaced, no time
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。
+
+Waiting after refusal: Models: Replaced, next alone
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Replaced, end alone
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Models: Replaced, next first
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Replaced, end first
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Models: Replaced, same time
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。到 <at 1800000060000> 就会停止尝试。
+
+Held: Models: Replaced
+  正在等待 AI 模型列表 | AI 模型列表刚刚有了变化。
+
+Stopped after refusal: Models: Replaced
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 消息发出前，AI 模型列表已更改。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 消息发出前，AI 模型列表已更改。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 消息发出前，AI 模型列表已更改。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 消息发出前，AI 模型列表已更改。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 消息发出前，AI 模型列表已更改。
+
+Stopped after refusal: Models: Replaced, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 消息发出前，AI 模型列表已更改。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 消息发出前，AI 模型列表已更改。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 消息发出前，AI 模型列表已更改。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 消息发出前，AI 模型列表已更改。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 消息发出前，AI 模型列表已更改。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Models: Other, no time
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。
+
+Waiting after refusal: Models: Other, next alone
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Other, end alone
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Models: Other, next first
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Models: Other, end first
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Models: Other, same time
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。到 <at 1800000060000> 就会停止尝试。
+
+Held: Models: Other
+  正在等待 AI 模型列表 | 目前无法使用 AI 模型列表。
+
+Stopped after refusal: Models: Other
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 目前无法使用 AI 模型列表。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 目前无法使用 AI 模型列表。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 目前无法使用 AI 模型列表。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 目前无法使用 AI 模型列表。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 目前无法使用 AI 模型列表。
+
+Stopped after refusal: Models: Other, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 目前无法使用 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 目前无法使用 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 目前无法使用 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 目前无法使用 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 目前无法使用 AI 模型列表。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Restore: Underway, no time
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。聊天恢复后，你的消息就会发出。
+
+Waiting after refusal: Restore: Underway, next alone
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Underway, end alone
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Restore: Underway, next first
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Underway, end first
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Restore: Underway, same time
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。到 <at 1800000060000> 就会停止尝试。
+
+Held: Restore: Underway
+  正在等待这段聊天恢复 | 正在从备份恢复这段聊天。聊天恢复后，你的消息就会发出。
+
+Stopped after refusal: Restore: Underway
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 正在从备份恢复这段聊天。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 正在从备份恢复这段聊天。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 正在从备份恢复这段聊天。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 正在从备份恢复这段聊天。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 正在从备份恢复这段聊天。
+
+Stopped after refusal: Restore: Underway, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 正在从备份恢复这段聊天。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 正在从备份恢复这段聊天。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 正在从备份恢复这段聊天。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 正在从备份恢复这段聊天。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 正在从备份恢复这段聊天。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Restore: Needs folder, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。下次尝试：<at 1800000060000>。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(Some("/example/project"))]
+
+Held: Restore: Needs folder
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/example/project"))]
+
+Stopped after refusal: Restore: Needs folder
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here
+    未送达 Rowan | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  chat / computer here
+    未送达聊天 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+  room / computer here
+    未送达 The Lantern | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。 [ChooseFolder(Some("/example/project"))]
+
+Stopped after refusal: Restore: Needs folder, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  Fonso / computer here
+    未送达 Rowan | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  chat / computer here
+    未送达聊天 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+  room / computer here
+    未送达 The Lantern | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /example/project。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(Some("/example/project"))]
+
+Waiting after refusal: Restore: Needs folder, unnamed, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Needs folder, unnamed, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Needs folder, unnamed, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000120000> 就会停止尝试。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Needs folder, unnamed, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。下次尝试：<at 1800000060000>。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Needs folder, unnamed, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Needs folder, unnamed, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。到 <at 1800000060000> 就会停止尝试。 [ChooseFolder(None)]
+
+Held: Restore: Needs folder, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。聊天恢复后，你的消息就会发出。 [ChooseFolder(None)]
+
+Stopped after refusal: Restore: Needs folder, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  Fonso / computer here
+    未送达 Rowan | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  chat / computer here
+    未送达聊天 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+  room / computer here
+    未送达 The Lantern | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。 [ChooseFolder(None)]
+
+Stopped after refusal: Restore: Needs folder, unnamed, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  Fonso / computer here
+    未送达 Rowan | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  chat / computer here
+    未送达聊天 | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+  room / computer here
+    未送达 The Lantern | 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。 [ChooseFolder(None)]
+
+Waiting after refusal: Restore: Still used, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。聊天恢复后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。聊天恢复后，你的消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。聊天恢复后，你的消息就会发出。
+
+Waiting after refusal: Restore: Still used, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Still used, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。到 <at 1800000120000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Restore: Still used, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Still used, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Restore: Still used, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。到 <at 1800000060000> 就会停止尝试。
+
+Held: Restore: Still used
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。聊天恢复后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。聊天恢复后，你的消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。聊天恢复后，你的消息就会发出。
+
+Stopped after refusal: Restore: Still used
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。
+  Fonso / computer here
+    未送达 Rowan | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。
+  chat / computer here
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。
+  room / computer here
+    未送达 The Lantern | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+
+Stopped after refusal: Restore: Still used, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / computer here
+    未送达 Rowan | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。
+  chat / computer here
+    未送达聊天 | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在 Den 上恢复。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 备份来源电脑仍在使用这段聊天。原电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会恢复。你可以在 <at 1800000120000> 之后再次发送。
+  room / computer here
+    未送达 The Lantern | 备份来源电脑仍在使用这段聊天。那台电脑上的 CortexKit 停止运行后，再过几分钟，这段聊天就会在这里恢复。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Restore: Failing, no time
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。聊天恢复后，你的消息就会发出。
+
+Waiting after refusal: Restore: Failing, next alone
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Failing, end alone
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Restore: Failing, next first
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Failing, end first
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Restore: Failing, same time
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。到 <at 1800000060000> 就会停止尝试。
+
+Held: Restore: Failing
+  正在等待这段聊天恢复 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。聊天恢复后，你的消息就会发出。
+
+Stopped after refusal: Restore: Failing
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。
+
+Stopped after refusal: Restore: Failing, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 还无法从备份恢复这段聊天。CortexKit 会继续尝试。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Restore: Needs owner, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+
+Waiting after refusal: Restore: Needs owner, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Needs owner, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。到 <at 1800000120000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Restore: Needs owner, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Restore: Needs owner, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Restore: Needs owner, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。到 <at 1800000060000> 就会停止尝试。
+
+Held: Restore: Needs owner
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+  Fonso / computer here, chat / computer here, room / computer here
+    正在等待这段聊天恢复 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。聊天恢复后，你的消息就会发出。
+
+Stopped after refusal: Restore: Needs owner
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。
+  Fonso / computer here
+    未送达 Rowan | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。
+  chat / computer here
+    未送达聊天 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。
+  room / computer here
+    未送达 The Lantern | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+
+Stopped after refusal: Restore: Needs owner, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / computer here
+    未送达 Rowan | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  chat / computer here
+    未送达聊天 | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 可以在这里阅读这段聊天，但 Den 上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+  room / computer here
+    未送达 The Lantern | 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Paused reply: Sign-in or key, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。上一条回复继续后，你的消息就会发出。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。上一条回复继续后，你的消息就会发出。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Sign-in or key, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。下次尝试：<at 1800000060000>。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。下次尝试：<at 1800000060000>。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Sign-in or key, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000120000> 就会停止尝试。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000120000> 就会停止尝试。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Sign-in or key, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。下次尝试：<at 1800000060000>。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。下次尝试：<at 1800000060000>。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Sign-in or key, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000060000> 就会停止尝试。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000060000> 就会停止尝试。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Sign-in or key, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000060000> 就会停止尝试。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。到 <at 1800000060000> 就会停止尝试。 [Step(OpenSignIns)]
+
+Held: Paused reply: Sign-in or key
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。上一条回复继续后，你的消息就会发出。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。上一条回复继续后，你的消息就会发出。 [Step(OpenSignIns)]
+
+Stopped after refusal: Paused reply: Sign-in or key
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。 [Step(OpenSignIns)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。 [Step(OpenSignIns)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。 [Step(OpenSignIns)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。 [Step(OpenSignIns)]
+
+Stopped after refusal: Paused reply: Sign-in or key, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenSignIns)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenSignIns)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenSignIns)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenSignIns)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenSignIns)]
+
+Waiting after refusal: Paused reply: Account limit, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。上一条回复继续后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。上一条回复继续后，你的消息就会发出。
+
+Waiting after refusal: Paused reply: Account limit, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Account limit, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Account limit, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Account limit, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Account limit, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。到 <at 1800000060000> 就会停止尝试。
+
+Held: Paused reply: Account limit
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。上一条回复继续后，你的消息就会发出。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。上一条回复继续后，你的消息就会发出。
+
+Stopped after refusal: Paused reply: Account limit
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+
+Stopped after refusal: Paused reply: Account limit, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停，等有模型账户可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Paused reply: Spend limit, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。上一条回复继续后，你的消息就会发出。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。上一条回复继续后，你的消息就会发出。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend limit, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend limit, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend limit, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend limit, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend limit, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。 [Step(RaiseLimit)]
+
+Held: Paused reply: Spend limit
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 由于支出限额，Rowan 的上一条回复已暂停。上一条回复继续后，你的消息就会发出。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 由于支出限额，这个 Fonso 的上一条回复已暂停。上一条回复继续后，你的消息就会发出。 [Step(RaiseLimit)]
+
+Stopped after refusal: Paused reply: Spend limit
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 由于支出限额，Rowan 的上一条回复已暂停。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 由于支出限额，这个 Fonso 的上一条回复已暂停。 [Step(RaiseLimit)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 由于支出限额，这个 Fonso 的上一条回复已暂停。 [Step(RaiseLimit)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 由于支出限额，这个 Fonso 的上一条回复已暂停。 [Step(RaiseLimit)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 由于支出限额，这个 Fonso 的上一条回复已暂停。 [Step(RaiseLimit)]
+
+Stopped after refusal: Paused reply: Spend limit, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 由于支出限额，Rowan 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。 [Step(RaiseLimit)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 由于支出限额，这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。 [Step(RaiseLimit)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 由于支出限额，这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。 [Step(RaiseLimit)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 由于支出限额，这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。 [Step(RaiseLimit)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 由于支出限额，这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。 [Step(RaiseLimit)]
+
+Waiting after refusal: Paused reply: Spend check, no time
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。上一条回复继续后，你的消息就会发出。
+
+Waiting after refusal: Paused reply: Spend check, next alone
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Spend check, end alone
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Spend check, next first
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Spend check, end first
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Spend check, same time
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。到 <at 1800000060000> 就会停止尝试。
+
+Held: Paused reply: Spend check
+  已暂停 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。上一条回复继续后，你的消息就会发出。
+
+Stopped after refusal: Paused reply: Spend check
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。
+
+Stopped after refusal: Paused reply: Spend check, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Paused reply: Approval, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。上一条回复继续后，你的消息就会发出。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。上一条回复继续后，你的消息就会发出。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Approval, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。下次尝试：<at 1800000060000>。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。下次尝试：<at 1800000060000>。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Approval, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。到 <at 1800000120000> 就会停止尝试。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。到 <at 1800000120000> 就会停止尝试。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Approval, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。下次尝试：<at 1800000060000>。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。下次尝试：<at 1800000060000>。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Approval, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。到 <at 1800000060000> 就会停止尝试。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。到 <at 1800000060000> 就会停止尝试。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Approval, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。到 <at 1800000060000> 就会停止尝试。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。到 <at 1800000060000> 就会停止尝试。 [Step(OpenApprovals)]
+
+Held: Paused reply: Approval
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复正在等待你批准。上一条回复继续后，你的消息就会发出。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复正在等待你批准。上一条回复继续后，你的消息就会发出。 [Step(OpenApprovals)]
+
+Stopped after refusal: Paused reply: Approval
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复正在等待你批准。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复正在等待你批准。 [Step(OpenApprovals)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复正在等待你批准。 [Step(OpenApprovals)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复正在等待你批准。 [Step(OpenApprovals)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复正在等待你批准。 [Step(OpenApprovals)]
+
+Stopped after refusal: Paused reply: Approval, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复正在等待你批准。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenApprovals)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复正在等待你批准。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenApprovals)]
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复正在等待你批准。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenApprovals)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复正在等待你批准。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenApprovals)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复正在等待你批准。你可以在 <at 1800000120000> 之后再次发送。 [Step(OpenApprovals)]
+
+Waiting after refusal: Paused reply: Restart, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。
+
+Waiting after refusal: Paused reply: Restart, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Restart, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Restart, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Restart, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Restart, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。到 <at 1800000060000> 就会停止尝试。
+
+Held: Paused reply: Restart
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | 重新启动后，Rowan 的上一条回复会继续。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 重新启动后，这个 Fonso 的上一条回复会继续。
+
+Stopped after refusal: Paused reply: Restart
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 重新启动后，Rowan 的上一条回复会继续。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 重新启动后，这个 Fonso 的上一条回复会继续。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 重新启动后，这个 Fonso 的上一条回复会继续。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 重新启动后，这个 Fonso 的上一条回复会继续。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 重新启动后，这个 Fonso 的上一条回复会继续。
+
+Stopped after refusal: Paused reply: Restart, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | 重新启动后，Rowan 的上一条回复会继续。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 重新启动后，这个 Fonso 的上一条回复会继续。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 重新启动后，这个 Fonso 的上一条回复会继续。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 重新启动后，这个 Fonso 的上一条回复会继续。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 重新启动后，这个 Fonso 的上一条回复会继续。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Paused reply: Other, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。
+
+Waiting after refusal: Paused reply: Other, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Other, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Other, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: Other, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: Other, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+
+Held: Paused reply: Other
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。
+
+Stopped after refusal: Paused reply: Other
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停。
+
+Stopped after refusal: Paused reply: Other, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal: Paused reply: No reason, no time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。
+
+Waiting after refusal: Paused reply: No reason, next alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: No reason, end alone
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000120000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: No reason, next first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。下次尝试：<at 1800000060000>。
+
+Waiting after refusal: Paused reply: No reason, end first
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+
+Waiting after refusal: Paused reply: No reason, same time
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。到 <at 1800000060000> 就会停止尝试。
+
+Held: Paused reply: No reason
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已暂停 | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    已暂停 | 这个 Fonso 的上一条回复已暂停。
+
+Stopped after refusal: Paused reply: No reason
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停。
+
+Stopped after refusal: Paused reply: No reason, time named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个 Fonso 的上一条回复已暂停。你可以在 <at 1800000120000> 之后再次发送。
+
+Waiting after refusal, earlier try uncertain
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPhone named, chat / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / iPad named, chat / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，Fonso 不会收到重复的消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，Fonso 不会收到重复的消息。
+  room / Android named, room / Android unnamed
+    尚未收到确认 | 消息可能已经送达。这部手机会继续尝试发送，消息不会重复出现。
+  room / iPhone named
+    尚未收到确认 | 消息可能已经送达。这部 iPhone 会继续尝试发送，消息不会重复出现。
+  room / iPad named
+    尚未收到确认 | 消息可能已经送达。这台 iPad 会继续尝试发送，消息不会重复出现。
+  room / computer here, room / computer remote named, room / computer unnamed
+    尚未收到确认 | 消息可能已经送达。这台电脑会继续尝试发送，消息不会重复出现。
+
+Stopped: May have arrived
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    可能没有送达 | Den 可能已收到这条消息。电脑确认送达后，这条记录就不再显示在这里。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    可能没有送达 | 那台电脑可能已收到这条消息。电脑确认送达后，这条记录就不再显示在这里。
+  Fonso / computer here, chat / computer here, room / computer here
+    可能没有送达 | 这台电脑可能已收到这条消息。电脑确认送达后，这条记录就不再显示在这里。
+
+Stopped: Taken back
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    已撤回 | 这条消息不会送达 Rowan。文字和文件仍在这里。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    已撤回 | 这条消息不会送达这个 Fonso。文字和文件仍在这里。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    已撤回 | 这条消息不会送达这段聊天。文字和文件仍在这里。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    已撤回 | 这条消息不会送达 The Lantern。文字和文件仍在这里。
+  room / Android unnamed, room / computer unnamed
+    已撤回 | 这条消息不会送达这个聊天室。文字和文件仍在这里。
+
+Stopped: Too long
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed
+    无法发送 | 这部手机一周都未能发送这条消息，现在已停止尝试。你可以再次发送。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    无法发送 | 这部 iPhone 一周都未能发送这条消息，现在已停止尝试。你可以再次发送。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    无法发送 | 这台 iPad 一周都未能发送这条消息，现在已停止尝试。你可以再次发送。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed, room / computer here, room / computer remote named, room / computer unnamed
+    无法发送 | 这台电脑一周都未能发送这条消息，现在已停止尝试。你可以再次发送。
+
+Stopped: Moved
+  Fonso / Android named
+    无法发送 | Rowan 已迁移到这部手机无法连接的另一台电脑。
+  Fonso / Android unnamed
+    无法发送 | 这个 Fonso 已迁移到这部手机无法连接的另一台电脑。
+  Fonso / iPhone named
+    无法发送 | Rowan 已迁移到这部 iPhone 无法连接的另一台电脑。
+  Fonso / iPad named
+    无法发送 | Rowan 已迁移到这台 iPad 无法连接的另一台电脑。
+  Fonso / computer here, Fonso / computer remote named
+    无法发送 | Rowan 已迁移到这台电脑无法连接的另一台电脑。
+  Fonso / computer unnamed
+    无法发送 | 这个 Fonso 已迁移到这台电脑无法连接的另一台电脑。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    无法发送 | 这段聊天已不在 Den 上。
+  chat / Android unnamed, chat / computer unnamed
+    无法发送 | 这段聊天已不在那台电脑上。
+  chat / computer here
+    无法发送 | 这段聊天已不在这台电脑上。
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | The Lantern 已不在 Den 上。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 这个聊天室已不在那台电脑上。
+  room / computer here
+    无法发送 | The Lantern 已不在这台电脑上。
+
+Stopped: Not paired
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed
+    电脑已解除配对 | 这条消息要发往的电脑已不再与这部手机配对。请编辑这条消息后再次发送，或删除消息。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    电脑已解除配对 | 这条消息要发往的电脑已不再与这部 iPhone 配对。请编辑这条消息后再次发送，或删除消息。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    电脑已解除配对 | 这条消息要发往的电脑已不再与这台 iPad 配对。请编辑这条消息后再次发送，或删除消息。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed, room / computer here, room / computer remote named, room / computer unnamed
+    电脑已解除配对 | 这条消息要发往的电脑已不再与这台电脑配对。请编辑这条消息后再次发送，或删除消息。
+
+Stopped: Chat not running
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    无法发送 | Rowan 已不再运行。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    无法发送 | 这个 Fonso 已不再运行。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    无法发送 | 这段聊天已不再运行。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | The Lantern 已不再运行。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 这个聊天室已不再运行。
+
+Stopped: Paused
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    无法发送 | Rowan 已暂停。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    无法发送 | 这个 Fonso 已暂停。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    无法发送 | 这段聊天已暂停。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | The Lantern 已暂停。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 这个聊天室已暂停。
+
+Stopped: No account
+  无法发送 | 没有这个 Fonso 可以使用的模型账户。 [Step(OpenSignIns)]
+
+Stopped: Spending changed
+  无法发送 | 先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
+
+Stopped: Spend check unavailable
+  无法发送 | 无法检查你的支出，因此没有发送。
+
+Stopped: Program missing
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+
+Stopped: Program missing, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 未安装这段聊天所需的程序。请先安装，然后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑未安装这段聊天所需的程序。请先安装，然后再次发送。
+  Fonso / computer here, room / computer here
+    无法发送 | 这台电脑未安装这段聊天所需的程序。请先安装，然后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    无法发送 | Den 未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+  chat / Android unnamed, chat / computer unnamed
+    无法发送 | 那台电脑未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+  chat / computer here
+    无法发送 | 这台电脑未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]
+
+Stopped: Program broken
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Claude Code 无法在 Den 上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | Claude Code 无法在那台电脑上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | Claude Code 无法在这台电脑上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+
+Stopped: Program broken, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 这段聊天的程序无法在 Den 上运行。请先修复，然后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这段聊天的程序无法在那台电脑上运行。请先修复，然后再次发送。
+  Fonso / computer here, room / computer here
+    无法发送 | 这段聊天的程序无法在这台电脑上运行。请先修复，然后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    无法发送 | Claude Code 无法在 Den 上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+  chat / Android unnamed, chat / computer unnamed
+    无法发送 | Claude Code 无法在那台电脑上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+  chat / computer here
+    无法发送 | Claude Code 无法在这台电脑上运行。请先修复，然后再次发送。 [InstallProgram("claude-code")]
+
+Stopped: Program switched off
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Claude Code 已在 Den 上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | Claude Code 已在那台电脑上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | Claude Code 已在这台电脑上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+
+Stopped: Program switched off, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 这段聊天的程序已在 Den 上关闭。请先开启，然后再次发送。
+  Fonso / Android unnamed, Fonso / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这段聊天的程序已在那台电脑上关闭。请先开启，然后再次发送。
+  Fonso / computer here, room / computer here
+    无法发送 | 这段聊天的程序已在这台电脑上关闭。请先开启，然后再次发送。
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    无法发送 | Claude Code 已在 Den 上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+  chat / Android unnamed, chat / computer unnamed
+    无法发送 | Claude Code 已在那台电脑上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+  chat / computer here
+    无法发送 | Claude Code 已在这台电脑上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+
+Stopped: No folder
+  无法发送 | 这段聊天使用的文件夹 /example/project 已不存在。请将文件夹放回原处，然后再次发送。 [ChooseFolder(Some("/example/project"))]
+
+Stopped: No folder, unnamed
+  无法发送 | 这段聊天的文件夹已不存在。请将文件夹放回原处，然后再次发送。 [ChooseFolder(None)]
+
+Stopped: Not backed up
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 上找不到这段聊天的消息，备份中也没有。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑上找不到这段聊天的消息，备份中也没有。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑上找不到这段聊天的消息，备份中也没有。
+
+Stopped: Was moving
+  无法发送 | 这个 Fonso 当时仍在迁移或更换程序。
+
+Stopped: Not delivered
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室
+
+Stopped: Not delivered, other reason
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室
+
+Stopped: Not delivered, restart
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    未送达 Rowan | Rowan 当时正在重新启动，没能及时恢复。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 这个 Fonso 当时正在重新启动，没能及时恢复。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    未送达聊天 | 这段聊天当时正在重新启动，没能及时恢复。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    未送达 The Lantern | The Lantern 当时正在重新启动，没能及时恢复。
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 这个聊天室当时正在重新启动，没能及时恢复。
+
+Stopped: Not delivered, vault
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named
+    未送达 Rowan | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  Fonso / Android unnamed, Fonso / computer unnamed
+    未送达这个 Fonso | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  Fonso / computer here
+    未送达 Rowan | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named
+    未送达聊天 | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / Android unnamed, chat / computer unnamed
+    未送达聊天 | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  chat / computer here
+    未送达聊天 | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    未送达 The Lantern | 未能及时连接 Den 上的“凭据保险库”。 [Step(UnlockVault)]
+  room / Android unnamed, room / computer unnamed
+    未送达聊天室 | 未能及时连接那台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+  room / computer here
+    未送达 The Lantern | 未能及时连接这台电脑上的“凭据保险库”。 [Step(UnlockVault)]
+
+Stopped: Fonso’s program refused
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    无法发送 | 运行 Rowan 的程序拒绝了这条消息。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    无法发送 | 运行这个 Fonso 的程序拒绝了这条消息。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    无法发送 | 运行这段聊天的程序拒绝了这条消息。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | 运行 The Lantern 的程序拒绝了这条消息。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 运行这个聊天室的程序拒绝了这条消息。
+
+Stopped: Fonso’s program refused, other reason
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    无法发送 | 运行 Rowan 的程序拒绝了这条消息。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    无法发送 | 运行这个 Fonso 的程序拒绝了这条消息。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    无法发送 | 运行这段聊天的程序拒绝了这条消息。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | 运行 The Lantern 的程序拒绝了这条消息。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 运行这个聊天室的程序拒绝了这条消息。
+
+Stopped: Fonso’s program refused, unreadable file
+  无法发送 | 这个 Fonso 的程序无法读取这条消息中的一个文件。
+
+Stopped: Fonso’s program refused, setup
+  无法发送 | 这个 Fonso 的程序没有正确设置。
+
+Stopped: Fonso’s program refused, version
+  无法发送 | 这个 Fonso 的程序版本不受支持。
+
+Stopped: Fonso’s program refused, policy
+  无法发送 | 这个 Fonso 的程序设有规则，不允许这条消息通过。
+
+Stopped: Archived
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named
+    无法发送 | Rowan 已归档。
+  Fonso / Android unnamed, Fonso / computer unnamed
+    无法发送 | 这个 Fonso 已归档。
+  chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed
+    无法发送 | 这段聊天已归档。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | The Lantern 已归档。
+  room / Android unnamed, room / computer unnamed
+    无法发送 | 这个聊天室已归档。
+
+Stopped: Released
+  无法发送 | 这段聊天正在结束，不再接收新消息。
+
+Stopped: Released, deletion named
+  无法发送 | 这段聊天正在结束，不再接收新消息。删除时间：<at 1800000120000>。
+
+Stopped: Not allowed
+  Fonso / Android named, chat / Android named
+    无法发送 | Den 不允许这部手机向这个 Fonso 发送消息。
+  Fonso / Android unnamed, chat / Android unnamed
+    无法发送 | 那台电脑不允许这部手机向这个 Fonso 发送消息。
+  Fonso / iPhone named, chat / iPhone named
+    无法发送 | Den 不允许这部 iPhone 向这个 Fonso 发送消息。
+  Fonso / iPad named, chat / iPad named
+    无法发送 | Den 不允许这台 iPad 向这个 Fonso 发送消息。
+  Fonso / computer here, chat / computer here
+    无法发送 | 这台电脑不允许 Alfonso 向这个 Fonso 发送消息。
+  Fonso / computer remote named, chat / computer remote named
+    无法发送 | Den 不允许这台电脑向这个 Fonso 发送消息。
+  Fonso / computer unnamed, chat / computer unnamed
+    无法发送 | 那台电脑不允许这台电脑向这个 Fonso 发送消息。
+  room / Android named, room / Android unnamed, room / iPhone named, room / iPad named, room / computer here, room / computer remote named, room / computer unnamed
+    无法发送 | 你没有权限在这里这样做。
+
+Stopped: Refused by the program
+  无法发送 | 这个 Fonso 的程序拒绝了这条消息。
+
+Stopped: Not checked
+  无法发送 | CortexKit 的某个部分未能检查你的消息。
+
+Stopped: Invalid
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 无法接受这条消息的文字或附件。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑无法接受这条消息的文字或附件。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑无法接受这条消息的文字或附件。
+
+Stopped: Too large
+  消息太大 | 这条消息太大，无法发送。请缩短文字或移除一个附件。
+
+Stopped: Request too long
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 太长：文字大小为 <80000 bytes>，Den 最多接收 <64000 bytes>。请将文字存为文件，再添加为附件。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 太长：文字大小为 <80000 bytes>，那台电脑最多接收 <64000 bytes>。请将文字存为文件，再添加为附件。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 太长：文字大小为 <80000 bytes>，这台电脑最多接收 <64000 bytes>。请将文字存为文件，再添加为附件。
+
+Stopped: Another message has this id
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 拒绝了这条消息，因为它已收到同一条消息，但文字或附件不同。请编辑后作为新消息发送。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑拒绝了这条消息，因为它已收到同一条消息，但文字或附件不同。请编辑后作为新消息发送。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑拒绝了这条消息，因为它已收到同一条消息，但文字或附件不同。请编辑后作为新消息发送。
+
+Stopped: Files
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    附件未被接受 | Den 拒收了一个附件。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    附件未被接受 | 那台电脑拒收了一个附件。
+  Fonso / computer here, chat / computer here, room / computer here
+    附件未被接受 | 这台电脑拒收了一个附件。
+
+Stopped: Room ended
+  Fonso / Android named, Fonso / Android unnamed, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 聊天室已关闭。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | 聊天室 The Lantern 已关闭。
+
+Stopped: Not in room
+  Fonso / Android named, Fonso / Android unnamed, Fonso / iPhone named, Fonso / iPad named, Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / Android named, chat / Android unnamed, chat / iPhone named, chat / iPad named, chat / computer here, chat / computer remote named, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 你已不在这个聊天室中。
+  room / Android named, room / iPhone named, room / iPad named, room / computer here, room / computer remote named
+    无法发送 | 你已不在聊天室 The Lantern 中。
+
+Stopped: Unknown
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 拒绝了这条消息。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑拒绝了这条消息。
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑拒绝了这条消息。
+
+Stopped: model, No longer signed in, named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Den 上已经没有 Claude 的密钥或登录。请在那台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 那台电脑上已经没有 Claude 的密钥或登录。请在那台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这台电脑上已经没有 Claude 的密钥或登录。请在这台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+
+Stopped: model, No longer signed in, unnamed
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在 Den 上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在那台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在这台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+
+Stopped: model, No longer signed in, unknown provider
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在 Den 上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在那台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在这台电脑上添加一个，或选择其他模型，然后再次发送。 [Models]
+
+Stopped: model, Gone, named
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Example 2 在 Den 上已不可用。请选择其他模型，然后再次发送。 [Models]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这个 Fonso 的模型已不可用。请选择其他模型，然后再次发送。 [Models]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | Example 2 在这台电脑上已不可用。请选择其他模型，然后再次发送。 [Models]
+
+Stopped: model, Gone, unnamed
+  无法发送 | 这个 Fonso 的模型已不可用。请选择其他模型，然后再次发送。 [Models]
+
+Stopped: model, Gone, unknown provider
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    无法发送 | Example 2 在 Den 上已不可用。请选择其他模型，然后再次发送。 [Models]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    无法发送 | 这个 Fonso 的模型已不可用。请选择其他模型，然后再次发送。 [Models]
+  Fonso / computer here, chat / computer here, room / computer here
+    无法发送 | Example 2 在这台电脑上已不可用。请选择其他模型，然后再次发送。 [Models]
+
+Stopped: file, Too large
+  文件太大 | 有一个附件太大。
+
+Stopped: file, Too large, limit given
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    文件太大 | Den 接收的文件最大为 <12000000 bytes>。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    文件太大 | 那台电脑接收的文件最大为 <12000000 bytes>。
+  Fonso / computer here, chat / computer here, room / computer here
+    文件太大 | 这台电脑接收的文件最大为 <12000000 bytes>。
+
+Stopped: file, No space
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    附件未被接受 | Den 上的剩余空间放不下这个文件。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    附件未被接受 | 那台电脑上的剩余空间放不下这个文件。
+  Fonso / computer here, chat / computer here, room / computer here
+    附件未被接受 | 这台电脑上的剩余空间放不下这个文件。
+
+Stopped: file, Not taken
+  附件未被接受 | 模型无法读取这种文件，这段聊天也没有可存放它的项目文件夹。
+
+Stopped: file, Damaged
+  附件未被接受 | 多次收到的文件都已损坏。请重新添加后再发送。
+
+Stopped: file, Lost
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    附件未被接受 | 消息送达时，Den 上已经没有这个文件。请再次发送这条消息。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    附件未被接受 | 消息送达时，那台电脑上已经没有这个文件。请再次发送这条消息。
+  Fonso / computer here, chat / computer here, room / computer here
+    附件未被接受 | 消息送达时，这台电脑上已经没有这个文件。请再次发送这条消息。
+
+Stopped: file, Not permitted
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    附件未被接受 | Den 无权在项目文件夹中保存文件。请先为这个项目允许此操作。 [AllowProjectFiles]
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    附件未被接受 | 那台电脑无权在项目文件夹中保存文件。请先为这个项目允许此操作。 [AllowProjectFiles]
+  Fonso / computer here, chat / computer here, room / computer here
+    附件未被接受 | 这台电脑无权在项目文件夹中保存文件。请先为这个项目允许此操作。 [AllowProjectFiles]
+
+Stopped: file, Folder changed
+  附件未被接受 | 这个项目现在使用另一个文件夹。请重新添加文件后再发送。
+
+Stopped: file, Folder unsafe
+  Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
+    附件未被接受 | Den 不会在项目文件夹中保存文件，因为这个文件夹不安全。
+  Fonso / Android unnamed, Fonso / computer unnamed, chat / Android unnamed, chat / computer unnamed, room / Android unnamed, room / computer unnamed
+    附件未被接受 | 那台电脑不会在项目文件夹中保存文件，因为这个文件夹不安全。
+  Fonso / computer here, chat / computer here, room / computer here
+    附件未被接受 | 这台电脑不会在项目文件夹中保存文件，因为这个文件夹不安全。
+
+Stopped: file, Not on this device
+  Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed
+    附件已丢失 | 这个文件已不在这部手机上。请重新添加后再发送。
+  Fonso / iPhone named, chat / iPhone named, room / iPhone named
+    附件已丢失 | 这个文件已不在这部 iPhone 上。请重新添加后再发送。
+  Fonso / iPad named, chat / iPad named, room / iPad named
+    附件已丢失 | 这个文件已不在这台 iPad 上。请重新添加后再发送。
+  Fonso / computer here, Fonso / computer remote named, Fonso / computer unnamed, chat / computer here, chat / computer remote named, chat / computer unnamed, room / computer here, room / computer remote named, room / computer unnamed
+    附件已丢失 | 这个文件已不在这台电脑上。请重新添加后再发送。
+
+Stopped: file, Too many
+  文件太多 | 这条消息中的照片或文件太多，超出了这个模型的上限。请移除一些，然后再次发送。
+
+Stopped: file, Too large together
+  文件太大 | 这些文件合计太大。请移除一些，然后再次发送。
+
+Stopped: file, Too large together, limit given
+  文件太大 | 这些文件合计最大为 <40000000 bytes>。请移除一些，然后再次发送。
+
+Buttons
+  Agree: 发送到那里
+  TryNow: 立即重试
+  SendAgain: 再次发送
+  Edit: 编辑
+  Delete: 删除
+
+Recorded chat entries
+  chat-list-asleep-v1/an-hour-later.json #1
+    这条消息会等到这段聊天结束休眠。 [Step(OpenFonsos)]
+  chat-list-asleep-v1/asleep.json #1
+    这条消息会等到这段聊天结束休眠。 [Step(OpenFonsos)]
+  chat-list-asleep-v1/awake.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  chat-list-holds-v1/from-the-backup.json #1
+    正在等待这段聊天恢复 | 在 Den 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 /home/mara/meadow。聊天恢复后，你的消息就会发出。 [ChooseFolder(Some("/home/mara/meadow"))]
+  chat-list-holds-v1/locked-vault.json #1
+    正在等待“凭据保险库” | Den 上的“凭据保险库”已锁定或仍在启动。保险库就绪后，你的消息就会发出。 [Step(UnlockVault)]
+  chat-list-holds-v1/paused-at-a-limit.json #1
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。上一条回复继续后，你的消息就会发出。
+  chat-list-holds-v1/paused-for-a-sign-in.json #1
+    已暂停 | 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。上一条回复继续后，你的消息就会发出。 [Step(OpenSignIns)]
+  chat-list-kept-ends-v2/folder-gone.json #1
+    无法发送 | 这段聊天使用的文件夹 /home/mara/meadow 已不存在。请将文件夹放回原处，然后再次发送。 [ChooseFolder(Some("/home/mara/meadow"))]
+  chat-list-kept-ends-v2/moving.json #1
+    无法发送 | 这个 Fonso 当时仍在迁移或更换程序。
+  chat-list-kept-ends-v2/nobody-there.json #1
+    未送达聊天 | 这段聊天当时正在重新启动，没能及时恢复。
+  chat-list-queued-refusals-v1/model-unknown.json #1
+    无法发送 | 这个 Fonso 的模型已不可用。请选择其他模型，然后再次发送。 [Models]
+  chat-list-queued-refusals-v1/off.json #1
+    无法发送 | Claude Code 已在 Den 上关闭。请先开启，然后再次发送。 [SwitchProgramOn("claude-code")]
+  chat-list-queued-refusals-v1/provider-not-signed-in.json #1
+    无法发送 | 这个 Fonso 的模型已经没有可用的密钥或登录。请在 Den 上添加一个，或选择其他模型，然后再次发送。 [Models]
+  chat-list-spending-placement-v1/queued.json #1
+    无法发送 | 先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
+  phone-chat-take-back-v1/01-chat.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-account-wait-v2/05-queued-limit.json #1
+    未送达聊天 | 轮到这个 Fonso 回复时，它的模型账户都已达到限额。你可以在 <at 1767225725000> 之后再次发送。
+  phone-reader-account-wait-v2/06-queued-selection.json #1
+    未送达聊天 | 轮到这个 Fonso 回复时，没能为它选出模型账户。你可以在 <at 1767225635000> 之后再次发送。
+  phone-reader-account-wait-v2/07-queued-final.json #1
+    无法发送 | 没有这个 Fonso 可以使用的模型账户。 [Step(OpenSignIns)]
+  phone-reader-capacity-wait-v1/04-queued-unsent.json #1
+    未送达聊天 | 轮到这个 Fonso 回复时，它的模型账户正忙着处理其他回复。你可以在 <at 1767225665000> 之后再次发送。
+  phone-reader-catalog-withdrawn-v1/04-page-unsent-withdrawn.json #1
+    未送达聊天 | CortexKit 不再信任当前的 AI 模型列表。
+  phone-reader-catalog-withdrawn-v1/05-page-unsent-refresh-failed.json #1
+    未送达聊天 | Den 未能检查 AI 模型列表。
+  phone-reader-send-awaits-v2/02-page-restarting.json #1
+    这个 Fonso 的程序正在重新启动。你的消息会等它准备好。
+  phone-reader-send-awaits-v2/03-page-started.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-awaits-v2/05-page-updating-thalamus.json #1
+    这个 Fonso 的程序正在重新启动。你的消息会等它准备好。
+  phone-reader-send-held-v1/02-page-held.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/04-page-two-held.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/04-page-two-held.json #2
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/06-page-taken.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/06-page-taken.json #2
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/08-page-steer-held.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/08-page-steer-held.json #2
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/08-page-steer-held.json #3
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/09-page-given-up.json #1
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/09-page-given-up.json #2
+    Den 已收到消息，会尽快交给这段聊天。
+  phone-reader-send-held-v1/09-page-given-up.json #3
+    未送达聊天 | 这段聊天当时正在重新启动，没能及时恢复。
+  phone-reader-send-host-refused-v1/02-newest-page.json #1
+    无法发送 | 这个 Fonso 的程序无法读取这条消息中的一个文件。
+  phone-reader-send-not-delivered-v1/02-newest-page.json #1
+    未送达聊天

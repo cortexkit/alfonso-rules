@@ -1,10 +1,10 @@
 use chat_outbox::{ForNow, Offers, PausedBy, Shows, State, WaitsFor, Why, WithoutEnd};
 use serde_json::{Value, json};
 
-use crate::support::{App, AsId, MINUTE, SECOND, id_in, sent};
+use crate::support::{App, MINUTE, SECOND, guarded, studio};
 
 #[test]
-fn spend_check_receipt_or_list_refusal_needs_a_new_id() {
+fn a_spend_check_refusal_can_only_go_again_from_the_list() {
     for receipt in [
         Some(r#"{"ok":false,"code":"not_delivered","reason":"spend_check_unavailable"}"#),
         Some(
@@ -17,19 +17,21 @@ fn spend_check_receipt_or_list_refusal_needs_a_new_id() {
         if let Some(receipt) = receipt {
             let request = app.sends("m1");
             assert_eq!(app.answers(&request, receipt), []);
+            assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
         } else {
             app.has_taken("m1");
-            let entry = json!({"reason": "spend_check_unavailable"});
-            assert_eq!(
-                app.shows(&[("m1", Shows::read("refused", entry.as_object().unwrap()))]),
-                []
-            );
         }
+        app.offers_retry_at(studio());
+        assert!(!app.offers("m1").send_again);
+        assert_eq!(app.waits(MINUTE), [], "a receipt stops automatic tries");
+        let entry = json!({"state":"unsent", "reason":"spend_check_unavailable"});
+        assert_eq!(
+            app.shows(&[("m1", Shows::read("refused", entry.as_object().unwrap()))]),
+            []
+        );
         assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
         assert!(app.offers("m1").send_again);
-        assert_eq!(app.waits(MINUTE), [], "a receipt stops automatic tries");
-        let actions = app.wants_again("m1", "m2");
-        assert_eq!(id_in(&sent(&actions[1..])), "m2".as_id());
+        guarded(&app.wants_again("m1", "m2"), "m1", "m2");
     }
 }
 
@@ -118,8 +120,8 @@ fn earlier_spending_that_was_not_added_up_in_time_sends_only_what_never_arrived(
     assert!(!app.offers("m1").send_again);
     app.shows(&[("m1", of("unsent.json"))]);
     assert_eq!(app.why("m1"), Why::SpendCheckUnavailable);
-    let actions = app.wants_again("m1", "m2");
-    assert_eq!(id_in(&sent(&actions[1..])), "m2".as_id());
+    app.offers_retry_at(studio());
+    guarded(&app.wants_again("m1", "m2"), "m1", "m2");
 
     let mut app = App::at_studio();
     app.has_taken("m1");
@@ -150,6 +152,7 @@ fn a_message_whose_folder_is_gone_names_the_folder_if_the_computer_did() {
         app.shows(&[("m1", recorded(file, "chat-list-folder-gone-v2"))]);
         let path = folder.map(str::to_owned);
         assert_eq!(app.why("m1"), Why::NoFolder { path });
+        app.offers_retry_at(studio());
         assert!(app.offers("m1").send_again);
     }
 }

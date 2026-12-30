@@ -60,9 +60,15 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
             cards(&sample, &name, &mut found);
             for (at, card) in found {
                 let at = format!("{which}/{at}");
-                let replay = Replay::new(card);
+                // Supply the paired vault independently of the card. Without it every
+                // transfer would produce only the unreadable-card fallback.
+                let vault = Path::new(name.as_ref())
+                    .starts_with("vault-recovery-transfer-served-v1")
+                    .then_some("fed-computer:9a1b770246dc582398a10d395abc782d");
+                let replay = Replay::at_vault(card, vault);
                 let reading = replay.core.reading().unwrap();
-                let row = phone_approval::glance(&to_raw_value(card).unwrap().into(), &names(None));
+                let row =
+                    phone_approval::glance(&to_raw_value(card).unwrap().into(), &names(vault));
                 if card.get("words").is_none() {
                     assert!(
                         page(&reading, &app(Language::French)).card.is_none(),
@@ -88,7 +94,13 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
                         translated += 1;
                         assert_eq!(card.language, language, "{at}");
                     }
-                    let label = if shown.card.is_some() {
+                    let label = if shown
+                        .signed
+                        .as_ref()
+                        .is_some_and(|signed| signed.transfer.is_some())
+                    {
+                        "Signed transfer facts"
+                    } else if shown.card.is_some() {
                         language.tag()
                     } else {
                         "English"
@@ -138,6 +150,66 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
         "without-words.txt",
         &without.into_iter().collect::<String>(),
     );
+}
+
+#[test]
+fn command_note_uses_the_filers_words_beside_the_approval_services_words() {
+    let sample: Value = serde_json::from_str(include_str!("command-note.json")).unwrap();
+    for route in ["phone-get", "note-without-words-phone-get"] {
+        let card = &sample[route]["reply"]["result"];
+        let replay = Replay::new(card);
+        let reading = replay.core.reading().unwrap();
+        assert_eq!(reading.served().unwrap().filed_by(), Some("aft"));
+        let note = reading
+            .page()
+            .what
+            .as_ref()
+            .unwrap()
+            .command
+            .as_ref()
+            .unwrap()
+            .note
+            .as_ref()
+            .unwrap();
+        assert_eq!(note.text, card["commandNote"].as_str().unwrap());
+        for language in Language::ALL {
+            let shown = page(&reading, &App { language, ..APP });
+            assert!(shown.card.is_none(), "{route} {language:?}");
+        }
+    }
+    let served: Value = serde_json::from_str(include_str!(
+        "../../../../card-words/fixtures/sandbox-escape-v1.8/asked-each-time.json"
+    ))
+    .unwrap();
+    let card = served["phone-get"]["reply"]["result"].clone();
+    let combined = &served["both-sentences-phone-get"]["reply"]["result"];
+    assert!(
+        combined["commandNote"]
+            .as_str()
+            .unwrap()
+            .ends_with(card["commandNote"].as_str().unwrap())
+    );
+    for language in Language::ALL {
+        let app = App { language, ..APP };
+        let shown = |raw| {
+            let replay = Replay::new(raw);
+            page(&replay.core.reading().unwrap(), &app).card
+        };
+        // One unknown phrase makes the entire card fall back, including the options.
+        assert!(shown(combined).is_none(), "{language:?}");
+        if language == Language::English {
+            assert!(shown(&card).is_none(), "English uses the original text");
+            continue;
+        }
+        let translated =
+            shown(&card).unwrap_or_else(|| panic!("the filer owns the note: {language:?}"));
+        assert_eq!(translated.language, language);
+        assert!(translated.get("command_note").is_some());
+        assert!(translated.get("options/run_once/label").is_some());
+        let mut wrong = card.clone();
+        wrong["words"]["command_note"]["module"] = json!("cingulate");
+        assert!(shown(&wrong).is_none());
+    }
 }
 
 fn example() -> Value {
@@ -264,7 +336,7 @@ fn what_a_paid_request_makes_is_said_with_the_words_of_its_row() {
         ..APP
     };
     let mut card = paid_with_words();
-    // Spending Tracker has no recording yet with words for an output, so another text of its list stands in for one.
+    // A one-word output makes it easy to check that the question quotes the translated row.
     card["scope"]["media"]["output"] = json!("Output");
     card["facts"][0]["value"] = json!("Output");
     card["words"]["facts"][0]["value"] = json!({"code": "output"});
@@ -289,6 +361,80 @@ fn what_a_paid_request_makes_is_said_with_the_words_of_its_row() {
         panic!("a sentence of the app")
     };
     assert!(text(&line).contains(&said), "{line:?}");
+}
+
+/// Spending Tracker records requests, not the replies a phone sees. Borrow the request ID, timestamps
+/// and requester identity from a recorded phone reply, but take all displayed facts from each request.
+#[test]
+fn recorded_media_uses_the_same_output_on_the_list_and_the_page() {
+    let root = manifest().join("../card-words/fixtures/spending-media-words-v1");
+    for name in [
+        "image",
+        "video",
+        "speech",
+        "transcription",
+        "music",
+        "allowances",
+        "limit",
+        "image-legacy",
+    ] {
+        let request = read(&root.join(format!("{name}.card.json")));
+        let mut card =
+            super::fixture("consent-requester-astrocyte-media-v1.3/rule-ask-phone-get-reply.json")
+                ["result"]
+                .clone();
+        for field in ["title", "target", "prompt", "options", "scope", "facts"] {
+            card[field] = request[field].clone();
+        }
+        card["noAnswer"] = request["no_answer"].clone();
+        if let Some(words) = request.get("words") {
+            card["words"] = words.clone();
+        }
+        let replay = Replay::new(&card);
+        let reading = replay.core.reading().unwrap();
+        let media = reading
+            .page()
+            .what
+            .as_ref()
+            .unwrap()
+            .media
+            .as_ref()
+            .unwrap();
+        let scope = &request["scope"]["media"];
+        assert_eq!(
+            media.estimate_nanos,
+            scope["est_cost_nanos"].as_u64().unwrap()
+        );
+        assert_eq!(media.maximum_nanos, scope["max_cost_nanos"].as_u64());
+        assert_eq!(media.output.text, scope["output"]);
+        let row = phone_approval::glance(&to_raw_value(&card).unwrap().into(), &names(None));
+        for language in Language::ALL {
+            let app = App { language, ..APP };
+            let shown = page(&reading, &app);
+            let translated = language != Language::English && name != "image-legacy";
+            assert_eq!(shown.card.is_some(), translated, "{name} {language:?}");
+            let output = if let Some(words) = shown.card {
+                let CardWording::Ours(said) = words.get("facts/0/value").unwrap() else {
+                    panic!("{name}")
+                };
+                text(&said[0].lines[0])
+            } else {
+                scope["output"].as_str().unwrap().to_owned()
+            };
+            let title = text(&shown.question.unwrap().title);
+            let Headline::App(line) = glance(&row, &app).line else {
+                panic!("{name}")
+            };
+            assert!(
+                title.contains(&output),
+                "{name} {language:?}: {title} vs {output}"
+            );
+            assert!(
+                text(&line).contains(&output),
+                "{name} {language:?}: {line:?} vs {output}"
+            );
+        }
+    }
 }
 
 /// Without such a row nothing says it in the person's language, so the texts of the card stay English together.

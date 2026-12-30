@@ -94,16 +94,11 @@ fn the_request_cannot_rename_a_known_fonso() {
     phone.hears(&with(card(), |card| {
         card["subject"]["label"] = json!("Someone Else")
     }));
-    let page = phone.page();
-    assert_eq!(page.who, originally.who);
-    assert_eq!(
-        page.request_calls_itself,
-        Some(phone_approval::CardText {
-            text: "Someone Else".into(),
-            at: phone_approval::At::AsWritten
-        })
-    );
-    assert_eq!(page.version, originally.version);
+    assert_eq!(phone.page(), originally);
+    phone.hears(&with(card(), |card| {
+        card["subject"]["label"] = json!("Mila in project Garden")
+    }));
+    assert_eq!(phone.page(), originally);
 }
 
 #[test]

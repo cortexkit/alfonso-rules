@@ -274,6 +274,9 @@ keys_unavailable
     all: Kimlik Bilgileri Kasası yanıt vermiyor, bu yüzden anahtarlarınız okunamıyor.
         help: Biraz sonra yeniden deneyin.
 
+limited_to_assigned_mail
+    all: Bu Fonso yalnızca ona atadığınız e-postaları okuyabilir.
+
 list_damaged
     all: Geri alınan izinlerin listesi (a.txt, b.txt ve c.txt) bozulduğu için Hizmet Bağlantıları başlayamıyor.
         help: Bozuk dosyaları model.json klasöründen çıkarıp Hizmet Bağlantıları bölümünü yeniden başlatın. Daha eski bir veritabanını geri yüklediyseniz hemen ardından izinlerinizi gözden geçirin. Geri aldığınız bazı izinler yeniden geçerli olabilir.
@@ -309,6 +312,10 @@ local_programs_unavailable
     on studio: CortexKit, studio bilgisayarında araç sunan programları başlatan parçaya ulaşamıyor.
         help: Biraz sonra yeniden deneyin.
     on one without a name: CortexKit, o bilgisayarda araç sunan programları başlatan parçaya ulaşamıyor.
+        help: Biraz sonra yeniden deneyin.
+
+mail_limits_unknown
+    all: Hizmet Bağlantıları yeni başladı ve bu Fonso’nun hangi e-postaları kullanabileceğini henüz bilmiyor.
         help: Biraz sonra yeniden deneyin.
 
 newer_version_for_denial
@@ -535,6 +542,9 @@ service_lost_tools
 shared_permissions_full
     all: Tüm bilgisayarlarınızda geçerli olan bir izin için daha yer yok.
         help: Artık ihtiyaç duymadığınız izinleri geri alın.
+
+shared_permissions_wait
+    all: Bağlı Cihazlar son başlatmadan beri yanıt vermediği için birden fazla bilgisayarda geçerli olmak üzere verdiğiniz izinler şu anda bu bilgisayarda geçerli değil.
 
 sign_in_broken
     all: Şu hizmetlerin oturumları veya anahtarları artık çalışmıyor: a.txt, b.txt ve c.txt.
@@ -785,10 +795,10 @@ row_bot_default (sentence)
     all: model.json olarak “issue” kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
 
 row_bot_issues (sentence)
-    all: model.json yeni “issue” kayıtları açabilir. Şu anda bu bota bağlı bir depo yok.
+    all: model.json yeni “issue” kayıtları açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_issues_heading (label)
-    all: model.json olarak “issue” açmak
+    all: model.json olarak “issue” oluşturmak
 
 row_bot_issues_on (sentence)
     all: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve c.txt.
@@ -799,10 +809,10 @@ row_bot_issues_on (sentence)
     repositories 2 of 1000002: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
 
 row_bot_pull_requests (sentence)
-    all: model.json yeni “pull request” kayıtları açabilir. Şu anda bu bota bağlı bir depo yok.
+    all: model.json yeni “pull request” kayıtları açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_pull_requests_heading (label)
-    all: model.json olarak “pull request” açmak
+    all: model.json olarak “pull request” oluşturmak
 
 row_bot_pull_requests_on (sentence)
     all: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve c.txt.
@@ -813,7 +823,7 @@ row_bot_pull_requests_on (sentence)
     repositories 2 of 1000002: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
 
 row_bot_speak (sentence)
-    all: model.json, “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda bu bota bağlı bir depo yok.
+    all: model.json, “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_speak_heading (label)
     all: model.json olarak yazmak
@@ -886,20 +896,20 @@ row_label_use (sentence)
 row_may_do (sentence)
     all: f1, hedef model.json ise size sormadan şunu yapabilir: “model.json”
     who without a name: f2, hedef model.json ise size sormadan şunu yapabilir: “model.json”
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “model.json”
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “model.json”
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise size sormadan şunu yapabilir: “model.json”
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan şunu yapabilir: “model.json”
     without a place: f1, size sormadan şunu yapabilir: “model.json”
 
 row_may_do_any (sentence)
     all: Tüm Fonsolar, hedef model.json ise size sormadan şunu yapabilir: “model.json”
-    place subdomains: Tüm Fonsolar, hedef model.json veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “model.json”
-    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “model.json”
+    place subdomains: Tüm Fonsolar, hedef model.json veya onun alt alan adlarından biri ise size sormadan şunu yapabilir: “model.json”
+    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan şunu yapabilir: “model.json”
     without a place: Tüm Fonsolar, size sormadan şunu yapabilir: “model.json”
 
 row_may_do_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise size sormadan şunu yapabilir: “model.json”
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise size sormadan şunu yapabilir: “model.json”
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise size sormadan şunu yapabilir: “model.json”
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise size sormadan şunu yapabilir: “model.json”
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan şunu yapabilir: “model.json”
     without a place: Fonso olmadan yapılan araç çağrıları, size sormadan şunu yapabilir: “model.json”
 
 row_may_email (sentence)
@@ -913,20 +923,20 @@ row_may_email (sentence)
 row_may_not_do (sentence)
     all: f1, hedef model.json ise şunu yapamaz: “model.json”
     who without a name: f2, hedef model.json ise şunu yapamaz: “model.json”
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise şunu yapamaz: “model.json”
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise şunu yapamaz: “model.json”
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise şunu yapamaz: “model.json”
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise şunu yapamaz: “model.json”
     without a place: f1 şunu yapamaz: “model.json”
 
 row_may_not_do_any (sentence)
     all: Hiçbir Fonso, hedef model.json ise şunu yapamaz: “model.json”
-    place subdomains: Hiçbir Fonso, hedef model.json veya herhangi bir alt alan adı ise şunu yapamaz: “model.json”
-    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir adres ise şunu yapamaz: “model.json”
+    place subdomains: Hiçbir Fonso, hedef model.json veya onun alt alan adlarından biri ise şunu yapamaz: “model.json”
+    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir e-posta adresi ise şunu yapamaz: “model.json”
     without a place: Hiçbir Fonso şunu yapamaz: “model.json”
 
 row_may_not_do_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise şunu yapamaz: “model.json”
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise şunu yapamaz: “model.json”
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise şunu yapamaz: “model.json”
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise şunu yapamaz: “model.json”
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise şunu yapamaz: “model.json”
     without a place: Fonso olmadan yapılan araç çağrıları şunu yapamaz: “model.json”
 
 row_may_not_email (sentence)
@@ -947,18 +957,18 @@ row_may_not_use_all_any (sentence)
 row_may_not_use_all_for (sentence)
     all: f1, hedef model.json ise Bike Rides içindeki hiçbir aracı kullanamaz
     who without a name: f2, hedef model.json ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise Bike Rides içindeki hiçbir aracı kullanamaz
 
 row_may_not_use_all_for_any (sentence)
     all: Hiçbir Fonso, hedef model.json ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place subdomains: Hiçbir Fonso, hedef model.json veya herhangi bir alt alan adı ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir adres ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place subdomains: Hiçbir Fonso, hedef model.json veya onun alt alan adlarından biri ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir e-posta adresi ise Bike Rides içindeki hiçbir aracı kullanamaz
 
 row_may_not_use_all_for_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise Bike Rides içindeki hiçbir aracı kullanamaz
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise Bike Rides içindeki hiçbir aracı kullanamaz
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise Bike Rides içindeki hiçbir aracı kullanamaz
 
 row_may_not_use_all_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, Bike Rides içindeki hiçbir aracı kullanamaz
@@ -973,18 +983,18 @@ row_may_not_use_tool_any (sentence)
 row_may_not_use_tool_for (sentence)
     all: f1, hedef model.json ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
     who without a name: f2, hedef model.json ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
 
 row_may_not_use_tool_for_any (sentence)
     all: Hiçbir Fonso, hedef model.json ise Bike Rides içindeki “model.json” aracını kullanamaz
-    place subdomains: Hiçbir Fonso, hedef model.json veya herhangi bir alt alan adı ise Bike Rides içindeki “model.json” aracını kullanamaz
-    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir adres ise Bike Rides içindeki “model.json” aracını kullanamaz
+    place subdomains: Hiçbir Fonso, hedef model.json veya onun alt alan adlarından biri ise Bike Rides içindeki “model.json” aracını kullanamaz
+    place everyone_at: Hiçbir Fonso, hedef model.json alan adındaki herhangi bir e-posta adresi ise Bike Rides içindeki “model.json” aracını kullanamaz
 
 row_may_not_use_tool_for_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise şunu kullanamaz: Bike Rides içindeki “model.json” aracı
 
 row_may_not_use_tool_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları şunu kullanamaz: Bike Rides içindeki “model.json” aracı
@@ -999,18 +1009,18 @@ row_may_use_all_any (sentence)
 row_may_use_all_for (sentence)
     all: f1, hedef model.json ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
     who without a name: f2, hedef model.json ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
 
 row_may_use_all_for_any (sentence)
     all: Tüm Fonsolar, hedef model.json ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place subdomains: Tüm Fonsolar, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place subdomains: Tüm Fonsolar, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
 
 row_may_use_all_for_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki tüm araçları kullanabilir
 
 row_may_use_all_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, size sormadan Bike Rides içindeki tüm araçları kullanabilir
@@ -1025,18 +1035,18 @@ row_may_use_tool_any (sentence)
 row_may_use_tool_for (sentence)
     all: f1, hedef model.json ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
     who without a name: f2, hedef model.json ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place subdomains: f1, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place everyone_at: f1, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place subdomains: f1, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place everyone_at: f1, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
 
 row_may_use_tool_for_any (sentence)
     all: Tüm Fonsolar, hedef model.json ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place subdomains: Tüm Fonsolar, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place subdomains: Tüm Fonsolar, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place everyone_at: Tüm Fonsolar, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
 
 row_may_use_tool_for_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, hedef model.json ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya herhangi bir alt alan adı ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
-    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir adres ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place subdomains: Fonso olmadan yapılan araç çağrıları, hedef model.json veya onun alt alan adlarından biri ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
+    place everyone_at: Fonso olmadan yapılan araç çağrıları, hedef model.json alan adındaki herhangi bir e-posta adresi ise size sormadan Bike Rides içindeki “model.json” aracını kullanabilir
 
 row_may_use_tool_no_fonso (sentence)
     all: Fonso olmadan yapılan araç çağrıları, size sormadan Bike Rides içindeki “model.json” aracını kullanabilir

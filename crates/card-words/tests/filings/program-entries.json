@@ -1,0 +1,263 @@
+[
+  {
+    "answeredAtMs": 1700000000000,
+    "answeredBy": {
+      "device": "11111111111111111111111111111111",
+      "deviceKind": "computer",
+      "deviceName": "Studio",
+      "kind": "person"
+    },
+    "choice": {
+      "answer": "Allowed once",
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    "details": [
+      {
+        "label": "restic-repo",
+        "value": "Used by restic on Studio"
+      },
+      {
+        "label": "Program",
+        "value": "/opt/homebrew/bin/restic"
+      },
+      {
+        "label": "Actual program file",
+        "value": "/opt/homebrew/Cellar/restic/0.20.0/bin/restic"
+      },
+      {
+        "label": "Arguments",
+        "value": "backup\n/home/alice\n\"\"\n\"garden notes\"\n\"say \\\"hi\\\"\\\\now\"\nשלום"
+      },
+      {
+        "label": "Folder",
+        "value": "/home/alice"
+      },
+      {
+        "label": "What for",
+        "value": "Back up the garden notebook."
+      },
+      {
+        "label": "How long",
+        "value": "Once"
+      }
+    ],
+    "id": "el_1",
+    "kind": "secret_use",
+    "prompt": "Review the vault's requested access.",
+    "subject": {
+      "agentId": "agent-A",
+      "headAgentId": "agent-A",
+      "label": "Cedar"
+    },
+    "summary": "Use \"restic-repo\" for restic",
+    "target": {
+      "kind": "secret_use",
+      "label": "Vault access"
+    },
+    "title": "Secret use approval",
+    "words": {
+      "choice": {
+        "answer": {
+          "code": "answer_once",
+          "module": "cingulate"
+        }
+      },
+      "details": [
+        {
+          "label": "as_written",
+          "value": {
+            "code": "used_by_program_on",
+            "module": "cingulate",
+            "values": {
+              "computer": {
+                "id": "fed-computer:11111111111111111111111111111111",
+                "name": "Studio"
+              },
+              "program": "restic"
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "program_path",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "program_file",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "arguments",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "folder",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "what_for",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "how_long",
+            "module": "cingulate"
+          },
+          "value": {
+            "code": "once",
+            "module": "cingulate"
+          }
+        }
+      ],
+      "summary": {
+        "code": "history_use_secret_for_program",
+        "module": "cingulate",
+        "values": {
+          "program": "restic",
+          "secret": "restic-repo"
+        }
+      }
+    }
+  },
+  {
+    "answeredAtMs": 1700000000000,
+    "answeredBy": {
+      "device": "11111111111111111111111111111111",
+      "deviceKind": "computer",
+      "deviceName": "Studio",
+      "kind": "person"
+    },
+    "choice": {
+      "answer": "Not allowed",
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    },
+    "details": [
+      {
+        "label": "restic-repo",
+        "value": "Used by restic on Studio"
+      },
+      {
+        "label": "Program",
+        "value": "/opt/homebrew/bin/restic"
+      },
+      {
+        "label": "Actual program file",
+        "value": "/opt/homebrew/Cellar/restic/0.20.0/bin/restic"
+      },
+      {
+        "label": "Arguments",
+        "value": "none"
+      },
+      {
+        "label": "Folder",
+        "value": "/home/alice"
+      },
+      {
+        "label": "What for",
+        "value": "Back up the garden notebook."
+      }
+    ],
+    "id": "el_2",
+    "kind": "secret_use",
+    "prompt": "Review the vault's requested access.",
+    "subject": {
+      "agentId": "agent-A",
+      "headAgentId": "agent-A",
+      "label": "Cedar"
+    },
+    "summary": "Use \"restic-repo\" for restic",
+    "target": {
+      "kind": "secret_use",
+      "label": "Vault access"
+    },
+    "title": "Secret use approval",
+    "words": {
+      "choice": {
+        "answer": {
+          "code": "answer_not_allowed",
+          "module": "cingulate"
+        }
+      },
+      "details": [
+        {
+          "label": "as_written",
+          "value": {
+            "code": "used_by_program_on",
+            "module": "cingulate",
+            "values": {
+              "computer": {
+                "id": "fed-computer:11111111111111111111111111111111",
+                "name": "Studio"
+              },
+              "program": "restic"
+            }
+          }
+        },
+        {
+          "label": {
+            "code": "program_path",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "program_file",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "arguments",
+            "module": "cingulate"
+          },
+          "value": {
+            "code": "no_arguments",
+            "module": "cingulate"
+          }
+        },
+        {
+          "label": {
+            "code": "folder",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        },
+        {
+          "label": {
+            "code": "what_for",
+            "module": "cingulate"
+          },
+          "value": "as_written"
+        }
+      ],
+      "summary": {
+        "code": "history_use_secret_for_program",
+        "module": "cingulate",
+        "values": {
+          "program": "restic",
+          "secret": "restic-repo"
+        }
+      }
+    }
+  }
+]

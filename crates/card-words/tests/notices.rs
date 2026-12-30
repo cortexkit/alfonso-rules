@@ -92,7 +92,7 @@ fn the_english_of_every_recorded_notice_is_what_its_words_say() {
         // The crate's own comparison agrees.
         assert_eq!(words.first_difference(zone()), None, "{name}");
     }
-    assert_eq!(texts, 108);
+    assert_eq!(texts, 126);
 }
 
 /// A text as it's drawn, with an empty line between two paragraphs.
@@ -200,6 +200,54 @@ fn every_notice_reads_whole_on_its_computer_and_on_a_phone() {
         .map(|one| one["code"].as_str().unwrap().to_owned())
         .collect();
     assert_eq!(codes, listed);
+}
+
+#[test]
+fn an_unrecognized_wait_never_claims_the_chat_is_missing() {
+    let (_, mut notice) = invented()
+        .into_iter()
+        .find(|(name, _)| name == "waiting-for-restored-chat")
+        .unwrap();
+    for language in Language::ALL {
+        let reader = reader(language);
+        let place = on_computer("Studio", Some("c-studio"), language);
+        let mut bodies = BTreeSet::new();
+        for reason in [
+            "computer_replaced",
+            "residence_pending",
+            "replacement_summary_pending",
+            "folder_not_approved",
+            "restored_chat_pending",
+            "restored_chat_missing",
+        ] {
+            notice["words"]["body"]["values"]["reason"] = json!(reason);
+            let words = explain_notice(&notice, OWNER, &place, &reader).unwrap();
+            let title = said(words.title(), "");
+            assert!(title.contains("Juniper") && title.contains("Moss"));
+            assert!(title.contains("Studio"), "{title}");
+            let local = explain_notice(&notice, OWNER, &Where::Here, &reader).unwrap();
+            let unnamed = on_computer("", None, language);
+            let remote = explain_notice(&notice, OWNER, &unnamed, &reader).unwrap();
+            let variants = [title, said(local.title(), ""), said(remote.title(), "")];
+            assert_eq!(
+                variants.iter().collect::<BTreeSet<_>>().len(),
+                3,
+                "{variants:?}"
+            );
+            let body = said(words.body().unwrap(), "");
+            assert!(
+                !body.is_empty() && bodies.insert(body),
+                "{reason} in {language:?}"
+            );
+        }
+        notice["words"]["body"]["values"]["reason"] = json!("future_reason");
+        let error = explain_notice(&notice, OWNER, &place, &reader).unwrap_err();
+        assert_eq!(
+            error.reason,
+            Why::Phrase(PhraseProblem::Value("reason".into()))
+        );
+        assert_eq!(read_notice(&notice, OWNER, &place, &reader), None);
+    }
 }
 
 fn collect(words: &Value, codes: &mut BTreeSet<String>) {
@@ -404,6 +452,65 @@ fn a_part_of_cortexkit_has_its_name_in_the_language_of_the_person() {
         title("key-guard", "Third-Party Harnesses"),
         "Bei „Third-Party Harnesses“ kommen keine Nachrichten an"
     );
+}
+
+/// Somebody may copy the command into a terminal, so a folder's name must never become a part of it.
+#[test]
+fn a_folder_is_only_shown_and_the_command_stays_the_same_in_every_language() {
+    const COMMAND: &str = "git worktree repair";
+    let folders = [
+        "/work/copies/garden-1",
+        "/work/my garden; echo $(pwd) && ls",
+    ];
+    for language in Language::ALL {
+        for code in ["project_folder_gone", "worker_folder_not_joined"] {
+            let ours = folders.map(|folder| {
+                let notice = json!({"title": "–", "body": "–", "words": {
+                    "title": {"code": code},
+                    "body": {"code": format!("{code}_more"), "values": {"folder": folder}},
+                }});
+                let words = explain_notice(&notice, OWNER, &Where::Here, &reader(language))
+                    .unwrap_or_else(|why| panic!("{code}, {language:?}: {why}"));
+                assert_eq!(words.language, language);
+                assert!(!said(words.title(), "").contains(folder), "{language:?}");
+                let Some(Text::Ours(body)) = words.body() else {
+                    panic!("a body of ours")
+                };
+                let [paragraph] = &body[..] else {
+                    panic!("one paragraph")
+                };
+                let [line] = &paragraph.lines[..] else {
+                    panic!("one line")
+                };
+                // The folder has a piece of its own, which an app draws as a name. Turkish can begin with it.
+                let (names, words): (Vec<_>, Vec<_>) = (line.pieces.iter().cloned())
+                    .partition(|piece| matches!(piece, Piece::Name { .. }));
+                let [Piece::Name { text, .. }] = &names[..] else {
+                    panic!("{code}, {language:?}: {names:?}")
+                };
+                assert_eq!(text, folder);
+                words
+            });
+            assert_eq!(ours[0], ours[1], "{code}, {language:?}");
+            let words: Vec<_> = (ours[0].iter())
+                .map(|piece| match piece {
+                    Piece::Words(text) => text.as_str(),
+                    other => panic!("{code}, {language:?}: {other:?}"),
+                })
+                .collect();
+            let after = words.last().unwrap();
+            let commands = words.concat().matches("git").count();
+            if code == "worker_folder_not_joined" {
+                let words = after.strip_suffix(COMMAND).unwrap_or_else(|| {
+                    panic!("{language:?} has something behind the command: {after}")
+                });
+                assert!(words.ends_with([' ', '：']), "{language:?}: {words}");
+                assert_eq!(commands, 1, "{language:?}");
+            } else {
+                assert_eq!(commands, 0, "{language:?}");
+            }
+        }
+    }
 }
 
 #[test]

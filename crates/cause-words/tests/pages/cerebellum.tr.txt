@@ -584,12 +584,12 @@ shared_permissions_not_opened
         help: O bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
 
 shared_permissions_paused
-    all: Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi buraya ulaşana kadar bu bilgisayarda geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
-        help: Sorun sürerse bu bilgisayarın çevrim içi olup olmadığına bakın.
-    on studio: Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi oraya ulaşana kadar studio bilgisayarında geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
-        help: Sorun sürerse studio bilgisayarının çevrim içi olup olmadığına bakın.
-    on one without a name: Bilgisayarlarınızın ortak izinleri, geri aldığınız her şeyin bilgisi oraya ulaşana kadar bilgisayarlardan birinde geçerli değil. Bu yüzden Fonsolarınız yeniden soruyor.
-        help: Sorun sürerse o bilgisayarın çevrim içi olup olmadığına bakın.
+    all: Bu bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
+    on studio: studio paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
+    on one without a name: O bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
 
 shared_permissions_unreadable
     all: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.
@@ -705,14 +705,14 @@ a_browser_on_this_computer (sentence)
     all: Bu bilgisayardaki bir tarayıcı.
 
 access_on_listed_sites (label)
-    all: Bu kartta adı geçen web sitelerinde gezinmek
-    access edit: Bu kartta adı geçen web sitelerinde düzenlemek
-    access full: Bu kartta adı geçen web sitelerinde tam site erişimi
+    all: Bu kartta adı geçen web sitelerinde: “Gezinmek”
+    access edit: Bu kartta adı geçen web sitelerinde: “Düzenlemek”
+    access full: Bu kartta adı geçen web sitelerinde: “Tam site erişimi”
 
 access_on_public_sites (label)
-    all: Herkese açık tüm web sitelerinde gezinmek
-    access edit: Herkese açık tüm web sitelerinde düzenlemek
-    access full: Herkese açık tüm web sitelerinde tam site erişimi
+    all: Herkese açık tüm web sitelerinde: “Gezinmek”
+    access edit: Herkese açık tüm web sitelerinde: “Düzenlemek”
+    access full: Herkese açık tüm web sitelerinde: “Tam site erişimi”
 
 accessibility (label)
     all: Erişilebilirlik
@@ -774,12 +774,12 @@ allow_on_public_sites_for_a_while (button)
     all: Herkese açık tüm web sitelerinde en fazla 1:30 boyunca izin ver
 
 allow_on_sites_for_a_while (button)
-    all: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve c.txt
-    sites 1 of 1: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt
-    sites 2 of 2: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt ve b.txt
-    sites 2 of 3: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 1 tane daha
-    sites 2 of 7: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 5 tane daha
-    sites 2 of 1000002: En fazla 1:30 boyunca izin ver, alt alan adları hariç: a.txt, b.txt ve 1000000 tane daha
+    all: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    sites 1 of 1: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt
+    sites 2 of 2: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt ve b.txt
+    sites 2 of 3: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 1000000 tane daha
 
 allow_this_call_once (button)
     all: Bir kez izin ver, yalnızca bu tek işlem için
@@ -798,10 +798,10 @@ always_allow_computer (button)
     all: Terminaller hariç bilgisayarın tamamına her zaman izin ver
 
 always_allow_emails_to (button)
-    all: Gönder ve f1 için model.json adresine e-posta göndermeye her zaman izin ver
-    fonso without a name: Gönder ve f2 için model.json adresine e-posta göndermeye her zaman izin ver
-    without fonso: Gönder ve bu Fonso için model.json adresine e-posta göndermeye her zaman izin ver
-    where this_computer: Gönder ve yalnızca bu bilgisayarda f1 için model.json adresine e-posta göndermeye her zaman izin ver
+    all: Gönder ve f1 adlı Fonso’nun model.json adresine e-posta göndermesine her zaman izin ver
+    fonso without a name: Gönder ve f2 adlı Fonso’nun model.json adresine e-posta göndermesine her zaman izin ver
+    without fonso: Gönder ve bu Fonso’nun model.json adresine e-posta göndermesine her zaman izin ver
+    where this_computer: Gönder ve f1 adlı Fonso’nun model.json adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
 
 always_allow_on_listed_sites (button)
     all: Aşağıda yazan web sitelerinde her zaman izin ver
@@ -812,20 +812,20 @@ always_allow_on_public_sites (button)
     where this_computer: Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
 
 always_allow_on_sites (button)
-    all: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
-    domains 1 of 1: Her zaman izin ver, tüm alt alan adları dahil: a.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
-    domains 2 of 2: Her zaman izin ver, tüm alt alan adları dahil: a.txt ve b.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
-    domains 2 of 3: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 1 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
-    domains 2 of 7: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 5 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
-    domains 2 of 1000002: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve 1000000 tane daha; alt alan adları hariç: a.txt, b.txt ve c.txt
-    without domains: Her zaman izin ver, alt alan adları hariç: a.txt, b.txt ve c.txt
-    sites 1 of 1: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt
-    sites 2 of 2: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt ve b.txt
-    sites 2 of 3: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 1 tane daha
-    sites 2 of 7: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 5 tane daha
-    sites 2 of 1000002: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve 1000000 tane daha
-    without sites: Her zaman izin ver, tüm alt alan adları dahil: a.txt, b.txt ve c.txt
-    where this_computer: Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: a.txt, b.txt ve c.txt; alt alan adları hariç: a.txt, b.txt ve c.txt
+    all: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    domains 1 of 1: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    domains 2 of 2: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt ve b.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    domains 2 of 3: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve 1 tane daha; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    domains 2 of 7: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve 5 tane daha; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    domains 2 of 1000002: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve 1000000 tane daha; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    without domains: Her zaman izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
+    sites 1 of 1: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt
+    sites 2 of 2: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt ve b.txt
+    sites 2 of 3: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 1 tane daha
+    sites 2 of 7: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 5 tane daha
+    sites 2 of 1000002: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 1000000 tane daha
+    without sites: Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt
+    where this_computer: Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): a.txt, b.txt ve c.txt; yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve c.txt
 
 an_app_without_a_readable_name (value)
     all: Adı okunamayan bir uygulama
@@ -1037,7 +1037,7 @@ fix_the_fonso_browser (title)
     all: Fonso tarayıcısını onarmak
 
 from (label)
-    all: Kopyalandığı yer
+    all: Kopyalama kaynağı
 
 front_and_pointer_in_any_app (sentence)
     all: Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
@@ -1091,8 +1091,8 @@ may_sign_you_out_elsewhere (sentence)
     all: Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
 
 may_submit_forms (sentence)
-    all: oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar gönderebilir.
-    forms cut: oturum açma formları ve 1 tane daha gönderebilir.
+    all: Fonso şu formları gönderebilir: oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar.
+    forms cut: Fonso şu formları gönderebilir: oturum açma formları ve 1 tane daha.
 
 mouse_by_identifier (label)
     all: Farenizi model.json uygulamasında kullanmak
@@ -1102,8 +1102,8 @@ mouse_control_in_app (label)
     without app: Adı okunamayan bir uygulamada fareyi kontrol etmek
 
 mouse_in_app_covers (sentence)
-    all: 1:30 boyunca farenizin model.json uygulamasında kullanılması. Bu uygulama bu süre içinde öne gelebilir.
-    without app: 1:30 boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    all: Bu izin, önümüzdeki 1:30 boyunca model.json uygulamasında farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
+    without app: Bu izin, önümüzdeki 1:30 boyunca adı okunamayan bir uygulamada farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
 
 named_access_covers (sentence)
     all: Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
@@ -1169,7 +1169,7 @@ other_programs_can_change_it (sentence)
     all: Başka programlar bu uygulamanın dosyalarını değiştirebilir.
 
 permission_catching_up (sentence)
-    all: Henüz geçerli değil: Bu bilgisayar diğer bilgisayarlarınızla eşitlenmeye devam ediyor. O zamana kadar size sorulur.
+    all: Bu bilgisayar değişiklik olup olmadığını kontrol ederken bu izin geçici olarak askıda.
 
 privacy (label)
     all: Gizlilik
@@ -1232,7 +1232,7 @@ sign_in_page (label)
     all: Oturum açma sayfası
 
 signature_has_changed (sentence)
-    all: Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+    all: Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. Bu, artık izin verdiğiniz uygulama olmayabilir.
 
 site (label)
     all: Web sitesi

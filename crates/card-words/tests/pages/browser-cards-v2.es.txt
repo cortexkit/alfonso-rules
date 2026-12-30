@@ -542,7 +542,7 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Enviar y permitir siempre que Cedar envíe correos a anna@example.com ]
+[ Enviar y permitir siempre a Cedar enviar correos a anna@example.com ]
 [ No enviar ]
 
 
@@ -558,8 +558,8 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Enviar y permitir siempre que Cedar envíe correos a anna@example.com ]
-    Enviar y permitir siempre que Cedar envíe correos a anna@example.com, solo en este equipo
+[ Enviar y permitir siempre a Cedar enviar correos a anna@example.com ]
+    Enviar y permitir siempre a Cedar enviar correos a anna@example.com, solo en este equipo
 [ No enviar ]
 
 
@@ -575,7 +575,7 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Enviar y permitir siempre que Cedar envíe correos a anna@example.com, solo en este equipo ]
+[ Enviar y permitir siempre a Cedar enviar correos a anna@example.com, solo en este equipo ]
 [ No enviar ]
 
 
@@ -591,7 +591,7 @@ Apple Mail
     Correo
 
 [ Enviar ]
-[ Enviar y permitir siempre que este Fonso envíe correos a anna@example.com ]
+[ Enviar y permitir siempre a este Fonso enviar correos a anna@example.com ]
 [ No enviar ]
 
 
@@ -1020,9 +1020,9 @@ example.com
     Navegar en todos los sitios web públicos | Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1042,9 +1042,9 @@ example.com
     Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1061,9 +1061,9 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1084,9 +1084,9 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1106,9 +1106,9 @@ example.com
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1124,9 +1124,9 @@ example.com
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1142,9 +1142,9 @@ http://localhost:3000
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): http://localhost:3000 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, sin subdominios: http://localhost:3000 ]
+[ Permitir siempre solo en estos sitios (sin subdominios): http://localhost:3000 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
 [ No permitir ]
 
@@ -1161,9 +1161,9 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1184,9 +1184,9 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1205,9 +1205,9 @@ example.com
 
     Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1222,9 +1222,9 @@ example.com
 
     Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1241,10 +1241,10 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
-    Permitir siempre (solo en este equipo), con todos los subdominios: example.com
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
+    Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): example.com
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1266,9 +1266,9 @@ example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre (solo en este equipo), con todos los subdominios: example.com ]
+[ Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1289,9 +1289,9 @@ example.com
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1307,9 +1307,9 @@ http://localhost:3000 y example.com:8443
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 y example.com:8443 ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): http://localhost:3000 y example.com:8443 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, sin subdominios: http://localhost:3000 y example.com:8443 ]
+[ Permitir siempre solo en estos sitios (sin subdominios): http://localhost:3000 y example.com:8443 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
 [ No permitir ]
 
@@ -1325,10 +1325,10 @@ http://localhost:3000, example.com, example.org y 10.0.0.5
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000, example.com, example.org y 10.0.0.5 ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): http://localhost:3000, example.com, example.org y 10.0.0.5 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com y example.org; sin subdominios: http://localhost:3000 y 10.0.0.5 ]
-    Permitir siempre (solo en este equipo), con todos los subdominios: example.com y example.org; sin subdominios: http://localhost:3000 y 10.0.0.5
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com y example.org; solo en estos sitios (sin subdominios): http://localhost:3000 y 10.0.0.5 ]
+    Permitir siempre (solo en este equipo) en estos sitios (con todos los subdominios): example.com y example.org; solo en estos sitios (sin subdominios): http://localhost:3000 y 10.0.0.5
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Para los sitios web con subdominios: solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1344,9 +1344,9 @@ example.com y shop.example.com
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com y shop.example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com y shop.example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1362,9 +1362,9 @@ example.com y http://localhost:3000
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com y http://localhost:3000 ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com y http://localhost:3000 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com; sin subdominios: http://localhost:3000 ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com; solo en estos sitios (sin subdominios): http://localhost:3000 ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Para los sitios web con subdominios: solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1441,9 +1441,9 @@ example.com y example.org
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com y example.org ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com y example.org ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com y example.org ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com y example.org ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1462,9 +1462,9 @@ https://example.com
     Navegar en todos los sitios web públicos | Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1487,9 +1487,9 @@ https://example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».
@@ -1511,9 +1511,9 @@ https://example.com
     Editar en los sitios web indicados en esta tarjeta | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1531,9 +1531,9 @@ http://localhost:3000
     Navegar en los sitios web indicados en esta tarjeta | Leer páginas y hacer clic en enlaces y botones corrientes.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: http://localhost:3000 ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): http://localhost:3000 ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, sin subdominios: http://localhost:3000 ]
+[ Permitir siempre solo en estos sitios (sin subdominios): http://localhost:3000 ]
     Navegar: Leer páginas y hacer clic en enlaces y botones corrientes.
 [ No permitir ]
 
@@ -1550,9 +1550,9 @@ https://example.com
     Sitio web | https://example.com
     Acceso completo al sitio en los sitios web indicados en esta tarjeta | Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ No permitir ]
 
@@ -1571,9 +1571,9 @@ https://example.com
     Editar en todos los sitios web públicos | Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario.
     Advertencia | Un sitio web puede guardar cambios cuando el Fonso hace clic o escribe. Estos límites se aplican a lo que hace el Fonso, no a cómo responde el sitio web.
 
-[ Permitir durante 30 minutes como máximo, sin subdominios: example.com ]
+[ Permitir durante 30 minutes como máximo solo en estos sitios (sin subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Termina antes si se reinicia «Uso del navegador y del equipo».
-[ Permitir siempre, con todos los subdominios: example.com ]
+[ Permitir siempre en estos sitios (con todos los subdominios): example.com ]
     Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo. Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 [ Permitir en todos los sitios web públicos durante 30 minutes como máximo ]
     Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios. El Fonso necesita una aprobación aparte para las acciones que el navegador reconoce como guardar, enviar o publicar algo, o enviar un formulario. Termina antes si se reinicia «Uso del navegador y del equipo».

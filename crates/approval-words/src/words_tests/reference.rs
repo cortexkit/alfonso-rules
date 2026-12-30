@@ -109,9 +109,21 @@ fn page(root: &Path, language: Language) -> String {
         "the reference must cover the whole approval table"
     );
     let terms = root.join("terms").join(&filename);
-    if terms.is_file() {
-        source::unused_terms(&mut out, &fs::read_to_string(terms).unwrap(), &terms_seen);
-    }
+    let local = terms.is_file().then(|| fs::read_to_string(terms).unwrap());
+    let shared = root
+        .join("../../sentences-build/words/terms")
+        .join(&filename);
+    let shared = fs::read_to_string(shared).unwrap();
+    // Keep checking the check-method terms here now that other pages can use them too.
+    let moved = source::parse(&shared).body.into_iter().filter(|item| {
+        matches!(item, ast::Entry::Term(term) if matches!(term.id.name, "check-method" | "check-method-first"))
+    });
+    let local = local
+        .as_deref()
+        .map(source::parse)
+        .into_iter()
+        .flat_map(|file| file.body);
+    source::unused_terms(&mut out, local.chain(moved), &terms_seen);
     out
 }
 

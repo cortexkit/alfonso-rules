@@ -8,8 +8,57 @@ use crate::{told, told_when};
 
 const ENGLISH: Language = Language::English;
 
+#[test]
+fn the_programs_effort_refusal_needs_all_four_facts_and_never_promises_a_retry() {
+    let entry = json!({"code":"effort_unavailable", "group":"settings", "module":"thalamus-harness", "started":"unknown",
+        "values":{"program":{"id":"opencode2"}, "effort":"xhigh", "model":{"id":"claude-opus-5-6","name":"Opus 5.6"}, "provider":{"id":"anthropic-platform"}}});
+    let asked = Asked {
+        module: "thalamus-harness",
+        changes: true,
+        same_again: true,
+        on: Where::Here,
+    };
+    for language in Language::ALL {
+        let line = told_when(language, &entry, &asked);
+        assert!(line.is_known);
+        assert!(!line.can_try_again);
+        assert_eq!(line.step, Some(Step::ChooseModel));
+        let words = text(&line.says);
+        for value in ["OpenCode 2", "xhigh", "Opus 5.6", "Anthropic Platform"] {
+            assert!(words.contains(value), "{words}");
+        }
+        for field in ["program", "effort", "model", "provider"] {
+            let mut short = entry.clone();
+            short["values"].as_object_mut().unwrap().remove(field);
+            let generic = told_when(language, &short, &asked);
+            assert!(!generic.is_known);
+            assert!(!text(&generic.says).contains("xhigh"));
+        }
+    }
+}
+
 fn says(entry: Value) -> String {
     text(&told(ENGLISH, &entry).says)
+}
+
+#[test]
+fn only_the_manual_removal_task_opens_the_list_of_computers() {
+    for language in Language::ALL {
+        for code in [
+            "pair_phone",
+            "remove_lost_unavailable",
+            "remove_lost_computer",
+        ] {
+            let entry = json!({"module":"ck", "code":code, "group":"sign_in"});
+            let line = told(language, &entry);
+            assert!(line.is_known);
+            assert_eq!(
+                line.step == Some(Step::OpenComputers),
+                code == "remove_lost_computer"
+            );
+            assert!(!line.can_try_again);
+        }
+    }
 }
 
 /// Only a page that this crate knows is ever opened, and without one there's no button.
@@ -614,5 +663,22 @@ fn a_program_that_comes_with_its_id_alone_has_its_name() {
     ] {
         let name = Some(name.to_owned());
         assert_eq!(cause_words::known_name(Of::Program, id, ENGLISH), name);
+    }
+}
+#[test]
+fn a_github_account_with_no_known_reason_gets_no_advice() {
+    use cause_words::github_ended;
+    for language in sentences::Language::ALL {
+        let unknown = github_ended(language, "acme", None).unwrap();
+        assert_eq!(
+            github_ended(language, "acme", Some("future_reason")).unwrap(),
+            unknown
+        );
+        assert!(github_ended(language, "   ", None).is_none());
+        for reason in ["admin_left", "app_removed", "moved", "disconnected"] {
+            let line = github_ended(language, "acme", Some(reason)).unwrap();
+            assert_ne!(line, unknown);
+            assert!(sentences::text(&line).contains("acme"));
+        }
     }
 }

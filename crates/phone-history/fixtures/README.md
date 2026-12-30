@@ -1,0 +1,37 @@
+# Recorded answers of the history
+
+The versioned `answer-history-v1` folders are unchanged copies of `test-vectors/answer-history-v1`
+from Approvals (repository `cingulate`). The service recorded them with its real handlers and
+invented names, addresses and IDs. Each copy's README describes its steps.
+
+| Folder | Approvals tag | SHA-256 of `SHA256SUMS` |
+| --- | --- | --- |
+| `answer-history-v1-0.86.0` | `v0.86.0` | `ab32f9756ee155d16137060d19f6ed39f4b0b13542c023e56cecf3c99a6128d3` |
+| `answer-history-v1-0.90.0` | `v0.90.0` | `b2134e9238fb5684f6819b61baf97cf422ac6e3af36d110ec606becc60adc3d8` |
+| `answer-history-v1-0.92.0` | `v0.92.0` (`a3362115`) | `3e59d66dc29f1d05d4e80a6529aba7ea89af63054f4c8f8613086e2f900d2247` |
+| `answer-history-words-v1` | `v0.92.0` (`a3362115`) | `e7f39cfa172ae83146d7e05ca76141f5cdacc2019e83c51c539679247a0e7319` |
+
+Check each folder with `shasum -a 256 -c SHA256SUMS`. When Approvals records new files, copy
+the folder as published and record its tag and manifest hash here. Don't edit a recording to
+make a test pass.
+
+All three versions have facts. In v0.86.0, the removals don't say what ended (`was`) and use
+“Removed” for both permissions and denials. In v0.90.0, `was` distinguishes an ended allow
+(“Revoked”) from an ended deny (“Removed”). Starting with v0.92.0, some of the recorded
+entries also carry words for translation.
+
+`answer-history-words-v1` is the unchanged copy of `test-vectors/answer-history-words-v1`.
+It includes saved answers that name the computer keeping them and reports of ended permissions.
+
+`tests/behaviour/pages.txt` has what the page makes of each step in the three versions. Not
+recorded are a paired computer (`deviceKind: "computer"`), a lasting yes for somebody who didn't
+ask, a device that is gone without a name, and a kind that nobody knows. The tests make those up
+themselves.
+
+`approvals-history-removals-v1` has five of the service's recordings of what a press in a module took away, from before the release that has
+them. Only the part `history` of each file is for an app; `reports` is what the module told the service. New about them is only that
+one entry can be about several permissions and several Fonsos.
+
+`causes-cingulate-v1` has two refusals that say why: a damaged database, and a delete without a check of the person. They are unchanged
+files of the set `causes-cingulate-v1.1` of Approvals (repository `cingulate`), taken from the finished files before Approvals gave them that tag. The SHA-256 of that set's
+own `SHA256SUMS` is `25916c276efaf9cc2ad907871017833f0523a40686dbcb7505c6b33746474937`. The list here names only these two.

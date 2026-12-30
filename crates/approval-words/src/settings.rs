@@ -167,13 +167,18 @@ pub fn settings_card(
         no_does,
     } = changed;
     SettingsCardWords {
-        question: question(lang, plan, computer),
+        question: question(lang, plan, *no_does, computer),
         settings: show(lang, plan, rows, *no_does, computer),
         no: no(lang, *no_does, plan.changes.len()),
     }
 }
 
-pub(crate) fn question(lang: Language, settings: &Settings, home: Option<&str>) -> Heading {
+pub(crate) fn question(
+    lang: Language,
+    settings: &Settings,
+    no_does: NoDoes,
+    home: Option<&str>,
+) -> Heading {
     let changes = settings.changes.len();
     let returns = settings
         .effect
@@ -187,7 +192,13 @@ pub(crate) fn question(lang: Language, settings: &Settings, home: Option<&str>) 
         };
     }
     Heading {
-        title: w::signed::settings_changed_in_files(lang, changes as u64),
+        title: match no_does {
+            NoDoes::PutsBack | NoDoes::LeavesTheFile => {
+                w::signed::settings_changed_in_files(lang, changes as u64)
+            }
+            // A program can ask before it writes anything, and older services say nothing about it.
+            NoDoes::NotSaid | NoDoes::NotKnown => w::signed::settings_change(lang, changes as u64),
+        },
         line: Some(w::signed::settings_not_yet(lang, changes as u64)),
         spoken: None,
     }
@@ -197,7 +208,8 @@ pub(crate) fn no(lang: Language, no_does: NoDoes, changes: usize) -> Sentence {
     match no_does {
         NoDoes::LeavesTheFile => w::approval::settings_keep(lang),
         NoDoes::PutsBack if changes > 0 => w::approval::settings_undo(lang, changes as u64),
-        NoDoes::PutsBack | NoDoes::NotKnown => w::approval::act_decline(lang),
+        NoDoes::NotSaid if changes > 0 => w::approval::settings_leave(lang),
+        NoDoes::PutsBack | NoDoes::NotSaid | NoDoes::NotKnown => w::approval::act_decline(lang),
     }
 }
 

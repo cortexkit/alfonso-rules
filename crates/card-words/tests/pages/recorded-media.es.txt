@@ -1,0 +1,141 @@
+=== image
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Crear 2 imágenes? Esta solicitud podría costar $0.00000025. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 2 imágenes, 512 × 512, image/png
+    Proveedor | fixture-provider
+    Modelo | fixture-model
+    Coste | $0.00000025
+    Por qué se necesita aprobación | No hay ningún presupuesto de contenido multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== video
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Crear 1 vídeo? Esta solicitud podría costar $0.0000005. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 1 vídeo, 4 seconds, 1280 × 720, video/mp4
+    Proveedor | fixture-provider
+    Modelo | fixture-model
+    Coste | $0.0000005
+    Por qué se necesita aprobación | No hay ningún presupuesto de contenido multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== speech
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Convertir el texto en voz? Esta solicitud podría costar $0.0000005. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 1 clip de voz, 4 caracteres, audio/wav
+    Proveedor | fixture-provider
+    Modelo | fixture-model
+    Coste | $0.0000005
+    Por qué se necesita aprobación | No hay ningún presupuesto de contenido multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== transcription
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Transcribir lo que se dice en la grabación? Esta solicitud podría costar $0.00000125. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 2 seconds
+    Proveedor | fixture-provider
+    Modelo | fixture-model
+    Coste | $0.00000125
+    Por qué se necesita aprobación | No hay ningún presupuesto de contenido multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== music
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Crear 2 piezas musicales? Esta solicitud podría costar $1.00. No hay ningún presupuesto de contenido multimedia fijado. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 2 piezas musicales
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | $1.00
+    Por qué se necesita aprobación | No hay ningún presupuesto de contenido multimedia fijado.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== allowances
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Transcribir lo que se dice en la grabación? Coste estimado: $2.00. Importe que se reservaría: $3.00. Esto superaría un presupuesto de contenido multimedia. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 1 transcripción, 2 seconds
+    Proveedor | fixture-provider
+    Modelo | fixture-model
+    Coste | Coste estimado: $2.00; importe que se reservaría: $3.00
+    Por qué se necesita aprobación | Esto superaría un presupuesto de contenido multimedia.
+    Presupuesto de transcripción del proyecto | Límite $1.00; restante $1.00
+    Presupuesto general de contenido multimedia | Límite $1.00; restante $1.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.
+
+
+=== limit
+
+¿Permitir el gasto en contenido multimedia?
+
+¿Crear 1 vídeo? Esta solicitud podría costar $2.00. Esto superaría un límite de gasto. ¿Permitirlo una vez?
+
+Control de gastos
+
+    Resultado | 1 vídeo, 4 seconds
+    Proveedor | example-provider
+    Modelo | example-model
+    Coste | $2.00
+    Por qué se necesita aprobación | Esto superaría un límite de gasto.
+    Límite diario del proyecto | Límite $1.00; restante $1.00
+
+[ Permitir una vez ]
+[ No permitir ]
+
+Sin aprobación, la solicitud seguirá bloqueada.

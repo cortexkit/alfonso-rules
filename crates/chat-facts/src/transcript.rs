@@ -13,6 +13,7 @@ use std::collections::HashSet;
 
 mod account_limit;
 pub mod countdown;
+mod effort_unavailable;
 mod ending;
 pub mod fallback;
 mod model_gone;
@@ -25,6 +26,7 @@ mod spend_check;
 pub mod turn;
 mod until;
 pub use account_limit::AccountLimitReset;
+pub use effort_unavailable::EffortUnavailable;
 pub use ending::{
     Ending, NOT_CHECKED, Tone, VAULT_UNAVAILABLE, account_search_line, media_limit, was_stopped,
 };
@@ -1146,6 +1148,14 @@ pub struct Awaits {
     pub next_ms: Option<i64>,
     /// When the runner gives up, if it will.
     pub deadline_ms: Option<i64>,
+    /// What routing knows about account resets, separate from the next try or deadline.
+    /// Kept as sent, even when malformed. Use [`Self::account_limit_reset`] for display.
+    #[serde(
+        default,
+        deserialize_with = "account_limit::pool_member",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub pool_reset: Option<Value>,
     /// Which try this is, from 1, when the wait is a retry.
     pub attempt: Option<u32>,
     /// What the person must do, when `party` is `person`.
@@ -1222,13 +1232,23 @@ pub struct RunError {
     /// account may serve it. Open.
     pub provider_code: Option<String>,
     /// Which case of `provider_code` this is, where the code has several,
-    /// as the withdrawn list of AI models does ([`ModelList`]). Open.
+    /// as the withdrawn list of AI models does ([`ModelList`]). It also comes
+    /// without a code ([`EffortUnavailable`]). Open.
     pub cause: Option<String>,
     /// Which account limit stopped the run, when the runner knows. The set of
     /// values isn't fixed: one the app doesn't know reads as a plain usage limit.
     pub limit_window: Option<String>,
+    /// What routing knows about the pool, separate from the failed account's
+    /// `limitWindow` and `resetsAtMs`. Kept as sent, even when malformed.
+    #[serde(
+        default,
+        deserialize_with = "account_limit::pool_member",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub pool_reset: Option<Value>,
     /// What else the runner says of the failure, by its code: the model a run
-    /// had when that model is gone ([`ModelGone`]). Most failures have none.
+    /// had when that model is gone ([`ModelGone`]), or the effort that couldn't
+    /// be used and with what ([`EffortUnavailable`]). Most failures have none.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub detail: Option<Value>,
 }
@@ -1237,6 +1257,11 @@ impl RunError {
     /// The run ended because its model can't answer any more.
     pub fn model_gone(&self) -> Option<ModelGone> {
         ModelGone::of(self.provider_code.as_deref(), self.detail.as_ref())
+    }
+
+    /// The run ended because its program couldn't use the chosen effort.
+    pub fn effort_unavailable(&self) -> Option<EffortUnavailable> {
+        EffortUnavailable::of(self.cause.as_deref(), self.detail.as_ref())
     }
 }
 
@@ -1264,6 +1289,11 @@ pub struct Sender {
     /// message back. Older readers omit this even if they offer Send now.
     #[serde(default, rename = "takeBack")]
     pub take_back: bool,
+    /// Only an explicit offer permits a guarded retry. An ordinary send cannot
+    /// claim the old refusal and could duplicate a retry from another device.
+    /// Keep a withdrawn offer distinct from an older sender without this field.
+    #[serde(default, rename = "retryUnsent")]
+    pub retry_unsent: Option<bool>,
 }
 
 impl Sender {

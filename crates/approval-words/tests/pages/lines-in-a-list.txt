@@ -55,27 +55,27 @@ Place: On studio
 
 === config-plan-authors-v1/a-change-without-authors.json/operator_reads/0/reply/result/records/0 ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
-=== config-plan-filed-v1/own-file.json/answers/0/answer/reply/result/elicitation ===
+=== config-plan-filed-v1/own-file-with-decline-does.json/answers/0/answer/reply/result/elicitation ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
 === config-plan-local-v1.1/local-approve.json/answer/reply/result/elicitation ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
 === config-plan-texts-v1/both-lists.json/operator_reads/0/reply/result/records/0 ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
 === config-plan-waiting-v1/replaced-card.json/first_card_now/reply/result ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
 === consent-card-applies-to-v1/operator-get-reply.json/result ===
@@ -729,7 +729,7 @@ Place: On studio
 
 === config-plan-v5/desktop-key-removed-get-reply.json/result ===
 Above: From studio
-Line: A setting was changed in CortexKit’s files
+Line: A change to CortexKit’s settings
 Place: On studio
 
 === secret-sign-in-v1/permission-card.json/local-desktop/answers/decline/answer/reply/result/elicitation ===

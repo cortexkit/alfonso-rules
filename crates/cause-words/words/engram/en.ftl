@@ -79,10 +79,9 @@ backup_project_skipped = A project folder couldn’t be included in this backup.
     .short = A project folder wasn’t backed up
     .help = Check that the folder is available and the computer can read its backup list.
 
-# The list of data no longer being backed up could not be refreshed. Do not infer the old copies are gone or safe to remove.
-backup_retired_list_unavailable = The computer couldn’t refresh information about data no longer being backed up.
-    .short = Couldn’t refresh what’s no longer backed up
-    .help = Check again before removing a last copy.
+backup_retired_cache_kept = { -backup-and-restore } couldn’t remove an old cache.
+    .short = Couldn’t remove an old cache
+    .help = Check the warning details for the location before moving anything.
 
 # The backup source cannot be found on the computer; the files may have moved or the drive may be disconnected. This says nothing about old
 # copies.

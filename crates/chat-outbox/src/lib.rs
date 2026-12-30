@@ -108,12 +108,13 @@
 //! | | "Send again" | "Edit" | "Delete" |
 //! |---|---|---|---|
 //! | [`MayHaveArrived`](Why::MayHaveArrived), until the computer says that it has [never seen](Shows::NeverSeen) it | no | no | yes |
-//! | `Refused`, `NoAccount`, `NotChecked`, `NoFolder`, `NotRestored`, `WasMoving` or `NotDelivered` by the chat's list or a `terminal` answer | with a new id, for an account after its pause | yes | yes |
+//! | `Refused`, `NoAccount`, `NoFolder`, `NotRestored`, `WasMoving` or `NotDelivered` by the chat's list or a `terminal` answer | with a new id, for an account after its pause | yes | yes |
+//! | `NotChecked` | only after a direct final refusal with no earlier uncertainty, under the same id | yes | yes |
 //! | `SpendingPlacementChanged` | with a new id | yes | yes |
 //! | `ModelGone` | with a new id: the computer has refused it for good. The page also leads to the list of models | yes | yes |
 //! | `NotDelivered`, because the computer has never seen it | under the same id | yes | yes |
 //! | `SpendCheckUnavailable` | with a new id if the chat kept the refusal, otherwise under the same id | yes | yes |
-//! | `Refused`, `NoAccount`, `NotChecked`, `NoProgram`, `ProgramSwitchedOff`, `NoFolder`, `NotRestored`, `TooLong`, `NotPaired`, `ChatNotRunning`, `Paused`, `Moved` | under the same id | yes | yes |
+//! | `Refused`, `NoAccount`, `NoProgram`, `ProgramSwitchedOff`, `NoFolder`, `NotRestored`, `TooLong`, `NotPaired`, `ChatNotRunning`, `Paused`, `Moved` | under the same id | yes | yes |
 //! | [`File`](Why::File): too little space, damaged, lost, or the project's folder isn't allowed | under the same id | yes | yes |
 //! | [`TakenBack`](Why::TakenBack) | with a new id | yes, and the page gives it by itself | yes |
 //! | `Moved` for a chat with a fixed address, and all others | no | yes | yes |
@@ -143,16 +144,29 @@
 //!
 //! # A refused message of another device
 //!
-//! Its entry stands in the chat on all devices, and the person can edit it here or send it again. Its words may be nowhere else
-//! once its computer has let go of the entry, and the entry must be gone before they go again, or the message would stand there
-//! twice. So [`Event::TakeOver`] stores the words together with the wish, asks the computer to take the entry back, and does the
-//! rest only after that:
+//! Its entry stands in the chat on all devices, and the person can edit it here or send it again.
 //!
-//! | What has become of the entry | To edit it | To send it again |
-//! |---|---|---|
-//! | it's gone: by the answer, or because the list has withdrawn it or has never had it | `Stopped`, as [`TakenBack`](Why::TakenBack), and from there on like a message of this device | it goes under its new id |
-//! | it surely stands there as before; no call has run for 30 seconds; the Fonso has it after all; nobody knows whether it ran | the outbox lets go of it, and the entry stays | the same |
-//! | nobody can say it for 47 hours | the words stay here without being shown. If the list says later that the entry was withdrawn, they come as `TakenBack`; if it still stands there, they go | the same |
+//! **To edit it,** the entry has to go first, and then its words may be nowhere else. So [`Event::TakeOver`] stores the words
+//! together with the wish, asks the computer to take the entry back, and does the rest only after that:
+//!
+//! | What has become of the entry | What comes of it |
+//! |---|---|
+//! | it's gone: by the answer, or because the list has withdrawn it or has never had it | `Stopped`, as [`TakenBack`](Why::TakenBack), and from there on like a message of this device |
+//! | it surely stands there as before; no call has run for 30 seconds; the Fonso has it after all; nobody knows whether it ran | the outbox lets go of it, and the entry stays |
+//! | nobody can say it for 47 hours | the words stay here without being shown. If the list says later that the entry was withdrawn, they come as `TakenBack`; if it still stands there, they go |
+//!
+//! Earlier versions of the app also took an entry back to send its words again. What they have left on the storage counts as
+//! the last line of the table, but no time ends it: the withdrawal may have run, and then these are the only words.
+//!
+//! **To send it again,** the entry stays where it is. The computer replaces it, and has its words and files. So
+//! [`Event::RetryListed`] stores only the two ids, asks the computer with [`RETRY_UNSENT`], and repeats exactly this request
+//! until it's settled, also after an end of the app. Nothing of it is ever a [`Message`] here:
+//!
+//! | What has become of the request | What stays here |
+//! |---|---|
+//! | the computer has taken the new message; or it says for sure that the refusal was replaced or isn't the current one | the old id alone, for 48 hours, and both ids are [read again](Action::ReadRetry) |
+//! | it was surely refused for another reason, or it surely never ran and isn't offered any more | nothing, and the entry stands there as before |
+//! | nobody knows | the two ids, and no other message overtakes the request in this chat |
 //!
 //! While its computer isn't paired, no message can be sent again. The words can always be copied from
 //! [`Message::text`].
@@ -162,6 +176,7 @@
 //! | Write | For |
 //! |---|---|
 //! | [`Begin`](Change::Begin) | from here on the words can't get lost. If the message can go at once, the same write says that it may have left |
+//! | [`TakeIn`](Change::TakeIn) | the words and files from another store belong to the outbox. No draft ends |
 //! | [`Keep`](Change::Keep) before a try | "it may have left", and through which door. A start counts it as unknown |
 //! | `Keep` after a try | it's taken, it has stopped, it was refused and until when, or it surely hasn't left after all |
 //! | `Keep` after a command | "Send again", or only the id is left. Or that a computer is asked for a message, and later what has become of that |
@@ -170,9 +185,10 @@
 //! | [`HandBack`](Change::HandBack) | the words are in the field again, and only there |
 //! | [`Forget`](Change::Forget) | the time of a bare id or the 30 days of a taken message are over |
 //!
-//! With a connection, a message costs one write before it goes and one after. That its words aren't needed any more waits
-//! up to five minutes for another write to join. A repeat in doubt costs none, because the record says already that it
-//! may have left. A try that surely didn't run costs two, and with a session such a message is
+//! With a connection, a message the person sends costs one write before it goes and one after. A message taken in from
+//! another store is written first as it stood there. That its words aren't needed any more waits up to five minutes for
+//! another write to join. A repeat in doubt costs none, because the record says already that it may have left.
+//! A try that surely didn't run costs two, and with a session such a message is
 //! tried every five seconds for a minute, and then every half minute.
 //!
 //! # What the caller has to do
@@ -219,6 +235,8 @@
 //! version with this one. It makes records of the messages that are still in the old store: what waited goes on waiting,
 //! what may have arrived goes again under its id for as long as the computer recognizes it, and what had stopped is as it
 //! was. [`bring`] has the table and the order of the steps, in which no message is lost and none goes twice.
+//! A message that the app finds while the outbox is running belongs in [`Event::TakeIn`]. Keep the other copy until the
+//! outbox answers with [`Answer::Done`].
 //!
 //! # The way through the crate
 //!
@@ -242,6 +260,7 @@
 
 mod answer;
 mod brought;
+mod causes;
 mod commands;
 mod events;
 mod files;
@@ -254,6 +273,7 @@ mod others;
 mod record;
 mod refused;
 mod request;
+mod retry;
 mod seen;
 mod settle;
 mod shown;
@@ -264,6 +284,7 @@ mod wishes;
 
 pub use answer::TookBack;
 pub use brought::{Brought, SendAgain, Turned, Was, bring};
+pub use causes::Causes;
 pub use events::{
     Action, Answer, Change, Command, Event, Kept, Millis, NotRun, Now, Outcome, Place, Request,
     RequestId, Standing, Write, WriteId,
@@ -280,8 +301,8 @@ pub use names::{
 pub use others::{Others, Stays, TakeBack};
 pub use record::Record;
 pub use request::{
-    ENQUEUE, LEGACY_REQUEST_BYTES, RequestTooLong, default_request_bytes, json_text_bytes,
-    message_body_bytes, request_body_bytes,
+    ENQUEUE, LEGACY_REQUEST_BYTES, RETRY_UNSENT, RequestTooLong, RetryModel, default_request_bytes,
+    json_text_bytes, message_body_bytes, request_body_bytes,
 };
 pub use shown::{
     FileTrouble, ForNow, Message, ModelEnd, ModelList, NotBack, Offers, PausedBy, State,

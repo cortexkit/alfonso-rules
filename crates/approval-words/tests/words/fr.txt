@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Refusé sur un autre appareil
 
+approval/approval_recorded
+  Approbation enregistrée
+
 approval/approval_replaced
   Cette demande a été remplacée par une plus récente
 
@@ -583,9 +586,6 @@ approval/quick_project
 approval/quoted
   $text=Harbour Studio → « Harbour Studio »
 
-approval/request_calls_itself
-  $name=Harbour → La demande se présente comme « Harbour ».
-
 approval/send_answer_again
   Renvoyer la réponse
 
@@ -594,6 +594,9 @@ approval/settings_expired
 
 approval/settings_keep
   Garder les réglages approuvés
+
+approval/settings_leave
+  Ne pas utiliser les nouveaux réglages
 
 approval/settings_still_wait
   Les modifications sont toujours en attente, et une nouvelle demande vous sera envoyée à leur sujet.
@@ -738,6 +741,9 @@ glance/glance_media_no_output
 
 glance/glance_recovery_file
   Créer un fichier de récupération avec clé d’accès
+
+glance/glance_settings
+  Modification des réglages de CortexKit
 
 glance/glance_spending
   Limite de dépenses atteinte.
@@ -2087,6 +2093,13 @@ signed/secret_sudo_on
 signed/secrets_never_seen
   Le Fonso ne voit jamais les secrets. L’ordinateur les ajoute aux requêtes du Fonso.
 
+signed/settings_change
+  $count=0 → Modification de réglages de CortexKit
+  $count=1 → Modification d’un réglage de CortexKit
+  $count=2 → Modification de 2 réglages de CortexKit
+  $count=5 → Modification de 5 réglages de CortexKit
+  $count=1000000 → Modification de 1000000 de réglages de CortexKit
+
 signed/settings_changed_in_files
   $count=0 → Modification de réglages dans les fichiers de CortexKit
   $count=1 → Un réglage a été modifié dans les fichiers de CortexKit
@@ -2317,6 +2330,45 @@ signed/wants_ssh
   $asker=unknown_worker, $host=build.example → Un agent auxiliaire veut se connecter à « build.example »
   $asker=worker, $fonso=[unnamed], $host=build.example → Un agent auxiliaire lancé par un Fonso veut se connecter à « build.example »
   $asker=worker, $fonso=Juniper, $host=build.example → Un agent auxiliaire lancé par Juniper veut se connecter à « build.example »
+
+signed/wants_program
+  $home=[unnamed] → L’ordinateur concerné par cette demande n’est pas connu ici
+  $asker=fonso, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un Fonso veut exécuter Backup Helper sur studio
+  $asker=fonso, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper veut exécuter Backup Helper sur studio
+  $asker=nobody, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un Fonso veut exécuter Backup Helper sur studio
+  $asker=nobody, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper veut exécuter Backup Helper sur studio
+  $asker=program, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un Fonso veut exécuter Backup Helper sur studio
+  $asker=program, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper veut exécuter Backup Helper sur studio
+  $asker=program_on_home, $home=studio, $program=Backup Helper → Un programme sur studio veut exécuter Backup Helper
+  $asker=quick, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un Fonso veut exécuter Backup Helper sur studio
+  $asker=quick, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper veut exécuter Backup Helper sur studio
+  $asker=something_on_home, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un Fonso veut exécuter Backup Helper sur studio
+  $asker=something_on_home, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper veut exécuter Backup Helper sur studio
+  $asker=unknown_fonso, $device=android_phone, $home=studio, $program=Backup Helper → Un Fonso que ce téléphone ne connaît pas veut exécuter Backup Helper sur studio
+  $asker=unknown_fonso, $device=computer, $home=studio, $program=Backup Helper → Un Fonso que cet ordinateur ne connaît pas veut exécuter Backup Helper sur studio
+  $asker=unknown_fonso, $device=ipad, $home=studio, $program=Backup Helper → Un Fonso que cet iPad ne connaît pas veut exécuter Backup Helper sur studio
+  $asker=unknown_fonso, $device=iphone, $home=studio, $program=Backup Helper → Un Fonso que cet iPhone ne connaît pas veut exécuter Backup Helper sur studio
+  $asker=unknown_worker, $home=studio, $program=Backup Helper → Un agent auxiliaire veut exécuter Backup Helper sur studio
+  $asker=worker, $fonso=[unnamed], $home=studio, $program=Backup Helper → Un agent auxiliaire lancé par un Fonso veut exécuter Backup Helper sur studio
+  $asker=worker, $fonso=Juniper, $home=studio, $program=Backup Helper → Un agent auxiliaire lancé par Juniper veut exécuter Backup Helper sur studio
+
+signed/program_gets_password
+  $password=Harbour Studio, $program=Backup Helper → Backup Helper reçoit le mot de passe nommé « Harbour Studio ». CortexKit ne peut pas vérifier ce que Backup Helper en fait.
+
+signed/program_path
+  Programme
+
+signed/program_file
+  Fichier réel du programme
+
+signed/program_arguments
+  Arguments
+
+signed/program_no_arguments
+  Arguments : aucun
+
+signed/program_computer
+  Ordinateur
 
 signed/wants_sudo
   $asker=fonso, $fonso=[unnamed] → Un Fonso veut exécuter une commande en tant qu’administrateur

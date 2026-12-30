@@ -12,6 +12,16 @@ fn the_browser_permission_rows_match_their_filed_english_and_read_whole() {
     let list: Value = serde_json::from_str(ROWS).unwrap();
     let rows = list["grants"].as_array().unwrap();
     assert_eq!(rows.len(), 30);
+    let paused = rows
+        .iter()
+        .filter(|row| row["problem"]["reason"] == "catching_up");
+    assert_eq!(paused.clone().count(), 3);
+    for row in paused {
+        assert_eq!(
+            row["problem"]["text"],
+            "This permission is on hold while this computer checks for changes."
+        );
+    }
 
     let reader = |language| Reader {
         language,

@@ -67,15 +67,37 @@ chat_unsupported = Cette application ne sait pas lire les discussions sur ce ser
 chat_not_kept = Cette discussion n’est plus conservée.
 chat_archived = Le Fonso { $agent } est archivé.
 chat_unlocking = Cette discussion est encore en cours de déverrouillage après un redémarrage. Un nouvel essai se fera automatiquement.
-chat_not_backed_up = Les messages de cette discussion manquent sur cet ordinateur, et la sauvegarde ne les contient pas.
-chat_restoring = Cette discussion est en cours de restauration depuis la sauvegarde.
-chat_restore_folder = { $path ->
-    [missing] Cette discussion sera restaurée une fois son dossier choisi sur cet ordinateur.
-   *[other] Cette discussion sera restaurée une fois son dossier choisi sur cet ordinateur. Dossier d’origine : { $path }.
+chat_not_backed_up = { $computer ->
+     [here] Les messages de cette discussion manquent sur cet ordinateur, et la sauvegarde ne les contient pas.
+     [unnamed] Les messages de cette discussion manquent sur l’autre ordinateur, et la sauvegarde ne les contient pas.
+    *[other] Les messages de cette discussion manquent sur { $computer }, et la sauvegarde ne les contient pas.
 }
-chat_restore_in_use = L’ordinateur d’où vient la sauvegarde utilise encore cette discussion. Elle sera restaurée ici quelques minutes après l’arrêt de { -cortexkit } sur l’ordinateur d’origine.
+chat_restoring = Cette discussion est en cours de restauration depuis la sauvegarde.
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] Cette discussion sera restaurée une fois son dossier choisi sur cet ordinateur.
+           *[other] Cette discussion sera restaurée une fois son dossier choisi sur cet ordinateur. Dossier d’origine : { $path }.
+        }
+     [unnamed] { $path ->
+             [missing] Cette discussion sera restaurée une fois son dossier choisi sur l’autre ordinateur.
+            *[other] Cette discussion sera restaurée une fois son dossier choisi sur l’autre ordinateur. Dossier d’origine : { $path }.
+        }
+    *[other] { $path ->
+             [missing] Cette discussion sera restaurée une fois son dossier choisi sur { $computer }.
+            *[other] Cette discussion sera restaurée une fois son dossier choisi sur { $computer }. Dossier d’origine : { $path }.
+        }
+}
+chat_restore_in_use = { $computer ->
+     [here] L’ordinateur d’où vient la sauvegarde utilise encore cette discussion. Elle sera restaurée ici quelques minutes après l’arrêt de { -cortexkit } sur l’ordinateur d’origine.
+     [unnamed] L’ordinateur d’où vient la sauvegarde utilise encore cette discussion. Elle sera restaurée quelques minutes après l’arrêt de { -cortexkit } sur l’ordinateur d’origine.
+    *[other] L’ordinateur d’où vient la sauvegarde utilise encore cette discussion. Elle sera restaurée sur { $computer } quelques minutes après l’arrêt de { -cortexkit } sur l’ordinateur d’origine.
+}
 chat_restore_retrying = Cette discussion n’a pas encore pu être restaurée depuis la sauvegarde. { -cortexkit } continue d’essayer.
-chat_restore_needs_owner = Discussion lisible ici, mais sur cet ordinateur, personne n’est encore responsable du compte d’IA utilisé.
+chat_restore_needs_owner = { $computer ->
+     [here] Discussion lisible ici, mais sur cet ordinateur, personne n’est encore responsable du compte d’IA utilisé.
+     [unnamed] Discussion lisible ici, mais sur l’autre ordinateur, personne n’est encore responsable du compte d’IA utilisé.
+    *[other] Discussion lisible ici, mais sur { $computer }, personne n’est encore responsable du compte d’IA utilisé.
+}
 host_note_interrupted = Vous avez arrêté la réponse précédente.
 host_note_tool_interrupted = Vous avez arrêté la réponse pendant un appel d’outil.
 host_note_continued_after_interruption = La réponse a été coupée. Le Fonso a donc reçu une demande de continuer.
@@ -317,6 +339,19 @@ account_limit = { $window ->
     [credit] Pas de réponse : le compte du Fonso a épuisé son crédit.
    *[other] Pas de réponse : le compte du Fonso a atteint sa limite d’utilisation.
 }
+pool_reset_today = La prochaine réinitialisation d’une limite de compte a eu lieu à { $clock }.
+pool_reset_past = La prochaine réinitialisation d’une limite de compte a eu lieu { $reset_day } à { $clock }.
+pool_reset_soon = Prochaine réinitialisation d’une limite de compte dans moins d’une minute.
+pool_reset_minutes = Prochaine réinitialisation d’une limite de compte dans { NUMBER($minutes) } min.
+pool_reset_hours = { $minutes ->
+    [0] Prochaine réinitialisation d’une limite de compte dans { NUMBER($hours) } h, à { $clock }.
+   *[other] Prochaine réinitialisation d’une limite de compte dans { NUMBER($hours) } h { NUMBER($minutes) } min, à { $clock }.
+}
+pool_reset_days = { $days ->
+    [one] Prochaine réinitialisation d’une limite de compte dans { $days } jour, { $reset_day } à { $clock }.
+   *[other] Prochaine réinitialisation d’une limite de compte dans { $days } jours, { $reset_day } à { $clock }.
+}
+
 account_reset_today = La réinitialisation a eu lieu à { $clock }.
 account_reset_past = La réinitialisation a eu lieu { $reset_day } à { $clock }.
 account_reset_soon = La réinitialisation aura lieu dans moins d’une minute.
@@ -354,18 +389,31 @@ send_hold_line = { $until ->
     [restore] En attente de la restauration de cette discussion
    *[other] En attente de la réponse précédente
 }
-send_hold_vault = Il est verrouillé ou encore en cours de démarrage sur l’ordinateur du Fonso. Votre message partira automatiquement dès que le coffre sera ouvert.
+send_hold_vault = { $computer ->
+     [here] Il est verrouillé ou encore en cours de démarrage sur l’ordinateur du Fonso. Votre message partira automatiquement dès que le coffre sera ouvert.
+     [unnamed] Le « { -credential-vault } » sur l’autre ordinateur est verrouillé ou encore en cours de démarrage. Votre message partira quand le coffre sera prêt.
+    *[other] Le « { -credential-vault } » sur { $computer } est verrouillé ou encore en cours de démarrage. Votre message partira quand le coffre sera prêt.
+}
 send_hold_auth = { $hold_form ->
     [part] la dernière réponse de ce Fonso est en pause jusqu’à ce que sa session ou sa clé fonctionne à nouveau
-   *[sentence] La dernière réponse de ce Fonso est en pause jusqu’à ce que sa session ou sa clé fonctionne à nouveau.
+   *[sentence] { $fonso ->
+             [missing] La dernière réponse de ce Fonso est en pause jusqu’à ce que sa session ou sa clé fonctionne à nouveau.
+            *[other] La dernière réponse du Fonso { $fonso } est en pause jusqu’à ce que sa session ou sa clé fonctionne à nouveau.
+        }
 }
 send_hold_account = { $hold_form ->
     [part] la dernière réponse de ce Fonso est en pause jusqu’à ce qu’un compte d’IA ait de la marge
-   *[sentence] La dernière réponse de ce Fonso est en pause jusqu’à ce qu’un compte d’IA ait de la marge.
+   *[sentence] { $fonso ->
+             [missing] La dernière réponse de ce Fonso est en pause jusqu’à ce qu’un compte d’IA ait de la marge.
+            *[other] La dernière réponse du Fonso { $fonso } est en pause jusqu’à ce qu’un compte d’IA ait de la marge.
+        }
 }
 send_hold_spending = { $hold_form ->
     [part] une limite de dépenses met en pause la dernière réponse de ce Fonso
-   *[sentence] Une limite de dépenses met en pause la dernière réponse de ce Fonso.
+   *[sentence] { $fonso ->
+             [missing] Une limite de dépenses met en pause la dernière réponse de ce Fonso.
+            *[other] Une limite de dépenses met en pause la dernière réponse du Fonso { $fonso }.
+        }
 }
 send_hold_spend_check = { $hold_form ->
     [part] la dernière réponse de ce Fonso attend que vos dépenses puissent être vérifiées
@@ -377,15 +425,24 @@ send_hold_spending_unsettled = { $hold_form ->
 }
 send_hold_tool = { $hold_form ->
     [part] la dernière réponse de ce Fonso attend une approbation
-   *[sentence] La dernière réponse de ce Fonso attend une approbation.
+   *[sentence] { $fonso ->
+             [missing] La dernière réponse de ce Fonso attend une approbation.
+            *[other] La dernière réponse du Fonso { $fonso } attend une approbation.
+        }
 }
 send_hold_restart = { $hold_form ->
     [part] la dernière réponse de ce Fonso reprendra après un redémarrage
-   *[sentence] La dernière réponse de ce Fonso reprendra après un redémarrage.
+   *[sentence] { $fonso ->
+             [missing] La dernière réponse de ce Fonso reprendra après un redémarrage.
+            *[other] La dernière réponse du Fonso { $fonso } reprendra après un redémarrage.
+        }
 }
 send_hold_unknown = { $hold_form ->
     [part] la dernière réponse de ce Fonso est en pause
-   *[sentence] La dernière réponse de ce Fonso est en pause.
+   *[sentence] { $fonso ->
+             [missing] La dernière réponse de ce Fonso est en pause.
+            *[other] La dernière réponse du Fonso { $fonso } est en pause.
+        }
 }
 read_refused_permission = { $item ->
     [missing] Cet ordinateur n’a pas autorisé cette application à lire cette discussion.

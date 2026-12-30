@@ -31,7 +31,12 @@ const COMES_WITH: [(&str, &str, &str, &[&str]); 15] = [
         "identity",
         &["named"],
     ),
-    ("choose_computer_hub", "target", "choice", &["set"]),
+    (
+        "choose_computer_hub",
+        "target",
+        "choice",
+        &["set", "rejoin", "leave"],
+    ),
     (
         "give_group_operation",
         "devices",

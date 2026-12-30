@@ -1,6 +1,7 @@
 // Prints the Unicode ranges of the Swift runtime used to mark sandbox commands.
-// Run with Swift and redirect its output to crates/phone-approval/src/mark_ranges.rs.
-// Pass the example file as the sole argument to check its styles instead.
+// Run with Swift and redirect its output to crates/approval-marks/src/mark_ranges.rs.
+// Pass crates/phone-approval/tests/sandbox-lookalikes.txt as the sole argument instead
+// to check Swift’s character styles against the examples used by the Rust renderer.
 
 import Foundation
 

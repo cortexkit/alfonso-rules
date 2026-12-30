@@ -705,6 +705,40 @@ choose_computer_hub = { $choice ->
                 [missing] Einen Computer zur Zentrale für alle deine Computer machen?
                *[other] „{ $target }“ zur Zentrale für alle deine Computer machen?
             }
+        [rejoin] { $target ->
+                [missing] { $computer ->
+                        [here] Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                        [unnamed] Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                       *[other] Soll { $computer } den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                    }
+               *[other] { $computer ->
+                        [here] „{ $target }“ als Zentrale nutzen? Nur dieser Computer wechselt.
+                        [unnamed] Soll der anfragende Computer „{ $target }“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                       *[other] Soll { $computer } den Computer „{ $target }“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                    }
+            }
+        [rejoin_unnamed] { $computer ->
+                [here] Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                [unnamed] Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+               *[other] Soll { $computer } den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+            }
+        [leave] { $target ->
+                [missing] { $computer ->
+                        [here] Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
+                        [unnamed] Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                       *[other] Soll { $computer } nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                    }
+               *[other] { $computer ->
+                        [here] Soll dieser Computer statt „{ $target }“ wieder die eigene Zentrale nutzen? Nur er wechselt.
+                        [unnamed] Soll der anfragende Computer nicht mehr „{ $target }“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                       *[other] Soll { $computer } nicht mehr „{ $target }“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                    }
+            }
+        [leave_unnamed] { $computer ->
+                [here] Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
+                [unnamed] Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+               *[other] Soll { $computer } nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+            }
        *[clear] Keine Zentrale mehr für deine Computer verwenden?
     }
 confirm_pairing_with_other_computer = „{ $device }“ ({ $platform ->

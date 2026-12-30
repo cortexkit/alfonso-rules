@@ -1542,6 +1542,9 @@ release_withdrawn
     all: Yüklenmeyi bekleyen yeni sürüm artık sunulmuyor.
         help: Bir sonraki güncelleme en güncel sürümü getirir.
 
+remove_lost_computer
+    all: Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
+
 remove_lost_unavailable
     all: CortexKit uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
         short: Kayıp bilgisayar geri yükleme sırasında kaldırılamıyor

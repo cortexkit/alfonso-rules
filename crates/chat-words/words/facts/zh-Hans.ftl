@@ -67,15 +67,37 @@ chat_unsupported = 这个应用无法从服务器读取这段聊天。
 chat_not_kept = 这段聊天已不再保留。
 chat_archived = { $agent } 已归档。
 chat_unlocking = 重新启动后，这段聊天仍在解锁。应用会自动重试。
-chat_not_backed_up = 这台电脑上找不到这段聊天的消息，备份中也没有。
-chat_restoring = 正在从备份恢复这段聊天。
-chat_restore_folder = { $path ->
-    [missing] 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。
-   *[other] 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 { $path }。
+chat_not_backed_up = { $computer ->
+     [here] 这台电脑上找不到这段聊天的消息，备份中也没有。
+     [unnamed] 那台电脑上找不到这段聊天的消息，备份中也没有。
+    *[other] { $computer } 上找不到这段聊天的消息，备份中也没有。
 }
-chat_restore_in_use = 备份来源电脑仍在使用这段聊天。那台电脑上的 { -cortexkit } 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+chat_restoring = 正在从备份恢复这段聊天。
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。
+           *[other] 在这台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 { $path }。
+        }
+     [unnamed] { $path ->
+             [missing] 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。
+            *[other] 在那台电脑上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 { $path }。
+        }
+    *[other] { $path ->
+             [missing] 在 { $computer } 上为这段聊天选好文件夹后，聊天就会恢复。
+            *[other] 在 { $computer } 上为这段聊天选好文件夹后，聊天就会恢复。原来的文件夹是 { $path }。
+        }
+}
+chat_restore_in_use = { $computer ->
+     [here] 备份来源电脑仍在使用这段聊天。那台电脑上的 { -cortexkit } 停止运行后，再过几分钟，这段聊天就会在这里恢复。
+     [unnamed] 备份来源电脑仍在使用这段聊天。原电脑上的 { -cortexkit } 停止运行后，再过几分钟，这段聊天就会恢复。
+    *[other] 备份来源电脑仍在使用这段聊天。原电脑上的 { -cortexkit } 停止运行后，再过几分钟，这段聊天就会在 { $computer } 上恢复。
+}
 chat_restore_retrying = 还无法从备份恢复这段聊天。{ -cortexkit } 会继续尝试。
-chat_restore_needs_owner = 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+chat_restore_needs_owner = { $computer ->
+     [here] 可以在这里阅读这段聊天，但这台电脑上还没有人负责它使用的账户。
+     [unnamed] 可以在这里阅读这段聊天，但那台电脑上还没有人负责它使用的账户。
+    *[other] 可以在这里阅读这段聊天，但 { $computer } 上还没有人负责它使用的账户。
+}
 host_note_interrupted = 你停止了上一条回复。
 host_note_tool_interrupted = 你在工具调用期间停止了回复。
 host_note_continued_after_interruption = 回复中断了，因此已要求这个 Fonso 继续。
@@ -313,6 +335,16 @@ account_limit = { $window ->
     [credit] 没有回复：这个 Fonso 的账户余额已用完。
    *[other] 没有回复：这个 Fonso 的账户已达到用量限额。
 }
+pool_reset_today = 最近一次账户限额重置已于 { $clock } 发生。
+pool_reset_past = 最近一次账户限额重置已于{ $reset_day } { $clock } 发生。
+pool_reset_soon = 距下次账户限额重置不到一分钟。
+pool_reset_minutes = 距下次账户限额重置还有 { NUMBER($minutes) } 分钟。
+pool_reset_hours = { $minutes ->
+    [0] 距下次账户限额重置还有 { NUMBER($hours) } 小时，重置时间为 { $clock }。
+   *[other] 距下次账户限额重置还有 { NUMBER($hours) } 小时 { NUMBER($minutes) } 分钟，重置时间为 { $clock }。
+}
+pool_reset_days = 距下次账户限额重置还有 { $days } 天，重置时间为{ $reset_day } { $clock }。
+
 account_reset_today = 限额已于 { $clock } 重置。
 account_reset_past = 限额已于{ $reset_day } { $clock } 重置。
 account_reset_soon = 限额将在一分钟内重置。
@@ -346,18 +378,31 @@ send_hold_line = { $until ->
     [restore] 正在等待这段聊天恢复
    *[other] 正在等待上一条回复
 }
-send_hold_vault = 保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。
+send_hold_vault = { $computer ->
+     [here] 保险库在这个 Fonso 所在的电脑上已锁定，或仍在启动。保险库就绪后，你的消息会自动发出。
+     [unnamed] 那台电脑上的“{ -credential-vault }”已锁定或仍在启动。保险库就绪后，你的消息就会发出。
+    *[other] { $computer } 上的“{ -credential-vault }”已锁定或仍在启动。保险库就绪后，你的消息就会发出。
+}
 send_hold_auth = { $hold_form ->
     [part] 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续
-   *[sentence] 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
+   *[sentence] { $fonso ->
+             [missing] 这个 Fonso 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
+            *[other] { $fonso } 的上一条回复已暂停，等它的登录或密钥恢复可用后才会继续。
+        }
 }
 send_hold_account = { $hold_form ->
     [part] 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续
-   *[sentence] 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+   *[sentence] { $fonso ->
+             [missing] 这个 Fonso 的上一条回复已暂停，等有模型账户可用后才会继续。
+            *[other] { $fonso } 的上一条回复已暂停，等有模型账户可用后才会继续。
+        }
 }
 send_hold_spending = { $hold_form ->
     [part] 由于支出限额，这个 Fonso 的上一条回复已暂停
-   *[sentence] 由于支出限额，这个 Fonso 的上一条回复已暂停。
+   *[sentence] { $fonso ->
+             [missing] 由于支出限额，这个 Fonso 的上一条回复已暂停。
+            *[other] 由于支出限额，{ $fonso } 的上一条回复已暂停。
+        }
 }
 send_hold_spend_check = { $hold_form ->
     [part] 这个 Fonso 的上一条回复正在等待，直到可以检查你的支出
@@ -369,15 +414,24 @@ send_hold_spending_unsettled = { $hold_form ->
 }
 send_hold_tool = { $hold_form ->
     [part] 这个 Fonso 的上一条回复正在等待你批准
-   *[sentence] 这个 Fonso 的上一条回复正在等待你批准。
+   *[sentence] { $fonso ->
+             [missing] 这个 Fonso 的上一条回复正在等待你批准。
+            *[other] { $fonso } 的上一条回复正在等待你批准。
+        }
 }
 send_hold_restart = { $hold_form ->
     [part] 重新启动后，这个 Fonso 的上一条回复会继续
-   *[sentence] 重新启动后，这个 Fonso 的上一条回复会继续。
+   *[sentence] { $fonso ->
+             [missing] 重新启动后，这个 Fonso 的上一条回复会继续。
+            *[other] 重新启动后，{ $fonso } 的上一条回复会继续。
+        }
 }
 send_hold_unknown = { $hold_form ->
     [part] 这个 Fonso 的上一条回复已暂停
-   *[sentence] 这个 Fonso 的上一条回复已暂停。
+   *[sentence] { $fonso ->
+             [missing] 这个 Fonso 的上一条回复已暂停。
+            *[other] { $fonso } 的上一条回复已暂停。
+        }
 }
 read_refused_permission = { $item ->
     [missing] 这台电脑不允许这个应用读取这段聊天。

@@ -121,6 +121,11 @@ exceeds_allowance = Esto superaría un presupuesto de contenido multimedia.
 exceeds_limit = Esto superaría un límite de gasto.
 extra_run = Extra solo para esta ejecución
 extra_step = Extra solo para este paso
+images = { $count ->
+        [one] { $count } imagen
+        [many] { $count } de imágenes
+       *[other] { $count } imágenes
+    }
 limit_amount = { $period ->
         [day] { $scope ->
             [overall] Tu límite diario es de { $limit }.
@@ -165,7 +170,24 @@ limit_used = { $period ->
         }
     }
 make_for = ¿Crear «{ $output }» por { $amount }?
+make_images = { $count ->
+        [one] ¿Crear { $count } imagen?
+        [many] ¿Crear { $count } de imágenes?
+       *[other] ¿Crear { $count } imágenes?
+    }
+make_music = { $count ->
+        [one] ¿Crear { $count } pieza musical?
+        [many] ¿Crear { $count } de piezas musicales?
+       *[other] ¿Crear { $count } piezas musicales?
+    }
 make_output = ¿Crear «{ $output }»?
+make_speech = ¿Convertir el texto en voz?
+make_transcript = ¿Transcribir lo que se dice en la grabación?
+make_videos = { $count ->
+        [one] ¿Crear { $count } vídeo?
+        [many] ¿Crear { $count } de vídeos?
+       *[other] ¿Crear { $count } vídeos?
+    }
 media_allowance = { $kind ->
         [media] { $media_scope ->
             [overall] Presupuesto general de contenido multimedia
@@ -206,6 +228,7 @@ media_allowance = { $kind ->
     }
 media_balance = Límite { $limit }; restante { $left }
 media_cost = Coste estimado: { $estimate }; importe que se reservaría: { $reserve }
+media_length = { $duration }
 media_limit = { $period ->
         [day] { $scope ->
             [overall] Límite diario general
@@ -221,9 +244,15 @@ media_limit = { $period ->
         }
     }
 media_reservation = Coste estimado: { $estimate }. Importe que se reservaría: { $reserve }.
+media_size = { $width } × { $height }
 media_title = ¿Permitir el gasto en contenido multimedia?
 model = Modelo
 monthly_limit = Límite mensual
+music_pieces = { $count ->
+        [one] { $count } pieza musical
+        [many] { $count } de piezas musicales
+       *[other] { $count } piezas musicales
+    }
 need_approval = Por qué se necesita aprobación
 no_allowance = No hay ningún presupuesto de contenido multimedia fijado.
 not_known = Desconocido
@@ -267,7 +296,17 @@ run_over_limit = ¿Permitir a esta ejecución hasta { $extra } por encima del l�
 run_title = ¿Permitir hasta { $extra } extra para esta ejecución?
 search_resume = De lo contrario, ese programa tendrá que retomar la misma búsqueda.
 search_waiting = «Permitir una vez» inicia esta búsqueda si el programa que la solicitó sigue esperando.
+speech_clips = { $count ->
+        [one] { $count } clip de voz
+        [many] { $count } de clips de voz
+       *[other] { $count } clips de voz
+    }
 spending_limit = Límite de gasto
+spoken_characters = { $count ->
+        [one] { $count } carácter
+        [many] { $count } de caracteres
+       *[other] { $count } caracteres
+    }
 step_above_limit = { $period ->
         [day] ¿Permitir solo este paso, aunque supere hoy el límite en { $extra }?
        *[month] ¿Permitir solo este paso, aunque supere este mes el límite en { $extra }?
@@ -281,3 +320,13 @@ step_from_total = ¿Permitir a este paso hasta { $extra } por encima de los { $t
 step_over_limit = ¿Permitir a este paso hasta { $extra } por encima del límite?
 step_title = ¿Permitir { $extra } extra para este paso?
 tracker = { -spending-tracker }
+transcripts = { $count ->
+        [one] { $count } transcripción
+        [many] { $count } de transcripciones
+       *[other] { $count } transcripciones
+    }
+videos = { $count ->
+        [one] { $count } vídeo
+        [many] { $count } de vídeos
+       *[other] { $count } vídeos
+    }

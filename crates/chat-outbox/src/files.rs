@@ -237,7 +237,7 @@ fn is_the_same(given: &[Part], parts: &[Part]) -> bool {
 }
 
 /// White space alone is nothing that a computer takes for words.
-fn has_words(text: &str) -> bool {
+pub(crate) fn has_words(text: &str) -> bool {
     !text.trim().is_empty()
 }
 
@@ -284,6 +284,8 @@ pub(crate) fn stop(why: FileTrouble, code: Option<String>) -> Stop {
     Stop {
         why: Why::File(why),
         code,
+        causes: None,
+        account_reset_at_ms: None,
         again,
         is_final: false,
     }

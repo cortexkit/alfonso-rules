@@ -52,6 +52,14 @@ download_failed
     program without a name: newer-than-this konnte nicht heruntergeladen werden.
         help: Prüfe die Internetverbindung dieses Computers und starte dann den Download noch einmal.
 
+effort_unavailable
+    all: Claude Code konnte xhigh mit Claude Opus 5 bei Z.AI nicht verwenden.
+        help: Wähle einen anderen Denkaufwand.
+    program without a name: newer-than-this konnte xhigh mit Claude Opus 5 bei Z.AI nicht verwenden.
+        help: Wähle einen anderen Denkaufwand.
+    provider without a name: Claude Code konnte xhigh mit Claude Opus 5 bei Newer Than This nicht verwenden.
+        help: Wähle einen anderen Denkaufwand.
+
 events_not_kept
     all: Einige Neuigkeiten über Chats konnten nicht aufgezeichnet werden. Eine Liste zeigt vielleicht etwas Veraltetes.
         help: Öffne den Chat, um zu sehen, wie es wirklich steht.

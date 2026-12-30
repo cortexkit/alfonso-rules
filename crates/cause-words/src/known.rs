@@ -67,6 +67,15 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
             (_, None) if wanted.is_optional => None,
             // A value that is missing, or that has another form than the list says, makes it a code that nobody knows here.
             (_, None) => return None,
+            // Whatever a newer version waits for, this work is still waiting for a model.
+            (Kind::Choice(options), Some(Value::String(awaited)))
+                if module == "prefrontal"
+                    && cause.code == "task_waits_for_model"
+                    && wanted.name == "waits_for"
+                    && !options.contains(&awaited.as_str()) =>
+            {
+                Some(Filling::choice("other"))
+            }
             (Kind::Choices(options), Some(Value::Choices { choices, total })) => {
                 let filling = fill::choices_value(options, choices, *total, false)?;
                 if filling.is_none() && !wanted.is_optional {

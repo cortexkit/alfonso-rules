@@ -38,10 +38,13 @@ pub struct Author {
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum NoDoes {
     /// The computer puts the approved settings back.
-    #[default]
     PutsBack,
     /// The file belongs to a project, and the computer never writes there: it stays as it is, and its new values have no effect.
     LeavesTheFile,
+    /// The computer hasn't said it. The services of CortexKit up to 0.25.60 don't, and most of theirs put the approved settings back. But a
+    /// program that applies its change only after the answer hasn't written anything yet, and then nothing is put back.
+    #[default]
+    NotSaid,
     /// Something else, which this version doesn't know. Only that it isn't "put back" is certain.
     NotKnown,
 }
@@ -73,7 +76,7 @@ impl NoDoes {
             };
         }
         if !card.has("answerNote") {
-            return Self::PutsBack;
+            return Self::NotSaid;
         }
         let fits = card.glance::<String>("answerNote").as_deref() == Some(NOTE)
             && ANSWERS.iter().all(|(id, words)| label(id) == Some(*words));

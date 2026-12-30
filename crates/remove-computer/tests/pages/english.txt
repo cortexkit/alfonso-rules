@@ -1,0 +1,312 @@
+before the service answered
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  busy   Remove it
+  close  Keep it
+
+the service didn’t answer
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   Your account didn’t answer, so nothing can be removed now.
+  button Try again
+  close  Keep it
+
+the question
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+something changed
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   Something changed on your account. Read it again.
+  line   After this, none of your devices can approve a new one.
+  busy   Remove it
+  close  Keep it
+
+too late
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   That took too long, so nothing was removed. You can still do it.
+  line   After this, none of your devices can approve a new one.
+  busy   Remove it
+  close  Keep it
+
+unknown
+  title  It isn’t known whether Laptop was removed
+  text   Your account didn’t answer. Try again: it can’t be removed twice.
+  button Try again
+  close  Close
+
+removed
+  title  Laptop is removed from your account
+  text   It has lost its connection to your other devices.
+  others Other connections
+  others Alfonso on a computer, or an older version of CortexKit, can have a connection of its own in your account. Remove one only if it belonged to Laptop.
+  others Remove…
+  keys   Change the keys and passwords that it had
+  keys   Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+  keys   Open Sign-ins & keys
+  close  Done
+
+removed, some devices don’t know it yet
+  title  Laptop is removed from your account
+  text   It has lost its connection to your other devices. Devices that are switched off hear of it when they connect again.
+  others Other connections
+  others Alfonso on a computer, or an older version of CortexKit, can have a connection of its own in your account. Remove one only if it belonged to Laptop.
+  others Remove…
+  keys   Change the keys and passwords that it had
+  keys   Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+  keys   Open Sign-ins & keys
+  close  Done
+
+one entry
+  title  Laptop’s connection was removed
+  text   Its other entry may still be in your account. Check with “ck account” on a computer.
+  others Other connections
+  others Alfonso on a computer, or an older version of CortexKit, can have a connection of its own in your account. Remove one only if it belonged to Laptop.
+  others Remove…
+  keys   Change the keys and passwords that it had
+  keys   Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+  keys   Open Sign-ins & keys
+  close  Done
+
+gone
+  title  Laptop is no longer in this list
+  text   Its other entry may still be in your account. Check with “ck account” on a computer.
+  close  Close
+
+a phone
+  title  This phone can’t remove it
+  text   Remove a phone on one of your computers.
+  close  Close
+
+too many
+  title  Laptop wasn’t removed
+  text   There were too many tries. Try again later.
+  close  Close
+
+no key
+  title  Laptop wasn’t removed
+  text   This phone can’t approve anything for your account yet.
+  close  Close
+
+this phone was removed
+  title  Laptop wasn’t removed
+  text   This phone was removed from your account.
+  close  Close
+
+refused
+  title  Laptop wasn’t removed
+  text   Your account refused this.
+  close  Close
+
+1 Fonsos
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+      -  Cedar. It works on that computer and won’t show in this app any more.
+  amber  Lost if you remove it
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+2 Fonsos
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+      -  Cedar and Mae. They work on that computer and won’t show in this app any more.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+3 Fonsos
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+      -  Cedar, Mae and Juniper. They work on that computer and won’t show in this app any more.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+6 Fonsos
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+      -  Cedar, Mae and 4 more. They work on that computer and won’t show in this app any more.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+four keys
+  title  Laptop is removed from your account
+  text   It has lost its connection to your other devices.
+  others Other connections
+  others Alfonso on a computer, or an older version of CortexKit, can have a connection of its own in your account. Remove one only if it belonged to Laptop.
+  others Remove…
+  keys   Change the keys and passwords that it had
+  keys   Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+      - OpenAI: API key
+      - Google: Sign-in
+      - sudo: Password on Studio
+      - build-key: API key for Fonsos
+      ?  This list may be incomplete. Check your other computers, too.
+  keys   Open the list
+  close  Done
+
+seven keys
+  title  Laptop is removed from your account
+  text   It has lost its connection to your other devices.
+  others Other connections
+  others Alfonso on a computer, or an older version of CortexKit, can have a connection of its own in your account. Remove one only if it belonged to Laptop.
+  others Remove…
+  keys   Change the keys and passwords that it had
+  keys   Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+      - OpenAI: API key
+      - Google: Sign-in
+      - sudo: Password on Studio
+      +  4 more
+      ?  This list may be incomplete. Check your other computers, too.
+  keys   Open the list
+  close  Done
+
+the list
+  title  Keys and passwords to change
+  text   Laptop had these. Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+      -  OpenAI
+         API key
+         Not changed yet
+      -  Google
+         Sign-in
+         Not changed yet
+      -  sudo
+         Password on Studio
+         Not changed yet
+      -  build-key
+         API key for Fonsos
+         Not changed yet
+      -  shop.example.com
+         Website login
+         Not changed yet
+      -  ssh
+         Password on a computer
+         Not changed yet
+      -  deploy-key
+         Not changed yet
+  text   This list may be incomplete. Check your other computers, too.
+  button Delete this list
+  card   7 keys and passwords to change
+         Laptop had them.
+
+the list
+  title  Keys and passwords to change
+  text   Laptop had these. Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+      x  OpenAI
+         API key
+         Changed
+      -  Google
+         Sign-in
+         Not changed yet
+      -  sudo
+         Password on Studio
+         Not changed yet
+      -  build-key
+         API key for Fonsos
+         Not changed yet
+      -  shop.example.com
+         Website login
+         Not changed yet
+      -  ssh
+         Password on a computer
+         Not changed yet
+      -  deploy-key
+         Not changed yet
+  text   This list may be incomplete. Check your other computers, too.
+  button Delete this list
+  card   6 keys and passwords to change
+         Laptop had them.
+
+the list
+  title  Keys and passwords to change
+  text   Laptop had these. Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.
+      x  OpenAI
+         API key
+         Changed
+      x  Google
+         Sign-in
+         Changed
+      x  sudo
+         Password on Studio
+         Changed
+      x  build-key
+         API key for Fonsos
+         Changed
+      x  shop.example.com
+         Website login
+         Changed
+      x  ssh
+         Password on a computer
+         Changed
+      -  deploy-key
+         Not changed yet
+  text   This list may be incomplete. Check your other computers, too.
+  button Delete this list
+  card   1 key or password to change
+         Laptop had it.
+
+Text: Did you lose it, sell it or give it away? Then remove it from your account, too. That ends its connection to your other devices.
+Button: Remove from your account…
+Unpaired: Don’t have this computer any more?
+UnpairedLink: Remove it from your account…

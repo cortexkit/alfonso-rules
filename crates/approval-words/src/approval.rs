@@ -2,9 +2,9 @@
 
 use phone_approval::{
     AtVault, By, CardText, Change, Check, CheckAbout, Choosing, Comparison, End, Ending, Field,
-    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, NoCheck, Offer, OnlyDecline, Outcome,
-    Page, PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State,
-    TextIs, Thing, Ticked, TicksAllow, ToRead, Who, Without,
+    FieldState, Fonso, ForGood, Gone, Kind, Line, Media, Offer, OnlyDecline, Outcome, Page,
+    PageReading, Pale, Place, Programs, ProgramsAre, Section, Settled, Silence, State, TextIs,
+    Thing, Ticked, TicksAllow, ToRead, Who, Without,
 };
 use phone_signed::{Facts, Lasts, VaultChange};
 
@@ -106,8 +106,6 @@ pub struct Head {
     pub place: Sentence,
     /// Where the card was asked, when that isn't the scope of the answer.
     pub asked_on: Option<Sentence>,
-    /// A warning that the request gives itself another name than the one in the [`title`](Self::title).
-    pub calls_itself: Option<Sentence>,
     /// The part of CortexKit that has filed a Fonso's request.
     pub filed_by: Option<Sentence>,
 }
@@ -277,6 +275,27 @@ pub enum CheckTitle {
 pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
     let lang = crate::language(app.language);
     let page = reading.page();
+    let transfer = match page
+        .signed
+        .as_ref()
+        .and_then(|signed| signed.facts.as_deref())
+    {
+        Some(Facts::RecoveryTransfer(transfer)) => Some(transfer),
+        _ => None,
+    };
+    let description =
+        transfer.and_then(|transfer| crate::transfer::description(lang, transfer.names.as_ref()?));
+    let unnamed;
+    let page = if transfer.is_some() && description.is_none() {
+        // The outcome and reasons still render, but must not reveal a name outside the description.
+        unnamed = Page {
+            place: Place::On(String::new()),
+            ..page.clone()
+        };
+        &unnamed
+    } else {
+        page
+    };
     let mut question = question(page, app);
     let options = page
         .options
@@ -360,7 +379,10 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
             .only_decline
             .and_then(|one| only_decline(lang, one, page, app.device)),
         danger,
-        signed: page.signed.as_ref().map(|one| signed::show(one, page, app)),
+        signed: page
+            .signed
+            .as_ref()
+            .map(|one| signed::show(one, page, description, app)),
         try_again: (matches!(page.state, State::Away | State::NotKnown)
             || page
                 .text
@@ -498,13 +520,6 @@ fn head(lang: Language, page: &Page) -> Head {
         work,
         place,
         asked_on,
-        calls_itself: quoted(
-            lang,
-            page.request_calls_itself
-                .as_ref()
-                .map(|text| text.text.as_str()),
-        )
-        .map(|name| w::approval::request_calls_itself(lang, name)),
         filed_by: name(
             page.filed_by.as_ref().map(|text| text.text.as_str()),
             Of::Program,
@@ -563,6 +578,14 @@ fn state(lang: Language, page: &Page, device: Device) -> Option<Heading> {
                     outcome(lang, settled, kind, facts),
                 ))
             }
+        }
+        State::Unreadable
+            if page
+                .what
+                .as_ref()
+                .is_some_and(|what| what.kind == Kind::RecoveryTransfer) =>
+        {
+            None
         }
         State::Unreadable => single(w::approval::approval_elsewhere),
         State::Gone(gone) => match gone {
@@ -673,6 +696,7 @@ fn ending(lang: Language, settled: &Settled, kind: Option<&Kind>) -> Sentence {
                 ),
             )
         }),
+        Ending::ApprovalRecorded => w::approval::approval_recorded(lang),
         Ending::Declined(choice) => answered(choice).unwrap_or_else(|| {
             render(
                 lang,
@@ -711,9 +735,13 @@ fn outcome(
     kind: Option<&Kind>,
     facts: Option<&Facts>,
 ) -> Option<Sentence> {
+    if kind == Some(&Kind::RecoveryTransfer) {
+        return None;
+    }
     match settled.how {
         Ending::Allowed(_) => {}
-        Ending::Declined(_)
+        Ending::ApprovalRecorded
+        | Ending::Declined(_)
         | Ending::Unclear(_)
         | Ending::Expired
         | Ending::Withdrawn
@@ -811,13 +839,7 @@ fn line(lang: Language, line: &Line, page: &Page, device: Device) -> Sentence {
         Line::WrongChoices { .. } => w::approval::line_wrong_choices(lang),
         Line::NothingApproved => w::approval::line_nothing_approved(lang),
         Line::ConfirmationNowNeeded => w::approval::line_confirmation_now_needed(lang),
-        Line::NoCheck(NoCheck::NoScreenLock) => {
-            w::approval::line_no_screen_lock(lang, device.into())
-        }
-        Line::NoCheck(NoCheck::NoFinger) => w::approval::line_no_finger(lang, device.into()),
-        Line::NoCheck(NoCheck::NoSensor) => w::approval::line_no_sensor(lang, device.into()),
-        Line::NoCheck(NoCheck::KeyGone) => w::approval::line_key_gone(lang, device.into()),
-        Line::NoCheck(NoCheck::Other) => w::approval::line_no_check(lang, device.into()),
+        Line::NoCheck(why) => super::outside::no_check(lang, *why, device),
         Line::NotOffered => w::approval::line_not_offered(lang),
         Line::PhoneNotAccepted => {
             w::approval::line_phone_not_accepted(lang, device.into(), home_name(name, None))
@@ -961,6 +983,7 @@ fn question(page: &Page, app: &App<'_>) -> Option<Heading> {
         | Kind::Settings
         | Kind::SecretUse
         | Kind::VaultAccess
+        | Kind::RecoveryTransfer
         | Kind::RecoveryFile
         | Kind::Other(_) => None,
     }
@@ -1187,7 +1210,15 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
         .signs
         .as_ref()
         .and_then(|signs| signs.choice.as_deref());
-    let title = if media_of(page).is_some() {
+    let title = if page
+        .what
+        .as_ref()
+        .is_some_and(|what| what.kind == Kind::RecoveryTransfer)
+    {
+        (!offer.allows)
+            .then(|| crate::transfer::decline(lang))
+            .flatten()
+    } else if media_of(page).is_some() {
         Some(render(
             lang,
             if offer.allows {
@@ -1208,7 +1239,8 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
                 | Facts::Permissions(_)
                 | Facts::Install(_)
                 | Facts::SecretUse(_)
-                | Facts::VaultAccess(_),
+                | Facts::VaultAccess(_)
+                | Facts::RecoveryTransfer(_),
             )
             | None => 0,
         };

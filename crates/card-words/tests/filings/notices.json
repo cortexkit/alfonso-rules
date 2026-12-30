@@ -1,5 +1,151 @@
 [
  {
+  "case": "waiting-for-payment-choice",
+  "words": {
+   "title": { "code": "work_waits_for_paid_choice" },
+   "body": { "code": "work_waits_for_paid_choice_more" }
+  }
+ },
+ {
+  "case": "waiting-for-restored-chat",
+  "words": {
+   "title": {
+    "code": "fonso_admission_wait_notice",
+    "values": {
+     "fonsos": {
+      "names": ["Juniper", "Moss"],
+      "total": 2
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_admission_wait_notice_more",
+    "values": {
+     "reason": "restored_chat_pending"
+    }
+   }
+  }
+ },
+ {
+  "case": "project-folder-gone",
+  "words": {
+   "title": {
+    "code": "project_folder_gone"
+   },
+   "body": {
+    "code": "project_folder_gone_more",
+    "values": {
+     "folder": "/work/garden"
+    }
+   }
+  }
+ },
+ {
+  "case": "worker-folder-not-joined",
+  "words": {
+   "title": {
+    "code": "worker_folder_not_joined"
+   },
+   "body": {
+    "code": "worker_folder_not_joined_more",
+    "values": {
+     "folder": "/work/copies/garden-1"
+    }
+   }
+  }
+ },
+ {
+  "case": "own-files-archive-none",
+  "words": {
+   "title": {
+    "code": "fonso_files_not_archived",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "how": "all"
+    }
+   },
+   "body": {
+    "code": "fonso_files_not_archived_more",
+    "values": {
+     "folder": "/work/Mara"
+    }
+   }
+  }
+ },
+ {
+  "case": "own-files-archive-some",
+  "words": {
+   "title": {
+    "code": "fonso_files_not_archived",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "how": "some"
+    }
+   },
+   "body": {
+    "code": "fonso_files_left_more",
+    "values": {
+     "count": 1,
+     "files": "notes.txt",
+     "folder": "/work/Mara"
+    }
+   }
+  }
+ },
+ {
+  "case": "own-files-move-some",
+  "words": {
+   "title": {
+    "code": "fonso_files_stayed_some",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_files_left_more",
+    "values": {
+     "folder": "/work/Mara",
+     "files": "notes.txt, draft.md, …",
+     "count": 7
+    }
+   }
+  }
+ },
+ {
+  "case": "own-files-move-not-written",
+  "words": {
+   "title": {
+    "code": "fonso_files_not_written",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     }
+    }
+   },
+   "body": {
+    "code": "fonso_files_not_written_more",
+    "values": {
+     "fonso": {
+      "id": "head-a",
+      "name": "Mara"
+     },
+     "count": 7,
+     "files": "notes.txt, draft.md, …"
+    }
+   }
+  }
+ },
+ {
   "case": "change-not-possible-unknown-chat",
   "words": {
    "title": {

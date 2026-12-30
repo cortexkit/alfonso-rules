@@ -1,5 +1,7 @@
 account_not_enabled = Esta cuenta no tiene acceso a «{ -remote-builds }».
     .help = Inicia sesión con una cuenta que tenga acceso.
+account_permission_missing = «{ -remote-builds }» no tiene permiso para usar tu cuenta de { -cortexkit }.
+    .help = Comprueba la instalación de «{ -remote-builds }».
 account_unavailable = El servicio de cuentas no pudo confirmar tu sesión para «{ -remote-builds }».
     .help = Comprueba la conexión de red. «{ -remote-builds }» lo seguirá intentando.
 build_service_unavailable = El servicio de compilación no está disponible, así que no se pudo comprobar tu cuenta. La comprobación fallida no detiene las compilaciones que ya están en marcha.

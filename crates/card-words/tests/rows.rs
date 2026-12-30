@@ -1,6 +1,6 @@
 //! Rows on the page of the permissions. The invented ones take phrases of another kind; the recorded ones have their keeper's own.
 
-use std::{fs, path::Path};
+use std::{collections::BTreeSet, fs, path::Path};
 
 use card_words::{Reader, Text, Unreadable, Where, Why, Words, explain_row, on_computer, read_row};
 use cause_words::PhraseProblem;
@@ -153,8 +153,8 @@ fn a_row_with_a_gap_stays_english() {
     );
 }
 
-/// Every row that a keeper of permissions has recorded reads whole in every language, and its English is the one that came. Only the lists
-/// of programs differ: the recording joins them with a comma, and a sentence with "and". A row that came without words stays as it came.
+/// Every translated row must reproduce the recorded English, including lists of programs and checkouts.
+/// Rows without phrases keep the text that came with them.
 #[test]
 fn the_recorded_rows_say_exactly_what_their_words_say() {
     let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/permission-rows");
@@ -179,12 +179,7 @@ fn the_recorded_rows_say_exactly_what_their_words_say() {
             }
             let words = explain_row(row, &keeper, &Where::Here, &reader(Language::English));
             let words = words.unwrap_or_else(|wrong| panic!("{keeper} {id}: {wrong:?}"));
-            let differs = words.first_difference(zone()).is_some();
-            assert_eq!(
-                differs,
-                id.as_str().unwrap().starts_with("aftg_programs"),
-                "{keeper} {id}"
-            );
+            assert_eq!(words.first_difference(zone()), None, "{keeper} {id}");
             for language in Language::ALL {
                 let has = read_row(row, &keeper, &Where::Here, &reader(language)).is_some();
                 assert_eq!(has, language != Language::English, "{keeper} {id}");
@@ -198,6 +193,146 @@ fn the_recorded_rows_say_exactly_what_their_words_say() {
         without_words,
         ["plxr_sample_57", "plx_sample_77", "plx_sample_78"]
     );
+}
+
+/// The rows of Service Connections about its tools: for whom each one counts, whether it allows, one tool or all, and which destination.
+/// The approved sentences are written out here, so this test also fails when the words and the recording are changed in the same way.
+#[test]
+fn the_recorded_rows_name_the_destination_of_a_tool_call() {
+    let recording = include_str!("../fixtures/permission-rows/plexus.json");
+    let recording: Value = serde_json::from_str(recording).unwrap();
+    let rows = recording["result"]["grants"].as_array().unwrap();
+    let mut approved = Vec::new();
+    for (ending, may, may_not) in [
+        ("", "Cedar may", "Cedar may not"),
+        ("_any", "Any Fonso may", "No Fonso may"),
+        (
+            "_no_fonso",
+            "Tool calls without a Fonso may",
+            "Tool calls without a Fonso may not",
+        ),
+    ] {
+        for (code, what) in [
+            ("may_use_tool", "use “Write note” in Files without asking"),
+            ("may_use_all", "use all tools in Files without asking"),
+            ("may_not_use_tool", "use “Write note” in Files"),
+            ("may_not_use_all", "use any tool in Files"),
+        ] {
+            let who = if code.starts_with("may_not") {
+                may_not
+            } else {
+                may
+            };
+            approved.push((format!("row_{code}{ending}"), None, format!("{who} {what}")));
+            for (place, destination) in [
+                ("exact", "example.com"),
+                ("subdomains", "example.com or one of its subdomains"),
+                ("everyone_at", "anyone at example.com"),
+            ] {
+                approved.push((
+                    format!("row_{code}_for{ending}"),
+                    Some(place),
+                    format!("{who} {what} when the destination is {destination}"),
+                ));
+            }
+        }
+    }
+    for language in Language::ALL {
+        let mut different = BTreeSet::new();
+        for (code, place, sentence) in &approved {
+            let row = rows.iter().find(|row| {
+                let phrase = &row["words"]["scope_label"];
+                phrase["code"] == json!(code) && phrase["values"]["place"].as_str() == *place
+            });
+            let row = row.unwrap_or_else(|| panic!("no row with {code} {place:?}"));
+            let words = explain_row(row, "plexus", &Where::Here, &reader(language)).unwrap();
+            let scope = said(words.scope());
+            if language == Language::English {
+                assert_eq!(&scope, sentence, "{code} {place:?}");
+                assert_eq!(row["scope_label"], json!(sentence), "{code} {place:?}");
+                if code.contains("_use_all") {
+                    assert_eq!(said(words.subject()), "Files: All tools", "{code}");
+                }
+            }
+            assert_eq!(
+                scope.contains("example.com"),
+                place.is_some(),
+                "{language:?} {code}: {scope}"
+            );
+            assert!(different.insert(scope), "{language:?} {code} {place:?}");
+        }
+        assert_eq!(different.len(), 48, "{language:?}");
+    }
+}
+
+/// The approved sentences of the rows about GitHub bots and about what a Fonso on another computer may never do.
+#[test]
+fn the_recorded_rows_of_bots_and_other_computers_say_what_was_approved() {
+    let recording = include_str!("../fixtures/permission-rows/plexus.json");
+    let recording: Value = serde_json::from_str(recording).unwrap();
+    let rows = recording["result"]["grants"].as_array().unwrap();
+    let bot = "speak-bot[bot]";
+    for (path, code, sentence) in [
+        (
+            "subject_label",
+            "row_bot_issues_heading",
+            format!("Create issues as {bot}"),
+        ),
+        (
+            "subject_label",
+            "row_bot_pull_requests_heading",
+            format!("Create pull requests as {bot}"),
+        ),
+        (
+            "scope_label",
+            "row_bot_speak",
+            format!(
+                "{bot} can comment, review, react, edit, close and reopen issues and pull requests. It has no repository at the moment."
+            ),
+        ),
+        (
+            "scope_label",
+            "row_bot_issues",
+            format!("{bot} can open new issues. It has no repository at the moment."),
+        ),
+        (
+            "scope_label",
+            "row_bot_pull_requests",
+            format!("{bot} can open new pull requests. It has no repository at the moment."),
+        ),
+        (
+            "scope_label",
+            "row_bot_default",
+            format!("Can read issues and comments, and add reactions, as {bot}"),
+        ),
+        (
+            "scope_label",
+            "row_paired_never_search_web",
+            "May never search the web".to_owned(),
+        ),
+        (
+            "scope_label",
+            "row_paired_never_search_code",
+            "May never search public code".to_owned(),
+        ),
+        (
+            "scope_label",
+            "row_paired_never_read",
+            "May never read from Files".to_owned(),
+        ),
+        (
+            "scope_label",
+            "row_paired_never_change",
+            "May never make changes in Files".to_owned(),
+        ),
+    ] {
+        let row = rows.iter().find(|row| row["words"][path]["code"] == code);
+        let row = row.unwrap_or_else(|| panic!("no row with {code}"));
+        let english = reader(Language::English);
+        let words = explain_row(row, "plexus", &Where::Here, &english).unwrap();
+        assert_eq!(said(words.get(path)), sentence, "{code}");
+        assert_eq!(row[path], json!(sentence), "{code}");
+    }
 }
 
 /// An address and how far it reaches come together. With only one of them the sentence would allow or forbid more than the row does.

@@ -1,0 +1,22 @@
+[package]
+name = "upload-pieces"
+description = "What every upload in pieces has in common: how large the next piece is, how much is there, and when it's tried again"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+# For how a call has ended.
+chat-outbox.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+service-answers.workspace = true
+
+[lints]
+workspace = true
+
+[[test]]
+name = "answers"
+path = "tests/answers/main.rs"

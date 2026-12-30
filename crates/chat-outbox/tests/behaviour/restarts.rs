@@ -373,6 +373,7 @@ fn room_lists(ids: &[&str]) -> Event {
     Event::RoomShows(RoomShows {
         room: room(),
         events: Vec::new(),
+        posts: Vec::new(),
         oldest: None,
         waiting: Some(WaitingPosts {
             is_whole: true,

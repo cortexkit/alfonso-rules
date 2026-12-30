@@ -4,6 +4,7 @@ chats_unreadable = Bu sohbetin bilgileri şu anda okunamıyor.
     .help = Biraz sonra yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
 search_unreadable = Bu sohbetin mesajlarında şu anda arama yapılamıyor.
     .help = Biraz sonra yeniden deneyin. Sorun sürerse { -cortexkit } kendini denetlesin.
+messages_lost = Bu sohbetteki bazı eski mesajlarda arama yapılamıyor, çünkü kayıtlı kopyaları okunamıyor.
 chat_ready_with_next_message = Bunu sohbetteki bir sonraki mesajdan sonra görebilirsiniz.
     .help = Bunu görmek için sohbette bir mesaj gönderin.
 chat_not_started = Bunu sohbetteki bir sonraki yanıttan sonra görebilirsiniz.

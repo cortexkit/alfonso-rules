@@ -381,6 +381,9 @@ windows_sandbox_needs_update
 
 Phrases
 
+local_secret_allow_hour (button)
+    all: Allow for an hour
+
 local_secret_allow_hours (button)
     all: Allow for 2 hour
     hours 0: Allow for 0 hour
@@ -392,7 +395,7 @@ local_secret_allow_once (button)
     all: Allow once
 
 local_secret_allow_session (button)
-    all: Allow for this session
+    all: Allow until this chat ends
 
 local_secret_command (label)
     all: Command
@@ -401,28 +404,28 @@ local_secret_decline (button)
     all: Decline
 
 local_secret_expects (label)
-    all: The Fonso expects
+    all: What the Fonso expects to happen
 
 local_secret_folder (label)
     all: Folder
 
 local_secret_git_fetch_prompt (sentence)
-    all: Let git fetch from model.json with your saved credentials?
+    all: Let Git download from model.json with your saved sign-in?
 
 local_secret_git_fetch_title (title)
-    all: Allow git fetch
+    all: Allow downloading with Git?
 
 local_secret_git_how (label)
     all: How it works
 
 local_secret_git_push_prompt (sentence)
-    all: Let git push to model.json with your saved credentials?
+    all: Let Git upload changes to model.json with your saved sign-in?
 
 local_secret_git_push_title (title)
-    all: Allow git push
+    all: Allow uploading changes with Git?
 
 local_secret_git_token (value)
-    all: Git never sees the token. AFT adds your saved sign-in only to requests to model.json.
+    all: Git itself never sees your sign-in. The Agent Foundational Toolkit adds it only to requests to model.json.
 
 local_secret_purpose (label)
     all: The Fonso says
@@ -431,58 +434,58 @@ local_secret_send (button)
     all: Send
 
 local_secret_ssh_allows (label)
-    all: What it allows
+    all: What a yes allows
 
 local_secret_ssh_passphrase (label)
-    all: Passphrase for key model.json
+    all: Password of the SSH key model.json
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: AFT unlocks the key itself; ssh never sees the passphrase. A login gives the Fonso a shell on model.json as model.json.
+    all: The Agent Foundational Toolkit gets the password and unlocks the SSH key with it. Neither the Fonso nor the SSH program ever sees it. After logging in, the Fonso can run any command on model.json as model.json.
 
 local_secret_ssh_passphrase_title (title)
-    all: Type the passphrase for model.json to log in to model.json@model.json?
+    all: Type the password of the SSH key model.json to log in to model.json@model.json?
 
 local_secret_ssh_prompt (sentence)
-    all: Use your ssh key to log in to model.json@model.json?
+    all: Log in to model.json@model.json with your SSH key?
 
 local_secret_ssh_shell (value)
-    all: A login gives the Fonso a shell on model.json as model.json.
+    all: After logging in, the Fonso can run any command on model.json as model.json.
 
 local_secret_ssh_title (title)
-    all: Allow ssh login
+    all: Allow logging in with SSH?
 
 local_secret_sudo_password (label)
     all: Password for model.json on model.json
 
 local_secret_sudo_prompt (sentence)
-    all: Runs as root, outside AFT’s sandbox.
+    all: Runs as the administrator and outside the sandbox, with full access to the whole computer. The password is used for this command only, and the Fonso never sees it.
 
 local_secret_sudo_title (title)
-    all: Type the password for sudo on model.json?
+    all: Type the password to run a command as the administrator on model.json?
 
 local_secret_undoable (label)
-    all: The Fonso says it can be undone
+    all: Can it be undone, according to the Fonso?
 
 local_secret_undoable_no (value)
-    all: no
+    all: No
 
 local_secret_undoable_unknown (value)
-    all: unknown
+    all: The Fonso doesn’t know
 
 local_secret_undoable_yes (value)
-    all: yes
+    all: Yes
 
 permission_bash (sentence)
-    all: bash command requires permission
+    all: This command needs your permission.
 
 permission_macos_steps (sentence)
-    all: System Settings → Privacy & Security → Files and Folders: allow model.json access to this folder, then retry.
+    all: In System Settings → Privacy & Security → Files and Folders, allow model.json to access this folder. Then try again.
 
 permission_read_file (sentence)
     all: Covers reading this file only.
 
 permission_read_tree (sentence)
-    all: Covers reading everything in this folder, except places that are always closed, such as saved logins.
+    all: Covers reading everything in this folder and the folders in it. Places that are always closed, such as saved logins, stay closed.
 
 permission_remote_read (sentence)
     all: model.json on model.json wants to read files in model.json.
@@ -518,12 +521,12 @@ permission_row_read_tree (label)
     all: read files in model.json
 
 permission_row_remote_read (label)
-    all: f1 on model.json
-    agent without a name: f2 on model.json
+    all: f1 on model.json, read only
+    agent without a name: f2 on model.json, read only
 
 permission_row_remote_write (label)
-    all: f1 on model.json
-    agent without a name: f2 on model.json
+    all: f1 on model.json, read and change
+    agent without a name: f2 on model.json, read and change
 
 permission_row_write_file (label)
     all: read and change the file model.json
@@ -535,4 +538,7 @@ permission_write_file (sentence)
     all: Covers reading and changing this file only.
 
 permission_write_tree (sentence)
-    all: Covers reading and changing everything in this folder, except places that are always closed, such as saved logins.
+    all: Covers reading and changing everything in this folder and the folders in it. Places that are always closed, such as saved logins, stay closed.
+
+sandbox_escape_agent_writable (sentence)
+    all: You’re asked each time, because a Fonso could change a program that this command may start.

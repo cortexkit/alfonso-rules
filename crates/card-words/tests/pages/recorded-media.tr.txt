@@ -1,0 +1,141 @@
+=== image
+
+Medya harcamasına izin verilsin mi?
+
+2 resim oluşturulsun mu? Bu isteğin maliyeti $0.00000025 olabilir. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 2 resim, 512 × 512, image/png
+    Sağlayıcı | fixture-provider
+    Model | fixture-model
+    Maliyet | $0.00000025
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== video
+
+Medya harcamasına izin verilsin mi?
+
+1 video oluşturulsun mu? Bu isteğin maliyeti $0.0000005 olabilir. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 1 video, 4 seconds, 1280 × 720, video/mp4
+    Sağlayıcı | fixture-provider
+    Model | fixture-model
+    Maliyet | $0.0000005
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== speech
+
+Medya harcamasına izin verilsin mi?
+
+Metin seslendirilsin mi? Bu isteğin maliyeti $0.0000005 olabilir. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 1 seslendirme, 4 karakterlik metin, audio/wav
+    Sağlayıcı | fixture-provider
+    Model | fixture-model
+    Maliyet | $0.0000005
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== transcription
+
+Medya harcamasına izin verilsin mi?
+
+Kayıtta söylenenler yazıya dökülsün mü? Bu isteğin maliyeti $0.00000125 olabilir. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 2 seconds
+    Sağlayıcı | fixture-provider
+    Model | fixture-model
+    Maliyet | $0.00000125
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== music
+
+Medya harcamasına izin verilsin mi?
+
+2 müzik parçası oluşturulsun mu? Bu isteğin maliyeti $1.00 olabilir. Medya bütçesi belirlenmemiş. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 2 müzik parçası
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | $1.00
+    Onay neden gerekiyor | Medya bütçesi belirlenmemiş.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== allowances
+
+Medya harcamasına izin verilsin mi?
+
+Kayıtta söylenenler yazıya dökülsün mü? Tahmini maliyet: $2.00. Bunun için $3.00 ayrılacak. Bu, bir medya bütçesini aşar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 1 yazılı döküm, 2 seconds
+    Sağlayıcı | fixture-provider
+    Model | fixture-model
+    Maliyet | Tahmini $2.00; bunun için $3.00 ayrılacak
+    Onay neden gerekiyor | Bu, bir medya bütçesini aşar.
+    Projenin yazıya dökme bütçesi | Sınır $1.00; kalan $1.00
+    Genel medya bütçesi | Sınır $1.00; kalan $1.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.
+
+
+=== limit
+
+Medya harcamasına izin verilsin mi?
+
+1 video oluşturulsun mu? Bu isteğin maliyeti $2.00 olabilir. Bu, bir harcama sınırını aşar. Bir kez izin verilsin mi?
+
+Harcama Takibi
+
+    Oluşturulacak içerik | 1 video, 4 seconds
+    Sağlayıcı | example-provider
+    Model | example-model
+    Maliyet | $2.00
+    Onay neden gerekiyor | Bu, bir harcama sınırını aşar.
+    Projenin günlük sınırı | Sınır $1.00; kalan $1.00
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+Onay verilmezse istek engellenmiş olarak kalır.

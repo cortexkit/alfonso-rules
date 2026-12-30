@@ -1,8 +1,8 @@
 === both-lists.json/operator_reads/0/reply/result/records/0 ===
 Who: Approval needed
 Place: On studio
-Option: Undo the changes
-Signed question: 2 settings were changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: Changes to 2 CortexKit settings
 Explanation: They don’t count until you approve them.
 Module: Example Tools
 Setting: Ask before sending
@@ -32,7 +32,7 @@ Place: On studio
 State: Allowed on another device
 Explanation: The computer checks the approval before it changes anything.
 Ended: <at 10000>
-Signed question: 2 settings were changed in CortexKit’s files
+Signed question: Changes to 2 CortexKit settings
 Module: Example Tools
 Setting: Ask before sending
 From: On
@@ -57,8 +57,8 @@ Details: Exact values
 === changed-in-place.json/list_now/reply/result/records/0 ===
 Who: Approval needed
 Place: On studio
-Option: Undo the changes
-Signed question: 2 settings were changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: Changes to 2 CortexKit settings
 Explanation: They don’t count until you approve them.
 Module: Example Tools
 Setting: Ask before sending
@@ -85,8 +85,8 @@ Yes: Approve with your fingerprint
 === directions-only.json/operator_reads/0/reply/result/records/0 ===
 Who: Approval needed
 Place: On studio
-Option: Undo the changes
-Signed question: 2 settings were changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: Changes to 2 CortexKit settings
 Explanation: They don’t count until you approve them.
 Module: Unnamed service
 Old exact: on
@@ -106,8 +106,8 @@ Yes: Approve with your fingerprint
 === project-setting.json/operator_reads/0/reply/result/records/0 ===
 Who: Approval needed
 Place: On studio
-Option: Undo the changes
-Signed question: 2 settings were changed in CortexKit’s files
+Option: Don’t use the new settings
+Signed question: Changes to 2 CortexKit settings
 Explanation: They don’t count until you approve them.
 Module: Example Tools
 Setting: Ask before sending

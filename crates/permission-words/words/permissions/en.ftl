@@ -1,0 +1,387 @@
+a_computer = a computer
+
+a_fonso = a Fonso
+
+a_service = Unnamed service
+
+another_computer = Another computer
+
+beside = { $left } · { $right }
+
+comma = { $left }, { $right }
+
+holder_project = Everyone in “{ $project }”
+
+holder_with_workers = { $name } and its workers
+
+holder_with_workers_unknown = Unknown Fonso and its workers
+
+one_worker = One of { $fonso }’s workers
+
+perm_a_project = Everyone in a project
+
+perm_again = Allow again…
+
+perm_again_not = Couldn’t allow this again. It’s still not allowed.
+
+perm_again_not_known = It isn’t known whether this is allowed again. The list will show it.
+
+perm_again_not_reached = { $computer } couldn’t be reached. It’s still not allowed there. Try again when it’s back.
+
+perm_again_pending = { $computer } hasn’t removed this yet. Until then it’s still not allowed.
+
+perm_all_computers = On all computers
+
+perm_also_allowed = Also allowed, as far as the other computers know
+
+perm_also_denied = Also not allowed, as far as the other computers know
+
+perm_also_ends = This also ends:
+
+perm_linked = These permissions end with the one above.
+
+perm_linked_bot = These end with the bot’s access to the repository.
+
+perm_any_fonso = Any Fonso
+
+perm_ask_again = Allow this again?
+
+perm_ask_cant_sign = This version of Alfonso can’t confirm this. Do it on a computer.
+
+perm_ask_changed = This rule has changed in the meantime.
+
+perm_ask_counts_again = What you allowed before counts again, unless another “Don’t allow” covers it.
+
+perm_ask_for = For: { $holder }
+
+perm_ask_gone = This rule is gone already.
+
+perm_ask_module_away = { $service } isn’t answering on { $computer }. Try again in a moment.
+
+perm_ask_must_ask = { $fonso } will have to ask again.
+
+perm_ask_must_ask_something = Something on the computer will have to ask again.
+
+perm_ask_must_ask_unknown = A Fonso will have to ask again.
+
+perm_ask_must_ask_with_workers = { $fonso } and its workers will have to ask again.
+
+perm_ask_must_ask_with_workers_unknown = A Fonso and its workers will have to ask again.
+
+perm_ask_no_answer = { $computer } couldn’t be reached. Nothing was changed.
+
+perm_ask_not_before = This can be lifted from { $time }. The device that didn’t allow it has a wrong clock.
+
+perm_ask_not_ready = This can be lifted in a moment. Try again.
+
+perm_ask_not_yet = This can’t be lifted yet. The device that didn’t allow it has a wrong clock.
+
+perm_ask_over = This is over already.
+
+perm_ask_revoke = Revoke this permission?
+
+perm_ask_will_ask = { $fonso } will ask you the next time.
+
+perm_ask_will_ask_unknown = Whoever it’s for will ask you the next time.
+
+perm_broad = Broad access
+
+perm_by_itself = Ends by itself
+
+perm_changed = This changed meanwhile, so nothing was done. Look at it again.
+
+perm_checked_days = { $count ->
+    [1] Checked 1 day ago
+   *[other] Checked { NUMBER($count) } days ago
+}
+
+perm_checked_hours = Checked { NUMBER($count) } hr ago
+
+perm_checked_minutes = Checked { NUMBER($count) } min ago
+
+perm_checked_now = Checked just now
+
+perm_confirm = Confirm…
+
+perm_confirm_all = Confirm all…
+
+perm_count = { $count ->
+    [one] { NUMBER($count) } permission
+   *[other] { NUMBER($count) } permissions
+}
+
+perm_doesnt_count = Doesn’t count at the moment
+
+# The effect is unknown. This is not a refusal.
+perm_effect_unknown = This app can’t tell what this allows
+
+perm_elsewhere_not_known = { WORDS($device, -this-device-first) } doesn’t know whether it’s one of the computers shown here.
+
+perm_elsewhere_not_paired = That computer isn’t paired with { WORDS($device, -this-device) }.
+
+perm_elsewhere_not_read = { WORDS($device, -this-device-first) } can’t check that computer right now.
+
+perm_flows = Automations
+
+perm_heading_fonsos = Fonsos
+
+perm_heading_other = Other
+
+# This sheet has no action to decline. The device is not accepted to sign on the named computer.
+perm_here_not_accepted = { WORDS($device, -this-device-first) } isn’t set up to approve permissions on { $computer } yet.
+
+perm_installed = Installed plugin
+
+perm_intro = What your Fonsos may do without asking you.
+
+perm_keeps = This permission stays on { $computers }.
+
+perm_latest = { $time } at the latest
+
+perm_left = Left on { $computer }. { $fonso } now runs on { $other_computer }.
+
+perm_mail_account = Account: { $address }
+
+perm_mail_anyone = Anyone
+
+perm_mail_anyone_at = Anyone at { $site }
+
+perm_mail_from = From: { $address }
+
+perm_mail_replies = Only replies to mail sent to { $address }
+
+perm_mail_rule_id = Rule ID: { $id }
+
+perm_mail_same = Another rule reads the same, but it uses another sign-in to Google.
+
+perm_mail_sent_from = Sent from { $computer }
+
+perm_mail_sent_from_unknown = Sent from another computer
+
+perm_mail_sent_from_unknown_with_id = Sent from another computer · { $id }
+
+perm_mail_to = To: { $recipient }
+
+perm_mail_unreadable = Sender and recipients unavailable.
+
+perm_needs_confirm = Needs your confirmation for { $computer }
+
+perm_no_match = No permissions match “{ $query }”
+
+perm_no_matches = No matching permissions
+
+perm_none = No permissions.
+
+perm_none_here = No permissions are listed here.
+
+perm_not_checked = Not checked yet
+
+perm_not_counting_yet = Doesn’t count on { $computer } yet
+
+perm_not_known = It isn’t known whether this was revoked.
+
+perm_not_reached = { $computer } hasn’t confirmed this yet. The permission may still count there.
+
+perm_not_revoked = Couldn’t revoke this.
+
+perm_not_since = Not checked since { $time }
+
+perm_not_verified = Nothing was changed. Verifying it’s you didn’t complete.
+
+perm_note_from = Its permissions are from { $time }.
+
+perm_note_incomplete = Some permissions of { $service } on { $computer } couldn’t be read. They don’t apply until they can be.
+
+perm_note_not_allowed = This connection isn’t allowed to view permissions on { $computer }.
+
+perm_note_not_kept = { $count ->
+    [one] { NUMBER($count) } rule about mail is missing here until { $computer } answers.
+   *[other] { NUMBER($count) } rules about mail are missing here until { $computer } answers.
+}
+
+perm_note_not_yet = { $computer } hasn’t answered yet
+
+perm_note_off = { $service } is off on { $computer }
+
+perm_note_off_from = These are from { $time }.
+
+perm_note_quiet = { $computer } isn’t answering
+
+perm_note_rows = { $count ->
+    [one] { NUMBER($count) } permission can’t be shown. See it on { $computer }.
+   *[other] { NUMBER($count) } permissions can’t be shown. See them on { $computer }.
+}
+
+perm_note_silent = { $computer } isn’t answering, so its permissions aren’t listed here.
+
+perm_note_silent_many = These computers aren’t answering, so their permissions aren’t listed here: { $computers }.
+
+perm_note_unread = Couldn’t read what { $service } allows on { $computer }.
+
+perm_nothing = Nothing is allowed without asking.
+
+perm_on_computer = Change this on a computer.
+
+perm_only_on = Only on { $computer }
+
+perm_others = Others
+
+perm_pending = Revoke pending. Access may still be allowed.
+
+perm_programs = Programs
+
+perm_reading = Reading permissions…
+
+# A refusal, not an unknown answer or a missing permission list.
+perm_refused = Not allowed
+
+perm_removal_unreadable = How far the removal is can’t be read.
+
+perm_removed_failed = Removed on { $computer }. It couldn’t be confirmed elsewhere.
+
+perm_removed_here = Removed on { $computer }.
+
+perm_removing = Removed on { $computer }. Removing on other computers…
+
+perm_revoke = Revoke
+
+perm_revoke_unreadable = How far the revocation is can’t be read.
+
+# On a row without a computer name, every place has confirmed that this permission no longer counts.
+perm_revoked = Revoked
+
+perm_revoked_failed = Revoked on { $computer }. It couldn’t be confirmed elsewhere.
+
+perm_revoked_here = Revoked on { $computer }.
+
+perm_revoked_stopping = Revoked. Stopping work that was using it.
+
+perm_revoked_stopping_on = Revoked on { $computer }. Stopping work that was using it.
+
+perm_revoking = Revoking…
+
+perm_revoking_elsewhere = Revoked on { $computer }. Revoking on other computers…
+
+perm_says = { $computer }:
+
+perm_search = Search permissions
+
+perm_services = Services of CortexKit
+
+perm_sheet_again = Let { $fonso } ask again?
+
+perm_sheet_again_unknown = Let a Fonso ask again?
+
+perm_sheet_again_yes = { $check_by ->
+    [then_verify] Allow again, then verify it’s you
+   *[other] Allow again with { WORDS($check_by, -check-method) }
+}
+
+perm_sheet_confirm_title = { $count ->
+    [1] Confirm this permission?
+   *[other] Confirm these { NUMBER($count) } permissions?
+}
+
+perm_sheet_confirm_yes = { $check_by ->
+    [then_verify] Confirm, then verify it’s you
+   *[other] Confirm with { WORDS($check_by, -check-method) }
+}
+
+perm_sheet_goes_away_all = This “no” goes away on all your computers.
+
+perm_sheet_not_signed = { WORDS($device, -this-device-first) } couldn’t sign, so nothing was changed. Try again.
+
+perm_sheet_scroll = Scroll down to confirm
+
+perm_sheet_scroll_again = Scroll down to allow again
+
+perm_sheet_some = { NUMBER($count) } of { NUMBER($total) }
+
+perm_sheet_whole_again = This belongs together and can only be allowed again as a whole.
+
+perm_sheet_whole_confirm = This belongs together and can only be confirmed as a whole.
+
+perm_signed_again = Sent. Waiting for the computers to apply it.
+
+perm_signed_confirmed = Confirmed. Waiting for { $computer } to apply it.
+
+perm_signed_not_confirmed = Couldn’t confirm this. It still doesn’t count on { $computer }.
+
+perm_signed_not_known = It isn’t known yet whether this has arrived.
+
+perm_signed_unsure = It isn’t known yet whether this has arrived. Alfonso keeps trying.
+
+perm_state_active = Active
+
+perm_state_changing = Being changed
+
+perm_state_expired = Expired
+
+perm_state_not_confirmed = Not confirmed
+
+perm_state_not_there_yet = Not there yet
+
+perm_state_on = { $computer }: { $state }
+
+perm_state_other = Status unavailable
+
+perm_state_pending = Being removed
+
+perm_state_queued = Queued
+
+perm_state_refused = Refused
+
+perm_state_removed = Removed
+
+perm_state_replaced = Replaced
+
+perm_state_revoking = Being revoked
+
+perm_still_allowed = Still allowed on { $computers }, which can’t be reached.
+
+# “It” can be a refusal as well as a permission. Neither has been removed on the named computers.
+perm_still_counts = It still counts on { $computers } until the change is confirmed there.
+
+perm_still_counts_and_another = It still counts on { $computers } and another computer until the change is confirmed there.
+
+perm_still_counts_another = It still counts on another computer until the change is confirmed there.
+
+perm_still_not = Still not allowed on { $computers }.
+
+perm_still_refused = Still not allowed on { $computers }, which can’t be reached.
+
+perm_stopped_by = Stopped by “{ $rule }”
+
+perm_stopped_by_other = Stopped by another rule
+
+perm_these_computers = On these computers
+
+perm_time_over = Its time is over
+
+perm_title = Permissions
+
+perm_unavailable = { $computer } can’t do that right now, so nothing was changed. Try again later.
+
+perm_until_worker = Until this worker ends
+
+perm_went_back = The permissions on { $computer } were restored from { DAY($date) }. Some that you revoked since then may be back.
+
+perm_went_back_dismiss = Dismiss
+
+perm_yes_again_all = Allow again on all computers
+
+perm_yes_again_on = Allow again on { $computer }
+
+perm_yes_again_these = Allow again on these computers
+
+perm_yes_all = Revoke on all computers
+
+perm_yes_on = Revoke on { $computer }
+
+perm_yes_these = Revoke on these computers
+
+perm_yours = Yours
+
+state_with_reason = { $state } · { $reason }
+
+the_computer = The computer

@@ -188,15 +188,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = If this lasts longer than a few minutes, restart { -connected-devices }.
 shared_permissions_paused = { $computer ->
-        [here] The permissions shared between your computers don’t count on this computer until everything that you revoked has arrived here, so your Fonsos ask again.
-        [unnamed] The permissions shared between your computers don’t count on that computer until everything that you revoked has arrived there, so your Fonsos ask again.
-       *[other] The permissions shared between your computers don’t count on { $computer } until everything that you revoked has arrived there, so your Fonsos ask again.
+        [here] This computer is checking for changes to shared permissions. Until then, Fonsos ask again.
+        [unnamed] That computer is checking for changes to shared permissions. Until then, Fonsos ask again.
+       *[other] { $computer } is checking for changes to shared permissions. Until then, Fonsos ask again.
     }
-    .help = { $computer ->
-        [here] If this lasts, check that this computer is online.
-        [unnamed] If this lasts, check that the computer is online.
-       *[other] If this lasts, check that { $computer } is online.
-    }
+    .help = If this lasts more than a few minutes, check your connection.
 # A phone can have an app called Mail, too, so the help always says on which computer.
 email_still_handed_over = What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
     .help = { $computer ->
@@ -951,7 +947,7 @@ opened_after_sign_in = Opened after sign-in
 original_email = Original email
 other_browsers = Other browsers
 other_programs_can_change_it = Other programs can change this app’s files.
-permission_catching_up = Doesn’t count yet: this computer is still catching up with your other computers. Until then, you’re asked.
+permission_catching_up = This permission is on hold while this computer checks for changes.
 privacy = Privacy
 profiles_affected = Profiles affected
 public_sites_ask_again = The Fonso needs separate approval for actions the browser recognizes as saving, sending, posting or submitting forms.

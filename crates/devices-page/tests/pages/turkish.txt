@@ -1,0 +1,119 @@
+reading
+  title  Cihazlar
+  line   Cihazlar okunuyor…
+
+all of it
+  title  Cihazlar
+  name   Ad: Studio at home [Yeniden adlandır]
+  field  Studio bilgisayarını yeniden adlandır · Diğer cihazlarınız da yeni adı gösterir. · Kaydet · Vazgeç
+  device Laptop (Computer): Ana bilgisayar · Son görülme: <at 1789999998000> [Eşleştirmeyi kaldır]
+  device Attic · 42bb44f0 (Computer): Bağlı [Eşleştirmeyi kaldır]
+  device Phone · bae93fea (Phone): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Bu telefon Studio bilgisayarında henüz onay veremiyor. Bu yüzden bu cihazın eşleştirmesini kaldıramaz.
+  device Phone · f607f615 (Phone): Bağlı değil [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Adsız cihaz · 7f343b4e (Phone): Simülatör · Bağlı değil [Eşleştirmeyi kaldır]
+  device Glasses (Unknown): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Pocket phone (Phone): Bu telefon
+  link   Laptop ile Attic · 42bb44f0 eşleşmemiş [Eşleştir]
+  line   Her cihazın neler yapabileceği bilgisayarda ayarlanır.
+
+not signed in
+  title  Cihazlar
+  name   Ad: Adı yok [Yeniden adlandır, gray]
+       - Studio bilgisayarında hesabınızla oturum açılmamış. Bu yüzden bilgisayarın adını buradan değiştiremezsiniz.
+  field  Studio bilgisayarını yeniden adlandır · Diğer cihazlarınız da yeni adı gösterir. · Kaydet · Vazgeç
+  device Laptop (Computer): Ana bilgisayar · Son görülme: <at 1789999998000> [Eşleştirmeyi kaldır]
+  device Attic · 42bb44f0 (Computer): Bağlı [Eşleştirmeyi kaldır]
+  device Phone · bae93fea (Phone): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Bu telefon Studio bilgisayarında henüz onay veremiyor. Bu yüzden bu cihazın eşleştirmesini kaldıramaz.
+  device Phone · f607f615 (Phone): Bağlı değil [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Adsız cihaz · 7f343b4e (Phone): Simülatör · Bağlı değil [Eşleştirmeyi kaldır]
+  device Glasses (Unknown): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Pocket phone (Phone): Bu telefon
+  link   Laptop ile Attic · 42bb44f0 eşleşmemiş [Eşleştir, gray]
+       - Studio bilgisayarında hesabınızla oturum açılmamış. Bu yüzden bilgisayar bu cihazları eşleştiremez.
+  line   Her cihazın neler yapabileceği bilgisayarda ayarlanır.
+
+offline
+  title  Cihazlar
+  name   Ad: Studio at home [Yeniden adlandır, gray]
+  field  Studio bilgisayarını yeniden adlandır · Diğer cihazlarınız da yeni adı gösterir. · Kaydet · Vazgeç
+  device Laptop (Computer): Ana bilgisayar · Son görülme: <at 1789999998000> [Eşleştirmeyi kaldır, gray]
+  device Attic · 42bb44f0 (Computer):  [Eşleştirmeyi kaldır, gray]
+  device Phone · bae93fea (Phone):  [Eşleştirmeyi kaldır, gray]
+  device Phone · f607f615 (Phone):  [Eşleştirmeyi kaldır, gray]
+  device Adsız cihaz · 7f343b4e (Phone): Simülatör [Eşleştirmeyi kaldır, gray]
+  device Glasses (Unknown):  [Eşleştirmeyi kaldır, gray]
+  device Pocket phone (Phone): Bu telefon
+  link   Laptop ile Attic · 42bb44f0 eşleşmemiş [Eşleştir, gray]
+  line   Studio bağlı değil, bu yüzden burada şu anda bir şey değiştirilemez.
+  line   Her cihazın neler yapabileceği bilgisayarda ayarlanır.
+
+the app isn’t confirmed
+  title  Cihazlar
+  line   Studio bu uygulamayı henüz doğrulamadı, bu yüzden burada şu anda bir şey değiştirilemez.
+
+another computer answered
+  title  Cihazlar
+  line   Studio bilgisayarının cihazları şu anda okunamıyor.
+
+a computer that only reads
+  title  Cihazlar
+  name   Ad: Studio at home
+  field  Studio bilgisayarını yeniden adlandır · Diğer cihazlarınız da yeni adı gösterir. · Kaydet · Vazgeç
+  device Laptop (Computer): Ana bilgisayar · Son görülme: <at 1789999998000>
+  device Attic · 42bb44f0 (Computer): Bağlı
+  device Phone · bae93fea (Phone): Bağlı
+  device Phone · f607f615 (Phone): Bağlı değil
+  device Adsız cihaz · 7f343b4e (Phone): Simülatör · Bağlı değil
+  device Glasses (Unknown): Bağlı
+  device Pocket phone (Phone): Bu telefon
+  link   Laptop ile Attic · 42bb44f0 eşleşmemiş
+  line   Her cihazın neler yapabileceği bilgisayarda ayarlanır.
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  Cihazlar
+  name   Ad: Studio at home [Yeniden adlandır]
+  field  Studio bilgisayarını yeniden adlandır · Diğer cihazlarınız da yeni adı gösterir. · Kaydet · Vazgeç
+  device Laptop (Computer): Ana bilgisayar · Son görülme: <at 1789999998000> [Eşleştirmeyi kaldır]
+  device Attic · 42bb44f0 (Computer): Bağlı [Eşleştirmeyi kaldır]
+  device Phone · bae93fea (Phone): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Bu telefon Studio bilgisayarında henüz onay veremiyor. Bu yüzden bu cihazın eşleştirmesini kaldıramaz.
+  device Phone · f607f615 (Phone): Bağlı değil [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Adsız cihaz · 7f343b4e (Phone): Simülatör · Bağlı değil [Eşleştirmeyi kaldır]
+  device Glasses (Unknown): Bağlı [Eşleştirmeyi kaldır, gray]
+       - Studio bunu şu anda yapamıyor.
+  device Pocket phone (Phone): Bu telefon
+  link   Laptop ile Attic · 42bb44f0 eşleşmemiş [Eşleştir, gray]
+       - Son denemenin işe yarayıp yaramadığı henüz bilinmiyor.
+  line   Her cihazın neler yapabileceği bilgisayarda ayarlanır.
+
+question: Laptop ile Studio arasındaki eşleştirme kaldırılsın mı? | Bu işlemden sonra iki cihaz birbirine ulaşamaz. Birlikte kullanmak için cihazları yeniden eşleştirin. | [Vazgeç] [Eşleştirmeyi kaldır]
+question: Phone · bae93fea ile Studio arasındaki eşleştirme kaldırılsın mı? | Bu işlemden sonra iki cihaz birbirine ulaşamaz. Birlikte kullanmak için cihazları yeniden eşleştirin. Eşleştirmesini kaldıracağınız cihaz bu bilgisayardaki istekleri onaylayabiliyor. Telefonunuz kimliğinizi doğrulamanızı isteyecek. | [Vazgeç] [Eşleştirmeyi kaldır]
+
+Confirmed: Bilgisayarın adı artık Workshop.
+Confirmed: Phone · bae93fea ile Studio arasındaki eşleştirme kaldırıldı.
+Confirmed: Laptop ile Attic · 42bb44f0 eşleşti.
+Cancelled: nothing
+Unknown: İşlemin başarılı olup olmadığı bilinmiyor.
+NotSent(Superseded): Bu arada bir şey değişti, bu yüzden hiçbir şey yapılmadı. Listeye yeniden bakın.
+NotSent(InvalidName): Bu ad kullanılamaz. | işareti olmayan daha kısa bir ad seçin.
+NotSent(Clock): Telefonunuz isteğin hâlâ geçerli olduğunu doğrulayamadı. İstek gönderilmedi.
+NotSent(Signature): Telefonunuz isteği imzalayamadı. İstek gönderilmedi.
+NotSent(SigningFailed): Telefonunuz isteği imzalayamadı. İstek gönderilmedi.
+NotSent(Transport): İstek Studio bilgisayarına gönderilmedi.
+NotSent(Unsettled): Son denemenin işe yarayıp yaramadığı henüz bilinmiyor.
+Refused(ApprovalRequired): Studio bilgisayarı, Phone · bae93fea cihazıyla eşleştirmeyi kaldırmak için kimliğinizi doğrulamanızı istiyor. Hiçbir şey değişmedi.
+Refused(InvalidApproval): Studio bu telefonun onayını kabul etmedi, bu yüzden hiçbir şey yapılmadı.
+Refused(Unavailable): Studio bunu şu anda yapamıyor.
+Refused(NotExposed): Studio bunu reddetti, bu yüzden hiçbir şey yapılmadı.
+Refused(BadRequest): Studio bunu reddetti, bu yüzden hiçbir şey yapılmadı.
+Refused(PairingChanged): Bu arada bir şey değişti, bu yüzden hiçbir şey yapılmadı. Listeye yeniden bakın.

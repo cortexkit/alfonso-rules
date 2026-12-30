@@ -66,7 +66,7 @@ impl LastRun {
     }
 
     /// [`Self::ending_on`] with what the app knows for the end of a run whose model
-    /// can't answer any more.
+    /// can't answer any more, or not with the chosen effort.
     pub fn ending_named(
         &self,
         now: i64,
@@ -75,6 +75,19 @@ impl LastRun {
         naming: Naming<'_>,
         language: Language,
     ) -> Option<Ending> {
+        // Looked at before what the run awaits: the same effort is refused again,
+        // so the line never says that the message is sent once more.
+        if let Some(words) = self.effort_unavailable_words(naming, language) {
+            return Some(Ending {
+                cancelled: false,
+                tone: Tone::Failed,
+                words,
+                said: self
+                    .awaits
+                    .as_ref()
+                    .and_then(|awaits| awaits.message.clone()),
+            });
+        }
         if self.state == "error"
             && is_spending_unchecked(
                 self.error
@@ -243,7 +256,11 @@ impl LastRun {
                         .as_deref()
                         .is_some_and(|reason| ACCOUNT_SEARCH.contains(&reason)) =>
             {
-                waiting(account_search_line(language))
+                let mut words = account_search_line(language);
+                if let Some(reset) = self.account_limit_reset() {
+                    reset.append_to(&mut words, now, zone, language);
+                }
+                waiting(words)
             }
             // Every other runner wait reads in the Alfonso phone app's words,
             // with the time the runner tries again when one is ahead. That
@@ -252,6 +269,9 @@ impl LastRun {
             "runner" if goes_on => {
                 let reason = awaits.reason.as_deref().unwrap_or_default();
                 let mut words = runner_wait_words(reason, next, now, zone, language);
+                if let Some(reset) = self.account_limit_reset() {
+                    reset.append_to(&mut words, now, zone, language);
+                }
                 if let Some(at) = awaits.deadline_ms.filter(|at| *at > now) {
                     words.push(' ');
                     words.push_str(&text(&facts::run_gives_up(
@@ -320,10 +340,19 @@ impl LastRun {
             },
             "error" => {
                 let error = self.error.as_ref();
-                // A run that ended on a wait for the model's accounts didn't
-                // fail: the agent's side goes on with it once they free up.
+                // This is a wait on account quota; a reset does not say
+                // whether the runner will be able to use that account again.
                 if let Some(error) = error.filter(|error| error.is_account_limit()) {
-                    return Some(error.account_limit_ending(now, zone, language));
+                    let mut words = error.account_limit_words(language);
+                    if let Some(reset) = self.account_limit_reset() {
+                        reset.append_to(&mut words, now, zone, language);
+                    }
+                    return Some(Ending {
+                        cancelled: false,
+                        words,
+                        tone: Tone::Waiting,
+                        said: None,
+                    });
                 }
                 if let Some(gone) = error.and_then(|error| error.model_gone()) {
                     return Some(Ending {
@@ -335,11 +364,15 @@ impl LastRun {
                 }
                 match error.and_then(|error| error.provider_code.as_deref()) {
                     Some("account_selection_refused") => {
+                        let mut words = show(facts::run_no_account_yet);
+                        if let Some(reset) = self.account_limit_reset() {
+                            reset.append_to(&mut words, now, zone, language);
+                        }
                         return Some(Ending {
                             cancelled: false,
                             tone: Tone::Waiting,
                             said: None,
-                            words: show(facts::run_no_account_yet),
+                            words,
                         });
                     }
                     // The account already ran as many replies as it may at

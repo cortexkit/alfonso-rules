@@ -5,9 +5,13 @@
 //! nobody can allow it here.
 
 use std::collections::{BTreeMap, BTreeSet};
+use std::fmt;
 use std::sync::Arc;
 
-use phone_signed::{ChoiceGrant, Facts, OnlyNo, Place, Reading, SignedCard, choice_grants};
+use phone_signed::{
+    ChoiceGrant, Facts, OnlyNo, Place, Reading, RecoveryTransfer, SignedCard, TransferState,
+    choice_grants,
+};
 use serde::de::IgnoredAny;
 use serde_json::value::RawValue;
 use serde_json::{Map, Value};
@@ -65,15 +69,13 @@ pub(crate) struct Card {
 }
 
 /// The part of a card whose yes is a signature.
-#[derive(Clone, Debug)]
+#[derive(Clone)]
 pub(crate) struct Signed {
     pub card: SignedCard,
     /// The id of the no, if there's one that can't mean anything else.
     pub no: Option<String>,
     /// On the card of an automation, what it says about itself.
     pub says_itself: Option<Arc<SaysItself>>,
-    /// What a secret request calls its Fonso in the envelope. It is not signed and never contributes to a yes.
-    pub claimed_fonso: Option<String>,
     /// Something in that can't be read.
     pub words_are_broken: bool,
     /// On the card of changed settings, the changes as the page shows them.
@@ -88,12 +90,30 @@ pub(crate) struct Signed {
 }
 
 /// An ordinary card on which an option or a tick can have a signed permission behind it.
-#[derive(Clone, Debug)]
+#[derive(Clone)]
 pub(crate) struct Grants {
     /// The same as in [`Signed`].
     pub takes_a_list: Option<bool>,
     /// The same as in [`Signed`].
     pub raw: Json,
+}
+
+impl fmt::Debug for Signed {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Signed")
+            .field("card", &self.card)
+            .field("card_bytes", &self.raw.get().len())
+            .finish_non_exhaustive()
+    }
+}
+
+impl fmt::Debug for Grants {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Grants")
+            .field("takes_a_list", &self.takes_a_list)
+            .field("card_bytes", &self.raw.get().len())
+            .finish()
+    }
 }
 
 /// Everything that a yes is about.
@@ -405,9 +425,89 @@ impl Sibling {
 }
 
 impl Card {
+    pub(crate) fn read_transfer(raw: &Json, place: &Place) -> Option<Self> {
+        let Reading::Here(signed) = phone_signed::read(raw, place) else {
+            return None;
+        };
+        let Some(Facts::RecoveryTransfer(transfer)) = signed.facts() else {
+            return None;
+        };
+        let state = match transfer.state {
+            TransferState::Pending => ApprovalState::Pending,
+            TransferState::Answered => ApprovalState::Answered,
+            TransferState::Withdrawn => ApprovalState::Withdrawn,
+            TransferState::Expired => ApprovalState::Expired,
+            TransferState::Unreadable => ApprovalState::Other(String::new()),
+        };
+        let no = signed.decline().map(|_| "decline".to_owned());
+        let answer = if transfer.end == Some(phone_signed::TransferEnd::Declined) {
+            let card = Object::read(raw)?;
+            Answer {
+                choice: Some("decline".into()),
+                device: card.glance("answeredDevice"),
+                surface: card.glance("answeredSurface"),
+                ..Answer::default()
+            }
+        } else {
+            Answer::default()
+        };
+        Some(Self {
+            id: signed.id().to_owned(),
+            state,
+            round: 0,
+            terms: Terms {
+                what: Arc::new(What::only(Kind::RecoveryTransfer)),
+                from: (None, false, None),
+                every_computer: false,
+                options: Vec::new(),
+                sections: Vec::new(),
+                to_read: None,
+                field: None,
+                always: None,
+                digest: None,
+                only_decline: None,
+                media_marked: false,
+            },
+            signed: Some(Box::new(Signed {
+                card: *signed,
+                no,
+                says_itself: None,
+                words_are_broken: false,
+                changes: Arc::from([]),
+                no_does: NoDoes::default(),
+                takes_a_list: None,
+                raw: raw.clone(),
+            })),
+            grants: None,
+            served: None,
+            require_presence: false,
+            says_nothing_of_a_check: false,
+            asker: Asker::default(),
+            author: None,
+            requester_name: None,
+            requester_label: None,
+            dedup_key: None,
+            no_answer: None,
+            default: None,
+            times: Times::default(),
+            answer,
+            unknown: Vec::new(),
+        })
+    }
+
+    pub fn transfer(&self) -> Option<&RecoveryTransfer> {
+        match self.signed.as_ref()?.card.facts()? {
+            Facts::RecoveryTransfer(transfer) => Some(transfer),
+            _ => None,
+        }
+    }
+
     /// `None` if it can't even be said which card it is or how it stands. `place` has the names of the computers that a
     /// signed permission can be about.
     pub fn read(raw: &Json, place: &Place) -> Option<Self> {
+        if phone_signed::is_recovery_transfer(raw) {
+            return Self::read_transfer(raw, place);
+        }
         let card = &mut Object::read(raw)?;
         let id: String = card.need("elicitationId")?;
         let state = ApprovalState::from(card.need::<String>("state")?);
@@ -517,9 +617,6 @@ impl Card {
                         (Vec::new(), NoDoes::default())
                     }
                 };
-                let claimed_fonso = matches!(signed.facts(), Some(Facts::SecretUse(_)))
-                    .then(|| card.object("subject")?.glance("label"))
-                    .flatten();
                 Some(Box::new(Signed {
                     changes: changes.into(),
                     no_does,
@@ -527,7 +624,6 @@ impl Card {
                     takes_a_list: Some(signed.takes_a_list()),
                     card: *signed,
                     says_itself: is_install.then(|| Arc::new(says_itself(all))),
-                    claimed_fonso,
                     words_are_broken,
                     raw: raw.clone(),
                 }))

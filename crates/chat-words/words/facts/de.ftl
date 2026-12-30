@@ -68,15 +68,37 @@ chat_unsupported = Diese App kann Chats auf diesem Server nicht lesen.
 chat_not_kept = Dieser Chat wird nicht mehr aufbewahrt.
 chat_archived = { $agent } ist archiviert.
 chat_unlocking = Dieser Chat wird nach einem Neustart noch entsperrt. Es wird automatisch noch einmal versucht.
-chat_not_backed_up = Die Nachrichten dieses Chats fehlen auf diesem Computer, und in der Sicherung sind sie nicht enthalten.
-chat_restoring = Dieser Chat wird gerade aus der Sicherung wiederhergestellt.
-chat_restore_folder = { $path ->
-    [missing] Der Chat ist wieder da, sobald auf diesem Computer sein Ordner ausgewählt ist.
-   *[other] Der Chat ist wieder da, sobald auf diesem Computer sein Ordner ausgewählt ist. Bisher war es { $path }.
+chat_not_backed_up = { $computer ->
+     [here] Die Nachrichten dieses Chats fehlen auf diesem Computer, und in der Sicherung sind sie nicht enthalten.
+     [unnamed] Die Nachrichten dieses Chats fehlen auf dem Computer, und in der Sicherung sind sie nicht enthalten.
+    *[other] Die Nachrichten dieses Chats fehlen auf { $computer }, und in der Sicherung sind sie nicht enthalten.
 }
-chat_restore_in_use = Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem { -cortexkit } dort nicht mehr läuft, ist der Chat hier wieder da.
+chat_restoring = Dieser Chat wird gerade aus der Sicherung wiederhergestellt.
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] Der Chat ist wieder da, sobald auf diesem Computer sein Ordner ausgewählt ist.
+           *[other] Der Chat ist wieder da, sobald auf diesem Computer sein Ordner ausgewählt ist. Bisher war es { $path }.
+        }
+     [unnamed] { $path ->
+             [missing] Der Chat ist wieder da, sobald auf dem Computer ein Ordner dafür ausgewählt ist.
+            *[other] Der Chat ist wieder da, sobald auf dem Computer ein Ordner dafür ausgewählt ist. Bisher war es { $path }.
+        }
+    *[other] { $path ->
+             [missing] Der Chat ist wieder da, sobald auf { $computer } ein Ordner dafür ausgewählt ist.
+            *[other] Der Chat ist wieder da, sobald auf { $computer } ein Ordner dafür ausgewählt ist. Bisher war es { $path }.
+        }
+}
+chat_restore_in_use = { $computer ->
+     [here] Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem { -cortexkit } dort nicht mehr läuft, ist der Chat hier wieder da.
+     [unnamed] Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem { -cortexkit } dort nicht mehr läuft, ist der Chat wieder da.
+    *[other] Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem { -cortexkit } dort nicht mehr läuft, ist der Chat auf { $computer } wieder da.
+}
 chat_restore_retrying = Dieser Chat konnte noch nicht aus der Sicherung wiederhergestellt werden. { -cortexkit } versucht es weiter.
-chat_restore_needs_owner = Dieser Chat kann hier gelesen werden, aber auf diesem Computer ist noch niemand für sein Konto zuständig.
+chat_restore_needs_owner = { $computer ->
+     [here] Dieser Chat kann hier gelesen werden, aber auf diesem Computer ist noch niemand für sein Konto zuständig.
+     [unnamed] Dieser Chat kann hier gelesen werden, aber auf dem Computer ist noch niemand für das Konto dieses Chats zuständig.
+    *[other] Dieser Chat kann hier gelesen werden, aber auf { $computer } ist noch niemand für das Konto dieses Chats zuständig.
+}
 
 host_note_interrupted = Du hast die vorherige Antwort gestoppt.
 host_note_tool_interrupted = Du hast die Antwort während eines Werkzeugaufrufs gestoppt.
@@ -326,6 +348,19 @@ account_limit = { $window ->
     [credit] Keine Antwort: Das Konto des Fonsos hat sein Guthaben aufgebraucht.
    *[other] Keine Antwort: Das Konto des Fonsos hat sein Nutzungslimit erreicht.
 }
+pool_reset_today = Die nächste Rücksetzung eines Kontolimits war um { $clock }.
+pool_reset_past = Die nächste Rücksetzung eines Kontolimits war am { $reset_day } um { $clock }.
+pool_reset_soon = Nächste Rücksetzung eines Kontolimits in weniger als einer Minute.
+pool_reset_minutes = Nächste Rücksetzung eines Kontolimits in { NUMBER($minutes) } min.
+pool_reset_hours = { $minutes ->
+    [0] Nächste Rücksetzung eines Kontolimits in { NUMBER($hours) } h, um { $clock }.
+   *[other] Nächste Rücksetzung eines Kontolimits in { NUMBER($hours) } h { NUMBER($minutes) } min, um { $clock }.
+}
+pool_reset_days = { $days ->
+    [one] Nächste Rücksetzung eines Kontolimits in { $days } Tag, am { $reset_day } um { $clock }.
+   *[other] Nächste Rücksetzung eines Kontolimits in { $days } Tagen, am { $reset_day } um { $clock }.
+}
+
 account_reset_today = Das Limit wurde um { $clock } zurückgesetzt.
 account_reset_past = Das Limit wurde am { $reset_day } um { $clock } zurückgesetzt.
 account_reset_soon = Das Limit wird in weniger als einer Minute zurückgesetzt.
@@ -363,18 +398,31 @@ send_hold_line = { $until ->
     [restore] Wartet, bis dieser Chat wieder da ist
    *[other] Wartet auf die Antwort davor
 }
-send_hold_vault = Er ist auf dem Computer des Fonsos gesperrt oder startet noch. Deine Nachricht wird automatisch gesendet, sobald der Tresor bereit ist.
+send_hold_vault = { $computer ->
+     [here] Er ist auf dem Computer des Fonsos gesperrt oder startet noch. Deine Nachricht wird automatisch gesendet, sobald der Tresor bereit ist.
+     [unnamed] Der „{ -credential-vault }“ auf dem Computer ist gesperrt oder startet noch. Deine Nachricht wird gesendet, sobald der Tresor bereit ist.
+    *[other] Der „{ -credential-vault }“ auf { $computer } ist gesperrt oder startet noch. Deine Nachricht wird gesendet, sobald der Tresor bereit ist.
+}
 send_hold_auth = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert
-   *[sentence] Die letzte Antwort dieses Fonsos ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert.
+            *[other] Die letzte Antwort von { $fonso } ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert.
+        }
 }
 send_hold_account = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos ist pausiert, bis ein Modellkonto wieder Spielraum hat
-   *[sentence] Die letzte Antwort dieses Fonsos ist pausiert, bis ein Modellkonto wieder Spielraum hat.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos ist pausiert, bis ein Modellkonto wieder Spielraum hat.
+            *[other] Die letzte Antwort von { $fonso } ist pausiert, bis ein Modellkonto wieder Spielraum hat.
+        }
 }
 send_hold_spending = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos ist wegen eines Ausgabenlimits pausiert
-   *[sentence] Die letzte Antwort dieses Fonsos ist wegen eines Ausgabenlimits pausiert.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos ist wegen eines Ausgabenlimits pausiert.
+            *[other] Die letzte Antwort von { $fonso } ist wegen eines Ausgabenlimits pausiert.
+        }
 }
 send_hold_spend_check = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos wartet, bis deine Ausgaben geprüft werden können
@@ -386,15 +434,24 @@ send_hold_spending_unsettled = { $hold_form ->
 }
 send_hold_tool = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos wartet auf eine Genehmigung
-   *[sentence] Die letzte Antwort dieses Fonsos wartet auf eine Genehmigung.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos wartet auf eine Genehmigung.
+            *[other] Die letzte Antwort von { $fonso } wartet auf eine Genehmigung.
+        }
 }
 send_hold_restart = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos geht nach einem Neustart weiter
-   *[sentence] Die letzte Antwort dieses Fonsos geht nach einem Neustart weiter.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos geht nach einem Neustart weiter.
+            *[other] Die letzte Antwort von { $fonso } geht nach einem Neustart weiter.
+        }
 }
 send_hold_unknown = { $hold_form ->
     [part] die letzte Antwort dieses Fonsos ist pausiert
-   *[sentence] Die letzte Antwort dieses Fonsos ist pausiert.
+   *[sentence] { $fonso ->
+             [missing] Die letzte Antwort dieses Fonsos ist pausiert.
+            *[other] Die letzte Antwort von { $fonso } ist pausiert.
+        }
 }
 
 read_refused_permission = { $item ->

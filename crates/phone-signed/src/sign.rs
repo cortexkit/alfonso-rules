@@ -50,6 +50,7 @@ pub struct ToSign {
     answer: Map<String, Value>,
     form: Form,
     vault: Option<First>,
+    transfer_envelope_sha256: Option<String>,
 }
 
 /// Without the bytes and the half-made answer. The same bytes with a signature are a permission, so they don't belong into
@@ -169,6 +170,7 @@ impl SignedCard {
         let time = whole(now.ms)?;
         let mut answer = self.answer(&offer.option);
         let mut vault = None;
+        let mut transfer_envelope_sha256 = None;
         let (things, form) = match &offer.what {
             What::Single(entry) => (vec![permission(entry, key)], Form::One),
             What::Chosen(entry) => (vec![permission(entry, key)], named(entry)),
@@ -253,6 +255,17 @@ impl SignedCard {
                 vault = Some(first);
                 (vec![whole_thing(envelope.bytes())], Form::Beside)
             }
+            What::RecoveryTransfer(transfer) => {
+                let envelope = Envelope::recovery_transfer(
+                    &transfer.statement,
+                    device(Names::Pairing, by)?,
+                    time,
+                )
+                .map_err(|_| CantSign::Form)?;
+                transfer_envelope_sha256 = Some(envelope.sha256().to_owned());
+                answer.insert("envelope_b64url".to_owned(), envelope.b64url().into());
+                (vec![whole_thing(envelope.bytes())], Form::Beside)
+            }
             What::Plan {
                 round,
                 plan_digest,
@@ -289,6 +302,7 @@ impl SignedCard {
             answer,
             form,
             vault,
+            transfer_envelope_sha256,
         })
     }
 
@@ -345,6 +359,7 @@ pub fn sign_choice(grants: &[&ChoiceGrant], by: SignsAs<'_>, now: Now) -> Result
         answer: Map::new(),
         form,
         vault: None,
+        transfer_envelope_sha256: None,
     })
 }
 
@@ -424,6 +439,11 @@ fn named(entry: &Entry) -> Form {
 }
 
 impl ToSign {
+    /// The digest of the exact outgoing recovery transfer envelope, when this prepares one.
+    pub fn transfer_envelope_sha256(&self) -> Option<&str> {
+        self.transfer_envelope_sha256.as_deref()
+    }
+
     /// Exactly the bytes to sign, with ECDSA on P-256 and SHA-256. The signature is made over them and not over their digest.
     pub fn bytes(&self) -> &[u8] {
         self.check.bytes()

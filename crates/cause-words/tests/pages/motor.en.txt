@@ -2,6 +2,10 @@ account_not_enabled
     all: Remote Builds isn’t available for this account.
         help: Sign in with an account that has access.
 
+account_permission_missing
+    all: Remote Builds doesn’t have permission to use your CortexKit account.
+        help: Check the Remote Builds installation.
+
 account_unavailable
     all: The account service couldn’t confirm your sign-in for Remote Builds.
         help: Check the network connection. Remote Builds will keep trying.

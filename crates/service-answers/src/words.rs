@@ -2,6 +2,7 @@
 
 /// Declares an enum for a field whose words are known today but not closed. A service may send a new word before an
 /// app knows it, so any other word is kept in `Other` as it came.
+#[macro_export]
 macro_rules! open_words {
     ($(#[$doc:meta])* $name:ident { $($(#[$word_doc:meta])* $variant:ident => $word:literal),+ $(,)? }) => {
         $(#[$doc])*

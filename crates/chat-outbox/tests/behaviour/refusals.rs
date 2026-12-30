@@ -381,7 +381,7 @@ fn a_refused_message_names_the_chat_that_refused_it_also_after_a_move() {
     // Its chat had taken it, and then says that it couldn't begin.
     let mut app = App::at_studio();
     app.has_taken("m1");
-    let entry = serde_json::json!({"reason": "start_refused", "runnerCode": "model_unknown"});
+    let entry = serde_json::json!({"state": "unsent", "reason": "start_refused", "runnerCode": "model_unknown"});
     let ended = Shows::read("refused", entry.as_object().unwrap());
     app.shows(&[("m1", ended)]);
     assert_eq!(app.message("m1").refused_by, Some(studio()));

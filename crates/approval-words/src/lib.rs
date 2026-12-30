@@ -34,9 +34,11 @@ mod approval;
 mod card;
 mod glance;
 mod media;
+pub mod outside;
 mod parts;
 mod settings;
 mod signed;
+mod transfer;
 #[cfg(test)]
 mod words_tests;
 mod w {
@@ -60,9 +62,10 @@ pub use settings::{
     SettingsCardWords, SettingsWords, StartWords, changed_by, settings_card,
 };
 pub use signed::{
-    DestinationWords, InstallRequestWords, InstallWords, PermissionRow, RequestWords,
-    SignedPermission, SignedWords, VaultWords, sign,
+    DestinationWords, InstallRequestWords, InstallWords, PermissionRow, RequestProgramWords,
+    RequestWords, SignedPermission, SignedWords, VaultWords, sign,
 };
+pub use transfer::RecoveryTransferWords;
 
 /// What the app knows that isn't a rule of the card.
 pub struct App<'a> {

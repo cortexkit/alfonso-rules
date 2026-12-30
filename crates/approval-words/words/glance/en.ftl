@@ -26,6 +26,9 @@ glance_media_no_output = { $fonso ->
 # Main line of a list row asking to make a recovery passkey file. It has not been made by the act of asking.
 glance_recovery_file = Make a recovery passkey file
 
+# Main line of a list row for a settings change. The list knows neither how many settings nor whether a file was changed already.
+glance_settings = A change to CortexKit’s settings
+
 # Main line for a spending-limit card when the list does not have a typed amount. Do not add a cost or an allowance.
 glance_spending = Spending limit reached.
 

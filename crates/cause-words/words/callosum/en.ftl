@@ -883,6 +883,40 @@ choose_computer_hub = { $choice ->
                 [missing] Make a computer the hub for all your computers?
                *[other] Make “{ $target }” the hub for all your computers?
             }
+        [rejoin] { $target ->
+                [missing] { $computer ->
+                        [here] Make this computer use the other computer as its hub? Your other computers don’t change.
+                        [unnamed] Make the computer asking for approval use the other computer as its hub? Your other computers don’t change.
+                       *[other] Make { $computer } use the other computer as its hub? Your other computers don’t change.
+                    }
+               *[other] { $computer ->
+                        [here] Make this computer use “{ $target }” as its hub? Your other computers don’t change.
+                        [unnamed] Make the computer asking for approval use “{ $target }” as its hub? Your other computers don’t change.
+                       *[other] Make { $computer } use “{ $target }” as its hub? Your other computers don’t change.
+                    }
+            }
+        [rejoin_unnamed] { $computer ->
+                [here] Make this computer use the other computer as its hub? Your other computers don’t change.
+                [unnamed] Make the computer asking for approval use the other computer as its hub? Your other computers don’t change.
+               *[other] Make { $computer } use the other computer as its hub? Your other computers don’t change.
+            }
+        [leave] { $target ->
+                [missing] { $computer ->
+                        [here] Stop joining the other computer and use this computer’s own hub again? Your other computers don’t change.
+                        [unnamed] Have the computer asking for approval stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+                       *[other] Have { $computer } stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+                    }
+               *[other] { $computer ->
+                        [here] Stop joining “{ $target }” and use this computer’s own hub again? Your other computers don’t change.
+                        [unnamed] Have the computer asking for approval stop using “{ $target }” as its hub and use its own hub again? Your other computers don’t change.
+                       *[other] Have { $computer } stop using “{ $target }” as its hub and use its own hub again? Your other computers don’t change.
+                    }
+            }
+        [leave_unnamed] { $computer ->
+                [here] Stop joining the other computer and use this computer’s own hub again? Your other computers don’t change.
+                [unnamed] Have the computer asking for approval stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+               *[other] Have { $computer } stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+            }
        *[clear] Stop using a hub for your computers?
     }
 

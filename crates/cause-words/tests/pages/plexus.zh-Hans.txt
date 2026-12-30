@@ -274,6 +274,9 @@ keys_unavailable
     all: “凭据保险库”没有回应，因此无法读取你的密钥。
         help: 请稍后重试。
 
+limited_to_assigned_mail
+    all: 这个 Fonso 只能读取你分配给它的邮件。
+
 list_damaged
     all: “服务连接”无法启动，因为已撤销权限的列表已损坏（a.txt、b.txt 和 c.txt）。
         help: 请把损坏的文件移出 model.json，然后重新启动“服务连接”。如果你恢复过较旧的数据库，请随后立即检查你的权限：一些已撤销的权限可能重新生效。
@@ -309,6 +312,10 @@ local_programs_unavailable
     on studio: CortexKit 的一个部分负责启动 studio 上提供工具的程序，但目前连接不上它。
         help: 请稍后重试。
     on one without a name: CortexKit 的一个部分负责启动那台电脑上提供工具的程序，但目前连接不上它。
+        help: 请稍后重试。
+
+mail_limits_unknown
+    all: “服务连接”刚刚启动，还不知道这个 Fonso 可以使用哪些邮件。
         help: 请稍后重试。
 
 newer_version_for_denial
@@ -535,6 +542,9 @@ service_lost_tools
 shared_permissions_full
     all: 适用于你所有电脑的权限已满，无法再添加。
         help: 请撤销一些不再需要的权限。
+
+shared_permissions_wait
+    all: 自上次启动以来，“已连接的设备”一直没有响应，因此你为多台电脑授予的权限暂时在这台电脑上不生效。
 
 sign_in_broken
     all: a.txt、b.txt 和 c.txt 的登录或密钥已失效。
@@ -785,7 +795,7 @@ row_bot_default (sentence)
     all: 可以用 model.json 的身份读取议题和评论，并添加表情回应
 
 row_bot_issues (sentence)
-    all: model.json 可以创建新议题。目前没有为它分配代码仓库。
+    all: model.json 可以创建新议题。目前它没有代码仓库。
 
 row_bot_issues_heading (label)
     all: 以 model.json 的身份创建议题
@@ -799,7 +809,7 @@ row_bot_issues_on (sentence)
     repositories 2 of 1000002: model.json 可以在 a.txt、b.txt以及另外 1000000 个 中创建新议题。
 
 row_bot_pull_requests (sentence)
-    all: model.json 可以创建新的拉取请求。目前没有为它分配代码仓库。
+    all: model.json 可以创建新的拉取请求。目前它没有代码仓库。
 
 row_bot_pull_requests_heading (label)
     all: 以 model.json 的身份创建拉取请求
@@ -813,7 +823,7 @@ row_bot_pull_requests_on (sentence)
     repositories 2 of 1000002: model.json 可以在 a.txt、b.txt以及另外 1000000 个 中创建新的拉取请求。
 
 row_bot_speak (sentence)
-    all: model.json 可以评论、审阅、编辑、关闭和重新打开议题和拉取请求，并添加表情回应。目前没有为它分配代码仓库。
+    all: model.json 可以评论、审阅、编辑、关闭和重新打开议题和拉取请求，并添加表情回应。目前它没有代码仓库。
 
 row_bot_speak_heading (label)
     all: 以 model.json 的身份发言

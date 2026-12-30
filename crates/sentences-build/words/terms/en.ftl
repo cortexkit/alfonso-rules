@@ -28,3 +28,32 @@
 -third-party-harnesses = Third-Party Harnesses
 -usage-limits = Usage Limits
 -voice-and-media = Voice and Media
+
+# The device showing the words, inside a sentence.
+-this-device = { $word ->
+    [android_phone] this phone
+    [iphone] this iPhone
+    [ipad] this iPad
+   *[computer] this computer
+}
+
+# Value after “with” on buttons such as “Allow all 3 with Face ID”. $word: the identity check expected after the tap.
+# The then_verify choice has a full separate button form (“… then verify it’s you”); its term is only a fallback.
+-check-method = { $word ->
+    [fingerprint] your fingerprint
+    [face] your face
+    [screen_lock] your screen lock
+    [face_id] Face ID
+    [touch_id] Touch ID
+    [windows_hello] Windows Hello
+    [password] your password
+   *[then_verify] the system check
+}
+
+# The same device at the start of a sentence.
+-this-device-first = { $word ->
+    [android_phone] This phone
+    [iphone] This iPhone
+    [ipad] This iPad
+   *[computer] This computer
+}

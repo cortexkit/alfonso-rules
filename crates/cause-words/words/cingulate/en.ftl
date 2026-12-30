@@ -687,6 +687,14 @@ used_by_ssh_for = Used by SSH for { $user }@{ $host }:{ $port }
 # Value. A password may be used with sudo on computer, the named computer where the command runs.
 used_by_sudo_on = Used by sudo on { $computer }
 
+# A program receives a saved password. Only the name of the password is shown.
+arguments = Arguments
+history_use_secret_for_program = Use “{ $secret }” for { $program }
+no_arguments = none
+program_file = Actual program file
+program_path = Program
+used_by_program_on = Used by { $program } on { $computer }
+
 # Label. Beside the reason someone gave for asking, in their own words.
 what_for = What for
 
@@ -800,8 +808,23 @@ by_ability_off = Switching the ability off
 # Value. A permission or rule ended when the person kept fewer choices for an ability.
 by_ability_reduced = Keeping fewer choices for the ability
 
-# Value. A permission or rule ended when the person used a command in the terminal.
+# Value. A person verified their identity and ran the command that gave or ended the permission or rule.
 by_command_line = Using the command line
+
+# A permission or rule set on a page rather than in response to a request.
+history_allowed = Allowed
+history_denial_given = Set a “Don’t allow”
+allowed_with = Allowed with
+set_with = Set with
+counts_on = Counts on
+by_plugin_on = Switching the plugin on
+by_server_added = Adding the tool server
+by_rule_added = Adding the rule
+by_ability_on = Switching the ability on
+by_ability_widened = Keeping more choices for the ability
+by_ability_changed = Changing the choices for abilities
+# The command was not verified. Do not attribute it to the person or a Fonso.
+by_command = A command (who ran it isn’t known)
 
 # Value. A permission or rule ended when the person switched off a plugin.
 by_plugin_off = Switching the plugin off
@@ -876,3 +899,38 @@ this_computer = { $computer ->
 
 # Value. The removed permission belonged to the person looking at the history.
 you = You
+
+# --- Giving a recovery key to another computer.
+
+# Title. The title of the card asking whether to give a recovery key to another computer.
+recovery_transfer = Recovery key for another computer
+
+# Sentence. sender and receiver are the signed display names of two computers of the same person.
+give_recovery_key_question = Give the recovery key of { $sender } to { $receiver }?
+
+# Label. Introduces the computer that gives its recovery key.
+recovery_transfer_from = From
+
+# Label. Introduces the computer that receives the recovery key.
+recovery_transfer_to = To
+
+# Value. A computer’s name with its id in parentheses. id already includes the ellipsis if it’s shortened. Keep the parentheses.
+computer_with_id = { $computer } ({ $id })
+
+# Label. Introduces what can be unlocked with the recovery key.
+recovery_transfer_opens = What it opens
+
+# Value. Use the approved wording below instead of the quoted setting requested in the phrase’s `about` text.
+recovery_key_opens = Any cloud backup or copy of a vault that this key protects, including keys in it that are kept on one computer only.
+
+# Label. Introduces something that still holds afterwards.
+recovery_transfer_later = Later
+
+# Value. Stands after “Later”. A warning: taking the receiving computer out of the account later doesn’t undo this.
+recovery_key_stays = Removing { $receiver } doesn’t take the key back
+
+# Button. Gives the recovery key to the computer that the card shows. It protects somebody, so say what it does, not just “Allow”.
+give_recovery_key = Give recovery key
+
+# Button. Nothing is given.
+decline = Decline

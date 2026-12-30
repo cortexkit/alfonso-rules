@@ -2,6 +2,10 @@ account_not_enabled
     all: Uzak Derlemeler bu hesapta kullanılamıyor.
         help: Erişimi olan bir hesapla oturum açın.
 
+account_permission_missing
+    all: Uzak Derlemeler’in CortexKit hesabınızı kullanma izni yok.
+        help: Uzak Derlemeler kurulumunu kontrol edin.
+
 account_unavailable
     all: Hesap hizmeti Uzak Derlemeler için oturumunuzu doğrulayamadı.
         help: Ağ bağlantısını kontrol edin. Uzak Derlemeler denemeye devam edecek.

@@ -130,6 +130,8 @@ fn one_that_never_left_waits_in_its_line_for_seven_days_from_now() {
     assert_eq!(*message.text, *words("m1"));
     assert_eq!(message.written, written);
     let waiting = State::Waiting {
+        causes: None,
+        account_reset_at_ms: None,
         what: WaitsFor::Computer(ComputerId::new("studio")),
         since: written,
         may_have_arrived: false,
@@ -259,6 +261,8 @@ fn one_that_may_have_left_goes_again_through_its_door_only() {
     assert_eq!(app.is_here("laptop"), []);
     app.waits(6 * SECOND);
     let waiting = State::Waiting {
+        causes: None,
+        account_reset_at_ms: None,
         what: WaitsFor::Computer(ComputerId::new("studio")),
         since: written,
         may_have_arrived: true,
@@ -322,8 +326,8 @@ fn one_that_has_stopped_is_as_it_was() {
     let all = [
         ("no", Why::HostRefused(None), SendAgain::No, false),
         ("same", Why::NotDelivered(None), SendAgain::SameId, true),
-        ("new", not_delivered, new_id(None), true),
-        ("over", refused.clone(), new_id(Some(since + HOUR)), true),
+        ("new", not_delivered, new_id(None), false),
+        ("over", refused.clone(), new_id(Some(since + HOUR)), false),
         ("pause", refused, new_id(Some(until)), false),
         // It may never go again, so no "Send again" of the other store counts.
         ("doubt", Why::MayHaveArrived, SendAgain::SameId, false),
@@ -346,6 +350,8 @@ fn one_that_has_stopped_is_as_it_was() {
             why,
             code: Some(format!("code_of_{id}")),
             since,
+            causes: None,
+            account_reset_at_ms: None,
         };
         assert_eq!(app.state(id), stopped);
         assert_eq!(app.offers(id).send_again, may_go, "{id}");
@@ -355,15 +361,31 @@ fn one_that_has_stopped_is_as_it_was() {
     assert_eq!(app.waits(HOUR - 1), []);
     assert!(!app.offers("pause").send_again);
     app.waits(1);
-    assert!(app.offers("pause").send_again);
+    assert!(!app.offers("pause").send_again);
+    app.mila(Place::At(studio()));
+    app.offers_retry_at(studio());
 
     let actions = app.wants_again("same", "n1");
     let request = sent(&actions[1..]);
     assert_eq!(id_in(&request), "same".as_id());
     app.answers(&request, OK);
-    let actions = app.wants_again("new", "n2");
-    assert_eq!(id_in(&sent(&actions[1..])), "n2".as_id());
-    app.waits(6 * SECOND);
+    assert_eq!(
+        app.wants_again("new", "n2"),
+        [crate::support::replied(
+            "new",
+            chat_outbox::Command::SendAgain,
+            chat_outbox::Answer::NotNow
+        )]
+    );
+    app.shows(&[(
+        "new",
+        Shows::Refused(chat_outbox::Unsent {
+            reason: Some("runner_unavailable".into()),
+            ..chat_outbox::Unsent::default()
+        }),
+    )]);
+    let request = crate::support::guarded(&app.wants_again("new", "n2"), "new", "n2");
+    app.answers(&request, &crate::support::retry_accepted("n2"));
     assert_eq!(app.message("n2").first_id, "new".as_id());
 }
 

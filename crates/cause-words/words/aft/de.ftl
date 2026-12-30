@@ -282,52 +282,56 @@ windows_sandbox_needs_shell = Die Windows-Sandbox braucht PowerShell 7 oder Git 
 windows_sandbox_needs_update = Die Sandbox braucht Windows 11 mit den neuesten Updates.
     .help = Führe Windows Update aus und starte den Computer neu.
 
+local_secret_allow_hour = Für eine Stunde erlauben
+
 local_secret_allow_hours = { $hours ->
         [1] Für eine Stunde erlauben
        *[other] Für { $hours } Stunden erlauben
     }
 local_secret_allow_once = Einmal erlauben
-local_secret_allow_session = Für diesen Chat erlauben
+local_secret_allow_session = Bis zum Ende dieses Chats erlauben
 local_secret_command = Befehl
 local_secret_decline = Ablehnen
-local_secret_expects = Der Fonso erwartet
+local_secret_expects = Vom Fonso erwartetes Ergebnis
 local_secret_folder = Ordner
-local_secret_git_fetch_prompt = Erlauben, dass Git mit deiner gespeicherten Anmeldung Daten aus { $repository } herunterlädt?
+local_secret_git_fetch_prompt = Erlauben, dass Git mit deinen gespeicherten Anmeldedaten Daten aus { $repository } herunterlädt?
 local_secret_git_fetch_title = Herunterladen mit Git erlauben?
 local_secret_git_how = So funktioniert es
-local_secret_git_push_prompt = Erlauben, dass Git mit deiner gespeicherten Anmeldung Änderungen in { $repository } hochlädt?
+local_secret_git_push_prompt = Erlauben, dass Git mit deinen gespeicherten Anmeldedaten Änderungen ins Repository { $repository } hochlädt?
 local_secret_git_push_title = Hochladen von Änderungen mit Git erlauben?
-local_secret_git_token = Git selbst sieht das Token deiner Anmeldung nie. „{ -agent-foundational-toolkit }“ fügt deine gespeicherte Anmeldung nur in Anfragen an { $host } ein.
+local_secret_git_token = Git selbst sieht deine Anmeldedaten nie. „{ -agent-foundational-toolkit }“ fügt sie nur Anfragen an { $host } hinzu.
 local_secret_purpose = Der Fonso sagt
 local_secret_send = Senden
-local_secret_ssh_allows = Was das erlaubt
+local_secret_ssh_allows = Was du damit erlaubst
 local_secret_ssh_passphrase = Passwort des SSH-Schlüssels { $file }
-local_secret_ssh_passphrase_prompt = „{ -agent-foundational-toolkit }“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Das Programm SSH sieht das Passwort nie. Nach der Anmeldung kann der Fonso auf { $host } als { $user } jeden Befehl ausführen.
+local_secret_ssh_passphrase_prompt = „{ -agent-foundational-toolkit }“ bekommt das Passwort und entsperrt damit den SSH-Schlüssel. Der Fonso und das SSH-Programm sehen das Passwort nie. Nach der Anmeldung kann der Fonso auf { $host } als { $user } jeden Befehl ausführen.
 local_secret_ssh_passphrase_title = Passwort des SSH-Schlüssels { $file } eingeben und bei { $user }@{ $host } anmelden?
 local_secret_ssh_prompt = Mit deinem SSH-Schlüssel bei { $user }@{ $host } anmelden?
 local_secret_ssh_shell = Nach der Anmeldung kann der Fonso auf { $host } als { $user } jeden Befehl ausführen.
 local_secret_ssh_title = Anmeldung über SSH erlauben?
 local_secret_sudo_password = Passwort von { $user } auf { $computer }
-local_secret_sudo_prompt = Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer.
+local_secret_sudo_prompt = Läuft als Administrator und außerhalb der Sandbox, mit vollem Zugriff auf den ganzen Computer. Das Passwort wird nur für diesen Befehl verwendet. Der Fonso sieht es nie.
 local_secret_sudo_title = Passwort eingeben und einen Befehl auf { $computer } als Administrator ausführen?
 local_secret_undoable = Kann es laut dem Fonso rückgängig gemacht werden?
 local_secret_undoable_no = Nein
 local_secret_undoable_unknown = Das weiß der Fonso nicht
 local_secret_undoable_yes = Ja
+sandbox_escape_agent_writable = Du wirst jedes Mal gefragt, weil ein Fonso ein Programm ändern könnte, das dieser Befehl möglicherweise startet.
+
 permission_bash = Für diesen Befehl ist deine Erlaubnis nötig.
 permission_macos_steps = Erlaube { $program } unter „Systemeinstellungen“ → „Datenschutz & Sicherheit“ → „Dateien & Ordner“ den Zugriff auf diesen Ordner und versuch es dann noch einmal.
 permission_read_file = Gilt nur für das Lesen dieser Datei.
-permission_read_tree = Gilt für das Lesen von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+permission_read_tree = Gilt für das Lesen von allem in diesem Ordner und seinen Unterordnern. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
 permission_remote_read = { $agent } auf { $computer } möchte Dateien in { $folder } lesen.
 permission_remote_write = { $agent } auf { $computer } möchte Dateien in { $folder } lesen und ändern.
 permission_write_file = Gilt nur für das Lesen und Ändern dieser Datei.
-permission_write_tree = Gilt für das Lesen und Ändern von allem in diesem Ordner. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
+permission_write_tree = Gilt für das Lesen und Ändern von allem in diesem Ordner und seinen Unterordnern. Ausgenommen sind Orte, die immer gesperrt sind, zum Beispiel gespeicherte Logins.
 
-permission_row_programs = Darf außerhalb der Sandbox laufen: { $programs }
-permission_row_programs_with_checkouts = Darf außerhalb der Sandbox laufen: { $programs }. Auch in diesen Arbeitskopien: { $checkouts }
+permission_row_programs = Ausführung außerhalb der Sandbox erlaubt: { $programs }
+permission_row_programs_with_checkouts = Ausführung außerhalb der Sandbox erlaubt: { $programs }. Auch in diesen Arbeitskopien: { $checkouts }
 permission_row_read_file = die Datei { $file } lesen
 permission_row_read_tree = Dateien in { $folder } lesen
-permission_row_remote_read = { $agent } auf { $computer }
-permission_row_remote_write = { $agent } auf { $computer }
+permission_row_remote_read = { $agent } auf { $computer }, nur lesen
+permission_row_remote_write = { $agent } auf { $computer }, lesen und ändern
 permission_row_write_file = die Datei { $file } lesen und ändern
 permission_row_write_tree = Dateien in { $folder } lesen und ändern

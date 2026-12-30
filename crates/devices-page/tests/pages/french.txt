@@ -1,0 +1,119 @@
+reading
+  title  Appareils
+  line   Lecture des appareils…
+
+all of it
+  title  Appareils
+  name   Nom: Studio at home [Renommer]
+  field  Renommer Studio · Vos autres appareils affichent aussi le nouveau nom. · Enregistrer · Annuler
+  device Laptop (Computer): Ordinateur principal · Vu pour la dernière fois : <at 1789999998000> [Dissocier]
+  device Attic · 42bb44f0 (Computer): Connecté [Dissocier]
+  device Phone · bae93fea (Phone): Connecté [Dissocier, gray]
+       - Ce téléphone ne peut encore rien approuver sur Studio. Il ne peut donc pas dissocier cet appareil.
+  device Phone · f607f615 (Phone): Non connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Appareil sans nom · 7f343b4e (Phone): Simulateur · Non connecté [Dissocier]
+  device Glasses (Unknown): Connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Pocket phone (Phone): Ce téléphone
+  link   Laptop n’est pas associé à Attic · 42bb44f0 [Les associer]
+  line   Ce que chaque appareil peut faire se règle sur l’ordinateur.
+
+not signed in
+  title  Appareils
+  name   Nom: Sans nom [Renommer, gray]
+       - Studio n’est pas connecté à votre compte. Il ne peut donc pas être renommé d’ici.
+  field  Renommer Studio · Vos autres appareils affichent aussi le nouveau nom. · Enregistrer · Annuler
+  device Laptop (Computer): Ordinateur principal · Vu pour la dernière fois : <at 1789999998000> [Dissocier]
+  device Attic · 42bb44f0 (Computer): Connecté [Dissocier]
+  device Phone · bae93fea (Phone): Connecté [Dissocier, gray]
+       - Ce téléphone ne peut encore rien approuver sur Studio. Il ne peut donc pas dissocier cet appareil.
+  device Phone · f607f615 (Phone): Non connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Appareil sans nom · 7f343b4e (Phone): Simulateur · Non connecté [Dissocier]
+  device Glasses (Unknown): Connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Pocket phone (Phone): Ce téléphone
+  link   Laptop n’est pas associé à Attic · 42bb44f0 [Les associer, gray]
+       - Studio n’est pas connecté à votre compte. Il ne peut donc pas les associer.
+  line   Ce que chaque appareil peut faire se règle sur l’ordinateur.
+
+offline
+  title  Appareils
+  name   Nom: Studio at home [Renommer, gray]
+  field  Renommer Studio · Vos autres appareils affichent aussi le nouveau nom. · Enregistrer · Annuler
+  device Laptop (Computer): Ordinateur principal · Vu pour la dernière fois : <at 1789999998000> [Dissocier, gray]
+  device Attic · 42bb44f0 (Computer):  [Dissocier, gray]
+  device Phone · bae93fea (Phone):  [Dissocier, gray]
+  device Phone · f607f615 (Phone):  [Dissocier, gray]
+  device Appareil sans nom · 7f343b4e (Phone): Simulateur [Dissocier, gray]
+  device Glasses (Unknown):  [Dissocier, gray]
+  device Pocket phone (Phone): Ce téléphone
+  link   Laptop n’est pas associé à Attic · 42bb44f0 [Les associer, gray]
+  line   Studio n’est pas connecté. Rien ne peut donc être changé ici pour le moment.
+  line   Ce que chaque appareil peut faire se règle sur l’ordinateur.
+
+the app isn’t confirmed
+  title  Appareils
+  line   Studio n’a pas encore confirmé cette application. Rien ne peut donc être changé ici pour le moment.
+
+another computer answered
+  title  Appareils
+  line   Les appareils de Studio ne peuvent pas être lus pour le moment.
+
+a computer that only reads
+  title  Appareils
+  name   Nom: Studio at home
+  field  Renommer Studio · Vos autres appareils affichent aussi le nouveau nom. · Enregistrer · Annuler
+  device Laptop (Computer): Ordinateur principal · Vu pour la dernière fois : <at 1789999998000>
+  device Attic · 42bb44f0 (Computer): Connecté
+  device Phone · bae93fea (Phone): Connecté
+  device Phone · f607f615 (Phone): Non connecté
+  device Appareil sans nom · 7f343b4e (Phone): Simulateur · Non connecté
+  device Glasses (Unknown): Connecté
+  device Pocket phone (Phone): Ce téléphone
+  link   Laptop n’est pas associé à Attic · 42bb44f0
+  line   Ce que chaque appareil peut faire se règle sur l’ordinateur.
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  Appareils
+  name   Nom: Studio at home [Renommer]
+  field  Renommer Studio · Vos autres appareils affichent aussi le nouveau nom. · Enregistrer · Annuler
+  device Laptop (Computer): Ordinateur principal · Vu pour la dernière fois : <at 1789999998000> [Dissocier]
+  device Attic · 42bb44f0 (Computer): Connecté [Dissocier]
+  device Phone · bae93fea (Phone): Connecté [Dissocier, gray]
+       - Ce téléphone ne peut encore rien approuver sur Studio. Il ne peut donc pas dissocier cet appareil.
+  device Phone · f607f615 (Phone): Non connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Appareil sans nom · 7f343b4e (Phone): Simulateur · Non connecté [Dissocier]
+  device Glasses (Unknown): Connecté [Dissocier, gray]
+       - Studio ne peut pas le faire pour le moment.
+  device Pocket phone (Phone): Ce téléphone
+  link   Laptop n’est pas associé à Attic · 42bb44f0 [Les associer, gray]
+       - On ne sait pas encore si le dernier essai a réussi.
+  line   Ce que chaque appareil peut faire se règle sur l’ordinateur.
+
+question: Dissocier Laptop de Studio ? | Les deux ne pourront plus se joindre. Pour les réutiliser ensemble, associez-les à nouveau. | [Annuler] [Dissocier]
+question: Dissocier Phone · bae93fea de Studio ? | Les deux ne pourront plus se joindre. Pour les réutiliser ensemble, associez-les à nouveau. L’appareil à dissocier peut approuver des demandes sur cet ordinateur. Votre téléphone vous demandera de confirmer votre identité. | [Annuler] [Dissocier]
+
+Confirmed: L’ordinateur s’appelle désormais Workshop.
+Confirmed: Phone · bae93fea est dissocié de Studio.
+Confirmed: Laptop et Attic · 42bb44f0 sont associés.
+Cancelled: nothing
+Unknown: On ne sait pas si cela a réussi.
+NotSent(Superseded): Quelque chose a changé entre-temps. Rien n’a donc été fait. Regardez à nouveau la liste.
+NotSent(InvalidName): Ce nom ne convient pas. Prenez-en un plus court, sans le signe |.
+NotSent(Clock): Votre téléphone n’a pas pu vérifier que la demande était encore valide. Rien n’a été envoyé.
+NotSent(Signature): Votre téléphone n’a pas pu signer la demande. Rien n’a été envoyé.
+NotSent(SigningFailed): Votre téléphone n’a pas pu signer la demande. Rien n’a été envoyé.
+NotSent(Transport): La demande n’a pas été envoyée à Studio.
+NotSent(Unsettled): On ne sait pas encore si le dernier essai a réussi.
+Refused(ApprovalRequired): Studio exige une vérification d’identité pour dissocier Phone · bae93fea. Rien n’a été modifié.
+Refused(InvalidApproval): Studio n’a pas accepté la confirmation de ce téléphone. Rien n’a donc été fait.
+Refused(Unavailable): Studio ne peut pas le faire pour le moment.
+Refused(NotExposed): Studio a refusé. Rien n’a donc été fait.
+Refused(BadRequest): Studio a refusé. Rien n’a donc été fait.
+Refused(PairingChanged): Quelque chose a changé entre-temps. Rien n’a donc été fait. Regardez à nouveau la liste.

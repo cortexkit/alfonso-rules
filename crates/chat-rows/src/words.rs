@@ -39,6 +39,8 @@ pub enum Mark {
     Ask,
     Command,
     Notice,
+    /// Draw just the envelope, plain text and time. There is no reading to open.
+    Mail,
 }
 
 impl Mark {
@@ -54,6 +56,7 @@ impl Mark {
             Self::Ask => rows::mark_ask(language),
             Self::Command => rows::mark_command(language),
             Self::Notice => rows::mark_notice(language),
+            Self::Mail => rows::mark_mail(language),
         })
     }
 
@@ -113,7 +116,7 @@ pub fn time_hint(
             Mark::Worker | Mark::Sidekick => rows::event_delivered(language, clock),
             Mark::Ask => rows::event_answered(language, clock),
             Mark::Approval => rows::event_requested(language, clock),
-            Mark::Message | Mark::Command | Mark::Notice | Mark::Flow => {
+            Mark::Message | Mark::Command | Mark::Notice | Mark::Flow | Mark::Mail => {
                 rows::event_sent(language, clock)
             }
         })

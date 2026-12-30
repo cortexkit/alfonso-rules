@@ -2,9 +2,15 @@ Only the titles, on a phone, from Studio
 
 “Key Guard”已在 Studio 上关闭
 “Key Guard”已从 Studio 上移除
+Mara 的角色设定已不在 Studio 上。
+以下 Fonso 目前无法在 Studio 上接收消息：Mara、Sable、Wren以及另外 4 个
 Mara 的聊天没有开始
 Mara 的聊天拒收消息
 Mara 自己的文件仍在 Studio 上
+归档中没有包含 Mara 自己的文件
+无法将 Mara 自己的部分文件写入 Studio
+归档中缺少 Mara 自己的部分文件
+Mara 自己的部分文件留在了 Studio 上
 Mara 自己的文件留在了 Studio 上
 Mara 正在等你批准它的文件夹
 Mara 收不到消息
@@ -36,6 +42,8 @@ Claude Code 还没有为 Mara 准备好
 Mara 继续使用 OpenCode 2
 你的消息未能送达 Mara
 你发给 Mara 的消息其实已送达
+部分聊天失去了所属项目的文件夹
+一个编程辅助智能体的文件夹没有连接到移动后的项目
 CortexKit 的记录停留在较早的时间
 聊天室“Design review”现在只在 Studio 上，历史记录完整保留
 聊天室“Design review”在 Studio 上的副本无法重建，已被移除
@@ -48,6 +56,14 @@ Studio 没有进入共享聊天室的权限
 聊天室“Design review”有消息暂缓发送
 聊天室“Design review”已暂停
 Studio 上的聊天室“Design review”不再收到你其他电脑发来的消息
+有工作正在等你决定是否允许使用按次收费的密钥。
+以下 Fonso 目前无法在 Studio 上接收消息：Juniper 和 Moss
+部分聊天失去了所属项目的文件夹
+一个编程辅助智能体的文件夹没有连接到移动后的项目
+归档中没有包含 Mara 自己的文件
+归档中缺少 Mara 自己的部分文件
+Mara 自己的部分文件留在了 Studio 上
+无法将 Mara 自己的部分文件写入 Studio
 Mara 继续使用 Claude Code
 Mara 更换到 OpenCode 时中途停止了
 OpenCode 还没有为 Mara 准备好
@@ -110,6 +126,45 @@ Mara 的一项工作卡住了
 “Key Guard”已从那台电脑上移除
     以下 Fonso 需要这个程序，在程序恢复之前，无法使用由它检查的工具：Mara、Sable、Wren以及另外 4 个。你的其他聊天会在没有这个程序的情况下继续。
 
+=== fonso-persona-missing
+--- on that computer
+Mara 的角色设定已不在这台电脑上。
+    Mara 会继续使用现有的指令和工具工作。如需更改，请从目录重新安装该角色设定，或在 Mara 的页面上选择其他角色设定。
+
+--- on a phone, from Studio
+Mara 的角色设定已不在 Studio 上。
+    Mara 会继续使用现有的指令和工具工作。如需更改，请从目录重新安装该角色设定，或在 Mara 的页面上选择其他角色设定。
+
+--- on a phone, from a computer without a name
+Mara 的角色设定已不在它所在的电脑上。
+    Mara 会继续使用现有的指令和工具工作。如需更改，请从目录重新安装该角色设定，或在 Mara 的页面上选择其他角色设定。
+
+=== fonso-admission-waits
+--- on that computer
+以下 Fonso 目前无法在这台电脑上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑的数据经过复制或恢复，CortexKit 仍需确认哪些 Fonso 在其上工作。在此之前，消息会一直等待。请确保该电脑在线。如果一直这样，请检查是否有更新。
+
+--- on a phone, from Studio
+以下 Fonso 目前无法在 Studio 上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑的数据经过复制或恢复，CortexKit 仍需确认哪些 Fonso 在其上工作。在此之前，消息会一直等待。请确保该电脑在线。如果一直这样，请检查是否有更新。
+
+--- on a phone, from a computer without a name
+以下 Fonso 目前无法在你的其中一台电脑上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑的数据经过复制或恢复，CortexKit 仍需确认哪些 Fonso 在其上工作。在此之前，消息会一直等待。请确保该电脑在线。如果一直这样，请检查是否有更新。
+
+=== fonso-chat-missing
+--- on that computer
+以下 Fonso 目前无法在这台电脑上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑上没有这个聊天。没有它，谁都无法回复。请恢复包含这个聊天的备份，或招募一个新的 Fonso 来接手工作。
+
+--- on a phone, from Studio
+以下 Fonso 目前无法在 Studio 上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑上没有这个聊天。没有它，谁都无法回复。请恢复包含这个聊天的备份，或招募一个新的 Fonso 来接手工作。
+
+--- on a phone, from a computer without a name
+以下 Fonso 目前无法在你的其中一台电脑上接收消息：Mara、Sable、Wren以及另外 4 个
+    该电脑上没有这个聊天。没有它，谁都无法回复。请恢复包含这个聊天的备份，或招募一个新的 Fonso 来接手工作。
+
 === fonso-chat-not-started
 --- on that computer
 Mara 的聊天没有开始
@@ -134,6 +189,42 @@ Mara 自己的文件仍在 Studio 上
 --- on a phone, from a computer without a name
 Mara 自己的文件仍在一台电脑上
     Mara 已退休，但它的文件没有删除。文件在 /workspace/example 中。请复制你想保留的内容，然后就可以删除这个文件夹。
+
+=== fonso-files-not-archived
+--- on that computer
+归档中没有包含 Mara 自己的文件
+    文件仍在 /workspace/example 中。归档不会删除这些文件。
+
+=== fonso-files-not-written
+--- on that computer
+无法将 Mara 自己的部分文件写入这台电脑
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 2 个文件：draft: one.md, aux.txt
+
+--- on a phone, from Studio
+无法将 Mara 自己的部分文件写入 Studio
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 2 个文件：draft: one.md, aux.txt
+
+--- on a phone, from a computer without a name
+无法将 Mara 自己的部分文件写入新电脑
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 2 个文件：draft: one.md, aux.txt
+
+=== fonso-files-some-not-archived
+--- on that computer
+归档中缺少 Mara 自己的部分文件
+    所有文件仍在 /workspace/example 中。跳过的文件：clip.mov
+
+=== fonso-files-some-stayed
+--- on that computer
+Mara 自己的部分文件留在了这台电脑上
+    所有文件仍在 /workspace/example 中。跳过了 7 个文件：a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from Studio
+Mara 自己的部分文件留在了 Studio 上
+    所有文件仍在 /workspace/example 中。跳过了 7 个文件：a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from a computer without a name
+Mara 自己的部分文件留在了原来的电脑上
+    所有文件仍在 /workspace/example 中。跳过了 7 个文件：a.bin, b.bin, c.bin, d.bin, e.bin, …
 
 === fonso-files-stayed
 --- on that computer
@@ -388,6 +479,16 @@ Mara 继续使用 OpenCode 2
 你发给 Mara 的消息其实已送达
     另一台电脑及时收到了消息，但转发消息的电脑现在才得知。请不要再次发送。
 
+=== project-folder-gone
+--- on that computer
+部分聊天失去了所属项目的文件夹
+    文件夹 /workspace/example 已从它的项目中移除，也没有其他文件夹取代它。在那里工作的 Fonso 和快速聊天正在等待。要让它们继续，请把这个文件夹重新添加到项目中。
+
+=== worker-folder-not-joined
+--- on that computer
+一个编程辅助智能体的文件夹没有连接到移动后的项目
+    所有文件仍在 /workspace/checkouts/example 中。系统每分钟会自动重试一次。如果想自己修复，请在终端中打开项目的新文件夹，然后运行：git worktree repair
+
 === alert-with-words
 --- on that computer
 CortexKit 的记录停留在较早的时间
@@ -530,6 +631,70 @@ Studio 上的聊天室“Design review”不再收到你其他电脑发来的消
 
 --- on a phone, from a computer without a name
 一台电脑上的聊天室“Design review”不再收到其他电脑发来的消息
+
+=== waiting-for-payment-choice
+--- on that computer
+有工作正在等你决定是否允许使用按次收费的密钥。
+    能完成这项工作的唯一模型需要使用一把按次收费的密钥。请在“登录与密钥”页面决定是否允许 Fonso 使用这把密钥。未经你同意，这项工作将继续等待。
+
+=== waiting-for-restored-chat
+--- on that computer
+以下 Fonso 目前无法在这台电脑上接收消息：Juniper 和 Moss
+    CortexKit 正在与运行这个聊天的程序核对恢复的聊天，在此期间消息会等待。
+
+--- on a phone, from Studio
+以下 Fonso 目前无法在 Studio 上接收消息：Juniper 和 Moss
+    CortexKit 正在与运行这个聊天的程序核对恢复的聊天，在此期间消息会等待。
+
+--- on a phone, from a computer without a name
+以下 Fonso 目前无法在你的其中一台电脑上接收消息：Juniper 和 Moss
+    CortexKit 正在与运行这个聊天的程序核对恢复的聊天，在此期间消息会等待。
+
+=== project-folder-gone
+--- on that computer
+部分聊天失去了所属项目的文件夹
+    文件夹 /work/garden 已从它的项目中移除，也没有其他文件夹取代它。在那里工作的 Fonso 和快速聊天正在等待。要让它们继续，请把这个文件夹重新添加到项目中。
+
+=== worker-folder-not-joined
+--- on that computer
+一个编程辅助智能体的文件夹没有连接到移动后的项目
+    所有文件仍在 /work/copies/garden-1 中。系统每分钟会自动重试一次。如果想自己修复，请在终端中打开项目的新文件夹，然后运行：git worktree repair
+
+=== own-files-archive-none
+--- on that computer
+归档中没有包含 Mara 自己的文件
+    文件仍在 /work/Mara 中。归档不会删除这些文件。
+
+=== own-files-archive-some
+--- on that computer
+归档中缺少 Mara 自己的部分文件
+    所有文件仍在 /work/Mara 中。跳过的文件：notes.txt
+
+=== own-files-move-some
+--- on that computer
+Mara 自己的部分文件留在了这台电脑上
+    所有文件仍在 /work/Mara 中。跳过了 7 个文件：notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Mara 自己的部分文件留在了 Studio 上
+    所有文件仍在 /work/Mara 中。跳过了 7 个文件：notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Mara 自己的部分文件留在了原来的电脑上
+    所有文件仍在 /work/Mara 中。跳过了 7 个文件：notes.txt, draft.md, …
+
+=== own-files-move-not-written
+--- on that computer
+无法将 Mara 自己的部分文件写入这台电脑
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 7 个文件：notes.txt, draft.md, …
+
+--- on a phone, from Studio
+无法将 Mara 自己的部分文件写入 Studio
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 7 个文件：notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+无法将 Mara 自己的部分文件写入新电脑
+    所有文件仍在 Mara 原来所在的电脑上。跳过了 7 个文件：notes.txt, draft.md, …
 
 === change-not-possible-unknown-chat
 --- on that computer

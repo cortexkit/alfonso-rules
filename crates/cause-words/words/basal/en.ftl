@@ -17,6 +17,7 @@ bus_unreachable = { $duration ->
        *[other] { -automations } has been unable to receive events for { $duration }.
     }
     .help = It keeps trying. Some events may arrive late or be too old to use.
+computer_replaced = This automation paused because this computer was replaced.
 event_reader_retrying = { -automations } is trying to receive events again. Some automations may start late.
     .help = Some events may be too old to use when they arrive.
 flow_change_unknown = { -automations } couldn’t confirm whether the change took effect.
@@ -124,8 +125,18 @@ restore_reminders_unfinished = { $count ->
         [one] Check whether you got it before you ask for it again.
        *[other] Check which of them you got before you ask for one again.
     }
+restore_changed = This has changed since you looked. Check it again.
+restore_folder_needed = Choose the project folder again on the restored computer.
+restore_not_verified = The restored computer couldn’t verify this automation.
+restore_package_unconfirmed = The restored computer couldn’t confirm that it has the same package.
+restore_permission_needed = This automation needs permission on the restored computer.
+restore_reminder_missed = This reminder is on the list to check. It won’t run again.
+restore_time_ended = The end date of this automation has passed.
+restore_undo_pending = An earlier Undo must finish before another restore can start.
 restore_stage_failed = The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
     .help = Check that the disk works and has free space, then try again.
+restore_swap_failed = { -automations } couldn’t finish moving the restored data.
+    .help = Undo the restore. You can repeat the undo if necessary.
 # A run is one time that the automation does its work.
 run_cancelled = The run was cancelled. Some steps may have finished.
 run_engine_mismatch = This run can’t continue because the program that runs it has changed.

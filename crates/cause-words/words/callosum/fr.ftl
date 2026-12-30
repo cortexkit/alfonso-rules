@@ -736,6 +736,40 @@ choose_computer_hub = { $choice ->
                 [missing] Faire d’un ordinateur le centre de tous vos ordinateurs ?
                *[other] Faire de « { $target } » le centre de tous vos ordinateurs ?
             }
+        [rejoin] { $target ->
+                [missing] { $computer ->
+                        [here] Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+                        [unnamed] Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
+                       *[other] Utiliser l’autre ordinateur comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+                    }
+               *[other] { $computer ->
+                        [here] Utiliser « { $target } » comme centre ? Seul cet ordinateur change de centre.
+                        [unnamed] Utiliser « { $target } » comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
+                       *[other] Utiliser « { $target } » comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+                    }
+            }
+        [rejoin_unnamed] { $computer ->
+                [here] Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+                [unnamed] Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
+               *[other] Utiliser l’autre ordinateur comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+            }
+        [leave] { $target ->
+                [missing] { $computer ->
+                        [here] Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+                        [unnamed] Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
+                       *[other] Revenir au centre propre à { $computer } au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
+                    }
+               *[other] { $computer ->
+                        [here] Revenir au centre propre à cet ordinateur au lieu de « { $target } » ? Seul cet ordinateur change.
+                        [unnamed] Ne plus utiliser « { $target } » comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
+                       *[other] Revenir au centre propre à { $computer } au lieu de « { $target } » ? Rien ne change pour vos autres ordinateurs.
+                    }
+            }
+        [leave_unnamed] { $computer ->
+                [here] Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
+                [unnamed] Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
+               *[other] Revenir au centre propre à { $computer } au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
+            }
        *[clear] Arrêter d’utiliser un centre pour vos ordinateurs ?
     }
 confirm_pairing_with_other_computer = Associer « { $device } » ({ $platform ->

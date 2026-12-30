@@ -221,10 +221,6 @@ fn a_whole_card_keeps_hostile_names_and_quotes_separate_from_app_words() {
                 }),
             }),
             place: Place::On(raw.into()),
-            request_calls_itself: Some(CardText {
-                text: raw.into(),
-                at: phone_approval::At::AsWritten,
-            }),
             filed_by: Some(CardText {
                 text: raw.into(),
                 at: phone_approval::At::AsWritten,
@@ -256,10 +252,7 @@ fn a_whole_card_keeps_hostile_names_and_quotes_separate_from_app_words() {
             Piece::Name { text, of: actual, .. } if *actual == of && text == "\u{2068}north”› שלום\u{2069}"
         )), "{sentence:?}");
     }
-    for sentence in [page.head.work, page.head.calls_itself, page.line]
-        .into_iter()
-        .flatten()
-    {
+    for sentence in [page.head.work, page.line].into_iter().flatten() {
         no_naked_quotes(&sentence);
         assert!(
             sentence.pieces.iter().any(|piece| matches!(piece,

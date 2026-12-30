@@ -2,7 +2,7 @@ use occipital_chat_list::{Entry, State};
 use serde::Deserialize;
 use serde_json::{Map, Value};
 
-use super::{Awaits, ModelGone, VAULT_UNAVAILABLE, optional_awaits};
+use super::{Awaits, ModelGone, VAULT_UNAVAILABLE, account_limit, optional_awaits};
 
 /// When the hold began and when Occipital gives up, in epoch milliseconds.
 #[cfg_attr(feature = "samples", derive(serde::Serialize))]
@@ -43,6 +43,14 @@ pub struct QueuedSend {
     /// On `account_limit_exhausted` or `account_selection_refused`: how many
     /// milliseconds after `ended_at_ms` the words may go again.
     pub retry_after_ms: Option<u64>,
+    /// Routing's account-reset snapshot on an account-limit refusal; for a
+    /// send still waiting, see [`Awaits::pool_reset`]. Kept as sent.
+    #[serde(
+        default,
+        deserialize_with = "account_limit::pool_member",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub pool_reset: Option<Value>,
     /// On reason `host_refused`: why the agent's host refused it, one of the
     /// runner contract's named causes (`phone-reader-send-host-refused-v1`).
     /// Absent when the host named none this app's host knows. On runner code
@@ -72,13 +80,14 @@ pub fn folder_gone(path: Option<&str>, language: chat_words::Language) -> String
 
 /// The members of a queued send that the entry of a message in the chat's
 /// list has too, under the same names.
-const ON_AN_ENTRY: [&str; 9] = [
+const ON_AN_ENTRY: [&str; 10] = [
     "held",
     "awaits",
     "reason",
     "endedAtMs",
     "runnerCode",
     "retryAfterMs",
+    "poolReset",
     "cause",
     "path",
     "detail",

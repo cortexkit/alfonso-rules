@@ -16,11 +16,148 @@ use crate::recorded::small;
 use crate::support::{
     self, FILED, Phone, at, canonical, decode, encode, parts, recorded_keys, served,
 };
+use phone_signed::{ToolRule, ToolTarget, tool_rule};
 
 const FONSO: &str = "agent_0000000000000001";
 const NOTES: &str = "@example/plugin-notes";
 const STUDIO: &str = "0000000000000000000000000000000a";
 const LAPTOP: &str = "0000000000000000000000000000000b";
+
+fn tool() -> ToolTarget<'static> {
+    ToolTarget {
+        fonso: "agent_cedar",
+        package: "@example/plugin-mail",
+        action: "save_note",
+    }
+}
+
+fn rule_sample(name: &str) -> Value {
+    support::sample(&format!("rules-prepare-v1/{name}.json"))
+}
+
+#[test]
+fn one_tool_rule_uses_the_recorded_container_and_its_own_signing_requirement() {
+    let mut result = rule_sample("prepare-tool")["reply"]["result"].take();
+    let given = &rule_sample("add-tool")["request"]["params"]["container_b64url"];
+    let container = parts(given);
+    let key = recorded_keys()
+        .remove(container["signer"]["fingerprint"].as_str().unwrap())
+        .unwrap();
+    result["records"][0]["lines"] = json!(["Allow a different tool"]);
+    for (mode, tap) in [("check", false), ("tap", true), ("unknown", false)] {
+        result["records"][0]["signing"] = json!(mode);
+        let raw = to_raw_value(&result).unwrap();
+        let ToolRule::Shared(grant) = tool_rule(&raw, Some(tool()), &on(STUDIO)).unwrap() else {
+            panic!("expected a shared permission")
+        };
+        assert_eq!(grant.takes_a_tap(), tap);
+        assert_eq!(
+            grant.lines()[0].text,
+            "Cedar ‹agent_cedar› may always use save_note with Mail."
+        );
+        assert_eq!(grant.permission().computers.len(), 2);
+        let signing = sign_confirmations(&[*grant], key.fingerprint(), at(FILED + 1_000)).unwrap();
+        let published = signing
+            .publish(
+                &decode(&container["signature"]),
+                &key,
+                history_names(&raw).as_ref(),
+            )
+            .unwrap();
+        let mut expected = container.clone();
+        expected["signature"] = small(&container["signature"]);
+        assert_eq!(parts(&json!(published.containers[0])), expected);
+        let params: Value = serde_json::from_str(&published.params).unwrap();
+        assert_eq!(params["subject_names"], result["subject_names"]);
+    }
+}
+
+fn tool_with(change: impl FnOnce(&mut Value)) -> Result<ToolRule, OnlyNo> {
+    let mut reply = rule_sample("prepare-tool")["reply"]["result"].take();
+    let one = &mut reply["records"][0];
+    let mut record = parts(&one["record_b64url"]);
+    let mut payload = parts(&one["payload_b64url"]);
+    change(&mut payload);
+    let payload = canonical(&payload);
+    record["payload_digest"] = format!("{:x}", Sha256::digest(&payload)).into();
+    one["payload_b64url"] = json!(encode(&payload));
+    one["record_b64url"] = json!(encode(&canonical(&record)));
+    tool_rule(&to_raw_value(&reply).unwrap(), Some(tool()), &on(STUDIO))
+}
+
+#[test]
+fn a_tool_rule_checks_the_action_even_when_the_payload_and_record_agree() {
+    assert!(matches!(tool_with(|_| {}), Ok(ToolRule::Shared(_))));
+    for (field, value) in [("label", "Always use a_different_tool"), ("effect", "send")] {
+        let changed = tool_with(|payload| payload["rows"][0]["actions"][0][field] = json!(value));
+        assert!(changed.is_err(), "{field}");
+    }
+}
+
+#[test]
+fn a_second_fonso_cannot_be_added_to_a_single_tool_permission() {
+    let another = tool_with(|payload| {
+        let mut extra = payload["rows"][0].clone();
+        extra["holder"]["agent_id"] = json!("agent_willow");
+        payload["rows"].as_array_mut().unwrap().push(extra);
+    });
+    assert_eq!(another, Err(OnlyNo::Contradiction("rows")));
+}
+
+#[test]
+fn one_tool_rule_never_substitutes_another_tool_holder_or_computer() {
+    let mut result = rule_sample("prepare-tool")["reply"]["result"].take();
+    let raw = to_raw_value(&result).unwrap();
+    for target in [
+        None,
+        Some(ToolTarget {
+            fonso: "agent_other",
+            ..tool()
+        }),
+        Some(ToolTarget {
+            package: NOTES,
+            ..tool()
+        }),
+        Some(ToolTarget {
+            action: "send_note",
+            ..tool()
+        }),
+        Some(ToolTarget {
+            action: "*",
+            ..tool()
+        }),
+    ] {
+        assert!(tool_rule(&raw, target, &on(STUDIO)).is_err());
+    }
+    assert!(tool_rule(&raw, Some(tool()), &on("0000000000000000000000000000000c")).is_err());
+    result["reason"] = json!("stays_here");
+    assert!(tool_rule(&to_raw_value(&result).unwrap(), Some(tool()), &on(STUDIO)).is_err());
+}
+
+#[test]
+fn a_local_tool_rule_distinguishes_a_delay_from_having_no_other_computer() {
+    for (name, expected) in [
+        ("prepare-only-this-computer", ToolRule::ThisComputerOnly),
+        ("prepare-stays-here", ToolRule::StaysHere { from_ms: None }),
+        (
+            "prepare-stays-here-until",
+            ToolRule::StaysHere {
+                from_ms: Some(1_800_000_060_001),
+            },
+        ),
+    ] {
+        let raw = to_raw_value(&rule_sample(name)["reply"]["result"]).unwrap();
+        assert_eq!(tool_rule(&raw, None, &on(STUDIO)), Ok(expected));
+    }
+    for bad in [
+        json!({"records":[]}),
+        json!({"reason":"stays_here"}),
+        json!({"records":[],"reason":"stays_here","from_ms":-1}),
+        json!({"records":[],"reason":"this_computer_only","from_ms":100}),
+    ] {
+        assert!(tool_rule(&to_raw_value(&bad).unwrap(), None, &on(STUDIO)).is_err());
+    }
+}
 
 fn sample(name: &str) -> Value {
     support::sample(&format!("shared-permissions-writing-v1/{name}"))

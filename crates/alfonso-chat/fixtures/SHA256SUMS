@@ -58,6 +58,10 @@ c98cce842ee44dc2e1a54f647e34c6258f77e776750fdeeb5d6cd011376f7fe6  chat-list-play
 234334a573125f5a8186cf0b22de85ff19e626ce05f6ad9749bf819af418a01c  chat-list-queued-refusals-v1-pretag/model-unknown.json
 76ad96e4a152eca6868210b2f404f6de04eae1dc604ee080348bf1182b53a2c2  chat-list-queued-refusals-v1-pretag/off.json
 3294ec373d38fd3b7c743706fad55b661ca0a35b05feaaac9f47632d122e8a97  chat-list-queued-refusals-v1-pretag/provider-not-signed-in.json
+186d58c649a57970c56b01f851631a27eb2e0414d48d354e10bd3213ef1b371e  chat-list-retry-unsent-v2/SHA256SUMS
+4bd99593592cd2be2739de132662da4b64abaf3641f973be81174f50f64f0b4d  chat-list-retry-unsent-v2/changed.json
+8b46cc096ff80f01f9bd4b1fbd8059dd231b1b2689536ef7a264be57052d1674  chat-list-retry-unsent-v2/older.json
+a42030752b4f530146e9966068d51e624b50a4163d184b92313cc7023e33c1e8  chat-list-retry-unsent-v2/opening.json
 c5ebb5bdb27e2355fbb20bc076fc89566ba1ad2c4cb2c6dc1f1d366b9e7350d6  chat-list-stop-all-v1-pretag/not-allowed.json
 c9f84a91444edc35f4b6ee68914802241ae316ac087daec2fbf369ee48ef9c7b  chat-list-stop-all-v1-pretag/not-offered.json
 f12d0dc0bd3d65b04691bb62940b3b15dcf003f86856617e1b0080525f8bd23a  chat-list-stop-all-v1-pretag/offered.json
@@ -518,3 +522,5 @@ e0718b5e7bd00c4109337a730acd6aaad726d03c60ec384cfd52790d3c166a58  phone-reader-t
 dc8a8ba4d79783cbf41bfc28f1c6f0f7f8ef173008578789953e9e73ddf24105  phone-reader-tool-versions-v6/01-page.json
 91913c346910bb34dc7916c66973fe12d573d4124aac408729da8d8a5ba54c79  phone-reader-view-read-v2/01-page.json
 7db17d5e4f95418359eae541e38f47a8b3365b4d2fcf9b9b5fc9e727fdcac1dc  phone-reader-view-summary-v1/01-page.json
+4dfb78f3bc4906fb763ab943e29ce189a52b28b8137ac160076bc8c6fd4c59a5  refused-files-012/before.json
+0f926c33b48dc29ede4c36f94b6cff3539acd568fa3054894e320ddb5a49ae2e  refused-files-012/refused.json

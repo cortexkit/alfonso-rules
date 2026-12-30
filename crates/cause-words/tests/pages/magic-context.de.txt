@@ -60,6 +60,9 @@ memories_unreadable
 memory_gone
     all: Diesen Gedächtniseintrag gibt es nicht mehr.
 
+messages_lost
+    all: Einige ältere Nachrichten in diesem Chat lassen sich nicht durchsuchen, weil ihre gespeicherte Kopie nicht lesbar ist.
+
 project_without_chats
     all: In garden hat noch kein Chat „Kontext- und Gedächtnisverwaltung“ verwendet.
     project without a name: In diesem Projekt hat noch kein Chat „Kontext- und Gedächtnisverwaltung“ verwendet.

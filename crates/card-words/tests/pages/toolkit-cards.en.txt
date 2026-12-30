@@ -1,70 +1,89 @@
 === git-fetch
 
-Allow git fetch
+Allow downloading with Git?
 
-Let git fetch from git.example.com/cedar/orchard with your saved credentials?
+Let Git download from example.test/org/repo with your saved sign-in?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    How it works | Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com.
-    Command | git fetch origin
-    Folder | /example/orchard
-    The Fonso says | Get the newest harvest list.
+    How it works | Git itself never sees your sign-in. The Agent Foundational Toolkit adds it only to requests to example.test.
+    Command | git-remote-https origin https://example.test/org/repo.git
+    Folder | /work/project
+    The Fonso says | fetch the fake repository
 
 [ Allow once ]
-[ Allow for 1 hour ]
-[ Allow for this session ]
+[ Allow for an hour ]
+[ Allow until this chat ends ]
 [ Decline ]
 
 
 === git-push
 
-Allow git push
+Allow uploading changes with Git?
 
-Let git push to git.example.com/cedar/orchard with your saved credentials?
+Let Git upload changes to example.test/org/repo with your saved sign-in?
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    How it works | Git never sees the token. AFT adds your saved sign-in only to requests to git.example.com.
-    Command | git push origin main
-    Folder | /example/orchard
-    The Fonso says | Bring the harvest list up to date.
+    How it works | Git itself never sees your sign-in. The Agent Foundational Toolkit adds it only to requests to example.test.
+    Command | git-remote-https origin https://example.test/org/repo.git
+    Folder | /work/project
+    The Fonso says | push the fake repository
 
 [ Allow once ]
-[ Allow for 8 hour ]
-[ Allow for this session ]
+[ Allow for an hour ]
+[ Allow until this chat ends ]
+[ Decline ]
+
+
+=== git-push-numbered-hours
+
+Allow uploading changes with Git?
+
+Let Git upload changes to example.test/org/repo with your saved sign-in?
+
+example.test/org/repo
+
+    How it works | Git itself never sees your sign-in. The Agent Foundational Toolkit adds it only to requests to example.test.
+    Command | git-remote-https origin https://example.test/org/repo.git
+    Folder | /work/project
+    The Fonso says | push the fake repository
+
+[ Allow once ]
+[ Allow for 1 hour ]
+[ Allow until this chat ends ]
 [ Decline ]
 
 
 === ssh-login
 
-Allow ssh login
+Allow logging in with SSH?
 
-Use your ssh key to log in to willow@build.example.com?
+Log in to alice@example.test with your SSH key?
 
-willow@build.example.com
+alice@example.test
 
-    What it allows | A login gives the Fonso a shell on build.example.com as willow.
-    Command | ssh willow@build.example.com
-    Folder | /example/orchard
+    What a yes allows | After logging in, the Fonso can run any command on example.test as alice.
+    Command | ssh alice@example.test
+    Folder | /work/project
 
 [ Allow once ]
-[ Allow for 1 hour ]
-[ Allow for this session ]
+[ Allow for an hour ]
+[ Allow until this chat ends ]
 [ Decline ]
 
 
 === ssh-passphrase
 
-Type the passphrase for /example/keys/id_orchard to log in to willow@build.example.com?
+Type the password of the SSH key /home/alice/.ssh/fake_ed25519 to log in to alice@example.test?
 
-AFT unlocks the key itself; ssh never sees the passphrase. A login gives the Fonso a shell on build.example.com as willow.
+The Agent Foundational Toolkit gets the password and unlocks the SSH key with it. Neither the Fonso nor the SSH program ever sees it. After logging in, the Fonso can run any command on example.test as alice.
 
-willow@build.example.com
+alice@example.test
 
-    Command | ssh willow@build.example.com
-    Folder | /example/orchard
-    Passphrase for key /example/keys/id_orchard | ________
+    Command | ssh alice@example.test
+    Folder | /work/project
+    Password of the SSH key /home/alice/.ssh/fake_ed25519 | ________
 
 [ Send ]
 [ Decline ]
@@ -72,17 +91,17 @@ willow@build.example.com
 
 === sudo-undoable-yes
 
-Type the password for sudo on studio?
+Type the password to run a command as the administrator on studio?
 
-Runs as root, outside AFT’s sandbox.
+Runs as the administrator and outside the sandbox, with full access to the whole computer. The password is used for this command only, and the Fonso never sees it.
 
 studio
 
     Command | sudo systemctl stop press
     Folder | /example/orchard
     The Fonso says | Stop the old press before the update.
-    The Fonso expects | The press stops and can be started again.
-    The Fonso says it can be undone | yes
+    What the Fonso expects to happen | The press stops and can be started again.
+    Can it be undone, according to the Fonso? | Yes
     Password for willow on studio | ________
 
 [ Send ]
@@ -91,17 +110,17 @@ studio
 
 === sudo-undoable-no
 
-Type the password for sudo on studio?
+Type the password to run a command as the administrator on studio?
 
-Runs as root, outside AFT’s sandbox.
+Runs as the administrator and outside the sandbox, with full access to the whole computer. The password is used for this command only, and the Fonso never sees it.
 
 studio
 
     Command | sudo rm -r /example/old-press
     Folder | /example/orchard
     The Fonso says | Free the space of the old press.
-    The Fonso expects | The folder of the old press is gone.
-    The Fonso says it can be undone | no
+    What the Fonso expects to happen | The folder of the old press is gone.
+    Can it be undone, according to the Fonso? | No
     Password for willow on studio | ________
 
 [ Send ]
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-Type the password for sudo on studio?
+Type the password to run a command as the administrator on fake-computer?
 
-Runs as root, outside AFT’s sandbox.
+Runs as the administrator and outside the sandbox, with full access to the whole computer. The password is used for this command only, and the Fonso never sees it.
 
-studio
+fake-computer
 
-    Command | sudo ./install.sh
-    Folder | /example/orchard
-    The Fonso says | Install the new press.
-    The Fonso expects | The new press starts with the computer.
-    The Fonso says it can be undone | unknown
-    Password for willow on studio | ________
+    Command | /usr/bin/sudo -S -k -- id
+    Folder | /work/project
+    The Fonso says | Inspect the fake deployment
+    What the Fonso expects to happen | The fake change succeeds
+    Can it be undone, according to the Fonso? | The Fonso doesn’t know
+    Password for alice on fake-computer | ________
 
 [ Send ]
 [ Decline ]
@@ -150,7 +169,7 @@ Cedar wants to read /example/orchard
 
     Action | Reads files
     Paths | /example/orchard
-    Reason | Covers reading everything in this folder, except places that are always closed, such as saved logins.
+    Reason | Covers reading everything in this folder and the folders in it. Places that are always closed, such as saved logins, stay closed.
 
 [ Allow once ]
 [ Always allow reading everything in orchard ]
@@ -195,7 +214,7 @@ Cedar wants to change /example/orchard
 
     Action | Changes files
     Paths | /example/orchard
-    Reason | Covers reading and changing everything in this folder, except places that are always closed, such as saved logins.
+    Reason | Covers reading and changing everything in this folder and the folders in it. Places that are always closed, such as saved logins, stay closed.
 
 [ Allow once ]
 [ Always allow changes to everything in orchard ]
@@ -226,7 +245,7 @@ Cedar wants to run: ls
     Action | Runs a command
     Folder | /example/orchard
     Command | ls
-    Reason | bash command requires permission
+    Reason | This command needs your permission.
 
 [ Allow once ]
 [ Always allow this command ]
@@ -240,5 +259,20 @@ macOS permission
 Cedar Sync needs macOS permission to access /example/orchard
 
     Folder | /example/orchard
-    Reason | System Settings → Privacy & Security → Files and Folders: allow Cedar Sync access to this folder, then retry.
+    Reason | In System Settings → Privacy & Security → Files and Folders, allow Cedar Sync to access this folder. Then try again.
 
+
+
+=== asked-each-time
+
+Run one command outside the sandbox?
+
+Runs outside the “Standard” sandbox, with full access to your logins and files.
+
+Shell command
+
+You’re asked each time, because a Fonso could change a program that this command may start.
+
+
+[ Run once ]
+[ Don’t run ]

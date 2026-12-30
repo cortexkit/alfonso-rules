@@ -1020,9 +1020,9 @@ example.com
     Surfen auf allen öffentlichen Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1042,9 +1042,9 @@ example.com
     Surfen auf den auf dieser Karte genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1061,9 +1061,9 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1084,9 +1084,9 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1106,9 +1106,9 @@ example.com
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1124,9 +1124,9 @@ example.com
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1142,9 +1142,9 @@ http://localhost:3000
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, ohne Subdomains: http://localhost:3000 ]
+[ Immer erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
 [ Nicht erlauben ]
 
@@ -1161,9 +1161,9 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1184,9 +1184,9 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1205,9 +1205,9 @@ example.com
 
     Voller Website-Zugriff auf den auf dieser Karte genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1222,9 +1222,9 @@ example.com
 
     Voller Website-Zugriff auf den auf dieser Karte genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1241,10 +1241,10 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
-    Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
+    Immer erlauben (nur auf diesem Computer) auf diesen Websites (mit allen Subdomains): example.com
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1266,9 +1266,9 @@ example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com ]
+[ Immer erlauben (nur auf diesem Computer) auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1289,9 +1289,9 @@ example.com
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1307,9 +1307,9 @@ http://localhost:3000 und example.com:8443
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 und example.com:8443 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, ohne Subdomains: http://localhost:3000 und example.com:8443 ]
+[ Immer erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 und example.com:8443 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
 [ Nicht erlauben ]
 
@@ -1325,10 +1325,10 @@ http://localhost:3000, example.com, example.org und 10.0.0.5
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000, example.com, example.org und 10.0.0.5 ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000, example.com, example.org und 10.0.0.5 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5 ]
-    Immer erlauben (nur auf diesem Computer), mit allen Subdomains: example.com und example.org; ohne Subdomains: http://localhost:3000 und 10.0.0.5
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com und example.org; nur auf diesen Websites (ohne Subdomains): http://localhost:3000 und 10.0.0.5 ]
+    Immer erlauben (nur auf diesem Computer) auf diesen Websites (mit allen Subdomains): example.com und example.org; nur auf diesen Websites (ohne Subdomains): http://localhost:3000 und 10.0.0.5
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1344,9 +1344,9 @@ example.com und shop.example.com
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und shop.example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com und shop.example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1362,9 +1362,9 @@ example.com und http://localhost:3000
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und http://localhost:3000 ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com und http://localhost:3000 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com; ohne Subdomains: http://localhost:3000 ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com; nur auf diesen Websites (ohne Subdomains): http://localhost:3000 ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Websites mit Subdomains: nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1441,9 +1441,9 @@ example.com und example.org
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com und example.org ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com und example.org ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com und example.org ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com und example.org ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1462,9 +1462,9 @@ https://example.com
     Surfen auf allen öffentlichen Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1487,9 +1487,9 @@ https://example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.
@@ -1511,9 +1511,9 @@ https://example.com
     Bearbeiten auf den auf dieser Karte genannten Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1531,9 +1531,9 @@ http://localhost:3000
     Surfen auf den auf dieser Karte genannten Websites | Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: http://localhost:3000 ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, ohne Subdomains: http://localhost:3000 ]
+[ Immer erlauben nur auf diesen Websites (ohne Subdomains): http://localhost:3000 ]
     Surfen: Seiten lesen und auf gewöhnliche Links und Schaltflächen klicken.
 [ Nicht erlauben ]
 
@@ -1550,9 +1550,9 @@ https://example.com
     Website | https://example.com
     Voller Website-Zugriff auf den auf dieser Karte genannten Websites | Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Nicht erlauben ]
 
@@ -1571,9 +1571,9 @@ https://example.com
     Bearbeiten auf allen öffentlichen Websites | Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung.
     Warnung | Eine Website kann Änderungen speichern, sobald der Fonso klickt oder tippt. Die Grenzen hier gelten für das, was der Fonso tut, und nicht dafür, wie die Website reagiert.
 
-[ Für höchstens 30 minutes erlauben, ohne Subdomains: example.com ]
+[ Für höchstens 30 minutes erlauben nur auf diesen Websites (ohne Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Endet früher, falls „Browser- und Computernutzung“ neu startet.
-[ Immer erlauben, mit allen Subdomains: example.com ]
+[ Immer erlauben auf diesen Websites (mit allen Subdomains): example.com ]
     Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann. Nur über verschlüsselte Verbindungen (HTTPS) am Standardport 443.
 [ Auf allen öffentlichen Websites für höchstens 30 minutes erlauben ]
     Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern. Für Aktionen, bei denen der Browser erkennt, dass sie etwas speichern, senden, veröffentlichen oder ein Formular abschicken, braucht der Fonso eine eigene Genehmigung. Endet früher, falls „Browser- und Computernutzung“ neu startet.

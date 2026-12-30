@@ -2,18 +2,18 @@
 
 允许使用 Git 下载吗？
 
-要允许 Git 使用你已保存的登录信息从 git.example.com/cedar/orchard 下载数据吗？
+要允许 Git 使用你已保存的登录信息从 example.test/org/repo 下载数据吗？
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    工作方式 | Git 始终看不到你的登录 token。“智能体基础工具”只会将你已保存的登录信息加入发往 git.example.com 的请求中。
-    命令 | git fetch origin
-    文件夹 | /example/orchard
-    Fonso 的说明 | Get the newest harvest list.
+    工作方式 | Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 example.test 的请求中。
+    命令 | git-remote-https origin https://example.test/org/repo.git
+    文件夹 | /work/project
+    Fonso 的说明 | fetch the fake repository
 
 [ 允许一次 ]
 [ 允许一小时 ]
-[ 允许用于此聊天 ]
+[ 允许至本次聊天结束 ]
 [ 拒绝 ]
 
 
@@ -21,18 +21,37 @@ git.example.com/cedar/orchard
 
 允许使用 Git 上传更改吗？
 
-要允许 Git 使用你已保存的登录信息向 git.example.com/cedar/orchard 上传更改吗？
+要允许 Git 使用你已保存的登录信息向 example.test/org/repo 上传更改吗？
 
-git.example.com/cedar/orchard
+example.test/org/repo
 
-    工作方式 | Git 始终看不到你的登录 token。“智能体基础工具”只会将你已保存的登录信息加入发往 git.example.com 的请求中。
-    命令 | git push origin main
-    文件夹 | /example/orchard
-    Fonso 的说明 | Bring the harvest list up to date.
+    工作方式 | Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 example.test 的请求中。
+    命令 | git-remote-https origin https://example.test/org/repo.git
+    文件夹 | /work/project
+    Fonso 的说明 | push the fake repository
 
 [ 允许一次 ]
-[ 允许 8 小时 ]
-[ 允许用于此聊天 ]
+[ 允许一小时 ]
+[ 允许至本次聊天结束 ]
+[ 拒绝 ]
+
+
+=== git-push-numbered-hours
+
+允许使用 Git 上传更改吗？
+
+要允许 Git 使用你已保存的登录信息向 example.test/org/repo 上传更改吗？
+
+example.test/org/repo
+
+    工作方式 | Git 本身看不到你的登录信息。“智能体基础工具”只会将这些信息加入发往 example.test 的请求中。
+    命令 | git-remote-https origin https://example.test/org/repo.git
+    文件夹 | /work/project
+    Fonso 的说明 | push the fake repository
+
+[ 允许一次 ]
+[ 允许一小时 ]
+[ 允许至本次聊天结束 ]
 [ 拒绝 ]
 
 
@@ -40,31 +59,31 @@ git.example.com/cedar/orchard
 
 允许通过 SSH 登录吗？
 
-要使用你的 SSH 密钥登录 willow@build.example.com 吗？
+要使用你的 SSH 密钥登录 alice@example.test 吗？
 
-willow@build.example.com
+alice@example.test
 
-    允许后可以做什么 | 登录后，Fonso 可以在 build.example.com 上以 willow 的身份运行任何命令。
-    命令 | ssh willow@build.example.com
-    文件夹 | /example/orchard
+    同意后允许的操作 | 登录后，Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
+    命令 | ssh alice@example.test
+    文件夹 | /work/project
 
 [ 允许一次 ]
 [ 允许一小时 ]
-[ 允许用于此聊天 ]
+[ 允许至本次聊天结束 ]
 [ 拒绝 ]
 
 
 === ssh-passphrase
 
-要输入 SSH 密钥 /example/keys/id_orchard 的密码并登录 willow@build.example.com 吗？
+要输入 SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码并登录 alice@example.test 吗？
 
-“智能体基础工具”会收到密码，并用它解锁 SSH 密钥。SSH 程序始终看不到密码。登录后，Fonso 可以在 build.example.com 上以 willow 的身份运行任何命令。
+“智能体基础工具”会收到密码，并用它解锁 SSH 密钥。Fonso 和 SSH 程序始终看不到密码。登录后，Fonso 可以在 example.test 上以 alice 的身份运行任何命令。
 
-willow@build.example.com
+alice@example.test
 
-    命令 | ssh willow@build.example.com
-    文件夹 | /example/orchard
-    SSH 密钥 /example/keys/id_orchard 的密码 | ________
+    命令 | ssh alice@example.test
+    文件夹 | /work/project
+    SSH 密钥 /home/alice/.ssh/fake_ed25519 的密码 | ________
 
 [ 发送 ]
 [ 拒绝 ]
@@ -74,7 +93,7 @@ willow@build.example.com
 
 要输入密码，以管理员身份在 studio 上运行一条命令吗？
 
-以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
 
 studio
 
@@ -82,7 +101,7 @@ studio
     文件夹 | /example/orchard
     Fonso 的说明 | Stop the old press before the update.
     Fonso 预期的结果 | The press stops and can be started again.
-    Fonso 认为可以撤销吗？ | 可以
+    Fonso 认为这条命令造成的更改可以撤销吗？ | 可以
     willow 在 studio 上的密码 | ________
 
 [ 发送 ]
@@ -93,7 +112,7 @@ studio
 
 要输入密码，以管理员身份在 studio 上运行一条命令吗？
 
-以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
 
 studio
 
@@ -101,7 +120,7 @@ studio
     文件夹 | /example/orchard
     Fonso 的说明 | Free the space of the old press.
     Fonso 预期的结果 | The folder of the old press is gone.
-    Fonso 认为可以撤销吗？ | 不可以
+    Fonso 认为这条命令造成的更改可以撤销吗？ | 不能
     willow 在 studio 上的密码 | ________
 
 [ 发送 ]
@@ -110,18 +129,18 @@ studio
 
 === sudo-undoable-unknown
 
-要输入密码，以管理员身份在 studio 上运行一条命令吗？
+要输入密码，以管理员身份在 fake-computer 上运行一条命令吗？
 
-以管理员身份在沙盒之外运行，可以完全访问整台电脑。
+以管理员身份在沙盒之外运行，可以完全访问整台电脑。密码仅用于这条命令，Fonso 始终看不到密码。
 
-studio
+fake-computer
 
-    命令 | sudo ./install.sh
-    文件夹 | /example/orchard
-    Fonso 的说明 | Install the new press.
-    Fonso 预期的结果 | The new press starts with the computer.
-    Fonso 认为可以撤销吗？ | Fonso 不知道
-    willow 在 studio 上的密码 | ________
+    命令 | /usr/bin/sudo -S -k -- id
+    文件夹 | /work/project
+    Fonso 的说明 | Inspect the fake deployment
+    Fonso 预期的结果 | The fake change succeeds
+    Fonso 认为这条命令造成的更改可以撤销吗？ | Fonso 不知道
+    alice 在 fake-computer 上的密码 | ________
 
 [ 发送 ]
 [ 拒绝 ]
@@ -150,7 +169,7 @@ Cedar 想读取 /example/orchard
 
     操作 | 读取文件
     文件和文件夹 | /example/orchard
-    原因 | 适用于读取这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+    原因 | 适用于读取这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 
 [ 允许一次 ]
 [ 始终允许读取 orchard 中的所有内容 ]
@@ -195,7 +214,7 @@ Cedar 想更改 /example/orchard
 
     操作 | 更改文件
     文件和文件夹 | /example/orchard
-    原因 | 适用于读取和更改这个文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
+    原因 | 适用于读取和更改这个文件夹及其子文件夹中的所有内容，但始终不开放的位置除外，例如已保存的登录信息。
 
 [ 允许一次 ]
 [ 始终允许更改 orchard 中的所有内容 ]
@@ -242,3 +261,18 @@ Cedar Sync 需要 macOS 的权限才能访问 /example/orchard
     文件夹 | /example/orchard
     原因 | 请在“系统设置” → “隐私与安全” → “文件和文件夹”中允许 Cedar Sync 访问这个文件夹，然后重试。
 
+
+
+=== asked-each-time
+
+要在沙盒之外运行一条命令吗？
+
+在“标准”沙盒之外运行，可以完全访问你的凭据和文件。
+
+Shell 命令
+
+每次都会询问你，因为可能有 Fonso 会修改这条命令可能启动的某个程序。
+
+
+[ 运行一次 ]
+[ 不运行 ]

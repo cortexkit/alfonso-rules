@@ -2,9 +2,15 @@ Only the titles, on a phone, from Studio
 
 „Key Guard“ wurde auf Studio ausgeschaltet
 „Key Guard“ wurde von Studio entfernt
+Die Persona von Mara ist auf Studio nicht mehr installiert.
+Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehmen
 Der Chat von Mara ist nicht gestartet
 Der Chat von Mara lehnt Nachrichten ab
 Eigene Dateien von Mara sind noch auf Studio
+Die eigenen Dateien von Mara fehlen im Archiv
+Einige eigene Dateien von Mara konnten auf Studio nicht gespeichert werden
+Einige eigene Dateien von Mara fehlen im Archiv
+Einige eigene Dateien von Mara sind auf Studio geblieben
 Eigene Dateien von Mara sind auf Studio geblieben
 Mara wartet, bis du den Ordner genehmigst
 Mara bekommt keine Nachrichten
@@ -36,6 +42,8 @@ Claude Code ist noch nicht bereit für Mara
 Mara bleibt bei OpenCode 2
 Deine Nachricht hat Mara nicht erreicht
 Deine Nachricht an Mara ist doch angekommen
+Einige Chats haben den Ordner ihres Projekts verloren
+Der Ordner eines Hilfsagenten fürs Programmieren ist nicht mit dem verschobenen Projekt verbunden
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
 Raum „Design review“ gibt es jetzt nur noch auf Studio, mit dem ganzen Verlauf
 Die Kopie von Raum „Design review“ wurde auf Studio entfernt: Sie ließ sich nicht wiederherstellen
@@ -48,6 +56,14 @@ Nachrichten in gemeinsamen Räumen verlassen Studio nicht
 Raum „Design review“ hält Nachrichten zurück
 Raum „Design review“ ist pausiert
 Raum „Design review“ bekommt auf Studio keine Nachrichten mehr von deinen anderen Computern
+Die Arbeit wartet auf deine Entscheidung zu einem Schlüssel mit Abrechnung pro Nutzung.
+Juniper und Moss können auf Studio gerade keine Nachrichten annehmen
+Einige Chats haben den Ordner ihres Projekts verloren
+Der Ordner eines Hilfsagenten fürs Programmieren ist nicht mit dem verschobenen Projekt verbunden
+Die eigenen Dateien von Mara fehlen im Archiv
+Einige eigene Dateien von Mara fehlen im Archiv
+Einige eigene Dateien von Mara sind auf Studio geblieben
+Einige eigene Dateien von Mara konnten auf Studio nicht gespeichert werden
 Mara bleibt bei Claude Code
 Mara steckt beim Wechsel zu OpenCode fest
 OpenCode ist noch nicht bereit für Mara
@@ -110,6 +126,45 @@ Eine Arbeit von Mara kommt nicht weiter
 „Key Guard“ wurde von einem Computer entfernt
     Mara, Sable, Wren und noch 4 brauchen diesen Teil und können die Werkzeuge, die er prüft, erst wieder nutzen, wenn er wieder verfügbar ist. Deine anderen Chats laufen ohne diesen Teil weiter.
 
+=== fonso-persona-missing
+--- on that computer
+Die Persona von Mara ist auf diesem Computer nicht mehr installiert.
+    Mara arbeitet mit den bisherigen Anweisungen und Werkzeugen weiter. Um etwas zu ändern, installiere die Persona erneut aus dem Katalog oder wähle auf der Seite von Mara eine andere aus.
+
+--- on a phone, from Studio
+Die Persona von Mara ist auf Studio nicht mehr installiert.
+    Mara arbeitet mit den bisherigen Anweisungen und Werkzeugen weiter. Um etwas zu ändern, installiere die Persona erneut aus dem Katalog oder wähle auf der Seite von Mara eine andere aus.
+
+--- on a phone, from a computer without a name
+Die Persona von Mara ist auf dem Computer von Mara nicht mehr installiert.
+    Mara arbeitet mit den bisherigen Anweisungen und Werkzeugen weiter. Um etwas zu ändern, installiere die Persona erneut aus dem Katalog oder wähle auf der Seite von Mara eine andere aus.
+
+=== fonso-admission-waits
+--- on that computer
+Mara, Sable, Wren und noch 4 können auf diesem Computer gerade keine Nachrichten annehmen
+    Die Daten des Computers wurden kopiert oder wiederhergestellt, und CortexKit muss noch bestätigen, welche Fonsos auf ihm arbeiten. Nachrichten warten bis dahin. Sorg dafür, dass der Computer online ist. Falls es so bleibt, sieh nach, ob es ein Update gibt.
+
+--- on a phone, from Studio
+Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehmen
+    Die Daten des Computers wurden kopiert oder wiederhergestellt, und CortexKit muss noch bestätigen, welche Fonsos auf ihm arbeiten. Nachrichten warten bis dahin. Sorg dafür, dass der Computer online ist. Falls es so bleibt, sieh nach, ob es ein Update gibt.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren und noch 4 können auf einem deiner Computer gerade keine Nachrichten annehmen
+    Die Daten des Computers wurden kopiert oder wiederhergestellt, und CortexKit muss noch bestätigen, welche Fonsos auf ihm arbeiten. Nachrichten warten bis dahin. Sorg dafür, dass der Computer online ist. Falls es so bleibt, sieh nach, ob es ein Update gibt.
+
+=== fonso-chat-missing
+--- on that computer
+Mara, Sable, Wren und noch 4 können auf diesem Computer gerade keine Nachrichten annehmen
+    Der Chat ist nicht auf dem Computer, und ohne ihn kann niemand antworten. Stelle eine Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
+
+--- on a phone, from Studio
+Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehmen
+    Der Chat ist nicht auf dem Computer, und ohne ihn kann niemand antworten. Stelle eine Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren und noch 4 können auf einem deiner Computer gerade keine Nachrichten annehmen
+    Der Chat ist nicht auf dem Computer, und ohne ihn kann niemand antworten. Stelle eine Sicherung wieder her, die den Chat enthält, oder stell für die Arbeit einen neuen Fonso ein.
+
 === fonso-chat-not-started
 --- on that computer
 Der Chat von Mara ist nicht gestartet
@@ -134,6 +189,42 @@ Eigene Dateien von Mara sind noch auf Studio
 --- on a phone, from a computer without a name
 Eigene Dateien von Mara sind noch auf einem Computer
     Mara ist im Ruhestand, aber die Dateien wurden nicht gelöscht. Sie liegen in /workspace/example. Kopiere, was du behalten willst. Danach kannst du den Ordner löschen.
+
+=== fonso-files-not-archived
+--- on that computer
+Die eigenen Dateien von Mara fehlen im Archiv
+    Die Dateien liegen noch in /workspace/example. Beim Archivieren werden sie nicht gelöscht.
+
+=== fonso-files-not-written
+--- on that computer
+Einige eigene Dateien von Mara konnten auf diesem Computer nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 2 Dateien wurden nicht übernommen: draft: one.md, aux.txt
+
+--- on a phone, from Studio
+Einige eigene Dateien von Mara konnten auf Studio nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 2 Dateien wurden nicht übernommen: draft: one.md, aux.txt
+
+--- on a phone, from a computer without a name
+Einige eigene Dateien von Mara konnten auf dem neuen Computer nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 2 Dateien wurden nicht übernommen: draft: one.md, aux.txt
+
+=== fonso-files-some-not-archived
+--- on that computer
+Einige eigene Dateien von Mara fehlen im Archiv
+    Alle Dateien liegen noch in /workspace/example. Nicht übernommen: clip.mov
+
+=== fonso-files-some-stayed
+--- on that computer
+Einige eigene Dateien von Mara sind auf diesem Computer geblieben
+    Alle Dateien liegen noch in /workspace/example. 7 Dateien wurden nicht übernommen: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from Studio
+Einige eigene Dateien von Mara sind auf Studio geblieben
+    Alle Dateien liegen noch in /workspace/example. 7 Dateien wurden nicht übernommen: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from a computer without a name
+Einige eigene Dateien von Mara sind auf dem alten Computer geblieben
+    Alle Dateien liegen noch in /workspace/example. 7 Dateien wurden nicht übernommen: a.bin, b.bin, c.bin, d.bin, e.bin, …
 
 === fonso-files-stayed
 --- on that computer
@@ -388,6 +479,16 @@ Deine Nachricht an Mara ist doch angekommen
 Deine Nachricht an Mara ist doch angekommen
     Der andere Computer hat sie rechtzeitig angenommen, aber der Computer, der sie weitergegeben hat, hat es erst jetzt erfahren. Sende sie nicht noch einmal.
 
+=== project-folder-gone
+--- on that computer
+Einige Chats haben den Ordner ihres Projekts verloren
+    Der Ordner /workspace/example wurde aus seinem Projekt entfernt, und kein anderer Ordner hat ihn ersetzt. Die Fonsos und Schnellchats, die dort gearbeitet haben, warten. Damit sie weitermachen können, füge diesen Ordner dem Projekt wieder hinzu.
+
+=== worker-folder-not-joined
+--- on that computer
+Der Ordner eines Hilfsagenten fürs Programmieren ist nicht mit dem verschobenen Projekt verbunden
+    Alle Dateien liegen noch in /workspace/checkouts/example. Jede Minute wird es automatisch noch einmal versucht. Wenn du es selbst reparieren willst, öffne den neuen Ordner des Projekts in einem Terminal und führe diesen Befehl aus: git worktree repair
+
 === alert-with-words
 --- on that computer
 Die Aufzeichnungen von CortexKit sind auf einem älteren Stand
@@ -530,6 +631,70 @@ Raum „Design review“ bekommt auf Studio keine Nachrichten mehr von deinen an
 
 --- on a phone, from a computer without a name
 Raum „Design review“ bekommt auf einem Computer keine Nachrichten mehr von den anderen
+
+=== waiting-for-payment-choice
+--- on that computer
+Die Arbeit wartet auf deine Entscheidung zu einem Schlüssel mit Abrechnung pro Nutzung.
+    Das einzige Modell, das diese Arbeit erledigen könnte, braucht einen Schlüssel, bei dem du für jede Nutzung zahlst. Entscheide unter „Anmeldungen und Schlüssel“, ob Fonsos ihn verwenden dürfen. Ohne deine Zustimmung wartet die Arbeit weiter.
+
+=== waiting-for-restored-chat
+--- on that computer
+Juniper und Moss können auf diesem Computer gerade keine Nachrichten annehmen
+    Nachrichten warten, während CortexKit den wiederhergestellten Chat mit dem Programm prüft, in dem er läuft.
+
+--- on a phone, from Studio
+Juniper und Moss können auf Studio gerade keine Nachrichten annehmen
+    Nachrichten warten, während CortexKit den wiederhergestellten Chat mit dem Programm prüft, in dem er läuft.
+
+--- on a phone, from a computer without a name
+Juniper und Moss können auf einem deiner Computer gerade keine Nachrichten annehmen
+    Nachrichten warten, während CortexKit den wiederhergestellten Chat mit dem Programm prüft, in dem er läuft.
+
+=== project-folder-gone
+--- on that computer
+Einige Chats haben den Ordner ihres Projekts verloren
+    Der Ordner /work/garden wurde aus seinem Projekt entfernt, und kein anderer Ordner hat ihn ersetzt. Die Fonsos und Schnellchats, die dort gearbeitet haben, warten. Damit sie weitermachen können, füge diesen Ordner dem Projekt wieder hinzu.
+
+=== worker-folder-not-joined
+--- on that computer
+Der Ordner eines Hilfsagenten fürs Programmieren ist nicht mit dem verschobenen Projekt verbunden
+    Alle Dateien liegen noch in /work/copies/garden-1. Jede Minute wird es automatisch noch einmal versucht. Wenn du es selbst reparieren willst, öffne den neuen Ordner des Projekts in einem Terminal und führe diesen Befehl aus: git worktree repair
+
+=== own-files-archive-none
+--- on that computer
+Die eigenen Dateien von Mara fehlen im Archiv
+    Die Dateien liegen noch in /work/Mara. Beim Archivieren werden sie nicht gelöscht.
+
+=== own-files-archive-some
+--- on that computer
+Einige eigene Dateien von Mara fehlen im Archiv
+    Alle Dateien liegen noch in /work/Mara. Nicht übernommen: notes.txt
+
+=== own-files-move-some
+--- on that computer
+Einige eigene Dateien von Mara sind auf diesem Computer geblieben
+    Alle Dateien liegen noch in /work/Mara. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Einige eigene Dateien von Mara sind auf Studio geblieben
+    Alle Dateien liegen noch in /work/Mara. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Einige eigene Dateien von Mara sind auf dem alten Computer geblieben
+    Alle Dateien liegen noch in /work/Mara. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
+
+=== own-files-move-not-written
+--- on that computer
+Einige eigene Dateien von Mara konnten auf diesem Computer nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Einige eigene Dateien von Mara konnten auf Studio nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Einige eigene Dateien von Mara konnten auf dem neuen Computer nicht gespeichert werden
+    Alle Dateien sind noch auf dem Computer, von dem Mara kam. 7 Dateien wurden nicht übernommen: notes.txt, draft.md, …
 
 === change-not-possible-unknown-chat
 --- on that computer

@@ -1,0 +1,26 @@
+{
+  "malformed": {
+    "absent restore": "{}",
+    "duplicate restore": "{\"restore\":null,\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "duplicate count": "{\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":4,\"count\":3,\"missed\":1}}",
+    "duplicate pending review_id": "{\"restore\":{\"run\":\"A\",\"review_id\":\"b\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "duplicate receipt review_id": "{\"restore\":null,\"released\":true,\"run\":\"A\",\"review_id\":\"b\",\"review_id\":\"a\",\"choice\":\"switch_back_on\"}",
+    "duplicate released": "{\"restore\":null,\"released\":false,\"released\":true,\"run\":\"A\",\"review_id\":\"a\",\"choice\":\"switch_back_on\"}",
+    "duplicate choice": "{\"restore\":null,\"released\":true,\"run\":\"A\",\"review_id\":\"a\",\"choice\":\"keep_all_off\",\"choice\":\"switch_back_on\"}",
+    "duplicate released on a pending response": "{\"released\":false,\"released\":false,\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "duplicate choice on a pending response": "{\"choice\":null,\"choice\":null,\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "no missed count": "{\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3}}",
+    "pending with release evidence": "{\"released\":true,\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "pending with a recorded choice": "{\"choice\":\"keep_all_off\",\"restore\":{\"run\":\"A\",\"review_id\":\"a\",\"count\":3,\"missed\":1}}",
+    "receipt without restore": "{\"released\":true,\"run\":\"A\",\"review_id\":\"a\",\"choice\":\"switch_back_on\"}",
+    "receipt without a choice": "{\"restore\":null,\"released\":true,\"run\":\"A\",\"review_id\":\"a\"}",
+    "receipt without release": "{\"restore\":null,\"run\":\"A\",\"review_id\":\"a\",\"choice\":\"switch_back_on\"}",
+    "truncated body": "{\"restore\":"
+  },
+  "non_confirming": {
+    "bare null": {"restore":null},
+    "other review ID": {"restore":null,"released":true,"run":"A","review_id":"b","choice":"keep_all_off"},
+    "unknown choice": {"restore":null,"released":true,"run":"A","review_id":"a","choice":"future_choice"},
+    "other run": {"restore":null,"released":true,"run":"B","review_id":"a","choice":"keep_all_off"}
+  }
+}

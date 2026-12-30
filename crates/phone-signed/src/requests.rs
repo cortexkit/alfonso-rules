@@ -15,7 +15,6 @@ use crate::{
         Choice, Expected, Facts, Frame, Lasts, NothingOn, Offer, OnlyNo, Place, Reach, Reading,
         What,
     },
-    entry::one_fonso,
     hidden::{is_plain, visible},
     json::{Json, Members, has_twice},
     permission::{Destination, Named},
@@ -140,6 +139,29 @@ pub enum Wants {
         /// Whether it can be undone, by the Fonso's own word.
         undoable: Undoable,
     },
+    /// A program would read the saved password itself. These are display facts, not a command line.
+    Program {
+        /// The name of the password, never its value.
+        name: String,
+        /// The version of the saved password.
+        secret_version: String,
+        /// The program name taken from the requested path.
+        program: String,
+        /// The full path as requested.
+        path: String,
+        /// The resolved file when different from the requested path.
+        file: Option<String>,
+        /// One finished line per argument. No arguments and one empty argument are different.
+        argument_lines: Vec<String>,
+        /// The folder where the program would run.
+        folder: String,
+        /// The Fonso's own explanation.
+        purpose: String,
+        /// The result the Fonso expects, if given.
+        expects: String,
+        /// Whether the Fonso says this can be undone.
+        undoable: Undoable,
+    },
     /// A login on another computer over SSH, signed with a saved key.
     Ssh {
         /// The vault's id of the key.
@@ -211,6 +233,18 @@ pub(crate) fn read(mut frame: Frame<'_>, place: &Place) -> Reading {
 /// Why nothing on the card can be allowed. Empty if something can.
 fn why_not(requests: &[Request], usable: &[Usable], around: &Around<'_>) -> Vec<OnlyNo> {
     let mut why = Vec::new();
+    // The warning names the single program receiving the password. A second
+    // item invalidates the entire offer, even when it is off or unreadable.
+    if requests.len() != 1
+        && requests.iter().any(|request| {
+            matches!(
+                request.says.as_ref().map(|one| &one.wants),
+                Some(Wants::Program { .. })
+            )
+        })
+    {
+        why.push(OnlyNo::Contradiction(BODY));
+    }
     let mut ids: Vec<&String> = requests.iter().filter_map(|one| one.id.as_ref()).collect();
     ids.sort_unstable();
     if has_twice(&ids) {
@@ -324,7 +358,13 @@ fn request(item: &Json, around: &Around<'_>) -> (Request, Option<Usable>) {
         .and_then(|statement| Ok((says(&statement, around)?, statement)));
     let (says, only_no, statement) = match read {
         Ok((says, statement)) => {
-            let why = wrong(&statement, id);
+            let why = wrong(&statement, id).or_else(|| {
+                // A program receives the password itself. Don't infer who requested
+                // that run from a Fonso id attached to an unfamiliar role.
+                (matches!(says.wants, Wants::Program { .. })
+                    && matches!(says.asks.part, Part::Other(_)))
+                .then_some(OnlyNo::UnknownWord("scope.kind"))
+            });
             (Some(says), why, Some(statement))
         }
         Err(why) => (None, Some(why), None),
@@ -352,6 +392,13 @@ fn wrong(statement: &Statement, id: Option<&str>) -> Option<OnlyNo> {
     }
     if id != Some(statement.request_id()) {
         return Some(OnlyNo::Contradiction("request_id"));
+    }
+    // The program runs on the computer that stores the password, once only.
+    if let Body::LocalProgram(asked) = statement.body()
+        && matches!(asked.program, LocalProgram::File { .. })
+        && (asked.asking_member_id.is_some() || statement.durations() != [Duration::Once])
+    {
+        return Some(OnlyNo::Contradiction(PART));
     }
     if let Body::AgentSecret(asked) = statement.body()
         && !fits(&asked.secret.kind, &asked.destination)
@@ -384,10 +431,13 @@ fn says(statement: &Statement, around: &Around<'_>) -> Result<Use, OnlyNo> {
         _ => return Err(OnlyNo::Contradiction(PART)),
     };
     let lengths = common_lengths(std::slice::from_ref(statement));
+    // The statement authenticates the id, not the label. Use the same local name
+    // on the card and in the identity prompt as in the list of requests.
+    let fonso = agent_id.as_deref().map(|id| around.place.fonso(id, None));
     Ok(Use {
         wants,
         signs_in: matches!(statement.body(), Body::AgentSecret(asked) if asked.sign_in),
-        asks: asker(scope, agent_id.as_deref(), around),
+        asks: asker(scope, fonso),
         workers: covers_workers(statement),
         vault: around.vault(member_id),
         asked_from: asked_from.as_deref().map(visible),
@@ -405,11 +455,30 @@ fn secret(asked: &AgentSecret) -> Wants {
 }
 
 fn program(asked: &LocalUse) -> Wants {
-    let (command, folder) = (visible(&asked.command), visible(&asked.workdir));
+    let folder = visible(&asked.workdir);
     match &asked.program {
+        LocalProgram::File {
+            secret,
+            run,
+            purpose,
+            expects,
+            undoable,
+        } => Wants::Program {
+            name: visible(&secret.name),
+            secret_version: visible(&secret.incarnation),
+            program: visible(run.name()),
+            path: visible(&run.path),
+            file: run.file.as_deref().map(visible),
+            argument_lines: run.argument_lines(),
+            folder,
+            purpose: visible(purpose),
+            expects: visible(expects),
+            undoable: *undoable,
+        },
         LocalProgram::Sudo {
             secret,
             user,
+            command,
             purpose,
             expects,
             undoable,
@@ -417,7 +486,7 @@ fn program(asked: &LocalUse) -> Wants {
             name: visible(&secret.name),
             secret_version: visible(&secret.incarnation),
             user: visible(user),
-            command,
+            command: visible(command),
             folder,
             purpose: visible(purpose),
             expects: visible(expects),
@@ -428,6 +497,7 @@ fn program(asked: &LocalUse) -> Wants {
             user,
             host,
             port,
+            command,
         } => Wants::Ssh {
             key: visible(&key.credential_id),
             key_version: visible(&key.incarnation),
@@ -435,15 +505,15 @@ fn program(asked: &LocalUse) -> Wants {
             user: visible(user),
             host: visible(host),
             port: *port,
-            command,
+            command: visible(command),
             folder,
         },
     }
 }
 
-fn asker(scope: &Scope, agent_id: Option<&str>, around: &Around<'_>) -> Asker {
+fn asker(scope: &Scope, fonso: Option<Named>) -> Asker {
     Asker {
-        fonso: agent_id.map(|id| around.fonso(id)),
+        fonso,
         part: match scope.kind.as_str() {
             "head" => Part::Itself,
             "worker" => Part::Worker,
@@ -485,15 +555,6 @@ impl<'a> Around<'a> {
     /// The ids that the card has for who asks. For a worker it can name the worker and its Fonso.
     fn agents(&self) -> [Option<&str>; 2] {
         ["agentId", "headAgentId"].map(|name| text(self.subject.as_ref(), name))
-    }
-
-    /// The Fonso with this id, under this phone's name for it, or else the card's.
-    fn fonso(&self, id: &str) -> Named {
-        let [agent, head] = self.agents();
-        // The label is the Fonso's name, also when one of its workers asks.
-        let label = text(self.subject.as_ref(), "label")
-            .filter(|label| head.or(agent) == Some(id) && *label != id);
-        one_fonso(id, label, self.place)
     }
 
     fn vault(&self, id: &str) -> Vault {

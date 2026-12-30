@@ -10,6 +10,7 @@
 | Crate | What it decides | Who uses it |
 |---|---|---|
 | [`phone-signed`](crates/phone-signed) | Approvals that a phone answers with a signature: what they say as facts, whether they can be allowed, the exact bytes to sign, and the answer | iPhone, Android |
+| [`approval-marks`](crates/approval-marks) | Which Unicode characters in a command or path need a visible code or can combine with another character | `phone-approval` |
 | [`phone-approval`](crates/phone-approval) | The page of one approval: what it shows, what can be tapped, when a yes counts, and what goes to the computer. Also the one line that a list shows about it | Android; iPhone next |
 | [`approval-words`](crates/approval-words) | The sentences for all of that: on the page of an approval, in the system's prompt and in a list. It decides nothing | iPhone first |
 | [`signed-answers`](crates/signed-answers) | A signed yes on its way: it's kept before it leaves, goes out again with the same bytes as long as nobody knows its end, and the card hears of it only after the vault has granted it. Signed permission records go the same way | Android; the iPhone next |
@@ -17,14 +18,33 @@
 | [`phone-signed-fakes`](crates/phone-signed-fakes) | Only for tests: a computer that prepares permissions and takes the signed ones, and the recorded cards | the tests of the apps |
 | [`phone-approval-fakes`](crates/phone-approval-fakes) | Only for tests: a pretend phone with a clock, invented cards, and the recorded answers for an approval page | the tests of the apps |
 | [`chat-outbox`](crates/chat-outbox) | Messages to a Fonso and posts in a room that have to arrive, and only once: what is stored, what is sent when, what is shown, and what a person can still do with a message | computers, Android; the iPhone next |
+| [`upload-pieces`](crates/upload-pieces) | How large the next piece is, how much is already there, when to try again, and what the computer says about uploaded files and photos | `chat-files`, the apps |
+| [`chat-files`](crates/chat-files) | Files that go with messages and photos that go with answers: what to store, what to send next, and what has arrived | Android; the iPhone next |
+| [`chat-files-fakes`](crates/chat-files-fakes) | Only for tests: computers that take messages, their files, and photos for answers | the tests of the apps |
+| [`chat-own`](crates/chat-own) | Which of the person's messages in an open chat to report to the outbox, read by id, take back, or hide | Android, iPhone |
+| [`outbox-words`](crates/outbox-words) | The words for messages and posts that wait or have stopped, and for the actions the outbox offers | iPhone, Android, computers |
+| [`phone-restore`](crates/phone-restore) | Reads or watches one open computer's restore and keeps its checklist ticks with the right run | Connected Devices on iPhone and Android |
+| [`automation-review`](crates/automation-review) | Reads the review and reminders for one restored computer, and follows a person's choice until its outcome is known | Automations on iPhone and Android |
+| [`restore-words`](crates/restore-words) | The words for those restore views in six languages; it decides nothing and sends nothing | Connected Devices and Automations on iPhone and Android |
+| [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
+| [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
+| [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
+| [`presence-results`](crates/presence-results) | Whether a computer accepted a signed answer to “Verify it’s you”, and what to say if it didn’t | iPhone, Android |
+| [`review-news`](crates/review-news) | Whether a Fonso answered the person’s notes on a question’s document, or replaced it, since this device showed it last, and the line that says so | iPhone and Android |
+| [`permission-words`](crates/permission-words) | The words for permissions, the history of answers, and folder approvals | iPhone, Android, computers |
 | [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
 | [`alfonso-chat-rows`](crates/chat-rows) | The rows a chat has and the words they show, from its messages and calls | `alfonso-chat` |
 | [`alfonso-chat-facts`](crates/chat-facts) | What a chat's records say: messages, calls, activity, limits and time | `alfonso-chat`, `alfonso-chat-rows` |
 | [`chat-words`](crates/chat-words) | The app’s own words in a chat: dates and times, waits, steps, folded work and the list | `alfonso-chat` and the chat rule crates |
 | [`phone-worker`](crates/phone-worker) | Pausing, resuming and stopping a Fonso's worker: what can be pressed, what a stop would lose, and which answers still count | Android; the iPhone next |
+| [`phone-merge`](crates/phone-merge) | One list out of what several computers say: where each Fonso is, what waits and which computer gets the answer, which computer serves a room, and the order of the dock | Android; the iPhone next |
+| [`phone-permissions`](crates/phone-permissions) | What Fonsos and programs may do without asking, on all computers of a person, and how that ends: the rows, the question before a revoke, what became of it, and what has to be signed | Android; the iPhone next |
+| [`phone-history`](crates/phone-history) | Who allowed what, when, and from where: the answers of all computers in one list, and deleting them | Android; the iPhone next |
+| [`phone-folders`](crates/phone-folders) | Which folders of a computer Fonsos may work in, and approving one | Android; the iPhone next |
 | [`model-change`](crates/model-change) | What a model change costs, when the person can apply it, and the words for the sheet and the waiting row | iPhone, Android, computers |
 | [`tick-list`](crates/tick-list) | What a tap does in a list of things to tick, also where a thing lies inside another, as a mailbox in its account | `phone-approval`; the iPhone for its page of abilities |
 | [`link-words`](crates/link-words) | Whether a link's words name a site other than the web page its address leads to, so the app asks first | iPhone, Android, computers |
+| [`speech-hints`](crates/speech-hints) | For one recording, puts supplied spellings found in the visible question first and adds only recognized public product names | the apps |
 | [`cause-words`](crates/cause-words) | What went wrong in a part of CortexKit, said in the person's language, from the facts that the part has sent | the apps and the command line |
 | [`card-words`](crates/card-words) | All the texts an approval card, a notice or a permission carries in the person's language, or none | any Alfonso app that draws approval cards, notices or permissions |
 | [`sentences`](crates/sentences) | What every sentence is made of: its pieces, the six languages and how each counts, and the door through which names and quotes from outside come in | everything here that makes sentences |
@@ -51,6 +71,18 @@ phone-signed = { git = "https://github.com/cortexkit/alfonso-rules.git", rev = "
 
 Name one commit for all crates from here.
 
+### Follow a restore
+
+**Connected Devices.** Keep one `phone_restore::Restore` per open computer. Use `connection` to give it the current session and operations: `callosum.restore_read` is required, and `callosum.restore_watch` can follow the live status while the page is open. Give back the order's number with `answered`, `frame` or `watch_ended`; drive any `wake_at` deadline with the app's monotonic clock. Draw `card()` and `notice()` separately. The run and checklist can have different run ids, and history alone is not a card.
+
+`callosum.restore_todo_set` is a separate change and needs to be offered before the app can tick. Pass the displayed `TaskKey` to `tick`, then check the key against the current card again just before dispatch. If it is gone, return `End::Stale` through `tapped` instead of sending. Only `{id, done}` goes out. Report a possible send with no answer as `End::MayHaveRun`, not `NotSent`. The machine reads back after uncertainty instead of resending. This page cannot start, stop or undo a restore.
+
+**Automations.** Keep one `automation_review::Review` per paired computer. Give `event` the offered operations, opening, closing and reconnect events; draw `page()`. Read `flow.restore_status` on open or refresh when it is offered. A valid pending status supplies a card; it does not come from ordinary disabled rows. Details and choices take the displayed `Key`. The separate change, `flow.restore_resume`, requires both operations to be offered, a current actionable review and the app's ordinary Resume check. Give the operation number back on every `Event::Answer`. If the choice may have reached the computer, the review checks its recorded result, even after close or reconnect, and never resends the choice. Use `Row::read` for restore facts on overview rows, `Review::can_go_on` to join the app's own rows, and `restore_pending` to route held rows to review rather than ordinary Resume. The button count comes from status, not from those rows.
+
+Keep `buttons` visible while a request is pending. Use `sending` for the busy indicator and `can_press` to enable the buttons. Immediately before sending a queued tick or review choice, check `may_dispatch` on its original handle with the order number. Do not send a retired order.
+
+**Words.** Call `restore_words::computer`, `automations` and `automation_row` only for the corresponding facts supplied by these machines. Pass the current paired computer's display name, the app's `cause_words::Names` and the language. Draw the finished sentences as pieces, using local time for `Day` and `Moment`; keep ids and actions separate and never use a label as permission. `list_label` is only for a restore known from a held part's refusal. The chat and outbox already have their own restore wait. `restore-words` neither reads nor changes a computer.
+
 ### Draw a sentence
 
 `approval-words` gives a `sentences::Sentence`: the app's own words, names, quotes, and values such as numbers, money and times. Draw its
@@ -59,6 +91,142 @@ id, so a face or symbol can stand beside it. Use the sentence's language to draw
 even for a fraction of a cent. What a card says itself, such as its title or the label of a button, is no sentence of the app. It is drawn
 separately, from the card's words or the original text in the page of `phone-approval`. How each recorded card reads as a whole is in
 [`tests/pages`](crates/approval-words/tests/pages).
+
+### Recovery-key transfers on a phone (not yet enabled)
+
+This is a staged reader and approval flow. `CLIENT_FEATURES` does not advertise `vault-recovery-transfer`, so the path is unreachable
+against a real service until the list changes. Before that change, every host must implement the durable log and dispatch rules below
+and prove them end to end, including for approvals opened from notifications. Replace the synthetic service replies in the
+[`vault-recovery-transfer-served-v1` fixtures](crates/phone-signed/fixtures/vault-recovery-transfer-served-v1) with the final recorded
+replies before activation. The recovery-transfer release owner coordinates two separate language gates: independent second reading and
+human language approval.
+
+**Restore before opening any approval.** A host that can ever have stored an unresolved transfer must read its complete account-scoped
+durable waiting log before it opens or dispatches **any** approval, even one that looks ordinary. Rebuild each `TransferAttempt` through
+`TransferAttempt::new`: it holds the giving computer's route, the card ID, the statement and envelope SHA-256 digests, and the signing
+pairing fingerprint, not the signed bytes. Pass the read result to `Approval::with_transfer_attempts`. A verified empty log is valid;
+an unread, unavailable, malformed or conflicting log must leave the app with no controller and no way to dispatch an answer. Don't
+substitute an empty set or fall back to `Approval::new`; `new` is for hosts that cannot have stored transfer data. A restored lock applies to
+the route and card ID even if the card now looks ordinary. Don't deliver callbacks from before the restart; a restored attempt settles by a read.
+
+**Keep the attempt until settlement.** For a signed transfer, get the marker from `Approval::transfer_attempt(number)` on `Action::Answer`
+and write it to the account-scoped durable waiting log **before** dispatch. If the write fails, don't send. Return `Answered::NotSent`
+to the issuing controller under the live number, even if the page has closed. Keep at most one marker per route and card ID. Read the
+unresolved markers with `transfer_attempts()` and observe settlement with `take_settled_transfer_attempts()`, including when the page is
+closed. Delete only after observing settlement, and only if every field still equals the settled marker. Serialize this durable
+compare-and-delete with replacement. Before writing a replacement, finish or cancel **all** pending cleanups for that route and card ID:
+two envelopes made in the same millisecond can yield identical markers, so comparing the fields alone isn't enough. An unclear result calls
+for a read, not a resubmission. “Approval recorded” is not a receipt for delivery of the key.
+
+**Authenticate the route and check dispatch.** Keep `Opening.computer` stable for the same giving computer across restarts and re-pairing;
+it is the host's route identity, not a vault ID or pairing fingerprint. Authenticate the connection for each call and return its reply
+only under the number of that call; never give another computer that route's identity. Send `Event::LookAgain` on reconnection even if
+the signer, list and route are unchanged. Schedule `Approval::wake_at()` and hand in any due `Event::Tick` before checking dispatch. Right
+before sending, check `Approval::may_leave(number)` and the original `Action::Answer` `until` separately. A fresh read can show that the
+signed request has expired by the giving computer's time, regardless of the countdown on screen. This can permanently block a queued
+signed Allow or unsigned Decline before `until`. Report `NotSent` only when dispatch is proven not to
+have happened. Never resubmit or reopen a signing prompt automatically.
+
+**Use the interactive approval key.** The key must be registered with the giving computer under the phone's current direct pairing;
+don't use the vault key. The envelope names the direct pairing, not the approval-key fingerprint. Signal lost pairing with a blank
+`Names.computer`, missing or changed `Place.this_vault`, or removal of the signer. `SIGNATURE_WAITS_FOR` does not limit a transfer prompt;
+it ends at trusted expiry. The device check still expires after ten seconds. The signature starts a fresh read: for transfers, handle
+the answer released on `Event::Read` as strongly verified, just as a strong-key answer released on `Event::Signed` for other cards.
+
+**Render before offering or signing.** Draw transfer text from `approval-words`, not the original card or values extracted from `Page`,
+`Glance` or `SignWords`. If the transfer text can't be rendered, don't offer Allow or open the system prompt. If a signing was requested,
+return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw any name, ID or place from the typed values yourself. Decline
+stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
+activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
+contain the statement, signature, request body or envelope.
+
+### Moving to 0.40.0
+
+**Approval cards.** Remove `Page::request_calls_itself` and `Head::calls_itself` from the app’s bindings and views. A display label may include the project name. It is not a second source of identity. Use the requester on the page. For a signed request, the page still takes the requester’s ID from the signed statement.
+
+**The no on a card about settings.** `NoDoes` has a new case, `NotSaid`, for a card that doesn't say what declining does to the file. Its button
+reads "Don’t use the new settings". "Undo the change" now stands there only when the computer says that it puts the file back.
+
+**GitHub notifications.** For each entry in `connections.overview.github_app.ended`, pass the language, account name and optional reason to `cause_words::github_ended`. An unknown reason does not imply that reconnecting will help. Other accounts can still be connected.
+
+**Permissions.** The rules for permissions, history and project folders now live here. Use `permission-words` for their labels. `Question::fleet_targets` lists the computers a single `Everywhere` revoke reaches, including ones this phone can't contact. Don't derive that list from `Only` choices. Where the computer doesn't offer a fleet revoke, the list is empty and the individual requests stay separate. A pending removal is not a completed one.
+
+**A computer’s own reason stands beside the refusal, on the pages for permissions and for the history.** The rules carry it unread as `service_answers::Why`, which `phone-permissions`, `phone-history` and `permission-words` export, too. Nothing on a page depends on it: keep deciding by the codes. Give it with a refusal, and put it into words with `cause-words`.
+
+- Input: `Came::Refused(code)` and `End::Refused(code)` of both crates become `Refused(code, why)`, for example `Came::Refused(code, Why::of_detail(detail).as_ref())` with the bytes of the refusal’s `detail`. If the app has parsed it already: `detail.get("causes").and_then(Why::of_value)`. Without one: `Refused(code, None)`.
+- `phone-permissions`: `Note::Silent`, `NotAllowed`, `ModuleOff` and `ModuleUnread`, `PlaceState::Revoked` and `Pending`, `TapState::Revoked` and `Pending`, `Became::Over` and `Pending`, and `Asking::NoAnswer`, `NotAllowed` and `CantRead` have a new member `why`. `NotRevoked(refused)` becomes `NotRevoked(refused, why)` in `PlaceState`, `TapState` and `Became`. `Asking::CantSign` becomes `Asking::CantSign { computer, why }`. `Said` has the new members `module` and `why`.
+- `phone-history`: `Missing::Refused` and `Deleting::Refused` have a new member `why`.
+- `permission-words`: `Heading`, `permissions::Line` and `AskingSays` have a new member `reasons`, a list of `Reason { why, computer, module }`. Draw each below its words. `permissions::said` returns the reason as a fourth value.
+
+The file from `Permissions::to_keep` has the reasons of modules that couldn’t be read. Older files are read as they are.
+
+**The folders of one project.** For a screen that is about a single project, ask `Folders::page_of` with the project's id instead of filtering the rows by name or path. An answer in the history that allowed one part and refused another has a heading for each: `AnswerSays::allowed_heading` and `refused_heading`.
+
+**Account resets.** `LastRun` and `QueuedSend` have `account_limit_reset()`. For an outbox message, pass `State::account_reset_at_ms()` when present to `AccountLimitReset::from_pool_time`. To read an answer directly, pass the refusal’s `detail` or the repeated enqueue’s `result` to `AccountLimitReset::from_detail`. `sentence` formats the reset and `next_wake` gives the next display change. Neither says when to retry. The shared list updates its rows itself; use those methods only where the app supplies its own status.
+
+**Retrying a message.** Set `Setting::retries_unsent` only when the current live chat reports `sender.retryUnsent: true`, its selection is known and the device can call `session.retry_unsent`. Clear it on loss of the watch or connection. For an entry from another device whose text was fetched in pieces, check `thing::can_retry_refusal` again with the complete text available. Never replace a message with just the beginning of its text or without its files.
+
+Give `chat-outbox` the chat’s current provider, model, explicit variant and service tier with `Event::RetryOffer`. Use `Event::SendAgain` for a local message and `Event::RetryListed` for another device’s entry. The latter takes the original refusal and the two message IDs, not the text or files. `Event::TakeOver` is for editing only. While a retry is pending, the row offers nothing. If its reply is lost and the computer doesn’t offer the retry for a minute, for example because nobody has the chat open, later messages of the chat go on, and the row says that the message may have arrived and offers “Delete”. A press that could not leave within five minutes, for example because the app ended, gives the refused message back as it was. Pass each chat’s original and replacement IDs from `Outbox::retry_pairs()` to `chat_own::Own::set_retry_pairs`, including after a restart. Use `Own::shown_under` as the local row’s display ID if the watch shows its replacement before the receipt arrives. Never treat that display ID as a receipt.
+
+Check `Outbox::may_dispatch` immediately before sending any queued request, with the current time: the system can stop the app between the two for days, and by then the computer may have forgotten the ID. If false, don't send it. Return `DidNotRun(NotOffered)` for `RETRY_UNSENT` and `DidNotRun(NoConnection)` for everything else. A lost reply to a retry calls for the same request, not withdrawal followed by a new send. `Answer::RetryIncomplete` means the computer could not recover the complete message and nothing was resent. Pass `Action::ReadRetry` to `chat_own::Own::read_retry` on the original chat. Neither the old row disappearing nor the new one appearing proves whose request was accepted. Only `Outbox::settled_ids()` authorizes ordinary cleanup of refused messages.
+
+An account refusal in a repeated enqueue can carry the original delay without its start time. Do not start the delay again. Wait for the refusal with the same message ID and account code in the original chat. If a message check failed, use the same ID again only when the original send itself returned `runner_refused` with `class:final` and no earlier attempt lost its reply. A cached receipt alone cannot establish that the turn never started.
+
+**Allowing something again that is refused.** An open question follows the lists: `Next::Renews` puts a new sheet in its place when another computer has
+answered meanwhile, and a yes to the earlier one no longer counts. `Sheet::not_known` names what the phone can't read yet, for example because a
+computer is off. Show it above the button; the person can still go on. `removal_note` is gone from the sheet that is signed, because the computer's
+own note isn't part of what is signed.
+
+**A change that the person made has no asker.** On the page of an entry in the history, "Cedar asked, on studio" stands only for a request. For a
+permission that the person gave, ended or allowed again it's "For Cedar, on studio".
+
+**Settings.** The title of a signed request says "Changes to 3 CortexKit settings", since the request can come before the file is written. The short
+line in a list stays without a number: only the plan is signed, not how many settings a card names.
+
+**A task that waits for a model** gets its reason from `waits_for`, which Agent Coordination sends since 0.1.14. Never show `reason`. Without a known
+value the sentence is "Waits for a model."
+
+**Automations of a restored computer.** The button counts for all of them, also for those the phone can't list. Give the numbers to
+`restore_words::some_not_listed` and show its sentence below the list.
+
+**A search inside a chat can miss older messages.** Magic Context names `messages_lost` in an ordinary answer. Show the sentence below the results,
+without "Try again", and never say "No results" in its place.
+
+**Code that does nothing by itself.** A crate or function for something that a computer has to offer, such as sending a refused message again, removing
+a computer from the account or moving a recovery key, is safe to take along. Use it only when the session offers the operation.
+
+### Moving to 0.39.0
+
+**The phones share the rules for combining lists.** Take `phone-merge` from the same commit as the other crates. A computer with a stale list cannot hide a question that is still open on another computer.
+
+### Moving to 0.38.0
+
+**The running outbox can take in a message from another store.** Give it with `Event::TakeIn` and delete the other copy only after `Command::TakeIn` is answered with `Done`. In `Change::TakeIn`, store the record and put its files under the message in the same transaction, without ending a draft; fail the write if a file is missing.
+
+**Every message says whether somebody may have it already: `Message::has_left_unanswered`.** Ask it, not the state, before you tell somebody what is
+lost, for example when this phone was removed from the account: in its first seconds, also after a start, a message is `OnItsWay` whether it has left
+or only waits.
+
+**A post in a shared room is settled by whichever computer shows it.** `RoomShows` has a new member `posts`: give the `sendId` in the `body` of each post
+that is shown. Until now, a post in doubt whose own computer can't be reached stayed beside the real one, and went once more later.
+
+**Files for messages and photos for answers now have shared rules.** Replace `phone-files` with `chat-files` and `phone-pieces`
+with `upload-pieces`, from the same commit as `chat-outbox`. Import the `upload.*` and `attachment.*` types, constants, writers and readers, including
+`read_attachment_limits` and `MEDIA_APPEND`, from `upload_pieces` instead of `phone_wire`. Keep the app's connection and storage code;
+existing upload records can be read as they are. In tests, replace the `phone-files` feature `fakes` and imports from `phone_files::fakes`
+with a dev-dependency on `chat-files-fakes` and imports from `chat_files_fakes`.
+
+**Use one `chat-own::Own` for each open chat** to tell the outbox what the live list says and to ask about messages the list doesn't have. Use its hidden ids and delete status when drawing; row keys, words, and files still belong to the app.
+
+**The sentences for messages that wait or have stopped are shared: `outbox-words`.** `message` takes a state of the outbox, `held` and `unsent` what a
+chat lists itself, and `buttons` names the commands that are offered, in their order. The app draws the pieces, writes the times, and opens its own page
+for a `Help`. A sentence never names a button, because not every app has the same ones. `chat-words` has the same reasons with the name of the computer
+or the Fonso now, in functions that end with `_on` and `_for`; the old functions say what they did.
+
+**A computer’s own reason stands on the message, for example “Anthropic doesn’t accept your key. Save a new key.”** The outbox keeps the
+`causes` of a refusal beside it, in the new member `causes` of `State::Waiting`, `State::Stopped` and `Unsent`, and decides nothing by them.
+`outbox-words` says them where its own sentence says less; what the message does next stays our sentence. The app has nothing to do for it except
+to show the new `Says::details` small, below the code of a stopped message, where it can be copied. Older records are read as they are.
 
 ### Moving to 0.37.1
 
@@ -73,11 +241,12 @@ on tool pages that use it. If your app pins `cortexkit-occipital-lang`, use `0.2
 `replaced_computer` now says so and shows no command. The library also has CortexKit 0.25.63’s new reasons and questions in six
 languages, among them the question whether a device may approve on a computer.
 
+
 ### Moving to 0.37.0
 
 **Changing models during a turn can show the costs before you choose.** For example, the new model may need to read the conversation again without the old model’s thoughts. Apply the change from the next model request or after the turn ends; all three apps use the same rules and words.
 
-**“Now GPT-5.6” marks where a different model starts replying.** An empty attempt, such as a refusal with no reply, does not change the model shown. A tool call counts even without text. Draw the standalone row with `LineTone::Model`; it has no fallback details. Keep passing catalog names through `Outside::model` and notifying the chat when those answers change.
+**“Now GPT-5.6” marks where a different model starts replying.** An empty attempt, such as a refusal with no reply, does not change the model shown. A tool call counts even without text. Draw the standalone row with `LineTone::Model` as before; it has no fallback details. Keep passing catalog names through `Outside::model` and notifying the chat when those answers change.
 
 ### Moving to 0.36.0
 
@@ -104,9 +273,7 @@ another computer or whose place another computer took.
 **Fonsos and Projects has a list, too,** so far with one reason: the Fonsos of a backup that doesn’t say which computer it’s from weren’t taken
 over. It’s a row of what is left to do, so its first text is a title.
 
-**The CortexKit command-line tool (`ck`) explains more restore problems** in six languages, including when a backup needs a recovery key and how to choose which computer to use after a copy or replacement.
-
-**Browser and Computer Use permissions distinguish access to specific sites from access to all public sites.** The email button says who can send future messages and whether that permission applies only on this computer.
+**The `ck` command-line tool has 60 new reasons in six languages** for restoring a backup and choosing which computer to use after a copy or replacement.
 
 **Why a chat isn’t being summarized at the moment** has three reasons, beside the status of its summaries: no AI model can do it (the next entry
 says why, in the words of AI Model Routing), the price or the account changed after the check, or the spending of other computers isn’t known.
@@ -114,7 +281,9 @@ says why, in the words of AI Model Routing), the price or the account changed af
 **A stretch of work says “Managed automations” until the words of Automations have come.** It said “Set 2 reminders” even if a Fonso had only
 listed them. Now only a call that sets a reminder counts as one, under the template’s new name, too.
 
-**Two more outcomes for a replacement message.** A change of model before sending is different from an earlier delivery that cannot be confirmed. Neither is a reason to resend the message automatically.
+**A card of changed settings can be read without the page of an approval.** `phone_approval::changed_settings` takes the card and gives its plan,
+its rows with their words and with who changed them, and what the no does, for an app that has a page of its own for this card. An app that takes
+the page of `Approval` changes nothing.
 
 **An app that reads a card on its own after a lost answer** can hand in a reading that began before a list came without that card. The page stays
 unsure then and reads once more. Before, it opened again with its buttons, although the request was gone. (On `main` since `a662c1af`.)

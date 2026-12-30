@@ -250,6 +250,13 @@ secret_sudo_on = { $home ->
    *[other] Utilisé par sudo sur { $home }
 }
 secrets_never_seen = Le Fonso ne voit jamais les secrets. L’ordinateur les ajoute aux requêtes du Fonso.
+settings_change = { $count ->
+    [0] Modification de réglages de CortexKit
+    [1] Modification d’un réglage de CortexKit
+    [many] Modification de { $count } de réglages de CortexKit
+   *[other] Modification de { $count } réglages de CortexKit
+}
+
 settings_changed_in_files = { $count ->
     [0] Modification de réglages dans les fichiers de CortexKit
     [1] Un réglage a été modifié dans les fichiers de CortexKit
@@ -364,6 +371,28 @@ wants_ssh = { $asker ->
        *[other] Quelque chose sur { $home } veut se connecter à « { $host } »
     }
 }
+wants_program = { $home ->
+    [unnamed] L’ordinateur concerné par cette demande n’est pas connu ici
+   *[other] { $asker ->
+        [worker] { $fonso ->
+            [unnamed] Un agent auxiliaire lancé par un Fonso veut exécuter { $program } sur { $home }
+           *[other] Un agent auxiliaire lancé par { $fonso } veut exécuter { $program } sur { $home }
+        }
+        [unknown_worker] Un agent auxiliaire veut exécuter { $program } sur { $home }
+        [unknown_fonso] Un Fonso que { WORDS($device, -this-device) } ne connaît pas veut exécuter { $program } sur { $home }
+        [program_on_home] Un programme sur { $home } veut exécuter { $program }
+       *[other] { $fonso ->
+            [unnamed] Un Fonso veut exécuter { $program } sur { $home }
+           *[other] { $fonso } veut exécuter { $program } sur { $home }
+        }
+    }
+}
+program_gets_password = { $program } reçoit le mot de passe nommé « { $password } ». CortexKit ne peut pas vérifier ce que { $program } en fait.
+program_path = Programme
+program_file = Fichier réel du programme
+program_arguments = Arguments
+program_no_arguments = Arguments : aucun
+program_computer = Ordinateur
 wants_sudo = { $asker ->
     [worker] { $fonso ->
         [unnamed] Un agent auxiliaire lancé par un Fonso veut exécuter une commande en tant qu’administrateur

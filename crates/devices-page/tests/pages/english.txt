@@ -1,0 +1,119 @@
+reading
+  title  Devices
+  line   Reading the devices…
+
+all of it
+  title  Devices
+  name   Name: Studio at home [Rename]
+  field  Rename Studio · Your other devices show the new name, too. · Save · Cancel
+  device Laptop (Computer): Main computer · Last seen: <at 1789999998000> [Unpair]
+  device Attic · 42bb44f0 (Computer): Connected [Unpair]
+  device Phone · bae93fea (Phone): Connected [Unpair, gray]
+       - This phone can’t approve anything on Studio yet, so it can’t unpair this device.
+  device Phone · f607f615 (Phone): Not connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Device without a name · 7f343b4e (Phone): Simulator · Not connected [Unpair]
+  device Glasses (Unknown): Connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Pocket phone (Phone): This phone
+  link   Laptop isn’t paired with Attic · 42bb44f0 [Pair them]
+  line   What each device may do is set on the computer.
+
+not signed in
+  title  Devices
+  name   Name: No name [Rename, gray]
+       - Studio isn’t signed in to your account, so it can’t be renamed from here.
+  field  Rename Studio · Your other devices show the new name, too. · Save · Cancel
+  device Laptop (Computer): Main computer · Last seen: <at 1789999998000> [Unpair]
+  device Attic · 42bb44f0 (Computer): Connected [Unpair]
+  device Phone · bae93fea (Phone): Connected [Unpair, gray]
+       - This phone can’t approve anything on Studio yet, so it can’t unpair this device.
+  device Phone · f607f615 (Phone): Not connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Device without a name · 7f343b4e (Phone): Simulator · Not connected [Unpair]
+  device Glasses (Unknown): Connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Pocket phone (Phone): This phone
+  link   Laptop isn’t paired with Attic · 42bb44f0 [Pair them, gray]
+       - Studio isn’t signed in to your account, so it can’t pair them.
+  line   What each device may do is set on the computer.
+
+offline
+  title  Devices
+  name   Name: Studio at home [Rename, gray]
+  field  Rename Studio · Your other devices show the new name, too. · Save · Cancel
+  device Laptop (Computer): Main computer · Last seen: <at 1789999998000> [Unpair, gray]
+  device Attic · 42bb44f0 (Computer):  [Unpair, gray]
+  device Phone · bae93fea (Phone):  [Unpair, gray]
+  device Phone · f607f615 (Phone):  [Unpair, gray]
+  device Device without a name · 7f343b4e (Phone): Simulator [Unpair, gray]
+  device Glasses (Unknown):  [Unpair, gray]
+  device Pocket phone (Phone): This phone
+  link   Laptop isn’t paired with Attic · 42bb44f0 [Pair them, gray]
+  line   Studio isn’t connected, so nothing can be changed here now.
+  line   What each device may do is set on the computer.
+
+the app isn’t confirmed
+  title  Devices
+  line   Studio hasn’t confirmed this app yet, so nothing can be changed here now.
+
+another computer answered
+  title  Devices
+  line   The devices of Studio can’t be read right now.
+
+a computer that only reads
+  title  Devices
+  name   Name: Studio at home
+  field  Rename Studio · Your other devices show the new name, too. · Save · Cancel
+  device Laptop (Computer): Main computer · Last seen: <at 1789999998000>
+  device Attic · 42bb44f0 (Computer): Connected
+  device Phone · bae93fea (Phone): Connected
+  device Phone · f607f615 (Phone): Not connected
+  device Device without a name · 7f343b4e (Phone): Simulator · Not connected
+  device Glasses (Unknown): Connected
+  device Pocket phone (Phone): This phone
+  link   Laptop isn’t paired with Attic · 42bb44f0
+  line   What each device may do is set on the computer.
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  Devices
+  name   Name: Studio at home [Rename]
+  field  Rename Studio · Your other devices show the new name, too. · Save · Cancel
+  device Laptop (Computer): Main computer · Last seen: <at 1789999998000> [Unpair]
+  device Attic · 42bb44f0 (Computer): Connected [Unpair]
+  device Phone · bae93fea (Phone): Connected [Unpair, gray]
+       - This phone can’t approve anything on Studio yet, so it can’t unpair this device.
+  device Phone · f607f615 (Phone): Not connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Device without a name · 7f343b4e (Phone): Simulator · Not connected [Unpair]
+  device Glasses (Unknown): Connected [Unpair, gray]
+       - Studio can’t do this right now.
+  device Pocket phone (Phone): This phone
+  link   Laptop isn’t paired with Attic · 42bb44f0 [Pair them, gray]
+       - It isn’t known yet whether the last try worked.
+  line   What each device may do is set on the computer.
+
+question: Unpair Laptop from Studio? | The two devices won’t be able to reach each other until you pair them again. | [Cancel] [Unpair]
+question: Unpair Phone · bae93fea from Studio? | The two devices won’t be able to reach each other until you pair them again. The device you’re unpairing can approve requests on this computer. Your phone will ask you to verify your identity. | [Cancel] [Unpair]
+
+Confirmed: The computer is called Workshop now.
+Confirmed: Phone · bae93fea is unpaired from Studio.
+Confirmed: Laptop and Attic · 42bb44f0 are paired.
+Cancelled: nothing
+Unknown: It isn’t known whether this worked.
+NotSent(Superseded): Something changed meanwhile, so nothing was done. Look at the list again.
+NotSent(InvalidName): This name doesn’t work. Take a shorter one, without the | sign.
+NotSent(Clock): Your phone couldn’t confirm the request was still valid. Nothing was sent.
+NotSent(Signature): Your phone couldn’t sign the request. Nothing was sent.
+NotSent(SigningFailed): Your phone couldn’t sign the request. Nothing was sent.
+NotSent(Transport): The request wasn’t sent to Studio.
+NotSent(Unsettled): It isn’t known yet whether the last try worked.
+Refused(ApprovalRequired): Studio requires an identity check to unpair Phone · bae93fea. Nothing was changed.
+Refused(InvalidApproval): Studio didn’t accept this phone’s confirmation, so nothing was done.
+Refused(Unavailable): Studio can’t do this right now.
+Refused(NotExposed): Studio refused this, so nothing was done.
+Refused(BadRequest): Studio refused this, so nothing was done.
+Refused(PairingChanged): Something changed meanwhile, so nothing was done. Look at the list again.

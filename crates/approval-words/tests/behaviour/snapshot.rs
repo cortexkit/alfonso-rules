@@ -6,17 +6,20 @@ use approval_words::{
 };
 use phone_approval::{At, CardText, Change, Comparison, Fact, Mark, Page, Silence};
 use phone_signed::{Destination, Facts, Permission, Wants};
-use sentences::Sentence;
+use sentences::{Language, Sentence};
 
 use super::{no_naked_quotes, text};
 
 pub(super) fn write(source: &Page, shown: &Shown) -> String {
-    let mut out = View(String::new(), shown.card.as_ref());
+    write_in(source, shown, None)
+}
+
+pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>) -> String {
+    let mut out = View(String::new(), shown.card.as_ref(), language);
     out.say("Who", &shown.head.title);
     out.maybe("Work", &shown.head.work);
     out.say("Place", &shown.head.place);
     out.maybe("Asked on", &shown.head.asked_on);
-    out.maybe("Other name", &shown.head.calls_itself);
     out.maybe("Filed by", &shown.head.filed_by);
     out.heading("State", &shown.state);
     out.maybe("News", &shown.line);
@@ -206,7 +209,7 @@ pub(super) fn write(source: &Page, shown: &Shown) -> String {
     out.0
 }
 
-struct View<'a>(String, Option<&'a CardSays>);
+struct View<'a>(String, Option<&'a CardSays>, Option<Language>);
 
 pub(super) fn card_text<'a>(card: Option<&CardSays>, source: &'a CardText) -> Cow<'a, str> {
     if let At::Card(path) = &source.at
@@ -258,6 +261,9 @@ impl View<'_> {
     }
 
     fn say(&mut self, field: &str, sentence: &Sentence) {
+        if let Some(language) = self.2 {
+            assert_eq!(sentence.language, language, "{field}: {}", text(sentence));
+        }
         no_naked_quotes(sentence);
         let said = text(sentence);
         assert!(
@@ -323,6 +329,12 @@ impl View<'_> {
 
     fn signed(&mut self, signed: &SignedWords, source: &phone_approval::Signed) {
         self.head("Signed question", &signed.question);
+        if let Some(transfer) = &signed.transfer {
+            self.say("Transfer", &transfer.title);
+            for row in &transfer.rows {
+                self.head("Transfer detail", row);
+            }
+        }
         self.maybe("Asker", &signed.asker_note);
         let facts = source.facts.as_deref();
         if let Some(Facts::SecretUse(data)) = facts {
@@ -338,6 +350,33 @@ impl View<'_> {
                         Wants::Secret { name, goes_to, .. } => {
                             self.raw("Saved item", name);
                             self.destination(request.destination.as_ref().unwrap(), goes_to);
+                        }
+                        Wants::Program {
+                            name,
+                            path,
+                            file,
+                            argument_lines,
+                            folder,
+                            purpose,
+                            expects,
+                            ..
+                        } => {
+                            self.raw("Saved item", name);
+                            self.raw("Program", path);
+                            if let Some(file) = file {
+                                self.raw("File", file);
+                            }
+                            for line in argument_lines {
+                                self.raw("Argument", line);
+                            }
+                            self.raw("Folder", folder);
+                            self.maybe("Undo", &request.undoable);
+                            if let Some(why) = &request.why {
+                                self.raw(&text(why), purpose);
+                            }
+                            if let Some(heading) = &request.expects {
+                                self.raw(&text(heading), expects);
+                            }
                         }
                         Wants::Sudo {
                             name,
@@ -386,9 +425,13 @@ impl View<'_> {
                 .iter()
                 .map(|one| &one.permission)
                 .collect(),
-            Some(Facts::SecretUse(_) | Facts::Settings(_) | Facts::VaultAccess(_)) | None => {
-                Vec::new()
-            }
+            Some(
+                Facts::SecretUse(_)
+                | Facts::Settings(_)
+                | Facts::VaultAccess(_)
+                | Facts::RecoveryTransfer(_),
+            )
+            | None => Vec::new(),
         };
         assert_eq!(signed.permissions.len(), permissions.len());
         for (permission, input) in signed.permissions.iter().zip(permissions) {

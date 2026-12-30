@@ -1352,6 +1352,7 @@ programs_changed = { $computer ->
     .short = 恢复期间程序发生了变化
     .help = 请先撤销恢复，再制定新计划。
 
+remove_lost_computer = 请检查丢失的电脑是否仍列在“电脑”中。如果还在，请将其从你的账户中移除。
 remove_lost_unavailable = 此版本的 { -cortexkit } 无法在恢复期间从你的账户中移除丢失的电脑。
     .short = 恢复期间无法移除丢失的电脑
     .help = 请先从账户中移除丢失的电脑，再重新开始。

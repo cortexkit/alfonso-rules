@@ -66,6 +66,11 @@ ask_part_count = { $count ->
 another_session = Ein anderer Chat
 ask_not_filed = Nicht erfasst
 sender_unknown = Unbekannt
+mail_arrived = { $count ->
+    [one] { NUMBER($count) } neue E-Mail an { $address }
+    *[other] { NUMBER($count) } neue E-Mails an { $address }
+}
+
 room_posts = { $count ->
     [one] { NUMBER($count) } Nachricht
    *[other] { NUMBER($count) } Nachrichten

@@ -1,0 +1,28 @@
+[package]
+name = "permission-words"
+description = "Words for permissions, the history of answers, and folder approvals"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+approval-words = { path = "../approval-words" }
+card-words.workspace = true
+cause-words.workspace = true
+phone-approval.workspace = true
+phone-folders = { path = "../phone-folders" }
+phone-history = { path = "../phone-history" }
+phone-permissions.workspace = true
+phone-signed.workspace = true
+sentences.workspace = true
+
+[build-dependencies]
+sentences-build.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,110 @@
+{
+  "reply": {
+    "result": {
+      "grants": [
+        {
+          "agent_id": "agent_cedar",
+          "fleet": {
+            "computers": [
+              "0000000000000000000000000000000a",
+              "0000000000000000000000000000000b"
+            ],
+            "grant_id": "00000000000000000000000000000001",
+            "record_digest": "f5b67990f5482f21edfb963677cb4c4c74a7481be3228e5855ca3fa8b0d0fbff",
+            "row_key": "agent:agent_cedar|package:@example/plugin-mail|*"
+          },
+          "granted_at_ms": 1799999997000,
+          "holder": {
+            "agent_id": "agent_cedar",
+            "kind": "agent",
+            "label": "Cedar"
+          },
+          "id": "fleet-allow:00000000000000000000000000000001:f2da86d789a9ae49",
+          "module": "plexus",
+          "plugin": {
+            "id": "@example/plugin-mail",
+            "name": "Mail"
+          },
+          "scope": "action_rule",
+          "scope_label": "Cedar may use “Save note” in Mail without asking",
+          "subject_label": "Mail: Save note",
+          "words": {
+            "scope_label": {
+              "code": "row_may_use_tool",
+              "module": "plexus",
+              "values": {
+                "plugin": {
+                  "id": "plugin-example__mail",
+                  "name": "Mail"
+                },
+                "tool": "Save note",
+                "who": {
+                  "id": "agent_cedar",
+                  "name": "Cedar"
+                }
+              }
+            },
+            "subject_label": {
+              "code": "row_tool",
+              "module": "plexus",
+              "values": {
+                "plugin": {
+                  "id": "plugin-example__mail",
+                  "name": "Mail"
+                },
+                "tool": "Save note"
+              }
+            }
+          }
+        },
+        {
+          "agent_id": "agent_cedar",
+          "fleet": {
+            "computers": [
+              "0000000000000000000000000000000a",
+              "0000000000000000000000000000000b"
+            ],
+            "grant_id": "00000000000000000000000000000002",
+            "record_digest": "27963aee6eb2b4eea4389c2759dd0f0008a3ff1d322cc23cc02bb8e5f5441a09",
+            "row_key": "agent:agent_cedar|connection:@example/plugin-mail:me@example.com|email:exact:anna@example.com"
+          },
+          "granted_at_ms": 1799999998000,
+          "holder": {
+            "agent_id": "agent_cedar",
+            "kind": "agent",
+            "label": "Cedar"
+          },
+          "id": "fleet-allow:00000000000000000000000000000002:1634b9888668e1b5",
+          "module": "plexus",
+          "plugin": {
+            "id": "@example/plugin-mail",
+            "name": "Mail"
+          },
+          "scope": "email_send",
+          "scope_label": "Cedar may send email from me@example.com to anna@example.com without asking",
+          "subject_label": "Mail",
+          "words": {
+            "scope_label": {
+              "code": "row_may_email",
+              "module": "plexus",
+              "values": {
+                "address": "anna@example.com",
+                "from": "me@example.com",
+                "place": "exact",
+                "who": {
+                  "id": "agent_cedar",
+                  "name": "Cedar"
+                }
+              }
+            },
+            "subject_label": "as_written"
+          }
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "permissions.list",
+    "params": {}
+  }
+}

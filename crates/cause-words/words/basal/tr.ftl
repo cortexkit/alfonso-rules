@@ -15,6 +15,7 @@ bus_unreachable = { $duration ->
        *[other] { -automations } olay alamıyor. Geçen süre: { $duration }.
     }
     .help = Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
+computer_replaced = Bu bilgisayarın yerini başka bir bilgisayar aldığı için bu otomasyon duraklatıldı.
 event_reader_retrying = { -automations } yeniden olay almaya çalışıyor. Bazı otomasyonlar geç başlayabilir.
     .help = Bazı olaylar geldiğinde artık işe yaramayacak kadar eski olabilir.
 flow_change_unknown = { -automations } değişikliğin yapılıp yapılmadığını doğrulayamadı.
@@ -114,8 +115,18 @@ restore_reminders_unfinished = { $count ->
         [one] Onu yeniden istemeden önce size ulaşıp ulaşmadığına bakın.
        *[other] Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
     }
+restore_changed = Son baktığınızdan beri bir değişiklik oldu. Tekrar kontrol edin.
+restore_folder_needed = Geri yüklenen bilgisayarda proje klasörünü yeniden seçin.
+restore_not_verified = Geri yüklenen bilgisayar bu otomasyonu doğrulayamadı.
+restore_package_unconfirmed = Geri yüklenen bilgisayar aynı pakete sahip olduğunu doğrulayamadı.
+restore_permission_needed = Bu otomasyon için geri yüklenen bilgisayarda izin gerekiyor.
+restore_reminder_missed = Bu hatırlatma kontrol edilecekler listesinde. Tekrar çalışmayacak.
+restore_time_ended = Bu otomasyonun bitiş tarihi geçti.
+restore_undo_pending = Yeni bir geri yükleme için önceki geri alma işleminin tamamlanması gerekiyor.
 restore_stage_failed = Yedekten alınan kopya hazırlanamadı. Önceden var olan hiçbir şey değişmedi.
     .help = Diskin çalıştığından ve boş yeri olduğundan emin olun, sonra yeniden deneyin.
+restore_swap_failed = { -automations } geri yüklenen verilerin taşınmasını tamamlayamadı.
+    .help = Geri yüklemeyi geri alın. Gerekirse geri alma işlemini tekrarlayabilirsiniz.
 run_cancelled = Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.
 run_engine_mismatch = Otomasyonu çalıştıran program değiştiği için bu çalıştırma devam edemiyor.
 run_failed = Çalıştırma başarısız oldu. Bazı adımlar tamamlanmış olabilir.

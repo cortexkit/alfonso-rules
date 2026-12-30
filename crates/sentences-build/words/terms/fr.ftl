@@ -28,3 +28,30 @@
 -third-party-harnesses = Programmes d’agents tiers
 -usage-limits = Limites d’utilisation
 -voice-and-media = Voix et médias
+
+# The device showing the words, inside a sentence.
+-this-device = { $word ->
+    [android_phone] ce téléphone
+    [iphone] cet iPhone
+    [ipad] cet iPad
+   *[computer] cet ordinateur
+}
+
+-check-method = { $word ->
+    [fingerprint] votre empreinte
+    [face] votre visage
+    [screen_lock] le verrouillage de l’écran
+    [face_id] Face ID
+    [touch_id] Touch ID
+    [windows_hello] Windows Hello
+    [password] votre mot de passe
+   *[then_verify] la vérification du système
+}
+
+# The same device at the start of a sentence.
+-this-device-first = { $word ->
+    [android_phone] Ce téléphone
+    [iphone] Cet iPhone
+    [ipad] Cet iPad
+   *[computer] Cet ordinateur
+}

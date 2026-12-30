@@ -1,17 +1,3 @@
--this-device = { $word ->
-    [android_phone] ce téléphone
-    [iphone] cet iPhone
-    [ipad] cet iPad
-   *[computer] cet ordinateur
-}
-
--this-device-first = { $word ->
-    [android_phone] Ce téléphone
-    [iphone] Cet iPhone
-    [ipad] Cet iPad
-   *[computer] Cet ordinateur
-}
-
 # After “Définissez”
 -screen-lock = { $word ->
     [android_phone] un verrouillage de l’écran
@@ -45,16 +31,6 @@
 }
 
 # After “avec”
--check-method = { $word ->
-    [fingerprint] votre empreinte
-    [face] votre visage
-    [screen_lock] le verrouillage de l’écran
-    [face_id] Face ID
-    [touch_id] Touch ID
-    [windows_hello] Windows Hello
-    [password] votre mot de passe
-   *[then_verify] la vérification du système
-}
 
 # Alone, at the beginning of a sentence, and inside of one
 -unnamed-service = { $form ->

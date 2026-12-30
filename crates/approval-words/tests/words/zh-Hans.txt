@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   已在另一台设备上拒绝
 
+approval/approval_recorded
+  批准已记录
+
 approval/approval_replaced
   这个请求已被较新的请求取代
 
@@ -581,9 +584,6 @@ approval/quick_project
 approval/quoted
   $text=Harbour Studio → “Harbour Studio”
 
-approval/request_calls_itself
-  $name=Harbour → 这个请求自称“Harbour”。
-
 approval/send_answer_again
   再次发送回答
 
@@ -592,6 +592,9 @@ approval/settings_expired
 
 approval/settings_keep
   保留已批准的设置
+
+approval/settings_leave
+  不采用新设置
 
 approval/settings_still_wait
   这些更改仍待批准，之后会有新的请求。
@@ -733,6 +736,9 @@ glance/glance_media_no_output
 
 glance/glance_recovery_file
   创建用于恢复的通行密钥文件
+
+glance/glance_settings
+  更改 CortexKit 的设置
 
 glance/glance_spending
   已达到支出限额。
@@ -2072,6 +2078,12 @@ signed/secret_sudo_on
 signed/secrets_never_seen
   Fonso 始终看不到这些机密信息。电脑会将它们加入 Fonso 发出的请求中。
 
+signed/settings_change
+  $count=0 → 更改 CortexKit 的 0 项设置
+  $count=1 → 更改 CortexKit 的 1 项设置
+  $count=2 → 更改 CortexKit 的 2 项设置
+  $count=5 → 更改 CortexKit 的 5 项设置
+
 signed/settings_changed_in_files
   $count=0 → CortexKit 的文件中有 0 项设置被更改
   $count=1 → CortexKit 的文件中有 1 项设置被更改
@@ -2298,6 +2310,45 @@ signed/wants_ssh
   $asker=unknown_worker, $host=build.example → 一个辅助智能体想登录“build.example”
   $asker=worker, $fonso=[unnamed], $host=build.example → 一个 Fonso 的辅助智能体想登录“build.example”
   $asker=worker, $fonso=Juniper, $host=build.example → Juniper 的一个辅助智能体想登录“build.example”
+
+signed/wants_program
+  $home=[unnamed] → 无法在这里确定这个请求涉及哪台电脑
+  $asker=fonso, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=fonso, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 想在 studio 上运行 Backup Helper
+  $asker=nobody, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=nobody, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 想在 studio 上运行 Backup Helper
+  $asker=program, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=program, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 想在 studio 上运行 Backup Helper
+  $asker=program_on_home, $home=studio, $program=Backup Helper → studio 上的一个程序想运行 Backup Helper
+  $asker=quick, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=quick, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 想在 studio 上运行 Backup Helper
+  $asker=something_on_home, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=something_on_home, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 想在 studio 上运行 Backup Helper
+  $asker=unknown_fonso, $device=android_phone, $home=studio, $program=Backup Helper → 这部手机无法识别的一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=unknown_fonso, $device=computer, $home=studio, $program=Backup Helper → 这台电脑无法识别的一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=unknown_fonso, $device=ipad, $home=studio, $program=Backup Helper → 这台 iPad 无法识别的一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=unknown_fonso, $device=iphone, $home=studio, $program=Backup Helper → 这部 iPhone 无法识别的一个 Fonso 想在 studio 上运行 Backup Helper
+  $asker=unknown_worker, $home=studio, $program=Backup Helper → 一个辅助智能体想在 studio 上运行 Backup Helper
+  $asker=worker, $fonso=[unnamed], $home=studio, $program=Backup Helper → 一个 Fonso 的辅助智能体想在 studio 上运行 Backup Helper
+  $asker=worker, $fonso=Juniper, $home=studio, $program=Backup Helper → Juniper 的一个辅助智能体想在 studio 上运行 Backup Helper
+
+signed/program_gets_password
+  $password=Harbour Studio, $program=Backup Helper → Backup Helper 会收到名为“Harbour Studio”的密码。CortexKit 无法检查 Backup Helper 如何使用这个密码。
+
+signed/program_path
+  程序
+
+signed/program_file
+  实际程序文件
+
+signed/program_arguments
+  参数
+
+signed/program_no_arguments
+  参数：无
+
+signed/program_computer
+  电脑
 
 signed/wants_sudo
   $asker=fonso, $fonso=[unnamed] → 一个 Fonso 想以管理员身份运行一条命令

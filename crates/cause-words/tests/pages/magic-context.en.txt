@@ -60,6 +60,9 @@ memories_unreadable
 memory_gone
     all: This memory isn’t there any more.
 
+messages_lost
+    all: Some older messages in this chat can’t be searched because their saved copy can’t be read.
+
 project_without_chats
     all: No chat in garden has used Context and Memory Manager yet.
     project without a name: No chat in this project has used Context and Memory Manager yet.

@@ -1,4 +1,4 @@
-//! A plugin that is turned on for a Fonso and counts on several computers: what Service Connections prepares for the switch.
+//! What Service Connections prepares for a plugin switch or a rule about one of its tools.
 //!
 //! There's no card, because the person stands in front of the switch. The computer makes the permission, and **the phone believes
 //! none of its words about it:** it has to be for exactly this Fonso and exactly this plugin, and everything that the person reads
@@ -6,7 +6,7 @@
 
 use std::collections::BTreeSet;
 
-use cingulate_grant::{Holder, SubjectKind};
+use cingulate_grant::{Effect, Holder, SubjectKind};
 use serde_json::value::RawValue;
 
 use crate::{
@@ -84,12 +84,106 @@ fn read(
         [only] => only,
         _ => return Err(OnlyNo::Contradiction("records")),
     };
+    checked(only, package, fonso, place).map(Some)
+}
+
+/// A tool chosen in the connection form, independently of the reply to `rules.prepare`.
+pub struct ToolTarget<'a> {
+    /// The package named by the connection, not its display name.
+    pub package: &'a str,
+    /// One Fonso, without its workers.
+    pub fonso: &'a str,
+    /// One action, without the `tool.unasked:` prefix.
+    pub action: &'a str,
+}
+
+/// How far an Allow rule will reach.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum ToolRule {
+    /// The computer knows of no other computer.
+    ThisComputerOnly,
+    /// Show that this rule is local.
+    StaysHere {
+        /// A previous removal can delay sharing until this Unix time in milliseconds.
+        from_ms: Option<i64>,
+    },
+    /// Show the permission lines and computers from this grant before signing.
+    Shared(Box<ChoiceGrant>),
+}
+
+/// Read the result of `rules.prepare`. Pass `None` for a rule with a destination, a wildcard,
+/// or anything other than one plugin tool for one Fonso. Those rules cannot carry a record.
+/// An error must not fall back to a local Allow.
+pub fn tool_rule(
+    reply: &RawValue,
+    target: Option<ToolTarget<'_>>,
+    place: &Place,
+) -> Result<ToolRule, OnlyNo> {
+    let unreadable = OnlyNo::Unreadable("records");
+    let reply = Json::read(reply).ok_or(unreadable)?;
+    let records = reply
+        .member("records")
+        .and_then(Json::list)
+        .ok_or(unreadable)?;
+    let from = reply.member("from_ms");
+    let reason = reply.member("reason");
+    let only = match records {
+        [] => {
+            return match reason.and_then(Json::text) {
+                Some("this_computer_only") if from.is_none() => Ok(ToolRule::ThisComputerOnly),
+                Some("stays_here") => {
+                    let from_ms = from
+                        .map(|value| {
+                            value
+                                .integer()
+                                .and_then(|n| i64::try_from(n).ok())
+                                .ok_or(OnlyNo::Unreadable("from_ms"))
+                        })
+                        .transpose()?;
+                    Ok(ToolRule::StaysHere { from_ms })
+                }
+                _ => Err(OnlyNo::Contradiction("reason")),
+            };
+        }
+        [only] if reason.is_none() && from.is_none() => only,
+        _ => return Err(OnlyNo::Contradiction("records")),
+    };
+    let target = target
+        .filter(|t| !t.action.is_empty() && t.action != "*")
+        .ok_or(OnlyNo::Contradiction("action"))?;
+    let pair = checked(only, target.package, target.fonso, place)?;
+    let [row] = pair.0.payload.rows() else {
+        return Err(OnlyNo::Contradiction("rows"));
+    };
+    let [action] = row.actions() else {
+        return Err(OnlyNo::Contradiction("actions"));
+    };
+    // The revision in connections.tools is not a definition digest. Service Connections checks
+    // that the signed definition is still current when it accepts the container.
+    if !row.groups().is_empty()
+        || !row.methods().unwrap_or_default().is_empty()
+        || action.id.strip_prefix("tool.unasked:") != Some(target.action)
+        || action.label.strip_prefix("Always use ") != Some(target.action)
+        || !matches!(action.effect, Effect::Read | Effect::Change)
+    {
+        return Err(OnlyNo::Contradiction("action"));
+    }
+    let grant = finished(vec![pair], place)?.pop().ok_or(unreadable)?;
+    Ok(ToolRule::Shared(Box::new(grant)))
+}
+
+fn checked(
+    only: &Json,
+    package: &str,
+    fonso: &str,
+    place: &Place,
+) -> Result<(Entry, Served), OnlyNo> {
     let only = (only.closed(
         &["record_b64url", "payload_b64url"],
         // What the computer has drawn and written about it. Only the names in it are looked at, as for the page of the permissions.
         &["card", "lines", "signing"],
     ))
-    .ok_or(unreadable)?;
+    .ok_or(OnlyNo::Unreadable("records"))?;
     let (entry, names) = entry(only)?;
     let payload = &entry.payload;
     // Without an id of its own, nobody can say whether it would count where the person turns it on.
@@ -120,5 +214,5 @@ fn read(
             return Err(OnlyNo::Contradiction(what));
         }
     }
-    Ok(Some((entry, names)))
+    Ok((entry, names))
 }

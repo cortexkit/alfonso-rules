@@ -4,7 +4,7 @@ Place: On studio
 State: Allowed on another device
 Explanation: The computer checks the approval before it changes anything.
 Ended: <at 10000>
-Signed question: A setting was changed in CortexKit’s files
+Signed question: A change to a CortexKit setting
 Module: Unnamed service
 Old exact: off
 New exact: on
@@ -17,7 +17,7 @@ Who: Approval needed
 Place: On studio
 State: Declined on another device
 Ended: <at 10000>
-Signed question: A setting was changed in CortexKit’s files
+Signed question: A change to a CortexKit setting
 Module: Unnamed service
 Old exact: off
 New exact: on

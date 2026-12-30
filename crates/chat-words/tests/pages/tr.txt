@@ -285,6 +285,9 @@ facts/chat_not_backed_up
     This chat’s messages are missing on this computer, and the backup doesn’t hold them.
     Bu sohbetin mesajları bu bilgisayarda yok, yedekte de bulunmuyor.
 
+    This chat’s messages are missing on studio, and the backup doesn’t hold them.
+    Bu sohbetin mesajları studio bilgisayarında yok, yedekte de bulunmuyor.
+
 
 facts/chat_not_kept
     This chat is no longer kept.
@@ -303,15 +306,27 @@ facts/chat_restore_folder
     This chat comes back once its folder is chosen on this computer.
     Bu sohbet, klasörü bu bilgisayarda seçilince geri gelecek.
 
+    This chat comes back once its folder is chosen on studio. It was ‹path›.
+    studio bilgisayarında klasörü seçilince bu sohbet geri gelecek. Önceki klasör: ‹path›.
+
+    This chat comes back once its folder is chosen on studio.
+    studio bilgisayarında klasörü seçilince bu sohbet geri gelecek.
+
 
 facts/chat_restore_in_use
     The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
     Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada CortexKit durduktan birkaç dakika sonra sohbet buraya geri gelecek.
 
+    The computer that the backup is from still uses this chat. It comes back on studio a few minutes after CortexKit stops on the original computer.
+    Yedeğin alındığı bilgisayar bu sohbeti hâlâ kullanıyor. Orada CortexKit durduktan birkaç dakika sonra sohbet studio bilgisayarına geri gelecek.
+
 
 facts/chat_restore_needs_owner
     This chat can be read here, but nobody on this computer answers for its account yet.
     Bu sohbet burada okunabiliyor, ama kullandığı hesabı bu bilgisayarda henüz kimse üstlenmedi.
+
+    This chat can be read here, but nobody on studio answers for its account yet.
+    Bu sohbet burada okunabiliyor, ama kullandığı hesabı studio bilgisayarında henüz kimse üstlenmedi.
 
 
 facts/chat_restore_retrying
@@ -824,6 +839,99 @@ facts/open_worker
     Yardımcı ajanın penceresini aç
 
 
+facts/pool_reset_days
+    Next account reset in 3 days, on ‹reset_day› at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 gün kaldı: ‹reset_day› ‹clock›.
+
+    Next account reset in 1 day, on ‹reset_day› at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 gün kaldı: ‹reset_day› ‹clock›.
+
+    Next account reset in 2 days, on ‹reset_day› at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 gün kaldı: ‹reset_day› ‹clock›.
+
+    Next account reset in 5 days, on ‹reset_day› at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 gün kaldı: ‹reset_day› ‹clock›.
+
+
+facts/pool_reset_hours
+    Next account reset in 3 h 3 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 sa 3 dk kaldı: ‹clock›.
+
+    Next account reset in 3 h 1 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 sa 1 dk kaldı: ‹clock›.
+
+    Next account reset in 3 h 2 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 sa 2 dk kaldı: ‹clock›.
+
+    Next account reset in 3 h 5 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 sa 5 dk kaldı: ‹clock›.
+
+    Next account reset in 1 h 3 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 sa 3 dk kaldı: ‹clock›.
+
+    Next account reset in 1 h 1 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 sa 1 dk kaldı: ‹clock›.
+
+    Next account reset in 1 h 2 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 sa 2 dk kaldı: ‹clock›.
+
+    Next account reset in 1 h 5 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 sa 5 dk kaldı: ‹clock›.
+
+    Next account reset in 2 h 3 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 sa 3 dk kaldı: ‹clock›.
+
+    Next account reset in 2 h 1 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 sa 1 dk kaldı: ‹clock›.
+
+    Next account reset in 2 h 2 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 sa 2 dk kaldı: ‹clock›.
+
+    Next account reset in 2 h 5 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 sa 5 dk kaldı: ‹clock›.
+
+    Next account reset in 5 h 3 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 sa 3 dk kaldı: ‹clock›.
+
+    Next account reset in 5 h 1 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 sa 1 dk kaldı: ‹clock›.
+
+    Next account reset in 5 h 2 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 sa 2 dk kaldı: ‹clock›.
+
+    Next account reset in 5 h 5 min, at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 sa 5 dk kaldı: ‹clock›.
+
+
+facts/pool_reset_minutes
+    Next account reset in 3 min.
+    Bir hesabın sıradaki sınır sıfırlamasına 3 dk kaldı.
+
+    Next account reset in 1 min.
+    Bir hesabın sıradaki sınır sıfırlamasına 1 dk kaldı.
+
+    Next account reset in 2 min.
+    Bir hesabın sıradaki sınır sıfırlamasına 2 dk kaldı.
+
+    Next account reset in 5 min.
+    Bir hesabın sıradaki sınır sıfırlamasına 5 dk kaldı.
+
+
+facts/pool_reset_past
+    Next account reset was on ‹reset_day› at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlaması gerçekleşti: ‹reset_day› ‹clock›.
+
+
+facts/pool_reset_soon
+    Next account reset in under a minute.
+    Bir hesabın sıradaki sınır sıfırlamasına bir dakikadan az kaldı.
+
+
+facts/pool_reset_today
+    Next account reset was at ‹clock›.
+    Bir hesabın sıradaki sınır sıfırlaması gerçekleşti: ‹clock›.
+
+
 facts/read_refused_busy
     ‹service› is busy right now. The app tries again.
     ‹service› şu anda meşgul. Uygulama yeniden deneyecek.
@@ -1106,6 +1214,9 @@ facts/send_hold_account
     this Fonso’s last reply is paused until a model account has room
     bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı
 
+    ‹fonso›’s last reply is paused until a model account has room.
+    ‹fonso› adlı Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
+
     This Fonso’s last reply is paused until a model account has room.
     Bu Fonsonun son yanıtı, bir model hesabında yer açılana kadar duraklatıldı.
 
@@ -1113,6 +1224,9 @@ facts/send_hold_account
 facts/send_hold_auth
     this Fonso’s last reply is paused until its sign-in or key works again
     bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı
+
+    ‹fonso›’s last reply is paused until its sign-in or key works again.
+    ‹fonso› adlı Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
 
     This Fonso’s last reply is paused until its sign-in or key works again.
     Bu Fonsonun son yanıtı, oturumu veya anahtarı yeniden çalışana kadar duraklatıldı.
@@ -1133,6 +1247,9 @@ facts/send_hold_restart
     this Fonso’s last reply goes on after a restart
     bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek
 
+    ‹fonso›’s last reply goes on after a restart.
+    ‹fonso› adlı Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
+
     This Fonso’s last reply goes on after a restart.
     Bu Fonsonun modelini çalıştıran program yeniden başladığında son yanıt devam edecek.
 
@@ -1148,6 +1265,9 @@ facts/send_hold_spend_check
 facts/send_hold_spending
     a spending limit pauses this Fonso’s last reply
     bir harcama sınırı bu Fonsonun son yanıtını duraklattı
+
+    A spending limit pauses ‹fonso›’s last reply.
+    Bir harcama sınırı ‹fonso› adlı Fonsonun son yanıtını duraklattı.
 
     A spending limit pauses this Fonso’s last reply.
     Bir harcama sınırı bu Fonsonun son yanıtını duraklattı.
@@ -1165,6 +1285,9 @@ facts/send_hold_tool
     this Fonso’s last reply waits for an approval
     bu Fonsonun son yanıtı bir onay bekliyor
 
+    ‹fonso›’s last reply waits for an approval.
+    ‹fonso› adlı Fonsonun son yanıtı bir onay bekliyor.
+
     This Fonso’s last reply waits for an approval.
     Bu Fonsonun son yanıtı bir onay bekliyor.
 
@@ -1173,6 +1296,9 @@ facts/send_hold_unknown
     this Fonso’s last reply is paused
     bu Fonsonun son yanıtı duraklatıldı
 
+    ‹fonso›’s last reply is paused.
+    ‹fonso› adlı Fonsonun son yanıtı duraklatıldı.
+
     This Fonso’s last reply is paused.
     Bu Fonsonun son yanıtı duraklatıldı.
 
@@ -1180,6 +1306,9 @@ facts/send_hold_unknown
 facts/send_hold_vault
     It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
     Kasa, Fonsonun bilgisayarında kilitli veya hâlâ başlatılıyor. Kasa açılınca mesajınız kendiliğinden gönderilecek.
+
+    The Credential Vault on studio is locked or still starting. Your message goes out when the vault is ready.
+    studio bilgisayarındaki Kimlik Bilgileri Kasası kilitli veya hâlâ başlatılıyor. Kasa hazır olunca mesajınız gönderilecek.
 
 
 facts/send_waits_for_runner
@@ -1911,6 +2040,20 @@ list/host_version
     Fonsoyu çalıştıran programın bu sürümü desteklenmiyor.
 
 
+list/mail_arrived
+    3 new mails to ‹address›
+    ‹address› adresine 3 yeni e-posta
+
+    1 new mail to ‹address›
+    ‹address› adresine 1 yeni e-posta
+
+    2 new mails to ‹address›
+    ‹address› adresine 2 yeni e-posta
+
+    5 new mails to ‹address›
+    ‹address› adresine 5 yeni e-posta
+
+
 list/message_expired
     It waited too long to be delivered.
     Mesaj çok uzun süre bekledi ve iletilemedi.
@@ -2336,6 +2479,11 @@ rows/mark_automation
 rows/mark_command
     Command
     Komut
+
+
+rows/mark_mail
+    New mail
+    Yeni e-posta
 
 
 rows/mark_message

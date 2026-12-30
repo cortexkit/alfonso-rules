@@ -584,12 +584,12 @@ shared_permissions_not_opened
         help: Check that the disk of that computer isn’t full. It’s tried again by itself.
 
 shared_permissions_paused
-    all: The permissions shared between your computers don’t count on this computer until everything that you revoked has arrived here, so your Fonsos ask again.
-        help: If this lasts, check that this computer is online.
-    on studio: The permissions shared between your computers don’t count on studio until everything that you revoked has arrived there, so your Fonsos ask again.
-        help: If this lasts, check that studio is online.
-    on one without a name: The permissions shared between your computers don’t count on that computer until everything that you revoked has arrived there, so your Fonsos ask again.
-        help: If this lasts, check that the computer is online.
+    all: This computer is checking for changes to shared permissions. Until then, Fonsos ask again.
+        help: If this lasts more than a few minutes, check your connection.
+    on studio: studio is checking for changes to shared permissions. Until then, Fonsos ask again.
+        help: If this lasts more than a few minutes, check your connection.
+    on one without a name: That computer is checking for changes to shared permissions. Until then, Fonsos ask again.
+        help: If this lasts more than a few minutes, check your connection.
 
 shared_permissions_unreadable
     all: The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
@@ -1169,7 +1169,7 @@ other_programs_can_change_it (sentence)
     all: Other programs can change this app’s files.
 
 permission_catching_up (sentence)
-    all: Doesn’t count yet: this computer is still catching up with your other computers. Until then, you’re asked.
+    all: This permission is on hold while this computer checks for changes.
 
 privacy (label)
     all: Privacy

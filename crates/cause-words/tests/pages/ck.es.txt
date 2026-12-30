@@ -1542,6 +1542,9 @@ release_withdrawn
     all: La nueva versión que estaba en espera ya no se ofrece.
         help: La próxima actualización traerá la versión más reciente que se ofrezca.
 
+remove_lost_computer
+    all: Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
+
 remove_lost_unavailable
     all: Esta versión de CortexKit no puede quitar un equipo perdido de tu cuenta durante una restauración.
         short: La restauración no puede quitar el equipo perdido

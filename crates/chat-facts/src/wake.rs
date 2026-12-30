@@ -78,6 +78,8 @@ pub enum WakeRefs {
         family: String,
         title: String,
     },
+    /// Even a malformed mail notice has a private instruction in its excerpt.
+    Mail(Option<Mail>),
     /// The person's answer to an ask, or the default that applied when
     /// nobody answered (`phone-reader-wake-ask-answer-v1`).
     AskAnswer {
@@ -94,6 +96,28 @@ pub enum WakeRefs {
         kind: String,
         refs: Value,
     },
+}
+
+/// Only the two display fields of a mail notification, not its delivery references.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Mail {
+    pub count: u64,
+    pub address: String,
+}
+
+fn mail(about: &Value) -> Option<Mail> {
+    let count = about.get("count")?.as_u64()?;
+    let address = about.get("address")?.as_str()?;
+    if !(1..=9999).contains(&count)
+        || !(1..=100).contains(&address.len())
+        || !address.bytes().all(|b| b.is_ascii_graphic())
+    {
+        return None;
+    }
+    Some(Mail {
+        count,
+        address: address.to_owned(),
+    })
 }
 
 /// What an ask was answered with.
@@ -205,6 +229,12 @@ impl<'de> Deserialize<'de> for WakeRefs {
             refs: Value,
         }
         let raw = Raw::deserialize(d)?;
+        if raw.kind == "notice"
+            && let Some(about) = raw.refs.get("about")
+            && about.get("kind").and_then(Value::as_str) == Some("mail")
+        {
+            return Ok(Self::Mail(mail(about)));
+        }
         if raw.kind == "ask_answer" {
             return Ok(ask_answer(&raw.refs).unwrap_or(Self::Unknown {
                 kind: raw.kind,
@@ -277,6 +307,15 @@ impl Serialize for WakeRefs {
                 KnownRefs::SidekickAnswer { id: id.clone() }.serialize(s)
             }
             Self::ApprovalCard { id } => KnownRefs::ApprovalCard { id: id.clone() }.serialize(s),
+            Self::Mail(details) => {
+                let about = match details {
+                    Some(mail) => {
+                        json!({"kind":"mail", "count":mail.count, "address":mail.address})
+                    }
+                    None => json!({"kind":"mail"}),
+                };
+                json!({"kind":"notice", "refs":{"about":about}}).serialize(s)
+            }
             Self::Notice { family, title } => KnownRefs::Notice {
                 family: family.clone(),
                 title: title.clone(),

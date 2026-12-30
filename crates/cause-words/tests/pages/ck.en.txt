@@ -1542,6 +1542,9 @@ release_withdrawn
     all: The new version that was waiting isn’t offered any more.
         help: The next update brings the newest version that’s offered.
 
+remove_lost_computer
+    all: Check whether the lost computer is still listed under Computers. If it is, remove it from your account.
+
 remove_lost_unavailable
     all: This version of CortexKit can’t remove a lost computer from your account during a restore.
         short: The restore can’t remove the lost computer

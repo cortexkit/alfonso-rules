@@ -31,6 +31,8 @@ mod strange;
 mod taps;
 mod texts;
 mod times;
+mod transfer_reader;
+mod transfer_signing;
 mod two_layers;
 mod words_beside;
 

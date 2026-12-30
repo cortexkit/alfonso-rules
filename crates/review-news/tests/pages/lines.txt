@@ -1,0 +1,48 @@
+English
+  Ada answered your notes | Ada answered your notes
+  Ada answered with a new version | Ada answered your notes
+  Ada answered with a new version | Ada answered your notes on the earlier version
+  Ada changed the document | Ada changed the document
+  Ada answered your notes | –
+  – | –
+  Fonso answered your notes | Notes answered
+Turkish
+  Ada notlarınızı yanıtladı | Ada notlarınızı yanıtladı
+  Ada yeni bir sürümle yanıt verdi | Ada notlarınızı yanıtladı
+  Ada yeni bir sürümle yanıt verdi | Ada önceki sürümdeki notlarınızı yanıtladı
+  Ada belgeyi değiştirdi | Ada belgeyi değiştirdi
+  Ada notlarınızı yanıtladı | –
+  – | –
+  Fonso notlarınızı yanıtladı | Notlar yanıtlandı
+Spanish
+  Ada respondió a tus notas | Ada respondió a tus notas
+  Ada respondió con una versión nueva | Ada respondió a tus notas
+  Ada respondió con una versión nueva | Ada respondió a tus notas en la versión anterior
+  Ada cambió el documento | Ada cambió el documento
+  Ada respondió a tus notas | –
+  – | –
+  Fonso respondió a tus notas | Notas respondidas
+German
+  Ada hat deine Notizen beantwortet | Ada hat deine Notizen beantwortet
+  Ada hat mit einer neuen Version geantwortet | Ada hat deine Notizen beantwortet
+  Ada hat mit einer neuen Version geantwortet | Ada hat deine Notizen zur früheren Version beantwortet
+  Ada hat das Dokument geändert | Ada hat das Dokument geändert
+  Ada hat deine Notizen beantwortet | –
+  – | –
+  Fonso hat deine Notizen beantwortet | Notizen beantwortet
+French
+  Ada a répondu à vos notes | Ada a répondu à vos notes
+  Ada a répondu avec une nouvelle version | Ada a répondu à vos notes
+  Ada a répondu avec une nouvelle version | Ada a répondu à vos notes sur la version précédente
+  Ada a modifié le document | Ada a modifié le document
+  Ada a répondu à vos notes | –
+  – | –
+  Fonso a répondu à vos notes | Réponse aux notes
+SimplifiedChinese
+  Ada 回复了你的批注 | Ada 回复了你的批注
+  Ada 用新版本回复了 | Ada 回复了你的批注
+  Ada 用新版本回复了 | Ada 回复了你在旧版本上的批注
+  Ada 修改了文档 | Ada 修改了文档
+  Ada 回复了你的批注 | –
+  – | –
+  Fonso 回复了你的批注 | 批注已回复

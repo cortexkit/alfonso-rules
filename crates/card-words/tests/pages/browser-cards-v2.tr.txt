@@ -335,7 +335,7 @@ Editor uygulamasına erişime izin verilsin mi?
 
 Editor
 
-    Bu uygulama değişti | Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. İzin verdiğiniz uygulama olmayabilir.
+    Bu uygulama değişti | Bu uygulamanın dijital imzası, siz izin verdikten sonra değişmiş. Bu, artık izin verdiğiniz uygulama olmayabilir.
     Yayıncı | Example Publisher
     Uygulama | com.example.Editor
     Kapsam | Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
@@ -542,7 +542,7 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönder ve Cedar adlı Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
 [ Gönderme ]
 
 
@@ -558,8 +558,8 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
-    Gönder ve yalnızca bu bilgisayarda Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver
+[ Gönder ve Cedar adlı Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
+    Gönder ve Cedar adlı Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
 [ Gönderme ]
 
 
@@ -575,7 +575,7 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve yalnızca bu bilgisayarda Cedar için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönder ve Cedar adlı Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda) ]
 [ Gönderme ]
 
 
@@ -591,7 +591,7 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve bu Fonso için anna@example.com adresine e-posta göndermeye her zaman izin ver ]
+[ Gönder ve bu Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
 [ Gönderme ]
 
 
@@ -689,7 +689,7 @@ shop.example
 
     Safari | Safari tarayıcısından kopyalanamaz
     Gizlilik | Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
-    Kopyalandığı yer | Bu bilgisayardaki bir tarayıcı.
+    Kopyalama kaynağı | Bu bilgisayardaki bir tarayıcı.
 
 [ Oturumu kendim açacağım ]
 [ İzin verme ]
@@ -713,7 +713,7 @@ shop.example
     Safari | Safari tarayıcısından kopyalanamaz
     Arc | kopyalanamaz
     Gizlilik | Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
-    Kopyalandığı yer | Bu bilgisayardaki bir tarayıcı.
+    Kopyalama kaynağı | Bu bilgisayardaki bir tarayıcı.
 
 [ Giriş bilgimi kopyala: Google Chrome ]
 [ Giriş bilgimi kopyala: Brave ]
@@ -769,7 +769,7 @@ Adı okunamayan bir uygulama
 
     Yayıncı | Fixture Publisher
     Uygulama | com.example.Editor
-    Kapsam | 30 minutes boyunca farenizin adı okunamayan bir uygulamada kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    Kapsam | Bu izin, önümüzdeki 30 minutes boyunca adı okunamayan bir uygulamada farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
     Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
 
 [ 30 minutes boyunca farenizin kullanılmasına izin ver: adı okunamayan bir uygulama ]
@@ -788,7 +788,7 @@ Editor
 
     Yayıncı | Fixture Publisher
     Uygulama | com.example.Editor
-    Kapsam | 30 minutes boyunca farenizin Editor uygulamasında kullanılması. Bu uygulama bu süre içinde öne gelebilir.
+    Kapsam | Bu izin, önümüzdeki 30 minutes boyunca Editor uygulamasında farenizin kullanılmasını kapsar. Bu uygulama bu süre içinde öne gelebilir.
     Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
 
 [ 30 minutes boyunca farenizin kullanılmasına izin ver: Editor ]
@@ -1016,13 +1016,13 @@ Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Gezinmek�
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
-    Herkese açık tüm web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Herkese açık tüm web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1039,12 +1039,12 @@ Fonsonun kendi tarayıcısı: “Gezinmek” erişimine izin verilsin mi?
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Bu kartta adı geçen web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1057,13 +1057,13 @@ Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlem
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1080,13 +1080,13 @@ Fonsonun kendi tarayıcısı: İzin bu kartta adı geçen web sitelerinde “Dü
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1103,12 +1103,12 @@ Fonsonun kendi tarayıcısı: İzin “Düzenlemek” düzeyine çıkarılsın m
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1121,12 +1121,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1139,12 +1139,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 http://localhost:3000
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ]
+[ Her zaman izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
 [ İzin verme ]
 
@@ -1157,13 +1157,13 @@ Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde oturum açma
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1180,13 +1180,13 @@ Fonsonun kendi tarayıcısı: İzin bu kartta adı geçen web sitelerinde, oturu
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1203,11 +1203,11 @@ Fonsonun kendi tarayıcısı: İzin, oturum açma ve ödeme formları dahil “T
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1220,11 +1220,11 @@ Fonsonun kendi tarayıcısı: Oturum açma ve ödeme formları dahil “Tam site
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1237,14 +1237,14 @@ Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlem
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
-    Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
+    Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): example.com
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1262,13 +1262,13 @@ Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Düzenlem
 
 example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1286,12 +1286,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 example.com
 
     Kendi ağınız | Bu sayfa, kendi ağınızdan da içerik gösteriyor. İzin verirseniz Fonso onu da görür.
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1304,12 +1304,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 http://localhost:3000 ve example.com:8443
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ve example.com:8443 ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ve example.com:8443 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ve example.com:8443 ]
+[ Her zaman izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ve example.com:8443 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
 [ İzin verme ]
 
@@ -1322,13 +1322,13 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 http://localhost:3000, example.com, example.org ve 10.0.0.5
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000, example.com, example.org ve 10.0.0.5 ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000, example.com, example.org ve 10.0.0.5 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ve example.org; alt alan adları hariç: http://localhost:3000 ve 10.0.0.5 ]
-    Her zaman izin ver (yalnızca bu bilgisayarda), tüm alt alan adları dahil: example.com ve example.org; alt alan adları hariç: http://localhost:3000 ve 10.0.0.5
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ve example.org; yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ve 10.0.0.5 ]
+    Her zaman izin ver (yalnızca bu bilgisayarda), şu sitelerde (tüm alt alan adları dahil): example.com ve example.org; yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ve 10.0.0.5
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
 [ İzin verme ]
 
@@ -1341,12 +1341,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 example.com ve shop.example.com
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve shop.example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ve shop.example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1359,12 +1359,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 example.com ve http://localhost:3000
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve http://localhost:3000 ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ve http://localhost:3000 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com; alt alan adları hariç: http://localhost:3000 ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com; yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Alt alan adları dahil olan web siteleri için: yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılarda (HTTPS) geçerlidir.
 [ İzin verme ]
 
@@ -1377,7 +1377,7 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
 [ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
@@ -1397,7 +1397,7 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
 [ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
@@ -1417,7 +1417,7 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
 [ Aşağıda yazan web sitelerinde en fazla 30 minutes boyunca izin ver ]
@@ -1438,12 +1438,12 @@ Fonsonun kendi tarayıcısı: “Düzenlemek” erişimine izin verilsin mi?
 
 example.com ve example.org
 
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ve example.org ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ve example.org ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ve example.org ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ve example.org ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1458,13 +1458,13 @@ https://example.com
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | https://example.com
-    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
-    Herkese açık tüm web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Herkese açık tüm web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1483,13 +1483,13 @@ https://example.com
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | https://example.com
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
@@ -1508,12 +1508,12 @@ https://example.com
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | https://example.com
-    Bu kartta adı geçen web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
+    Bu kartta adı geçen web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1528,12 +1528,12 @@ http://localhost:3000
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | http://localhost:3000
-    Bu kartta adı geçen web sitelerinde gezinmek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
+    Bu kartta adı geçen web sitelerinde: “Gezinmek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: http://localhost:3000 ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, alt alan adları hariç: http://localhost:3000 ]
+[ Her zaman izin ver, yalnızca şu sitelerde (alt alan adları hariç): http://localhost:3000 ]
     Gezinmek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak.
 [ İzin verme ]
 
@@ -1548,11 +1548,11 @@ https://example.com
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | https://example.com
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ İzin verme ]
 
@@ -1567,13 +1567,13 @@ https://example.com
 
     Tarayıcı | Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
     Web sitesi | https://example.com
-    Bu kartta adı geçen web sitelerinde tam site erişimi | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
-    Herkese açık tüm web sitelerinde düzenlemek | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
+    Bu kartta adı geçen web sitelerinde: “Tam site erişimi” | Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
+    Herkese açık tüm web sitelerinde: “Düzenlemek” | Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir.
     Uyarı | Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 
-[ En fazla 30 minutes boyunca izin ver, alt alan adları hariç: example.com ]
+[ En fazla 30 minutes boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.
-[ Her zaman izin ver, tüm alt alan adları dahil: example.com ]
+[ Her zaman izin ver, şu sitelerde (tüm alt alan adları dahil): example.com ]
     Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir. Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 [ Herkese açık tüm web sitelerinde en fazla 30 minutes boyunca izin ver ]
     Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek. Tarayıcının kaydetme, gönderme, paylaşma veya form gönderme olarak tanıdığı işlemler için Fonsonun ayrıca onay alması gerekir. Tarayıcı ve Bilgisayar Kullanımı bölümü yeniden başlarsa daha erken biter.

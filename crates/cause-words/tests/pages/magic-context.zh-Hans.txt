@@ -60,6 +60,9 @@ memories_unreadable
 memory_gone
     all: 这条记忆已经不存在了。
 
+messages_lost
+    all: 这个聊天中的部分较早消息无法搜索，因为它们保存的副本无法读取。
+
 project_without_chats
     all: garden 中还没有聊天使用过“上下文与记忆管理”。
     project without a name: 这个项目中还没有聊天使用过“上下文与记忆管理”。

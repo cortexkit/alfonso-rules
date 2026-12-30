@@ -1,7 +1,7 @@
 //! Marks visible lookalikes in sandbox commands and paths, separately from the rule that offers the yes.
 
-use crate::mark_ranges::MARKS;
 use crate::unseen::{Paragraph, Part, code};
+use approval_marks::{can_take_marks, is_mark, needs_code};
 
 pub(crate) fn has_marks(paragraph: &Paragraph) -> bool {
     paragraph
@@ -10,38 +10,8 @@ pub(crate) fn has_marks(paragraph: &Paragraph) -> bool {
         .any(|part| matches!(part, Part::Lookalike(_)))
 }
 
-fn is_mark(sign: char) -> bool {
-    if sign.is_ascii() {
-        return false;
-    }
-    let sign = u32::from(sign);
-    in_ranges(MARKS, sign)
-}
-
-fn in_ranges(ranges: &[(u32, u32)], sign: u32) -> bool {
-    ranges
-        .binary_search_by(|(start, end)| {
-            if start > &sign {
-                std::cmp::Ordering::Greater
-            } else if end < &sign {
-                std::cmp::Ordering::Less
-            } else {
-                std::cmp::Ordering::Equal
-            }
-        })
-        .is_ok()
-}
-
 pub(crate) fn marked(text: &str, allows_tab: bool) -> Paragraph {
-    use crate::mark_ranges::{BASES, UNSAFE};
-
-    let unsafe_sign = |sign: char| {
-        if sign.is_ascii() {
-            sign.is_ascii_control() && !(allows_tab && sign == '\t')
-        } else {
-            in_ranges(UNSAFE, u32::from(sign))
-        }
-    };
+    let unsafe_sign = |sign: char| needs_code(sign, allows_tab);
     let mut parts = Vec::new();
     let mut words = String::new();
     let mut signs = text.chars().peekable();
@@ -51,9 +21,7 @@ pub(crate) fn marked(text: &str, allows_tab: bool) -> Paragraph {
         } else {
             // A letter or number can have two visible marks. Underline the base and both marks as one piece.
             let mut attached = String::new();
-            if sign.is_ascii_alphanumeric()
-                || (!sign.is_ascii() && in_ranges(BASES, u32::from(sign)))
-            {
+            if can_take_marks(sign) {
                 for _ in 0..2 {
                     if let Some(mark) = signs.next_if(|&mark| is_mark(mark) && !unsafe_sign(mark)) {
                         attached.push(mark);

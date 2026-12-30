@@ -67,7 +67,11 @@ impl One<'_> {
 
     /// The person's words with a line over them that says where they are from.
     fn bubble(&self, text: String, label: &str, asked: bool) -> Made {
-        Item::User(User {
+        let (sending, reset_wake) = self
+            .sending()
+            .map(|(sending, wake)| (Some(sending), wake))
+            .unwrap_or_default();
+        let mut made = Made::from(Item::User(User {
             id: self.key.clone(),
             text,
             quote: None,
@@ -78,10 +82,11 @@ impl One<'_> {
             }),
             photos: 0,
             files: self.files(),
-            sending: self.sending(),
+            sending,
             time: self.time(),
-        })
-        .into()
+        }));
+        made.reset_wake = reset_wake;
+        made
     }
 
     /// The person's answer to an ask, as the ask's card. What else came with

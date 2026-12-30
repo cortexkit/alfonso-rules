@@ -548,6 +548,14 @@ sign_in_with_this_login = Mit diesem Login anmelden
 until_revoked = Bis du sie widerrufst
 used_by_ssh_for = Wird von SSH für { $user }@{ $host }:{ $port } verwendet
 used_by_sudo_on = Wird von sudo auf { $computer } verwendet
+
+# A program receives a saved password. Only the name of the password is shown.
+arguments = Argumente
+history_use_secret_for_program = „{ $secret }“ für { $program } verwenden
+no_arguments = keine
+program_file = Tatsächliche Programmdatei
+program_path = Programm
+used_by_program_on = Wird von { $program } auf { $computer } verwendet
 what_for = Wofür
 a_permission_in = eine Berechtigung in „{ $module }“
 about = Betrifft
@@ -559,6 +567,18 @@ answer_revoked = Widerrufen
 by_ability_off = Ausschalten der Fähigkeit
 by_ability_reduced = Verkleinern der Auswahl für die Fähigkeit
 by_command_line = Verwenden der Befehlszeile
+history_allowed = Erlaubt
+history_denial_given = Ein „Nicht erlauben“ festgelegt
+allowed_with = Erlaubt durch
+set_with = Festgelegt durch
+counts_on = Gilt auf
+by_plugin_on = Einschalten des Plugins
+by_server_added = Hinzufügen des Tool-Servers
+by_rule_added = Hinzufügen der Regel
+by_ability_on = Einschalten der Fähigkeit
+by_ability_widened = Erweitern der Auswahl für die Fähigkeit
+by_ability_changed = Ändern der Auswahl für Fähigkeiten
+by_command = Ein Befehl (wer ihn ausgeführt hat, ist nicht bekannt)
 by_plugin_off = Ausschalten des Plugins
 by_server = Entfernen des Tool-Servers
 by_server_change = Akzeptieren einer Änderung am Tool-Server
@@ -591,3 +611,15 @@ this_computer = { $computer ->
    *[other] { $computer }
 }
 you = Du
+
+recovery_transfer = Wiederherstellungsschlüssel für einen anderen Computer
+give_recovery_key_question = Den Wiederherstellungsschlüssel von { $sender } an { $receiver } weitergeben?
+recovery_transfer_from = Von
+recovery_transfer_to = An
+computer_with_id = { $computer } ({ $id })
+recovery_transfer_opens = Was der Schlüssel öffnet
+recovery_key_opens = Jede Cloud-Sicherung oder Kopie eines Tresors, die dieser Schlüssel schützt, einschließlich der darin enthaltenen Schlüssel, die nur auf einem Computer gespeichert sind.
+recovery_transfer_later = Später
+recovery_key_stays = Auch wenn du { $receiver } entfernst, kannst du den Schlüssel nicht zurückholen
+give_recovery_key = Wiederherstellungsschlüssel weitergeben
+decline = Ablehnen

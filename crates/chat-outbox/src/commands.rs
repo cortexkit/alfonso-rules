@@ -5,10 +5,11 @@
 
 use std::collections::BTreeSet;
 
+use crate::brought::Brought;
 use crate::events::{Action, Answer, Command};
 use crate::files::{Files, is_for_the_project};
 use crate::machine::{Forgetting, Outbox};
-use crate::message::{Again, Begins, Dirt, Held, Live, Open, Stand, Step, Taken};
+use crate::message::{Again, BeginFrom, Begins, Dirt, Held, Live, Open, Stand, Step, Taken};
 use crate::names::{Address, ComputerId, Door, Letter, MessageId, To};
 use crate::shown::{Offers, TakingBack, Why};
 
@@ -35,7 +36,7 @@ impl Outbox {
         if let Some(held) = self.held.get_mut(&id) {
             match &mut held.begins {
                 // The answer to the first command is the one to this, too.
-                Some(begins) if begins.replaces.is_none() => begins.times += 1,
+                Some(begins) if begins.replaces().is_none() => begins.times += 1,
                 // It came twice, and the words were taken over the first time.
                 _ => self.reply(&id, Command::Send, Answer::Done(id.clone())),
             }
@@ -48,6 +49,61 @@ impl Outbox {
         live.immediate = true;
         live.home = self.home(&live);
         self.begin(id, live, None);
+    }
+
+    pub(crate) fn take_in(&mut self, mut brought: Brought) {
+        let id = brought.id.clone();
+        if let Some(known) = self.known_intake(&id).cloned() {
+            let begins = self
+                .held
+                .get_mut(&known)
+                .and_then(|held| held.begins.as_mut());
+            if let Some(begins) = begins {
+                begins.take_ins.push(id);
+            } else {
+                self.reply(&id, Command::TakeIn, Answer::Done(known));
+            }
+            return;
+        }
+
+        let mut stored_as = id.clone();
+        while self.unreadable.contains_key(&stored_as)
+            || self.held.contains_key(&stored_as)
+            || self.retry_id_reserved(&stored_as)
+            || self.known_intake(&stored_as).is_some()
+        {
+            stored_as = stored_as.next();
+        }
+        let keeps_its_id = stored_as == id;
+        if !keeps_its_id {
+            brought.first_id = None;
+        }
+        let can_go = keeps_its_id && brought.can_go();
+        let now = self.turn.now;
+        let mut live = brought.into_live(can_go, self.new_place(), now);
+        live.anchor_age(now, live.age(now));
+        live.has_tried = live.is_in_doubt();
+        let mut held = Held::new(Stand::Live(Box::new(live)));
+        held.intake_id = (!keeps_its_id).then(|| id.clone());
+        held.begins = Some(Begins {
+            from: BeginFrom::Outside,
+            times: 0,
+            take_ins: vec![id],
+        });
+        held.has_to_write(Dirt::Now);
+        self.held.insert(stored_as, held);
+    }
+
+    fn known_intake(&self, id: &MessageId) -> Option<&MessageId> {
+        // For another device's retry only the id is here. Words that come under it must not count as stored.
+        let known = (self.held.get_key_value(id))
+            .filter(|(_, held)| !held.seen().is_some_and(Live::is_listed_retry));
+        known.map(|(key, _)| key).or_else(|| {
+            self.held.iter().find_map(|(key, held)| {
+                let first = held.seen().and_then(|live| live.first_id.as_ref());
+                (held.intake_id.as_ref() == Some(id) || first == Some(id)).then_some(key)
+            })
+        })
     }
 
     /// See [`Event::SendTogether`](crate::Event::SendTogether).
@@ -85,9 +141,14 @@ impl Outbox {
             return Some(Answer::NoFilesHere);
         }
         let known = self.held.get(id).and_then(Held::seen);
-        let is_another = known
-            .is_some_and(|live| live.to != *to || live.text != *text || live.files.ids != *files);
-        (is_another || self.unreadable.contains_key(id)).then_some(Answer::IdInUse)
+        let is_another = known.is_some_and(|live| {
+            live.is_listed_retry()
+                || live.to != *to
+                || live.text != *text
+                || live.files.ids != *files
+        });
+        (is_another || self.unreadable.contains_key(id) || self.retry_id_reserved(id))
+            .then_some(Answer::IdInUse)
     }
 
     /// It goes as if the person had written it now, so it's for the place where the Fonso is now.
@@ -100,7 +161,11 @@ impl Outbox {
 
     pub(crate) fn begin(&mut self, id: MessageId, live: Live, replaces: Option<MessageId>) {
         let mut held = Held::new(Stand::Live(Box::new(live)));
-        held.begins = Some(Begins { replaces, times: 1 });
+        held.begins = Some(Begins {
+            from: replaces.map_or(BeginFrom::Draft, BeginFrom::Replaces),
+            times: 1,
+            take_ins: Vec::new(),
+        });
         held.has_to_write(Dirt::Now);
         self.held.insert(id, held);
     }
@@ -182,30 +247,17 @@ impl Outbox {
     }
 
     /// See [`Event::TakeOver`](crate::Event::TakeOver).
-    pub(crate) fn take_over(&mut self, letter: Letter, chat: Address, new_id: Option<MessageId>) {
-        let (command, what) = match new_id {
-            Some(_) => (Command::SendAgain, TakingBack::SendAgain),
-            None => (Command::Edit, TakingBack::Edit),
-        };
+    pub(crate) fn take_over(&mut self, letter: Letter, chat: Address) {
         let id = letter.id.clone();
-        if new_id.as_ref().is_some_and(|new_id| !new_id.is_good()) {
-            return self.reply(&id, command, Answer::BadId);
-        }
         if let Some(held) = self.held.get_mut(&id) {
             if let Some(taken) = held.taken().filter(|taken| taken.is_anothers)
                 && taken.open_wish().is_none()
             {
                 // An earlier wish has led to nothing, and its words are still here.
-                return held.wishes_once_more(what, new_id, &self.turn);
+                return held.wishes_once_more(&self.turn);
             }
             // The command has come twice, or the person has done something else with it since.
-            return match new_id {
-                Some(new_id) if !self.takes_back(&id, command, what) => {
-                    self.send_again(&id, new_id);
-                }
-                Some(_) => {}
-                None => self.edit(&id),
-            };
+            return self.edit(&id);
         }
         let answer = if letter.files.is_empty() {
             self.cannot_take(&letter)
@@ -213,7 +265,7 @@ impl Outbox {
             Some(Answer::NoFilesHere)
         };
         if let Some(answer) = answer {
-            return self.reply(&id, command, answer);
+            return self.reply(&id, Command::Edit, answer);
         }
         let place = self.new_place();
         let mut live = Live::new(letter.to, letter.text, letter.written, place);
@@ -227,7 +279,7 @@ impl Outbox {
             if let Some(begins) = &mut held.begins {
                 begins.times = 0;
             }
-            held.wishes_once_more(what, new_id, &self.turn);
+            held.wishes_once_more(&self.turn);
         }
     }
 
@@ -249,6 +301,7 @@ impl Outbox {
                     stopped.why == Why::MayHaveArrived
                         || matches!(stopped.again, Again::NewId { .. })
                 }
+                Step::Retrying(_) => true,
             });
             // One that was sent again under a new id can still have the uploads that the computer has given to the first one.
             let are_spent = held.seen().is_some_and(|live| !live.files.spent.is_empty());
@@ -263,11 +316,13 @@ impl Outbox {
     }
 
     pub(crate) fn send_again(&mut self, id: &MessageId, new_id: MessageId) {
+        if self.retry_own(id, &new_id) {
+            return;
+        }
         let taken = self.held.get_mut(id).and_then(Held::taken);
         if taken.is_some_and(|taken| taken.is_anothers) {
-            // The command that has taken it over has come once more after a start.
-            self.takes_back(id, Command::SendAgain, TakingBack::SendAgain);
-            return;
+            // It's here only to be edited. Another device's message is sent again from its entry in the chat.
+            return self.reply(id, Command::SendAgain, Answer::NotNow);
         }
         if self.comes_again(id, Command::SendAgain, &new_id) {
             return;
@@ -329,7 +384,7 @@ impl Outbox {
         if !new_id.is_good() {
             return self.reply(id, Command::SendAgain, Answer::BadId);
         }
-        if self.held.contains_key(&new_id) || self.unreadable.contains_key(&new_id) {
+        if self.id_in_use(&new_id) {
             return self.reply(id, Command::SendAgain, Answer::IdInUse);
         }
         // Both are in one write. Otherwise an end of the app in between would lose the words or double them.

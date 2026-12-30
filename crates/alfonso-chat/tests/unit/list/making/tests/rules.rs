@@ -172,6 +172,252 @@ fn recorded_refusals_of_queued_messages_do_not_confuse_a_program_with_a_model() 
 }
 
 #[test]
+fn a_local_acceptance_time_is_not_proof_of_runner_acceptance() {
+    let before: Value = serde_json::from_str(include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/fixtures/refused-files-012/before.json"
+    )))
+    .unwrap();
+    assert_eq!(before["refusal"]["code"], "retry_stale");
+    let mut entry = in_state(waiting("first", ""), State::Refused);
+    entry.content = before["entries"][0]["content"].as_object().unwrap().clone();
+    assert!(entry.content["acceptedAtMs"].is_number());
+    assert!(!crate::list::thing::can_retry_refusal(&entry, true));
+}
+
+#[test]
+fn the_retry_offer_is_for_a_complete_entry_even_without_a_caption() {
+    let mut photo = in_state(waiting("photo", ""), State::Refused);
+    photo.content.insert("state".into(), json!("unsent"));
+    photo
+        .content
+        .insert("reason".into(), json!("runner_refused"));
+    photo.content.insert(
+        "parts".into(),
+        json!([{
+            "type":"file", "filename":"image.jpg", "mime":"image/jpeg", "sha256":"af".repeat(32)
+        }]),
+    );
+    let mut bench = Bench::of(vec![photo.clone()]);
+    let retry = |bench: &Bench| {
+        let Item::User(user) = bench.item("photo:person") else {
+            panic!("missing photo")
+        };
+        user.sending
+            .unwrap()
+            .actions
+            .iter()
+            .any(|a| a.does == Some(items::Does::TryAgain))
+    };
+    assert!(!retry(&bench));
+    bench.setting.retries_unsent = true;
+    bench.draw();
+    assert!(retry(&bench));
+    photo.content.insert("length".into(), json!(124));
+    bench.notice(vec![photo.clone()]);
+    assert!(!retry(&bench));
+    photo.content.remove("length");
+    photo.content.insert("state".into(), json!("unknown"));
+    bench.notice(vec![photo]);
+    assert!(!retry(&bench));
+}
+
+#[test]
+fn a_recorded_photo_and_a_caption_need_the_complete_retry_offer() {
+    let rows: Value = serde_json::from_str(include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/fixtures/refused-files-012/refused.json"
+    )))
+    .unwrap();
+    let entries = rows["entries"].as_array().unwrap();
+    assert_eq!(entries.len(), 2);
+    for row in entries {
+        let id = row["id"].as_str().unwrap();
+        let mut entry = in_state(waiting(id, ""), State::Refused);
+        entry.content = row["content"].as_object().unwrap().clone();
+        entry.simple = true;
+        assert_eq!(row["state"], "refused");
+        for view in [View::Full, View::Simple] {
+            let mut bench = Bench::of(vec![entry.clone()]);
+            bench.view = view;
+            for enabled in [false, true] {
+                bench.setting.retries_unsent = enabled;
+                bench.draw();
+                let Item::User(user) = bench.item(&format!("{id}:person")) else {
+                    panic!("missing refusal")
+                };
+                assert_eq!(user.files.len(), usize::from(id == "photo"));
+                let actions = user.sending.unwrap().actions;
+                assert_eq!(
+                    actions
+                        .iter()
+                        .any(|a| a.does == Some(items::Does::TryAgain)),
+                    enabled
+                );
+            }
+        }
+    }
+}
+
+#[test]
+fn a_refused_row_needs_an_explicit_unsent_state_inside_its_content() {
+    let mut entry = in_state(waiting("q1", "Please check."), State::Refused);
+    entry.content = json!({
+        "text": "Please check.",
+        "parts": [{"type": "text", "text": "Please check."}],
+        "reason": "error",
+        "runnerCode": "account_limit_exhausted"
+    })
+    .as_object()
+    .unwrap()
+    .clone();
+    entry.simple = true;
+    for (state, expected) in [
+        (None, false),
+        (Some("unsent"), true),
+        (Some("unknown"), false),
+    ] {
+        if let Some(state) = state {
+            entry.content.insert("state".into(), json!(state));
+        }
+        assert_eq!(
+            crate::list::thing::can_retry_refusal(&entry, true),
+            expected
+        );
+        for view in [View::Full, View::Simple] {
+            let mut bench = Bench::of(vec![entry.clone()]);
+            bench.view = view;
+            bench.setting.takes_back = true;
+            bench.setting.retries_unsent = true;
+            bench.draw();
+            let Item::User(user) = bench.item("q1:person") else {
+                panic!("missing refusal")
+            };
+            let actions = user.sending.unwrap().actions;
+            assert_eq!(
+                actions
+                    .iter()
+                    .any(|a| a.does == Some(items::Does::TryAgain)),
+                expected
+            );
+        }
+    }
+}
+
+#[test]
+fn another_devices_quota_refusal_follows_the_live_retry_offer() {
+    for view in [View::Full, View::Simple] {
+        let mut entry = in_state(waiting("q1", "Please check."), State::Refused);
+        entry.content.insert("state".into(), json!("unsent"));
+        entry.simple = true;
+        entry
+            .content
+            .insert("runnerCode".into(), json!("account_limit_exhausted"));
+        let mut bench = Bench::of(vec![entry.clone()]);
+        bench.view = view;
+        let offers = |bench: &Bench, action| {
+            let Item::User(user) = bench.item("q1:person") else {
+                panic!("missing refusal")
+            };
+            user.sending
+                .unwrap()
+                .actions
+                .iter()
+                .any(|a| a.does == Some(action))
+        };
+        for enabled in [false, true, false] {
+            bench.setting.retries_unsent = enabled;
+            bench.draw();
+            assert_eq!(offers(&bench, items::Does::TryAgain), enabled);
+            assert!(offers(&bench, items::Does::Edit));
+            assert!(offers(&bench, items::Does::Delete));
+        }
+        let mut uncertain = entry.clone();
+        uncertain
+            .content
+            .insert("runnerCode".into(), json!("account_selection_refused"));
+        uncertain.content.insert("reason".into(), json!("error"));
+        bench.notice(vec![uncertain]);
+        assert!(!offers(&bench, items::Does::TryAgain));
+        entry.content.insert("endedAtMs".into(), json!({}));
+        bench.notice(vec![entry.clone()]);
+        assert!(!offers(&bench, items::Does::TryAgain));
+        entry.content.remove("runnerCode");
+        entry
+            .content
+            .insert("reason".into(), json!("runner_unavailable"));
+        bench.notice(vec![entry.clone()]);
+        assert!(!offers(&bench, items::Does::TryAgain));
+        bench.setting.retries_unsent = true;
+        bench.draw();
+        assert!(offers(&bench, items::Does::TryAgain));
+        for reason in [
+            "host_refused",
+            "unknown",
+            "send_id_reuse",
+            "replaced_send_unproven",
+            "session_not_backed_up",
+            "",
+        ] {
+            let mut denied = entry.clone();
+            denied.content.insert("reason".into(), json!(reason));
+            bench.notice(vec![denied]);
+            assert!(!offers(&bench, items::Does::TryAgain), "{reason}");
+        }
+        entry.content.insert(
+            "parts".into(),
+            json!([{"type":"file","name":"invoice.pdf"}]),
+        );
+        bench.notice(vec![entry]);
+        assert!(!offers(&bench, items::Does::TryAgain));
+    }
+}
+
+#[test]
+fn a_refused_send_shows_only_its_proved_pool_reset_and_keeps_its_actions() {
+    let mut entry = in_state(waiting("q1", "Please check."), State::Refused);
+    entry.content.extend(
+        serde_json::from_value::<serde_json::Map<String, Value>>(json!({
+            "runnerCode": "account_limit_exhausted", "reason": "routing_refused",
+            "endedAtMs": 0, "retryAfterMs": 600_000,
+        }))
+        .unwrap(),
+    );
+    let mut bench = Bench::of(vec![entry.clone()]);
+    bench.setting.now = 0;
+    let read = |bench: &mut Bench, entry: &Entry| {
+        bench.notice(vec![entry.clone()]);
+        let Item::User(user) = bench.item("q1:person") else {
+            panic!("the refusal lost its row")
+        };
+        user.sending.unwrap()
+    };
+    let plain = read(&mut bench, &entry);
+    assert_eq!(
+        plain.reason.as_deref(),
+        Some("This Fonso’s model accounts were at their limit when its turn came.")
+    );
+    entry.content.insert(
+        "poolReset".into(),
+        json!({"accounts": 2, "resetsAtMs": 180_000, "limitWindow": "seven_day"}),
+    );
+    let timed = read(&mut bench, &entry);
+    assert_eq!(
+        timed.reason.as_deref(),
+        Some(
+            "This Fonso’s model accounts were at their limit when its turn came. Next account reset in 3 min."
+        )
+    );
+    assert_eq!(timed.actions, plain.actions);
+    for snapshot in [Value::Null, json!({"accounts": 2}), json!({"accounts": 1})] {
+        entry.content.insert("poolReset".into(), snapshot);
+        assert_eq!(read(&mut bench, &entry), plain);
+    }
+    entry.content.remove("poolReset");
+    assert_eq!(read(&mut bench, &entry), plain);
+}
+
+#[test]
 fn a_recorded_message_waits_for_a_sleeping_fonso_without_a_time() {
     for asleep in [
         fixture!("chat-list-asleep-v1-pretag/asleep.json"),

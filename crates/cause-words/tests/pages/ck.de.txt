@@ -1542,6 +1542,9 @@ release_withdrawn
     all: Die neue Version, die auf die Installation gewartet hat, wird nicht mehr angeboten.
         help: Das nächste Update bringt die neueste Version, die angeboten wird.
 
+remove_lost_computer
+    all: Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
+
 remove_lost_unavailable
     all: Diese Version von CortexKit kann einen verlorenen Computer während der Wiederherstellung nicht aus deinem Konto entfernen.
         short: Die Wiederherstellung kann den Computer nicht entfernen

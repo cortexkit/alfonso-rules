@@ -381,6 +381,9 @@ windows_sandbox_needs_update
 
 Phrases
 
+local_secret_allow_hour (button)
+    all: Autoriser pendant une heure
+
 local_secret_allow_hours (button)
     all: Autoriser pendant 2 heures
     hours 0: Autoriser pendant 0 heure
@@ -392,7 +395,7 @@ local_secret_allow_once (button)
     all: Autoriser une fois
 
 local_secret_allow_session (button)
-    all: Autoriser pour cette discussion
+    all: Autoriser jusqu’à la fin de cette discussion
 
 local_secret_command (label)
     all: Commande
@@ -407,7 +410,7 @@ local_secret_folder (label)
     all: Dossier
 
 local_secret_git_fetch_prompt (sentence)
-    all: Autoriser Git à télécharger des données depuis model.json avec votre session enregistrée ?
+    all: Autoriser Git à télécharger des données depuis model.json avec vos identifiants enregistrés ?
 
 local_secret_git_fetch_title (title)
     all: Autoriser le téléchargement avec Git ?
@@ -416,13 +419,13 @@ local_secret_git_how (label)
     all: Fonctionnement
 
 local_secret_git_push_prompt (sentence)
-    all: Autoriser Git à envoyer des modifications vers model.json avec votre session enregistrée ?
+    all: Autoriser Git à envoyer des modifications vers model.json avec vos identifiants enregistrés ?
 
 local_secret_git_push_title (title)
     all: Autoriser l’envoi de modifications avec Git ?
 
 local_secret_git_token (value)
-    all: Git ne voit jamais le token de votre session. « Outils de base des agents » ajoute votre session enregistrée uniquement aux requêtes envoyées à model.json.
+    all: Git ne voit jamais vos identifiants. « Outils de base des agents » les ajoute uniquement aux requêtes envoyées à model.json.
 
 local_secret_purpose (label)
     all: Selon le Fonso
@@ -431,13 +434,13 @@ local_secret_send (button)
     all: Envoyer
 
 local_secret_ssh_allows (label)
-    all: Ce que cela permet
+    all: Ce que vous autorisez en acceptant
 
 local_secret_ssh_passphrase (label)
     all: Mot de passe de la clé SSH model.json
 
 local_secret_ssh_passphrase_prompt (sentence)
-    all: « Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Le programme SSH ne voit jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur model.json sous le compte model.json.
+    all: « Outils de base des agents » reçoit le mot de passe et s’en sert pour déverrouiller la clé SSH. Ni le Fonso ni le programme SSH ne voient jamais le mot de passe. Une fois la connexion établie, le Fonso peut exécuter n’importe quelle commande sur model.json sous le compte model.json.
 
 local_secret_ssh_passphrase_title (title)
     all: Saisir le mot de passe de la clé SSH model.json pour se connecter à model.json@model.json ?
@@ -455,13 +458,13 @@ local_secret_sudo_password (label)
     all: Mot de passe du compte model.json sur model.json
 
 local_secret_sudo_prompt (sentence)
-    all: S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur.
+    all: S’exécute en tant qu’administrateur et hors du bac à sable, avec un accès complet à tout l’ordinateur. Le mot de passe ne sert qu’à cette commande. Le Fonso ne le voit jamais.
 
 local_secret_sudo_title (title)
     all: Saisir le mot de passe pour exécuter une commande en tant qu’administrateur sur model.json ?
 
 local_secret_undoable (label)
-    all: Selon le Fonso, cette action peut-elle être annulée ?
+    all: Selon le Fonso, cette action est-elle réversible ?
 
 local_secret_undoable_no (value)
     all: Non
@@ -482,7 +485,7 @@ permission_read_file (sentence)
     all: S’applique uniquement à la lecture de ce fichier.
 
 permission_read_tree (sentence)
-    all: S’applique à la lecture de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    all: S’applique à la lecture de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
 
 permission_remote_read (sentence)
     all: model.json sur model.json veut lire des fichiers dans model.json.
@@ -491,25 +494,25 @@ permission_remote_write (sentence)
     all: model.json sur model.json veut lire et modifier des fichiers dans model.json.
 
 permission_row_programs (label)
-    all: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt
-    programs 1 of 1: Peut s’exécuter hors du bac à sable : a.txt
-    programs 2 of 2: Peut s’exécuter hors du bac à sable : a.txt et b.txt
-    programs 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1 autre
-    programs 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 5 autres
-    programs 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1000000 d’autres
+    all: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt
+    programs 1 of 1: Exécution autorisée hors du bac à sable : a.txt
+    programs 2 of 2: Exécution autorisée hors du bac à sable : a.txt et b.txt
+    programs 2 of 3: Exécution autorisée hors du bac à sable : a.txt, b.txt et 1 autre
+    programs 2 of 7: Exécution autorisée hors du bac à sable : a.txt, b.txt et 5 autres
+    programs 2 of 1000002: Exécution autorisée hors du bac à sable : a.txt, b.txt et 1000000 d’autres
 
 permission_row_programs_with_checkouts (label)
-    all: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
-    checkouts 1 of 1: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt
-    checkouts 2 of 2: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt et b.txt
-    checkouts 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1 autre
-    checkouts 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 5 autres
-    checkouts 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1000000 d’autres
-    programs 1 of 1: Peut s’exécuter hors du bac à sable : a.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
-    programs 2 of 2: Peut s’exécuter hors du bac à sable : a.txt et b.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
-    programs 2 of 3: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1 autre. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
-    programs 2 of 7: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 5 autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
-    programs 2 of 1000002: Peut s’exécuter hors du bac à sable : a.txt, b.txt et 1000000 d’autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    all: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    checkouts 1 of 1: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt
+    checkouts 2 of 2: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt et b.txt
+    checkouts 2 of 3: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1 autre
+    checkouts 2 of 7: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 5 autres
+    checkouts 2 of 1000002: Exécution autorisée hors du bac à sable : a.txt, b.txt et c.txt. Aussi dans ces copies de travail : a.txt, b.txt et 1000000 d’autres
+    programs 1 of 1: Exécution autorisée hors du bac à sable : a.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 2: Exécution autorisée hors du bac à sable : a.txt et b.txt. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 3: Exécution autorisée hors du bac à sable : a.txt, b.txt et 1 autre. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 7: Exécution autorisée hors du bac à sable : a.txt, b.txt et 5 autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
+    programs 2 of 1000002: Exécution autorisée hors du bac à sable : a.txt, b.txt et 1000000 d’autres. Aussi dans ces copies de travail : a.txt, b.txt et c.txt
 
 permission_row_read_file (label)
     all: lire le fichier model.json
@@ -518,12 +521,12 @@ permission_row_read_tree (label)
     all: lire les fichiers dans model.json
 
 permission_row_remote_read (label)
-    all: f1 sur model.json
-    agent without a name: f2 sur model.json
+    all: f1 sur model.json, lecture seule
+    agent without a name: f2 sur model.json, lecture seule
 
 permission_row_remote_write (label)
-    all: f1 sur model.json
-    agent without a name: f2 sur model.json
+    all: f1 sur model.json, lecture et modification
+    agent without a name: f2 sur model.json, lecture et modification
 
 permission_row_write_file (label)
     all: lire et modifier le fichier model.json
@@ -535,4 +538,7 @@ permission_write_file (sentence)
     all: S’applique uniquement à la lecture et à la modification de ce fichier.
 
 permission_write_tree (sentence)
-    all: S’applique à la lecture et à la modification de tout ce qui est dans ce dossier, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+    all: S’applique à la lecture et à la modification de tout ce qui est dans ce dossier et ses sous-dossiers, sauf les emplacements toujours fermés, comme les identifiants enregistrés.
+
+sandbox_escape_agent_writable (sentence)
+    all: Votre accord est demandé à chaque fois, car un Fonso pourrait modifier un programme que cette commande peut lancer.

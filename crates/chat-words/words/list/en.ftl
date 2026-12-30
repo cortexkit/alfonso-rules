@@ -177,6 +177,12 @@ ask_not_filed = Not filed
 # The sender when the chat record doesn't say who it was.
 sender_unknown = Unknown
 
+# In chat, the number of messages that arrived at the assigned mail address. $address is shown unchanged.
+mail_arrived = { $count ->
+    [one] { NUMBER($count) } new mail to { $address }
+    *[other] { NUMBER($count) } new mails to { $address }
+}
+
 # In a small notice that stands for several posts in one room. $count: how many posts arrived.
 room_posts = { $count ->
     [one] { NUMBER($count) } post

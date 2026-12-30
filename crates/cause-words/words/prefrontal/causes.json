@@ -117,6 +117,37 @@
       ]
     },
     {
+      "code": "chat_moving",
+      "group": "wait",
+      "about": "The Fonso is moving to another computer or another chat program right now."
+    },
+    {
+      "code": "chat_program_not_running",
+      "group": "wait",
+      "about": "The program that runs the chat doesn't answer right now.",
+      "values": [
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "chat_program_too_old",
+      "group": "update",
+      "about": "The installed version of the program that runs the chat can't follow a moved folder.",
+      "values": [
+        {
+          "name": "program",
+          "type": "thing",
+          "of": "program",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "chat_state_unreadable",
       "group": "connection",
       "about": "The program that runs a Fonso's chat doesn't say whether it is busy, so its messages wait."
@@ -217,6 +248,25 @@
       "code": "folder_too_broad",
       "group": "input",
       "about": "The whole disk or the whole home folder was chosen."
+    },
+    {
+      "code": "fonso_admission_wait",
+      "group": "other",
+      "about": "A Fonso can't take messages yet, because this computer was replaced by another one, is used again, or has its data from a backup. The reason says what is still missing.",
+      "values": [
+        {
+          "name": "reason",
+          "type": "choice",
+          "options": [
+            "computer_replaced",
+            "residence_pending",
+            "replacement_summary_pending",
+            "folder_not_approved",
+            "restored_chat_pending",
+            "restored_chat_missing"
+          ]
+        }
+      ]
     },
     {
       "code": "fonso_archived",
@@ -1108,6 +1158,11 @@
       ]
     },
     {
+      "code": "project_folder_changing",
+      "group": "wait",
+      "about": "The project's folder is being moved right now, so nothing new starts in it for a moment."
+    },
+    {
       "code": "project_folder_not_here",
       "group": "not_found",
       "about": "None of the project's folders is on this computer, or the chosen one isn't.",
@@ -1255,6 +1310,11 @@
       "code": "release_details_wrong",
       "group": "input",
       "about": "A field of the release has a value that can't be used."
+    },
+    {
+      "code": "release_has_local_skills",
+      "group": "input",
+      "about": "The persona uses skill folders that only this computer has."
     },
     {
       "code": "release_needs_catalog_base",
@@ -1615,6 +1675,18 @@
       "about": "The change of program stopped, and nothing more exact is known."
     },
     {
+      "code": "switch_summary_spend_limit",
+      "group": "limit",
+      "about": "The chat needed a summary before the change, and a spending limit is reached. Nothing changed.",
+      "values": [
+        {
+          "name": "resets",
+          "type": "time",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "switch_summary_stalled",
       "group": "wait",
       "about": "The summary of the chat made no progress for an hour, so the change was given up. Nothing changed."
@@ -1685,6 +1757,11 @@
       "about": "The folder of a finished worker couldn't be saved several times in a row. It stays where it is."
     },
     {
+      "code": "task_goes_on_without_extra_cost",
+      "group": "limit",
+      "about": "A spending limit was reached, so the task goes on with a model that costs nothing extra. Nothing for the person to do."
+    },
+    {
       "code": "task_never_answered",
       "group": "defect",
       "about": "The run was started and never gave a sign of life."
@@ -1743,6 +1820,27 @@
       "about": "The run was stopped by something other than the Fonso, for example a restart."
     },
     {
+      "code": "task_waits_for_model",
+      "group": "wait",
+      "about": "The task hasn't started because Routing hasn't selected or admitted a model. `waits_for` says what is missing: the person's decision about a pay-per-use key, a free place at the model's account, or Routing itself. `reason` is the stored wait code, for whoever looks for a fault; no sentence shows it.",
+      "values": [
+        {
+          "name": "reason",
+          "type": "name"
+        },
+        {
+          "name": "waits_for",
+          "type": "choice",
+          "options": [
+            "paid_choice",
+            "concurrency_full",
+            "routing_outage"
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "task_went_on_elsewhere",
       "group": "other",
       "about": "The account was used up, and the same work went on with another model. Nothing to do."
@@ -1798,6 +1896,11 @@
       ]
     },
     {
+      "code": "turn_running",
+      "group": "wait",
+      "about": "The chat is answering right now."
+    },
+    {
       "code": "updates_waiting",
       "group": "wait",
       "about": "Updates to other parts and computers have been waiting for five minutes or more. They go out by themselves."
@@ -1832,6 +1935,17 @@
       "code": "work_records_differ",
       "group": "defect",
       "about": "What Agent Coordination knows about running work and what is stored differ."
+    },
+    {
+      "code": "work_running",
+      "group": "wait",
+      "about": "Workers, lookups, reviews or hires are at work in the folder.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
     },
     {
       "code": "worker_ended",
@@ -1967,6 +2081,7 @@
             "older_messages_not_saved",
             "older_messages_not_read",
             "memory_left_behind",
+            "spending_limit",
             "other"
           ]
         }
@@ -2169,6 +2284,36 @@
       "about": "No to the module."
     },
     {
+      "code": "fonso_admission_wait_notice",
+      "as": "title",
+      "about": "Fonsos can't take messages for ten minutes or longer, because this computer was replaced or its data was restored.",
+      "values": [
+        {
+          "name": "fonsos",
+          "type": "names"
+        }
+      ]
+    },
+    {
+      "code": "fonso_admission_wait_notice_more",
+      "as": "sentence",
+      "about": "The text below the title of `fonso_admission_wait_notice`: why they can't take messages, and what the person can do. It is about one or more Fonsos, so it names none.",
+      "values": [
+        {
+          "name": "reason",
+          "type": "choice",
+          "options": [
+            "computer_replaced",
+            "residence_pending",
+            "replacement_summary_pending",
+            "folder_not_approved",
+            "restored_chat_pending",
+            "restored_chat_missing"
+          ]
+        }
+      ]
+    },
+    {
       "code": "fonso_chat_missing",
       "as": "title",
       "about": "A restored Fonso's chat wasn't in the backup.",
@@ -2259,6 +2404,88 @@
       ]
     },
     {
+      "code": "fonso_files_left_more",
+      "as": "sentence",
+      "about": "The text below the title of `fonso_files_stayed_some`, or of `fonso_files_not_archived` when only some are missing. `files` names up to five of them and ends with … when there are more.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        },
+        {
+          "name": "files",
+          "type": "name"
+        },
+        {
+          "name": "folder",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "fonso_files_not_archived",
+      "as": "title",
+      "about": "A Fonso was archived, but all or some of the files that it made for itself aren't in the archive.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        },
+        {
+          "name": "how",
+          "type": "choice",
+          "options": [
+            "all",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "fonso_files_not_archived_more",
+      "as": "sentence",
+      "about": "The text below the title of `fonso_files_not_archived` when none of the files are in it.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "fonso_files_not_written",
+      "as": "title",
+      "about": "A Fonso arrived on this computer, but some of the files that it made for itself couldn't be written here, for example because this system doesn't allow their names.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "fonso_files_not_written_more",
+      "as": "sentence",
+      "about": "The text below the title of `fonso_files_not_written`. `files` names up to five of them and ends with … when there are more.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        },
+        {
+          "name": "files",
+          "type": "name"
+        },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
       "code": "fonso_files_stayed",
       "as": "title",
       "about": "A Fonso moved, but the files that it made for itself stayed on the old computer.",
@@ -2279,6 +2506,18 @@
           "name": "folder",
           "type": "name"
         },
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "fonso_files_stayed_some",
+      "as": "title",
+      "about": "A Fonso moved with the files that it made for itself, but some of them stayed on the old computer.",
+      "values": [
         {
           "name": "fonso",
           "type": "thing",
@@ -2400,6 +2639,30 @@
       "code": "fonso_needs_spending_check_more",
       "as": "sentence",
       "about": "The text below the title of `fonso_needs_spending_check`.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "fonso_persona_missing",
+      "as": "title",
+      "about": "The package with a Fonso's persona (its instructions and settings) isn't installed on its computer any more, for example because the computer joined others that don't have it. The Fonso goes on working.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "thing",
+          "of": "fonso"
+        }
+      ]
+    },
+    {
+      "code": "fonso_persona_missing_more",
+      "as": "sentence",
+      "about": "The text below the title of `fonso_persona_missing`. A Fonso's page is its page in Alfonso.",
       "values": [
         {
           "name": "fonso",
@@ -3287,6 +3550,22 @@
       ]
     },
     {
+      "code": "project_folder_gone",
+      "as": "title",
+      "about": "The folder of a project was taken out of it while chats worked there, and no other folder took its place."
+    },
+    {
+      "code": "project_folder_gone_more",
+      "as": "sentence",
+      "about": "The text below the title of `project_folder_gone`.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name"
+        }
+      ]
+    },
+    {
       "code": "records_set_back",
       "as": "title",
       "about": "An update was undone or a backup was put back, so what happened in between is missing in the records."
@@ -3709,6 +3988,16 @@
       ]
     },
     {
+      "code": "work_waits_for_paid_choice",
+      "as": "title",
+      "about": "The only model that could do the waiting work needs a key that is paid per use, and the person hasn't said yet whether Fonsos may use it."
+    },
+    {
+      "code": "work_waits_for_paid_choice_more",
+      "as": "sentence",
+      "about": "The text below the title of `work_waits_for_paid_choice`. The page is in Alfonso; use its name there."
+    },
+    {
       "code": "work_waits_for_room",
       "as": "title",
       "about": "Work and Fonsos wait because every account of their model is used up or busy. They go on by themselves.",
@@ -3736,6 +4025,22 @@
         {
           "name": "since",
           "type": "time"
+        }
+      ]
+    },
+    {
+      "code": "worker_folder_not_joined",
+      "as": "title",
+      "about": "A project's folder was moved. The folder in which a coding worker did its work isn't connected to the new place yet."
+    },
+    {
+      "code": "worker_folder_not_joined_more",
+      "as": "sentence",
+      "about": "The text below the title of `worker_folder_not_joined`. The command at its end is typed as it is, so it stays in English.",
+      "values": [
+        {
+          "name": "folder",
+          "type": "name"
         }
       ]
     },

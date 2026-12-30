@@ -1,0 +1,16 @@
+[package]
+name = "chat-own"
+description = "Reconciles an open chat's list with the messages from its outbox"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+chat-outbox = { path = "../chat-outbox" }
+cortexkit-occipital-chat-list.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

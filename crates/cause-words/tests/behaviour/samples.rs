@@ -39,6 +39,61 @@ fn told(causes: &Causes) -> Vec<Told> {
 }
 
 #[test]
+fn a_browser_permission_on_hold_does_not_confirm_a_revocation() {
+    let reply = in_folder(
+        "browser-permission-hold",
+        "permissions.revoke.catching_up.json",
+    );
+    assert_eq!(reply["code"], "permissions_unavailable");
+    let causes = Causes::from_detail(&reply["detail"]).unwrap();
+    // A hold isn't a lost reply. Only the second case explicitly reports
+    // uncertainty about whether the operation started.
+    let mut uncertain = reply["detail"].clone();
+    assert!(uncertain["causes"][0].get("started").is_none());
+    uncertain["causes"][0]["started"] = Value::from("unknown");
+    let uncertain = Causes::from_detail(&uncertain).unwrap();
+    let asked = Asked {
+        module: "cerebellum",
+        changes: true,
+        same_again: false,
+        on: Where::Here,
+    };
+    let mut translations = std::collections::BTreeSet::new();
+    for language in Language::ALL {
+        let reader = Reader {
+            language,
+            names: &(),
+        };
+        let rows = tell(&causes, &asked, &reader);
+        assert_eq!(rows.len(), 1);
+        let row = &rows[0];
+        assert_eq!(row.code, "shared_permissions_paused");
+        assert!(row.is_known && !row.can_try_again, "{language:?}");
+        assert!(row.doubt.is_none(), "{language:?}");
+        let lost = tell(&uncertain, &asked, &reader);
+        assert!(
+            lost[0].doubt.is_some() && !lost[0].can_try_again,
+            "{language:?}"
+        );
+        assert_eq!(lost[0].says, row.says);
+        let reason = text(&row.says);
+        let advice = text(row.help.as_ref().unwrap());
+        assert!(!reason.is_empty() && !advice.is_empty());
+        assert!(translations.insert(reason.clone()), "{language:?}");
+        if language == Language::English {
+            assert_eq!(
+                reason,
+                "This computer is checking for changes to shared permissions. Until then, Fonsos ask again."
+            );
+            assert_eq!(
+                advice,
+                "If this lasts more than a few minutes, check your connection."
+            );
+        }
+    }
+}
+
+#[test]
 fn every_sample_has_a_sentence_for_each_of_its_entries() {
     // The codes in them are invented, so each gets the sentence of its group.
     let sign_in = "Usage Limits has a problem with a sign-in or a key.";

@@ -1,0 +1,141 @@
+=== image
+
+Allow spending for media?
+
+Make 2 images? This request could cost $0.00000025. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | 2 images, 512 × 512, image/png
+    Provider | fixture-provider
+    Model | fixture-model
+    Cost | $0.00000025
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== video
+
+Allow spending for media?
+
+Make 1 video? This request could cost $0.0000005. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | 1 video, 4 seconds, 1280 × 720, video/mp4
+    Provider | fixture-provider
+    Model | fixture-model
+    Cost | $0.0000005
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== speech
+
+Allow spending for media?
+
+Turn the text into speech? This request could cost $0.0000005. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | 1 speech clip, 4 characters, audio/wav
+    Provider | fixture-provider
+    Model | fixture-model
+    Cost | $0.0000005
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== transcription
+
+Allow spending for media?
+
+Write down what is said in the recording? This request could cost $0.00000125. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | 2 seconds
+    Provider | fixture-provider
+    Model | fixture-model
+    Cost | $0.00000125
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== music
+
+Allow spending for media?
+
+Make 2 pieces of music? This request could cost $1.00. No allowance set. Allow it once?
+
+Spending Tracker
+
+    Output | 2 pieces of music
+    Provider | example-provider
+    Model | example-model
+    Cost | $1.00
+    Why approval is needed | No allowance set.
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== allowances
+
+Allow spending for media?
+
+Write down what is said in the recording? Estimated cost $2.00, $3.00 to reserve. This would exceed a media allowance. Allow it once?
+
+Spending Tracker
+
+    Output | 1 transcript, 2 seconds
+    Provider | fixture-provider
+    Model | fixture-model
+    Cost | Estimated $2.00, $3.00 to reserve
+    Why approval is needed | This would exceed a media allowance.
+    Project transcription allowance | $1.00 limit, $1.00 left
+    Overall media allowance | $1.00 limit, $1.00 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.
+
+
+=== limit
+
+Allow spending for media?
+
+Make 1 video? This request could cost $2.00. This would exceed a spending limit. Allow it once?
+
+Spending Tracker
+
+    Output | 1 video, 4 seconds
+    Provider | example-provider
+    Model | example-model
+    Cost | $2.00
+    Why approval is needed | This would exceed a spending limit.
+    Project daily limit | $1.00 limit, $1.00 left
+
+[ Allow once ]
+[ Don’t allow ]
+
+The request stays blocked without approval.

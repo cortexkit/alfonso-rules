@@ -90,6 +90,26 @@ chat_module_unusable
     module without a name: newer-than-this, sohbetlerinize bakma iznine sahip, ama bunu bu sohbette yapamıyor, bu yüzden sohbet başlamadı.
         help: newer-than-this bölümünü güncelleyin veya kapatın.
 
+chat_moving
+    all: Sohbet başka bir bilgisayara veya programa taşınıyor.
+        help: Bu işlem bitince yeniden deneyin.
+
+chat_program_not_running
+    all: Claude Code yanıt vermiyor.
+        help: Programın çalıştığını kontrol edip yeniden deneyin.
+    program without a name: newer-than-this yanıt vermiyor.
+        help: Programın çalıştığını kontrol edip yeniden deneyin.
+    without program: Sohbet programı yanıt vermiyor.
+        help: Programın çalıştığını kontrol edip yeniden deneyin.
+
+chat_program_too_old
+    all: Claude Code güncellenmeden yeni klasörü kullanamaz.
+        help: Güncellemeleri yükleyip yeniden deneyin.
+    program without a name: newer-than-this güncellenmeden yeni klasörü kullanamaz.
+        help: Güncellemeleri yükleyip yeniden deneyin.
+    without program: Sohbet programı güncellenmeden yeni klasörü kullanamaz.
+        help: Güncellemeleri yükleyip yeniden deneyin.
+
 chat_state_unreadable
     all: Bir Fonso için yazılan mesajlar bekliyor, çünkü programı Fonso meşgul mü değil mi bildirmiyor. Mesajlar saklanıyor.
 
@@ -163,6 +183,20 @@ folder_not_readable
 folder_too_broad
     all: Diskinizin tamamını veya kişisel klasörünüzün tamamını seçtiniz.
         help: İçinden bir klasör seçin.
+
+fonso_admission_wait
+    all: Başka bir bilgisayar görevi devraldı. Mesajlar artık orada yanıtlanıyor.
+        help: Görevi devralan bilgisayarda devam edin.
+    reason residence_pending: Kopyalama veya geri yüklemeden sonra CortexKit bu Fonsonun hangi bilgisayarda çalıştığını henüz doğrulamadı.
+        help: Bilgisayarın çevrimiçi olduğundan emin olun. Kontrol bitmezse güncelleme olup olmadığına bakın.
+    reason replacement_summary_pending: İlk bilgisayar yeniden kullanılıyor. CortexKit hangi işlerin yarıda kaldığını kontrol ediyor.
+        help: Mesajlar kontrol bitene kadar bekler.
+    reason folder_not_approved: Geri yüklemeden sonra proje klasörünün hâlâ onaylanması gerekiyor.
+        help: Proje klasörünü onaylayın veya şu anki konumunu seçin.
+    reason restored_chat_pending: CortexKit, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ediyor.
+        help: Mesajlar kontrol bitene kadar bekler.
+    reason restored_chat_missing: Bu Fonso yanıt veremiyor, çünkü geri yüklemeden sonra sohbeti eksik.
+        help: Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
 
 fonso_archived
     all: Lark arşivlenmiş.
@@ -726,6 +760,10 @@ program_not_ready
     program without a name: newer-than-this şu anda sohbet başlatamıyor.
         help: Biraz sonra yeniden deneyin veya başka bir program seçin.
 
+project_folder_changing
+    all: Bu projenin klasörü şu anda taşınıyor, bu yüzden içinde yeni bir iş başlamıyor.
+        help: Biraz sonra yeniden deneyin.
+
 project_folder_not_here
     all: Bu projenin model.json klasörü bu bilgisayarda değil.
         help: Bu bilgisayardaki bir klasörü veya başka bir bilgisayarı seçin.
@@ -824,6 +862,10 @@ records_skipped
 release_details_wrong
     all: Yayımlama bilgilerinden biri kullanılamıyor.
         help: Bilgileri kontrol edip yeniden deneyin.
+
+release_has_local_skills
+    all: Bu persona yalnızca bu bilgisayarda bulunan beceri klasörlerini kullandığı için yayımlanamaz.
+        help: Önce bu becerileri yayımlayın veya personadan çıkarın.
 
 release_needs_catalog_base
     all: Bu persona yayımlanamaz, çünkü Katalogda olmayan bir personaya dayanıyor.
@@ -1060,6 +1102,12 @@ switch_stopped
     all: Başka programa geçiş tamamlanmadan durdu.
         help: Daha sonra yeniden deneyin.
 
+switch_summary_spend_limit
+    all: Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Hiçbir şey taşınmadı. Sınırın sıfırlanacağı zaman: 09:00.
+        help: Geçişi yeniden başlatmadan önce sınırı yükseltin veya sıfırlanmasını bekleyin.
+    without resets: Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Hiçbir şey taşınmadı.
+        help: Geçişi yeniden başlatmadan önce sınırı yükseltin veya sıfırlanmasını bekleyin.
+
 switch_summary_stalled
     all: Bu sohbetin özeti bir saat boyunca ilerlemedi, bu yüzden hiçbir şey değişmedi.
         help: Daha sonra yeniden deneyin.
@@ -1112,6 +1160,9 @@ task_folder_unsaved
     all: Biten bir görevin klasörü kaydedilemedi. Klasör olduğu yerde duruyor.
         help: Diskte boş yer olduğunu kontrol edin.
 
+task_goes_on_without_extra_cost
+    all: Harcama sınırına ulaşıldığı için görev ek ücret gerektirmeyen bir modelle devam ediyor. Bir şey yapmanız gerekmiyor.
+
 task_never_answered
     all: Bu görev başladı, ama hiç yanıt vermedi.
         help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
@@ -1154,6 +1205,12 @@ task_stopped_from_outside
     all: Bu görevi durduran, görevi veren Fonso değil. Örneğin bir yeniden başlatma olabilir.
         help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin.
 
+task_waits_for_model
+    all: Görev, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+    waits_for concurrency_full: Model, hesabın izin verdiği sayıda görevi zaten aynı anda yürüttüğü için bu görev bekliyor.
+    waits_for routing_outage: Yapay Zekâ Modeli Yönlendirme yanıt vermediği için görev bekliyor.
+    without waits_for: Görev bir model bekliyor.
+
 task_went_on_elsewhere
     all: Bu görevin kullandığı hesabın sınırı doldu, bu yüzden iş başka bir modelle sürdü.
 
@@ -1195,6 +1252,10 @@ turn_failed
     all: Son yanıt bir hatayla bitti.
         help: Devam etmek için yeniden yazın.
 
+turn_running
+    all: Bir yanıt yazılıyor.
+        help: Yanıt bitince yeniden deneyin.
+
 updates_waiting
     all: Ajan Koordinasyonu bölümünden gelen yenilikler yavaş iletiliyor, bu yüzden uygulamalar ve diğer bilgisayarlarınız bir süre eski bilgiler gösterebilir.
 
@@ -1223,6 +1284,18 @@ wakeups_stuck
 
 work_records_differ
     all: Ajan Koordinasyonu bölümünün süren işlerle ilgili kayıtları, kaydedilmiş olanlarla uyuşmuyor.
+
+work_running
+    all: Bu klasörde hâlâ süren 2 görev var.
+        help: İş bitince yeniden deneyin.
+    count 0: Bu klasörde hâlâ süren görevler var.
+        help: İş bitince yeniden deneyin.
+    count 1: Bu klasörde hâlâ süren bir görev var.
+        help: İş bitince yeniden deneyin.
+    count 5: Bu klasörde hâlâ süren 5 görev var.
+        help: İş bitince yeniden deneyin.
+    count 1000000: Bu klasörde hâlâ süren 1000000 görev var.
+        help: İş bitince yeniden deneyin.
 
 worker_ended
     all: Bu görev zaten bitti.
@@ -1287,6 +1360,7 @@ change_not_possible (sentence)
     why older_messages_not_saved: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz claude-code için kaydedemiyor.
     why older_messages_not_read: claude-code programından claude-code programına geçişten vazgeçildi. claude-code, eski mesajları henüz okuyamıyor. CortexKit yazılımını güncelleyip yeniden deneyin.
     why memory_left_behind: claude-code programından claude-code programına geçişten vazgeçildi. Fonsonun belleği claude-code programına ulaşmadı. Yeniden deneyin. Yine orada durursa claude-code için bir güncelleme gerekiyor.
+    why spending_limit: claude-code programından claude-code programına geçişten vazgeçildi. Geçiş için önce Fonsonun sohbetinin özetlenmesi gerekiyordu, ancak bir harcama sınırına ulaşıldı. Sınırı yükseltin veya sınır sıfırlandığında tekrar deneyin.
     why other: claude-code programından claude-code programına geçişten vazgeçildi. Hiçbir şey aktarılmadı. Ayrıntılar Fonsonun sayfasında.
 
 change_part_failed (sentence)
@@ -1359,6 +1433,24 @@ chat_module_gone_needed_more (sentence)
 do_not_allow (button)
     all: İzin verme
 
+fonso_admission_wait_notice (title)
+    all: a.txt, b.txt ve c.txt şu anda bu bilgisayarda mesaj alamıyor
+    on studio: a.txt, b.txt ve c.txt şu anda studio bilgisayarında mesaj alamıyor
+    on one without a name: a.txt, b.txt ve c.txt şu anda bilgisayarlarınızdan birinde mesaj alamıyor
+    fonsos 1 of 1: a.txt şu anda bu bilgisayarda mesaj alamıyor
+    fonsos 2 of 2: a.txt ve b.txt şu anda bu bilgisayarda mesaj alamıyor
+    fonsos 2 of 3: a.txt, b.txt ve 1 tane daha şu anda bu bilgisayarda mesaj alamıyor
+    fonsos 2 of 7: a.txt, b.txt ve 5 tane daha şu anda bu bilgisayarda mesaj alamıyor
+    fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha şu anda bu bilgisayarda mesaj alamıyor
+
+fonso_admission_wait_notice_more (sentence)
+    all: Bilgisayarın yerini başka bir bilgisayar aldı. Mesajlar artık orada yanıtlanıyor.
+    reason residence_pending: Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, CortexKit orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+    reason replacement_summary_pending: Bir süre başka bir bilgisayar kullanıldıktan sonra eski bilgisayar yeniden devrede. Mesajlar, CortexKit hangi işlerin yarıda kaldığını belirleyene kadar bekler.
+    reason folder_not_approved: Veriler bir yedekten geri yüklendi. Mesajlar, proje klasörü bilgisayarda onaylanana kadar bekler. Klasörü onaylayın veya şu anki konumunu seçin.
+    reason restored_chat_pending: CortexKit, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ederken mesajlar bekler.
+    reason restored_chat_missing: Sohbet bilgisayarda yok ve sohbet olmadan kimse yanıt veremez. Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+
 fonso_chat_missing (title)
     all: f1 için sohbet yedekte yok.
     fonso without a name: f2 için sohbet yedekte yok.
@@ -1395,6 +1487,35 @@ fonso_files_kept_more (sentence)
     all: f1 emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: model.json. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
     fonso without a name: f2 emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: model.json. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
 
+fonso_files_left_more (sentence)
+    all: Tüm dosyalar hâlâ şu klasörde: model.json. 2 dosya atlandı: model.json
+    count 0: Tüm dosyalar hâlâ şu klasörde: model.json. 0 dosya atlandı: model.json
+    count 1: Tüm dosyalar hâlâ şu klasörde: model.json. Atlanan dosya: model.json
+    count 5: Tüm dosyalar hâlâ şu klasörde: model.json. 5 dosya atlandı: model.json
+    count 1000000: Tüm dosyalar hâlâ şu klasörde: model.json. 1000000 dosya atlandı: model.json
+
+fonso_files_not_archived (title)
+    all: f1 arşivlendi, kendi dosyaları arşive alınmadı
+    fonso without a name: f2 arşivlendi, kendi dosyaları arşive alınmadı
+    how some: f1 arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+
+fonso_files_not_archived_more (sentence)
+    all: Dosyalar hâlâ şu klasörde: model.json. Arşivleme işlemi dosyaları silmez.
+
+fonso_files_not_written (title)
+    all: f1 taşındı, ama kendi dosyalarının bir kısmı bu bilgisayara kaydedilemedi
+    on studio: f1 taşındı, ama kendi dosyalarının bir kısmı studio bilgisayarına kaydedilemedi
+    on one without a name: f1 taşındı, ama kendi dosyalarının bir kısmı yeni bilgisayara kaydedilemedi
+    fonso without a name: f2 taşındı, ama kendi dosyalarının bir kısmı bu bilgisayara kaydedilemedi
+
+fonso_files_not_written_more (sentence)
+    all: Tüm dosyalar, f1 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 2 dosya atlandı: model.json
+    count 0: Tüm dosyalar, f1 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 0 dosya atlandı: model.json
+    count 1: Tüm dosyalar, f1 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. Atlanan dosya: model.json
+    count 5: Tüm dosyalar, f1 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 5 dosya atlandı: model.json
+    count 1000000: Tüm dosyalar, f1 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 1000000 dosya atlandı: model.json
+    fonso without a name: Tüm dosyalar, f2 adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 2 dosya atlandı: model.json
+
 fonso_files_stayed (title)
     all: f1 taşındı, kendi dosyaları bu bilgisayarda kaldı
     on studio: f1 taşındı, kendi dosyaları studio bilgisayarında kaldı
@@ -1404,6 +1525,12 @@ fonso_files_stayed (title)
 fonso_files_stayed_more (sentence)
     all: Dosyaların bulunduğu klasör: model.json. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada f1 ile sohbet ederek öğrenin.
     fonso without a name: Dosyaların bulunduğu klasör: model.json. Gerekenleri yeni bilgisayara kopyalayın. Hangi klasörde çalıştığını orada f2 ile sohbet ederek öğrenin.
+
+fonso_files_stayed_some (title)
+    all: f1 taşındı, kendi dosyalarının bir kısmı bu bilgisayarda kaldı
+    on studio: f1 taşındı, kendi dosyalarının bir kısmı studio bilgisayarında kaldı
+    on one without a name: f1 taşındı, kendi dosyalarının bir kısmı eski bilgisayarda kaldı
+    fonso without a name: f2 taşındı, kendi dosyalarının bir kısmı bu bilgisayarda kaldı
 
 fonso_folder_not_approved (title)
     all: f1, klasörünü onaylamanızı bekliyor
@@ -1456,6 +1583,16 @@ fonso_needs_spending_check (title)
 fonso_needs_spending_check_more (sentence)
     all: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f1 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
     fonso without a name: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f2 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
+
+fonso_persona_missing (title)
+    all: f1 için seçilen persona artık bu bilgisayarda yüklü değil.
+    on studio: f1 için seçilen persona artık studio bilgisayarında yüklü değil.
+    on one without a name: f1 için seçilen persona, bu Fonsonun çalıştığı bilgisayarda artık yüklü değil.
+    fonso without a name: f2 için seçilen persona artık bu bilgisayarda yüklü değil.
+
+fonso_persona_missing_more (sentence)
+    all: f1 mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya f1 sayfasında başka bir persona seçin.
+    fonso without a name: f2 mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya f2 sayfasında başka bir persona seçin.
 
 fonso_runs_again (title)
     all: f1 yeniden çalışıyor, bekleyen mesajlar gönderiliyor
@@ -1822,6 +1959,12 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 7: a.txt, b.txt ve 5 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
     fonsos 2 of 1000002: a.txt, b.txt ve 1000000 tane daha için gelen mesajlar 1:30 boyunca iletilemedi. Mesajlar bekliyor ve sorun düzelince ulaşacak.
 
+project_folder_gone (title)
+    all: Bazı sohbetler projelerinin klasörünü kaybetti
+
+project_folder_gone_more (sentence)
+    all: model.json klasörü projesinden çıkarıldı ve yerine başka bir klasör gelmedi. Orada çalışan Fonsolar ve hızlı sohbetler bekliyor. Devam edebilmeleri için bu klasörü projeye yeniden ekleyin.
+
 records_set_back (title)
     all: CortexKit kayıtları daha eski bir zamana ait
 
@@ -2007,6 +2150,12 @@ work_waits_for_any_room_more (sentence)
     count 5: 5 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
     count 1000000: 1000000 görev bekliyor. Beklemenin başlangıcı: 09:00. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
 
+work_waits_for_paid_choice (title)
+    all: İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+
+work_waits_for_paid_choice_more (sentence)
+    all: Bu işi yapabilecek tek model, her kullanımında ücret ödediğiniz bir anahtar gerektiriyor. “Oturumlar ve anahtarlar” sayfasında Fonsoların bu anahtarı kullanıp kullanamayacağına karar verin. Onay vermediğiniz sürece iş bekleyecek.
+
 work_waits_for_room (title)
     all: İşler Claude Opus 5 modelinin boşalmasını bekliyor
 
@@ -2016,6 +2165,12 @@ work_waits_for_room_more (sentence)
     count 1: Bir görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
     count 5: 5 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
     count 1000000: 1000000 görev bekliyor. Beklemenin başlangıcı: 09:00. Sonraki deneme: 09:00. İş kendiliğinden devam edecek.
+
+worker_folder_not_joined (title)
+    all: Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
+
+worker_folder_not_joined_more (sentence)
+    all: Tüm dosyalar hâlâ şu klasörde: model.json. Her dakika otomatik olarak yeniden deneniyor. Kendiniz onarmak isterseniz projenin yeni klasörünü bir terminalde açıp şu komutu çalıştırın: git worktree repair
 
 your_chats (label)
     all: Sohbetleriniz

@@ -100,6 +100,7 @@ fn another_try_is_offered_only_where_it_can_end_differently() {
         ("striatum", "requested_speed_unavailable", false),
         ("llm-runner", "effort_not_available", false),
         ("llm-runner", "model_retired", false),
+        ("prefrontal", "switch_summary_spend_limit", false),
     ] {
         let told = told_one(module, code);
         assert_eq!(told.can_try_again, again, "{module}/{code}");

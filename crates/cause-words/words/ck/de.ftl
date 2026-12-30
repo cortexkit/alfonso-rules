@@ -1359,6 +1359,7 @@ programs_changed = { $computer ->
     .short = Programme haben sich bei der Wiederherstellung geändert
     .help = Mach die Wiederherstellung rückgängig und erstelle dann einen neuen Plan.
 
+remove_lost_computer = Prüfe, ob der verlorene Computer noch unter „Computer“ steht. Falls ja, entferne ihn aus deinem Konto.
 remove_lost_unavailable = Diese Version von { -cortexkit } kann einen verlorenen Computer während der Wiederherstellung nicht aus deinem Konto entfernen.
     .short = Die Wiederherstellung kann den Computer nicht entfernen
     .help = Entferne den verlorenen Computer zuerst aus deinem Konto und fang dann von vorn an.

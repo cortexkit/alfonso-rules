@@ -722,6 +722,18 @@ back_in_account (value)
 choose_computer_hub (sentence)
     choice set: ¿Convertir «studio» en el centro de todos tus equipos?
     choice clear: ¿Dejar de usar un centro para tus equipos?
+    choice rejoin: ¿Usar «studio» como centro de este equipo? Los demás no cambian.
+    choice rejoin, on Laptop: ¿Usar «studio» como centro de Laptop? Tus otros equipos no cambiarán.
+    choice rejoin, on one without a name: ¿Usar «studio» como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
+    choice rejoin_unnamed: ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
+    choice rejoin_unnamed, on Laptop: ¿Usar el otro equipo como centro de Laptop? Tus otros equipos no cambiarán.
+    choice rejoin_unnamed, on one without a name: ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
+    choice leave: ¿Volver al centro propio de este equipo en vez de «studio»? Los demás no cambian.
+    choice leave, on Laptop: ¿Volver a usar el centro propio de Laptop en vez de «studio»? Tus otros equipos no cambiarán.
+    choice leave, on one without a name: ¿Dejar de usar «studio» como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
+    choice leave_unnamed: ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
+    choice leave_unnamed, on Laptop: ¿Volver a usar el centro propio de Laptop en vez del otro equipo? Tus otros equipos no cambiarán.
+    choice leave_unnamed, on one without a name: ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
     choice set, but no target: ¿Convertir un equipo en el centro de todos tus equipos?
 
 confirm_pairing_with_other_computer (sentence)

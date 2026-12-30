@@ -62,6 +62,8 @@ program_silent = { $program ->
             }
     }
     .help = Wait, or stop what doesn’t go on.
+effort_unavailable = { $program } could not use { $effort } with { $model } on { $provider }.
+    .help = Choose another effort.
 events_not_kept = Some news about chats couldn’t be recorded, so a list may show something old.
     .help = Open the chat to see how it really is.
 # Deleted chats are gone for the person. Only the program’s own copy is still there.

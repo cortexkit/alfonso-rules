@@ -176,6 +176,8 @@ pub enum Facts {
     SecretUse(SecretUse),
     /// A program that wants into the vault itself.
     VaultAccess(VaultAccess),
+    /// A card reserved for giving a recovery key to another computer.
+    RecoveryTransfer(crate::RecoveryTransfer),
 }
 
 /// One way to say yes.
@@ -263,6 +265,8 @@ pub(crate) enum What {
     },
     /// One statement about access to the vault. It has an envelope of its own sort.
     Access(Statement),
+    /// The one checked statement for a recovery transfer.
+    RecoveryTransfer(crate::transfer::TransferStatement),
     /// "Once" or "for a day".
     Vault {
         /// The vault's request, alone in its set.
@@ -336,6 +340,7 @@ impl What {
                 .chain(permissions.iter().map(permission))
                 .collect(),
             Self::Access(_) => statements.collect(),
+            Self::RecoveryTransfer(transfer) => vec![transfer.statement.bytes().to_vec()],
             Self::Plan {
                 round,
                 plan_digest,
@@ -530,6 +535,9 @@ impl SignedCard {
     /// What a yes to this card names beside the approval key. The page knows by it before the first tap whether something
     /// is missing. [`SignedCard::prepare`] is what decides.
     pub fn needs(&self) -> Needs {
+        if matches!(self.facts(), Some(Facts::RecoveryTransfer(_))) {
+            return Needs::Pairing;
+        }
         let is_plan = |offer: &Offer| matches!(offer.what, What::Plan { .. });
         if self.offers.iter().any(is_plan) {
             return Needs::Session;
@@ -601,6 +609,20 @@ impl SignedCard {
                 ..
             } => requests(set.statements()).or(|| permissions(beside)),
             What::Access(statement) => requests(std::slice::from_ref(statement)),
+            What::RecoveryTransfer(transfer) => {
+                let state = match (now.by, u64::try_from(now.ms)) {
+                    (crate::Clock::Computer, Ok(ms))
+                        if ms >= transfer.statement.expires_at_ms() =>
+                    {
+                        TimeState::RequestOver
+                    }
+                    (crate::Clock::Computer, Ok(ms)) if ms >= transfer.issued_at_ms => {
+                        TimeState::Open
+                    }
+                    _ => TimeState::CheckClock,
+                };
+                return Some(Timing { state, by: now.by });
+            }
             What::Plan { made_at_ms, .. } => TimeState::of_making(*made_at_ms, now.ms),
         };
         Some(Timing {
@@ -656,7 +678,7 @@ impl Expected {
         }
     }
 
-    fn is(&self, option: &Json) -> bool {
+    pub(crate) fn is(&self, option: &Json) -> bool {
         let text = |name| option.member(name).and_then(Json::text);
         let more = |name| self.more.iter().find(|(there, _)| *there == name);
         !self.id.is_empty()
@@ -815,6 +837,9 @@ fn moment(members: &Members<'_>, name: &'static str) -> Result<Option<i64>, Only
 
 /// Reads a card of any kind.
 pub fn read(card: &RawValue, place: &Place) -> Reading {
+    if let Some(transfer) = crate::transfer::read(card, place) {
+        return transfer;
+    }
     let Some(frame) = Frame::read(card) else {
         return Reading::NotHere(NotHere::Unreadable);
     };

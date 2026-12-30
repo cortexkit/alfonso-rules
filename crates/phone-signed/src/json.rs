@@ -219,6 +219,13 @@ impl<'a> Members<'a> {
         serde_json::from_str(raw.get()).ok()
     }
 
+    /// Find a marker even if another member of the same name would make it unreadable.
+    pub fn all<'b>(&'b self, name: &'b str) -> impl Iterator<Item = &'a RawValue> + 'b {
+        self.0
+            .iter()
+            .filter_map(move |(there, raw)| (there == name).then_some(*raw))
+    }
+
     /// The member as it came, or `None` if it isn't there.
     pub fn raw(&self, name: &str) -> Result<Option<&'a RawValue>, Broken> {
         let mut found = self.0.iter().filter(|(there, _)| there == name);

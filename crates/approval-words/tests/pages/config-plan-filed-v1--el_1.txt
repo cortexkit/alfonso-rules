@@ -1,4 +1,4 @@
-=== own-file.json/answers/0/answer/reply/result/elicitation ===
+=== own-file-with-decline-does.json/answers/0/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Allowed on another device
@@ -23,7 +23,7 @@ Module: Unnamed service
 Effect: Applies right away
 Effect: All new settings of Unnamed service take effect together.
 
-=== own-file.json/answers/1/answer/reply/result/elicitation ===
+=== own-file-with-decline-does.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Declined on another device
@@ -47,7 +47,7 @@ Module: Unnamed service
 Effect: Applies right away
 Effect: All new settings of Unnamed service take effect together.
 
-=== own-file.json/app_without_config_plan_files/reply/result ===
+=== own-file-with-decline-does.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
 Place: On studio
 Option: Undo the change
@@ -65,6 +65,145 @@ Applies: Applies right away
 Changed: Changed by a Fonso
 Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+Yes: Approve with your fingerprint
+
+=== own-file.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== own-file.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== own-file.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Don’t use the new settings
+Signed question: A change to a CortexKit setting
+Explanation: It doesn’t count until you approve it.
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Changed: Changed by a Fonso
+Changed: Changed while a command of one of a Fonso’s workers ran.
+Written: The worker wrote: “Tidy the settings”
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+Yes: Approve with your fingerprint
+
+=== program-before-write.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== program-before-write.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
+Details: Exact values
+Effects: When it takes effect
+Module: Unnamed service
+Effect: Applies right away
+Effect: All new settings of Unnamed service take effect together.
+
+=== program-before-write.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Don’t use the new settings
+Signed question: A change to a CortexKit setting
+Explanation: It doesn’t count until you approve it.
+Module: a
+Setting: Lines
+From: 100
+To: 200
+Old exact: 100
+New exact: 200
+Old source: Your setting
+New source: Your setting
+Applies: Applies right away
 Details: Exact values
 Effects: When it takes effect
 Module: Unnamed service
@@ -163,7 +302,7 @@ Projects: Projects
 If not: If you keep the approved ones, the file stays as it is and its new values have no effect.
 Yes: Use the new settings with your fingerprint
 
-=== service-settings.json/answers/0/answer/reply/result/elicitation ===
+=== service-settings-with-decline-does.json/answers/0/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Allowed on another device
@@ -182,7 +321,7 @@ Applies: Applies right away
 Others: It isn’t known who changed it.
 Details: Exact values
 
-=== service-settings.json/answers/1/answer/reply/result/elicitation ===
+=== service-settings-with-decline-does.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
 Place: On studio
 State: Declined on another device
@@ -200,11 +339,67 @@ Applies: Applies right away
 Others: It isn’t known who changed it.
 Details: Exact values
 
-=== service-settings.json/app_without_config_plan_files/reply/result ===
+=== service-settings-with-decline-does.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
 Place: On studio
 Option: Undo the change
 Signed question: A setting was changed in CortexKit’s files
+Explanation: It doesn’t count until you approve it.
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+Yes: Approve with your fingerprint
+
+=== service-settings.json/answers/0/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Allowed on another device
+Explanation: The computer checks the approval before it changes anything.
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+
+=== service-settings.json/answers/1/answer/reply/result/elicitation ===
+Who: Approval needed
+Place: On studio
+State: Declined on another device
+Ended: <at 10000>
+Signed question: A change to a CortexKit setting
+Module: CortexKit service
+Setting: Ask before restarting or stopping modules
+From: Off
+To: On
+Old exact: off
+New exact: on
+Old source: Default
+New source: Your setting
+Applies: Applies right away
+Others: It isn’t known who changed it.
+Details: Exact values
+
+=== service-settings.json/app_without_config_plan_files/reply/result ===
+Who: Approval needed
+Place: On studio
+Option: Don’t use the new settings
+Signed question: A change to a CortexKit setting
 Explanation: It doesn’t count until you approve it.
 Module: CortexKit service
 Setting: Ask before restarting or stopping modules

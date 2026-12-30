@@ -584,12 +584,12 @@ shared_permissions_not_opened
         help: 请检查那台电脑的磁盘是否已满。系统会自动再次尝试保存权限。
 
 shared_permissions_paused
-    all: 在收到你的所有撤销之前，你的电脑之间共享的权限在这台电脑上不生效，因此你的 Fonso 会再次询问。
-        help: 如果一直这样，请检查这台电脑是否在线。
-    on studio: 在收到你的所有撤销之前，你的电脑之间共享的权限在 studio 上不生效，因此你的 Fonso 会再次询问。
-        help: 如果一直这样，请检查 studio 是否在线。
-    on one without a name: 在收到你的所有撤销之前，你的电脑之间共享的权限在那台电脑上不生效，因此你的 Fonso 会再次询问。
-        help: 如果一直这样，请检查那台电脑是否在线。
+    all: 这台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+        help: 如果几分钟后仍未完成，请检查网络连接。
+    on studio: studio 正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+        help: 如果几分钟后仍未完成，请检查网络连接。
+    on one without a name: 那台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+        help: 如果几分钟后仍未完成，请检查网络连接。
 
 shared_permissions_unreadable
     all: 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。
@@ -705,14 +705,14 @@ a_browser_on_this_computer (sentence)
     all: 这台电脑上的一个浏览器。
 
 access_on_listed_sites (label)
-    all: 在此卡片列出的网站上浏览
-    access edit: 在此卡片列出的网站上编辑
-    access full: 在此卡片列出的网站上完全访问网站
+    all: 此卡片列出的网站：“浏览”
+    access edit: 此卡片列出的网站：“编辑”
+    access full: 此卡片列出的网站：“完全访问网站”
 
 access_on_public_sites (label)
-    all: 在所有公开网站上浏览
-    access edit: 在所有公开网站上编辑
-    access full: 在所有公开网站上完全访问网站
+    all: 所有公开网站：“浏览”
+    access edit: 所有公开网站：“编辑”
+    access full: 所有公开网站：“完全访问网站”
 
 accessibility (label)
     all: 无障碍功能
@@ -774,12 +774,12 @@ allow_on_public_sites_for_a_while (button)
     all: 在所有公开网站上最多允许 1:30
 
 allow_on_sites_for_a_while (button)
-    all: 最多允许 1:30，不包括子域名：a.txt、b.txt 和 c.txt
-    sites 1 of 1: 最多允许 1:30，不包括子域名：a.txt
-    sites 2 of 2: 最多允许 1:30，不包括子域名：a.txt 和 b.txt
-    sites 2 of 3: 最多允许 1:30，不包括子域名：a.txt、b.txt以及另外 1 个
-    sites 2 of 7: 最多允许 1:30，不包括子域名：a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: 最多允许 1:30，不包括子域名：a.txt、b.txt以及另外 1000000 个
+    all: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    sites 1 of 1: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt
+    sites 2 of 2: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt 和 b.txt
+    sites 2 of 3: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1 个
+    sites 2 of 7: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 5 个
+    sites 2 of 1000002: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1000000 个
 
 allow_this_call_once (button)
     all: 允许一次，仅限这一个操作
@@ -812,20 +812,20 @@ always_allow_on_public_sites (button)
     where this_computer: 在所有公开网站上始终允许（仅限在这台电脑上）
 
 always_allow_on_sites (button)
-    all: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt、b.txt 和 c.txt
-    domains 1 of 1: 始终允许，包括所有子域名：a.txt；不包括子域名：a.txt、b.txt 和 c.txt
-    domains 2 of 2: 始终允许，包括所有子域名：a.txt 和 b.txt；不包括子域名：a.txt、b.txt 和 c.txt
-    domains 2 of 3: 始终允许，包括所有子域名：a.txt、b.txt以及另外 1 个；不包括子域名：a.txt、b.txt 和 c.txt
-    domains 2 of 7: 始终允许，包括所有子域名：a.txt、b.txt以及另外 5 个；不包括子域名：a.txt、b.txt 和 c.txt
-    domains 2 of 1000002: 始终允许，包括所有子域名：a.txt、b.txt以及另外 1000000 个；不包括子域名：a.txt、b.txt 和 c.txt
-    without domains: 始终允许，不包括子域名：a.txt、b.txt 和 c.txt
-    sites 1 of 1: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt
-    sites 2 of 2: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt 和 b.txt
-    sites 2 of 3: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt、b.txt以及另外 1 个
-    sites 2 of 7: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt、b.txt以及另外 5 个
-    sites 2 of 1000002: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt、b.txt以及另外 1000000 个
-    without sites: 始终允许，包括所有子域名：a.txt、b.txt 和 c.txt
-    where this_computer: 始终允许（仅限在这台电脑上），包括所有子域名：a.txt、b.txt 和 c.txt；不包括子域名：a.txt、b.txt 和 c.txt
+    all: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 1 of 1: 始终允许，以下网站（包括所有子域名）：a.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 2: 始终允许，以下网站（包括所有子域名）：a.txt 和 b.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 1 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 5 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    domains 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt以及另外 1000000 个；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    without domains: 始终允许，仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
+    sites 1 of 1: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt
+    sites 2 of 2: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt 和 b.txt
+    sites 2 of 3: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1 个
+    sites 2 of 7: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 5 个
+    sites 2 of 1000002: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt以及另外 1000000 个
+    without sites: 始终允许，以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt
+    where this_computer: 始终允许（仅限在这台电脑上），以下网站（包括所有子域名）：a.txt、b.txt 和 c.txt；仅限以下网站（不包括子域名）：a.txt、b.txt 和 c.txt
 
 an_app_without_a_readable_name (value)
     all: 一个名称无法读取的应用
@@ -1102,8 +1102,8 @@ mouse_control_in_app (label)
     without app: 在名称无法读取的应用中控制鼠标
 
 mouse_in_app_covers (sentence)
-    all: 1:30 内在 model.json 中使用你的鼠标。在此期间，这个应用 可能会切换到最前面。
-    without app: 1:30 内在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
+    all: 此权限允许在接下来的 1:30 内，在 model.json 中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
+    without app: 此权限允许在接下来的 1:30 内，在一个名称无法读取的应用中使用你的鼠标。在此期间，这个应用可能会切换到最前面。
 
 named_access_covers (sentence)
     all: 浏览：读取页面，点击普通的链接和按钮。
@@ -1169,7 +1169,7 @@ other_programs_can_change_it (sentence)
     all: 其他程序可以更改这个应用的文件。
 
 permission_catching_up (sentence)
-    all: 尚未生效：这台电脑仍在与你的其他电脑同步。在此之前，仍会征求你的许可。
+    all: 这台电脑正在检查是否有变化，在此期间此权限暂停生效。
 
 privacy (label)
     all: 隐私

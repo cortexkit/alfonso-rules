@@ -44,6 +44,12 @@ command_title = { $computer ->
     }
 # On a button below a sentence. It opens a web page that helps with it.
 link_title = Open the page
+next_try = Next try: { $time }.
+answer_not_accepted = { $computer ->
+        [here] This computer didn’t accept your answer.
+        [unnamed] The computer didn’t accept your answer.
+       *[other] { $computer } didn’t accept your answer.
+    }
 # For somebody or something whose name the app doesn’t know, inside of a sentence and at its beginning.
 a_fonso = a Fonso
 a_fonso_first = A Fonso
@@ -51,3 +57,9 @@ a_computer = a computer
 a_computer_first = A computer
 a_project = a project
 a_project_first = A project
+
+github_admin_left = CortexKit’s GitHub app is no longer connected to { $account }, because you are no longer an administrator there. An administrator of { $account } can connect it.
+github_app_removed = CortexKit’s GitHub app was removed from { $account } on GitHub. Install it there again to hear about its repositories.
+github_moved = { $account } is connected to another CortexKit account now.
+github_disconnected = { $account } was disconnected from CortexKit’s GitHub app. Connect it again to hear about its repositories.
+github_ended = CortexKit’s GitHub app is no longer connected to { $account }.

@@ -2,6 +2,8 @@
 
 use serde::{Deserialize, Serialize};
 
+use crate::answer::{Again, Stop};
+use crate::causes::Causes;
 use crate::events::{Millis, Now};
 use crate::limits::{AFTER_REFUSAL, REFUSALS};
 use crate::names::Door;
@@ -13,8 +15,22 @@ use crate::turn::Ending;
 pub(crate) struct Passing {
     pub by: ForNow,
     pub code: String,
+    pub causes: Option<Causes>,
+    pub account_reset_at_ms: Option<Millis>,
     /// How long the computer wants to be left alone.
     pub named: Option<Millis>,
+}
+
+impl Passing {
+    pub fn new(by: ForNow, code: String, named: Option<Millis>) -> Self {
+        Self {
+            by,
+            code,
+            causes: None,
+            account_reset_at_ms: None,
+            named,
+        }
+    }
 }
 
 /// What is kept of the refusals of one message at one door.
@@ -22,6 +38,10 @@ pub(crate) struct Passing {
 pub(crate) struct Refused {
     pub by: ForNow,
     pub code: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub causes: Option<Causes>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub account_reset_at_ms: Option<Millis>,
     /// The computer that refuses is behind this door. Another one hasn't said anything yet.
     pub door: Door,
     /// The next try isn't before this.
@@ -54,6 +74,8 @@ impl Refused {
             is_named: is_named(&passing),
             by: passing.by,
             code: passing.code,
+            causes: passing.causes,
+            account_reset_at_ms: passing.account_reset_at_ms,
             door,
             is_old: false,
         }
@@ -83,7 +105,22 @@ impl Refused {
         };
         self.by = passing.by;
         self.code = passing.code;
+        self.causes = passing.causes;
+        self.account_reset_at_ms = passing.account_reset_at_ms;
         self.is_old = false;
+    }
+
+    /// How the message stops when the app has tried for long enough. `until` is the time that the computer has named, if it's still to
+    /// come.
+    pub fn stops(&self, until: Option<Millis>) -> Stop {
+        Stop {
+            why: self.by.clone().stopped(until),
+            code: Some(self.code.clone()),
+            causes: self.causes.clone(),
+            account_reset_at_ms: self.account_reset_at_ms,
+            again: Again::SameId,
+            is_final: false,
+        }
     }
 
     pub fn endings(&mut self) -> impl Iterator<Item = &mut Ending> {

@@ -303,6 +303,11 @@ pub(crate) struct Ceremony {
 pub(crate) enum Step {
     /// the device asks for the finger, and the first key signs what is allowed.
     Finger,
+    /// The interactive check signed; the original envelope still needs a fresh read before it can leave.
+    TransferRecheck {
+        signature: Vec<u8>,
+        verified: Millis,
+    },
     /// the device asks for the finger, and the first key signs this. What is allowed is signed by the second key afterwards.
     Introducing(Introduction),
     /// The finger was given for the introduction. The second key signs as soon as the computer has taken it and the app is in front.

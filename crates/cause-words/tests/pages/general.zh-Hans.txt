@@ -93,3 +93,18 @@ command_title
 
 link_title
     打开页面
+
+github_admin_left
+    你已不再是 acme 的管理员，因此 CortexKit 的 GitHub 应用已与该账户断开连接。acme 的管理员可以重新连接。
+
+github_app_removed
+    CortexKit 的 GitHub 应用已从 GitHub 上的 acme 移除。请在那里重新安装应用，以接收该账户的仓库通知。
+
+github_moved
+    acme 现已连接到另一个 CortexKit 账户。
+
+github_disconnected
+    acme 已与 CortexKit 的 GitHub 应用断开连接。请重新连接，以接收该账户的仓库通知。
+
+github_ended
+    CortexKit 的 GitHub 应用已不再连接到 acme。

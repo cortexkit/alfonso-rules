@@ -16,6 +16,7 @@
     )
 )]
 
+pub mod filed;
 mod shape;
 mod text;
 
@@ -370,12 +371,15 @@ fn with_marked_moments(sentence: &Sentence) -> Sentence {
     marked
 }
 
-fn different_at(filed: &str, rendered: &str) -> Option<usize> {
-    let mark = |ch| match ch {
+fn mark(ch: char) -> char {
+    match ch {
         '’' => '\'',
         '“' | '”' => '"',
         _ => ch,
-    };
+    }
+}
+
+fn different_at(filed: &str, rendered: &str) -> Option<usize> {
     let mut filed = filed.chars();
     let mut rendered = rendered.chars();
     let mut at = 0;
@@ -547,6 +551,49 @@ pub fn read_entry(entry: &Value, kept_by: &str, on: &Where, reader: &Reader<'_>)
     shape::entry(entry, from, false).ok()
 }
 
+/// Only the template's punctuation can change with typography. In a device name even
+/// an apostrophe identifies the target. Direction marks around a name are added by
+/// the renderer, not part of the name that the service put in the question.
+fn same_question(mut filed: &str, paragraphs: &[Paragraph]) -> Option<()> {
+    for (p, paragraph) in paragraphs.iter().enumerate() {
+        if p > 0 {
+            filed = filed.strip_prefix("\n\n")?;
+        }
+        for (i, line) in paragraph.lines.iter().enumerate() {
+            if i > 0 {
+                filed = filed.strip_prefix('\n')?;
+            }
+            for piece in &line.pieces {
+                match piece {
+                    Piece::Words(words) => {
+                        let mut rest = filed.chars();
+                        for ch in words.chars() {
+                            (mark(ch) == mark(rest.next()?)).then_some(())?;
+                        }
+                        filed = rest.as_str();
+                    }
+                    Piece::Name { text, .. } | Piece::Quote { text, .. } => {
+                        let raw = text
+                            .strip_prefix('\u{2068}')
+                            .and_then(|s| s.strip_suffix('\u{2069}'))
+                            .unwrap_or(text);
+                        filed = filed.strip_prefix(raw)?;
+                    }
+                    _ => {
+                        let value = Sentence {
+                            language: Language::English,
+                            pieces: vec![piece.clone()],
+                        };
+                        filed =
+                            filed.strip_prefix(&english(&value, EnglishZone::without_clock()))?;
+                    }
+                }
+            }
+        }
+    }
+    filed.is_empty().then_some(())
+}
+
 /// Reads the `words` that stand beside a single text, such as the question of "Verify it's you", in the person's language. `filed_by` is the
 /// module that asks, and `on` the computer that asks, as in [`read_notice`].
 ///
@@ -568,12 +615,10 @@ pub fn read_beside(
         names: &(),
     };
     let filed = explain_notice(&notice, filed_by, &Where::Here, &in_english).ok()?;
-    if filed
-        .first_difference(EnglishZone::without_clock())
-        .is_some()
-    {
+    let Text::Ours(paragraphs) = filed.title() else {
         return None;
-    }
+    };
+    same_question(text, paragraphs)?;
     match read_notice(&notice, filed_by, on, reader)?.title() {
         Text::Ours(paragraphs) => Some(paragraphs.clone()),
         Text::AsWritten => None,

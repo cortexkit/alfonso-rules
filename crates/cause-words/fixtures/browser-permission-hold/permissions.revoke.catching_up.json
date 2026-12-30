@@ -1,0 +1,1 @@
+{"code":"permissions_unavailable","message":"This permission is on hold while this computer checks for changes. Revocation isn’t confirmed yet. Try again in a minute.","detail":{"causes":[{"code":"shared_permissions_paused","group":"permission"}]}}

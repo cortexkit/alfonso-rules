@@ -62,9 +62,9 @@ backup_project_skipped = Un dossier de projet n’a pas pu être inclus dans cet
     .short = Un dossier de projet n’a pas été sauvegardé
     .help = Vérifiez que le dossier est accessible et que l’ordinateur peut lire sa liste de sauvegarde.
 
-backup_retired_list_unavailable = L’ordinateur n’a pas pu actualiser les informations sur les données qui ne sont plus sauvegardées.
-    .short = Données hors sauvegarde : liste non actualisée
-    .help = Vérifiez à nouveau avant de supprimer une dernière copie.
+backup_retired_cache_kept = « { -backup-and-restore } » n’a pas pu supprimer un ancien cache.
+    .short = Impossible de supprimer un ancien cache
+    .help = Avant de déplacer quoi que ce soit, vérifiez l’emplacement du cache dans les détails de l’avertissement.
 
 backup_source_missing = { $computer ->
         [here] Des données sauvegardées auparavant n’ont pas été retrouvées sur cet ordinateur.

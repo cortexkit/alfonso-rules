@@ -2,9 +2,15 @@ Only the titles, on a phone, from Studio
 
 Key Guard was turned off on Studio.
 Key Guard was removed from Studio.
+Mara’s persona isn’t installed on Studio any more.
+Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
 Mara’s chat didn’t start.
 Mara’s chat refuses its messages.
 Mara’s own files are still on Studio.
+Mara’s own files aren’t in the archive.
+Some of Mara’s own files couldn’t be written on Studio.
+Some of Mara’s own files aren’t in the archive.
+Some of Mara’s own files stayed on Studio.
 Mara’s own files stayed on Studio.
 Mara waits until you approve its folder.
 Mara isn’t receiving messages.
@@ -36,6 +42,8 @@ Claude Code isn’t ready for Mara yet.
 Mara stays on OpenCode 2.
 Your message didn’t reach Mara.
 Your message to Mara did arrive after all.
+Some chats have lost their project’s folder.
+A coding worker’s folder isn’t connected to its moved project.
 CortexKit’s records are from an earlier time.
 Room “Design review” lives only on Studio now, with all its history.
 Studio’s copy of room “Design review” was removed, because it couldn’t be rebuilt.
@@ -48,6 +56,14 @@ Messages in shared rooms don’t leave Studio.
 Room “Design review” holds messages back.
 Room “Design review” is paused.
 Room “Design review” on Studio gets no messages from your other computers any more.
+Work waits for your decision about a pay-per-use key.
+Juniper and Moss can’t take messages on Studio right now.
+Some chats have lost their project’s folder.
+A coding worker’s folder isn’t connected to its moved project.
+Mara’s own files aren’t in the archive.
+Some of Mara’s own files aren’t in the archive.
+Some of Mara’s own files stayed on Studio.
+Some of Mara’s own files couldn’t be written on Studio.
 Mara stays on Claude Code.
 Mara’s change to OpenCode stopped halfway.
 OpenCode isn’t ready for Mara yet.
@@ -110,6 +126,45 @@ Key Guard was removed from Studio.
 Key Guard was removed from a computer.
     These Fonsos need it, and can’t use the tools that it checks until it’s back: Mara, Sable, Wren and 4 more. Your other chats go on without it.
 
+=== fonso-persona-missing
+--- on that computer
+Mara’s persona isn’t installed on this computer any more.
+    Mara goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on Mara’s page.
+
+--- on a phone, from Studio
+Mara’s persona isn’t installed on Studio any more.
+    Mara goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on Mara’s page.
+
+--- on a phone, from a computer without a name
+Mara’s persona isn’t installed on its computer any more.
+    Mara goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on Mara’s page.
+
+=== fonso-admission-waits
+--- on that computer
+Mara, Sable, Wren and 4 more can’t take messages on this computer right now.
+    The computer’s data was copied or restored, and CortexKit still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+
+--- on a phone, from Studio
+Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
+    The computer’s data was copied or restored, and CortexKit still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren and 4 more can’t take messages on one of your computers right now.
+    The computer’s data was copied or restored, and CortexKit still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+
+=== fonso-chat-missing
+--- on that computer
+Mara, Sable, Wren and 4 more can’t take messages on this computer right now.
+    There is no chat on the computer, and nobody can answer without one. Bring back a backup that has the chat, or hire a new Fonso for the work.
+
+--- on a phone, from Studio
+Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
+    There is no chat on the computer, and nobody can answer without one. Bring back a backup that has the chat, or hire a new Fonso for the work.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren and 4 more can’t take messages on one of your computers right now.
+    There is no chat on the computer, and nobody can answer without one. Bring back a backup that has the chat, or hire a new Fonso for the work.
+
 === fonso-chat-not-started
 --- on that computer
 Mara’s chat didn’t start.
@@ -134,6 +189,42 @@ Mara’s own files are still on Studio.
 --- on a phone, from a computer without a name
 Mara’s own files are still on a computer.
     Mara is retired, but its files aren’t deleted. They are in /workspace/example. Copy what you want to keep. Then you can delete the folder.
+
+=== fonso-files-not-archived
+--- on that computer
+Mara’s own files aren’t in the archive.
+    The files are still in /workspace/example. Archiving doesn’t delete them.
+
+=== fonso-files-not-written
+--- on that computer
+Some of Mara’s own files couldn’t be written on this computer.
+    All the files are still on the computer that Mara came from. 2 files were left out: draft: one.md, aux.txt
+
+--- on a phone, from Studio
+Some of Mara’s own files couldn’t be written on Studio.
+    All the files are still on the computer that Mara came from. 2 files were left out: draft: one.md, aux.txt
+
+--- on a phone, from a computer without a name
+Some of Mara’s own files couldn’t be written on its new computer.
+    All the files are still on the computer that Mara came from. 2 files were left out: draft: one.md, aux.txt
+
+=== fonso-files-some-not-archived
+--- on that computer
+Some of Mara’s own files aren’t in the archive.
+    All the files are still in /workspace/example. Left out: clip.mov
+
+=== fonso-files-some-stayed
+--- on that computer
+Some of Mara’s own files stayed on this computer.
+    All the files are still in /workspace/example. 7 files were left out: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from Studio
+Some of Mara’s own files stayed on Studio.
+    All the files are still in /workspace/example. 7 files were left out: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from a computer without a name
+Some of Mara’s own files stayed on the old computer.
+    All the files are still in /workspace/example. 7 files were left out: a.bin, b.bin, c.bin, d.bin, e.bin, …
 
 === fonso-files-stayed
 --- on that computer
@@ -388,6 +479,16 @@ Your message to Mara did arrive after all.
 Your message to Mara did arrive after all.
     The other computer accepted it in time, and the computer that passed it on only heard of it now. Don’t send it again.
 
+=== project-folder-gone
+--- on that computer
+Some chats have lost their project’s folder.
+    The folder /workspace/example was taken out of its project, and no other folder took its place. The Fonsos and quick sessions that worked there wait. To let them go on, add this folder to the project again.
+
+=== worker-folder-not-joined
+--- on that computer
+A coding worker’s folder isn’t connected to its moved project.
+    All its files are still in /workspace/checkouts/example. This is tried again every minute. To repair it yourself, open the project’s new folder in a terminal and run: git worktree repair
+
 === alert-with-words
 --- on that computer
 CortexKit’s records are from an earlier time.
@@ -530,6 +631,70 @@ Room “Design review” on Studio gets no messages from your other computers an
 
 --- on a phone, from a computer without a name
 Room “Design review” on one computer gets no messages from your other computers any more.
+
+=== waiting-for-payment-choice
+--- on that computer
+Work waits for your decision about a pay-per-use key.
+    The only model that could do it uses a key where you pay for each use. Decide on the page “Sign-ins & keys” whether Fonsos may use it. Without your yes, the work goes on waiting.
+
+=== waiting-for-restored-chat
+--- on that computer
+Juniper and Moss can’t take messages on this computer right now.
+    The data comes from a backup, and CortexKit is still checking the chat with the program that runs it. Messages wait until then.
+
+--- on a phone, from Studio
+Juniper and Moss can’t take messages on Studio right now.
+    The data comes from a backup, and CortexKit is still checking the chat with the program that runs it. Messages wait until then.
+
+--- on a phone, from a computer without a name
+Juniper and Moss can’t take messages on one of your computers right now.
+    The data comes from a backup, and CortexKit is still checking the chat with the program that runs it. Messages wait until then.
+
+=== project-folder-gone
+--- on that computer
+Some chats have lost their project’s folder.
+    The folder /work/garden was taken out of its project, and no other folder took its place. The Fonsos and quick sessions that worked there wait. To let them go on, add this folder to the project again.
+
+=== worker-folder-not-joined
+--- on that computer
+A coding worker’s folder isn’t connected to its moved project.
+    All its files are still in /work/copies/garden-1. This is tried again every minute. To repair it yourself, open the project’s new folder in a terminal and run: git worktree repair
+
+=== own-files-archive-none
+--- on that computer
+Mara’s own files aren’t in the archive.
+    The files are still in /work/Mara. Archiving doesn’t delete them.
+
+=== own-files-archive-some
+--- on that computer
+Some of Mara’s own files aren’t in the archive.
+    All the files are still in /work/Mara. Left out: notes.txt
+
+=== own-files-move-some
+--- on that computer
+Some of Mara’s own files stayed on this computer.
+    All the files are still in /work/Mara. 7 files were left out: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Some of Mara’s own files stayed on Studio.
+    All the files are still in /work/Mara. 7 files were left out: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Some of Mara’s own files stayed on the old computer.
+    All the files are still in /work/Mara. 7 files were left out: notes.txt, draft.md, …
+
+=== own-files-move-not-written
+--- on that computer
+Some of Mara’s own files couldn’t be written on this computer.
+    All the files are still on the computer that Mara came from. 7 files were left out: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Some of Mara’s own files couldn’t be written on Studio.
+    All the files are still on the computer that Mara came from. 7 files were left out: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Some of Mara’s own files couldn’t be written on its new computer.
+    All the files are still on the computer that Mara came from. 7 files were left out: notes.txt, draft.md, …
 
 === change-not-possible-unknown-chat
 --- on that computer

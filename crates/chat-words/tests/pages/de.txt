@@ -285,6 +285,9 @@ facts/chat_not_backed_up
     This chat’s messages are missing on this computer, and the backup doesn’t hold them.
     Die Nachrichten dieses Chats fehlen auf diesem Computer, und in der Sicherung sind sie nicht enthalten.
 
+    This chat’s messages are missing on studio, and the backup doesn’t hold them.
+    Die Nachrichten dieses Chats fehlen auf studio, und in der Sicherung sind sie nicht enthalten.
+
 
 facts/chat_not_kept
     This chat is no longer kept.
@@ -303,15 +306,27 @@ facts/chat_restore_folder
     This chat comes back once its folder is chosen on this computer.
     Der Chat ist wieder da, sobald auf diesem Computer sein Ordner ausgewählt ist.
 
+    This chat comes back once its folder is chosen on studio. It was ‹path›.
+    Der Chat ist wieder da, sobald auf studio ein Ordner dafür ausgewählt ist. Bisher war es ‹path›.
+
+    This chat comes back once its folder is chosen on studio.
+    Der Chat ist wieder da, sobald auf studio ein Ordner dafür ausgewählt ist.
+
 
 facts/chat_restore_in_use
     The computer that the backup is from still uses this chat. It comes back here a few minutes after CortexKit stops there.
     Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem CortexKit dort nicht mehr läuft, ist der Chat hier wieder da.
 
+    The computer that the backup is from still uses this chat. It comes back on studio a few minutes after CortexKit stops on the original computer.
+    Der Computer, von dem die Sicherung stammt, verwendet diesen Chat noch. Einige Minuten nachdem CortexKit dort nicht mehr läuft, ist der Chat auf studio wieder da.
+
 
 facts/chat_restore_needs_owner
     This chat can be read here, but nobody on this computer answers for its account yet.
     Dieser Chat kann hier gelesen werden, aber auf diesem Computer ist noch niemand für sein Konto zuständig.
+
+    This chat can be read here, but nobody on studio answers for its account yet.
+    Dieser Chat kann hier gelesen werden, aber auf studio ist noch niemand für das Konto dieses Chats zuständig.
 
 
 facts/chat_restore_retrying
@@ -824,6 +839,99 @@ facts/open_worker
     Fenster des Hilfsagenten öffnen
 
 
+facts/pool_reset_days
+    Next account reset in 3 days, on ‹reset_day› at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 3 Tagen, am ‹reset_day› um ‹clock›.
+
+    Next account reset in 1 day, on ‹reset_day› at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 1 Tag, am ‹reset_day› um ‹clock›.
+
+    Next account reset in 2 days, on ‹reset_day› at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 2 Tagen, am ‹reset_day› um ‹clock›.
+
+    Next account reset in 5 days, on ‹reset_day› at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 5 Tagen, am ‹reset_day› um ‹clock›.
+
+
+facts/pool_reset_hours
+    Next account reset in 3 h 3 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 3 h 3 min, um ‹clock›.
+
+    Next account reset in 3 h 1 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 3 h 1 min, um ‹clock›.
+
+    Next account reset in 3 h 2 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 3 h 2 min, um ‹clock›.
+
+    Next account reset in 3 h 5 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 3 h 5 min, um ‹clock›.
+
+    Next account reset in 1 h 3 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 1 h 3 min, um ‹clock›.
+
+    Next account reset in 1 h 1 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 1 h 1 min, um ‹clock›.
+
+    Next account reset in 1 h 2 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 1 h 2 min, um ‹clock›.
+
+    Next account reset in 1 h 5 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 1 h 5 min, um ‹clock›.
+
+    Next account reset in 2 h 3 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 2 h 3 min, um ‹clock›.
+
+    Next account reset in 2 h 1 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 2 h 1 min, um ‹clock›.
+
+    Next account reset in 2 h 2 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 2 h 2 min, um ‹clock›.
+
+    Next account reset in 2 h 5 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 2 h 5 min, um ‹clock›.
+
+    Next account reset in 5 h 3 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 5 h 3 min, um ‹clock›.
+
+    Next account reset in 5 h 1 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 5 h 1 min, um ‹clock›.
+
+    Next account reset in 5 h 2 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 5 h 2 min, um ‹clock›.
+
+    Next account reset in 5 h 5 min, at ‹clock›.
+    Nächste Rücksetzung eines Kontolimits in 5 h 5 min, um ‹clock›.
+
+
+facts/pool_reset_minutes
+    Next account reset in 3 min.
+    Nächste Rücksetzung eines Kontolimits in 3 min.
+
+    Next account reset in 1 min.
+    Nächste Rücksetzung eines Kontolimits in 1 min.
+
+    Next account reset in 2 min.
+    Nächste Rücksetzung eines Kontolimits in 2 min.
+
+    Next account reset in 5 min.
+    Nächste Rücksetzung eines Kontolimits in 5 min.
+
+
+facts/pool_reset_past
+    Next account reset was on ‹reset_day› at ‹clock›.
+    Die nächste Rücksetzung eines Kontolimits war am ‹reset_day› um ‹clock›.
+
+
+facts/pool_reset_soon
+    Next account reset in under a minute.
+    Nächste Rücksetzung eines Kontolimits in weniger als einer Minute.
+
+
+facts/pool_reset_today
+    Next account reset was at ‹clock›.
+    Die nächste Rücksetzung eines Kontolimits war um ‹clock›.
+
+
 facts/read_refused_busy
     ‹service› is busy right now. The app tries again.
     „‹service›“ ist gerade beschäftigt. Die App versucht es noch einmal.
@@ -1106,6 +1214,9 @@ facts/send_hold_account
     this Fonso’s last reply is paused until a model account has room
     die letzte Antwort dieses Fonsos ist pausiert, bis ein Modellkonto wieder Spielraum hat
 
+    ‹fonso›’s last reply is paused until a model account has room.
+    Die letzte Antwort von ‹fonso› ist pausiert, bis ein Modellkonto wieder Spielraum hat.
+
     This Fonso’s last reply is paused until a model account has room.
     Die letzte Antwort dieses Fonsos ist pausiert, bis ein Modellkonto wieder Spielraum hat.
 
@@ -1113,6 +1224,9 @@ facts/send_hold_account
 facts/send_hold_auth
     this Fonso’s last reply is paused until its sign-in or key works again
     die letzte Antwort dieses Fonsos ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert
+
+    ‹fonso›’s last reply is paused until its sign-in or key works again.
+    Die letzte Antwort von ‹fonso› ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert.
 
     This Fonso’s last reply is paused until its sign-in or key works again.
     Die letzte Antwort dieses Fonsos ist pausiert, bis die Anmeldung oder der Schlüssel dafür wieder funktioniert.
@@ -1133,6 +1247,9 @@ facts/send_hold_restart
     this Fonso’s last reply goes on after a restart
     die letzte Antwort dieses Fonsos geht nach einem Neustart weiter
 
+    ‹fonso›’s last reply goes on after a restart.
+    Die letzte Antwort von ‹fonso› geht nach einem Neustart weiter.
+
     This Fonso’s last reply goes on after a restart.
     Die letzte Antwort dieses Fonsos geht nach einem Neustart weiter.
 
@@ -1148,6 +1265,9 @@ facts/send_hold_spend_check
 facts/send_hold_spending
     a spending limit pauses this Fonso’s last reply
     die letzte Antwort dieses Fonsos ist wegen eines Ausgabenlimits pausiert
+
+    A spending limit pauses ‹fonso›’s last reply.
+    Die letzte Antwort von ‹fonso› ist wegen eines Ausgabenlimits pausiert.
 
     A spending limit pauses this Fonso’s last reply.
     Die letzte Antwort dieses Fonsos ist wegen eines Ausgabenlimits pausiert.
@@ -1165,6 +1285,9 @@ facts/send_hold_tool
     this Fonso’s last reply waits for an approval
     die letzte Antwort dieses Fonsos wartet auf eine Genehmigung
 
+    ‹fonso›’s last reply waits for an approval.
+    Die letzte Antwort von ‹fonso› wartet auf eine Genehmigung.
+
     This Fonso’s last reply waits for an approval.
     Die letzte Antwort dieses Fonsos wartet auf eine Genehmigung.
 
@@ -1173,6 +1296,9 @@ facts/send_hold_unknown
     this Fonso’s last reply is paused
     die letzte Antwort dieses Fonsos ist pausiert
 
+    ‹fonso›’s last reply is paused.
+    Die letzte Antwort von ‹fonso› ist pausiert.
+
     This Fonso’s last reply is paused.
     Die letzte Antwort dieses Fonsos ist pausiert.
 
@@ -1180,6 +1306,9 @@ facts/send_hold_unknown
 facts/send_hold_vault
     It’s locked or still starting on the Fonso’s computer. Your message goes out by itself once it opens.
     Er ist auf dem Computer des Fonsos gesperrt oder startet noch. Deine Nachricht wird automatisch gesendet, sobald der Tresor bereit ist.
+
+    The Credential Vault on studio is locked or still starting. Your message goes out when the vault is ready.
+    Der „Zugangsdaten-Tresor“ auf studio ist gesperrt oder startet noch. Deine Nachricht wird gesendet, sobald der Tresor bereit ist.
 
 
 facts/send_waits_for_runner
@@ -1911,6 +2040,20 @@ list/host_version
     Die Version des Agentenprogramms, in dem der Fonso läuft, wird nicht unterstützt.
 
 
+list/mail_arrived
+    3 new mails to ‹address›
+    3 neue E-Mails an ‹address›
+
+    1 new mail to ‹address›
+    1 neue E-Mail an ‹address›
+
+    2 new mails to ‹address›
+    2 neue E-Mails an ‹address›
+
+    5 new mails to ‹address›
+    5 neue E-Mails an ‹address›
+
+
 list/message_expired
     It waited too long to be delivered.
     Die Nachricht hat zu lange auf die Zustellung gewartet.
@@ -2336,6 +2479,11 @@ rows/mark_automation
 rows/mark_command
     Command
     Befehl
+
+
+rows/mark_mail
+    New mail
+    Neue E-Mail
 
 
 rows/mark_message

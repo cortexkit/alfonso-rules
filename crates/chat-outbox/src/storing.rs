@@ -7,7 +7,7 @@ use crate::events::{Action, Answer, Change, Command, Standing, Write, WriteId};
 use crate::files::FileOrder;
 use crate::limits::{NEXT_TRY, TIDY};
 use crate::machine::{Forgetting, Outbox};
-use crate::message::{Dirt, Held, Stand, Step, Trying};
+use crate::message::{BeginFrom, Begins, Dirt, Held, Stand, Step, Trying};
 use crate::names::MessageId;
 use crate::record;
 use crate::tries;
@@ -30,15 +30,25 @@ impl Outbox {
             };
             wish.is_some_and(|wish| wish.calling == Calling::Writing(None))
         };
-        let is_urgent =
-            |held: &Held| held.begins.is_some() || held.command.is_some() || is_new_wish(held);
+        let is_new_retry = |held: &Held| {
+            held.seen().is_some_and(
+                |live| matches!(&live.step, Step::Retrying(retry) if retry.first_write),
+            )
+        };
+        // The person has just pressed something. That tries the storage at once, also when it has failed before.
+        let is_urgent = |held: &Held| {
+            held.begins.is_some()
+                || held.command.is_some()
+                || is_new_wish(held)
+                || is_new_retry(held)
+        };
         let needs = |held: &Held, dirt| is_free(held) && held.dirt == dirt;
         let mut ids: Vec<MessageId> = Vec::new();
         let mut later: Vec<MessageId> = Vec::new();
         let mut has_to_wait = false;
         for (id, held) in &self.held {
             // A message that takes the place of another one goes into the same write as the end of that one.
-            let replaces = held.begins.as_ref().and_then(|it| it.replaces.as_ref());
+            let replaces = held.begins.as_ref().and_then(Begins::replaces);
             let is_alone = replaces.is_some_and(|id| !self.held.get(id).is_some_and(is_free));
             if is_alone {
                 continue;
@@ -100,7 +110,7 @@ impl Outbox {
             let words = hands_back.map(|open| (open.undo.to.clone(), open.undo.text.clone()));
             // Then its files belong to that message, which begins in the same write.
             let goes_on = held.command.as_ref().is_some_and(|open| open.new_id != id);
-            let record = record::write(&held.stand, self.turn.now);
+            let record = record::write(&held.stand, self.turn.now, held.intake_id.as_ref());
             changes.push(match (record, words, &held.begins) {
                 (None, ..) => Change::Forget { id },
                 (Some(record), Some((to, text)), _) => Change::HandBack {
@@ -109,14 +119,25 @@ impl Outbox {
                     to,
                     text,
                 },
-                (Some(record), None, Some(begins)) => Change::Begin {
-                    files: held
+                (Some(record), None, Some(begins)) => {
+                    let files = held
                         .seen()
-                        .map_or(Vec::new(), |live| live.files.ids.clone()),
-                    from: begins.replaces.clone(),
-                    id,
-                    record,
-                },
+                        .map_or(Vec::new(), |live| live.files.ids.clone());
+                    match begins.from {
+                        BeginFrom::Outside => Change::TakeIn {
+                            brought: held.intake_id.clone().unwrap_or_else(|| id.clone()),
+                            id,
+                            record,
+                            files,
+                        },
+                        _ => Change::Begin {
+                            from: begins.replaces().cloned(),
+                            id,
+                            record,
+                            files,
+                        },
+                    }
+                }
                 (Some(record), None, None) => match held.stand {
                     Stand::Gone { .. } if !goes_on => Change::Bare { id, record },
                     _ => Change::Keep { id, record },
@@ -222,6 +243,11 @@ impl Outbox {
             return;
         };
         held.writing = None;
+        if let Stand::Live(live) = &mut held.stand
+            && let Step::Retrying(retry) = &mut live.step
+        {
+            retry.first_write = false;
+        }
         // An older write can be stored while the end of the message still waits for its own.
         let has_its_end = !matches!(held.stand, Stand::Live(_)) && held.dirt == Dirt::None;
         if has_its_end && let Some(may_be_used) = held.leaves_files.take() {
@@ -231,14 +257,21 @@ impl Outbox {
         }
         let has_files = held.with_files().is_some();
         if let Some(begins) = held.begins.take() {
-            match begins.replaces {
-                Some(old) if has_files => {
+            for intake in begins.take_ins {
+                self.turn.act(Action::Reply {
+                    id: intake,
+                    command: Command::TakeIn,
+                    answer: Answer::Done(id.clone()),
+                });
+            }
+            match begins.from {
+                BeginFrom::Replaces(old) if has_files => {
                     let new = id.clone();
                     let renamed = FileOrder::Renamed { old, new };
                     self.turn.act(Action::Files(renamed));
                 }
-                Some(_) => {}
-                None => {
+                BeginFrom::Replaces(_) => {}
+                BeginFrom::Draft | BeginFrom::Outside => {
                     for _ in 0..begins.times {
                         self.reply(id, Command::Send, Answer::Done(id.clone()));
                     }
@@ -249,6 +282,20 @@ impl Outbox {
         if held.command.as_ref().and_then(|open| open.write) == Some(number)
             && let Some(open) = held.command.take()
         {
+            if let Some(retry) = open.undo.retry()
+                && open.command.is_none()
+            {
+                let is_over = matches!(held.stand, Stand::Over);
+                self.report_retry(id, retry);
+                if is_over {
+                    self.held.remove(id);
+                }
+                return;
+            }
+            // Whoever still waits for a retry that the person has just deleted hears that it didn't come to an end.
+            for _ in 0..open.undo.retry().map_or(0, |retry| retry.presses) {
+                self.reply(id, Command::SendAgain, Answer::NotNow);
+            }
             for command in open.answers() {
                 self.reply(id, command, Answer::Done(open.new_id.clone()));
             }
@@ -267,14 +314,30 @@ impl Outbox {
             return;
         };
         let dirt = held.writing.take().map_or(Dirt::None, |(_, dirt)| dirt);
-        held.has_to_write(dirt);
+        let failed_retry = if let Stand::Live(live) = &mut held.stand
+            && let Step::Retrying(retry) = &live.step
+            && retry.first_write
+        {
+            let presses = retry.presses;
+            live.step = Step::Stopped(retry.original.clone());
+            presses
+        } else {
+            held.has_to_write(dirt);
+            0
+        };
         if let Some(begins) = held.begins.take() {
-            // The words are still in the field, or still in the message that this one was to replace.
+            // The words are still in the field, the other store, or the message that this one was to replace.
             self.held.remove(id);
-            if begins.replaces.is_none() {
+            if begins.replaces().is_none() {
                 for _ in 0..begins.times {
                     self.reply(id, Command::Send, Answer::NotStored);
                 }
+            }
+            for intake in begins.take_ins {
+                self.reply(&intake, Command::TakeIn, Answer::NotStored);
+            }
+            for _ in 0..failed_retry {
+                self.reply(id, Command::SendAgain, Answer::NotStored);
             }
             return;
         }
@@ -299,10 +362,19 @@ impl Outbox {
                 waiting.left = None;
             }
         }
+        for _ in 0..failed_retry {
+            self.reply(id, Command::SendAgain, Answer::NotStored);
+        }
     }
 
     /// "It may have left" is on the storage, so now it does.
     fn leaves(&mut self, id: &MessageId, number: WriteId) {
+        let blocked = self
+            .held
+            .get(id)
+            .and_then(Held::seen)
+            .and_then(|live| live.waiting()?.left.as_ref())
+            .is_some_and(|left| self.retry_blocks(&left.door));
         let Some(held) = self.held.get_mut(id) else {
             return;
         };
@@ -324,7 +396,7 @@ impl Outbox {
         let is_the_door = self.world.door(&live.to).as_ref() == Some(&door)
             && !self.world.is_refused_by(&live.to, &door)
             && self.world.needs_agreement(live).is_none();
-        if is_here && is_the_door && !is_over {
+        if is_here && is_the_door && !is_over && !blocked {
             let wakes = self.world.wakes_sleeping.contains(door.computer());
             tries::ask(id, live, &door, wakes, &mut self.turn);
             return;

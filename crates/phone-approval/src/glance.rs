@@ -1,6 +1,6 @@
 //! One typed line about a card. Unlike opening a page, this does not build its options or lay out its text.
 
-use phone_signed::{Decision, Destination, Facts, Reading, Wants};
+use phone_signed::{Decision, Destination, Facts, Named, Part, Reading, Wants};
 use service_answers::{ApprovalState, Json};
 
 use crate::media::{self, MediaKind};
@@ -78,7 +78,7 @@ pub enum GlanceLine {
     },
     /// What a Fonso wants to do with a saved secret.
     Secret(SecretGlance),
-    /// “A setting was changed in CortexKit’s files.”
+    /// “A change to CortexKit’s settings.”
     Settings,
     /// “Install the flow ‹name›?”
     Install {
@@ -92,6 +92,8 @@ pub enum GlanceLine {
         /// Whether it would be admitted for the first time.
         new_plugin: bool,
     },
+    /// Ask about giving the recovery key, with the two roles as signed.
+    RecoveryTransfer(phone_signed::TransferNames),
     /// “Make a recovery passkey file.”
     RecoveryFile,
     /// “This version of Alfonso can’t read this request.”
@@ -123,6 +125,15 @@ pub enum SecretGlance {
         /// The host that the Fonso would log in to.
         host: String,
     },
+    /// “Ada wants to run restic on studio.” The computer is the glance's place.
+    Program {
+        /// The basename from the signed requested path.
+        program: String,
+        /// Whether the requester is a worker or asks on its own behalf.
+        part: Part,
+        /// The Fonso resolved from its signed id using only names the caller knows.
+        fonso: Option<Named>,
+    },
 }
 
 /// Reads only the facts a list needs. In a partially readable card it returns a specific line only if that part is safe to show.
@@ -135,6 +146,16 @@ pub fn glance(raw: &Json, names: &Names) -> GlanceReading {
         state: None,
         protected: false,
     };
+    if phone_signed::is_recovery_transfer(raw) {
+        glance.protected = true;
+        glance.place = Place::On(String::new());
+        if let Reading::Here(signed) = phone_signed::read(raw, &names.computers)
+            && let Some(facts) = signed.facts()
+        {
+            glance.read_signed(facts, names);
+        }
+        return GlanceReading::without_served(glance);
+    }
     let Some(mut card) = Object::read(raw) else {
         return GlanceReading::without_served(glance);
     };
@@ -219,6 +240,12 @@ pub(crate) fn signed_candidate(card: &Object<'_>, kind: &Kind) -> bool {
 impl Glance {
     fn read_signed(&mut self, facts: &Facts, names: &Names) {
         match facts {
+            Facts::RecoveryTransfer(transfer) => {
+                if let Some(names) = transfer.names.as_ref().filter(|_| transfer.listable) {
+                    self.place = Place::On(names.sender.clone());
+                    self.line = GlanceLine::RecoveryTransfer(names.clone());
+                }
+            }
             Facts::Permission(permission) => {
                 self.asker = GlanceAsker::Issuer {
                     module: permission.issuer.clone(),
@@ -276,6 +303,36 @@ impl Glance {
                 // A missing statement is not a request the list can count. The card's outer list can contain anything.
                 let count = good().count();
                 self.expires_at_ms = good().map(|one| one.ends_at_ms).min();
+                if let [request] = use_.requests.as_slice()
+                    && let Wants::Program { program, .. } = &first.wants
+                {
+                    if request.only_no.is_none() {
+                        let fonso = first
+                            .asks
+                            .fonso
+                            .as_ref()
+                            .map(|one| names.computers.fonso(&one.id, None));
+                        if let Some(named) = fonso.as_ref().filter(|one| !one.needs_id) {
+                            let known = Fonso::from(named);
+                            self.asker = GlanceAsker::Person {
+                                person: if first.asks.part == Part::Worker {
+                                    Who::Worker {
+                                        of: known,
+                                        title: None,
+                                    }
+                                } else {
+                                    Who::Fonso(known)
+                                },
+                            };
+                        }
+                        self.line = GlanceLine::Secret(SecretGlance::Program {
+                            program: program.clone(),
+                            part: first.asks.part.clone(),
+                            fonso,
+                        });
+                    }
+                    return;
+                }
                 let first_id = first.asks.fonso.as_ref().map(|named| &named.id);
                 if let Some(id) = first_id.filter(|id| {
                     good().all(|one| {
@@ -309,7 +366,9 @@ impl Glance {
                             name: name.clone(),
                             origins: origins.clone(),
                         },
-                        Wants::Secret { .. } => SecretGlance::Use { count: 1 },
+                        Wants::Secret { .. } | Wants::Program { .. } => {
+                            SecretGlance::Use { count: 1 }
+                        }
                         Wants::Sudo { user, .. } => SecretGlance::Sudo { user: user.clone() },
                         Wants::Ssh { host, .. } => SecretGlance::Ssh { host: host.clone() },
                     }

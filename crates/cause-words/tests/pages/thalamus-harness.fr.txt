@@ -51,6 +51,14 @@ download_failed
     program without a name: newer-than-this n’a pas pu être téléchargé.
         help: Vérifiez la connexion à internet de cet ordinateur, puis réessayez.
 
+effort_unavailable
+    all: Claude Code n’a pas pu utiliser xhigh avec Claude Opus 5 chez Z.AI.
+        help: Choisissez un autre niveau de réflexion.
+    program without a name: newer-than-this n’a pas pu utiliser xhigh avec Claude Opus 5 chez Z.AI.
+        help: Choisissez un autre niveau de réflexion.
+    provider without a name: Claude Code n’a pas pu utiliser xhigh avec Claude Opus 5 chez Newer Than This.
+        help: Choisissez un autre niveau de réflexion.
+
 events_not_kept
     all: Certaines nouvelles des discussions n’ont pas pu être enregistrées, donc une liste montre peut-être quelque chose d’ancien.
         help: Ouvrez la discussion pour voir où elle en est vraiment.

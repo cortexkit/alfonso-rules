@@ -52,6 +52,8 @@ program_silent = { $program ->
             }
     }
     .help = Bekleyin veya ilerlemeyeni durdurun.
+effort_unavailable = { $program }, { $provider } üzerinde { $model } ile { $effort } düzeyini kullanamadı.
+    .help = Başka bir düşünme düzeyi seçin.
 events_not_kept = Sohbetlerle ilgili bazı haberler kaydedilemedi, bu yüzden bir liste eski bir durumu gösterebilir.
     .help = Gerçek durumu görmek için sohbeti açın.
 cleanup_waits = { $program ->

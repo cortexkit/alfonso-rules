@@ -1,3 +1,15 @@
+agent_coordination_not_running
+    all: Wait for Agent Coordination to start
+        help: Then select the project’s new folder again.
+
+agent_coordination_too_old
+    all: Update Agent Coordination first
+        help: Then select the project’s new folder again.
+
+agents_and_projects_too_old
+    all: Update Fonsos and Projects first
+        help: Then select the project’s new folder again.
+
 fonsos_not_taken_over
     all: Take over the Fonsos from the backup
         help: The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.

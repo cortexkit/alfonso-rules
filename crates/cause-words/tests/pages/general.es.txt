@@ -93,3 +93,18 @@ command_title
 
 link_title
     Abrir la página
+
+github_admin_left
+    La aplicación de GitHub de CortexKit ya no está conectada a acme porque ya no tienes permisos de administración allí. Quien administre acme puede conectarla.
+
+github_app_removed
+    Se eliminó la aplicación de GitHub de CortexKit de acme en GitHub. Vuelve a instalarla allí para recibir avisos sobre sus repositorios.
+
+github_moved
+    acme ahora está conectado a otra cuenta de CortexKit.
+
+github_disconnected
+    Se desconectó acme de la aplicación de GitHub de CortexKit. Vuelve a conectar la cuenta para recibir avisos sobre sus repositorios.
+
+github_ended
+    La aplicación de GitHub de CortexKit ya no está conectada a acme.

@@ -46,6 +46,8 @@ program_silent = { $program ->
        *[other] { $program } 在 { $chats } 个聊天中很久没有动静了。
     }
     .help = 请等待，或停止没有进展的聊天。
+effort_unavailable = { $program } 无法在 { $provider } 上为 { $model } 使用 { $effort }。
+    .help = 请选择另一个思考强度。
 events_not_kept = 有关聊天的一些动态未能记录，因此列表中的内容可能不是最新的。
     .help = 请打开聊天，查看实际情况。
 cleanup_waits = { $program ->

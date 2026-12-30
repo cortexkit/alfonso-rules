@@ -6,7 +6,14 @@ use crate::{
 
 #[derive(Debug)]
 pub(crate) enum Stage {
-    Reading { id: AskId, new_turn: bool },
+    Reading {
+        id: AskId,
+        new_turn: bool,
+    },
+    Renew {
+        from: Option<ModelFrom>,
+        basis: Option<String>,
+    },
     Ready(Box<Costs>),
     Lost,
     Ended(Vec<Cost>),
@@ -28,6 +35,7 @@ pub struct Choosing {
     /// The computer has shown that it knows the members of a chosen moment. An
     /// older one refuses a request that has them.
     knows_moments: bool,
+    press_expired: bool,
 }
 
 impl Choosing {
@@ -65,6 +73,7 @@ impl Choosing {
             seen_run: run_id(&facts.turn).map(str::to_owned),
             read_current: facts.current.selection.clone(),
             knows_moments: waiting.is_some(),
+            press_expired: false,
             facts,
             waiting,
             stage: Stage::Done,
@@ -80,6 +89,23 @@ impl Choosing {
         }
     }
 
+    /// Call before `costs` or `facts` when the original pick can no longer authorize a send.
+    /// This lasts through rereads. An explicit button press is a new decision. The app must
+    /// still check the age of that press when it dispatches the change.
+    pub fn expire_press(&mut self) {
+        self.press_expired = true;
+    }
+
+    fn automatic(&mut self, from: Option<ModelFrom>, basis: Option<String>) -> Option<Does> {
+        if self.press_expired {
+            self.open = true;
+            self.stage = Stage::Renew { from, basis };
+            None
+        } else {
+            Some(self.send(false, from, basis))
+        }
+    }
+
     /// Accept the newest outstanding answer. Neither an old answer nor a duplicate can act.
     pub fn costs(&mut self, id: AskId, answer: CostsAnswer<'_>) -> Option<Does> {
         if !matches!(self.stage, Stage::Reading { id: expected, .. } if id == expected) {
@@ -91,7 +117,7 @@ impl Choosing {
                 Costs::read(bytes)
             }
             CostsAnswer::NotOffered if self.waiting.is_none() => {
-                return Some(self.send(false, None, None));
+                return self.automatic(None, None);
             }
             CostsAnswer::Lost | CostsAnswer::NotOffered => None,
         };
@@ -101,10 +127,12 @@ impl Choosing {
             return None;
         };
         if !costs.ask && self.waiting.is_none() {
-            return Some(match costs.basis {
-                Some(basis) => self.send(false, Some(ModelFrom::NextStep), Some(basis)),
-                None => self.send_next_run(false),
-            });
+            let from = if costs.basis.is_some() {
+                ModelFrom::NextStep
+            } else {
+                ModelFrom::NextRun
+            };
+            return self.automatic(Some(from), costs.basis);
         }
         self.open = true;
         self.stage = Stage::Ready(Box::new(costs));
@@ -153,6 +181,7 @@ impl Choosing {
                             != costs.current.as_ref().unwrap_or(&self.read_current))
             }
             Stage::Ended(_) => !was_running,
+            Stage::Renew { .. } => run_changed || selection_changed,
             Stage::AlreadyNextStep => false,
             _ => new_turn || selection_changed,
         };
@@ -181,7 +210,11 @@ impl Choosing {
                 let basis = costs.basis.clone()?;
                 self.send(false, Some(ModelFrom::NextStep), Some(basis))
             }
-            ButtonId::AfterTurn | ButtonId::Change => self.send_next_run(false),
+            ButtonId::Change => match &self.stage {
+                Stage::Renew { from, basis } => self.send(false, *from, basis.clone()),
+                _ => self.send_next_run(false),
+            },
+            ButtonId::AfterTurn => self.send_next_run(false),
             ButtonId::Keep => self.send_next_run(true),
             ButtonId::TryAgain => self.read(false),
             ButtonId::Cancel | ButtonId::Close => self.close(),
@@ -204,7 +237,7 @@ impl Choosing {
             };
         }
         match self.stage {
-            Stage::Ended(_) => vec![Change, Cancel],
+            Stage::Ended(_) | Stage::Renew { .. } => vec![Change, Cancel],
             Stage::Lost => vec![TryAgain, AfterTurn, Cancel],
             _ if now => vec![Now, AfterTurn, Cancel],
             _ => vec![AfterTurn, Cancel],
@@ -227,7 +260,8 @@ impl Choosing {
     fn ended(&mut self, lines: Vec<Cost>) -> Option<Does> {
         if self.waiting.is_some() {
             Some(self.close())
-        } else if self.open {
+        } else if self.open || self.press_expired {
+            self.open = true;
             self.stage = Stage::Ended(lines);
             None
         } else {

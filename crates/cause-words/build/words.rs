@@ -248,6 +248,23 @@ fn general(path: &Path) -> Folder {
     let names = vec![value("names", Kind::Names), value("count", Kind::Count)];
     all.push(listed("names_and_more", names));
     all.push(listed("command_title", vec![value(COMPUTER, Kind::Place)]));
+    all.push(listed("next_try", vec![value("time", Kind::Time)]));
+    all.push(listed(
+        "answer_not_accepted",
+        vec![value(COMPUTER, Kind::Place)],
+    ));
+    for reason in [
+        "admin_left",
+        "app_removed",
+        "moved",
+        "disconnected",
+        "ended",
+    ] {
+        all.push(listed(
+            &format!("github_{reason}"),
+            vec![value("account", Kind::Thing(Of::Other))],
+        ));
+    }
     for id in [
         "doubt",
         "doubt_same_again",

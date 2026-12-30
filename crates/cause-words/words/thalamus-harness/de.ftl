@@ -52,6 +52,8 @@ program_silent = { $program ->
             }
     }
     .help = Warte oder stoppe, was nicht vorankommt.
+effort_unavailable = { $program } konnte { $effort } mit { $model } bei { $provider } nicht verwenden.
+    .help = Wähle einen anderen Denkaufwand.
 events_not_kept = Einige Neuigkeiten über Chats konnten nicht aufgezeichnet werden. Eine Liste zeigt vielleicht etwas Veraltetes.
     .help = Öffne den Chat, um zu sehen, wie es wirklich steht.
 cleanup_waits = { $program ->

@@ -90,6 +90,26 @@ chat_module_unusable
     module without a name: «newer-than-this» tiene permiso para mirar tus chats, pero en este no puede hacerlo, así que el chat no empezó.
         help: Actualiza «newer-than-this» o desactiva esa parte.
 
+chat_moving
+    all: El chat se está trasladando a otro equipo o está cambiando a otro programa.
+        help: Vuelve a intentarlo cuando haya terminado.
+
+chat_program_not_running
+    all: Claude Code no responde.
+        help: Comprueba que esté en marcha y vuelve a intentarlo.
+    program without a name: newer-than-this no responde.
+        help: Comprueba que esté en marcha y vuelve a intentarlo.
+    without program: El programa del chat no responde.
+        help: Comprueba que esté en marcha y vuelve a intentarlo.
+
+chat_program_too_old
+    all: Claude Code necesita una actualización para usar la nueva carpeta.
+        help: Instala las actualizaciones y vuelve a intentarlo.
+    program without a name: newer-than-this necesita una actualización para usar la nueva carpeta.
+        help: Instala las actualizaciones y vuelve a intentarlo.
+    without program: El programa del chat necesita una actualización para usar la nueva carpeta.
+        help: Instala las actualizaciones y vuelve a intentarlo.
+
 chat_state_unreadable
     all: Los mensajes para un Fonso esperan porque su programa no indica si está ocupado. Se conservan.
 
@@ -163,6 +183,20 @@ folder_not_readable
 folder_too_broad
     all: Esto es todo tu disco o toda tu carpeta personal.
         help: Elige una carpeta que esté dentro.
+
+fonso_admission_wait
+    all: Otro equipo tomó el relevo. Ahora los mensajes se responden allí.
+        help: Continúa en el equipo que tomó el relevo.
+    reason residence_pending: Después de copiar o restaurar los datos, CortexKit todavía tiene que comprobar dónde trabaja este Fonso.
+        help: Asegúrate de que el equipo esté en línea. Si la comprobación no termina, busca actualizaciones.
+    reason replacement_summary_pending: El equipo original vuelve a estar en uso. CortexKit está comprobando qué trabajo se interrumpió.
+        help: Los mensajes esperan hasta que termine la comprobación.
+    reason folder_not_approved: Después de la restauración, todavía hay que aprobar la carpeta del proyecto.
+        help: Aprueba la carpeta del proyecto o elige su ubicación actual.
+    reason restored_chat_pending: CortexKit está comprobando el chat restaurado con el programa que lo ejecuta.
+        help: Los mensajes esperan hasta que termine la comprobación.
+    reason restored_chat_missing: Este Fonso no puede responder porque falta su chat después de la restauración.
+        help: Restaura una copia de seguridad que incluya el chat o contrata a un nuevo Fonso para el trabajo.
 
 fonso_archived
     all: El Fonso Lark está archivado.
@@ -726,6 +760,10 @@ program_not_ready
     program without a name: newer-than-this no puede empezar un chat ahora mismo.
         help: Vuelve a intentarlo en un momento o elige otro programa.
 
+project_folder_changing
+    all: La carpeta de este proyecto se está moviendo ahora mismo, así que no empieza nada nuevo en ella.
+        help: Vuelve a intentarlo en un momento.
+
 project_folder_not_here
     all: La carpeta model.json de este proyecto no está en este equipo.
         help: Elige una carpeta que esté en este equipo o elige otro equipo.
@@ -824,6 +862,10 @@ records_skipped
 release_details_wrong
     all: Uno de los datos de esta publicación no se puede usar.
         help: Comprueba los datos y vuelve a intentarlo.
+
+release_has_local_skills
+    all: Esta «persona» no se puede publicar porque usa carpetas de habilidades que solo existen en este equipo.
+        help: Publica primero esas habilidades o quítalas de la «persona».
 
 release_needs_catalog_base
     all: Esta «persona» no se puede publicar porque se basa en una que no está en el Catálogo.
@@ -1060,6 +1102,12 @@ switch_stopped
     all: El cambio a otro programa se detuvo antes de terminar.
         help: Vuelve a intentarlo más tarde.
 
+switch_summary_spend_limit
+    all: Primero había que resumir el chat del Fonso, pero se ha alcanzado un límite de gasto. No se ha trasladado nada. Próxima renovación del límite: 09:00.
+        help: Aumenta el límite o espera a que se renueve antes de iniciar otro cambio.
+    without resets: Primero había que resumir el chat del Fonso, pero se ha alcanzado un límite de gasto. No se ha trasladado nada.
+        help: Aumenta el límite o espera a que se renueve antes de iniciar otro cambio.
+
 switch_summary_stalled
     all: El resumen de este chat no avanzó en una hora, así que no ha cambiado nada.
         help: Vuelve a intentarlo más tarde.
@@ -1112,6 +1160,9 @@ task_folder_unsaved
     all: No se pudo guardar la carpeta de una tarea terminada. Se queda donde está.
         help: Comprueba que quede espacio en el disco.
 
+task_goes_on_without_extra_cost
+    all: Se ha alcanzado un límite de gasto. La tarea continúa con un modelo que no supone ningún coste adicional. No tienes que hacer nada.
+
 task_never_answered
     all: Esta tarea empezó, pero nunca respondió.
         help: Pídele a su Fonso que la vuelva a iniciar.
@@ -1154,6 +1205,12 @@ task_stopped_from_outside
     all: No fue el Fonso quien detuvo esta tarea, sino otra cosa, por ejemplo un reinicio.
         help: Pídele al Fonso que la vuelva a iniciar.
 
+task_waits_for_model
+    all: La tarea espera tu decisión sobre el uso de una clave de pago por uso.
+    waits_for concurrency_full: La tarea espera porque el modelo ya ejecuta tantas tareas a la vez como permite la cuenta.
+    waits_for routing_outage: La tarea espera porque «Enrutamiento de modelos de IA» no responde.
+    without waits_for: La tarea está esperando un modelo.
+
 task_went_on_elsewhere
     all: La cuenta de esta tarea agotó su límite, así que el trabajo siguió con otro modelo.
 
@@ -1195,6 +1252,10 @@ turn_failed
     all: La última respuesta terminó con un error.
         help: Vuelve a escribir para continuar.
 
+turn_running
+    all: Hay una respuesta en curso.
+        help: Vuelve a intentarlo cuando haya terminado.
+
 updates_waiting
     all: Los cambios de «Coordinación de agentes» tardan en enviarse, así que es posible que las aplicaciones y tus otros equipos muestren algo antiguo durante un rato.
 
@@ -1223,6 +1284,18 @@ wakeups_stuck
 
 work_records_differ
     all: Lo que «Coordinación de agentes» sabe del trabajo en marcha no coincide con lo que está guardado.
+
+work_running
+    all: Todavía hay 2 tareas en curso en esta carpeta.
+        help: Vuelve a intentarlo cuando el trabajo haya terminado.
+    count 0: Todavía hay tareas en curso en esta carpeta.
+        help: Vuelve a intentarlo cuando el trabajo haya terminado.
+    count 1: Todavía hay una tarea en curso en esta carpeta.
+        help: Vuelve a intentarlo cuando el trabajo haya terminado.
+    count 5: Todavía hay 5 tareas en curso en esta carpeta.
+        help: Vuelve a intentarlo cuando el trabajo haya terminado.
+    count 1000000: Todavía hay 1000000 de tareas en curso en esta carpeta.
+        help: Vuelve a intentarlo cuando el trabajo haya terminado.
 
 worker_ended
     all: Esta tarea ya ha terminado.
@@ -1287,6 +1360,7 @@ change_not_possible (sentence)
     why older_messages_not_saved: Se abandonó el cambio de claude-code a claude-code. claude-code aún no puede guardar los mensajes antiguos del Fonso para claude-code.
     why older_messages_not_read: Se abandonó el cambio de claude-code a claude-code. claude-code aún no puede leer los mensajes antiguos del Fonso. Actualiza CortexKit y vuelve a intentarlo.
     why memory_left_behind: Se abandonó el cambio de claude-code a claude-code. claude-code no recibió la memoria del Fonso. Vuelve a intentarlo. Si se detiene otra vez ahí, claude-code necesita una actualización.
+    why spending_limit: Se abandonó el cambio de claude-code a claude-code. Primero había que resumir el chat del Fonso, pero se ha alcanzado un límite de gasto. Aumenta el límite o vuelve a intentarlo cuando se renueve.
     why other: Se abandonó el cambio de claude-code a claude-code. No se trasladó nada. En la página del Fonso hay más información.
 
 change_part_failed (sentence)
@@ -1359,6 +1433,24 @@ chat_module_gone_needed_more (sentence)
 do_not_allow (button)
     all: No permitir
 
+fonso_admission_wait_notice (title)
+    all: a.txt, b.txt y c.txt no pueden recibir mensajes en este equipo ahora mismo
+    on studio: a.txt, b.txt y c.txt no pueden recibir mensajes en studio ahora mismo
+    on one without a name: a.txt, b.txt y c.txt no pueden recibir mensajes en uno de tus equipos ahora mismo
+    fonsos 1 of 1: a.txt no puede recibir mensajes en este equipo ahora mismo
+    fonsos 2 of 2: a.txt y b.txt no pueden recibir mensajes en este equipo ahora mismo
+    fonsos 2 of 3: a.txt, b.txt y 1 más no pueden recibir mensajes en este equipo ahora mismo
+    fonsos 2 of 7: a.txt, b.txt y 5 más no pueden recibir mensajes en este equipo ahora mismo
+    fonsos 2 of 1000002: a.txt, b.txt y 1000000 más no pueden recibir mensajes en este equipo ahora mismo
+
+fonso_admission_wait_notice_more (sentence)
+    all: El equipo fue sustituido por otro. Ahora los mensajes se responden allí.
+    reason residence_pending: Los datos del equipo se copiaron o restauraron, y CortexKit todavía tiene que confirmar qué Fonsos trabajan en él. Los mensajes esperan hasta entonces. Asegúrate de que el equipo esté en línea. Si la situación no cambia, busca actualizaciones.
+    reason replacement_summary_pending: El equipo vuelve a estar en uso después de que otro lo sustituyera, y CortexKit todavía está comprobando qué trabajo se interrumpió. Los mensajes esperan hasta que termine la comprobación.
+    reason folder_not_approved: Los datos proceden de una copia de seguridad y la carpeta del proyecto todavía no está aprobada en el equipo. Aprueba la carpeta o elige su ubicación actual. Los mensajes esperan hasta entonces.
+    reason restored_chat_pending: Los mensajes esperan mientras CortexKit comprueba el chat restaurado con el programa que lo ejecuta.
+    reason restored_chat_missing: El chat no está en el equipo, y sin él nadie puede responder. Restaura una copia de seguridad que incluya el chat o contrata a un nuevo Fonso para el trabajo.
+
 fonso_chat_missing (title)
     all: El chat de f1 no está en la copia de seguridad.
     fonso without a name: El chat de f2 no está en la copia de seguridad.
@@ -1395,6 +1487,35 @@ fonso_files_kept_more (sentence)
     all: f1 se jubiló, pero sus archivos no se han eliminado. Están en model.json. Copia lo que quieras conservar. Después puedes eliminar la carpeta.
     fonso without a name: f2 se jubiló, pero sus archivos no se han eliminado. Están en model.json. Copia lo que quieras conservar. Después puedes eliminar la carpeta.
 
+fonso_files_left_more (sentence)
+    all: Todos los archivos siguen en model.json. Se omitieron 2 archivos: model.json
+    count 0: Todos los archivos siguen en model.json. Se omitieron 0 archivos: model.json
+    count 1: Todos los archivos siguen en model.json. Se omitió este archivo: model.json
+    count 5: Todos los archivos siguen en model.json. Se omitieron 5 archivos: model.json
+    count 1000000: Todos los archivos siguen en model.json. Se omitieron 1000000 archivos: model.json
+
+fonso_files_not_archived (title)
+    all: Los archivos propios de f1 no se archivaron
+    fonso without a name: Los archivos propios de f2 no se archivaron
+    how some: Algunos archivos propios de f1 no se archivaron
+
+fonso_files_not_archived_more (sentence)
+    all: Los archivos siguen en model.json. Al archivar el Fonso, no se borran.
+
+fonso_files_not_written (title)
+    all: No se pudieron guardar algunos archivos propios de f1 en este equipo
+    on studio: No se pudieron guardar algunos archivos propios de f1 en studio
+    on one without a name: No se pudieron guardar algunos archivos propios de f1 en el equipo nuevo
+    fonso without a name: No se pudieron guardar algunos archivos propios de f2 en este equipo
+
+fonso_files_not_written_more (sentence)
+    all: Todos los archivos siguen en el equipo de origen de f1. Se omitieron 2 archivos: model.json
+    count 0: Todos los archivos siguen en el equipo de origen de f1. Se omitieron 0 archivos: model.json
+    count 1: Todos los archivos siguen en el equipo de origen de f1. Se omitió este archivo: model.json
+    count 5: Todos los archivos siguen en el equipo de origen de f1. Se omitieron 5 archivos: model.json
+    count 1000000: Todos los archivos siguen en el equipo de origen de f1. Se omitieron 1000000 archivos: model.json
+    fonso without a name: Todos los archivos siguen en el equipo de origen de f2. Se omitieron 2 archivos: model.json
+
 fonso_files_stayed (title)
     all: Los archivos propios de f1 se quedaron en este equipo
     on studio: Los archivos propios de f1 se quedaron en studio
@@ -1404,6 +1525,12 @@ fonso_files_stayed (title)
 fonso_files_stayed_more (sentence)
     all: Están en model.json. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a f1 en qué carpeta trabaja.
     fonso without a name: Están en model.json. Copia al equipo nuevo los archivos que el Fonso necesite y pregúntale allí a f2 en qué carpeta trabaja.
+
+fonso_files_stayed_some (title)
+    all: Algunos archivos propios de f1 se quedaron en este equipo
+    on studio: Algunos archivos propios de f1 se quedaron en studio
+    on one without a name: Algunos archivos propios de f1 se quedaron en el equipo anterior
+    fonso without a name: Algunos archivos propios de f2 se quedaron en este equipo
 
 fonso_folder_not_approved (title)
     all: f1 espera a que apruebes su carpeta
@@ -1456,6 +1583,16 @@ fonso_needs_spending_check (title)
 fonso_needs_spending_check_more (sentence)
     all: La aprobación anterior ya no vale para este trabajo, así que no se envió nada. Escribe a f1 para continuar. Entonces se comprobará otra vez el coste.
     fonso without a name: La aprobación anterior ya no vale para este trabajo, así que no se envió nada. Escribe a f2 para continuar. Entonces se comprobará otra vez el coste.
+
+fonso_persona_missing (title)
+    all: La «persona» de f1 ya no está instalada en este equipo.
+    on studio: La «persona» de f1 ya no está instalada en studio.
+    on one without a name: La «persona» de f1 ya no está instalada en su equipo.
+    fonso without a name: La «persona» de f2 ya no está instalada en este equipo.
+
+fonso_persona_missing_more (sentence)
+    all: f1 sigue trabajando con las instrucciones y herramientas que tiene. Para hacer cambios, vuelve a instalar la «persona» desde el Catálogo o elige otra en la página de f1.
+    fonso without a name: f2 sigue trabajando con las instrucciones y herramientas que tiene. Para hacer cambios, vuelve a instalar la «persona» desde el Catálogo o elige otra en la página de f2.
 
 fonso_runs_again (title)
     all: f1 vuelve a funcionar y los mensajes en espera se están enviando
@@ -1822,6 +1959,12 @@ program_takes_no_messages_more (sentence)
     fonsos 2 of 7: a.txt, b.txt y 5 más llevan 1:30 sin recibir mensajes. Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
     fonsos 2 of 1000002: a.txt, b.txt y 1000000 más llevan 1:30 sin recibir mensajes. Los mensajes esperan y llegarán cuando el programa vuelva a funcionar.
 
+project_folder_gone (title)
+    all: Algunos chats se han quedado sin la carpeta de su proyecto
+
+project_folder_gone_more (sentence)
+    all: La carpeta model.json se quitó de su proyecto y ninguna otra ocupó su lugar. Los Fonsos y los chats rápidos que trabajaban allí esperan. Para que puedan continuar, vuelve a añadir esta carpeta al proyecto.
+
 records_set_back (title)
     all: Los registros de CortexKit son de un momento anterior
 
@@ -2007,6 +2150,12 @@ work_waits_for_any_room_more (sentence)
     count 5: Hay 5 tareas en espera. Inicio de la espera: 09:00. Todos los modelos que puede usar este trabajo están ocupados o han agotado su límite. Próximo intento: 09:00. El trabajo continuará por sí solo.
     count 1000000: Hay 1000000 de tareas en espera. Inicio de la espera: 09:00. Todos los modelos que puede usar este trabajo están ocupados o han agotado su límite. Próximo intento: 09:00. El trabajo continuará por sí solo.
 
+work_waits_for_paid_choice (title)
+    all: Hay trabajo pendiente de tu decisión sobre una clave de pago por uso.
+
+work_waits_for_paid_choice_more (sentence)
+    all: El único modelo que puede hacer este trabajo necesita una clave por la que pagas cada vez que se usa. Decide en «Sesiones y claves de API» si los Fonsos pueden usarla. Sin tu autorización, el trabajo seguirá en espera.
+
 work_waits_for_room (title)
     all: Hay trabajo esperando a que Claude Opus 5 quede libre
 
@@ -2016,6 +2165,12 @@ work_waits_for_room_more (sentence)
     count 1: Hay una tarea en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
     count 5: Hay 5 tareas en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
     count 1000000: Hay 1000000 de tareas en espera. Inicio de la espera: 09:00. Próximo intento: 09:00. El trabajo continuará por sí solo.
+
+worker_folder_not_joined (title)
+    all: La carpeta de un agente auxiliar de programación no está conectada al proyecto que se movió
+
+worker_folder_not_joined_more (sentence)
+    all: Todos los archivos siguen en model.json. Se vuelve a intentar automáticamente cada minuto. Si quieres repararlo tú, abre la carpeta nueva del proyecto en un terminal y ejecuta: git worktree repair
 
 your_chats (label)
     all: Tus chats

@@ -28,3 +28,22 @@
 -third-party-harnesses = 第三方智能体程序
 -usage-limits = 用量限额
 -voice-and-media = 语音与媒体
+
+# The device showing the words, inside a sentence.
+-this-device = { $word ->
+    [android_phone] 这部手机
+    [iphone] 这部 iPhone
+    [ipad] 这台 iPad
+   *[computer] 这台电脑
+}
+
+-check-method = { $word ->
+    [fingerprint] 用指纹验证
+    [face] 用面容验证
+    [screen_lock] 用锁屏密码验证
+    [face_id] 用 Face ID 验证
+    [touch_id] 用 Touch ID 验证
+    [windows_hello] 用 Windows Hello 验证
+    [password] 用密码验证
+   *[then_verify] 然后验证身份
+}

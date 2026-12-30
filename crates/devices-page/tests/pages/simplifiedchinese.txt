@@ -1,0 +1,119 @@
+reading
+  title  设备
+  line   正在读取设备…
+
+all of it
+  title  设备
+  name   名称: Studio at home [重命名]
+  field  重命名 Studio · 你的其他设备也会显示新名称。 · 保存 · 取消
+  device Laptop (Computer): 主电脑 · 上次在线：<at 1789999998000> [取消配对]
+  device Attic · 42bb44f0 (Computer): 已连接 [取消配对]
+  device Phone · bae93fea (Phone): 已连接 [取消配对, gray]
+       - 这部手机还不能在 Studio 上批准操作，因此无法取消此设备的配对。
+  device Phone · f607f615 (Phone): 未连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device 无名称的设备 · 7f343b4e (Phone): 模拟器 · 未连接 [取消配对]
+  device Glasses (Unknown): 已连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device Pocket phone (Phone): 这部手机
+  link   Laptop 尚未与 Attic · 42bb44f0 配对 [配对]
+  line   每台设备可以做什么，在电脑上设置。
+
+not signed in
+  title  设备
+  name   名称: 无名称 [重命名, gray]
+       - Studio 未登录你的账户，因此无法从这里重命名。
+  field  重命名 Studio · 你的其他设备也会显示新名称。 · 保存 · 取消
+  device Laptop (Computer): 主电脑 · 上次在线：<at 1789999998000> [取消配对]
+  device Attic · 42bb44f0 (Computer): 已连接 [取消配对]
+  device Phone · bae93fea (Phone): 已连接 [取消配对, gray]
+       - 这部手机还不能在 Studio 上批准操作，因此无法取消此设备的配对。
+  device Phone · f607f615 (Phone): 未连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device 无名称的设备 · 7f343b4e (Phone): 模拟器 · 未连接 [取消配对]
+  device Glasses (Unknown): 已连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device Pocket phone (Phone): 这部手机
+  link   Laptop 尚未与 Attic · 42bb44f0 配对 [配对, gray]
+       - Studio 未登录你的账户，因此无法为它们配对。
+  line   每台设备可以做什么，在电脑上设置。
+
+offline
+  title  设备
+  name   名称: Studio at home [重命名, gray]
+  field  重命名 Studio · 你的其他设备也会显示新名称。 · 保存 · 取消
+  device Laptop (Computer): 主电脑 · 上次在线：<at 1789999998000> [取消配对, gray]
+  device Attic · 42bb44f0 (Computer):  [取消配对, gray]
+  device Phone · bae93fea (Phone):  [取消配对, gray]
+  device Phone · f607f615 (Phone):  [取消配对, gray]
+  device 无名称的设备 · 7f343b4e (Phone): 模拟器 [取消配对, gray]
+  device Glasses (Unknown):  [取消配对, gray]
+  device Pocket phone (Phone): 这部手机
+  link   Laptop 尚未与 Attic · 42bb44f0 配对 [配对, gray]
+  line   Studio 未连接，因此现在无法在此更改。
+  line   每台设备可以做什么，在电脑上设置。
+
+the app isn’t confirmed
+  title  设备
+  line   Studio 尚未确认这个应用，因此现在无法在此更改。
+
+another computer answered
+  title  设备
+  line   现在无法读取 Studio 的设备。
+
+a computer that only reads
+  title  设备
+  name   名称: Studio at home
+  field  重命名 Studio · 你的其他设备也会显示新名称。 · 保存 · 取消
+  device Laptop (Computer): 主电脑 · 上次在线：<at 1789999998000>
+  device Attic · 42bb44f0 (Computer): 已连接
+  device Phone · bae93fea (Phone): 已连接
+  device Phone · f607f615 (Phone): 未连接
+  device 无名称的设备 · 7f343b4e (Phone): 模拟器 · 未连接
+  device Glasses (Unknown): 已连接
+  device Pocket phone (Phone): 这部手机
+  link   Laptop 尚未与 Attic · 42bb44f0 配对
+  line   每台设备可以做什么，在电脑上设置。
+
+a computer that is too old
+  no section
+
+an answer was lost
+  title  设备
+  name   名称: Studio at home [重命名]
+  field  重命名 Studio · 你的其他设备也会显示新名称。 · 保存 · 取消
+  device Laptop (Computer): 主电脑 · 上次在线：<at 1789999998000> [取消配对]
+  device Attic · 42bb44f0 (Computer): 已连接 [取消配对]
+  device Phone · bae93fea (Phone): 已连接 [取消配对, gray]
+       - 这部手机还不能在 Studio 上批准操作，因此无法取消此设备的配对。
+  device Phone · f607f615 (Phone): 未连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device 无名称的设备 · 7f343b4e (Phone): 模拟器 · 未连接 [取消配对]
+  device Glasses (Unknown): 已连接 [取消配对, gray]
+       - Studio 现在无法执行此操作。
+  device Pocket phone (Phone): 这部手机
+  link   Laptop 尚未与 Attic · 42bb44f0 配对 [配对, gray]
+       - 还不知道上次尝试是否成功。
+  line   每台设备可以做什么，在电脑上设置。
+
+question: 取消 Laptop 与 Studio 的配对？ | 两者将无法再互相连接。要再次一起使用，请重新配对。 | [取消] [取消配对]
+question: 取消 Phone · bae93fea 与 Studio 的配对？ | 两者将无法再互相连接。要再次一起使用，请重新配对。 你要取消配对的设备可以批准这台电脑上的请求。这部手机会要求你验证身份。 | [取消] [取消配对]
+
+Confirmed: 电脑现在名为 Workshop。
+Confirmed: Phone · bae93fea 与 Studio 的配对已取消。
+Confirmed: Laptop 与 Attic · 42bb44f0 已配对。
+Cancelled: nothing
+Unknown: 不清楚操作是否成功。
+NotSent(Superseded): 期间有变化，因此没有执行任何操作。请重新查看列表。
+NotSent(InvalidName): 此名称无法使用。请使用更短的名称，不要包含 | 符号。
+NotSent(Clock): 手机无法确认请求是否仍然有效。请求未发送。
+NotSent(Signature): 手机无法为请求签名。请求未发送。
+NotSent(SigningFailed): 手机无法为请求签名。请求未发送。
+NotSent(Transport): 请求未发送到 Studio。
+NotSent(Unsettled): 还不知道上次尝试是否成功。
+Refused(ApprovalRequired): Studio 要求你验证身份才能取消与 Phone · bae93fea 的配对。未做任何更改。
+Refused(InvalidApproval): Studio 未接受这部手机的确认，因此没有执行任何操作。
+Refused(Unavailable): Studio 现在无法执行此操作。
+Refused(NotExposed): Studio 拒绝了此操作，因此没有执行任何操作。
+Refused(BadRequest): Studio 拒绝了此操作，因此没有执行任何操作。
+Refused(PairingChanged): 期间有变化，因此没有执行任何操作。请重新查看列表。

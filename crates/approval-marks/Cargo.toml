@@ -1,0 +1,11 @@
+[package]
+name = "approval-marks"
+description = "Unicode character properties for displaying commands and paths in approvals"
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

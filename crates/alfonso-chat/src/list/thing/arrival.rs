@@ -65,10 +65,17 @@ impl One<'_> {
             (None, None) => (String::new(), None),
         };
         let wake: Option<WakeRecord> = serde_json::from_value(read("wake")).ok();
+        // A delivery can contain other notifications beside the private mail instructions.
+        // A non-mail notification must use its own excerpt, not the combined delivery.
+        let has_mail = wake.as_ref().is_some_and(|wake| {
+            wake.items
+                .iter()
+                .any(|item| matches!(item.refs, WakeRefs::Mail(_)))
+        });
         let record: Option<NoticeRecord> = serde_json::from_value(read("noticeRecord")).ok();
         let record = record.filter(|record| {
             let at = Location::Message(self.message());
-            card_belongs_to_row(at, &module, wake.as_ref(), record)
+            !has_mail && card_belongs_to_row(at, &module, wake.as_ref(), record)
         });
         let words = unwrapped(self.word("text"));
         Came {
@@ -77,7 +84,7 @@ impl One<'_> {
             marks,
             module,
             delivered_as: delivered_as.unwrap_or_default(),
-            words: (!words.is_empty()).then(|| words.into()),
+            words: (!has_mail && !words.is_empty()).then(|| words.into()),
         }
     }
 
@@ -213,6 +220,9 @@ impl One<'_> {
         if came.woke() && !time.is_empty() {
             let woke = words::woke_line(&self.setting.speaker, &time, self.setting.language);
             for row in &mut rows {
+                if matches!(row.from, Party::Mark(Mark::Mail, _)) {
+                    continue;
+                }
                 Arc::make_mut(&mut row.reading).woke = Some(woke.clone());
             }
         }
@@ -225,11 +235,11 @@ impl One<'_> {
     }
 
     /// A row with nothing said yet but who it is from and what it reads.
-    fn row(&self, id: String, from: Party, body: Body) -> Arrival {
+    fn row(&self, id: String, from: Party, body: impl Into<Option<Body>>) -> Arrival {
         Arrival {
             id,
             reading: Arc::new(ArrivalReading {
-                body: Some(body),
+                body: body.into(),
                 ..ArrivalReading::default()
             }),
             from,
@@ -257,8 +267,19 @@ impl One<'_> {
 
     /// One thing a wake brought.
     fn arrived(&self, at: usize, item: &WakeItem, wake: &WakeRecord, came: &Came) -> Arrival {
-        let body = Body::Text(Words::for_wake(item, wake, came.words.as_ref()));
         let id = format!("{}:{at}", self.key);
+        if let WakeRefs::Mail(details) = &item.refs {
+            let language = self.setting.language;
+            let line = details.as_ref().map_or_else(
+                || Mark::Mail.name(language),
+                |mail| chat_words::mail_line(language, mail.count, &mail.address),
+            );
+            let mut row = self.row(id, Party::Mark(Mark::Mail, None), None);
+            row.text = line;
+            row.time = self.setting.clock(Some(item.at));
+            return row;
+        }
+        let body = Body::Text(Words::for_wake(item, wake, came.words.as_ref()));
         let mut row = self.row(id, Party::Mark(Mark::Notice, None), body);
         let reading = Arc::make_mut(&mut row.reading);
         reading.opens = opens::opens(item, None);
@@ -354,7 +375,7 @@ impl One<'_> {
             WakeRefs::Notice { title, .. } => {
                 row.subject = Some(title.clone()).filter(|title| !title.is_empty());
             }
-            WakeRefs::Unknown { .. } => {}
+            WakeRefs::Mail(_) | WakeRefs::Unknown { .. } => {}
         }
         row
     }

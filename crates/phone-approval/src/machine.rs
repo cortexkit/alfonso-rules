@@ -2,8 +2,9 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
+use crate::card::Card;
 use crate::events::{Action, AnswerId, AppProof, Event, Millis, Now};
-use crate::open::{OpenCard, Sent};
+use crate::open::{OpenCard, Sent, TransferSend};
 use crate::page::Page;
 use crate::reply;
 use crate::served::PageReading;
@@ -11,6 +12,7 @@ use crate::signing::{Handed, SignsFor};
 use crate::turn::Turn;
 use crate::vault::{Known, VaultNews, VaultStage};
 use crate::yes::Leaves;
+use crate::{TransferAttempt, TransferRestoreError};
 
 /// The page of one approval. See the [crate] for how it's used.
 #[derive(Debug)]
@@ -35,6 +37,7 @@ pub struct Approval {
 impl Approval {
     /// Begins without an open page. One of these is enough for the whole life of the app, and there mustn't be more: its
     /// numbers and versions are what keeps an old tap from a new page.
+    /// A host that may have stored transfer attempts must use [`Self::with_transfer_attempts`] instead.
     pub fn new(now: Now) -> Self {
         Self {
             turn: Turn::new(now),
@@ -46,6 +49,53 @@ impl Approval {
             take_no_tap: BTreeSet::new(),
             proofs: BTreeMap::new(),
         }
+    }
+
+    /// Constructs the controller for a host that may have durable transfer data. If the complete log is unavailable or invalid,
+    /// no controller is returned. The host must not dispatch answers with a replacement controller.
+    pub fn with_transfer_attempts(
+        now: Now,
+        initial: Result<Vec<TransferAttempt>, TransferRestoreError>,
+    ) -> Result<Self, TransferRestoreError> {
+        let mut approval = Self::new(now);
+        approval.turn.transfers.restore(initial?)?;
+        Ok(approval)
+    }
+
+    /// Initializes a low-level controller once, applying every marker or none. It ends a conflicting prompt immediately and
+    /// requests a fresh get; a get still ending can leave that request queued. On failure a host with a durable log stops
+    /// dispatch and discards this controller.
+    #[must_use = "dispatch the cancellation and read on successful initialization"]
+    pub fn restore_transfer_attempts(
+        &mut self,
+        markers: impl IntoIterator<Item = TransferAttempt>,
+    ) -> Result<Vec<Action>, TransferRestoreError> {
+        self.turn.transfers.restore(markers)?;
+        for sent in &mut self.sent {
+            sent.dispatch_blocked |= self.turn.transfers.on(&sent.computer, &sent.id).is_some();
+        }
+        if let Some(open) = &mut self.open {
+            open.transfer_restored(&mut self.turn);
+            open.is_due(&mut self.turn);
+            open.finish(&mut self.turn);
+        }
+        Ok(std::mem::take(&mut self.turn.actions))
+    }
+
+    /// The marker to persist before dispatching this numbered signed transfer.
+    pub fn transfer_attempt(&self, number: AnswerId) -> Option<&TransferAttempt> {
+        self.turn.transfers.numbered(number)
+    }
+
+    /// The exact unresolved markers, including restored ones and those whose pages have closed.
+    pub fn transfer_attempts(&self) -> impl Iterator<Item = &TransferAttempt> {
+        self.turn.transfers.unresolved()
+    }
+
+    /// Removes and returns settlement notices. Draining a notice says nothing about whether the host successfully removed
+    /// the exact corresponding marker from durable storage.
+    pub fn take_settled_transfer_attempts(&mut self) -> Vec<TransferAttempt> {
+        self.turn.transfers.settled()
     }
 
     /// Takes one event and says what to do now.
@@ -83,7 +133,20 @@ impl Approval {
     /// When [`Event::Tick`] is to be sent, unless something else happens before. `None` if there is nothing to wait for.
     /// Every call of [`handle`](Self::handle) can change it.
     pub fn wake_at(&self) -> Option<Millis> {
-        self.turn.wake
+        let now = self.turn.now.steady;
+        self.turn
+            .wake
+            .into_iter()
+            .chain(self.sent.iter().filter_map(|sent| {
+                let Some(TransferSend::Decline(Some(digest))) = &sent.transfer else {
+                    return None;
+                };
+                self.turn
+                    .transfers
+                    .deadline(&sent.computer, &sent.id, digest, now)
+                    .filter(|at| *at > now)
+            }))
+            .min()
     }
 
     /// What the page shows now. `None` if none is open.
@@ -105,9 +168,34 @@ impl Approval {
         let Some(sent) = self.sent.iter().find(|sent| sent.number == number) else {
             return false;
         };
+        if sent.dispatch_blocked {
+            return false;
+        }
+        let locked = self.turn.transfers.on(&sent.computer, &sent.id);
+        if sent.transfer == Some(TransferSend::Allow) {
+            return locked.is_some()
+                && self
+                    .open
+                    .as_ref()
+                    .is_some_and(|open| open.transfer.queued_yes == Some(number));
+        }
+        if locked.is_some() {
+            return false;
+        }
+        if let Some(TransferSend::Decline(Some(digest))) = &sent.transfer {
+            let now = self.turn.now.steady;
+            if self
+                .turn
+                .transfers
+                .deadline(&sent.computer, &sent.id, digest, now)
+                .is_some_and(|at| at <= now)
+            {
+                return false;
+            }
+        }
         match &self.open {
             Some(open) if open.computer == sent.computer && open.id == sent.id => {
-                open.may_leave(sent)
+                (!open.transfer_rules() || sent.transfer.is_some()) && open.may_leave(sent)
             }
             _ => sent.sealed_reading.is_none(),
         }
@@ -157,6 +245,12 @@ impl Approval {
         match event {
             Event::Open(opening) => {
                 let last = self.open.take();
+                let same = last.as_ref().is_some_and(|last| {
+                    last.computer == opening.computer
+                        && last.id == opening.id
+                        && last.names.computers.this_vault == opening.names.computers.this_vault
+                });
+                let was_transfer = last.as_ref().is_some_and(OpenCard::transfer_rules);
                 let signing = last.and_then(|mut open| {
                     open.end_prompt(turn);
                     open.signing
@@ -171,7 +265,10 @@ impl Approval {
                 if let Some(news) = known {
                     open.vault_says(news.round, news.stage, turn);
                 }
-                if let Some(signing) = signing {
+                if let Some(signing) = signing
+                    && (!was_transfer && !open.transfer_rules()
+                        || was_transfer && open.transfer_rules() && same)
+                {
                     // For the same question the caller sees no change, so it doesn't send another `Event::Signing`.
                     open.may_sign(signing, turn);
                 }
@@ -191,6 +288,10 @@ impl Approval {
                     open.is_in_back = self.is_in_back;
                     if !is_in_front {
                         open.clear_field(turn);
+                        if open.transfer_rules() {
+                            open.end_prompt(turn);
+                            open.transfer.queued_yes = None;
+                        }
                     }
                     // The second key signs only what is on the screen, and it may have waited for that.
                     open.second_key_goes_on(turn);
@@ -211,6 +312,37 @@ impl Approval {
                     return;
                 };
                 let sent = self.sent.remove(place);
+                if sent.transfer == Some(TransferSend::Allow) {
+                    let open = self
+                        .open
+                        .as_mut()
+                        .filter(|open| open.computer == sent.computer && open.id == sent.id);
+                    let terminal = match &end {
+                        crate::Answered::Answered(bytes, age) => match reply::answered(bytes) {
+                            reply::Meaning::Recorded { card, .. } => {
+                                let unnamed = phone_signed::Place::default();
+                                let place =
+                                    open.as_ref().map_or(&unnamed, |open| &open.names.computers);
+                                Card::read_transfer(&card, place).map(|card| (card, *age))
+                            }
+                            _ => None,
+                        },
+                        _ => None,
+                    };
+                    let not_sent = matches!(end, crate::Answered::NotSent);
+                    let result = turn.transfers.ended(
+                        number,
+                        not_sent,
+                        terminal.as_ref().map(|(card, _)| card),
+                    );
+                    if let Some(open) = open {
+                        let terminal = terminal
+                            .zip(result)
+                            .map(|((card, age), result)| (card, age, result));
+                        open.transfer_allow_answered(not_sent, terminal, turn);
+                    }
+                    return;
+                }
                 if sent.is_tapped && reply::refuses_a_tap(&end) {
                     let card = (sent.computer.clone(), sent.id.clone());
                     self.take_no_tap.insert(card);
@@ -219,12 +351,31 @@ impl Approval {
                     && open.computer == sent.computer
                     && open.id == sent.id
                 {
+                    if sent.transfer.is_some() {
+                        open.transfer_answered(&sent, end, turn);
+                        return;
+                    }
+                    if open.transfer_rules() {
+                        return;
+                    }
                     open.takes_no_tap |= has_refused(&self.take_no_tap, open);
                     if let Some(repeat) = open.repeat_field(&sent, &end, turn) {
                         self.sent.push(repeat);
                     } else {
                         open.answered(&sent, end, turn);
                     }
+                }
+                return;
+            }
+            Event::ConnectionEnded => {
+                turn.transfers.disconnect();
+                if let Some(open) = &mut self.open {
+                    if open.transfer_rules() {
+                        open.transfer_disconnected(turn);
+                    } else {
+                        open.transfer_supersede();
+                    }
+                    open.connection_ended();
                 }
                 return;
             }
@@ -275,12 +426,18 @@ impl Approval {
             Event::Worktrees { version, on } => open.tick(version, on, turn),
             Event::Listed(listed) => open.listed(&listed, turn),
             Event::Came(came) => open.came(&came, turn),
-            Event::Read(number, end) => open.was_read(number, end, turn),
+            Event::Read(number, end) => {
+                self.sent.extend(open.was_read(number, end, turn));
+                self.sent.retain(|sent| {
+                    sent.transfer != Some(TransferSend::Allow)
+                        || turn.transfers.numbered(sent.number).is_some()
+                });
+            }
             Event::LookAgain => open.look_again(turn),
             Event::TextCame(number, end) => open.text_came(number, end, turn),
             Event::TextWasRead(number) => open.text_was_read(number),
             Event::RowsWereRead(number) => open.rows_were_read(number),
-            Event::ConnectionEnded => open.connection_ended(),
+            Event::ConnectionEnded => {}
             Event::Names(names) => open.is_named(names, turn),
             Event::Tick
             | Event::Open(_)

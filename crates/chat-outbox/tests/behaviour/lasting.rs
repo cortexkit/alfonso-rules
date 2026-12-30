@@ -8,7 +8,7 @@ use chat_outbox::{
 };
 
 use crate::support::{
-    App, AsId, DAY, HOUR, MINUTE, OK, SECOND, busy, done, id_in, refused, replied, sent, studio,
+    App, AsId, DAY, HOUR, MINUTE, OK, SECOND, busy, done, guarded, refused, replied, sent, studio,
 };
 
 impl App {
@@ -342,8 +342,8 @@ fn a_message_that_its_chat_lists_as_undelivered_says_why() {
         app.has_taken("m1");
         app.shows(&[("m1", recorded_entry(raw))]);
         assert_eq!(app.why("m1"), why);
-        let again = sent(&app.wants_again("m1", "n1")[1..]);
-        assert_eq!(id_in(&again), "n1".as_id());
+        app.offers_retry_at(studio());
+        guarded(&app.wants_again("m1", "n1"), "m1", "n1");
     }
     // Older lists could end a message for a cause that now keeps it. There are no samples of those ends.
     let refused = |by| Why::Refused { by, until: None };
@@ -384,15 +384,16 @@ fn a_message_that_its_chat_lists_as_undelivered_says_why() {
     for (entry, why, can_go_again) in cases {
         let mut app = App::at_studio();
         app.has_taken("m1");
-        let entry: serde_json::Value = serde_json::from_str(entry).expect("JSON");
+        let mut entry: serde_json::Value = serde_json::from_str(entry).expect("JSON");
+        entry["state"] = serde_json::json!("unsent");
         let shows = Shows::read("refused", entry.as_object().expect("an entry"));
         app.shows(&[("m1", shows)]);
         assert_eq!(app.why("m1"), why, "{entry}");
+        app.offers_retry_at(studio());
         assert_eq!(app.offers("m1").send_again, can_go_again, "{entry}");
         if can_go_again {
             // The computer keeps the end under the old id.
-            let again = sent(&app.wants_again("m1", "n1")[1..]);
-            assert_eq!(id_in(&again), "n1".as_id());
+            guarded(&app.wants_again("m1", "n1"), "m1", "n1");
         }
     }
 }
@@ -504,22 +505,17 @@ fn a_file_for_a_folder_that_is_gone_stops_the_message_like_a_send() {
     assert!(app.offers("m1").send_again);
 }
 
-/// An undelivered message stays on its chat's list until somebody takes it back, and only the old id says that this one has gone again.
 #[test]
-fn the_id_of_a_listed_message_stays_for_longer_than_two_days() {
-    for is_deleted in [true, false] {
-        let mut app = App::at_studio();
-        app.has_taken("m1");
-        let shows = Shows::Refused(chat_outbox::Unsent::default());
-        app.shows(&[("m1", shows)]);
-        if is_deleted {
-            app.does(Event::Delete("m1".as_id()));
-        } else {
-            app.wants_again("m1", "n1");
-        }
-        app.starts_again(59 * DAY);
-        assert!(app.outbox.settled_ids().contains(&"m1".as_id()));
-        app.waits(DAY + HOUR);
-        assert_eq!(app.outbox.settled_ids(), []);
-    }
+fn the_id_of_an_explicitly_deleted_refusal_stays_for_cleanup() {
+    let mut app = App::at_studio();
+    app.has_taken("m1");
+    app.shows(&[("m1", Shows::Refused(chat_outbox::Unsent::default()))]);
+    let id = "m1".as_id();
+    app.does(Event::Delete(id.clone()));
+    app.starts_again(59 * DAY);
+    assert!(app.disk.contains_key(&id));
+    assert!(app.outbox.is_settled(&id));
+    app.waits(DAY + HOUR);
+    assert!(!app.disk.contains_key(&id));
+    assert!(!app.outbox.is_settled(&id));
 }

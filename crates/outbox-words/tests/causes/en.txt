@@ -1,0 +1,91 @@
+Waiting, end alone, key
+  Fonso: Waiting for an account | Anthropic doesn’t accept your key. Save a new key. Alfonso keeps trying until <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Waiting for an account | Anthropic doesn’t accept your key. Save a new key. Alfonso keeps trying until <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Waiting, end alone, stopping
+  Fonso: Waiting for an account | Chat Views is stopping. Alfonso keeps trying until <at 1800000120000>.
+  room: Waiting for an account | The Fonso’s account is at its usage limit. Alfonso keeps trying until <at 1800000120000>.
+
+Waiting, next first, key
+  Fonso: Waiting for an account | Anthropic doesn’t accept your key. Save a new key. Next try: <at 1800000060000>.
+    [Step(OpenSignIns)]
+  room: Waiting for an account | Anthropic doesn’t accept your key. Save a new key. Next try: <at 1800000060000>.
+    [Step(OpenSignIns)]
+
+Waiting, busy, unknown
+  Fonso: Den isn’t ready | Chat Views is missing a permission. Alfonso keeps trying until <at 1800000120000>.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den isn’t ready | Agent Coordination is missing a permission. Alfonso keeps trying until <at 1800000120000>.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Waiting, reply paused, key
+  Fonso: Paused | Anthropic doesn’t accept your key. Save a new key. Your message goes out when the reply goes on.
+    [Step(OpenSignIns)]
+  room: Paused | Anthropic doesn’t accept your key. Save a new key. Your message goes out when the reply goes on.
+    [Step(OpenSignIns)]
+
+Waiting for the service, stopping
+  Fonso: Den isn’t ready | Chat Views is stopping. The message sends as soon as it can.
+  room: Den isn’t ready | Agent Coordination has a problem. The message sends as soon as it can.
+    > prefrontal: module_stopping (service)
+
+Waiting for the service, key
+  Fonso: Den isn’t ready | Anthropic doesn’t accept your key. Save a new key. The message sends as soon as it can.
+    [Step(OpenSignIns)]
+  room: Den isn’t ready | Anthropic doesn’t accept your key. Save a new key. The message sends as soon as it can.
+    [Step(OpenSignIns)]
+
+Waiting for the service, unknown
+  Fonso: Den isn’t ready | Chat Views is missing a permission. The message sends as soon as it can.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Den isn’t ready | Agent Coordination is missing a permission. The message sends as soon as it can.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, key
+  Fonso: Couldn’t be sent | Anthropic doesn’t accept your key. Save a new key.
+    [Step(OpenSignIns)]
+  room: Couldn’t be sent | Anthropic doesn’t accept your key. Save a new key.
+    [Step(OpenSignIns)]
+
+Stopped, stopping
+  Fonso: Couldn’t be sent | Chat Views is stopping. Try again when it starts.
+  room: Couldn’t be sent | Agent Coordination has a problem.
+    > prefrontal: module_stopping (service)
+
+Stopped, unknown
+  Fonso: Couldn’t be sent | Chat Views is missing a permission.
+    > occipital: moon_is_full (permission)
+    > phase: "full"
+  room: Couldn’t be sent | Agent Coordination is missing a permission.
+    > prefrontal: moon_is_full (permission)
+    > phase: "full"
+
+Stopped, two
+  Fonso: Didn’t reach Rowan | This message didn’t reach the model. Chat Views is stopping. Send it again.
+  room: Didn’t reach The Lantern | This message didn’t reach the model. Chat Views is stopping. Send it again.
+
+Stopped after refusals, key
+  Fonso: Didn’t reach Rowan | Anthropic doesn’t accept your key. Save a new key.
+    [Step(OpenSignIns)]
+  room: Didn’t reach The Lantern | Anthropic doesn’t accept your key. Save a new key.
+    [Step(OpenSignIns)]
+
+Stopped after refusals, stopping
+  Fonso: Didn’t reach Rowan | Chat Views is stopping. Try again when it starts.
+  room: Didn’t reach The Lantern | The Fonso’s account is at its usage limit.
+
+Stopped until a time, key
+  Fonso: Didn’t reach Rowan | Anthropic doesn’t accept your key. Save a new key. You can send the message again after <at 1800000120000>.
+    [Step(OpenSignIns)]
+  room: Didn’t reach The Lantern | Anthropic doesn’t accept your key. Save a new key. You can send the message again after <at 1800000120000>.
+    [Step(OpenSignIns)]
+
+Stopped until a time, stopping
+  Fonso: Didn’t reach Rowan | Chat Views is stopping. You can send the message again after <at 1800000120000>.
+  room: Didn’t reach The Lantern | The Fonso’s account is at its usage limit. You can send the message again after <at 1800000120000>.

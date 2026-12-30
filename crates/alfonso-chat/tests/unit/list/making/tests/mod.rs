@@ -95,6 +95,7 @@ pub(in crate::list) fn setting() -> Setting {
         waits_for: "Alma".into(),
         takes_back: true,
         withdraws_waiting: false,
+        retries_unsent: false,
         addressee: Party::Alfonso {
             name: "Alma".into(),
             id: None,

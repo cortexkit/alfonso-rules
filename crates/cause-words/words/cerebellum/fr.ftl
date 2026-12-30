@@ -159,15 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
 shared_permissions_paused = { $computer ->
-        [here] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
-        [unnamed] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur l’ordinateur concerné tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
-       *[other] Les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur { $computer } tant que toutes vos révocations ne lui sont pas parvenues. Vos Fonsos vous redemandent donc votre approbation.
+        [here] Cet ordinateur vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
+        [unnamed] L’ordinateur concerné vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
+       *[other] { $computer } vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
     }
-    .help = { $computer ->
-        [here] Si cela continue, vérifiez que cet ordinateur est en ligne.
-        [unnamed] Si cela continue, vérifiez que l’ordinateur est en ligne.
-       *[other] Si cela continue, vérifiez que { $computer } est en ligne.
-    }
+    .help = Si cela dure plus de quelques minutes, vérifiez votre connexion.
 email_still_handed_over = Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car Apple Mail est encore occupé par un e-mail.
     .help = { $computer ->
         [here] Si cela dure plus de quelques minutes, quittez Mail sur cet ordinateur, puis ouvrez-le à nouveau.
@@ -619,7 +615,7 @@ allow_mouse_in_app = { $app ->
  }
 allow_on_listed_sites_for_a_while = Autoriser pendant { $time } au maximum sur les sites web indiqués ci-dessous
 allow_on_public_sites_for_a_while = Autoriser sur tous les sites web publics pendant { $time } au maximum
-allow_on_sites_for_a_while = Autoriser pendant { $time } au maximum, sans les sous-domaines : { $sites }
+allow_on_sites_for_a_while = Autoriser pendant { $time } au maximum sur ces sites uniquement (sans les sous-domaines) : { $sites }
 allow_this_call_once = Autoriser une fois, uniquement pour cette action
 allow_this_takeover_once = Autoriser une fois le contrôle de votre souris et de votre clavier, uniquement pour cette action
 allow_until_app_closes = Autoriser jusqu’à la fermeture de l’application
@@ -650,21 +646,21 @@ always_allow_on_sites = { $where ->
     [this_computer] { $domains ->
         [missing] { $sites ->
             [missing] Toujours autoriser (uniquement sur cet ordinateur) sur ces sites web
-           *[other] Toujours autoriser (uniquement sur cet ordinateur), sans les sous-domaines : { $sites }
+           *[other] Toujours autoriser (uniquement sur cet ordinateur) sur ces sites uniquement (sans les sous-domaines) : { $sites }
         }
        *[other] { $sites ->
-            [missing] Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : { $domains }
-           *[other] Toujours autoriser (uniquement sur cet ordinateur), avec tous les sous-domaines : { $domains } ; sans les sous-domaines : { $sites }
+            [missing] Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : { $domains }
+           *[other] Toujours autoriser (uniquement sur cet ordinateur) sur ces sites (avec tous les sous-domaines) : { $domains } ; sur ces sites uniquement (sans les sous-domaines) : { $sites }
         }
     }
    *[unsaid] { $domains ->
         [missing] { $sites ->
             [missing] Toujours autoriser sur ces sites web
-           *[other] Toujours autoriser, sans les sous-domaines : { $sites }
+           *[other] Toujours autoriser sur ces sites uniquement (sans les sous-domaines) : { $sites }
         }
        *[other] { $sites ->
-            [missing] Toujours autoriser, avec tous les sous-domaines : { $domains }
-           *[other] Toujours autoriser, avec tous les sous-domaines : { $domains } ; sans les sous-domaines : { $sites }
+            [missing] Toujours autoriser sur ces sites (avec tous les sous-domaines) : { $domains }
+           *[other] Toujours autoriser sur ces sites (avec tous les sous-domaines) : { $domains } ; sur ces sites uniquement (sans les sous-domaines) : { $sites }
         }
     }
  }
@@ -686,9 +682,9 @@ ask_for_more_website_access = { $browser ->
    *[yours] Votre Chrome
  } : { $access ->
     [edit] { $public ->
-        [none] passer à « Modifier » ?
-        [browse] passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Naviguer » sur tous les sites web publics ?
-       *[edit] passer à « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
+        [none] étendre l’accès au niveau « Modifier » ?
+        [browse] étendre l’accès au niveau « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Naviguer » sur tous les sites web publics ?
+       *[edit] étendre l’accès au niveau « Modifier » sur les sites web indiqués sur cette carte, ou autoriser « Modifier » sur tous les sites web publics ?
      }
    *[full] { $public ->
         [none] passer à « Accès complet au site », y compris les formulaires de connexion et de paiement ?
@@ -730,9 +726,9 @@ ask_to_use_profiles_here = Utiliser les profils du navigateur des Fonsos à leur
 before_clearing = Avant cela
 block_email = Bloquer l’envoi d’e-mails
 block_email_anywhere = Bloquer l’envoi d’e-mails avec Apple Mail depuis n’importe quel compte
-block_email_anywhere_to = Bloquer l’envoi d’e-mails à { $to } avec Apple Mail depuis n’importe quel compte
-block_email_anywhere_to_anyone = Bloquer l’envoi d’e-mails à tout destinataire avec Apple Mail depuis n’importe quel compte
-block_email_anywhere_to_domain = Bloquer l’envoi d’e-mails à tout destinataire du domaine { $domain } avec Apple Mail depuis n’importe quel compte
+block_email_anywhere_to = Bloquer l’envoi d’e-mails avec Apple Mail depuis n’importe quel compte à { $to }
+block_email_anywhere_to_anyone = Bloquer l’envoi d’e-mails avec Apple Mail depuis n’importe quel compte à tout destinataire
+block_email_anywhere_to_domain = Bloquer l’envoi d’e-mails avec Apple Mail depuis n’importe quel compte à tout destinataire du domaine { $domain }
 block_email_from_this_account = Bloquer l’envoi d’e-mails depuis ce compte
 browser = Navigateur
 browser_checks = { $programs ->
@@ -815,7 +811,7 @@ may_sign_you_out_elsewhere = Certains sites web n’acceptent qu’une session �
 may_submit_forms = Le Fonso peut soumettre les formulaires suivants : { WORDS($forms, -cerebellum-forms) }.
 mouse_by_identifier = Utiliser votre souris dans l’application { $app }
 mouse_control_in_app = { $app ->
-    [missing] Contrôle de la souris dans une application dont le nom est illisible
+    [missing] Contrôle de la souris dans une application sans nom lisible
    *[other] Contrôle de la souris dans { $app }
  }
 mouse_in_app_covers = { $app ->
@@ -845,7 +841,7 @@ opened_after_sign_in = Page ouverte après la connexion
 original_email = E-mail d’origine
 other_browsers = Autres navigateurs
 other_programs_can_change_it = D’autres programmes peuvent modifier les fichiers de cette application.
-permission_catching_up = Pas encore en vigueur : cet ordinateur est encore en train de se synchroniser avec vos autres ordinateurs. D’ici là, votre accord est demandé.
+permission_catching_up = Cette autorisation est temporairement suspendue pendant que cet ordinateur vérifie si des changements ont eu lieu.
 privacy = Confidentialité
 profiles_affected = Profils concernés
 public_sites_ask_again = Le Fonso a besoin d’une approbation distincte pour les actions que le navigateur reconnaît comme un enregistrement, un envoi, une publication ou l’envoi d’un formulaire.

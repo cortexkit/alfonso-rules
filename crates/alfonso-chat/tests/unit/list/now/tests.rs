@@ -217,12 +217,25 @@ fn the_turn_that_a_new_model_would_change_is_the_one_that_runs() {
         run_id: running.clone(),
         resets_at_ms,
     };
-    assert_eq!(turn(&limit), waits(Some(90)));
+    assert_eq!(turn(&limit), waits(None));
     let named = paused(json!({
         "runId": "r1", "state": "active",
-        "awaits": {"party": "runner", "reason": "account_limit", "sinceMs": 1, "nextMs": 80},
+        "awaits": {
+            "party": "runner", "reason": "account_limit", "sinceMs": 1, "nextMs": 80,
+            "poolReset": {"accounts": 2, "resetsAtMs": 120, "limitWindow": "five_hour"}
+        },
     }));
-    assert_eq!(turn(&named), waits(Some(80)));
+    assert_eq!(turn(&named), waits(None));
+    let desk = Desk::of(&named);
+    assert_eq!(
+        desk.now
+            .ending_run()
+            .unwrap()
+            .account_limit_reset()
+            .unwrap()
+            .resets_at_ms(),
+        120
+    );
     let unnamed = paused(json!({"runId": "r1", "state": "paused", "reason": "account_limit"}));
     assert_eq!(turn(&unnamed), waits(None));
     // Another model doesn't help against a limit of the person's own.
@@ -258,6 +271,28 @@ fn stop_everything_is_a_separate_choice_from_stopping_the_turn() {
     }
 }
 
+#[test]
+fn a_watch_can_withdraw_guarded_retry_without_closing_the_chat() {
+    let opening = fixture!("chat-list-retry-unsent-v2/opening.json");
+    let changed = fixture!("chat-list-retry-unsent-v2/changed.json");
+    let mut desk = Desk::new();
+    desk.held.opened(&serde_json::from_str(opening).unwrap());
+    desk.take(Some(RECEIVED));
+    assert_eq!(desk.now.sender.as_ref().unwrap().retry_unsent, Some(true));
+    desk.held.noticed(&serde_json::from_str(changed).unwrap());
+    assert!(desk.take(Some(RECEIVED)));
+    let sender = desk.now.sender.as_ref().unwrap();
+    assert_eq!(sender.retry_unsent, Some(false));
+    assert!(sender.steers());
+    // The older sender is a separate opening at revision 4, not a rollback
+    // of the current watch, which already delivered revision 5.
+    let older = fixture!("chat-list-retry-unsent-v2/older.json");
+    let mut desk = Desk::new();
+    desk.held.opened(&serde_json::from_str(older).unwrap());
+    desk.take(Some(RECEIVED));
+    assert_eq!(desk.now.sender.as_ref().unwrap().retry_unsent, None);
+}
+
 /// What a chat may do and which model answers, all in one recorded state.
 #[test]
 fn a_recorded_state_that_names_everything_is_read_whole() {
@@ -273,6 +308,7 @@ fn a_recorded_state_that_names_everything_is_read_whole() {
         modes: vec!["steer".into(), "idle_start".into()],
         promote: false,
         take_back: false,
+        retry_unsent: None,
     };
     assert_eq!(now.sender, Some(sender));
     let model = now.model.as_ref().expect("the next message's model");

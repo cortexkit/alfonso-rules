@@ -1359,6 +1359,7 @@ programs_changed = { $computer ->
     .short = Geri yükleme sırasında programlar değişti
     .help = Geri yüklemeyi geri alın, sonra yeni bir plan hazırlayın.
 
+remove_lost_computer = Kaybolan bilgisayarın “Bilgisayarlar” listesinde olup olmadığını kontrol edin. Listedeyse hesabınızdan kaldırın.
 remove_lost_unavailable = { -cortexkit } uygulamasının bu sürümü, geri yükleme sırasında kayıp bilgisayarı hesabınızdan kaldıramıyor.
     .short = Kayıp bilgisayar geri yükleme sırasında kaldırılamıyor
     .help = Önce kayıp bilgisayarı hesabınızdan kaldırın, sonra yeniden başlayın.

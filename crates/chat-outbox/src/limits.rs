@@ -89,5 +89,13 @@ pub(crate) const CLOCK_WAS_SET: Millis = MINUTE;
 /// others before it leaves.
 pub(crate) const ANSWER: Millis = 5 * MINUTE;
 
+/// So long after the press on "Send again" the request may still leave for the first time. If the app was closed in between and the
+/// computer doesn't offer it again until then, the refused message is offered as it was before the press.
+pub(crate) const RETRY_LEAVES: Millis = 5 * MINUTE;
+
+/// So long a retry whose answer got lost holds back the later messages of its chat while the computer doesn't offer to
+/// look for the receipt. It only does that while somebody has the chat open.
+pub(crate) const RETRY_HOLDS: Millis = MINUTE;
+
 /// **Guard.** No span in a record is longer than this, whatever its bytes say.
 pub(crate) const LONGEST: Millis = 60 * DAY;

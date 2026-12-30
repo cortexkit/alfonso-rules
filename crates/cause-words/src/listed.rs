@@ -62,6 +62,8 @@ steps! {
     OpenAutomations "open_automations",
     /// Repairing the room that the refused request was about. No value names the room, because the app knows it from its request.
     RepairRoom "repair_room",
+    /// The account's computer list. A restore can leave the person to identify the lost computer.
+    OpenComputers "open_computers",
 }
 
 /// The name under which a sentence finds the computer that it's about. No list has to name it, because the app knows it.

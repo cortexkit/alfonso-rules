@@ -28,6 +28,9 @@ bus_unreachable
     without duration: Otomasyonlar olay alamıyor.
         help: Denemeye devam ediyor. Bazı olaylar geç gelebilir veya artık işe yaramayacak kadar eski olabilir.
 
+computer_replaced
+    all: Bu bilgisayarın yerini başka bir bilgisayar aldığı için bu otomasyon duraklatıldı.
+
 event_reader_retrying
     all: Otomasyonlar yeniden olay almaya çalışıyor. Bazı otomasyonlar geç başlayabilir.
         help: Bazı olaylar geldiğinde artık işe yaramayacak kadar eski olabilir.
@@ -155,6 +158,24 @@ restore_automations_paused
     count 1000000: Geri yüklemeden sonra 1000000 otomasyon duraklatılmış durumda. Böylece önce onlara bakabilirsiniz.
         help: Siz yeniden açana kadar duraklatılmış kalırlar.
 
+restore_changed
+    all: Son baktığınızdan beri bir değişiklik oldu. Tekrar kontrol edin.
+
+restore_folder_needed
+    all: Geri yüklenen bilgisayarda proje klasörünü yeniden seçin.
+
+restore_not_verified
+    all: Geri yüklenen bilgisayar bu otomasyonu doğrulayamadı.
+
+restore_package_unconfirmed
+    all: Geri yüklenen bilgisayar aynı pakete sahip olduğunu doğrulayamadı.
+
+restore_permission_needed
+    all: Bu otomasyon için geri yüklenen bilgisayarda izin gerekiyor.
+
+restore_reminder_missed
+    all: Bu hatırlatma kontrol edilecekler listesinde. Tekrar çalışmayacak.
+
 restore_reminders_due
     all: Geri yüklemeden önce 2 hatırlatmanın zamanı gelmişti, ama size hiç ulaşmamış olabilirler.
         help: Birini yeniden istemeden önce hangilerinin size ulaştığına bakın.
@@ -182,6 +203,16 @@ restore_reminders_unfinished
 restore_stage_failed
     all: Yedekten alınan kopya hazırlanamadı. Önceden var olan hiçbir şey değişmedi.
         help: Diskin çalıştığından ve boş yeri olduğundan emin olun, sonra yeniden deneyin.
+
+restore_swap_failed
+    all: Otomasyonlar geri yüklenen verilerin taşınmasını tamamlayamadı.
+        help: Geri yüklemeyi geri alın. Gerekirse geri alma işlemini tekrarlayabilirsiniz.
+
+restore_time_ended
+    all: Bu otomasyonun bitiş tarihi geçti.
+
+restore_undo_pending
+    all: Yeni bir geri yükleme için önceki geri alma işleminin tamamlanması gerekiyor.
 
 run_cancelled
     all: Çalıştırma iptal edildi. Bazı adımlar tamamlanmış olabilir.

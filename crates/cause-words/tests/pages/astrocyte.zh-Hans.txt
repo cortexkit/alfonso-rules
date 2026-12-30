@@ -183,6 +183,13 @@ extra_run (label)
 extra_step (label)
     all: 仅限这个步骤的额外支出
 
+images (value)
+    all: 2 张图片
+    count 0: 0 张图片
+    count 1: 1 张图片
+    count 5: 5 张图片
+    count 1000000: 1000000 张图片
+
 limit_amount (sentence)
     all: 你的每日限额为 20 USD。
     period month: 你的每月限额为 20 USD。
@@ -216,11 +223,32 @@ limit_used (sentence)
     period month, scope project: 这个项目的每月限额 20 USD 已用完。
     period month, scope alfonso: 这个 Fonso 的每月限额 20 USD 已用完。
 
-make_for (sentence)
-    all: 要花 20 USD 生成“model.json”吗？
+make_images (sentence)
+    all: 要生成 2 张图片吗？
+    count 0: 要生成 0 张图片吗？
+    count 1: 要生成 1 张图片吗？
+    count 5: 要生成 5 张图片吗？
+    count 1000000: 要生成 1000000 张图片吗？
 
-make_output (sentence)
-    all: 要生成“model.json”吗？
+make_music (sentence)
+    all: 要生成 2 段音乐吗？
+    count 0: 要生成 0 段音乐吗？
+    count 1: 要生成 1 段音乐吗？
+    count 5: 要生成 5 段音乐吗？
+    count 1000000: 要生成 1000000 段音乐吗？
+
+make_speech (sentence)
+    all: 要把文字转换成语音吗？
+
+make_transcript (sentence)
+    all: 要把录音中说的内容转写成文字吗？
+
+make_videos (sentence)
+    all: 要生成 2 个视频吗？
+    count 0: 要生成 0 个视频吗？
+    count 1: 要生成 1 个视频吗？
+    count 5: 要生成 5 个视频吗？
+    count 1000000: 要生成 1000000 个视频吗？
 
 media_allowance (label)
     all: 媒体总预算
@@ -239,6 +267,9 @@ media_balance (value)
 media_cost (value)
     all: 预计 20 USD，为此将预留 20 USD
 
+media_length (value)
+    all: 1:30
+
 media_limit (label)
     all: 每日总限额
     period month: 每月总限额
@@ -252,11 +283,29 @@ media_limit (label)
 media_reservation (sentence)
     all: 预计费用为 20 USD，为此将预留 20 USD。
 
+media_size (value)
+    all: 2 × 2
+    height 0: 2 × 0
+    height 1: 2 × 1
+    height 5: 2 × 5
+    height 1000000: 2 × 1000000
+    width 0: 0 × 2
+    width 1: 1 × 2
+    width 5: 5 × 2
+    width 1000000: 1000000 × 2
+
 media_title (title)
     all: 要允许媒体支出吗？
 
 model (label)
     all: 模型
+
+music_pieces (value)
+    all: 2 段音乐
+    count 0: 0 段音乐
+    count 1: 1 段音乐
+    count 5: 5 段音乐
+    count 1000000: 1000000 段音乐
 
 need_approval (label)
     all: 需要批准的原因
@@ -325,6 +374,20 @@ search_resume (sentence)
 search_waiting (sentence)
     all: 如果请求这次搜索的程序仍在等待，选择“允许一次”就会运行这次搜索。
 
+speech_clips (value)
+    all: 2 段语音
+    count 0: 0 段语音
+    count 1: 1 段语音
+    count 5: 5 段语音
+    count 1000000: 1000000 段语音
+
+spoken_characters (value)
+    all: 2 个字符
+    count 0: 0 个字符
+    count 1: 1 个字符
+    count 5: 5 个字符
+    count 1000000: 1000000 个字符
+
 step_cost (sentence)
     all: 下一个步骤可能要花费 20 USD。
 
@@ -336,3 +399,17 @@ step_over_limit (title)
 
 tracker (label)
     all: “支出跟踪”
+
+transcripts (value)
+    all: 2 份转写文本
+    count 0: 0 份转写文本
+    count 1: 1 份转写文本
+    count 5: 5 份转写文本
+    count 1000000: 1000000 份转写文本
+
+videos (value)
+    all: 2 个视频
+    count 0: 0 个视频
+    count 1: 1 个视频
+    count 5: 5 个视频
+    count 1000000: 1000000 个视频

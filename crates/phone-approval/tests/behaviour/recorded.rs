@@ -65,7 +65,6 @@ fn bare(page: &Page, who: Who, what: What, options: Vec<Offer>) -> Page {
         state: State::Open { without: None },
         place: Place::On("studio".to_owned()),
         who: Some(who),
-        request_calls_itself: None,
         filed_by: None,
         what: Some(what.into()),
         end: End::Never,

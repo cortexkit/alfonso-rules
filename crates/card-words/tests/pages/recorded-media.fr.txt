@@ -1,0 +1,141 @@
+=== image
+
+Autoriser une dépense pour des médias ?
+
+Créer 2 images ? Cette demande pourrait coûter $0.00000025. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 2 images, 512 × 512, image/png
+    Fournisseur | fixture-provider
+    Modèle | fixture-model
+    Coût | $0.00000025
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== video
+
+Autoriser une dépense pour des médias ?
+
+Créer 1 vidéo ? Cette demande pourrait coûter $0.0000005. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 1 vidéo, 4 seconds, 1280 × 720, video/mp4
+    Fournisseur | fixture-provider
+    Modèle | fixture-model
+    Coût | $0.0000005
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== speech
+
+Autoriser une dépense pour des médias ?
+
+Convertir le texte en parole ? Cette demande pourrait coûter $0.0000005. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 1 clip vocal, 4 caractères, audio/wav
+    Fournisseur | fixture-provider
+    Modèle | fixture-model
+    Coût | $0.0000005
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== transcription
+
+Autoriser une dépense pour des médias ?
+
+Transcrire ce qui est dit dans l’enregistrement ? Cette demande pourrait coûter $0.00000125. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 2 seconds
+    Fournisseur | fixture-provider
+    Modèle | fixture-model
+    Coût | $0.00000125
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== music
+
+Autoriser une dépense pour des médias ?
+
+Créer 2 morceaux de musique ? Cette demande pourrait coûter $1.00. Aucun budget médias n’est défini. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 2 morceaux de musique
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | $1.00
+    Pourquoi une approbation est nécessaire | Aucun budget médias n’est défini.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== allowances
+
+Autoriser une dépense pour des médias ?
+
+Transcrire ce qui est dit dans l’enregistrement ? Coût estimé : $2.00. Montant à réserver pour cette demande : $3.00. Cela dépasserait un budget médias. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 1 transcription, 2 seconds
+    Fournisseur | fixture-provider
+    Modèle | fixture-model
+    Coût | Coût estimé : $2.00 ; montant à réserver : $3.00
+    Pourquoi une approbation est nécessaire | Cela dépasserait un budget médias.
+    Budget transcription du projet | Limite $1.00 ; restant $1.00
+    Budget médias global | Limite $1.00 ; restant $1.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.
+
+
+=== limit
+
+Autoriser une dépense pour des médias ?
+
+Créer 1 vidéo ? Cette demande pourrait coûter $2.00. Cela dépasserait une limite de dépenses. L’autoriser une fois ?
+
+« Suivi des dépenses »
+
+    Résultat | 1 vidéo, 4 seconds
+    Fournisseur | example-provider
+    Modèle | example-model
+    Coût | $2.00
+    Pourquoi une approbation est nécessaire | Cela dépasserait une limite de dépenses.
+    Limite quotidienne du projet | Limite $1.00 ; restant $1.00
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+Sans approbation, la demande reste bloquée.

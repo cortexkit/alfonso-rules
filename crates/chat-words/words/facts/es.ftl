@@ -67,15 +67,37 @@ chat_unsupported = Este chat funciona en un servidor que esta aplicación no pue
 chat_not_kept = Este chat ya no se conserva.
 chat_archived = El Fonso { $agent } está archivado.
 chat_unlocking = Este chat todavía se está desbloqueando tras un reinicio. Se volverá a intentar automáticamente.
-chat_not_backed_up = Faltan los mensajes de este chat en este equipo. Tampoco están en la copia de seguridad.
-chat_restoring = Este chat se está recuperando de la copia de seguridad.
-chat_restore_folder = { $path ->
-    [missing] Este chat volverá cuando se elija su carpeta en este equipo.
-   *[other] Este chat volverá cuando se elija su carpeta en este equipo. Carpeta anterior: { $path }.
+chat_not_backed_up = { $computer ->
+     [here] Faltan los mensajes de este chat en este equipo. Tampoco están en la copia de seguridad.
+     [unnamed] Faltan los mensajes de este chat en ese equipo. Tampoco están en la copia de seguridad.
+    *[other] Faltan los mensajes de este chat en { $computer }. Tampoco están en la copia de seguridad.
 }
-chat_restore_in_use = El equipo del que salió la copia de seguridad todavía usa este chat. El chat volverá aquí unos minutos después de que { -cortexkit } se detenga allí.
+chat_restoring = Este chat se está recuperando de la copia de seguridad.
+chat_restore_folder = { $computer ->
+     [here] { $path ->
+            [missing] Este chat volverá cuando se elija su carpeta en este equipo.
+           *[other] Este chat volverá cuando se elija su carpeta en este equipo. Carpeta anterior: { $path }.
+        }
+     [unnamed] { $path ->
+             [missing] Este chat volverá cuando se elija su carpeta en ese equipo.
+            *[other] Este chat volverá cuando se elija su carpeta en ese equipo. Carpeta anterior: { $path }.
+        }
+    *[other] { $path ->
+             [missing] Este chat volverá cuando se elija su carpeta en { $computer }.
+            *[other] Este chat volverá cuando se elija su carpeta en { $computer }. Carpeta anterior: { $path }.
+        }
+}
+chat_restore_in_use = { $computer ->
+     [here] El equipo del que salió la copia de seguridad todavía usa este chat. El chat volverá aquí unos minutos después de que { -cortexkit } se detenga allí.
+     [unnamed] El equipo del que salió la copia de seguridad todavía usa este chat. El chat volverá unos minutos después de que { -cortexkit } se detenga en el equipo original.
+    *[other] El equipo del que salió la copia de seguridad todavía usa este chat. El chat volverá a { $computer } unos minutos después de que { -cortexkit } se detenga en el equipo original.
+}
 chat_restore_retrying = { -cortexkit } todavía no ha podido recuperar este chat de la copia de seguridad. Lo sigue intentando.
-chat_restore_needs_owner = Este chat se puede leer aquí, pero en este equipo todavía nadie se hace cargo de su cuenta.
+chat_restore_needs_owner = { $computer ->
+     [here] Este chat se puede leer aquí, pero en este equipo todavía nadie se hace cargo de su cuenta.
+     [unnamed] Este chat se puede leer aquí, pero en ese equipo todavía nadie se hace cargo de su cuenta.
+    *[other] Este chat se puede leer aquí, pero en { $computer } todavía nadie se hace cargo de su cuenta.
+}
 host_note_interrupted = Detuviste la respuesta anterior.
 host_note_tool_interrupted = Detuviste la respuesta durante una llamada a una herramienta.
 host_note_continued_after_interruption = La respuesta se cortó, así que se le pidió al Fonso que continuara.
@@ -317,6 +339,19 @@ account_limit = { $window ->
     [credit] Sin respuesta: la cuenta del Fonso se quedó sin saldo.
    *[other] Sin respuesta: la cuenta del Fonso ha alcanzado su límite de uso.
 }
+pool_reset_today = El próximo restablecimiento del límite de una cuenta fue a las { $clock }.
+pool_reset_past = El próximo restablecimiento del límite de una cuenta fue el { $reset_day } a las { $clock }.
+pool_reset_soon = Próximo restablecimiento del límite de una cuenta en menos de un minuto.
+pool_reset_minutes = Próximo restablecimiento del límite de una cuenta en { NUMBER($minutes) } min.
+pool_reset_hours = { $minutes ->
+    [0] Próximo restablecimiento del límite de una cuenta en { NUMBER($hours) } h, a las { $clock }.
+   *[other] Próximo restablecimiento del límite de una cuenta en { NUMBER($hours) } h { NUMBER($minutes) } min, a las { $clock }.
+}
+pool_reset_days = { $days ->
+    [one] Próximo restablecimiento del límite de una cuenta en { $days } día, el { $reset_day } a las { $clock }.
+   *[other] Próximo restablecimiento del límite de una cuenta en { $days } días, el { $reset_day } a las { $clock }.
+}
+
 account_reset_today = Ya se restableció: { $clock }.
 account_reset_past = Ya se restableció: { $reset_day }, { $clock }.
 account_reset_soon = Se restablece en menos de un minuto.
@@ -354,18 +389,31 @@ send_hold_line = { $until ->
     [restore] Esperando a que se restaure el chat
    *[other] Esperando la respuesta anterior
 }
-send_hold_vault = Está bloqueada o todavía se está iniciando en el equipo del Fonso. Tu mensaje se enviará automáticamente cuando la bóveda esté lista.
+send_hold_vault = { $computer ->
+     [here] Está bloqueada o todavía se está iniciando en el equipo del Fonso. Tu mensaje se enviará automáticamente cuando la bóveda esté lista.
+     [unnamed] La «{ -credential-vault }» de ese equipo está bloqueada o todavía se está iniciando. Tu mensaje se enviará cuando la bóveda esté lista.
+    *[other] La «{ -credential-vault }» de { $computer } está bloqueada o todavía se está iniciando. Tu mensaje se enviará cuando la bóveda esté lista.
+}
 send_hold_auth = { $hold_form ->
     [part] la última respuesta de este Fonso está en pausa hasta que su sesión o su clave de API vuelva a funcionar
-   *[sentence] La última respuesta de este Fonso está en pausa hasta que su sesión o su clave de API vuelva a funcionar.
+   *[sentence] { $fonso ->
+             [missing] La última respuesta de este Fonso está en pausa hasta que su sesión o su clave de API vuelva a funcionar.
+            *[other] La última respuesta de { $fonso } está en pausa hasta que su sesión o su clave de API vuelva a funcionar.
+        }
 }
 send_hold_account = { $hold_form ->
     [part] la última respuesta de este Fonso está en pausa hasta que una cuenta para modelos tenga margen
-   *[sentence] La última respuesta de este Fonso está en pausa hasta que una cuenta para modelos tenga margen.
+   *[sentence] { $fonso ->
+             [missing] La última respuesta de este Fonso está en pausa hasta que una cuenta para modelos tenga margen.
+            *[other] La última respuesta de { $fonso } está en pausa hasta que una cuenta para modelos tenga margen.
+        }
 }
 send_hold_spending = { $hold_form ->
     [part] un límite de gasto mantiene en pausa la última respuesta de este Fonso
-   *[sentence] Un límite de gasto mantiene en pausa la última respuesta de este Fonso.
+   *[sentence] { $fonso ->
+             [missing] Un límite de gasto mantiene en pausa la última respuesta de este Fonso.
+            *[other] Un límite de gasto mantiene en pausa la última respuesta de { $fonso }.
+        }
 }
 send_hold_spend_check = { $hold_form ->
     [part] la última respuesta de este Fonso está en espera hasta que se puedan comprobar tus gastos
@@ -377,15 +425,24 @@ send_hold_spending_unsettled = { $hold_form ->
 }
 send_hold_tool = { $hold_form ->
     [part] la última respuesta de este Fonso está en espera de una aprobación
-   *[sentence] La última respuesta de este Fonso está en espera de una aprobación.
+   *[sentence] { $fonso ->
+             [missing] La última respuesta de este Fonso está en espera de una aprobación.
+            *[other] La última respuesta de { $fonso } está en espera de una aprobación.
+        }
 }
 send_hold_restart = { $hold_form ->
     [part] la última respuesta de este Fonso continuará después de un reinicio
-   *[sentence] La última respuesta de este Fonso continuará después de un reinicio.
+   *[sentence] { $fonso ->
+             [missing] La última respuesta de este Fonso continuará después de un reinicio.
+            *[other] La última respuesta de { $fonso } continuará después de un reinicio.
+        }
 }
 send_hold_unknown = { $hold_form ->
     [part] la última respuesta de este Fonso está en pausa
-   *[sentence] La última respuesta de este Fonso está en pausa.
+   *[sentence] { $fonso ->
+             [missing] La última respuesta de este Fonso está en pausa.
+            *[other] La última respuesta de { $fonso } está en pausa.
+        }
 }
 read_refused_permission = { $item ->
     [missing] Este equipo no permitió que esta aplicación leyera este chat.

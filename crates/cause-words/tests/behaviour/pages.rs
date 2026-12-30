@@ -14,6 +14,36 @@ use serde_json::{Map, Value, json};
 
 use crate::{history, questions, told_when};
 
+/// Connected Devices trims the name to fit the English prompt. Other languages must keep
+/// that same name, including any ellipsis, within the system's 200-character limit.
+#[test]
+fn a_hub_question_fits_with_the_whole_name_sent_by_the_computer() {
+    let mut over = Vec::new();
+    for (choice, limit) in [("rejoin", 128), ("leave", 111)] {
+        for target in ["山".repeat(limit), format!("{}…", "a".repeat(limit - 1))] {
+            let input =
+                json!({"code":"choose_computer_hub", "values":{"choice":choice,"target":target}});
+            let Text::Phrase(source) = Text::from_json(&input).unwrap() else {
+                unreachable!()
+            };
+            for language in Language::ALL {
+                let reader = Reader {
+                    language,
+                    names: &(),
+                };
+                let line =
+                    shown(&phrase(&source, "callosum", Some(&Where::Here), &reader).unwrap());
+                assert!(line.contains(&target), "{language:?}: {line}");
+                let length = line.chars().count();
+                if length > 200 {
+                    over.push((choice, language, length));
+                }
+            }
+        }
+    }
+    assert!(over.is_empty(), "{over:?}");
+}
+
 #[test]
 fn an_unknown_device_is_never_described_as_this_computer() {
     for kind in [
@@ -46,6 +76,62 @@ fn an_unknown_device_is_never_described_as_this_computer() {
                     );
                 }
             }
+        }
+    }
+}
+
+#[test]
+fn next_try_keeps_the_time_for_the_device_and_disappears_when_due() {
+    let at = 1_700_000_999_000;
+    for language in Language::ALL {
+        let line = |next| cause_words::next_try(language, next, at - 1);
+        assert!(line(None).is_none());
+        assert!(line(Some(at - 1)).is_none());
+        assert!(line(Some(at - 2)).is_none());
+        let next = line(Some(at)).unwrap();
+        assert_eq!(next.language, language);
+        assert!(
+            matches!(next.pieces.as_slice(), [Piece::Words(_), Piece::Time { at: time, form: TimeForm::Moment }, ..] if *time == at)
+        );
+    }
+}
+
+#[test]
+fn a_new_model_wait_reason_never_asks_for_a_paid_choice() {
+    let asked = Asked {
+        module: "prefrontal",
+        changes: false,
+        same_again: false,
+        on: Where::Here,
+    };
+    for language in Language::ALL {
+        // An older computer only sends the stored code, which decides nothing and is never shown.
+        let older = json!({"code":"task_waits_for_model", "group":"wait", "values":{"reason":"paid_choice"}});
+        let line = |reason: &str| {
+            let entry = json!({"code":"task_waits_for_model", "group":"wait", "values":{"reason":"a_stored_code","waits_for":reason}});
+            let told = told_when(language, &entry, &asked);
+            assert!(told.is_known);
+            assert_eq!(told.says.language, language);
+            let text = shown(&told.says);
+            assert!(!text.contains(reason));
+            text
+        };
+        let other = line("a_future_reason");
+        assert_eq!(other, line("another_future_reason"));
+        assert_eq!(other, shown(&told_when(language, &older, &asked).says));
+        let lines = [
+            line("paid_choice"),
+            line("concurrency_full"),
+            line("routing_outage"),
+            other,
+        ];
+        assert_eq!(
+            lines.iter().collect::<BTreeSet<_>>().len(),
+            4,
+            "{language:?}"
+        );
+        if language == Language::English {
+            assert_eq!(lines[3], "Waits for a model.");
         }
     }
 }
@@ -112,7 +198,7 @@ fn all_sentences_read_as_they_did() {
 fn aft_pages_keep_the_released_causes_phrases_and_commands() {
     let list = CauseList::parse(include_str!("../../words/aft/causes.json")).unwrap();
     assert_eq!(list.causes.len(), 68);
-    assert_eq!(list.phrases.len(), 45);
+    assert_eq!(list.phrases.len(), 47);
     let commands = [
         ("bubblewrap_install_apt", "sudo apt install bubblewrap"),
         ("bubblewrap_install_dnf", "sudo dnf install bubblewrap"),
@@ -166,7 +252,7 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 352);
+        assert_eq!(list.causes.len(), 353);
         assert!(
             list.causes
                 .iter()
@@ -175,13 +261,34 @@ fn module(module: &str, language: Language) -> String {
     }
     let backup_and_restore = module == "engram";
     if backup_and_restore {
+        let retired: Vec<_> = list
+            .causes
+            .iter()
+            .filter(|cause| cause.retired)
+            .map(|cause| cause.code.as_str())
+            .collect();
+        assert_eq!(
+            retired,
+            [
+                "archive_ticket_unknown",
+                "backup_retired_list_unavailable",
+                "capture_halted",
+                "job_cancelled",
+                "restore_database_check_problem",
+                "restore_origin_unknown",
+                "restore_prepared_expectation_missing",
+            ]
+        );
         assert_eq!(
             list.causes.iter().filter(|cause| !cause.retired).count(),
-            92
+            86
         );
     }
     let mut page = String::new();
-    for cause in list.causes.iter().filter(|cause| !cause.retired) {
+    // Keep checking existing translations even after retirement. The older list-unavailable code never had one.
+    for cause in list.causes.iter().filter(|cause| {
+        !cause.retired || (backup_and_restore && cause.code != "backup_retired_list_unavailable")
+    }) {
         let _ = writeln!(page, "{}", cause.code);
         let mut before = BTreeSet::new();
         let mut samples = if backup_and_restore {
@@ -191,6 +298,14 @@ fn module(module: &str, language: Language) -> String {
         };
         if module == "aft" && cause.code == "settings_invalid_jsonc" {
             samples.push(("without path or line".to_owned(), Map::new(), Where::Here));
+        }
+        if module == "prefrontal" && cause.code == "task_waits_for_model" {
+            for reason in ["paid_choice", "concurrency_full", "routing_outage"] {
+                let mut values = Map::new();
+                values.insert("reason".into(), json!(reason));
+                values.insert("waits_for".into(), json!(reason));
+                samples.push((reason.to_owned(), values, Where::Here));
+            }
         }
         let ck_updated = module == "ck"
             && matches!(
@@ -471,6 +586,16 @@ fn general(language: Language) -> String {
         let _ = writeln!(page, "    {}", shown(&command_title(language, &on)));
     }
     let _ = writeln!(page, "\nlink_title\n    {}", shown(&link_title(language)));
+    for reason in [
+        "admin_left",
+        "app_removed",
+        "moved",
+        "disconnected",
+        "ended",
+    ] {
+        let line = cause_words::github_ended(language, "acme", Some(reason)).unwrap();
+        let _ = writeln!(page, "\ngithub_{reason}\n    {}", shown(&line));
+    }
     page
 }
 
@@ -757,6 +882,7 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
             ]
         }
         ValueType::Name if value.name == "code" => one(json!("4F7K-92QD")),
+        ValueType::Name if value.name == "effort" => one(json!("xhigh")),
         ValueType::Name => one(json!("model.json")),
         ValueType::Names => [
             (vec!["a.txt", "b.txt", "c.txt"], 3),

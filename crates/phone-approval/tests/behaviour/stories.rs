@@ -117,6 +117,7 @@ fn words(page: &Page) -> String {
                 Ending::Expired => "expired".to_owned(),
                 Ending::Withdrawn => "withdrawn".to_owned(),
                 Ending::AccessAdded => "access added".to_owned(),
+                Ending::ApprovalRecorded => "approval recorded".to_owned(),
             };
             format!("{how} by {:?}", settled.by)
         }

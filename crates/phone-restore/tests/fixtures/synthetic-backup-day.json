@@ -1,0 +1,26 @@
+[
+  {
+    "case": "synthetic backup day on the run",
+    "status": {
+      "run": {"state": "running", "backup_made_at_ms": 1704002400000, "started_at_ms": 1704800000000}
+    },
+    "expected": 1704002400000
+  },
+  {
+    "case": "synthetic malformed backup day",
+    "status": {
+      "run": {"state": "running", "backup_made_at_ms": "1704002400000", "started_at_ms": 1704800000000}
+    },
+    "expected": null
+  },
+  {
+    "case": "synthetic missing backup day on the run",
+    "status": {
+      "backup_made_at_ms": 1704002400000,
+      "run": {"state": "running", "started_at_ms": 1704800000000},
+      "todo": {"run": "checklist", "backup_made_at_ms": 1704002400000, "rows": []},
+      "recent": [{"backup_made_at_ms": 1704002400000}]
+    },
+    "expected": null
+  }
+]

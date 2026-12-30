@@ -15,6 +15,7 @@ bus_unreachable = { $duration ->
        *[other] « { -automations } » n’arrive plus à recevoir d’événements depuis { $duration }.
     }
     .help = Les essais se poursuivent. Certains événements arriveront peut-être en retard ou seront trop anciens pour servir.
+computer_replaced = Cette automatisation est en pause, car cet ordinateur a été remplacé.
 event_reader_retrying = « { -automations } » essaie à nouveau de recevoir des événements. Certaines automatisations démarreront peut-être en retard.
     .help = Certains événements seront peut-être trop anciens pour servir quand ils arriveront.
 flow_change_unknown = « { -automations } » n’a pas pu déterminer si la modification a été appliquée.
@@ -126,8 +127,18 @@ restore_reminders_unfinished = { $count ->
         [1] Vérifiez si vous l’avez reçu avant de le redemander.
        *[other] Vérifiez lesquels vous avez reçus avant d’en redemander un.
     }
+restore_changed = Il y a eu un changement depuis votre dernière consultation. Vérifiez à nouveau.
+restore_folder_needed = Sélectionnez à nouveau le dossier du projet sur l’ordinateur restauré.
+restore_not_verified = L’ordinateur restauré n’a pas pu vérifier cette automatisation.
+restore_package_unconfirmed = L’ordinateur restauré n’a pas pu confirmer qu’il disposait du même paquet.
+restore_permission_needed = Cette automatisation nécessite une autorisation sur l’ordinateur restauré.
+restore_reminder_missed = Ce rappel figure sur la liste des rappels à vérifier. Il ne sera pas exécuté à nouveau.
+restore_time_ended = La date de fin de cette automatisation est passée.
+restore_undo_pending = L’annulation d’une restauration précédente doit se terminer avant qu’une nouvelle restauration puisse commencer.
 restore_stage_failed = La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
     .help = Vérifiez que le disque fonctionne et qu’il reste de l’espace libre, puis réessayez.
+restore_swap_failed = « { -automations } » n’a pas pu terminer le déplacement des données restaurées.
+    .help = Annulez la restauration. Vous pouvez répéter l’annulation si nécessaire.
 run_cancelled = L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.
 run_engine_mismatch = Cette exécution ne peut pas continuer, car le programme qui s’en charge a changé.
 run_failed = L’exécution a échoué. Certaines étapes sont peut-être déjà terminées.

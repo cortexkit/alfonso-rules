@@ -12,11 +12,17 @@ The contract is in the Approvals [requester](https://github.com/cortexkit/cingul
 
 `media-spending-v1/` has five of its requests about generated media, recorded before it sent words with them. `tests/media_spending.rs` gives them the words that their facts call for, and the English that the title and the labels of the limits have today.
 
+`spending-media-words-v1/` has eight recorded filings from Spending Tracker. Seven carry translations and one keeps the older English form. The translated question states the price separately. The Output row can include dimensions and a format that only the original request records. `tests/recorded_media.rs` checks both against the supplied facts and compares the remaining fields to the filed English.
+
 `returned-computer-card-v2/` is from Connected Devices: the requests of a computer that is back in the account, and the answers to them.
 
-`notice-words-v1/` is from Agent Coordination 0.1.3 (the tag `v0.1.3` of its repository, `test-vectors/`): 43 rows of its list of notices, two alerts with their opened contents, and the notices of a room. Its own README says how they were recorded. `tests/notices.rs` names the texts whose English isn't yet what their words say.
+`notice-words-v1/` contains the Agent Coordination 0.1.11 recordings: 52 rows from the notice list, two alerts with their opened contents, and the notices of a room. Its README explains how they were recorded. `tests/notices.rs` compares the recorded English with the text rendered from the supplied facts.
 
 `approvals-cards-v1/` has 12 whole cards that Approvals writes itself, as an app gets them: a file, a folder or a command that somebody asks for, a folder that macOS keeps closed, and a command outside the sandbox. They come from the same generator as `card-words-v1/cards.json`, in its later version for Approvals 0.89.0. The reason and the text for no answer belong to the module that asks and are `"as_written"` here. The words are in `cause-words/words/cingulate`, and `tests/pages/approvals-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/approvals-cards.json`.
+
+`sandbox-escape-v1.8/asked-each-time.json` matches `test-vectors/sandbox-escape-v1/asked-each-time.json` in `cingulate` v0.95.0 (`f2daef80`).
+It shows why a command can be allowed only once. The longer example joins this note to a sentence with an invented code,
+so the whole card must stay in English.
 
 `sandbox-escape-v1.5/` has two files of the folder `test-vectors/sandbox-escape-v1` of the Approvals repository, as they were before the tag `sandbox-escape-v1.5`: `always.json` with the answer that lasts for some programs, and `partly-read.json` with a command that couldn't be read in full.
 
@@ -33,11 +39,13 @@ These six folders are recordings of Approvals 0.90.0, copied before the Approval
 
 In `card-words-v1.1` the asking module has filed its reasons with phrases that were invented for the recording. No list has them, so `tests/approvals_cards.rs` reads them as `"as_written"`. The older recordings stay, because cards of the older version still come.
 
-`permission-rows/` has one invented row for each kind of permission that a service keeps, as it serves them for the page of the permissions: `aft.json` is Agent Foundational Toolkit’s, for its version after 0.76.0, `prefrontal.json` is Agent Coordination’s own list, for its version after 0.1.3, and `plexus.json` is a whole reply of Service Connections with 95 rows, for its version 0.1.7 and before that was released. Three of these have no `words` on purpose and stay English: a name that was cut, a bot whose name nobody knows, and a row with too many repositories. `tests/rows.rs` reads each of them in every language.
+`permission-rows/` contains example replies for the Permissions page. `aft.json` comes from Agent Foundational Toolkit after 0.76.0 and `prefrontal.json` from Agent Coordination after 0.1.3. `plexus.json` is the `list.json` recording that Service Connections 0.1.12 published under the tag `permission-words-v1.1`. Three of its 95 rows intentionally omit `words` and stay in English: a shortened name, an unnamed bot and a row with too many repositories. `tests/rows.rs` reads each row in every language.
 
 `browser-cards-v1/` has 80 cards of Browser and Computer Use as Approvals sends them, for its version after 0.2.0, built from its commit `b53af3958` before that was public. 79 have `words`. `websites-too-many.json` has none on purpose: it names more than 20 sites, and an app would say “and 3 more” where the person has to see what they allow. The words are in `cause-words/words/cerebellum`, and `tests/pages/browser-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/browser-cards.json`.
 
-`browser-cards-v2/` has the 82 cards recorded for Browser and Computer Use 0.3.0. The earlier cards are kept unchanged; `tests/filings/browser-cards-v1-differences.json` lists exactly where their recorded English differs from the current wording. In both recordings, the card with too many sites has no `words` member, so the app shows the original English and the full list of sites. `browser-permission-rows-v1/rows.json` records 30 rows from the same version's permission list, including which sites and forms a permission covers and why some permissions are not in effect yet.
+`browser-cards-v2/` has the 82 cards recorded for Browser and Computer Use 0.3.0. The earlier cards are kept unchanged; `tests/filings/browser-cards-v1-differences.json` lists exactly where their recorded English differs from the current wording. In both recordings, the card with too many sites has no `words` member, so the app shows the original English and the full list of sites.
+
+`browser-permission-rows-v1/rows.json` records 30 Browser and Computer Use permissions. Three are on hold while the computer checks for changes. Their explanations apply even when the person has only one computer.
 
 `answer-history-words-v1/` and `answer-history-v1.5/` are replies of the history of answers, for the version of Approvals after 0.90.0 and before that was public. Their `SHA256SUMS` begin with `e7f39cfa` and `3e59d66d`; the second also names two files without entries, which aren't here: refusals and an empty history. Permissions that ended before their words were kept have none and stay English. `tests/entries.rs` reads every entry.
 

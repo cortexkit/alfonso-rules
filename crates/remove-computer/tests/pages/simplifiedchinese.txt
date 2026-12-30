@@ -1,0 +1,312 @@
+before the service answered
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  busy   移除
+  close  保留
+
+the service didn’t answer
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   你的账户没有回应，因此现在无法移除。
+  button 再试一次
+  close  保留
+
+the question
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   移除后，你的设备都无法再批准新设备。
+  button 移除
+  close  保留
+
+something changed
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   你的账户有变动。请重新阅读。
+  line   移除后，你的设备都无法再批准新设备。
+  busy   移除
+  close  保留
+
+too late
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   用时太长，因此没有移除任何内容。你仍可以移除。
+  line   移除后，你的设备都无法再批准新设备。
+  busy   移除
+  close  保留
+
+unknown
+  title  无法确定 Laptop 是否已移除
+  text   你的账户没有回应。请再试一次，不会重复移除。
+  button 再试一次
+  close  关闭
+
+removed
+  title  Laptop 已从你的账户中移除
+  text   它已断开与你其他设备的连接。
+  others 其他连接
+  others 电脑上的 Alfonso 或旧版 CortexKit 可能在你的账户中有自己的连接。只有当某个连接属于 Laptop 时才移除它。
+  others 移除…
+  keys   更换那台电脑上的密钥和密码
+  keys   拿到这台电脑的人可能会使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”中。
+  keys   打开“登录与密钥”
+  close  完成
+
+removed, some devices don’t know it yet
+  title  Laptop 已从你的账户中移除
+  text   它已断开与你其他设备的连接。已关机的设备会在重新连接时得知。
+  others 其他连接
+  others 电脑上的 Alfonso 或旧版 CortexKit 可能在你的账户中有自己的连接。只有当某个连接属于 Laptop 时才移除它。
+  others 移除…
+  keys   更换那台电脑上的密钥和密码
+  keys   拿到这台电脑的人可能会使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”中。
+  keys   打开“登录与密钥”
+  close  完成
+
+one entry
+  title  Laptop 的连接已移除
+  text   它的另一个条目可能仍在你的账户中。请在电脑上使用“ck account”查看。
+  others 其他连接
+  others 电脑上的 Alfonso 或旧版 CortexKit 可能在你的账户中有自己的连接。只有当某个连接属于 Laptop 时才移除它。
+  others 移除…
+  keys   更换那台电脑上的密钥和密码
+  keys   拿到这台电脑的人可能会使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”中。
+  keys   打开“登录与密钥”
+  close  完成
+
+gone
+  title  Laptop 已不在这个列表中
+  text   它的另一个条目可能仍在你的账户中。请在电脑上使用“ck account”查看。
+  close  关闭
+
+a phone
+  title  这部手机无法移除它
+  text   请在你的电脑上移除手机。
+  close  关闭
+
+too many
+  title  Laptop 未被移除
+  text   尝试次数过多。请稍后再试一次。
+  close  关闭
+
+no key
+  title  Laptop 未被移除
+  text   这部手机暂时还不能为你的账户批准任何操作。
+  close  关闭
+
+this phone was removed
+  title  Laptop 未被移除
+  text   这部手机已从你的账户中移除。
+  close  关闭
+
+refused
+  title  Laptop 未被移除
+  text   你的账户拒绝了这个操作。
+  close  关闭
+
+1 Fonsos
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+      -  Cedar。它在那台电脑上工作，以后不会再显示在这个应用中。
+  amber  如果移除，以下内容会丢失
+  line   移除后，你的设备都无法再批准新设备。
+  button 移除
+  close  保留
+
+2 Fonsos
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+      -  Cedar 和 Mae。它们在那台电脑上工作，以后不会再显示在这个应用中。
+  line   移除后，你的设备都无法再批准新设备。
+  button 移除
+  close  保留
+
+3 Fonsos
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+      -  Cedar、Mae 和 Juniper。它们在那台电脑上工作，以后不会再显示在这个应用中。
+  line   移除后，你的设备都无法再批准新设备。
+  button 移除
+  close  保留
+
+6 Fonsos
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+      -  Cedar、Mae 和另外 4 个 Fonso。它们在那台电脑上工作，以后不会再显示在这个应用中。
+  line   移除后，你的设备都无法再批准新设备。
+  button 移除
+  close  保留
+
+four keys
+  title  Laptop 已从你的账户中移除
+  text   它已断开与你其他设备的连接。
+  others 其他连接
+  others 电脑上的 Alfonso 或旧版 CortexKit 可能在你的账户中有自己的连接。只有当某个连接属于 Laptop 时才移除它。
+  others 移除…
+  keys   更换那台电脑上的密钥和密码
+  keys   拿到这台电脑的人可能会使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”中。
+      - OpenAI: API 密钥
+      - Google: 登录
+      - sudo: Studio 上的密码
+      - build-key: 供 Fonso 使用的 API 密钥
+      ?  这个列表可能不完整。也请检查你的其他电脑。
+  keys   打开列表
+  close  完成
+
+seven keys
+  title  Laptop 已从你的账户中移除
+  text   它已断开与你其他设备的连接。
+  others 其他连接
+  others 电脑上的 Alfonso 或旧版 CortexKit 可能在你的账户中有自己的连接。只有当某个连接属于 Laptop 时才移除它。
+  others 移除…
+  keys   更换那台电脑上的密钥和密码
+  keys   拿到这台电脑的人可能会使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”中。
+      - OpenAI: API 密钥
+      - Google: 登录
+      - sudo: Studio 上的密码
+      +  另外 4 项
+      ?  这个列表可能不完整。也请检查你的其他电脑。
+  keys   打开列表
+  close  完成
+
+the list
+  title  需要更换的密钥和密码
+  text   这些曾保存在 Laptop 上。拿到那台电脑的人也许能使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”。
+      -  OpenAI
+         API 密钥
+         尚未更换
+      -  Google
+         登录
+         尚未更换
+      -  sudo
+         Studio 上的密码
+         尚未更换
+      -  build-key
+         供 Fonso 使用的 API 密钥
+         尚未更换
+      -  shop.example.com
+         网站登录信息
+         尚未更换
+      -  ssh
+         一台电脑上的密码
+         尚未更换
+      -  deploy-key
+         尚未更换
+  text   这个列表可能不完整。也请检查你的其他电脑。
+  button 删除这个列表
+  card   有 7 个密钥和密码需要更换
+         曾保存在 Laptop 上。
+
+the list
+  title  需要更换的密钥和密码
+  text   这些曾保存在 Laptop 上。拿到那台电脑的人也许能使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”。
+      x  OpenAI
+         API 密钥
+         已更换
+      -  Google
+         登录
+         尚未更换
+      -  sudo
+         Studio 上的密码
+         尚未更换
+      -  build-key
+         供 Fonso 使用的 API 密钥
+         尚未更换
+      -  shop.example.com
+         网站登录信息
+         尚未更换
+      -  ssh
+         一台电脑上的密码
+         尚未更换
+      -  deploy-key
+         尚未更换
+  text   这个列表可能不完整。也请检查你的其他电脑。
+  button 删除这个列表
+  card   有 6 个密钥和密码需要更换
+         曾保存在 Laptop 上。
+
+the list
+  title  需要更换的密钥和密码
+  text   这些曾保存在 Laptop 上。拿到那台电脑的人也许能使用它们。请到提供它们的公司逐一更换，然后把新的保存到“登录与密钥”。
+      x  OpenAI
+         API 密钥
+         已更换
+      x  Google
+         登录
+         已更换
+      x  sudo
+         Studio 上的密码
+         已更换
+      x  build-key
+         供 Fonso 使用的 API 密钥
+         已更换
+      x  shop.example.com
+         网站登录信息
+         已更换
+      x  ssh
+         一台电脑上的密码
+         已更换
+      -  deploy-key
+         尚未更换
+  text   这个列表可能不完整。也请检查你的其他电脑。
+  button 删除这个列表
+  card   有 1 个密钥和密码需要更换
+         曾保存在 Laptop 上。
+
+Text: 你把这台电脑弄丢、卖掉或送人了吗？那就也从你的账户中移除它。这样会断开它与你其他设备的连接。
+Button: 从你的账户中移除…
+Unpaired: 不再拥有这台电脑了？
+UnpairedLink: 从你的账户中移除…

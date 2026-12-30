@@ -11,6 +11,7 @@ mark_automation = 自动化
 mark_ask = 给你的问题
 mark_command = 命令
 mark_notice = 提示
+mark_mail = 新邮件
 delivery_woken = { $clock ->
     [missing] 被唤醒
    *[other] { $clock } 被唤醒

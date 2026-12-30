@@ -2,9 +2,15 @@ Only the titles, on a phone, from Studio
 
 Key Guard, Studio bilgisayarında kapatıldı
 Key Guard, Studio bilgisayarından kaldırıldı
+Mara için seçilen persona artık Studio bilgisayarında yüklü değil.
+Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
 Mara için sohbet başlamadı
 Mara için sohbet mesajları reddediyor
 Mara adlı Fonsonun kendi dosyaları hâlâ Studio bilgisayarında
+Mara arşivlendi, kendi dosyaları arşive alınmadı
+Mara taşındı, ama kendi dosyalarının bir kısmı Studio bilgisayarına kaydedilemedi
+Mara arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+Mara taşındı, kendi dosyalarının bir kısmı Studio bilgisayarında kaldı
 Mara taşındı, kendi dosyaları Studio bilgisayarında kaldı
 Mara, klasörünü onaylamanızı bekliyor
 Mara mesajları alamıyor
@@ -36,6 +42,8 @@ Claude Code, Mara için henüz hazır değil
 Mara, OpenCode 2 programında kalıyor
 Mesajınız Mara adlı Fonsoya ulaşmadı
 Mara için yazdığınız mesaj aslında ulaşmış
+Bazı sohbetler projelerinin klasörünü kaybetti
+Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
 CortexKit kayıtları daha eski bir zamana ait
 “Design review” odası artık yalnızca Studio bilgisayarında, tüm geçmişiyle birlikte
 “Design review” odası artık Studio bilgisayarında yok: kopyası yeniden oluşturulamadı
@@ -48,6 +56,14 @@ Ortak odalardaki mesajlar Studio bilgisayarından çıkamıyor
 “Design review” odasındaki mesajlar bekletiliyor
 “Design review” odası duraklatıldı
 “Design review” odasına artık mesaj gelmiyor: Studio diğer bilgisayarlarınızdan mesaj alamıyor
+İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+Juniper ve Moss şu anda Studio bilgisayarında mesaj alamıyor
+Bazı sohbetler projelerinin klasörünü kaybetti
+Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
+Mara arşivlendi, kendi dosyaları arşive alınmadı
+Mara arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+Mara taşındı, kendi dosyalarının bir kısmı Studio bilgisayarında kaldı
+Mara taşındı, ama kendi dosyalarının bir kısmı Studio bilgisayarına kaydedilemedi
 Mara, Claude Code programında kalıyor
 Mara, OpenCode programına geçerken yarı yolda kaldı
 OpenCode, Mara için henüz hazır değil
@@ -110,6 +126,45 @@ Key Guard, Studio bilgisayarından kaldırıldı
 Key Guard bir bilgisayardan kaldırıldı
     Mara, Sable, Wren ve 4 tane daha bu modüle ihtiyaç duyuyor ve modül geri gelene kadar onun kontrol ettiği araçları kullanamıyor. Diğer sohbetleriniz bu modül olmadan devam ediyor.
 
+=== fonso-persona-missing
+--- on that computer
+Mara için seçilen persona artık bu bilgisayarda yüklü değil.
+    Mara mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya Mara sayfasında başka bir persona seçin.
+
+--- on a phone, from Studio
+Mara için seçilen persona artık Studio bilgisayarında yüklü değil.
+    Mara mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya Mara sayfasında başka bir persona seçin.
+
+--- on a phone, from a computer without a name
+Mara için seçilen persona, bu Fonsonun çalıştığı bilgisayarda artık yüklü değil.
+    Mara mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya Mara sayfasında başka bir persona seçin.
+
+=== fonso-admission-waits
+--- on that computer
+Mara, Sable, Wren ve 4 tane daha şu anda bu bilgisayarda mesaj alamıyor
+    Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, CortexKit orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+
+--- on a phone, from Studio
+Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
+    Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, CortexKit orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren ve 4 tane daha şu anda bilgisayarlarınızdan birinde mesaj alamıyor
+    Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, CortexKit orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+
+=== fonso-chat-missing
+--- on that computer
+Mara, Sable, Wren ve 4 tane daha şu anda bu bilgisayarda mesaj alamıyor
+    Sohbet bilgisayarda yok ve sohbet olmadan kimse yanıt veremez. Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+
+--- on a phone, from Studio
+Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
+    Sohbet bilgisayarda yok ve sohbet olmadan kimse yanıt veremez. Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+
+--- on a phone, from a computer without a name
+Mara, Sable, Wren ve 4 tane daha şu anda bilgisayarlarınızdan birinde mesaj alamıyor
+    Sohbet bilgisayarda yok ve sohbet olmadan kimse yanıt veremez. Sohbeti içeren bir yedeği geri yükleyin veya iş için yeni bir Fonso işe alın.
+
 === fonso-chat-not-started
 --- on that computer
 Mara için sohbet başlamadı
@@ -134,6 +189,42 @@ Mara adlı Fonsonun kendi dosyaları hâlâ Studio bilgisayarında
 --- on a phone, from a computer without a name
 Mara adlı Fonsonun kendi dosyaları hâlâ bir bilgisayarda
     Mara emekli edildi, ama dosyaları silinmedi. Dosyaların bulunduğu klasör: /workspace/example. Saklamak istediklerinizi kopyalayın. Sonra klasörü silebilirsiniz.
+
+=== fonso-files-not-archived
+--- on that computer
+Mara arşivlendi, kendi dosyaları arşive alınmadı
+    Dosyalar hâlâ şu klasörde: /workspace/example. Arşivleme işlemi dosyaları silmez.
+
+=== fonso-files-not-written
+--- on that computer
+Mara taşındı, ama kendi dosyalarının bir kısmı bu bilgisayara kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 2 dosya atlandı: draft: one.md, aux.txt
+
+--- on a phone, from Studio
+Mara taşındı, ama kendi dosyalarının bir kısmı Studio bilgisayarına kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 2 dosya atlandı: draft: one.md, aux.txt
+
+--- on a phone, from a computer without a name
+Mara taşındı, ama kendi dosyalarının bir kısmı yeni bilgisayara kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 2 dosya atlandı: draft: one.md, aux.txt
+
+=== fonso-files-some-not-archived
+--- on that computer
+Mara arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+    Tüm dosyalar hâlâ şu klasörde: /workspace/example. Atlanan dosya: clip.mov
+
+=== fonso-files-some-stayed
+--- on that computer
+Mara taşındı, kendi dosyalarının bir kısmı bu bilgisayarda kaldı
+    Tüm dosyalar hâlâ şu klasörde: /workspace/example. 7 dosya atlandı: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from Studio
+Mara taşındı, kendi dosyalarının bir kısmı Studio bilgisayarında kaldı
+    Tüm dosyalar hâlâ şu klasörde: /workspace/example. 7 dosya atlandı: a.bin, b.bin, c.bin, d.bin, e.bin, …
+
+--- on a phone, from a computer without a name
+Mara taşındı, kendi dosyalarının bir kısmı eski bilgisayarda kaldı
+    Tüm dosyalar hâlâ şu klasörde: /workspace/example. 7 dosya atlandı: a.bin, b.bin, c.bin, d.bin, e.bin, …
 
 === fonso-files-stayed
 --- on that computer
@@ -388,6 +479,16 @@ Mara için yazdığınız mesaj aslında ulaşmış
 Mara için yazdığınız mesaj aslında ulaşmış
     Diğer bilgisayar mesajı zamanında almış, mesajı ileten bilgisayar ise bunu ancak şimdi öğrendi. Yeniden göndermeyin.
 
+=== project-folder-gone
+--- on that computer
+Bazı sohbetler projelerinin klasörünü kaybetti
+    /workspace/example klasörü projesinden çıkarıldı ve yerine başka bir klasör gelmedi. Orada çalışan Fonsolar ve hızlı sohbetler bekliyor. Devam edebilmeleri için bu klasörü projeye yeniden ekleyin.
+
+=== worker-folder-not-joined
+--- on that computer
+Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
+    Tüm dosyalar hâlâ şu klasörde: /workspace/checkouts/example. Her dakika otomatik olarak yeniden deneniyor. Kendiniz onarmak isterseniz projenin yeni klasörünü bir terminalde açıp şu komutu çalıştırın: git worktree repair
+
 === alert-with-words
 --- on that computer
 CortexKit kayıtları daha eski bir zamana ait
@@ -530,6 +631,70 @@ Ortak odalardaki mesajlar bir bilgisayarınızdan çıkamıyor
 
 --- on a phone, from a computer without a name
 “Design review” odasına artık mesaj gelmiyor: bir bilgisayar diğerlerinden mesaj alamıyor
+
+=== waiting-for-payment-choice
+--- on that computer
+İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+    Bu işi yapabilecek tek model, her kullanımında ücret ödediğiniz bir anahtar gerektiriyor. “Oturumlar ve anahtarlar” sayfasında Fonsoların bu anahtarı kullanıp kullanamayacağına karar verin. Onay vermediğiniz sürece iş bekleyecek.
+
+=== waiting-for-restored-chat
+--- on that computer
+Juniper ve Moss şu anda bu bilgisayarda mesaj alamıyor
+    CortexKit, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ederken mesajlar bekler.
+
+--- on a phone, from Studio
+Juniper ve Moss şu anda Studio bilgisayarında mesaj alamıyor
+    CortexKit, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ederken mesajlar bekler.
+
+--- on a phone, from a computer without a name
+Juniper ve Moss şu anda bilgisayarlarınızdan birinde mesaj alamıyor
+    CortexKit, geri yüklenen sohbeti onu yürüten programla birlikte kontrol ederken mesajlar bekler.
+
+=== project-folder-gone
+--- on that computer
+Bazı sohbetler projelerinin klasörünü kaybetti
+    /work/garden klasörü projesinden çıkarıldı ve yerine başka bir klasör gelmedi. Orada çalışan Fonsolar ve hızlı sohbetler bekliyor. Devam edebilmeleri için bu klasörü projeye yeniden ekleyin.
+
+=== worker-folder-not-joined
+--- on that computer
+Kod yazan bir yardımcı ajanın klasörü, taşınan projesine bağlı değil
+    Tüm dosyalar hâlâ şu klasörde: /work/copies/garden-1. Her dakika otomatik olarak yeniden deneniyor. Kendiniz onarmak isterseniz projenin yeni klasörünü bir terminalde açıp şu komutu çalıştırın: git worktree repair
+
+=== own-files-archive-none
+--- on that computer
+Mara arşivlendi, kendi dosyaları arşive alınmadı
+    Dosyalar hâlâ şu klasörde: /work/Mara. Arşivleme işlemi dosyaları silmez.
+
+=== own-files-archive-some
+--- on that computer
+Mara arşivlendi, kendi dosyalarının bir kısmı arşive alınmadı
+    Tüm dosyalar hâlâ şu klasörde: /work/Mara. Atlanan dosya: notes.txt
+
+=== own-files-move-some
+--- on that computer
+Mara taşındı, kendi dosyalarının bir kısmı bu bilgisayarda kaldı
+    Tüm dosyalar hâlâ şu klasörde: /work/Mara. 7 dosya atlandı: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Mara taşındı, kendi dosyalarının bir kısmı Studio bilgisayarında kaldı
+    Tüm dosyalar hâlâ şu klasörde: /work/Mara. 7 dosya atlandı: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Mara taşındı, kendi dosyalarının bir kısmı eski bilgisayarda kaldı
+    Tüm dosyalar hâlâ şu klasörde: /work/Mara. 7 dosya atlandı: notes.txt, draft.md, …
+
+=== own-files-move-not-written
+--- on that computer
+Mara taşındı, ama kendi dosyalarının bir kısmı bu bilgisayara kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 7 dosya atlandı: notes.txt, draft.md, …
+
+--- on a phone, from Studio
+Mara taşındı, ama kendi dosyalarının bir kısmı Studio bilgisayarına kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 7 dosya atlandı: notes.txt, draft.md, …
+
+--- on a phone, from a computer without a name
+Mara taşındı, ama kendi dosyalarının bir kısmı yeni bilgisayara kaydedilemedi
+    Tüm dosyalar, Mara adlı Fonsonun geldiği bilgisayarda hâlâ duruyor. 7 dosya atlandı: notes.txt, draft.md, …
 
 === change-not-possible-unknown-chat
 --- on that computer

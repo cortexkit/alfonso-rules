@@ -1,0 +1,312 @@
+before the service answered
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  busy   Entfernen
+  close  Behalten
+
+the service didn’t answer
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Dein Konto hat nicht geantwortet. Deshalb kann gerade nichts entfernt werden.
+  button Erneut versuchen
+  close  Behalten
+
+the question
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+something changed
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   In deinem Konto hat sich etwas geändert. Lies die Angaben noch einmal.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  busy   Entfernen
+  close  Behalten
+
+too late
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Das hat zu lange gedauert. Deshalb wurde nichts entfernt. Du kannst es immer noch tun.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  busy   Entfernen
+  close  Behalten
+
+unknown
+  title  Es ist nicht bekannt, ob Laptop entfernt wurde
+  text   Dein Konto hat nicht geantwortet. Versuch es noch einmal: Zweimal entfernen geht nicht.
+  button Erneut versuchen
+  close  Schließen
+
+removed
+  title  Laptop wurde aus deinem Konto entfernt
+  text   Die Verbindung zu deinen anderen Geräten ist getrennt.
+  others Andere Verbindungen
+  others Alfonso auf einem Computer oder eine ältere Version von CortexKit kann in deinem Konto eine eigene Verbindung haben. Entferne eine nur, wenn sie zu Laptop gehörte.
+  others Entfernen…
+  keys   Ändere die Schlüssel und Passwörter, die darauf waren
+  keys   Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+  keys   Anmeldungen und Schlüssel öffnen
+  close  Fertig
+
+removed, some devices don’t know it yet
+  title  Laptop wurde aus deinem Konto entfernt
+  text   Die Verbindung zu deinen anderen Geräten ist getrennt. Ausgeschaltete Geräte erfahren es, wenn sie sich wieder verbinden.
+  others Andere Verbindungen
+  others Alfonso auf einem Computer oder eine ältere Version von CortexKit kann in deinem Konto eine eigene Verbindung haben. Entferne eine nur, wenn sie zu Laptop gehörte.
+  others Entfernen…
+  keys   Ändere die Schlüssel und Passwörter, die darauf waren
+  keys   Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+  keys   Anmeldungen und Schlüssel öffnen
+  close  Fertig
+
+one entry
+  title  Die Verbindung von Laptop wurde entfernt
+  text   Der andere Eintrag kann noch in deinem Konto sein. Sieh auf einem Computer mit „ck account“ nach.
+  others Andere Verbindungen
+  others Alfonso auf einem Computer oder eine ältere Version von CortexKit kann in deinem Konto eine eigene Verbindung haben. Entferne eine nur, wenn sie zu Laptop gehörte.
+  others Entfernen…
+  keys   Ändere die Schlüssel und Passwörter, die darauf waren
+  keys   Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+  keys   Anmeldungen und Schlüssel öffnen
+  close  Fertig
+
+gone
+  title  Laptop ist nicht mehr in dieser Liste
+  text   Der andere Eintrag kann noch in deinem Konto sein. Sieh auf einem Computer mit „ck account“ nach.
+  close  Schließen
+
+a phone
+  title  Dieses Telefon kann das nicht entfernen
+  text   Ein Telefon entfernst du auf einem deiner Computer.
+  close  Schließen
+
+too many
+  title  Laptop wurde nicht entfernt
+  text   Es gab zu viele Versuche. Versuch es später noch einmal.
+  close  Schließen
+
+no key
+  title  Laptop wurde nicht entfernt
+  text   Dieses Telefon kann für dein Konto noch nichts genehmigen.
+  close  Schließen
+
+this phone was removed
+  title  Laptop wurde nicht entfernt
+  text   Dieses Telefon wurde aus deinem Konto entfernt.
+  close  Schließen
+
+refused
+  title  Laptop wurde nicht entfernt
+  text   Dein Konto hat das abgelehnt.
+  close  Schließen
+
+1 Fonsos
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+      -  Cedar. Dieser Fonso arbeitet auf dem Computer und wird in dieser App nicht mehr angezeigt.
+  amber  Das geht verloren, wenn du ihn entfernst
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+2 Fonsos
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+      -  Cedar und Mae. Sie arbeiten auf dem Computer und werden in dieser App nicht mehr angezeigt.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+3 Fonsos
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+      -  Cedar, Mae und Juniper. Sie arbeiten auf dem Computer und werden in dieser App nicht mehr angezeigt.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+6 Fonsos
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+      -  Cedar, Mae und 4 weitere. Sie arbeiten auf dem Computer und werden in dieser App nicht mehr angezeigt.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+four keys
+  title  Laptop wurde aus deinem Konto entfernt
+  text   Die Verbindung zu deinen anderen Geräten ist getrennt.
+  others Andere Verbindungen
+  others Alfonso auf einem Computer oder eine ältere Version von CortexKit kann in deinem Konto eine eigene Verbindung haben. Entferne eine nur, wenn sie zu Laptop gehörte.
+  others Entfernen…
+  keys   Ändere die Schlüssel und Passwörter, die darauf waren
+  keys   Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+      - OpenAI: API-Schlüssel
+      - Google: Anmeldung
+      - sudo: Passwort auf Studio
+      - build-key: API-Schlüssel für Fonsos
+      ?  Diese Liste ist vielleicht nicht vollständig. Sieh auch auf deinen anderen Computern nach.
+  keys   Liste öffnen
+  close  Fertig
+
+seven keys
+  title  Laptop wurde aus deinem Konto entfernt
+  text   Die Verbindung zu deinen anderen Geräten ist getrennt.
+  others Andere Verbindungen
+  others Alfonso auf einem Computer oder eine ältere Version von CortexKit kann in deinem Konto eine eigene Verbindung haben. Entferne eine nur, wenn sie zu Laptop gehörte.
+  others Entfernen…
+  keys   Ändere die Schlüssel und Passwörter, die darauf waren
+  keys   Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+      - OpenAI: API-Schlüssel
+      - Google: Anmeldung
+      - sudo: Passwort auf Studio
+      +  4 weitere
+      ?  Diese Liste ist vielleicht nicht vollständig. Sieh auch auf deinen anderen Computern nach.
+  keys   Liste öffnen
+  close  Fertig
+
+the list
+  title  Schlüssel und Passwörter, die du ändern solltest
+  text   Diese waren auf Laptop. Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+      -  OpenAI
+         API-Schlüssel
+         Noch nicht geändert
+      -  Google
+         Anmeldung
+         Noch nicht geändert
+      -  sudo
+         Passwort auf Studio
+         Noch nicht geändert
+      -  build-key
+         API-Schlüssel für Fonsos
+         Noch nicht geändert
+      -  shop.example.com
+         Website-Anmeldung
+         Noch nicht geändert
+      -  ssh
+         Passwort auf einem Computer
+         Noch nicht geändert
+      -  deploy-key
+         Noch nicht geändert
+  text   Diese Liste ist vielleicht nicht vollständig. Sieh auch auf deinen anderen Computern nach.
+  button Diese Liste löschen
+  card   Noch 7 Schlüssel und Passwörter zu ändern
+         Gespeichert auf Laptop.
+
+the list
+  title  Schlüssel und Passwörter, die du ändern solltest
+  text   Diese waren auf Laptop. Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+      x  OpenAI
+         API-Schlüssel
+         Geändert
+      -  Google
+         Anmeldung
+         Noch nicht geändert
+      -  sudo
+         Passwort auf Studio
+         Noch nicht geändert
+      -  build-key
+         API-Schlüssel für Fonsos
+         Noch nicht geändert
+      -  shop.example.com
+         Website-Anmeldung
+         Noch nicht geändert
+      -  ssh
+         Passwort auf einem Computer
+         Noch nicht geändert
+      -  deploy-key
+         Noch nicht geändert
+  text   Diese Liste ist vielleicht nicht vollständig. Sieh auch auf deinen anderen Computern nach.
+  button Diese Liste löschen
+  card   Noch 6 Schlüssel und Passwörter zu ändern
+         Gespeichert auf Laptop.
+
+the list
+  title  Schlüssel und Passwörter, die du ändern solltest
+  text   Diese waren auf Laptop. Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.
+      x  OpenAI
+         API-Schlüssel
+         Geändert
+      x  Google
+         Anmeldung
+         Geändert
+      x  sudo
+         Passwort auf Studio
+         Geändert
+      x  build-key
+         API-Schlüssel für Fonsos
+         Geändert
+      x  shop.example.com
+         Website-Anmeldung
+         Geändert
+      x  ssh
+         Passwort auf einem Computer
+         Geändert
+      -  deploy-key
+         Noch nicht geändert
+  text   Diese Liste ist vielleicht nicht vollständig. Sieh auch auf deinen anderen Computern nach.
+  button Diese Liste löschen
+  card   Noch 1 Schlüssel oder Passwort zu ändern
+         Gespeichert auf Laptop.
+
+Text: Hast du ihn verloren, verkauft oder weggegeben? Dann entferne ihn auch aus deinem Konto. Das trennt die Verbindung zu deinen anderen Geräten.
+Button: Aus deinem Konto entfernen…
+Unpaired: Hast du diesen Computer nicht mehr?
+UnpairedLink: Aus deinem Konto entfernen…

@@ -297,10 +297,14 @@ impl Shown {
             ending: look.ending.filter(|_| self.at_end),
             unsent: &self.unsent,
         };
-        Took {
-            touched: self.making.update(seen, news),
-            due: self.pace.due_in(now),
-        }
+        let touched = self.making.update(seen, news);
+        let reset_due = self.making.next_reset_wake().and_then(|wake| {
+            u64::try_from(wake.saturating_sub(look.setting.now))
+                .ok()
+                .map(Duration::from_millis)
+        });
+        let due = self.pace.due_in(now).into_iter().chain(reset_due).min();
+        Took { touched, due }
     }
 
     /// The unsent messages that show: those that didn't arrive yet, where the

@@ -26,7 +26,7 @@ use serde::{Deserialize, Serialize};
 
 use crate::answer::{self, Stop, TookBack};
 use crate::events::{Action, Answer, Command, Millis, Now, Outcome, RequestId, Standing, WriteId};
-use crate::limits::{ANSWER, BARE_ID, TAKE_BACK, WISH};
+use crate::limits::{ANSWER, TAKE_BACK, WISH};
 use crate::lists::Shows;
 use crate::machine::Outbox;
 use crate::message::{Dirt, Held, Stand, Step, Taken, pause_after};
@@ -37,6 +37,7 @@ use crate::turn::{Ending, Turn};
 
 /// What the person wants with a message that its computer has.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(from = "KeptWish")]
 pub(crate) struct Wish {
     pub what: TakingBack,
     /// Until then the computer surely remembers whether it has let go of the message.
@@ -44,9 +45,11 @@ pub(crate) struct Wish {
     /// Nobody is asked any more, and the page says nothing of it.
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub is_over: bool,
-    /// The id under which the words are to go again.
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub new_id: Option<MessageId>,
+    /// An earlier version of the app was to send another device's words again under this id, once their entry was withdrawn.
+    /// This one sends nothing for it. It only says that the words may be nowhere else, so no time ends them: see
+    /// [`KeptWish`].
+    #[serde(rename = "new_id", skip_serializing_if = "Option::is_none")]
+    pub was_to_send: Option<MessageId>,
 
     // From here on nothing is kept.
     #[serde(skip)]
@@ -61,9 +64,49 @@ pub(crate) struct Wish {
     /// So many calls in a row led to nothing.
     #[serde(skip)]
     pub vain: u32,
-    /// The computer has let go of the message, and its words can go again. Until that is stored, the next start asks once more.
-    #[serde(skip)]
-    pub has_come_true: bool,
+}
+
+/// A wish as it's stored.
+///
+/// Earlier versions could also withdraw another device's message to send its words again. Nobody knows whether such a
+/// withdrawal has already run, so it's read as a wish for the words that is over: nothing is asked or sent for it, and
+/// what the chat's list says decides whether the words show up here.
+#[derive(Deserialize)]
+struct KeptWish {
+    what: KeptWhat,
+    until: Ending,
+    #[serde(default)]
+    is_over: bool,
+    #[serde(default)]
+    new_id: Option<MessageId>,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "snake_case")]
+enum KeptWhat {
+    Edit,
+    Delete,
+    SendAgain,
+}
+
+impl From<KeptWish> for Wish {
+    fn from(kept: KeptWish) -> Self {
+        let (what, is_over) = match kept.what {
+            KeptWhat::Edit => (TakingBack::Edit, kept.is_over),
+            KeptWhat::Delete => (TakingBack::Delete, kept.is_over),
+            KeptWhat::SendAgain => (TakingBack::Edit, true),
+        };
+        Self {
+            what,
+            until: kept.until,
+            is_over,
+            was_to_send: kept.new_id,
+            calling: Calling::Rest,
+            sure_until: None,
+            again_at: None,
+            vain: 0,
+        }
+    }
 }
 
 /// How far a call is.
@@ -97,8 +140,7 @@ impl Wish {
             what,
             until: Ending::after(WISH, turn.now),
             is_over: false,
-            new_id: None,
-            has_come_true: false,
+            was_to_send: None,
             calling: Calling::Writing(None),
             sure_until: Some(turn.after(TAKE_BACK)),
             again_at: None,
@@ -124,6 +166,12 @@ impl Wish {
 }
 
 impl Taken {
+    /// Whether these words may be the only copy left by an earlier version. Then only the chat's list can end them, not
+    /// time.
+    pub fn may_be_the_only_copy(&self) -> bool {
+        (self.wish.as_ref()).is_some_and(|wish| wish.was_to_send.is_some())
+    }
+
     /// The wish, as long as somebody is asked for it.
     pub fn open_wish(&mut self) -> Option<&mut Wish> {
         self.wish.as_mut().filter(|wish| !wish.is_over)
@@ -160,25 +208,17 @@ impl Held {
     }
 
     /// The person wants a message of another device, for the first time or after an earlier wish has led to nothing.
-    pub(crate) fn wishes_once_more(
-        &mut self,
-        what: TakingBack,
-        new_id: Option<MessageId>,
-        turn: &Turn,
-    ) {
+    pub(crate) fn wishes_once_more(&mut self, turn: &Turn) {
         let Some(taken) = self.taken() else {
             return;
         };
+        let was_to_send = (taken.wish.as_ref()).and_then(|wish| wish.was_to_send.clone());
         let before = taken.wish.replace(Wish {
-            new_id,
-            ..Wish::new(what, turn)
+            was_to_send,
+            ..Wish::new(TakingBack::Edit, turn)
         });
         self.wished = Some(Wished {
-            command: match what {
-                TakingBack::Edit => Command::Edit,
-                TakingBack::Delete => Command::Delete,
-                TakingBack::SendAgain => Command::SendAgain,
-            },
+            command: Command::Edit,
             times: 1,
             before,
             answer: None,
@@ -205,8 +245,6 @@ impl Outbox {
         let is_offered = self.is_offered(id, |offers| match what {
             TakingBack::Edit => offers.edit,
             TakingBack::Delete => offers.delete,
-            // Only for a message of another device, which offers nothing here.
-            TakingBack::SendAgain => false,
         });
         let turn = &self.turn;
         let Some(held) = self.held.get_mut(id) else {
@@ -248,6 +286,7 @@ impl Outbox {
 
     /// Asks where it's time to ask, and ends what has lasted for too long.
     pub(crate) fn look_after_the_wishes(&mut self) {
+        let retries = self.retry_chats();
         let (world, turn) = (&self.world, &mut self.turn);
         for (id, held) in &mut self.held {
             let Some(taken) = held.taken() else {
@@ -255,7 +294,7 @@ impl Outbox {
             };
             let door = taken.door.clone();
             let standing = world.standing(door.computer());
-            let Some(wish) = taken.open_wish().filter(|wish| !wish.has_come_true) else {
+            let Some(wish) = taken.open_wish() else {
                 continue;
             };
             match wish.calling {
@@ -285,7 +324,7 @@ impl Outbox {
             let Door::Chat(chat) = &door else {
                 continue;
             };
-            if standing != Standing::Here || has_to_wait || is_over {
+            if standing != Standing::Here || has_to_wait || is_over || retries.contains(chat) {
                 continue;
             }
             let number = turn.request_number();
@@ -329,46 +368,6 @@ impl Outbox {
     pub(crate) fn says_what_became_of(&mut self, id: &MessageId, wished: Wished) {
         for answer in std::iter::repeat_n(wished.answer, wished.times).flatten() {
             self.reply(id, wished.command, answer);
-        }
-    }
-
-    /// The words of another device's message go as a new one, now that its entry is gone. Both are in one write. If it fails, the
-    /// message is what it was, and this is done once more.
-    pub(crate) fn send_what_was_taken_over(&mut self) {
-        if self.storage_at.is_some() {
-            return;
-        }
-        let new_id = |held: &mut Held| {
-            let wish = held.taken()?.open_wish()?;
-            let id = wish.new_id.clone().filter(|_| wish.has_come_true)?;
-            Some((id, wish.until.steady.saturating_sub(wish.until.given)))
-        };
-        let ids: Vec<_> = (self.held.iter_mut())
-            .filter_map(|(id, held)| Some((id.clone(), new_id(held)?)))
-            .collect();
-        for (id, (mut new_id, pressed_at)) in ids {
-            while self.held.contains_key(&new_id) || self.unreadable.contains_key(&new_id) {
-                new_id = new_id.next();
-            }
-            let Some(live) = self.held.get_mut(&id).and_then(Held::free) else {
-                continue;
-            };
-            let mut anew = live.clone();
-            self.goes_to_the_end(&mut anew);
-            // The new send includes the time spent taking it back from the other device.
-            let now = self.turn.now;
-            anew.anchor_age(now, now.steady.saturating_sub(pressed_at));
-            anew.first_id.get_or_insert_with(|| id.clone());
-            let gone = Stand::Gone {
-                until: Ending::after(BARE_ID, self.turn.now),
-            };
-            self.open(&id, None, new_id.clone(), gone);
-            if let Some(held) = self.held.get_mut(&id)
-                && let Some(wished) = &mut held.wished
-            {
-                wished.answer = Some(Answer::Done(new_id.clone()));
-            }
-            self.begin(new_id, anew, Some(id));
         }
     }
 
@@ -427,6 +426,9 @@ impl Outbox {
                 taken.wish = None;
                 // The list will say it, too, and until then nothing is offered.
                 taken.is_in_line = false;
+                if let Some(awaits) = &mut taken.awaits {
+                    awaits.account_reset_at_ms = None;
+                }
                 held.has_to_write(Dirt::Now);
                 held.answers_the_wish(Answer::HasArrived);
             }
@@ -468,18 +470,11 @@ fn lets_go(held: &mut Held, answer: Answer) {
 
 /// The computer has let go of the message, and the Fonso never gets it.
 fn comes_true(held: &mut Held, id: &MessageId, now: Now) {
-    let Some(wish) = held.taken().and_then(|taken| taken.wish.as_mut()) else {
+    let Some(wish) = held.taken().and_then(|taken| taken.wish.as_ref()) else {
         return;
     };
     match wish.what {
-        // It goes in the same turn, see `send_what_was_taken_over`.
-        TakingBack::SendAgain if !wish.is_over => {
-            wish.has_come_true = true;
-            wish.calling = Calling::Rest;
-            return;
-        }
-        // Nobody expects any more that something is sent, so that is the person's to decide.
-        TakingBack::Edit | TakingBack::SendAgain => stops(held, Why::TakenBack, now),
+        TakingBack::Edit => stops(held, Why::TakenBack, now),
         TakingBack::Delete => held.lose_words(Dirt::Now, now),
     }
     held.answers_the_wish(Answer::Done(id.clone()));
@@ -492,6 +487,8 @@ fn stops(held: &mut Held, why: Why, now: Now) {
         let stop = Stop {
             why,
             code: None,
+            causes: None,
+            account_reset_at_ms: None,
             again: answer::NEW_ID,
             is_final: true,
         };
@@ -579,6 +576,8 @@ fn settles_anothers(held: &mut Held, id: &MessageId, shows: &Shows, door: &Door,
         }
         Shows::Refused(_) => {}
         Shows::TakenBack | Shows::NeverSeen => comes_true(held, id, now),
+        // That doesn't say where the words are, and they may be nowhere else.
+        Shows::Unknown if taken.may_be_the_only_copy() => {}
         // The Fonso may have it by now, so its words mustn't go anywhere.
         Shows::Unknown => lets_go(held, Answer::NotTakenBack),
     }

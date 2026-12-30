@@ -1,0 +1,95 @@
+# Restore reference (synthetic)
+
+## Computer · progress and parts
+Restaurando Fern Desk
+Descargando
+<256 bytes> de <512 bytes>
+Esto continuará por sí solo.
+Restaurando Fern Desk
+No puedes escribir en los chats de studio Desk hasta que esto termine.
+Bóveda de credenciales
+Restaurado
+Coordinación de agentes
+Descargando
+<256 bytes> de <512 bytes>
+Parte de la copia de seguridad
+
+## Computer · outcome and checklist
+Solo se restauró una parte de la copia de seguridad
+El equipo restaurado no ha podido verificar esta automatización.
+Fern Desk ya no forma parte de tu cuenta.
+Puedes continuar en Alfonso en studio Desk.
+Lo que queda por hacer
+Tras una restauración hay 3 automatizaciones en pausa, para que puedas revisarlas antes.
+Seguirán en pausa hasta que vuelvas a activarlas.
+«Dispositivos conectados» tiene un problema con una sesión o una clave de API.
+Comprueba si el equipo perdido sigue en «Equipos». Si es así, quítalo de tu cuenta.
+
+## Computer · missing facts and list label
+Restaurando una copia de seguridad del <day of 1767312000000>
+La restauración ha terminado
+Estado de la restauración
+En restauración
+
+## Computer · tick notices
+No se envió tu cambio en la lista de tareas.
+El equipo no aceptó tu cambio en la lista de tareas.
+Puede que tu cambio en la lista de tareas haya llegado al equipo.
+
+## Automations · count 0
+Se restauró studio Desk
+No hay automatizaciones que volver a activar.
+Automatizaciones que pueden continuar
+Recordatorios por revisar
+Listo
+
+## Automations · count 1
+Se restauró studio Desk
+Sus automatizaciones están desactivadas. Elige si quieres volver a activarlas.
+Automatizaciones que pueden continuar
+Recordatorios por revisar
+Volver a activar 1
+Dejar todas desactivadas
+Si las vuelves a activar, continuarán a partir de ahora. Las ejecuciones omitidas no se repiten. También puedes activar automatizaciones por separado más adelante.
+
+## Automations · count 5
+Se restauró studio Desk
+Sus automatizaciones están desactivadas. Elige si quieres volver a activarlas.
+Automatizaciones que pueden continuar
+Recordatorios por revisar
+Volver a activar 5
+Dejar todas desactivadas
+Si las vuelves a activar, continuarán a partir de ahora. Las ejecuciones omitidas no se repiten. También puedes activar automatizaciones por separado más adelante.
+Pueden continuar
+Desactivadas desde que se restauró studio Desk. Si las vuelves a activar, continuarán a partir de ahora.
+Aquí solo se pueden mostrar 3 de 5. El botón vuelve a activar las 5.
+Aquí solo se pueden mostrar 0 de 5. El botón vuelve a activar las 5.
+No se puede mostrar aquí. El botón la vuelve a activar igualmente.
+Desactivada desde que se restauró studio Desk
+«Automatizaciones» tiene un problema con una sesión o una clave de API.
+
+## Automations · reminders
+Recordatorios por revisar
+Estaban previstos para antes de que se restaurara studio Desk. No se repetirán por sí solos.
+Esta lista no está completa.
+Recordatorio para Maple Desk · <at 1767312000000>
+«Board notes»
+«Ask about the handout.»
+La copia de seguridad no indica que se iniciara. Es posible que el equipo anterior lo enviara más tarde.
+Recordatorio para Maple Desk · <at 1767312000000>
+«Board notes»
+«Ask about the handout.»
+La copia de seguridad no indica que se iniciara. Es posible que el equipo anterior lo enviara más tarde.
+Recordatorio · <at 1767312001000>
+Se inició, pero la copia de seguridad no tiene el resultado. Puede que ya hayas recibido el recordatorio.
+La copia de seguridad no indica qué pasó con este recordatorio.
+
+## Automations · notices
+Esto cambió desde que lo consultaste. Revísalo de nuevo.
+Comprobando tu elección.
+Elección registrada: Volver a activar.
+Elección registrada: Dejar todas desactivadas.
+No se pudo confirmar qué elección se registró.
+Comprobar de nuevo
+No se envió tu elección.
+El equipo no aceptó tu elección.

@@ -1,12 +1,3 @@
-# The device by itself, before a mark or at the end. A space stands between “iPhone” and a Chinese word after it,
-# but none after “手机”, so each word that can follow has a form of its own below.
--this-device = { $word ->
-    [android_phone] 这部手机
-    [iphone] 这部 iPhone
-    [ipad] 这台 iPad
-   *[computer] 这台电脑
-}
-
 # With “can’t” behind it, as the subject of a sentence or before “识别的”.
 -this-device-cannot = { $word ->
     [android_phone] 这部手机无法
@@ -55,16 +46,6 @@
 }
 
 # The second half of a button, after what is allowed and a comma: “允许一次，用 Face ID 验证”.
--check-method = { $word ->
-    [fingerprint] 用指纹验证
-    [face] 用面容验证
-    [screen_lock] 用锁屏密码验证
-    [face_id] 用 Face ID 验证
-    [touch_id] 用 Touch ID 验证
-    [windows_hello] 用 Windows Hello 验证
-    [password] 用密码验证
-   *[then_verify] 然后验证身份
-}
 
 -unnamed-service = 未命名的服务
 

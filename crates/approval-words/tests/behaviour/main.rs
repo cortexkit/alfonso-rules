@@ -6,9 +6,11 @@ mod enums;
 mod glance;
 mod media;
 mod newer;
+mod program;
 mod recorded;
 mod sign;
 mod snapshot;
+mod transfer_reader;
 mod two_layers;
 
 use approval_words::{App, CheckBy, Device};
@@ -42,7 +44,6 @@ fn blank() -> Page {
         state: State::Open { without: None },
         place: Place::On("home-pc".into()),
         who: None,
-        request_calls_itself: None,
         filed_by: None,
         what: None,
         end: End::Never,

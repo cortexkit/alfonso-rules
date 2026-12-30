@@ -62,9 +62,9 @@ backup_project_skipped = No se ha podido incluir una carpeta de proyecto en esta
     .short = Una carpeta de proyecto no se ha incluido
     .help = Comprueba que la carpeta está disponible y que el equipo puede leer su lista de copia de seguridad.
 
-backup_retired_list_unavailable = El equipo no ha podido actualizar la información sobre los datos que ya no se incluyen en las copias de seguridad.
-    .short = No se ha actualizado qué datos ya no se copian
-    .help = Vuelve a comprobarlo antes de eliminar una última copia.
+backup_retired_cache_kept = «{ -backup-and-restore }» no pudo eliminar una caché antigua.
+    .short = No se pudo eliminar una caché antigua
+    .help = Antes de mover nada, comprueba la ubicación de la caché en los detalles del aviso.
 
 backup_source_missing = { $computer ->
         [here] No se han encontrado en este equipo datos de los que antes se hacían copias de seguridad.

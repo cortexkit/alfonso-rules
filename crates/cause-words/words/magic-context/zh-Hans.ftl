@@ -4,6 +4,7 @@ chats_unreadable = 目前无法读取这个聊天的信息。
     .help = 请稍后重试。如果一直这样，请让 { -cortexkit } 自行检查。
 search_unreadable = 目前无法搜索这个聊天中的消息。
     .help = 请稍后重试。如果一直这样，请让 { -cortexkit } 自行检查。
+messages_lost = 这个聊天中的部分较早消息无法搜索，因为它们保存的副本无法读取。
 chat_ready_with_next_message = 聊天中有了下一条消息之后，这里才会显示内容。
     .help = 在聊天中发送一条消息，就能看到这里的内容。
 chat_not_started = 聊天中有了下一条回复之后，这里才会显示内容。

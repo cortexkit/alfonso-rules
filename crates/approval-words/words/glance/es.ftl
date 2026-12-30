@@ -11,6 +11,8 @@ glance_media_no_output = { $fonso ->
    *[other] { $cost } · { $fonso }
 }
 glance_recovery_file = Crear un archivo de recuperación con llave de acceso
+glance_settings = Cambio en los ajustes de CortexKit
+
 glance_spending = Se alcanzó el límite de gasto.
 glance_unreadable = Esta versión de Alfonso no puede leer esta solicitud.
 module_asks = { $module ->

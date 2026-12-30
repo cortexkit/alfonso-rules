@@ -1,0 +1,1803 @@
+
+Permission · In force
+  [As written] Use a saved key
+  studio · a12、studio · b34
+
+Permission · Checking the person
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：正在等待你验证身份…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Permission · Sending a change
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：正在撤销…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Permission · Revoked here, still on the other computer
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。
+
+Permission · Revoked here and stopping work
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。正在停止使用这项权限的工作。
+
+Permission · Waiting for the change
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：等待撤销。访问权限可能仍然有效。
+  [As written] Waiting for the sign-in to close.
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Permission · Nobody knows if the change arrived
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：不清楚这项权限是否已撤销。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Permission · The change couldn't reach the computer
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12 尚未确认。这项权限在那台电脑上可能仍然有效。
+
+Permission · Identity check did not finish
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：没有任何更改。身份验证没有完成。
+
+Permission · The row changed
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：这里在此期间有了变化，因此没有执行任何操作。请重新查看。
+
+Permission · The service is temporarily unavailable
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12 目前无法执行此操作，因此没有任何更改。请稍后再试。
+
+Permission · The computer refused
+  [As written] Use a saved key
+  studio · a12、studio · b34
+  studio · a12：未能撤销。
+
+Permission · A kept removal is known only here
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。
+
+Permission · A kept removal cannot be read
+  [As written] Use a saved key
+  studio · b34
+  studio · a12：无法读取撤销的进度。
+
+Permission · The kept removal is still going on
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。正在其他电脑上撤销…
+  studio · b34：已撤销
+  另一台电脑：未确认
+  loft：正在撤销
+  den：等待发送
+  workshop：状态不可用
+  在 loft、den、workshop 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+
+Permission · The kept removal finished
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。
+  loft：已撤销
+
+Permission · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  studio · b34
+  已在 studio · a12 上撤销。未能确认其他电脑上的撤销。
+  loft：有效
+  loft：已撤销
+  loft：已过期
+  loft：已被替换
+  loft：等待发送
+  loft：正在撤销
+  loft：未确认
+  loft：已拒绝
+  loft：状态不可用
+
+Permission · every computer confirms removal
+  [As written] Use a saved key
+  已撤销
+
+Refusal · In force
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+
+Refusal · Checking the person
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：正在等待你验证身份…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Refusal · Sending a change
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：正在发送你的回答…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Refusal · Revoked here, still on the other computer
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已从 studio · a12 上移除。
+
+Refusal · Revoked here and stopping work
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已从 studio · a12 上移除。
+
+Refusal · Waiting for the change
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12 还没有移除这条规则。在此之前，仍然不允许。
+  [As written] Waiting for the sign-in to close.
+
+Refusal · Nobody knows if the change arrived
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：不清楚是否已再次允许。结果会显示在列表中。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Refusal · The change couldn't reach the computer
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  无法连接 studio · a12。那里仍然不允许。请等它恢复响应后再试一次。
+
+Refusal · Identity check did not finish
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：没有任何更改。身份验证没有完成。
+
+Refusal · The row changed
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：这里在此期间有了变化，因此没有执行任何操作。请重新查看。
+
+Refusal · The service is temporarily unavailable
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12 目前无法执行此操作，因此没有任何更改。请稍后再试。
+
+Refusal · The computer refused
+  [As written] Use a saved key
+  不允许
+  studio · a12、studio · b34
+  studio · a12：无法再次允许。目前仍然不允许。
+
+Refusal · A kept removal is known only here
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已从 studio · a12 上移除。
+
+Refusal · A kept removal cannot be read
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  studio · a12：无法读取移除的进度。
+
+Refusal · The kept removal is still going on
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已在 studio · a12 上移除。正在其他电脑上移除…
+  studio · b34：已移除
+  另一台电脑：未确认
+  loft：正在移除
+  den：等待发送
+  workshop：状态不可用
+  在 loft、den、workshop 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+
+Refusal · The kept removal finished
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已从 studio · a12 上移除。
+  loft：已移除
+
+Refusal · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  不允许
+  studio · b34
+  已在 studio · a12 上移除。未能确认其他电脑上的移除。
+  loft：有效
+  loft：已移除
+  loft：已过期
+  loft：已被替换
+  loft：等待发送
+  loft：正在更改
+  loft：未确认
+  loft：已拒绝
+  loft：状态不可用
+
+Refusal · every computer confirms removal
+  [As written] Use a saved key
+  已移除
+
+Unknown effect · In force
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+
+Unknown effect · Checking the person
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：正在等待你验证身份…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Unknown effect · Sending a change
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：正在撤销…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Unknown effect · Revoked here, still on the other computer
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已从 studio · a12 上移除。
+
+Unknown effect · Revoked here and stopping work
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已从 studio · a12 上移除。
+
+Unknown effect · Waiting for the change
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：等待撤销。访问权限可能仍然有效。
+  [As written] Waiting for the sign-in to close.
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Unknown effect · Nobody knows if the change arrived
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：不清楚这项权限是否已撤销。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Unknown effect · The change couldn't reach the computer
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12 尚未确认。这项权限在那台电脑上可能仍然有效。
+
+Unknown effect · Identity check did not finish
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：没有任何更改。身份验证没有完成。
+
+Unknown effect · The row changed
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：这里在此期间有了变化，因此没有执行任何操作。请重新查看。
+
+Unknown effect · The service is temporarily unavailable
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12 目前无法执行此操作，因此没有任何更改。请稍后再试。
+
+Unknown effect · The computer refused
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · a12、studio · b34
+  studio · a12：未能撤销。
+
+Unknown effect · A kept removal is known only here
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已从 studio · a12 上移除。
+
+Unknown effect · A kept removal cannot be read
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  studio · a12：无法读取撤销的进度。
+
+Unknown effect · The kept removal is still going on
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已在 studio · a12 上移除。正在其他电脑上移除…
+  studio · b34：已移除
+  另一台电脑：未确认
+  loft：正在移除
+  den：等待发送
+  workshop：状态不可用
+  在 loft、den、workshop 和另一台电脑确认这项更改之前，这条规则在那里仍然有效。
+
+Unknown effect · The kept removal finished
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已从 studio · a12 上移除。
+  loft：已移除
+
+Unknown effect · The kept removal couldn't be confirmed everywhere
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  studio · b34
+  已在 studio · a12 上移除。未能确认其他电脑上的移除。
+  loft：有效
+  loft：已移除
+  loft：已过期
+  loft：已被替换
+  loft：等待发送
+  loft：正在更改
+  loft：未确认
+  loft：已拒绝
+  loft：状态不可用
+
+Unknown effect · every computer confirms removal
+  [As written] Use a saved key
+  这个版本的应用无法判断这条规则允许什么
+  已移除
+
+Signed Confirm · On its way
+  [As written] Use a saved key
+  studio · a12
+  studio · a12：正在发送你的回答…
+
+Signed Confirm · The reply was lost
+  [As written] Use a saved key
+  studio · a12
+  studio · a12：目前还不知道是否已送达。Alfonso 会继续尝试。
+
+Signed Confirm · The computer has it
+  [As written] Use a saved key
+  studio · a12
+  已确认。正在等待 studio · a12 使其生效。
+
+Signed Confirm · The computer refused
+  [As written] Use a saved key
+  studio · a12
+  无法确认这项权限。它在 studio · a12 上仍不生效。
+
+Signed Confirm · It never reached the computer
+  [As written] Use a saved key
+  studio · a12
+  无法连接 studio · a12
+
+Signed Confirm · It isn't known if it arrived
+  [As written] Use a saved key
+  studio · a12
+  studio · a12：目前还不知道是否已送达。
+
+Signed AllowAgain · On its way
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  studio · a12：正在发送你的回答…
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Signed AllowAgain · The reply was lost
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  studio · a12：目前还不知道是否已送达。Alfonso 会继续尝试。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Signed AllowAgain · The computer has it
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  studio · a12：已发送。正在等待各台电脑使其生效。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Signed AllowAgain · The computer refused
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  studio · a12：无法再次允许。目前仍然不允许。
+
+Signed AllowAgain · It never reached the computer
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  无法连接 studio · a12
+
+Signed AllowAgain · It isn't known if it arrived
+  [As written] Use a saved key
+  不允许
+  studio · a12
+  studio · a12：目前还不知道是否已送达。
+  在 studio · a12 确认这项更改之前，这条规则在那里仍然有效。
+
+Permission on 1 computer(s), with limits and an end
+  [As written] Use a saved key
+  访问范围广泛
+  Cedar 的一个辅助智能体
+  仅限 GET 和 HEAD 请求
+  在所有电脑上
+  直到 <at 1800000001000>
+  撤销
+
+Permission on 2 computer(s), with limits and an end
+  [As written] Use a saved key
+  访问范围广泛
+  Cedar 的一个辅助智能体
+  仅限 GET 和 HEAD 请求
+  在所有电脑上
+  直到这个辅助智能体结束工作 · 最迟到 <at 1800000001000>
+  撤销
+
+Permission on 3 computer(s), with limits and an end
+  [As written] Use a saved key
+  访问范围广泛
+  Cedar 的一个辅助智能体
+  仅限 GET 和 HEAD 请求
+  在所有电脑上
+  直到这个版本被卸载或更换 · 最迟到 <at 1800000001000>
+  撤销
+
+A refusal and a silent computer, with others outside the list
+  [As written] Use a saved key
+  不允许
+  studio · a12、loft
+  会自动结束
+  studio · a12：<at 1799999999999> 之后未再检查
+  loft：尚未检查
+  那台电脑未与这部 iPhone配对。 · 另一台电脑：据其他电脑所知，那里也不允许
+  这部 iPhone目前无法检查那台电脑。 · studio · b34：据其他电脑所知，那里也不允许
+  这部 iPhone不知道那台电脑是否在这里列出。 · island：据其他电脑所知，那里也不允许
+  studio · b34：尚未送达
+  再次允许…
+
+A permission with a refusal in the way, and a warning from a computer
+  [As written] Use a saved key
+  留在了 studio · a12 上。Cedar 现在在 shed 上运行。
+  目前不生效
+  在 loft 上还未生效
+  请在电脑上更改。
+  studio · a12：已被“Don't send to ‘press’”禁止
+  studio · b34：因另一条规则而不生效
+  loft：
+  [As written] The sign-in needs renewed access.
+
+A permission the person can confirm
+  [As written] Use a saved key
+  要在 studio · b34 上生效，需要你确认
+  确认…
+
+Who has permissions · Fonso
+  Cedar
+  example
+  3 项权限
+
+Who has permissions · Fonso
+  一个 Fonso
+  example
+  3 项权限
+
+Who has permissions · Fonso and workers
+  Cedar 及其辅助智能体
+  example
+  3 项权限
+
+Who has permissions · Fonso and workers
+  未知 Fonso 及其辅助智能体
+  example
+  3 项权限
+
+Who has permissions · Any Fonso
+  任何 Fonso
+  3 项权限
+
+Who has permissions · Any Fonso
+  任何 Fonso
+  3 项权限
+
+Who has permissions · Project
+  “Cedar”项目中的所有人
+  /example
+  3 项权限
+
+Who has permissions · Project
+  一个项目中的所有成员
+  /example
+  3 项权限
+
+Who has permissions · Services
+  CortexKit 的服务
+  3 项权限
+
+Who has permissions · Services
+  CortexKit 的服务
+  3 项权限
+
+Who has permissions · Installed plugin
+  Cedar
+  example-plugin
+  已安装的插件
+  3 项权限
+
+Who has permissions · Installed plugin
+  已安装的插件
+  example-plugin
+  3 项权限
+
+Who has permissions · Programs
+  程序
+  3 项权限
+
+Who has permissions · Programs
+  程序
+  3 项权限
+
+Who has permissions · Automations
+  自动化
+  3 项权限
+
+Who has permissions · Automations
+  自动化
+  3 项权限
+
+Who has permissions · The person
+  你的权限
+  3 项权限
+
+Who has permissions · The person
+  你的权限
+  3 项权限
+
+Who has permissions · Others
+  其他
+  3 项权限
+
+Who has permissions · Others
+  其他
+  3 项权限
+
+Checked just now, minutes, hours, one day, several days
+  刚刚检查过
+  5 分钟前检查过
+  9 小时前检查过
+  1 天前检查过
+  3 天前检查过
+
+Permissions restored from a backup
+  studio · a12 上的权限已恢复到 <day of 1799999901000> 时的状态。你自那天以来撤销的部分权限可能又生效了。
+  关闭
+
+One computer's service has something to say after a change
+  studio · a12
+  [As written] Saved key
+  [As written] Some work is stopping.
+
+What the permissions list doesn't know
+  studio · a12 尚未响应
+  studio · a12 尚未响应
+  它的权限信息截至 <at 1800000000000>。
+  studio · b34 未回应
+  它的权限信息截至 <at 1800000000000>。
+  以下电脑未回应，因此此处未列出它们的权限：studio · a12、loft 和 shed。
+  此连接无权查看 studio · a12 上的权限。
+  “服务连接”在 studio · b34 上已关闭
+  这些信息截至 <at 1800000000000>。
+  无法读取“服务连接”在 studio · a12 上允许了什么。
+  studio · b34 响应之前，这里会缺少 1 条邮件规则。
+  studio · a12 上“服务连接”的部分权限无法读取。在能够读取之前，这些权限不会生效。
+  有 2 项权限无法显示。请在 loft 上查看。
+
+What ends with a permission
+  上面的权限失效时，以下权限也会失效。
+  当机器人失去对此代码仓库的访问权限时，以下权限也会失效。
+  以下权限也会失效：
+
+Revoke a rule for a single address
+  撤销这项权限吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  账户：account@example.com
+  发件人：from@example.com
+  收件人：press@example.com
+  从 nest · ef5 发送
+  Cedar 及其辅助智能体需要重新请求权限。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  无法连接 shed，那里仍然允许。
+  那台电脑未与这部手机配对。 · studio · ef5：据其他电脑所知，那里也允许
+  这部手机不知道那台电脑是否在这里列出。 · 另一台电脑 · ef5：据其他电脑所知，那里也允许
+  在这些电脑上
+  studio · a12 和 studio · b34
+  在这些电脑上撤销
+  仅在 studio · a12 上
+  此权限在 studio · b34 和 loft 上仍然有效。
+  在 studio · a12 上撤销
+  仅在 studio · b34 上
+  此权限在 studio · a12 和 loft 上仍然有效。
+  在 studio · b34 上撤销
+  仅在 loft 上
+  此权限在 studio · a12 和 studio · b34 上仍然有效。
+  在 loft 上撤销
+
+Allow mail to a domain again
+  再次允许吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  账户：account@example.com
+  发件人：from@example.com
+  收件人：example.com 的任何人
+  从另一台电脑发送 · ef5
+  另一条规则的文字相同，但使用的是另一个 Google 登录。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  无法连接 shed，那里仍然不允许。
+  那台电脑未与这部手机配对。 · studio · ef5：据其他电脑所知，那里也不允许
+  这部手机不知道那台电脑是否在这里列出。 · 另一台电脑 · ef5：据其他电脑所知，那里也不允许
+  在这些电脑上
+  studio · a12 和 studio · b34
+  在这些电脑上再次允许
+  仅在 studio · a12 上
+  在 studio · b34 和 loft 上仍然不允许。
+  在 studio · a12 上再次允许
+  仅在 studio · b34 上
+  在 studio · a12 和 loft 上仍然不允许。
+  在 studio · b34 上再次允许
+  仅在 loft 上
+  在 studio · a12 和 studio · b34 上仍然不允许。
+  在 loft 上再次允许
+
+Revoke a rule for any recipient
+  撤销这项权限吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  账户：account@example.com
+  发件人：from@example.com
+  收件人：任何人
+  从 nest · ef5 发送
+  Cedar 及其辅助智能体需要重新请求权限。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  无法连接 shed，那里仍然允许。
+  那台电脑未与这部手机配对。 · studio · ef5：据其他电脑所知，那里也允许
+  这部手机不知道那台电脑是否在这里列出。 · 另一台电脑 · ef5：据其他电脑所知，那里也允许
+  在这些电脑上
+  studio · a12 和 studio · b34
+  在这些电脑上撤销
+  仅在 studio · a12 上
+  此权限在 studio · b34 和 loft 上仍然有效。
+  在 studio · a12 上撤销
+  仅在 studio · b34 上
+  此权限在 studio · a12 和 loft 上仍然有效。
+  在 studio · b34 上撤销
+  仅在 loft 上
+  此权限在 studio · a12 和 studio · b34 上仍然有效。
+  在 loft 上撤销
+
+Allow replies again
+  再次允许吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  账户：account@example.com
+  发件人：from@example.com
+  仅限回复发送到 answer@example.com 的邮件
+  从另一台电脑发送 · ef5
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  无法连接 shed，那里仍然不允许。
+  那台电脑未与这部手机配对。 · studio · ef5：据其他电脑所知，那里也不允许
+  这部手机不知道那台电脑是否在这里列出。 · 另一台电脑 · ef5：据其他电脑所知，那里也不允许
+  在这些电脑上
+  studio · a12 和 studio · b34
+  在这些电脑上再次允许
+  仅在 studio · a12 上
+  在 studio · b34 和 loft 上仍然不允许。
+  在 studio · a12 上再次允许
+  仅在 studio · b34 上
+  在 studio · a12 和 loft 上仍然不允许。
+  在 studio · b34 上再次允许
+  仅在 loft 上
+  在 studio · a12 和 studio · b34 上仍然不允许。
+  在 loft 上再次允许
+
+What the question can't read about an email rule
+  再次允许吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  无法获取发件人和收件人信息。
+  规则 ID：example-mail
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  无法连接 shed，那里仍然不允许。
+  那台电脑未与这部手机配对。 · studio · ef5：据其他电脑所知，那里也不允许
+  这部手机不知道那台电脑是否在这里列出。 · 另一台电脑 · ef5：据其他电脑所知，那里也不允许
+  在这些电脑上
+  studio · a12 和 studio · b34
+  在这些电脑上再次允许
+  仅在 studio · a12 上
+  在 studio · b34 和 loft 上仍然不允许。
+  在 studio · a12 上再次允许
+  仅在 studio · b34 上
+  在 studio · a12 和 loft 上仍然不允许。
+  在 studio · b34 上再次允许
+  仅在 loft 上
+  在 studio · a12 和 studio · b34 上仍然不允许。
+  在 loft 上再次允许
+
+Everyone who has this permission can be reached
+  撤销这项权限吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  无法获取发件人和收件人信息。
+  规则 ID：example-mail
+  Cedar 及其辅助智能体需要重新请求权限。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  在所有电脑上
+  studio · a12、studio · b34 和 loft
+  在所有电脑上撤销
+  仅在 studio · a12 上
+  此权限在 studio · b34 和 loft 上仍然有效。
+  在 studio · a12 上撤销
+  仅在 studio · b34 上
+  此权限在 studio · a12 和 loft 上仍然有效。
+  在 studio · b34 上撤销
+  仅在 loft 上
+  此权限在 studio · a12 和 studio · b34 上仍然有效。
+  在 loft 上撤销
+
+Everyone holding this refusal can be reached
+  再次允许吗？
+  适用对象：Cedar 及其辅助智能体
+  example-fonso
+  [As written] Sending email to the press list
+  [As written] Cedar can send this mail.
+  无法获取发件人和收件人信息。
+  规则 ID：example-mail
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  在所有电脑上
+  studio · a12、studio · b34 和 loft
+  在所有电脑上再次允许
+  仅在 studio · a12 上
+  在 studio · b34 和 loft 上仍然不允许。
+  在 studio · a12 上再次允许
+  仅在 studio · b34 上
+  在 studio · a12 和 loft 上仍然不允许。
+  在 studio · b34 上再次允许
+  仅在 loft 上
+  在 studio · a12 和 studio · b34 上仍然不允许。
+  在 loft 上再次允许
+
+Reading the question
+  正在读取权限…
+
+The permission ended
+  这个问题已经失效。
+
+The permission isn't here
+  这条规则已经不存在。
+
+The app cannot sign
+  这个版本的 Alfonso 无法确认此操作。请在电脑上操作。
+
+No answer from its computer
+  无法连接 studio · a12。没有任何更改。
+
+No permission to read
+  此连接无权查看 studio · b34 上的权限。
+
+The service's answer can't be read
+  无法读取“Vault”在 studio · a12 上允许了什么。
+
+Nothing in the question can be signed
+  [As written] Sending email to the press list
+  这条规则在此期间发生了变化。
+  [As written] Sending email to the press list
+  studio · a12 上的 Vault 未回应。请稍后重试。
+  [As written] Sending email to the press list
+  稍等片刻就能解除。请再试一次。
+  [As written] Sending email to the press list
+  从 <at 1800000001000> 起才能解除。当初选择“不允许”的设备时间不正确。
+  [As written] Sending email to the press list
+  暂时无法解除。当初选择“不允许”的设备时间不正确。
+  [As written] Sending email to the press list
+  这个版本的 Alfonso 无法确认此操作。请在电脑上操作。
+
+The question is ready
+
+Confirm several permissions on a phone
+  确认这 2 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  适用的电脑：studio、loft · fed7 和另一台电脑 · fed7
+  直到 <at 1800000010000>
+  2 项，共 3 项
+  这些内容是一个整体，只能一起确认。
+  [As written] Sending email to the press list
+  这条规则在此期间发生了变化。
+  [As written] Sending email to the press list
+  studio · a12 上的 Vault 未回应。请稍后重试。
+  [As written] Sending email to the press list
+  稍等片刻就能解除。请再试一次。
+  [As written] Sending email to the press list
+  从 <at 1800000001000> 起才能解除。当初选择“不允许”的设备时间不正确。
+  [As written] Sending email to the press list
+  暂时无法解除。当初选择“不允许”的设备时间不正确。
+  [As written] Sending email to the press list
+  这个版本的 Alfonso 无法确认此操作。请在电脑上操作。
+  确认，用指纹验证
+  向下滚动到底部才能确认
+
+Allow again while another computer does not answer
+  再次允许吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  studio · b34 没有响应，因此这里没有列出它的权限。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · FaceId
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用 Face ID 验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · FaceId
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用 Face ID 验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · TouchId
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用 Touch ID 验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · TouchId
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用 Touch ID 验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · WindowsHello
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用 Windows Hello 验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · WindowsHello
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用 Windows Hello 验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · Password
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用密码验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · Password
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用密码验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · ScreenLock
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用锁屏密码验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · ScreenLock
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用锁屏密码验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · Face
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用面容验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · Face
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用面容验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · Fingerprint
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，用指纹验证
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · Fingerprint
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Signed change · Confirm · ThenVerify
+  确认这 1 项权限吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认，然后验证身份
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · ThenVerify
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许，然后验证身份
+  向下滚动到底部才能再次允许
+
+Checking the person
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  正在等待你验证身份…
+
+Identity not verified
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  没有任何更改。身份验证没有完成。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Could not sign
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这部手机未能签名，因此没有任何更改。请重试。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Clock needs attention
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  请检查这部手机的日期和时间。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Time to answer has passed
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这个请求已过期。Fonso 必须重新请求。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Permission expired
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这项权限已过期。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Time to deliver passed
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  发送期限已过。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+Nothing was answered
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这个请求没有得到回答。请再试一次。
+  再次允许，用指纹验证
+  向下滚动到底部才能再次允许
+
+This device isn't accepted
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这部手机尚未设置为在 studio · a12 上批准权限。
+
+No screen lock
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  要批准这个请求，请先在这部手机上设定锁屏密码。
+
+No fingerprint
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  要批准这个请求，请在手机设置中添加指纹或面容。在这部手机上，只有锁屏密码还不够。
+
+No sensor
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  这部手机无法批准这个请求。验证身份需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+
+Preparing the device
+  允许 Cedar 再次请求吗？
+  适用对象：Cedar
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  下次 Cedar 会先询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  正在进行设置，以便在这部手机上批准来自 studio · a12 的请求…
+
+History · Allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  已允许
+  这部 iPhone · 在 studio · a12 上
+
+History · Not allowed
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  未允许
+  这部 iPhone · 在 studio · a12 上
+
+History · Allowed again
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  已再次允许
+  这部 iPhone · 在 studio · a12 上
+
+History · Revoked
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  已撤销
+  这部 iPhone · 在 studio · a12 上
+
+History · Removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  已移除
+  这部 iPhone · 在 studio · a12 上
+
+History · Deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  已删除
+  这部 iPhone · 在 studio · a12 上
+
+History · Unknown answer
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar
+  不清楚回答了什么
+  这部 iPhone · 在 studio · a12 上
+
+Worker asked on a computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar 的辅助智能体
+  不清楚回答了什么
+  studio 上的 Alfonso · 在 studio · a12 上
+
+The asker is not named
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  不清楚是谁请求的
+  不清楚回答了什么
+  不清楚由谁回答 · 在 studio · a12 上
+
+A permission was given without a request
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  在“权限”页面上
+  不清楚回答了什么
+  一台已解除配对的设备 · 在 studio · a12 上
+
+A refusal was lifted
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  在“权限”页面上
+  不清楚回答了什么
+  Handset · 在 studio · a12 上
+
+A permission was removed
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  [As written] An outside program
+  不清楚回答了什么
+  由 Cedar 回答 · 在 studio · a12 上
+
+History was deleted
+  <day of 1800000000000>
+  <at 1800000000000>
+  历史记录已删除
+  不清楚回答了什么
+  一台这个应用无法识别的设备 · 在 studio · a12 上
+
+Alfonso on an unpaired computer
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  Cedar 的辅助智能体
+  不清楚回答了什么
+  loft 上的 Alfonso（已解除配对） · 在 studio · a12 上
+
+An unpaired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  [As written] An outside program
+  不清楚回答了什么
+  Handset（已解除配对） · 在 studio · a12 上
+
+A paired phone
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  不清楚是谁请求的
+  不清楚回答了什么
+  Handset · 在 studio · a12 上
+
+Alfonso on the computer itself
+  <day of 1800000000000>
+  <at 1800000000000>
+  一个请求
+  [As written] An outside program
+  不清楚回答了什么
+  loft 上的 Alfonso · 在 studio · a12 上
+
+A permission given to 1 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  Cedar
+  不清楚回答了什么
+  loft 上的 Alfonso · 在 studio · a12 上
+
+A permission given to 2 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  Cedar 和一个 Fonso
+  不清楚回答了什么
+  loft 上的 Alfonso · 在 studio · a12 上
+
+A permission given to 3 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  Cedar 和另外 2 个 Fonso
+  不清楚回答了什么
+  loft 上的 Alfonso · 在 studio · a12 上
+
+A permission given to 4 Fonsos
+  <day of 1800000000000>
+  <at 1800000000000>
+  一项权限
+  Cedar 和另外 3 个 Fonso
+  不清楚回答了什么
+  loft 上的 Alfonso · 在 studio · a12 上
+
+Your whole answer
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  你的回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  这部 iPhone
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+A Fonso's whole answer
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  Cedar 的回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  Cedar
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+An answer from an old device
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  你的回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  一台已解除配对的设备
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+Whose answer it was is not known
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+An answer that only refused something
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  未允许
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+An answer that allowed one part and refused another
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  已允许
+  未允许
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+The person ended a Fonso's permission
+  已回答的请求
+  一项权限
+  studio · a12 上的 Cedar
+  适用于 Cedar
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+The person ended a worker's permission
+  已回答的请求
+  一项权限
+  studio · a12 上 Cedar 的一个辅助智能体
+  适用于 Cedar
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+The person lifted a refusal for a Fonso
+  已回答的请求
+  一项权限
+  studio · a12 上的 Cedar
+  适用于 Cedar
+  回答
+  不清楚回答了什么
+  时间
+  <at 1800000000000>
+  来自
+  不清楚
+  验证身份
+  已确认
+  保存时已缩短。
+  这个版本的 Alfonso 无法显示全部内容。
+  Cedar 的权限
+
+What is missing from history
+  刚才无法读取 studio · a12 上的历史记录。
+  这里没有这台电脑在 <at 1800000000000> 之前保存的回答。
+  studio · a12 需要先更新，才能保存历史记录。
+  这里没有这台电脑在 <at 1800000000000> 之前保存的回答。
+  目前无法显示 studio · a12 上的回答。
+  这里没有这台电脑在 <at 1800000000000> 之前保存的回答。
+  目前无法显示 studio · a12 上的回答。
+  这里没有这台电脑在 <at 1800000000000> 之前保存的回答。
+  仍在读取 studio · a12 上的回答…
+  这个版本无法显示 studio · a12 上的 1 个回答。
+  这个版本无法显示 studio · a12 上的 2 个回答。
+  下拉即可重试。
+
+Delete the history on a computer
+  删除 studio · a12 上的历史记录吗？
+  这会删除 studio · a12 上保存的你的回答列表。
+  你的权限保持不变。
+  在新备份替换旧备份之前，旧备份中仍会保留这些条目。列表中会留下一行，注明你删除了历史记录、删除时间和所用设备。
+  删除，用 Face ID 验证
+  删除你在 studio · a12 上的回答历史记录
+
+Checking who is asking
+  正在等待你验证身份…
+
+Deleting
+  正在删除…
+
+The deletion reply was lost
+  没有收到 studio · a12 的响应。正在检查历史记录是否已删除…
+
+History deleted
+  studio · a12 上的历史记录已删除。
+
+Identity verification did not finish
+  未删除。身份验证没有完成。
+
+Couldn't reach the computer
+  没有删除。无法连接 studio · a12。
+
+The history is still there
+  studio · a12 上的历史记录仍然存在。
+
+We don't know if it was deleted
+  不清楚 studio · a12 是否已删除历史记录。请等它恢复连接后再查看。
+
+The deletion was refused
+  没有删除。studio · a12 拒绝了。
+
+History delete · verification unavailable · NoScreenLock
+  目前无法验证身份。
+  这部 iPhone 上没有设定锁屏密码，因此无法验证你的身份。请在“设置”中设定一个。
+
+History delete · verification unavailable · NoFinger
+  目前无法验证身份。
+  在这部 iPhone 上验证身份需要指纹或面容，只有锁屏密码还不够。请在“设置”中添加。
+
+History delete · verification unavailable · NoSensor
+  目前无法验证身份。
+  这部 iPhone 无法验证你的身份。验证需要指纹或面容，但这台设备没有相应的传感器。请在另一台设备上批准。
+
+History delete · verification unavailable · KeyGone
+  目前无法验证身份。
+  这部 iPhone 无法再使用自己的批准密钥。请重新设置批准功能。
+
+History delete · verification unavailable · Other
+  目前无法验证身份。
+  这部 iPhone 无法验证你的身份。请再试一次。
+
+Project folder · Approved
+  项目文件夹
+  Garden · /example/garden
+  已批准
+
+Project folder · Available to approve
+  项目文件夹
+  Garden · /example/garden
+  批准…
+
+Project folder · Waiting
+  项目文件夹
+  Garden · /example/garden
+  正在等待确认…
+
+Project folder · Checking
+  项目文件夹
+  Garden · /example/garden
+  正在检查…
+
+Project folder · Cannot verify the folder
+  项目文件夹
+  Garden · /example/garden
+  无法核实这个文件夹。
+
+Project folder · Computer away
+  项目文件夹
+  Garden · /example/garden
+  无法连接 studio · a12
+
+Project folder · Approval isn't offered
+  项目文件夹
+  Garden · /example/garden
+  请在 studio · a12 上批准它。
+
+Project folder · The folder wasn't read
+  项目文件夹
+  Garden · /example/garden
+  无法读取文件夹。
+
+Folder disappeared from the list · Changed
+  工作区文件夹
+  Garden · /example/garden
+  文件夹有变化。请重新检查。
+
+Folder disappeared from the list · Declined
+  工作区文件夹
+  Garden · /example/garden
+  你没有批准它。
+
+Folder disappeared from the list · No identity check
+  工作区文件夹
+  Garden · /example/garden
+  目前无法确认。
+
+Folder disappeared from the list · Refused on the computer
+  工作区文件夹
+  Garden · /example/garden
+  studio · a12 拒绝了这次批准。
+
+Folder disappeared from the list · Didn't reach the computer
+  工作区文件夹
+  Garden · /example/garden
+  批准没有送达 studio · a12。请再试一次。
+
+Folder disappeared from the list · Not confirmed
+  工作区文件夹
+  Garden · /example/garden
+  studio · a12 还没有确认这次批准。
+
+Folder has no row · Waiting for confirmation
+  项目文件夹
+  Garden · /example/garden
+  正在等待确认…
+
+Folder has no row · Checking
+  项目文件夹
+  Garden · /example/garden
+  正在检查…
+
+Workspace approval sheet · Reading
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  正在检查文件夹…
+
+Workspace approval sheet · Ready to approve
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  批准
+
+Workspace approval sheet · Not read
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  无法读取文件夹。
+
+Workspace approval sheet · Away
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  无法连接 studio · a12
+
+Workspace approval sheet · Not offered
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  请在 studio · a12 上批准它。
+
+Workspace approval sheet · Changed
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  文件夹有变化。请重新检查。
+
+Workspace approval sheet · Cannot verify
+  工作区文件夹 · 在 studio · a12 上
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  无法核实这个文件夹。
+
+Folder page · reading the list
+  文件夹批准
+  请只批准你信任的文件夹。Fonso 可以读取和更改已批准文件夹中的文件。
+  工作区
+  项目
+  正在读取文件夹…
+
+Folder page · Away
+  无法连接 studio · a12
+  再试一次
+
+Folder page · Not offered
+  studio · a12 的文件夹还无法在这里显示。请更新那台电脑上的 CortexKit。
+  再试一次
+
+Folder page · No reply
+  无法读取文件夹。
+  再试一次
+
+Folder page · Refused
+  studio · a12 拒绝显示它的文件夹。
+  再试一次
+
+Folder page · Unreadable
+  无法读取文件夹。
+  再试一次
+
+The computer is starting and might still offer approval
+
+Folder page · 0 unreadable
+  文件夹有变化。请重新检查。
+  没有文件夹。
+
+Folder page · 1 unreadable
+  文件夹有变化。请重新检查。
+  有 1 个文件夹无法在这里显示。请在 studio · a12 上查看。
+
+Folder page · 3 unreadable
+  文件夹有变化。请重新检查。
+  有 3 个文件夹无法在这里显示。请在 studio · a12 上查看。

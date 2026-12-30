@@ -11,6 +11,8 @@ glance_media_no_output = { $fonso ->
    *[other] { $cost } · { $fonso }
 }
 glance_recovery_file = Geçiş anahtarlı kurtarma dosyası oluşturulsun mu?
+glance_settings = CortexKit ayarlarında değişiklik
+
 glance_spending = Harcama sınırına ulaşıldı.
 glance_unreadable = Alfonso uygulamasının bu sürümü bu isteği okuyamıyor.
 module_asks = { $module ->

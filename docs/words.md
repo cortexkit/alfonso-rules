@@ -8,7 +8,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 
 | Folder | What is in it |
 |---|---|
-| `crates/sentences-build/words/terms` | The names of the parts of CortexKit, such as "Usage Limits". One name for each part and language, the same in every sentence |
+| `crates/sentences-build/words/terms` | The names of the parts of CortexKit, such as "Usage Limits". One name for each part and language, the same in every sentence. Also “this phone”, “this iPhone”, “this iPad” and “this computer” for the device that shows the words |
 | `crates/cause-words/words/general` | What the app says when it knows only roughly what went wrong |
 | `crates/cause-words/words/insula` | The sentences of one part of CortexKit, here Usage Limits. Each part has a folder, called by its id |
 | `crates/cause-words/words/names.json` | Which id belongs to which part, the names of providers and programs, and the companies behind providers. They're the same in all languages |

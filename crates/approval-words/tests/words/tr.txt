@@ -422,9 +422,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → Alfonso uygulamasının bu sürümü, bir Fonsonun yardımcı ajanının ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
   $asker=worker, $fonso=Juniper → Alfonso uygulamasının bu sürümü, Juniper için çalışan bir yardımcı ajanın ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
 
-approval/outcome_chat_ended
-  Onaylandı, ama yapılmadı: Fonsonun sohbeti bundan önce sona erdi.
-
 approval/outcome_done
   Yapıldı
 
@@ -442,6 +439,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   Bilgisayar, herhangi bir şeyi değiştirmeden önce onayı kontrol eder.
+
+approval/outcome_started
+  Komut başlatıldı.
 
 approval/outcome_target_gone
   Onaylandı, ama yapılmadı: ilgili olduğu şey artık yok.

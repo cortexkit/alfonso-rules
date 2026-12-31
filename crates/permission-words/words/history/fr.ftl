@@ -153,6 +153,30 @@ history_page = Demande traitée
 
 history_permissions = Autorisations pour { $fonso }
 
+history_part = { $module ->
+    [prefrontal] { -agent-coordination }
+    [broca] { -model-runner }
+    [thalamus] { -third-party-harnesses }
+    [insula] { -usage-limits }
+    [claustrum] { -credential-vault }
+    [callosum] { -connected-devices }
+    [entorhinal] { -fonsos-and-projects }
+    [astrocyte] { -spending-tracker }
+    [basal] { -automations }
+    [occipital] { -chat-views }
+    [colliculus] { -voice-and-media }
+    [engram] { -backup-and-restore }
+    [motor] { -remote-builds }
+    [plexus] { -service-connections }
+    [cingulate] { -approvals }
+    [fusiform] { -model-catalog }
+    [striatum] { -ai-model-routing }
+    [magic_context] { -context-and-memory-manager }
+    [cerebellum] { -browser-and-computer-use }
+    [synapse] { -local-ai-engine }
+    [aft] { -agent-foundational-toolkit }
+   *[other] { -cortexkit }
+}
 history_pull = Tirez vers le bas pour réessayer.
 
 history_reading = Chargement de l’historique…

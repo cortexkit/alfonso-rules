@@ -422,9 +422,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → Cette version d’Alfonso ne peut pas lire ce que demande un agent auxiliaire lancé par un Fonso. Vous ne pouvez donc pas donner votre accord ici, mais vous pouvez refuser.
   $asker=worker, $fonso=Juniper → Cette version d’Alfonso ne peut pas lire ce que demande un agent auxiliaire lancé par Juniper. Vous ne pouvez donc pas donner votre accord ici, mais vous pouvez refuser.
 
-approval/outcome_chat_ended
-  Approuvé, mais pas exécuté : la discussion du Fonso a pris fin avant.
-
 approval/outcome_done
   Terminé
 
@@ -442,6 +439,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   L’ordinateur vérifie l’approbation avant de modifier quoi que ce soit.
+
+approval/outcome_started
+  La commande a démarré.
 
 approval/outcome_target_gone
   Approuvé, mais pas exécuté : la cible de l’action n’est plus disponible.

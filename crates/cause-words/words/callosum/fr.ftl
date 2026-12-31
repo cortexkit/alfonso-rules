@@ -201,6 +201,16 @@ identity_of_another_computer = { $computer ->
         [unnamed] Remettez en place les données du coffre qui appartiennent à l’ordinateur. Si vous ne les avez pas, l’ordinateur peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
        *[other] Remettez en place les données du coffre qui appartiennent à { $computer }. Si vous ne les avez pas, { $computer } peut repartir de zéro comme un nouvel ordinateur. Vous devrez alors lui associer à nouveau vos appareils.
     }
+identity_put_aside = { $computer ->
+        [here] L’identité propre à cet ordinateur a été mise de côté dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+        [unnamed] L’identité propre à l’ordinateur a été mise de côté dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+       *[other] L’identité de { $computer } a été mise de côté dans le coffre, donc aucun appareil ne peut se connecter à l’ordinateur.
+    }
+    .help = { $computer ->
+        [here] Exécutez la commande pour la remettre en place. Redémarrez ensuite « { -connected-devices } » avec cette commande : ck module restart callosum
+        [unnamed] Exécutez la commande sur l’ordinateur pour la remettre en place. Redémarrez-y ensuite « { -connected-devices } » avec cette commande : ck module restart callosum
+       *[other] Exécutez la commande sur { $computer } pour la remettre en place. Redémarrez-y ensuite « { -connected-devices } » avec cette commande : ck module restart callosum
+    }
 identity_waiting = « { -connected-devices } » attend « { -credential-vault } ». Tant que le coffre ne répond pas, aucun appareil ne peut se connecter.
 internal_fault = Une erreur s’est produite dans « { -connected-devices } ».
     .help = Si cela se reproduit, envoyez un rapport de diagnostic.
@@ -944,6 +954,101 @@ pair_computer = { $access ->
                *[other] L’ordinateur « { $target } » sera alors aussi associé à vos { $others } autres ordinateurs. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
             }
        *[none] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+    }
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] Dissocier « { $old } » et associer « { $target } » (clé { $key }) ? Il peut ajouter vos téléphones et Alfonso, qui pourront ici utiliser sessions et clés et confirmer.
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur l’ordinateur qui fait la demande, et donner des confirmations.
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur { $computer }, et donner des confirmations.
+            }
+        [add_computers] { $computer ->
+                [here] Dissocier « { $old } » et associer « { $target } » (clé { $key }) ? Il peut ajouter ici des ordinateurs qui partageront comme ceux que vous associez à la main.
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter d’autres ordinateurs à l’ordinateur qui fait la demande. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter d’autres ordinateurs à { $computer }. Ces ordinateurs partageront comme les ordinateurs que vous associez à la main.
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) au lieu de « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                    }
+                [yes] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) au lieu de « { $old } » ? Alfonso peut utiliser « { $target } » et répondre à ses demandes d’accord.
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation.
+                    }
+               *[no] { $computer ->
+                        [here] Associer cet ordinateur et Alfonso à « { $target } » (clé { $key }) au lieu de « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                        [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                       *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ».
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] Associer cet ordinateur à « { $target } » (clé { $key }) et le dissocier de « { $old } » ?
+                [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ?
+               *[other] Associer { $computer } à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ?
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] « { $target } » sera aussi associé à vos autres ordinateurs.
+                [1] « { $target } » sera aussi associé à votre autre ordinateur.
+                [many] « { $target } » sera aussi associé à vos autres ordinateurs ({ $others } au total).
+               *[other] « { $target } » sera aussi associé à vos { $others } autres ordinateurs.
+            } { $computer ->
+                [here] Les deux à associer doivent afficher { $digits }.
+                [unnamed] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+               *[other] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+            }
+       *[none] { $computer ->
+                [here] { $access ->
+                        [add_devices] Les deux doivent afficher { $digits }.
+                        [add_computers] Les deux doivent afficher { $digits }.
+                        [alfonso] { $answers ->
+                                [missing] Confirmez seulement si les deux affichent { $digits }.
+                                [yes] Les deux doivent afficher { $digits }.
+                               *[no] Confirmez seulement si les deux affichent { $digits }.
+                            }
+                       *[pair_only] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+                    }
+                [unnamed] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+               *[other] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+            }
+    }
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] Au lieu de « { $old } », associer « { $target } » (clé { $key }) ? Il peut ajouter ici : ordinateurs (même partage), téléphones et Alfonso (identifiants et confirmations). Si les deux affichent { $digits }.
+        [unnamed] Associer l’un de vos ordinateurs à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur l’ordinateur qui fait la demande, et donner des confirmations. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+       *[other] Associer { $computer } à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? « { $target } » pourra alors ajouter des ordinateurs, qui partageront comme « { $target } ». « { $target } » pourra aussi ajouter des téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés sur { $computer }, et donner des confirmations. Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+    }
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] Dissocier « { $old } » et associer « { $target } » (clé { $key }) ? Il peut ajouter ici des ordinateurs (même partage). Alfonso peut l’utiliser et répondre à ses demandes.
+                [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter à l’ordinateur qui fait la demande d’autres ordinateurs, qui partageront comme « { $target } ».
+               *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } » et répondre à ses demandes de confirmation. « { $target } » pourra ajouter à { $computer } d’autres ordinateurs, qui partageront comme « { $target } ».
+            }
+       *[no] { $computer ->
+                [here] Dissocier « { $old } » et associer « { $target } » (clé { $key }) ? Il pourra ajouter ici des ordinateurs partageant comme lui, et Alfonso pourra l’utiliser.
+                [unnamed] Associer l’un de vos ordinateurs et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à l’ordinateur qui fait la demande d’autres ordinateurs, qui partageront comme « { $target } ».
+               *[other] Associer { $computer } et Alfonso à « { $target } » (clé { $key }) et mettre fin à l’association avec « { $old } » ? Alfonso pourra alors utiliser « { $target } ». « { $target } » pourra ajouter à { $computer } d’autres ordinateurs, qui partageront comme « { $target } ».
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] L’ordinateur « { $target } » sera aussi associé à vos autres ordinateurs.
+                [1] L’ordinateur « { $target } » sera aussi associé à votre autre ordinateur.
+                [many] L’ordinateur « { $target } » sera aussi associé à vos autres ordinateurs ({ $others } au total).
+               *[other] L’ordinateur « { $target } » sera aussi associé à vos { $others } autres ordinateurs.
+            } { $computer ->
+                [here] Les deux doivent afficher { $digits }.
+                [unnamed] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+               *[other] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+            }
+       *[none] { $computer ->
+                [here] { $answers ->
+                        [yes] Si les deux affichent { $digits }.
+                       *[no] Seulement si les deux affichent { $digits }.
+                    }
+                [unnamed] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+               *[other] Confirmez seulement si les deux ordinateurs affichent le code { $digits }.
+            }
     }
 pair_device_with_computers = { $class ->
         [phone] { $targets ->

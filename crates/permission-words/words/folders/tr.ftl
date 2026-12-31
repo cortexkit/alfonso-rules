@@ -1,4 +1,4 @@
-folders_approve = Onaylamak…
+folders_approve = Onayla…
 
 folders_approved = Onaylandı
 
@@ -104,4 +104,4 @@ folders_workspace = Çalışma alanı klasörü
 
 folders_workspaces = Çalışma alanları
 
-folders_yes = Onaylamak
+folders_yes = Onayla

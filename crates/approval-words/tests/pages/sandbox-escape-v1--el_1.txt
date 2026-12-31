@@ -2,7 +2,6 @@
 Who: Lark asks
 Place: On studio
 State: Answered on another device: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -110,7 +109,6 @@ Option: Don't run
 Who: One of Lark’s workers asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -146,7 +144,6 @@ Option: Don't run
 Who: Lark asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -203,7 +200,6 @@ Option: Don't run
 Who: One of Lark’s workers asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -237,6 +233,26 @@ Reason: Show the inventory report in the example folder.
 Who: One of Lark’s workers asks
 Place: On studio
 News: This phone can’t answer approvals on studio.
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== unverified-run-once-refused ===
+--- after refusal ---
+Who: One of Lark’s workers asks
+Place: On studio
+News: This phone isn’t set up to approve on studio yet. You can still decline.
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
 Target: Shell command

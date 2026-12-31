@@ -100,6 +100,8 @@ pub(crate) struct Held {
     pub asked: Millis,
     pub end: End,
     pub continue_until: Option<Millis>,
+    /// Until when the page says that a report is still to come. The computer sends nothing new when this is over.
+    pub awaits_report_until: Option<Millis>,
 }
 
 #[derive(Debug)]
@@ -1343,7 +1345,7 @@ impl OpenCard {
                 } else if sent.is_signed {
                     Line::Signed(SignedLine::NotVerified)
                 } else if sent.is_verified {
-                    Line::PhoneNotAccepted
+                    not_accepted(sent)
                 } else if sent.allows && self.is_sending(sent) {
                     self.presence_required_in = Some(sent.round);
                     Line::ConfirmationNowNeeded
@@ -1370,6 +1372,7 @@ impl OpenCard {
             Meaning::FonsoDecides => self.gone(sent, Gone::FonsoDecides, turn),
             Meaning::NotThere => self.gone(sent, Gone::NotThere, turn),
             Meaning::PhoneNotAccepted => self.reopen(sent, Line::PhoneNotAccepted, turn),
+            Meaning::YesNotAccepted => self.reopen(sent, not_accepted(sent), turn),
             Meaning::Nothing => self.reopen(sent, Line::NotAnswered, turn),
             Meaning::Over => {
                 if self.is_sending(sent) {
@@ -1670,6 +1673,7 @@ impl OpenCard {
             asked: age.asked,
             end: End::Never,
             continue_until: None,
+            awaits_report_until: None,
         });
         self.stage = Stage::HasItsOwnPage;
     }
@@ -1686,6 +1690,8 @@ impl OpenCard {
         let served = card.times.served;
         let mut end = time::end(card.times.expires, served, self.disproved, age, turn.now);
         let mut continue_until = time::waits_until(card.times.block_until, served, age, turn.now);
+        let mut awaits_report_until =
+            time::waits_until(card.times.awaits_execution_until, served, age, turn.now);
         let mut has_changed = false;
         let mut is_told = true;
         let mut change = Line::Changed;
@@ -1710,6 +1716,9 @@ impl OpenCard {
             }
             if let (Some(shown), Some(new)) = (held.continue_until, continue_until) {
                 continue_until = Some(time::settled(shown, new));
+            }
+            if let (Some(shown), Some(new)) = (held.awaits_report_until, awaits_report_until) {
+                awaits_report_until = Some(time::settled(shown, new));
             }
         }
         if card.is_pending() {
@@ -1752,6 +1761,7 @@ impl OpenCard {
             asked: age.asked,
             end,
             continue_until,
+            awaits_report_until,
         });
         if !is_pending {
             if self.vault_has_the_word() {
@@ -2014,6 +2024,13 @@ impl OpenCard {
                 .is_some_and(|until| turn.has_come(until))
         {
             held.continue_until = None;
+        }
+        if let Some(held) = &mut self.held
+            && held
+                .awaits_report_until
+                .is_some_and(|until| turn.has_come(until))
+        {
+            held.awaits_report_until = None;
         }
         if self
             .armed
@@ -2301,6 +2318,14 @@ impl OpenCard {
     }
 }
 
+/// The device lacks what a yes needs. Nobody has refused its no then, unless this was one.
+fn not_accepted(sent: &Sent) -> Line {
+    match sent.allows {
+        true => Line::YesNotAccepted,
+        false => Line::PhoneNotAccepted,
+    }
+}
+
 /// Whether this says something about the request or the device, and not about a try to answer it, which could be made again.
 fn is_about_the_request(line: &Line) -> bool {
     matches!(
@@ -2309,6 +2334,7 @@ fn is_about_the_request(line: &Line) -> bool {
             | Line::ChoicesGone { .. }
             | Line::Replaced
             | Line::PhoneNotAccepted
+            | Line::YesNotAccepted
             | Line::Signed(SignedLine::NotVerified)
     )
 }

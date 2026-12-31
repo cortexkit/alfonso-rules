@@ -546,7 +546,7 @@ Permission on 1 computer(s), with limits and an end
   Yalnızca GET ve HEAD istekleri
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000001000>
-  Geri almak
+  Geri al
 
 Permission on 2 computer(s), with limits and an end
   [As written] Use a saved key
@@ -555,7 +555,7 @@ Permission on 2 computer(s), with limits and an end
   Yalnızca GET ve HEAD istekleri
   Tüm bilgisayarlarda
   Bu yardımcı ajanın işi bitene kadar · En geç <at 1800000001000>
-  Geri almak
+  Geri al
 
 Permission on 3 computer(s), with limits and an end
   [As written] Use a saved key
@@ -564,7 +564,7 @@ Permission on 3 computer(s), with limits and an end
   Yalnızca GET ve HEAD istekleri
   Tüm bilgisayarlarda
   Bu sürüm yüklü olduğu sürece · En geç <at 1800000001000>
-  Geri almak
+  Geri al
 
 A refusal and a silent computer, with others outside the list
   [As written] Use a saved key
@@ -577,7 +577,7 @@ A refusal and a silent computer, with others outside the list
   studio · b34: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   island: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu iPhone bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   studio · b34: Henüz ulaşmadı
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 A permission with a refusal in the way, and a warning from a computer
   [As written] Use a saved key
@@ -593,7 +593,7 @@ A permission with a refusal in the way, and a warning from a computer
 A permission the person can confirm
   [As written] Use a saved key
   studio · b34 bilgisayarı için onayınız gerekiyor
-  Onaylamak…
+  Onayla…
 
 Who has permissions · Fonso
   Cedar
@@ -693,7 +693,7 @@ Checked just now, minutes, hours, one day, several days
 
 Permissions restored from a backup
   studio · a12 bilgisayarındaki izinler <day of 1799999901000> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
-  Kapatmak
+  Kapat
 
 One computer's service has something to say after a change
   studio · a12
@@ -779,16 +779,16 @@ Revoke a rule for a single address
   Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
-  Bu bilgisayarlarda geri almak
+  Bu bilgisayarlarda geri al
   Yalnızca studio · a12 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · b34 ve loft.
-  studio · a12 bilgisayarında geri almak
+  studio · a12 bilgisayarında geri al
   Yalnızca studio · b34 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve loft.
-  studio · b34 bilgisayarında geri almak
+  studio · b34 bilgisayarında geri al
   Yalnızca loft üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve studio · b34.
-  loft bilgisayarında geri almak
+  loft bilgisayarında geri al
 
 Allow mail to a domain again
   Buna yeniden izin verilsin mi?
@@ -807,16 +807,16 @@ Allow mail to a domain again
   Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
-  Bu bilgisayarlarda yeniden izin vermek
+  Bu bilgisayarlarda yeniden izin ver
   Yalnızca studio · a12 üzerinde
   studio · b34 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · a12 bilgisayarında yeniden izin vermek
+  studio · a12 bilgisayarında yeniden izin ver
   Yalnızca studio · b34 üzerinde
   studio · a12 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · b34 bilgisayarında yeniden izin vermek
+  studio · b34 bilgisayarında yeniden izin ver
   Yalnızca loft üzerinde
   studio · a12 ve studio · b34 üzerinde hâlâ izin verilmiyor.
-  loft bilgisayarında yeniden izin vermek
+  loft bilgisayarında yeniden izin ver
 
 Revoke a rule for any recipient
   Bu izin geri alınsın mı?
@@ -834,16 +834,16 @@ Revoke a rule for any recipient
   Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
-  Bu bilgisayarlarda geri almak
+  Bu bilgisayarlarda geri al
   Yalnızca studio · a12 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · b34 ve loft.
-  studio · a12 bilgisayarında geri almak
+  studio · a12 bilgisayarında geri al
   Yalnızca studio · b34 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve loft.
-  studio · b34 bilgisayarında geri almak
+  studio · b34 bilgisayarında geri al
   Yalnızca loft üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve studio · b34.
-  loft bilgisayarında geri almak
+  loft bilgisayarında geri al
 
 Allow replies again
   Buna yeniden izin verilsin mi?
@@ -861,16 +861,16 @@ Allow replies again
   Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
-  Bu bilgisayarlarda yeniden izin vermek
+  Bu bilgisayarlarda yeniden izin ver
   Yalnızca studio · a12 üzerinde
   studio · b34 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · a12 bilgisayarında yeniden izin vermek
+  studio · a12 bilgisayarında yeniden izin ver
   Yalnızca studio · b34 üzerinde
   studio · a12 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · b34 bilgisayarında yeniden izin vermek
+  studio · b34 bilgisayarında yeniden izin ver
   Yalnızca loft üzerinde
   studio · a12 ve studio · b34 üzerinde hâlâ izin verilmiyor.
-  loft bilgisayarında yeniden izin vermek
+  loft bilgisayarında yeniden izin ver
 
 What the question can't read about an email rule
   Buna yeniden izin verilsin mi?
@@ -887,16 +887,16 @@ What the question can't read about an email rule
   Başka bir bilgisayar · ef5: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · Bu telefon bunun burada gösterilen bilgisayarlardan biri olup olmadığını bilmiyor.
   Bu bilgisayarlarda
   studio · a12 ve studio · b34
-  Bu bilgisayarlarda yeniden izin vermek
+  Bu bilgisayarlarda yeniden izin ver
   Yalnızca studio · a12 üzerinde
   studio · b34 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · a12 bilgisayarında yeniden izin vermek
+  studio · a12 bilgisayarında yeniden izin ver
   Yalnızca studio · b34 üzerinde
   studio · a12 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · b34 bilgisayarında yeniden izin vermek
+  studio · b34 bilgisayarında yeniden izin ver
   Yalnızca loft üzerinde
   studio · a12 ve studio · b34 üzerinde hâlâ izin verilmiyor.
-  loft bilgisayarında yeniden izin vermek
+  loft bilgisayarında yeniden izin ver
 
 Everyone who has this permission can be reached
   Bu izin geri alınsın mı?
@@ -910,16 +910,16 @@ Everyone who has this permission can be reached
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Tüm bilgisayarlarda
   studio · a12, studio · b34 ve loft
-  Tüm bilgisayarlarda geri almak
+  Tüm bilgisayarlarda geri al
   Yalnızca studio · a12 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · b34 ve loft.
-  studio · a12 bilgisayarında geri almak
+  studio · a12 bilgisayarında geri al
   Yalnızca studio · b34 üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve loft.
-  studio · b34 bilgisayarında geri almak
+  studio · b34 bilgisayarında geri al
   Yalnızca loft üzerinde
   Bu izin şu bilgisayarlarda kalır: studio · a12 ve studio · b34.
-  loft bilgisayarında geri almak
+  loft bilgisayarında geri al
 
 Everyone holding this refusal can be reached
   Buna yeniden izin verilsin mi?
@@ -933,16 +933,16 @@ Everyone holding this refusal can be reached
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Tüm bilgisayarlarda
   studio · a12, studio · b34 ve loft
-  Tüm bilgisayarlarda yeniden izin vermek
+  Tüm bilgisayarlarda yeniden izin ver
   Yalnızca studio · a12 üzerinde
   studio · b34 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · a12 bilgisayarında yeniden izin vermek
+  studio · a12 bilgisayarında yeniden izin ver
   Yalnızca studio · b34 üzerinde
   studio · a12 ve loft üzerinde hâlâ izin verilmiyor.
-  studio · b34 bilgisayarında yeniden izin vermek
+  studio · b34 bilgisayarında yeniden izin ver
   Yalnızca loft üzerinde
   studio · a12 ve studio · b34 üzerinde hâlâ izin verilmiyor.
-  loft bilgisayarında yeniden izin vermek
+  loft bilgisayarında yeniden izin ver
 
 Reading the question
   İzinler okunuyor…
@@ -1006,7 +1006,7 @@ Confirm several permissions on a phone
   Bu yasak henüz kaldırılamıyor. Yasağı koyan cihazın saati yanlış.
   [As written] Sending email to the press list
   Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
-  Parmak izinizle onaylamak
+  Parmak izinizle onayla
   Onaylamak için aşağı kaydırın
 
 Allow again on some computers
@@ -1020,7 +1020,7 @@ Allow again on some computers
   Bu yasak şu bilgisayarlarda kalkar: studio, loft · fed7 ve başka bir bilgisayar · fed7.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer does not answer
@@ -1035,7 +1035,7 @@ Allow again while another computer does not answer
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   studio · b34 bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again for an unnamed Fonso while another computer does not answer
@@ -1050,7 +1050,7 @@ Allow again for an unnamed Fonso while another computer does not answer
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   studio · b34 bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer is still starting
@@ -1065,7 +1065,7 @@ Allow again while another computer is still starting
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   studio · b34 hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer is still starting, for long
@@ -1080,7 +1080,7 @@ Allow again while another computer is still starting, for long
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   studio · b34 henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · FaceId
@@ -1091,7 +1091,7 @@ Signed change · Confirm · FaceId
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Face ID ile onaylamak
+  Face ID ile onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · FaceId
@@ -1105,7 +1105,7 @@ Signed change · AllowAgain · FaceId
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Face ID ile yeniden izin vermek
+  Face ID ile yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · TouchId
@@ -1116,7 +1116,7 @@ Signed change · Confirm · TouchId
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Touch ID ile onaylamak
+  Touch ID ile onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · TouchId
@@ -1130,7 +1130,7 @@ Signed change · AllowAgain · TouchId
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Touch ID ile yeniden izin vermek
+  Touch ID ile yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · WindowsHello
@@ -1141,7 +1141,7 @@ Signed change · Confirm · WindowsHello
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Windows Hello ile onaylamak
+  Windows Hello ile onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · WindowsHello
@@ -1155,7 +1155,7 @@ Signed change · AllowAgain · WindowsHello
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Windows Hello ile yeniden izin vermek
+  Windows Hello ile yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · Password
@@ -1166,7 +1166,7 @@ Signed change · Confirm · Password
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Parolanızla onaylamak
+  Parolanızla onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Password
@@ -1180,7 +1180,7 @@ Signed change · AllowAgain · Password
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parolanızla yeniden izin vermek
+  Parolanızla yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · ScreenLock
@@ -1191,7 +1191,7 @@ Signed change · Confirm · ScreenLock
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Ekran kilidinizle onaylamak
+  Ekran kilidinizle onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · ScreenLock
@@ -1205,7 +1205,7 @@ Signed change · AllowAgain · ScreenLock
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Ekran kilidinizle yeniden izin vermek
+  Ekran kilidinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · Face
@@ -1216,7 +1216,7 @@ Signed change · Confirm · Face
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Yüzünüzle onaylamak
+  Yüzünüzle onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Face
@@ -1230,7 +1230,7 @@ Signed change · AllowAgain · Face
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Yüzünüzle yeniden izin vermek
+  Yüzünüzle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · Fingerprint
@@ -1241,7 +1241,7 @@ Signed change · Confirm · Fingerprint
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Parmak izinizle onaylamak
+  Parmak izinizle onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Fingerprint
@@ -1255,7 +1255,7 @@ Signed change · AllowAgain · Fingerprint
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · ThenVerify
@@ -1266,7 +1266,7 @@ Signed change · Confirm · ThenVerify
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Onaylamak ve ardından kimliğinizi doğrulamak
+  Onayla ve ardından kimliği doğrula
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · ThenVerify
@@ -1280,7 +1280,7 @@ Signed change · AllowAgain · ThenVerify
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Yeniden izin vermek ve ardından kimliğinizi doğrulamak
+  Yeniden izin ver ve ardından kimliği doğrula
   Yeniden izin vermek için sona kadar kaydırın
 
 Checking the person
@@ -1308,7 +1308,7 @@ Identity not verified
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Could not sign
@@ -1323,7 +1323,7 @@ Could not sign
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefon imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Clock needs attention
@@ -1338,7 +1338,7 @@ Clock needs attention
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefonun tarih ve saatini kontrol edin.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Time to answer has passed
@@ -1353,7 +1353,7 @@ Time to answer has passed
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Permission expired
@@ -1368,7 +1368,7 @@ Permission expired
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu iznin süresi doldu.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Time to deliver passed
@@ -1383,7 +1383,7 @@ Time to deliver passed
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Onayın bilgisayara ulaşması için tanınan süre geçti.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Nothing was answered
@@ -1398,7 +1398,7 @@ Nothing was answered
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   İstek cevaplanmadı. Yeniden deneyin.
-  Parmak izinizle yeniden izin vermek
+  Parmak izinizle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 This device isn't accepted
@@ -1849,7 +1849,7 @@ Delete the history on a computer
   studio · a12 bilgisayarında saklanan cevap listeniz silinir.
   İzinleriniz olduğu gibi kalır.
   Yeni yedekler eskilerinin yerini alana kadar bu kayıtlar yedeklerde kalır. Listede geçmişi sildiğinizi, bunu ne zaman ve hangi cihazda yaptığınızı gösteren tek bir satır kalır.
-  Face ID ile silmek
+  Face ID ile sil
   studio · a12 bilgisayarındaki cevap geçmişinizi silmek için
 
 Checking who is asking
@@ -1907,7 +1907,7 @@ Project folder · Approved
 Project folder · Available to approve
   Proje klasörü
   Garden · /example/garden
-  Onaylamak…
+  Onayla…
 
 Project folder · Waiting
   Proje klasörü
@@ -1943,7 +1943,7 @@ The approval was not confirmed · It can be approved again
   Proje klasörü
   Garden · /example/garden
   Klasör studio · a12 bilgisayarında onaylı değil.
-  Onaylamak…
+  Onayla…
 
 The approval was not confirmed · Computer away
   Proje klasörü
@@ -2011,7 +2011,7 @@ Workspace approval sheet · Reading
 Workspace approval sheet · Ready to approve
   Çalışma alanı klasörü · studio · a12 bilgisayarında
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
-  Onaylamak
+  Onayla
 
 Workspace approval sheet · Not read
   Çalışma alanı klasörü · studio · a12 bilgisayarında
@@ -2098,39 +2098,39 @@ Recorded permissions · made-up-stopped-v1/list-all.json
   [As written] Test Mail (work): Draft
   [As written] ALF may use “Test Mail” for draft
   studio
-  Geri almak
+  Geri al
   [As written] Test Mail (work): Send mail
   [As written] ALF may send mail to anyone at post.example
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “No Fonso may send mail to anyone at post.example”
-  Geri almak
+  Geri al
   [As written] Test Mail (work): Send mail
   [As written] ALF may send mail to anna@post.example, from your answer on 10 Dec
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “No Fonso may send mail to anyone at post.example”
-  Geri almak
+  Geri al
   [As written] Test Mail (work): Send mail
   [As written] Any Fonso may send mail to anyone at post.example
   studio
   Şu anda geçerli değil
   Başka bir kural engelliyor
-  Geri almak
+  Geri al
   [As written] Test Mail (work): Send mail
   [As written] No Fonso may send mail to anyone at post.example
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Your chats
   [As written] Can change your messages and stop tool calls
   studio
-  Geri almak
+  Geri al
   [As written] Your chats
   [As written] Key Guard may not work in your chats
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2149,11 +2149,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2172,11 +2172,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2195,11 +2195,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2208,7 +2208,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2216,7 +2216,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2224,11 +2224,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2237,7 +2237,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2245,7 +2245,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2253,11 +2253,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2266,7 +2266,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2274,7 +2274,7 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-catalog-state-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2282,11 +2282,11 @@ Recorded permissions · permissions-catalog-state-v1/cases.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-deny-revoke-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2294,12 +2294,12 @@ Recorded permissions · permissions-deny-revoke-v1/cases.json
   [As written] Send email
   [As written] Sending email to anyone
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Holding email to example.org for review
   Bu uygulama bunun neye izin verdiğini anlayamıyor
@@ -2312,12 +2312,12 @@ Recorded permissions · permissions-deny-revoke-v1/cases.json
   [As written] Send email
   [As written] Sending email to anyone
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Holding email to example.org for review
   Bu uygulama bunun neye izin verdiğini anlayamıyor
@@ -2330,7 +2330,7 @@ Recorded permissions · permissions-deny-revoke-v1/cases.json
   [As written] Send email
   [As written] Sending email to anyone
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to example.test
   İzin verilmedi
@@ -2350,7 +2350,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-after-revoke.json
   Alıcı: Herkes
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2358,7 +2358,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-after-revoke.json
   Alıcı: Tüm example.test adresleri
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2367,7 +2367,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-after-revoke.json
   Başka bir bilgisayardan gönderilir
   Başka bir kural da aynı görünüyor, ama o başka bir Google oturumunu kullanıyor.
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2376,7 +2376,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-after-revoke.json
   Başka bir bilgisayardan gönderilir
   Başka bir kural da aynı görünüyor, ama o başka bir Google oturumunu kullanıyor.
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-malformed.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2386,223 +2386,223 @@ Recorded permissions · permissions-email-scope-v1/served-list-malformed.json
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: anyone-forbids-value
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-forbids-account-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-forbids-connection-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-forbids-credential-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-missing-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: account-not-object
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: bad-address
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: bad-computer
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: domain-bad-value
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: domain-missing-value
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: exact-bad-value
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: exact-missing-value
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-duplicate
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-empty
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-invalid-address
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-missing-account
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-not-array
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: from-too-many
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-bad-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-control-connection-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-empty-connection-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-forbids-mail-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-long-connection-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-missing-account-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-missing-connection-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-missing-credential-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-null-id
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: missing-address
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: missing-method
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: missing-recipient-kind
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: recipients-not-object
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: scope-not-object
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: unknown-account-field
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: unknown-method
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: unknown-recipient-field
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: unknown-recipient-kind
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: unknown-scope-field
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-new-reader.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2612,13 +2612,13 @@ Recorded permissions · permissions-email-scope-v1/served-list-new-reader.json
   Alıcı: Herkes
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Work@example.test
   Alıcı: Herkes
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2626,7 +2626,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-new-reader.json
   Alıcı: Tüm example.test adresleri
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2635,7 +2635,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-new-reader.json
   Başka bir bilgisayardan gönderilir
   Başka bir kural da aynı görünüyor, ama o başka bir Google oturumunu kullanıyor.
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   Hesap: Example.Sender@example.test
   Gönderen: Alias@example.test
@@ -2644,7 +2644,7 @@ Recorded permissions · permissions-email-scope-v1/served-list-new-reader.json
   Başka bir bilgisayardan gönderilir
   Başka bir kural da aynı görünüyor, ama o başka bir Google oturumunu kullanıyor.
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-old-reader.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2654,31 +2654,31 @@ Recorded permissions · permissions-email-scope-v1/served-list-old-reader.json
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: apple-mail-personal
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: apple-mail-work
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-domain
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-exact
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email from this account
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-exact-other-connection
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-replies-email-scope-reader.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2688,13 +2688,13 @@ Recorded permissions · permissions-email-scope-v1/served-list-replies-email-sco
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-replies
   studio
-  Geri almak
+  Geri al
   [As written] Reply to email
   [As written] Reply from billing@example.test without asking
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-replies
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-replies-malformed.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2711,19 +2711,19 @@ Recorded permissions · permissions-email-scope-v1/served-list-replies-malformed
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-replies-no-from
   studio
-  Geri almak
+  Geri al
   [As written] Reply to email
   [As written] Reply from billing@example.test without asking
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-replies-two-from
   studio
-  Geri almak
+  Geri al
   [As written] Reply to email
   [As written] Reply from billing@example.test without asking
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-replies-with-value
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-replies-old-reader.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2733,13 +2733,13 @@ Recorded permissions · permissions-email-scope-v1/served-list-replies-old-reade
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: mail-replies
   studio
-  Geri almak
+  Geri al
   [As written] Reply to email
   [As written] Reply from billing@example.test without asking
   Gönderen ve alıcılar gösterilemiyor.
   Kural kimliği: gmail-replies
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-email-scope-v1/served-list-replies-reader.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2749,13 +2749,13 @@ Recorded permissions · permissions-email-scope-v1/served-list-replies-reader.js
   Yalnızca billing@example.test adresine gelen e-postalara yanıt
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
   [As written] Reply to email
   Hesap: Example.Sender@example.test
   Yalnızca billing@example.test adresine gelen e-postalara yanıt
   Başka bir bilgisayardan gönderilir
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-entry-row-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2763,13 +2763,13 @@ Recorded permissions · permissions-entry-row-v1/cases.json
   [As written] review-key
   [As written] use review-key on api.openai.com/v1
   studio
-  Geri almak
+  Geri al
   [As written] Anthropic (API Key) key connected on this card
   [As written] use Anthropic (API Key) key connected on this card on api.anthropic.com/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-entry-row-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2777,7 +2777,7 @@ Recorded permissions · permissions-entry-row-v1/cases.json
   [As written] review-key
   [As written] use review-key on api.openai.com/v1
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-entry-row-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2785,13 +2785,13 @@ Recorded permissions · permissions-entry-row-v1/cases.json
   [As written] review-key
   [As written] use review-key on api.openai.com/v1
   studio
-  Geri almak
+  Geri al
   [As written] Anthropic (API Key) key connected on this card
   [As written] use Anthropic (API Key) key connected on this card on api.anthropic.com/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-entry-row-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2799,7 +2799,7 @@ Recorded permissions · permissions-entry-row-v1/cases.json
   [As written] review-key
   [As written] use review-key on api.openai.com/v1
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-applied.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2808,7 +2808,7 @@ Recorded permissions · permissions-fleet-v1/served-list-applied.json
   [As written] hire helpers without asking again
   studio
   mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2817,7 +2817,7 @@ Recorded permissions · permissions-fleet-v1/served-list-approved-grant-card.jso
   [As written] List notes
   studio
   Travel computer: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-awaiting-removal-record.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2989,7 +2989,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirmation-paired-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -2999,7 +2999,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirmation-paired-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3009,7 +3009,7 @@ Recorded permissions · permissions-fleet-v1/served-list-kept-malformed-confirma
   studio bilgisayarında geri alındı. Diğer bilgisayarlarda doğrulanamadı. İzni, aşağıdaki listede hâlâ geçerli olduğu bilgisayarlarda da geri alın.
   studio: Geri alındı
   mbp: Geçerli
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-kept-pending-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3085,7 +3085,7 @@ Recorded permissions · permissions-fleet-v1/served-list-key-unknown.json
   [As written] hire helpers without asking again
   studio
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-local-published.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3093,7 +3093,7 @@ Recorded permissions · permissions-fleet-v1/served-list-local-published.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-local-revision-replaced.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3101,7 +3101,7 @@ Recorded permissions · permissions-fleet-v1/served-list-local-revision-replaced
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-mixed-membership.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3112,7 +3112,7 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-membership.json
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3122,7 +3122,7 @@ Recorded permissions · permissions-fleet-v1/served-list-mixed-outcomes.json
   studio
   mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-name-change.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3132,7 +3132,7 @@ Recorded permissions · permissions-fleet-v1/served-list-name-change.json
   studio
   mbp: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3141,7 +3141,7 @@ Recorded permissions · permissions-fleet-v1/served-list-not-paired.json
   [As written] hire helpers without asking again
   studio
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-pending.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3149,7 +3149,7 @@ Recorded permissions · permissions-fleet-v1/served-list-pending.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-queued.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3157,7 +3157,7 @@ Recorded permissions · permissions-fleet-v1/served-list-queued.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-refused.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3166,7 +3166,7 @@ Recorded permissions · permissions-fleet-v1/served-list-refused.json
   [As written] hire helpers without asking again
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-removal-applied.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3188,7 +3188,7 @@ Recorded permissions · permissions-fleet-v1/served-list-removed.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-status-unavailable.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3198,7 +3198,7 @@ Recorded permissions · permissions-fleet-v1/served-list-status-unavailable.json
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
   Başka bir bilgisayar: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-superseded.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3206,7 +3206,7 @@ Recorded permissions · permissions-fleet-v1/served-list-superseded.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-unconfirmed.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3215,7 +3215,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unconfirmed.json
   [As written] hire helpers without asking again
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-unknown.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3224,7 +3224,7 @@ Recorded permissions · permissions-fleet-v1/served-list-unknown.json
   [As written] hire helpers without asking again
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-waiting-guard.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3232,7 +3232,7 @@ Recorded permissions · permissions-fleet-v1/served-list-waiting-guard.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-fleet-v1/served-list-waiting-signer.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3240,7 +3240,7 @@ Recorded permissions · permissions-fleet-v1/served-list-waiting-signer.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/incomplete-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3249,15 +3249,15 @@ Recorded permissions · permissions-incomplete-v1/incomplete-local-desktop.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/incomplete-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3265,15 +3265,15 @@ Recorded permissions · permissions-incomplete-v1/incomplete-local-desktop.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/incomplete-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3282,15 +3282,15 @@ Recorded permissions · permissions-incomplete-v1/incomplete-phone.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/incomplete-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3298,15 +3298,15 @@ Recorded permissions · permissions-incomplete-v1/incomplete-phone.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/recovered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3314,19 +3314,19 @@ Recorded permissions · permissions-incomplete-v1/recovered.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit reminders
   [As written] The reminders list “A list” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/recovered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3334,19 +3334,19 @@ Recorded permissions · permissions-incomplete-v1/recovered.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit reminders
   [As written] The reminders list “A list” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/recovered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3355,15 +3355,15 @@ Recorded permissions · permissions-incomplete-v1/recovered.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/recovered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3374,21 +3374,21 @@ Recorded permissions · permissions-incomplete-v1/recovered.json
   [As written] The contacts “A contact group” (An account)
   studio
   studio: Son kontrol: <at 1062000>
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
   studio: Son kontrol: <at 1062000>
-  Geri almak
+  Geri al
   [As written] Edit reminders
   [As written] The reminders list “A list” (An account)
   studio
   studio: Son kontrol: <at 1062000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/since-version-upgrade.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3396,15 +3396,15 @@ Recorded permissions · permissions-incomplete-v1/since-version-upgrade.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/since-version-upgrade.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3413,15 +3413,15 @@ Recorded permissions · permissions-incomplete-v1/since-version-upgrade.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3430,15 +3430,15 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   [As written] Edit contacts
   [As written] The contacts “A contact group” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3450,16 +3450,16 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   [As written] The contacts “A contact group” (An account)
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3470,16 +3470,16 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   [As written] The contacts “A contact group” (An account)
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Edit events
   [As written] The calendar “A calendar” (An account)
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3488,7 +3488,7 @@ Recorded permissions · permissions-incomplete-v1/stopped-phone.json
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-installed-module-v1/list-all-agent-filtered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3501,12 +3501,12 @@ Recorded permissions · permissions-installed-module-v1/list-all.json
   [As written] Your chats
   [As written] Can change your messages and stop tool calls
   studio
-  Geri almak
+  Geri al
   [As written] Your chats
   [As written] Key Guard may not work in your chats
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-installed-module-v1/revoke-allow.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3515,7 +3515,7 @@ Recorded permissions · permissions-installed-module-v1/revoke-allow.json
   [As written] Key Guard may not work in your chats
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-installed-module-v1/revoke-deny.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3523,7 +3523,7 @@ Recorded permissions · permissions-installed-module-v1/revoke-deny.json
   [As written] Your chats
   [As written] Can change your messages and stop tool calls
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/empty.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3562,21 +3562,21 @@ Recorded permissions · permissions-last-read-v1/non-durable.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3597,21 +3597,21 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3620,16 +3620,16 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3641,18 +3641,18 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3661,21 +3661,21 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3687,7 +3687,7 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -3700,12 +3700,12 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-phone.json
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-allow-targets.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3714,21 +3714,21 @@ Recorded permissions · permissions-last-read-v1/revoke-allow-targets.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-deny.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3737,21 +3737,21 @@ Recorded permissions · permissions-last-read-v1/revoke-deny.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-shared-all-computers.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3760,21 +3760,21 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-all-computers.jso
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-shared-row-changed.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3783,21 +3783,21 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-row-changed.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-shared-this-computer.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3806,21 +3806,21 @@ Recorded permissions · permissions-last-read-v1/revoke-shared-this-computer.jso
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-unknown-single.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3829,21 +3829,21 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-single.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/revoke-unknown-targets.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3852,21 +3852,21 @@ Recorded permissions · permissions-last-read-v1/revoke-unknown-targets.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/row-words.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3874,16 +3874,16 @@ Recorded permissions · permissions-last-read-v1/row-words.json
   [As written] Grove settings
   [As written] Check the grove
   studio
-  Geri almak
+  Geri al
   [As written] Meadow plan
   [As written] Water the meadow
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Orchard notes
   [As written] Read the notes
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/row-words.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3894,16 +3894,16 @@ Recorded permissions · permissions-last-read-v1/row-words.json
   [As written] Check the grove
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Meadow plan
   [As written] Water the meadow
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Orchard notes
   [As written] Read the notes
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3912,21 +3912,21 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3938,19 +3938,19 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -3968,13 +3968,13 @@ Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -3989,21 +3989,21 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4015,19 +4015,19 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -4045,13 +4045,13 @@ Recorded permissions · permissions-last-read-v1/stopped-phone.json
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-last-read-v1/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4096,21 +4096,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-du
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/non-durable.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4131,21 +4131,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4154,16 +4154,16 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4175,18 +4175,18 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4195,21 +4195,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4221,7 +4221,7 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -4234,12 +4234,12 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-allow-targets.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4248,21 +4248,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-deny.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4271,21 +4271,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-shared-all-computers.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4294,21 +4294,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-shared-row-changed.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4317,21 +4317,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-shared-this-computer.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4340,21 +4340,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-unknown-single.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4363,21 +4363,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke-unknown-targets.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4386,21 +4386,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/revoke
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4409,21 +4409,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4435,19 +4435,19 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -4465,13 +4465,13 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4486,21 +4486,21 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   [As written] Send email to mail.example.test
   studio
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4512,19 +4512,19 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   İzin verilmedi
   studio
   studio: Son kontrol: <at 1060000>
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
@@ -4542,13 +4542,13 @@ Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stoppe
   studio
   studio: Son kontrol: <at 1060000>
   mbp: Durumu bilinmiyor · Bu iPhone şu anda o bilgisayarı kontrol edemiyor.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Send email to mail.example.test
   studio
   studio bilgisayarında kaldı. Cedar artık mbp bilgisayarında çalışıyor.
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-legacy-last-read-v1-cingulate-v0.86.0/stopped-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4562,7 +4562,7 @@ Recorded permissions · permissions-linked-rows-v1/link-agent-filtered.json
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-chain.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4570,11 +4570,11 @@ Recorded permissions · permissions-linked-rows-v1/link-chain.json
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-denial.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4583,11 +4583,11 @@ Recorded permissions · permissions-linked-rows-v1/link-denial.json
   [As written] Use the Wren bot
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-dependent-denial.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4595,12 +4595,12 @@ Recorded permissions · permissions-linked-rows-v1/link-dependent-denial.json
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-linked-rows-v1/link-duplicate-id.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4612,7 +4612,7 @@ Recorded permissions · permissions-linked-rows-v1/link-duplicate-id.json
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-itself.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4620,11 +4620,11 @@ Recorded permissions · permissions-linked-rows-v1/link-itself.json
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-missing.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4632,7 +4632,7 @@ Recorded permissions · permissions-linked-rows-v1/link-missing.json
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-not-a-string.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4640,11 +4640,11 @@ Recorded permissions · permissions-linked-rows-v1/link-not-a-string.json
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/link-other-holder.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4652,11 +4652,11 @@ Recorded permissions · permissions-linked-rows-v1/link-other-holder.json
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/list-last-read.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4669,27 +4669,27 @@ Recorded permissions · permissions-linked-rows-v1/list-last-read.json
   [As written] Use the Wren bot
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Open issues in Birch
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Write to Cedar
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
   [As written] Branch View
   [As written] Read branches in the Orchard project
   studio
   studio: Son kontrol: <at 1060000>
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-linked-rows-v1/list-live.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4697,23 +4697,23 @@ Recorded permissions · permissions-linked-rows-v1/list-live.json
   [As written] Wren bot
   [As written] Use the Wren bot
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Read Alder
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Open issues in Birch
   studio
-  Geri almak
+  Geri al
   [As written] Wren bot
   [As written] Write to Cedar
   studio
-  Geri almak
+  Geri al
   [As written] Branch View
   [As written] Read branches in the Orchard project
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-save-unconfirmed-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4726,7 +4726,7 @@ Recorded permissions · permissions-save-unconfirmed-v1/cases.json
   [As written] Send email
   [As written] Sending email to example.test
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-save-unconfirmed-v1/cases.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4743,21 +4743,21 @@ Recorded permissions · permissions-secret-fleet-served-v1/list-all-agent.json
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] signing:local-use-vector
   [As written] sign SSH logins to alice@127.0.0.1, port 22, with key SHA256:ACp7het+5at0PuMIyNhhqe8OXAJ9oehORSHEyzwQYcg, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] sudo
   [As written] run sudo as root on this computer, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-secret-fleet-served-v1/list-all.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4765,27 +4765,27 @@ Recorded permissions · permissions-secret-fleet-served-v1/list-all.json
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] signing:local-use-vector
   [As written] sign SSH logins to alice@127.0.0.1, port 22, with key SHA256:ACp7het+5at0PuMIyNhhqe8OXAJ9oehORSHEyzwQYcg, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] sudo
   [As written] run sudo as root on this computer, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-secret-fleet-served-v1/non-home-list-and-revoke.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4794,7 +4794,7 @@ Recorded permissions · permissions-secret-fleet-served-v1/non-home-list-and-rev
   [As written] use review-key on x.test/repos
   studio
   Süresi doldu
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-secret-fleet-served-v1/non-home-revoke-legacy.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4808,17 +4808,17 @@ Recorded permissions · permissions-secret-fleet-served-v1/revoke-local-legacy.j
   [As written] sign SSH logins to alice@127.0.0.1, port 22, with key SHA256:ACp7het+5at0PuMIyNhhqe8OXAJ9oehORSHEyzwQYcg, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-secret-fleet-served-v1/revoke-local.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4827,17 +4827,17 @@ Recorded permissions · permissions-secret-fleet-served-v1/revoke-local.json
   [As written] sign SSH logins to alice@127.0.0.1, port 22, with key SHA256:ACp7het+5at0PuMIyNhhqe8OXAJ9oehORSHEyzwQYcg, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-secret-fleet-served-v1/revoke-targets-this-computer.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4846,17 +4846,17 @@ Recorded permissions · permissions-secret-fleet-served-v1/revoke-targets-this-c
   [As written] sign SSH logins to alice@127.0.0.1, port 22, with key SHA256:ACp7het+5at0PuMIyNhhqe8OXAJ9oehORSHEyzwQYcg, once
   studio
   Şu zamana kadar: <at 4102445400000>
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   studio
-  Geri almak
+  Geri al
   [As written] search-key
   [As written] use search-key on api.search.test/v1
   Yalnızca GET istekleri
   studio
   Bu sürüm yüklü olduğu sürece
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-sign-v1/list.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4865,30 +4865,30 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] Sending email to anna@example.com
   Laptop: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
   studio bilgisayarı için onayınız gerekiyor
-  Geri almak
-  Onaylamak…
+  Geri al
+  Onayla…
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “No Fonso may send email with Gmail to press@example.com.”
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] No Fonso may send email with Gmail to press@example.com.
   İzin verilmedi
   Tüm bilgisayarlarda
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
   Laptop: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-sign-v1/list.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4897,32 +4897,32 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] Sending email to anna@example.com
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
   studio bilgisayarı için onayınız gerekiyor
-  Geri almak
-  Onaylamak…
+  Geri al
+  Onayla…
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “No Fonso may send email with Gmail to press@example.com.”
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] No Fonso may send email with Gmail to press@example.com.
   İzin verilmedi
   studio
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
   Mini: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-sign-v1/list.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4931,32 +4931,32 @@ Recorded permissions · permissions-sign-v1/list.json
   [As written] Sending email to anna@example.com
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin veriliyor · O bilgisayar bu iPhone ile eşleştirilmemiş. İzni o bilgisayarda geri alın.
   studio bilgisayarı için onayınız gerekiyor
-  Geri almak
-  Onaylamak…
+  Geri al
+  Onayla…
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “No Fonso may send email with Gmail to press@example.com.”
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] No Fonso may send email with Gmail to press@example.com.
   İzin verilmedi
   studio
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
   Mini: Durumu bilinmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş.
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] No Fonso may send email with Gmail to news@example.com.
   İzin verilmedi
   studio
   Laptop: Diğer bilgisayarların bildiği kadarıyla orada da izin verilmiyor · O bilgisayar bu iPhone ile eşleştirilmemiş. Bunu o bilgisayarda değiştirin.
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-sign-v1/list.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4966,22 +4966,22 @@ Recorded permissions · permissions-sign-v1/list.json
   studio
   Şu anda geçerli değil
   Engelleyen yasak: “Sending email to press@example.com”
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to press@example.com
   studio
   [As written] Has no effect now: a "Don't allow" stops it.
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] Sending email to press@example.com
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
   [As written] Send email
   [As written] Sending email to news@example.com
   İzin verilmedi
   studio
-  Yeniden izin vermek…
+  Yeniden izin ver…
 
 Recorded permissions · permissions-v1/federated-holders-agent-filtered.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -4995,32 +4995,32 @@ Recorded permissions · permissions-v1/federated-holders-named.json
   [As written] Juniper · everything on it
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · any program
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · “Remote Sage” (Sage)
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · automation “Daily digest” (Morning-digest) v3
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · worker for “Remote Sage” (Sage)
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · worker
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/federated-holders.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5029,32 +5029,32 @@ Recorded permissions · permissions-v1/federated-holders.json
   [As written] Juniper · everything on it
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · any program
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · Sage
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · automation Morning-digest v3
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · worker for Sage
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
   [As written] Mail
   [As written] Juniper · worker
   [As written] read your mail
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/federated-provider-liveness-unavailable.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5069,17 +5069,17 @@ Recorded permissions · permissions-v1/list-all-holder-labels.json
   [As written] Web Indexer
   [As written] the search API key
   studio
-  Geri almak
+  Geri al
   [As written] Search API
   [As written] unnamed
   [As written] the search API key
   studio
-  Geri almak
+  Geri al
   [As written] Search API
   [As written] Kitchen tablet
   [As written] the search API key
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/list-all-ok.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5089,27 +5089,27 @@ Recorded permissions · permissions-v1/list-all-ok.json
   [As written] every site in the agent browser
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] Whole computer
   Geniş erişim
   [As written] the whole computer, including your mouse and keyboard
   studio
-  Geri almak
+  Geri al
   [As written] github.com
   [As written] the site github.com in the agent browser
   studio
-  Geri almak
+  Geri al
   [As written] Preview
   Cedar adlı Fonso’nun yardımcı ajanlarından biri
   [As written] the app Preview
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
   Süresi doldu
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/list-all-unreachable.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5120,27 +5120,27 @@ Recorded permissions · permissions-v1/list-all-unreachable.json
   [As written] every site in the agent browser
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] Whole computer
   Geniş erişim
   [As written] the whole computer, including your mouse and keyboard
   studio
-  Geri almak
+  Geri al
   [As written] github.com
   [As written] the site github.com in the agent browser
   studio
-  Geri almak
+  Geri al
   [As written] Preview
   Cedar adlı Fonso’nun yardımcı ajanlarından biri
   [As written] the app Preview
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
   Süresi doldu
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/list-all-unsupported.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5151,27 +5151,27 @@ Recorded permissions · permissions-v1/list-all-unsupported.json
   [As written] every site in the agent browser
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] Whole computer
   Geniş erişim
   [As written] the whole computer, including your mouse and keyboard
   studio
-  Geri almak
+  Geri al
   [As written] github.com
   [As written] the site github.com in the agent browser
   studio
-  Geri almak
+  Geri al
   [As written] Preview
   Cedar adlı Fonso’nun yardımcı ajanlarından biri
   [As written] the app Preview
   studio
   Süresi doldu
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
   Süresi doldu
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/served-list-all-project-holder.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5180,7 +5180,7 @@ Recorded permissions · permissions-v1/served-list-all-project-holder.json
   [As written] Example App
   [As written] Always allow git and cargo for this project.
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/served-list-all-revoke-pending.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5198,7 +5198,7 @@ Recorded permissions · permissions-v1/served-list-not-ready.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/served-list-sim.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5206,11 +5206,11 @@ Recorded permissions · permissions-v1/served-list-sim.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/served-list-timeout.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5219,7 +5219,7 @@ Recorded permissions · permissions-v1/served-list-timeout.json
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-v1/served-list-two-providers.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5227,11 +5227,11 @@ Recorded permissions · permissions-v1/served-list-two-providers.json
   [As written] Hire helpers
   [As written] hire helpers without asking again
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/list-after-seen.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5239,15 +5239,15 @@ Recorded permissions · permissions-went-back-v1/list-after-seen.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/list-local-desktop.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5256,15 +5256,15 @@ Recorded permissions · permissions-went-back-v1/list-local-desktop.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/list-phone.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5273,15 +5273,15 @@ Recorded permissions · permissions-went-back-v1/list-phone.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/list-without-feature.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5290,15 +5290,15 @@ Recorded permissions · permissions-went-back-v1/list-without-feature.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/list-without-feature.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5306,15 +5306,15 @@ Recorded permissions · permissions-went-back-v1/list-without-feature.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/refused-body.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5323,15 +5323,15 @@ Recorded permissions · permissions-went-back-v1/refused-body.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/seen-again.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5340,15 +5340,15 @@ Recorded permissions · permissions-went-back-v1/seen-again.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/two-restores.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5357,15 +5357,15 @@ Recorded permissions · permissions-went-back-v1/two-restores.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded permissions · permissions-went-back-v1/two-restores.json
   Fonsolarınızın size sormadan yapabilecekleri.
@@ -5374,15 +5374,15 @@ Recorded permissions · permissions-went-back-v1/two-restores.json
   [As written] Mail
   [As written] the app Mail
   studio
-  Geri almak
+  Geri al
   [As written] TextEdit
   [As written] the app TextEdit
   studio
-  Geri almak
+  Geri al
   [As written] Send email
   [As written] sending email to anyone
   studio
-  Geri almak
+  Geri al
 
 Recorded history · answer-history-v1/deleted.json
   Geçmiş
@@ -9894,7 +9894,7 @@ Recorded folders · before-add
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · after-add
   Klasör onayları
@@ -9910,7 +9910,7 @@ Recorded folders · after-add
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · after-remove-second
   Klasör onayları
@@ -9923,7 +9923,7 @@ Recorded folders · after-remove-second
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · after-remove-first
   Klasör onayları
@@ -9933,7 +9933,7 @@ Recorded folders · after-remove-first
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · after-remove-last-refusal
   Klasör onayları
@@ -9943,7 +9943,7 @@ Recorded folders · after-remove-last-refusal
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · list
   Klasör onayları
@@ -9956,7 +9956,7 @@ Recorded folders · list
   Onaylandı
   Proje klasörü
   Field Notes · /fixture/notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · desktop-check-lost-approval
   Klasör onayları
@@ -9979,7 +9979,7 @@ Recorded folders · enumerate
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
   Proje klasörü
   Personal · /fixture/personal-checkout
-  Onaylamak…
+  Onayla…
 
 Recorded folders · before-remove-last-local
   Klasör onayları
@@ -9998,17 +9998,17 @@ Recorded folders · peer-checkouts
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
   Proje klasörü
   Atlas · /fixture/atlas
-  Onaylamak…
+  Onayla…
   Proje klasörü
   Field Notes · /fixture/field-notes
-  Onaylamak…
+  Onayla…
 
 Recorded folders · after-peer-removes-atlas-docs
   Klasör onayları
   Yalnızca güvendiğiniz klasörleri onaylayın. Fonsolar onaylanmış bir klasördeki dosyaları okuyabilir ve değiştirebilir.
   Proje klasörü
   Atlas · /fixture/atlas
-  Onaylamak…
+  Onayla…
   Proje klasörü
   Field Notes · /fixture/field-notes
-  Onaylamak…
+  Onayla…

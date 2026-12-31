@@ -367,7 +367,7 @@ fn expected(set: &str) -> BTreeMap<(&'static str, &'static str), Vec<&'static st
             "presence check on approval",
             &[
                 CHECKED,
-                "open [allow_once! deny], PhoneNotAccepted",
+                "open [allow_once! deny], YesNotAccepted",
                 YES,
                 "declined 'Don't allow' by ThisPhone",
             ],
@@ -460,7 +460,7 @@ fn expected(set: &str) -> BTreeMap<(&'static str, &'static str), Vec<&'static st
             "presence check on approval",
             &[
                 "open [allow_once! allow_scope! deny]",
-                "open [allow_once! allow_scope! deny], PhoneNotAccepted",
+                "open [allow_once! allow_scope! deny], YesNotAccepted",
                 YES,
             ],
         ),
@@ -496,7 +496,7 @@ fn expected(set: &str) -> BTreeMap<(&'static str, &'static str), Vec<&'static st
             "presence check on approval",
             &[
                 "open [run_once! decline]",
-                "open [run_once! decline], PhoneNotAccepted",
+                "open [run_once! decline], YesNotAccepted",
                 RUN,
             ],
         ),

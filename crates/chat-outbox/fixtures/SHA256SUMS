@@ -57,7 +57,9 @@ bd72901c985520078d2ec7df708b6834405137169a47929c83138b8e2209a506  chat-list-rest
 b88fb8adf9db708187bb2b3bb99898399fb098d0e779d8c88a2a9b39918ca011  chat-list-spending-placement-v1/queued.json
 e416f5c89e4bc5a0ae87f46b686f9886c2a22ea3734a7133fd9df86220eee40a  chat-list-spending-placement-v1/resumed.json
 824b6600d7b2249606031c892b938c3efe4c6efb8da42fac44458bbce552b360  chat-restore-outcomes-v1/sends.json
+353e009aa8825e036e5f7b54784c503b9653f3c341e6efcd899af44d8a32780d  chat-restore-runner-v1/broca-restore-944dd1e9.json
 d7bad8e927474bc90704e5326e58afe26b0651bf582cc6747a1aba7ac252a93b  chat-restore-waiters-v1.2/thal-waiters-v1.2-468628ae.json
+7a73bb105cbdc243d94441da915f02f3c3988c95a7a42f4f85596dbbb9d02475  desktop-operator-v1-33d0b7c7/rooms-posts-watch-pending.json
 e83e7600ed1de611295b9c4ac03ff955efd81c3d3b64b82620dd0d83f29f0d8e  desktop-operator-v1/refused-module-principal-rooms-post.json
 ea785bcb30f63da2f01f824dc3c369d3d8e7dadf93edf758a82dfcbca754d9a1  desktop-operator-v1/rooms-post-as-person-stored-name.json
 44031d60487caff8439052a568615ca1e51c0b6ca68b26858fc586e7bdc6e3cb  desktop-operator-v1/rooms-post-as-person.json
@@ -336,4 +338,3 @@ e17c23393a3b96a2d3d0af25a22eb9bc5e1a4a9dd004c5e613f8e0f07610114b  rooms-operator
 4edd45b918a9da208a15fb8093226ab9f6c6292d9bd066a6238696fe7e77c902  rooms-operator-v1/lifecycle/room-create-pending.json
 f27a3e744e6e19554fae562456d5cf7bf85592d9dbbf6de4ffe66b7af522a9f7  rooms-operator-v1/post-stored-name.json
 915d9e46f013cc8fae7db868061a0213642790b34c8205009343991f31f4fafa  rooms-operator-v1/post-urgent.json
-7a73bb105cbdc243d94441da915f02f3c3988c95a7a42f4f85596dbbb9d02475  desktop-operator-v1-33d0b7c7/rooms-posts-watch-pending.json

@@ -232,12 +232,15 @@ fn endings_and_outcomes_do_not_confuse_allowed_and_done() {
         );
     }
     for (outcome, key) in [
-        (None, "Waiting for the Fonso to act on it."),
+        (
+            Some(Outcome::Awaited),
+            "Waiting for the Fonso to act on it.",
+        ),
         (Some(Outcome::Done), "Done"),
         (Some(Outcome::NotDone(None)), "Approved, but it didn’t run."),
         (
             Some(Outcome::NotDone(Some("session_ended".into()))),
-            "Approved, but it didn’t run: the Fonso’s chat ended first.",
+            "Approved; the result is unknown",
         ),
         (
             Some(Outcome::NotDone(Some("target_gone".into()))),
@@ -342,6 +345,10 @@ fn each_ordinary_and_signed_line_has_words() {
         (
             Line::PhoneNotAccepted,
             "This phone can’t answer approvals on home-pc.",
+        ),
+        (
+            Line::YesNotAccepted,
+            "This phone isn’t set up to approve on home-pc yet. You can still decline.",
         ),
         (Line::NotAnswered, "The request wasn’t answered. Try again."),
         (

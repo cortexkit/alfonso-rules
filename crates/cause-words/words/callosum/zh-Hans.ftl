@@ -201,6 +201,16 @@ identity_of_another_computer = { $computer ->
         [unnamed] 请恢复那台电脑自己的保险库数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
        *[other] 请恢复 { $computer } 自己的保险库数据。如果你没有这些数据，{ $computer } 可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
     }
+identity_put_aside = { $computer ->
+        [here] 这台电脑的身份已在保险库中另行存放，因此没有设备能连接到这台电脑。
+        [unnamed] 那台电脑的身份已在保险库中另行存放，因此没有设备能连接到那台电脑。
+       *[other] { $computer } 的身份已在保险库中另行存放，因此没有设备能连接到该电脑。
+    }
+    .help = { $computer ->
+        [here] 请运行该命令，把身份放回原处。然后用以下命令重新启动“{ -connected-devices }”：ck module restart callosum
+        [unnamed] 请在那台电脑上运行该命令，把身份放回原处。然后在那里用以下命令重新启动“{ -connected-devices }”：ck module restart callosum
+       *[other] 请在 { $computer } 上运行该命令，把身份放回原处。然后在那里用以下命令重新启动“{ -connected-devices }”：ck module restart callosum
+    }
 identity_waiting = “{ -connected-devices }”正在等待“{ -credential-vault }”。在它回应之前，没有设备能够连接。
 internal_fault = “{ -connected-devices }”出了错。
     .help = 如果再次出现，请发送一份诊断报告。
@@ -879,6 +889,71 @@ pair_computer = { $access ->
                 [1] 这样，“{ $target }”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 { $digits } 时确认。
                *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。请仅在两台电脑都显示代码 { $digits } 时确认。
             }
+       *[none] 请仅在两台电脑都显示代码 { $digits } 时确认。
+    }
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
+            }
+        [add_computers] { $computer ->
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以在 { $computer } 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                       *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                    }
+                [yes] { $computer ->
+                        [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。
+                       *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。
+                    }
+               *[no] { $computer ->
+                        [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                        [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                       *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？
+            }
+    }{ $introduces ->
+        [some] { $others ->
+                [missing] 这样，“{ $target }”也会与你的其他电脑配对。
+                [1] 这样，“{ $target }”也会与你的另一台电脑配对。
+               *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。
+            }请仅在两台电脑都显示代码 { $digits } 时确认。
+       *[none] 请仅在两台电脑都显示代码 { $digits } 时确认。
+    }
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。
+        [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。
+       *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，“{ $target }”可以添加其他电脑，这些电脑的共享方式与“{ $target }”相同。“{ $target }”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 { $computer } 上使用登录凭据和密钥，并进行确认。
+    }请仅在两台电脑都显示代码 { $digits } 时确认。
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+               *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”，并回答来自“{ $target }”的确认请求。“{ $target }”可以在 { $computer } 上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+            }
+       *[no] { $computer ->
+                [here] 要把这台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在这里添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+                [unnamed] 要把你的一台电脑和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+               *[other] 要把 { $computer } 和 Alfonso 与“{ $target }”（密钥 { $key }）配对，并结束与“{ $old }”的配对吗？之后，Alfonso 可以使用“{ $target }”。“{ $target }”可以在 { $computer } 上添加其他电脑，这些电脑的共享方式与“{ $target }”相同。
+            }
+    }{ $introduces ->
+        [some] { $others ->
+                [missing] 这样，“{ $target }”也会与你的其他电脑配对。
+                [1] 这样，“{ $target }”也会与你的另一台电脑配对。
+               *[other] 这样，“{ $target }”也会与你的另外 { $others } 台电脑配对。
+            }请仅在两台电脑都显示代码 { $digits } 时确认。
        *[none] 请仅在两台电脑都显示代码 { $digits } 时确认。
     }
 pair_device_with_computers = { $class ->

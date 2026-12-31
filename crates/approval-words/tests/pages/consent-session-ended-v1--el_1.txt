@@ -3,7 +3,7 @@ Who: ALF asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: Already answered: “Allow once”
-Explanation: Approved, but it didn’t run: the Fonso’s chat ended first.
+Explanation: Approved; the result is unknown
 Ended: <at 11000>
 Card title: Allow app access
 Card question: Allow interaction with this app?

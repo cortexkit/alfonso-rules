@@ -161,6 +161,8 @@ pub enum Who {
     },
     /// Somebody else, as the computer calls them: a quick session, a project, another computer.
     Other(CardText),
+    /// A part of CortexKit has asked by itself, such as `astrocyte`. This is its id and not its name.
+    Part(Arc<str>),
     /// The computer doesn't say it.
     NotNamed,
 }

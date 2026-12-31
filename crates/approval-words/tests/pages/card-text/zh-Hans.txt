@@ -1007,7 +1007,6 @@ Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Always allow these programs for this project”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -1042,7 +1041,6 @@ Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -1137,7 +1135,6 @@ Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
 State: 你选择了：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -1184,6 +1181,118 @@ End: <left until 5600000> 后过期
 Without an answer: 如果你不回答：“不运行”
 Option: 运行一次
 Hint: 需要验证身份才能批准
+Option: 不运行
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_session_ended/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 你选择了：“Run once”
+Explanation: 命令已开始运行。
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answered/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 你选择了：“Run once”
+Explanation: 正在等待 Fonso 采取行动。
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/open/reply/result ===
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Option: 运行一次
+Option: 不运行
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/after_the_session_ended/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answered/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/half_an_hour_later/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 你选择了：“Always allow these programs for this project”
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/bin/inventory
+程序: /example/bin/report
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/open/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+End: <left until 5600000> 后过期
+Without an answer: 如果你不回答：“不运行”
+Programs section: 从现在起
+项目: /example/orchard
+程序: /example/bin/inventory
+程序: /example/bin/report
+Warning: 这个 Fonso 可以利用这些程序的选项或项目的构建文件，让这些程序以你的全部权限运行任意代码。
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 运行一次
+Option: 始终允许这些程序用于此项目
 Option: 不运行
 
 === phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
@@ -1238,7 +1347,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Always allow changes to everything in ~/Work/…/week-two-inventory-archive”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Card title: Fonso 的权限
 Card question: ALF 想更改 inventory.txt
@@ -1282,7 +1390,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Always allow changes to everything in ~/Work/orchard”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Card title: Fonso 的权限
 Card question: ALF 想更改 inventory.txt
@@ -1299,7 +1406,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Always allow changes to everything in ~/Work”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Card title: Fonso 的权限
 Card question: ALF 想更改 inventory.txt
@@ -1475,7 +1581,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Browser and Computer Use”
 State: 你选择了：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Change the orchard watering schedule?
 Card question: Allow Cedar to change the watering schedule?
@@ -1504,7 +1609,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Browser and Computer Use”
 State: 你选择了：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Read the orchard weather log?
 Card question: Allow Cedar to read the orchard weather log?
@@ -1519,7 +1623,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Browser and Computer Use”
 State: 已在另一台设备上回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Download the orchard soil report?
 Card question: Allow Cedar to download the soil report?
@@ -1560,7 +1663,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Browser and Computer Use”
 State: 你选择了：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
@@ -1814,7 +1916,6 @@ Card texts: zh-Hans
 Who: Cedar 有事询问
 Place: 在 studio 上
 State: 你选择了：“Always allow these programs for this project”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -1862,7 +1963,6 @@ Card texts: zh-Hans
 Who: Cedar 有事询问
 Place: 在 studio 上
 State: 你选择了：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -1900,7 +2000,6 @@ Card texts: zh-Hans
 Who: Cedar 有事询问
 Place: 在 studio 上
 State: 你选择了：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000060000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2027,7 +2126,6 @@ Who: Cedar 的一个辅助智能体有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv
@@ -2045,7 +2143,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read plan.md
@@ -2062,7 +2159,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read repeat.md
@@ -2108,7 +2204,6 @@ Who: 一个快速聊天有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Session permission
 Card question: A quick session wants to read summary.txt
@@ -2140,7 +2235,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change irrigation.conf
@@ -2171,7 +2265,6 @@ Who: Cedar 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Always allow changes to /example/orchard/notes.md”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change notes.md
@@ -2202,7 +2295,6 @@ Card texts: zh-Hans
 Who: Lark 有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Always allow these programs for this project”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2230,7 +2322,6 @@ Card texts: zh-Hans
 Who: Lark 有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Always allow these programs for this project”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2278,28 +2369,6 @@ Danger: 危险区域
 Explanation: 这些选项允许的内容远远超出这个请求的需要。
 Option: 运行一次
 Option: 始终允许这些程序用于此项目
-Option: 不运行
-
-=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
-=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-Card texts: zh-Hans
-Who: Lark 有事询问
-Place: 在 studio 上
-Question: 要在沙盒之外运行一条命令吗？
-Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
-Target: Shell 命令
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: 如果允许，它会在后台继续运行。
-Whose reason: 原因（Lark 的原话）
-Reason: Show the inventory report in the example folder.
-End: <left until 5600000> 后过期
-Without an answer: 如果你不回答：“不运行”
-Option: 运行一次
 Option: 不运行
 
 === phone-approval/sandbox-escape-v1-0.98.0/cases.json/decline/reply/result/elicitation ===
@@ -2371,7 +2440,6 @@ Card texts: zh-Hans
 Who: Lark 的一个辅助智能体有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1800000000000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2461,7 +2529,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Service Connections”
 State: 你选择了：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 30000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -2518,7 +2585,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 30000>
 Card title: Fonso permission
 Card question: ALF wants to read inventory.txt
@@ -2570,7 +2636,6 @@ Who: 一个快速聊天有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Card title: Session permission
 Card question: A quick session wants to read inventory.txt
@@ -2630,7 +2695,6 @@ Card texts: zh-Hans
 Who: 一个快速聊天有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 10000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2651,7 +2715,6 @@ Who: 一个辅助智能体有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
@@ -2748,7 +2811,6 @@ Who: 一个 Fonso 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1000>
 Card title: Fonso permission
 Card question: A Fonso wants to run: pwd
@@ -2780,7 +2842,6 @@ Who: 一个辅助智能体有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Until this worker ends, allow reading /tmp/file”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file
@@ -2842,7 +2903,6 @@ Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
 State: 已在另一台设备上回答：“Run once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2887,7 +2947,6 @@ Card texts: zh-Hans
 Who: ALF 有事询问
 Place: 在 studio 上
 State: 你选择了：“Always allow these programs for this project”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Question: 要在沙盒之外运行一条命令吗？
 Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
@@ -2939,7 +2998,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to run: wc -l report.txt
@@ -2971,7 +3029,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to read report.txt
@@ -3004,7 +3061,6 @@ Who: ALF 有事询问
 Place: 在 studio 上
 Filed by: 来自“Agent Foundational Toolkit”
 State: 已回答：“Allow once”
-Explanation: 正在等待 Fonso 采取行动。
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to change 2 files or folders in \\server\share\folder

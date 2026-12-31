@@ -201,6 +201,16 @@ identity_of_another_computer = { $computer ->
         [unnamed] Recupera los datos de la bóveda propios de ese equipo. Si no los tienes, ese equipo puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
        *[other] Recupera los datos de la bóveda propios de { $computer }. Si no los tienes, { $computer } puede empezar de cero como un equipo nuevo. Entonces tendrás que volver a vincular tus dispositivos con él.
     }
+identity_put_aside = { $computer ->
+        [here] La identidad de este equipo se guardó aparte en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+        [unnamed] La identidad de ese equipo se guardó aparte en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+       *[other] La identidad de { $computer } se guardó aparte en la bóveda, así que ningún dispositivo puede conectarse al equipo.
+    }
+    .help = { $computer ->
+        [here] Ejecuta el comando para volver a ponerla en su sitio. Después, reinicia «{ -connected-devices }» con este comando: ck module restart callosum
+        [unnamed] Ejecuta el comando en ese equipo para volver a ponerla en su sitio. Después, reinicia allí «{ -connected-devices }» con este comando: ck module restart callosum
+       *[other] Ejecuta el comando en { $computer } para volver a ponerla en su sitio. Después, reinicia allí «{ -connected-devices }» con este comando: ck module restart callosum
+    }
 identity_waiting = «{ -connected-devices }» espera a la «{ -credential-vault }». Hasta que responda, ningún dispositivo puede conectarse.
 internal_fault = Se produjo un error en «{ -connected-devices }».
     .help = Si vuelve a pasar, envía un informe de diagnóstico.
@@ -919,6 +929,106 @@ pair_computer = { $access ->
                *[other] El equipo «{ $target }» también quedará vinculado con tus otros { $others } equipos. Confirma solo si los dos equipos muestran el código { $digits }.
             }
        *[none] Confirma solo si los dos equipos muestran el código { $digits }.
+    }
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] ¿Desvincular «{ $old }» y vincular «{ $target }» (clave { $key })? Podrá añadir tus teléfonos y Alfonso para usar aquí sesiones y claves de API y confirmar cosas.
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en el equipo que solicita la vinculación las sesiones y las claves de API, y confirmar cosas.
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en { $computer } las sesiones y las claves de API, y confirmar cosas.
+            }
+        [add_computers] { $computer ->
+                [here] ¿Desvincular «{ $old }» y vincular «{ $target }» (clave { $key })? «{ $target }» podrá añadir aquí equipos, que compartirán igual que los que vinculas a mano.
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir otros equipos al equipo que solicita la vinculación. Esos equipos compartirán igual que los equipos que vinculas a mano.
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir otros equipos a { $computer }. Esos equipos compartirán igual que los equipos que vinculas a mano.
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key }) en vez de «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                    }
+                [yes] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key }) en vez de «{ $old }»? Alfonso podrá usar «{ $target }» y responder a sus solicitudes de confirmación.
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación.
+                    }
+               *[no] { $computer ->
+                        [here] ¿Vincular este equipo y Alfonso con «{ $target }» (clave { $key }) en vez de «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                        [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                       *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }».
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] ¿Vincular este equipo con «{ $target }» (clave { $key }) y desvincularlo de «{ $old }»?
+                [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»?
+               *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»?
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] El equipo «{ $target }» también quedará vinculado con tus otros equipos.
+                [1] El equipo «{ $target }» también quedará vinculado con tu otro equipo.
+                [many] El equipo «{ $target }» también quedará vinculado con tus otros equipos ({ $others } en total).
+               *[other] El equipo «{ $target }» también quedará vinculado con tus otros { $others } equipos.
+            } { $computer ->
+                [here] { $access ->
+                        [add_devices] Solo si ambos muestran { $digits }.
+                        [add_computers] Solo si ambos muestran { $digits }.
+                        [alfonso] Solo si ambos muestran { $digits }.
+                       *[pair_only] Confirma solo si ambos muestran { $digits }.
+                    }
+                [unnamed] Confirma solo si los dos equipos muestran el código { $digits }.
+               *[other] Confirma solo si los dos equipos muestran el código { $digits }.
+            }
+       *[none] { $computer ->
+                [here] { $access ->
+                        [add_devices] Solo si ambos muestran { $digits }.
+                        [add_computers] Confirma solo si ambos muestran { $digits }.
+                        [alfonso] { $answers ->
+                                [missing] Confirma solo si los dos equipos muestran el código { $digits }.
+                                [yes] Solo si ambos muestran { $digits }.
+                               *[no] Confirma solo si los dos equipos muestran el código { $digits }.
+                            }
+                       *[pair_only] Confirma solo si los dos equipos muestran el código { $digits }.
+                    }
+                [unnamed] Confirma solo si los dos equipos muestran el código { $digits }.
+               *[other] Confirma solo si los dos equipos muestran el código { $digits }.
+            }
+    }
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] En vez de «{ $old }», ¿vincular «{ $target }» (clave { $key })? Podrá añadir equipos que compartan como él, y teléfonos y Alfonso para usar aquí credenciales y confirmar. Solo si ambos muestran { $digits }.
+        [unnamed] ¿Vincular uno de tus equipos con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en el equipo que solicita la vinculación las sesiones y las claves de API, y confirmar cosas. Confirma solo si los dos equipos muestran el código { $digits }.
+       *[other] ¿Vincular { $computer } con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? «{ $target }» podrá entonces añadir equipos, que compartirán igual que «{ $target }». También podrá añadir teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar en { $computer } las sesiones y las claves de API, y confirmar cosas. Confirma solo si los dos equipos muestran el código { $digits }.
+    }
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] En vez de «{ $old }», ¿vincular «{ $target }» (clave { $key })? Podrá añadir aquí equipos que compartan como él, y Alfonso podrá usarlo y responder a sus confirmaciones.
+                [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir al equipo que solicita la vinculación otros equipos, que compartirán igual que «{ $target }».
+               *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }» y responder a sus solicitudes de confirmación. «{ $target }» podrá añadir a { $computer } otros equipos, que compartirán igual que «{ $target }».
+            }
+       *[no] { $computer ->
+                [here] ¿Desvincular «{ $old }» y vincular «{ $target }» (clave { $key })? Alfonso podrá usar «{ $target }». «{ $target }» podrá añadir aquí equipos que compartan como él.
+                [unnamed] ¿Vincular uno de tus equipos y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir al equipo que solicita la vinculación otros equipos, que compartirán igual que «{ $target }».
+               *[other] ¿Vincular { $computer } y Alfonso con «{ $target }» (clave { $key }) y terminar la vinculación con «{ $old }»? Alfonso podrá entonces usar «{ $target }». «{ $target }» podrá añadir a { $computer } otros equipos, que compartirán igual que «{ $target }».
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] El equipo «{ $target }» también quedará vinculado con tus otros equipos.
+                [1] El equipo «{ $target }» también quedará vinculado con tu otro equipo.
+                [many] El equipo «{ $target }» también quedará vinculado con tus otros equipos ({ $others } en total).
+               *[other] El equipo «{ $target }» también quedará vinculado con tus otros { $others } equipos.
+            } { $computer ->
+                [here] Solo si ambos muestran { $digits }.
+                [unnamed] Confirma solo si los dos equipos muestran el código { $digits }.
+               *[other] Confirma solo si los dos equipos muestran el código { $digits }.
+            }
+       *[none] { $computer ->
+                [here] { $answers ->
+                        [yes] Solo si ambos muestran { $digits }.
+                       *[no] Confirma solo si ambos muestran { $digits }.
+                    }
+                [unnamed] Confirma solo si los dos equipos muestran el código { $digits }.
+               *[other] Confirma solo si los dos equipos muestran el código { $digits }.
+            }
     }
 pair_device_with_computers = { $class ->
         [phone] { $targets ->

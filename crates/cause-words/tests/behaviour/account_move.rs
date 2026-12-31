@@ -88,7 +88,10 @@ fn until_the_person_confirms_the_move_the_command_belongs_to_that_computer() {
             assert!(told.is_known && told.says.language == language);
             assert_eq!(text(&told.says).contains("Studio"), is_named);
             assert_eq!(text(&told.help.unwrap()).contains("Studio"), is_named);
-            assert_eq!(told.command, Some("ck callosum use-shared-permissions"));
+            assert_eq!(
+                told.command.as_deref(),
+                Some("ck callosum use-shared-permissions")
+            );
             assert_eq!(told.command_on, on);
         }
     }

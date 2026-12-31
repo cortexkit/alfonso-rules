@@ -10,6 +10,10 @@ const SENDS: &str = include_str!("../../fixtures/chat-restore-outcomes-v1/sends.
 const WAITERS: &str =
     include_str!("../../fixtures/chat-restore-waiters-v1.2/thal-waiters-v1.2-468628ae.json");
 
+/// The same from CortexKit's own runner.
+const RUNNER: &str =
+    include_str!("../../fixtures/chat-restore-runner-v1/broca-restore-944dd1e9.json");
+
 /// Each recorded case, with its name.
 fn cases() -> Vec<(String, Value)> {
     let all: Value = serde_json::from_str(SENDS).unwrap();
@@ -39,7 +43,8 @@ fn can_only_be_deleted(app: &App, id: &str, name: &str) {
 
 #[test]
 fn a_direct_answer_that_nobody_knows_the_end_of_leaves_only_delete() {
-    for (name, case) in cases() {
+    let runner = ("runner".to_owned(), serde_json::from_str(RUNNER).unwrap());
+    for (name, case) in cases().into_iter().chain([runner]) {
         let direct = &case["direct"];
         let mut app = App::at_studio();
         let request = app.sends("m1");

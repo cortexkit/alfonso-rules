@@ -3,7 +3,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 30000>
 Card title: Allow app access
 Card question: Allow interaction with this app?

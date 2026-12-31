@@ -209,7 +209,9 @@ impl OpenCard {
                     by: By::ThisPhone,
                     at: card.and_then(|card| card.answer.at),
                     lasting: Vec::new(),
-                    outcome: card.filter(|card| card.was_allowed()).and_then(outcome),
+                    outcome: card
+                        .filter(|card| card.was_allowed())
+                        .and_then(|card| self.outcome(card)),
                     replaced_by: None,
                 });
             }
@@ -372,9 +374,24 @@ impl OpenCard {
             by,
             at: card.answer.at,
             lasting: allowed_for_good(card),
-            outcome: outcome(card).filter(|_| has_outcome),
+            outcome: self.outcome(card).filter(|_| has_outcome),
             replaced_by: self.replaced_by(card),
         }
+    }
+
+    /// What the computer says about what became of it.
+    fn outcome(&self, card: &Card) -> Option<Outcome> {
+        let Some(said) = card.answer.execution.as_deref() else {
+            let awaits =
+                (self.held.as_ref()).is_some_and(|held| held.awaits_report_until.is_some());
+            return awaits.then_some(Outcome::Awaited);
+        };
+        Some(match said {
+            "executed" => Outcome::Done,
+            "approved_not_executed" => Outcome::NotDone(card.answer.execution_reason.clone()),
+            "outcome_unknown" => Outcome::NotKnown,
+            other => Outcome::Other(other.to_owned()),
+        })
     }
 }
 
@@ -427,16 +444,6 @@ pub(crate) fn who(
     } else {
         Who::Fonso(fonso)
     }
-}
-
-/// What the computer says about what became of it.
-fn outcome(card: &Card) -> Option<Outcome> {
-    Some(match card.answer.execution.as_deref()? {
-        "executed" => Outcome::Done,
-        "approved_not_executed" => Outcome::NotDone(card.answer.execution_reason.clone()),
-        "outcome_unknown" => Outcome::NotKnown,
-        other => Outcome::Other(other.to_owned()),
-    })
 }
 
 /// The sentences of the permission behind the option that it was allowed with.

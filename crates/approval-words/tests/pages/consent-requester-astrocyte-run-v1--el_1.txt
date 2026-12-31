@@ -2,7 +2,6 @@
 Who: Spending Tracker asks
 Place: On studio
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Allow $5.80 extra for this step?
 Card question: Your $5.00 daily limit has $2.20 left after reservations. The next step could cost $8.00. Allow only this step, $5.80 over the limit today?

@@ -3,7 +3,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Let Cedar read mail?
 Card question: Cedar wants to read mail from the accounts and mailboxes that you pick.

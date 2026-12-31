@@ -304,6 +304,11 @@ import_gone = Bu içe aktarma artık yok.
     .help = İçe aktarmalarınıza yeniden bakın.
 import_main_fonso_gone = Bu sohbetin bağlı olacağı Fonso emekli edilmiş.
     .help = Sohbeti yeniden içe aktarın.
+import_model_not_usable = { $model ->
+        [missing] Sohbeti yürüten program, sohbetin modelini burada kullanamıyor.
+       *[other] Sohbeti yürüten program { $model } modelini burada kullanamıyor.
+    }
+    .help = Başka bir model seçin veya yeniden deneyin.
 import_not_enough_space = Bu sohbeti dönüştürmek için yeterli boş yer yok.
     .help = Biraz yer açıp yeniden deneyin.
 import_not_stopped = Bu sohbetin içe aktarılması durmadı, bu yüzden yeniden denenecek bir şey yok.

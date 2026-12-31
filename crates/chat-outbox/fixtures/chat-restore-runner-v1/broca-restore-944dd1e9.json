@@ -1,0 +1,15 @@
+{
+  "direct": {
+    "code": "runner_refused",
+    "detail": {
+      "class": "final",
+      "runnerCode": "outcome_unknown"
+    },
+    "message": "the runner answered outcome_unknown: This chat was replaced. The message may already have run."
+  },
+  "head": {
+    "reason": "restored_from_backup",
+    "runId": "run-sid-cp3tVgu36VAeLpgrlcLK96",
+    "state": "interrupted"
+  }
+}

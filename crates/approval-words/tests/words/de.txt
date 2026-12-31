@@ -422,9 +422,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → Diese Version von Alfonso kann nicht lesen, was ein Hilfsagent eines Fonsos möchte. Deshalb kannst du es hier nicht erlauben. Ablehnen kannst du es trotzdem.
   $asker=worker, $fonso=Juniper → Diese Version von Alfonso kann nicht lesen, was ein Hilfsagent von Juniper möchte. Deshalb kannst du es hier nicht erlauben. Ablehnen kannst du es trotzdem.
 
-approval/outcome_chat_ended
-  Genehmigt, aber nicht ausgeführt: Der Chat des Fonsos war vorher zu Ende.
-
 approval/outcome_done
   Erledigt
 
@@ -442,6 +439,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   Der Computer prüft die Genehmigung, bevor er etwas ändert.
+
+approval/outcome_started
+  Der Befehl wurde gestartet.
 
 approval/outcome_target_gone
   Genehmigt, aber nicht ausgeführt: Das, wofür es gedacht war, gibt es nicht mehr.

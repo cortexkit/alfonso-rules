@@ -22,6 +22,7 @@ The ordinary send replies are covered by `tests/behaviour/answers.rs`.
 | `chat-list-queued-refusals-v1` | `occipital` | `409c889befc17916b7a690e1d54df9320c7eee84` | the same |
 | `chat-list-restoring-v1` | `occipital` | `147eb3d8df657b8bcd6702e7718113887d305986` | the same |
 | `chat-restore-outcomes-v1`: `sends.json` | `occipital` | `ee2fbfe6`, before its release | made by its replay of the runner's restores: a direct answer, a queued and a held message for each |
+| `chat-restore-runner-v1` | — | — | `broca-restore-944dd1e9.json`: what Model Runner answers for a message in a chat that a restore has replaced, and the turn that the backup cut off |
 | `chat-restore-waiters-v1.2` | — | — | `thal-waiters-v1.2-468628ae.json`: full and simple pages after restoring and undoing a restore for chats with held or queued messages |
 | `chat-list-spending-placement-v1` | `occipital` | `2cbb56f63a7035ac24c2dc5f01ed0efbfb3c6d93` | the same |
 | `phone-chat-take-back-v1` | `occipital` | `b2745111bf275a133cabfe422c646ef86e6a2cd0` | the same |

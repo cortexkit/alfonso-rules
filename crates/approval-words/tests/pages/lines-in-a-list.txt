@@ -248,6 +248,16 @@ Above: From studio
 Line: A change to CortexKit’s settings
 Place: On studio
 
+=== consent-awaits-execution-v1-pretag/cases.json/a_service_that_never_reports/after_the_session_ended/reply/result ===
+Above: ALF asks
+Card's line: Allow interaction with this app?
+Place: On studio
+
+=== consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+Above: Lark asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
 === consent-card-applies-to-v1/operator-get-reply.json/result ===
 Above: ALF asks
 Card's line: Install Alfonso on every computer in your fleet?

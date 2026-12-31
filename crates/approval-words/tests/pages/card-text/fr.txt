@@ -1007,7 +1007,6 @@ Card texts: fr
 Who: Demande présentée par ALF
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Always allow these programs for this project »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -1042,7 +1041,6 @@ Card texts: fr
 Who: Demande présentée par ALF
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -1137,7 +1135,6 @@ Card texts: fr
 Who: Demande présentée par ALF
 Place: Sur studio
 State: Vous avez choisi : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -1184,6 +1181,118 @@ End: Expire dans <left until 5600000>
 Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
 Option: Exécuter une fois
 Hint: Pour approuver, confirmez que c’est vous
+Option: Ne pas exécuter
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_session_ended/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+State: Vous avez choisi : « Run once »
+Explanation: La commande a démarré.
+Ended: <at 10000>
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answered/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+State: Vous avez choisi : « Run once »
+Explanation: Le Fonso doit encore y donner suite.
+Ended: <at 10000>
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/open/reply/result ===
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Option: Exécuter une fois
+Option: Ne pas exécuter
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/after_the_session_ended/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answered/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/half_an_hour_later/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+State: Vous avez choisi : « Always allow these programs for this project »
+Ended: <at 10000>
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+Programs section: Désormais
+Projet: /example/orchard
+Programmes: /example/bin/inventory
+Programmes: /example/bin/report
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/open/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
+Programs section: Désormais
+Projet: /example/orchard
+Programmes: /example/bin/inventory
+Programmes: /example/bin/report
+Warning: Le Fonso peut faire exécuter n’importe quel code par ces programmes, avec tous vos droits d’accès, via les options des programmes ou les fichiers de compilation du projet.
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Exécuter une fois
+Option: Toujours autoriser ces programmes hors du bac à sable pour ce projet
 Option: Ne pas exécuter
 
 === phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
@@ -1238,7 +1347,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Always allow changes to everything in ~/Work/…/week-two-inventory-archive »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Card title: Autorisation pour un Fonso
 Card question: ALF veut modifier inventory.txt
@@ -1282,7 +1390,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Always allow changes to everything in ~/Work/orchard »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Card title: Autorisation pour un Fonso
 Card question: ALF veut modifier inventory.txt
@@ -1299,7 +1406,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Always allow changes to everything in ~/Work »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Card title: Autorisation pour un Fonso
 Card question: ALF veut modifier inventory.txt
@@ -1475,7 +1581,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Browser and Computer Use »
 State: Vous avez choisi : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Change the orchard watering schedule?
 Card question: Allow Cedar to change the watering schedule?
@@ -1504,7 +1609,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Browser and Computer Use »
 State: Vous avez choisi : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Read the orchard weather log?
 Card question: Allow Cedar to read the orchard weather log?
@@ -1519,7 +1623,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Browser and Computer Use »
 State: Réponse donnée sur un autre appareil : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Download the orchard soil report?
 Card question: Allow Cedar to download the soil report?
@@ -1560,7 +1663,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Browser and Computer Use »
 State: Vous avez choisi : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
@@ -1814,7 +1916,6 @@ Card texts: fr
 Who: Demande présentée par Cedar
 Place: Sur studio
 State: Vous avez choisi : « Always allow these programs for this project »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -1862,7 +1963,6 @@ Card texts: fr
 Who: Demande présentée par Cedar
 Place: Sur studio
 State: Vous avez choisi : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -1900,7 +2000,6 @@ Card texts: fr
 Who: Demande présentée par Cedar
 Place: Sur studio
 State: Vous avez choisi : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000060000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2027,7 +2126,6 @@ Who: Demande présentée par un agent auxiliaire lancé par Cedar
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv
@@ -2045,7 +2143,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read plan.md
@@ -2062,7 +2159,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read repeat.md
@@ -2108,7 +2204,6 @@ Who: Demande faite dans une discussion rapide
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Session permission
 Card question: A quick session wants to read summary.txt
@@ -2140,7 +2235,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change irrigation.conf
@@ -2171,7 +2265,6 @@ Who: Demande présentée par Cedar
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Always allow changes to /example/orchard/notes.md »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change notes.md
@@ -2202,7 +2295,6 @@ Card texts: fr
 Who: Demande présentée par Lark
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Always allow these programs for this project »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2230,7 +2322,6 @@ Card texts: fr
 Who: Demande présentée par Lark
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Always allow these programs for this project »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2278,28 +2369,6 @@ Danger: Zone de danger
 Explanation: Ces choix donnent un accès bien plus large que celui demandé.
 Option: Exécuter une fois
 Option: Toujours autoriser ces programmes hors du bac à sable pour ce projet
-Option: Ne pas exécuter
-
-=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
-=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-Card texts: fr
-Who: Demande présentée par Lark
-Place: Sur studio
-Question: Exécuter une commande hors du bac à sable ?
-Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
-Target: Commande shell
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
-Whose reason: Pourquoi, selon Lark
-Reason: Show the inventory report in the example folder.
-End: Expire dans <left until 5600000>
-Without an answer: Si vous ne répondez pas : « Ne pas exécuter »
-Option: Exécuter une fois
 Option: Ne pas exécuter
 
 === phone-approval/sandbox-escape-v1-0.98.0/cases.json/decline/reply/result/elicitation ===
@@ -2371,7 +2440,6 @@ Card texts: fr
 Who: Demande présentée par un agent auxiliaire lancé par Lark
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1800000000000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2461,7 +2529,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Service Connections »
 State: Vous avez choisi : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 30000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -2518,7 +2585,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 30000>
 Card title: Fonso permission
 Card question: ALF wants to read inventory.txt
@@ -2570,7 +2636,6 @@ Who: Demande faite dans une discussion rapide
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Card title: Session permission
 Card question: A quick session wants to read inventory.txt
@@ -2630,7 +2695,6 @@ Card texts: fr
 Who: Demande faite dans une discussion rapide
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 10000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2651,7 +2715,6 @@ Who: Demande présentée par un agent auxiliaire
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
@@ -2748,7 +2811,6 @@ Who: Demande présentée par un Fonso
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1000>
 Card title: Fonso permission
 Card question: A Fonso wants to run: pwd
@@ -2780,7 +2842,6 @@ Who: Demande présentée par un agent auxiliaire
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Until this worker ends, allow reading /tmp/file »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file
@@ -2842,7 +2903,6 @@ Card texts: fr
 Who: Demande présentée par ALF
 Place: Sur studio
 State: Réponse donnée sur un autre appareil : « Run once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 11000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2887,7 +2947,6 @@ Card texts: fr
 Who: Demande présentée par ALF
 Place: Sur studio
 State: Vous avez choisi : « Always allow these programs for this project »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 11000>
 Question: Exécuter une commande hors du bac à sable ?
 Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
@@ -2939,7 +2998,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to run: wc -l report.txt
@@ -2971,7 +3029,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to read report.txt
@@ -3004,7 +3061,6 @@ Who: Demande présentée par ALF
 Place: Sur studio
 Filed by: Via « Agent Foundational Toolkit »
 State: Réponse déjà donnée : « Allow once »
-Explanation: Le Fonso doit encore y donner suite.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to change 2 files or folders in \\server\share\folder

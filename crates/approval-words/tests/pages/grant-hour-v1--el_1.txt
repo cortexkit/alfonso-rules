@@ -2,7 +2,6 @@
 Who: Cedar asks
 Place: On studio
 State: Allowed on another device
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1700000300000>
 Signed question: Allow this access?
 Holder: Cedar
@@ -50,7 +49,6 @@ Yes: Allow once with your fingerprint
 Who: Cedar asks
 Place: On studio
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1700000300000>
 Signed question: Allow this access?
 Holder: Cedar

@@ -217,9 +217,9 @@ fn every_refusal() {
         (
             "peer_build_not_production",
             OPEN,
-            Some(Line::PhoneNotAccepted),
+            Some(Line::YesNotAccepted),
             OPEN,
-            Some(Line::PhoneNotAccepted),
+            Some(Line::YesNotAccepted),
         ),
         ("elicitation_expired", State::Over, None, State::Over, None),
         (
@@ -261,6 +261,21 @@ fn every_refusal() {
         // Whatever it was, the same answer never goes out again by itself.
         let actions = phone.waits(10 * MINUTE);
         assert_eq!(answer_of(&actions), None, "{code}");
+    }
+}
+
+/// "You can still decline" would be wrong after a no that the computer didn't take.
+#[test]
+fn only_a_refused_yes_says_that_a_no_still_counts() {
+    for (option, line) in [
+        ("allow", Line::YesNotAccepted),
+        ("deny", Line::PhoneNotAccepted),
+    ] {
+        let mut phone = Phone::with(&card());
+        let (number, _) = answer_of(&phone.taps(option)).expect("it goes out");
+        phone.is_answered(number, no("peer_build_not_production", None));
+        assert_eq!(phone.state(), OPEN, "{option}");
+        assert_eq!(phone.page().line, Some(line), "{option}");
     }
 }
 

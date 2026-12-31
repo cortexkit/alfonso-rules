@@ -1257,7 +1257,7 @@ fn recorded_refusals_of_choices() {
             // It names a section that the card doesn't have.
             "extra-section" => Line::NotAnswered,
             // The check was done, so it's the phone that isn't accepted.
-            "development-phone" | "missing-phone-mark" => Line::PhoneNotAccepted,
+            "development-phone" | "missing-phone-mark" => Line::YesNotAccepted,
             "decline-with-picks" | "missing-selections" => Line::NotOffered,
             other => panic!("{other} has no line yet"),
         };
@@ -1292,7 +1292,7 @@ fn recorded_refusals_of_other_answers() {
         (
             error("unverified-run-once-refused"),
             open,
-            Some(Line::PhoneNotAccepted),
+            Some(Line::YesNotAccepted),
         ),
     ] {
         let mut phone = Phone::with(&sandbox["phone-get"]["reply"]["result"]);

@@ -3,7 +3,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Type a one-use sudo password
 Card question: Only AFT can open the sealed password. It will use it once.

@@ -50,7 +50,11 @@ fn an_approval_has_androids_state_and_choice_sentences() {
             "You chose: “Allow once” | Done",
         ),
         (
-            settled(Ending::Allowed(once()), By::AnotherDevice, None),
+            settled(
+                Ending::Allowed(once()),
+                By::AnotherDevice,
+                Some(Outcome::Awaited),
+            ),
             "Answered on another device: “Allow once” | Waiting for the Fonso to act on it.",
         ),
         (

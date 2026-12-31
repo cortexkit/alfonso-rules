@@ -241,7 +241,7 @@ fn aft_pages_keep_the_released_causes_phrases_and_commands() {
                 let told = told_when(language, &entry, &asked);
                 assert!(told.is_known, "{}: {label}", cause.code);
                 assert_eq!(told.says.language, language, "{}: {label}", cause.code);
-                assert_eq!(told.command, expected, "{}: {label}", cause.code);
+                assert_eq!(told.command.as_deref(), expected, "{}: {label}", cause.code);
             }
         }
     }
@@ -339,6 +339,10 @@ fn module(module: &str, language: Language) -> String {
         for (label, mut values, on) in samples {
             if ck_updated {
                 ck_values(&cause.code, &mut values, language);
+            }
+            // Its command ends in this name.
+            if module == "callosum" && cause.code == "identity_put_aside" {
+                values.insert("name".to_owned(), json!("identity.before-3"));
             }
             let entry =
                 json!({"code": cause.code, "group": cause.group.as_str(), "values": values});
@@ -624,7 +628,7 @@ fn write(
             let _ = writeln!(lines, "        {name}: {}", shown(part));
         }
     }
-    if let Some(command) = told.command {
+    if let Some(command) = &told.command {
         let _ = writeln!(lines, "        command: {command}");
     }
     if let Some(link) = told.link {

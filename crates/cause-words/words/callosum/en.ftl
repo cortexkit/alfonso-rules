@@ -264,6 +264,20 @@ identity_of_another_computer = { $computer ->
        *[other] Put { $computer }’s own vault data back. If you don’t have it, { $computer } can start as a new one; you then pair your devices with it again.
     }
     .command = ck callosum start-anew
+# This computer's own identity lies beside its place in the vault, under another name. That's only so after an update was undone on a computer that
+# had started anew. The command puts it back, and nothing has to be paired again. $name is that other name, such as identity.before-3. It
+# belongs to the end of the command, where the code of this crate writes it, because a command in this file has no values.
+identity_put_aside = { $computer ->
+        [here] This computer’s own identity was put aside in the vault, so no device can connect to the computer.
+        [unnamed] That computer’s own identity was put aside in the vault, so no device can connect to the computer.
+       *[other] The identity of { $computer } was put aside in the vault, so no device can connect to the computer.
+    }
+    .help = { $computer ->
+        [here] Run the command to put it back. Then restart { -connected-devices } with: ck module restart callosum
+        [unnamed] Run the command on that computer to put it back. Then restart { -connected-devices } there with: ck module restart callosum
+       *[other] Run the command on { $computer } to put it back. Then restart { -connected-devices } there with: ck module restart callosum
+    }
+    .command = ck auth module-secret put-back --module callosum --name
 # The vault hasn't answered yet, so this computer's key isn't loaded and no device can connect.
 identity_waiting = { -connected-devices } is waiting for the { -credential-vault }. Until it answers, no device can connect.
 # A fault of Connected Devices that the person can't solve.
@@ -1134,6 +1148,95 @@ pair_computer = { $access ->
                 [alfonso] Only if both computers show the code { $digits }.
                *[pair_only] Only if both computers show the code { $digits }.
             }
+    }
+
+# A computer was set up again, and now it's paired once more. Yes pairs with the named target computer and also ends the pairing with old, the
+# name of its earlier entry. Everything else is as in pair_computer above: the key is the target's short fingerprint, and the digits must match.
+# The form for this computer stands in a window of the system with 200 characters. Whoever asks shortens both names for it, but to no fewer
+# than 8 characters, so each translation has to leave that much room, and a test counts it. That's why these forms are shorter than the
+# ones for another computer, which stand on a page. Never make room by saying less about what the yes allows or which pairing ends.
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key }) instead of “{ $old }”? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on the computer asking for approval.
+               *[other] Pair { $computer } with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add your phones and Alfonso, to use sign-ins and keys and confirm things on { $computer }.
+            }
+        [add_computers] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? It may then add other computers here. They share like one you pair by hand.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add other computers to the computer asking for approval. They share like one you pair by hand.
+               *[other] Pair { $computer } with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add other computers to { $computer }. They share like one you pair by hand.
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key }) instead of “{ $old }”? Alfonso can then use it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }”.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }”.
+                    }
+                [yes] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key }) instead of “{ $old }”? Alfonso can then use it and answer its confirmations.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }” and answer its confirmations.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }” and answer its confirmations.
+                    }
+               *[no] { $computer ->
+                        [here] Pair this computer and Alfonso with “{ $target }” (key { $key }) instead of “{ $old }”? Alfonso can then use it.
+                        [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }”.
+                       *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can then use “{ $target }”.
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key }) and end the pairing with “{ $old }”?
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key }) and end the pairing with “{ $old }”?
+               *[other] Pair { $computer } with “{ $target }” (key { $key }) and end the pairing with “{ $old }”?
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] “{ $target }” is then also paired with your other computers.
+                [1] “{ $target }” is then also paired with your other computer.
+               *[other] “{ $target }” is then also paired with your { $others } other computers.
+            } { $access ->
+                [add_devices] Only if both show { $digits }.
+                [add_computers] Only if both show { $digits }.
+                [alfonso] Only if both computers show the code { $digits }.
+               *[pair_only] Only if both computers show the code { $digits }.
+            }
+       *[none] { $access ->
+                [add_devices] Only if both show { $digits }.
+                [add_computers] Only if both show { $digits }.
+                [alfonso] Only if both computers show the code { $digits }.
+               *[pair_only] Only if both computers show the code { $digits }.
+            }
+    }
+
+# The same, and the target may also add computers, phones and Alfonso here. It has a phrase of its own because the service asks it in shorter
+# words, always for these permissions. Each computer that the target adds shares like the target. The phones and Alfonso can use sign-ins and
+# keys here and confirm things here. “Credentials” may stand for “sign-ins and keys” where a language has no room for both words.
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] Pair with “{ $target }” (key { $key }) instead of “{ $old }”? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here.
+        [unnamed] Pair one of your computers with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on the computer asking for approval.
+       *[other] Pair { $computer } with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? “{ $target }” may then add computers that share like it, and phones and Alfonso to use sign-ins and keys and confirm things on { $computer }.
+    } Only if both show { $digits }.
+
+# The same, and Alfonso on this computer can use the target, and the target may add computers here that share like it. Answers says whether
+# Alfonso can also answer the confirmations of the target. “It” is always the target and never Alfonso, so a translation says the name or puts
+# Alfonso behind it.
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] Pair with “{ $target }” (key { $key }) instead of “{ $old }”? Alfonso can use it and answer its confirmations. It may add computers here sharing like it.
+                [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can use “{ $target }” and answer its confirmations. “{ $target }” may add computers that share like it to the computer asking for approval.
+               *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can use “{ $target }” and answer its confirmations. “{ $target }” may add computers that share like it to { $computer }.
+            }
+       *[no] { $computer ->
+                [here] Pair with “{ $target }” (key { $key }) instead of “{ $old }”? Alfonso can use it. It may add computers here sharing like it.
+                [unnamed] Pair one of your computers and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to the computer asking for approval.
+               *[other] Pair { $computer } and Alfonso with “{ $target }” (key { $key }) and end the pairing with “{ $old }”? Alfonso can use “{ $target }”. “{ $target }” may add computers that share like it to { $computer }.
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] “{ $target }” is then also paired with your other computers.
+                [1] “{ $target }” is then also paired with your other computer.
+               *[other] “{ $target }” is then also paired with your { $others } other computers.
+            } Only if both show { $digits }.
+       *[none] Only if both show { $digits }.
     }
 
 # Asked before pairing a phone or desktop app to multiple computers. Yes gives the named device standard access. Class says phone or desktop app, key is its short fingerprint, and targets says whether computers are listed. Computers is the ready comma-separated list with quotes and short keys to distinguish duplicate names.

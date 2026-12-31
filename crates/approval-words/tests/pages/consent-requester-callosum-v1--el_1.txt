@@ -42,7 +42,6 @@ Detail: Fonsos on Studio ask you each time until then
 Who: Connected Devices asks
 Place: On studio
 State: You chose: “Use them now”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1798311960000>
 Card title: Use the permissions for all your computers again?
 Card question: Let Fonsos on Studio use what you allowed on all your computers?

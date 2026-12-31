@@ -9,6 +9,7 @@ mod pages;
 mod questions;
 mod recovery_transfer;
 mod refused;
+mod replaced_computer;
 mod routing;
 mod samples;
 mod service_questions;

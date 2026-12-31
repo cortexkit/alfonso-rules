@@ -18,7 +18,6 @@ Who: Juniper asks
 Place: On studio
 Filed by: From Spending Tracker
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
@@ -102,7 +101,6 @@ Who: Juniper asks
 Place: On studio
 Filed by: From Spending Tracker
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
@@ -158,7 +156,6 @@ Who: Juniper asks
 Place: On studio
 Filed by: From Spending Tracker
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Juniper wants to make “one 10-second video”
 Kind: Video
@@ -181,7 +178,6 @@ Who: Juniper asks
 Place: On studio
 Filed by: From Spending Tracker
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Juniper wants to make “one 10-second video”
 Kind: Video

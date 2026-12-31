@@ -2,7 +2,6 @@
 Who: Agent Coordination asks
 Place: On studio
 State: Already answered: “Approve”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Approve package dark-wake v4
 Card question: Nudge this agent when its session goes quiet.

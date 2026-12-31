@@ -248,7 +248,7 @@ pub struct Settled {
     /// permission behind it. **It names no computer,** because where it counts only the Permissions page says: an older app can
     /// have answered with the same option for its own computer alone.
     pub lasting: Vec<PermissionLine>,
-    /// What became of the thing that was allowed. `None` as long as the computer hasn't said it.
+    /// What became of the thing that was allowed. `None` if the computer says nothing about it, and for many requests nothing ever comes.
     pub outcome: Option<Outcome>,
     /// Another card that has taken the place of this one and waits on the same computer. The page offers to open it, and
     /// never does it by itself. A change of settings that names the cards it stands for isn't here: the page goes over to it.
@@ -296,6 +296,8 @@ pub enum By {
 /// What became of something that was allowed.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Outcome {
+    /// The one who asked can still say it. This ends by itself after a while, because the report can be lost.
+    Awaited,
     /// It was done.
     Done,
     /// It wasn't done and won't be, with the computer's word for the reason, such as `session_ended`. New words can come.
@@ -494,6 +496,8 @@ pub enum Line {
     NotOffered,
     /// "This phone can't answer approvals on studio", with the way to its proof.
     PhoneNotAccepted,
+    /// "This phone isn't set up to approve on studio yet. You can still decline.", with the way to its proof. The computer has refused a yes.
+    YesNotAccepted,
     /// "The request wasn't answered. Try again."
     NotAnswered,
     /// The answer surely wasn't sent, because the computer couldn't be reached in time.

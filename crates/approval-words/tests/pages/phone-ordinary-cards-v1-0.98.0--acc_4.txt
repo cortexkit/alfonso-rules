@@ -18,7 +18,6 @@ Who: One of Cedar’s workers asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv

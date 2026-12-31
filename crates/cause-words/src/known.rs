@@ -1,5 +1,7 @@
 //! The table that the build has made of `words/`.
 
+use std::borrow::Cow;
+
 use cortexkit_causes::{Cause, Value};
 use sentences::{Filling, Kind, Language, Of, Said, Table, Where};
 
@@ -10,6 +12,12 @@ use crate::{
 
 /// The name under which a cause of one part of CortexKit says that it's about another part.
 const MODULE: &str = "module";
+
+/// The commands that end in a value of their cause: the part of CortexKit, the code and the name of the value. The words have only the part
+/// before it, because a command there is one line without values.
+const COMMAND_ENDS_IN: [(&str, &str, &str); 1] = [("callosum", "identity_put_aside", "name")];
+/// The longest value that a command can end in, in characters.
+const LONGEST_IN_A_COMMAND: usize = 128;
 
 mod words {
     include!(concat!(env!("OUT_DIR"), "/words.rs"));
@@ -32,12 +40,41 @@ pub fn lists() -> &'static [&'static str] {
 pub(crate) struct Words {
     pub(crate) note: Note,
     pub(crate) said: Said,
-    pub(crate) command: Option<&'static str>,
+    pub(crate) command: Option<Cow<'static, str>>,
     pub(crate) link: Option<&'static str>,
     /// What came with the cause from outside and stands in none of the sentences.
     pub(crate) quotes: Vec<Quote>,
     /// The id of the other part of CortexKit that the cause is about, if it names one.
     pub(crate) about: Option<String>,
+}
+
+/// The command of a cause, with its value if it ends in one. `Err` if that value can't stand in a command.
+fn command(
+    module: &str,
+    cause: &Cause,
+    fixed: Option<&'static str>,
+) -> Result<Option<Cow<'static, str>>, ()> {
+    let ends_in = (COMMAND_ENDS_IN.iter())
+        .find(|(whose, code, _)| *whose == module && *code == cause.code)
+        .map(|(_, _, name)| *name);
+    let (Some(fixed), Some(name)) = (fixed, ends_in) else {
+        return Ok(fixed.map(Cow::Borrowed));
+    };
+    match cause.values.get(name) {
+        Some(Value::String(value)) if is_plain(value) => {
+            Ok(Some(Cow::Owned(format!("{fixed} {value}"))))
+        }
+        _ => Err(()),
+    }
+}
+
+/// Whether a value from outside is one plain word in every terminal. A person copies the command and runs it, so nothing in the value may
+/// begin another command, be read as an option (`-`) or stand for a hidden file or a folder (`.`).
+fn is_plain(value: &str) -> bool {
+    value.len() <= LONGEST_IN_A_COMMAND
+        && value.starts_with(|first: char| first.is_ascii_alphanumeric() || first == '_')
+        && (value.bytes())
+            .all(|byte| byte.is_ascii_alphanumeric() || matches!(byte, b'.' | b'_' | b'-'))
 }
 
 /// The words for a cause, if this crate has them and all values fit.
@@ -47,6 +84,8 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
     if note.is_phrase {
         return None;
     }
+    // A sentence that sends the person to a command is of no use without it.
+    let command = command(module, cause, entry.command()).ok()?;
     let message = entry.message(reader.language)?;
     let language = message.language;
     let wants = entry.wants();
@@ -103,7 +142,7 @@ pub(crate) fn words(module: &str, cause: &Cause, on: &Where, reader: &Reader<'_>
     Some(Words {
         note,
         said,
-        command: entry.command(),
+        command,
         link: entry.link(),
         quotes,
         about,

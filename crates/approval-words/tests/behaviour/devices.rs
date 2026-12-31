@@ -226,10 +226,48 @@ fn changed_sentences_for_every_device_apply_on_android_too() {
     );
     assert_eq!(
         heading_text(&page(
-            &settled_page(phone_approval::Kind::Consent, Ending::Allowed(None), None,),
+            &settled_page(
+                phone_approval::Kind::Consent,
+                Ending::Allowed(None),
+                Some(Outcome::Awaited),
+            ),
             &APP,
         )),
         "You allowed it | Waiting for the Fonso to act on it."
+    );
+
+    // Without a word from the computer about a report, none may ever come. One that does come still gets its sentence.
+    for (outcome, expected) in [
+        (None, "You allowed it"),
+        (
+            Some(Outcome::NotKnown),
+            "You allowed it | Approved; the result is unknown",
+        ),
+    ] {
+        assert_eq!(
+            heading_text(&page(
+                &settled_page(
+                    phone_approval::Kind::Consent,
+                    Ending::Allowed(None),
+                    outcome,
+                ),
+                &APP,
+            )),
+            expected
+        );
+    }
+
+    // A command can still be running when its start is reported.
+    assert_eq!(
+        heading_text(&page(
+            &settled_page(
+                phone_approval::Kind::SandboxEscape,
+                Ending::Allowed(None),
+                Some(Outcome::Done),
+            ),
+            &APP,
+        )),
+        "You allowed it | It has started."
     );
 
     for (change, expected) in [
@@ -413,6 +451,7 @@ fn device_sentences(device: Device) -> Vec<Sentence> {
         Line::NoCheck(NoCheck::KeyGone),
         Line::NoCheck(NoCheck::Other),
         Line::PhoneNotAccepted,
+        Line::YesNotAccepted,
         Line::Signed(SignedLine::CannotBeWritten),
         Line::Signed(SignedLine::Time(Timing {
             state: TimeState::CheckClock,

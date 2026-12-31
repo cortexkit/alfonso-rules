@@ -1,11 +1,12 @@
 //! When a card is over.
 
-use phone_approval::{Age, By, Came, End, Ending, Event, State};
+use phone_approval::{Age, By, Came, End, Ending, Event, Outcome, State};
 use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
 use crate::support::{
-    MINUTE, Phone, SECOND, START, answer_of, bytes, card, ended, read_of, sample_card, with,
+    MINUTE, Phone, SECOND, START, answer_of, answered, bytes, card, ended, read_of, sample_card,
+    with,
 };
 
 const OPEN: State = State::Open { without: None };
@@ -189,6 +190,101 @@ fn the_asker_waits_for_a_while() {
         card["blockUntilMs"] = json!(START + 90 * SECOND);
     }));
     assert_eq!(phone.page().continue_until, None);
+}
+
+/// Most parts never report what became of a yes. For the others the computer says until when a report can come, and nothing new
+/// when that's over.
+#[test]
+fn a_report_is_awaited_for_a_while() {
+    let outcome = |phone: &Phone| match phone.state() {
+        State::Settled(settled) => settled.outcome,
+        other => panic!("{other:?}"),
+    };
+    let allowed = answered(&served(card(), START), "allow", None);
+    let awaits = |at: i64| {
+        with(served(allowed.clone(), at), |card| {
+            card["awaitsExecutionUntilMs"] = json!(START + 30 * MINUTE);
+        })
+    };
+    assert_eq!(outcome(&Phone::with(&allowed)), None);
+
+    let mut phone = Phone::with(&awaits(START));
+    assert_eq!(outcome(&phone), Some(Outcome::Awaited));
+    phone.waits(29 * MINUTE);
+    assert_eq!(outcome(&phone), Some(Outcome::Awaited));
+    assert!(phone.approval.wake_at().is_some());
+    phone.waits(MINUTE);
+    assert_eq!(outcome(&phone), None);
+    phone.hears(&awaits(START + 31 * MINUTE));
+    assert_eq!(outcome(&phone), None);
+    // A late report still counts, also beside the old member.
+    phone.hears(&with(awaits(START + 32 * MINUTE), |card| {
+        card["execution"] = json!("executed");
+    }));
+    assert_eq!(outcome(&phone), Some(Outcome::Done));
+}
+
+/// Six recorded cards, each read by one phone from the question to the end. Nothing new comes when the half hour is over.
+#[test]
+fn recorded_reports_that_come_or_dont() {
+    let unknown = || Outcome::NotDone(Some("session_ended".to_owned()));
+    let rows: [(&str, &str, Option<Outcome>, Option<Outcome>); 6] = [
+        (
+            "reported",
+            "after_the_report",
+            Some(Outcome::Awaited),
+            Some(Outcome::Done),
+        ),
+        (
+            "command_outside_the_sandbox",
+            "after_the_report",
+            Some(Outcome::Awaited),
+            Some(Outcome::Done),
+        ),
+        (
+            "session_ended_before_a_report",
+            "after_the_session_ended",
+            Some(Outcome::Awaited),
+            Some(unknown()),
+        ),
+        (
+            "programs_always_allowed",
+            "after_the_session_ended",
+            None,
+            None,
+        ),
+        ("declined", "after_the_session_ended", None, None),
+        (
+            "a_service_that_never_reports",
+            "after_the_session_ended",
+            None,
+            None,
+        ),
+    ];
+    let cases = sample("consent-awaits-execution-v1-pretag/cases.json");
+    for (name, end, answered, ended) in rows {
+        let step = |step: &str| &cases[name][step]["reply"]["result"];
+        let outcome = |phone: &Phone| match phone.state() {
+            State::Settled(settled) => settled.outcome,
+            other => panic!("{name}: {other:?}"),
+        };
+        let mut phone = Phone::with(step("open"));
+        assert_eq!(phone.state(), OPEN, "{name}");
+        phone.hears(step("answered"));
+        assert_eq!(outcome(&phone), answered, "{name}");
+        phone.hears(step(end));
+        assert_eq!(outcome(&phone), ended, "{name}");
+    }
+
+    let step = |step: &str| &cases["session_ended_before_a_report"][step]["reply"]["result"];
+    let mut phone = Phone::with(step("answered"));
+    phone.waits(30 * MINUTE);
+    let State::Settled(settled) = phone.state() else {
+        panic!("it stays answered");
+    };
+    assert_eq!(settled.outcome, None);
+    let late = Phone::with(step("half_an_hour_later"));
+    assert!(matches!(late.state(), State::Settled(settled) if settled.outcome.is_none()));
 }
 
 /// Recorded by the computer, whose clock goes on between the steps. Each brings its own `servedAtMs`, and the end stays the

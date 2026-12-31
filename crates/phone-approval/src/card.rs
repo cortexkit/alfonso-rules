@@ -209,6 +209,8 @@ pub(crate) struct Times {
     pub served: Option<i64>,
     pub expires: Option<i64>,
     pub block_until: Option<i64>,
+    /// Until when a report of what became of the yes can still come. Most parts never report, and then it isn't there.
+    pub awaits_execution_until: Option<i64>,
 }
 
 /// How the card was answered, if it was.
@@ -242,7 +244,7 @@ const SETTINGS_YES: &str = "approve";
 
 /// Every member that is read here, or that is known and isn't shown. `scope`, `duration` and `argsDigest` are the asker's own
 /// data: whatever a yes allows is in the title, the prompt, the facts and the texts of the options.
-const KNOWN: [&str; 97] = [
+const KNOWN: [&str; 98] = [
     "answerSeq",
     "answerNote",
     "answeredAtMs",
@@ -254,6 +256,7 @@ const KNOWN: [&str; 97] = [
     "argsDigest",
     "argsHash",
     "asker",
+    "awaitsExecutionUntilMs",
     "blockUntilMs",
     "callKey",
     "capabilities",
@@ -601,6 +604,7 @@ impl Card {
             served: card.glance("servedAtMs"),
             expires: card.take("expiresAtMs"),
             block_until: card.glance("blockUntilMs"),
+            awaits_execution_until: card.glance("awaitsExecutionUntilMs"),
         };
 
         // It looks before all else. What it takes, it reads from what is signed, and nothing below is asked about it.

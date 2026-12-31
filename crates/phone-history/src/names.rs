@@ -17,7 +17,7 @@ use crate::{
     words::{one_line, whole},
 };
 
-/// A name that a module of a computer has for itself, such as `reserved:aft`. Nobody should read it.
+/// Before the id of a part of CortexKit, such as `reserved:aft`. Nobody should read that, so the words give it its name.
 const RAW: &str = "reserved:";
 
 /// What the phone knows.
@@ -43,7 +43,12 @@ impl Names {
     fn who(&self, asker: &Asker, lane: &Lane) -> Who {
         let label = asker.label.as_deref();
         let Some(id) = &asker.fonso else {
-            let label = label.filter(|label| !label.starts_with(RAW));
+            if let Some(part) = label.and_then(|label| label.strip_prefix(RAW)) {
+                return match part {
+                    "" => Who::NotNamed,
+                    part => Who::Part(part.into()),
+                };
+            }
             let label = label.and_then(|label| one_line(label, limits::NAME));
             return label.map_or(Who::NotNamed, Who::Other);
         };
@@ -149,7 +154,7 @@ impl Names {
         let for_whom = self.for_whom(entry, lane);
         let asker = match &who {
             Who::Fonso(fonso) | Who::Worker { of: fonso, .. } => Some(fonso),
-            Who::Other(_) | Who::NotNamed => None,
+            Who::Other(_) | Who::Part(_) | Who::NotNamed => None,
         };
         let permissions_of = match entry.is_standing {
             true => asker.into_iter().chain(&for_whom).cloned().collect(),

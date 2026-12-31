@@ -190,7 +190,36 @@ fn who(who: &Who, read: Option<&EntryWording>, l: Language) -> Option<Reading> {
         Who::Fonso(named) => Some(Reading::app(name_alone(l, named))),
         Who::Worker { of, .. } => Some(Reading::app(w::history_worker(l, name(l, of)))),
         Who::Other(text) => Some(filed(&text.text, "subject/label", read)),
+        Who::Part(id) => Some(Reading::app(w::history_part(l, part(id)))),
         Who::NotNamed => None,
+    }
+}
+
+/// One that this version doesn't know is still a part of CortexKit.
+fn part(id: &str) -> w::HistoryPartModule {
+    match id {
+        "aft" => w::HistoryPartModule::Aft,
+        "astrocyte" => w::HistoryPartModule::Astrocyte,
+        "basal" => w::HistoryPartModule::Basal,
+        "broca" => w::HistoryPartModule::Broca,
+        "callosum" => w::HistoryPartModule::Callosum,
+        "cerebellum" => w::HistoryPartModule::Cerebellum,
+        "cingulate" => w::HistoryPartModule::Cingulate,
+        "claustrum" => w::HistoryPartModule::Claustrum,
+        "colliculus" => w::HistoryPartModule::Colliculus,
+        "engram" => w::HistoryPartModule::Engram,
+        "entorhinal" => w::HistoryPartModule::Entorhinal,
+        "fusiform" => w::HistoryPartModule::Fusiform,
+        "insula" => w::HistoryPartModule::Insula,
+        "magic-context" => w::HistoryPartModule::MagicContext,
+        "motor" => w::HistoryPartModule::Motor,
+        "occipital" => w::HistoryPartModule::Occipital,
+        "plexus" => w::HistoryPartModule::Plexus,
+        "prefrontal" | "prefrontal-core" => w::HistoryPartModule::Prefrontal,
+        "striatum" => w::HistoryPartModule::Striatum,
+        "synapse" => w::HistoryPartModule::Synapse,
+        "thalamus" => w::HistoryPartModule::Thalamus,
+        _ => w::HistoryPartModule::Other,
     }
 }
 
@@ -424,6 +453,10 @@ pub fn answer(answer: &Answer, app: &App<'_>) -> AnswerSays {
         ))],
         Who::Other(text) => vec![
             filed(&text.text, "subject/label", read),
+            Reading::app(on_computer(l, &answer.computer)),
+        ],
+        Who::Part(id) => vec![
+            Reading::app(w::history_part(l, part(id))),
             Reading::app(on_computer(l, &answer.computer)),
         ],
         Who::NotNamed => vec![Reading::app(on_computer(l, &answer.computer))],

@@ -1,4 +1,4 @@
-use std::{fs, path::Path};
+use std::{borrow::Cow, fs, path::Path};
 
 use cause_words::{Asked, Causes, Reader, Step, Where, command_title, on_computer, tell};
 use sentences::{Language, Of, Piece, text};
@@ -117,11 +117,11 @@ fn a_sentence_can_bring_a_command_along() {
         let entry = json!({"code": code, "group": "settings", "module": module, "values": {
             "file": "model.json", "program": {"id": "pi"},
         }});
-        told(language, &entry).command
+        told(language, &entry).command.map(Cow::into_owned)
     };
     for language in Language::ALL {
         assert_eq!(
-            command(language, "example", "wrong_setting"),
+            command(language, "example", "wrong_setting").as_deref(),
             Some("ck doctor")
         );
         assert_eq!(command(language, "insula", "vault_locked"), None);
@@ -146,6 +146,108 @@ fn a_command_for_a_computer_that_the_person_chooses_names_none() {
     };
     assert_eq!(title("not_watching"), "In a terminal on the computer:");
     assert_eq!(title("bot_permissions_waiting"), "In a terminal on studio:");
+}
+
+/// The one that puts an identity back needs the name under which the vault keeps it.
+fn put_back(language: Language, name: Value, on: Where) -> cause_words::Told {
+    let entry =
+        json!({"code": "identity_put_aside", "group": "settings", "values": {"name": name}});
+    let asked = Asked {
+        module: "callosum",
+        changes: false,
+        same_again: false,
+        on,
+    };
+    told_when(language, &entry, &asked)
+}
+
+#[test]
+fn a_command_can_end_in_a_value_of_its_cause() {
+    let longest = "n".repeat(128);
+    for language in Language::ALL {
+        for name in ["identity.before-3", "identity", "_a-B.9", "3", &longest] {
+            for on in [
+                Where::Here,
+                on_computer("Studio", Some("c1"), language),
+                on_computer("", None, language),
+            ] {
+                let told = put_back(language, json!(name), on.clone());
+                assert!(told.is_known && told.says.language == language);
+                let whole =
+                    format!("ck auth module-secret put-back --module callosum --name {name}");
+                assert_eq!(told.command.as_deref(), Some(whole.as_str()));
+                assert_eq!(told.command_on, on);
+                // The second command stands in the sentence and is the same in every language, too.
+                let help = text(&told.help.unwrap());
+                assert!(help.ends_with("ck module restart callosum"), "{help}");
+            }
+        }
+    }
+}
+
+/// A person copies the command into a terminal. So a value that could do something else there leads to the general sentence, with no command.
+#[test]
+fn a_value_that_is_no_plain_word_never_gets_into_a_command() {
+    let too_long = "n".repeat(129);
+    for language in Language::ALL {
+        for name in [
+            "",
+            "-",
+            "--force",
+            ".",
+            "..",
+            ".hidden",
+            too_long.as_str(),
+            "two words",
+            " identity",
+            "identity ",
+            "identity\n",
+            "identity;ls",
+            "identity|ls",
+            "identity&ls",
+            "$(ls)",
+            "`ls`",
+            "$HOME",
+            "a/b",
+            "a\\b",
+            "~",
+            "a*",
+            "'a'",
+            "\"a\"",
+            "a#b",
+            "a=b",
+            "a>b",
+            "é",
+            "identity\u{202e}",
+        ] {
+            let told = put_back(language, json!(name), Where::Here);
+            assert!(!told.is_known, "{name:?}");
+            assert_eq!(told.command, None, "{name:?}");
+            assert!(name.len() < 3 || !text(&told.says).contains(name));
+        }
+        for other in [json!(3), json!(null), json!({"id": "identity"})] {
+            let entry = json!({"code": "identity_put_aside", "group": "settings", "module": "callosum", "values": {"name": other}});
+            let causes = Causes::from_object(&json!({"causes": [entry]}));
+            let Some(causes) = causes else { continue };
+            let asked = Asked {
+                module: "callosum",
+                changes: false,
+                same_again: false,
+                on: Where::Here,
+            };
+            let reader = Reader {
+                language,
+                names: &(),
+            };
+            for told in tell(&causes, &asked, &reader) {
+                assert!(!told.is_known && told.command.is_none(), "{other}");
+            }
+        }
+        let nameless =
+            json!({"code": "identity_put_aside", "group": "settings", "module": "callosum"});
+        let told = told(language, &nameless);
+        assert!(!told.is_known && told.command.is_none());
+    }
 }
 
 #[test]

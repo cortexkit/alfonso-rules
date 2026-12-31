@@ -304,6 +304,11 @@ import_gone = Diesen Import gibt es nicht mehr.
     .help = Sieh dir deine Importe noch einmal an.
 import_main_fonso_gone = Der Fonso, an den dieser Chat berichten sollte, ist im Ruhestand.
     .help = Importiere den Chat noch einmal.
+import_model_not_usable = { $model ->
+        [missing] Das Programm, in dem dieser Chat läuft, kann das Modell des Chats hier nicht verwenden.
+       *[other] Das Programm, in dem dieser Chat läuft, kann { $model } hier nicht verwenden.
+    }
+    .help = Wähle ein anderes Modell oder versuch es noch einmal.
 import_not_enough_space = Für die Umwandlung dieses Chats ist zu wenig Speicherplatz frei.
     .help = Schaff etwas Platz und versuch es dann noch einmal.
 import_not_stopped = Der Import dieses Chats ist nicht stehen geblieben, deshalb gibt es nichts zu wiederholen.

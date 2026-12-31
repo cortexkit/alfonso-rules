@@ -174,13 +174,13 @@ only_unreadable = { $asker ->
     [quick] Cette version d’Alfonso ne peut pas lire la demande faite dans une discussion rapide. Vous ne pouvez donc pas donner votre accord ici, mais vous pouvez refuser.
     [nobody] Cette version d’Alfonso ne peut pas lire cette demande. Vous ne pouvez donc pas donner votre accord ici, mais vous pouvez refuser.
 }
-outcome_chat_ended = Approuvé, mais pas exécuté : la discussion du Fonso a pris fin avant.
 outcome_done = Terminé
 outcome_newer = Approuvé. Mettez l’application à jour pour voir la suite.
 outcome_not_done = Approuvé, mais pas exécuté.
 outcome_not_recorded = Approuvé, mais pas exécuté : l’ordinateur n’a pas pu enregistrer l’autorisation.
 outcome_refused = Approuvé, mais pas exécuté : l’action a été refusée juste avant son lancement.
 outcome_settings_allowed = L’ordinateur vérifie l’approbation avant de modifier quoi que ce soit.
+outcome_started = La commande a démarré.
 outcome_target_gone = Approuvé, mais pas exécuté : la cible de l’action n’est plus disponible.
 outcome_unknown = Approuvé ; le résultat est inconnu
 outcome_vault_access_allowed = Cet accès peut maintenant être utilisé.

@@ -59,6 +59,8 @@ mod listed;
 #[cfg(feature = "lists")]
 mod lists;
 
+use std::borrow::Cow;
+
 use sentences::{Filling, Language, Of, Piece, Said, Sentence, outside, outside_up_to};
 
 pub use cortexkit_causes::{Cause, Causes, Group, Phrase, Started, Value};
@@ -132,8 +134,9 @@ pub struct Told {
     pub short: Option<Sentence>,
     /// What the person can do.
     pub help: Option<Sentence>,
-    /// A command for a terminal that does what [`Told::help`] says. It's the same in every language.
-    pub command: Option<&'static str>,
+    /// A command for a terminal that does what [`Told::help`] says. It's the same in every language. A few end in a value of the cause, and
+    /// then that's one word of ASCII letters, digits, `.`, `_` and `-`. A cause with any other value there gets the general sentence.
+    pub command: Option<Cow<'static, str>>,
     /// Where the command has to be typed, for [`command_title`]. That's [`Asked::on`], and for a few codes a computer that only the
     /// person can choose.
     pub command_on: Where,

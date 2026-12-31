@@ -16,7 +16,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
@@ -56,7 +55,6 @@ Option: Don't run
 Who: Cedar asks
 Place: On studio
 State: You chose: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.

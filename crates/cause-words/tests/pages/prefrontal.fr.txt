@@ -435,6 +435,12 @@ import_main_fonso_gone
     all: Le Fonso dont cette discussion devait dépendre a été mis à la retraite.
         help: Importez à nouveau la discussion.
 
+import_model_not_usable
+    all: Le programme de cette discussion ne peut pas utiliser Claude Opus 5 ici.
+        help: Choisissez un autre modèle ou réessayez.
+    without model: Le programme de cette discussion ne peut pas utiliser le modèle de la discussion ici.
+        help: Choisissez un autre modèle ou réessayez.
+
 import_not_enough_space
     all: Il n’y a pas assez de place libre pour convertir cette discussion.
         help: Libérez de la place, puis réessayez.

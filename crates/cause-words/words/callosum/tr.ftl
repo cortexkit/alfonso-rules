@@ -201,6 +201,16 @@ identity_of_another_computer = { $computer ->
         [unnamed] O bilgisayarın kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa o bilgisayar yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
        *[other] { $computer } bilgisayarının kendi kasa verilerini geri yükleyin. Bu veriler sizde yoksa { $computer } bilgisayarı yeni bir bilgisayar olarak baştan başlayabilir. O zaman cihazlarınızı onunla yeniden eşleştirmeniz gerekir.
     }
+identity_put_aside = { $computer ->
+        [here] Bu bilgisayarın kendi kimliği kasada bir kenara ayrıldı, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+        [unnamed] O bilgisayarın kendi kimliği kasada bir kenara ayrıldı, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+       *[other] { $computer } bilgisayarının kimliği kasada bir kenara ayrıldı, bu yüzden hiçbir cihaz bilgisayara bağlanamıyor.
+    }
+    .help = { $computer ->
+        [here] Kimliği yerine geri koymak için komutu çalıştırın. Ardından { -connected-devices } bölümünü şu komutla yeniden başlatın: ck module restart callosum
+        [unnamed] Kimliği yerine geri koymak için komutu o bilgisayarda çalıştırın. Ardından oradaki { -connected-devices } bölümünü şu komutla yeniden başlatın: ck module restart callosum
+       *[other] Kimliği yerine geri koymak için komutu { $computer } bilgisayarında çalıştırın. Ardından oradaki { -connected-devices } bölümünü şu komutla yeniden başlatın: ck module restart callosum
+    }
 identity_waiting = { -connected-devices }, { -credential-vault } bölümünü bekliyor. Yanıt gelene kadar hiçbir cihaz bağlanamaz.
 internal_fault = { -connected-devices } bölümünde bir hata oluştu.
     .help = Aynı şey yeniden olursa bir tanılama raporu gönderin.
@@ -889,6 +899,104 @@ pair_computer = { $access ->
                *[other] Böylece “{ $target }” diğer { $others } bilgisayarınızla da eşleştirilmiş olur. Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
             }
        *[none] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+    }
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] “{ $old }” yerine “{ $target }” (anahtarı: { $key }) eşleştirilsin mi? Ekleyebileceği telefonlarınız ve Alfonso burada oturum ve anahtar kullanıp onay verebilir.
+                [unnamed] Bilgisayarlarınızdan biri “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso eşleştirme isteğinin geldiği bilgisayarda oturumları ve anahtarları kullanabilir ve o bilgisayardaki işlemleri onaylayabilir.
+               *[other] { $computer } bilgisayarı “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso { $computer } bilgisayarında oturumları ve anahtarları kullanabilir ve { $computer } bilgisayarındaki işlemleri onaylayabilir.
+            }
+        [add_computers] { $computer ->
+                [here] “{ $old }” eşleştirmesi kaldırılıp “{ $target }” (anahtarı: { $key }) eşleştirilsin mi? Buraya bilgisayar ekleyebilir. Bunlar elle eşleştirdikleriniz gibi paylaşır.
+                [unnamed] Bilgisayarlarınızdan biri “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra eşleştirme isteğinin geldiği bilgisayara başka bilgisayarlar ekleyebilir. Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+               *[other] { $computer } bilgisayarı “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra { $computer } bilgisayarına başka bilgisayarlar ekleyebilir. Eklenen bilgisayarlar, elle eşleştirdiğiniz bilgisayarlar gibi paylaşım yapar.
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] Bu bilgisayar ve Alfonso, “{ $old }” yerine “{ $target }” (anahtarı: { $key }) ile eşleştirilsin mi? Alfonso “{ $target }” bilgisayarını kullanabilir.
+                        [unnamed] Bilgisayarlarınızdan biri ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir.
+                       *[other] { $computer } bilgisayarı ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir.
+                    }
+                [yes] { $computer ->
+                        [here] Bu bilgisayar ve Alfonso, “{ $old }” yerine “{ $target }” (anahtarı: { $key }) ile eşleştirilsin mi? Alfonso onu kullanıp oradan gelen onay isteklerini cevaplayabilir.
+                        [unnamed] Bilgisayarlarınızdan biri ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir.
+                       *[other] { $computer } bilgisayarı ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir.
+                    }
+               *[no] { $computer ->
+                        [here] Bu bilgisayar ve Alfonso, “{ $old }” yerine “{ $target }” (anahtarı: { $key }) ile eşleştirilsin mi? Alfonso “{ $target }” bilgisayarını kullanabilir.
+                        [unnamed] Bilgisayarlarınızdan biri ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir.
+                       *[other] { $computer } bilgisayarı ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir.
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] Bu bilgisayar “{ $target }” (anahtarı: { $key }) ile eşleştirilsin ve “{ $old }” eşleştirmesi kaldırılsın mı?
+                [unnamed] Bilgisayarlarınızdan biri “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı?
+               *[other] { $computer } bilgisayarı “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı?
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] “{ $target }” diğer bilgisayarlarınızla da eşleştirilir.
+                [1] “{ $target }” diğer bilgisayarınızla da eşleştirilir.
+               *[other] “{ $target }” diğer { $others } bilgisayarınızla da eşleştirilir.
+            } { $computer ->
+                [here] { $access ->
+                        [add_devices] İkisinde de { $digits } görünmeli.
+                        [add_computers] İkisinde de { $digits } görünmeli.
+                        [alfonso] İkisinde de { $digits } görünmeli.
+                       *[pair_only] İkisinde de { $digits } görünmeli.
+                    }
+                [unnamed] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+               *[other] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+            }
+       *[none] { $computer ->
+                [here] { $access ->
+                        [add_devices] İkisinde de { $digits } görünmeli.
+                        [add_computers] İkisinde de { $digits } görünmeli.
+                        [alfonso] { $answers ->
+                                [missing] Yalnızca ikisinde de { $digits } görünüyorsa onaylayın.
+                                [yes] İkisinde de { $digits } görünmeli.
+                               *[no] Yalnızca ikisinde de { $digits } görünüyorsa onaylayın.
+                            }
+                       *[pair_only] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+                    }
+                [unnamed] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+               *[other] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+            }
+    }
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] “{ $old }” yerine “{ $target }” (anahtar { $key }) eşleşsin mi? Buraya ekleyebilir: kendi gibi paylaşan bilgisayar, oturum ve anahtar kullanıp onay veren telefon ve Alfonso. İkisi de { $digits } göstermeli.
+        [unnamed] Bilgisayarlarınızdan biri “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra kendisi gibi paylaşım yapan bilgisayarlar ekleyebilir. Telefonları ve Alfonso uygulamasını da ekleyebilir. Telefonlar ve Alfonso eşleştirme isteğinin geldiği bilgisayarda oturumları ve anahtarları kullanabilir ve o bilgisayardaki işlemleri onaylayabilir. Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+       *[other] { $computer } bilgisayarı “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? “{ $target }” bundan sonra kendisi gibi paylaşım yapan bilgisayarlar ekleyebilir. Telefonları ve Alfonso uygulamasını da ekleyebilir. Telefonlar ve Alfonso { $computer } bilgisayarında oturumları ve anahtarları kullanabilir ve { $computer } bilgisayarındaki işlemleri onaylayabilir. Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+    }
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] “{ $old }” yerine “{ $target }” (anahtar { $key }) eşleşsin mi? Buraya kendi gibi paylaşan bilgisayar ekleyebilir. Alfonso onu kullanıp onay isteklerini cevaplayabilir.
+                [unnamed] Bilgisayarlarınızdan biri ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. “{ $target }”, eşleştirme isteğinin geldiği bilgisayara kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir.
+               *[other] { $computer } bilgisayarı ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir ve oradan gelen onay isteklerini cevaplayabilir. “{ $target }”, { $computer } bilgisayarına kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir.
+            }
+       *[no] { $computer ->
+                [here] “{ $old }” yerine “{ $target }” (anahtarı: { $key }) eşleştirilsin mi? Alfonso onu kullanabilir. “{ $target }” buraya kendisi gibi paylaşan bilgisayarlar ekleyebilir.
+                [unnamed] Bilgisayarlarınızdan biri ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir. “{ $target }”, eşleştirme isteğinin geldiği bilgisayara kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir.
+               *[other] { $computer } bilgisayarı ve Alfonso, “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin ve “{ $old }” ile olan eşleştirme kaldırılsın mı? Alfonso bundan sonra “{ $target }” bilgisayarını kullanabilir. “{ $target }”, { $computer } bilgisayarına kendisi gibi paylaşım yapan başka bilgisayarlar ekleyebilir.
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] “{ $target }” diğer bilgisayarlarınızla da eşleştirilir.
+                [1] “{ $target }” diğer bilgisayarınızla da eşleştirilir.
+               *[other] “{ $target }” diğer { $others } bilgisayarınızla da eşleştirilir.
+            } { $computer ->
+                [here] İkisinde de { $digits } görünmeli.
+                [unnamed] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+               *[other] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+            }
+       *[none] { $computer ->
+                [here] { $answers ->
+                        [yes] İkisinde de { $digits } görünmeli.
+                       *[no] İkisinde de { $digits } görünmeli.
+                    }
+                [unnamed] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+               *[other] Yalnızca iki bilgisayarda da { $digits } kodu görünüyorsa onaylayın.
+            }
     }
 pair_device_with_computers = { $class ->
         [phone] { $targets ->

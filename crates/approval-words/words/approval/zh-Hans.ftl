@@ -170,13 +170,13 @@ only_unreadable = { $asker ->
     [quick] 这个版本的 Alfonso 无法读取一个快速聊天请求的内容，因此不能在这里允许。你仍可以拒绝。
     [nobody] 这个版本的 Alfonso 无法读取这个请求，因此不能在这里允许。你仍可以拒绝。
 }
-outcome_chat_ended = 已批准，但没有运行：在此之前，Fonso 的聊天已经结束。
 outcome_done = 已完成
 outcome_newer = 已批准。请更新应用，查看之后的结果。
 outcome_not_done = 已批准，但没有运行。
 outcome_not_recorded = 已批准，但没有运行：电脑未能记录这项权限。
 outcome_refused = 已批准，但没有运行：在即将运行时被拒绝。
 outcome_settings_allowed = 更改设置前，电脑会先检查这次批准。
+outcome_started = 命令已开始运行。
 outcome_target_gone = 已批准，但没有运行：操作的对象已不存在。
 outcome_unknown = 已批准，结果未知
 outcome_vault_access_allowed = 它现在可以使用这项访问权限。

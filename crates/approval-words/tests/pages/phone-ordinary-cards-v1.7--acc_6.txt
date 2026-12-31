@@ -3,7 +3,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read /example/orchard/repeat.md

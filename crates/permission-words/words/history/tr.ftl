@@ -44,8 +44,8 @@ history_delete_ask = { $computer ->
 history_delete_backups = Yeni yedekler eskilerinin yerini alana kadar bu kayıtlar yedeklerde kalır. Listede geçmişi sildiğinizi, bunu ne zaman ve hangi cihazda yaptığınızı gösteren tek bir satır kalır.
 
 history_delete_on = { $computer ->
-    [unnamed] O bilgisayardaki geçmişi silmek…
-   *[other] { $computer } bilgisayarındaki geçmişi silmek…
+    [unnamed] O bilgisayardaki geçmişi sil…
+   *[other] { $computer } bilgisayarındaki geçmişi sil…
 }
 
 history_delete_permissions = İzinleriniz olduğu gibi kalır.
@@ -61,8 +61,8 @@ history_delete_what = { $computer ->
 }
 
 history_delete_yes = { $check_by ->
-    [then_verify] Silmek ve ardından kimliğinizi doğrulamak
-   *[other] { WORDS($check_by, -check-method-first) } silmek
+    [then_verify] Sil ve ardından kimliği doğrula
+   *[other] { WORDS($check_by, -check-method-first) } sil
 }
 
 history_deleted = Silindi
@@ -165,6 +165,30 @@ history_permissions = { $fonso ->
    *[other] { $fonso } adlı Fonsonun izinleri
 }
 
+history_part = { $module ->
+    [prefrontal] { -agent-coordination }
+    [broca] { -model-runner }
+    [thalamus] { -third-party-harnesses }
+    [insula] { -usage-limits }
+    [claustrum] { -credential-vault }
+    [callosum] { -connected-devices }
+    [entorhinal] { -fonsos-and-projects }
+    [astrocyte] { -spending-tracker }
+    [basal] { -automations }
+    [occipital] { -chat-views }
+    [colliculus] { -voice-and-media }
+    [engram] { -backup-and-restore }
+    [motor] { -remote-builds }
+    [plexus] { -service-connections }
+    [cingulate] { -approvals }
+    [fusiform] { -model-catalog }
+    [striatum] { -ai-model-routing }
+    [magic_context] { -context-and-memory-manager }
+    [cerebellum] { -browser-and-computer-use }
+    [synapse] { -local-ai-engine }
+    [aft] { -agent-foundational-toolkit }
+   *[other] { -cortexkit }
+}
 history_pull = Tekrar denemek için aşağı çekin.
 
 history_reading = Geçmiş okunuyor…
@@ -177,7 +201,7 @@ history_revoked = Geri alındı
 
 history_shortened = Kaydedilirken kısaltıldı.
 
-history_show_all = Tümünü göstermek
+history_show_all = Tümünü göster
 
 history_still_reading = { $computer ->
     [unnamed] O bilgisayarın cevapları hâlâ okunuyor…

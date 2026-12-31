@@ -428,9 +428,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → This version of Alfonso can’t read what one of a Fonso’s workers asks for, so it can’t be allowed here. You can still decline it.
   $asker=worker, $fonso=Juniper → This version of Alfonso can’t read what one of Juniper’s workers asks for, so it can’t be allowed here. You can still decline it.
 
-approval/outcome_chat_ended
-  Approved, but it didn’t run: the Fonso’s chat ended first.
-
 approval/outcome_done
   Done
 
@@ -448,6 +445,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   The computer checks the approval before it changes anything.
+
+approval/outcome_started
+  It has started.
 
 approval/outcome_target_gone
   Approved, but it didn’t run: what it was for is no longer there.

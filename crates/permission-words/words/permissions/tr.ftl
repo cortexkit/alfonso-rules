@@ -39,7 +39,7 @@ one_worker = { $fonso ->
 
 perm_a_project = Bir projedeki herkes
 
-perm_again = Yeniden izin vermek…
+perm_again = Yeniden izin ver…
 
 perm_again_not = Buna yeniden izin verilemedi. Hâlâ izin verilmiyor.
 
@@ -129,9 +129,9 @@ perm_checked_minutes = { NUMBER($count) } dk önce kontrol edildi
 
 perm_checked_now = Az önce kontrol edildi
 
-perm_confirm = Onaylamak…
+perm_confirm = Onayla…
 
-perm_confirm_all = Tümünü onaylamak…
+perm_confirm_all = Tümünü onayla…
 
 perm_count = { $count ->
     [one] { NUMBER($count) } izin
@@ -372,7 +372,7 @@ perm_removing = { $computer ->
    *[other] { $computer } bilgisayarında kaldırıldı. Diğer bilgisayarlarda kaldırılıyor…
 }
 
-perm_revoke = Geri almak
+perm_revoke = Geri al
 
 perm_revoke_unreadable = Geri alma işleminin ne durumda olduğu okunamadı.
 
@@ -436,8 +436,8 @@ perm_sheet_older = Orada bunun için daha eski bir izin varsa { $fonso } onu sor
 perm_sheet_older_unknown = Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
 
 perm_sheet_again_yes = { $check_by ->
-    [then_verify] Yeniden izin vermek ve ardından kimliğinizi doğrulamak
-   *[other] { WORDS($check_by, -check-method-first) } yeniden izin vermek
+    [then_verify] Yeniden izin ver ve ardından kimliği doğrula
+   *[other] { WORDS($check_by, -check-method-first) } yeniden izin ver
 }
 
 perm_sheet_confirm_title = { $count ->
@@ -446,8 +446,8 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
-    [then_verify] Onaylamak ve ardından kimliğinizi doğrulamak
-   *[other] { WORDS($check_by, -check-method-first) } onaylamak
+    [then_verify] Onayla ve ardından kimliği doğrula
+   *[other] { WORDS($check_by, -check-method-first) } onayla
 }
 
 perm_sheet_goes_away_all = Bu yasak tüm bilgisayarlarınızda kalkar.
@@ -553,25 +553,25 @@ perm_went_back = { $computer ->
    *[other] { $computer } bilgisayarındaki izinler { DAY($date) } tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
 }
 
-perm_went_back_dismiss = Kapatmak
+perm_went_back_dismiss = Kapat
 
-perm_yes_again_all = Tüm bilgisayarlarda yeniden izin vermek
+perm_yes_again_all = Tüm bilgisayarlarda yeniden izin ver
 
 perm_yes_again_on = { $computer ->
-    [unnamed] O bilgisayarda yeniden izin vermek
-   *[other] { $computer } bilgisayarında yeniden izin vermek
+    [unnamed] O bilgisayarda yeniden izin ver
+   *[other] { $computer } bilgisayarında yeniden izin ver
 }
 
-perm_yes_again_these = Bu bilgisayarlarda yeniden izin vermek
+perm_yes_again_these = Bu bilgisayarlarda yeniden izin ver
 
-perm_yes_all = Tüm bilgisayarlarda geri almak
+perm_yes_all = Tüm bilgisayarlarda geri al
 
 perm_yes_on = { $computer ->
-    [unnamed] O bilgisayarda geri almak
-   *[other] { $computer } bilgisayarında geri almak
+    [unnamed] O bilgisayarda geri al
+   *[other] { $computer } bilgisayarında geri al
 }
 
-perm_yes_these = Bu bilgisayarlarda geri almak
+perm_yes_these = Bu bilgisayarlarda geri al
 
 perm_yours = Sizinkiler
 

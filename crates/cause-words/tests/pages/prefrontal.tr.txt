@@ -435,6 +435,12 @@ import_main_fonso_gone
     all: Bu sohbetin bağlı olacağı Fonso emekli edilmiş.
         help: Sohbeti yeniden içe aktarın.
 
+import_model_not_usable
+    all: Sohbeti yürüten program Claude Opus 5 modelini burada kullanamıyor.
+        help: Başka bir model seçin veya yeniden deneyin.
+    without model: Sohbeti yürüten program, sohbetin modelini burada kullanamıyor.
+        help: Başka bir model seçin veya yeniden deneyin.
+
 import_not_enough_space
     all: Bu sohbeti dönüştürmek için yeterli boş yer yok.
         help: Biraz yer açıp yeniden deneyin.

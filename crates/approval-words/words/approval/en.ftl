@@ -446,9 +446,6 @@ only_unreadable = { $asker ->
     [nobody] This version of Alfonso can’t read this request, so it can’t be allowed here. You can still decline it.
 }
 
-# Below a recorded yes when the Fonso’s chat ended before the approved action ran. “It” is that action.
-outcome_chat_ended = Approved, but it didn’t run: the Fonso’s chat ended first.
-
 # Short outcome below an approval that the computer reports as done, not just allowed.
 outcome_done = Done
 
@@ -466,6 +463,9 @@ outcome_refused = Approved, but it didn’t run: it was refused when it was abou
 
 # After a yes on a settings approval. The computer must check the approval before changing settings; don't say they changed.
 outcome_settings_allowed = The computer checks the approval before it changes anything.
+
+# Below “Run once” on a command when the computer reports that the allowed command has begun. “It” is the command. Don't say that it has ended.
+outcome_started = It has started.
 
 # After a recorded yes when the target of the action is no longer there. The action did not run.
 outcome_target_gone = Approved, but it didn’t run: what it was for is no longer there.

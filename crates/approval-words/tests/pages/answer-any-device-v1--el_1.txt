@@ -2,7 +2,6 @@
 Who: Approval needed
 Place: On studio
 State: Answered on another device: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -12,7 +11,6 @@ Target: TextEdit
 Who: Approval needed
 Place: On studio
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -38,7 +36,6 @@ Allow interaction with this app?
 Who: Approval needed
 Place: On studio
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Allow app access
 Card question: Allow interaction with this app?

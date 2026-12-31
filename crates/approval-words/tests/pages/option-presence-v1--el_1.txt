@@ -3,7 +3,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Always allow emails to zoe@example.com”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Send email with Gmail
 Card question: Send this email with Gmail?

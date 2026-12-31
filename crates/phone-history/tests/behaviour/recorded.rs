@@ -344,6 +344,7 @@ fn who(who: &Who) -> String {
             title: Some(title),
         } => format!("{}'s worker \"{}\"", fonso(of), title.text),
         Who::Other(words) => format!("\"{}\"", words.text),
+        Who::Part(id) => format!("the part {id}"),
         Who::NotNamed => "(nobody that is named)".to_owned(),
     }
 }

@@ -1007,7 +1007,6 @@ Card texts: tr
 Who: ALF onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -1042,7 +1041,6 @@ Card texts: tr
 Who: ALF onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -1137,7 +1135,6 @@ Card texts: tr
 Who: ALF onay istiyor
 Place: studio bilgisayarında
 State: Seçiminiz: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -1184,6 +1181,118 @@ End: Süresi <left until 5600000> sonra doluyor
 Without an answer: Cevaplamazsanız: “Çalıştırma”
 Option: Bir kez çalıştır
 Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: Çalıştırma
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_session_ended/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Run once”
+Explanation: Komut başlatıldı.
+Ended: <at 10000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answered/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Run once”
+Explanation: Fonsonun bu izni kullanması bekleniyor.
+Ended: <at 10000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/open/reply/result ===
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Option: Bir kez çalıştır
+Option: Çalıştırma
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/after_the_session_ended/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answered/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/half_an_hour_later/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Seçiminiz: “Always allow these programs for this project”
+Ended: <at 10000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/bin/inventory
+Programlar: /example/bin/report
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/open/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “Çalıştırma”
+Programs section: Bundan böyle
+Proje: /example/orchard
+Programlar: /example/bin/inventory
+Programlar: /example/bin/report
+Warning: Fonso bu programlarla her türlü kodu çalıştırabilir: programların seçenekleriyle veya projenin derleme dosyalarıyla. Bu kod, sizin erişebildiğiniz her şeye erişir.
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez çalıştır
+Option: Her zaman bu programlara bu proje için izin ver
 Option: Çalıştırma
 
 === phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
@@ -1238,7 +1347,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Always allow changes to everything in ~/Work/…/week-two-inventory-archive”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Card title: Fonso için izin
 Card question: ALF şunu değiştirmek istiyor: inventory.txt
@@ -1282,7 +1390,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Always allow changes to everything in ~/Work/orchard”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Card title: Fonso için izin
 Card question: ALF şunu değiştirmek istiyor: inventory.txt
@@ -1299,7 +1406,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Always allow changes to everything in ~/Work”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Card title: Fonso için izin
 Card question: ALF şunu değiştirmek istiyor: inventory.txt
@@ -1475,7 +1581,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Browser and Computer Use
 State: Seçiminiz: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Change the orchard watering schedule?
 Card question: Allow Cedar to change the watering schedule?
@@ -1504,7 +1609,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Browser and Computer Use
 State: Seçiminiz: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Read the orchard weather log?
 Card question: Allow Cedar to read the orchard weather log?
@@ -1519,7 +1623,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Browser and Computer Use
 State: Başka bir cihazda cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Download the orchard soil report?
 Card question: Allow Cedar to download the soil report?
@@ -1560,7 +1663,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Browser and Computer Use
 State: Seçiminiz: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
@@ -1814,7 +1916,6 @@ Card texts: tr
 Who: Cedar onay istiyor
 Place: studio bilgisayarında
 State: Seçiminiz: “Always allow these programs for this project”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -1862,7 +1963,6 @@ Card texts: tr
 Who: Cedar onay istiyor
 Place: studio bilgisayarında
 State: Seçiminiz: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -1900,7 +2000,6 @@ Card texts: tr
 Who: Cedar onay istiyor
 Place: studio bilgisayarında
 State: Seçiminiz: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000060000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2027,7 +2126,6 @@ Who: Cedar için çalışan bir yardımcı ajan onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv
@@ -2045,7 +2143,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read plan.md
@@ -2062,7 +2159,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read repeat.md
@@ -2108,7 +2204,6 @@ Who: Bir hızlı sohbet onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Session permission
 Card question: A quick session wants to read summary.txt
@@ -2140,7 +2235,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change irrigation.conf
@@ -2171,7 +2265,6 @@ Who: Cedar onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Always allow changes to /example/orchard/notes.md”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change notes.md
@@ -2202,7 +2295,6 @@ Card texts: tr
 Who: Lark onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2230,7 +2322,6 @@ Card texts: tr
 Who: Lark onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Always allow these programs for this project”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2278,28 +2369,6 @@ Danger: Tehlikeli seçenekler
 Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
 Option: Bir kez çalıştır
 Option: Her zaman bu programlara bu proje için izin ver
-Option: Çalıştırma
-
-=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
-=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-Card texts: tr
-Who: Lark onay istiyor
-Place: studio bilgisayarında
-Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
-Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
-Target: Kabuk komutu
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: İzin verirseniz arka planda çalışmaya devam eder.
-Whose reason: Lark nedenini şöyle açıklıyor
-Reason: Show the inventory report in the example folder.
-End: Süresi <left until 5600000> sonra doluyor
-Without an answer: Cevaplamazsanız: “Çalıştırma”
-Option: Bir kez çalıştır
 Option: Çalıştırma
 
 === phone-approval/sandbox-escape-v1-0.98.0/cases.json/decline/reply/result/elicitation ===
@@ -2371,7 +2440,6 @@ Card texts: tr
 Who: Lark için çalışan bir yardımcı ajan onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1800000000000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2461,7 +2529,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Service Connections
 State: Seçiminiz: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 30000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -2518,7 +2585,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 30000>
 Card title: Fonso permission
 Card question: ALF wants to read inventory.txt
@@ -2570,7 +2636,6 @@ Who: Bir hızlı sohbet onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Card title: Session permission
 Card question: A quick session wants to read inventory.txt
@@ -2630,7 +2695,6 @@ Card texts: tr
 Who: Bir hızlı sohbet onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 10000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2651,7 +2715,6 @@ Who: Bir yardımcı ajan onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
@@ -2748,7 +2811,6 @@ Who: Bir Fonso onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1000>
 Card title: Fonso permission
 Card question: A Fonso wants to run: pwd
@@ -2780,7 +2842,6 @@ Who: Bir yardımcı ajan onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Until this worker ends, allow reading /tmp/file”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file
@@ -2842,7 +2903,6 @@ Card texts: tr
 Who: ALF onay istiyor
 Place: studio bilgisayarında
 State: Başka bir cihazda cevaplandı: “Run once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 11000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2887,7 +2947,6 @@ Card texts: tr
 Who: ALF onay istiyor
 Place: studio bilgisayarında
 State: Seçiminiz: “Always allow these programs for this project”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 11000>
 Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
 Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
@@ -2939,7 +2998,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to run: wc -l report.txt
@@ -2971,7 +3029,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to read report.txt
@@ -3004,7 +3061,6 @@ Who: ALF onay istiyor
 Place: studio bilgisayarında
 Filed by: Gönderen: Agent Foundational Toolkit
 State: Zaten cevaplandı: “Allow once”
-Explanation: Fonsonun bu izni kullanması bekleniyor.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to change 2 files or folders in \\server\share\folder

@@ -173,13 +173,13 @@ only_unreadable = { $asker ->
     [quick] Alfonso uygulamasının bu sürümü, bir hızlı sohbetin ne istediğini okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
     [nobody] Alfonso uygulamasının bu sürümü bu isteği okuyamıyor, bu yüzden isteğe burada izin verilemiyor. Yine de reddedebilirsiniz.
 }
-outcome_chat_ended = Onaylandı, ama yapılmadı: Fonsonun sohbeti bundan önce sona erdi.
 outcome_done = Yapıldı
 outcome_newer = Onaylandı. Sonrasında ne olduğunu görmek için uygulamayı güncelleyin.
 outcome_not_done = Onaylandı, ama yapılmadı.
 outcome_not_recorded = Onaylandı, ama yapılmadı: bilgisayar izni kaydedemedi.
 outcome_refused = Onaylandı, ama yapılmadı: tam başlayacakken reddedildi.
 outcome_settings_allowed = Bilgisayar, herhangi bir şeyi değiştirmeden önce onayı kontrol eder.
+outcome_started = Komut başlatıldı.
 outcome_target_gone = Onaylandı, ama yapılmadı: ilgili olduğu şey artık yok.
 outcome_unknown = Onaylandı, sonucu bilinmiyor
 outcome_vault_access_allowed = Bu erişimi artık kullanabilir.

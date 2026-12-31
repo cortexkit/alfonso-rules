@@ -422,9 +422,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → Esta versión de Alfonso no puede leer lo que pide un agente auxiliar de un Fonso, así que no se puede permitir desde aquí. Aun así, puedes rechazarlo.
   $asker=worker, $fonso=Juniper → Esta versión de Alfonso no puede leer lo que pide un agente auxiliar de Juniper, así que no se puede permitir desde aquí. Aun así, puedes rechazarlo.
 
-approval/outcome_chat_ended
-  Aprobado, pero no se ejecutó: el chat del Fonso terminó antes.
-
 approval/outcome_done
   Terminado
 
@@ -442,6 +439,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   El equipo comprueba la aprobación antes de cambiar nada.
+
+approval/outcome_started
+  El comando se ha iniciado.
 
 approval/outcome_target_gone
   Aprobado, pero no se ejecutó: aquello a lo que se refería ya no está.

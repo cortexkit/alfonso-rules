@@ -2,7 +2,6 @@
 Who: Spending Tracker asks
 Place: On studio
 State: You chose: “Allow up to $1.00 extra”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Allow up to $1.00 extra for this run?
 Card question: Your $5.00 daily limit is used up. The next step could cost $0.08. Allow this run to go up to $1.00 above the current total of $7.00 today?

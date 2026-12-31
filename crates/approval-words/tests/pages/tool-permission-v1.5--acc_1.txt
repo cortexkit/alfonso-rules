@@ -20,7 +20,6 @@ Who: A worker asks
 Place: On studio
 Filed by: From AFT
 State: Already answered: “Allow for this task”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: An AFT worker wants to read 1 path: /tmp/file

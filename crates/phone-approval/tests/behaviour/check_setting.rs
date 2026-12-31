@@ -136,7 +136,7 @@ fn after_a_presence_refusal_a_stale_card_still_requires_the_check() {
         number,
         crate::support::no("elicitation_presence_required", Some(&under("tap"))),
     );
-    assert_eq!(phone.page().line, Some(Line::PhoneNotAccepted));
+    assert_eq!(phone.page().line, Some(Line::YesNotAccepted));
 }
 
 fn checked_member() -> Value {

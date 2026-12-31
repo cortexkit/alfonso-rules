@@ -29,7 +29,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Create draft once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
@@ -52,7 +51,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: Answered on another device: “Create draft once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?
@@ -93,7 +91,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Create draft once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Create a Mail draft
 Card question: Create this draft in Mail once?

@@ -133,8 +133,9 @@ fn a_fonso_has_the_name_that_the_phone_knows() {
     );
     assert_eq!(
         who(json!({"label": "reserved:aft"}), json!({})),
-        Who::NotNamed
+        Who::Part("aft".into())
     );
+    assert_eq!(who(json!({"label": "reserved:"}), json!({})), Who::NotNamed);
     assert_eq!(who(Value::Null, json!({})), Who::NotNamed);
 
     // The name changes while the page is open.

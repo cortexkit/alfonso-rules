@@ -1009,7 +1009,6 @@ Card texts: English
 Who: ALF asks
 Place: On studio
 State: Answered on another device: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -1044,7 +1043,6 @@ Card texts: English
 Who: ALF asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -1139,7 +1137,6 @@ Card texts: English
 Who: ALF asks
 Place: On studio
 State: You chose: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -1186,6 +1183,118 @@ End: Expires in <left until 5600000>
 Without an answer: If you don’t answer: “Don't run”
 Option: Run once
 Hint: Verify it’s you to approve
+Option: Don't run
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/after_the_session_ended/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: It has started.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/answered/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/command_outside_the_sandbox/open/reply/result ===
+=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
+=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
+=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/after_the_session_ended/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answer/reply/result/elicitation ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/answered/reply/result ===
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/half_an_hour_later/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+State: You chose: “Always allow these programs for this project”
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+
+=== phone-approval/consent-awaits-execution-v1-pretag/cases.json/programs_always_allowed/open/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
 Option: Don't run
 
 === phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
@@ -1240,7 +1349,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Always allow changes to everything in ~/Work/…/week-two-inventory-archive”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Fonso permission
 Card question: ALF wants to change inventory.txt
@@ -1284,7 +1392,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Always allow changes to everything in ~/Work/orchard”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Fonso permission
 Card question: ALF wants to change inventory.txt
@@ -1301,7 +1408,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Always allow changes to everything in ~/Work”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Fonso permission
 Card question: ALF wants to change inventory.txt
@@ -1477,7 +1583,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Change the orchard watering schedule?
 Card question: Allow Cedar to change the watering schedule?
@@ -1506,7 +1611,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Read the orchard weather log?
 Card question: Allow Cedar to read the orchard weather log?
@@ -1521,7 +1625,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: Answered on another device: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Download the orchard soil report?
 Card question: Allow Cedar to download the soil report?
@@ -1562,7 +1665,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Open the orchard notes in Cedar Browser?
 Card question: Let Cedar open the orchard notes page in Cedar Browser?
@@ -1816,7 +1918,6 @@ Card texts: English
 Who: Cedar asks
 Place: On studio
 State: You chose: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -1864,7 +1965,6 @@ Card texts: English
 Who: Cedar asks
 Place: On studio
 State: You chose: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -1902,7 +2002,6 @@ Card texts: English
 Who: Cedar asks
 Place: On studio
 State: You chose: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000060000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2029,7 +2128,6 @@ Who: One of Cedar’s workers asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Worker permission
 Card question: River wants to read seeds.csv
@@ -2047,7 +2145,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read plan.md
@@ -2064,7 +2161,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to read repeat.md
@@ -2110,7 +2206,6 @@ Who: A quick session asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Session permission
 Card question: A quick session wants to read summary.txt
@@ -2142,7 +2237,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change irrigation.conf
@@ -2173,7 +2267,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Always allow changes to /example/orchard/notes.md”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Fonso permission
 Card question: Cedar wants to change notes.md
@@ -2204,7 +2297,6 @@ Card texts: English
 Who: Lark asks
 Place: On studio
 State: Answered on another device: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2232,7 +2324,6 @@ Card texts: English
 Who: Lark asks
 Place: On studio
 State: Answered on another device: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2280,28 +2371,6 @@ Danger: Danger zone
 Explanation: These allow much more than this request asks for.
 Option: Run once
 Option: Always allow these programs for this project
-Option: Don't run
-
-=== phone-approval/sandbox-escape-v1-0.98.0/always.json/get-without-feature/reply/result ===
-=== phone-approval/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.5/always.json/get-without-feature/reply/result ===
-=== card-words/sandbox-escape-v1.6/always.json/get-without-feature/reply/result ===
-Card texts: English
-Who: Lark asks
-Place: On studio
-Question: Run one command outside the sandbox?
-Explanation: Runs outside the sandbox, with full access to your logins and files.
-Target: Shell command
-Command:   printf '%s\n' 'Garden inventory'
-	printf '%s\n' 'End of example'␣␣
-Folder: /example/orchard
-Shell: /example/bin/sh
-Continues: If allowed, it keeps running in the background.
-Whose reason: Why, in Lark’s words
-Reason: Show the inventory report in the example folder.
-End: Expires in <left until 5600000>
-Without an answer: If you don’t answer: “Don't run”
-Option: Run once
 Option: Don't run
 
 === phone-approval/sandbox-escape-v1-0.98.0/cases.json/decline/reply/result/elicitation ===
@@ -2373,7 +2442,6 @@ Card texts: English
 Who: One of Lark’s workers asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2463,7 +2531,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 30000>
 Card title: Allow app access
 Card question: Allow interaction with this app?
@@ -2520,7 +2587,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 30000>
 Card title: Fonso permission
 Card question: ALF wants to read inventory.txt
@@ -2572,7 +2638,6 @@ Who: A quick session asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Session permission
 Card question: A quick session wants to read inventory.txt
@@ -2632,7 +2697,6 @@ Card texts: English
 Who: A quick session asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2653,7 +2717,6 @@ Who: A worker asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y
@@ -2750,7 +2813,6 @@ Who: A Fonso asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Fonso permission
 Card question: A Fonso wants to run: pwd
@@ -2782,7 +2844,6 @@ Who: A worker asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Until this worker ends, allow reading /tmp/file”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file
@@ -2844,7 +2905,6 @@ Card texts: English
 Who: ALF asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2889,7 +2949,6 @@ Card texts: English
 Who: ALF asks
 Place: On studio
 State: You chose: “Always allow these programs for this project”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
@@ -2941,7 +3000,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to run: wc -l report.txt
@@ -2973,7 +3031,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to read report.txt
@@ -3006,7 +3063,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Fonso permission
 Card question: ALF wants to change 2 files or folders in \\server\share\folder

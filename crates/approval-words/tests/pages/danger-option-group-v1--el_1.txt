@@ -3,7 +3,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: Already answered: “Use the whole computer for 30 minutes”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1005000>
 Card title: Allow TextEdit
 Card question: ALF wants to use TextEdit.
@@ -66,7 +65,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Use the whole computer for 30 minutes”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1005000>
 Card title: Allow TextEdit
 Card question: ALF wants to use TextEdit.

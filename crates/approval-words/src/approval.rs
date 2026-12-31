@@ -775,9 +775,8 @@ fn outcome(
         | Ending::AccessAdded
         | Ending::PersonStopped => return None,
     }
-    // Settings and vault access have no Fonso acting on the result. Replace only the waiting
-    // sentence there; when the computer reports a concrete outcome, its sentence still stands.
-    if settled.outcome.is_none() {
+    // Settings and vault access have no Fonso acting on the result. Their sentence stands until the computer reports a concrete outcome.
+    if matches!(settled.outcome, None | Some(Outcome::Awaited)) {
         if kind == Some(&Kind::Settings) {
             return Some(w::approval::outcome_settings_allowed(lang));
         }
@@ -800,10 +799,17 @@ fn outcome(
     Some(render(
         lang,
         match &settled.outcome {
-            None => w::approval::outcome_waiting,
+            // Most requests never get a report, so waiting for one would stand there for good.
+            None => return None,
+            Some(Outcome::Awaited) => w::approval::outcome_waiting,
+            // A command can go on for hours after it was reported.
+            Some(Outcome::Done) if kind == Some(&Kind::SandboxEscape) => {
+                w::approval::outcome_started
+            }
             Some(Outcome::Done) => w::approval::outcome_done,
             Some(Outcome::NotDone(reason)) => match reason.as_deref() {
-                Some("session_ended") => w::approval::outcome_chat_ended,
+                // Older versions of Approvals wrote this by themselves when the chat ended, also when the action had run.
+                Some("session_ended") => w::approval::outcome_unknown,
                 Some("target_gone") => w::approval::outcome_target_gone,
                 Some("grant_store_unavailable") => w::approval::outcome_not_recorded,
                 Some("refused_at_dispatch") => w::approval::outcome_refused,
@@ -875,6 +881,9 @@ fn line(lang: Language, line: &Line, page: &Page, device: Device) -> Sentence {
         Line::NotOffered => w::approval::line_not_offered(lang),
         Line::PhoneNotAccepted => {
             w::approval::line_phone_not_accepted(lang, device.into(), home_name(name, None))
+        }
+        Line::YesNotAccepted => {
+            w::signed::here_not_accepted(lang, device.into(), home_name(name, None))
         }
         Line::NotAnswered => w::approval::line_not_answered(lang),
         Line::NotSent => w::approval::line_not_sent(lang, home_name(name, None)),

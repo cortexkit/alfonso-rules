@@ -1,0 +1,184 @@
+=== cases.json/a_service_that_never_reports/after_the_session_ended/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Model Runner
+State: You chose: “Allow once”
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== cases.json/a_service_that_never_reports/open/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Model Runner
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== cases.json/command_outside_the_sandbox/after_the_report/reply/result ===
+Who: Lark asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: It has started.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== cases.json/command_outside_the_sandbox/answer/reply/result/elicitation ===
+Who: Lark asks
+Place: On studio
+State: You chose: “Run once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
+=== cases.json/command_outside_the_sandbox/open/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Option: Run once
+Option: Don't run
+
+=== cases.json/declined/after_the_session_ended/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Not now”
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== cases.json/declined/open/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+End: Expires in <left until 5060000>
+Without an answer: If you don’t answer: “Not now”
+Option: Allow once
+Option: Not now
+
+=== cases.json/programs_always_allowed/after_the_session_ended/reply/result ===
+Who: Lark asks
+Place: On studio
+State: You chose: “Always allow these programs for this project”
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+
+=== cases.json/programs_always_allowed/open/reply/result ===
+Who: Lark asks
+Place: On studio
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't run”
+Programs section: From now on
+Project: /example/orchard
+Programs: /example/bin/inventory
+Programs: /example/bin/report
+Warning: The Fonso can make these programs run any code, through their options or the project’s build files, with your full access.
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Run once
+Option: Always allow these programs for this project
+Option: Don't run
+
+=== cases.json/reported/after_the_report/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Done
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== cases.json/reported/answer/reply/result/elicitation ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Waiting for the Fonso to act on it.
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== cases.json/session_ended_before_a_report/after_the_session_ended/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Explanation: Approved; the result is unknown
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit
+
+=== cases.json/session_ended_before_a_report/half_an_hour_later/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You chose: “Allow once”
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

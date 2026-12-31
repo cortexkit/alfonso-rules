@@ -1,0 +1,350 @@
+[
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "pair_only",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? \"Studio\" is then also paired with your other computer. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "pair_only",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? \"Studio\" is then also paired with your 3 other computers. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "pair_only",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_devices",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. \"Studio\" is then also paired with your other computer. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_devices",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. \"Studio\" is then also paired with your 3 other computers. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_devices",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? It may then add other computers here. They share like one you pair by hand. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_computers",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? It may then add other computers here. They share like one you pair by hand. \"Studio\" is then also paired with your other computer. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_computers",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Studio\" (key ab12 cd34) and end the pairing with \"Studio before\"? It may then add other computers here. They share like one you pair by hand. \"Studio\" is then also paired with your 3 other computers. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "add_computers",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it. \"Studio\" is then also paired with your other computer. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it. \"Studio\" is then also paired with your 3 other computers. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it and answer its confirmations. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it and answer its confirmations. \"Studio\" is then also paired with your other computer. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer and Alfonso with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can then use it and answer its confirmations. \"Studio\" is then also paired with your 3 other computers. Only if both computers show the code 482 913.",
+    "words": {
+      "code": "pair_computer_replacing",
+      "module": "callosum",
+      "values": {
+        "access": "alfonso",
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_and_add_devices_and_computers",
+      "module": "callosum",
+      "values": {
+        "digits": "482 913",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it. It may add computers here sharing like it. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it. It may add computers here sharing like it. \"Studio\" is then also paired with your other computer. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it. It may add computers here sharing like it. \"Studio\" is then also paired with your 3 other computers. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "no",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "none",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. \"Studio\" is then also paired with your other computer. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 1,
+        "target": "Studio"
+      }
+    }
+  },
+  {
+    "summary": "Pair with \"Studio\" (key ab12 cd34) instead of \"Studio before\"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. \"Studio\" is then also paired with your 3 other computers. Only if both show 482 913.",
+    "words": {
+      "code": "pair_computer_replacing_with_alfonso_and_add_computers",
+      "module": "callosum",
+      "values": {
+        "answers": "yes",
+        "digits": "482 913",
+        "introduces": "some",
+        "key": "ab12 cd34",
+        "old": "Studio before",
+        "others": 3,
+        "target": "Studio"
+      }
+    }
+  }
+]

@@ -105,9 +105,9 @@ history/history_delete_ask
   $computer=marked → a12 (adsız) bilgisayarındaki geçmiş silinsin mi?
 
 history/history_delete_on
-  $computer=named → studio bilgisayarındaki geçmişi silmek…
-  $computer=unnamed → O bilgisayardaki geçmişi silmek…
-  $computer=marked → a12 (adsız) bilgisayarındaki geçmişi silmek…
+  $computer=named → studio bilgisayarındaki geçmişi sil…
+  $computer=unnamed → O bilgisayardaki geçmişi sil…
+  $computer=marked → a12 (adsız) bilgisayarındaki geçmişi sil…
 
 history/history_delete_reason
   $computer=named → studio bilgisayarındaki cevap geçmişinizi silmek için
@@ -564,11 +564,11 @@ permissions/perm_went_back
   $computer=marked → a12 (adsız) bilgisayarındaki izinler <day of 0> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
 
 permissions/perm_yes_again_on
-  $computer=named → studio bilgisayarında yeniden izin vermek
-  $computer=unnamed → O bilgisayarda yeniden izin vermek
-  $computer=marked → a12 (adsız) bilgisayarında yeniden izin vermek
+  $computer=named → studio bilgisayarında yeniden izin ver
+  $computer=unnamed → O bilgisayarda yeniden izin ver
+  $computer=marked → a12 (adsız) bilgisayarında yeniden izin ver
 
 permissions/perm_yes_on
-  $computer=named → studio bilgisayarında geri almak
-  $computer=unnamed → O bilgisayarda geri almak
-  $computer=marked → a12 (adsız) bilgisayarında geri almak
+  $computer=named → studio bilgisayarında geri al
+  $computer=unnamed → O bilgisayarda geri al
+  $computer=marked → a12 (adsız) bilgisayarında geri al

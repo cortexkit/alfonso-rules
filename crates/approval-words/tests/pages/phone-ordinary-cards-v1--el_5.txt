@@ -3,7 +3,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Card title: Read the orchard weather log?
 Card question: Allow Cedar to read the orchard weather log?

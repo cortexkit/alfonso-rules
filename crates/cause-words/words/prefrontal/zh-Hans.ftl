@@ -303,6 +303,11 @@ import_gone = 这次导入已不存在。
     .help = 请重新查看你的导入。
 import_main_fonso_gone = 这个聊天原本要向一个 Fonso 汇报，而那个 Fonso 已经退休。
     .help = 请重新导入这个聊天。
+import_model_not_usable = { $model ->
+        [missing] 运行这个聊天的程序无法在这里使用聊天的模型。
+       *[other] 运行这个聊天的程序无法在这里使用 { $model }。
+    }
+    .help = 请选择另一个模型，或重试。
 import_not_enough_space = 可用空间不足，无法转换这个聊天。
     .help = 请腾出一些空间，然后重试。
 import_not_stopped = 这个聊天的导入没有停止，因此没有可重试的内容。

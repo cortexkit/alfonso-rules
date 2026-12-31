@@ -17,7 +17,6 @@ Who: Cedar asks
 Place: On studio
 Filed by: From Browser and Computer Use
 State: You chose: “Send”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Send email with Apple Mail
 Card question: Send this email with Apple Mail?

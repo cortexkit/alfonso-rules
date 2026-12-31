@@ -173,13 +173,13 @@ only_unreadable = { $asker ->
     [quick] Diese Version von Alfonso kann nicht lesen, was ein Schnellchat möchte. Deshalb kannst du es hier nicht erlauben. Ablehnen kannst du es trotzdem.
     [nobody] Diese Version von Alfonso kann diese Anfrage nicht lesen. Deshalb kannst du sie hier nicht erlauben. Ablehnen kannst du sie trotzdem.
 }
-outcome_chat_ended = Genehmigt, aber nicht ausgeführt: Der Chat des Fonsos war vorher zu Ende.
 outcome_done = Erledigt
 outcome_newer = Genehmigt. Aktualisiere die App, um zu sehen, was danach passiert ist.
 outcome_not_done = Genehmigt, aber nicht ausgeführt.
 outcome_not_recorded = Genehmigt, aber nicht ausgeführt: Der Computer konnte die Berechtigung nicht speichern.
 outcome_refused = Genehmigt, aber nicht ausgeführt: Es wurde kurz vor dem Ausführen abgewiesen.
 outcome_settings_allowed = Der Computer prüft die Genehmigung, bevor er etwas ändert.
+outcome_started = Der Befehl wurde gestartet.
 outcome_target_gone = Genehmigt, aber nicht ausgeführt: Das, wofür es gedacht war, gibt es nicht mehr.
 outcome_unknown = Genehmigt; das Ergebnis ist nicht bekannt
 outcome_vault_access_allowed = Dieser Zugriff kann jetzt verwendet werden.

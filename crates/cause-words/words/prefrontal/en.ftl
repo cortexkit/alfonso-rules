@@ -462,6 +462,13 @@ import_gone = This import isn’t there any more.
 import_main_fonso_gone = The Fonso that this chat was to report to was retired.
     .help = Import the chat again.
 
+# The import of this chat stopped, because the program that runs it can't use the chat's model here, for example without a key for it.
+import_model_not_usable = { $model ->
+        [missing] The chat’s program can’t use the chat’s model here.
+       *[other] The chat’s program can’t use { $model } here.
+    }
+    .help = Choose another model, or try again.
+
 # There isn't enough free space on the disk to convert the chat. Nothing was created.
 import_not_enough_space = There isn’t enough free space to convert this chat.
     .help = Free some space, then try again.

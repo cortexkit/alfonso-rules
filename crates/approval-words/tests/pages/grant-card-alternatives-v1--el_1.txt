@@ -2,7 +2,6 @@
 Who: A Fonso asks
 Place: On studio
 State: Allowed on another device
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1800000000000>
 Signed question: Allow this access?
 Holder: A Fonso this phone doesn’t know

@@ -14,7 +14,6 @@ This computer: Studio keeps backing up as before
 Who: Backup and Restore asks
 Place: On studio
 State: You chose: “Let it use my backups”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Use your backups on another computer
 Card question: Let Laptop use your backups?

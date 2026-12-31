@@ -16,6 +16,7 @@ read.
 `consent-sign-in-v1` and `consent-sign-in-v2` come from Approvals commit `a19a6f359b6bf63bcc56ba73c93c93ac775e7fa6`.
 Each has a README and checksums of its own.
 
+`consent-awaits-execution-v1-pretag` is from before its tag; its `SHA256SUMS` begins with `1716f9c1`. It has a README and checksums of its own.
 `consent-person-stopped-v1-pretag` is from before its tag; its `SHA256SUMS` begins with `dfe05571`. It has a README and checksums of its own.
 
 `consent-sign-in-asked-by-v1` is the tag of the same name; its `SHA256SUMS` begins with `efb16704`. It has a README and checksums of its own.
@@ -103,6 +104,7 @@ alongside the older ones. `transient-preview-v1-0.98.0` records restart and two-
 | `answer-uptime-v1` | Answers and conflicts with elapsed time apart from wall-clock time |
 | `apple-mail-send-card-served-v1` | An Apple Mail draft on desktop and phone, reading the text and sending it |
 | `automation-cards-v1` | Automations that move, resume, stop or have an unknown outcome |
+| `consent-awaits-execution-v1-pretag` | Six cards from their filing to the end, with the time until which a report of what became of the yes can come |
 | `consent-person-stopped-v1-pretag` | Cards of three kinds that closed because the person stopped the one who asked, and a yes that came too late |
 | `automation-cards-v1-0.99.0` | The same from Approvals `v0.99.0`: the reasons stand among the warnings, no longer among the facts |
 | `cerebellum-agent-permission-v1` | Browser and Computer Use permissions asked by a head or a worker |

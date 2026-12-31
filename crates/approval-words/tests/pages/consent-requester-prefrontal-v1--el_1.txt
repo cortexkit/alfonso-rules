@@ -32,7 +32,6 @@ If it isn't running: Your messages wait
 Who: Agent Coordination asks
 Place: On studio
 State: You chose: “Allow”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 11000>
 Card title: Allow "key-guard" in your chats?
 Card question: Until you answer, key-guard isn't used in any chat.

@@ -242,6 +242,17 @@ identity_of_another_computer
         help: 请恢复那台电脑自己的保险库数据。如果你没有这些数据，那台电脑可以作为一台新电脑从头开始，但你必须让你的设备重新与它配对。
         command: ck callosum start-anew
 
+identity_put_aside
+    all: 这台电脑的身份已在保险库中另行存放，因此没有设备能连接到这台电脑。
+        help: 请运行该命令，把身份放回原处。然后用以下命令重新启动“已连接的设备”：ck module restart callosum
+        command: ck auth module-secret put-back --module callosum --name identity.before-3
+    on studio: studio 的身份已在保险库中另行存放，因此没有设备能连接到该电脑。
+        help: 请在 studio 上运行该命令，把身份放回原处。然后在那里用以下命令重新启动“已连接的设备”：ck module restart callosum
+        command: ck auth module-secret put-back --module callosum --name identity.before-3
+    on one without a name: 那台电脑的身份已在保险库中另行存放，因此没有设备能连接到那台电脑。
+        help: 请在那台电脑上运行该命令，把身份放回原处。然后在那里用以下命令重新启动“已连接的设备”：ck module restart callosum
+        command: ck auth module-secret put-back --module callosum --name identity.before-3
+
 identity_waiting
     all: “已连接的设备”正在等待“凭据保险库”。在它回应之前，没有设备能够连接。
 
@@ -898,6 +909,84 @@ pair_computer (sentence)
     access pair_only, introduces some, but no others: 要把这台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
     access pair_only, introduces some, but no others, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
     access pair_only, introduces some, but no others, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+
+pair_computer_replacing (sentence)
+    access pair_only, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_devices, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces none, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 1, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在 Laptop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access add_computers, introduces some, others 5, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access alfonso, answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    access pair_only, introduces some, but no others, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+
+pair_computer_replacing_and_add_devices_and_computers (sentence)
+    all: 要把这台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    all, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Laptop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+    all, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，“studio”可以添加其他电脑，这些电脑的共享方式与“studio”相同。“studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482913 时确认。
+
+pair_computer_replacing_with_alfonso_and_add_computers (sentence)
+    answers no, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces none: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces none, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces none, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 1: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 1, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 1, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 5: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 5, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers yes, introduces some, others 5, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”，并回答来自“studio”的确认请求。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的另外 5 台电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, but no others: 要把这台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在这里添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, but no others, on Laptop: 要把 Laptop 和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在 Laptop 上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
+    answers no, introduces some, but no others, on one without a name: 要把你的一台电脑和 Alfonso 与“studio”（密钥 4f7k）配对，并结束与“old studio”的配对吗？之后，Alfonso 可以使用“studio”。“studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“studio”相同。这样，“studio”也会与你的其他电脑配对。请仅在两台电脑都显示代码 482913 时确认。
 
 pair_device_with_computers (sentence)
     class phone, targets none: 要授予手机“Pixel 9”（密钥 4f7k）标准访问权限吗？目前没有可用的电脑，因此在任何电脑上都不会生效。

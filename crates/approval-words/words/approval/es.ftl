@@ -173,13 +173,13 @@ only_unreadable = { $asker ->
     [quick] Esta versión de Alfonso no puede leer lo que pide un chat rápido, así que no se puede permitir desde aquí. Aun así, puedes rechazarlo.
     [nobody] Esta versión de Alfonso no puede leer esta solicitud, así que no se puede permitir desde aquí. Aun así, puedes rechazarla.
 }
-outcome_chat_ended = Aprobado, pero no se ejecutó: el chat del Fonso terminó antes.
 outcome_done = Terminado
 outcome_newer = Aprobado. Actualiza la aplicación para ver qué pasó después.
 outcome_not_done = Aprobado, pero no se ejecutó.
 outcome_not_recorded = Aprobado, pero no se ejecutó: el equipo no pudo registrar el permiso.
 outcome_refused = Aprobado, pero no se ejecutó: la ejecución se rechazó justo antes de empezar.
 outcome_settings_allowed = El equipo comprueba la aprobación antes de cambiar nada.
+outcome_started = El comando se ha iniciado.
 outcome_target_gone = Aprobado, pero no se ejecutó: aquello a lo que se refería ya no está.
 outcome_unknown = Aprobado; no se conoce el resultado
 outcome_vault_access_allowed = Ya puede usar este acceso.

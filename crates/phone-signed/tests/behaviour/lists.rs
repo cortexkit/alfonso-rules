@@ -115,6 +115,39 @@ fn the_recorded_plugin_permissions_keep_their_names_and_share_a_signature() {
     );
 }
 
+/// The longest card that Approvals takes: one signature of a phone over 64 permissions, and the answer that was taken.
+#[test]
+fn the_longest_recorded_card_is_signed_and_answered_as_recorded() {
+    let file = sample("grant-card-batch-v2.1-pretag/most-records.json");
+    let card = signed(card_of(&file));
+    assert_eq!(card.only_no(), []);
+    let Some(Facts::Permissions(permissions)) = card.facts() else {
+        panic!("a list of permissions");
+    };
+    assert_eq!(permissions.len(), MAX_THINGS);
+
+    let mut recorded = file["answer"]["params"].clone();
+    let signature = &mut recorded["grantListSignature"]["signature_b64url"];
+    *signature = small(signature);
+    let signature = decode(signature);
+    // The phone of the shorter cards has signed this one, too.
+    let inputs = sample(&format!("{BATCH}/signing-input.json"));
+    let (_, key, ..) = (devices(&inputs["two-records"]).into_iter())
+        .find(|(device, ..)| *device == "paired-phone")
+        .unwrap();
+    let made = card
+        .prepare(
+            "approve",
+            bare(key.fingerprint()),
+            at(moment(card_of(&file))),
+        )
+        .unwrap();
+    assert_eq!(
+        made.answer(&signature, &key).unwrap(),
+        without_features(&recorded)
+    );
+}
+
 /// The same for automations. With a connection the envelope of the vault stands in the list, too, and both calls carry it.
 #[test]
 fn automations_are_signed_and_answered_as_recorded() {

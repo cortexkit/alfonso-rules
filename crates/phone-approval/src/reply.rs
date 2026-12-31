@@ -30,6 +30,8 @@ pub(crate) enum Meaning {
     NotThere,
     /// This phone may not answer.
     PhoneNotAccepted,
+    /// This phone may not allow it. A no doesn't need what it lacks.
+    YesNotAccepted,
     /// The card's time is over.
     Over,
     /// Nothing was recorded, and the card is to be read before anything else is done.
@@ -162,6 +164,7 @@ pub(crate) fn refused(code: &str, card: Option<Json>, section: Option<String>) -
         | "elicitation_invalid_answer" => Meaning::NotOffered(card),
         "elicitation_expired" => Meaning::Over,
         code if is_not_there(code) => Meaning::NotThere,
+        "peer_build_not_production" => Meaning::YesNotAccepted,
         code if is_about_the_phone(code) => Meaning::PhoneNotAccepted,
         // The service looks at these before it touches a card.
         "consent_unavailable"

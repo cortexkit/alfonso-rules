@@ -2,7 +2,7 @@
 Who: Approval needed
 Place: On studio
 State: Already answered: “Allow once”
-Explanation: Approved, but it didn’t run: the Fonso’s chat ended first.
+Explanation: Approved; the result is unknown
 Ended: <at 10000010000>
 Card title: Allow app access
 Card question: Allow interaction with this app?

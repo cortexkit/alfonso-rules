@@ -3,7 +3,6 @@ Who: A worker asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Allow once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read y

@@ -13,7 +13,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Send”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Send an email
 Card question: Send this email?
@@ -65,7 +64,6 @@ Who: ALF asks
 Place: On studio
 Filed by: From Service Connections
 State: You chose: “Send”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Card title: Send an email
 Card question: Send this email?

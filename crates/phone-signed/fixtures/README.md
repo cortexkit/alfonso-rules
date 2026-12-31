@@ -17,6 +17,7 @@ and devices in them are invented.
 | `connect-flow-v2.1` | `cingulate`, there below `crates/cingulate-vectors/tests/inputs/`, made by the vault | the same |
 | `vault-wire-contract-v1` | `claustrum` | see below |
 | `grant-card-batch-v2` | `cingulate` | the tag `grant-card-batch-v2.3`, including `plugins.json`; `both-forms.json` has what Approvals from 0.82.0 on answers to an app that signs each permission by itself |
+| `grant-card-batch-v2.1-pretag` | `cingulate` | taken **before its tag**: only `most-records.json`, a card with 64 permissions and its answer. Approvals takes so many from 0.100.0 on, everything else in the set is what `grant-card-batch-v2` has |
 | `keep-permissions-64-pretag` | `plexus` | taken **before its tag**: the longest of these cards, with 64 permissions, from the handler of Service Connections 0.1.24. Its answer isn't here |
 | `keep-permissions-v1` | `plexus` | taken **before its tag**: the cards of Service Connections, made at `ad8715dc5` or shortly before it, without the answers and the lists |
 | `flow-install-grants-v2` | `cingulate` | the tag `flow-install-grants-v2.3`, the same |

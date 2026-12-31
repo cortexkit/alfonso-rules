@@ -243,6 +243,7 @@ impl OpenCard {
                 asked: age.asked.min(turn.now.steady),
                 end: End::Never,
                 continue_until: None,
+                awaits_report_until: None,
             });
         self.is_refused = false;
         self.look_again_at = None;

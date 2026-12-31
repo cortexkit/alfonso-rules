@@ -129,6 +129,119 @@ fn pairing_names_the_asking_computer_without_changing_the_target() {
     }
 }
 
+/// The questions for a computer that was set up again: the English as the service writes it, and its words.
+fn pairing_questions() -> Vec<(String, Value)> {
+    let all: Value = serde_json::from_str(include_str!(
+        "../fixtures/pairing-questions-v1/questions.json"
+    ))
+    .unwrap();
+    let all: Vec<_> = (all.as_array().unwrap().iter())
+        .map(|one| {
+            (
+                one["summary"].as_str().unwrap().to_owned(),
+                one["words"].clone(),
+            )
+        })
+        .collect();
+    assert_eq!(all.len(), 22);
+    all
+}
+
+/// The words that would mean the phone if somebody read them there.
+fn on_the_computer(language: Language) -> [&'static str; 2] {
+    match language {
+        Language::English => ["this computer", "here"],
+        Language::Turkish => ["bu bilgisayar", "bura"],
+        Language::Spanish => ["este equipo", "aquí"],
+        Language::German => ["diesen computer", "hier"],
+        Language::French => ["cet ordinateur", "ici"],
+        Language::SimplifiedChinese => ["这台电脑", "这里"],
+    }
+}
+
+#[test]
+fn the_questions_for_a_computer_that_was_set_up_again_are_said_in_each_language() {
+    for language in Language::ALL {
+        let mut page = String::new();
+        for (filed, words) in pairing_questions() {
+            let read = |on: &Where| read_from(&filed, &words, "callosum", on, language);
+            // On the computer itself the English is there already.
+            let here = read(&Where::Here);
+            assert_eq!(here.is_none(), language == Language::English, "{filed}");
+            let here = here.unwrap_or_else(|| filed.clone());
+            let named = read(&on_computer("Workshop", Some("c1"), language)).unwrap();
+            let unnamed = read(&on_computer("", None, language)).unwrap();
+            assert!(named.contains("Workshop"), "{named}");
+            for line in [&here, &named, &unnamed] {
+                for name in names(&words) {
+                    // The words of the choices are no text to read.
+                    if ["target", "old", "key", "digits"]
+                        .iter()
+                        .any(|one| words["values"][one] == *name)
+                    {
+                        assert!(line.contains(&name), "{line} has no {name}");
+                    }
+                }
+            }
+            for there in [&named, &unnamed] {
+                // “where” and “there” have “here” in them, so a word has to begin with it.
+                let line = format!(" {}", there.to_lowercase());
+                for word in on_the_computer(language) {
+                    let word = if language == Language::SimplifiedChinese {
+                        word.to_owned()
+                    } else {
+                        format!(" {word}")
+                    };
+                    assert!(!line.contains(&word), "{there}");
+                }
+            }
+            page.push_str(&format!(
+                "{filed}\n    {here}\n    {named}\n    {unnamed}\n"
+            ));
+        }
+        whole_cards::compare("pairing-questions", language, &page);
+    }
+}
+
+/// Somebody says yes to the English that was checked. So one other word in it, one word too few or one too many makes it another question, and
+/// then no translation stands beside it.
+#[test]
+fn a_question_for_a_computer_that_was_set_up_again_is_only_translated_if_every_word_is_the_same() {
+    for (filed, words) in pairing_questions() {
+        for language in Language::ALL {
+            let on = on_computer("Workshop", Some("c1"), language);
+            let is_read = |text: &str| read_from(text, &words, "callosum", &on, language).is_some();
+            assert!(is_read(&filed));
+            let all: Vec<&str> = filed.split(' ').collect();
+            for at in 0..all.len() {
+                let mut other = all.clone();
+                other[at] = "never";
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+                other.remove(at);
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+                other.splice(at..at, [all[at], all[at]]);
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+            }
+        }
+        // The other way round, the same English with words that say something else.
+        for (name, value) in words["values"].as_object().unwrap() {
+            let mut wrong = words.clone();
+            wrong["values"][name] = match value.as_str() {
+                Some("yes") => json!("no"),
+                Some("no") => json!("yes"),
+                Some("add_devices") => json!("add_computers"),
+                Some("pair_only" | "add_computers" | "alfonso") => json!("add_devices"),
+                Some("none") => json!("some"),
+                Some("some") => json!("none"),
+                Some(_) => json!("Attic"),
+                None => json!(value.as_u64().unwrap() + 1),
+            };
+            let read = read_from(&filed, &wrong, "callosum", &Where::Here, Language::German);
+            assert_eq!(read, None, "{filed}: {name}");
+        }
+    }
+}
+
 /// On a phone, “this computer” and “here” would be the phone, so the question about another account names the computer that asks.
 #[test]
 fn the_question_about_another_account_never_takes_the_phone_for_the_computer() {

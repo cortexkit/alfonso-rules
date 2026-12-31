@@ -201,6 +201,16 @@ identity_of_another_computer = { $computer ->
         [unnamed] Stell die eigenen Tresordaten des Computers wieder her. Wenn du sie nicht hast, kann der Computer als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
        *[other] Stell die eigenen Tresordaten von { $computer } wieder her. Wenn du sie nicht hast, kann { $computer } als neuer Computer von vorn anfangen. Dann musst du deine Geräte neu mit ihm koppeln.
     }
+identity_put_aside = { $computer ->
+        [here] Die eigene Identität dieses Computers wurde im Tresor beiseitegelegt, deshalb kann sich kein Gerät mit dem Computer verbinden.
+        [unnamed] Die eigene Identität des Computers wurde im Tresor beiseitegelegt, deshalb kann sich kein Gerät mit dem Computer verbinden.
+       *[other] Die Identität von { $computer } wurde im Tresor beiseitegelegt, deshalb kann sich kein Gerät mit dem Computer verbinden.
+    }
+    .help = { $computer ->
+        [here] Führe den Befehl aus, um die Identität wiederherzustellen. Starte „{ -connected-devices }“ danach mit diesem Befehl neu: ck module restart callosum
+        [unnamed] Führe den Befehl auf dem Computer aus, um die Identität wiederherzustellen. Starte „{ -connected-devices }“ dort danach mit diesem Befehl neu: ck module restart callosum
+       *[other] Führe den Befehl auf { $computer } aus, um die Identität wiederherzustellen. Starte „{ -connected-devices }“ dort danach mit diesem Befehl neu: ck module restart callosum
+    }
 identity_waiting = „{ -connected-devices }“ wartet auf „{ -credential-vault }“. Bis der Tresor antwortet, kann sich kein Gerät verbinden.
 internal_fault = In „{ -connected-devices }“ ist ein Fehler aufgetreten.
     .help = Falls es noch einmal passiert, schick einen Diagnosebericht.
@@ -910,6 +920,96 @@ pair_computer = { $access ->
                *[other] „{ $target }“ ist dann auch mit deinen { $others } anderen Computern gekoppelt. Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
             }
        *[none] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+    }
+pair_computer_replacing = { $access ->
+        [add_devices] { $computer ->
+                [here] Statt „{ $old }“ „{ $target }“ (Schlüssel { $key }) koppeln? Dieser darf deine Telefone und Alfonso hinzufügen, die hier bestätigen und Anmeldungen und Schlüssel nutzen.
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann auf dem anfragenden Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann deine Telefone und Alfonso hinzufügen. Die Telefone und Alfonso können dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben.
+            }
+        [add_computers] { $computer ->
+                [here] Von „{ $old }“ entkoppeln und mit „{ $target }“ (Schlüssel { $key }) koppeln? „{ $target }“ darf hier Computer hinzufügen, die genauso viel teilen wie von Hand gekoppelte.
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann auf dem anfragenden Computer andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann auf { $computer } andere Computer hinzufügen. Diese Computer teilen dann genauso viel wie Computer, die du von Hand koppelst.
+            }
+        [alfonso] { $answers ->
+                [missing] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) statt „{ $old }“ koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden.
+                    }
+                [yes] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) statt „{ $old }“ koppeln? Alfonso kann „{ $target }“ nutzen und Bestätigungsanfragen von dort beantworten.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten.
+                    }
+               *[no] { $computer ->
+                        [here] Diesen Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) statt „{ $old }“ koppeln? Alfonso kann „{ $target }“ dann verwenden.
+                        [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden.
+                       *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden.
+                    }
+            }
+       *[pair_only] { $computer ->
+                [here] Diesen Computer mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden?
+                [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden?
+               *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden?
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] „{ $target }“ wird auch mit deinen anderen Computern gekoppelt.
+                [1] „{ $target }“ wird auch mit deinem anderen Computer gekoppelt.
+               *[other] „{ $target }“ wird auch mit deinen { $others } anderen Computern gekoppelt.
+            } { $computer ->
+                [here] Nur wenn beide { $digits } zeigen.
+                [unnamed] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+               *[other] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+            }
+       *[none] { $computer ->
+                [here] { $access ->
+                        [add_devices] Nur wenn beide { $digits } zeigen.
+                        [add_computers] Nur wenn beide { $digits } zeigen.
+                        [alfonso] { $answers ->
+                                [missing] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+                                [yes] Nur wenn beide { $digits } zeigen.
+                               *[no] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+                            }
+                       *[pair_only] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+                    }
+                [unnamed] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+               *[other] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+            }
+    }
+pair_computer_replacing_and_add_devices_and_computers = { $computer ->
+        [here] Statt „{ $old }“ „{ $target }“ (Schlüssel { $key }) koppeln? Der darf hier Geräte koppeln: Computer teilen wie er, Telefone und Alfonso nutzen Zugangsdaten und bestätigen. Beide müssen { $digits } zeigen.
+        [unnamed] Einen deiner Computer mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann auf dem anfragenden Computer Anmeldungen und Schlüssel verwenden und Bestätigungen geben. Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+       *[other] { $computer } mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? „{ $target }“ darf dann andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst. Auch Telefone und Alfonso darf „{ $target }“ hinzufügen. Die Telefone und Alfonso können dann auf { $computer } Anmeldungen und Schlüssel verwenden und Bestätigungen geben. Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+    }
+pair_computer_replacing_with_alfonso_and_add_computers = { $answers ->
+        [yes] { $computer ->
+                [here] Statt „{ $old }“ „{ $target }“ (Schlüssel { $key }) koppeln? Der darf hier Computer hinzufügen, die teilen wie er. Alfonso kann ihn nutzen und dort Anfragen beantworten.
+                [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf auf dem anfragenden Computer andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+               *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden und Bestätigungsanfragen von dort beantworten. „{ $target }“ darf auf { $computer } andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+            }
+       *[no] { $computer ->
+                [here] Mit „{ $target }“ (Schlüssel { $key }) statt „{ $old }“ koppeln? Alfonso kann „{ $target }“ verwenden. „{ $target }“ darf hier Computer hinzufügen, die so viel teilen wie er.
+                [unnamed] Einen deiner Computer und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf dem anfragenden Computer andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+               *[other] { $computer } und Alfonso mit „{ $target }“ (Schlüssel { $key }) koppeln und die Kopplung mit „{ $old }“ beenden? Alfonso kann „{ $target }“ dann verwenden. „{ $target }“ darf auf { $computer } andere Computer hinzufügen, die genauso viel teilen wie „{ $target }“ selbst.
+            }
+    } { $introduces ->
+        [some] { $others ->
+                [missing] „{ $target }“ wird auch mit deinen anderen Computern gekoppelt.
+                [1] „{ $target }“ wird auch mit deinem anderen Computer gekoppelt.
+               *[other] „{ $target }“ wird auch mit deinen { $others } anderen Computern gekoppelt.
+            } { $computer ->
+                [here] Nur wenn beide { $digits } zeigen.
+                [unnamed] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+               *[other] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+            }
+       *[none] { $computer ->
+                [here] Nur wenn beide { $digits } zeigen.
+                [unnamed] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+               *[other] Bestätige nur, wenn beide Computer den Code { $digits } anzeigen.
+            }
     }
 pair_device_with_computers = { $class ->
         [phone] { $targets ->

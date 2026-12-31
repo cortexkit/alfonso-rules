@@ -435,6 +435,12 @@ import_main_fonso_gone
     all: Der Fonso, an den dieser Chat berichten sollte, ist im Ruhestand.
         help: Importiere den Chat noch einmal.
 
+import_model_not_usable
+    all: Das Programm, in dem dieser Chat läuft, kann Claude Opus 5 hier nicht verwenden.
+        help: Wähle ein anderes Modell oder versuch es noch einmal.
+    without model: Das Programm, in dem dieser Chat läuft, kann das Modell des Chats hier nicht verwenden.
+        help: Wähle ein anderes Modell oder versuch es noch einmal.
+
 import_not_enough_space
     all: Für die Umwandlung dieses Chats ist zu wenig Speicherplatz frei.
         help: Schaff etwas Platz und versuch es dann noch einmal.

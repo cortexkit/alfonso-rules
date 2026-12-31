@@ -31,7 +31,6 @@ No yes: This request needs something besides your approval, and this version of 
 Who: Approval needed
 Place: On studio
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1700000000000>
 Signed question: Install the automation “daily-fetch”?
 Explanation: Allowing installs this version of the automation and lets it use everything listed, until it’s uninstalled or its version changes.
@@ -83,7 +82,6 @@ No yes: This request needs something besides your approval, and this version of 
 Who: A Fonso asks
 Place: On studio
 State: You allowed it
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1700000000000>
 Signed question: A Fonso this phone doesn’t know wants to use a secret
 Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.

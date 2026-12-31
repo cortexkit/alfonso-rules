@@ -18,7 +18,6 @@ Who: A worker asks
 Place: On studio
 Filed by: From Agent Foundational Toolkit
 State: Already answered: “Until this worker ends, allow reading /tmp/file”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1000>
 Card title: Worker permission
 Card question: A Fonso wants to read file

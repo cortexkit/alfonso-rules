@@ -24,7 +24,6 @@ Yes: Allow once with your fingerprint
 Who: A Fonso asks
 Place: On studio
 State: Allowed on another device
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 1794355300123>
 Signed question: A Fonso this phone doesn’t know wants to use a secret
 Explanation: The Fonso never sees the secret. The computer adds it to the Fonso’s requests.

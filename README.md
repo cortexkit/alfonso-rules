@@ -146,6 +146,16 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.52.0
+
+These sentences and types changed, so a `match` over them doesn't compile until it names the new ones.
+
+- **After a yes, "Waiting for the Fonso to act on it." stands only while a report can still come.** `phone_approval::Outcome` has `Awaited`, and `Settled::outcome` is `None` when the computer says nothing about a report. Approvals sends the time as `awaitsExecutionUntilMs` from its version 0.101.0 on. It ends by the app's own clock, so send `Event::Tick` at `wake_at` while a settled card is open, too. Cards from older computers show only that they were allowed.
+- **`phone_approval::Line` has `YesNotAccepted`:** the computer has refused a yes because of this device, and a no still counts. `PhoneNotAccepted` stays for a device that may not answer at all.
+- An allowed command that has begun says "It has started." instead of "Done".
+- **`phone_history::Who` has `Part`,** the id of a part of CortexKit that asked by itself, such as `astrocyte`. `permission_words` has its name.
+- **`cause_words::Told::command` is an `Option<Cow<'static, str>>`,** because the command of one cause ends in a value. That value is one plain word, or the cause gets the general sentence.
+
 ### Moving to 0.51.0
 
 - **Cards with up to 64 permissions:** "Keep these permissions?" could carry more than 32 only to be declined. Now one signature is over

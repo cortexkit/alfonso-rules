@@ -422,9 +422,6 @@ approval/only_unreadable
   $asker=worker, $fonso=[unnamed] → 这个版本的 Alfonso 无法读取一个 Fonso 的辅助智能体请求的内容，因此不能在这里允许。你仍可以拒绝。
   $asker=worker, $fonso=Juniper → 这个版本的 Alfonso 无法读取 Juniper 的一个辅助智能体请求的内容，因此不能在这里允许。你仍可以拒绝。
 
-approval/outcome_chat_ended
-  已批准，但没有运行：在此之前，Fonso 的聊天已经结束。
-
 approval/outcome_done
   已完成
 
@@ -442,6 +439,9 @@ approval/outcome_refused
 
 approval/outcome_settings_allowed
   更改设置前，电脑会先检查这次批准。
+
+approval/outcome_started
+  命令已开始运行。
 
 approval/outcome_target_gone
   已批准，但没有运行：操作的对象已不存在。

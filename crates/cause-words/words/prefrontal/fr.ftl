@@ -304,6 +304,11 @@ import_gone = Cette importation n’existe plus.
     .help = Regardez à nouveau vos importations.
 import_main_fonso_gone = Le Fonso dont cette discussion devait dépendre a été mis à la retraite.
     .help = Importez à nouveau la discussion.
+import_model_not_usable = { $model ->
+        [missing] Le programme de cette discussion ne peut pas utiliser le modèle de la discussion ici.
+       *[other] Le programme de cette discussion ne peut pas utiliser { $model } ici.
+    }
+    .help = Choisissez un autre modèle ou réessayez.
 import_not_enough_space = Il n’y a pas assez de place libre pour convertir cette discussion.
     .help = Libérez de la place, puis réessayez.
 import_not_stopped = L’importation de cette discussion ne s’est pas arrêtée, donc il n’y a rien à relancer.

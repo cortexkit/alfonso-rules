@@ -39,7 +39,6 @@ Option: Don't run
 Who: A quick session asks
 Place: On studio
 State: Answered on another device: “Run once”
-Explanation: Waiting for the Fonso to act on it.
 Ended: <at 10000>
 Question: Run one command outside the sandbox?
 Explanation: Runs outside the sandbox, with full access to your logins and files.
